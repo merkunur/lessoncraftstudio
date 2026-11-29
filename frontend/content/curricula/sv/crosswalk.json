@@ -2793,6 +2793,16 @@
    ],
    "by": "authored"
   },
+  "1:letter-sound-intro": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:phoneme-boxes": {
    "rows": [
     {
@@ -2804,6 +2814,10 @@
    "by": "authored"
   },
   "1:first-middle-last-sound": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:similar-sounds": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3031,6 +3045,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:language-portrait": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:recite-poem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:silent-e": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3082,6 +3108,10 @@
    "by": "authored"
   },
   "1:capitals-names-days-months": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:capital-nouns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3160,6 +3190,10 @@
      "grade": "1-3"
     }
    ],
+   "by": "authored"
+  },
+  "1:write-a-sentence": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:info-text-key-details": {

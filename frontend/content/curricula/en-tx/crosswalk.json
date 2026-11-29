@@ -3127,6 +3127,10 @@
    ],
    "by": "authored"
   },
+  "1:letter-sound-intro": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:phoneme-boxes": {
    "rows": [
     {
@@ -3155,6 +3159,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:similar-sounds": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:digraphs": {
@@ -3512,6 +3520,18 @@
    ],
    "by": "authored"
   },
+  "1:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:language-portrait": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:recite-poem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:silent-e": {
    "rows": [
     {
@@ -3610,6 +3630,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:capital-nouns": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:joining-words": {
@@ -3775,6 +3799,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "1:write-a-sentence": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:info-text-key-details": {

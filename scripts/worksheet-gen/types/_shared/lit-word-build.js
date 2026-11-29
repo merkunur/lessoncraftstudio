@@ -94,6 +94,7 @@ function makeLitWordBuild(cfg) {
       const chosen = slot.anyPictures(ctx, shown, pool.filter((it) => !it.retired), 'pic');   // a teacher's pictures (maker): any word of the reviewed list
       if (String(locale || '').slice(0, 2) === 'de') assertGermanCase(this.id, chosen);
 
+      if (cfg.large) return buildLarge(chosen, rng, ctx, cfg.large, this.mode, cfg.serifI);   // G1-689 (opt-in; absent: as before)
       if (this.mode === 'build-the-word') return buildBuildWord(chosen, n, rng, ctx, cfg.buildCols);
 
       // adapt to the longest word so non-EN words (longer than EN CVC) don't
@@ -221,5 +222,49 @@ function buildBuildWord(chosen, n, rng, ctx, buildCols) {
     meta: { mode: 'build-the-word', items: items.map((it) => ({ word: it.word })) },
   };
 }
+
+/* --- G1-689 large layout (Batch DE-1 review round 2, 2026-11-29; opt-in cfg.large, absent: no page changes) ---
+ * Klasse-1 handwriting needs boxes about twice the size of the standard tiles: one card a row (the picture left, the
+ * letters right), every card the same tile size. serifI draws the capital I with crossbars (as on the Fibel tracing
+ * lanes): in the page font it is the same bar as the small l. The letter stays in the tile's text (an svg <title>), so the
+ * key, the screen and every check read it as before. */
+function largeLetter(ch, px, serifI) {
+  if (!(serifI && ch === 'I')) return ch;
+  const h = Math.round(px * 0.72), w = Math.round(px * 0.46), sw = Math.max(2.5, px * 0.12), m = sw / 2 + 0.5;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block" data-lit-serif-i="1"><title>I</title>` +
+    `<path d="M${w / 2} ${m}V${h - m}M${m} ${m}H${w - m}M${m} ${h - m}H${w - m}" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" fill="none"/></svg>`;
+}
+function buildLarge(chosen, rng, ctx, L, mode, serifI) {
+  const icon = L.icon || 88;
+  const card = (it, inner, extra) => `<div class="lit-wb-card" data-lit-content data-lit-word="${it.word}"${extra}${slotLib.attr(ctx, 'pic', chosen.indexOf(it))} style="flex-direction:row;gap:18px;padding:8px 18px">` +
+    `<div class="ws-card-stage" style="flex:0 0 auto"><img class="ws-icon" src="${fileUri(it.theme, it.noun)}" alt="" style="width:${icon}px;height:${icon}px"></div>${inner}</div>`;
+  let cards, meta;
+  if (mode === 'build-the-word') {
+    const items = chosen.slice(0, Math.min(6, chosen.length));
+    cards = items.map((it) => {
+      const letters = String(it.word).split('');
+      let bank;
+      do { bank = rng.shuffle(letters); }
+      while (letters.length > 1 && bank.join('').toLowerCase() === letters.join('').toLowerCase());
+      const slots = letters.map((ch) => `<span class="lit-wb-slot" data-lcs-answer="${ch}" style="width:${L.slot}px;height:${L.slot}px"></span>`).join('');
+      const bankHtml = bank.map((ch) => `<span class="lit-wb-tile" style="width:${L.bankTile}px;height:${L.bankTile}px;font-size:${L.bankFs}px">${largeLetter(ch, L.bankFs, serifI)}</span>`).join('');
+      return card(it, `<div style="display:flex;flex-direction:column;align-items:flex-start"><div class="lit-wb-slots" style="margin-top:0">${slots}</div><div class="lit-wb-bank">${bankHtml}</div></div>`, ' data-lit-mode="build"');
+    });
+    meta = { mode: 'build-the-word', items: items.map((it) => ({ word: it.word })) };
+  } else {
+    cards = chosen.map((it) => {
+      const letters = String(it.word).split('');
+      const gap = Number.isInteger(it.blank) ? it.blank : Math.max(0, Math.floor(letters.length / 2));
+      const tiles = letters.map((ch, i) => `<span class="lit-wb-tile${i === gap ? ' lit-wb-gap' : ''}"${i === gap ? ` data-lcs-answer="${ch}"` : ''} style="width:${L.tile}px;height:${L.tile}px;font-size:${L.fs}px">${i === gap ? '' : largeLetter(ch, L.fs, serifI)}</span>`).join('');
+      return card(it, `<div class="lit-wb-word" style="margin-top:0">${tiles}</div>`, ` data-lit-gap="${gap}"`);
+    });
+    meta = { mode, items: chosen.map((it) => ({ word: it.word, answer: String(it.word)[Number.isInteger(it.blank) ? it.blank : Math.floor(it.word.length / 2)] })) };
+  }
+  return {
+    bodyHtml: `<style>${SCOPED_CSS}</style><div class="lit-wb" data-lit-large="1"><div class="lit-wb-grid" style="grid-template-columns:auto;row-gap:12px">${cards.join('')}</div></div>`,
+    meta,
+  };
+}
+/* --- end of the G1-689 large layout --- */
 
 module.exports = { makeLitWordBuild };

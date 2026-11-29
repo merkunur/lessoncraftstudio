@@ -5252,6 +5252,76 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-11-26 for the Swedish year design of mathematics (Stage E-3); no unit of this language teaches it yet. Read it against the wording when one does.",
    "review": "year-design 2026-11-26"
+  },
+  "1:talk-rules": {
+   "rows": [
+    {
+     "id": "D.1.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.1.3.2.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:language-portrait": {
+   "rows": [
+    {
+     "id": "D.5.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.5.3.1.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:letter-sound-intro": {
+   "rows": [
+    {
+     "id": "D.3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.3.1.3.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:recite-poem": {
+   "rows": [
+    {
+     "id": "D.4.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.4.5.2.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:similar-sounds": {
+   "rows": [
+    {
+     "id": "D.5.7.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.5.7.1.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:write-a-sentence": {
+   "rows": [
+    {
+     "id": "D.2.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.4.1.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:capital-nouns": {
+   "rows": [
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.2.4.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

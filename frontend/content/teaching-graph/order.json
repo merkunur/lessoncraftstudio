@@ -192,8 +192,10 @@
   "literacy": {
    "1": [
     "1:rhyming",
+    "1:letter-sound-intro",
     "1:phoneme-boxes",
     "1:first-middle-last-sound",
+    "1:similar-sounds",
     "1:digraphs",
     "1:ck-ng-wh",
     "1:blends-start",
@@ -219,6 +221,9 @@
     "1:feeling-and-sense-words",
     "1:who-tells-the-story",
     "1:book-talk",
+    "1:talk-rules",
+    "1:language-portrait",
+    "1:recite-poem",
     "1:silent-e",
     "1:long-or-short-vowel",
     "1:long-a-ai-ay",
@@ -227,6 +232,7 @@
     "1:word-classes",
     "1:pronouns",
     "1:capitals-names-days-months",
+    "1:capital-nouns",
     "1:joining-words",
     "1:verb-tense",
     "1:true-story-plan-and-draft",
@@ -238,6 +244,7 @@
     "1:root-words",
     "1:endings-s-ed-ing",
     "1:story-writing",
+    "1:write-a-sentence",
     "1:info-text-key-details",
     "1:main-topic-key-details",
     "1:text-features"

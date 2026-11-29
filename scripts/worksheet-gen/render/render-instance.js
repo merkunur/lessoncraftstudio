@@ -46,6 +46,7 @@ async function renderInstance(o) {
     bodyHtml: built.bodyHtml,
     locale,
     pageSize,
+    ...(built.extraPages ? { extraPages: built.extraPages } : {}),   // a teacher page (Batch DE-1); none for every other type
   });
 
   // file:// subresources (fonts, images) are blocked from about:blank pages,

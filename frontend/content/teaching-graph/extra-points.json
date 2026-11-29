@@ -2495,6 +2495,55 @@
    "strand": "Measurement & Data",
    "code": "2.MD.A.2 (G1 readiness)",
    "skill": "Measure the same object with two units and explain why the smaller unit gives the larger number"
+  },
+  {
+   "tp": "1:talk-rules",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.1.a",
+   "skill": "Agree on rules for talking in a group (raise a hand, look at and listen to the speaker, let others finish, speak quietly), keep them in a talking circle, and judge how well the class kept them"
+  },
+  {
+   "tp": "1:language-portrait",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:language-awareness",
+   "skill": "Show the languages one speaks in a language portrait (a colour for each language in a body outline), tell about them, and learn which languages the class speaks"
+  },
+  {
+   "tp": "1:letter-sound-intro",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.K.3.a (G1)",
+   "skill": "Learn new letters and letter groups one by one in the order of the class's reading scope: the sound, the capital and the small letter, pictures that begin with or hold the sound, and syllables and words made only of letters taught so far"
+  },
+  {
+   "tp": "1:recite-poem",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:recite",
+   "skill": "Learn a short poem by heart, line by line with picture cues, and say it aloud"
+  },
+  {
+   "tp": "1:similar-sounds",
+   "grade": "1",
+   "strand": "Phonological Awareness",
+   "code": "READINESS:sound-pairs",
+   "skill": "Hear and say apart the sound pairs b and p, d and t, g and k at the start and in the middle of a word"
+  },
+  {
+   "tp": "1:write-a-sentence",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "L.1.1.j (G1)",
+   "skill": "Write one complete sentence about a picture, with a capital letter at the start and an end mark"
+  },
+  {
+   "tp": "1:capital-nouns",
+   "grade": "1",
+   "strand": "Language",
+   "code": "READINESS:capital-nouns",
+   "skill": "Tell nouns from other words with the article test (der, die, das) and write every noun with a capital letter"
   }
  ]
 }

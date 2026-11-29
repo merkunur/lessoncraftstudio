@@ -68,8 +68,10 @@ async function runLints(page, { gradeBand }) {
       const r = visRect(el);
       if (r.width === 0 || r.height === 0) return;
       const fudge = 0.6; // sub-pixel rounding
-      if (r.left < pb.left - fudge || r.right > pb.right + fudge ||
-          r.top < pb.top - fudge || r.bottom > pb.bottom + fudge) {
+      // a document with extra pages (a teacher's page, Batch DE-1): each element against its own page (one page: the same box)
+      const own = el.closest('[data-lcs-page]'), b = own && own !== pageEl ? own.getBoundingClientRect() : pb;
+      if (r.left < b.left - fudge || r.right > b.right + fudge ||
+          r.top < b.top - fudge || r.bottom > b.bottom + fudge) {
         fails.push(`overflow: <${el.tagName.toLowerCase()} class="${el.className.baseVal || el.className}"> exceeds page box`);
       }
     });
@@ -93,7 +95,11 @@ async function runLints(page, { gradeBand }) {
         if (inArt(el)) return;
         const r = visRect(el);
         if (r.width === 0 || r.height === 0) return;
-        if (r.bottom > ft + 0.6 && (!worst || r.bottom > worst.bottom)) {
+        // an element of an extra page is measured against the footer of its own page (one page: the same footer)
+        const own = el.closest('[data-lcs-page]'), of = own && own !== pageEl ? own.querySelector('.ws-foot') : foot;
+        if (of && of !== foot && (el === of || of.contains(el))) return;
+        const t = of === foot ? ft : of.getBoundingClientRect().top;
+        if (r.bottom > t + 0.6 && (!worst || r.bottom > worst.bottom)) {
           worst = { bottom: r.bottom, tag: el.tagName.toLowerCase(), cls: el.className.baseVal || el.className };
         }
       });

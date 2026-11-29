@@ -1,0 +1,29 @@
+{
+  "_note": "G1-689 Lauttreue Wörter bauen (Batch DE-1, Daily Teaching System Stage F-3, 2026-11-29; line de-1-151; types/g1/G1-689-*.js on lit-word-build.js). The lesson stands after the Fibel lessons M A, L I, O S, E R, U N (scripts/units/year/design.de.literacy.json, Klasse 1 unit 2, lesson 2): every word is written only with letters of the reading-scope stages 1-5 (scripts/readers/scope.de.js) and is lauttreu: one letter for each sound, no doubled letter, no ie, ei, au, eu, no h, no ck, tz or ß, no final b, d or g, no v. Every noun keeps its capital (a tile like the others). Every picture opened (review round 2, 2026-11-29). Not in the list, and why: Esel (the library's only donkeys have striped legs and read as Zebra), Nase (the library nose reads as a red cone), Oma, Mama, Rosine and Salami (no library picture), Arm (the r after the vowel is spoken as a vowel), Sonne (nn). Level 1: the capital at the start is missing (the first sound is the easiest place to hear); level 2: one letter inside or at the end; level 3: the whole word from a letter bank.",
+  "levels": {
+    "1": [
+      { "theme": "flowers", "noun": "rose", "word": "Rose", "blank": 0 },
+      { "theme": "farm animals", "noun": "llama", "word": "Lama", "blank": 0 },
+      { "theme": "classroom", "noun": "ruler", "word": "Lineal", "blank": 0 },
+      { "theme": "fruits", "noun": "pineapple", "word": "Ananas", "blank": 0 },
+      { "theme": "beach", "noun": "island", "word": "Insel", "blank": 0 },
+      { "theme": "breakfast", "noun": "melon", "word": "Melone", "blank": 0 }
+    ],
+    "2": [
+      { "theme": "flowers", "noun": "rose", "word": "Rose", "blank": 2 },
+      { "theme": "farm animals", "noun": "llama", "word": "Lama", "blank": 2 },
+      { "theme": "classroom", "noun": "ruler", "word": "Lineal", "blank": 3 },
+      { "theme": "fruits", "noun": "pineapple", "word": "Ananas", "blank": 4 },
+      { "theme": "beach", "noun": "island", "word": "Insel", "blank": 4 },
+      { "theme": "breakfast", "noun": "melon", "word": "Melone", "blank": 2 }
+    ],
+    "3": [
+      { "theme": "flowers", "noun": "rose", "word": "Rose" },
+      { "theme": "farm animals", "noun": "llama", "word": "Lama" },
+      { "theme": "classroom", "noun": "ruler", "word": "Lineal" },
+      { "theme": "fruits", "noun": "pineapple", "word": "Ananas" },
+      { "theme": "beach", "noun": "island", "word": "Insel" },
+      { "theme": "breakfast", "noun": "melon", "word": "Melone" }
+    ]
+  }
+}

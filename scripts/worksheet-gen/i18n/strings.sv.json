@@ -5059,5 +5059,113 @@
   "G3-652": {
     "title": "Mäta i halva centimeter och visa i diagram",
     "instruction": "Mät varje penna med linjal till närmaste halva centimeter. Lägg linjalens nolla vid pennans raka ände. Skriv längden. Rita sedan ett kryss för varje penna över rätt längd i diagrammet."
+  },
+  "G1-710": {
+    "title": "S, O, L och A: ljud man kan dra ut på",
+    "instruction": "Spåra och skriv stora och lilla bokstaven. Ringa in bilderna som börjar på s, l och a, och bilderna där du hör o. Läs sedan orden och rita en bild till sol, Ola och sola. Fyll i en ring varje gång du läser sal."
+  },
+  "G1-711": {
+    "title": "R, I och M",
+    "instruction": "Spåra och skriv stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta."
+  },
+  "G1-712": {
+    "title": "Hjärteorden och, jag, är och det",
+    "instruction": "Läs hjärteorden. Hjärtat visar den del du lär dig utantill. Ett ord utan hjärta lär du dig som helhet. Spåra orden och skriv dem själv. Färglägg alla rutor där det står ett hjärteord."
+  },
+  "G1-713": {
+    "title": "Läsa de första orden: sol, ris och mor",
+    "instruction": "Läs orden på läsmattan högt för en kompis. Några ord har fyra ljud. Kryssa en ruta varje gång du har läst alla orden. Dra sedan streck från orden till rätt bild."
+  },
+  "G1-714": {
+    "title": "N, E och T",
+    "instruction": "Spåra och skriv stora och lilla N, E och T. Ringa in bilderna som börjar på n och t, och bilderna där du hör e. Läs sedan orden och dra streck till rätt bild."
+  },
+  "G1-715": {
+    "title": "Två konsonanter i början: sten, tre och stol",
+    "instruction": "Säg vad bilden heter och lyssna på de två första ljuden. Skriv de två bokstäverna som ordet börjar på. Säg sedan hela ordet."
+  },
+  "G1-716": {
+    "title": "U, F och Å",
+    "instruction": "Spåra och skriv stora och lilla U, F och Å. Ringa in bilderna som börjar på f, och bilderna där du hör u eller å. Säg sedan orden i sista raden och ringa in vokalen du hör: u, o eller å."
+  },
+  "G1-717": {
+    "title": "Hjärteorden de, som, på och till",
+    "instruction": "Läs hjärteorden och spåra dem. Läs meningarna och skriv rätt hjärteord på linjen: de, som, på eller till."
+  },
+  "G1-718": {
+    "title": "Läsa meningar med stor bokstav och punkt",
+    "instruction": "Läs meningen. Ringa in den stora bokstaven och punkten. Skriv sedan av en mening på raden."
+  },
+  "G1-719": {
+    "title": "K, Ä och V",
+    "instruction": "Spåra och skriv stora och lilla K, Ä och V. Ringa in bilderna som börjar på bokstaven. Läs sedan orden och dra streck till rätt bild."
+  },
+  "G1-720": {
+    "title": "H, J och D",
+    "instruction": "Spåra och skriv stora och lilla H, J och D. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta."
+  },
+  "G1-721": {
+    "title": "Hjärteorden med, vad, hon, mig och dig",
+    "instruction": "Läs hjärteorden och spåra dem. Läs meningarna och skriv rätt hjärteord på linjen."
+  },
+  "G1-722": {
+    "title": "Läsa en liten text med flyt",
+    "instruction": "Läs texten. Bågarna visar vilka ord som hör ihop. Kryssa en ruta varje gång du läser texten. Svara sedan på frågorna: kryssa rätt bild."
+  },
+  "G1-723": {
+    "title": "Diktamen: skriva ord som jag hör dem",
+    "instruction": "Lyssna när din lärare säger ordet. Skriv ett ljud i varje ruta. Rätta sedan med grön penna."
+  },
+  "G1-724": {
+    "title": "G, Y och P",
+    "instruction": "Spåra och skriv stora och lilla G, Y och P. Ringa in bilderna som börjar på g och p, och bilderna där du hör y. Säg sedan orden i sista raden och ringa in i eller y."
+  },
+  "G1-725": {
+    "title": "B och Ö",
+    "instruction": "Spåra och skriv stora och lilla B och Ö. Ringa in bilderna som börjar på bokstaven. Skriv sedan orden i rutorna, ett ljud i varje ruta."
+  },
+  "G1-726": {
+    "title": "B, D och P: lätta att blanda ihop",
+    "instruction": "Titta på minnesbilden. Skriv b, d eller p där bokstaven saknas. Läs orden och skriv dem i lådan för den första bokstaven. Läs sist varje par tre gånger och fyll i en ring varje gång."
+  },
+  "G1-727": {
+    "title": "C, X, Z, W och Q: de ovanliga bokstäverna",
+    "instruction": "Spåra och skriv stora och lilla bokstaven. Läs orden. Hur låter bokstaven som är understruken? Ringa in s eller ks."
+  },
+  "G1-728": {
+    "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+    "instruction": "Läs hjärteordet. Hjärtat visar den del du lär dig utantill. Spåra ordet och skriv det själv. Läs meningarna och rita en bild i varje ruta."
+  },
+  "G1-729": {
+    "title": "Lång eller kort vokal?",
+    "instruction": "Säg vad bilden heter. Hör du en lång eller en kort vokal? Färglägg den långa pilen om vokalen är lång och den korta pilen om den är kort."
+  },
+  "G1-730": {
+    "title": "Mellanrum mellan orden",
+    "instruction": "Här sitter fem ord ihop. Läs meningen och dra ett streck mellan orden. Skriv meningen på raden, med mellanrum mellan orden. Skriv sist en egen mening och sätt en prick i varje mellanrum."
+  },
+  "K-729": {
+    "title": "Ljuda ihop: lyssna och ringa in bilden",
+    "instruction": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+  },
+  "K-730": {
+    "title": "Bokstäverna S och O",
+    "instruction": "Spåra stora och lilla S och O. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-731": {
+    "title": "Bokstäverna L och A",
+    "instruction": "Spåra stora och lilla L och A. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-732": {
+    "title": "Ljuda ihop: sol, sal och Ola",
+    "instruction": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg ordet högt. Rita det du läser i rutan. Ordet sal ritar du inte: fyll i en ring varje gång du läser det."
+  },
+  "K-733": {
+    "title": "Bokstäverna R, I och M",
+    "instruction": "Spåra stora och lilla R, I och M. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-734": {
+    "title": "Bygga ord med bokstavskort",
+    "instruction": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
   }
 }

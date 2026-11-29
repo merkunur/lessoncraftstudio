@@ -5733,6 +5733,46 @@
    ],
    "why": "«Jämförelser och uppskattningar av storheter. Mätning av längd»: one length measured with two non-standard units, and why the shorter unit gives the larger number.",
    "review": "year-design 2026-11-26"
+  },
+  "1:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:language-portrait": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:letter-sound-intro": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:recite-poem": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:similar-sounds": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:write-a-sentence": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "1:capital-nouns": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

@@ -87,13 +87,29 @@ const chromeText = (s, locale) => (isFr(locale) ? frTypo(esc(s)) : esc(s));
 /**
  * buildPage({ title, instruction, bodyHtml, locale, pageSize }) → html string
  */
-function buildPage({ title, instruction, bodyHtml, locale, pageSize, pageHeight, keyLabel }) {
+function buildPage({ title, instruction, bodyHtml, locale, pageSize, pageHeight, keyLabel, extraPages }) {
   const size = PAGE_SIZES[pageSize || 'a4'];
   const chrome = CHROME[locale] || CHROME.en;
   // an answer key (keyLabel: "Answer Key", "Lösungen" …) keeps the page's own title and says it is the key where the page
   // has its name and date lines — those stay in place, unseen, so the key lays out exactly like its page (2026-11-05,
   // the live gate: "Title — Answer Key" took one more title line on 52 pages and pushed the key past the footer)
   const hid = keyLabel ? ' style="visibility:hidden" aria-hidden="true"' : '';
+  // extra pages (a teacher page, a picture strip to show): each a page of its own after the child's page, with its own
+  // heading and footer; none for every type that does not ask (the page stays byte-identical)
+  const extra = (extraPages || []).map((x) => `
+<div class="ws-page" data-lcs-page data-lcs-extra-page style="break-before:page">
+  <header class="ws-head">
+    <h1 class="ws-title" data-lcs-title>${chromeText(x.title, locale)}</h1>
+  </header>
+  <main class="ws-body" data-lcs-body>
+${isFr(locale) ? frTypoHtml(x.bodyHtml) : x.bodyHtml}
+  </main>
+  <footer class="ws-foot">
+    <span class="ws-foot-rule"></span>
+    <span>${esc(ATTRIBUTION)}</span>
+    <span class="ws-foot-rule"></span>
+  </footer>
+</div>`).join('');
   const label = keyLabel ? `
       <span data-lcs-key-label style="position:absolute;right:0;bottom:4px;font-size:15px;font-weight:800;color:#F2784B;letter-spacing:0.3px">${esc(keyLabel)}</span>` : '';
   return `<!DOCTYPE html>
@@ -127,7 +143,7 @@ ${isFr(locale) ? frTypoHtml(bodyHtml) : bodyHtml}
     <span>${esc(ATTRIBUTION)}</span>
     <span class="ws-foot-rule"></span>
   </footer>
-</div>
+</div>${extra}
 </body>
 </html>`;
 }

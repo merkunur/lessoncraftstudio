@@ -931,22 +931,6 @@
           "pluralGap": null
         },
         {
-          "theme": "flowers",
-          "noun": "sunflower",
-          "vocabKey": "sunflower",
-          "word": "tournesol",
-          "gaps": [
-            {
-              "from": 6,
-              "len": 1
-            }
-          ],
-          "g": "s",
-          "side": "rule",
-          "plural": "tournesols",
-          "pluralGap": null
-        },
-        {
           "theme": "occupations",
           "noun": "musician",
           "vocabKey": "musician",
@@ -1347,7 +1331,29 @@
         }
       ],
       "refuse": {},
-      "note": "s entre deux voyelles se lit [z] (maison, cerise), ss entre deux voyelles se lit [s] (poisson, tasse). Écartés après ouverture : brosse (l'image est un pinceau), pissenlit (une pâquerette), les dinosaures en -saure (exclude), raisins et chaussons (pluriels) ; prise gardée (une prise murale)."
+      "note": "s entre deux voyelles se lit [z] (maison, cerise), ss entre deux voyelles se lit [s] (poisson, tasse). Écartés après ouverture : brosse (l'image est un pinceau), pissenlit (une pâquerette), les dinosaures en -saure (exclude), raisins et chaussons (pluriels) ; prise gardée (une prise murale).",
+      "retired": [
+        {
+          "at": 13,
+          "why": "tourne|sol : le s entre deux voyelles se prononce [s] à la jointure du mot composé, la règle dit [z]",
+          "item": {
+            "theme": "flowers",
+            "noun": "sunflower",
+            "vocabKey": "sunflower",
+            "word": "tournesol",
+            "gaps": [
+              {
+                "from": 6,
+                "len": 1
+              }
+            ],
+            "g": "s",
+            "side": "rule",
+            "plural": "tournesols",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "pluriel-en-x": {
       "id": "pluriel-en-x",

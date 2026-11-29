@@ -157,10 +157,30 @@ function letterBlock(bank, L) {
   if (!b) throw new Error(`K-317: letter "${L}" is not in the bank (letters: ${(bank.letters || []).map((x) => x.L).join(',')})`);
   return b;
 }
+/**
+ * RETIRED unit words (Stage F 2026-11-29): a word whose letters do not carry the sound the page asks the child to HEAR
+ * (de ch: Ochse, chs = [ks]; de sch foils Storch / Specht, st / sp = [ʃt] / [ʃp]) left the unit's items / foils into
+ * `unit.retired: [{ of, at, why, item }]`. A new page never sees it. The PUBLISHED page (level 2, copy 1) draws from the
+ * lists as they were published — every retired word back at its place — and swaps a drawn retired word off the page
+ * (swapRetiredUnit), so only a published page that SHOWED one changes. `_published` is set by build() (synchronous).
+ */
+let _published = false;
 function unitBlock(bank, u) {
   const b = (bank.units || []).find((x) => x.u === u);
   if (!b) throw new Error(`K-317: unit "${u}" is not in the bank (units: ${(bank.units || []).map((x) => x.u).join(',')})`);
-  return b;
+  if (!_published || !Array.isArray(b.retired) || !b.retired.length) return b;
+  const back = (of) => { const out = (b[of] || []).slice(); for (const x of b.retired.filter((r) => r.of === of).sort((p, q) => p.at - q.at)) out.splice(x.at, 0, { ...x.item, retired: true }); return out; };
+  return { ...b, items: back('items'), foils: back('foils') };
+}
+/** a retired word drawn onto a published page → the first word of its own list (no rng) that the same draw would take */
+function swapRetiredUnit(list, pool, ok, used) {
+  return list.map((x) => {
+    if (!x.retired) return x;
+    const r = pool.find((y) => !y.retired && ok(y) && !used.has(y.word));
+    if (!r) throw new Error(`K-317: no word left to replace the retired "${x.word}" (refuse)`);
+    used.add(r.word);
+    return r;
+  });
 }
 function isHit(item, L, level, hitPos) {
   const first = level === 'sound' ? item.graphemes[0] : [...item.word.toLocaleLowerCase()][0];
@@ -327,7 +347,8 @@ module.exports = {
     // does not carry is a new copy of the whole-alphabet expansion and reads the merged bank like every other copy
     const pubBank = loadBank(BANK, loc);
     const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1 && (!unit || pubBank.letters.some((l) => l.L === unit) || (pubBank.units || []).some((u) => u.u === unit));
-    return this._buildWith(published ? pubBank : mergedBank(loc), { theme, difficulty, locale: loc, unit }, ctx);
+    _published = published;
+    try { return this._buildWith(published ? pubBank : mergedBank(loc), { theme, difficulty, locale: loc, unit }, ctx); } finally { _published = false; }
   },
   levelSetData, mergedBank,
 
@@ -435,8 +456,14 @@ module.exports = {
       meta = { letter: L, face, pair: b, words: cards.map((c) => c.word), answers: cards.map((c) => c.answer) };
     } else {
       // zone 2 — the hunt (base / face 2 / face 5)
-      const hits = face === 'unit' ? unitHits(rng, block, d.hunt, d.unit) : pickHits(rng, block, d.hunt, level);
-      const foils = face === 'unit' ? unitFoils(rng, block, d.hunt, d.unit) : pickFoils(rng, block, d.hunt, hits);
+      let hits = face === 'unit' ? unitHits(rng, block, d.hunt, d.unit) : pickHits(rng, block, d.hunt, level);
+      let foils = face === 'unit' ? unitFoils(rng, block, d.hunt, d.unit) : pickFoils(rng, block, d.hunt, hits);
+      if (face === 'unit' && [...hits, ...foils].some((x) => x.retired)) {
+        // a published page that drew a retired word: the same draw's rule, the first word of the list not on the page
+        const K = huntKinds('unit', block, d, level, hitPos), used = new Set([...hits, ...foils].filter((x) => !x.retired).map((x) => x.word));
+        hits = swapRetiredUnit(hits, block.items || [], K.is.hit, used);
+        foils = swapRetiredUnit(foils, block.foils || [], K.is.foil, used);
+      }
       let cards = rng.shuffle([...hits.map((i) => ({ ...i, hit: true })), ...foils.map((f) => ({ ...f, hit: false }))]);
       // a teacher's pictures (maker): each card swapped for a bank word drawn by the same rule (slotCards)
       const swapW = new Map();   // drawn word → the teacher's (the meta names the words on the page)

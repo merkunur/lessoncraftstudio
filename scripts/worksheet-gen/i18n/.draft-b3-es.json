@@ -24534,22 +24534,6 @@
        "pluralGap": null
       },
       {
-       "theme": "accessories",
-       "noun": "glove",
-       "vocabKey": "glove",
-       "word": "guante",
-       "gaps": [
-        {
-         "from": 0,
-         "len": 1
-        }
-       ],
-       "g": "g",
-       "side": "rule",
-       "plural": "guantes",
-       "pluralGap": null
-      },
-      {
        "theme": "farm animals",
        "noun": "goose",
        "vocabKey": "goose",
@@ -24595,22 +24579,6 @@
        "g": "g",
        "side": "rule",
        "plural": "gallinas",
-       "pluralGap": null
-      },
-      {
-       "theme": "zoo animals",
-       "noun": "jaguar",
-       "vocabKey": "jaguar",
-       "word": "jaguar",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 1
-        }
-       ],
-       "g": "g",
-       "side": "rule",
-       "plural": "jaguares",
        "pluralGap": null
       },
       {
@@ -24726,22 +24694,6 @@
        "pluralGap": null
       },
       {
-       "theme": "accessories",
-       "noun": "umbrella",
-       "vocabKey": "umbrella",
-       "word": "paraguas",
-       "gaps": [
-        {
-         "from": 4,
-         "len": 1
-        }
-       ],
-       "g": "g",
-       "side": "rule",
-       "plural": "paraguas",
-       "pluralGap": null
-      },
-      {
        "theme": "birds 2",
        "noun": "heron",
        "vocabKey": "heron",
@@ -24820,22 +24772,6 @@
        "side": "contrast",
        "plural": "mangueras",
        "pluralGap": null
-      },
-      {
-       "theme": "bakery",
-       "noun": "baguette",
-       "vocabKey": "baguette",
-       "word": "baguette",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "gu",
-       "side": "contrast",
-       "plural": "baguettes",
-       "pluralGap": null
       }
      ],
      "foils": [
@@ -24876,7 +24812,89 @@
        "word": "nube"
       }
      ],
-     "refuse": {}
+     "refuse": {},
+     "retired": [
+      {
+       "at": 6,
+       "why": "gu + a se pronuncia /gw/: la u suena; no es el gu de gue / gui",
+       "item": {
+        "theme": "accessories",
+        "noun": "glove",
+        "vocabKey": "glove",
+        "word": "guante",
+        "gaps": [
+         {
+          "from": 0,
+          "len": 1
+         }
+        ],
+        "g": "g",
+        "side": "rule",
+        "plural": "guantes",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 10,
+       "why": "gu + a se pronuncia /gw/: la u suena; no es el gu de gue / gui",
+       "item": {
+        "theme": "zoo animals",
+        "noun": "jaguar",
+        "vocabKey": "jaguar",
+        "word": "jaguar",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 1
+         }
+        ],
+        "g": "g",
+        "side": "rule",
+        "plural": "jaguares",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 18,
+       "why": "gu + a se pronuncia /gw/: la u suena; no es el gu de gue / gui",
+       "item": {
+        "theme": "accessories",
+        "noun": "umbrella",
+        "vocabKey": "umbrella",
+        "word": "paraguas",
+        "gaps": [
+         {
+          "from": 4,
+          "len": 1
+         }
+        ],
+        "g": "g",
+        "side": "rule",
+        "plural": "paraguas",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 24,
+       "why": "palabra francesa: su ortografía no sigue la regla del español",
+       "item": {
+        "theme": "bakery",
+        "noun": "baguette",
+        "vocabKey": "baguette",
+        "word": "baguette",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "gu",
+        "side": "contrast",
+        "plural": "baguettes",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "r-rr": {
      "id": "r-rr",
@@ -25005,22 +25023,6 @@
        "g": "rr",
        "side": "rule",
        "plural": "burros",
-       "pluralGap": null
-      },
-      {
-       "theme": "space",
-       "noun": "earth",
-       "vocabKey": "earth",
-       "word": "tierra",
-       "gaps": [
-        {
-         "from": 3,
-         "len": 2
-        }
-       ],
-       "g": "rr",
-       "side": "rule",
-       "plural": "tierra",
        "pluralGap": null
       },
       {
@@ -25462,7 +25464,29 @@
        "word": "nube"
       }
      ],
-     "refuse": {}
+     "refuse": {},
+     "retired": [
+      {
+       "at": 5,
+       "why": "el dibujo es el planeta: Tierra se escribe con mayúscula y la página la imprime en minúscula",
+       "item": {
+        "theme": "space",
+        "noun": "earth",
+        "vocabKey": "earth",
+        "word": "tierra",
+        "gaps": [
+         {
+          "from": 3,
+          "len": 2
+         }
+        ],
+        "g": "rr",
+        "side": "rule",
+        "plural": "tierra",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "ll-y": {
      "id": "ll-y",
@@ -25575,22 +25599,6 @@
        "g": "ll",
        "side": "rule",
        "plural": "botellas",
-       "pluralGap": null
-      },
-      {
-       "theme": "bakery",
-       "noun": "bun",
-       "vocabKey": "bun",
-       "word": "bolillo",
-       "gaps": [
-        {
-         "from": 4,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "bolillos",
        "pluralGap": null
       },
       {
@@ -26032,7 +26040,29 @@
        "word": "nube"
       }
      ],
-     "refuse": {}
+     "refuse": {},
+     "retired": [
+      {
+       "at": 4,
+       "why": "el dibujo es un pan redondo; un bolillo es alargado: el niño dice \"pan\"",
+       "item": {
+        "theme": "bakery",
+        "noun": "bun",
+        "vocabKey": "bun",
+        "word": "bolillo",
+        "gaps": [
+         {
+          "from": 4,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "bolillos",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "plural-tilde": {
      "id": "plural-tilde",

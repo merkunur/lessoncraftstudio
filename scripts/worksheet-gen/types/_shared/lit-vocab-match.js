@@ -63,7 +63,20 @@ function makeLitVocabMatch(cfg) {
       let drawn = rng.sample(all, n);
       for (let g = 0; g < 200 && !noClash(drawn); g++) drawn = rng.sample(all, n);
       if (!noClash(drawn)) throw new Error(`${this.id}: no ${n} pairs without a clash in ${locale}`);
-      const pairs = slot.anyPictures(ctx, drawn, all, 'pic');
+      // a RETIRED pair (its picture is not what the word says: en hot under a sun, de kalt / pt frio under a penguin; Stage F
+      // 2026-11-29) stays in the list, so every sheet that did not draw it keeps its draw, and leaves the sheet it was drawn
+      // onto: the first pair of the list (no rng) that is not retired, not on the sheet and clashes with none of it
+      if (drawn.some((p) => p.retired)) {
+        drawn = drawn.map((p, i) => {
+          if (!p.retired) return p;
+          const rest = drawn.filter((q, j) => j !== i && !q.retired);
+          const r = all.find((x) => !x.retired && !drawn.includes(x) && rest.every((q) => !clash(x, q)));
+          if (!r) throw new Error(`${this.id}: no pair left to replace the retired "${p.word}" in ${locale}`);
+          drawn = drawn.map((q, j) => (j === i ? r : q));
+          return r;
+        });
+      }
+      const pairs = slot.anyPictures(ctx, drawn, all.filter((p) => !p.retired), 'pic');
 
       let order;
       do { order = rng.shuffle(pairs.map((_, i) => i)); }

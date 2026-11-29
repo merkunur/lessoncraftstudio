@@ -13502,10 +13502,10 @@
      "proof": null,
      "models": [
       {
-       "vocabKey": "balloon",
-       "theme": "4th of July",
-       "noun": "balloon",
-       "word": "ballon",
+       "vocabKey": "beetle",
+       "theme": "Things That Fly",
+       "noun": "beetle",
+       "word": "bille",
        "gaps": [
         {
          "from": 2,
@@ -13515,10 +13515,10 @@
        "g": "ll"
       },
       {
-       "vocabKey": "ballerina",
-       "theme": "occupations",
-       "noun": "ballerina",
-       "word": "ballerina",
+       "vocabKey": "bun",
+       "theme": "bakery",
+       "noun": "bun",
+       "word": "bolle",
        "gaps": [
         {
          "from": 2,
@@ -13529,38 +13529,6 @@
       }
      ],
      "items": [
-      {
-       "theme": "bakery",
-       "noun": "bun",
-       "vocabKey": "bun",
-       "word": "bolle",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "boller",
-       "pluralGap": null
-      },
-      {
-       "theme": "Things That Fly",
-       "noun": "beetle",
-       "vocabKey": "beetle",
-       "word": "bille",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "biller",
-       "pluralGap": null
-      },
       {
        "theme": "zoo animals",
        "noun": "gorilla",
@@ -13591,38 +13559,6 @@
        "g": "ll",
        "side": "rule",
        "plural": "gazeller",
-       "pluralGap": null
-      },
-      {
-       "theme": "activities",
-       "noun": "basketball",
-       "vocabKey": "basketball",
-       "word": "basketball",
-       "gaps": [
-        {
-         "from": 8,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "basketball",
-       "pluralGap": null
-      },
-      {
-       "theme": "vegetables",
-       "noun": "celery",
-       "vocabKey": "celery",
-       "word": "selleri",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "selleri",
        "pluralGap": null
       },
       {
@@ -13658,22 +13594,6 @@
        "pluralGap": null
       },
       {
-       "theme": "around the house",
-       "noun": "plate",
-       "vocabKey": "plate",
-       "word": "tallerken",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "tallerkner",
-       "pluralGap": null
-      },
-      {
        "theme": "easter",
        "noun": "chick",
        "vocabKey": "chick",
@@ -13703,22 +13623,6 @@
        "g": "ll",
        "side": "rule",
        "plural": "ællinger",
-       "pluralGap": null
-      },
-      {
-       "theme": "vehicles",
-       "noun": "bulldozer",
-       "vocabKey": "bulldozer",
-       "word": "bulldozer",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "bulldozere",
        "pluralGap": null
       },
       {
@@ -13834,22 +13738,6 @@
        "pluralGap": null
       },
       {
-       "theme": "easter",
-       "noun": "lamb",
-       "vocabKey": "lamb",
-       "word": "lam",
-       "gaps": [
-        {
-         "from": 0,
-         "len": 1
-        }
-       ],
-       "g": "l",
-       "side": "contrast",
-       "plural": "lam",
-       "pluralGap": null
-      },
-      {
        "theme": "At the Supermarket",
        "noun": "melon",
        "vocabKey": "melon",
@@ -13941,7 +13829,109 @@
       }
      ],
      "refuse": {},
-     "note": ""
+     "note": "modeller (2026-11-29): bille og bolle — ll efter kort, betonet vokal; ballon og ballerina (låneord, ll efter tryksvag vokal) er taget ud af regelboksen",
+     "retired": [
+      {
+       "at": 2,
+       "why": "udtales [sɛləˈʁiˀ] med tryk på sidste stavelse: ll står efter en tryksvag vokal, ikke efter kort, betonet vokal",
+       "item": {
+        "theme": "vegetables",
+        "noun": "celery",
+        "vocabKey": "celery",
+        "word": "selleri",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "selleri",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 4,
+       "why": "engelsk låneord: ll følger ikke den danske regel",
+       "item": {
+        "theme": "activities",
+        "noun": "basketball",
+        "vocabKey": "basketball",
+        "word": "basketball",
+        "gaps": [
+         {
+          "from": 8,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "basketball",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 6,
+       "why": "udtales [taˈlɛɐ̯ˀkən] med tryk på anden stavelse: ll står efter en tryksvag vokal",
+       "item": {
+        "theme": "around the house",
+        "noun": "plate",
+        "vocabKey": "plate",
+        "word": "tallerken",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "tallerkner",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 11,
+       "why": "engelsk låneord: ll følger ikke den danske regel",
+       "item": {
+        "theme": "vehicles",
+        "noun": "bulldozer",
+        "vocabKey": "bulldozer",
+        "word": "bulldozer",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "bulldozere",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 19,
+       "why": "l står forrest i ordet: her kan der aldrig stå ll, så ordet viser ikke reglen",
+       "item": {
+        "theme": "easter",
+        "noun": "lamb",
+        "vocabKey": "lamb",
+        "word": "lam",
+        "gaps": [
+         {
+          "from": 0,
+          "len": 1
+         }
+        ],
+        "g": "l",
+        "side": "contrast",
+        "plural": "lam",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "ng": {
      "id": "ng",
@@ -14204,22 +14194,6 @@
        "pluralGap": null
       },
       {
-       "theme": "Things That Fly",
-       "noun": "flamingo",
-       "vocabKey": "flamingo",
-       "word": "flamingo",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 2
-        }
-       ],
-       "g": "ng",
-       "side": "rule",
-       "plural": "flamingoer",
-       "pluralGap": null
-      },
-      {
        "theme": "desserts and sweets",
        "noun": "pudding",
        "vocabKey": "pudding",
@@ -14316,22 +14290,6 @@
        "pluralGap": null
       },
       {
-       "theme": "4th of July",
-       "noun": "balloon",
-       "vocabKey": "balloon",
-       "word": "ballon",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "n",
-       "side": "contrast",
-       "plural": "balloner",
-       "pluralGap": null
-      },
-      {
        "theme": "animals",
        "noun": "dolphin",
        "vocabKey": "dolphin",
@@ -14407,7 +14365,49 @@
       }
      ],
      "refuse": {},
-     "note": ""
+     "note": "",
+     "retired": [
+      {
+       "at": 14,
+       "why": "udtales med [ŋg]: g'et høres, så ng er ikke ng-lyden alene",
+       "item": {
+        "theme": "Things That Fly",
+        "noun": "flamingo",
+        "vocabKey": "flamingo",
+        "word": "flamingo",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 2
+         }
+        ],
+        "g": "ng",
+        "side": "rule",
+        "plural": "flamingoer",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 21,
+       "why": "udtales [baˈlʌŋ] med ng-lyd, men skrives med n: modsiger reglen",
+       "item": {
+        "theme": "4th of July",
+        "noun": "balloon",
+        "vocabKey": "balloon",
+        "word": "ballon",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "n",
+        "side": "contrast",
+        "plural": "balloner",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "nd": {
      "id": "nd",
@@ -14798,22 +14798,6 @@
        "pluralGap": null
       },
       {
-       "theme": "4th of July",
-       "noun": "balloon",
-       "vocabKey": "balloon",
-       "word": "ballon",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "n",
-       "side": "contrast",
-       "plural": "balloner",
-       "pluralGap": null
-      },
-      {
        "theme": "animals",
        "noun": "dolphin",
        "vocabKey": "dolphin",
@@ -14889,7 +14873,29 @@
       }
      ],
      "refuse": {},
-     "note": ""
+     "note": "",
+     "retired": [
+      {
+       "at": 22,
+       "why": "udtales [baˈlʌŋ]: slutlyden er ng, ikke n",
+       "item": {
+        "theme": "4th of July",
+        "noun": "balloon",
+        "vocabKey": "balloon",
+        "word": "ballon",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "n",
+        "side": "contrast",
+        "plural": "balloner",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "flertal-dobbelt": {
      "id": "flertal-dobbelt",

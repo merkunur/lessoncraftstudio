@@ -102,7 +102,8 @@
         "theme": "weather",
         "noun": "hot",
         "word": "hot",
-        "blank": 1
+        "blank": 1,
+        "retired": "the picture (weather/hot) is a smiling sun: a child names it \"sun\", not \"hot\" (Stage F 2026-11-29)"
       },
       {
         "theme": "At the Supermarket",
@@ -139,193 +140,194 @@
       {
         "theme": "body parts",
         "noun": "arm",
-        "word": "arm",
+        "word": "Arm",
         "blank": 0
       },
       {
         "theme": "camping",
         "noun": "bear",
-        "word": "bär",
+        "word": "Bär",
         "blank": 1
       },
       {
         "theme": "vehicles",
         "noun": "bus",
-        "word": "bus",
+        "word": "Bus",
         "blank": 1
       },
       {
         "theme": "around the house",
         "noun": "clock",
-        "word": "uhr",
+        "word": "Uhr",
         "blank": 0
       },
       {
         "theme": "farm animals",
         "noun": "cow",
-        "word": "kuh",
+        "word": "Kuh",
         "blank": 1
       },
       {
         "theme": "around the house",
         "noun": "door",
-        "word": "tür",
+        "word": "Tür",
         "blank": 1
       },
       {
         "theme": "body parts",
         "noun": "ear",
-        "word": "ohr",
+        "word": "Ohr",
         "blank": 0
       },
       {
         "theme": "around the house",
         "noun": "gate",
-        "word": "tor",
+        "word": "Tor",
         "blank": 1
       },
       {
         "theme": "accessories",
         "noun": "hat",
-        "word": "hut",
+        "word": "Hut",
         "blank": 1
       },
       {
         "theme": "camping",
         "noun": "lake",
-        "word": "see",
+        "word": "See",
         "blank": 1
       },
       {
         "theme": "ocean life",
         "noun": "shark",
-        "word": "hai",
+        "word": "Hai",
         "blank": 1
       },
       {
         "theme": "body parts",
         "noun": "toe",
-        "word": "zeh",
+        "word": "Zeh",
         "blank": 1
       },
       {
         "theme": "vehicles",
         "noun": "train",
-        "word": "zug",
+        "word": "Zug",
         "blank": 1
       },
       {
         "theme": "accessories",
         "noun": "watch",
-        "word": "uhr",
+        "word": "Uhr",
         "blank": 0
       },
       {
         "theme": "animals",
         "noun": "whale",
-        "word": "wal",
+        "word": "Wal",
         "blank": 1
       },
       {
         "theme": "toys",
         "noun": "ball",
-        "word": "ball",
+        "word": "Ball",
         "blank": 1
       },
       {
         "theme": "At the Supermarket",
         "noun": "basket",
-        "word": "korb",
+        "word": "Korb",
         "blank": 1
       },
       {
         "theme": "around the house",
         "noun": "bed",
-        "word": "bett",
+        "word": "Bett",
         "blank": 1
       },
       {
         "theme": "furniture",
         "noun": "bench",
-        "word": "bank",
+        "word": "Bank",
         "blank": 1
       },
       {
         "theme": "breakfast",
         "noun": "biscuit",
-        "word": "keks",
+        "word": "Keks",
         "blank": 1
       },
       {
         "theme": "vehicles",
         "noun": "boat",
-        "word": "boot",
+        "word": "Boot",
         "blank": 1
       },
       {
         "theme": "classroom",
         "noun": "book",
-        "word": "buch",
+        "word": "Buch",
         "blank": 1
       },
       {
         "theme": "At the Supermarket",
         "noun": "bread",
-        "word": "brot",
+        "word": "Brot",
         "blank": 2
       },
       {
         "theme": "vegetables",
         "noun": "cabbage",
-        "word": "kohl",
+        "word": "Kohl",
         "blank": 1
       },
       {
         "theme": "farm animals",
         "noun": "calf",
-        "word": "kalb",
+        "word": "Kalb",
         "blank": 1
       },
       {
         "theme": "farm animals",
         "noun": "chicken",
-        "word": "huhn",
+        "word": "Huhn",
         "blank": 1
       },
       {
         "theme": "body parts",
         "noun": "chin",
-        "word": "kinn",
+        "word": "Kinn",
         "blank": 1
       },
       {
         "theme": "kitchen tools",
         "noun": "colander",
-        "word": "sieb",
+        "word": "Sieb",
         "blank": 1
       },
       {
         "theme": "weather",
         "noun": "cold",
         "word": "kalt",
-        "blank": 1
+        "blank": 1,
+        "retired": "das Bild (weather/cold) ist ein Pinguin mit Mütze und Schal: ein Kind sagt \"Pinguin\", nicht \"kalt\" (Stage F 2026-11-29)"
       },
       {
         "theme": "around the house",
         "noun": "comb",
-        "word": "kamm",
+        "word": "Kamm",
         "blank": 1
       },
       {
         "theme": "At the Supermarket",
         "noun": "cookie",
-        "word": "keks",
+        "word": "Keks",
         "blank": 1
       },
       {
         "theme": "At the Supermarket",
         "noun": "corn",
-        "word": "mais",
+        "word": "Mais",
         "blank": 1
       }
     ],
@@ -1048,7 +1050,8 @@
         "theme": "weather",
         "noun": "cold",
         "word": "frio",
-        "blank": 2
+        "blank": 2,
+        "retired": "a figura (weather/cold) é um pinguim de gorro e cachecol: a criança diz \"pinguim\", não \"frio\" (Stage F 2026-11-29)"
       },
       {
         "theme": "shapes",

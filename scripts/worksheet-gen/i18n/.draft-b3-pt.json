@@ -21450,22 +21450,6 @@
               "pluralGap": null
             },
             {
-              "theme": "space",
-              "noun": "earth",
-              "vocabKey": "earth",
-              "word": "terra",
-              "gaps": [
-                {
-                  "from": 2,
-                  "len": 2
-                }
-              ],
-              "g": "rr",
-              "side": "rule",
-              "plural": "terra",
-              "pluralGap": null
-            },
-            {
               "theme": "kitchen tools",
               "noun": "jug",
               "vocabKey": "jug",
@@ -21937,7 +21921,29 @@
             }
           ],
           "refuse": {},
-          "note": "r entre vogais tem som fraco (cenoura); rr entre vogais tem som forte (carro); r inicial ou depois de consoante fica fora"
+          "note": "r entre vogais tem som fraco (cenoura); rr entre vogais tem som forte (carro); r inicial ou depois de consoante fica fora",
+          "retired": [
+            {
+              "at": 5,
+              "why": "o desenho é o planeta: Terra se escreve com maiúscula e a página a imprime em minúscula",
+              "item": {
+                "theme": "space",
+                "noun": "earth",
+                "vocabKey": "earth",
+                "word": "terra",
+                "gaps": [
+                  {
+                    "from": 2,
+                    "len": 2
+                  }
+                ],
+                "g": "rr",
+                "side": "rule",
+                "plural": "terra",
+                "pluralGap": null
+              }
+            }
+          ]
         },
         "ch-x": {
           "id": "ch-x",
@@ -22428,22 +22434,6 @@
               "pluralGap": null
             },
             {
-              "theme": "At the Supermarket",
-              "noun": "pepper",
-              "vocabKey": "pepper",
-              "word": "pimentão",
-              "gaps": [
-                {
-                  "from": 4,
-                  "len": 1
-                }
-              ],
-              "g": "n",
-              "side": "rule",
-              "plural": "pimentões",
-              "pluralGap": null
-            },
-            {
               "theme": "body parts",
               "noun": "tooth",
               "vocabKey": "tooth",
@@ -22627,7 +22617,29 @@
             }
           ],
           "refuse": {},
-          "note": "antes de p e b escreve-se m (bombeiro, lâmpada); antes das outras consoantes, n (dente, elefante)"
+          "note": "antes de p e b escreve-se m (bombeiro, lâmpada); antes das outras consoantes, n (dente, elefante)",
+          "retired": [
+            {
+              "at": 3,
+              "why": "está no lado do m, mas não tem m antes de p ou b: a lacuna é o n de nt",
+              "item": {
+                "theme": "At the Supermarket",
+                "noun": "pepper",
+                "vocabKey": "pepper",
+                "word": "pimentão",
+                "gaps": [
+                  {
+                    "from": 4,
+                    "len": 1
+                  }
+                ],
+                "g": "n",
+                "side": "rule",
+                "plural": "pimentões",
+                "pluralGap": null
+              }
+            }
+          ]
         },
         "c-ç": {
           "id": "c-ç",

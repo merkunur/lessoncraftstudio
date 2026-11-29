@@ -33,7 +33,9 @@ const VOWELS = require(path.join(DIR, 'letter-knowledge.json')).vowels;
 // picture-types surface concrete picturable nouns, not adjectives.
 const BLOCK_THEMES = new Set(['colors', 'emotions']);
 // Explicit non-concrete keys (gerunds / abstractions / abbreviations) to exclude.
-const BLOCK_KEYS = new Set(['reading', 'biking', 'hiking', 'dancing', 'baking', 'swimming', 'painting', 'us', 'tv', 'gray', 'grey', 'angry', 'happy', 'sad', 'scared', 'surprised', 'blue', 'red', 'green', 'yellow', 'orange', 'purple', 'pink', 'brown', 'black', 'white', 'toilet', 'ottoman', 'yacht', 'phlox']);
+// hot / cold (Stage F 2026-11-29): weather states, not nouns — the hot picture is a smiling sun, the cold one a penguin in
+// a hat (the live lists carry them `retired`; a regeneration must not bring them back)
+const BLOCK_KEYS = new Set(['reading', 'biking', 'hiking', 'dancing', 'baking', 'swimming', 'painting', 'us', 'tv', 'gray', 'grey', 'angry', 'happy', 'sad', 'scared', 'surprised', 'blue', 'red', 'green', 'yellow', 'orange', 'purple', 'pink', 'brown', 'black', 'white', 'toilet', 'ottoman', 'yacht', 'phlox', 'hot', 'cold']);
 const themeOf = {};
 for (const [t, v] of Object.entries(CACHE.themes)) { if (/ bw$/.test(t) || BLOCK_THEMES.has(t)) continue; for (const n of Object.keys(v.nouns || {})) if (!themeOf[n]) themeOf[n] = t; }
 
@@ -43,6 +45,9 @@ function cachedApproved(loc, p) {
   return [...p.entries()].filter(([k]) => themeOf[k] && /^[a-z]+$/.test(k) && !BLOCK_KEYS.has(k)).map(([k, e]) => ({ noun: k, theme: themeOf[k], word: String(e.word).toLowerCase(), count: e.count }));
 }
 function isV(loc, ch) { return (VOWELS[loc] || VOWELS.en).includes(ch); }
+// de: the approved word as the pool writes it when the vocab calls it a noun (its de entry carries a gender), else lower case
+const VOCAB = require(path.join(__dirname, '..', 'lib', 'b2-common.js')).vocab();
+function deCase(c) { const e = VOCAB[c.noun] && VOCAB[c.noun].de; return e && e[2] && e[0].toLocaleLowerCase('de') === c.word ? e[0] : c.word; }
 function firstLetter(w) { return w[0].toUpperCase(); }
 function lastLetter(w) { return w[w.length - 1].toUpperCase(); }
 function firstVowel(loc, w) { for (const ch of w) if (isV(loc, ch)) return ch; return w[0]; }
@@ -113,7 +118,9 @@ function fan(file, kind) {
     } else if (kind === 'cvc' || kind === 'build') {
       const shorts = cands.filter((c) => c.word.length >= 3 && c.word.length <= 5 && /^[a-zäöüåæøñ]+$/.test(c.word)).slice().sort(rank).slice(0, 32);
       data.items[loc] = shorts.map((c) => {
-        const o = { theme: c.theme, noun: c.noun, word: c.word };
+        // the PRINTED word: a German noun keeps its capital (Stage F 2026-11-29: lit-word-build printed "b_tt", "rhu");
+        // the blank below is still found on the lower-case letters (the vowel table is lower case)
+        const o = { theme: c.theme, noun: c.noun, word: loc === 'de' ? deCase(c) : c.word };
         if (kind === 'cvc') { let bi = 1; for (let i = 0; i < c.word.length; i++) if (isV(loc, c.word[i])) { bi = i; break; } o.blank = bi; }
         return o;
       });

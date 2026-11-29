@@ -31919,22 +31919,6 @@
        "pluralGap": null
       },
       {
-       "theme": "occupations",
-       "noun": "carpenter",
-       "vocabKey": "carpenter",
-       "word": "falegname",
-       "gaps": [
-        {
-         "from": 4,
-         "len": 2
-        }
-       ],
-       "g": "gn",
-       "side": "rule",
-       "plural": "falegnami",
-       "pluralGap": null
-      },
-      {
        "theme": "animals",
        "noun": "rabbit",
        "vocabKey": "rabbit",
@@ -32222,7 +32206,29 @@
       }
      ],
      "refuse": {},
-     "note": "i suoni gn e gli; glicine (hard gl, an exception) is kept out"
+     "note": "i suoni gn e gli; glicine (hard gl, an exception) is kept out",
+     "retired": [
+      {
+       "at": 7,
+       "why": "il disegno è un operaio con il casco: il bambino dice \"muratore\" o \"operaio\", non \"falegname\"",
+       "item": {
+        "theme": "occupations",
+        "noun": "carpenter",
+        "vocabKey": "carpenter",
+        "word": "falegname",
+        "gaps": [
+         {
+          "from": 4,
+          "len": 2
+         }
+        ],
+        "g": "gn",
+        "side": "rule",
+        "plural": "falegnami",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "sc-sch": {
      "id": "sc-sch",

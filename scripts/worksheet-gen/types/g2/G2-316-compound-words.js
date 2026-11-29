@@ -261,6 +261,16 @@ function screenBody(mode, items, bank) {
 }
 function screenPic(src, key, px, extra = '') { return `<img class="ws-icon" src="${src}" alt="" data-lcs-pic="${esc(key)}" style="width:${px}px;height:${px}px;flex:0 0 auto;${extra}">`; }
 function screenOp(ch) { return `<span style="display:flex;flex:0 0 auto">${opGlyph(ch)}</span>`; }
+/**
+ * A PART word printed as a word of its own (a tile, a word under a picture, a key line): in German (casing keep-first) a
+ * noun keeps its capital — Tinte + n + Fisch, the melon labelled "Melone" — never the compound's tail "fisch", "melone"
+ * (Stage F 2026-11-29: a de page taught a wrong spelling). Every other casing: the word as the bank writes it. The bank
+ * literal stays the stamp (data-lcs-b-word …); verify() compares a printed tile with shownPart(stamp).
+ */
+function shownPart(word, casing, loc) {
+  const w = String(word);
+  return casing === 'keep-first' && w ? w.charAt(0).toLocaleUpperCase(loc || 'de') + w.slice(1) : w;
+}
 function screenTile(word, px = 26) { return `<span style="display:flex;flex:0 0 auto">${wordTiles({ tokens: [String(word)], fontPx: px, tileH: 48 })}</span>`; }
 /** The stamps the robot's oracle reads (the parts — never the answer). */
 function oracleAttrs(it) {
@@ -533,7 +543,7 @@ module.exports = {
       if (it.b.affix != null) cueB = { chip: it.b.affix, fontPx: 20, tileH: 40 };
       else {
         picB = resolvePart(rng, it.b, loc, who);
-        cueB = { src: picB.src, px: d.pic, key: it.b.vocabKey, word: d.partWords ? displayWord(it.b.word, loc) : null };
+        cueB = { src: picB.src, px: d.pic, key: it.b.vocabKey, word: d.partWords ? shownPart(displayWord(it.b.word, loc), bank.casing, loc) : null };
       }
       const scale = it.whole.scale && it.whole.scale !== 1 ? it.whole.scale : 1;
       const cueA = { src: picA.src, px: Math.round(d.pic * scale), key: it.a.vocabKey, word: wordA };
@@ -687,7 +697,7 @@ module.exports = {
           .filter((x, j, arr) => lower(x) !== lower(w) && !lowerW.has(lower(x)) && arr.indexOf(x) === j);
         if (alts.length < k - 1) throw new Error(`${who}: ${loc} "${w}" has ${alts.length} other joins (need ${k - 1}) for the screen`);
         const opts = makeRng('cmp-link|' + w).sample(alts, k - 1); opts.splice(slots[i], 0, w);
-        const top = screenPic(pics[i].src, it.whole.vocabKey, 80) + screenTile(it.a.word) + screenOp('+') + screenTile(it.b.word);
+        const top = screenPic(pics[i].src, it.whole.vocabKey, 80) + screenTile(it.a.word) + screenOp('+') + screenTile(shownPart(it.b.word, bank.casing, loc));
         return screenItem(oracleAttrs(it), top, optButtons(opts.map((x) => ({ label: x })), slots[i]));
       });
       return { bodyHtml: screenBody('link', items, bank), meta };
@@ -695,7 +705,7 @@ module.exports = {
     const rowsHtml = chosen.map((it, i) => {
       const wp = pics[i];
       let row = compoundLinkRow({
-        index: i + 1, tileA: it.a.word, tileB: it.b.word, linkBoxW: d.linkBoxW, tileFont: d.tileFont, tileH: d.tileH,
+        index: i + 1, tileA: it.a.word, tileB: shownPart(it.b.word, bank.casing, loc), linkBoxW: d.linkBoxW, tileFont: d.tileFont, tileH: d.tileH,
         wholePic: { src: wp.src, key: it.whole.vocabKey, px: d.wholePic }, lane, stamps: stampsOf(it), pad: `${d.padY}px ${LANE_PAD_X}px`, badge: d.badges, lineW,
       });
       if (ctx.answerKey) {
@@ -849,7 +859,7 @@ module.exports = {
       let row = compoundMatchRow({
         index: i + 1, lane, pic: d.pic, gap: d.matchGap,
         left: { src: pa.src, key: it.a.vocabKey, px: d.pic, word: it.a.word },
-        right: { src: pb.src, key: partner.b.vocabKey, px: d.pic, word: partner.b.word },
+        right: { src: pb.src, key: partner.b.vocabKey, px: d.pic, word: partner.b.word },   // a stamp only (the match face prints no part word)
         stamps: stampsOf(it),
       });
       if (ctx.answerKey) {
@@ -945,7 +955,7 @@ module.exports = {
       // the key: every compound ringed in the bank, and its two parts on the lanes in bank order
       bankHtml = bankHtml.replace(/<span class="ws-bankword" style="([^"]*)"([^>]*data-lcs-compound=)/g, (m0, st, rest) => `<span class="ws-bankword" style="${st};outline:3px solid ${TOKENS.color.coral};outline-offset:2px"${rest}`);
       const comps = rendered.filter((c) => c.parts);
-      lanes = lanes.map((ln, i) => keyInLanes(ln, [comps[i].parts[0], comps[i].it.b.affix != null ? comps[i].it.b.affix : comps[i].it.b.word], { w: d.laneW, h: d.laneH, glyphH: d.glyphH }));
+      lanes = lanes.map((ln, i) => keyInLanes(ln, [comps[i].parts[0], comps[i].it.b.affix != null ? comps[i].it.b.affix : shownPart(comps[i].it.b.word, bank.casing, loc)], { w: d.laneW, h: d.laneH, glyphH: d.glyphH }));
     }
     const grid = `<div style="flex:1 1 auto;display:grid;grid-template-rows:repeat(${lanes.length},minmax(0,1fr));gap:${d.laneGap}px;min-height:0;margin-top:10px;padding-bottom:4px">${lanes.join('')}</div>`;
     const bodyHtml = this._faceRoot('detect', ` data-lcs-set="${setId}" data-lcs-bank="${rendered.length}" data-lcs-compounds="${chosen.length}" data-lcs-foils="${pickedFoils.length}" data-lcs-icon="${d.iconPx}" data-lcs-lane-w="${d.laneW}" data-lcs-lane-h="${d.laneH}"${d.textOnly ? ' data-lcs-text-only="1"' : ''}`, bankHtml + grid, bank);
@@ -1019,7 +1029,7 @@ module.exports = {
         if (hubPart && !hubPart.vocabKey && lower(hubPart.word) === lower(x.h.hub.word)) stamps[x.h.side] = x.h.hub.vocabKey;
         // L1 (easier): the satellite's OTHER part word under its picture (the hub word is already printed)
         const other = it[x.h.side === 'a' ? 'b' : 'a'];
-        const partWord = d.partWords && other && other.word ? other.word : null;
+        const partWord = d.partWords && other && other.word ? shownPart(other.word, bank.casing, loc) : null;
         return { whole: { src: wp.src, key: it.whole.vocabKey, px: d.pic, word: partWord }, ghost: { src: hp.src, key: x.h.hub.vocabKey, px: d.pic, opacity: d.ghost }, lane, stamps };
       });
       return compoundWebBlock({ hub: { src: hp.src, key: x.h.hub.vocabKey, word: x.h.hub.word }, side: x.h.side, lanes: rows, hubPx: d.hubPx, hubWordPx: d.hubWordPx, laneGap: lanes === 3 ? d.webLaneGap * 3 : d.webLaneGap, pad: '8px 6px' });
@@ -1209,7 +1219,8 @@ module.exports = {
           const tA = card.querySelector('[data-lcs-tile="a"] .ws-tile'), tB = card.querySelector('[data-lcs-tile="b"] .ws-tile');
           if (!tA || !tB) { fails.push(`${what}: two part tiles expected`); return; }
           if (tA.textContent.trim() !== st.aWord) fails.push(`${what}: tile a prints "${tA.textContent.trim()}" ≠ "${st.aWord}"`);
-          if (tB.textContent.trim() !== st.bWord) fails.push(`${what}: tile b prints "${tB.textContent.trim()}" ≠ "${st.bWord}"`);
+          const showB = casing === 'keep-first' && st.bWord ? st.bWord.charAt(0).toLocaleUpperCase() + st.bWord.slice(1) : st.bWord;   // a part tile keeps the de noun capital (Stage F 2026-11-29)
+          if (tB.textContent.trim() !== showB) fails.push(`${what}: tile b prints "${tB.textContent.trim()}" ≠ "${showB}"`);
           for (const [t, r] of [[tA, 'a'], [tB, 'b']]) {
             if (parseFloat(getComputedStyle(t).fontSize) < tileFont - 0.6) fails.push(`${what}: tile ${r} font < ${tileFont}`);
             if (t.scrollWidth > t.clientWidth + 0.6) fails.push(`${what}: tile ${r} clipped`);

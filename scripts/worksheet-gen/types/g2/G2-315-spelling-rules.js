@@ -116,7 +116,24 @@ const REVIEW_EXCLUDE = {
 const reviewExcluded = (loc, ruleId, word) => ((REVIEW_EXCLUDE[loc] || {})[ruleId] || []).includes(String(word).toLocaleLowerCase(loc));
 // a picture that names the wrong word (the lime reads as a pear) is swapped on the published pages too
 const NAMING_REFUSALS = new Set(['fruits|lime']);
-const badOnPage = (loc, ruleId, p) => reviewExcluded(loc, ruleId, p.word) || NAMING_REFUSALS.has(p.theme + '|' + p.noun);
+const badOnPage = (loc, ruleId, p) => !!p.retired || reviewExcluded(loc, ruleId, p.word) || NAMING_REFUSALS.has(p.theme + '|' + p.noun);
+/**
+ * RETIRED words (2026-11-29, Stage F spelling fix): a word that does not teach the rule it was filed under (a doubled
+ * letter that only arises at a compound seam, a loanword, a sound the rule does not name, a contrast word that breaks the
+ * rule or holds the other spelling, a picture a child names otherwise) LEFT the rule's `items`; the bank keeps it as
+ * `rule.retired: [{ at, why, item }]` (`at` = its index in the items list it left, ascending). A new page, its screen and
+ * key, a maker page and the item bank draw from `items` only. The PUBLISHED page (level 2, copy 1) draws from the list
+ * as it was published — every retired word put back at its place (`published: true`) — and swaps a retired word off
+ * the page (reviewFix, badOnPage), so only a published page that SHOWED a retired word changes; the others keep their
+ * draw (the REVIEW_EXCLUDE contract above).
+ */
+function itemsFor(rule, published) {
+  const items = rule.items || [];
+  if (!published || !Array.isArray(rule.retired) || !rule.retired.length) return items;
+  const out = items.slice();
+  for (const r of rule.retired.slice().sort((a, b) => a.at - b.at)) out.splice(r.at, 0, { ...r.item, retired: true });
+  return out;
+}
 function reviewFix(picks, pool, loc, ruleId) {
   const used = new Set(picks.map((p) => p.vocabKey));
   const ok = (x) => !used.has(x.vocabKey) && !badOnPage(loc, ruleId, x);
@@ -169,7 +186,7 @@ function eligible(loc, ruleId, opts) {
   const maxCells = Math.floor((o.rowMax || CELL_ROW_MAX) / CELL_MIN);
   const re = onceRe(rule.gap.re);
   const exclRe = b.exclude && b.exclude.re ? new RegExp(b.exclude.re, 'u') : null;   // an item family the locale refuses
-  const pool = (rule.items || [])
+  const pool = itemsFor(rule, !!o.published)
     .filter(notFace)
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
     // body-parts skeleton is refused as "a whole body for a body part", and is exactly a Skelett (de tt, 2026-11-15)
@@ -284,7 +301,7 @@ function eligiblePlural(loc, ruleId, opts) {
   const models = new Set((rule.models || []).map((m) => m.word));
   const exclRe = b.exclude && b.exclude.re ? new RegExp(b.exclude.re, 'u') : null;
   const fixed = o.padL + o.pic + 3 * o.gap + (3 * o.clonePx + 2 * 4) + o.maxSingular * o.singCell;   // the singular column is fixed-width so the rows align
-  const pool = (rule.items || [])
+  const pool = itemsFor(rule, !!o.published)
     .filter((it) => !(Array.isArray(it.not) && it.not.includes('plural')))
     .filter((it) => it.plural)
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
@@ -368,7 +385,7 @@ module.exports = {
     // wide as the rule's longest candidate (the choice face's rule, G1-305's); a rule of one length keeps 'len'
     const candLens = new Set((rule.cands || []).map((c) => [...c].length));
     const gapCellsCfg = d.gapCells === 'len' && candLens.size > 1 && rule.gap.boxes !== 'split' ? Math.max(...candLens) : d.gapCells;
-    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: gapCellsCfg, bank, fresh: !!(ctx && ctx.fresh) });
+    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: gapCellsCfg, bank, fresh: !!(ctx && ctx.fresh), published: !(ctx && ctx.fresh) });
     const floor = Math.max(d.cards, d.minPool || 0);
     if (pool.length < floor) throw new Error(`${ID}: rule ${ruleId}/${loc} has ${pool.length} eligible words < ${floor} (d${difficulty}) — REFUSED`);
     const picks0 = rng.shuffle(sampleEntries(rng, pool, d.cards, ID));
@@ -505,7 +522,7 @@ module.exports = {
     const pair = rule.pair;
     const order = chipOrder(pair);
     const G = Math.max(...pair.map((p) => [...p].length));   // every gap box max(candidate lengths) wide — the G1-305 leak rule
-    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: G, bank, rowMax: c.rowMax, face: 'choice', fresh: !!(ctx && ctx.fresh) });
+    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: G, bank, rowMax: c.rowMax, face: 'choice', fresh: !!(ctx && ctx.fresh), published: !(ctx && ctx.fresh) });
     const [A, B] = this._sides(pool, rule, ruleId, loc, c.sides, c.minSide, 'choice');
     const picks0 = rng.shuffle([...sampleEntries(rng, A, c.sides[0], ID), ...sampleEntries(rng, B, c.sides[1], ID)]);
     const SP = slotPicks(ctx, ctx.fresh ? picks0 : reviewFix(picks0, pool, loc, ruleId), pool, loc, (p, o) => p.g === o.g), picks = SP.picks;
@@ -532,7 +549,7 @@ module.exports = {
     const c = d.detective;
     const rng = ctx.rng;
     const rowW = 302 - 8 - 56;   // [gapWord full][8][copy box 56]
-    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'detective', fresh: !!(ctx && ctx.fresh) })
+    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'detective', fresh: !!(ctx && ctx.fresh), published: !(ctx && ctx.fresh) })
       .filter((it) => cellFor([...it.word].length, d.cellMax, rowW) >= CELL_MIN);
     const floor = Math.max(d.cards, d.minPool || 0);
     if (pool.length < floor) throw new Error(`${ID}: rule ${ruleId}/${loc} detective has ${pool.length} eligible words < ${floor} — REFUSED`);
@@ -571,7 +588,7 @@ module.exports = {
     if (c.n !== 2) throw new Error(`${ID}: bins face ships two bins (got ${c.n})`);
     const pair = rule.pair;
     const order = chipOrder(pair);
-    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'bins', fresh: !!(ctx && ctx.fresh) });
+    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'bins', fresh: !!(ctx && ctx.fresh), published: !(ctx && ctx.fresh) });
     const [A, B] = this._sides(pool, rule, ruleId, loc, [c.split[0], c.split[0]], c.minSide, 'bins');
     const nA = rng.int(c.split[0], c.split[1]);
     const nB = c.items - nA;
@@ -592,7 +609,7 @@ module.exports = {
 
   _buildAnchor(bank, d, loc, rule, ruleId, chips, models, ctx) {
     const rng = ctx.rng;
-    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'anchor', fresh: !!(ctx && ctx.fresh) });
+    const pool = eligible(loc, ruleId, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank, face: 'anchor', fresh: !!(ctx && ctx.fresh), published: !(ctx && ctx.fresh) });
     const floor = Math.max(d.cards, d.minPool || 0);
     if (pool.length < floor) throw new Error(`${ID}: rule ${ruleId}/${loc} anchor has ${pool.length} eligible words < ${floor} — REFUSED`);
     const picks0 = rng.shuffle(sampleEntries(rng, pool, d.cards, ID));
@@ -620,7 +637,7 @@ module.exports = {
   _buildPlural(bank, d, loc, rule, ruleId, chips, models, ctx) {
     const f = d.form;
     const rng = ctx.rng;
-    const geo = { fresh: !!ctx.fresh, maxSingular: f.maxSingular, maxPlural: f.maxPlural, gapCells: f.gapCells, laneW: 647, padL: 22, pic: f.pic, clonePx: f.clonePx, gap: 10, singCell: f.singCell, plurCellMax: f.plurCellMax, bank };
+    const geo = { fresh: !!ctx.fresh, published: !ctx.fresh, maxSingular: f.maxSingular, maxPlural: f.maxPlural, gapCells: f.gapCells, laneW: 647, padL: 22, pic: f.pic, clonePx: f.clonePx, gap: 10, singCell: f.singCell, plurCellMax: f.plurCellMax, bank };
     const pool = eligiblePlural(loc, ruleId, geo);
     const floor = Math.max(f.rows, d.minPool || 0);
     if (pool.length < floor) throw new Error(`${ID}: rule ${ruleId}/${loc} plural has ${pool.length} eligible pairs < ${floor} — REFUSED`);

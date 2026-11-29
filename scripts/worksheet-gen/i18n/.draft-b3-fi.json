@@ -27619,22 +27619,6 @@
       },
       {
        "theme": "around the house",
-       "noun": "closet",
-       "vocabKey": "closet",
-       "word": "vaatekaappi",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "k",
-       "side": "contrast",
-       "plural": "vaatekaapit",
-       "pluralGap": null
-      },
-      {
-       "theme": "around the house",
        "noun": "computer",
        "vocabKey": "computer",
        "word": "tietokone",
@@ -27695,22 +27679,6 @@
        "g": "k",
        "side": "contrast",
        "plural": "munakoisot",
-       "pluralGap": null
-      },
-      {
-       "theme": "classroom",
-       "noun": "eraser",
-       "vocabKey": "eraser",
-       "word": "pyyhekumi",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "k",
-       "side": "contrast",
-       "plural": "pyyhekumit",
        "pluralGap": null
       },
       {
@@ -27839,22 +27807,6 @@
        "g": "k",
        "side": "contrast",
        "plural": "kaulakorut",
-       "pluralGap": null
-      },
-      {
-       "theme": "ocean life",
-       "noun": "octopus",
-       "vocabKey": "octopus",
-       "word": "mustekala",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "k",
-       "side": "contrast",
-       "plural": "mustekalat",
        "pluralGap": null
       },
       {
@@ -28128,22 +28080,6 @@
        "side": "contrast",
        "plural": "taikasauvat",
        "pluralGap": null
-      },
-      {
-       "theme": "accessories",
-       "noun": "watch",
-       "vocabKey": "watch",
-       "word": "rannekello",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "k",
-       "side": "contrast",
-       "plural": "rannekellot",
-       "pluralGap": null
       }
      ],
      "foils": [
@@ -28173,7 +28109,89 @@
       }
      ],
      "refuse": {},
-     "note": ""
+     "note": "",
+     "retired": [
+      {
+       "at": 57,
+       "why": "rajageminaatio: vaate|kaappi äännetään pitkällä k:lla, vaikka kirjoitetaan yksi k",
+       "item": {
+        "theme": "around the house",
+        "noun": "closet",
+        "vocabKey": "closet",
+        "word": "vaatekaappi",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "k",
+        "side": "contrast",
+        "plural": "vaatekaapit",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 62,
+       "why": "rajageminaatio: pyyhe|kumi äännetään pitkällä k:lla, vaikka kirjoitetaan yksi k",
+       "item": {
+        "theme": "classroom",
+        "noun": "eraser",
+        "vocabKey": "eraser",
+        "word": "pyyhekumi",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "k",
+        "side": "contrast",
+        "plural": "pyyhekumit",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 71,
+       "why": "rajageminaatio: muste|kala äännetään pitkällä k:lla, vaikka kirjoitetaan yksi k",
+       "item": {
+        "theme": "ocean life",
+        "noun": "octopus",
+        "vocabKey": "octopus",
+        "word": "mustekala",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "k",
+        "side": "contrast",
+        "plural": "mustekalat",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 89,
+       "why": "rajageminaatio: ranne|kello äännetään pitkällä k:lla, vaikka kirjoitetaan yksi k",
+       "item": {
+        "theme": "accessories",
+        "noun": "watch",
+        "vocabKey": "watch",
+        "word": "rannekello",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "k",
+        "side": "contrast",
+        "plural": "rannekellot",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "tt": {
      "id": "tt",
@@ -28561,22 +28579,6 @@
        "pluralGap": null
       },
       {
-       "theme": "clothing",
-       "noun": "cardigan",
-       "vocabKey": "cardigan",
-       "word": "neuletakki",
-       "gaps": [
-        {
-         "from": 5,
-         "len": 1
-        }
-       ],
-       "g": "t",
-       "side": "contrast",
-       "plural": "neuletakit",
-       "pluralGap": null
-      },
-      {
        "theme": "around the house",
        "noun": "closet",
        "vocabKey": "closet",
@@ -28818,22 +28820,6 @@
       },
       {
        "theme": "clothing",
-       "noun": "raincoat",
-       "vocabKey": "raincoat",
-       "word": "sadetakki",
-       "gaps": [
-        {
-         "from": 4,
-         "len": 1
-        }
-       ],
-       "g": "t",
-       "side": "contrast",
-       "plural": "sadetakit",
-       "pluralGap": null
-      },
-      {
-       "theme": "clothing",
        "noun": "shirt",
        "vocabKey": "shirt",
        "word": "paita",
@@ -29004,7 +28990,49 @@
       }
      ],
      "refuse": {},
-     "note": ""
+     "note": "",
+     "retired": [
+      {
+       "at": 21,
+       "why": "rajageminaatio: neule|takki äännetään pitkällä t:llä, vaikka kirjoitetaan yksi t",
+       "item": {
+        "theme": "clothing",
+        "noun": "cardigan",
+        "vocabKey": "cardigan",
+        "word": "neuletakki",
+        "gaps": [
+         {
+          "from": 5,
+          "len": 1
+         }
+        ],
+        "g": "t",
+        "side": "contrast",
+        "plural": "neuletakit",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 37,
+       "why": "rajageminaatio: sade|takki äännetään pitkällä t:llä, vaikka kirjoitetaan yksi t",
+       "item": {
+        "theme": "clothing",
+        "noun": "raincoat",
+        "vocabKey": "raincoat",
+        "word": "sadetakki",
+        "gaps": [
+         {
+          "from": 4,
+          "len": 1
+         }
+        ],
+        "g": "t",
+        "side": "contrast",
+        "plural": "sadetakit",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "pp": {
      "id": "pp",

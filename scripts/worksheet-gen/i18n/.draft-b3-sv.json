@@ -21933,22 +21933,6 @@
      "items": [
       {
        "theme": "4th of July",
-       "noun": "balloon",
-       "vocabKey": "balloon",
-       "word": "ballong",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "ballonger",
-       "pluralGap": null
-      },
-      {
-       "theme": "4th of July",
        "noun": "flag",
        "vocabKey": "flag",
        "word": "flagga",
@@ -22860,38 +22844,6 @@
        "pluralGap": null
       },
       {
-       "theme": "occupations",
-       "noun": "ballerina",
-       "vocabKey": "ballerina",
-       "word": "ballerina",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "ballerinor",
-       "pluralGap": null
-      },
-      {
-       "theme": "occupations",
-       "noun": "carpenter",
-       "vocabKey": "carpenter",
-       "word": "snickare",
-       "gaps": [
-        {
-         "from": 3,
-         "len": 2
-        }
-       ],
-       "g": "ck",
-       "side": "rule",
-       "plural": "snickare",
-       "pluralGap": null
-      },
-      {
        "theme": "ocean life",
        "noun": "ray",
        "vocabKey": "ray",
@@ -22921,38 +22873,6 @@
        "g": "ck",
        "side": "rule",
        "plural": "bläckfiskar",
-       "pluralGap": null
-      },
-      {
-       "theme": "reptiles and Amphibians",
-       "noun": "alligator",
-       "vocabKey": "alligator",
-       "word": "alligator",
-       "gaps": [
-        {
-         "from": 1,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "alligatorer",
-       "pluralGap": null
-      },
-      {
-       "theme": "space",
-       "noun": "satellite",
-       "vocabKey": "satellite",
-       "word": "satellit",
-       "gaps": [
-        {
-         "from": 4,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "satelliter",
        "pluralGap": null
       },
       {
@@ -23033,38 +22953,6 @@
        "g": "ck",
        "side": "rule",
        "plural": "dockor",
-       "pluralGap": null
-      },
-      {
-       "theme": "vegetables",
-       "noun": "celery",
-       "vocabKey": "celery",
-       "word": "selleri",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "selleri",
-       "pluralGap": null
-      },
-      {
-       "theme": "vehicles",
-       "noun": "bulldozer",
-       "vocabKey": "bulldozer",
-       "word": "bulldozer",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "bulldozrar",
        "pluralGap": null
       },
       {
@@ -23174,7 +23062,149 @@
       "choice": "ingen motsatspar: dubbelteckningen jämförs per konsonant (se t eller tt, l eller ll)",
       "bins": "ingen motsatspar (se t eller tt, l eller ll)"
      },
-     "note": "kort vokal följs av två konsonanter; ck = dubbelt k"
+     "note": "kort vokal följs av två konsonanter; ck = dubbelt k",
+     "retired": [
+      {
+       "at": 0,
+       "why": "lånord: dubbelteckningen står efter en obetonad vokal (bal-LONG), inte efter kort betonad vokal",
+       "item": {
+        "theme": "4th of July",
+        "noun": "balloon",
+        "vocabKey": "balloon",
+        "word": "ballong",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "ballonger",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 58,
+       "why": "lånord: dubbelteckningen står efter en obetonad vokal (bal-le-RI-na), inte efter kort betonad vokal",
+       "item": {
+        "theme": "occupations",
+        "noun": "ballerina",
+        "vocabKey": "ballerina",
+        "word": "ballerina",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "ballerinor",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 59,
+       "why": "bilden visar en byggarbetare med hjälm: barnet säger byggarbetare, inte snickare",
+       "item": {
+        "theme": "occupations",
+        "noun": "carpenter",
+        "vocabKey": "carpenter",
+        "word": "snickare",
+        "gaps": [
+         {
+          "from": 3,
+          "len": 2
+         }
+        ],
+        "g": "ck",
+        "side": "rule",
+        "plural": "snickare",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 62,
+       "why": "lånord: dubbelteckningen står efter en obetonad vokal (al-li-GA-tor), inte efter kort betonad vokal",
+       "item": {
+        "theme": "reptiles and Amphibians",
+        "noun": "alligator",
+        "vocabKey": "alligator",
+        "word": "alligator",
+        "gaps": [
+         {
+          "from": 1,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "alligatorer",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 63,
+       "why": "lånord: dubbelteckningen står efter en obetonad vokal (sa-tel-LIT), inte efter kort betonad vokal",
+       "item": {
+        "theme": "space",
+        "noun": "satellite",
+        "vocabKey": "satellite",
+        "word": "satellit",
+        "gaps": [
+         {
+          "from": 4,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "satelliter",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 69,
+       "why": "lånord: dubbelteckningen står efter en obetonad vokal (sel-le-RI), inte efter kort betonad vokal",
+       "item": {
+        "theme": "vegetables",
+        "noun": "celery",
+        "vocabKey": "celery",
+        "word": "selleri",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "selleri",
+        "pluralGap": null
+       }
+      },
+      {
+       "at": 70,
+       "why": "engelskt lånord: dubbelteckningen följer inte den svenska regeln",
+       "item": {
+        "theme": "vehicles",
+        "noun": "bulldozer",
+        "vocabKey": "bulldozer",
+        "word": "bulldozer",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "bulldozrar",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "t-eller-tt": {
      "id": "t-eller-tt",
@@ -23300,22 +23330,6 @@
        "g": "t",
        "side": "contrast",
        "plural": "raketer",
-       "pluralGap": null
-      },
-      {
-       "theme": "around the house",
-       "noun": "armchair",
-       "vocabKey": "armchair",
-       "word": "fåtölj",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 1
-        }
-       ],
-       "g": "t",
-       "side": "contrast",
-       "plural": "fåtöljer",
        "pluralGap": null
       },
       {
@@ -23614,7 +23628,29 @@
       }
      ],
      "refuse": {},
-     "note": "kort vokal + tt, lång vokal + t"
+     "note": "kort vokal + tt, lång vokal + t",
+     "retired": [
+      {
+       "at": 4,
+       "why": "lånord: t:et står efter en obetonad vokal (få-TÖLJ), varken efter lång eller kort betonad vokal — visar inte regeln",
+       "item": {
+        "theme": "around the house",
+        "noun": "armchair",
+        "vocabKey": "armchair",
+        "word": "fåtölj",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 1
+         }
+        ],
+        "g": "t",
+        "side": "contrast",
+        "plural": "fåtöljer",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "l-eller-ll": {
      "id": "l-eller-ll",
@@ -23678,22 +23714,6 @@
       }
      ],
      "items": [
-      {
-       "theme": "4th of July",
-       "noun": "balloon",
-       "vocabKey": "balloon",
-       "word": "ballong",
-       "gaps": [
-        {
-         "from": 2,
-         "len": 2
-        }
-       ],
-       "g": "ll",
-       "side": "rule",
-       "plural": "ballonger",
-       "pluralGap": null
-      },
       {
        "theme": "4th of July",
        "noun": "grill",
@@ -24246,7 +24266,29 @@
       }
      ],
      "refuse": {},
-     "note": "kort vokal + ll, lång vokal + l"
+     "note": "kort vokal + ll, lång vokal + l",
+     "retired": [
+      {
+       "at": 0,
+       "why": "lånord: ll står efter en obetonad vokal (bal-LONG), inte efter kort betonad vokal",
+       "item": {
+        "theme": "4th of July",
+        "noun": "balloon",
+        "vocabKey": "balloon",
+        "word": "ballong",
+        "gaps": [
+         {
+          "from": 2,
+          "len": 2
+         }
+        ],
+        "g": "ll",
+        "side": "rule",
+        "plural": "ballonger",
+        "pluralGap": null
+       }
+      }
+     ]
     },
     "ng-ljudet": {
      "id": "ng-ljudet",

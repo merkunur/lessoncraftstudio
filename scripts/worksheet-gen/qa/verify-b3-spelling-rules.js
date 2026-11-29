@@ -247,8 +247,126 @@ function validateBank(b, loc, env) {
     // (8) floors — REFUSED, reported, never filled
     if ((r.items || []).length < 10) out.push(`${tag}: ${(r.items || []).length} items < 10 — the base is REFUSED for this rule`);
     if ((r.foils || []).length < 2) out.push(`${tag}: ${(r.foils || []).length} foils < 2 (F3 d3 refused)`);
+    // (12-16) the word classes that do not teach the rule (Stage F 2026-11-29)
+    out.push(...ruleClassFindings(r, id, loc, E));
   }
   if (!checked) out.push('bank: 0 items checked (vacuous)');
+  return out;
+}
+
+/* ---------------------------------------------------------------- Stage F 2026-11-29: words that do not teach their rule
+ * A bank word must teach the rule it is filed under. Five measured classes, each with its own stable reason:
+ *  (12) compound seam   — a doubled letter that only arises where two words meet (de Nacht|tisch, Haus|schuhe): the gap
+ *                         is one letter doubled and the word from its second letter on is a vocab word (≥ 4 letters) after
+ *                         a part of ≥ 3 letters. (pt gira|ssol is the pt rule itself and is not caught: "sol" < 4 letters.)
+ *  (13) inside the grapheme — a one-letter gap whose letter belongs, with its neighbour, to a longer grapheme of the
+ *                         locale (de Mütze: the t of tz on a t / tt page; Kreis: the i of ei on an ie / i page). Only the
+ *                         locales whose rule regexes are bare letters (de, da); the others' regexes carry the context.
+ *  (14) never under     — the known words that may never stand under a named rule (NEVER_UNDER below: the classes no
+ *                         measurement sees — loanwords, a sound the rule does not name, a contrast word that breaks the
+ *                         rule, a planet's name printed in lower case, a picture a child names otherwise). Whole words,
+ *                         per rule: Butter is refused under tt, Butterblume is not; Mütze under tt, not under tz.
+ *  (15) side            — a rule-side word must not carry the other spelling of its pair (pt pimentão filed on the m side
+ *                         with the n of nt in its gap).
+ *  (16) retired         — `rule.retired` (types/g2 itemsFor): every entry { at, why, item }, `at` ascending and in reach,
+ *                         a why, and the word no longer an item or model of the rule.
+ */
+const GRAPHEMES = {
+  de: ['sch', 'ch', 'ck', 'tz', 'pf', 'qu', 'ng', 'ei', 'ie', 'ai', 'au', 'eu', 'äu'],
+  da: ['ng', 'nd', 'nk'],
+};
+const NEVER_UNDER = {
+  en: {
+    'magic-e': { neptune: 'a proper noun printed in lower case' },
+    'c-k-ck': { koala: 'k before o (loanword)', kangaroo: 'k before a (loanword)', meerkat: 'k before a (loanword)' },
+    floss: { compass: 'two syllables: the floss rule is for one-syllable words', waitress: 'two syllables (-ess): the floss rule is for one-syllable words' },
+  },
+  de: {
+    tt: { leuchtturm: 'compound seam Leucht|turm', nachttisch: 'compound seam Nacht|tisch', butter: 'the picture reads as cheese', mütze: 'the t of tz' },
+    ll: { medaille: 'll spoken as j', bulldozer: 'English loanword', alligator: 'loanword: ll after an unstressed vowel', ballon: 'loanword: ll after an unstressed vowel' },
+    ss: { hausschuhe: 'compound seam Haus|schuhe', bus: 'short u with one s (a Merkwort)' },
+    nn: { zinnie: 'a child names the picture Blume', zimmermann: 'the picture is a worker in a hard hat' },
+    ie: { begonie: '-ie spoken i-e', dahlie: '-ie spoken i-e', hortensie: '-ie spoken i-e', petunie: '-ie spoken i-e', kreis: 'ei, no i', tiger: 'long i written i', biber: 'long i written i', bison: 'long i written i' },
+  },
+  es: { 'g-gu': { guante: 'gua = /gw/', jaguar: 'gua = /gw/', paraguas: 'gua = /gw/', baguette: 'French loanword' }, 'r-rr': { tierra: 'the planet Tierra printed in lower case' }, 'll-y': { bolillo: 'the picture is a round roll, not a bolillo' } },
+  fr: { 's-ou-ss': { tournesol: 'tourne|sol: s spoken [s] between vowels' } },
+  it: { 'gn-gli': { falegname: 'the picture is a worker in a hard hat' } },
+  pt: { 'm-antes-de-p-b': { 'pimentão': 'no m before p / b' }, 'r-rr': { terra: 'the planet Terra printed in lower case' } },
+  nl: { 'd-t': { zand: 'cannot be lengthened' } },
+  sv: {
+    dubbelteckning: { bulldozer: 'English loanword', ballong: 'double after an unstressed vowel', ballerina: 'double after an unstressed vowel', selleri: 'double after an unstressed vowel', alligator: 'double after an unstressed vowel', satellit: 'double after an unstressed vowel', snickare: 'the picture is a worker in a hard hat' },
+    'l-eller-ll': { ballong: 'll after an unstressed vowel' },
+    't-eller-tt': { 'fåtölj': 't after an unstressed vowel (loanword): neither side of the rule' },
+  },
+  // da ll: ballon / ballerina were the rule box MODELS (loanwords, ll after an unstressed vowel) — a model is checked too
+  da: { ll: { basketball: 'English loanword', bulldozer: 'English loanword', lam: 'l first in the word: no ll possible', ballon: 'loanword: ll after an unstressed vowel', ballerina: 'loanword: ll after an unstressed vowel', selleri: 'stress on the last syllable: ll after an unstressed vowel', tallerken: 'stress on the second syllable: ll after an unstressed vowel' }, ng: { ballon: 'spoken with ng, written n', flamingo: 'ng spoken [ŋg]' }, nd: { ballon: 'ends in an ng sound, not n' } },
+  no: {
+    'dobbel-konsonant': { ballong: 'double after an unstressed vowel' },
+    'ng-lyden': { mango: 'ng spoken [ŋg]', flamingo: 'ng spoken [ŋg]', kenguru: 'ng spoken [ŋg]' },
+    't-eller-tt': { forfatter: 'a child cannot name the picture' },
+    'k-eller-kk': { snekker: 'the picture is a worker in a hard hat' },
+  },
+  fi: { kk: { vaatekaappi: 'boundary gemination', pyyhekumi: 'boundary gemination', mustekala: 'boundary gemination', rannekello: 'boundary gemination' }, tt: { neuletakki: 'boundary gemination', sadetakki: 'boundary gemination' } },
+};
+const _seamWords = new Map();
+function seamWords(loc, V) {
+  if (!_seamWords.has(loc) || V !== _seamWords.get(loc).V) {
+    const s = new Set();
+    for (const e of Object.values(V)) { const x = e && e[loc]; if (!x) continue; for (const w of [x[0], x[1]]) if (w && /^\p{L}+$/u.test(w)) s.add(w.toLocaleLowerCase(loc)); }
+    _seamWords.set(loc, { V, s });
+  }
+  return _seamWords.get(loc).s;
+}
+/** The class findings of one rule (items + models): seam, grapheme, never-under, side, retired. Stable reasons. */
+function ruleClassFindings(r, id, loc, E) {
+  const out = [], tag = `${loc}/${id}`;
+  if (!r.gap || r.gap.kind === 'plural') return out;   // a plural-form rule gaps the plural (validateFaces)
+  const words = seamWords(loc, (E && E.vocab) || vocab());
+  const never = (NEVER_UNDER[loc] || {})[id] || {};
+  const graphemes = GRAPHEMES[loc] || [];
+  const all = [...(r.models || []).map((m) => ['model', m]), ...(r.items || []).map((it) => ['item', it])];
+  for (const [role, it] of all) {
+    const low = String(it.word || '').toLocaleLowerCase(loc), L = [...low];
+    if (never[low]) out.push(`${tag}: ${role} "${it.word}": never under this rule — ${never[low]}`);
+    for (const g of Array.isArray(it.gaps) ? it.gaps : []) {
+      // (12) a doubled letter that only arises at a compound seam
+      if (g.len === 2 && L[g.from] === L[g.from + 1]) {
+        const suf = L.slice(g.from + 1).join(''), pre = L.slice(0, g.from + 1).join('');
+        if ([...suf].length >= 4 && [...pre].length >= 3 && words.has(suf)) out.push(`${tag}: ${role} "${it.word}": compound seam ${pre}|${suf} — the double letter arises where two words meet`);
+      }
+      // (13) a one-letter gap inside a longer grapheme
+      if (g.len === 1) {
+        for (const gr of graphemes) {
+          const G = [...gr];
+          for (let s0 = Math.max(0, g.from - G.length + 1); s0 <= g.from; s0++) {
+            if (L.slice(s0, s0 + G.length).join('') === gr) { out.push(`${tag}: ${role} "${it.word}": gap ${g.from}:1 "${L[g.from]}" inside the grapheme "${gr}"`); s0 = g.from + 1; break; }
+          }
+        }
+      }
+    }
+    // (15) a rule-side word carrying the other spelling of its pair
+    if (role === 'item' && (it.side || 'rule') === 'rule' && Array.isArray(r.pair) && r.pair.length === 2 && String(it.g).toLocaleLowerCase(loc) === r.pair[1] && r.pair[0] !== r.pair[1]) {
+      out.push(`${tag}: item "${it.word}": side rule but g "${it.g}" = pair[1] (the other spelling)`);
+    }
+  }
+  // (16) retired entries
+  if (r.retired !== undefined) {
+    if (!Array.isArray(r.retired)) out.push(`${tag}: retired must be a list`);
+    else {
+      const live = new Set([...(r.items || []), ...(r.models || [])].map((x) => String(x.word).toLocaleLowerCase(loc)));
+      let prev = -1, reach = (r.items || []).length;
+      for (const x of r.retired) {
+        const w = x && x.item && x.item.word;
+        if (!x || !Number.isInteger(x.at) || x.at < 0) { out.push(`${tag}: retired "${w}": at must be an index ≥ 0`); continue; }
+        if (!(typeof x.why === 'string' && x.why.trim())) out.push(`${tag}: retired "${w}": no why`);
+        if (!w || !x.item.vocabKey) out.push(`${tag}: retired entry at ${x.at}: no item word / vocabKey`);
+        if (x.at < prev) out.push(`${tag}: retired "${w}": at ${x.at} not ascending`);
+        if (x.at > reach) out.push(`${tag}: retired "${w}": at ${x.at} beyond the list it left (${reach})`);
+        prev = x.at; reach++;
+        if (w && live.has(String(w).toLocaleLowerCase(loc))) out.push(`${tag}: retired "${w}" is still an item or model of the rule`);
+      }
+    }
+  }
   return out;
 }
 
@@ -406,7 +524,8 @@ async function sectionPoisons(page, en) {
   poison('P2b cap gapped at the vowel (single-gap rule)', validateBank(b, 'en'), /gap not at the rule grapheme/);
   // P3 proof form does not derive (nl schaap/schepen class): an en plural proof with a stem that does not carry
   // (the control keeps only the items whose vocab plural is the regular -s form: candy/candies, peas/peas are honest irregulars)
-  const regularS = (bk) => { bk.rules['c-k-ck'].proof = { kind: 'plural', re: 's$' }; bk.rules['c-k-ck'].items = bk.rules['c-k-ck'].items.filter((i) => i.plural && /s$/.test(i.plural) && isRegular(i.word, i.plural, 'en')); return bk; };
+  // (a synthetic bank: its retired list, indexed on the full items, goes too — Stage F 2026-11-29)
+  const regularS = (bk) => { bk.rules['c-k-ck'].proof = { kind: 'plural', re: 's$' }; bk.rules['c-k-ck'].items = bk.rules['c-k-ck'].items.filter((i) => i.plural && /s$/.test(i.plural) && isRegular(i.word, i.plural, 'en')); delete bk.rules['c-k-ck'].retired; return bk; };
   b = regularS(clone(en)); b.rules['c-k-ck'].items[0].plural = 'kittens';
   poison(`P3 ${b.rules['c-k-ck'].items[0].word} with plural "kittens" under a plural proof`, validateBank(b, 'en'), /proof form does not derive .*kittens/);
   const p3ctl = regularS(clone(en));
@@ -589,7 +708,11 @@ function validateFaces(b, loc, env) {
   }
   // strings: one block per face, title ≤ 70 / no worksheet word / unique in the family, instruction ≤ 150 with an end mark, === the spec's en strings
   const titles = new Map();
+  // a locale whose bank has no plural-form rule publishes no G2-328 (de / nl / no / sv, tools/level-set/spelling-rules.config.js
+  // NO_PLURAL): its plural strings are not asked for (Stage F 2026-11-29: the per-locale gate run measured this)
+  const hasPlural = Object.values(b.rules || {}).some((r) => r.gap && r.gap.kind === 'plural');
   for (const [face, fid] of Object.entries(FACE_IDS)) {
+    if (face === 'plural' && !hasPlural && !(b.strings && b.strings[fid])) continue;
     checked++;
     const s = b.strings && b.strings[fid];
     if (!s || !s.title || !s.instruction) { out.push(`strings: ${fid} (${face}) title/instruction missing`); continue; }
@@ -871,7 +994,8 @@ async function sectionFacePoisons(page, en, poison) {
   poison('the plural-form rule on the base builds', [(() => { try { spec.build({ theme: null, difficulty: 2, locale: 'en', unit: 'y-ies-f-ves' }, { rng: makeRng('G2-315|fp|2') }); return ''; } catch (e) { return e.message; } })()], /plural-form rule has no base page.*REFUSED/);
   poison('the plural-form rule on the detective face builds', tryBuild('detective', 'y-ies-f-ves'), /REFUSED/);
   poison('ai-ay on the choice face builds (2 contrast words)', tryBuild('choice', 'ai-ay'), /sides 12\/2.*REFUSED/);   // (12 since 2026-11-15: the seven "air" words left the ai side)
-  b = clone(en); b.rules['c-k-ck'].items = b.rules['c-k-ck'].items.filter((it) => it.g !== 'k').concat(b.rules['c-k-ck'].items.filter((it) => it.g === 'k').slice(0, 5));
+  // five k words in ALL: the retired k words go too (a published-page build puts its retired words back in the pool)
+  b = clone(en); b.rules['c-k-ck'].items = b.rules['c-k-ck'].items.filter((it) => it.g !== 'k').concat(b.rules['c-k-ck'].items.filter((it) => it.g === 'k').slice(0, 5)); delete b.rules['c-k-ck'].retired;
   poison('c-k-ck bins with five k words (< minSide 6)', tryBuild('bins', 'c-k-ck', b), /sides \d+\/5 .*REFUSED/);
   b = clone(en); b.rules['y-ies-f-ves'].items = pr().items.slice(0, 7);
   poison('the plural face on 7 pairs (< minPool 10)', tryBuild('plural', 'y-ies-f-ves', b), /eligible pairs < 10.*REFUSED/);
@@ -940,12 +1064,263 @@ async function sectionFacePoisons(page, en, poison) {
 }
 
 
+// ================================================================ STAGE F (2026-11-29) — every locale
+/** The bank as it was before its words were retired: every retired item back in `items` at its place, no `retired`. */
+function unretired(b) {
+  const c = clone(b);
+  for (const r of Object.values(c.rules || {})) {
+    if (!Array.isArray(r.retired)) continue;
+    const out = r.items.slice();
+    for (const x of r.retired.slice().sort((p, q) => p.at - q.at)) out.splice(x.at, 0, x.item);
+    r.items = out; delete r.retired;
+  }
+  return c;
+}
+// retired words are retired from ONE rule (Mütze left tt and stays a tz word): a page is checked against its own rule's list
+const retiredWords = (b, loc, ruleId) => new Set(Object.entries(b.rules || {}).filter(([id]) => !ruleId || id === ruleId).flatMap(([, r]) => (r.retired || []).map((x) => String(x.item.word).toLocaleLowerCase(loc))));
+/** Findings for a page's words: a retired word printed (the page-level guard of the class). */
+function retiredOnPage(words, retired, loc, tag) {
+  return (words || []).filter((w) => retired.has(String(w).toLocaleLowerCase(loc))).map((w) => `${tag}: retired word "${w}" on the page`);
+}
+const facesOf = () => [[null, spec], ...FACES.map((f) => [f, faceSpec(f)])];
+
+/** A3 — the class guards: the clean bank passes; every retired word, put back, is refused on its own word; each measured
+ *  class poisoned in BOTH directions (must fire on the bad word, must stay silent on the look-alike good one). */
+function sectionClasses(b, loc) {
+  console.log(`\n== A3. CLASSES (${loc}) — words that do not teach their rule (Stage F 2026-11-29) ==`);
+  const CLS = /compound seam|inside the grapheme|never under|side rule but|retired/;
+  const ctl = validateBank(b, loc).filter((m) => CLS.test(m));
+  ok(ctl.length === 0, `${loc}: class control (the bank) — ${ctl.slice(0, 4).join(' | ')}`);
+  // non-vacuity: what each measured class looked at
+  let doubled = 0, single = 0, sideRule = 0, retiredN = 0;
+  for (const r of Object.values(b.rules)) {
+    if (r.gap && r.gap.kind === 'plural') continue;
+    for (const it of [...(r.models || []), ...(r.items || [])]) for (const g of it.gaps || []) { const L = [...String(it.word).toLocaleLowerCase(loc)]; if (g.len === 2 && L[g.from] === L[g.from + 1]) doubled++; if (g.len === 1) single++; }
+    if (Array.isArray(r.pair)) sideRule += (r.items || []).filter((it) => (it.side || 'rule') === 'rule').length;
+    retiredN += (r.retired || []).length;
+  }
+  ok(doubled + single > 0 && sideRule > 0, `${loc}: class guards examined ${doubled} doubled-letter gaps, ${single} one-letter gaps, ${sideRule} rule-side words (non-vacuity)`);
+  console.log(`  examined: ${doubled} doubled-letter gaps (seam) · ${single} one-letter gaps (grapheme${GRAPHEMES[loc] ? '' : ': no table for ' + loc}) · ${sideRule} rule-side words · never-under ${Object.values(NEVER_UNDER[loc] || {}).reduce((s, o) => s + Object.keys(o).length, 0)} words · ${retiredN} retired`);
+  // every retired word, put back where it was, is refused — on ITS word
+  for (const [id, r] of Object.entries(b.rules)) {
+    for (const x of r.retired || []) {
+      const c = clone(b); const rr = c.rules[id];
+      rr.items.splice(Math.min(x.at, rr.items.length), 0, clone(x.item));
+      rr.retired = rr.retired.filter((y) => y.item.word !== x.item.word);
+      const w = x.item.word;
+      poison(`${loc}/${id}: retired "${w}" put back in items`, validateBank(c, loc), new RegExp(`"${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}".*(compound seam|inside the grapheme|never under|side rule but)`));
+    }
+  }
+  // both directions per measured class, on the locale's own words where it has them
+  const syn = (rule, item) => ruleClassFindings({ ...rule, models: [], items: [item], retired: undefined }, rule.id, loc);
+  const itemOf = (word, gap, g, side) => ({ word, vocabKey: 'x', gaps: [gap], g, side: side || 'rule' });
+  if (loc === 'de') {
+    const tt = b.rules.tt, ss = b.rules.ss, ie = b.rules.ie, tz = b.rules.tz;
+    // seam: must fire on Nacht|tisch, Haus|schuhe; must stay silent on doubles inside one word of a compound
+    poison('seam fires: Nachttisch under tt', syn(tt, itemOf('Nachttisch', { from: 4, len: 2 }, 'tt')), /compound seam/);
+    poison('seam fires: Hausschuhe under ss', syn(ss, itemOf('Hausschuhe', { from: 3, len: 2 }, 'ss')), /compound seam/);
+    for (const [w, gap, g, rule] of [['Halskette', { from: 6, len: 2 }, 'tt', tt], ['Butterblume', { from: 2, len: 2 }, 'tt', tt], ['Kinderbett', { from: 8, len: 2 }, 'tt', tt], ['Walross', { from: 5, len: 2 }, 'ss', ss], ['Wassermelone', { from: 2, len: 2 }, 'ss', ss]]) {
+      ok(!syn(rule, itemOf(w, gap, g)).some((m) => /compound seam/.test(m)), `seam must stay silent on ${w} (a double inside one word of the compound)`);
+    }
+    // grapheme: must fire on the t of tz / the i of ei; silent on tz under tz and on a plain short i
+    poison('grapheme fires: Mütze under tt (contrast t)', syn(tt, itemOf('Mütze', { from: 2, len: 1 }, 't', 'contrast')), /inside the grapheme "tz"/);
+    poison('grapheme fires: Kreis under ie (contrast i)', syn(ie, itemOf('Kreis', { from: 3, len: 1 }, 'i', 'contrast')), /inside the grapheme "ei"/);
+    ok(!syn(tz, itemOf('Mütze', { from: 2, len: 2 }, 'tz')).some((m) => /inside the grapheme|never under/.test(m)), 'grapheme / never-under must stay silent on Mütze under tz (its own rule)');
+    ok(!syn(ie, itemOf('Kissen', { from: 1, len: 1 }, 'i', 'contrast')).some((m) => /inside the grapheme/.test(m)), 'grapheme must stay silent on Kissen (a plain short i)');
+    // never under: whole words, per rule
+    poison('never-under fires: Tiger under ie', syn(ie, itemOf('Tiger', { from: 1, len: 1 }, 'i', 'contrast')), /never under this rule/);
+    poison('never-under fires: Butter under tt', syn(tt, itemOf('Butter', { from: 2, len: 2 }, 'tt')), /never under this rule/);
+    ok(!syn(tt, itemOf('Butterblume', { from: 2, len: 2 }, 'tt')).some((m) => /never under/.test(m)), 'never-under must stay silent on Butterblume (whole words, not a substring)');
+  }
+  if (loc === 'pt') {
+    const m = b.rules['m-antes-de-p-b'], ss = b.rules['s-ss'];
+    poison('side fires: pimentão on the m side (gap n)', syn(m, itemOf('pimentão', { from: 4, len: 1 }, 'n', 'rule')), /side rule but g "n"/);
+    ok(!syn(m, itemOf('bombeiro', { from: 2, len: 1 }, 'm', 'rule')).some((x) => /side rule/.test(x)), 'side must stay silent on bombeiro (m before b, the rule side)');
+    ok(!syn(ss, itemOf('girassol', { from: 4, len: 2 }, 'ss', 'rule')).some((x) => /compound seam/.test(x)), 'seam must stay silent on girassol (gira+sol: the pt rule doubles the s itself)');
+  }
+  if (loc === 'da') {
+    const ng = b.rules.ng;
+    poison('grapheme fires: an n gap inside nd on the ng page', syn(ng, itemOf('hund', { from: 2, len: 1 }, 'n', 'contrast')), /inside the grapheme "nd"/);
+    ok(!syn(ng, itemOf('krone', { from: 3, len: 1 }, 'n', 'contrast')).some((x) => /inside the grapheme/.test(x)), 'grapheme must stay silent on krone (a plain n)');
+    // a MODEL is checked like an item: the old ll models (loanwords, ll after an unstressed vowel) back in the box fire
+    const ll = b.rules.ll;
+    const oldModel = { vocabKey: 'balloon', word: 'ballon', gaps: [{ from: 2, len: 2 }], g: 'll' };
+    poison('model fires: ballon back in the da ll rule box', ruleClassFindings({ ...ll, models: [oldModel, ...ll.models], items: [], retired: undefined }, 'll', loc), /model "ballon": never under/);
+    ok(!ruleClassFindings({ ...ll, items: [], retired: undefined }, 'll', loc).length && ll.models.map((m) => m.word).join(',') === 'bille,bolle', `da ll models are bille, bolle and pass every class guard (${ll.models.map((m) => m.word).join(',')})`);
+  }
+  // EVERY locale, on its own data (a locale without retired words still proves each guard can fire and stay silent):
+  const gapRules = Object.keys(b.rules).filter((id) => b.rules[id].gap && b.rules[id].gap.kind !== 'plural' && (b.rules[id].items || []).length);
+  const low = (w) => String(w).toLocaleLowerCase(loc);
+  if (gapRules.length) {
+    const ex = gapRules[0], r0 = b.rules[ex], it0 = r0.items[0];
+    // never-under: the rule's first word, listed for its rule, fires; the same word under another rule stays silent
+    const saved = (NEVER_UNDER[loc] || {})[ex];
+    NEVER_UNDER[loc] = NEVER_UNDER[loc] || {};
+    NEVER_UNDER[loc][ex] = { ...(saved || {}), [low(it0.word)]: 'poison' };
+    poison(`never-under fires: "${it0.word}" listed under ${ex}`, ruleClassFindings({ ...r0, retired: undefined }, ex, loc), /never under this rule — poison/);
+    const other = gapRules.find((id) => id !== ex);
+    if (other) ok(!ruleClassFindings({ ...b.rules[other], models: [], items: [clone(it0)], retired: undefined }, other, loc).some((m) => /never under/.test(m)), `never-under must stay silent on "${it0.word}" under ${other} (a list is per rule)`);
+    if (saved) NEVER_UNDER[loc][ex] = saved; else delete NEVER_UNDER[loc][ex];
+    ok(validateBank(b, loc).filter((m) => CLS.test(m)).length === 0, `${loc}: the never-under poison restored (the bank is clean again)`);
+    // seam: a word made of two of the locale's own vocab words meeting on a doubled letter fires
+    const V0 = seamWords(loc, vocab());
+    const tails = [...V0].filter((w) => [...w].length >= 4 && /^\p{L}+$/u.test(w) && !/[aeiouyäöüåæøéèêáíóúàâîôûãõ]/u.test([...w][0]));
+    let made = null;
+    for (const t of tails) { const x = [...t][0]; const head = [...V0].find((w) => [...w].length >= 3 && [...w].slice(-1)[0] === x && w !== t); if (head) { made = [head, t]; break; } }
+    if (made) {
+      // head ends in X, tail starts with X → XX at the joint; the suffix from the double's second letter is the second word
+      const word2 = made[0] + made[1], from = [...made[0]].length - 1;
+      const synth = { ...r0, models: [], items: [{ word: word2, vocabKey: 'x', gaps: [{ from, len: 2 }], g: [...word2].slice(from, from + 2).join(''), side: 'rule' }], retired: undefined };
+      poison(`seam fires: ${made[0]}|${made[1]} (two ${loc} vocab words on a doubled letter)`, ruleClassFindings(synth, ex, loc), /compound seam/);
+    } else ok(false, `${loc}: no two vocab words meet on a doubled letter — the seam poison has nothing to build`);
+    // side: a contrast word of a pair rule re-filed on the rule side fires; the same word on its own side stays silent
+    const pr = Object.keys(b.rules).find((id) => Array.isArray(b.rules[id].pair) && b.rules[id].pair[0] !== b.rules[id].pair[1] && (b.rules[id].items || []).some((i) => i.side === 'contrast'));
+    if (pr) {
+      const rr = b.rules[pr], con = rr.items.find((i) => i.side === 'contrast');
+      poison(`side fires: "${con.word}" (contrast) re-filed on the rule side of ${pr}`, ruleClassFindings({ ...rr, models: [], items: [{ ...con, side: 'rule' }], retired: undefined }, pr, loc), /side rule but/);
+      ok(!ruleClassFindings({ ...rr, models: [], items: [con], retired: undefined }, pr, loc).some((m) => /side rule/.test(m)), `side must stay silent on "${con.word}" on its own contrast side`);
+    }
+    // retired: an item moved to `retired` with a why passes; the same without a why is named
+    const mv = clone(b), mr = mv.rules[ex], gone = mr.items.splice(0, 1)[0];
+    mr.retired = [{ at: 0, why: 'poison control', item: gone }].concat(mr.retired || []).sort((p, q) => p.at - q.at);
+    ok(!validateBank(mv, loc).some((m) => /retired/.test(m) && m.includes(`"${gone.word}"`)), `${loc}: a word moved to retired with a why is accepted (control)`);
+    mr.retired.find((x) => x.item === gone).why = ' ';
+    poison(`retired fires: "${gone.word}" retired without a why`, validateBank(mv, loc), /no why/);
+  }
+  // retired shape: no why · not ascending · still an item (each on a copy of the first rule that has retired words)
+  const rid = Object.keys(b.rules).find((id) => (b.rules[id].retired || []).length);
+  if (rid) {
+    let c = clone(b); c.rules[rid].retired[0].why = '';
+    poison(`retired shape: an entry without a why (${rid})`, validateBank(c, loc), /no why/);
+    c = clone(b); c.rules[rid].items.push(clone(c.rules[rid].retired[0].item));
+    poison(`retired shape: a retired word still an item (${rid})`, validateBank(c, loc), /still an item or model/);
+    if (b.rules[rid].retired.length > 1) { c = clone(b); c.rules[rid].retired.reverse(); poison(`retired shape: entries not ascending (${rid})`, validateBank(c, loc), /not ascending/); }
+  }
+}
+
+/** A4 — pages: no page draws a retired word, and the PUBLISHED page (level 2, copy 1, the exemplar) keeps its draw: built
+ *  on the bank before the fix and after it, it differs only where a retired word stood (itemsFor + reviewFix). */
+function sectionPages(b, loc) {
+  console.log(`\n== A4. PAGES (${loc}) — no retired word on any page; the published page keeps its draw ==`);
+  const R = retiredWords(b, loc), before = unretired(b);   // R: every rule (the guard poison); a page uses its own rule
+  let built = 0, refused = 0, moved = 0;
+  for (const [face, sp] of facesOf()) {
+    const units = Object.keys(b.rules).filter((id) => !spec.faceRefusal(b.rules[id], face));
+    if (!units.length) continue;
+    // published: the face exemplar, level 2, copy 1 (not fresh)
+    const ex = spec.exemplarFor(b, face);
+    const run = (bank, fresh, d, k, unit) => sp._buildWith(bank, { difficulty: d, locale: loc, unit }, Object.assign({ rng: makeRng(`${sp.id}|stagef|${loc}|${unit}|${d}|${k}`), variant: fresh ? 2 + k : 1 }, fresh ? { fresh: true } : {}));
+    let a = null, z = null;
+    try { a = run(before, false, 2, 0, ex); } catch (e) { a = null; }
+    try { z = run(b, false, 2, 0, ex); built++; } catch (e) { z = null; refused++; }
+    if (a && z) {
+      const wa = a.meta.words || [], wz = z.meta.words || [];
+      ok(retiredOnPage(wz, retiredWords(b, loc, ex), loc, 'x').length === 0, `${sp.id}/${loc} published (${ex}): a retired word on the page (${wz.join(',')})`);
+      // the page loses ONLY its retired words (a word the earlier review swapped off may now take another replacement,
+      // so the replacements can trade places — the set is what is asserted: every word that leaves the page is retired)
+      const gone = wa.filter((w) => !wz.includes(w)), came = wz.filter((w) => !wa.includes(w));
+      ok(wa.length === wz.length && gone.every((p) => retiredWords(b, loc, ex).has(String(p).toLocaleLowerCase(loc))), `${sp.id}/${loc} published (${ex}): lost a word that is not retired — before ${wa.join(',')} / after ${wz.join(',')}`);
+      if (gone.length) { moved++; console.log(`  ${sp.id} ${loc} published page: out ${gone.join(',')} → in ${came.join(',')} (the retired word swapped off; every other word stays)`); }
+    } else ok(!a === !z, `${sp.id}/${loc} published (${ex}): builds before ${!!a} / after ${!!z}`);
+    // fresh: every carrying rule × level × 3 seeds
+    for (const unit of units) for (const d of [1, 2, 3]) for (let k = 0; k < 3; k++) {
+      let p; try { p = run(b, true, d, k, unit); built++; } catch (e) { if (!/REFUSED/.test(e.message)) ok(false, `${sp.id}/${loc}/${unit}/d${d}: ${e.message.slice(0, 120)}`); refused++; continue; }
+      const f = retiredOnPage(p.meta.words, retiredWords(b, loc, unit), loc, `${sp.id}/${loc}/${unit}/d${d}/s${k}`);
+      ok(f.length === 0, f.join(' | '));
+    }
+  }
+  ok(built > 0, `${loc}: pages built ${built} (non-vacuity)`);
+  console.log(`  ${built} pages built (${refused} refused cells), ${moved} published page(s) swapped a retired word off`);
+  // the page guard itself, poisoned: a retired word slipped into a page's words must be named
+  const anyR = [...R][0];
+  if (anyR) {
+    poison(`a retired word ("${anyR}") on a page`, retiredOnPage(['x', anyR], R, loc, 'poison'), /retired word/);
+    ok(retiredOnPage(['x', 'y'], R, loc, 'ctl').length === 0, 'page guard control: no retired word → silent');
+    // itemsFor, poisoned: a retired entry put back one place off moves the published draw (the identity assertion must see it)
+    const rid = Object.keys(b.rules).find((id) => (b.rules[id].retired || []).length && !spec.faceRefusal(b.rules[id], null));
+    if (rid) {
+      const shifted = clone(b); shifted.rules[rid].retired[0].at = Math.max(0, shifted.rules[rid].retired[0].at - 1) === shifted.rules[rid].retired[0].at ? shifted.rules[rid].retired[0].at + 1 : shifted.rules[rid].retired[0].at - 1;
+      const pool = (bank) => spec.eligible(loc, rid, { bank, published: true }).map((x) => x.vocabKey).join(',');
+      const same = pool(shifted) === pool(unretired(b));
+      poison(`itemsFor: a retired word put back one place off (${rid})`, same ? [] : [`the published pool of ${rid} moved`], /published pool .* moved/);
+      ok(pool(b) === pool(unretired(b)), `itemsFor control: the published pool of ${loc}/${rid} = the pool before the fix`);
+    }
+  }
+}
+
+/** B-loc — every face × carrying rule at level 2 (+ the base exemplar at 1-3) through the REAL pipeline in the locale:
+ *  lints, verify(), the measured floors and glyph ink. */
+async function sectionRenderLocale(page, b, loc) {
+  console.log(`\n== B-${loc}. RENDER (real pipeline, ${loc}) ==`);
+  let n = 0;
+  for (const [face, sp] of facesOf()) {
+    const units = Object.keys(b.rules).filter((id) => !spec.faceRefusal(b.rules[id], face));
+    for (const unit of units) for (const d of (face ? [2] : [1, 2, 3])) {
+      if (QUICK && unit !== spec.exemplarFor(b, face)) continue;
+      let out;
+      try {
+        out = await renderInstance({ type: sp, theme: null, difficulty: d, locale: loc, unit, page, outDir: OUT, baseName: `${sp.id}-gate-${loc}-${unit}-d${d}`, seedEpoch: 1, variant: 2 });
+      } catch (e) { if (/REFUSED/.test(e.message)) { console.log(`  ${sp.id} ${unit}/d${d}: REFUSED (${e.message.slice(0, 90)})`); continue; } throw e; }
+      n++;
+      const tag = `${sp.id}/${loc}/${unit}/d${d}`;
+      ok(out.qa.lints.length === 0, `${tag}: lints ${out.qa.lints.slice(0, 3).join(' | ')}`);
+      ok(out.qa.verify.length === 0, `${tag}: verify ${out.qa.verify.slice(0, 3).join(' | ')}`);
+      const m = face ? await measureFace(page, face) : await measurePage(page);
+      ok(m.fails.length === 0, `${tag}: measure ${m.fails.slice(0, 3).join(' | ')}`);
+      ok(m.minPic >= G2_FLOOR, `${tag}: picture ${m.minPic} < ${G2_FLOOR}`);
+      ok(m.minFont >= 22 && m.cells.every((c) => c >= CELL_MIN), `${tag}: letters ${m.minFont} px / cells ${m.cells.join('/')}`);
+      const words = face ? m.words.map((w) => w.word) : m.stamps.map((s) => s.word);
+      ok(words.length > 0, `${tag}: no words stamped (non-vacuity)`);
+      ok(retiredOnPage(words, retiredWords(b, loc, unit), loc, tag).length === 0, `${tag}: a retired word rendered`);
+      console.log(`  ${tag.padEnd(34)} ${words.join(',')}`);
+    }
+  }
+  ok(n > 0, `${loc}: rendered ${n} pages (non-vacuity)`);
+}
+
+async function mainLocale(loc) {
+  const t0 = Date.now();
+  const b = loadBank(KEY, loc);
+  console.log(`\n== A. DATA (${loc}) — the bank + face validators ==`);
+  const bad = validateBank(b, loc), badF = validateFaces(b, loc);
+  ok(bad.length === 0, `${loc} bank validator: ${bad.slice(0, 6).join(' | ')}`);
+  ok(badF.length === 0, `${loc} face validator: ${badF.slice(0, 6).join(' | ')}`);
+  console.log(`  ${Object.keys(b.rules).length} rules, ${Object.values(b.rules).reduce((s, r) => s + (r.items || []).length, 0)} items, ${Object.values(b.rules).reduce((s, r) => s + (r.retired || []).length, 0)} retired → ${bad.length + badF.length} findings`);
+  // the face × rule record (fresh pools), REFUSED reported, never filled
+  for (const [face, sp] of facesOf()) {
+    const line = [(face || 'base').padEnd(9)];
+    for (const id of Object.keys(b.rules)) {
+      const why = spec.faceRefusal(b.rules[id], face);
+      if (why) { line.push(`${id}:—`); continue; }
+      let r = 'ok';
+      try { sp._buildWith(b, { difficulty: 2, locale: loc, unit: id }, { rng: makeRng(`${sp.id}|rec|${loc}|${id}`), variant: 2, fresh: true }); } catch (e) { r = /REFUSED/.test(e.message) ? '✗' : 'ERR'; ok(r !== 'ERR', `${sp.id}/${loc}/${id}: ${e.message.slice(0, 120)}`); }
+      line.push(`${id}:${r}`);
+    }
+    console.log('  ' + line.join('  '));
+  }
+  sectionClasses(b, loc);
+  sectionPages(b, loc);
+  const browser = await puppeteer.launch({ headless: 'new' });
+  const page = await browser.newPage();
+  try { await sectionRenderLocale(page, b, loc); } finally { await browser.close(); }
+  const secs = ((Date.now() - t0) / 1000).toFixed(0);
+  if (fails.length) console.log('\nFAILS:\n  ' + fails.join('\n  '));
+  const verdict = fails.length === 0 && killed === total;
+  console.log(`\n${ID} gate (${loc}): ${asserts} assertions, ${fails.length} failed, poisons ${killed}/${total} killed, ${secs}s → ${verdict ? 'PASS' : 'FAIL'}`);
+  console.log(`${verdict ? 'PASS' : 'FAIL'} (${asserts} assertions, ${killed}/${total} poisons killed)`);
+  process.exit(verdict ? 0 : 1);
+}
+
 // ---------------------------------------------------------------- main
-module.exports = { validateBank, validateFaces, frameWith, poolWords, FACE_IDS };
-if (require.main === module) (async () => {
+module.exports = { validateBank, validateFaces, frameWith, poolWords, FACE_IDS, ruleClassFindings, NEVER_UNDER, unretired };
+const LOCALE = arg('locale', 'en');
+if (require.main === module && LOCALE !== 'en') mainLocale(LOCALE).catch((e) => { console.error(e && e.stack || e); process.exit(1); });
+else if (require.main === module) (async () => {
   const t0 = Date.now();
   const en = loadBank(KEY, 'en');
   const record = sectionData(en);
+  sectionClasses(en, 'en');
+  sectionPages(en, 'en');
   const browser = await puppeteer.launch({ headless: 'new' });
   const page = await browser.newPage();
   let poisonsOk = false;

@@ -80,22 +80,6 @@
       "items": [
         {
           "theme": "Things That Fly",
-          "noun": "balloon",
-          "vocabKey": "balloon",
-          "word": "ballong",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "ll",
-          "side": "rule",
-          "plural": "ballonger",
-          "pluralGap": null
-        },
-        {
-          "theme": "Things That Fly",
           "noun": "beetle",
           "vocabKey": "beetle",
           "word": "bille",
@@ -761,7 +745,29 @@
         "choice": "ingen motsetning i ett bokstavpar: dobbel konsonant øves per konsonant (se t eller tt, k eller kk)",
         "bins": "ingen motsetning i ett bokstavpar (se t eller tt, k eller kk)"
       },
-      "note": "kort vokal etterfulgt av dobbel konsonant"
+      "note": "kort vokal etterfulgt av dobbel konsonant",
+      "retired": [
+        {
+          "at": 0,
+          "why": "lånord: dobbel konsonant etter en trykklett vokal (bal-LONG), ikke etter kort trykksterk vokal",
+          "item": {
+            "theme": "Things That Fly",
+            "noun": "balloon",
+            "vocabKey": "balloon",
+            "word": "ballong",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "ll",
+            "side": "rule",
+            "plural": "ballonger",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "t-eller-tt": {
       "id": "t-eller-tt",
@@ -967,22 +973,6 @@
           "g": "tt",
           "side": "rule",
           "plural": "votter",
-          "pluralGap": null
-        },
-        {
-          "theme": "occupations",
-          "noun": "author",
-          "vocabKey": "author",
-          "word": "forfatter",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "tt",
-          "side": "rule",
-          "plural": "forfattere",
           "pluralGap": null
         },
         {
@@ -1233,7 +1223,29 @@
         }
       ],
       "refuse": {},
-      "note": "kort vokal + tt, lang vokal + t"
+      "note": "kort vokal + tt, lang vokal + t",
+      "retired": [
+        {
+          "at": 9,
+          "why": "bildet viser en person som skriver: barnet kan ikke si forfatter ut fra bildet",
+          "item": {
+            "theme": "occupations",
+            "noun": "author",
+            "vocabKey": "author",
+            "word": "forfatter",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "tt",
+            "side": "rule",
+            "plural": "forfattere",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "k-eller-kk": {
       "id": "k-eller-kk",
@@ -1490,22 +1502,6 @@
           "pluralGap": null
         },
         {
-          "theme": "occupations",
-          "noun": "carpenter",
-          "vocabKey": "carpenter",
-          "word": "snekker",
-          "gaps": [
-            {
-              "from": 3,
-              "len": 2
-            }
-          ],
-          "g": "kk",
-          "side": "rule",
-          "plural": "snekkere",
-          "pluralGap": null
-        },
-        {
           "theme": "At the Supermarket",
           "noun": "broccoli",
           "vocabKey": "broccoli",
@@ -1721,7 +1717,29 @@
         }
       ],
       "refuse": {},
-      "note": "kort vokal + kk, lang vokal + k"
+      "note": "kort vokal + kk, lang vokal + k",
+      "retired": [
+        {
+          "at": 12,
+          "why": "bildet viser en bygningsarbeider med hjelm: barnet sier bygningsarbeider, ikke snekker",
+          "item": {
+            "theme": "occupations",
+            "noun": "carpenter",
+            "vocabKey": "carpenter",
+            "word": "snekker",
+            "gaps": [
+              {
+                "from": 3,
+                "len": 2
+              }
+            ],
+            "g": "kk",
+            "side": "rule",
+            "plural": "snekkere",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "ng-lyden": {
       "id": "ng-lyden",
@@ -1882,22 +1900,6 @@
           "pluralGap": null
         },
         {
-          "theme": "fruits",
-          "noun": "mango",
-          "vocabKey": "mango",
-          "word": "mango",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "ng",
-          "side": "rule",
-          "plural": "mangoer",
-          "pluralGap": null
-        },
-        {
           "theme": "christmas",
           "noun": "angel",
           "vocabKey": "angel",
@@ -1943,22 +1945,6 @@
           "g": "ng",
           "side": "rule",
           "plural": "kringler",
-          "pluralGap": null
-        },
-        {
-          "theme": "zoo animals",
-          "noun": "kangaroo",
-          "vocabKey": "kangaroo",
-          "word": "kenguru",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "ng",
-          "side": "rule",
-          "plural": "kenguruer",
           "pluralGap": null
         },
         {
@@ -2010,22 +1996,6 @@
           "pluralGap": null
         },
         {
-          "theme": "Things That Fly",
-          "noun": "flamingo",
-          "vocabKey": "flamingo",
-          "word": "flamingo",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "ng",
-          "side": "rule",
-          "plural": "flamingoer",
-          "pluralGap": null
-        },
-        {
           "theme": "body parts",
           "noun": "ankle",
           "vocabKey": "ankle",
@@ -2072,6 +2042,38 @@
           "side": "contrast",
           "plural": "skinker",
           "pluralGap": null
+        },
+        {
+          "theme": "forest creatures",
+          "noun": "badger",
+          "vocabKey": "badger",
+          "word": "grevling",
+          "gaps": [
+            {
+              "from": 6,
+              "len": 2
+            }
+          ],
+          "g": "ng",
+          "side": "rule",
+          "plural": "grevlinger",
+          "pluralGap": null
+        },
+        {
+          "theme": "desserts and sweets",
+          "noun": "pudding",
+          "vocabKey": "pudding",
+          "word": "pudding",
+          "gaps": [
+            {
+              "from": 5,
+              "len": 2
+            }
+          ],
+          "g": "ng",
+          "side": "rule",
+          "plural": "puddinger",
+          "pluralGap": null
         }
       ],
       "foils": [
@@ -2113,7 +2115,69 @@
         }
       ],
       "refuse": {},
-      "note": "ng-lyden skrives ng, men n foran k (benk, tanke)"
+      "note": "ng-lyden skrives ng, men n foran k (benk, tanke)",
+      "retired": [
+        {
+          "at": 6,
+          "why": "uttales med [ŋg]: g-en høres, så ng er ikke ng-lyden alene",
+          "item": {
+            "theme": "fruits",
+            "noun": "mango",
+            "vocabKey": "mango",
+            "word": "mango",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "ng",
+            "side": "rule",
+            "plural": "mangoer",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 10,
+          "why": "uttales med [ŋg]: g-en høres, så ng er ikke ng-lyden alene",
+          "item": {
+            "theme": "zoo animals",
+            "noun": "kangaroo",
+            "vocabKey": "kangaroo",
+            "word": "kenguru",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "ng",
+            "side": "rule",
+            "plural": "kenguruer",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 14,
+          "why": "uttales med [ŋg]: g-en høres, så ng er ikke ng-lyden alene",
+          "item": {
+            "theme": "Things That Fly",
+            "noun": "flamingo",
+            "vocabKey": "flamingo",
+            "word": "flamingo",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "ng",
+            "side": "rule",
+            "plural": "flamingoer",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "sj-lyden": {
       "id": "sj-lyden",

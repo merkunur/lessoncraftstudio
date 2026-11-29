@@ -14,8 +14,16 @@
  *
  * cfg: { id, slug, gradeBand, exerciseType, [mode], data, i18n, [difficulty] }
  *   data = { items: { en:[{theme,noun,word,blank}], … } }
- *     word  = the locale word (lowercase letters drawn one-per-tile)
+ *     word  = the locale word as it is written, drawn one letter per tile (lower case — except a German NOUN, which
+ *             keeps its capital: Uhr, Bär, Bett; Stage F 2026-11-29, the de pages printed "b_tt" and the bank "rhu")
  *     blank = 0-based index of the letter to blank (the answer; never rendered)
+ *
+ * German capitals (2026-11-29): the capital is part of the spelling, so it is a tile like the others — the gap answer
+ * when the blank is the first letter (Uhr: "U"), a bank tile in build-the-word (the bank shows "U h r" scrambled: the
+ * one capital tile is a legitimate cue, "Nomen schreibt man groß", and the child learns where it goes). build() refuses
+ * a de word whose vocab entry is a noun (the de entry carries a gender) but is not written with its capital. The
+ * scrambled bank is "never already in order" compared case-folded, so a bank that only differs from the word by case
+ * (keKs for Keks) is shuffled again — the same draws the lower-case words made.
  *
  * Cores untouched: borrows .ws-icon + .ws-card-stage; tile CSS scoped inline.
  * themeAxis OFF; the item sample + shuffle = variety.
@@ -24,6 +32,19 @@
 const { fileUri } = require('../../image-cache/resolve.js');
 const slot = require('../../lib/slot.js');
 const slotLib = slot;   // (buildBuildWord has its own local slot: the letter slot's size)
+const { vocab } = require('../../lib/b2-common.js');
+
+/** de: a word whose vocab entry is a noun must be written with its capital (the vocab's own spelling). Throws (refuse). */
+function assertGermanCase(id, items) {
+  const V = vocab();
+  for (const it of items) {
+    const e = V[it.noun] && V[it.noun].de;
+    if (!e || !e[0] || !e[2]) continue;   // no entry, or not a noun (kalt): written as the list writes it
+    if (String(it.word) !== e[0] && String(it.word).toLocaleLowerCase('de') === e[0].toLocaleLowerCase('de')) {
+      throw new Error(`${id}: the German noun "${e[0]}" is printed "${it.word}" — a noun keeps its capital (refuse)`);
+    }
+  }
+}
 
 const SCOPED_CSS = `
 .lit-wb{flex:1 1 auto;display:flex;align-items:stretch;justify-content:center;min-height:0;padding:6px 0}
@@ -60,14 +81,20 @@ function makeLitWordBuild(cfg) {
       // 32 en words miss an "a", so "a" in every box scored 41-46 %; now every vowel the list has comes up in turn). The
       // published page (level 2, copy 1) keeps its draw.
       const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1;
-      const missOf = (it) => String(it.word)[Number.isInteger(it.blank) ? it.blank : Math.floor(String(it.word).length / 2)];
+      // the missing LETTER, case-folded (a German noun's capital U is the same missing sound as the u of Hut)
+      const missOf = (it) => String(it.word)[Number.isInteger(it.blank) ? it.blank : Math.floor(String(it.word).length / 2)].toLowerCase();
       const drawn = this.mode === 'cvc-missing' && !published ? roundRobin(pool, n, rng, missOf) : rng.sample(pool, n);
       // build-the-word prints at most 6 cards: the slot holds only the printed ones (2026-11-05, own-input: levels 2-3 drew 8,
       // so the picker offered 2 pictures that are not on the page). Same draw and shuffle, so a catalogue page is unchanged.
-      const shown = this.mode === 'build-the-word' ? rng.shuffle(drawn).slice(0, 6) : rng.shuffle(drawn);
-      const chosen = slot.anyPictures(ctx, shown, pool, 'pic');   // a teacher's pictures (maker): any word of the reviewed list
+      const shown0 = this.mode === 'build-the-word' ? rng.shuffle(drawn).slice(0, 6) : rng.shuffle(drawn);
+      // a RETIRED word (its picture shows something else: en hot under a sun, de kalt / pt frio under a penguin; Stage F
+      // 2026-11-29) stays in the list, so every page that did not draw it keeps its draw, and leaves the page it was drawn
+      // onto; a teacher is never offered it
+      const shown = swapRetired(shown0, pool, this.mode === 'cvc-missing' ? missOf : null, this.id);
+      const chosen = slot.anyPictures(ctx, shown, pool.filter((it) => !it.retired), 'pic');   // a teacher's pictures (maker): any word of the reviewed list
+      if (String(locale || '').slice(0, 2) === 'de') assertGermanCase(this.id, chosen);
 
-      if (this.mode === 'build-the-word') return buildBuildWord(chosen, n, rng, ctx);
+      if (this.mode === 'build-the-word') return buildBuildWord(chosen, n, rng, ctx, cfg.buildCols);
 
       // adapt to the longest word so non-EN words (longer than EN CVC) don't
       // overflow the page: shorter words → 4 columns; longer → fewer + smaller.
@@ -130,6 +157,24 @@ function makeLitWordBuild(cfg) {
   };
 }
 
+/**
+ * A retired item drawn onto a page is replaced by the first word of the list (list order, no rng: every other card and
+ * every other page keep their draw) that is not retired and not already on the page — with the same missing letter on a
+ * missing-letter page (keyOf), where the list has one. The data keeps the item with its `retired` reason.
+ */
+function swapRetired(shown, pool, keyOf, id) {
+  if (!shown.some((it) => it.retired)) return shown;
+  const used = new Set(shown.filter((it) => !it.retired).map((it) => String(it.word).toLowerCase()));
+  return shown.map((p) => {
+    if (!p.retired) return p;
+    const ok = (x) => !x.retired && !used.has(String(x.word).toLowerCase());
+    const r = (keyOf && pool.find((x) => ok(x) && keyOf(x) === keyOf(p))) || pool.find(ok);
+    if (!r) throw new Error(`${id}: no word left to replace the retired "${p.word}" (refuse)`);
+    used.add(String(r.word).toLowerCase());
+    return r;
+  });
+}
+
 /* --- build-the-word: picture + empty slots + scrambled letter bank --- */
 /** n items, one from each answer group in turn (groups and their items in a drawn order): no answer more than ⌈n / groups⌉ */
 function roundRobin(pool, n, rng, keyOf) {
@@ -145,18 +190,20 @@ function roundRobin(pool, n, rng, keyOf) {
   return out;
 }
 
-function buildBuildWord(chosen, n, rng, ctx) {
-  // taller cards (picture + slots + bank) → cap at 6 in 3 columns to fit the page
+function buildBuildWord(chosen, n, rng, ctx, buildCols) {
+  // taller cards (picture + slots + bank) → cap at 6 in 3 columns to fit the page; a list of longer words (German
+  // lauttreue Wörter of six letters, G1-689, 2026-11-29) asks for fewer columns (cfg.buildCols; absent: as before)
   const items = chosen.slice(0, Math.min(6, chosen.length));
-  const cols = items.length >= 3 ? 3 : items.length;
+  const cols = buildCols ? Math.min(buildCols, items.length) : items.length >= 3 ? 3 : items.length;
   const iconPx = 92;
   const slot = 32, tile = 28, fs = 19;
   const cards = items.map((it) => {
     const letters = String(it.word).split('');
-    // scramble the bank (never already in order for words length >= 2)
+    // scramble the bank (never already in order for words length >= 2) — compared case-folded: keKs is Keks in order
+    // (a lower-case word compares exactly as before, so every lower-case page keeps its draw)
     let bank;
     do { bank = rng.shuffle(letters); }
-    while (letters.length > 1 && bank.join('') === letters.join(''));
+    while (letters.length > 1 && bank.join('').toLowerCase() === letters.join('').toLowerCase());
     // each slot carries its letter (2026-11-03: the key writes the word in teal, the screen types it letter by letter)
     const slots = letters.map((ch) => `<span class="lit-wb-slot" data-lcs-answer="${ch}" style="width:${slot}px;height:${slot}px"></span>`).join('');
     const bankHtml = bank.map((ch) =>

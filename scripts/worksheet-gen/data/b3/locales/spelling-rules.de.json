@@ -58,22 +58,6 @@
       ],
       "items": [
         {
-          "theme": "breakfast",
-          "noun": "butter",
-          "vocabKey": "butter",
-          "word": "Butter",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "tt",
-          "side": "rule",
-          "plural": "Butter",
-          "pluralGap": null
-        },
-        {
           "theme": "camping",
           "noun": "cabin",
           "vocabKey": "cabin",
@@ -155,22 +139,6 @@
           "pluralGap": null
         },
         {
-          "theme": "beach",
-          "noun": "lighthouse",
-          "vocabKey": "lighthouse",
-          "word": "Leuchtturm",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "tt",
-          "side": "rule",
-          "plural": "Leuchttürme",
-          "pluralGap": null
-        },
-        {
           "theme": "fruits",
           "noun": "lime",
           "vocabKey": "lime",
@@ -200,22 +168,6 @@
           "g": "tt",
           "side": "rule",
           "plural": "Halsketten",
-          "pluralGap": null
-        },
-        {
-          "theme": "furniture",
-          "noun": "nightstand",
-          "vocabKey": "nightstand",
-          "word": "Nachttisch",
-          "gaps": [
-            {
-              "from": 4,
-              "len": 2
-            }
-          ],
-          "g": "tt",
-          "side": "rule",
-          "plural": "Nachttische",
           "pluralGap": null
         },
         {
@@ -427,22 +379,6 @@
           "pluralGap": null
         },
         {
-          "theme": "clothing",
-          "noun": "beanie",
-          "vocabKey": "beanie",
-          "word": "Mütze",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 1
-            }
-          ],
-          "g": "t",
-          "side": "contrast",
-          "plural": "Mützen",
-          "pluralGap": null
-        },
-        {
           "theme": "furniture",
           "noun": "crib",
           "vocabKey": "crib",
@@ -460,7 +396,8 @@
           "not": [
             "bins",
             "anchor"
-          ]
+          ],
+          "why": "enthält das Musterwort Bett: auf dem Sortier- und dem Ganzwortblatt würde es nur das Muster wiederholen"
         }
       ],
       "foils": [
@@ -502,7 +439,89 @@
         }
       ],
       "refuse": {},
-      "note": ""
+      "note": "",
+      "retired": [
+        {
+          "at": 0,
+          "why": "beide Bibliotheksbilder zeigen einen gelben Block mit Löchern: Kinder sagen Käse oder Schwamm",
+          "item": {
+            "theme": "breakfast",
+            "noun": "butter",
+            "vocabKey": "butter",
+            "word": "Butter",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "tt",
+            "side": "rule",
+            "plural": "Butter",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 6,
+          "why": "Kompositumfuge Leucht|turm: das tt entsteht nur an der Fuge, nicht nach einem kurzen Vokal",
+          "item": {
+            "theme": "beach",
+            "noun": "lighthouse",
+            "vocabKey": "lighthouse",
+            "word": "Leuchtturm",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "tt",
+            "side": "rule",
+            "plural": "Leuchttürme",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 9,
+          "why": "Kompositumfuge Nacht|tisch: das tt entsteht nur an der Fuge, nicht nach einem kurzen Vokal",
+          "item": {
+            "theme": "furniture",
+            "noun": "nightstand",
+            "vocabKey": "nightstand",
+            "word": "Nachttisch",
+            "gaps": [
+              {
+                "from": 4,
+                "len": 2
+              }
+            ],
+            "g": "tt",
+            "side": "rule",
+            "plural": "Nachttische",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 23,
+          "why": "das t gehört zu tz, der Verdopplung von z nach kurzem Vokal: kein Beispiel für ein einfaches t (Mütze steht bei tz)",
+          "item": {
+            "theme": "clothing",
+            "noun": "beanie",
+            "vocabKey": "beanie",
+            "word": "Mütze",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 1
+              }
+            ],
+            "g": "t",
+            "side": "contrast",
+            "plural": "Mützen",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "ll": {
       "id": "ll",
@@ -553,22 +572,6 @@
         }
       ],
       "items": [
-        {
-          "theme": "toys",
-          "noun": "balloon",
-          "vocabKey": "balloon",
-          "word": "Ballon",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "ll",
-          "side": "rule",
-          "plural": "Ballons",
-          "pluralGap": null
-        },
         {
           "theme": "summer",
           "noun": "barbecue",
@@ -714,22 +717,6 @@
           "pluralGap": null
         },
         {
-          "theme": "accessories",
-          "noun": "medal",
-          "vocabKey": "medal",
-          "word": "Medaille",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "ll",
-          "side": "rule",
-          "plural": "Medaillen",
-          "pluralGap": null
-        },
-        {
           "theme": "kitchen tools",
           "noun": "microwave",
           "vocabKey": "microwave",
@@ -794,22 +781,6 @@
           "pluralGap": null
         },
         {
-          "theme": "reptiles and Amphibians",
-          "noun": "alligator",
-          "vocabKey": "alligator",
-          "word": "Alligator",
-          "gaps": [
-            {
-              "from": 1,
-              "len": 2
-            }
-          ],
-          "g": "ll",
-          "side": "rule",
-          "plural": "Alligatoren",
-          "pluralGap": null
-        },
-        {
           "theme": "vegetables",
           "noun": "celery",
           "vocabKey": "celery",
@@ -823,22 +794,6 @@
           "g": "ll",
           "side": "rule",
           "plural": "Sellerie",
-          "pluralGap": null
-        },
-        {
-          "theme": "vehicles",
-          "noun": "bulldozer",
-          "vocabKey": "bulldozer",
-          "word": "Bulldozer",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "ll",
-          "side": "rule",
-          "plural": "Bulldozer",
           "pluralGap": null
         },
         {
@@ -968,6 +923,22 @@
           "side": "contrast",
           "plural": "Blumen",
           "pluralGap": null
+        },
+        {
+          "theme": "occupations",
+          "noun": "waitress",
+          "vocabKey": "waitress",
+          "word": "Kellnerin",
+          "gaps": [
+            {
+              "from": 2,
+              "len": 2
+            }
+          ],
+          "g": "ll",
+          "side": "rule",
+          "plural": "Kellnerinnen",
+          "pluralGap": null
         }
       ],
       "foils": [
@@ -1009,7 +980,89 @@
         }
       ],
       "refuse": {},
-      "note": ""
+      "note": "",
+      "retired": [
+        {
+          "at": 0,
+          "why": "Lehnwort aus dem Französischen: das ll folgt einem unbetonten Vokal (Bal-LON), nicht der deutschen Regel",
+          "item": {
+            "theme": "toys",
+            "noun": "balloon",
+            "vocabKey": "balloon",
+            "word": "Ballon",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "ll",
+            "side": "rule",
+            "plural": "Ballons",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 10,
+          "why": "ll spricht man hier wie j: kein doppeltes l nach kurzem Vokal",
+          "item": {
+            "theme": "accessories",
+            "noun": "medal",
+            "vocabKey": "medal",
+            "word": "Medaille",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "ll",
+            "side": "rule",
+            "plural": "Medaillen",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 15,
+          "why": "Lehnwort: das ll folgt einem unbetonten Vokal (Al-li-GA-tor), nicht der deutschen Regel",
+          "item": {
+            "theme": "reptiles and Amphibians",
+            "noun": "alligator",
+            "vocabKey": "alligator",
+            "word": "Alligator",
+            "gaps": [
+              {
+                "from": 1,
+                "len": 2
+              }
+            ],
+            "g": "ll",
+            "side": "rule",
+            "plural": "Alligatoren",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 17,
+          "why": "englisches Lehnwort: das ll folgt nicht der deutschen Regel",
+          "item": {
+            "theme": "vehicles",
+            "noun": "bulldozer",
+            "vocabKey": "bulldozer",
+            "word": "Bulldozer",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "ll",
+            "side": "rule",
+            "plural": "Bulldozer",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "nn": {
       "id": "nn",
@@ -1189,38 +1242,6 @@
           "pluralGap": null
         },
         {
-          "theme": "flowers",
-          "noun": "zinnia",
-          "vocabKey": "zinnia",
-          "word": "Zinnie",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 2
-            }
-          ],
-          "g": "nn",
-          "side": "rule",
-          "plural": "Zinnien",
-          "pluralGap": null
-        },
-        {
-          "theme": "occupations",
-          "noun": "carpenter",
-          "vocabKey": "carpenter",
-          "word": "Zimmermann",
-          "gaps": [
-            {
-              "from": 8,
-              "len": 2
-            }
-          ],
-          "g": "nn",
-          "side": "rule",
-          "plural": "Zimmerleute",
-          "pluralGap": null
-        },
-        {
           "theme": "insects and bugs",
           "noun": "bee",
           "vocabKey": "bee",
@@ -1388,7 +1409,49 @@
         }
       ],
       "refuse": {},
-      "note": ""
+      "note": "",
+      "retired": [
+        {
+          "at": 8,
+          "why": "eine Zinnie benennt ein Kind der 2. Klasse nicht: es sagt Blume",
+          "item": {
+            "theme": "flowers",
+            "noun": "zinnia",
+            "vocabKey": "zinnia",
+            "word": "Zinnie",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 2
+              }
+            ],
+            "g": "nn",
+            "side": "rule",
+            "plural": "Zinnien",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 9,
+          "why": "das Bild zeigt einen Bauarbeiter mit Helm: Kinder sagen Bauarbeiter, nicht Zimmermann",
+          "item": {
+            "theme": "occupations",
+            "noun": "carpenter",
+            "vocabKey": "carpenter",
+            "word": "Zimmermann",
+            "gaps": [
+              {
+                "from": 8,
+                "len": 2
+              }
+            ],
+            "g": "nn",
+            "side": "rule",
+            "plural": "Zimmerleute",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "ss": {
       "id": "ss",
@@ -1552,22 +1615,6 @@
           "pluralGap": null
         },
         {
-          "theme": "clothing",
-          "noun": "slippers",
-          "vocabKey": "slippers",
-          "word": "Hausschuhe",
-          "gaps": [
-            {
-              "from": 3,
-              "len": 2
-            }
-          ],
-          "g": "ss",
-          "side": "rule",
-          "plural": "Hausschuhe",
-          "pluralGap": null
-        },
-        {
           "theme": "winter",
           "noun": "walrus",
           "vocabKey": "walrus",
@@ -1613,22 +1660,6 @@
           "g": "ss",
           "side": "rule",
           "plural": "Wassermelonen",
-          "pluralGap": null
-        },
-        {
-          "theme": "vehicles",
-          "noun": "bus",
-          "vocabKey": "bus",
-          "word": "Bus",
-          "gaps": [
-            {
-              "from": 2,
-              "len": 1
-            }
-          ],
-          "g": "s",
-          "side": "contrast",
-          "plural": "Busse",
           "pluralGap": null
         },
         {
@@ -1742,6 +1773,54 @@
           "side": "contrast",
           "plural": "Westen",
           "pluralGap": null
+        },
+        {
+          "theme": "around the house",
+          "noun": "broom",
+          "vocabKey": "broom",
+          "word": "Besen",
+          "gaps": [
+            {
+              "from": 2,
+              "len": 1
+            }
+          ],
+          "g": "s",
+          "side": "contrast",
+          "plural": "Besen",
+          "pluralGap": null
+        },
+        {
+          "theme": "clothing",
+          "noun": "blouse",
+          "vocabKey": "blouse",
+          "word": "Bluse",
+          "gaps": [
+            {
+              "from": 3,
+              "len": 1
+            }
+          ],
+          "g": "s",
+          "side": "contrast",
+          "plural": "Blusen",
+          "pluralGap": null
+        },
+        {
+          "theme": "At the Supermarket",
+          "noun": "corn",
+          "vocabKey": "corn",
+          "word": "Mais",
+          "gaps": [
+            {
+              "from": 3,
+              "len": 1
+            }
+          ],
+          "g": "s",
+          "side": "contrast",
+          "plural": "Mais",
+          "pluralGap": null
         }
       ],
       "foils": [
@@ -1783,7 +1862,49 @@
         }
       ],
       "refuse": {},
-      "note": ""
+      "note": "",
+      "retired": [
+        {
+          "at": 7,
+          "why": "Kompositumfuge Haus|schuhe: das ss entsteht nur an der Fuge",
+          "item": {
+            "theme": "clothing",
+            "noun": "slippers",
+            "vocabKey": "slippers",
+            "word": "Hausschuhe",
+            "gaps": [
+              {
+                "from": 3,
+                "len": 2
+              }
+            ],
+            "g": "ss",
+            "side": "rule",
+            "plural": "Hausschuhe",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 11,
+          "why": "kurzes u mit einfachem s: ein Merkwort, das der Regel widerspricht",
+          "item": {
+            "theme": "vehicles",
+            "noun": "bus",
+            "vocabKey": "bus",
+            "word": "Bus",
+            "gaps": [
+              {
+                "from": 2,
+                "len": 1
+              }
+            ],
+            "g": "s",
+            "side": "contrast",
+            "plural": "Busse",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "ck": {
       "id": "ck",
@@ -2801,22 +2922,6 @@
           "pluralGap": null
         },
         {
-          "theme": "flowers",
-          "noun": "begonia",
-          "vocabKey": "begonia",
-          "word": "Begonie",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "ie",
-          "side": "rule",
-          "plural": "Begonien",
-          "pluralGap": null
-        },
-        {
           "theme": "clothing",
           "noun": "boots",
           "vocabKey": "boots",
@@ -2862,38 +2967,6 @@
           "g": "ie",
           "side": "rule",
           "plural": "Siebe",
-          "pluralGap": null
-        },
-        {
-          "theme": "flowers",
-          "noun": "dahlia",
-          "vocabKey": "dahlia",
-          "word": "Dahlie",
-          "gaps": [
-            {
-              "from": 4,
-              "len": 2
-            }
-          ],
-          "g": "ie",
-          "side": "rule",
-          "plural": "Dahlien",
-          "pluralGap": null
-        },
-        {
-          "theme": "flowers",
-          "noun": "hydrangea",
-          "vocabKey": "hydrangea",
-          "word": "Hortensie",
-          "gaps": [
-            {
-              "from": 7,
-              "len": 2
-            }
-          ],
-          "g": "ie",
-          "side": "rule",
-          "plural": "Hortensien",
           "pluralGap": null
         },
         {
@@ -2990,22 +3063,6 @@
           "g": "ie",
           "side": "rule",
           "plural": "Papier",
-          "pluralGap": null
-        },
-        {
-          "theme": "flowers",
-          "noun": "petunia",
-          "vocabKey": "petunia",
-          "word": "Petunie",
-          "gaps": [
-            {
-              "from": 5,
-              "len": 2
-            }
-          ],
-          "g": "ie",
-          "side": "rule",
-          "plural": "Petunien",
           "pluralGap": null
         },
         {
@@ -3137,22 +3194,6 @@
           "pluralGap": null
         },
         {
-          "theme": "forest creatures",
-          "noun": "beaver",
-          "vocabKey": "beaver",
-          "word": "Biber",
-          "gaps": [
-            {
-              "from": 1,
-              "len": 1
-            }
-          ],
-          "g": "i",
-          "side": "contrast",
-          "plural": "Biber",
-          "pluralGap": null
-        },
-        {
           "theme": "body parts",
           "noun": "chin",
           "vocabKey": "chin",
@@ -3182,22 +3223,6 @@
           "g": "i",
           "side": "contrast",
           "plural": "Kirchen",
-          "pluralGap": null
-        },
-        {
-          "theme": "shapes",
-          "noun": "circle",
-          "vocabKey": "circle",
-          "word": "Kreis",
-          "gaps": [
-            {
-              "from": 3,
-              "len": 1
-            }
-          ],
-          "g": "i",
-          "side": "contrast",
-          "plural": "Kreise",
           "pluralGap": null
         },
         {
@@ -3265,10 +3290,10 @@
           "pluralGap": null
         },
         {
-          "theme": "zoo animals",
-          "noun": "bison",
-          "vocabKey": "bison",
-          "word": "Bison",
+          "theme": "around the house",
+          "noun": "table",
+          "vocabKey": "table",
+          "word": "Tisch",
           "gaps": [
             {
               "from": 1,
@@ -3277,14 +3302,14 @@
           ],
           "g": "i",
           "side": "contrast",
-          "plural": "Bisons",
+          "plural": "Tische",
           "pluralGap": null
         },
         {
-          "theme": "animals",
-          "noun": "tiger",
-          "vocabKey": "tiger",
-          "word": "Tiger",
+          "theme": "At the Supermarket",
+          "noun": "cherry",
+          "vocabKey": "cherry",
+          "word": "Kirsche",
           "gaps": [
             {
               "from": 1,
@@ -3293,7 +3318,39 @@
           ],
           "g": "i",
           "side": "contrast",
-          "plural": "Tiger",
+          "plural": "Kirschen",
+          "pluralGap": null
+        },
+        {
+          "theme": "At the Supermarket",
+          "noun": "mushroom",
+          "vocabKey": "mushroom",
+          "word": "Pilz",
+          "gaps": [
+            {
+              "from": 1,
+              "len": 1
+            }
+          ],
+          "g": "i",
+          "side": "contrast",
+          "plural": "Pilze",
+          "pluralGap": null
+        },
+        {
+          "theme": "At the Supermarket",
+          "noun": "pear",
+          "vocabKey": "pear",
+          "word": "Birne",
+          "gaps": [
+            {
+              "from": 1,
+              "len": 1
+            }
+          ],
+          "g": "i",
+          "side": "contrast",
+          "plural": "Birnen",
           "pluralGap": null
         }
       ],
@@ -3336,7 +3393,169 @@
         }
       ],
       "refuse": {},
-      "note": ""
+      "note": "",
+      "retired": [
+        {
+          "at": 1,
+          "why": "das -ie spricht man i-e, kein langes i",
+          "item": {
+            "theme": "flowers",
+            "noun": "begonia",
+            "vocabKey": "begonia",
+            "word": "Begonie",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "ie",
+            "side": "rule",
+            "plural": "Begonien",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 5,
+          "why": "das -ie spricht man i-e, kein langes i",
+          "item": {
+            "theme": "flowers",
+            "noun": "dahlia",
+            "vocabKey": "dahlia",
+            "word": "Dahlie",
+            "gaps": [
+              {
+                "from": 4,
+                "len": 2
+              }
+            ],
+            "g": "ie",
+            "side": "rule",
+            "plural": "Dahlien",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 6,
+          "why": "das -ie spricht man i-e, kein langes i",
+          "item": {
+            "theme": "flowers",
+            "noun": "hydrangea",
+            "vocabKey": "hydrangea",
+            "word": "Hortensie",
+            "gaps": [
+              {
+                "from": 7,
+                "len": 2
+              }
+            ],
+            "g": "ie",
+            "side": "rule",
+            "plural": "Hortensien",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 13,
+          "why": "das -ie spricht man i-e, kein langes i",
+          "item": {
+            "theme": "flowers",
+            "noun": "petunia",
+            "vocabKey": "petunia",
+            "word": "Petunie",
+            "gaps": [
+              {
+                "from": 5,
+                "len": 2
+              }
+            ],
+            "g": "ie",
+            "side": "rule",
+            "plural": "Petunien",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 22,
+          "why": "langes i mit einfachem i geschrieben: ein Merkwort, das der Regel lang i = ie widerspricht",
+          "item": {
+            "theme": "forest creatures",
+            "noun": "beaver",
+            "vocabKey": "beaver",
+            "word": "Biber",
+            "gaps": [
+              {
+                "from": 1,
+                "len": 1
+              }
+            ],
+            "g": "i",
+            "side": "contrast",
+            "plural": "Biber",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 25,
+          "why": "ei ist ein Zwielaut: das Wort hat kein i für die Wahl ie oder i",
+          "item": {
+            "theme": "shapes",
+            "noun": "circle",
+            "vocabKey": "circle",
+            "word": "Kreis",
+            "gaps": [
+              {
+                "from": 3,
+                "len": 1
+              }
+            ],
+            "g": "i",
+            "side": "contrast",
+            "plural": "Kreise",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 30,
+          "why": "langes i mit einfachem i geschrieben (Lehnwort): widerspricht der Regel lang i = ie",
+          "item": {
+            "theme": "zoo animals",
+            "noun": "bison",
+            "vocabKey": "bison",
+            "word": "Bison",
+            "gaps": [
+              {
+                "from": 1,
+                "len": 1
+              }
+            ],
+            "g": "i",
+            "side": "contrast",
+            "plural": "Bisons",
+            "pluralGap": null
+          }
+        },
+        {
+          "at": 31,
+          "why": "langes i mit einfachem i geschrieben: ein Merkwort, das der Regel lang i = ie widerspricht",
+          "item": {
+            "theme": "animals",
+            "noun": "tiger",
+            "vocabKey": "tiger",
+            "word": "Tiger",
+            "gaps": [
+              {
+                "from": 1,
+                "len": 1
+              }
+            ],
+            "g": "i",
+            "side": "contrast",
+            "plural": "Tiger",
+            "pluralGap": null
+          }
+        }
+      ]
     }
   },
   "strings": {

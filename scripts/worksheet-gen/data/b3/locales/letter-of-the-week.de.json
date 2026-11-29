@@ -3533,30 +3533,6 @@
           ]
         },
         {
-          "theme": "birds 2",
-          "noun": "stork",
-          "key": "stork",
-          "word": "Storch",
-          "graphemes": [
-            "st",
-            "o",
-            "r",
-            "ch"
-          ]
-        },
-        {
-          "theme": "birds 2",
-          "noun": "woodpecker",
-          "key": "woodpecker",
-          "word": "Specht",
-          "graphemes": [
-            "sp",
-            "e",
-            "ch",
-            "t"
-          ]
-        },
-        {
           "theme": "fruits",
           "noun": "peach",
           "key": "peach",
@@ -3665,6 +3641,42 @@
             "h",
             "n"
           ]
+        }
+      ],
+      "retired": [
+        {
+          "of": "foils",
+          "at": 4,
+          "why": "st am Wortanfang spricht man [ʃt]: das Kind hört sch, die Seite zählt das Bild als ohne sch",
+          "item": {
+            "theme": "birds 2",
+            "noun": "stork",
+            "key": "stork",
+            "word": "Storch",
+            "graphemes": [
+              "st",
+              "o",
+              "r",
+              "ch"
+            ]
+          }
+        },
+        {
+          "of": "foils",
+          "at": 5,
+          "why": "sp am Wortanfang spricht man [ʃp]: das Kind hört sch, die Seite zählt das Bild als ohne sch",
+          "item": {
+            "theme": "birds 2",
+            "noun": "woodpecker",
+            "key": "woodpecker",
+            "word": "Specht",
+            "graphemes": [
+              "sp",
+              "e",
+              "ch",
+              "t"
+            ]
+          }
         }
       ]
     },
@@ -3973,23 +3985,6 @@
             "ha",
             "bicht"
           ]
-        },
-        {
-          "theme": "farm animals",
-          "noun": "ox",
-          "key": "ox",
-          "word": "Ochse",
-          "graphemes": [
-            "o",
-            "ch",
-            "s",
-            "e"
-          ],
-          "pos": 1,
-          "split": [
-            "och",
-            "se"
-          ]
         }
       ],
       "foils": [
@@ -4111,6 +4106,30 @@
             "e",
             "st"
           ]
+        }
+      ],
+      "retired": [
+        {
+          "of": "items",
+          "at": 17,
+          "why": "chs spricht man [ks]: kein ch-Laut — die Seite fragt, in welchen Bildern man ch hört",
+          "item": {
+            "theme": "farm animals",
+            "noun": "ox",
+            "key": "ox",
+            "word": "Ochse",
+            "graphemes": [
+              "o",
+              "ch",
+              "s",
+              "e"
+            ],
+            "pos": 1,
+            "split": [
+              "och",
+              "se"
+            ]
+          }
         }
       ]
     },

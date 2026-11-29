@@ -34,6 +34,9 @@
  *                                                 `not` keeps an item off the named FACES only (the base ignores it; a why is required)
  *        foils:  [{ theme, noun, vocabKey, word }],   F3 d3: carry NO candidate of cands
  *        refuse: { choice?, detective?, bins?, anchor?, plural? },   a face refused for this rule (reason)
+ *        retired?: [{ at, why, item }],          words that LEFT items because they do not teach this rule (Stage F
+ *                                                 2026-11-29): no new page draws them; the published page (level 2,
+ *                                                 copy 1) puts them back at `at` and swaps them off (types/g2 itemsFor)
  *        note }, ... },
  *     strings: { 'G2-315': { title, instruction }, 'G2-324'..'G2-328': {…} }   ({UNIT} = rule.head — rule.pairHead on
  *                                                 the pair faces — at the strings boundary; the face blocks = the rows
@@ -130,7 +133,6 @@ const SPELLING_RULES = {
         { theme: 'post office', noun: 'scale', vocabKey: 'scale', word: 'scale', gaps: [{ from: 2, len: 1 }, { from: 4, len: 1 }], g: 'ae', side: 'rule', plural: 'scales', pluralGap: null },
         { theme: 'shapes', noun: 'cone', vocabKey: 'cone', word: 'cone', gaps: [{ from: 1, len: 1 }, { from: 3, len: 1 }], g: 'oe', side: 'rule', plural: 'cones', pluralGap: null },
         { theme: 'shapes', noun: 'cube', vocabKey: 'cube', word: 'cube', gaps: [{ from: 1, len: 1 }, { from: 3, len: 1 }], g: 'ue', side: 'rule', plural: 'cubes', pluralGap: null },
-        { theme: 'space', noun: 'neptune', vocabKey: 'neptune', word: 'neptune', gaps: [{ from: 4, len: 1 }, { from: 6, len: 1 }], g: 'ue', side: 'rule', plural: 'neptune', pluralGap: null, not: ['anchor'], why: 'a proper noun (the planet): a seven-year-old cannot produce it whole from a blue globe' },
         { theme: 'space', noun: 'satellite', vocabKey: 'satellite', word: 'satellite', gaps: [{ from: 6, len: 1 }, { from: 8, len: 1 }], g: 'ie', side: 'rule', plural: 'satellites', pluralGap: null },
         { theme: 'space', noun: 'telescope', vocabKey: 'telescope', word: 'telescope', gaps: [{ from: 6, len: 1 }, { from: 8, len: 1 }], g: 'oe', side: 'rule', plural: 'telescopes', pluralGap: null },
         { theme: 'toys', noun: 'dice', vocabKey: 'dice', word: 'dice', gaps: [{ from: 1, len: 1 }, { from: 3, len: 1 }], g: 'ie', side: 'rule', plural: 'dice', pluralGap: null },
@@ -148,6 +150,9 @@ const SPELLING_RULES = {
         { theme: 'beach', noun: 'sun', vocabKey: 'sun', word: 'sun' },
       ],
       refuse: {  },
+      retired: [   // Stage F 2026-11-29 (types/g2/G2-315 itemsFor): words that do not teach this rule; `at` = their index in items before they left
+        { at: 40, why: 'a proper noun (the planet Neptune): the page prints every word in lower case, so it would teach \'neptune\'', item: { theme: 'space', noun: 'neptune', vocabKey: 'neptune', word: 'neptune', gaps: [{ from: 4, len: 1 }, { from: 6, len: 1 }], g: 'ue', side: 'rule', plural: 'neptune', pluralGap: null, not: ['anchor'], why: 'a proper noun (the planet): a seven-year-old cannot produce it whole from a blue globe' } },
+      ],
       note: 'dropped after word-by-word confirmation (the e does not make the vowel say its name): glove dove lettuce sausage garage necklace cabbage package bandage medicine detective chocolate pomegranate jasmine vulture columbine sphere submarine clementine nectarine; athlete centipede (e_e is not a taught chip); bonfire (its picture is the campfire drawing); cape (frame collision with cap, design section 4)',
     },
     'c-k-ck': {
@@ -181,7 +186,6 @@ const SPELLING_RULES = {
         { theme: 'accessories', noun: 'sock', vocabKey: 'sock', word: 'sock', gaps: [{ from: 2, len: 2 }], g: 'ck', side: 'rule', plural: 'socks', pluralGap: null },
         { theme: 'animals', noun: 'camel', vocabKey: 'camel', word: 'camel', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'camels', pluralGap: null },
         { theme: 'animals', noun: 'donkey', vocabKey: 'donkey', word: 'donkey', gaps: [{ from: 3, len: 1 }], g: 'k', side: 'contrast', plural: 'donkeys', pluralGap: null },
-        { theme: 'animals', noun: 'koala', vocabKey: 'koala', word: 'koala', gaps: [{ from: 0, len: 1 }], g: 'k', side: 'contrast', plural: 'koalas', pluralGap: null },
         { theme: 'around the house', noun: 'comb', vocabKey: 'comb', word: 'comb', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'combs', pluralGap: null },
         { theme: 'around the house', noun: 'computer', vocabKey: 'computer', word: 'computer', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'computers', pluralGap: null },
         { theme: 'around the house', noun: 'cup', vocabKey: 'cup', word: 'cup', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'cups', pluralGap: null },
@@ -241,8 +245,6 @@ const SPELLING_RULES = {
         { theme: 'vegetables', noun: 'leek', vocabKey: 'leek', word: 'leek', gaps: [{ from: 3, len: 1 }], g: 'k', side: 'contrast', plural: 'leeks', pluralGap: null },
         { theme: 'vehicles', noun: 'forklift', vocabKey: 'forklift', word: 'forklift', gaps: [{ from: 3, len: 1 }], g: 'k', side: 'contrast', plural: 'forklifts', pluralGap: null },
         { theme: 'winter', noun: 'hockey', vocabKey: 'hockey', word: 'hockey', gaps: [{ from: 2, len: 2 }], g: 'ck', side: 'rule', plural: 'hockey', pluralGap: null },
-        { theme: 'zoo animals', noun: 'kangaroo', vocabKey: 'kangaroo', word: 'kangaroo', gaps: [{ from: 0, len: 1 }], g: 'k', side: 'contrast', plural: 'kangaroos', pluralGap: null },
-        { theme: 'zoo animals', noun: 'meerkat', vocabKey: 'meerkat', word: 'meerkat', gaps: [{ from: 4, len: 1 }], g: 'k', side: 'contrast', plural: 'meerkats', pluralGap: null },
         { theme: 'zoo animals', noun: 'monkey', vocabKey: 'monkey', word: 'monkey', gaps: [{ from: 3, len: 1 }], g: 'k', side: 'contrast', plural: 'monkeys', pluralGap: null },
       ],
       foils: [
@@ -254,6 +256,11 @@ const SPELLING_RULES = {
         { theme: 'animals', noun: 'pig', vocabKey: 'pig', word: 'pig' },
       ],
       refuse: {  },
+      retired: [   // Stage F 2026-11-29 (types/g2/G2-315 itemsFor): words that do not teach this rule; `at` = their index in items before they left
+        { at: 21, why: 'k before o: a loanword that breaks \'c before a, o, u\' on the very page that teaches it', item: { theme: 'animals', noun: 'koala', vocabKey: 'koala', word: 'koala', gaps: [{ from: 0, len: 1 }], g: 'k', side: 'contrast', plural: 'koalas', pluralGap: null } },
+        { at: 81, why: 'k before a: a loanword that breaks \'c before a, o, u\' on the very page that teaches it', item: { theme: 'zoo animals', noun: 'kangaroo', vocabKey: 'kangaroo', word: 'kangaroo', gaps: [{ from: 0, len: 1 }], g: 'k', side: 'contrast', plural: 'kangaroos', pluralGap: null } },
+        { at: 82, why: 'k before a: a loanword that breaks \'c before a, o, u\' on the very page that teaches it', item: { theme: 'zoo animals', noun: 'meerkat', vocabKey: 'meerkat', word: 'meerkat', gaps: [{ from: 4, len: 1 }], g: 'k', side: 'contrast', plural: 'meerkats', pluralGap: null } },
+      ],
       note: 'k before e i y, c before a o u, ck after a short vowel; dropped: silent-k words (knife knee knitting), words with a second c/k letter (clock chicken cricket raccoon broccoli chipmunk black ...), dinosaurs',
     },
     'ee-ea': {
@@ -365,12 +372,10 @@ const SPELLING_RULES = {
         { theme: 'activities', noun: 'football', vocabKey: 'football', word: 'football', gaps: [{ from: 6, len: 2 }], g: 'll', side: 'rule', plural: 'football', pluralGap: null },
         { theme: 'kitchen tools', noun: 'glass', vocabKey: 'glass', word: 'glass', gaps: [{ from: 3, len: 2 }], g: 'ss', side: 'rule', plural: 'glasses', pluralGap: null },
         { theme: 'beach', noun: 'seashell', vocabKey: 'seashell', word: 'seashell', gaps: [{ from: 6, len: 2 }], g: 'll', side: 'rule', plural: 'seashells', pluralGap: null },
-        { theme: 'camping', noun: 'compass', vocabKey: 'compass', word: 'compass', gaps: [{ from: 5, len: 2 }], g: 'ss', side: 'rule', plural: 'compasses', pluralGap: null },
         { theme: 'christmas', noun: 'bell', vocabKey: 'bell', word: 'bell', gaps: [{ from: 2, len: 2 }], g: 'll', side: 'rule', plural: 'bells', pluralGap: null },
         { theme: 'easter', noun: 'cross', vocabKey: 'cross', word: 'cross', gaps: [{ from: 3, len: 2 }], g: 'ss', side: 'rule', plural: 'crosses', pluralGap: null },
         { theme: 'farm animals', noun: 'bull', vocabKey: 'bull', word: 'bull', gaps: [{ from: 2, len: 2 }], g: 'll', side: 'rule', plural: 'bulls', pluralGap: null },
         { theme: 'flowers', noun: 'bluebell', vocabKey: 'bluebell', word: 'bluebell', gaps: [{ from: 6, len: 2 }], g: 'll', side: 'rule', plural: 'bluebells', pluralGap: null },
-        { theme: 'occupations', noun: 'waitress', vocabKey: 'waitress', word: 'waitress', gaps: [{ from: 6, len: 2 }], g: 'ss', side: 'rule', plural: 'waitresses', pluralGap: null },
         { theme: 'toys', noun: 'doll', vocabKey: 'doll', word: 'doll', gaps: [{ from: 2, len: 2 }], g: 'll', side: 'rule', plural: 'dolls', pluralGap: null },
       ],
       foils: [
@@ -382,6 +387,10 @@ const SPELLING_RULES = {
         { theme: 'vehicles', noun: 'bus', vocabKey: 'bus', word: 'bus' },
       ],
       refuse: { choice: 'no contrast side (the rule is absolute in English)', bins: 'no contrast side' },
+      retired: [   // Stage F 2026-11-29 (types/g2/G2-315 itemsFor): words that do not teach this rule; `at` = their index in items before they left
+        { at: 8, why: 'a two-syllable word (COM-pass): the floss rule doubles f l s z at the end of a ONE-syllable word', item: { theme: 'camping', noun: 'compass', vocabKey: 'compass', word: 'compass', gaps: [{ from: 5, len: 2 }], g: 'ss', side: 'rule', plural: 'compasses', pluralGap: null } },
+        { at: 13, why: 'a two-syllable word with the suffix -ess: the floss rule doubles f l s z at the end of a ONE-syllable word', item: { theme: 'occupations', noun: 'waitress', vocabKey: 'waitress', word: 'waitress', gaps: [{ from: 6, len: 2 }], g: 'ss', side: 'rule', plural: 'waitresses', pluralGap: null } },
+      ],
       note: 'the 19 usable words = the full pool',
     },
     'y-ies-f-ves': {

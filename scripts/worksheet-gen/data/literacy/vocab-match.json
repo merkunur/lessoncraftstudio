@@ -130,7 +130,8 @@
       {
         "theme": "weather",
         "noun": "hot",
-        "word": "hot"
+        "word": "hot",
+        "retired": "the picture (weather/hot) is a smiling sun: a child names it \"sun\", not \"hot\" (Stage F 2026-11-29)"
       },
       {
         "theme": "At the Supermarket",
@@ -322,7 +323,8 @@
       {
         "theme": "weather",
         "noun": "cold",
-        "word": "kalt"
+        "word": "kalt",
+        "retired": "das Bild (weather/cold) ist ein Pinguin mit Mütze und Schal: ein Kind sagt \"Pinguin\", nicht \"kalt\" (Stage F 2026-11-29)"
       }
     ],
     "es": [
@@ -965,7 +967,8 @@
       {
         "theme": "weather",
         "noun": "cold",
-        "word": "frio"
+        "word": "frio",
+        "retired": "a figura (weather/cold) é um pinguim de gorro e cachecol: a criança diz \"pinguim\", não \"frio\" (Stage F 2026-11-29)"
       },
       {
         "theme": "shapes",

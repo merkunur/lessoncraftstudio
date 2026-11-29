@@ -84,7 +84,7 @@ const MIN_ICON = { K: tokens.density.K.minElement, G1: tokens.density.G1.minElem
 const MIN_BOX = 30;   // design §3: the 30 px answer floor for boxes + chips
 const FLOOR = { initial: 8, medial: 2, final: 2, foils: 6 };
 const UNIT_FLOOR = { items: 8, foils: 6, units: 3 };
-const POISONS = 14;
+const POISONS = 18;   // + P15-P18 (Stage F 2026-11-29: the de unit sound guard)
 
 let assertions = 0;
 const fails = [];
@@ -93,6 +93,28 @@ function ok(cond, msg) { assertions++; if (!cond) fails.push(msg); return !!cond
 const count = (w, L, loc) => [...letterFold(w, loc)].filter((c) => c === L).length;
 
 /* ------------------------------------------------------------------ bank */
+/**
+ * Stage F 2026-11-29 — a unit page asks which pictures the child HEARS the unit in (G1-311 "in denen du {L} hörst"), so
+ * the letters must carry the sound. Measured on the de grapheme layer (each word's graphemes are authored):
+ *   - a de ch item whose ch grapheme is followed by s: chs is spoken [ks] (Ochse, Fuchs, Dachs) — no ch sound;
+ *   - a de sch foil that begins with the grapheme st or sp: spoken [ʃt] / [ʃp] (Storch, Specht) — the child hears sch.
+ * And the shape of `unit.retired` (types/k/K-317 unitBlock): { of: items|foils, at, why, item }, the word gone from its list.
+ */
+function unitSoundFindings(u, loc) {
+  const out = [];
+  if (loc === 'de' && u.u === 'ch') for (const it of u.items || []) { const g = it.graphemes || [], i = g.indexOf('ch'); if (i >= 0 && g[i + 1] === 's') out.push(`item "${it.word}": chs is spoken [ks] — no ch sound to hear`); }
+  if (loc === 'de' && u.u === 'sch') for (const f of u.foils || []) { const g0 = (f.graphemes || [])[0]; if (g0 === 'st' || g0 === 'sp') out.push(`foil "${f.word}": ${g0} at the start is spoken [ʃ${g0[1]}] — the child hears sch`); }
+  if (u.retired !== undefined) {
+    if (!Array.isArray(u.retired)) out.push('retired must be a list');
+    else for (const x of u.retired) {
+      const w = x && x.item && x.item.word;
+      if (!x || !['items', 'foils'].includes(x.of) || !Number.isInteger(x.at) || x.at < 0 || !w) { out.push(`retired entry ${JSON.stringify(x).slice(0, 60)}: needs of / at / item`); continue; }
+      if (!(typeof x.why === 'string' && x.why.trim())) out.push(`retired "${w}": no why`);
+      if ((u[x.of] || []).some((y) => y.word === w)) out.push(`retired "${w}" is still in ${x.of}`);
+    }
+  }
+  return out;
+}
 function validateBank(bank, loc) {
   const f = [];
   const push = (m) => f.push(`[${loc}] ${m}`);
@@ -234,6 +256,7 @@ function validateBank(bank, loc) {
     }
     if (carriers < UNIT_FLOOR.items) push(tag(`${carriers} items carry it as ONE grapheme < ${UNIT_FLOOR.items}`));
     if ((u.foils || []).length < UNIT_FLOOR.foils) push(tag(`${(u.foils || []).length} foils < ${UNIT_FLOOR.foils}`));
+    for (const f of unitSoundFindings(u, loc)) push(tag(f));
   }
   // rule 10 strings — base + every face
   const ids = ['K-317', ...Object.keys(FACES)];
@@ -640,6 +663,47 @@ async function main() {
       const found6 = isolated(() => assertPair('P14', r6, t6));
       const c = judge('P14 chip', found6, /chips 16 × 24 px/, `verify ${r6.verify.length} lints ${r6.lints.length} — neither sees it`);
       if (a && c) killed++;
+    }
+    // Stage F 2026-11-29 — de units: the letters must carry the sound the page asks the child to HEAR
+    {
+      const de = banks.de, U = (b, u) => b.units.find((x) => x.u === u);
+      const ret = (u, w) => U(de, u).retired.find((x) => x.item.word === w);
+      ok(validateBank(de, 'de').findings.length === 0, 'Stage F control: the de bank is clean (no chs item, no st/sp sch foil)');
+      // P15 Ochse back among the ch items fires; Milch (a ch item) stays silent
+      let b = clone(de); U(b, 'ch').items.push(clone(ret('ch', 'Ochse').item)); U(b, 'ch').retired = [];
+      let a = judge('P15 Ochse back as a ch item', validateBank(b, 'de').findings, /"Ochse": chs is spoken \[ks\]/);
+      let c = !unitSoundFindings({ u: 'ch', items: U(de, 'ch').items.filter((i) => i.word === 'Milch'), foils: [] }, 'de').length;
+      if (a && c) killed++;
+      // P16 Storch back among the sch foils fires; Sonne (an s foil) stays silent
+      b = clone(de); U(b, 'sch').foils.push(clone(ret('sch', 'Storch').item)); U(b, 'sch').retired = U(b, 'sch').retired.filter((x) => x.item.word !== 'Storch');
+      a = judge('P16 Storch back as a sch foil', validateBank(b, 'de').findings, /"Storch": st at the start is spoken/);
+      c = !unitSoundFindings({ u: 'sch', items: [], foils: U(de, 'sch').foils.filter((f) => f.word === 'Sonne') }, 'de').length;
+      if (a && c) killed++;
+      // P17 a retired entry without a why
+      b = clone(de); U(b, 'ch').retired[0].why = '';
+      if (judge('P17 a retired unit word without a why', validateBank(b, 'de').findings, /retired "Ochse": no why/)) killed++;
+      // P18 the page: on the bank as it was published (retired words back in their lists) the live sch page of G1-311
+      // that drew Storch / Specht shows it; on the fixed bank no G1-311 de page (published or new, every unit, level and
+      // copy 1-5) shows a retired word of its unit
+      const G = FACES['G1-311'];
+      const R = (u) => new Set((U(de, u).retired || []).map((x) => x.item.word));
+      let pages = 0;
+      for (const u of de.units.map((x) => x.u)) for (const dd of [1, 2, 3]) for (let v = 1; v <= 5; v++) {
+        let r; try { r = G.build({ theme: null, difficulty: dd, locale: 'de', unit: u }, { rng: makeRng(instanceSeed({ typeId: 'G1-311', theme: null, difficulty: dd, seedEpoch: 1, variant: v, unit: u })), variant: v }); } catch (e) { continue; }
+        pages++;
+        const words = [...(r.meta.hits || []), ...(r.meta.foils || [])];
+        const bad = words.filter((w) => R(u).has(w));
+        ok(!bad.length, `G1-311 de ${u} d${dd} v${v}: a retired word on the page (${bad.join(',')})`);
+      }
+      ok(pages > 0, `Stage F: ${pages} G1-311 de pages built (non-vacuity)`);
+      const unret = clone(de); for (const x of unret.units) { for (const r of (x.retired || []).slice().sort((p, q) => p.at - q.at)) x[r.of].splice(r.at, 0, r.item); delete x.retired; }
+      let seen = 0;
+      for (let k = 1; k <= 30 && !seen; k++) {
+        const r = G._buildWith(unret, { difficulty: 2, locale: 'de', unit: 'sch' }, { rng: makeRng('G1-311|stagef|' + k), variant: 1 });
+        if ([...(r.meta.foils || [])].some((w) => R('sch').has(w))) seen++;
+      }
+      if (judge('P18 the bank as published puts Storch / Specht on a sch page (the guard sees it)', seen ? ['a retired word on the page'] : [], /retired word on the page/)) killed++;
+      console.log(`Stage F de units: ${pages} G1-311 de pages built, none shows a retired word; retired ${de.units.map((x) => (x.retired || []).map((r) => x.u + ':' + r.item.word).join(' ')).filter(Boolean).join(' ')}`);
     }
     console.log('poison:\n' + poisonLog.join('\n'));
     const allKilled = killed === POISONS;

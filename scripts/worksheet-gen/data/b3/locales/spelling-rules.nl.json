@@ -247,22 +247,6 @@
           "pluralGap": null
         },
         {
-          "theme": "summer",
-          "noun": "sand",
-          "vocabKey": "sand",
-          "word": "zand",
-          "gaps": [
-            {
-              "from": 3,
-              "len": 1
-            }
-          ],
-          "g": "d",
-          "side": "rule",
-          "plural": "zand",
-          "pluralGap": null
-        },
-        {
           "theme": "ocean life",
           "noun": "seal",
           "vocabKey": "seal",
@@ -826,7 +810,29 @@
         }
       ],
       "refuse": {},
-      "note": "verlengen: hoor je een t aan het eind, maak het woord langer (hond - honden); de regelkant is de d, de contrastkant de t; dieren, lichaamsdelen en huis-woorden uit de hele bibliotheek"
+      "note": "verlengen: hoor je een t aan het eind, maak het woord langer (hond - honden); de regelkant is de d, de contrastkant de t; dieren, lichaamsdelen en huis-woorden uit de hele bibliotheek",
+      "retired": [
+        {
+          "at": 11,
+          "why": "zand kan een kind niet verlengen (geen meervoud): de regel verlengen werkt hier niet",
+          "item": {
+            "theme": "summer",
+            "noun": "sand",
+            "vocabKey": "sand",
+            "word": "zand",
+            "gaps": [
+              {
+                "from": 3,
+                "len": 1
+              }
+            ],
+            "g": "d",
+            "side": "rule",
+            "plural": "zand",
+            "pluralGap": null
+          }
+        }
+      ]
     },
     "ei-ij": {
       "id": "ei-ij",

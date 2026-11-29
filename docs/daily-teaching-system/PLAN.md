@@ -2712,3 +2712,40 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 **Open:** the maker bundles of the Spelling, Word Building, Compound and Letter makers still hold the old banks (maker release); the de nn and ll pools are thin (Feuerwehrmann not in the gated pool; no colour pictures for Tanne, Brille, Kelle …).
 
 **Next:** F-3. Batch DE-1 (30 German Klasse 1 types, G1-679 to G1-709) is built and in its fix round after a native review (12 must, 57 should); batch SV-A (Swedish letters, sounds and hjärteord for F and åk 1) is being built.
+
+### 2026-11-30: Stage F-3 batches DE-1 and SV-A published: 31 German Klasse 1 and 27 Swedish F/åk 1 literacy page types (deploy 74, commit `3324f2fae`)
+
+**DE-1 (German Klasse 1, Level Set `yfa`, 301 noindex pages):** G1-679 … G1-709, built by one Opus builder from the year design.
+- 19 Fibel letter sheets follow the German reading scope (`scripts/readers/scope.de.js`): letter card, Anlautbild, Druckschrift tracing, a picture hunt, and a reading strip made only of letters taught so far (gated word by word). There is an empty box for the class's own Lautgebärde (each Fibel has its own signs).
+- Further pages: talk rules, a Sprachenporträt, a syllable slider, letter/word/sentence, two listening pages with the read-aloud text on a teacher page at 12 pt, a poem by heart, Bilderbuchkino with the six story pictures as a strip, b/p d/t g/k, a sentence to a picture, Nomen groß, and lauttreue Wörter (G1-689, on `lit-word-build.js`).
+- One German Grundschullehrerin and Fachleitung Deutsch reviewed in two rounds: 12 must + 57 should, then 3 must + 23 should, all applied. The musts:
+  - answers given away by position (now measured at 49-51 %);
+  - pictures a child names with a word that lacks the sound (Sand, a duckling for Ente, Knoblauch, Spargel, a geometric Zylinder, a striped donkey);
+  - a drawn name differing from the data;
+  - a "Sessel" with two s sounds in a summt/zischt sort;
+  - a keyed J picture that the instruction never asked for.
+- Gate `qa/verify-f-de-1.js`: 38,232 assertions, 95/95 poisons. Every existing page is byte-identical (146,091 hashes).
+
+**SV-A (Swedish förskoleklass and åk 1, Level Set `yfb`, 284 noindex pages):** K-729 … K-734, G1-710 … G1-730.
+- Letter sheets follow the Swedish ljudningsordning (`scope.sv.js`). Further pages: oral blending, hjärteord with a heart over the part learned by heart, first words and sentences, a short text read fluently, dictation into sound boxes, b/d/p, rare letters, long or short vowel, spaces between words.
+- One Swedish lågstadielärare reviewed: 18 must + 47 should, then a re-check ("publish") and 3 last shoulds. The musts:
+  - pictures naming another word (a foot for tå, a girl for docka, a carton for ris);
+  - change-a-letter items that did not say the teacher gives the word;
+  - two-answer items (glas/glass, "bad" fitting both boxes);
+  - words that break the scope (Tim and hit, which have short vowels; oas; päron said with å; rd as one sound in "bord").
+- New gates: vowel length word by word, words written by sound, restricted pictures. 33,307 assertions, 84 poisons; every existing page byte-identical (99,111 hashes).
+
+**Teaching points** (`scripts/units/year/add-points-f3a.literacy.js`). Gate G2 of `deploy.sh` needs every committed type under a point, so a batch now maps its types at publish.
+- Seven new points: 1:talk-rules, 1:language-portrait, 1:letter-sound-intro (German and Swedish letter sheets), 1:recite-poem, 1:similar-sounds, 1:write-a-sentence, 1:capital-nouns.
+- 24 types sit on existing points that practise exactly their skill.
+- National rows (KMK, Lgr22) come from the designers' lines; the German state curricula say "not yet read" until the F-4 note writers read them.
+
+**Live (deploy 74):** smoke OK, payment canary OK, identity PASS. A German and a Swedish page answer 200, noindex (header and meta), with the PDF through the metered address. Class sheets uploaded (31 de, 27 sv); print-only codes listed; screen-rule disagreements back to the baseline of 143.
+
+**Lessons:**
+- A point code such as "RF.1.2 (sound pairs)" is read as a US objective and shows up as an open objective on the English curriculum page. A German-only point takes a READINESS code.
+- `pgrep -f '<pattern>'` run over ssh matches its own remote shell, so a waiter on it never ends. Wait on the log's end line.
+- `stage-ids.js` needs each language file's own ids (German strings do not hold the Swedish ids).
+- Reviewers asked for pictures the library does not have (an adult duck, spaghetti, toes, a bowl of rice): the item is dropped, never kept with a misleading picture.
+
+**Next:** SV-B (Swedish F and åk 1: talk, books, writing, fact texts; building), then DE-2, SV-2, DE-3, SV-3; F-4 places the units grade by grade.

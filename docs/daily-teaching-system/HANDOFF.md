@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-11-29 after deploy 73 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 74 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -107,8 +107,10 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
    - F-0, F-1, F-2 DONE and live (deploy 73, PLAN.md entry of 2026-11-29): `design.{de,sv}.literacy.json` (de 28 units,
      41 + 140 lessons; sv 33 units, 59 + 152), scopes `scripts/readers/scope.{de,sv}.js`, `match.{de,sv}.literacy.json`,
      rulings de/sv; line lists `lcs-stage-d/stage-f/LINES-<loc>-<grade>.md` (make-lines-f.js, split-lines.js).
-   - F-3 batches, in order: DE-1 (Klasse 1, 31 lines: built G1-679..G1-709, native review 12 must / 57 should, fix
-     round + G1-689 running), SV-A (F + åk 1 letters, sounds, hjärteord: 27 lines, ids K-729+, G1-710+, building), then
+   - F-3 batches, in order: DE-1 (Klasse 1: G1-679..G1-709, Level Set yfa, 301 pages) and SV-A (F + åk 1 letters,
+     sounds, hjärteord: K-729..K-734, G1-710..G1-730, Level Set yfb, 284 pages) PUBLISHED (deploy 74, 2026-11-30;
+     their points by `scripts/units/year/add-points-f3a.literacy.js`; a batch maps its types to points when it is
+     committed, gate G2), then
      SV-B (F + åk 1 talk, books, writing, fact texts, and publish G1-506 in sv), DE-2 a/b, SV-2 a/b, DE-3 a/b/c, SV-3
      a/b. Each: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a

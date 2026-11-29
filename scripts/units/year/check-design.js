@@ -19,6 +19,9 @@
  *       grade, or stands in the grade's notCovered with a reason
  *   D8  (a content area) every point of the area in the grade that stands in no unit is the source of a lesson of the
  *       grade, or stands in leftOut; a content area's design is counted in its own sessions per week (pacing.daysPerWeek)
+ *   D9  (a band curriculum for literacy: German KMK Deutsch, Swedish Lgr22 svenska and förskoleklass F.1) every line
+ *       no live lesson teaches is the standard of a lesson of some grade, or stands in a grade's notCovered with a reason
+ *       (KMK lines of Klasse 4: "Klasse 4"); notCovered names only such lines
  *
  *   node scripts/units/year/check-design.js --loc=en [--subject=math] [--file=<path>] [--poison]
  */
@@ -34,6 +37,13 @@ const C = path.join(REPO, 'frontend', 'content');
 const AREA = { science: ['science'], social: ['social'], health: ['health', 'sel'], thinking: ['thinking'] };
 const CHILDREN = { en: /^Children\b/, de: /^Die Kinder\b/, sv: /^Eleverna\b/ };
 const MATH_FRAMEWORKS = { de: ['kmk-mathematik'], sv: ['lgr22-matematik', 'lgr22-forskoleklass'] };
+// (Stage F, 2026-11-29) the literacy frameworks of a band curriculum: German KMK Deutsch (Klasse 1 to 4), Swedish Lgr22
+// svenska (åk 1-3) and the language area of förskoleklass (F.1 Språk och kommunikation)
+const LITERACY_FRAMEWORKS = { de: ['kmk-deutsch'], sv: ['lgr22-svenska', 'lgr22-forskoleklass'] };
+const FRAMEWORKS_OF = (s) => (s === 'literacy' ? LITERACY_FRAMEWORKS : MATH_FRAMEWORKS);
+// a line of förskoleklass counts for literacy only under F.1, for mathematics only under F.3 (the other areas are
+// science, art and play)
+const F_AREA = { literacy: 'F.1', math: 'F.3' };
 
 function load() {
   const unitsFile = readJson(path.join(C, 'units', 'units.' + loc + '.json'));
@@ -45,7 +55,7 @@ function load() {
   // the heading of the area a live lesson already stands under.
   const codes = loc === 'en'
     ? new Set(fw.nodes.map((n) => String(n.id)).filter((id) => /^(K|\d)\.[A-Z]+\.[A-Z]\.\d+(\.[a-z])?$/.test(id) || /^(RL|RI|RF|W|SL|L)\.(K|\d)\.\d+(\.[a-z])?$/.test(id) || /^(K|\d)-(PS|LS|ESS)\d-\d+$/.test(id) || /^(K-2|3-5)-ETS1-\d+$/.test(id) || /^D2\.(Civ|Eco|Geo|His)\.\d+\.(K-2|3-5)$/.test(id) || /^NHES\.\d+\.(2|5)\.\d+$/.test(id)))   // (2026-11-15: the English language arts codes name the strand first: RF.1.3.c; 2026-11-23: NGSS performance expectations, K-PS2-1, K-2-ETS1-1)
-    : new Set([...fw.nodes.filter((n) => (MATH_FRAMEWORKS[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content')).map((n) => String(n.id)), ...unitsFile.units.flatMap((u) => u.lessons.flatMap((l) => l.standards.map((x) => x.title).filter(Boolean)))]);
+    : new Set([...fw.nodes.filter((n) => (FRAMEWORKS_OF(subject)[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content')).map((n) => String(n.id)), ...unitsFile.units.flatMap((u) => u.lessons.flatMap((l) => l.standards.map((x) => x.title).filter(Boolean)))]);
   if (codes.size < 50) throw new Error('the framework of ' + loc + ' gave only ' + codes.size + ' standard codes: the design cannot be checked against it');
   const src = fs.readFileSync(path.join(REPO, 'frontend', 'lib', 'manipulatives.ts'), 'utf8');
   const tools = new Set(); const re = /id:\s*"([a-z0-9-]+)"/g; let m;
@@ -63,7 +73,22 @@ function load() {
   const band = subject === 'social' ? fw.nodes.filter((n) => n.f === 'c3' && n.kind === 'standard' && n.grade === 'K-2').map((n) => String(n.id))
     : subject === 'health' ? fw.nodes.filter((n) => n.f === 'nhes' && n.kind === 'standard' && n.grade === 'P-2').map((n) => String(n.id)) : [];
   const pes = subject === 'science' ? fw.nodes.filter((n) => n.f === 'ngss' && n.kind === 'standard').map((n) => ({ id: String(n.id), grade: String(n.grade) })) : [];
-  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, yearWeeks: pacing.yearWeeks || 36 };
+  // (Stage F) D9: the lines of a band curriculum (German, Swedish literacy) that no live lesson teaches, read as
+  // dump-for-order.js reads them (a line is taught when a point of a live lesson has a "teaches" row to it); a band
+  // above the grades we teach (4-6) is not ours, and förskoleklass counts only in its language area
+  let bandLines = [];
+  if (loc !== 'en' && subject === 'literacy') {
+    const cw = readJson(path.join(C, 'curricula', loc, 'crosswalk.json')).points;
+    const liveTaught = new Set(unitsFile.units.filter((u) => u.status === 'live').flatMap((u) => u.lessons.map((l) => l.point)));
+    const taughtLine = new Set();
+    for (const [pid, v] of Object.entries(cw)) for (const r of (v.rows || [])) if (r.rel === 'teaches' && liveTaught.has(pid)) taughtLine.add(r.id);
+    const byId = new Map(fw.nodes.map((n) => [n.id, n]));
+    const under = (n, top) => { let p = n; while (p) { if (p.id === top) return true; p = byId.get(p.parent); } return false; };
+    bandLines = fw.nodes.filter((n) => (LITERACY_FRAMEWORKS[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content') && !/^[4-9]/.test(String(n.grade))
+      && (n.f !== 'lgr22-forskoleklass' || under(n, F_AREA.literacy)) && !taughtLine.has(n.id)).map((n) => String(n.id));
+    if (bandLines.length < 10) throw new Error('the band curriculum of ' + loc + ' literacy gave only ' + bandLines.length + ' untaught lines: D9 would measure nothing');
+  }
+  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, yearWeeks: pacing.yearWeeks || 36 };
 }
 
 function run(d) {
@@ -157,6 +182,16 @@ function run(d) {
     const named = new Set(early.flatMap((g) => (g.notCovered || []).filter((x) => String(x.why || '').trim()).map((x) => x.code)));
     for (const id of d.band) if (!stds.has(id) && !named.has(id)) fail('D7', 'band K-2: ' + id + ' is the standard of no lesson of K to Grade 2 and is not in notCovered with a reason');
   }
+  // D9 (Stage F, a band curriculum for literacy): every line no live lesson teaches is the standard of a new lesson of
+  // some grade, or stands in the notCovered of a grade with a reason; notCovered names only lines of the band
+  if (d.bandLines && d.bandLines.length) {
+    const all = gradesOf(d.design);
+    const stds = new Set(all.flatMap((g) => (g.units || []).flatMap((u) => (u.lessons || []).map((l) => l.standard))));
+    const named = new Set(all.flatMap((g) => (g.notCovered || []).filter((x) => String(x.why || '').trim().length >= 10).map((x) => x.code)));
+    for (const id of d.bandLines) if (!stds.has(id) && !named.has(id)) fail('D9', 'band: ' + id + ' is the standard of no lesson and is not in notCovered with a reason');
+    const known = new Set(d.bandLines);
+    for (const g of all) for (const x of (g.notCovered || [])) if (!known.has(x.code)) fail('D9', 'notCovered names ' + x.code + ', which is no untaught line of the band curriculum');
+  }
   return fails;
 }
 
@@ -186,12 +221,19 @@ const AREA_POISONS = [
   ['a performance expectation taught by no lesson', 'D7', (d) => { for (const [grade, g] of gradeEntries(d)) for (const u of g.units) for (const l of u.lessons) { const code = l.standard; const pe = d.pes.find((x) => x.id === code); if (pe && pe.grade === grade) { for (const u2 of g.units) for (const l2 of u2.lessons) if (l2.standard === code) l2.standard = null; g.notCovered = (g.notCovered || []).filter((x) => x.code !== code); return; } } throw new Error('no performance expectation to spoil'); }],
 ];
 if (!fs.existsSync(file)) { console.error('no design at ' + path.relative(REPO, file)); process.exit(1); }
+const d0BandLines = () => loc !== 'en' && subject === 'literacy';
 if (process.argv.includes('--poison')) {
   const real = run(load()); let bad = real.length ? 1 : 0;
   if (real.length) console.log('FAIL  the real design does not pass: ' + real[0]);
   // science checks its performance expectations per grade; social studies and health their K-2 band
   const BAND_POISON = ['a K-2 indicator taught by no lesson', 'D7', (d) => { for (const k of ['K', '1', '2']) { const g = d.design[k]; if (!g) continue; for (const u of g.units) for (const l of u.lessons) if ((d.band || []).includes(l.standard)) { const code = l.standard; for (const kk of ['K', '1', '2']) { const gg = d.design[kk]; if (!gg) continue; for (const u2 of gg.units) for (const l2 of u2.lessons) if (l2.standard === code) l2.standard = null; gg.notCovered = (gg.notCovered || []).filter((x) => x.code !== code); } return; } } throw new Error('no band indicator to spoil'); }];
-  const poisons = !AREA[subject] ? POISONS : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
+  // (Stage F) a band curriculum for literacy: D9 in both directions (a line nobody teaches, a notCovered of no line);
+  // the real design is the control
+  const LIT_BAND_POISONS = [
+    ['a band line taught by no lesson and named nowhere', 'D9', (d) => { const all = gradesOf(d.design); const stds = new Set(all.flatMap((g) => g.units.flatMap((u) => u.lessons.map((l) => l.standard)))); const id = d.bandLines.find((x) => stds.has(x)); if (!id) throw new Error('no band line is a lesson standard'); for (const g of all) { for (const u of g.units) for (const l of u.lessons) if (l.standard === id) l.standard = [...d.codes].find((c) => !d.bandLines.includes(c)); g.notCovered = (g.notCovered || []).filter((x) => x.code !== id); } }],
+    ['a notCovered that names no line of the band', 'D9', (d) => { const g = gradesOf(d.design)[0]; g.notCovered = (g.notCovered || []).concat([{ code: 'D.9.9.9', why: 'a line that does not exist in the band' }]); }],
+  ];
+  const poisons = !AREA[subject] ? POISONS.concat(d0BandLines() ? LIT_BAND_POISONS : []) : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
   for (const [name, gate, spoil] of poisons) { const d = load(); spoil(d); if (!run(d).some((f) => f.startsWith(gate))) { bad++; console.log('FAIL  poison not caught by ' + gate + ': ' + name); } }
   console.log(bad ? bad + ' poison problem(s)' : 'all ' + poisons.length + ' poisons caught, the real design passes');
   process.exit(bad ? 1 : 0);

@@ -802,7 +802,8 @@
             "objective": "Children read clues one at a time, ask and answer questions about the details, and use them to find a mystery animal.",
             "standard": "RI.2.1",
             "days": 2,
-            "source": "point:2:mystery-animal"
+            "source": "point:2:mystery-animal",
+            "placed": "2:mystery-animal"
           },
           {
             "new": true,
@@ -1955,7 +1956,7 @@
             "standard": "RF.K.3.b",
             "days": 2,
             "tool": "Letter Tiles",
-            "source": "point:K:vowels-consonants"
+            "source": "point:K:vowels-consonants", "placed": "K:vowels-consonants"
           },
           {
             "new": true,
@@ -2011,7 +2012,7 @@
             "standard": "RF.K.3",
             "days": 2,
             "tool": "Reading Easel",
-            "source": "point:K:read-decodable-text"
+            "source": "point:K:read-decodable-text", "placed": "K:read-decodable-text"
           }
         ]
       },

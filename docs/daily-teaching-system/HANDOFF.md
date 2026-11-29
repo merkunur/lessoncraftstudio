@@ -1,13 +1,14 @@
-# Daily Teaching System: handoff, last updated 2026-11-26 after deploy 72 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-11-29 after deploy 73 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
 `project_daily_teaching_system_plan.md`. Sections 3 and 4 are the closed history of 2026-11-18; section 5 says what is
 next.
 
-**Where to start (2026-11-26):** Stage E (German and Swedish mathematics to the whole year) is COMPLETE and live
-(deploy 72). The next stage is **Stage F: German and Swedish LITERACY to the whole year**. It has no plan yet: start
-in plan mode, measure, write the plan, get it approved, then build (section 5, item 4).
+**Where to start (2026-11-29):** Stage F (German and Swedish LITERACY to the whole year) is RUNNING on its approved
+plan `C:\Users\rkgen\.claude\plans\keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md`. F-0 tools, F-1
+year designs and F-2 matching are DONE and live (deploy 73); F-3 (new types in batches) is under way: read section 5,
+item 4, and the last PLAN.md entry. Working files: `C:\Users\rkgen\lcs-stage-d\stage-f\`.
 
 ## 1. What the programme is and where its truth lives
 
@@ -25,8 +26,9 @@ in plan mode, measure, write the plan, get it approved, then build (section 5, i
 ## 2. Where the programme stands (2026-11-26, after deploy 72)
 
 - **Measured 2026-11-26:**
-  - German mathematics: 32 units, 200 lessons, every lesson of its year design placed.
-  - Swedish mathematics: 42 units, 255 lessons, every lesson placed.
+  - German mathematics: 24 units, 159 lessons, every lesson of its year design placed (with literacy: 32 units, 200
+    lessons; corrected 2026-11-29, the earlier line counted both subjects as mathematics).
+  - Swedish mathematics: 32 units, 196 lessons, every lesson placed (with literacy: 42 units, 255 lessons).
   - Unit checks: de 27, sv 37 (35 live, 2 pilots).
   - The mathematics work list shows nothing left to build (A 54, A2 150, C 0, D 0).
   - 640 teaching points; every one of the 1,697 worksheet types sits under a point.
@@ -101,8 +103,20 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
    - E-2: 30 new types (DE-A, DE-B, SV), 384 noindex pages.
    - E-3: 46 lessons placed, 3 new units, 14 new points; PLAN.md entries of 2026-11-25/26.
 
-   **NEXT = STAGE F: German and Swedish LITERACY to the whole year.** Plan it in plan mode before building (no plan
-   exists yet). Measure first:
+   **STAGE F RUNNING (plan `keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md`, approved 2026-11-29).**
+   - F-0, F-1, F-2 DONE and live (deploy 73, PLAN.md entry of 2026-11-29): `design.{de,sv}.literacy.json` (de 28 units,
+     41 + 140 lessons; sv 33 units, 59 + 152), scopes `scripts/readers/scope.{de,sv}.js`, `match.{de,sv}.literacy.json`,
+     rulings de/sv; line lists `lcs-stage-d/stage-f/LINES-<loc>-<grade>.md` (make-lines-f.js, split-lines.js).
+   - F-3 batches, in order: DE-1 (Klasse 1, 31 lines: built G1-679..G1-709, native review 12 must / 57 should, fix
+     round + G1-689 running), SV-A (F + åk 1 letters, sounds, hjärteord: 27 lines, ids K-729+, G1-710+, building), then
+     SV-B (F + åk 1 talk, books, writing, fact texts, and publish G1-506 in sv), DE-2 a/b, SV-2 a/b, DE-3 a/b/c, SV-3
+     a/b. Each: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
+     Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
+     check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.
+   - A fix round of live pages ran beside it (deploy 73): German nouns in word building and compounds, retired words
+     in the spelling-rule banks of ten languages, Ochse/Storch/Specht in the German letter of the week, hot/kalt/frio;
+     140 pages republished, 4 German copies withdrawn on the operator's word.
+   The measurement of 2026-11-26 that started Stage F (kept for reference):
    - what German and Swedish literacy units are live. Measured 2026-11-26 (`frontend/content/units/defs/{de,sv}.json`,
      subject literacy):
      - de: 8 units, 41 lessons, Klasse 1-3, plans plan-1-literacy and plan-2-literacy;
@@ -127,6 +141,8 @@ Each stage ends deployed, verified live and recorded (PLAN.md entry, memory chec
 
 **Open items** (recorded, none blocking Stage F):
 - **Maker release:**
+  - (2026-11-29) the Spelling, Word Building, Compound and Letter makers still hold the old banks: rebuild their
+    bundles (`scripts/makers/build-bundles.js`, probe `--makers=`, then one full run) and release;
   - the fact-file data, K-069 positions, the CBN names, K-213's retired pairs and the wrong library pictures still
     sit in the makers until they are rebuilt;
   - one fi K-307 page keeps the housefly.

@@ -2674,3 +2674,41 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 - The sv-f-ma-former check cannot be rebuilt.
 
 **NEXT:** item 4 continues with German and Swedish LITERACY to the whole year: year designs first, as D-1 did for English, then their checks and sub days, then Part 11.8 for de/sv. It needs a new plan in plan mode.
+
+### 2026-11-29: Stage F begins (item 4): German and Swedish literacy year designs and matching; a fix round of live spelling, word-building and letter pages in ten languages (deploy 73, commits `3107de97a`, `84f9d7c04`, `104141450`, `4178711d4`)
+
+**Stage F** (plan `C:\Users\rkgen\.claude\plans\keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md`, approved): German and Swedish literacy to the whole year. Sub-stages: F-0 tools, F-1 year designs, F-2 matching, F-3 new types in batches, F-4 units with notes, F-5 checks and sub days. Cost stated: about 45 Opus agent launches (about 130 rounds), about 14 deploys, 8 to 12 long sessions.
+
+**Measured first:**
+- Live literacy: German 8 units, 41 lessons (Klasse 3 had one unit and no plan); Swedish 10 units, 59 lessons (no plan for åk 1 and åk 3). Every live de/sv literacy unit has a check; de 5 and sv 5 math units have none (and sv 2 pilots).
+- Of 204 literacy teaching points, 71 had a published German page and 66 a Swedish one.
+- HANDOFF's "German mathematics: 32 units, 200 lessons" counted both subjects; mathematics alone is de 24 units / 159 lessons, sv 32 / 196.
+
+**F-0:** `check-design.js` reads the literacy frameworks of a band curriculum (KMK Deutsch; Lgr22 svenska and förskoleklass F.1) and has D9: every curriculum line no live lesson teaches is the standard of a lesson or stands in notCovered with a reason (two poisons). Three English design rows placed in E-0 got their `placed` mark.
+
+**F-1, the designs** (one native designer each, read in full by me):
+- German, Klasse 1-3: 28 units, 41 live + 140 new lessons, 160 / 164 / 154 class days; Anfangsunterricht with the Silbenmethode and an Anlauttabelle (reading scope `scripts/readers/scope.de.js`, 19 stages), Rechtschreibstrategien, Schreibschrift, Klassenrat, Schreibkonferenz, VERA 3. 76 of the 90 untaught KMK lines are lesson standards; 14 are Klasse 4 (mostly digital).
+- Swedish, F-åk 3: 33 units, 59 live + 152 new lessons, 88 / 155 / 159 / 151 class days; ljudningsordning (scope `scope.sv.js`, 15 stages), läsfixarna, Bockarna Bruse, Nordic myths, the national tests; every untaught Lgr22 line is a lesson standard.
+- Rule kept from Stage E: every live lesson stays in its live unit; new lessons append; new units have at least four lessons.
+- Both pass check-design with 15 of 15 poisons. Reports `YEAR-DESIGN.{de,sv}.literacy.md`.
+
+**F-2, the matching** (one native analyst each, every candidate's generator read): German 140 needs (16 exact, 98 close, 26 none), Swedish 152 (9, 125, 18). Close lines ruled Near = change, Far = build. Work list: de 54 to change + 70 to build; sv 1 to publish + 109 to change + 34 to build.
+
+**Live fixes found by the designers, the analysts and the builders** (each reproduced on the page, fixed at the source, live pages republished in place with the HANDOFF section 6 chain, identity PASS):
+- German G2-375 "Den Wortstamm finden" told the child to write the Wortstamm "als Nomen", which teaches that a Wortstamm is a noun: 13 pages.
+- German word building (K-224, K-231) printed nouns in lower case ("b_tt", "rhu" for Uhr); German compound parts likewise (G2-316 family).
+- Pictures contradicting their word: en "hot" (a smiling sun), de "kalt", pt "frio" (a penguin).
+- Spelling-rule banks in ten languages held words that do not show the rule they illustrate: compound seams (Leuchtturm, Nachttisch, Hausschuhe), unstressed doubles and loanwords (Medaille, Bulldozer, Alligator, Ballon; sv ballong, selleri, satellit; da selleri, tallerken, the ll model words ballon/ballerina now bille/bolle), ie spoken i-e (Begonie, Dahlie, Hortensie, Petunie), [ŋg] under ng (flamingo, mango, kenguru), pictures read as another word (Butter, Zimmermann, snickare, forfatter), and more in es, fr, pt, nl, fi, en, it. Retired with their position and reason, so a published page changes only where it showed one.
+- German letter of the week: Ochse (chs = [ks]) under ch; Storch and Specht as "no sch" pictures (st/sp are spoken [ʃt]/[ʃp]).
+- 140 pages republished (30 indexable); 157 pages that only redraw because a word pool moved were not. Four German Level Set copies that could not be rebuilt were withdrawn on the operator's word (archive `C:\Users\rkgen\lcs-archive\unpublished-level-set-copies-1129_*.tar.gz`).
+- The German sub packs quote the page instructions again (13 blocks were behind earlier fix rounds).
+
+**Lessons:**
+- A subagent cannot write report files any more ("return findings as text"): it writes data files and runs scripts, but its findings come back in its final message, and I save them.
+- The origin answers only Cloudflare since 2026-11-26: copy live PDFs and manifests over SSH (tar on the server), never `curl --resolve` from the PC.
+- A gap word on a spelling page is split by pdftotext; check what leaves a page against the builder's measured list, not by a word diff.
+- A position-word or stress rule a native reader would apply (Danish tallerken, selleri) can be missed by a ruling made from memory; the builder's measurement caught one of mine.
+
+**Open:** the maker bundles of the Spelling, Word Building, Compound and Letter makers still hold the old banks (maker release); the de nn and ll pools are thin (Feuerwehrmann not in the gated pool; no colour pictures for Tanne, Brille, Kelle …).
+
+**Next:** F-3. Batch DE-1 (30 German Klasse 1 types, G1-679 to G1-709) is built and in its fix round after a native review (12 must, 57 should); batch SV-A (Swedish letters, sounds and hjärteord for F and åk 1) is being built.

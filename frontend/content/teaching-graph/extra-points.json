@@ -2544,6 +2544,111 @@
    "strand": "Language",
    "code": "READINESS:capital-nouns",
    "skill": "Tell nouns from other words with the article test (der, die, das) and write every noun with a capital letter"
+  },
+  {
+   "tp": "K:talk-rules",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:talk-rules",
+   "skill": "Agree on the class's talk rules (listen, raise a hand, wait for one's turn, look at the one who speaks) with pictures, keep them in a talking circle, and say which rules one kept"
+  },
+  {
+   "tp": "K:tell-an-experience",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:tell-an-experience",
+   "skill": "Tell the class about something one has done, in order, with the story hand (who, where, what happened, then, how it ended)"
+  },
+  {
+   "tp": "K:write-my-name",
+   "grade": "K",
+   "strand": "Handwriting",
+   "code": "READINESS:write-my-name",
+   "skill": "Write one's own name with a capital first letter, find its letters, and know it from the names of classmates"
+  },
+  {
+   "tp": "K:ways-to-send-a-message",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "READINESS:ways-to-send-a-message",
+   "skill": "Tell the ways a message reaches someone (a note, a letter, a phone call, a text on a screen) and send one's own message by drawing and play-writing"
+  },
+  {
+   "tp": "K:what-to-share-online",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:what-to-share-online",
+   "skill": "Tell what is fine to do and share on a screen and when to stop and ask an adult first (pictures of others, one's name and address, strangers, something scary)"
+  },
+  {
+   "tp": "K:fact-book-or-story-book",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:fact-book-or-story-book",
+   "skill": "Tell a fact book from a story book by its cover and pictures, and say what each kind of book is for"
+  },
+  {
+   "tp": "1:handwriting-start-and-line",
+   "grade": "1",
+   "strand": "Handwriting",
+   "code": "READINESS:handwriting-start-and-line",
+   "skill": "Write the small letters by their families with the right start point and stroke direction, sitting on the writing line, with even spaces between words"
+  },
+  {
+   "tp": "1:show-and-tell",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:show-and-tell",
+   "skill": "Show the class a thing one has brought and tell about it with a plan (what it is, where it comes from, why one likes it), and answer a question from a classmate"
+  },
+  {
+   "tp": "1:follow-oral-instructions",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:follow-oral-instructions",
+   "skill": "Listen to spoken instructions of one, two and three steps and carry them out in order, and give a classmate an instruction"
+  },
+  {
+   "tp": "1:write-about-myself",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:write-about-myself",
+   "skill": "Write sentences about oneself with starters (what one is called, what one is good at, what one likes best) and draw a picture to them"
+  },
+  {
+   "tp": "1:list-and-note",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:list-and-note",
+   "skill": "Write a list (one thing on each line) and a short note to someone with who it is to and who it is from"
+  },
+  {
+   "tp": "1:keyboard-writing",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "READINESS:keyboard-writing",
+   "skill": "Find letters on a keyboard (with å, ä and ö), the space bar, the shift key and the full stop, and type one's name and a short sentence"
+  },
+  {
+   "tp": "1:story-or-fact-text",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:story-or-fact-text",
+   "skill": "Tell a story from a fact text by what it tells and how it looks, and sort short texts and books into the two kinds"
+  },
+  {
+   "tp": "1:fix-up-strategies",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:fix-up-strategies",
+   "skill": "Use the reading fixers when a word or a sentence is hard: sound the word out, read the sentence again, look at the picture, and check that it makes sense"
+  },
+  {
+   "tp": "1:read-picture-instructions",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:read-picture-instructions",
+   "skill": "Read a short instruction with numbered steps and pictures, match each step to its picture, and tell why the order matters"
   }
  ]
 }

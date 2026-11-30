@@ -5167,5 +5167,125 @@
   "K-734": {
     "title": "Bygga ord med bokstavskort",
     "instruction": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
+  },
+  "K-735": {
+    "title": "Våra samtalsregler",
+    "instruction": "Lyssna när din lärare läser regeln. Dra ett streck från regeln till bilden som visar den. Rita sist dig själv när du lyssnar."
+  },
+  "K-736": {
+    "title": "Mitt namn",
+    "instruction": "Skriv av ditt namn på den tomma raden. Ringa in bokstäverna i ditt namn i alfabetet. Rita en prick för varje bokstav och räkna prickarna."
+  },
+  "K-737": {
+    "title": "Berättarhanden",
+    "instruction": "Tänk på något du har varit med om. Rita en sak i varje finger: vem, var, när, vad som hände och hur det kändes. Berätta sedan för en kompis."
+  },
+  "K-738": {
+    "title": "Ord i meningen",
+    "instruction": "Lyssna när din lärare läser meningen till bilden. Färglägg en ruta för varje ord du hör. Glöm inte de korta orden, som i och på."
+  },
+  "K-739": {
+    "title": "Hur skickar vi ett meddelande?",
+    "instruction": "Lyssna när din lärare berättar om bilderna till vänster. Dra ett streck från varje bild till ett sätt som passar för att skicka meddelandet. Flera sätt kan passa."
+  },
+  "K-740": {
+    "title": "Vad får man dela?",
+    "instruction": "Lyssna när din lärare läser om bilden. Är det okej? Färglägg rutan med det glada ansiktet grön. Ska du stanna och fråga först, eller berätta för en vuxen? Färglägg rutan med stoppskylten röd."
+  },
+  "K-741": {
+    "title": "Bokens framsida: titel, författare och illustratör",
+    "instruction": "Ringa in titeln med rött, författarens namn med blått och illustratörens namn med grönt. Rita sist vad du tror att boken handlar om."
+  },
+  "K-742": {
+    "title": "Vem, var och vad hände?",
+    "instruction": "Lyssna på berättelsen. Två bilder i varje rad stämmer med berättelsen. Ringa in dem: vem som var med, var de var och vad som hände."
+  },
+  "K-743": {
+    "title": "Sagor med tre: bockar och björnar",
+    "instruction": "Vilken björn har den lilla, den mellanstora och den stora skålen, stolen och sängen? Rita björnens tecken i rutan under varje sak."
+  },
+  "K-744": {
+    "title": "Faktabok eller sagobok?",
+    "instruction": "Lyssna när din lärare säger vad björnen gör. Är det på riktigt eller påhittat? Dra ett streck från bilden till faktaboken eller sagoboken."
+  },
+  "G1-731": {
+    "title": "Handstil: börja rätt och följ skrivlinjen",
+    "instruction": "Börja vid pricken och följ pilen. Spåra den första bokstaven och skriv tre själv. Ringa sist in din finaste bokstav på varje rad."
+  },
+  "G1-732": {
+    "title": "Lyssna, vänta och bygga vidare",
+    "instruction": "Titta på samtalskortet. Kryssa efter samtalet i rutan vid det du gjorde. Rita vad din kompis sa och vad du lade till."
+  },
+  "G1-733": {
+    "title": "Boksamtal: före, under och efter läsningen",
+    "instruction": "Rita i rutorna före, under och efter läsningen. Skriv ett ord till varje teckning. Ringa in ett ansikte för vad du tyckte."
+  },
+  "G1-734": {
+    "title": "Personerna i berättelsen",
+    "instruction": "Lyssna på berättelsen om Sam. Rita Sam. Ringa in orden som passar Sam när din lärare läser dem. Dra ett streck från varje ansikte till hur Sam kände sig i början, i mitten och i slutet."
+  },
+  "G1-735": {
+    "title": "Lyssna och återberätta",
+    "instruction": "Lyssna på berättelsen. En bild hör inte till berättelsen: lägg den åt sidan. Klistra in de andra i rätt ordning och återberätta berättelsen för en kompis."
+  },
+  "G1-736": {
+    "title": "Sånger, ramsor och dikter",
+    "instruction": "Läs ramsan tillsammans. Hitta orden som rimmar och ringa in dem med samma färg. Sätt en prick över varje stavelse på första raden. Rita en bild till ramsan."
+  },
+  "G1-737": {
+    "title": "Visa och berätta",
+    "instruction": "Rita din sak. Skriv ett stödord på raden vid varje fråga. Berätta sedan för klassen."
+  },
+  "G1-738": {
+    "title": "Gör som jag säger: muntliga instruktioner",
+    "instruction": "Lyssna noga. Din lärare säger två saker i taget. Rita båda på bilden. Rita sist det din kompis säger i rutan."
+  },
+  "G1-739": {
+    "title": "Läsa en kort berättelse",
+    "instruction": "Läs berättelsen. Läs frågorna och ringa in rätt bild. Ringa in ett ansikte och skriv ett ord om vad du tyckte om slutet."
+  },
+  "G1-740": {
+    "title": "Skriva om mig själv",
+    "instruction": "Rita dig själv i ramen. Läs början på meningen och skriv klart hela meningen. Ljuda dig fram när du stavar."
+  },
+  "G1-741": {
+    "title": "Skriva en lista och en lapp",
+    "instruction": "Skriv på listan vad som ska köpas, ett ord på varje rad. Skriv sedan en mening på lappen till någon hemma."
+  },
+  "G1-742": {
+    "title": "Läsa upp och lägga till",
+    "instruction": "Läs texten. Sätt in punkten som saknas. Skriv ett ord som beskriver vid pilen. Läs sedan upp din egen text för en kompis och kryssa i listan."
+  },
+  "G1-743": {
+    "title": "Skriva på tangentbord",
+    "instruction": "Skriv ditt namn och färglägg bokstäverna på tangentbordet. Ringa in skift, mellanslag och punkt. Peka ut meningen tangent för tangent."
+  },
+  "G1-744": {
+    "title": "Berättelse eller faktatext?",
+    "instruction": "Läs meningarna. Berättar meningen vad som hände haren Hugo, eller ger den fakta om alla harar? Klipp ut meningarna och klistra in dem under rätt kort."
+  },
+  "G1-745": {
+    "title": "Läsa en faktatext om ett djur",
+    "instruction": "Läs faktatexten. Läs en fråga i taget och stryk under svaret i texten med färgen vid frågan. Rita svaret i rutan."
+  },
+  "G1-746": {
+    "title": "Rubrik, bild och bildtext",
+    "instruction": "Ringa in rubriken med rött och bildtexterna på faktasidan med blått. Dra ett streck från bilden till rätt bildtext. En bild saknar bildtext: skriv den."
+  },
+  "G1-747": {
+    "title": "Läsfixare: ljuda, läsa om och titta på bilden",
+    "instruction": "Klipp ut bokmärket. Läs texten. Kryssa för varje understruket ord i vilken läsfixare som hjälpte dig. Läs om meningen och kontrollera att ordet passar."
+  },
+  "G1-748": {
+    "title": "Skriva fakta om ett djur",
+    "instruction": "Välj ett djur. Skriv djurens namn som rubrik, till exempel Rävar eller Harar. Skriv en mening vid varje tecken: var de bor, vad de äter och hur de ser ut. Rita djuret och skriv en bildtext."
+  },
+  "G1-749": {
+    "title": "Läsa en bildinstruktion",
+    "instruction": "Läs instruktionen. Bilderna står i fel ordning. Skriv stegets nummer under varje bild och dra ett streck från bilden till rätt steg."
+  },
+  "G1-750": {
+    "title": "Min berättelse i tre bilder",
+    "instruction": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv en mening vid varje bild. Börja med ordet som står på raden."
   }
 }

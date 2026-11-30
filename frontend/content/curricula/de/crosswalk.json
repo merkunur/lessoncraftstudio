@@ -2322,6 +2322,10 @@
    ],
    "by": "authored"
   },
+  "K:write-my-name": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:count-syllables": {
    "rows": [
     {
@@ -2428,6 +2432,14 @@
    "by": "authored"
   },
   "K:story-questions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:talk-rules": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:tell-an-experience": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2592,6 +2604,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fact-book-or-story-book": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2617,6 +2633,14 @@
    "by": "authored"
   },
   "K:small-moment-draw-write": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:ways-to-send-a-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-to-share-online": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2667,6 +2691,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:handwriting-start-and-line": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:phoneme-boxes": {
@@ -2791,6 +2819,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:fix-up-strategies": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:alphabetical-order": {
@@ -2950,6 +2982,14 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "1:show-and-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:follow-oral-instructions": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:language-portrait": {
@@ -3128,7 +3168,27 @@
    ],
    "by": "authored"
   },
+  "1:write-about-myself": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:list-and-note": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:keyboard-writing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:info-text-key-details": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:story-or-fact-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:read-picture-instructions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

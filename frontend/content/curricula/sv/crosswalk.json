@@ -2390,6 +2390,16 @@
    ],
    "by": "authored"
   },
+  "K:write-my-name": {
+   "rows": [
+    {
+     "id": "F.1.4",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
+   "by": "authored"
+  },
   "K:count-syllables": {
    "rows": [
     {
@@ -2517,6 +2527,26 @@
   },
   "K:story-questions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:tell-an-experience": {
+   "rows": [
+    {
+     "id": "F.1.1",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -2716,6 +2746,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:fact-book-or-story-book": {
+   "rows": [
+    {
+     "id": "F.1.3",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
+   "by": "authored"
+  },
   "K:fact-text-main-topic": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2742,6 +2782,26 @@
   },
   "K:small-moment-draw-write": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:ways-to-send-a-message": {
+   "rows": [
+    {
+     "id": "F.1.6",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-to-share-online": {
+   "rows": [
+    {
+     "id": "F.1.7",
+     "rel": "teaches",
+     "grade": "F"
+    }
+   ],
    "by": "authored"
   },
   "K:authors-chair-add-detail": {
@@ -2797,6 +2857,16 @@
    "rows": [
     {
      "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:handwriting-start-and-line": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
      "rel": "teaches",
      "grade": "1-3"
     }
@@ -2892,6 +2962,16 @@
    "by": "authored"
   },
   "1:word-families-syllable-reading": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:fix-up-strategies": {
    "rows": [
     {
      "id": "SV.1-3.1.1",
@@ -3049,6 +3129,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:show-and-tell": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:follow-oral-instructions": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:language-portrait": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3196,8 +3296,58 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:write-about-myself": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:list-and-note": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:keyboard-writing": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "1:info-text-key-details": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:story-or-fact-text": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:read-picture-instructions": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "1:main-topic-key-details": {

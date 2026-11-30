@@ -2188,6 +2188,10 @@
    ],
    "by": "code"
   },
+  "K:write-my-name": {
+   "none": "the point names no standard of these documents (\"READINESS:write-my-name\")",
+   "by": "code"
+  },
   "K:count-syllables": {
    "rows": [
     {
@@ -2321,6 +2325,14 @@
      "grade": "K"
     }
    ],
+   "by": "code"
+  },
+  "K:talk-rules": {
+   "none": "the point names no standard of these documents (\"READINESS:talk-rules\")",
+   "by": "code"
+  },
+  "K:tell-an-experience": {
+   "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
    "by": "code"
   },
   "K:pictures-and-words": {
@@ -2587,6 +2599,10 @@
    ],
    "by": "code"
   },
+  "K:fact-book-or-story-book": {
+   "none": "the point names no standard of these documents (\"READINESS:fact-book-or-story-book\")",
+   "by": "code"
+  },
   "K:fact-text-main-topic": {
    "rows": [
     {
@@ -2657,6 +2673,14 @@
    ],
    "by": "code"
   },
+  "K:ways-to-send-a-message": {
+   "none": "the point names no standard of these documents (\"READINESS:ways-to-send-a-message\")",
+   "by": "code"
+  },
+  "K:what-to-share-online": {
+   "none": "the point names no standard of these documents (\"READINESS:what-to-share-online\")",
+   "by": "code"
+  },
   "K:authors-chair-add-detail": {
    "rows": [
     {
@@ -2715,6 +2739,10 @@
      "grade": "K"
     }
    ],
+   "by": "code"
+  },
+  "1:handwriting-start-and-line": {
+   "none": "the point names no standard of these documents (\"READINESS:handwriting-start-and-line\")",
    "by": "code"
   },
   "1:phoneme-boxes": {
@@ -2864,6 +2892,10 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:fix-up-strategies": {
+   "none": "the point names no standard of these documents (\"READINESS:fix-up-strategies\")",
    "by": "code"
   },
   "1:alphabetical-order": {
@@ -3064,6 +3096,14 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:show-and-tell": {
+   "none": "the point names no standard of these documents (\"READINESS:show-and-tell\")",
+   "by": "code"
+  },
+  "1:follow-oral-instructions": {
+   "none": "the point names no standard of these documents (\"READINESS:follow-oral-instructions\")",
    "by": "code"
   },
   "1:language-portrait": {
@@ -3288,6 +3328,18 @@
    ],
    "by": "code"
   },
+  "1:write-about-myself": {
+   "none": "the point names no standard of these documents (\"READINESS:write-about-myself\")",
+   "by": "code"
+  },
+  "1:list-and-note": {
+   "none": "the point names no standard of these documents (\"READINESS:list-and-note\")",
+   "by": "code"
+  },
+  "1:keyboard-writing": {
+   "none": "the point names no standard of these documents (\"READINESS:keyboard-writing\")",
+   "by": "code"
+  },
   "1:info-text-key-details": {
    "rows": [
     {
@@ -3296,6 +3348,14 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:story-or-fact-text": {
+   "none": "the point names no standard of these documents (\"READINESS:story-or-fact-text\")",
+   "by": "code"
+  },
+  "1:read-picture-instructions": {
+   "none": "the point names no standard of these documents (\"READINESS:read-picture-instructions\")",
    "by": "code"
   },
   "1:main-topic-key-details": {

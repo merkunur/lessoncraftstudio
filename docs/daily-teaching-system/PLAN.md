@@ -2749,3 +2749,34 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 - Reviewers asked for pictures the library does not have (an adult duck, spaghetti, toes, a bowl of rice): the item is dropped, never kept with a misleading picture.
 
 **Next:** SV-B (Swedish F and åk 1: talk, books, writing, fact texts; building), then DE-2, SV-2, DE-3, SV-3; F-4 places the units grade by grade.
+
+### 2026-11-30: Stage F-3 batch SV-B published: 30 Swedish F/åk 1 svenska page types (deploy 75, commit `50cbace3e`)
+
+**SV-B (Swedish förskoleklass and åk 1, Level Set `yfc`, 167 noindex pages):** K-735 … K-744 and G1-731 … G1-750.
+- These are the talk, listening, book, story, writing and fact-text lessons of the Swedish design. G1-750 «Min berättelse i tre bilder» was built for sv-1-328 instead of publishing the shared G1-506 (four parts, small boxes and no teacher part did not fit the lesson).
+- One Swedish lågstadielärare reviewed in two rounds: 11 must + 50 should, then a re-check with 1 must + 11 should. All applied. The most serious finding was an online-safety page that told a child to "ask first" before sending a photo or an address to a stranger; it now says to say no and tell an adult. The other musts:
+  - one pose for two rules (a raised hand vs a cupped ear);
+  - a summer tree as a winter ending, and a striped donkey that reads as a zebra;
+  - «Jag är bra på dansa» without «att»;
+  - words outside the reading scope (ledsen, lejon);
+  - a false teacher note on letter heights;
+  - glue boxes too small for the strips;
+  - «Haren hör bra» next to a story card about one hare.
+- Gate `qa/verify-f-sv-b.js`: 37,063 assertions, 107/107 poisons. Every existing page is byte-identical.
+- K-737, G1-748 and G1-750 take existing families (`story-sequencing`, `animal-fact-file`). `story-writing` is still not a taxonomy family, so `build-waves` stops on it; G1-506 has stayed unpublished for the same reason since 2026-11-16.
+- Points: `scripts/units/year/add-points-f3b.literacy.js` adds 15 new points with READINESS codes and maps 15 types to existing points. Curriculum pages are unchanged.
+
+**Live (deploy 75):** smoke OK, payment canary OK, identity PASS. `/sv/decks/bildserier-g1750/` answers 200 and noindex, with the PDF through the metered address. Class sheets 30 sv; print-only codes listed; screen-rule disagreements back at 143.
+
+**Found in DE-2a's review: a live defect, under repair.** The VA cursive font draws `t` without its Querstrich, so it reads as `l` ("mit" → "mil", "Anton" → "Anlon"). Word-initial l, b, h, k and f also start on the baseline, which is the LA movement.
+- The cause is the font itself: the vendored file is identical in behaviour to the Google Fonts original, under every OpenType feature tried. The SAS font has the same `t`; no page uses SAS.
+- Evidence: the ISB «Materialien zur Vereinfachten Ausgangsschrift». Its teacher survey names «eine sehr große Ähnlichkeit zwischen A und t», and its Kartei has an «A oder t?» card, which is only possible for a crossed t. It also says «Bei der VA beginnen und enden alle Kleinbuchstaben am oberen Mittelband».
+- It is live on 56 German decks (`…-g2377/g2384-N-deva`, the joins and copy modes) and, probably, in the Cursive maker.
+- The fix is at the source: a patched font with a gate. The 56 pages are then republished in place by HANDOFF §6.
+
+**Lessons:**
+- A native reviewer can find a defect in a third-party asset that every gate passes: the gates measure our own drawing, not what the font draws. Check a school-script font against the official chart before a page uses it.
+- An exercise type must be a taxonomy family before `build-waves`. A builder gate does not check this, so check it on the type files when a batch is handed over.
+- An agent's suggested wording can introduce the next defect. A generic singular («Haren har …») next to a named single hare made two right answers. A re-check of every fix round is what found it.
+
+**Next:** the VA font fix and republish; DE-2a publish; F-4 German Klasse 1 (notes running); DE-2b.

@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 74 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 75 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -110,9 +110,17 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
    - F-3 batches, in order: DE-1 (Klasse 1: G1-679..G1-709, Level Set yfa, 301 pages) and SV-A (F + åk 1 letters,
      sounds, hjärteord: K-729..K-734, G1-710..G1-730, Level Set yfb, 284 pages) PUBLISHED (deploy 74, 2026-11-30;
      their points by `scripts/units/year/add-points-f3a.literacy.js`; a batch maps its types to points when it is
-     committed, gate G2), then
-     SV-B (F + åk 1 talk, books, writing, fact texts, and publish G1-506 in sv), DE-2 a/b, SV-2 a/b, DE-3 a/b/c, SV-3
-     a/b. Each: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
+     committed, gate G2); SV-B (F + åk 1 talk, books, writing, fact texts: K-735..K-744, G1-731..G1-750, Level Set yfc,
+     167 pages; points by add-points-f3b.literacy.js; G1-750 built for sv-1-328, G1-506 stays unpublished in sv)
+     PUBLISHED (deploy 75, 2026-11-30); then DE-2a (built + reviewed, fix round running together with the VA font fix
+     below), DE-2b (lines + brief ready), SV-2 a/b, DE-3 a/b/c, SV-3 a/b.
+   - LIVE DEFECT under repair (2026-11-30, top priority): the VA cursive font (playwrite-de-va.woff2 = the Google
+     original) draws t without its Querstrich (reads as l) and starts word-initial l/b/h/k/f on the baseline. Evidence:
+     ISB "Materialien zur VA" (lcs-stage-d/stage-f/vafix/). 56 live German decks (…-g2377/g2384-N-deva) and the
+     Cursive maker use it. The font is patched at the source by the DE-2a builder; then the 56 pages are republished in
+     place with the §6 chain.
+   - F-4 German Klasse 1 PREPARED: scripts/units/year/place-ready-stage-f1.de.literacy.js (42 lessons, 5 new units +
+     4 appended; dry run → Klasse 1 Deutsch 8 units, 57 lessons); note writer running (notes/de-literacy-f1.js). Each: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
      check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.
    - A fix round of live pages ran beside it (deploy 73): German nouns in word building and compounds, retired words

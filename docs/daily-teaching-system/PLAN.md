@@ -2780,3 +2780,51 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 - An agent's suggested wording can introduce the next defect. A generic singular («Haren har …») next to a named single hare made two right answers. A re-check of every fix round is what found it.
 
 **Next:** the VA font fix and republish; DE-2a publish; F-4 German Klasse 1 (notes running); DE-2b.
+
+### 2026-11-30: Stage F-4 German Klasse 1 Deutsch units, batch DE-2a, the VA school script, two live fix rounds (deploy 76, commits `a418af3b4`, `6e269640d`)
+
+**F-4 German Klasse 1 (Deutsch):** 42 lessons placed (`scripts/units/year/place-ready-stage-f1.de.literacy.js`).
+- 5 new units: «Ankommen – zuhören, erzählen und Laute hören» (7), «Erste Buchstaben», «Buchstaben bis Weihnachten», «Neue Laute nach Weihnachten», «Umlaute, Buchstabengruppen und seltene Buchstaben» (8). The rest are appended at the END of three live units (no lesson number moves).
+- Klasse 1 Deutsch is now 8 units with 57 lessons; the plan reads «Deutsch Klasse 1: Stoffverteilung für 29 Wochen».
+- Every lesson has a page and a tool or a routine. The notes (`scripts/units/notes/de-literacy-f1.js`) were written by one native note writer and reviewed by one native teacher with the page pictures. Every must was reproduced on the page before it was applied.
+- The reviewer's notes also found five defects on PUBLISHED pages (a wine glass and a jeep on K-221, Lamm–Schwamm on K-352, umlaut dots that gave the number away on G1-701, sentences without a full stop on K-345, Zebra in the S hunt of G1-684): fixed in live fix round 2 below.
+- Crosswalk rows merged into de, de-by, de-nw and de-sn. No unit lost its check. Guides, year plan, curriculum pages and the 199 German teacher files (uploaded) rebuilt.
+- The 5 new units have no unit check yet; they get one in F-5.
+- Level Set pathways: lowercase letter tracing, beginning sounds, letter knowledge, letter of the week and animal fact file placed in `sequence.json`.
+
+**Batch DE-2a (Level Set `yfd`, 196 noindex pages, published 2026-11-30):** 17 German Klasse 2 types G2-638 … G2-654.
+- Sentence types, der/die/das and ein/eine, VA small and capital letters, copying in five steps, lengthening and deriving, double consonants, ck/tz, ie, silent h, ß/ss, Rechtschreibgespräch, word groups, Teekesselchen, reading in phrases, reading tandem.
+- Native teacher review and a fix round. Gate `qa/verify-f-de-2a.js`: 21,054 assertions, 106 poisons.
+- 8 new teaching points (`add-points-f3d.literacy.js`).
+
+**The VA school script:** the Playwrite DE VA font drew `t` without its crossbar and started word-initial letters on the baseline.
+- `tools/patch-va-font.py` builds «LCS Schulschrift VA» under a NEW file name, because the 30-day asset cache would otherwise keep serving the old font.
+- The 85 live decks that use it were republished. Gates `verify-va-font.js` (697 assertions, 14 poisons) and `verify-b6-cursive-writing.js`.
+
+**Live fix rounds (pedagogical mistakes on published pages; native check before every republish; HANDOFF §6 after each):**
+- **Round 1:** 110 decks. K-232 rhyming pairs rebuilt per language from native pairs, K-228 retired pictures, K-381 whole order words, K-379 German level-1 instruction, G1-703 Oval, G1-679 bigger figures.
+- **Round 2:** 470 decks in two chains.
+  - Part A, 356 decks: K-221, K-352, K-345, the German Fibel hunts, G1-701, K-232 in six languages.
+  - Part B, 114 decks: K-226, K-227, K-233, K-228, K-232 en, K-221 es, K-352 es.
+- Round 2 started from five page defects and became every picture a child names with another word, in every language, in every type that draws it:
+  - `data/b3/rhyme-judge-retired.json` for the rhyming words;
+  - the K-221 retirements per language;
+  - `data/literacy/named-otherwise.json` and `sibling-retired.json` for the sibling sound types.
+- Letters a sound does not give are retired (es V Z K, nl V Z, fr É K, pt K; English keeps one spelling of /k/). The es/it/pt non-rhyme cards are checked on SOUNDS (no assonance, never a pair that differs only in the last vowel).
+- K-345 sentences end with a full stop; G1-701 groups mix one/many and dots/no dots; a Fibel hunt foil never shares the target sound.
+- New gates: `verify-k221-beginning-sounds`, `verify-k352-judge`, `verify-k232-rhyming-pairs`, `verify-k228-beginning-sounds`, `verify-named-otherwise` (poisons both ways, every drawable picture checked against the lists).
+- **K-227 «Middle sounds» in fr, es, it, pt and fi (25 pages, not one-syllable CVC words; some showed the wine glass and an English «SALT» jar) UNPUBLISHED with the operator's approval.** Archived to `C:\Users\rkgen\lcs-archive\unpublished-k227-fr-es-it-pt-fi_20261130_092755.tar.gz`. The identity baseline records the two smaller sitemap shards (0: 4941 → 4930, 1: 4876 → 4862).
+
+**Live (deploy 76):** smoke, payment canary and sitemap checks OK. `units/live-check.js --loc=de`: 687 checks pass. Assessments: 27 of 27 German unit checks live, 507 checks pass. Identity PASS (287 pages, 11 shards).
+- The new units answer 200, are indexable and self-canonical, and are in the sitemap. I read the 360 and 1024 renders.
+- Every republish chain ended with the canonical repoint's second pass changing 0.
+- `points.json` was stale after the `sequence.json` change; it was rebuilt in commit `61923a145` and goes live with the next deploy.
+
+**Lessons:**
+- **A retirement moves a drawn page onto pictures nobody has read.** Reviewing only the changed pages took four rounds (9 → 2 → 7 musts). A FULL read of every picture each type can draw, per language, ended it in one pass: after it, a retirement can only remove. Use the drawable sheets (`livefix-1130\drawable\`) for any future picture fix.
+- **A picture a child names with another word is wrong in every type that draws it**, not only on the page where it was found: the same retirement goes to the sibling types.
+- **A regenerated description can be shorter than the live one** (the live one was improved later). publish-bulk stops on the 120-character floor before the identity restore can put the live one back. Copy the live description into the ZIP first.
+- **`level-set-pathways/sequence.json` feeds the mechanical order of `points.json`:** run `build-points.js` after changing it. `deploy.sh` runs the teaching-graph gate only as a warning, so `lcs-stage-d/run-deploy-gates.js` now runs it hard.
+- **An approved unpublish shrinks sitemap shards 0/1:** record exactly those counts in the identity baseline.
+
+**Next:** the maker release (the Cursive font and the changed banks reach the makers), then DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.

@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 75 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 76 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -112,15 +112,19 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
      their points by `scripts/units/year/add-points-f3a.literacy.js`; a batch maps its types to points when it is
      committed, gate G2); SV-B (F + åk 1 talk, books, writing, fact texts: K-735..K-744, G1-731..G1-750, Level Set yfc,
      167 pages; points by add-points-f3b.literacy.js; G1-750 built for sv-1-328, G1-506 stays unpublished in sv)
-     PUBLISHED (deploy 75, 2026-11-30); then DE-2a (built + reviewed, fix round running together with the VA font fix
-     below), DE-2b (lines + brief ready), SV-2 a/b, DE-3 a/b/c, SV-3 a/b.
-   - LIVE DEFECT under repair (2026-11-30, top priority): the VA cursive font (playwrite-de-va.woff2 = the Google
-     original) draws t without its Querstrich (reads as l) and starts word-initial l/b/h/k/f on the baseline. Evidence:
-     ISB "Materialien zur VA" (lcs-stage-d/stage-f/vafix/). 56 live German decks (…-g2377/g2384-N-deva) and the
-     Cursive maker use it. The font is patched at the source by the DE-2a builder; then the 56 pages are republished in
-     place with the §6 chain.
-   - F-4 German Klasse 1 PREPARED: scripts/units/year/place-ready-stage-f1.de.literacy.js (42 lessons, 5 new units +
-     4 appended; dry run → Klasse 1 Deutsch 8 units, 57 lessons); note writer running (notes/de-literacy-f1.js). Each: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
+     PUBLISHED (deploy 75, 2026-11-30); DE-2a (Klasse 2: G2-638..G2-654, Level Set yfd, 196 pages; points by
+     add-points-f3d.literacy.js) PUBLISHED (deploy 76, 2026-11-30); next DE-2b (lines + brief ready:
+     lcs-stage-d/stage-f/batch-de-2b/, ids from G2-655), then SV-2 a/b, DE-3 a/b/c, SV-3 a/b.
+   - FIXED (deploy 76): the VA cursive font (t without crossbar, initials from the baseline) is now «LCS Schulschrift VA»
+     (tools/patch-va-font.py, new file name lcs-schulschrift-va.woff2); its 85 live decks republished. Two live fix
+     rounds republished 110 + 470 decks (K-232, K-221, K-352, K-345, the sibling sound types, Fibel hunts, G1-701;
+     every drawable picture read in full, retirement lists in data/b3/rhyme-judge-retired.json and
+     data/literacy/{named-otherwise,sibling-retired}.json); 25 K-227 pages in fr/es/it/pt/fi unpublished (operator).
+     PLAN.md entry of 2026-11-30 (deploy 76). The maker release that carries the font and the banks to the makers is
+     the next step.
+   - F-4 German Klasse 1 DONE (deploy 76): 42 lessons, 5 new units + 3 appended; Klasse 1 Deutsch 8 units, 57 lessons,
+     plan «Stoffverteilung für 29 Wochen»; the 5 new units get their unit check in F-5.
+   - Each batch: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
      check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.
    - A fix round of live pages ran beside it (deploy 73): German nouns in word building and compounds, retired words

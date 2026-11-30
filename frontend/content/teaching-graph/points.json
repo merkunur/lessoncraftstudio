@@ -13114,26 +13114,6 @@
    "prerequisites": []
   },
   {
-   "id": "K:our-flag",
-   "grade": "K",
-   "subject": "social",
-   "strand": "Social Studies",
-   "skill": "Our country, the United States of America, and its flag: 13 stripes and 50 stars",
-   "code": "D2.Civ.5.K-2",
-   "types": [
-    "K-719"
-   ],
-   "families": [
-    "read-and-color"
-   ],
-   "activities": [],
-   "planned": [],
-   "verdict": "gap",
-   "extra": true,
-   "order": 14,
-   "prerequisites": []
-  },
-  {
    "id": "K:transport-flying",
    "grade": "K",
    "subject": "social",
@@ -13153,7 +13133,7 @@
     247
    ],
    "verdict": "gap",
-   "order": 15,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -13174,7 +13154,7 @@
     245
    ],
    "verdict": "gap",
-   "order": 16,
+   "order": 15,
    "prerequisites": []
   },
   {
@@ -13194,7 +13174,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 17,
+   "order": 16,
    "prerequisites": []
   },
   {
@@ -13215,7 +13195,7 @@
     236
    ],
    "verdict": "gap",
-   "order": 18,
+   "order": 17,
    "prerequisites": []
   },
   {
@@ -13230,6 +13210,26 @@
    ],
    "families": [
     "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 18,
+   "prerequisites": []
+  },
+  {
+   "id": "K:our-flag",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Our country, the United States of America, and its flag: 13 stripes and 50 stars",
+   "code": "D2.Civ.5.K-2",
+   "types": [
+    "K-719"
+   ],
+   "families": [
+    "read-and-color"
    ],
    "activities": [],
    "planned": [],

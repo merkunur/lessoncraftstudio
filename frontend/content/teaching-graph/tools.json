@@ -46,7 +46,8 @@
     "letter-tiles": {
       "points": [
         "K:cvc-build",
-        "1:spell-picture-words"
+        "1:spell-picture-words",
+        "1:letter-sound-intro"
       ]
     },
     "calendar-wall": {
@@ -192,7 +193,8 @@
     "letter-studio": {
       "points": [
         "K:letter-formation",
-        "K:numeral-formation"
+        "K:numeral-formation",
+        "1:letter-sound-intro"
       ]
     },
     "open-number-line": {

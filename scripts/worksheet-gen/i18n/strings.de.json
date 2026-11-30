@@ -952,7 +952,7 @@
   },
   "K-232": {
     "title": "Reimpaare",
-    "instruction": "Verbinde die beiden Bilder, die sich reimen."
+    "instruction": "Verbinde immer zwei Bilder, die sich reimen."
   },
   "K-233": {
     "title": "Silben zählen",
@@ -5140,14 +5140,6 @@
     "title": "Alle Möglichkeiten finden: Tabelle und Baumdiagramm",
     "instruction": "Finde alle Möglichkeiten. Gehe geordnet vor, dann vergisst du keine. Schreibe auf, wie viele Möglichkeiten es gibt. Schreibe bei Aufgabe 1 auch die Malaufgabe dazu."
   },
-  "G1-679": {
-    "title": "Gesprächsregeln für unsere Klasse",
-    "instruction": "Spure bei jeder Regel das Wort nach. Male nach dem Erzählkreis die Ampel an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
-  },
-  "G1-680": {
-    "title": "Meine Sprachen: das Sprachenporträt",
-    "instruction": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt."
-  },
   "G1-681": {
     "title": "Die Buchstaben M m und A a",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit M oder A beginnen. Lies die Silben und das Wort. Verbinde das Wort mit seinem Bild."
@@ -5156,33 +5148,17 @@
     "title": "Die Buchstaben L l wie Löwe und I i wie Igel",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit L wie Löwe oder mit I wie Igel beginnen. Lies die Silben und die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
   },
-  "G1-683": {
-    "title": "Ma, mi, la, li: die ersten Silben lesen",
-    "instruction": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster am M und am L. Lies jede Silbe langsam und zusammen. Spure die Silbenbögen nach."
-  },
   "G1-684": {
     "title": "Die Buchstaben O o und S s",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit O oder S beginnen. Lies die Silben. Summt das s oder zischt es? Kreise die Biene oder die Schlange ein. Lies die Wörter und verbinde die Wörter mit Punkt mit ihren Bildern."
-  },
-  "G1-685": {
-    "title": "Buchstabe, Wort und Satz",
-    "instruction": "Ist es ein Buchstabe, ein Wort oder ein Satz? Male jede Karte in der Farbe ihres Kastens an."
   },
   "G1-686": {
     "title": "Die Buchstaben E e und R r",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit E oder R beginnen. Lies die Silben und die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
   },
-  "G1-687": {
-    "title": "Eine Geschichte hören und verstehen",
-    "instruction": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen. Beantworte die zwei Fragen: Kreuze das richtige Bild an."
-  },
   "G1-688": {
     "title": "Die Buchstaben U u und N n",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit U oder N beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
-  },
-  "G1-689": {
-    "title": "Lauttreue Wörter bauen",
-    "instruction": "Sprich jedes Bildwort langsam und hör jeden Laut. Welcher Buchstabe fehlt? Schreibe ihn in das Kästchen."
   },
   "G1-690": {
     "title": "Die Buchstaben T t und Ei ei",
@@ -5191,10 +5167,6 @@
   "G1-691": {
     "title": "Die Buchstaben F f und H h",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit F oder H beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
-  },
-  "G1-692": {
-    "title": "Ein Gedicht auswendig sprechen",
-    "instruction": "Sprich das Gedicht mit Hilfe der Bilder nach. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Male ein Bild zu dem Gedicht."
   },
   "G1-693": {
     "title": "Die Buchstaben W w und D d",
@@ -5208,10 +5180,6 @@
     "title": "Die Buchstaben K k und B b",
     "instruction": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit K oder B beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
   },
-  "G1-696": {
-    "title": "Bilderbuchkino: Bild, Text und Ton",
-    "instruction": "Verbinde jedes Bild mit seinem Geräusch. Kreise auf den zwei großen Bildern ein, was das Bild zeigt, der Text aber nicht sagt."
-  },
   "G1-697": {
     "title": "Die Buchstaben Sch sch und G g",
     "instruction": "Spure die Buchstaben und Buchstabengruppen nach. Kreise alle Bilder ein, in denen du sch hörst oder die mit G beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
@@ -5219,14 +5187,6 @@
   "G1-698": {
     "title": "Die Buchstabengruppe ch und der Buchstabe Z z",
     "instruction": "Spure die Buchstaben und Buchstabengruppen nach. Kreise unter jedem Bild ein, wie das ch klingt: wie in Buch oder wie in ich. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
-  },
-  "G1-699": {
-    "title": "Deutlich sprechen: b oder p, d oder t, g oder k?",
-    "instruction": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein."
-  },
-  "G1-700": {
-    "title": "Zu einer Geschichte malen: So stelle ich mir das vor",
-    "instruction": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort mit allen Dingen, die du angekreuzt hast."
   },
   "G1-701": {
     "title": "Die Umlaute Ä, Ö und Ü",
@@ -5256,6 +5216,42 @@
     "title": "Seltene Buchstaben: X x, Y y, Qu qu und C c",
     "instruction": "Spure die Buchstaben und Buchstabengruppen nach. Kreise unter jedem Bild den seltenen Buchstaben ein, der im Wort steckt. Lies die Wörter. Schreibe dann von jedem Buchstaben und jeder Buchstabengruppe eine Reihe."
   },
+  "G1-679": {
+    "title": "Gesprächsregeln für unsere Klasse",
+    "instruction": "Spure bei jeder Regel das Wort nach. Male nach dem Erzählkreis die Ampel an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
+  },
+  "G1-680": {
+    "title": "Meine Sprachen: das Sprachenporträt",
+    "instruction": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt."
+  },
+  "G1-683": {
+    "title": "Ma, mi, la, li: die ersten Silben lesen",
+    "instruction": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster am M und am L. Lies jede Silbe langsam und zusammen. Spure die Silbenbögen nach."
+  },
+  "G1-685": {
+    "title": "Buchstabe, Wort und Satz",
+    "instruction": "Ist es ein Buchstabe, ein Wort oder ein Satz? Male jede Karte in der Farbe ihres Kastens an."
+  },
+  "G1-687": {
+    "title": "Eine Geschichte hören und verstehen",
+    "instruction": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen. Beantworte die zwei Fragen: Kreuze das richtige Bild an."
+  },
+  "G1-692": {
+    "title": "Ein Gedicht auswendig sprechen",
+    "instruction": "Sprich das Gedicht mit Hilfe der Bilder nach. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Male ein Bild zu dem Gedicht."
+  },
+  "G1-696": {
+    "title": "Bilderbuchkino: Bild, Text und Ton",
+    "instruction": "Verbinde jedes Bild mit seinem Geräusch. Kreise auf den zwei großen Bildern ein, was das Bild zeigt, der Text aber nicht sagt."
+  },
+  "G1-699": {
+    "title": "Deutlich sprechen: b oder p, d oder t, g oder k?",
+    "instruction": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein."
+  },
+  "G1-700": {
+    "title": "Zu einer Geschichte malen: So stelle ich mir das vor",
+    "instruction": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort mit allen Dingen, die du angekreuzt hast."
+  },
   "G1-708": {
     "title": "Einen Satz zu einem Bild schreiben",
     "instruction": "Schreibe zu jedem Bild einen Satz. Die Wörter im Kasten helfen dir. Beginne groß und setze einen Punkt."
@@ -5263,5 +5259,77 @@
   "G1-709": {
     "title": "Nomen schreibt man groß",
     "instruction": "Mach die Begleiterprobe und kreise die Nomen ein. Schreibe sie mit Begleiter und großem Anfangsbuchstaben auf die Linien."
+  },
+  "G1-689": {
+    "title": "Lauttreue Wörter bauen",
+    "instruction": "Sprich jedes Bildwort langsam und hör jeden Laut. Welcher Buchstabe fehlt? Schreibe ihn in das Kästchen."
+  },
+  "G2-638": {
+    "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz",
+    "instruction": "Lies jeden Satz laut mit der passenden Satzmelodie. Schreibe einen Punkt, ein Fragezeichen oder ein Ausrufezeichen in das Kästchen am Ende."
+  },
+  "G2-639": {
+    "title": "Der Begleiter: der, die, das und ein, eine",
+    "instruction": "Schreibe zu jedem Bild das Nomen zweimal: mit der, die oder das und mit ein oder eine."
+  },
+  "G2-640": {
+    "title": "Schreibschrift: die kleinen Buchstaben",
+    "instruction": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach. Schreibe dann jeden Buchstaben verbunden in die leere Zeile."
+  },
+  "G2-641": {
+    "title": "Schreibschrift: die großen Buchstaben",
+    "instruction": "Spure jeden Großbuchstaben und das Wort daneben nach und schreibe beides in die leere Zeile. Das Zeichen zeigt dir: verbinden oder absetzen."
+  },
+  "G2-642": {
+    "title": "Richtig abschreiben in fünf Schritten",
+    "instruction": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss."
+  },
+  "G2-643": {
+    "title": "Verlängern: Hund oder Hunt?",
+    "instruction": "Mach jedes Wort länger und sprich es in Silben. Was hörst du: d oder t, b oder p, g oder k? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie."
+  },
+  "G2-644": {
+    "title": "Ableiten: Bäume kommt von Baum",
+    "instruction": "Schreibe unter jedes linke Bild das Wort mit a oder au. Setze rechts ä oder äu ein und male die Brücke an. Bearbeite dann die Wörter unten."
+  },
+  "G2-645": {
+    "title": "Doppelte Mitlaute nach kurzem Selbstlaut",
+    "instruction": "Sprich jedes Wort in Silben. Mach unter den ersten Selbstlaut oder Umlaut einen Punkt (kurz) oder einen Strich (lang). Schreibe einen oder zwei Mitlaute in die Lücke. Mach die Einsilber länger."
+  },
+  "G2-646": {
+    "title": "ck und tz nach kurzem Selbstlaut",
+    "instruction": "Sprich jedes Wort in Silben. Steht direkt vor der Lücke ein kurzer Selbstlaut, schreibst du tz. Steht davor ein Mitlaut, au, ei, eu oder ein langer Selbstlaut, schreibst du z. Kreise ein und schreibe es in die Lücke."
+  },
+  "G2-647": {
+    "title": "Langes i: Wörter mit ie",
+    "instruction": "Sprich jedes Bildwort. Hörst du ein langes oder ein kurzes i? Schreibe das Wort in die passende Spalte. Ein langes i ohne e ist ein Merkwort: Es kommt zum Herz."
+  },
+  "G2-648": {
+    "title": "Merkwörter mit Dehnungs-h",
+    "instruction": "Schneide die Merkwortkarten aus und lege sie in deine Wörterkiste. Setze in jeden Satz das passende Merkwort ein."
+  },
+  "G2-649": {
+    "title": "Wörter mit ß",
+    "instruction": "Sprich jedes Wort. Was hörst du vor dem s: einen kurzen Selbstlaut, einen langen Selbstlaut oder au, ei, eu? Kreise es ein. Kreise dann ß oder ss ein und schreibe es in die Lücke."
+  },
+  "G2-650": {
+    "title": "Das Rechtschreibgespräch: Wie schreibt man das?",
+    "instruction": "Lies jedes Wort und schau auf die farbige Stelle. Kreise die Strategie ein, die dir hilft. Schreibe in die Sprechblase, wie du die Schreibung erklärst. Besprecht eure Lösungen zu zweit."
+  },
+  "G2-651": {
+    "title": "Oberbegriffe: Was gehört zusammen?",
+    "instruction": "Lies die Wörter jeder Gruppe. Streiche das Kuckucksei durch und schreibe den Oberbegriff auf die Linie. Sammle unten zu jedem Oberbegriff vier Wörter."
+  },
+  "G2-652": {
+    "title": "Teekesselchen: ein Wort, zwei Bedeutungen",
+    "instruction": "Zwei Bilder heißen gleich. Verbinde sie und schreibe das Wort neben das linke Bild. Ein Bild rechts hat keinen Partner: Male sein zweites Teekesselchen in den leeren Kasten. Lies die Witze und male, was gemeint war."
+  },
+  "G2-653": {
+    "title": "Über das Zeilenende lesen: Sinnschritte und Satzgrenzen",
+    "instruction": "Lies den Text leise. Geht der Satz am Zeilenende weiter, zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies jeden Sinnschritt zwischen zwei Strichen in einem Zug. Lies dann vor."
+  },
+  "G2-654": {
+    "title": "Lesetandem: zu zweit flüssiger lesen",
+    "instruction": "Lest den Text im Lesetandem nach den vier Regeln. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat, und kreist ein Gesicht ein."
   }
 }

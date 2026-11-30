@@ -430,7 +430,9 @@ async function main() {
       root.querySelectorAll('span').forEach((s) => { if (s.childNodes.length === 1 && s.firstChild.nodeType === 3 && s.textContent.trim()) minFont = Math.min(minFont, parseFloat(getComputedStyle(s).fontSize)); });
       return { title: document.querySelector('[data-lcs-title]').textContent.trim(), instruction: document.querySelector('[data-lcs-instruction]').textContent.trim(), body: r(body).height, bodyBottom: r(body).bottom, contentBottom: r(last).bottom, minRow: Math.min(...rows), minFont, x: Number(root.dataset.lcsX), floor: Number(root.dataset.lcsFloor), stack: Number(root.dataset.lcsStack), practice: Number(root.dataset.lcsPractice), maxBand };
     });
-    const pdfFaces = (pdfPath) => [...new Set((fs.readFileSync(pdfPath).toString('latin1').match(/\/FontName\s*\/[A-Z]{6}\+Playwrite[A-Za-z0-9-]*/g) || []).map((s) => s.replace(/.*\+/, '')))];
+    // the school-script faces: the Playwrite builds, and the LCS VA font built from Playwrite DE VA (tools/patch-va-font.py,
+    // 2026-11-30: the t with its Querstrich, word-initial letters from the upper Mittelband), renamed as the OFL asks
+    const pdfFaces = (pdfPath) => [...new Set((fs.readFileSync(pdfPath).toString('latin1').match(/\/FontName\s*\/[A-Z]{6}\+(?:Playwrite|LCSSchulschrift)[A-Za-z0-9-]*/g) || []).map((s) => s.replace(/.*\+/, '')))];
     const floors = (m, tag) => {
       ok(m.minRow >= 36, `${tag}: a ruled row ${m.minRow} px < the G2 element floor 36`);
       ok(m.x >= m.floor, `${tag}: X ${m.x} < floor ${m.floor}`);
@@ -489,6 +491,8 @@ async function main() {
         floors(m, `${pr.unit} d${d}`);
         const faces = pdfFaces(out.pdfPath);
         ok(faces.length === 1, `${pr.unit} d${d}: the PDF embeds ${faces.length} Playwrite faces (${faces.join(', ')})`);
+        // de-va must be the patched LCS VA font, never the unpatched Playwrite DE VA (no Querstrich on t)
+        if (pr.unit === 'de-va') ok(faces.length === 1 && /^LCSSchulschriftVA/.test(faces[0]), `de-va d${d}: the PDF embeds ${faces.join(', ') || 'no face'}, not the patched LCS Schulschrift VA`);
         if (d === 2) pngs.push(out.pngPath);
         if (d === 2) console.log(`4. ${pr.loc} ${pr.unit} ${r2.kind} X ${r2.X} w ${r2.writeRows} stack ${r2.stack}: verify ${out.qa.verify.length} lints ${out.qa.lints.length} PDF ${faces.join(',')} → ${out.pngPath}`);
       }

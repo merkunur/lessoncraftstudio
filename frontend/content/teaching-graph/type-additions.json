@@ -788,6 +788,23 @@
   "G1-743": "1:keyboard-writing",
   "G1-744": "1:story-or-fact-text",
   "G1-747": "1:fix-up-strategies",
-  "G1-749": "1:read-picture-instructions"
+  "G1-749": "1:read-picture-instructions",
+  "G2-640": "2:cursive-writing",
+  "G2-641": "2:cursive-writing",
+  "G2-645": "2:spelling-rules",
+  "G2-646": "2:spelling-rules",
+  "G2-647": "2:spelling-rules",
+  "G2-649": "2:spelling-rules",
+  "G2-648": "2:tricky-words-could-would-should",
+  "G2-651": "1:words-by-category",
+  "G2-652": "K:two-meanings",
+  "G2-638": "2:sentence-types",
+  "G2-639": "2:articles-definite-indefinite",
+  "G2-642": "2:copy-correctly",
+  "G2-643": "2:lengthen-to-spell",
+  "G2-644": "2:derive-to-spell",
+  "G2-650": "2:spelling-talk",
+  "G2-653": "2:reading-in-phrases",
+  "G2-654": "2:partner-reading"
  }
 }

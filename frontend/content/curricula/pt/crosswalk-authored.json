@@ -5813,6 +5813,46 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:sentence-types": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:articles-definite-indefinite": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:copy-correctly": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:lengthen-to-spell": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:derive-to-spell": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:spelling-talk": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:reading-in-phrases": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:partner-reading": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

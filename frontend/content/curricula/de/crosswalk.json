@@ -2275,7 +2275,18 @@
    "by": "authored"
   },
   "K:spoken-written-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.3.1.1",
+     "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:spaces-between-words": {
@@ -2424,7 +2435,18 @@
    "by": "authored"
   },
   "K:story-who-where": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.4.3.5",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.1.2.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:retell-beginning-middle-end": {
@@ -2432,7 +2454,13 @@
    "by": "authored"
   },
   "K:story-questions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.1.2.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -2444,7 +2472,18 @@
    "by": "authored"
   },
   "K:pictures-and-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "D.3.3.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.4.3.3",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-two-stories": {
@@ -3161,8 +3200,23 @@
   "1:write-a-sentence": {
    "rows": [
     {
-     "id": "D.2.4.1",
+     "id": "D.2.4.4",
      "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches",
+     "grade": "1-4"
+    },
+    {
+     "id": "D.2.4.1",
+     "rel": "prepares",
      "grade": "1-4"
     }
    ],
@@ -3237,6 +3291,16 @@
    ],
    "by": "authored"
   },
+  "2:sentence-types": {
+   "rows": [
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:cursive-writing": {
    "rows": [
     {
@@ -3246,6 +3310,16 @@
     },
     {
      "id": "D.2.1.2",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:copy-correctly": {
+   "rows": [
+    {
+     "id": "D.2.2.6",
      "rel": "teaches",
      "grade": "1-4"
     }
@@ -3297,6 +3371,26 @@
    ],
    "by": "authored"
   },
+  "2:reading-in-phrases": {
+   "rows": [
+    {
+     "id": "D.3.1.4",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:partner-reading": {
+   "rows": [
+    {
+     "id": "D.3.1.6",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
   "2:word-classes": {
    "rows": [
     {
@@ -3312,6 +3406,16 @@
     {
      "id": "D.2.2.4",
      "rel": "prepares",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:articles-definite-indefinite": {
+   "rows": [
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches",
      "grade": "1-4"
     }
    ],
@@ -3346,6 +3450,36 @@
     },
     {
      "id": "D.5.6.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:lengthen-to-spell": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:derive-to-spell": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches",
+     "grade": "1-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:spelling-talk": {
+   "rows": [
+    {
+     "id": "D.5.6.2",
      "rel": "teaches",
      "grade": "1-4"
     }

@@ -1536,6 +1536,343 @@
    ]
   },
   {
+   "id": "de1-ankommen",
+   "slug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Ankommen: zuhören, erzählen und Laute hören",
+   "metaTitle": "Deutsch Klasse 1: Ankommen – zuhören, erzählen und Laute hören",
+   "metaDescription": "Drei Wochen Deutsch Klasse 1: 7 Stunden zu Gesprächsregeln, dem Sprachenporträt, Schwungübungen, Reimen, Silben und Anlauten, jede mit Lehrerhinweis.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-679"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:all-about-me-personal",
+     "types": [
+      "K-323",
+      "K-345"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:language-portrait",
+     "types": [
+      "G1-680"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:pre-writing-strokes",
+     "types": [
+      "K-245",
+      "K-246"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:rhyme",
+     "types": [
+      "K-352",
+      "K-232"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:count-syllables",
+     "types": [
+      "K-233",
+      "K-234"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "types": [
+      "K-221",
+      "K-228"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de1-erste-buchstaben",
+   "slug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Die ersten Buchstaben: M, A, L, I, O, S, E und R",
+   "metaTitle": "Deutsch Klasse 1: Die ersten Buchstaben M, A, L, I, O, S, E und R",
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu den Buchstaben M, A, L, I, O, S, E und R, zu den ersten Silben, Merkwörtern und zum Zuhören bei einer Geschichte.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#m-und-a",
+     "types": [
+      "G1-681"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#l-und-i",
+     "types": [
+      "G1-682"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#ma-mi-la-li",
+     "types": [
+      "G1-683"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#o-und-s",
+     "types": [
+      "G1-684"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "G1-685"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#e-und-r",
+     "types": [
+      "G1-686"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "K:sight-words-reading",
+     "types": [
+      "K-389",
+      "K-392"
+     ],
+     "prefer": [
+      "lernwoerter-k389-102-und",
+      "lernwoerter-leicht-k389-7-ist",
+      "lernwoerter-schwer-k389-205-das",
+      "lernwoerter-k392-104-die",
+      "lernwoerter-leicht-k392-3-der",
+      "lernwoerter-schwer-k392-207-ist"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "K:story-questions",
+     "types": [
+      "G1-687"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de1-buchstaben-bis-weihnachten",
+   "slug": "neue-buchstaben-bis-weihnachten-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Neue Buchstaben bis Weihnachten: U, N, T, Ei, F, H, W und D",
+   "metaTitle": "Deutsch Klasse 1: Neue Buchstaben bis Weihnachten",
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu den Buchstaben U, N, T, Ei, F, H, W und D, zu lauttreuen Wörtern, einem Gedicht und zur Druckschrift auf der Lineatur.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#u-und-n",
+     "types": [
+      "G1-688"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "K:cvc-build",
+     "types": [
+      "G1-689"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#t-und-ei",
+     "types": [
+      "G1-690"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "K:word-picture-match",
+     "types": [
+      "K-324"
+     ],
+     "prefer": [
+      "bildkarten-bauernhoftiere-k324-140",
+      "bildkarten-leicht-bauernhoftiere-k324-42",
+      "bildkarten-schwer-bauernhoftiere-k324-232"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#f-und-h",
+     "types": [
+      "G1-691"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:recite-poem",
+     "types": [
+      "G1-692"
+     ],
+     "prefer": [
+      "reimwoerter-g1692",
+      "reimwoerter-leicht-g1692-9",
+      "reimwoerter-schwer-g1692-11"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#w-und-d",
+     "types": [
+      "G1-693"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "K:letter-formation",
+     "types": [
+      "K-238"
+     ],
+     "prefer": [
+      "buchstaben-nachspuren-k238-14-m",
+      "buchstaben-nachspuren-leicht-k238-43-l",
+      "buchstaben-nachspuren-schwer-k238-65-d"
+     ],
+     "tool": "letter-studio",
+     "activity": null,
+     "titles": {
+      "K-238": "Buchstaben nachspuren: groß und klein"
+     }
+    }
+   ]
+  },
+  {
+   "id": "de1-neue-laute-nach-weihnachten",
+   "slug": "neue-laute-nach-weihnachten-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Neue Laute nach Weihnachten: Au, P, K, B, Sch, G, ch und Z",
+   "metaTitle": "Deutsch Klasse 1: Neue Laute nach Weihnachten",
+   "metaDescription": "Drei Wochen Deutsch Klasse 1: 7 Stunden zu Au, P, K, B, Sch, G, ch und Z, zum Bilderbuchkino, zum deutlichen Sprechen und zum Malen zu einer Geschichte.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#au-und-p",
+     "types": [
+      "G1-694"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#k-und-b",
+     "types": [
+      "G1-695"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "K:pictures-and-words",
+     "types": [
+      "G1-696"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#sch-und-g",
+     "types": [
+      "G1-697"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ch-und-z",
+     "types": [
+      "G1-698"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:similar-sounds",
+     "types": [
+      "G1-699"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "G1-700"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "g1-sounds-spelling-syllables",
    "slug": "laute-silben-und-erste-woerter-schreiben-klasse-1",
    "status": "live",
@@ -1543,7 +1880,7 @@
    "subject": "literacy",
    "title": "Laute, Silben und erste Wörter schreiben",
    "metaTitle": "Deutsch Klasse 1: Laute, Silben und erste Wörter schreiben",
-   "metaDescription": "Deutsch Klasse 1: 6 Stunden, verteilt über das erste Schuljahr, zu Reimwörtern, Silbenbögen, Silbenteppich, Lautstreifen, sch, ch, au und zum Beschriften von Bildern.",
+   "metaDescription": "Deutsch Klasse 1: 7 Stunden, verteilt über das erste Schuljahr, zu Reimwörtern, Silbenbögen, Silbenteppich, Lautstreifen, sch, ch, au und zum Beschriften von Bildern.",
    "weeks": 4,
    "lessons": [
     {
@@ -1590,6 +1927,99 @@
       "G1-258",
       "G1-260"
      ]
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de1-umlaute-und-seltene-buchstaben",
+   "slug": "umlaute-buchstabengruppen-und-seltene-buchstaben-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Umlaute, Buchstabengruppen und seltene Buchstaben",
+   "metaTitle": "Deutsch Klasse 1: Umlaute, Buchstabengruppen und seltene Buchstaben",
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 8 Stunden zu Ä, Ö und Ü, eu, äu und J, ie und V, St und Sp, Pf und ck, ß, ng und nk, den seltenen Buchstaben und dem ganzen Abc.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#umlaute",
+     "types": [
+      "G1-701"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#eu-aeu-und-j",
+     "types": [
+      "G1-702"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ie-und-v",
+     "types": [
+      "G1-703"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#st-und-sp",
+     "types": [
+      "G1-704"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#pf-und-ck",
+     "types": [
+      "G1-705"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#ss-ng-und-nk",
+     "types": [
+      "G1-706"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#x-y-qu-und-c",
+     "types": [
+      "G1-707"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "K:alphabet-order",
+     "types": [
+      "K-223",
+      "K-309"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -1601,8 +2031,8 @@
    "subject": "literacy",
    "title": "Sätze und Geschichten lesen",
    "metaTitle": "Deutsch Klasse 1: Sätze und Geschichten lesen | Unterrichtseinheit",
-   "metaDescription": "Drei Wochen Deutsch Klasse 1: 5 Stunden mit Leseaufträgen, Lückensätzen, Schüttelsätzen, W-Fragen und Bildergeschichten, jede mit Lehrerhinweis und Arbeitsblättern.",
-   "weeks": 3,
+   "metaDescription": "Vier Wochen Deutsch Klasse 1: 7 Stunden mit Leseaufträgen, Lückensätzen, Schüttelsätzen, W-Fragen und Bildergeschichten, jede mit Lehrerhinweis und Arbeitsblättern.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:read-and-follow",
@@ -1638,6 +2068,23 @@
       "G1-400",
       "G1-402"
      ]
+    },
+    {
+     "point": "K:story-sequencing",
+     "types": [
+      "K-379",
+      "K-381"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "1:write-a-sentence",
+     "types": [
+      "G1-708"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -1649,8 +2096,8 @@
    "subject": "literacy",
    "title": "Abc, Nomen, Begleiter und Gegenteile",
    "metaTitle": "Deutsch Klasse 1: Abc, Nomen, Begleiter und Gegenteile",
-   "metaDescription": "Zwei Wochen Deutsch Klasse 1: 4 Stunden zum Ordnen nach dem Abc, zu Nomen und Verben, zu der, die, das und zu Gegenteilen, jede mit Lehrerhinweis und Arbeitsblättern.",
-   "weeks": 2,
+   "metaDescription": "Drei Wochen Deutsch Klasse 1: 5 Stunden zum Ordnen nach dem Abc, zu Nomen und Verben, zu der, die, das und zu Gegenteilen, jede mit Lehrerhinweis und Arbeitsblättern.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:alphabetical-order",
@@ -1677,6 +2124,14 @@
       "G1-307",
       "G1-337"
      ]
+    },
+    {
+     "point": "1:capital-nouns",
+     "types": [
+      "G1-709"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2009,7 +2464,12 @@
    "metaTitle": "Deutsch Klasse 1: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
    "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 1 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
    "units": [
+    "de1-ankommen",
+    "de1-erste-buchstaben",
+    "de1-buchstaben-bis-weihnachten",
+    "de1-neue-laute-nach-weihnachten",
     "g1-sounds-spelling-syllables",
+    "de1-umlaute-und-seltene-buchstaben",
     "g1-reading-sentences-and-stories",
     "g1-words-and-how-they-work"
    ]

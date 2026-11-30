@@ -1,0 +1,1074 @@
+{
+  "_note": "K-352 Rhyme or Not?: the rhyme-bank pictures (theme/noun, per locale) that never stand on a K-352 page (first: in a RHYMING pair), because a child names the picture with another word and the rhyme breaks (a tick and a cross both right). Read by types/g1/G1-309-rhyming-words.js (the judge face) through K-352 `judgeRetired` — and, since REVIEW-3, never on a non-rhyming card of the page either; an entry with `rhymingOnly` (a baby animal whose class has too few pictures) stays off rhyming cards only, one with `noFoilOf` is never the near-miss foil of those classes. Live fix round 2, 2026-11-30. Gate: qa/verify-k352-judge.js.",
+  "en": {
+    "vehicles/boat": {
+      "at": "2026-11-30",
+      "why": "drawn as a ship: «ship» does not rhyme with coat or goat"
+    },
+    "body parts/thumb": {
+      "at": "2026-11-30",
+      "why": "a thumbs-up hand: «hand» or «thumbs up» breaks thumb/drum"
+    },
+    "animals/dog": {
+      "at": "2026-11-30",
+      "why": "a puppy: «puppy» breaks dog–frog (REVIEW-4)"
+    },
+    "clothing/cap": {
+      "at": "2026-11-30",
+      "why": "read as a «hat»: cap–map breaks (REVIEW-4)"
+    },
+    "furniture/shelf": {
+      "at": "2026-11-30",
+      "why": "read as a «bookcase»: shelf breaks (REVIEW-5)"
+    },
+    "vehicles/crane": {
+      "at": "2026-11-30",
+      "why": "read as a «truck» or «digger»: crane breaks (REVIEW-5)"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«sand»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "vehicles/jeep": {
+      "at": "2026-11-30",
+      "why": "«jeep»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "post office/letter": {
+      "at": "2026-11-30",
+      "why": "«letter»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "clothing/pants": {
+      "at": "2026-11-30",
+      "why": "«pants» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "beach/wave": {
+      "at": "2026-11-30",
+      "why": "«wave» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "camping/rope": {
+      "at": "2026-11-30",
+      "why": "«rope» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "clothing/jeans": {
+      "at": "2026-11-30",
+      "why": "«jeans» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "beach/net": {
+      "at": "2026-11-30",
+      "why": "«net» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "clothing/shorts": {
+      "at": "2026-11-30",
+      "why": "«shorts» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "tools/plunger": {
+      "at": "2026-11-30",
+      "why": "«plunger» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "around the house/dustpan": {
+      "at": "2026-11-30",
+      "why": "«dustpan» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "At the Supermarket/grapes": {
+      "at": "2026-11-30",
+      "why": "«grapes» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    }
+  },
+  "de": {
+    "easter/lamb": {
+      "at": "2026-11-30",
+      "why": "children call the lamb «Schaf»: Lamm–Kamm / Lamm–Schwamm no longer rhyme (the German teacher, live fix round 2)"
+    },
+    "kitchen tools/sponge": {
+      "at": "2026-11-30",
+      "why": "the yellow porous block reads as «Käse» or «Kuchen» (native review REVIEW-1)"
+    },
+    "birds 2/rooster": {
+      "at": "2026-11-30",
+      "why": "the golden hen-like chicken reads as «Huhn»: Hahn–Zahn breaks (REVIEW-1)"
+    },
+    "vehicles/boat": {
+      "at": "2026-11-30",
+      "why": "drawn as a ship: «Schiff» breaks Boot–Brot"
+    },
+    "winter/ice": {
+      "at": "2026-11-30",
+      "why": "an ice sheet: «Eisscholle», «See» break Eis–Kreis (on the picture refusals list)"
+    },
+    "beach/wave": {
+      "at": "2026-11-30",
+      "why": "reads as «Meer» or «Wasser»: Welle–Libelle breaks (picture refusals)"
+    },
+    "hospital/medicine": {
+      "at": "2026-11-30",
+      "why": "pills: «Tabletten» break Medizin–Delfin (picture refusals)"
+    },
+    "classroom/paper": {
+      "at": "2026-11-30",
+      "why": "a sheet: «Blatt» breaks Papier–Klavier (picture refusals)"
+    },
+    "shapes/square": {
+      "at": "2026-11-30",
+      "why": "the grey square is a «Viereck»: Salat–Quadrat breaks (REVIEW-2)"
+    },
+    "At the Supermarket/lettuce": {
+      "at": "2026-11-30",
+      "why": "the Chinese cabbage is «Kohl»: Salat–Quadrat breaks (REVIEW-2)"
+    },
+    "shapes/oval": {
+      "at": "2026-11-30",
+      "why": "a flat ellipse reads as «Ei» or «Kreis»: Oval–Lineal breaks (REVIEW-2)"
+    },
+    "accessories/cap": {
+      "at": "2026-11-30",
+      "why": "read as a «Mütze»: Kappe breaks (REVIEW-5)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box: «Karton», «Kiste» break Paket (REVIEW-5)"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«Sand»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "classroom/shelf": {
+      "at": "2026-11-30",
+      "why": "«Regal»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/head": {
+      "at": "2026-11-30",
+      "why": "«Kopf»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/dove": {
+      "at": "2026-11-30",
+      "why": "«Taube»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "tools/bolt": {
+      "at": "2026-11-30",
+      "why": "«Schraube»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "Things That Fly/seagull": {
+      "at": "2026-11-30",
+      "why": "«Möwe»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/cabinet": {
+      "at": "2026-11-30",
+      "why": "«Schrank»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "vegetables/leek": {
+      "at": "2026-11-30",
+      "why": "«Lauch»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "flowers/clover": {
+      "at": "2026-11-30",
+      "why": "«Klee»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/lake": {
+      "at": "2026-11-30",
+      "why": "«See»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/river": {
+      "at": "2026-11-30",
+      "why": "«Fluss»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "spring/puddle": {
+      "at": "2026-11-30",
+      "why": "«Pfütze»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/neck": {
+      "at": "2026-11-30",
+      "why": "«Hals» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "At the Supermarket/salt": {
+      "at": "2026-11-30",
+      "why": "«Salz» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "clothing/blouse": {
+      "at": "2026-11-30",
+      "why": "«Bluse» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "easter/cross": {
+      "at": "2026-11-30",
+      "why": "«Kreuz» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "Things That Fly/wasp": {
+      "at": "2026-11-30",
+      "why": "«Wespe» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "camping/canoe": {
+      "at": "2026-11-30",
+      "why": "«Kanu» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "clothing/boots": {
+      "at": "2026-11-30",
+      "why": "«Stiefel» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "accessories/mask": {
+      "at": "2026-11-30",
+      "why": "«Maske» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "animals/dog": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«Hund»: a baby animal that invites a diminutive — never on a rhyming card; its class -und keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    },
+    "animals/pig": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«Schwein»: a baby animal that invites a diminutive — never on a rhyming card; its class -ein keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    },
+    "space/planet": {
+      "at": "2026-11-30",
+      "noFoilOf": [
+        "ete"
+      ],
+      "why": "Planet beside the -ete class reads as a rhyme of Rakete to a child (REVIEW-5)"
+    }
+  },
+  "es": {
+    "ocean life/coral": {
+      "at": "2026-11-30",
+      "why": "red coral read as a plant or a tree, as in it, sv and no (picture refusals)"
+    },
+    "animals/wolf": {
+      "at": "2026-11-30",
+      "why": "reads as a husky, «perro»: lobo–globo breaks (REVIEW-2; forest creatures/wolf reads as a wolf)"
+    },
+    "vegetables/cabbage": {
+      "at": "2026-11-30",
+      "why": "many Mexican children say «repollo»: col–sol breaks (REVIEW-2)"
+    },
+    "farm animals/duck": {
+      "at": "2026-11-30",
+      "why": "a duckling: «patito» breaks pato (REVIEW-5)"
+    },
+    "farm animals/sheep": {
+      "at": "2026-11-30",
+      "why": "a lamb: «borrego» or «corderito» breaks oveja (REVIEW-5)"
+    },
+    "accessories/bracelet": {
+      "at": "2026-11-30",
+      "why": "read as a «collar» or «anillo»: pulsera breaks (REVIEW-5)"
+    },
+    "around the house/rake": {
+      "at": "2026-11-30",
+      "why": "read as an «escoba»: rastrillo breaks (REVIEW-5)"
+    },
+    "breakfast/honey": {
+      "at": "2026-11-30",
+      "why": "a jar of honey: a child says «frasco», which breaks miel (REVIEW-4-SIBLINGS, ruled)"
+    },
+    "At the Supermarket/ham": {
+      "at": "2026-11-30",
+      "why": "«jamón»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "furniture/bookcase": {
+      "at": "2026-11-30",
+      "why": "«librero»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "hospital/stretcher": {
+      "at": "2026-11-30",
+      "why": "«camilla»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«arena»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "tools/bolt": {
+      "at": "2026-11-30",
+      "why": "«tornillo»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "classroom/paper": {
+      "at": "2026-11-30",
+      "why": "«papel»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/kitchen": {
+      "at": "2026-11-30",
+      "why": "«cocina»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "music/singer": {
+      "at": "2026-11-30",
+      "why": "«cantante»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "fruits/papaya": {
+      "at": "2026-11-30",
+      "why": "«papaya»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "accessories/beanie": {
+      "at": "2026-11-30",
+      "why": "«gorro»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "animals/cat": {
+      "at": "2026-11-30",
+      "why": "«gato»: a baby animal that invites a diminutive, and its class -ato keeps 3 other pictures (REVIEW-5)"
+    },
+    "pets/rabbit": {
+      "at": "2026-11-30",
+      "why": "«conejo»: a baby animal that invites a diminutive, and its class -ls-ejo keeps 2 other pictures (REVIEW-5)"
+    }
+  },
+  "fr": {
+    "beach/wave": {
+      "at": "2026-11-30",
+      "why": "reads as «mer» or «eau»: vague–bague breaks (picture refusals)"
+    },
+    "forest creatures/slug": {
+      "at": "2026-11-30",
+      "why": "reads as «escargot»: limace–tasse breaks (picture refusals)"
+    },
+    "around the house/pan": {
+      "at": "2026-11-30",
+      "why": "a deep pan: «casserole», «sauteuse» break poêle–étoile (REVIEW-1)"
+    },
+    "winter/snowman": {
+      "at": "2026-11-30",
+      "why": "children say «bonhomme de neige»: pomme–bonhomme breaks (REVIEW-2)"
+    },
+    "christmas/ornament": {
+      "at": "2026-11-30",
+      "why": "children say «boule de Noël»: boule–poule breaks (REVIEW-2)"
+    },
+    "kitchen tools/jug": {
+      "at": "2026-11-30",
+      "why": "read as a «pichet» or a «carafe»: autruche–cruche breaks (REVIEW-3)"
+    },
+    "music/saxophone": {
+      "at": "2026-11-30",
+      "why": "read as a «trompette» (REVIEW-3)"
+    },
+    "hospital/tissue": {
+      "at": "2026-11-30",
+      "why": "read as a «Kleenex» or a first-aid box: mouchoir breaks (REVIEW-3)"
+    },
+    "around the house/hose": {
+      "at": "2026-11-30",
+      "why": "children say «tuyau d'arrosage»: tuyau–seau breaks (REVIEW-4)"
+    },
+    "pets/fish": {
+      "at": "2026-11-30",
+      "why": "read as a «poisson rouge»: poisson breaks (REVIEW-5)"
+    },
+    "farm animals/duck": {
+      "at": "2026-11-30",
+      "why": "a duckling: «caneton» breaks canard (REVIEW-5)"
+    },
+    "weather/cloud": {
+      "at": "2026-11-30",
+      "why": "a cloud with rain: «pluie» breaks nuage (REVIEW-5)"
+    },
+    "camping/log": {
+      "at": "2026-11-30",
+      "why": "read as «bois» or «tronc»: bûche breaks (REVIEW-5)"
+    },
+    "spring/nest": {
+      "at": "2026-11-30",
+      "why": "a nest with eggs: «œufs» breaks nid (REVIEW-5)"
+    },
+    "At the Supermarket/ham": {
+      "at": "2026-11-30",
+      "why": "«jambon»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "bakery/baguette": {
+      "at": "2026-11-30",
+      "why": "«baguette»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/kitchen": {
+      "at": "2026-11-30",
+      "why": "«cuisine»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "kitchen tools/saucepan": {
+      "at": "2026-11-30",
+      "why": "«casserole»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/wardrobe": {
+      "at": "2026-11-30",
+      "why": "«armoire»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds/vulture": {
+      "at": "2026-11-30",
+      "why": "«vautour»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "kitchen tools/ladle": {
+      "at": "2026-11-30",
+      "why": "«louche»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«sable» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "body parts/elbow": {
+      "at": "2026-11-30",
+      "why": "«coude» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "clothing/boots": {
+      "at": "2026-11-30",
+      "why": "«botte» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "pets/cat": {
+      "at": "2026-11-30",
+      "why": "«chat»: a baby animal that invites a diminutive, and its class -ls-a keeps 6 other pictures (REVIEW-5)"
+    },
+    "animals/cat": {
+      "at": "2026-11-30",
+      "why": "«chat»: a baby animal that invites a diminutive, and its class -ls-a keeps 6 other pictures (REVIEW-5) (the same drawing as pets/cat)"
+    }
+  },
+  "it": {
+    "farm animals/lamb": {
+      "at": "2026-11-30",
+      "why": "children call the lamb «pecora»: agnello no longer rhymes with cappello (the lamb, live fix round 2)"
+    },
+    "summer/lemonade": {
+      "at": "2026-11-30",
+      "why": "a glass of yellow drink: «succo», «bibita» break limonata (picture refusals)"
+    },
+    "weather/thunderstorm": {
+      "at": "2026-11-30",
+      "why": "a cloud with lightning: «nuvola», «fulmine» break temporale (picture refusals)"
+    },
+    "ocean life/coral": {
+      "at": "2026-11-30",
+      "why": "read as a plant or a tree: corallo–gallo breaks (picture refusals)"
+    },
+    "flowers/lily": {
+      "at": "2026-11-30",
+      "why": "the red lily is a «fiore»: giglio–coniglio breaks (REVIEW-2)"
+    },
+    "shapes/oval": {
+      "at": "2026-11-30",
+      "why": "a flat ellipse reads as «uovo»: maiale–ovale breaks (REVIEW-2)"
+    },
+    "animals/pig": {
+      "at": "2026-11-30",
+      "why": "the pig is a piglet, «maialino»: maiale–ovale breaks (REVIEW-2)"
+    },
+    "birds 2/goose": {
+      "at": "2026-11-30",
+      "why": "read as a «papera»: oca–foca breaks (REVIEW-4)"
+    },
+    "animals/dog": {
+      "at": "2026-11-30",
+      "why": "a puppy: «cagnolino» breaks cane (REVIEW-5)"
+    },
+    "toys/baby": {
+      "at": "2026-11-30",
+      "why": "read as a «bebè» or «neonato»: bambino breaks (REVIEW-5)"
+    },
+    "body parts/finger": {
+      "at": "2026-11-30",
+      "why": "read as a «mano»: dito breaks (REVIEW-5)"
+    },
+    "desserts and sweets/pudding": {
+      "at": "2026-11-30",
+      "why": "«budino»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "bakery/doughnut": {
+      "at": "2026-11-30",
+      "why": "«ciambella»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/kitchen": {
+      "at": "2026-11-30",
+      "why": "«cucina»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "beach/spade": {
+      "at": "2026-11-30",
+      "why": "«paletta»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "At the Supermarket/salt": {
+      "at": "2026-11-30",
+      "why": "«sale»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "flowers/lavender": {
+      "at": "2026-11-30",
+      "why": "«lavanda»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "hospital/nurse": {
+      "at": "2026-11-30",
+      "why": "«infermiera»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/waitress": {
+      "at": "2026-11-30",
+      "why": "«cameriera»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/cashier": {
+      "at": "2026-11-30",
+      "why": "«cassiera»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/barber": {
+      "at": "2026-11-30",
+      "why": "«barbiere»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "post office/scale": {
+      "at": "2026-11-30",
+      "why": "«bilancia»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "pets/tortoise": {
+      "at": "2026-11-30",
+      "why": "«tartaruga»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/lake": {
+      "at": "2026-11-30",
+      "why": "«lago»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "post office/letter": {
+      "at": "2026-11-30",
+      "why": "«lettera» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "classroom/scissors": {
+      "at": "2026-11-30",
+      "why": "«forbici» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "camping/river": {
+      "at": "2026-11-30",
+      "why": "«fiume» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "animals/cat": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«gatto»: a baby animal that invites a diminutive — never on a rhyming card; its class -atto keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    }
+  },
+  "pt": {
+    "vegetables/cabbage": {
+      "at": "2026-11-30",
+      "why": "read as «alface»: repolho–olho breaks (REVIEW-1)"
+    },
+    "vegetables/garlic": {
+      "at": "2026-11-30",
+      "why": "a purple bulb read as «cebola»: alho no longer rhymes (picture refusals)"
+    },
+    "furniture/shelf": {
+      "at": "2026-11-30",
+      "why": "the shelf reads as a bench, «banco»: carteira–prateleira breaks (REVIEW-2)"
+    },
+    "farm animals/duck": {
+      "at": "2026-11-30",
+      "why": "a duckling: «patinho» breaks pato (REVIEW-5)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box: «caixa» breaks pacote (REVIEW-5)"
+    },
+    "accessories/bracelet": {
+      "at": "2026-11-30",
+      "why": "read as a «colar» or «anel»: pulseira breaks (REVIEW-5)"
+    },
+    "fruits/papaya": {
+      "at": "2026-11-30",
+      "why": "«mamão»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "activities/playground": {
+      "at": "2026-11-30",
+      "why": "«parquinho»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/kitchen": {
+      "at": "2026-11-30",
+      "why": "«cozinha»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "bakery/doughnut": {
+      "at": "2026-11-30",
+      "why": "«rosquinha»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "space/comet": {
+      "at": "2026-11-30",
+      "why": "«cometa»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "reptiles and Amphibians/alligator": {
+      "at": "2026-11-30",
+      "why": "«jacaré»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "tools/handsaw": {
+      "at": "2026-11-30",
+      "why": "«serrote»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "classroom/paper": {
+      "at": "2026-11-30",
+      "why": "«papel»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "around the house/shampoo": {
+      "at": "2026-11-30",
+      "why": "«xampu»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "desserts and sweets/pudding": {
+      "at": "2026-11-30",
+      "why": "«pudim»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "At the Supermarket/salt": {
+      "at": "2026-11-30",
+      "why": "«sal»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "toys/domino": {
+      "at": "2026-11-30",
+      "why": "«dominó» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "pets/cat": {
+      "at": "2026-11-30",
+      "why": "«gato»: a baby animal that invites a diminutive, and its class -ato keeps 3 other pictures (REVIEW-5)"
+    },
+    "pets/mouse": {
+      "at": "2026-11-30",
+      "why": "«rato»: a baby animal that invites a diminutive, and its class -ato keeps 2 other pictures (REVIEW-5)"
+    },
+    "pets/dog": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«cachorro»: a baby animal that invites a diminutive — never on a rhyming card; its class -ls-orro keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    },
+    "farm animals/sheep": {
+      "at": "2026-11-30",
+      "why": "«ovelha»: a baby animal that invites a diminutive, and its class -ls-elha keeps 2 other pictures (REVIEW-5)"
+    }
+  },
+  "nl": {
+    "breakfast/juice": {
+      "at": "2026-11-30",
+      "why": "a glass of orange juice: «jus», «limonade», «drinken» break sap–trap (picture refusals)"
+    },
+    "clothing/vest": {
+      "at": "2026-11-30",
+      "why": "a waistcoat is a «gilet»/«bodywarmer»; a Dutch «vest» is a cardigan: nest–vest breaks (REVIEW-1)"
+    },
+    "vehicles/boat": {
+      "at": "2026-11-30",
+      "why": "drawn as a ship: «schip» breaks boot (REVIEW-5)"
+    },
+    "furniture/shelf": {
+      "at": "2026-11-30",
+      "why": "read as a «kast»: plank breaks (REVIEW-5)"
+    },
+    "spring/puddle": {
+      "at": "2026-11-30",
+      "why": "«plas»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«zand»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/cook": {
+      "at": "2026-11-30",
+      "why": "«kok»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "At the Supermarket/ham": {
+      "at": "2026-11-30",
+      "why": "«ham»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/lake": {
+      "at": "2026-11-30",
+      "why": "«meer»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "easter/cross": {
+      "at": "2026-11-30",
+      "why": "«kruis»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "vegetables/leek": {
+      "at": "2026-11-30",
+      "why": "«prei»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/hair": {
+      "at": "2026-11-30",
+      "why": "«haar»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/chin": {
+      "at": "2026-11-30",
+      "why": "«kin»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/crow": {
+      "at": "2026-11-30",
+      "why": "«kraai»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "winter/ice": {
+      "at": "2026-11-30",
+      "why": "«ijs»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "vegetables/radish": {
+      "at": "2026-11-30",
+      "why": "«radijs»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "beach/net": {
+      "at": "2026-11-30",
+      "why": "«net» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "animals/dog": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«hond»: a baby animal that invites a diminutive — never on a rhyming card; its class -ond keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    },
+    "farm animals/sheep": {
+      "at": "2026-11-30",
+      "rhymingOnly": true,
+      "why": "«schaap»: a baby animal that invites a diminutive — never on a rhyming card; its class -aap keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+    }
+  },
+  "sv": {
+    "farm animals/goose": {
+      "at": "2026-11-30",
+      "why": "reads as «anka»: gås–lås breaks (REVIEW-1)"
+    },
+    "ocean life/coral": {
+      "at": "2026-11-30",
+      "why": "red coral read as a plant, as in it and no (picture refusals)"
+    },
+    "body parts/tongue": {
+      "at": "2026-11-30",
+      "why": "a whole mouth with lips: «mun» breaks the rhyme of tunga (picture refusals)"
+    },
+    "beach/wave": {
+      "at": "2026-11-30",
+      "why": "reads as «hav»: våg–tåg breaks (picture refusals)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box: «låda», «kartong» break paket–raket (REVIEW-1)"
+    },
+    "kitchen tools/lid": {
+      "at": "2026-11-30",
+      "why": "reads as a cake cover: lock–stock breaks (picture refusals)"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "a heap: «sandhög», «hög» break sand–hand (REVIEW-1)"
+    },
+    "ocean life/ray": {
+      "at": "2026-11-30",
+      "why": "read as a «fisk»: rocka–docka breaks (picture refusals)"
+    },
+    "shapes/oval": {
+      "at": "2026-11-30",
+      "why": "a flat ellipse reads as «ägg» or «cirkel»: linjal–oval breaks (REVIEW-2)"
+    },
+    "around the house/mop": {
+      "at": "2026-11-30",
+      "why": "read as a «kvast»: mopp–kopp breaks (REVIEW-4)"
+    },
+    "clothing/coat": {
+      "at": "2026-11-30",
+      "why": "read as a «jacka»: kappa breaks (REVIEW-5)"
+    },
+    "Things That Fly/seagull": {
+      "at": "2026-11-30",
+      "why": "«mås»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/lake": {
+      "at": "2026-11-30",
+      "why": "«sjö»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "beach/island": {
+      "at": "2026-11-30",
+      "why": "«ö»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "4th of July/statue": {
+      "at": "2026-11-30",
+      "why": "«staty»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "post office/letter": {
+      "at": "2026-11-30",
+      "why": "«brev»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "kitchen tools/ladle": {
+      "at": "2026-11-30",
+      "why": "«slev»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/detective": {
+      "at": "2026-11-30",
+      "why": "«detektiv»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds/vulture": {
+      "at": "2026-11-30",
+      "why": "«gam»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/barber": {
+      "at": "2026-11-30",
+      "why": "«frisör»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/cashier": {
+      "at": "2026-11-30",
+      "why": "«kassör»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/stork": {
+      "at": "2026-11-30",
+      "why": "«stork» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "around the house/cabinet": {
+      "at": "2026-11-30",
+      "why": "«skåp» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "body parts/thumb": {
+      "at": "2026-11-30",
+      "why": "«tumme» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    }
+  },
+  "da": {
+    "farm animals/goose": {
+      "at": "2026-11-30",
+      "why": "reads as a duck, «and»: gås–lås breaks (REVIEW-1)"
+    },
+    "spring/rain": {
+      "at": "2026-11-30",
+      "why": "a cloud with a face: «sky» breaks regn–hegn (picture refusals)"
+    },
+    "ocean life/ray": {
+      "at": "2026-11-30",
+      "why": "read as a «fisk»: rokke–klokke breaks (picture refusals)"
+    },
+    "toys/girl": {
+      "at": "2026-11-30",
+      "why": "a doll: «dukke» breaks pige (REVIEW-5)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box: «kasse» breaks pakke (REVIEW-5)"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«sand»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "camping/lake": {
+      "at": "2026-11-30",
+      "why": "«sø»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "beach/island": {
+      "at": "2026-11-30",
+      "why": "«ø»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/nail": {
+      "at": "2026-11-30",
+      "why": "«negl»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/chef": {
+      "at": "2026-11-30",
+      "why": "«kok»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "accessories/mask": {
+      "at": "2026-11-30",
+      "why": "«maske»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "breakfast/porridge": {
+      "at": "2026-11-30",
+      "why": "«grød»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "body parts/hair": {
+      "at": "2026-11-30",
+      "why": "«hår»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "classroom/scissors": {
+      "at": "2026-11-30",
+      "why": "«saks» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "easter/cross": {
+      "at": "2026-11-30",
+      "why": "«kors» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "weather/sun": {
+      "at": "2026-11-30",
+      "why": "«sol» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "body parts/skeleton": {
+      "at": "2026-11-30",
+      "why": "«skelet» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "body parts/chin": {
+      "at": "2026-11-30",
+      "why": "«hage» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "post office/letter": {
+      "at": "2026-11-30",
+      "why": "«brev» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    }
+  },
+  "no": {
+    "farm animals/goose": {
+      "at": "2026-11-30",
+      "why": "reads as a duck, «and»: gås–lås breaks (REVIEW-1)"
+    },
+    "kitchen tools/lid": {
+      "at": "2026-11-30",
+      "why": "reads as a cake cover: lokk–sokk breaks (picture refusals)"
+    },
+    "camping/rope": {
+      "at": "2026-11-30",
+      "why": "read as «reip»: tau–sau breaks (picture refusals)"
+    },
+    "beach/cloud": {
+      "at": "2026-11-30",
+      "why": "a pink cloud (REVIEW-1)"
+    },
+    "ocean life/coral": {
+      "at": "2026-11-30",
+      "why": "read as a plant: korall–ball breaks (picture refusals)"
+    },
+    "vegetables/lettuce": {
+      "at": "2026-11-30",
+      "why": "the Chinese cabbage is «kål»: salat–tomat breaks (REVIEW-2, the same drawing as At the Supermarket/lettuce)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box is an «eske»: jakke–pakke breaks (REVIEW-2)"
+    },
+    "shapes/oval": {
+      "at": "2026-11-30",
+      "why": "a flat ellipse reads as «egg» or «sirkel»: oval breaks (REVIEW-4)"
+    },
+    "around the house/mop": {
+      "at": "2026-11-30",
+      "why": "read as a «kost»: mopp–kopp breaks (REVIEW-4)"
+    },
+    "At the Supermarket/soda": {
+      "at": "2026-11-30",
+      "why": "«brus»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/chef": {
+      "at": "2026-11-30",
+      "why": "«kokk»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "post office/letter": {
+      "at": "2026-11-30",
+      "why": "«brev»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "accessories/beanie": {
+      "at": "2026-11-30",
+      "why": "«lue»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/dove": {
+      "at": "2026-11-30",
+      "why": "«due»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "accessories/mask": {
+      "at": "2026-11-30",
+      "why": "«maske»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "summer/sand": {
+      "at": "2026-11-30",
+      "why": "«sand»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/barber": {
+      "at": "2026-11-30",
+      "why": "«frisør»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/waitress": {
+      "at": "2026-11-30",
+      "why": "«servitør»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "winter/ice": {
+      "at": "2026-11-30",
+      "why": "«is»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/crow": {
+      "at": "2026-11-30",
+      "why": "«kråke» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "birds 2/heron": {
+      "at": "2026-11-30",
+      "why": "«hegre» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "reptiles and Amphibians/cobra": {
+      "at": "2026-11-30",
+      "why": "«kobra» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "fruits/mango": {
+      "at": "2026-11-30",
+      "why": "«mango» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "beach/island": {
+      "at": "2026-11-30",
+      "why": "«øy» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    }
+  },
+  "fi": {
+    "forest creatures/slug": {
+      "at": "2026-11-30",
+      "why": "read as a worm, «mato»: etana breaks (picture refusals)"
+    },
+    "tools/nut": {
+      "at": "2026-11-30",
+      "why": "read as «pultti» or «rengas»: mutteri breaks (picture refusals)"
+    },
+    "classroom/paper": {
+      "at": "2026-11-30",
+      "why": "a sheet: «arkki» breaks paperi (picture refusals)"
+    },
+    "post office/package": {
+      "at": "2026-11-30",
+      "why": "a plain box: «laatikko» breaks paketti–raketti (REVIEW-1)"
+    },
+    "body parts/thumb": {
+      "at": "2026-11-30",
+      "why": "a thumbs-up hand: «käsi» breaks peukalo–talo (picture refusals)"
+    },
+    "kitchen tools/colander": {
+      "at": "2026-11-30",
+      "why": "the colander is a «lävikkö»: kynttilä–siivilä breaks (REVIEW-2)"
+    },
+    "music/accordion": {
+      "at": "2026-11-30",
+      "why": "the accordion is a «harmonikka» or «hanuri»: haitari–huppari breaks (REVIEW-2)"
+    },
+    "animals/pig": {
+      "at": "2026-11-30",
+      "why": "a piglet, «possu»: sika no longer rhymes (REVIEW-4)"
+    },
+    "weather/cloud": {
+      "at": "2026-11-30",
+      "why": "a cloud with rain: «sade» breaks pilvi (REVIEW-5)"
+    },
+    "At the Supermarket/blueberry": {
+      "at": "2026-11-30",
+      "why": "«mustikka»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "birds 2/heron": {
+      "at": "2026-11-30",
+      "why": "«haikara»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "clothing/jumpsuit": {
+      "at": "2026-11-30",
+      "why": "«haalari»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "occupations/chef": {
+      "at": "2026-11-30",
+      "why": "«kokki»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "Things That Fly/seagull": {
+      "at": "2026-11-30",
+      "why": "«lokki»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "pets/gecko": {
+      "at": "2026-11-30",
+      "why": "«gekko»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "zoo animals/cheetah": {
+      "at": "2026-11-30",
+      "why": "«gepardi»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "pets/goldfish": {
+      "at": "2026-11-30",
+      "why": "«kultakala»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+    },
+    "breakfast/juice": {
+      "at": "2026-11-30",
+      "why": "«mehu» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "body parts/nail": {
+      "at": "2026-11-30",
+      "why": "«kynsi» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "At the Supermarket/peas": {
+      "at": "2026-11-30",
+      "why": "«herneet» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "classroom/scissors": {
+      "at": "2026-11-30",
+      "why": "«sakset» (a level-3 near-miss foil): on the picture refusals (a pair, a bunch or another thing than its word, lib/picture-refusals.js)"
+    },
+    "At the Supermarket/salt": {
+      "at": "2026-11-30",
+      "why": "«suola» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "body parts/neck": {
+      "at": "2026-11-30",
+      "why": "«kaula» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    },
+    "flowers/clover": {
+      "at": "2026-11-30",
+      "why": "«apila» (a level-3 near-miss foil): a drawing a child names with another word (lib/picture-name-refusals.js)"
+    }
+  }
+}

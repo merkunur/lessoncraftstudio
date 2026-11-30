@@ -517,7 +517,9 @@ module.exports = {
       for (const o of objs) if (o.pic && o.cls && owner.get(o.vocabKey) === o.cls && !seen.has(o.vocabKey)) { seen.add(o.vocabKey); items.push(o); }
       if (!items.length) return plan;
       // one role per rhyme class (rh<i>, in order of first appearance): the picker offers only that class's own words
-      const can = (c) => (face === 'open' ? (c.members || []).filter((m) => m.productive === true && WORD_RE.test(m.word)) : writable(c, bank, d, loc));
+      // (judge, K-352: a picture a child names otherwise is never offered either — `judgeRetired`, below)
+      const JR0 = (face === 'judge' && this.judgeRetired && this.judgeRetired[loc]) || null;
+      const can = (c) => (face === 'open' ? (c.members || []).filter((m) => m.productive === true && WORD_RE.test(m.word)) : writable(c, bank, d, loc).filter((m) => { const e = JR0 && m.pic && JR0[m.pic.theme + '/' + m.pic.noun]; return !e || !!e.noFoilOf; }));
       const low = (w) => String(w).toLocaleLowerCase(loc), keys = new Set(objs.map((o) => o.vocabKey)), words = new Set(objs.map((o) => low(o.word || '')));
       const it = (m) => ({ theme: m.pic.theme, noun: m.pic.noun, m });
       plan._slotTaps = [];
@@ -553,16 +555,104 @@ module.exports = {
       const eligible = classes.filter((c) => (c.members || []).length >= 2);
       const pairIds = chooseClasses(eligible, d.yes);
       const used = new Set();
-      const pairs = pairIds.map((id) => {
-        const c = byId.get(id);
-        const [a, b] = rng.sample(c.members, 2);
+      // a RHYMING card never shows a picture a child names with another word that breaks the rhyme (K-352 `judgeRetired`,
+      // keyed theme/noun per locale; 2026-11-30: the lamb is «Schaf», the farm goose a duck, the sponge cheese …): a pair
+      // that holds one is drawn again from the class's other pictures — or, when fewer than two are left, from another
+      // class — so a page that never held one keeps its draw. G1-309's other faces carry no `judgeRetired`.
+      const JR = (this.judgeRetired && this.judgeRetired[loc]) || {};
+      // (an entry with `noFoilOf` only keeps a foil off some classes; `rhymingOnly` keeps a picture off rhyming cards only)
+      const jr = (m) => { const e = m.pic && JR[m.pic.theme + '/' + m.pic.noun]; return !!e && !e.noFoilOf; };
+      const liveOf = (c) => c.members.filter((m) => !jr(m));
+      const pairs = [];
+      for (let k = 0; k < pairIds.length; k++) {
+        let id = pairIds[k], c = byId.get(id);
+        let [a, b] = rng.sample(c.members, 2);
+        if (jr(a) || jr(b)) {
+          if (liveOf(c).length < 2) {
+            if (unit && id === unit) throw new Error(`${who}: unit "${unit}" has fewer than two pictures a child names as the bank does (refuse)`);
+            const alt = eligible.filter((x) => !pairIds.includes(x.id) && liveOf(x).length >= 2);
+            if (!alt.length) throw new Error(`${who}: ${loc} has no class left with two pictures a child names as the bank does (refuse)`);
+            id = rng.pick(alt).id; pairIds[k] = id; c = byId.get(id);
+          }
+          [a, b] = rng.sample(liveOf(c), 2);
+        }
         used.add(a.vocabKey); used.add(b.vocabKey);
-        return { a: entry(a, id), b: entry(b, id), rhyme: true, cls: id };
-      });
+        pairs.push({ a: entry(a, id), b: entry(b, id), rhyme: true, cls: id });
+      }
       const pairSounds = new Set(pairIds.map((id) => byId.get(id).sound));
       const pool = [];
       for (const c of classes) if (!pairIds.includes(c.id)) for (const m of c.members) pool.push({ m, c });
       const need = d.cards - d.yes;
+      // live fix 2026-11-30 (REVIEW-3/4): (1) a picture a child names otherwise never stands on a NON-rhyming card either —
+      // the guard sits in the candidate loops, never in a filter before a shuffle, so a page that drew none keeps its draw;
+      // (2) es / it / pt count ASSONANCE as rhyme (the same stressed and final vowel SOUND: lata–mapa, campana–cama,
+      // panca–panda, torcia–torta, foca–foglia), and a pair whose rimes differ only in the last vowel (anillo–ardilla,
+      // coniglio–conchiglia) is a near rhyme too: neither is ever a non-rhyming card there. A class member's rime is its
+      // class's `sound` (IPA, from the stressed vowel on); a near-miss foil outside every class takes the hand-written IPA
+      // rime of ASSONANCE_RIME, else its vowels are READ from the spelling by SOUND (readVowels); a word whose vowels
+      // cannot be read is never drawn beside another on a non-rhyming card.
+      const ASSONANCE_RIME = {
+        es: { vela: 'ela', pez: 'es', boca: 'oka', loro: 'oɾo' },
+        it: { bambola: 'ambola', carota: 'ɔta', lettera: 'ɛttera', forbici: 'ɔrbitʃi', sacco: 'akko', gamba: 'amba', pizza: 'ittsa', capra: 'apra',
+          torcia: 'ɔrtʃa', luna: 'una', zaino: 'ajno', foglia: 'ɔʎʎa', orso: 'orso', cavolo: 'avolo', panca: 'aŋka', fiume: 'ume', occhio: 'ɔkkjo',
+          tazza: 'attsa', scala: 'ala', ananas: 'ananas', latte: 'atte' },
+        pt: { banana: 'ɐ̃nɐ', colar: 'aɾ', luva: 'uvɐ', cebola: 'olɐ', pena: 'enɐ' } };
+      const assonanceOn = Object.prototype.hasOwnProperty.call(ASSONANCE_RIME, loc) && face === 'judge' && !!this.judgeRetired;
+      const NORM = { 'ɛ': 'e', 'ɔ': 'o', 'ɐ': 'a', 'ə': 'e' };
+      const ipaVowels = (s) => (s == null ? '' : [...String(s).normalize('NFD')].filter((ch) => ch !== '̃').map((ch) => NORM[ch] || ch).filter((ch) => 'aeiou'.includes(ch)).join(''));
+      const skelOf = (v) => (v ? v[0] + v[v.length - 1] : null);
+      // the vowels a child SAYS, from the stressed one on, read from the spelling (it: the i of ci / gi / sci / gli before
+      // a vowel is no vowel; es / pt: the u of gue / gui / que / qui is silent; a weak i / u beside a strong vowel is a glide)
+      const readVowels = (word) => {
+        let w = String(word).toLocaleLowerCase(loc);
+        if (loc === 'it') w = w.replace(/(sc|gl|c|g)i(?=[aeiouàèéìòóù])/g, '$1');
+        else w = w.replace(/([gq])u(?=[eiéíêî])/g, '$1');
+        const base = (ch) => ch.normalize('NFD')[0];
+        const accented = (ch) => ch.normalize('NFD').length > 1 && !(loc === 'pt' && ch.normalize('NFD')[1] === '̃');
+        const nasal = (ch) => loc === 'pt' && ch.normalize('NFD')[1] === '̃';
+        const nuclei = [];
+        const chars = [...w];
+        for (let i = 0; i < chars.length; ) {
+          if (!'aeiou'.includes(base(chars[i]))) { i++; continue; }
+          let j = i; while (j < chars.length && 'aeiou'.includes(base(chars[j]))) j++;
+          const grp = chars.slice(i, j);
+          // a group: every strong vowel (a e o) or accented vowel is a nucleus; a weak one is a nucleus only when the group has none
+          const strong = grp.filter((ch) => 'aeo'.includes(base(ch)) || accented(ch) || nasal(ch));
+          (strong.length ? strong : [grp[grp.length - 1]]).forEach((ch) => nuclei.push({ v: base(ch), acc: accented(ch), nas: nasal(ch) }));
+          i = j;
+        }
+        if (!nuclei.length) return '';
+        let s = nuclei.findIndex((n) => n.acc);
+        if (s < 0) s = nuclei.findIndex((n) => n.nas);
+        if (s < 0) {
+          const end = w.slice(-2), last = w.slice(-1);
+          const penult = loc === 'it' ? true : loc === 'es' ? /[aeiouns]$/.test(w) : (/[aeo]$/.test(w) || /(as|es|os|am|em)$/.test(end) || /ens$/.test(w));
+          s = nuclei.length > 1 && penult ? nuclei.length - 2 : nuclei.length - 1;
+          void last;
+        }
+        const tail = nuclei.slice(s).map((n) => n.v);
+        // pt: an unstressed final o / e is said u / i (the class rimes write it so)
+        if (loc === 'pt' && tail.length > 1) { const k = tail.length - 1; tail[k] = { o: 'u', e: 'i' }[tail[k]] || tail[k]; }
+        return tail.join('');
+      };
+      const infoOf = (m) => {
+        const c = owner.get(m.vocabKey) && byId.get(owner.get(m.vocabKey));
+        if (c) return { rime: c.sound, vowels: ipaVowels(c.sound) };
+        const r = (ASSONANCE_RIME[loc] || {})[String(m.word).toLocaleLowerCase(loc)];
+        if (r) return { rime: r, vowels: ipaVowels(r) };
+        return { rime: null, vowels: readVowels(m.word) };
+      };
+      // the rime with its LAST vowel blanked (NFD, tildes dropped, open / closed vowels merged): equal for anillo / ardilla
+      const lastBlank = (r) => { if (r == null) return null; const s = [...String(r).normalize('NFD')].filter((ch) => ch !== '̃').map((ch) => NORM[ch] || ch); let k = -1; s.forEach((ch, i) => { if ('aeiou'.includes(ch)) k = i; }); if (k < 0 || s.filter((ch) => 'aeiou'.includes(ch)).length < 2) return null; s[k] = '*'; return s.join(''); };
+      const tooNear = (A, B) => {
+        if (!assonanceOn) return false;
+        const a = skelOf(A.vowels), b = skelOf(B.vowels);
+        if (!a || !b || a === b) return true;
+        const la = lastBlank(A.rime), lb = lastBlank(B.rime);
+        return !!(la && lb && la === lb);
+      };
+      const jrEntry = (m) => (this.judgeRetired && this.judgeRetired[loc] && m.pic && this.judgeRetired[loc][m.pic.theme + '/' + m.pic.noun]) || null;
+      const jrAny = (m) => { const e = jrEntry(m); return !!e && !e.rhymingOnly && !e.noFoilOf; };
       const draw = (strict) => {
         const out = [];
         const usedW = new Set(used);
@@ -571,8 +661,9 @@ module.exports = {
         const cands = rng.shuffle(pool);
         for (let i = 0; i < cands.length && out.length < need; i++) {
           const A = cands[i];
-          if (usedW.has(A.m.vocabKey) || (strict && usedC.has(A.c.id))) continue;
+          if (usedW.has(A.m.vocabKey) || (strict && usedC.has(A.c.id)) || jrAny(A.m)) continue;
           const Bc = cands.find((x, j) => j !== i && !usedW.has(x.m.vocabKey) && x.c.id !== A.c.id && x.c.sound !== A.c.sound &&
+            !jrAny(x.m) && !tooNear(infoOf(A.m), infoOf(x.m)) &&
             !(strict && usedC.has(x.c.id)) && !nmOf(A.c).has(x.m.vocabKey) && !nmOf(x.c).has(A.m.vocabKey) &&
             !seenPair.has([A.c.id, x.c.id].sort().join('|')) && !pairSounds.has(x.c.sound) && !pairSounds.has(A.c.sound));
           if (!Bc) continue;
@@ -595,8 +686,10 @@ module.exports = {
           const mems = rng.shuffle(c.members.filter((m) => !usedW.has(m.vocabKey)));
           if (!foils.length || !mems.length) continue;
           let pick = null;
-          for (const f of foils) { const m = mems.find((x) => first(x.word) === first(f.word)); if (m) { pick = [m, f]; break; } }
-          if (!pick) pick = [mems[0], foils[0]];
+          // (REVIEW-3: never a retired picture, never an assonant foil in es / it / pt — skipped here, not filtered above)
+          const okM = (x) => !jrAny(x), okF = (f) => !jrAny(f) && !((jrEntry(f) || {}).noFoilOf || []).includes(c.id) && !tooNear({ rime: c.sound, vowels: ipaVowels(c.sound) }, infoOf(f));
+          for (const f of foils) { if (!okF(f)) continue; const m = mems.find((x) => okM(x) && first(x.word) === first(f.word)); if (m) { pick = [m, f]; break; } }
+          if (!pick) { const m0 = mems.find(okM), f0 = foils.find(okF); if (!m0 || !f0) continue; pick = [m0, f0]; }
           usedW.add(pick[0].vocabKey); usedW.add(pick[1].vocabKey);
           // a foil that belongs to no class carries its own class tag (never equal to the member's class)
           out.push({ a: entry(pick[0], c.id), b: entry(pick[1], owner.get(pick[1].vocabKey) || `nm-${pick[1].vocabKey}`), rhyme: false, cls: null, near: true });

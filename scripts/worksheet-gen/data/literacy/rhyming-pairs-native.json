@@ -1,0 +1,1627 @@
+{
+  "_note": "K-232 Rhyming Pairs, native pairs per locale (2026-11-30, live fix: the English pairs of rhyming-pairs.json do not rhyme in any other language; then the native review REVIEW-1.tsv). A pair with `cls` is two members of ONE rhyme class of the reviewed rhyme bank (data/b3/rhyming-words.js + data/b3/locales), with the members' pictures or (`review`) another library picture the vocabulary names with the same word; a pair without `cls` is a reviewed pair outside the bank (`rime`, `sound`; both words the vocabulary words of their pictures). One pair per rhyme, every sound distinct; es, it and pt also keep every vowel pattern distinct (no assonance) and never two rimes that differ only in their last vowel (-era/-ero, -ana/-ane). en keeps rhyming-pairs.json. Gate: qa/verify-k232-rhyming-pairs.js.",
+  "locales": {
+    "de": {
+      "pairs": [
+        {
+          "cls": "aus",
+          "sound": "aʊs",
+          "left": {
+            "theme": "forest creatures",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "Maus"
+          },
+          "right": {
+            "theme": "miscellaneous",
+            "noun": "house",
+            "vocabKey": "house",
+            "word": "Haus"
+          }
+        },
+        {
+          "cls": "uh",
+          "sound": "uː",
+          "left": {
+            "theme": "farm animals",
+            "noun": "cow",
+            "vocabKey": "cow",
+            "word": "Kuh"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "shoe",
+            "vocabKey": "shoe",
+            "word": "Schuh"
+          }
+        },
+        {
+          "cls": "ase",
+          "sound": "aːzə",
+          "left": {
+            "theme": "body parts",
+            "noun": "nose",
+            "vocabKey": "nose",
+            "word": "Nase"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "vase",
+            "vocabKey": "vase",
+            "word": "Vase"
+          }
+        },
+        {
+          "cls": "ahn",
+          "sound": "aːn",
+          "left": {
+            "theme": "farm animals",
+            "noun": "rooster",
+            "vocabKey": "rooster",
+            "word": "Hahn",
+            "review": "REVIEW-1 2026-11-30"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "tooth",
+            "vocabKey": "tooth",
+            "word": "Zahn"
+          }
+        },
+        {
+          "cls": "ocke",
+          "sound": "ɔkə",
+          "left": {
+            "theme": "accessories",
+            "noun": "sock",
+            "vocabKey": "sock",
+            "word": "Socke"
+          },
+          "right": {
+            "theme": "christmas",
+            "noun": "bell",
+            "vocabKey": "bell",
+            "word": "Glocke"
+          }
+        },
+        {
+          "rime": "-igel",
+          "sound": "iːɡl̩",
+          "review": "REVIEW-1 2026-11-30",
+          "left": {
+            "theme": "forest creatures",
+            "noun": "hedgehog",
+            "vocabKey": "hedgehog",
+            "word": "Igel"
+          },
+          "right": {
+            "theme": "furniture",
+            "noun": "mirror",
+            "vocabKey": "mirror",
+            "word": "Spiegel"
+          }
+        },
+        {
+          "cls": "one",
+          "sound": "oːnə",
+          "left": {
+            "theme": "accessories",
+            "noun": "crown",
+            "vocabKey": "crown",
+            "word": "Krone"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "lemon",
+            "vocabKey": "lemon",
+            "word": "Zitrone"
+          }
+        },
+        {
+          "cls": "al",
+          "sound": "aːl",
+          "left": {
+            "theme": "animals",
+            "noun": "whale",
+            "vocabKey": "whale",
+            "word": "Wal"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "scarf",
+            "vocabKey": "scarf",
+            "word": "Schal"
+          }
+        },
+        {
+          "cls": "affe",
+          "sound": "afə",
+          "left": {
+            "theme": "animals",
+            "noun": "giraffe",
+            "vocabKey": "giraffe",
+            "word": "Giraffe"
+          },
+          "right": {
+            "theme": "zoo animals",
+            "noun": "monkey",
+            "vocabKey": "monkey",
+            "word": "Affe"
+          }
+        },
+        {
+          "cls": "isch",
+          "sound": "ɪʃ",
+          "left": {
+            "theme": "At the Supermarket",
+            "noun": "fish",
+            "vocabKey": "fish",
+            "word": "Fisch"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "table",
+            "vocabKey": "table",
+            "word": "Tisch"
+          }
+        }
+      ]
+    },
+    "da": {
+      "pairs": [
+        {
+          "cls": "at",
+          "sound": "ad",
+          "left": {
+            "theme": "animals",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "kat"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "hat"
+          }
+        },
+        {
+          "cls": "us",
+          "sound": "uːˀs",
+          "left": {
+            "theme": "pets",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "mus"
+          },
+          "right": {
+            "theme": "miscellaneous",
+            "noun": "house",
+            "vocabKey": "house",
+            "word": "hus"
+          }
+        },
+        {
+          "cls": "o",
+          "sound": "oːˀ",
+          "left": {
+            "theme": "farm animals",
+            "noun": "cow",
+            "vocabKey": "cow",
+            "word": "ko"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "shoe",
+            "vocabKey": "shoe",
+            "word": "sko"
+          }
+        },
+        {
+          "cls": "est",
+          "sound": "ɛsd",
+          "left": {
+            "theme": "animals",
+            "noun": "horse",
+            "vocabKey": "horse",
+            "word": "hest"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "vest",
+            "vocabKey": "vest",
+            "word": "vest"
+          }
+        },
+        {
+          "cls": "aas",
+          "sound": "ɔːˀs",
+          "left": {
+            "theme": "Things That Fly",
+            "noun": "goose",
+            "vocabKey": "goose",
+            "word": "gås",
+            "review": "REVIEW-1 2026-11-30"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "lock",
+            "vocabKey": "lock",
+            "word": "lås"
+          }
+        },
+        {
+          "cls": "oern",
+          "sound": "ɶɐ̯ˀn",
+          "left": {
+            "theme": "camping",
+            "noun": "bear",
+            "vocabKey": "bear",
+            "word": "bjørn"
+          },
+          "right": {
+            "theme": "4th of July",
+            "noun": "eagle",
+            "vocabKey": "eagle",
+            "word": "ørn"
+          }
+        },
+        {
+          "cls": "and",
+          "sound": "anˀ",
+          "left": {
+            "theme": "body parts",
+            "noun": "tooth",
+            "vocabKey": "tooth",
+            "word": "tand"
+          },
+          "right": {
+            "theme": "toys",
+            "noun": "bucket",
+            "vocabKey": "bucket",
+            "word": "spand"
+          }
+        },
+        {
+          "cls": "egl",
+          "sound": "ɑjˀl",
+          "left": {
+            "theme": "forest creatures",
+            "noun": "snail",
+            "vocabKey": "snail",
+            "word": "snegl"
+          },
+          "right": {
+            "theme": "furniture",
+            "noun": "mirror",
+            "vocabKey": "mirror",
+            "word": "spejl"
+          }
+        },
+        {
+          "cls": "aske",
+          "sound": "asgə",
+          "left": {
+            "theme": "accessories",
+            "noun": "mask",
+            "vocabKey": "mask",
+            "word": "maske"
+          },
+          "right": {
+            "theme": "kitchen tools",
+            "noun": "bottle",
+            "vocabKey": "bottle",
+            "word": "flaske"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«maske» [accessories/mask] — K-352: «maske»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+        },
+        {
+          "cls": "ane",
+          "sound": "æːnə",
+          "left": {
+            "theme": "animals",
+            "noun": "swan",
+            "vocabKey": "swan",
+            "word": "svane"
+          },
+          "right": {
+            "theme": "farm animals",
+            "noun": "rooster",
+            "vocabKey": "rooster",
+            "word": "hane"
+          }
+        }
+      ],
+      "conflicts": [
+        [
+          "goose",
+          "swan"
+        ]
+      ]
+    },
+    "es": {
+      "pairs": [
+        {
+          "cls": "on",
+          "sound": "on",
+          "left": {
+            "theme": "pets",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "ratón"
+          },
+          "right": {
+            "theme": "vehicles",
+            "noun": "truck",
+            "vocabKey": "truck",
+            "word": "camión"
+          }
+        },
+        {
+          "cls": "ato",
+          "sound": "ato",
+          "left": {
+            "theme": "animals",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "gato"
+          },
+          "right": {
+            "theme": "farm animals",
+            "noun": "duck",
+            "vocabKey": "duck",
+            "word": "pato"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«gato» [animals/cat] — K-352: «gato»: a baby animal that invites a diminutive, and its class -ato keeps 3 other pictures (REVIEW-5)"
+        },
+        {
+          "rime": "-una",
+          "sound": "una",
+          "review": "REVIEW-1 2026-11-30",
+          "left": {
+            "theme": "space",
+            "noun": "moon",
+            "vocabKey": "moon",
+            "word": "luna"
+          },
+          "right": {
+            "theme": "furniture",
+            "noun": "crib",
+            "vocabKey": "crib",
+            "word": "cuna"
+          }
+        },
+        {
+          "cls": "ana",
+          "sound": "ana",
+          "left": {
+            "theme": "forest creatures",
+            "noun": "frog",
+            "vocabKey": "frog",
+            "word": "rana"
+          },
+          "right": {
+            "theme": "fruits",
+            "noun": "apple",
+            "vocabKey": "apple",
+            "word": "manzana"
+          }
+        },
+        {
+          "cls": "ero",
+          "sound": "ero",
+          "left": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "sombrero"
+          },
+          "right": {
+            "theme": "occupations",
+            "noun": "firefighter",
+            "vocabKey": "firefighter",
+            "word": "bombero"
+          }
+        },
+        {
+          "cls": "illa",
+          "sound": "iʎa",
+          "left": {
+            "theme": "furniture",
+            "noun": "chair",
+            "vocabKey": "chair",
+            "word": "silla"
+          },
+          "right": {
+            "theme": "forest creatures",
+            "noun": "squirrel",
+            "vocabKey": "squirrel",
+            "word": "ardilla"
+          }
+        },
+        {
+          "rime": "-osa",
+          "sound": "osa",
+          "review": "REVIEW-1 2026-11-30",
+          "left": {
+            "theme": "flowers",
+            "noun": "rose",
+            "vocabKey": "rose",
+            "word": "rosa"
+          },
+          "right": {
+            "theme": "spring",
+            "noun": "butterfly",
+            "vocabKey": "butterfly",
+            "word": "mariposa"
+          }
+        }
+      ]
+    },
+    "fi": {
+      "pairs": [
+        {
+          "cls": "una",
+          "sound": "una",
+          "left": {
+            "theme": "toys",
+            "noun": "train",
+            "vocabKey": "train",
+            "word": "juna"
+          },
+          "right": {
+            "theme": "easter",
+            "noun": "egg",
+            "vocabKey": "egg",
+            "word": "muna"
+          }
+        },
+        {
+          "cls": "ara",
+          "sound": "ara",
+          "left": {
+            "theme": "activities",
+            "noun": "guitar",
+            "vocabKey": "guitar",
+            "word": "kitara"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "hammer",
+            "vocabKey": "hammer",
+            "word": "vasara"
+          }
+        },
+        {
+          "cls": "ukka",
+          "sound": "ukka",
+          "left": {
+            "theme": "accessories",
+            "noun": "sock",
+            "vocabKey": "sock",
+            "word": "sukka"
+          },
+          "right": {
+            "theme": "spring",
+            "noun": "flower",
+            "vocabKey": "flower",
+            "word": "kukka"
+          }
+        },
+        {
+          "cls": "ammas",
+          "sound": "ammas",
+          "left": {
+            "theme": "animals",
+            "noun": "sheep",
+            "vocabKey": "sheep",
+            "word": "lammas"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "tooth",
+            "vocabKey": "tooth",
+            "word": "hammas"
+          }
+        },
+        {
+          "cls": "aita",
+          "sound": "aita",
+          "left": {
+            "theme": "around the house",
+            "noun": "fence",
+            "vocabKey": "fence",
+            "word": "aita"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "shirt",
+            "vocabKey": "shirt",
+            "word": "paita"
+          }
+        },
+        {
+          "cls": "ussi",
+          "sound": "ussi",
+          "left": {
+            "theme": "vehicles",
+            "noun": "bus",
+            "vocabKey": "bus",
+            "word": "bussi"
+          },
+          "right": {
+            "theme": "classroom",
+            "noun": "marker",
+            "vocabKey": "marker",
+            "word": "tussi"
+          }
+        },
+        {
+          "cls": "ynä",
+          "sound": "ynä",
+          "left": {
+            "theme": "around the house",
+            "noun": "pen",
+            "vocabKey": "pen",
+            "word": "kynä"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "pear",
+            "vocabKey": "pear",
+            "word": "päärynä"
+          }
+        },
+        {
+          "cls": "onen",
+          "sound": "onen",
+          "left": {
+            "theme": "animals",
+            "noun": "horse",
+            "vocabKey": "horse",
+            "word": "hevonen"
+          },
+          "right": {
+            "theme": "Things That Fly",
+            "noun": "butterfly",
+            "vocabKey": "butterfly",
+            "word": "perhonen"
+          }
+        },
+        {
+          "cls": "iini",
+          "sound": "iini",
+          "left": {
+            "theme": "animals",
+            "noun": "dolphin",
+            "vocabKey": "dolphin",
+            "word": "delfiini"
+          },
+          "right": {
+            "theme": "animals",
+            "noun": "penguin",
+            "vocabKey": "penguin",
+            "word": "pingviini"
+          }
+        },
+        {
+          "cls": "etti",
+          "sound": "etti",
+          "left": {
+            "theme": "Things That Fly",
+            "noun": "rocket",
+            "vocabKey": "rocket",
+            "word": "raketti"
+          },
+          "right": {
+            "theme": "music",
+            "noun": "trumpet",
+            "vocabKey": "trumpet",
+            "word": "trumpetti"
+          }
+        }
+      ]
+    },
+    "fr": {
+      "pairs": [
+        {
+          "cls": "eau",
+          "sound": "o",
+          "left": {
+            "theme": "vehicles",
+            "noun": "boat",
+            "vocabKey": "boat",
+            "word": "bateau"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "chapeau"
+          }
+        },
+        {
+          "cls": "on",
+          "sound": "ɔ̃",
+          "left": {
+            "theme": "toys",
+            "noun": "balloon",
+            "vocabKey": "balloon",
+            "word": "ballon"
+          },
+          "right": {
+            "theme": "vehicles",
+            "noun": "truck",
+            "vocabKey": "truck",
+            "word": "camion"
+          }
+        },
+        {
+          "cls": "in",
+          "sound": "ɛ̃",
+          "left": {
+            "theme": "body parts",
+            "noun": "hand",
+            "vocabKey": "hand",
+            "word": "main"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "bread",
+            "vocabKey": "bread",
+            "word": "pain"
+          }
+        },
+        {
+          "cls": "ette",
+          "sound": "ɛt",
+          "left": {
+            "theme": "clothing",
+            "noun": "cap",
+            "vocabKey": "cap",
+            "word": "casquette"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "plate",
+            "vocabKey": "plate",
+            "word": "assiette"
+          }
+        },
+        {
+          "cls": "ure",
+          "sound": "yʁ",
+          "left": {
+            "theme": "vehicles",
+            "noun": "car",
+            "vocabKey": "car",
+            "word": "voiture"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "belt",
+            "vocabKey": "belt",
+            "word": "ceinture"
+          }
+        },
+        {
+          "cls": "ee",
+          "sound": "e",
+          "left": {
+            "theme": "space",
+            "noun": "rocket",
+            "vocabKey": "rocket",
+            "word": "fusée"
+          },
+          "right": {
+            "theme": "toys",
+            "noun": "doll",
+            "vocabKey": "doll",
+            "word": "poupée"
+          }
+        },
+        {
+          "cls": "is",
+          "sound": "i",
+          "left": {
+            "theme": "pets",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "souris"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "bed",
+            "vocabKey": "bed",
+            "word": "lit"
+          }
+        },
+        {
+          "cls": "arte",
+          "sound": "aʁt",
+          "left": {
+            "theme": "bakery",
+            "noun": "pie",
+            "vocabKey": "pie",
+            "word": "tarte"
+          },
+          "right": {
+            "theme": "classroom",
+            "noun": "map",
+            "vocabKey": "map",
+            "word": "carte"
+          }
+        },
+        {
+          "cls": "eil",
+          "sound": "ɛj",
+          "left": {
+            "theme": "farm animals",
+            "noun": "bee",
+            "vocabKey": "bee",
+            "word": "abeille"
+          },
+          "right": {
+            "theme": "beach",
+            "noun": "sun",
+            "vocabKey": "sun",
+            "word": "soleil"
+          }
+        },
+        {
+          "rime": "-aise",
+          "sound": "ɛz",
+          "review": "REVIEW-1 2026-11-30",
+          "left": {
+            "theme": "fruits",
+            "noun": "strawberry",
+            "vocabKey": "strawberry",
+            "word": "fraise"
+          },
+          "right": {
+            "theme": "furniture",
+            "noun": "chair",
+            "vocabKey": "chair",
+            "word": "chaise"
+          }
+        }
+      ]
+    },
+    "it": {
+      "pairs": [
+        {
+          "cls": "ello",
+          "sound": "ɛllo",
+          "left": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "cappello"
+          },
+          "right": {
+            "theme": "tools",
+            "noun": "hammer",
+            "vocabKey": "hammer",
+            "word": "martello"
+          }
+        },
+        {
+          "cls": "one",
+          "sound": "one",
+          "left": {
+            "theme": "fruits",
+            "noun": "lemon",
+            "vocabKey": "lemon",
+            "word": "limone"
+          },
+          "right": {
+            "theme": "beach",
+            "noun": "kite",
+            "vocabKey": "kite",
+            "word": "aquilone"
+          }
+        },
+        {
+          "cls": "ela",
+          "sound": "ela",
+          "left": {
+            "theme": "fruits",
+            "noun": "apple",
+            "vocabKey": "apple",
+            "word": "mela"
+          },
+          "right": {
+            "theme": "christmas",
+            "noun": "candle",
+            "vocabKey": "candle",
+            "word": "candela"
+          }
+        },
+        {
+          "cls": "iglia",
+          "sound": "iʎʎa",
+          "left": {
+            "theme": "kitchen tools",
+            "noun": "bottle",
+            "vocabKey": "bottle",
+            "word": "bottiglia"
+          },
+          "right": {
+            "theme": "beach",
+            "noun": "seashell",
+            "vocabKey": "seashell",
+            "word": "conchiglia"
+          }
+        },
+        {
+          "cls": "uro",
+          "sound": "uro",
+          "left": {
+            "theme": "music",
+            "noun": "drum",
+            "vocabKey": "drum",
+            "word": "tamburo"
+          },
+          "right": {
+            "theme": "zoo animals",
+            "noun": "kangaroo",
+            "vocabKey": "kangaroo",
+            "word": "canguro"
+          }
+        },
+        {
+          "cls": "ane",
+          "sound": "ane",
+          "left": {
+            "theme": "animals",
+            "noun": "dog",
+            "vocabKey": "dog",
+            "word": "cane"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "bread",
+            "vocabKey": "bread",
+            "word": "pane"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«cane» [animals/dog] — K-352: a puppy: «cagnolino» breaks cane (REVIEW-5)"
+        },
+        {
+          "cls": "atto",
+          "sound": "atto",
+          "left": {
+            "theme": "animals",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "gatto"
+          },
+          "right": {
+            "theme": "kitchen tools",
+            "noun": "plate",
+            "vocabKey": "plate",
+            "word": "piatto"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«gatto» [animals/cat] — K-352: «gatto»: a baby animal that invites a diminutive — never on a rhyming card; its class -atto keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+        },
+        {
+          "cls": "orta",
+          "sound": "ɔrta",
+          "left": {
+            "theme": "bakery",
+            "noun": "cake",
+            "vocabKey": "cake",
+            "word": "torta"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "door",
+            "vocabKey": "door",
+            "word": "porta"
+          }
+        },
+        {
+          "cls": "ucca",
+          "sound": "ukka",
+          "left": {
+            "theme": "farm animals",
+            "noun": "cow",
+            "vocabKey": "cow",
+            "word": "mucca"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "pumpkin",
+            "vocabKey": "pumpkin",
+            "word": "zucca"
+          }
+        }
+      ]
+    },
+    "nl": {
+      "pairs": [
+        {
+          "cls": "uis",
+          "sound": "œys",
+          "left": {
+            "theme": "pets",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "muis"
+          },
+          "right": {
+            "theme": "miscellaneous",
+            "noun": "house",
+            "vocabKey": "house",
+            "word": "huis"
+          }
+        },
+        {
+          "cls": "ond",
+          "sound": "ɔnt",
+          "left": {
+            "theme": "animals",
+            "noun": "dog",
+            "vocabKey": "dog",
+            "word": "hond"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "mouth",
+            "vocabKey": "mouth",
+            "word": "mond"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«hond» [animals/dog] — K-352: «hond»: a baby animal that invites a diminutive — never on a rhyming card; its class -ond keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+        },
+        {
+          "cls": "eer",
+          "sound": "eːr",
+          "left": {
+            "theme": "fruits",
+            "noun": "pear",
+            "vocabKey": "pear",
+            "word": "peer"
+          },
+          "right": {
+            "theme": "forest creatures",
+            "noun": "bear",
+            "vocabKey": "bear",
+            "word": "beer"
+          }
+        },
+        {
+          "cls": "ok",
+          "sound": "ɔk",
+          "left": {
+            "theme": "accessories",
+            "noun": "sock",
+            "vocabKey": "sock",
+            "word": "sok"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "clock",
+            "vocabKey": "clock",
+            "word": "klok"
+          }
+        },
+        {
+          "cls": "as",
+          "sound": "ɑs",
+          "left": {
+            "theme": "At the Supermarket",
+            "noun": "bag",
+            "vocabKey": "bag",
+            "word": "tas"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "coat",
+            "vocabKey": "coat",
+            "word": "jas"
+          }
+        },
+        {
+          "cls": "aap",
+          "sound": "aːp",
+          "left": {
+            "theme": "farm animals",
+            "noun": "sheep",
+            "vocabKey": "sheep",
+            "word": "schaap"
+          },
+          "right": {
+            "theme": "zoo animals",
+            "noun": "monkey",
+            "vocabKey": "monkey",
+            "word": "aap"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«schaap» [farm animals/sheep] — K-352: «schaap»: a baby animal that invites a diminutive — never on a rhyming card; its class -aap keeps only 1 other picture(s), so it may still stand on a non-rhyming card (REVIEW-5)"
+        },
+        {
+          "cls": "aart",
+          "sound": "aːrt",
+          "left": {
+            "theme": "bakery",
+            "noun": "cake",
+            "vocabKey": "cake",
+            "word": "taart"
+          },
+          "right": {
+            "theme": "camping",
+            "noun": "map",
+            "vocabKey": "map",
+            "word": "kaart"
+          }
+        },
+        {
+          "cls": "est",
+          "sound": "ɛst",
+          "left": {
+            "theme": "spring",
+            "noun": "nest",
+            "vocabKey": "nest",
+            "word": "nest"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "cardigan",
+            "vocabKey": "cardigan",
+            "word": "vest",
+            "review": "REVIEW-1 2026-11-30"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«nest» [spring/nest] — K-221: a nest with a bird or eggs: the bird or the eggs name it as often as the nest (REVIEW-5)"
+        },
+        {
+          "cls": "al",
+          "sound": "ɑl",
+          "left": {
+            "theme": "beach",
+            "noun": "jellyfish",
+            "vocabKey": "jellyfish",
+            "word": "kwal"
+          },
+          "right": {
+            "theme": "toys",
+            "noun": "ball",
+            "vocabKey": "ball",
+            "word": "bal"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«bal» [toys/ball] — K-221: a football: «Fußball» / «voetbal» (F / V) beside Ball / bal (B) (REVIEW-5)"
+        },
+        {
+          "cls": "aan",
+          "sound": "aːn",
+          "left": {
+            "theme": "animals",
+            "noun": "swan",
+            "vocabKey": "swan",
+            "word": "zwaan"
+          },
+          "right": {
+            "theme": "space",
+            "noun": "moon",
+            "vocabKey": "moon",
+            "word": "maan"
+          }
+        }
+      ],
+      "conflicts": [
+        [
+          "nest",
+          "bag"
+        ]
+      ]
+    },
+    "no": {
+      "pairs": [
+        {
+          "cls": "att",
+          "sound": "at",
+          "left": {
+            "theme": "animals",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "katt"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "hatt"
+          }
+        },
+        {
+          "cls": "us",
+          "sound": "ʉːs",
+          "left": {
+            "theme": "forest creatures",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "mus"
+          },
+          "right": {
+            "theme": "miscellaneous",
+            "noun": "house",
+            "vocabKey": "house",
+            "word": "hus"
+          }
+        },
+        {
+          "cls": "aas",
+          "sound": "oːs",
+          "left": {
+            "theme": "Things That Fly",
+            "noun": "goose",
+            "vocabKey": "goose",
+            "word": "gås",
+            "review": "REVIEW-1 2026-11-30"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "lock",
+            "vocabKey": "lock",
+            "word": "lås"
+          }
+        },
+        {
+          "cls": "est",
+          "sound": "est",
+          "left": {
+            "theme": "animals",
+            "noun": "horse",
+            "vocabKey": "horse",
+            "word": "hest"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "vest",
+            "vocabKey": "vest",
+            "word": "vest"
+          }
+        },
+        {
+          "cls": "ake",
+          "sound": "ɑːkə",
+          "left": {
+            "theme": "At the Supermarket",
+            "noun": "cake",
+            "vocabKey": "cake",
+            "word": "kake"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "rake",
+            "vocabKey": "rake",
+            "word": "rake"
+          }
+        },
+        {
+          "cls": "ane",
+          "sound": "ɑːnə",
+          "left": {
+            "theme": "animals",
+            "noun": "swan",
+            "vocabKey": "swan",
+            "word": "svane"
+          },
+          "right": {
+            "theme": "farm animals",
+            "noun": "rooster",
+            "vocabKey": "rooster",
+            "word": "hane"
+          }
+        },
+        {
+          "cls": "aske",
+          "sound": "askə",
+          "left": {
+            "theme": "accessories",
+            "noun": "mask",
+            "vocabKey": "mask",
+            "word": "maske"
+          },
+          "right": {
+            "theme": "kitchen tools",
+            "noun": "bottle",
+            "vocabKey": "bottle",
+            "word": "flaske"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«maske» [accessories/mask] — K-352: «maske»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+        },
+        {
+          "cls": "on",
+          "sound": "uːn",
+          "left": {
+            "theme": "fruits",
+            "noun": "lemon",
+            "vocabKey": "lemon",
+            "word": "sitron"
+          },
+          "right": {
+            "theme": "At the Supermarket",
+            "noun": "melon",
+            "vocabKey": "melon",
+            "word": "melon"
+          }
+        },
+        {
+          "cls": "y",
+          "sound": "yː",
+          "left": {
+            "theme": "vehicles",
+            "noun": "airplane",
+            "vocabKey": "airplane",
+            "word": "fly"
+          },
+          "right": {
+            "theme": "spring",
+            "noun": "cloud",
+            "vocabKey": "cloud",
+            "word": "sky",
+            "review": "REVIEW-1 2026-11-30"
+          }
+        },
+        {
+          "cls": "ein",
+          "sound": "æin",
+          "left": {
+            "theme": "beach",
+            "noun": "rock",
+            "vocabKey": "rock",
+            "word": "stein"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "leg",
+            "vocabKey": "leg",
+            "word": "bein"
+          }
+        }
+      ],
+      "conflicts": [
+        [
+          "goose",
+          "swan"
+        ]
+      ]
+    },
+    "pt": {
+      "pairs": [
+        {
+          "cls": "ao",
+          "sound": "ɐ̃w̃",
+          "left": {
+            "theme": "At the Supermarket",
+            "noun": "bread",
+            "vocabKey": "bread",
+            "word": "pão"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "hand",
+            "vocabKey": "hand",
+            "word": "mão"
+          }
+        },
+        {
+          "cls": "ato",
+          "sound": "atu",
+          "left": {
+            "theme": "pets",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "gato"
+          },
+          "right": {
+            "theme": "farm animals",
+            "noun": "duck",
+            "vocabKey": "duck",
+            "word": "pato"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«gato» [pets/cat] — K-352: «gato»: a baby animal that invites a diminutive, and its class -ato keeps 3 other pictures (REVIEW-5)"
+        },
+        {
+          "cls": "aca",
+          "sound": "akɐ",
+          "left": {
+            "theme": "farm animals",
+            "noun": "cow",
+            "vocabKey": "cow",
+            "word": "vaca"
+          },
+          "right": {
+            "theme": "kitchen tools",
+            "noun": "knife",
+            "vocabKey": "knife",
+            "word": "faca"
+          }
+        },
+        {
+          "cls": "ola",
+          "sound": "ɔlɐ",
+          "left": {
+            "theme": "toys",
+            "noun": "ball",
+            "vocabKey": "ball",
+            "word": "bola"
+          },
+          "right": {
+            "theme": "classroom",
+            "noun": "glue",
+            "vocabKey": "glue",
+            "word": "cola"
+          }
+        },
+        {
+          "cls": "ela",
+          "sound": "ɛlɐ",
+          "left": {
+            "theme": "around the house",
+            "noun": "window",
+            "vocabKey": "window",
+            "word": "janela"
+          },
+          "right": {
+            "theme": "kitchen tools",
+            "noun": "pot",
+            "vocabKey": "pot",
+            "word": "panela"
+          }
+        },
+        {
+          "cls": "eira",
+          "sound": "ejɾɐ",
+          "left": {
+            "theme": "furniture",
+            "noun": "chair",
+            "vocabKey": "chair",
+            "word": "cadeira"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "fridge",
+            "vocabKey": "fridge",
+            "word": "geladeira"
+          }
+        },
+        {
+          "cls": "e",
+          "sound": "ɛ",
+          "left": {
+            "theme": "reptiles and Amphibians",
+            "noun": "alligator",
+            "vocabKey": "alligator",
+            "word": "jacaré"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "foot",
+            "vocabKey": "foot",
+            "word": "pé"
+          },
+          "retired": true,
+          "at": "2026-11-30",
+          "why": "«jacaré» [reptiles and Amphibians/alligator] — K-352: «jacaré»: a drawing a child names with another word (lib/picture-name-refusals.js), and another word breaks the rhyme"
+        },
+        {
+          "cls": "oura",
+          "sound": "owɾɐ",
+          "left": {
+            "theme": "vegetables",
+            "noun": "carrot",
+            "vocabKey": "carrot",
+            "word": "cenoura"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "broom",
+            "vocabKey": "broom",
+            "word": "vassoura"
+          }
+        },
+        {
+          "rime": "-ente",
+          "sound": "ẽtʃi",
+          "review": "REVIEW-1 2026-11-30",
+          "left": {
+            "theme": "body parts",
+            "noun": "tooth",
+            "vocabKey": "tooth",
+            "word": "dente"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "comb",
+            "vocabKey": "comb",
+            "word": "pente"
+          }
+        }
+      ]
+    },
+    "sv": {
+      "pairs": [
+        {
+          "cls": "att",
+          "sound": "at",
+          "left": {
+            "theme": "pets",
+            "noun": "cat",
+            "vocabKey": "cat",
+            "word": "katt"
+          },
+          "right": {
+            "theme": "accessories",
+            "noun": "hat",
+            "vocabKey": "hat",
+            "word": "hatt"
+          }
+        },
+        {
+          "cls": "us",
+          "sound": "ʉːs",
+          "left": {
+            "theme": "pets",
+            "noun": "mouse",
+            "vocabKey": "mouse",
+            "word": "mus"
+          },
+          "right": {
+            "theme": "miscellaneous",
+            "noun": "house",
+            "vocabKey": "house",
+            "word": "hus"
+          }
+        },
+        {
+          "cls": "ås",
+          "sound": "oːs",
+          "left": {
+            "theme": "Things That Fly",
+            "noun": "goose",
+            "vocabKey": "goose",
+            "word": "gås",
+            "review": "REVIEW-1 2026-11-30"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "lock",
+            "vocabKey": "lock",
+            "word": "lås"
+          }
+        },
+        {
+          "cls": "is",
+          "sound": "iːs",
+          "left": {
+            "theme": "farm animals",
+            "noun": "pig",
+            "vocabKey": "pig",
+            "word": "gris"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "stove",
+            "vocabKey": "stove",
+            "word": "spis"
+          }
+        },
+        {
+          "cls": "äst",
+          "sound": "ɛst",
+          "left": {
+            "theme": "farm animals",
+            "noun": "horse",
+            "vocabKey": "horse",
+            "word": "häst"
+          },
+          "right": {
+            "theme": "clothing",
+            "noun": "vest",
+            "vocabKey": "vest",
+            "word": "väst"
+          }
+        },
+        {
+          "cls": "örn",
+          "sound": "øːɳ",
+          "left": {
+            "theme": "camping",
+            "noun": "bear",
+            "vocabKey": "bear",
+            "word": "björn"
+          },
+          "right": {
+            "theme": "4th of July",
+            "noun": "eagle",
+            "vocabKey": "eagle",
+            "word": "örn"
+          }
+        },
+        {
+          "cls": "ocka",
+          "sound": "ɔka",
+          "left": {
+            "theme": "toys",
+            "noun": "doll",
+            "vocabKey": "doll",
+            "word": "docka"
+          },
+          "right": {
+            "theme": "around the house",
+            "noun": "clock",
+            "vocabKey": "clock",
+            "word": "klocka"
+          }
+        },
+        {
+          "cls": "et",
+          "sound": "eːt",
+          "left": {
+            "theme": "space",
+            "noun": "rocket",
+            "vocabKey": "rocket",
+            "word": "raket"
+          },
+          "right": {
+            "theme": "music",
+            "noun": "trumpet",
+            "vocabKey": "trumpet",
+            "word": "trumpet"
+          }
+        },
+        {
+          "cls": "and",
+          "sound": "and",
+          "left": {
+            "theme": "body parts",
+            "noun": "hand",
+            "vocabKey": "hand",
+            "word": "hand"
+          },
+          "right": {
+            "theme": "body parts",
+            "noun": "tooth",
+            "vocabKey": "tooth",
+            "word": "tand"
+          }
+        },
+        {
+          "cls": "in",
+          "sound": "iːn",
+          "left": {
+            "theme": "pets",
+            "noun": "rabbit",
+            "vocabKey": "rabbit",
+            "word": "kanin"
+          },
+          "right": {
+            "theme": "ocean life",
+            "noun": "dolphin",
+            "vocabKey": "dolphin",
+            "word": "delfin"
+          }
+        }
+      ]
+    }
+  }
+}

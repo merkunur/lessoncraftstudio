@@ -2649,6 +2649,62 @@
    "strand": "Reading: Informational Text",
    "code": "READINESS:read-picture-instructions",
    "skill": "Read a short instruction with numbered steps and pictures, match each step to its picture, and tell why the order matters"
+  },
+  {
+   "tp": "2:sentence-types",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:sentence-types",
+   "skill": "Tell the three kinds of sentence (statement, question, exclamation or request) by their meaning and their melody, end each with its mark (. ? !) and write one of each"
+  },
+  {
+   "tp": "2:articles-definite-indefinite",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:articles-definite-indefinite",
+   "skill": "Name the article of a noun, definite (der, die, das) and indefinite (ein, eine), and use it in a short text: first a, then the"
+  },
+  {
+   "tp": "2:copy-correctly",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:copy-correctly",
+   "skill": "Copy words and sentences correctly in steps (read, remember, cover, write, check), count the words and correct one's own mistakes"
+  },
+  {
+   "tp": "2:lengthen-to-spell",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:lengthen-to-spell",
+   "skill": "Decide the letter at the end of a word (d or t, b or p, g or k) by making the word longer: the plural, the adjective before a noun, the verb in the we-form"
+  },
+  {
+   "tp": "2:derive-to-spell",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:derive-to-spell",
+   "skill": "Decide ä or e, äu or eu by finding the related word with a or au (Bäume from Baum, Häuser from Haus)"
+  },
+  {
+   "tp": "2:spelling-talk",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:spelling-talk",
+   "skill": "Talk with a partner about how to spell a word: name the strategy (say it in syllables, lengthen, derive, remember) and agree on the spelling"
+  },
+  {
+   "tp": "2:reading-in-phrases",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:reading-in-phrases",
+   "skill": "Read across the end of a line in meaningful phrases and stop at the end of a sentence, not at the end of the line"
+  },
+  {
+   "tp": "2:partner-reading",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:partner-reading",
+   "skill": "Read a short text again and again in a reading tandem (one reads, one coaches), count the words read in a minute and see the reading grow"
   }
  ]
 }

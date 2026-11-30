@@ -1993,6 +1993,21 @@
       "fi": "Ensimmäinen äänne on jo kirjoitettu. Sano kuvan sana hitaasti ja kirjoita jokaiseen tyhjään laatikkoon yksi äänne."
     }
   },
+  "K-379": {
+    "1": {
+      "en": "Look at what changes in each story, then write the numbers in the boxes to put the pictures in order.",
+      "de": "Schau genau, was sich verändert, und schreibe 1, 2 und 3 in die Kästchen, damit jede Geschichte richtig geordnet ist.",
+      "es": "Mira qué cambia en cada cuento y escribe los números en los recuadros para ordenar las imágenes.",
+      "fr": "Regarde ce qui change dans chaque histoire, puis écris les numéros dans les cases pour remettre les images dans l'ordre.",
+      "it": "Guarda che cosa cambia in ogni storia e scrivi i numeri nei riquadri per mettere le vignette in ordine.",
+      "pt": "Veja o que muda em cada história e escreva os números nos quadrinhos para colocar as cenas em ordem.",
+      "nl": "Kijk wat er in elk verhaal verandert en schrijf de cijfers in de hokjes, zodat de plaatjes op volgorde komen.",
+      "sv": "Titta på vad som ändras i varje berättelse och skriv siffrorna i rutorna så att bilderna kommer i rätt ordning.",
+      "da": "Se, hvad der ændrer sig i hver historie, og skriv tallene i felterne, så billederne kommer i den rigtige rækkefølge.",
+      "no": "Se hva som endrer seg i hver historie, og skriv tallene i rutene så bildene kommer i riktig rekkefølge.",
+      "fi": "Katso, mikä kussakin tarinassa muuttuu, ja kirjoita ruutuihin numerot niin, että kuvat ovat oikeassa järjestyksessä."
+    }
+  },
   "K-381": {
     "1": {
       "en": "Cut out the pictures on the strip and glue them in the empty frames above First, Next and Last.",
@@ -10124,34 +10139,6 @@
       "sv": "Mät varje penna med linjal till närmaste halva centimeter. Lägg linjalens nolla vid pennans raka ände. Skriv längden. Rita sedan ett kryss för varje penna över rätt längd i diagrammet och svara på frågorna."
     }
   },
-  "G1-679": {
-    "1": {
-      "en": "Look at the four talk rules. Below, circle every picture where the child on the right keeps a rule.",
-      "de": "Schau dir die vier Gesprächsregeln an. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
-    },
-    "2": {
-      "en": "Trace the word of each rule. After the talking circle, colour the traffic light: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Below, circle every picture where the child on the right keeps a rule.",
-      "de": "Spure bei jeder Regel das Wort nach. Male nach dem Erzählkreis die Ampel an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
-    },
-    "3": {
-      "en": "Trace the words. After the talking circle, colour the traffic lights: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Draw a rule of your own in the empty card. Below, circle every picture where the child on the right keeps a rule.",
-      "de": "Spure die Wörter nach. Male nach dem Erzählkreis die Ampeln an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Male in die leere Karte eine eigene Regel. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
-    }
-  },
-  "G1-680": {
-    "1": {
-      "en": "For each language you speak, choose a colour and colour one box with it. Colour each language where it lives in you. Tell the circle about it.",
-      "de": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Male jede Sprache dorthin, wo sie in dir wohnt. Erzähle im Kreis davon."
-    },
-    "2": {
-      "en": "For each language you speak, choose a colour and colour one box with it. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you.",
-      "de": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt."
-    },
-    "3": {
-      "en": "Colour one box for each of your languages. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you. Finish the sentence: I speak …",
-      "de": "Male für jede deiner Sprachen ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt. Ergänze den Satz: Ich spreche …"
-    }
-  },
   "G1-681": {
     "1": {
       "en": "Trace the letters. Circle every picture whose word begins with M or A. Then write a row of each letter.",
@@ -10180,20 +10167,6 @@
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit L wie Löwe oder mit I wie Igel beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern. Spure die zwei Wörter unten nach und schreibe sie."
     }
   },
-  "G1-683": {
-    "1": {
-      "en": "Cut out the strip. Slide it behind the window next to the M and read: Mmmaaa – Ma. Trace the syllable arc under each syllable.",
-      "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster neben dem M und lies: Mmmaaa – Ma. Spure unter jeder Silbe den Silbenbogen nach."
-    },
-    "2": {
-      "en": "Cut out the strip. Slide it behind the window at the M and at the L. Read each syllable slowly and together. Trace the syllable arcs.",
-      "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster am M und am L. Lies jede Silbe langsam und zusammen. Spure die Silbenbögen nach."
-    },
-    "3": {
-      "en": "Read the syllables and trace the syllable arcs. Read the words and join each to its picture. Read the three names under the syllables too.",
-      "de": "Lies die Silben und spure die Silbenbögen nach. Lies die Wörter und verbinde jedes mit seinem Bild. Lies auch die drei Namen unter den Silben."
-    }
-  },
   "G1-684": {
     "1": {
       "en": "Trace the letters. Circle every picture whose word begins with O or S. Then write a row of each letter.",
@@ -10206,20 +10179,6 @@
     "3": {
       "en": "Trace the letters. Circle every picture whose word begins with O or S. Does the s hum or hiss? Circle the bee or the snake. Read the sentence and colour the child in that colour. Trace Oma and Lisa and write them.",
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit O oder S beginnen. Summt das s oder zischt es? Kreise die Biene oder die Schlange ein. Lies den Satz und male das Kind in der Farbe an. Spure Oma und Lisa nach und schreibe sie."
-    }
-  },
-  "G1-685": {
-    "1": {
-      "en": "Is it a letter or a word? Colour each card in the colour of its box.",
-      "de": "Ist es ein Buchstabe oder ein Wort? Male jede Karte in der Farbe ihres Kastens an."
-    },
-    "2": {
-      "en": "Is it a letter, a word or a sentence? Colour each card in the colour of its box.",
-      "de": "Ist es ein Buchstabe, ein Wort oder ein Satz? Male jede Karte in der Farbe ihres Kastens an."
-    },
-    "3": {
-      "en": "Colour each card in the colour of its box. Count the words in each sentence and write the number in the box. Copy the sentence at the bottom and leave a space between the words.",
-      "de": "Male jede Karte in der Farbe ihres Kastens an. Zähle die Wörter in jedem Satz und schreibe die Zahl in das Kästchen. Schreibe den Satz unten ab und lass zwischen den Wörtern Platz."
     }
   },
   "G1-686": {
@@ -10236,20 +10195,6 @@
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit E oder R beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern. Lies die Sätze und kreuze jeweils die passende Rose an."
     }
   },
-  "G1-687": {
-    "1": {
-      "en": "Listen carefully. Tick the three pictures that are in the story.",
-      "de": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen."
-    },
-    "2": {
-      "en": "Listen carefully. Tick the three pictures that are in the story. Answer the two questions: tick the right picture.",
-      "de": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen. Beantworte die zwei Fragen: Kreuze das richtige Bild an."
-    },
-    "3": {
-      "en": "Listen carefully. Tick the three pictures that are in the story and answer the two questions. Draw how the story ends and tell the circle.",
-      "de": "Hör gut zu. Kreuze die drei Bilder an, die vorkommen, und beantworte die zwei Fragen. Male, wie die Geschichte ausgeht, und erzähle es im Kreis."
-    }
-  },
   "G1-688": {
     "1": {
       "en": "Trace the letters. Circle every picture whose word begins with U or N. Then write a row of each letter.",
@@ -10262,20 +10207,6 @@
     "3": {
       "en": "Trace the letters. Circle every picture whose word begins with U or N. Read the two long three-syllable words and join them to their pictures. Trace two words and write them.",
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit U oder N beginnen. Lies die zwei langen Wörter mit drei Silben und verbinde sie mit ihren Bildern. Spure zwei Wörter nach und schreibe sie."
-    }
-  },
-  "G1-689": {
-    "1": {
-      "en": "Say each picture word slowly. Which letter is missing at the start? Write it in the box: the first letter is a capital.",
-      "de": "Sprich jedes Bildwort langsam. Welcher Buchstabe fehlt am Anfang? Schreibe ihn in das Kästchen. Am Anfang steht ein großer Buchstabe."
-    },
-    "2": {
-      "en": "Say each picture word slowly and listen to every sound. Which letter is missing? Write it in the box.",
-      "de": "Sprich jedes Bildwort langsam und hör jeden Laut. Welcher Buchstabe fehlt? Schreibe ihn in das Kästchen."
-    },
-    "3": {
-      "en": "Say each picture word slowly and listen to every sound. Build the word with the letters in the box: write them in the right order in the boxes.",
-      "de": "Sprich jedes Bildwort langsam und hör jeden Laut. Baue das Wort mit den Buchstaben im Kasten: Schreibe sie in der richtigen Reihenfolge in die Kästchen."
     }
   },
   "G1-690": {
@@ -10304,20 +10235,6 @@
     "3": {
       "en": "Trace the letters. Circle every picture whose word begins with F or H. Read the words. Join the words with a dot to their pictures. Read the sentences and tick the picture that fits each one.",
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit F oder H beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern. Lies die Sätze und kreuze jeweils das passende Bild an."
-    }
-  },
-  "G1-692": {
-    "1": {
-      "en": "Listen to the poem. Say it after your teacher with the help of the pictures. At the end, draw a picture for the poem.",
-      "de": "Hör dir das Gedicht an. Sprich es mit Hilfe der Bilder nach. Male zum Schluss ein Bild zu dem Gedicht."
-    },
-    "2": {
-      "en": "Say the poem with the help of the pictures. Colour the frames of two rhyming words that belong together in the same colour. Draw a picture for the poem.",
-      "de": "Sprich das Gedicht mit Hilfe der Bilder nach. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Male ein Bild zu dem Gedicht."
-    },
-    "3": {
-      "en": "Listen to the poem. Colour the frames of two rhyming words that belong together in the same colour. At the end, say the poem by heart: one picture helps you for each line. Draw a picture for it.",
-      "de": "Hör dir das Gedicht an. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Sprich das Gedicht zum Schluss auswendig: Für jede Zeile hilft dir ein Bild. Male ein Bild dazu."
     }
   },
   "G1-693": {
@@ -10362,20 +10279,6 @@
       "de": "Spure die Buchstaben nach. Kreise alle Bilder ein, die mit K oder B beginnen. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern. Lies die zwei Sätze und male zu jedem Satz ein Bild."
     }
   },
-  "G1-696": {
-    "1": {
-      "en": "Look at the pictures of the story and listen carefully. Join each picture to its sound.",
-      "de": "Schau dir die Bilder der Geschichte an und hör gut zu. Verbinde jedes Bild mit seinem Geräusch."
-    },
-    "2": {
-      "en": "Join each picture to its sound. On the two big pictures, circle what the picture shows but the text does not say.",
-      "de": "Verbinde jedes Bild mit seinem Geräusch. Kreise auf den zwei großen Bildern ein, was das Bild zeigt, der Text aber nicht sagt."
-    },
-    "3": {
-      "en": "Join each picture to its sound and circle what only the picture shows. Make up a sound for the last picture and draw it.",
-      "de": "Verbinde jedes Bild mit seinem Geräusch und kreise auf den großen Bildern ein, was nur das Bild zeigt. Erfinde zum letzten Bild ein Geräusch und male es."
-    }
-  },
   "G1-697": {
     "1": {
       "en": "Trace the letters and letter groups. Circle every picture where you hear sch or whose word begins with G. Then write a row of each letter and each letter group.",
@@ -10404,34 +10307,6 @@
       "de": "Spure die Buchstaben und Buchstabengruppen nach. Kreise unter jedem Bild ein, wie das ch klingt: wie in Buch oder wie in ich. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern. Lies die Sätze mit ich und kreuze das passende Bild an."
     }
   },
-  "G1-699": {
-    "1": {
-      "en": "Hold your hand in front of your mouth and say each picture word clearly. If you feel a puff of air, it is p. Circle the first letter: b or p.",
-      "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Spürst du einen Luftstoß, ist es p. Kreise den ersten Buchstaben ein: b oder p."
-    },
-    "2": {
-      "en": "Hold your hand in front of your mouth and say each picture word clearly. With p, t and k you feel a puff of air. Circle the first letter.",
-      "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein."
-    },
-    "3": {
-      "en": "Say each picture word clearly and circle the first letter. Below, the sound is in the middle: circle the letter and write it in the gap.",
-      "de": "Sprich jedes Bildwort deutlich und kreise den ersten Buchstaben ein. Unten steht der Laut in der Mitte: Kreise den Buchstaben ein und schreibe ihn in die Lücke."
-    }
-  },
-  "G1-700": {
-    "1": {
-      "en": "Listen carefully. Tick what is in the story. Draw the place as you imagine it.",
-      "de": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort, wie du ihn dir vorstellst."
-    },
-    "2": {
-      "en": "Listen carefully. Tick what is in the story. Draw the place with all the things you ticked.",
-      "de": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort mit allen Dingen, die du angekreuzt hast."
-    },
-    "3": {
-      "en": "Tick what is in the story and draw the place with all the things you ticked. Write the words Igel and Laub.",
-      "de": "Kreuze an, was in der Geschichte vorkommt, und male den Ort mit allen angekreuzten Dingen. Schreibe die Wörter Igel und Laub."
-    }
-  },
   "G1-701": {
     "1": {
       "en": "Trace the letters. Under each picture, circle the umlaut you hear: ä, ö or ü. Then write a row of each letter.",
@@ -10442,7 +10317,7 @@
       "de": "Spure die Buchstaben nach. Kreise unter jedem Bild ein, welchen Umlaut du hörst: ä, ö oder ü. Lies die Wörter. Verbinde die Wörter mit Punkt mit ihren Bildern."
     },
     "3": {
-      "en": "Trace the letters. Under each picture, circle the umlaut you hear: ä, ö or ü. Join the words with a dot to their pictures. Then read each word below carefully. Does it have dots? Tick: one or more?",
+      "en": "Trace the letters. Under each picture, circle the umlaut you hear: ä, ö or ü. Join the words with a dot to their pictures. Then read each word below carefully: is it one, or more than one? Tick.",
       "de": "Spure die Buchstaben nach. Kreise unter jedem Bild ein, welchen Umlaut du hörst: ä, ö oder ü. Verbinde die Wörter mit Punkt mit ihren Bildern. Lies dann jedes Wort unten genau: Ist es eins, oder sind es mehrere? Kreuze an."
     }
   },
@@ -10530,6 +10405,132 @@
       "de": "Spure die Buchstaben und Buchstabengruppen nach. Kreise unter jedem Bild den seltenen Buchstaben ein, der im Wort steckt. Lies die Wörter. Schreibe zu jedem seltenen Buchstaben ein Wort."
     }
   },
+  "G1-679": {
+    "1": {
+      "en": "Look at the four talk rules. Below, circle every picture where the child on the right keeps a rule.",
+      "de": "Schau dir die vier Gesprächsregeln an. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
+    },
+    "2": {
+      "en": "Trace the word of each rule. After the talking circle, colour the traffic light: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Below, circle every picture where the child on the right keeps a rule.",
+      "de": "Spure bei jeder Regel das Wort nach. Male nach dem Erzählkreis die Ampel an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
+    },
+    "3": {
+      "en": "Trace the words. After the talking circle, colour the traffic lights: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Draw a rule of your own in the empty card. Below, circle every picture where the child on the right keeps a rule.",
+      "de": "Spure die Wörter nach. Male nach dem Erzählkreis die Ampeln an: Wie gut hast du die Regel eingehalten? Grün: gut. Gelb: manchmal. Rot: noch nicht. Male in die leere Karte eine eigene Regel. Kreise unten jedes Bild ein, auf dem das Kind rechts eine Regel einhält."
+    }
+  },
+  "G1-680": {
+    "1": {
+      "en": "For each language you speak, choose a colour and colour one box with it. Colour each language where it lives in you. Tell the circle about it.",
+      "de": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Male jede Sprache dorthin, wo sie in dir wohnt. Erzähle im Kreis davon."
+    },
+    "2": {
+      "en": "For each language you speak, choose a colour and colour one box with it. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you.",
+      "de": "Such dir für jede Sprache, die du sprichst, eine Farbe aus und male damit ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt."
+    },
+    "3": {
+      "en": "Colour one box for each of your languages. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you. Finish the sentence: I speak …",
+      "de": "Male für jede deiner Sprachen ein Kästchen an. Lass dir die Namen deiner Sprachen vorschreiben und schreibe sie daneben ab. Male jede Sprache dorthin, wo sie in dir wohnt. Ergänze den Satz: Ich spreche …"
+    }
+  },
+  "G1-683": {
+    "1": {
+      "en": "Cut out the strip. Slide it behind the window next to the M and read: Mmmaaa – Ma. Trace the syllable arc under each syllable.",
+      "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster neben dem M und lies: Mmmaaa – Ma. Spure unter jeder Silbe den Silbenbogen nach."
+    },
+    "2": {
+      "en": "Cut out the strip. Slide it behind the window at the M and at the L. Read each syllable slowly and together. Trace the syllable arcs.",
+      "de": "Schneide den Streifen aus. Schiebe ihn hinter das Fenster am M und am L. Lies jede Silbe langsam und zusammen. Spure die Silbenbögen nach."
+    },
+    "3": {
+      "en": "Read the syllables and trace the syllable arcs. Read the words and join each to its picture. Read the three names under the syllables too.",
+      "de": "Lies die Silben und spure die Silbenbögen nach. Lies die Wörter und verbinde jedes mit seinem Bild. Lies auch die drei Namen unter den Silben."
+    }
+  },
+  "G1-685": {
+    "1": {
+      "en": "Is it a letter or a word? Colour each card in the colour of its box.",
+      "de": "Ist es ein Buchstabe oder ein Wort? Male jede Karte in der Farbe ihres Kastens an."
+    },
+    "2": {
+      "en": "Is it a letter, a word or a sentence? Colour each card in the colour of its box.",
+      "de": "Ist es ein Buchstabe, ein Wort oder ein Satz? Male jede Karte in der Farbe ihres Kastens an."
+    },
+    "3": {
+      "en": "Colour each card in the colour of its box. Count the words in each sentence and write the number in the box. Copy the sentence at the bottom and leave a space between the words.",
+      "de": "Male jede Karte in der Farbe ihres Kastens an. Zähle die Wörter in jedem Satz und schreibe die Zahl in das Kästchen. Schreibe den Satz unten ab und lass zwischen den Wörtern Platz."
+    }
+  },
+  "G1-687": {
+    "1": {
+      "en": "Listen carefully. Tick the three pictures that are in the story.",
+      "de": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen."
+    },
+    "2": {
+      "en": "Listen carefully. Tick the three pictures that are in the story. Answer the two questions: tick the right picture.",
+      "de": "Hör gut zu. Kreuze die drei Bilder an, die in der Geschichte vorkommen. Beantworte die zwei Fragen: Kreuze das richtige Bild an."
+    },
+    "3": {
+      "en": "Listen carefully. Tick the three pictures that are in the story and answer the two questions. Draw how the story ends and tell the circle.",
+      "de": "Hör gut zu. Kreuze die drei Bilder an, die vorkommen, und beantworte die zwei Fragen. Male, wie die Geschichte ausgeht, und erzähle es im Kreis."
+    }
+  },
+  "G1-692": {
+    "1": {
+      "en": "Listen to the poem. Say it after your teacher with the help of the pictures. At the end, draw a picture for the poem.",
+      "de": "Hör dir das Gedicht an. Sprich es mit Hilfe der Bilder nach. Male zum Schluss ein Bild zu dem Gedicht."
+    },
+    "2": {
+      "en": "Say the poem with the help of the pictures. Colour the frames of two rhyming words that belong together in the same colour. Draw a picture for the poem.",
+      "de": "Sprich das Gedicht mit Hilfe der Bilder nach. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Male ein Bild zu dem Gedicht."
+    },
+    "3": {
+      "en": "Listen to the poem. Colour the frames of two rhyming words that belong together in the same colour. At the end, say the poem by heart: one picture helps you for each line. Draw a picture for it.",
+      "de": "Hör dir das Gedicht an. Male die Rahmen von zwei Reimwörtern, die zusammengehören, in derselben Farbe an. Sprich das Gedicht zum Schluss auswendig: Für jede Zeile hilft dir ein Bild. Male ein Bild dazu."
+    }
+  },
+  "G1-696": {
+    "1": {
+      "en": "Look at the pictures of the story and listen carefully. Join each picture to its sound.",
+      "de": "Schau dir die Bilder der Geschichte an und hör gut zu. Verbinde jedes Bild mit seinem Geräusch."
+    },
+    "2": {
+      "en": "Join each picture to its sound. On the two big pictures, circle what the picture shows but the text does not say.",
+      "de": "Verbinde jedes Bild mit seinem Geräusch. Kreise auf den zwei großen Bildern ein, was das Bild zeigt, der Text aber nicht sagt."
+    },
+    "3": {
+      "en": "Join each picture to its sound and circle what only the picture shows. Make up a sound for the last picture and draw it.",
+      "de": "Verbinde jedes Bild mit seinem Geräusch und kreise auf den großen Bildern ein, was nur das Bild zeigt. Erfinde zum letzten Bild ein Geräusch und male es."
+    }
+  },
+  "G1-699": {
+    "1": {
+      "en": "Hold your hand in front of your mouth and say each picture word clearly. If you feel a puff of air, it is p. Circle the first letter: b or p.",
+      "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Spürst du einen Luftstoß, ist es p. Kreise den ersten Buchstaben ein: b oder p."
+    },
+    "2": {
+      "en": "Hold your hand in front of your mouth and say each picture word clearly. With p, t and k you feel a puff of air. Circle the first letter.",
+      "de": "Halte die Hand vor den Mund und sprich jedes Bildwort deutlich. Bei p, t und k spürst du einen Luftstoß. Kreise den ersten Buchstaben ein."
+    },
+    "3": {
+      "en": "Say each picture word clearly and circle the first letter. Below, the sound is in the middle: circle the letter and write it in the gap.",
+      "de": "Sprich jedes Bildwort deutlich und kreise den ersten Buchstaben ein. Unten steht der Laut in der Mitte: Kreise den Buchstaben ein und schreibe ihn in die Lücke."
+    }
+  },
+  "G1-700": {
+    "1": {
+      "en": "Listen carefully. Tick what is in the story. Draw the place as you imagine it.",
+      "de": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort, wie du ihn dir vorstellst."
+    },
+    "2": {
+      "en": "Listen carefully. Tick what is in the story. Draw the place with all the things you ticked.",
+      "de": "Hör gut zu. Kreuze an, was in der Geschichte vorkommt. Male den Ort mit allen Dingen, die du angekreuzt hast."
+    },
+    "3": {
+      "en": "Tick what is in the story and draw the place with all the things you ticked. Write the words Igel and Laub.",
+      "de": "Kreuze an, was in der Geschichte vorkommt, und male den Ort mit allen angekreuzten Dingen. Schreibe die Wörter Igel und Laub."
+    }
+  },
   "G1-708": {
     "1": {
       "en": "What is the child doing? Finish the sentence. The words in the box help you. Remember the full stop.",
@@ -10556,6 +10557,104 @@
     "3": {
       "en": "Do the article test, circle the nouns and write them with their article. Copy the sentences at the bottom correctly: the first word and the nouns with a capital.",
       "de": "Mach die Begleiterprobe, kreise die Nomen ein und schreibe sie mit Begleiter auf. Schreibe die Sätze unten richtig ab: Satzanfang und Nomen groß."
+    }
+  },
+  "G1-689": {
+    "1": {
+      "en": "Say each picture word slowly. Which letter is missing at the start? Write it in the box: the first letter is a capital.",
+      "de": "Sprich jedes Bildwort langsam. Welcher Buchstabe fehlt am Anfang? Schreibe ihn in das Kästchen. Am Anfang steht ein großer Buchstabe."
+    },
+    "2": {
+      "en": "Say each picture word slowly and listen to every sound. Which letter is missing? Write it in the box.",
+      "de": "Sprich jedes Bildwort langsam und hör jeden Laut. Welcher Buchstabe fehlt? Schreibe ihn in das Kästchen."
+    },
+    "3": {
+      "en": "Say each picture word slowly and listen to every sound. Build the word with the letters in the box: write them in the right order in the boxes.",
+      "de": "Sprich jedes Bildwort langsam und hör jeden Laut. Baue das Wort mit den Buchstaben im Kasten: Schreibe sie in der richtigen Reihenfolge in die Kästchen."
+    }
+  },
+  "K-729": {
+    "1": {
+      "en": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend.",
+      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+    },
+    "2": {
+      "en": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend.",
+      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+    },
+    "3": {
+      "en": "Listen as your teacher says a word sound by sound. Every picture in the row begins with the same sound, so listen to the whole word. Circle the picture that fits. Last, draw something of your own and say it sound by sound to a friend.",
+      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Alla bilder i raden börjar på samma ljud, så lyssna på hela ordet. Ringa in bilden som passar. Rita sist något eget och säg det ljud för ljud till en kompis."
+    }
+  },
+  "K-730": {
+    "1": {
+      "en": "Trace capital and small S and O. Circle the pictures that begin with s. Circle the pictures where you hear o.",
+      "sv": "Spåra stora och lilla S och O. Ringa in bilderna som börjar på s. Ringa in bilderna där du hör o."
+    },
+    "2": {
+      "en": "Trace capital and small S and O. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
+      "sv": "Spåra stora och lilla S och O. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+    },
+    "3": {
+      "en": "Trace capital and small S and O. Write s in the box under the pictures that begin with s. Write o in the box under the pictures where you hear o.",
+      "sv": "Spåra stora och lilla S och O. Skriv s i rutan under bilderna som börjar på s. Skriv o i rutan under bilderna där du hör o."
+    }
+  },
+  "K-731": {
+    "1": {
+      "en": "Trace capital and small L and A. Circle the pictures that begin with l. Circle the pictures that begin with a.",
+      "sv": "Spåra stora och lilla L och A. Ringa in bilderna som börjar på l. Ringa in bilderna som börjar på a."
+    },
+    "2": {
+      "en": "Trace capital and small L and A. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
+      "sv": "Spåra stora och lilla L och A. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+    },
+    "3": {
+      "en": "Trace capital and small L and A. Write the letter in the box under the pictures that begin with it. Then read the syllables and fill in a circle each time you read.",
+      "sv": "Spåra stora och lilla L och A. Skriv bokstaven i rutan under bilderna som börjar på den. Läs sedan stavelserna och fyll i en ring varje gång du läser."
+    }
+  },
+  "K-732": {
+    "1": {
+      "en": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the syllable aloud. Fill in a circle each time you read.",
+      "sv": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg stavelsen högt. Fyll i en ring varje gång du läser."
+    },
+    "2": {
+      "en": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the word aloud. Draw what you read in the box. You do not draw the word sal: fill in a circle each time you read it.",
+      "sv": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg ordet högt. Rita det du läser i rutan. Ordet sal ritar du inte: fyll i en ring varje gång du läser det."
+    },
+    "3": {
+      "en": "Read the words. Draw a picture for sol, Ola and sola. Fill in a circle each time you read sal.",
+      "sv": "Läs orden. Rita en bild till sol, Ola och sola. Fyll i en ring varje gång du läser sal."
+    }
+  },
+  "K-733": {
+    "1": {
+      "en": "Trace capital and small R, I and M. Circle the pictures that begin with the letter in the box.",
+      "sv": "Spåra stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven i rutan."
+    },
+    "2": {
+      "en": "Trace capital and small R, I and M. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
+      "sv": "Spåra stora och lilla R, I och M. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+    },
+    "3": {
+      "en": "Trace capital and small R, I and M. Write the letter in the box under the pictures that begin with it. Read the words and draw lines to the right pictures.",
+      "sv": "Spåra stora och lilla R, I och M. Skriv bokstaven i rutan under bilderna som börjar på den. Läs orden och dra streck till rätt bild."
+    }
+  },
+  "K-734": {
+    "1": {
+      "en": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. The first letter is already there. Blend the word and write it in the boxes.",
+      "sv": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Den första bokstaven står redan. Ljuda ihop ordet och skriv det i rutorna."
+    },
+    "2": {
+      "en": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. Blend the word and write it in the boxes.",
+      "sv": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
+    },
+    "3": {
+      "en": "Cut out the letters. Build the word and read it. Then change one letter so it becomes the word for the picture or the word your teacher says. Write the new word in the boxes.",
+      "sv": "Klipp ut bokstäverna. Bygg ordet och läs det. Byt sedan en bokstav så att det blir ordet till bilden eller ordet som din lärare säger. Skriv det nya ordet i rutorna."
     }
   },
   "G1-710": {
@@ -10852,88 +10951,242 @@
       "sv": "Här sitter två meningar ihop. Dra ett streck mellan orden. Skriv meningarna rätt på raderna, med stor bokstav, mellanrum och punkt. Skriv sist en egen mening och sätt en prick i varje mellanrum."
     }
   },
-  "K-729": {
+  "G2-638": {
     "1": {
-      "en": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend.",
-      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+      "en": "Read each sentence aloud. Are you telling or asking? Write a full stop or a question mark in the box at the end.",
+      "de": "Lies jeden Satz laut. Erzählst du etwas oder fragst du? Schreibe einen Punkt oder ein Fragezeichen in das Kästchen am Ende."
     },
     "2": {
-      "en": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend.",
-      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+      "en": "Read each sentence aloud with the right melody. Write a full stop, a question mark or an exclamation mark in the box at the end.",
+      "de": "Lies jeden Satz laut mit der passenden Satzmelodie. Schreibe einen Punkt, ein Fragezeichen oder ein Ausrufezeichen in das Kästchen am Ende."
     },
     "3": {
-      "en": "Listen as your teacher says a word sound by sound. Every picture in the row begins with the same sound, so listen to the whole word. Circle the picture that fits. Last, draw something of your own and say it sound by sound to a friend.",
-      "sv": "Lyssna när din lärare säger ett ord ljud för ljud. Alla bilder i raden börjar på samma ljud, så lyssna på hela ordet. Ringa in bilden som passar. Rita sist något eget och säg det ljud för ljud till en kompis."
+      "en": "Read each sentence aloud and write the right end mark in the box. At the bottom, write a statement, a question and an exclamation about the picture.",
+      "de": "Lies jeden Satz laut und schreibe das passende Satzzeichen in das Kästchen. Schreibe unten zum Bild einen Aussagesatz, einen Fragesatz und einen Ausrufesatz."
     }
   },
-  "K-730": {
+  "G2-639": {
     "1": {
-      "en": "Trace capital and small S and O. Circle the pictures that begin with s. Circle the pictures where you hear o.",
-      "sv": "Spåra stora och lilla S och O. Ringa in bilderna som börjar på s. Ringa in bilderna där du hör o."
+      "en": "Look at each picture. The definite article is given. Write the noun with ein or eine in the last column.",
+      "de": "Schau dir jedes Bild an. Der bestimmte Begleiter steht schon da. Schreibe das Nomen mit ein oder eine in die letzte Spalte."
     },
     "2": {
-      "en": "Trace capital and small S and O. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
-      "sv": "Spåra stora och lilla S och O. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+      "en": "For each picture, write the noun twice: with der, die or das and with ein or eine.",
+      "de": "Schreibe zu jedem Bild das Nomen zweimal: mit der, die oder das und mit ein oder eine."
     },
     "3": {
-      "en": "Trace capital and small S and O. Write s in the box under the pictures that begin with s. Write o in the box under the pictures where you hear o.",
-      "sv": "Spåra stora och lilla S och O. Skriv s i rutan under bilderna som börjar på s. Skriv o i rutan under bilderna där du hör o."
+      "en": "For each picture, write the noun with both articles. In the small texts, fill in ein or eine first, then der, die or das. A sentence starts with a capital.",
+      "de": "Schreibe zu jedem Bild das Nomen mit beiden Begleitern. Setze dann in die kleinen Texte erst ein oder eine ein, danach der, die oder das. Am Satzanfang schreibst du groß."
     }
   },
-  "K-731": {
+  "G2-640": {
     "1": {
-      "en": "Trace capital and small L and A. Circle the pictures that begin with l. Circle the pictures that begin with a.",
-      "sv": "Spåra stora och lilla L och A. Ringa in bilderna som börjar på l. Ringa in bilderna som börjar på a."
+      "en": "Start at the green dot and follow the arrows. Trace the grey letters, the faint ones at the end of the line too.",
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach, auch die blassen am Ende der Zeile."
     },
     "2": {
-      "en": "Trace capital and small L and A. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
-      "sv": "Spåra stora och lilla L och A. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+      "en": "Start at the green dot and follow the arrows. Trace the grey letters. Then write each letter, joined, on the empty line.",
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach. Schreibe dann jeden Buchstaben verbunden in die leere Zeile."
     },
     "3": {
-      "en": "Trace capital and small L and A. Write the letter in the box under the pictures that begin with it. Then read the syllables and fill in a circle each time you read.",
-      "sv": "Spåra stora och lilla L och A. Skriv bokstaven i rutan under bilderna som börjar på den. Läs sedan stavelserna och fyll i en ring varje gång du läser."
+      "en": "Start at the green dot and follow the arrows. Trace the grey letters and go on writing them joined. At the end, copy the three words, joined.",
+      "de": "Fang am grünen Punkt an und folge den Pfeilen. Spure die grauen Buchstaben nach und schreibe sie verbunden weiter. Schreibe zum Schluss die drei Wörter verbunden ab."
     }
   },
-  "K-732": {
+  "G2-641": {
     "1": {
-      "en": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the syllable aloud. Fill in a circle each time you read.",
-      "sv": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg stavelsen högt. Fyll i en ring varje gång du läser."
+      "en": "Start at the green dot and follow the arrow. Trace each grey capital. The sign shows whether you join the next letter or lift the pen.",
+      "de": "Fang am grünen Punkt an und folge dem Pfeil. Spure jeden grauen Großbuchstaben nach. Das Zeichen zeigt dir, ob du zum nächsten Buchstaben verbindest oder absetzt."
     },
     "2": {
-      "en": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the word aloud. Draw what you read in the box. You do not draw the word sal: fill in a circle each time you read it.",
-      "sv": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg ordet högt. Rita det du läser i rutan. Ordet sal ritar du inte: fyll i en ring varje gång du läser det."
+      "en": "Trace each capital and the word beside it, then write both on the empty line. The sign shows you: join or lift.",
+      "de": "Spure jeden Großbuchstaben und das Wort daneben nach und schreibe beides in die leere Zeile. Das Zeichen zeigt dir: verbinden oder absetzen."
     },
     "3": {
-      "en": "Read the words. Draw a picture for sol, Ola and sola. Fill in a circle each time you read sal.",
-      "sv": "Läs orden. Rita en bild till sol, Ola och sola. Fyll i en ring varje gång du läser sal."
+      "en": "Trace each capital and the word, then write both on the empty line. At the end, copy the sentence with the two names.",
+      "de": "Spure jeden Großbuchstaben und das Wort nach und schreibe beides in die leere Zeile. Schreibe zum Schluss den Satz mit den zwei Namen ab."
     }
   },
-  "K-733": {
+  "G2-642": {
     "1": {
-      "en": "Trace capital and small R, I and M. Circle the pictures that begin with the letter in the box.",
-      "sv": "Spåra stora och lilla R, I och M. Ringa in bilderna som börjar på bokstaven i rutan."
+      "en": "Copy each word in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every word without a mistake. Count at the end.",
+      "de": "Schreibe jedes Wort in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jedes Wort ab, das ohne Fehler ist. Zähle zum Schluss."
     },
     "2": {
-      "en": "Trace capital and small R, I and M. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word.",
-      "sv": "Spåra stora och lilla R, I och M. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+      "en": "Copy each word group in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every group without a mistake. Count at the end.",
+      "de": "Schreibe jede Wortgruppe in fünf Schritten ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jede Wortgruppe ab, die ohne Fehler ist. Zähle zum Schluss."
     },
     "3": {
-      "en": "Trace capital and small R, I and M. Write the letter in the box under the pictures that begin with it. Read the words and draw lines to the right pictures.",
-      "sv": "Spåra stora och lilla R, I och M. Skriv bokstaven i rutan under bilderna som börjar på den. Läs orden och dra streck till rätt bild."
+      "en": "Copy each sentence in joined handwriting in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every sentence without a mistake. Count at the end.",
+      "de": "Schreibe jeden Satz in fünf Schritten in Schreibschrift ab: lesen, merken, abdecken, aufschreiben, vergleichen. Findest du einen Fehler, streiche das Wort durch und schreibe es richtig daneben. Hake jeden Satz ab, der ohne Fehler ist. Zähle zum Schluss."
     }
   },
-  "K-734": {
+  "G2-643": {
     "1": {
-      "en": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. The first letter is already there. Blend the word and write it in the boxes.",
-      "sv": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Den första bokstaven står redan. Ljuda ihop ordet och skriv det i rutorna."
+      "en": "Make each word longer and say it in syllables. Do you hear d or t? Write the letter in the gap and the long word on the line.",
+      "de": "Mach jedes Wort länger und sprich es in Silben, so wie Hun-de. Was hörst du, d oder t? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie."
     },
     "2": {
-      "en": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. Blend the word and write it in the boxes.",
-      "sv": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
+      "en": "Make each word longer and say it in syllables: d or t, b or p, g or k? Write the letter in the gap and the long word on the line.",
+      "de": "Mach jedes Wort länger und sprich es in Silben. Was hörst du: d oder t, b oder p, g oder k? Schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie."
     },
     "3": {
-      "en": "Cut out the letters. Build the word and read it. Then change one letter so it becomes the word for the picture or the word your teacher says. Write the new word in the boxes.",
-      "sv": "Klipp ut bokstäverna. Bygg ordet och läs det. Byt sedan en bokstav så att det blir ordet till bilden eller ordet som din lärare säger. Skriv det nya ordet i rutorna."
+      "en": "Make each word longer, write the letter in the gap and the long word on the line. At the bottom, make words without a picture longer too.",
+      "de": "Mach jedes Wort länger und schreibe den Buchstaben in die Lücke und das lange Wort auf die Linie. Unten machst du auch Wörter ohne Bild länger."
+    }
+  },
+  "G2-644": {
+    "1": {
+      "en": "Under each left picture, write the word with a. Put ä in the gap on the right. Colour the bridge.",
+      "de": "Schreibe unter jedes linke Bild das Wort mit a. Setze rechts ä in die Lücke ein. Male die Brücke an."
+    },
+    "2": {
+      "en": "Under each left picture, write the word with a or au. Put ä or äu in on the right and colour the bridge. Then do the words below.",
+      "de": "Schreibe unter jedes linke Bild das Wort mit a oder au. Setze rechts ä oder äu ein und male die Brücke an. Bearbeite dann die Wörter unten."
+    },
+    "3": {
+      "en": "Write the word with a or au under each left picture and put ä or äu in on the right. Below, decide e or ä, eu or äu, and write the related word.",
+      "de": "Schreibe unter jedes linke Bild das Wort mit a oder au und setze rechts ä oder äu ein. Entscheide unten: e oder ä, eu oder äu? Schreib das verwandte Wort dazu."
+    }
+  },
+  "G2-645": {
+    "1": {
+      "en": "Say each word in syllables. Mark the first vowel (or umlaut) with a dot if it is short or a line if it is long. Write one or two consonants in the gap.",
+      "de": "Sprich jedes Wort in Silben. Mach unter den ersten Selbstlaut oder Umlaut einen Punkt, wenn er kurz ist, oder einen Strich, wenn er lang ist. Schreibe einen oder zwei Mitlaute in die Lücke."
+    },
+    "2": {
+      "en": "Say each word in syllables. Mark the first vowel (or umlaut) with a dot (short) or a line (long). Write one or two consonants in the gap. Make the one-syllable words longer.",
+      "de": "Sprich jedes Wort in Silben. Mach unter den ersten Selbstlaut oder Umlaut einen Punkt (kurz) oder einen Strich (lang). Schreibe einen oder zwei Mitlaute in die Lücke. Mach die Einsilber länger."
+    },
+    "3": {
+      "en": "Listen: twelve words are read aloud. Say each word in syllables. Is the first vowel (or umlaut) short or long? Write the word in the right column.",
+      "de": "Hör gut zu: Zwölf Wörter werden vorgelesen. Sprich jedes Wort in Silben. Ist der erste Selbstlaut oder Umlaut kurz oder lang? Schreibe das Wort in die passende Spalte."
+    }
+  },
+  "G2-646": {
+    "1": {
+      "en": "Say each word in syllables. If a short vowel stands right before the gap, write ck. If a consonant, au, ei, eu or a long vowel stands before it, write k. Circle it and write it in the gap.",
+      "de": "Sprich jedes Wort in Silben. Steht direkt vor der Lücke ein kurzer Selbstlaut, schreibst du ck. Steht davor ein Mitlaut, au, ei, eu oder ein langer Selbstlaut, schreibst du k. Kreise ein und schreibe es in die Lücke."
+    },
+    "2": {
+      "en": "Say each word in syllables. If a short vowel stands right before the gap, write tz. If a consonant, au, ei, eu or a long vowel stands before it, write z. Circle it and write it in the gap.",
+      "de": "Sprich jedes Wort in Silben. Steht direkt vor der Lücke ein kurzer Selbstlaut, schreibst du tz. Steht davor ein Mitlaut, au, ei, eu oder ein langer Selbstlaut, schreibst du z. Kreise ein und schreibe es in die Lücke."
+    },
+    "3": {
+      "en": "Say each word in syllables. Circle ck or k, tz or z, and write it in the gap. Fill in the sentences below too.",
+      "de": "Sprich jedes Wort in Silben. Kreise ck oder k, tz oder z ein und schreibe es in die Lücke. Setze auch in die Sätze unten ein."
+    }
+  },
+  "G2-647": {
+    "1": {
+      "en": "Say each word in syllables. Put ie in the gap and write the whole word on the line.",
+      "de": "Sprich jedes Wort in Silben. Setze ie in die Lücke ein und schreibe das ganze Wort auf die Linie."
+    },
+    "2": {
+      "en": "Say each picture word. Do you hear a long or a short i? Write the word in the right column. A long i without e is a word to remember: it goes to the heart.",
+      "de": "Sprich jedes Bildwort. Hörst du ein langes oder ein kurzes i? Schreibe das Wort in die passende Spalte. Ein langes i ohne e ist ein Merkwort: Es kommt zum Herz."
+    },
+    "3": {
+      "en": "Write each picture word in the right column: long i, short i or word to remember. Fill in ie or i in the sentences below.",
+      "de": "Schreibe jedes Bildwort in die passende Spalte: langes i, kurzes i oder Merkwort. Setze in die Sätze unten ie oder i ein."
+    }
+  },
+  "G2-648": {
+    "1": {
+      "en": "Cut out the word cards and put them in your word box. Practise each word: look, cover, write from memory, compare and tick.",
+      "de": "Schneide die Merkwortkarten aus und lege sie in deine Wörterkiste. Übe jedes Wort: ansehen, abdecken, auswendig schreiben, vergleichen und abhaken."
+    },
+    "2": {
+      "en": "Cut out the word cards and put them in your word box. Write the right word in each sentence.",
+      "de": "Schneide die Merkwortkarten aus und lege sie in deine Wörterkiste. Setze in jeden Satz das passende Merkwort ein."
+    },
+    "3": {
+      "en": "Cut out the word cards. Practise the words without a picture: look, cover, write from memory, compare. Write the right word in each sentence.",
+      "de": "Schneide die Merkwortkarten aus. Übe die Merkwörter ohne Bild: ansehen, abdecken, auswendig schreiben, vergleichen. Setze in jeden Satz das passende Merkwort ein."
+    }
+  },
+  "G2-649": {
+    "1": {
+      "en": "Say each word. Circle what you hear before the s: a long vowel or au, ei, eu. Write ß in the gap.",
+      "de": "Sprich jedes Wort. Kreise ein, was du vor dem s hörst: einen langen Selbstlaut oder au, ei, eu. Schreibe ß in die Lücke."
+    },
+    "2": {
+      "en": "Say each word. Before the s, do you hear a short vowel, a long vowel or au, ei, eu? Circle it. Then circle ß or ss and write it in the gap.",
+      "de": "Sprich jedes Wort. Was hörst du vor dem s: einen kurzen Selbstlaut, einen langen Selbstlaut oder au, ei, eu? Kreise es ein. Kreise dann ß oder ss ein und schreibe es in die Lücke."
+    },
+    "3": {
+      "en": "Make the one-syllable words longer and write the long word on the line. Put in ß or ss. In the sentences, circle what you hear before the s and put in ß or ss.",
+      "de": "Mach die Einsilber länger und schreibe das lange Wort auf die Linie. Setze ß oder ss ein. Kreise dann in den Sätzen ein, was du vor dem s hörst, und setze ß oder ss ein."
+    }
+  },
+  "G2-650": {
+    "1": {
+      "en": "Read each word and look at the coloured spot. Which strategy helps? Circle it. Tell your partner why.",
+      "de": "Lies jedes Wort und schau auf die farbige Stelle. Welche Strategie hilft dir? Kreise sie ein. Sag deinem Partnerkind, warum."
+    },
+    "2": {
+      "en": "Read each word and look at the coloured spot. Circle the strategy that helps. Write in the speech bubble how you explain the spelling. Talk about your answers in pairs.",
+      "de": "Lies jedes Wort und schau auf die farbige Stelle. Kreise die Strategie ein, die dir hilft. Schreibe in die Sprechblase, wie du die Schreibung erklärst. Besprecht eure Lösungen zu zweit."
+    },
+    "3": {
+      "en": "Circle the strategy for each word and explain the spelling in the bubble. Below, write three of your own mistake words correctly and explain them to your partner.",
+      "de": "Kreise zu jedem Wort die Strategie ein und erkläre die Schreibung in der Sprechblase. Schreibe unten drei eigene Fehlerwörter richtig auf und erkläre sie deinem Partnerkind."
+    }
+  },
+  "G2-651": {
+    "1": {
+      "en": "In each group there is a cuckoo egg. Cross it out. Write the group word from the word store on the line. Below, collect four words for each group word.",
+      "de": "In jeder Gruppe steckt ein Kuckucksei. Streiche es durch. Schreibe den Oberbegriff aus dem Wortspeicher auf die Linie. Sammle unten zu jedem Oberbegriff vier Wörter."
+    },
+    "2": {
+      "en": "Read the words of each group. Cross out the cuckoo egg and write the group word on the line. Below, collect four words for each group word.",
+      "de": "Lies die Wörter jeder Gruppe. Streiche das Kuckucksei durch und schreibe den Oberbegriff auf die Linie. Sammle unten zu jedem Oberbegriff vier Wörter."
+    },
+    "3": {
+      "en": "Cross out the cuckoo egg in each group and write the group word. Collect four words for each group word. At the end, make your own group with a cuckoo egg for your partner.",
+      "de": "Streiche in jeder Gruppe das Kuckucksei durch und schreibe den Oberbegriff auf die Linie. Sammle vier Wörter zu jedem Oberbegriff. Erfinde zum Schluss eine eigene Gruppe mit Kuckucksei für dein Partnerkind."
+    }
+  },
+  "G2-652": {
+    "1": {
+      "en": "Two pictures have the same name. Join them. One picture on the right has no partner: draw its second meaning in the empty box. Read the jokes below and draw what was meant.",
+      "de": "Zwei Bilder heißen gleich. Verbinde sie. Ein Bild rechts hat keinen Partner: Male sein zweites Teekesselchen in den leeren Kasten. Lies unten die Witze und male, was gemeint war."
+    },
+    "2": {
+      "en": "Two pictures have the same name. Join them and write the word next to the left picture. One picture on the right has no partner: draw its second meaning in the empty box. Read the jokes and draw what was meant.",
+      "de": "Zwei Bilder heißen gleich. Verbinde sie und schreibe das Wort neben das linke Bild. Ein Bild rechts hat keinen Partner: Male sein zweites Teekesselchen in den leeren Kasten. Lies die Witze und male, was gemeint war."
+    },
+    "3": {
+      "en": "Join the two pictures with the same name and write the word. Draw the second meaning of the picture without a partner. Read the jokes and draw what was meant. At the end, write two sentences that show both meanings.",
+      "de": "Verbinde die zwei Bilder, die gleich heißen, und schreibe das Wort daneben. Male zum Bild ohne Partner sein zweites Teekesselchen. Lies die Witze und male, was gemeint war. Schreibe zum Schluss zwei Sätze, die beide Bedeutungen zeigen."
+    }
+  },
+  "G2-653": {
+    "1": {
+      "en": "Read the text quietly. Every sentence runs over a line end: draw an arc to the next line start. Circle each full stop in red. Then read the text to your partner.",
+      "de": "Lies den Text leise. Jeder Satz geht über ein Zeilenende: Zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies den Text dann deinem Partnerkind vor."
+    },
+    "2": {
+      "en": "Read the text quietly. Where a sentence goes on at the line end, draw an arc to the next line start. Circle each full stop in red. Read each phrase between two strokes in one go. Then read aloud.",
+      "de": "Lies den Text leise. Geht der Satz am Zeilenende weiter, zieh einen Bogen zum nächsten Zeilenanfang. Kreise jeden Punkt rot ein. Lies jeden Sinnschritt zwischen zwei Strichen in einem Zug. Lies dann vor."
+    },
+    "3": {
+      "en": "Read the text quietly. Draw an arc at every line end where the sentence goes on. Circle each full stop in red. Set small strokes between the phrases. Then read to your partner.",
+      "de": "Lies den Text leise. Zieh an jedem Zeilenende, an dem der Satz weitergeht, einen Bogen. Kreise jeden Punkt rot ein. Setze kleine Striche zwischen die Sinnschritte. Lies dann deinem Partnerkind vor."
+    }
+  },
+  "G2-654": {
+    "1": {
+      "en": "Read the text as a reading tandem by the four rules. The coloured syllables help with reading. After each round, write down how many words the reader read in one minute.",
+      "de": "Lest den Text im Lesetandem nach den vier Regeln. Die bunten Silben helfen beim Lesen. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat."
+    },
+    "2": {
+      "en": "Read the text as a reading tandem by the four rules. After each round, write down how many words the reader read in one minute and circle a face.",
+      "de": "Lest den Text im Lesetandem nach den vier Regeln. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat, und kreist ein Gesicht ein."
+    },
+    "3": {
+      "en": "Read the text as a reading tandem by the four rules. The reader reads with expression, as if telling it to someone. After each round, write down the words and circle two faces.",
+      "de": "Lest den Text im Lesetandem nach den vier Regeln. Das Lesekind liest mit Betonung, so als ob es jemandem etwas erzählt. Tragt nach jedem Durchgang die Wörter ein und kreist zwei Gesichter ein."
     }
   },
   "K-735": {
@@ -11230,6 +11483,20 @@
       "sv": "Skriv en lista, ett ord på varje rad. Skriv sedan en lapp till någon hemma med två meningar och en fråga."
     }
   },
+  "G1-750": {
+    "1": {
+      "en": "Think up a story of your own. Draw the beginning, the middle and the end in the three boxes. Write a word beside each picture.",
+      "sv": "Tänk ut en egen berättelse. Rita början, mitten och slutet i de tre rutorna. Skriv ett ord vid varje bild."
+    },
+    "2": {
+      "en": "Draw your story in three pictures: the beginning, the middle and the end. Write a sentence beside each picture. Start with the word on the line.",
+      "sv": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv en mening vid varje bild. Börja med ordet som står på raden."
+    },
+    "3": {
+      "en": "Draw your story in three pictures: the beginning, the middle and the end. Write two sentences beside each picture.",
+      "sv": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv två meningar vid varje bild."
+    }
+  },
   "G1-742": {
     "1": {
       "en": "Read the text. A full stop is missing: put it in. Then read your own text to a friend and tick the list.",
@@ -11340,20 +11607,6 @@
     "3": {
       "en": "Read the instruction. One step is missing. Draw and write the missing step. Then write the step’s number under each picture.",
       "sv": "Läs instruktionen. Ett steg saknas. Rita och skriv steget som saknas. Skriv sedan stegets nummer under varje bild."
-    }
-  },
-  "G1-750": {
-    "1": {
-      "en": "Think up a story of your own. Draw the beginning, the middle and the end in the three boxes. Write a word beside each picture.",
-      "sv": "Tänk ut en egen berättelse. Rita början, mitten och slutet i de tre rutorna. Skriv ett ord vid varje bild."
-    },
-    "2": {
-      "en": "Draw your story in three pictures: the beginning, the middle and the end. Write a sentence beside each picture. Start with the word on the line.",
-      "sv": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv en mening vid varje bild. Börja med ordet som står på raden."
-    },
-    "3": {
-      "en": "Draw your story in three pictures: the beginning, the middle and the end. Write two sentences beside each picture.",
-      "sv": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv två meningar vid varje bild."
     }
   }
 }

@@ -51,7 +51,14 @@ function makeLitSoundMatch(cfg) {
       const rng = ctx.rng;
       const d = this.difficulty[difficulty] || this.difficulty[2];
       // a locale without its own items is REFUSED, never given another language's words (K-227 fr/es/it/pt/fi)
-      const pool = itemsByLocale[locale];
+      // a RETIRED picture (cfg.retired, keyed theme/noun, every locale: K-221 2026-11-30, the wine glass and the jeep) is
+      // never drawn and never offered to a teacher; a list that holds none draws exactly as before
+      // (an entry with `locales` is retired in those languages only)
+      const retired = cfg.retired || {};
+      // (`retiredLetters`, per locale: every picture keyed with that letter — K-221 es V / Z / K, the sound does not give the letter)
+      const letters = (cfg.retiredLetters && cfg.retiredLetters[locale]) || {};
+      const isRetired = (it) => { const r = retired[it.theme + '/' + it.noun]; return (!!r && (!r.locales || r.locales.includes(locale))) || Object.prototype.hasOwnProperty.call(letters, String(it.answer)); };
+      const pool = itemsByLocale[locale] && itemsByLocale[locale].filter((it) => !isRetired(it));
       if (!pool || pool.length < 4) throw new Error(`${cfg.id}: no ${locale} items (refused in this language)`);
       const n = Math.min(d.n, pool.length);
       let chosen;
@@ -66,15 +73,35 @@ function makeLitSoundMatch(cfg) {
         }
         chosen = rng.shuffle(picked);
       } else chosen = rng.shuffle(rng.sample(pool, n));
+      // REVIEW-5 (2026-11-30): a picture a child of this language names with another word (`cfg.namedOtherwise`, per locale:
+      // data/literacy/named-otherwise.json) never stands on the page. A card that drew one takes the first live picture of the
+      // list with its own answer (else with an answer the page lacks, else any) — no new random draw, so a page that drew none
+      // keeps the draw it shipped with. The picker of a maker never offers one either.
+      const named = (cfg.namedOtherwise && cfg.namedOtherwise[locale]) || null;
+      const isNamed = (it) => !!(named && named[it.theme + '/' + it.noun]);
+      if (named && chosen.some(isNamed)) {
+        const wdOf = (it) => it.word || it.noun;
+        const taken = new Set(chosen.filter((c) => !isNamed(c)).map(wdOf));
+        const answers = () => new Set(chosen.filter((c) => !isNamed(c)).map((c) => String(c.answer)));
+        chosen = chosen.map((it) => {
+          if (!isNamed(it)) return it;
+          const free = pool.filter((x) => !isNamed(x) && !taken.has(wdOf(x)));
+          const alt = free.find((x) => String(x.answer) === String(it.answer)) || free.find((x) => !answers().has(String(x.answer))) || free[0];
+          if (!alt) throw new Error(`${cfg.id}: ${locale} has no live picture left to replace ${wdOf(it)} (refuse)`);
+          taken.add(wdOf(alt));
+          return alt;
+        });
+      }
+      const pickPool = named ? pool.filter((it) => !isNamed(it)) : pool;
       // a teacher's pictures (maker): any picture of the reviewed list; a page that spreads its answers keeps each card's answer,
       // so there the picker offers, card by card, only the pictures with THAT card's answer (one role per answer, slot.byKind —
       // 2026-11-04: one role over every picture refused 68 of 72 choices on K-221) and never a word already on the page
       let tapAt = (i) => slot.attr(ctx, 'pic', i);
       if (cfg.spread) {
         const ans = (it) => String(it.answer), wd = (it) => it.word || it.noun;
-        const KS = slot.byKind(ctx, chosen, ans, (k) => pool.filter((it) => ans(it) === k), { multi: true, prefix: 'pic', ok: (x, old) => !chosen.some((c) => c !== old && wd(c) === wd(x)) });
+        const KS = slot.byKind(ctx, chosen, ans, (k) => pickPool.filter((it) => ans(it) === k), { multi: true, prefix: 'pic', ok: (x, old) => !chosen.some((c) => c !== old && wd(c) === wd(x)) });
         chosen = KS.items; tapAt = KS.tap;
-      } else chosen = slot.anyPictures(ctx, chosen, pool, 'pic');
+      } else chosen = slot.anyPictures(ctx, chosen, pickPool, 'pic');
 
       // grid columns: 4 across when >=4 items (two tidy rows of 4), else one row
       const cols = n >= 4 ? 4 : n;

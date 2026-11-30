@@ -563,7 +563,9 @@ function assertFace(name, layout, r, bank, P, opts) {
     const ids = new Set();
     for (const c of m.cards) {
       ok(!ids.has(c.id), `${name}: action ${c.id} twice`); ids.add(c.id);
-      ok(c.text === bank.can[c.id], `${name}: card ${c.id} prints "${c.text}" ≠ bank "${bank.can[c.id]}"`);
+      // the bank sentence, ended with its full stop where the bank leaves the mark off (live fix 2026-11-30)
+      const wantCan = bank.can[c.id] && (/[.!?…]$/.test(bank.can[c.id].trim()) ? bank.can[c.id].trim() : bank.can[c.id].trim() + '.');
+      ok(c.text === wantCan, `${name}: card ${c.id} prints "${c.text}" ≠ bank "${wantCan}"`);
       const a = P.actions.find((x) => x.id === c.id);
       const n = a && man.themes[a.cue.theme] && man.themes[a.cue.theme].nouns[a.cue.noun];
       const cite = n && n.vocabKey && v[n.vocabKey] && v[n.vocabKey].en && v[n.vocabKey].en[0];
@@ -717,7 +719,7 @@ async function main() {
 
     // 5. poisons
     let killed = 0;
-    const TOTAL = 26;
+    const TOTAL = 27;   // + PFS (live fix 2026-11-30)
     // P1 — an option that is not cached
     {
       const p = clone(P); p.categories.find((c) => c.id === 'food').options.push({ theme: 'fruits', noun: 'durian', picOpened: true });
@@ -865,6 +867,12 @@ async function main() {
       const g = judge('P11 guard', faceRefusal(faces.ican, b), /can\.swim ".*" > 34 chars/);
       const { hit: c } = await facePoison('P11 verify', 'ican', (h) => h.replace(/(data-lcs-can="[^"]+"[^>]*>)[^<]*</, '$1I can swim across the whole big pool at the beach<'), null, null, /literal ".*" runs [3-9] lines \(> 2\)/);
       if (a && g && c) killed++;
+    }
+    // PFS — F4 (live fix 2026-11-30): a model sentence printed without its full stop → verify. (The bank sentences carry no
+    // mark — the builder adds it — so every clean ican render of the sweep is the must-pass control.)
+    {
+      const { hit } = await facePoison('PFS verify', 'ican', (h) => h.replace(/(data-lcs-can="[^"]+"[^>]*>)([^<]*)\.</, '$1$2<'), null, null, /the sentence ".*" does not end with its full stop/);
+      if (hit) killed++;
     }
     // PT — F1: a starter on the copy lane + a marked tile → verify
     {

@@ -3,12 +3,17 @@
   "pairs": [
     {
       "left": {
-        "theme": "animals",
+        "theme": "farm animals",
         "noun": "cat"
       },
       "right": {
         "theme": "accessories",
         "noun": "hat"
+      },
+      "pictureChanged": {
+        "at": "2026-11-30",
+        "was": "animals/cat",
+        "why": "animals/cat is a kitten: a child says «kitty» / «kitten», which does not rhyme with hat; farm animals/cat is a grown cat (REVIEW-4-SIBLINGS, ruled)"
       }
     },
     {
@@ -19,7 +24,10 @@
       "right": {
         "theme": "camping",
         "noun": "frog"
-      }
+      },
+      "retired": true,
+      "at": "2026-11-30",
+      "why": "«dog» [animals/dog] — K-221: a puppy: «puppy» (P) beside dog (D) (REVIEW-4)"
     },
     {
       "left": {
@@ -59,7 +67,10 @@
       "right": {
         "theme": "farm animals",
         "noun": "goat"
-      }
+      },
+      "retired": true,
+      "at": "2026-11-30",
+      "why": "«boat» [vehicles/boat] — K-352: drawn as a ship: «ship» does not rhyme with coat or goat"
     },
     {
       "left": {

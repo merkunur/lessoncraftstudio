@@ -75,6 +75,7 @@
         "pre-writing",
         "picture-tracing",
         "letter-tracing",
+        "lowercase-letter-tracing",
         "word-tracing",
         "cursive-writing"
       ]
@@ -83,6 +84,7 @@
       "strand": "Phonological Awareness",
       "types": [
         "rhyming-words",
+        "beginning-sounds",
         "sound-boxes",
         "phonological-awareness"
       ]
@@ -90,6 +92,8 @@
     {
       "strand": "Reading: Foundational Skills",
       "types": [
+        "letter-knowledge",
+        "letter-of-the-week",
         "sight-words",
         "word-building",
         "syllable-reading",
@@ -140,7 +144,8 @@
       "strand": "Writing",
       "types": [
         "sentence-building",
-        "picture-writing"
+        "picture-writing",
+        "animal-fact-file"
       ]
     }
   ],

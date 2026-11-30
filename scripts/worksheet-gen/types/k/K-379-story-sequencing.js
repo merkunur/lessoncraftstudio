@@ -271,7 +271,9 @@ const FACE_BUILD = {
     // Level Set 2026-10-01: level 3 cuts FOUR pictures per story (sub4) under the locale's four order words
     const four = d.panels === 4 && d.sub === 'sub4';
     if (d.answer !== 'glue' || !((d.panels === 3 && d.sub === 'sub3') || four)) throw new Error('K-379 F1: config is not the cut-and-paste face');
-    const words = four ? (block.openers4 || []).map((w) => String(w).replace(/[s,;:.]+$/u, '')) : block.words3;
+    // the openers' trailing punctuation (and space) goes, never a letter (2026-11-30: the class was [s,;:.] — a lost
+    // backslash — and cut "Zum Schluss" to "Zum Schlu", "Después" to "Despué", "Puis" to "Pui", "Depois" to "Depoi")
+    const words = four ? (block.openers4 || []).map((w) => String(w).replace(/[\s,;:.]+$/u, '')) : block.words3;
     if (!Array.isArray(words) || words.length !== d.panels || words.some((x) => !String(x || '').trim())) throw new Error(`K-379 ${loc}: ${four ? 'openers4' : 'words3'} missing (refuse)`);
     const pool = storyPool(block, loc, d.sub).filter((s) => (s.pools || []).includes('first-next-last-cut'));
     if (pool.length < 3) throw new Error(`K-379 ${loc}: F1 pool ${pool.length} (< 3; refuse)`);

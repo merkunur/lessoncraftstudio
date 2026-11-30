@@ -244,6 +244,16 @@ function hitsTarget(word, t) {
 /** letters a foil may not begin with beside a target, because they can sound like it (Vogel is f, Vase is w, Äpfel is e) */
 const SOUNDS_LIKE = { f: ['v', 'pf'],   // pf: many children say "Ferd" (review round 2026-11-29)
   w: ['v'], e: ['ä'], ei: ['ai'], eu: ['äu'], k: ['c', 'q'], z: ['c'] };
+/** live fix 2026-11-30 (a German teacher: «Zebra» in the S hunt — z is said ts, so a child listening for s hears one): a
+ *  word whose FIRST SOUND holds the target sound inside it is never a foil of a hunt for that sound (z/tz/x/c hold s; z/tz
+ *  hold t; x/ch hold k; au ai ei hold a; ei ai hold i; au holds u). Applied AFTER the draw (heardFirst below), so a hunt
+ *  that never drew such a foil keeps its page. */
+const HEARD_IN = { s: ['z', 'tz', 'x', 'c'], t: ['z', 'tz'], k: ['x', 'ch'], a: ['au', 'ai', 'ei', 'ay'], i: ['ei', 'ai'], u: ['au'] };
+function heardFirst(word, targets) {
+  if ((B.ALSO[word] || []).some((alt) => heardFirst(alt, targets))) return true;
+  const lw = plain(word).toLowerCase();
+  return targets.some((t) => t.pos === 'initial' && t.pieces.some((x) => (HEARD_IN[x] || []).some((y) => lw.startsWith(y))));
+}
 function foilOk(word, targets) {
   // every name of the picture (the bank's word and the other names a child may say) must pass
   if ((B.ALSO[word] || []).some((alt) => !foilOk(alt, targets))) return false;
@@ -288,7 +298,15 @@ function drawHunt(st, rng, used, level) {
   const hits = [];
   targets.forEach((t, k) => pools[k].slice(0, take[k]).forEach((w) => hits.push({ w, hit: t.id })));
   const foilPool = rng.shuffle((H.foils || B.FOILS).filter((w) => !used.has(w) && !hits.some((h) => h.w === w) && foilOk(w, H.targets)));
-  const foils = foilPool.slice(0, n - hits.length).map((w) => ({ w, hit: '' }));
+  let foilW = foilPool.slice(0, n - hits.length);
+  // a drawn foil whose first sound holds a target sound (Zebra in the S hunt) gives way to the next foil of the same shuffle
+  // that does not — no new random draw, so a hunt that never drew one is the page it was
+  if (foilW.some((w) => heardFirst(w, H.targets))) {
+    const spare = foilPool.slice(n - hits.length).filter((w) => !heardFirst(w, H.targets));
+    foilW = foilW.map((w) => (heardFirst(w, H.targets) ? spare.shift() : w));
+    if (foilW.some((w) => !w)) throw new Error(`fibel stage ${st.n}: too few foils without a target sound at the start`);
+  }
+  const foils = foilW.map((w) => ({ w, hit: '' }));
   return { kind: 'circle', cards: rng.shuffle(hits.concat(foils)) };
 }
 function huntZone(hunt, level, o = {}) {
@@ -526,7 +544,10 @@ function buildFibel(stageN, level, rng) {
     meta.tasks.push(...D.sumzisch.map((x) => 'sz:' + x.pic + ':' + x.answer));
   }
   if (plan.includes('vfw')) {
-    { const fs_ = rng.shuffle(st.vfw.filter(([w, a]) => a === 'f' && !used.has(plain(w)))), ws_ = rng.shuffle(st.vfw.filter(([w, a]) => a === 'w' && !used.has(plain(w)))); const m = Math.min(2, fs_.length, ws_.length); D.vfw = rng.shuffle(fs_.slice(0, m).concat(ws_.slice(0, m))).map(([w, a]) => ({ word: w, pic: plain(w), answer: a })); }
+    // a RETIRED word (third element { retired }, 2026-11-30: Pullover, said with f by many southern German and Austrian
+    // children) is shuffled as before and dropped after the shuffle: a page that never showed it keeps its words
+    { const live = (x) => !(x[2] && x[2].retired);
+      const fs_ = rng.shuffle(st.vfw.filter(([w, a]) => a === 'f' && !used.has(plain(w)))).filter(live), ws_ = rng.shuffle(st.vfw.filter(([w, a]) => a === 'w' && !used.has(plain(w)))).filter(live); const m = Math.min(2, fs_.length, ws_.length); D.vfw = rng.shuffle(fs_.slice(0, m).concat(ws_.slice(0, m))).map(([w, a]) => ({ word: w, pic: plain(w), answer: a })); }
     D.vfw.forEach((x) => used.add(x.pic));
     meta.tasks.push(...D.vfw.map((x) => 'v:' + x.word));
   }
@@ -630,6 +651,28 @@ function drawL3(st, level, rng, used, meta) {
     const items = cand.map((x, k) => ({ s: x.s, options: bySide(sides[k], { html: pic(x.right, 54), right: true }, { html: pic(x.wrong[0], 54), right: false }) }));
     meta.tasks.push(...items.map((x) => 'ich:' + x.s));
     return [pickZone(items, level)];
+  }
+  if (l3.kind === 'pairs' && l3.mixed) {
+    // live fix 2026-11-30: the dots never tell the number. Four kinds of word — with dots and many (Hüte), without dots
+    // and one (Hut), with dots and one (Möwe), without dots and many (Hunde) — and a group of three holds three DIFFERENT
+    // kinds, so it always holds one of the last two, and over the pages each kind is as frequent as the others
+    const picOf = (w) => (B.PICS[w] || {}).pic;
+    const takenPic = new Set([...used].map(picOf).filter(Boolean));
+    const ok = ([a, b]) => free(plain(a)) && free(plain(b)) && !takenPic.has(picOf(plain(a)));
+    const umlPl = rng.shuffle(st.pairs.filter(ok));
+    const KINDS = { umlMany: () => [umlPl, true], plainOne: () => [umlPl, false], umlOne: () => [rng.shuffle(st.pairsUml.filter(ok)), false], plainMany: () => [rng.shuffle(st.pairsPlain.filter(ok)), true] };
+    const kinds = rng.shuffle(Object.keys(KINDS)).slice(0, l3.n);
+    const sides = balancedSides(l3.n, rng);
+    const items = kinds.map((kind, k) => {
+      const [pool, many] = KINDS[kind]();
+      const pr = pool.find((x) => ok(x));
+      if (!pr) throw new Error(`fibel stage ${st.n}: no free pair of the kind ${kind}`);
+      const [a, b] = pr, sg = plain(a), pl = plain(b);
+      used.add(sg); used.add(pl); takenPic.add(picOf(sg));
+      return { w: many ? b : a, right: many ? pl : sg, wrong: many ? sg : pl, rightFirst: sides[k], kind };
+    });
+    meta.tasks.push(...items.map((x) => 'pair:' + x.w));
+    return [pairsZone(items)];
   }
   if (l3.kind === 'pairs') {
     const sides = balancedSides(l3.n, rng);

@@ -180,6 +180,12 @@ function wbFaults(lt) {
 }
 
 /* ---------------------------------------------------------------- 2. the bank */
+/** V words many children say both ways (2026-11-30: Pullover, f in much of the south and in Austria): never in the f-or-w task */
+const V_BOTH = new Set(['pullover']);
+// the start of a word whose first SOUND holds the target sound (live fix 2026-11-30, the gate's own table, not the generator's)
+const HEARD_FIRST = { s: ['z', 'tz', 'x', 'c'], t: ['z', 'tz'], k: ['x', 'ch'], a: ['au', 'ai', 'ei', 'ay'], i: ['ei', 'ai'], u: ['au'] };
+// «eins oder mehrere» (stage 13, level 3): the dots never tell the number (live fix 2026-11-30)
+const isMany = (w) => !!(FB.PICS[plain(w)] && FB.PICS[plain(w)].n > 1);
 function bankFaults(fb, lb) {
   const f = [];
   const need = (w, N, what) => { const s = stageOf(w); if (s.stage > N) f.push(`${what}: "${w}" is not readable at stage ${N} (${s.why || 'stage ' + s.stage})`); };
@@ -203,7 +209,23 @@ function bankFaults(fb, lb) {
     if (H.kind === 'circle') for (const t of H.targets) for (const w of t.pool) if (!hitT(w, t)) f.push(`stage ${N}: the hunt picture ${w} is no ${t.id} word by its sound`);
     if (H.kind === 'chips') { const opts = H.options.concat(H.third ? [H.third] : []); for (const o of opts) for (const w of o.pool) { const n = opts.filter((x) => hitT(w, x)).length; if (!hitT(w, o) || n !== 1) f.push(`stage ${N}: the chips picture ${w} is not exactly "${o.chip}"`); } }
     if (st.chSort) for (const [snd, list] of Object.entries(st.chSort)) for (const w of list) { const p = pieces(w); const k = p.indexOf('ch'); const before = p[k - 1]; const ach = ['a', 'o', 'u', 'au'].includes(before); if ((snd === 'ach') !== ach) f.push(`stage ${N}: the ch of ${w} is no ${snd}-Laut`); }
-    if (st.vfw) for (const [w, a] of st.vfw) { const VW = { vogel: 'f', vase: 'w', klavier: 'w', pullover: 'w', verband: 'f', veilchen: 'f', vogelhaus: 'f', ventilator: 'w', vater: 'f', vulkan: 'w' }; if (VW[plain(w).toLowerCase()] !== a) f.push(`stage ${N}: the v of ${w} is not ${a}`); }
+    if (st.vfw) for (const [w, a] of st.vfw) { const VW = { vogel: 'f', vase: 'w', klavier: 'w', pullover: 'w', verband: 'f', veilchen: 'f', vogelhaus: 'f', ventilator: 'w', vater: 'f', vulkan: 'w', oval: 'w' }; if (VW[plain(w).toLowerCase()] !== a) f.push(`stage ${N}: the v of ${w} is not ${a}`); }
+    // 2026-11-30 (a German teacher): a V word many children say the other way (Pullover: f in much of the south and in
+    // Austria) has two right answers — it may stay in the list only RETIRED (third element { retired, at, why }); each
+    // side keeps three live words (the page asks two, one may be taken by another task)
+    if (st.vfw) {
+      const live = st.vfw.filter((v) => !(v[2] && v[2].retired));
+      for (const v of st.vfw) if (v[2] && v[2].retired && !(v[2].at && v[2].why)) f.push(`stage ${N}: the retired V word ${v[0]} has no at + why`);
+      for (const v of live) if (V_BOTH.has(plain(v[0]).toLowerCase())) f.push(`stage ${N}: ${v[0]} is said with f by many children and with w by others: two right answers`);
+      for (const a of ['f', 'w']) { const n = live.filter((v) => v[1] === a).length; if (n < 3) f.push(`stage ${N}: ${n} live V words with ${a} (three needed)`); }
+    }
+    // live fix 2026-11-30: pairsUml (a singular with its dots: Möwe – Möwen) and pairsPlain (no dots at all: Hund – Hunde)
+    for (const [list, dots] of [[st.pairsUml, true], [st.pairsPlain, false]]) if (list) for (const [a, b] of list) {
+      if (plain(a) === plain(b)) f.push(`stage ${N}: the pair ${a}/${b} is one word for one and many (two right answers)`);
+      if (/[äöü]/i.test(a) !== dots || /[äöü]/i.test(b) !== dots) f.push(`stage ${N}: the pair ${a}/${b} ${dots ? 'lacks the dots in one form' : 'has dots'}`);
+      if (!fb.PICS[plain(a)] || !fb.PICS[plain(b)] || !(fb.PICS[plain(b)].n > 1) || fb.PICS[plain(a)].n > 1) f.push(`stage ${N}: the pair ${a}/${b} lacks one picture and many`);
+      need(a, N, `stage ${N} pair`); need(b, N, `stage ${N} pair`);
+    }
     if (st.pairs) for (const [a, b] of st.pairs) { if (!fb.PICS[plain(a)] || !fb.PICS[plain(b)] || !(fb.PICS[plain(b)].n > 1) || fb.PICS[plain(a)].n > 1) f.push(`stage ${N}: the pair ${a}/${b} lacks one picture and many`); need(a, N, `stage ${N} pair`); need(b, N, `stage ${N} pair`); }
     if (st.auWords) for (const [a, b] of st.auWords) { need(a, N, `stage ${N} äu`); need(b, N, `stage ${N} au`); if (plain(a).toLowerCase().replace('äu', 'au').slice(0, 3) !== b.toLowerCase().slice(0, 3)) f.push(`stage ${N}: ${a} does not come from ${b}`); }
     if (st.gaps) for (const [w, g] of st.gaps) { need(w, N, `stage ${N} gap`); if (!pieces(w).includes(g.toLowerCase())) f.push(`stage ${N}: the gap word ${w} has no ${g}`); }
@@ -272,7 +294,7 @@ function bankFaults(fb, lb) {
 const BANK_WORDS = (() => {
   const s = new Set();
   const add = (t) => wordsOf(t).forEach((w) => s.add(plain(w).toLowerCase()));
-  for (const st of FB.STAGES) if (st) [].concat(st.syll || [], st.read || [], st.read3 || [], st.row || [], st.row3 || [], st.copy || [], (st.l3 && st.l3.copy) || [], (st.l3 && st.l3.sentences) || [], (st.pairs || []).flat(), (st.auWords || []).flat(), (st.gaps || []).map((g) => g[0]), (st.vfw || []).map((v) => v[0]), (st.units || []).flatMap((u) => u.lanes), (st.l3 && st.l3.names && st.l3.names.girl) || [], (st.l3 && st.l3.colours) || []).forEach(add);
+  for (const st of FB.STAGES) if (st) [].concat(st.syll || [], st.read || [], st.read3 || [], st.row || [], st.row3 || [], st.copy || [], (st.l3 && st.l3.copy) || [], (st.l3 && st.l3.sentences) || [], (st.pairs || []).flat(), (st.pairsUml || []).flat(), (st.pairsPlain || []).flat(), (st.auWords || []).flat(), (st.gaps || []).map((g) => g[0]), (st.vfw || []).map((v) => v[0]), (st.units || []).flatMap((u) => u.lanes), (st.l3 && st.l3.names && st.l3.names.girl) || [], (st.l3 && st.l3.colours) || []).forEach(add);
   for (const list of Object.values(FB.SENT)) for (const x of list) { if (typeof x === 'string') add(x); else { add(x.s || ''); (x.text || []).forEach(add); add(x.q || ''); } }
   for (const t of Object.values(LB.SCHIEBER.rows).flat(2).concat(LB.SCHIEBER.words, LB.SCHIEBER.names, LB.BWS.letters, LB.BWS.words, LB.BWS.sentences, LB.BWS.count, LB.STORY_IGEL.words, LB.PAIRS_BPDTGK.medial.map((m) => m[0]))) add(t);
   for (const a of LB.ACTIONS) { add(a.noun); add(a.verb); add(a.starter); }
@@ -345,6 +367,10 @@ function fibelPage($, N, lv) {
       // a foil never begins with a target's first letter (Auto beside A) nor carries a group heard anywhere
       if (!hit) for (const t of H.targets) { const LIKE = { f: ['v', 'pf'], w: ['v'], e: ['ä'], eu: ['äu'], k: ['c'] }; if (t.pos === 'initial' && t.pieces.some((x) => (LIKE[x] || []).some((y) => w.toLowerCase().startsWith(y)))) f.push(`hunt foil ${w} begins with a letter that can sound like ${t.id}`); if (t.pos === 'initial' && t.pieces.some((x) => w[0].toLowerCase().normalize('NFD')[0] === x[0])) f.push(`hunt foil ${w} begins with the letter of ${t.id}`); if (t.pos === 'any' && t.pieces.some((x) => plain(w).toLowerCase().includes(x))) f.push(`hunt foil ${w} carries the letters of ${t.id}`); }
       if (!hit && H.targets.some((t) => t.pieces.includes('sch')) && /s[bcdfghjklmnpqrtvwxz]/.test(plain(w).toLowerCase().replace(/sch/g, ''))) f.push(`hunt foil ${w} has s before a consonant (sch in the south-west)`);
+      // live fix 2026-11-30 (Zebra in the S hunt: z is said ts): a foil whose FIRST SOUND holds a target sound — under any
+      // name a child may give it — is no foil (the gate's own table: z tz x c hold s; z tz hold t; x ch hold k; au ai ei ay
+      // hold a; ei ai hold i; au holds u)
+      if (!hit) for (const nm of [w, ...(FB.ALSO[w] || [])]) for (const t of H.targets) if (t.pos === 'initial' && t.pieces.some((x) => (HEARD_FIRST[x] || []).some((y) => plain(nm).toLowerCase().startsWith(y)))) f.push(`hunt foil ${w}${nm === w ? '' : ` (called ${nm})`} begins with a sound that holds ${t.id}`);
       // a hit a child may call by another name WITHOUT the target sound (Pilz: Fliegenpilz beside P) is no clean hit
       if (hit) for (const alt of FB.ALSO[w] || []) if (!H.targets.some((t) => hitT(w, t) && hitT(alt, t))) f.push(`hunt hit ${w} can be called ${alt}, which lacks the target sound`);
       // a foil a child may call by another name with a target sound (Schaf: Lamm beside L) is no foil
@@ -417,9 +443,18 @@ function fibelPage($, N, lv) {
     if (!t || right !== t.options[0]) f.push(`text: the answer to "${q}" is ${t && t.options[0]}, stamped ${right}`);
   });
   $('[data-fd-pairitem]').each((i, e) => { const w = $(e).find('[data-fd-read]').attr('data-fd-read'); const right = $(e).find('[data-dk-answer="right"]').closest('.fd-col').find('[data-fd-optword]').attr('data-fd-optword'); if (right !== plain(w)) f.push(`pairs: "${w}" points at ${right}`); });
+  // «eins oder mehrere» (live fix 2026-11-30): one and many are two different words (never Käfer / Käfer), and in a group the
+  // dots do not give the number away: at least one word with dots that is ONE or without dots that is MANY
+  {
+    const items = $('[data-fd-pairitem]').toArray().map((e) => { const w = $(e).find('[data-fd-read]').attr('data-fd-read'); const ws = $(e).find('[data-fd-optword]').toArray().map((o) => $(o).attr('data-fd-optword')); return { w, dots: /[äöü]/i.test(w), many: isMany(w), ws }; });
+    for (const it of items) if (it.ws.length !== 2 || it.ws[0] === it.ws[1] || it.ws.filter(isMany).length !== 1) f.push(`pairs: "${it.w}" has not one picture of one and one of many under two words`);
+    if (items.length >= 2 && items.every((it) => it.dots === it.many)) f.push(`pairs: the dots tell the number (${items.map((it) => it.w).join(', ')})`);
+  }
   $('[data-fd-auitem]').each((i, e) => { const w = $(e).find('[data-fd-read]').attr('data-fd-read'), key = $(e).attr('data-fd-key'); const pr = st.auWords.find((x) => x[0] === w); if (!pr || pr[1] !== key) f.push(`äu: ${w} → ${key}`); });
   $('[data-fd-gapitem]').each((i, e) => { const w = $(e).attr('data-fd-gapword'), key = $(e).attr('data-fd-key'); if (!pieces(w).includes(key.toLowerCase())) f.push(`gap: ${w} has no ${key}`); const right = $(e).find('[data-fd-answer="right"]').attr('data-fd-chip'); if (right !== key) f.push(`gap: the right chip of ${w} is ${right}`); const parts = $(e).find('[data-fd-part]').toArray().map((x) => $(x).attr('data-fd-part')); const at = w.toLowerCase().indexOf(key.toLowerCase()); const want = [w.slice(0, at), w.slice(at + key.length)].filter(Boolean); if (at < 0 || parts.join('|') !== want.join('|')) f.push(`gap: ${parts.join('_')} is not ${w}`); });
-  $('[data-fd-chipitem]').each((i, e) => { const w = $(e).attr('data-fd-chipword'); const ans = $(e).attr('data-fd-chipanswer'); if (w && N === 15) { const pr = st.vfw.find((x) => x[0] === w); if (!pr || pr[1] !== ans) f.push(`v: ${w} is not ${ans}`); } });
+  $('[data-fd-chipitem]').each((i, e) => { const w = $(e).attr('data-fd-chipword'); const ans = $(e).attr('data-fd-chipanswer'); if (w && N === 15) { const pr = st.vfw.find((x) => x[0] === w); if (!pr || pr[1] !== ans) f.push(`v: ${w} is not ${ans}`); if (pr && pr[2] && pr[2].retired) f.push(`v: ${w} is retired (${pr[2].why})`); if (V_BOTH.has(plain(w).toLowerCase())) f.push(`v: ${w} is said with f by many children and with w by others`); } });
+  // the f-or-w task: two words of each sound (2026-11-30: a retired word leaves its place to the next of its side)
+  { const z = $('[data-fd-zone="vfw"] [data-fd-chipitem]').toArray(); if (z.length) { const nf = z.filter((e) => $(e).attr('data-fd-chipanswer') === 'f').length; if (z.length !== 4 || nf !== 2) f.push(`v: ${z.length} words, ${nf} with f (two of each wanted)`); } }
   $('[data-fd-underline]').each((i, e) => { const s = $(e).attr('data-fd-sentence'); const n = (plain(s).toLowerCase().match(/sch/g) || []).length; if (String(n) !== $(e).attr('data-fd-underline')) f.push(`underline: "${s}" has ${n} sch`); });
   return f;
 }
@@ -460,6 +495,14 @@ function otherPage($, mode, lv, $x) {
     if ($('[data-ld-keyword]').length !== (lv >= 2 ? 4 : 0)) f.push('the keywords to trace');
     if ($('[data-ld-ampel]').length !== (lv === 1 ? 0 : lv === 2 ? 4 : 5)) f.push('the traffic lights');
     if (!!$('[data-ld-ownrule]').length !== (lv === 3)) f.push('the own rule card');
+    // 2026-11-30 (a German teacher): on levels 2-3 the children of zuhören, ausreden lassen and leise sprechen were drawn
+    // at 38-66 % of the melden children. The child's scale is the stool width / 26 (lit-de-1-art.js seated()); every rule
+    // card of levels 2-3 draws its children at 85 % of the melden card's at least, and every bubble lies inside its
+    // picture. Level 1 is not measured: its cards are tall (190 px), its bubble children (77 %) are larger than any child
+    // of levels 2-3, and its published pages keep their drawing
+    { const sc = {}; $('[data-ld-rulescene]').each((i, e) => { const r = $(e).find('rect').first(); sc[$(e).attr('data-ld-rulescene')] = Number(r.attr('width')) / 26; });
+      if (lv >= 2 && sc.melden) for (const [k, s] of Object.entries(sc)) if (k !== 'melden' && !(s >= 0.85 * sc.melden)) f.push(`regeln: the children of ${k} are drawn at ${Math.round(100 * s / sc.melden)} % of the melden children`);
+      $('[data-ld-rulescene] [data-ld-bubble] ellipse').each((i, e) => { const cy = Number($(e).attr('cy')), ry = Number($(e).attr('ry')); if (cy - ry < -0.5) f.push('regeln: a bubble leaves its picture'); }); }
   }
   if (mode === 'portrait') { if ($('[data-ld-hello]').length !== 6 || $('[data-ld-hello]').first().attr('data-ld-hello') !== 'Hallo') f.push('the hello strip'); if ($('[data-ld-swatch]').length !== 5) f.push('the five colour boxes'); if (!!$('[data-ld-ichspreche]').length !== (lv === 3)) f.push('the Ich spreche frame'); }
   if (mode === 'schieber') { const cons = $('[data-ld-cons]').toArray().map((e) => $(e).attr('data-ld-cons')).join(''); if (cons !== (lv === 1 ? 'M' : 'ML')) f.push(`the slider letters ${cons}`); $('[data-fd-read]').each((i, e) => { const t = $(e).attr('data-fd-read'); if (lv === 1 && $(e).closest('[data-ld-zone="sylls"]').length && !/^[MmAaIi]+$/.test(t)) f.push(`level 1 reads ${t}`); }); }
@@ -515,6 +558,8 @@ function collect(id, lv, html, acc) {
   $('[data-ld-six]').each((i, e) => add(($('[data-dk]').attr('data-dk') === 'ld-malen' ? 'sixPosM' : 'sixPos') + i, $(e).attr('data-ld-in') === '1' ? 1 : 0));
   { const ws = $('[data-lit-word]').toArray().map((e) => $(e).attr('data-lit-word')); const lv = ws.length && LT.levels['1'].some((x) => x.word === ws[0]) ? null : null; if (ws.length >= 4) { const order = LT.levels['1'].map((x) => x.word); add('wbListOrder', ws.every((w, i) => i === 0 || order.indexOf(w) > order.indexOf(ws[i - 1])) ? 1 : 0); } }
   $('[data-ld-item]').each((i, e) => add('lauteFirst', $(e).find('[data-fd-chip]').first().attr('data-fd-answer') === 'right' ? 1 : 0));
+  // «eins oder mehrere»: how often a word WITH dots means many, and a word WITHOUT dots (live fix 2026-11-30)
+  $('[data-fd-pairitem]').each((i, e) => { const w = $(e).find('[data-fd-read]').attr('data-fd-read'); add(/[äöü]/i.test(w) ? 'pairManyDots' : 'pairManyPlain', isMany(w) ? 1 : 0); });
 }
 function tellFaults(acc, n) {
   const f = [];
@@ -524,6 +569,7 @@ function tellFaults(acc, n) {
   inRange('chipFirst', 0.35, 0.65); inRange('pickFirst', 0.42, 0.58); inRange('pick3First', 0.2, 0.47); inRange('pick3Last', 0.2, 0.47); inRange('pickAllSame', 0, 0); inRange('matchStraight', 0.12, 0.4); inRange('fitFirstTrue', 0.35, 0.65);
   for (let i = 0; i < 6; i++) { inRange('judgePos' + i, 0.3, 0.72); inRange('sixPos' + i, 0.3, 0.72); inRange('sixPosM' + i, 0.45, 0.88); }
   inRange('lauteFirst', 0.35, 0.65); inRange('wbListOrder', 0, 0.05);
+  inRange('pairManyDots', 0.38, 0.62); inRange('pairManyPlain', 0.38, 0.62);   // the dots never predict the number (2026-11-30)
   return f;
 }
 
@@ -625,6 +671,20 @@ function tellFaults(acc, n) {
     PA('PA16 a gap word missing its group', 'G1-705', 3, ($) => { $('[data-fd-gapitem]').first().attr('data-fd-key', 'ng'); }, /gap: .* has no ng/);
     PA('PA17 a sch count that is wrong', 'G1-697', 3, ($) => { const e = $('[data-fd-underline]').first(); e.attr('data-fd-underline', '9'); }, /underline: ".*" has \d sch/);
     PA('PA18 a chsort picture stamped with the other sound', 'G1-698', 2, ($) => { const c = $('[data-fd-hunt]').first(); c.attr('data-fd-chipanswer', c.attr('data-fd-chipanswer') === 'ach' ? 'ich' : 'ach'); }, /chips .*: stamped/);
+    // live fix 2026-11-30: Pullover (f or w) retired; the G1-679 rule-card children grown to the melden size
+    PB('PB40 Pullover back in the f-or-w words', (fb) => { const v = fb.STAGES[15].vfw.find((x) => x[0] === 'O-val'); v[0] = 'Pul-lo-ver'; v.length = 2; }, /Pul-lo-ver is said with f by many children/);
+    PB('PB41 the f-or-w words with two live w words', (fb) => { for (const w of ['Va-se', 'Kla-vier']) fb.STAGES[15].vfw.find((x) => x[0] === w).push({ retired: true, at: 'poison', why: 'poison' }); }, /2 live V words with w/);
+    PA('PA51 Pullover on an f-or-w page', 'G1-703', 2, ($) => { const e = $('[data-fd-zone="vfw"] [data-fd-chipanswer="w"]').first(); e.attr('data-fd-chipword', 'Pul-lo-ver'); }, /v: Pul-lo-ver is said with f by many children/);
+    PA('PA52 a rule-card child drawn small (the old 38 %)', 'G1-679', 3, ($) => { const r = $('[data-ld-rulescene="zuhoeren"] rect').first(); r.attr('width', String(Number(r.attr('width')) * 0.4)); }, /regeln: the children of zuhoeren are drawn at/);
+    // live fix round 2 (2026-11-30): Zebra in the S hunt; the dots of «eins oder mehrere»
+    PA('PA54 Zebra as a foil of the S hunt', 'G1-684', 2, ($) => { const c = $('[data-fd-hunt][data-fd-hit="0"]').first(); c.attr('data-fd-word', 'Zebra'); }, /hunt foil Zebra begins with a sound that holds s/);
+    { if (IDS.includes('G1-684')) { const h = $do(pools['G1-6842'].html, ($) => { $('[data-fd-hunt][data-fd-hit="0"]').first().attr('data-fd-word', 'Tomate'); }); const fl = pageFaults('G1-684', 2, h, pools['G1-6842'].extra).filter((x) => /begins with a sound that holds/.test(x)); clean('PA54c Tomate as a foil of the S hunt (the reviewer\'s foil)', fl); } }
+    PA('PA55 every word of «eins oder mehrere» with dots is many', 'G1-701', 3, ($) => { $('[data-fd-pairitem]').each((i, e) => { $(e).find('[data-fd-read]').attr('data-fd-read', ['Hü-te', 'Bäl-le', 'Wöl-fe'][i]); const o = $(e).find('[data-fd-optword]'); const right = $(e).find('[data-dk-answer="right"]').closest('.fd-col').find('[data-fd-optword]'); o.attr('data-fd-optword', ['Hut', 'Ball', 'Wolf'][i]); right.attr('data-fd-optword', ['Hüte', 'Bälle', 'Wölfe'][i]); }); }, /pairs: the dots tell the number/);
+    PA('PA56 one and many under one word (Käfer)', 'G1-701', 3, ($) => { const e = $('[data-fd-pairitem]').first(); e.find('[data-fd-read]').attr('data-fd-read', 'Kä-fer'); e.find('[data-fd-optword]').attr('data-fd-optword', 'Käfer'); }, /pairs: "Kä-fer" has not one picture of one and one of many/);
+    PB('PB42 a pair with the same word for one and many', (fb) => { fb.STAGES[13].pairsUml.push(['Kä-fer', 'Kä-fer']); }, /the pair Kä-fer\/Kä-fer is one word for one and many/);
+    PB('PB43 a pair with dots in the no-dots list', (fb) => { fb.STAGES[13].pairsPlain.push(['Ball', 'Bäl-le']); }, /the pair Ball\/Bäl-le has dots/);
+    { const acc = { pairManyDots: Array(100).fill(1), pairManyPlain: Array(100).fill(0) }; judge('PT9 the dots predicting the number over the seeds', tellFaults(acc, 100), /pairManyDots 100\.0 %/); }
+    PA('PA53 a bubble out of its picture', 'G1-679', 2, ($) => { const e = $('[data-ld-rulescene] [data-ld-bubble] ellipse').first(); e.attr('cy', String(Number(e.attr('ry')) * 0.5)); }, /regeln: a bubble leaves its picture/);
     PA('PA19 a v word stamped with the other sound', 'G1-703', 2, ($) => { const e = $('[data-fd-chipitem]').first(); e.attr('data-fd-chipanswer', e.attr('data-fd-chipanswer') === 'f' ? 'w' : 'f'); }, /v: .* is not/);
     PA('PA20 a match word without its picture', 'G1-684', 2, ($) => { $('[data-fd-target]').first().attr('data-fd-target', 'Hund'); }, /has no single picture|do not pair/);
     PA('PA21 a sentence to count that is also a card', 'G1-685', 3, ($) => { const c = $('[data-ld-card] [data-fd-sentence]').first().attr('data-fd-sentence'); $('[data-ld-zone="count"] [data-fd-sentence]').first().attr('data-fd-sentence', c); }, /is also a card/);

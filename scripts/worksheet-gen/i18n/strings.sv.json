@@ -971,7 +971,7 @@
   },
   "K-232": {
     "title": "Ord som rimmar",
-    "instruction": "Dra ett streck mellan de två bilderna som rimmar."
+    "instruction": "Dra ett streck från varje bild till bilden som rimmar på den."
   },
   "K-233": {
     "title": "Räkna stavelserna",
@@ -5060,6 +5060,30 @@
     "title": "Mäta i halva centimeter och visa i diagram",
     "instruction": "Mät varje penna med linjal till närmaste halva centimeter. Lägg linjalens nolla vid pennans raka ände. Skriv längden. Rita sedan ett kryss för varje penna över rätt längd i diagrammet."
   },
+  "K-729": {
+    "title": "Ljuda ihop: lyssna och ringa in bilden",
+    "instruction": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
+  },
+  "K-730": {
+    "title": "Bokstäverna S och O",
+    "instruction": "Spåra stora och lilla S och O. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-731": {
+    "title": "Bokstäverna L och A",
+    "instruction": "Spåra stora och lilla L och A. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-732": {
+    "title": "Ljuda ihop: sol, sal och Ola",
+    "instruction": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg ordet högt. Rita det du läser i rutan. Ordet sal ritar du inte: fyll i en ring varje gång du läser det."
+  },
+  "K-733": {
+    "title": "Bokstäverna R, I och M",
+    "instruction": "Spåra stora och lilla R, I och M. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
+  },
+  "K-734": {
+    "title": "Bygga ord med bokstavskort",
+    "instruction": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
+  },
   "G1-710": {
     "title": "S, O, L och A: ljud man kan dra ut på",
     "instruction": "Spåra och skriv stora och lilla bokstaven. Ringa in bilderna som börjar på s, l och a, och bilderna där du hör o. Läs sedan orden och rita en bild till sol, Ola och sola. Fyll i en ring varje gång du läser sal."
@@ -5143,30 +5167,6 @@
   "G1-730": {
     "title": "Mellanrum mellan orden",
     "instruction": "Här sitter fem ord ihop. Läs meningen och dra ett streck mellan orden. Skriv meningen på raden, med mellanrum mellan orden. Skriv sist en egen mening och sätt en prick i varje mellanrum."
-  },
-  "K-729": {
-    "title": "Ljuda ihop: lyssna och ringa in bilden",
-    "instruction": "Lyssna när din lärare säger ett ord ljud för ljud. Ljuda ihop ljuden och ringa in bilden som passar. Rita sist något eget i rutan och säg det ljud för ljud till en kompis."
-  },
-  "K-730": {
-    "title": "Bokstäverna S och O",
-    "instruction": "Spåra stora och lilla S och O. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
-  },
-  "K-731": {
-    "title": "Bokstäverna L och A",
-    "instruction": "Spåra stora och lilla L och A. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
-  },
-  "K-732": {
-    "title": "Ljuda ihop: sol, sal och Ola",
-    "instruction": "Peka på bokstäverna och dra ut ljuden. Låt fingret glida längs pilen och säg ordet högt. Rita det du läser i rutan. Ordet sal ritar du inte: fyll i en ring varje gång du läser det."
-  },
-  "K-733": {
-    "title": "Bokstäverna R, I och M",
-    "instruction": "Spåra stora och lilla R, I och M. Säg vad bilderna heter. Färglägg rutan som visar var du hör ljudet: först, i mitten eller sist i ordet."
-  },
-  "K-734": {
-    "title": "Bygga ord med bokstavskort",
-    "instruction": "Klipp ut bokstäverna. Säg vad bilden heter och lägg bokstäverna i rutorna, ett ljud i varje ruta. Ljuda ihop ordet och skriv det i rutorna."
   },
   "K-735": {
     "title": "Våra samtalsregler",
@@ -5252,6 +5252,10 @@
     "title": "Skriva en lista och en lapp",
     "instruction": "Skriv på listan vad som ska köpas, ett ord på varje rad. Skriv sedan en mening på lappen till någon hemma."
   },
+  "G1-750": {
+    "title": "Min berättelse i tre bilder",
+    "instruction": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv en mening vid varje bild. Börja med ordet som står på raden."
+  },
   "G1-742": {
     "title": "Läsa upp och lägga till",
     "instruction": "Läs texten. Sätt in punkten som saknas. Skriv ett ord som beskriver vid pilen. Läs sedan upp din egen text för en kompis och kryssa i listan."
@@ -5283,9 +5287,5 @@
   "G1-749": {
     "title": "Läsa en bildinstruktion",
     "instruction": "Läs instruktionen. Bilderna står i fel ordning. Skriv stegets nummer under varje bild och dra ett streck från bilden till rätt steg."
-  },
-  "G1-750": {
-    "title": "Min berättelse i tre bilder",
-    "instruction": "Rita din berättelse i tre bilder: början, mitten och slutet. Skriv en mening vid varje bild. Börja med ordet som står på raden."
   }
 }

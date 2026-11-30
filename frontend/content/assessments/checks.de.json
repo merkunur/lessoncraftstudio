@@ -3697,7 +3697,8 @@
    ],
    "notCovered": [
     1,
-    5
+    5,
+    7
    ],
    "forms": {
     "A": {
@@ -3884,14 +3885,22 @@
      "title": "Bildergeschichten: Was passiert als Nächstes?",
      "type": "G1-400",
      "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Erzählen: zuerst, dann, zum Schluss",
+     "type": "K-379",
+     "tasks": 1
     }
    ],
    "notCovered": [
-    1
+    1,
+    7
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "b30a060642bfec64"
@@ -3904,6 +3913,9 @@
       ],
       [
        "26974e1f129b663c"
+      ],
+      [
+       "ed4971d34ffef83d"
       ]
      ],
      "pos": [
@@ -3915,6 +3927,9 @@
       ],
       [
        0
+      ],
+      [
+       null
       ],
       [
        null
@@ -3932,6 +3947,9 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "? ? ? ?"
       ]
      ],
      "sizes": [
@@ -3946,11 +3964,14 @@
       ],
       [
        0
+      ],
+      [
+       4
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "d6da577bc7dd2432"
@@ -3963,6 +3984,9 @@
       ],
       [
        "d40d9135e11acbb5"
+      ],
+      [
+       "5d13aa27ee1315a0"
       ]
      ],
      "pos": [
@@ -3977,6 +4001,9 @@
       ],
       [
        null
+      ],
+      [
+       null
       ]
      ],
      "kinds": [
@@ -3991,6 +4018,9 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "? ? ? ?"
       ]
      ],
      "sizes": [
@@ -4005,6 +4035,9 @@
       ],
       [
        0
+      ],
+      [
+       4
       ]
      ]
     }
@@ -4044,7 +4077,9 @@
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 2,

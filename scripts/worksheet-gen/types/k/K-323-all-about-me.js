@@ -392,8 +392,12 @@ module.exports = {
     const pool = domainIds ? domainIds.map((id) => (P.actions || []).find((a) => a.id === id) || (() => { throw new Error(`K-323 ican: domain action "${id}" is not in the seed`); })())
       : (P.actions || []).filter((a) => !a.levelSetOnly);
     for (const a of pool) {
-      const s = can[a.id];
-      if (typeof s !== 'string' || !s.trim()) continue;         // no literal for this action in this locale → the action drops
+      const s0 = can[a.id];
+      if (typeof s0 !== 'string' || !s0.trim()) continue;       // no literal for this action in this locale → the action drops
+      // live fix 2026-11-30 (a German teacher): a model sentence is a whole sentence and ends with its mark — the class later
+      // learns that a sentence ends with a full stop. The bank keeps its key form (`word`, what a teacher's recipe names);
+      // the page prints the sentence with its full stop
+      const s = /[.!?…]$/.test(s0.trim()) ? s0.trim() : s0.trim() + '.';
       if (s.includes('{') || /\d/.test(s)) throw new Error(`K-323 ican: ${loc} can.${a.id} "${s}" is not a whole literal`);
       if ([...s].length > 34) throw new Error(`K-323 ican: ${loc} can.${a.id} "${s}" > 34 chars`);
       // Level Set 2026-09-27: a sentence that needs 3+ lines in THIS level's column is left out of
@@ -404,7 +408,7 @@ module.exports = {
         continue;
       }
       if (!a.cue || BW_MARKER.test(String(a.cue.theme))) throw new Error(`K-323 ican: action ${a.id} cue is in a B&W directory`);
-      live.push({ id: a.id, literal: s, word: s, src: cues ? fileUri(a.cue.theme, a.cue.noun) : null });
+      live.push({ id: a.id, literal: s, word: s0, src: cues ? fileUri(a.cue.theme, a.cue.noun) : null });
     }
     if (live.length < d.cards) throw new Error(`K-323 ican: ${loc} authors ${live.length} can literals < ${d.cards} (refuse, never a vocab fallback)`);
     if (domainIds && live.length !== d.cards) throw new Error(`K-323 ican: ${loc} domain page has ${live.length} sentences, needs ${d.cards}`);
@@ -692,6 +696,7 @@ module.exports = {
             const l = c.querySelector('[data-lcs-can]');
             if (!l || !l.textContent.trim()) { fails.push(`${what}: no literal`); return; }
             lits.push(l.textContent.trim().toLocaleLowerCase());
+            if (!/[.!?…]$/.test(l.textContent.trim())) fails.push(`${what}: the sentence "${l.textContent.trim()}" does not end with its full stop`);   // live fix 2026-11-30
             if (l.textContent.includes('{')) fails.push(`${what}: the literal carries a slot`);
             const lr = rect(l), lh = parseFloat(getComputedStyle(l).lineHeight);
             if (lr.height > 2 * lh + 0.6) fails.push(`${what}: literal "${l.textContent.trim()}" runs ${Math.round(lr.height / lh)} lines (> 2) — REFUSE the literal, never shrink the font`);

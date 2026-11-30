@@ -65,11 +65,14 @@ const PICS = {
   Kürbis: { pic: 'vegetables/pumpkin' }, Hüte: { pic: 'accessories/hat', n: 3 }, Bälle: { pic: 'toys/ball', n: 3 }, Ball: { pic: 'toys/ball' },
   Hand: { pic: 'body parts/hand' }, Hände: { pic: 'body parts/hand', n: 2 }, Zug2: { pic: 'vehicles/train' }, Züge: { pic: 'vehicles/train', n: 3, apart: true },
   Wölfe: { pic: 'animals/wolf', n: 3 }, Gläser: { pic: 'kitchen tools/glass', n: 3 }, Bücher: { pic: 'classroom/book', n: 3 }, Kämme: { pic: 'around the house/comb', n: 3 },
+  // stage 13 «eins oder mehrere» (live fix 2026-11-30): the many-pictures of pairsUml and pairsPlain
+  Möwen: { pic: 'beach/seagull', n: 3, apart: true }, Flöten: { pic: 'music/flute', n: 3 }, Sägen: { pic: 'tools/handsaw', n: 3 }, Schüsseln: { pic: 'kitchen tools/bowl', n: 3 },
+  Hunde: { pic: 'pets/dog', n: 3 }, Autos: { pic: 'toys/car', n: 3 }, Katzen: { pic: 'pets/cat', n: 3 }, Enten: { pic: 'animals/duck', n: 3 }, Kerzen: { pic: 'christmas/candle', n: 3 },
   Eule: { pic: 'birds/owl' }, Mäuse: { pic: 'pets/mouse', n: 2, apart: true }, Jacke: { pic: 'clothing/jacket' }, Kreuz: { pic: 'easter/cross' }, Feuer: { pic: 'camping/campfire' },
   Flugzeug: { pic: 'vehicles/airplane' }, Häuser: { pic: 'miscellaneous/house', n: 2 }, Leuchtturm: { pic: 'beach/lighthouse' }, Pflaster: { pic: 'hospital/bandage' }, Tropfen: { pic: 'weather/raindrop' }, Feuerwehr: { pic: 'vehicles/fire_truck' },
   Biene: { pic: 'Things That Fly/bee' }, Vogel: { pic: 'spring/bird' }, Ziege: { pic: 'farm animals/goat' }, Brief: { pic: 'post office/letter' }, Papier: { pic: 'classroom/paper' },
   Klavier: { pic: 'music/piano' }, Knie: { pic: 'body parts/knee' }, Stiefel: { pic: 'clothing/boots' }, Spiegel: { pic: 'furniture/mirror' }, Radieschen: { pic: 'vegetables/radish' },
-  Vase: { pic: 'around the house/vase' }, Pullover: { pic: 'clothing/sweater' }, Verband: { pic: 'hospital/bandage' }, Veilchen: { pic: 'flowers/violet' },
+  Vase: { pic: 'around the house/vase' }, Pullover: { pic: 'clothing/sweater' }, Verband: { pic: 'hospital/bandage' }, Veilchen: { pic: 'flowers/violet' }, Oval: { pic: 'shapes/oval' },
   Vogelhaus: { pic: 'spring/birdhouse' }, Ventilator: { pic: 'around the house/fan' }, Kissen2: { pic: 'around the house/pillow' }, Ring2: { pic: 'accessories/ring' },
   Stern: { pic: 'christmas/star' }, Spinne: { pic: 'insects and bugs/spider' }, Stift: { pic: 'classroom/pen' }, Storch: { pic: 'birds 2/stork' }, Stempel: { pic: 'post office/stamp' },
   Stier: { pic: 'farm animals/bull' }, Strand: { pic: 'summer/beach' }, Spargel: { pic: 'vegetables/asparagus' }, Spritze: { pic: 'hospital/syringe' }, Spüle: { pic: 'around the house/sink' },
@@ -238,7 +241,13 @@ const STAGES = [
     read: ['Kä-se', 'Kü-ken', 'Löf-fel', 'Wür-fel', 'Kür-bis', 'Kä-fer', 'Müt-ze', 'Schild-krö-te'],
     row: ['Bär', 'mü-de', 'Kö-nig', 'Hän-de', 'Lö-we'],
     pairs: [['Hut', 'Hü-te'], ['Ball', 'Bäl-le'], ['Hand', 'Hän-de'], ['Wolf', 'Wöl-fe'], ['Glas', 'Glä-ser'], ['Buch', 'Bü-cher'], ['Zug', 'Zü-ge']],
-    l3: { kind: 'pairs', n: 3 } },
+    // live fix 2026-11-30 (a German teacher, Klasse 1): with only the pairs above every word WITH dots was many and every
+    // word without dots one, so the dots gave the answer away. A group of three now always holds a word whose dots say
+    // nothing about the number: a singular that has its dots already (pairsUml: Möwe – Möwen) or a plural without any
+    // (pairsPlain: Hunde). Never a word whose plural is the same word (Käfer, Löffel, Mädchen: one and many both right).
+    pairsUml: [['Mö-we', 'Mö-wen'], ['Flö-te', 'Flö-ten'], ['Sä-ge', 'Sä-gen'], ['Schüs-sel', 'Schüs-seln']],
+    pairsPlain: [['Hund', 'Hun-de'], ['Au-to', 'Au-tos'], ['Kat-ze', 'Kat-zen'], ['En-te', 'En-ten'], ['Ker-ze', 'Ker-zen']],
+    l3: { kind: 'pairs', n: 3, mixed: true } },
   { n: 14, lesson: 'Eu eu, äu und J j',
     units: [{ id: 'eu', card: 'Eu eu', lanes: ['Eu', 'eu'], anlaut: 'Eule', wide: true }, { id: 'äu', card: 'äu', lanes: ['äu'], anlaut: 'Mäuse', wide: true, fromAu: ['Maus', 'Mäu-se'] }, { id: 'j', card: 'Jj', lanes: ['J', 'j'], anlaut: 'Jacke' }],
     hunt: { kind: 'circle', targets: [
@@ -254,7 +263,13 @@ const STAGES = [
       { id: 'ie', pieces: ['ie'], pos: 'any', pool: ['Ziege', 'Brief', 'Spiegel', 'Klavier', 'Stiefel', 'Radieschen', 'Zwiebel'] }],
       // short i or no i at all: a long i spelt without e (Tiger, Igel, Biber, Zitrone) would be heard as a hit
       foils: ['Fisch', 'Tisch', 'Schiff', 'Kissen', 'Ring', 'Insel', 'Pilz', 'Kirche', 'Gitarre', 'Hund', 'Sonne', 'Hut', 'Ball', 'Gabel', 'Rose', 'Maus', 'Wal', 'Kamm'] },
-    vfw: [['Vo-gel', 'f'], ['Va-ter', 'f'], ['Va-se', 'w'], ['Kla-vier', 'w'], ['Pul-lo-ver', 'w'], ['Veil-chen', 'f'], ['Vo-gel-haus', 'f'], ['Ven-ti-la-tor', 'w']],
+    // 2026-11-30 (a German teacher): Pullover left — many southern German and Austrian children say it with f, two right
+    // answers. Oval (the shape, w everywhere) takes its place IN PLACE, so the shuffle of the w words is unchanged and a page
+    // that never showed Pullover keeps its words (retiring it without a successor left level 2 with one w word: the
+    // reading task takes Vase and Klavier). A third element { retired } would keep a word in the draw unprinted.
+    vfw: [['Vo-gel', 'f'], ['Va-ter', 'f'], ['Va-se', 'w'], ['Kla-vier', 'w'],
+      ['O-val', 'w', { replaces: 'Pul-lo-ver', at: '2026-11-30', why: 'Pullover is said with f by many southern German and Austrian children: two right answers' }],
+      ['Veil-chen', 'f'], ['Vo-gel-haus', 'f'], ['Ven-ti-la-tor', 'w']],
     read: ['Zie-ge', 'Brief', 'Kla-vier', 'Va-se', 'Zwie-bel'],
     l3: { kind: 'sentencesDraw' } },
   { n: 16, lesson: 'St st und Sp sp am Wortanfang',

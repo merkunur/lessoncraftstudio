@@ -40,10 +40,11 @@ function seated(x, gy, s, look, o = {}) {
   return { svg: stool + pr.svg, head: pr.head(), s };
 }
 /** a speech bubble over (hx, hy): talk = three wavy lines, quiet = small with two short lines, shout = a jagged burst */
-function bubble(hx, hy, size, kind, maxX = Infinity) {
+function bubble(hx, hy, size, kind, maxX = Infinity, o = {}) {
   const w = kind === 'quiet' ? size * 0.7 : size, h = w * 0.62;
-  // the bubble stays inside the picture (maxX): it slides left, its tail still points at the mouth
-  const cx = Math.min(hx + w * 0.35, maxX - w * 0.6), cy = hy - h * 0.95;
+  // the bubble stays inside the picture (maxX): it slides left, its tail still points at the mouth. o.beside (a low rule
+  // card, 2026-11-30): the bubble sits up and to the side of the head, not over it, so the children need not shrink
+  const cx = Math.min(hx + w * (o.beside ? 0.62 : 0.35), maxX - w * 0.6), cy = hy - h * (o.beside ? BESIDE_RISE : 0.95);
   if (kind === 'shout') {
     let pts = '';
     for (let k = 0; k < 16; k++) { const a = (k / 16) * Math.PI * 2, r = k % 2 ? 0.62 : 1; pts += `${f1(cx + Math.cos(a) * w * 0.56 * r)},${f1(cy + Math.sin(a) * h * 0.62 * r)} `; }
@@ -56,7 +57,8 @@ function bubble(hx, hy, size, kind, maxX = Infinity) {
   return `<g data-ld-bubble="${kind}">${tail}<ellipse cx="${f1(cx)}" cy="${f1(cy)}" rx="${f1(w / 2)}" ry="${f1(h / 2)}" fill="#FFFFFF" stroke="${OUT}" stroke-width="1.6"/>${tail.replace('stroke="' + OUT + '"', 'stroke="none"')}${lines}</g>`;
 }
 /** how high a bubble over (hx, hy) reaches (its top edge) */
-function bubbleTop(hy, size, kind) { const w = kind === 'quiet' ? size * 0.7 : size, h = w * 0.62; return hy - h * 0.95 - h * (kind === 'shout' ? 0.62 : 0.5) - 2; }
+function bubbleTop(hy, size, kind, o = {}) { const w = kind === 'quiet' ? size * 0.7 : size, h = w * 0.62; return hy - h * (o.beside ? BESIDE_RISE : 0.95) - h * (kind === 'shout' ? 0.62 : 0.5) - 2; }
+const BESIDE_RISE = 0.45;
 /** a small hourglass (waiting) */
 function hourglass(x, y, sz) {
   return `<g data-ld-hourglass="1"><path d="M${f1(x - sz * 0.4)} ${f1(y - sz * 0.5)} L${f1(x + sz * 0.4)} ${f1(y - sz * 0.5)} L${f1(x)} ${f1(y)} L${f1(x + sz * 0.4)} ${f1(y + sz * 0.5)} L${f1(x - sz * 0.4)} ${f1(y + sz * 0.5)} L${f1(x)} ${f1(y)} Z" fill="#FFFFFF" stroke="${OUT}" stroke-width="1.5" stroke-linejoin="round"/><path d="M${f1(x - sz * 0.22)} ${f1(y + sz * 0.42)} L${f1(x + sz * 0.22)} ${f1(y + sz * 0.42)} L${f1(x)} ${f1(y + sz * 0.15)} Z" fill="${YELLOW}"/></g>`;
@@ -72,25 +74,39 @@ function talkScene(kind, w, h, v = 0) {
   // the children leave the top of the picture to the bubbles: they shrink until every bubble lies inside the picture
   const gy = h - 4;
   let s = three ? (h - 14) / 62 : (h * 0.6) / 62;
+  // a LOW rule card (levels 2 and 3 of G1-679: the card also holds the word to trace and the traffic light; 2026-11-30, a
+  // German teacher: on level 3 the children of zuhören, ausreden lassen and leise sprechen were drawn at 38-66 % of the
+  // melden children) shrinks its BUBBLE first, down to BZ_MIN of its size, and only then the children. A high card
+  // (level 1) and the judge pictures keep the drawing they were published with.
+  const low = three && h < 150, BZ_MIN = 0.6;
+  let bz = 1;
   for (let tries = 0; ; tries++) {
   const tops = [];
   const xs = three ? [w * 0.18, w * 0.5, w * 0.82] : [w * 0.28, w * 0.72];
   const kids = [];
   let over = '';
   const L = (i) => (v + i * 2) % LOOKS.length;
-  const B = (k, sz, kd, maxX) => { const hx = kids[k].head.x + kids[k].head.r * 0.8, hy = kids[k].head.y - kids[k].head.r * 0.6; tops.push(bubbleTop(hy, sz, kd)); return bubble(hx, hy, sz, kd, maxX); };
+  const bo = low ? { beside: true } : {};
+  // beside the head, the bubble must also stay clear of the NEXT child's head (it is the speaker's, no one else's)
+  const clears = [];
+  const B = (k, sz, kd, maxX) => {
+    const hx = kids[k].head.x + kids[k].head.r * 0.8, hy = kids[k].head.y - kids[k].head.r * 0.6;
+    tops.push(bubbleTop(hy, sz, kd, bo));
+    if (low && kids[k + 1]) { const wb = kd === 'quiet' ? sz * 0.7 : sz, right = Math.min(hx + wb * 0.62, maxX - wb * 0.6) + wb / 2, nb = kids[k + 1].head; clears.push(nb.x - nb.r * 1.45 - 2 - right); }
+    return bubble(hx, hy, sz, kd, maxX, bo);
+  };
   if (kind === 'melden') {
     kids.push(seated(xs[0], gy, s, L(0), { look: 1 }), seated(xs[1], gy, s, L(1), { ra: RAISED_R, mood: 'smile' }), seated(xs[2], gy, s, L(2), { look: -1 }));
   } else if (kind === 'zuhoeren') {
     kids.push(seated(xs[0], gy, s, L(0), { mood: 'open' }), seated(xs[1], gy, s, L(1), { look: -1, turn: -1 }), seated(xs[2], gy, s, L(2), { look: -1, turn: -1 }));
-    over = B(0, w * 0.26, 'talk', w - 3);
+    over = B(0, w * 0.26 * bz, 'talk', w - 3);
   } else if (kind === 'ausreden') {
     kids.push(seated(xs[0], gy, s, L(0), { mood: 'open' }), seated(xs[1], gy, s, L(1), { look: -1, turn: -1, mood: 'calm' }), seated(xs[2], gy, s, L(2), { look: -1 }));
-    over = B(0, w * 0.26, 'talk', w - 3) + hourglass(kids[1].head.x + kids[1].head.r * 1.6, kids[1].head.y - kids[1].head.r * 1.4, kids[1].head.r * 1.3);
+    over = B(0, w * 0.26 * bz, 'talk', w - 3) + hourglass(kids[1].head.x + kids[1].head.r * 1.6, kids[1].head.y - kids[1].head.r * 1.4, kids[1].head.r * 1.3);
     tops.push(kids[1].head.y - kids[1].head.r * 1.4 - kids[1].head.r * 0.65 - 2);
   } else if (kind === 'leise') {
     kids.push(seated(xs[0], gy, s, L(0), { look: 1, turn: 1 }), seated(xs[1], gy, s, L(1), { mood: 'open' }), seated(xs[2], gy, s, L(2), { look: -1, turn: -1 }));
-    over = B(1, w * 0.26, 'quiet', w - 3);
+    over = B(1, w * 0.26 * bz, 'quiet', w - 3);
   } else {
     // judge: left child, right child
     const left = { hand: { mood: 'smile', look: 1, turn: 1 }, look: { mood: 'open' }, quiet: { look: 1, turn: 1 }, interrupt: { mood: 'open' }, away: { mood: 'open' }, shout: { look: 1, turn: 1 } }[kind];
@@ -104,8 +120,8 @@ function talkScene(kind, w, h, v = 0) {
     if (kind === 'quiet') over += hb(1, w * 0.32, 'quiet');
     if (kind === 'shout') over += hb(1, w * 0.3, 'shout');
   }
-  if (!tops.length || Math.min(...tops) >= 0 || tries > 30) return svg(w, h, kids.map((k) => k.svg).join('') + over, `data-ld-scene="${kind}"`);
-  s *= 0.95;
+  if (!tops.length || (Math.min(...tops) >= 0 && !clears.some((c) => c < 0)) || tries > (low ? 90 : 30)) return svg(w, h, kids.map((k) => k.svg).join('') + over, `data-ld-scene="${kind}"`);
+  if (low && bz * 0.95 >= BZ_MIN) bz *= 0.95; else s *= 0.95;
   }
 }
 /** a traffic light to colour: three empty circles with a red, a yellow and a green rim (top to bottom) */

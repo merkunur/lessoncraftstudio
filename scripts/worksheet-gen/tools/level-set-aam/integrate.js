@@ -20,7 +20,7 @@ const domains = JSON.parse(JSON.stringify(D.domains));
 domains.move = domains.move.map((id) => (id === 'skip' ? 'jumprope' : id));
 domains.outdoors = domains.outdoors.map((id) => (id === 'skate' ? 'iceskate' : id));
 // de: the shipped "Ich kann Schlittschuh laufen" needs 3 lines in the domain column (measured)
-const ICESKATE = { de: 'Ich kann Eis laufen' };
+const ICESKATE = { de: 'Ich kann eislaufen' };   // one word since 2006 (native review REVIEW-2, 2026-11-30)
 
 function words(loc) {
   const ow = require('./optionwords-' + loc + '.json');

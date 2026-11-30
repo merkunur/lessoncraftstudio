@@ -33,7 +33,7 @@
     "drum": "Ich kann trommeln",
     "guitar": "Ich kann Gitarre spielen",
     "blocks": "Ich kann einen Turm bauen",
-    "dice": "Ich kann Brettspiele spielen",
+    "dice": "Ich kann würfeln",
     "bake": "Ich kann beim Backen helfen",
     "photo": "Ich kann ein Foto machen",
     "kite": "Ich kann Drachen steigen lassen",
@@ -42,7 +42,7 @@
     "water": "Ich kann die Blumen gießen",
     "puddle": "Ich kann in Pfützen springen",
     "swing": "Ich kann allein schaukeln",
-    "umbrella": "Ich kann den Schirm aufmachen"
+    "umbrella": "Ich kann den Schirm öffnen"
   },
   "englishSourceNotes": [
     "'I can catch a fish' states an outcome, not a skill a child reliably has; 'I can go fishing' is more honest. German uses 'einen Fisch angeln' (the act of fishing).",

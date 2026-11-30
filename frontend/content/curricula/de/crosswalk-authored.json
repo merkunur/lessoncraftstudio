@@ -3695,9 +3695,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:story-who-where": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.4.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing the place a story describes and explaining the drawing in the circle is the wording itself: «setzen Informationen zu Raum, Zeit, Handlung, Figuren und Atmosphäre in Vorstellungen um und stellen diese … (z. B. in einer Zeichnung …) und im Gespräch dar»; ticking what came in the story is «geben Informationen wieder».",
+   "review": "year-design 2026-11-30"
   },
   "K:retell-beginning-middle-end": {
    "none": "not yet read against this curriculum",
@@ -3705,14 +3714,28 @@
    "review": "year-design 2026-11-17"
   },
   "K:story-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a read-aloud story, ticking who appears in it and answering two questions with a picture is «hören in vertrauten und überschaubaren Situationen sinnverstehend zu, o geben Informationen wieder und ziehen einfache Schlussfolgerungen».",
+   "review": "year-design 2026-11-30"
   },
   "K:pictures-and-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Bilderbuchkino joins each story picture to its sound and asks what a picture shows that the text does not say: «stellen bei multimodalen Texten einfache Bezüge zwischen Text, Bild und Ton her» and «werten Text-Bild-Bezüge für Textverständnis und Deutung aus».",
+   "review": "year-design 2026-11-30"
   },
   "1:silent-e": {
    "none": "not yet read against this curriculum",
@@ -3985,9 +4008,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:spoken-written-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting cards into Buchstabe, Wort and Satz and counting the words of a sentence is work with «grundlegende Fachbegriffe für die Untersuchung sprachlicher Struktureinheiten»; seeing the full stop as the end of a sentence starts «nutzen die schriftsprachlichen Informationen (u. a. … Punkt …) beim Lesen».",
+   "review": "year-design 2026-11-30"
   },
   "K:spaces-between-words": {
    "none": "not yet read against this curriculum",
@@ -5306,12 +5338,24 @@
   "1:write-a-sentence": {
    "rows": [
     {
-     "id": "D.2.4.1",
+     "id": "D.2.4.4",
      "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.1",
+     "rel": "prepares"
     }
    ],
-   "why": "The German year design of literacy teaches this point with a lesson on D.2.4.1.",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "why": "One sentence to each action picture is the creative form the wording names, «kreative (z. B. Schreiben zu Bildern)»; the capital start and the full stop are «schreiben Satzanfänge … groß» and «kennen und nutzen folgende Interpunktionszeichen: Punkt». The design's D.2.4.1 («formulieren einfache Texte verständlich, kohärenzstiftend, strukturiert») fits only the second sentence of the harder sheet, so it prepares.",
+   "review": "year-design 2026-11-30"
   },
   "1:capital-nouns": {
    "rows": [
@@ -5397,6 +5441,86 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:sentence-types": {
+   "rows": [
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.2.5.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:articles-definite-indefinite": {
+   "rows": [
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.5.4.5.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:copy-correctly": {
+   "rows": [
+    {
+     "id": "D.2.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.2.6.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:lengthen-to-spell": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.2.1.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:derive-to-spell": {
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.2.2.1.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:spelling-talk": {
+   "rows": [
+    {
+     "id": "D.5.6.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.5.6.2.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:reading-in-phrases": {
+   "rows": [
+    {
+     "id": "D.3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.3.1.4.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:partner-reading": {
+   "rows": [
+    {
+     "id": "D.3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of literacy teaches this point with a lesson on D.3.1.6.",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

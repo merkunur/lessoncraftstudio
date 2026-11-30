@@ -3443,9 +3443,17 @@
    ],
    "by": "review"
   },
+  "2:sentence-types": {
+   "none": "the point names no standard of these documents (\"READINESS:sentence-types\")",
+   "by": "code"
+  },
   "2:cursive-writing": {
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
    "by": "review"
+  },
+  "2:copy-correctly": {
+   "none": "the point names no standard of these documents (\"READINESS:copy-correctly\")",
+   "by": "code"
   },
   "2:cloze-context": {
    "rows": [
@@ -3492,6 +3500,14 @@
    ],
    "by": "code"
   },
+  "2:reading-in-phrases": {
+   "none": "the point names no standard of these documents (\"READINESS:reading-in-phrases\")",
+   "by": "code"
+  },
+  "2:partner-reading": {
+   "none": "the point names no standard of these documents (\"READINESS:partner-reading\")",
+   "by": "code"
+  },
   "2:word-classes": {
    "rows": [
     {
@@ -3511,6 +3527,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:articles-definite-indefinite": {
+   "none": "the point names no standard of these documents (\"READINESS:articles-definite-indefinite\")",
+   "by": "code"
   },
   "2:plural-nouns": {
    "rows": [
@@ -3541,6 +3561,18 @@
     }
    ],
    "by": "review"
+  },
+  "2:lengthen-to-spell": {
+   "none": "the point names no standard of these documents (\"READINESS:lengthen-to-spell\")",
+   "by": "code"
+  },
+  "2:derive-to-spell": {
+   "none": "the point names no standard of these documents (\"READINESS:derive-to-spell\")",
+   "by": "code"
+  },
+  "2:spelling-talk": {
+   "none": "the point names no standard of these documents (\"READINESS:spelling-talk\")",
+   "by": "code"
   },
   "2:synonyms": {
    "rows": [

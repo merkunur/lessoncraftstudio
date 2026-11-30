@@ -370,7 +370,7 @@
   },
   "K-232": {
     "title": "Rhyming Pairs",
-    "instruction": "Draw a line between the two pictures that rhyme."
+    "instruction": "Draw a line from each picture to the picture that rhymes with it."
   },
   "K-233": {
     "title": "Count the Syllables",
@@ -6870,14 +6870,6 @@
     "title": "Measure in Half Centimetres and Show in a Diagram",
     "instruction": "Measure each pencil with a ruler to the nearest half centimetre. Put the ruler's 0 at the pencil's flat end. Write the length. Then draw a cross for each pencil over the right length in the diagram."
   },
-  "G1-679": {
-    "title": "Talk Rules for Our Class (German)",
-    "instruction": "Trace the word of each rule. After the talking circle, colour the traffic light: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Below, circle every picture where the child on the right keeps a rule."
-  },
-  "G1-680": {
-    "title": "My Languages: the Language Portrait (German)",
-    "instruction": "For each language you speak, choose a colour and colour one box with it. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you."
-  },
   "G1-681": {
     "title": "The Letters M m and A a (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with M or A. Read the syllables and the word. Join the word to its picture."
@@ -6886,33 +6878,17 @@
     "title": "The Letters L l as in Löwe and I i as in Igel (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with L as in Löwe or with I as in Igel. Read the syllables and the words. Join the words with a dot to their pictures."
   },
-  "G1-683": {
-    "title": "Ma, mi, la, li: Reading the First Syllables (German)",
-    "instruction": "Cut out the strip. Slide it behind the window at the M and at the L. Read each syllable slowly and together. Trace the syllable arcs."
-  },
   "G1-684": {
     "title": "The Letters O o and S s (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with O or S. Read the syllables. Does the s hum or hiss? Circle the bee or the snake. Read the words and join the words with a dot to their pictures."
-  },
-  "G1-685": {
-    "title": "Letter, Word and Sentence (German)",
-    "instruction": "Is it a letter, a word or a sentence? Colour each card in the colour of its box."
   },
   "G1-686": {
     "title": "The Letters E e and R r (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with E or R. Read the syllables and the words. Join the words with a dot to their pictures."
   },
-  "G1-687": {
-    "title": "Listening to a Story and Understanding It (German)",
-    "instruction": "Listen carefully. Tick the three pictures that are in the story. Answer the two questions: tick the right picture."
-  },
   "G1-688": {
     "title": "The Letters U u and N n (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with U or N. Read the words. Join the words with a dot to their pictures."
-  },
-  "G1-689": {
-    "title": "Building Words Spelled as They Sound (German)",
-    "instruction": "Say each picture word slowly and listen to every sound. Which letter is missing? Write it in the box."
   },
   "G1-690": {
     "title": "The Letters T t and Ei ei (German)",
@@ -6921,10 +6897,6 @@
   "G1-691": {
     "title": "The Letters F f and H h (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with F or H. Read the words. Join the words with a dot to their pictures."
-  },
-  "G1-692": {
-    "title": "Saying a Poem by Heart (German)",
-    "instruction": "Say the poem with the help of the pictures. Colour the frames of two rhyming words that belong together in the same colour. Draw a picture for the poem."
   },
   "G1-693": {
     "title": "The Letters W w and D d (German)",
@@ -6938,10 +6910,6 @@
     "title": "The Letters K k and B b (German)",
     "instruction": "Trace the letters. Circle every picture whose word begins with K or B. Read the words. Join the words with a dot to their pictures."
   },
-  "G1-696": {
-    "title": "Picture-Book Cinema: Picture, Text and Sound (German)",
-    "instruction": "Join each picture to its sound. On the two big pictures, circle what the picture shows but the text does not say."
-  },
   "G1-697": {
     "title": "The Letters Sch sch and G g (German)",
     "instruction": "Trace the letters and letter groups. Circle every picture where you hear sch or whose word begins with G. Read the words. Join the words with a dot to their pictures."
@@ -6949,14 +6917,6 @@
   "G1-698": {
     "title": "The Letter Group ch and the Letter Z z (German)",
     "instruction": "Trace the letters and letter groups. Under each picture, circle how the ch sounds: as in Buch or as in ich. Read the words. Join the words with a dot to their pictures."
-  },
-  "G1-699": {
-    "title": "Speaking Clearly: b or p, d or t, g or k? (German)",
-    "instruction": "Hold your hand in front of your mouth and say each picture word clearly. With p, t and k you feel a puff of air. Circle the first letter."
-  },
-  "G1-700": {
-    "title": "Drawing a Story: the Place I Imagine (German)",
-    "instruction": "Listen carefully. Tick what is in the story. Draw the place with all the things you ticked."
   },
   "G1-701": {
     "title": "The Umlauts Ä, Ö and Ü (German)",
@@ -6986,6 +6946,42 @@
     "title": "Rare Letters: X x, Y y, Qu qu and C c (German)",
     "instruction": "Trace the letters and letter groups. Under each picture, circle the rare letter that is in the word. Read the words. Then write a row of each letter and each letter group."
   },
+  "G1-679": {
+    "title": "Talk Rules for Our Class (German)",
+    "instruction": "Trace the word of each rule. After the talking circle, colour the traffic light: how well did you keep the rule? Green: well. Yellow: sometimes. Red: not yet. Below, circle every picture where the child on the right keeps a rule."
+  },
+  "G1-680": {
+    "title": "My Languages: the Language Portrait (German)",
+    "instruction": "For each language you speak, choose a colour and colour one box with it. Have the names of your languages written down for you and copy them beside the boxes. Colour each language where it lives in you."
+  },
+  "G1-683": {
+    "title": "Ma, mi, la, li: Reading the First Syllables (German)",
+    "instruction": "Cut out the strip. Slide it behind the window at the M and at the L. Read each syllable slowly and together. Trace the syllable arcs."
+  },
+  "G1-685": {
+    "title": "Letter, Word and Sentence (German)",
+    "instruction": "Is it a letter, a word or a sentence? Colour each card in the colour of its box."
+  },
+  "G1-687": {
+    "title": "Listening to a Story and Understanding It (German)",
+    "instruction": "Listen carefully. Tick the three pictures that are in the story. Answer the two questions: tick the right picture."
+  },
+  "G1-692": {
+    "title": "Saying a Poem by Heart (German)",
+    "instruction": "Say the poem with the help of the pictures. Colour the frames of two rhyming words that belong together in the same colour. Draw a picture for the poem."
+  },
+  "G1-696": {
+    "title": "Picture-Book Cinema: Picture, Text and Sound (German)",
+    "instruction": "Join each picture to its sound. On the two big pictures, circle what the picture shows but the text does not say."
+  },
+  "G1-699": {
+    "title": "Speaking Clearly: b or p, d or t, g or k? (German)",
+    "instruction": "Hold your hand in front of your mouth and say each picture word clearly. With p, t and k you feel a puff of air. Circle the first letter."
+  },
+  "G1-700": {
+    "title": "Drawing a Story: the Place I Imagine (German)",
+    "instruction": "Listen carefully. Tick what is in the story. Draw the place with all the things you ticked."
+  },
   "G1-708": {
     "title": "Writing a Sentence for a Picture (German)",
     "instruction": "Write a sentence for each picture. The words in the box help you. Begin with a capital and put a full stop."
@@ -6993,6 +6989,34 @@
   "G1-709": {
     "title": "Nouns Start with a Capital (German)",
     "instruction": "Do the article test and circle the nouns. Write them with their article and a capital letter on the lines."
+  },
+  "G1-689": {
+    "title": "Building Words Spelled as They Sound (German)",
+    "instruction": "Say each picture word slowly and listen to every sound. Which letter is missing? Write it in the box."
+  },
+  "K-729": {
+    "title": "Blend the Sounds: Listen and Circle (Swedish)",
+    "instruction": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend."
+  },
+  "K-730": {
+    "title": "The Letters S and O (Swedish)",
+    "instruction": "Trace capital and small S and O. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  },
+  "K-731": {
+    "title": "The Letters L and A (Swedish)",
+    "instruction": "Trace capital and small L and A. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  },
+  "K-732": {
+    "title": "Blend the Sounds: sol, sal and Ola (Swedish)",
+    "instruction": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the word aloud. Draw what you read in the box. You do not draw the word sal: fill in a circle each time you read it."
+  },
+  "K-733": {
+    "title": "The Letters R, I and M (Swedish)",
+    "instruction": "Trace capital and small R, I and M. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  },
+  "K-734": {
+    "title": "Build Words with Letter Cards (Swedish)",
+    "instruction": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. Blend the word and write it in the boxes."
   },
   "G1-710": {
     "title": "S, O, L and A: Sounds You Can Stretch (Swedish)",
@@ -7078,29 +7102,73 @@
     "title": "Spaces Between Words (Swedish)",
     "instruction": "Five words are stuck together. Read the sentence and draw a line between the words. Write the sentence on the line, with a space between the words. Last, write a sentence of your own and put a dot in each space."
   },
-  "K-729": {
-    "title": "Blend the Sounds: Listen and Circle (Swedish)",
-    "instruction": "Listen as your teacher says a word sound by sound. Blend the sounds and circle the picture that fits. Last, draw something of your own in the box and say it sound by sound to a friend."
+  "G2-638": {
+    "title": "Sentence Types: Statement, Question and Exclamation (German)",
+    "instruction": "Read each sentence aloud with the right melody. Write a full stop, a question mark or an exclamation mark in the box at the end."
   },
-  "K-730": {
-    "title": "The Letters S and O (Swedish)",
-    "instruction": "Trace capital and small S and O. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  "G2-639": {
+    "title": "Articles: der, die, das and ein, eine (German)",
+    "instruction": "For each picture, write the noun twice: with der, die or das and with ein or eine."
   },
-  "K-731": {
-    "title": "The Letters L and A (Swedish)",
-    "instruction": "Trace capital and small L and A. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  "G2-640": {
+    "title": "Joined Handwriting: the Small Letters (German)",
+    "instruction": "Start at the green dot and follow the arrows. Trace the grey letters. Then write each letter, joined, on the empty line."
   },
-  "K-732": {
-    "title": "Blend the Sounds: sol, sal and Ola (Swedish)",
-    "instruction": "Point to the letters and stretch the sounds. Let your finger glide along the arrow and say the word aloud. Draw what you read in the box. You do not draw the word sal: fill in a circle each time you read it."
+  "G2-641": {
+    "title": "Joined Handwriting: the Capital Letters (German)",
+    "instruction": "Trace each capital and the word beside it, then write both on the empty line. The sign shows you: join or lift."
   },
-  "K-733": {
-    "title": "The Letters R, I and M (Swedish)",
-    "instruction": "Trace capital and small R, I and M. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word."
+  "G2-642": {
+    "title": "Copy Correctly in Five Steps (German)",
+    "instruction": "Copy each word group in five steps: read, remember, cover, write, compare. If you find a mistake, cross the word out and write it correctly next to it. Tick every group without a mistake. Count at the end."
   },
-  "K-734": {
-    "title": "Build Words with Letter Cards (Swedish)",
-    "instruction": "Cut out the letters. Say what the picture is called and put the letters in the boxes, one sound in each box. Blend the word and write it in the boxes."
+  "G2-643": {
+    "title": "Make the Word Longer: Hund or Hunt? (German)",
+    "instruction": "Make each word longer and say it in syllables: d or t, b or p, g or k? Write the letter in the gap and the long word on the line."
+  },
+  "G2-644": {
+    "title": "Find the Related Word: Bäume Comes from Baum (German)",
+    "instruction": "Under each left picture, write the word with a or au. Put ä or äu in on the right and colour the bridge. Then do the words below."
+  },
+  "G2-645": {
+    "title": "Double Consonants after a Short Vowel (German)",
+    "instruction": "Say each word in syllables. Mark the first vowel (or umlaut) with a dot (short) or a line (long). Write one or two consonants in the gap. Make the one-syllable words longer."
+  },
+  "G2-646": {
+    "title": "ck and tz after a Short Vowel (German)",
+    "instruction": "Say each word in syllables. If a short vowel stands right before the gap, write tz. If a consonant, au, ei, eu or a long vowel stands before it, write z. Circle it and write it in the gap."
+  },
+  "G2-647": {
+    "title": "Long i: Words with ie (German)",
+    "instruction": "Say each picture word. Do you hear a long or a short i? Write the word in the right column. A long i without e is a word to remember: it goes to the heart."
+  },
+  "G2-648": {
+    "title": "Words to Remember with a Silent h (German)",
+    "instruction": "Cut out the word cards and put them in your word box. Write the right word in each sentence."
+  },
+  "G2-649": {
+    "title": "Words with ß (German)",
+    "instruction": "Say each word. Before the s, do you hear a short vowel, a long vowel or au, ei, eu? Circle it. Then circle ß or ss and write it in the gap."
+  },
+  "G2-650": {
+    "title": "Spelling Talk: How Do You Write It? (German)",
+    "instruction": "Read each word and look at the coloured spot. Circle the strategy that helps. Write in the speech bubble how you explain the spelling. Talk about your answers in pairs."
+  },
+  "G2-651": {
+    "title": "Group Words: What Belongs Together? (German)",
+    "instruction": "Read the words of each group. Cross out the cuckoo egg and write the group word on the line. Below, collect four words for each group word."
+  },
+  "G2-652": {
+    "title": "One Word, Two Meanings (German)",
+    "instruction": "Two pictures have the same name. Join them and write the word next to the left picture. One picture on the right has no partner: draw its second meaning in the empty box. Read the jokes and draw what was meant."
+  },
+  "G2-653": {
+    "title": "Reading over the Line End: Phrases and Sentence Ends (German)",
+    "instruction": "Read the text quietly. Where a sentence goes on at the line end, draw an arc to the next line start. Circle each full stop in red. Read each phrase between two strokes in one go. Then read aloud."
+  },
+  "G2-654": {
+    "title": "Reading Tandem: Read More Fluently in Pairs (German)",
+    "instruction": "Read the text as a reading tandem by the four rules. After each round, write down how many words the reader read in one minute and circle a face."
   },
   "K-735": {
     "title": "Our Talk Rules (Swedish)",
@@ -7186,6 +7254,10 @@
     "title": "Write a List and a Note (Swedish)",
     "instruction": "Write on the list what is to be bought, one word on each row. Then write a sentence on the note to someone at home."
   },
+  "G1-750": {
+    "title": "My Story in Three Pictures (Swedish)",
+    "instruction": "Draw your story in three pictures: the beginning, the middle and the end. Write a sentence beside each picture. Start with the word on the line."
+  },
   "G1-742": {
     "title": "Read Aloud and Add On (Swedish)",
     "instruction": "Read the text. Put in the missing full stop. Write a describing word at the arrow. Then read your own text to a friend and tick the list."
@@ -7217,9 +7289,5 @@
   "G1-749": {
     "title": "Read a Picture Instruction (Swedish)",
     "instruction": "Read the instruction. The pictures are in the wrong order. Write the step’s number under each picture and draw a line from the picture to the right step."
-  },
-  "G1-750": {
-    "title": "My Story in Three Pictures (Swedish)",
-    "instruction": "Draw your story in three pictures: the beginning, the middle and the end. Write a sentence beside each picture. Start with the word on the line."
   }
 }

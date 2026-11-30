@@ -59,10 +59,32 @@ function makeLitSort(cfg) {
       };
 
       // a teacher's pictures (maker): one role per bin (bin<k>), its pool that bin's own pictures — a picture keeps its answer
+      // a RETIRED picture (item `retired: true` or `retired: [locales]`, with `at` and `why`; 2026-11-30: a picture another
+      // name of which starts with another letter on the page, a picture with English writing) is never drawn: a bin whose
+      // draw holds one is drawn again from the live pictures, so a page that never held one keeps the draw it shipped with
+      const loc2 = String(locale || 'en').slice(0, 2);
+      // (REVIEW-5: and every picture a child of the language names with another word, `cfg.namedOtherwise`)
+      const namedHere = (cfg.namedOtherwise && cfg.namedOtherwise[loc2]) || {};
+      const retiredItem = (it) => it.retired === true || (Array.isArray(it.retired) && it.retired.includes(loc2));
+      const named = (it) => !!namedHere[it.theme + '/' + it.noun];
+      const retired = (it) => retiredItem(it) || named(it);
       const chosen = [], tapOf = new Map();
       binKeys.forEach((bk, k) => {
         const pool = itemsByBin[bk] || [];
-        slot.anyPictures(ctx, rng.sample(pool, Math.min(d.perBin, pool.length)), pool, 'bin' + k).forEach((it, j) => { chosen.push(it); tapOf.set(it, slot.attr(ctx, 'bin' + k, j)); });
+        const live = pool.filter((it) => !retired(it));
+        // (two steps, so a bin that drew no named picture keeps its draw: the item retirements first, as shipped; then, only
+        // when the draw holds a named picture, a draw from every live picture)
+        const liveItem = pool.filter((it) => !retiredItem(it));
+        let drawn = rng.sample(pool, Math.min(d.perBin, pool.length));
+        if (drawn.some(retiredItem)) {
+          if (liveItem.length < d.perBin) throw new Error(cfg.id + ' ' + loc2 + ': bin ' + bk + ' has ' + liveItem.length + ' live pictures (< ' + d.perBin + ')');
+          drawn = rng.sample(liveItem, d.perBin);
+        }
+        if (drawn.some(named)) {
+          if (live.length < d.perBin) throw new Error(cfg.id + ' ' + loc2 + ': bin ' + bk + ' has ' + live.length + ' live pictures (< ' + d.perBin + ')');
+          drawn = rng.sample(live, d.perBin);
+        }
+        slot.anyPictures(ctx, drawn, live, 'bin' + k).forEach((it, j) => { chosen.push(it); tapOf.set(it, slot.attr(ctx, 'bin' + k, j)); });
       });
       const strip = rng.shuffle(chosen);
 

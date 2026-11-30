@@ -37,7 +37,10 @@ const { nameRefused, REFUSED, NAME_ONLY } = require('../lib/picture-name-refusal
 // ONE list, the chart's own (2026-11-03: this file kept a copy that missed wolf and goose)
 const { UNAIDED_KEYS, SOUND_NAME_RISK } = require('../types/_shared/alphabet-more.js');
 const REFUSED_NOUNS = new Set([...REFUSED, ...NAME_ONLY].map((x) => x.split('/')[1]));
-const refusedPic = (theme, noun) => nameRefused(theme, noun) || REFUSED_NOUNS.has(noun);
+// live fix 2026-11-30: the red wine glass (alcohol; Glas or Wein) and the jeep (Auto, or Jeep with dsch) are never a sound
+// picture in any language (K-221 carries the same list as `retired`)
+const RETIRED_PICS = new Set(['around the house/glass', 'vehicles/jeep']);
+const refusedPic = (theme, noun) => nameRefused(theme, noun) || REFUSED_NOUNS.has(noun) || RETIRED_PICS.has(theme + '/' + noun);
 const LP = require('../data/alphabet/letter-pictures.json').letters;
 const SORT = require('../data/literacy/sort-by-beginning-sound.json');
 const LK = require('../data/literacy/letter-knowledge.json');

@@ -2420,7 +2420,23 @@
    "by": "authored"
   },
   "K:spoken-written-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.3.2.5",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.14.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.5.7.5",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:spaces-between-words": {
@@ -2589,7 +2605,18 @@
    "by": "authored"
   },
   "K:story-who-where": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.4.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.1.5.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:retell-beginning-middle-end": {
@@ -2597,7 +2624,18 @@
    "by": "authored"
   },
   "K:story-questions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.1.5.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.1.5.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:talk-rules": {
@@ -2609,7 +2647,18 @@
    "by": "authored"
   },
   "K:pictures-and-words": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.4.1.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.4.1.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "K:compare-two-stories": {
@@ -2879,7 +2928,28 @@
    "by": "authored"
   },
   "1:letter-sound-intro": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.3.2.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.3.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.1.4",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.3.2.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:handwriting-start-and-line": {
@@ -2911,7 +2981,23 @@
    "by": "authored"
   },
   "1:similar-sounds": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.1.2.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.3.2.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.3.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:digraphs": {
@@ -3178,7 +3264,18 @@
    "by": "authored"
   },
   "1:talk-rules": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.1.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.1.3.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:show-and-tell": {
@@ -3190,11 +3287,38 @@
    "by": "authored"
   },
   "1:language-portrait": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.5.3.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.5.3.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:recite-poem": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.4.6.1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.1.4.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.4.6.5",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:silent-e": {
@@ -3247,7 +3371,23 @@
    "by": "authored"
   },
   "1:capital-nouns": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.2.3.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.5.4.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:joining-words": {
@@ -3333,7 +3473,18 @@
    "by": "authored"
   },
   "1:write-a-sentence": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "DE.1-2.2.13.2",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "DE.1-2.2.3.3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:write-about-myself": {
@@ -3415,6 +3566,10 @@
    ],
    "by": "authored"
   },
+  "2:sentence-types": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:cursive-writing": {
    "rows": [
     {
@@ -3423,6 +3578,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "2:copy-correctly": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:cloze-context": {
@@ -3475,6 +3634,14 @@
    ],
    "by": "authored"
   },
+  "2:reading-in-phrases": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:partner-reading": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:word-classes": {
    "rows": [
     {
@@ -3493,6 +3660,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "2:articles-definite-indefinite": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:plural-nouns": {
@@ -3518,6 +3689,18 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "2:lengthen-to-spell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:derive-to-spell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:spelling-talk": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:synonyms": {

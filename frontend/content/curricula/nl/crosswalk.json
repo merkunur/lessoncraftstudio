@@ -2782,6 +2782,10 @@
    ],
    "by": "authored"
   },
+  "2:sentence-types": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:cursive-writing": {
    "rows": [
     {
@@ -2790,6 +2794,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:copy-correctly": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:cloze-context": {
@@ -2832,6 +2840,14 @@
    ],
    "by": "authored"
   },
+  "2:reading-in-phrases": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:partner-reading": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:word-classes": {
    "rows": [
     {
@@ -2840,6 +2856,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:articles-definite-indefinite": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:plural-nouns": {
@@ -2865,6 +2885,18 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:lengthen-to-spell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:derive-to-spell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:spelling-talk": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:synonyms": {

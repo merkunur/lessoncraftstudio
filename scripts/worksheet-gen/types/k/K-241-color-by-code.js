@@ -177,11 +177,21 @@ module.exports = {
         const letters = rng.sample([...new Set(all.map((it) => it.bin))], d.codes);
         entries = letters.map((l, i) => ({ code: l, colorKey: colorKeys[i], word: words[colorKeys[i]] }));
         const per = Math.floor(d.items / d.codes);
-        const drawn = letters.flatMap((l) => rng.sample(all.filter((it) => it.bin === l), per));
+        // a RETIRED picture of the bins (2026-11-30, K-228 live fix: the boat drawn as a ship, Schiff / skib / skip; the
+        // Norwegian broom, kost or sopelime; the Dutch bowl, kom, schaal or bak; the salt jar with the English word SALT) is
+        // never drawn: a letter whose draw holds one is drawn again from its live pictures, so a page that never held one
+        // keeps the draw it shipped with
+        const loc2 = String(loc).slice(0, 2);
+        const retired = (it) => it.retired === true || (Array.isArray(it.retired) && it.retired.includes(loc2));
+        const drawn = letters.flatMap((l) => {
+          const pool = all.filter((it) => it.bin === l);
+          const s = rng.sample(pool, per);
+          return s.some(retired) ? rng.sample(pool.filter((it) => !retired(it)), per) : s;
+        });
         if (drawn.length !== per * d.codes) throw new Error('K-241: too few first-sound pictures in ' + loc);
         // makers (2026-11-02): every picture is a slot — any reviewed picture of the page's letters (a picture of another
         // letter of the code takes that letter's colour; a letter keeps at least two shapes: per is 4)
-        const chosen = slot.anyPictures(ctx, drawn, all.filter((it) => letters.includes(it.bin)), 'pic');
+        const chosen = slot.anyPictures(ctx, drawn, all.filter((it) => letters.includes(it.bin) && !retired(it)), 'pic');
         rng.shuffle(chosen.map((_, i) => i)).forEach((i) => items.push({ kind: rng.pick(roomy), code: chosen[i].bin, pic: chosen[i], slot: i }));
       }
     } else {

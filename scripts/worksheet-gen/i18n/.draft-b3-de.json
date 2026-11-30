@@ -14808,7 +14808,7 @@
       "can": {
         "swim": "Ich kann schwimmen",
         "run": "Ich kann schnell laufen",
-        "skip": "Ich kann Seil springen",
+        "skip": "Ich kann seilspringen",
         "bike": "Ich kann Fahrrad fahren",
         "read": "Ich kann ein Buch lesen",
         "soccer": "Ich kann einen Ball schießen",
@@ -14836,7 +14836,7 @@
         "drum": "Ich kann trommeln",
         "guitar": "Ich kann Gitarre spielen",
         "blocks": "Ich kann einen Turm bauen",
-        "dice": "Ich kann Brettspiele spielen",
+        "dice": "Ich kann würfeln",
         "bake": "Ich kann beim Backen helfen",
         "photo": "Ich kann ein Foto machen",
         "kite": "Ich kann Drachen steigen lassen",
@@ -14845,9 +14845,9 @@
         "water": "Ich kann die Blumen gießen",
         "puddle": "Ich kann in Pfützen springen",
         "swing": "Ich kann allein schaukeln",
-        "umbrella": "Ich kann den Schirm aufmachen",
-        "jumprope": "Ich kann Seil springen",
-        "iceskate": "Ich kann Eis laufen"
+        "umbrella": "Ich kann den Schirm öffnen",
+        "jumprope": "Ich kann seilspringen",
+        "iceskate": "Ich kann eislaufen"
       },
       "refuse": [],
       "optionWords": {

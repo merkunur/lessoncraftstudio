@@ -1,21 +1,26 @@
 {
-  "pacing": {
-    "yearWeeks": 38,
-    "yearWeeksNote": "Planned like a Stoffverteilungsplan with 38 Schulwochen of 5 days for all Länder (about 190 Unterrichtstage a year; holidays and public holidays are already taken off).",
-    "teachingWeeks": {
-      "1": 32,
-      "2": 33,
-      "3": 31
-    },
-    "why": "Every grade loses the Adventswoche, a Projektwoche, the last school week and about one week of single days (Wandertag, Sportfest, Fasching, Zeugnisgespräche); Klasse 1 also loses two weeks of Einschulung und Ankommen, Klasse 2 and 3 one first week of Ankommen und Wiederholung. Klasse 3 additionally gives one week to VERA 3 and one to the Klassenfahrt, so the class days are 160, 165 and 155."
-  },
   "1": {
     "nonTeachingWeeks": [
-      { "weeks": "1-2", "what": "Einschulung, Ankommen im Schulalltag und Beobachtung der Lernausgangslage" },
-      { "weeks": "16", "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)" },
-      { "weeks": "30", "what": "Projektwoche und Schulfest" },
-      { "weeks": "35", "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag" },
-      { "weeks": "38", "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)" }
+      {
+        "weeks": "1-2",
+        "what": "Einschulung, Ankommen im Schulalltag und Beobachtung der Lernausgangslage"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "35",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
     ],
     "units": [
       {
@@ -31,7 +36,8 @@
             "days": 2,
             "tool": "Namensstäbchen",
             "source": "new",
-            "page": "Das Blatt zeigt vier Regelkarten als Bilder von Kindern im Sitzkreis (Aktionsbilder nötig: ein Kind meldet sich, ein Kind schaut die Sprecherin an, ein Kind wartet, bis das andere fertig ist, ein Kind spricht leise). Unter jeder Karte steht das Stichwort zum Nachspuren (melden, zuhören, ausreden lassen, leise sprechen) und daneben eine kleine Ampel, die das Kind nach dem Erzählkreis grün, gelb oder rot ausmalt. Unten kreist es bei sechs kleinen Bildern ein, wo ein Kind die Regel einhält. Stufe 1: nur die sechs Bilder einkreisen; Stufe 2: + Stichwörter nachspuren und Ampeln ausmalen; Stufe 3: + eine fünfte eigene Regel als Bild in eine leere Karte malen."
+            "page": "Das Blatt zeigt vier Regelkarten als Bilder von Kindern im Sitzkreis (Aktionsbilder nötig: ein Kind meldet sich, ein Kind schaut die Sprecherin an, ein Kind wartet, bis das andere fertig ist, ein Kind spricht leise). Unter jeder Karte steht das Stichwort zum Nachspuren (melden, zuhören, ausreden lassen, leise sprechen) und daneben eine kleine Ampel, die das Kind nach dem Erzählkreis grün, gelb oder rot ausmalt. Unten kreist es bei sechs kleinen Bildern ein, wo ein Kind die Regel einhält. Stufe 1: nur die sechs Bilder einkreisen; Stufe 2: + Stichwörter nachspuren und Ampeln ausmalen; Stufe 3: + eine fünfte eigene Regel als Bild in eine leere Karte malen.",
+            "placed": "1:talk-rules"
           },
           {
             "new": true,
@@ -40,7 +46,8 @@
             "standard": "D.1.1.1",
             "days": 2,
             "tool": null,
-            "source": "point:K:all-about-me-personal"
+            "source": "point:K:all-about-me-personal",
+            "placed": "K:all-about-me-personal"
           },
           {
             "new": true,
@@ -50,7 +57,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt den großen Umriss eines Kindes (Kopf, Herz, Bauch, Arme, Beine). Oben steht eine Farblegende mit fünf leeren Kästchen, in die das Kind je eine Farbe für seine Sprachen malt (Deutsch, die Sprache der Familie, eine Sprache der Großeltern, ein Dialekt, eine Sprache, die es lernen möchte); die Lehrkraft schreibt die Namen dazu oder das Kind schreibt sie ab. Das Kind malt jede Sprache dorthin, wo sie für es wohnt (im Herzen, im Kopf, im Bauch). Unten zeigt eine Reihe von sechs Sprechblasen „Hallo“ in sechs Sprachen. Stufe 1: malen und im Kreis erzählen; Stufe 2: + die Namen der Sprachen abschreiben; Stufe 3: + den Satz „Ich spreche …“ ergänzen."
+            "page": "Das Blatt zeigt den großen Umriss eines Kindes (Kopf, Herz, Bauch, Arme, Beine). Oben steht eine Farblegende mit fünf leeren Kästchen, in die das Kind je eine Farbe für seine Sprachen malt (Deutsch, die Sprache der Familie, eine Sprache der Großeltern, ein Dialekt, eine Sprache, die es lernen möchte); die Lehrkraft schreibt die Namen dazu oder das Kind schreibt sie ab. Das Kind malt jede Sprache dorthin, wo sie für es wohnt (im Herzen, im Kopf, im Bauch). Unten zeigt eine Reihe von sechs Sprechblasen „Hallo“ in sechs Sprachen. Stufe 1: malen und im Kreis erzählen; Stufe 2: + die Namen der Sprachen abschreiben; Stufe 3: + den Satz „Ich spreche …“ ergänzen.",
+            "placed": "1:language-portrait"
           },
           {
             "new": true,
@@ -59,7 +67,8 @@
             "standard": "Über Schreibfertigkeiten verfügen",
             "days": 2,
             "tool": "Buchstabenwerkstatt",
-            "source": "point:K:pre-writing-strokes"
+            "source": "point:K:pre-writing-strokes",
+            "placed": "K:pre-writing-strokes"
           },
           {
             "new": true,
@@ -68,7 +77,8 @@
             "standard": "D.5.4.6",
             "days": 2,
             "tool": "Bilder-Wortwand",
-            "source": "point:K:rhyme"
+            "source": "point:K:rhyme",
+            "placed": "K:rhyme"
           },
           {
             "new": true,
@@ -77,7 +87,8 @@
             "standard": "D.2.2.1",
             "days": 2,
             "tool": "Silbenklatschen",
-            "source": "point:K:count-syllables"
+            "source": "point:K:count-syllables",
+            "placed": "K:count-syllables"
           },
           {
             "new": true,
@@ -86,7 +97,8 @@
             "standard": "Orthografisch schreiben",
             "days": 3,
             "tool": "Magnetbuchstaben",
-            "source": "point:K:beginning-sounds"
+            "source": "point:K:beginning-sounds",
+            "placed": "K:beginning-sounds"
           }
         ]
       },
@@ -103,7 +115,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu M m und A a: Oben stehen die Anlautbilder Maus und Ameise mit großem und kleinem Buchstaben, einem kleinen Bild der Lautgebärde und dem Buchstaben in der Lineatur zum Nachspuren (orangefarbener Startpunkt, Pfeile). In der Mitte zeigt das Blatt acht Bilder; das Kind kreist alle ein, die mit M oder A beginnen (Mond, Möhre, Apfel, Affe neben Hase und Tisch). Unten liest es die Silben Ma, ma und am mit Silbenbogen und das Wort Ma-ma und verbindet es mit dem Bild. Stufe 1: nachspuren und Anlautbilder einkreisen; Stufe 2: + Silben lesen; Stufe 3: + das Wort Mama abschreiben."
+            "page": "Das Buchstabenblatt zu M m und A a: Oben stehen die Anlautbilder Maus und Ameise mit großem und kleinem Buchstaben, einem kleinen Bild der Lautgebärde und dem Buchstaben in der Lineatur zum Nachspuren (orangefarbener Startpunkt, Pfeile). In der Mitte zeigt das Blatt acht Bilder; das Kind kreist alle ein, die mit M oder A beginnen (Mond, Möhre, Apfel, Affe neben Hase und Tisch). Unten liest es die Silben Ma, ma und am mit Silbenbogen und das Wort Ma-ma und verbindet es mit dem Bild. Stufe 1: nachspuren und Anlautbilder einkreisen; Stufe 2: + Silben lesen; Stufe 3: + das Wort Mama abschreiben.",
+            "placed": "1:letter-sound-intro#m-und-a"
           },
           {
             "new": true,
@@ -113,7 +126,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu L l und I i: oben die Anlautbilder Löwe und Igel mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile in der Lineatur. In der Mitte acht Bilder, das Kind kreist alle ein, die mit L oder I beginnen (Lampe, Löffel, Leiter, Iglu, Insel neben Maus und Sonne). Unten liest es Silben mit Silbenbogen (La, Li, Ma, Mi, li) und die Wörter La-ma, li-la, Mi-mi und Mi-la und verbindet sie mit Bildern (ein Lama, ein lila Kreis, zwei Kinder mit Namensschild). Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben lesen; Stufe 3: + zwei Wörter abschreiben."
+            "page": "Das Buchstabenblatt zu L l und I i: oben die Anlautbilder Löwe und Igel mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile in der Lineatur. In der Mitte acht Bilder, das Kind kreist alle ein, die mit L oder I beginnen (Lampe, Löffel, Leiter, Iglu, Insel neben Maus und Sonne). Unten liest es Silben mit Silbenbogen (La, Li, Ma, Mi, li) und die Wörter La-ma, li-la, Mi-mi und Mi-la und verbindet sie mit Bildern (ein Lama, ein lila Kreis, zwei Kinder mit Namensschild). Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben lesen; Stufe 3: + zwei Wörter abschreiben.",
+            "placed": "1:letter-sound-intro#l-und-i"
           },
           {
             "new": true,
@@ -123,7 +137,8 @@
             "days": 2,
             "tool": "Lesemaschine",
             "source": "new",
-            "page": "Ein Silbenschieber-Blatt: Links stehen groß die Mitlaute M und L, rechts ein Streifen mit den Selbstlauten a und i zum Ausschneiden. Das Kind schiebt den Streifen, liest jede Silbe gedehnt und zusammengezogen (Mmmaaa wird Ma) und malt den Silbenbogen darunter. Danach liest es sechs Silbenwörter nur aus M, A, L und I mit Silbenbögen (Ma-ma, La-ma, li-la, Mi-mi, Li-li, Mi-la) und verbindet sie mit dem passenden Bild. Stufe 1: nur Silben mit M; Stufe 2: Silben mit M und L; Stufe 3: Zwei-Silben-Wörter lesen und dem Bild zuordnen."
+            "page": "Ein Silbenschieber-Blatt: Links stehen groß die Mitlaute M und L, rechts ein Streifen mit den Selbstlauten a und i zum Ausschneiden. Das Kind schiebt den Streifen, liest jede Silbe gedehnt und zusammengezogen (Mmmaaa wird Ma) und malt den Silbenbogen darunter. Danach liest es sechs Silbenwörter nur aus M, A, L und I mit Silbenbögen (Ma-ma, La-ma, li-la, Mi-mi, Li-li, Mi-la) und verbindet sie mit dem passenden Bild. Stufe 1: nur Silben mit M; Stufe 2: Silben mit M und L; Stufe 3: Zwei-Silben-Wörter lesen und dem Bild zuordnen.",
+            "placed": "1:word-families-syllable-reading#ma-mi-la-li"
           },
           {
             "new": true,
@@ -133,7 +148,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu O o und S s: oben die Anlautbilder Ofen und Sonne mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit O oder S beginnen (Ohr, Oma, Sofa, Säge, Salat neben Igel und Lampe). Unten liest es Silben (So, Sa, Si, Mo, Lo) und die Wörter O-ma, Sa-la-mi, Li-sa, so und al-so und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben lesen; Stufe 3: + zwei Wörter abschreiben und einen Satz mit dem Merkwort ist lesen (Mi-la ist li-la.)."
+            "page": "Das Buchstabenblatt zu O o und S s: oben die Anlautbilder Ofen und Sonne mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit O oder S beginnen (Ohr, Oma, Sofa, Säge, Salat neben Igel und Lampe). Unten liest es Silben (So, Sa, Si, Mo, Lo) und die Wörter O-ma, Sa-la-mi, Li-sa, so und al-so und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben lesen; Stufe 3: + zwei Wörter abschreiben und einen Satz mit dem Merkwort ist lesen (Mi-la ist li-la.).",
+            "placed": "1:letter-sound-intro#o-und-s"
           },
           {
             "new": true,
@@ -143,7 +159,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt oben drei Kästen mit den Überschriften Buchstabe, Wort und Satz und je einem Symbol (ein Punkt, ein Kästchen, ein Zug mit Wagen). Darunter stehen zwölf gemischte Karten, alle nur aus den gelernten Buchstaben und dem Merkwort ist (M, a, s, Mama, Oma, Lama, Lisa, „Mila ist lila.“, „Lisa ist mal Mama.“); das Kind malt jede Karte in der Farbe ihres Kastens an. Im unteren Teil stehen drei kurze Sätze; das Kind malt unter jedes Wort ein Kästchen und schreibt die Zahl der Wörter dazu. Stufe 1: nur Buchstabe oder Wort; Stufe 2: Buchstabe, Wort und Satz sortieren; Stufe 3: + Wörter in drei Sätzen zählen und einen Satz mit Lücken abschreiben."
+            "page": "Das Blatt zeigt oben drei Kästen mit den Überschriften Buchstabe, Wort und Satz und je einem Symbol (ein Punkt, ein Kästchen, ein Zug mit Wagen). Darunter stehen zwölf gemischte Karten, alle nur aus den gelernten Buchstaben und dem Merkwort ist (M, a, s, Mama, Oma, Lama, Lisa, „Mila ist lila.“, „Lisa ist mal Mama.“); das Kind malt jede Karte in der Farbe ihres Kastens an. Im unteren Teil stehen drei kurze Sätze; das Kind malt unter jedes Wort ein Kästchen und schreibt die Zahl der Wörter dazu. Stufe 1: nur Buchstabe oder Wort; Stufe 2: Buchstabe, Wort und Satz sortieren; Stufe 3: + Wörter in drei Sätzen zählen und einen Satz mit Lücken abschreiben.",
+            "placed": "K:spoken-written-words"
           },
           {
             "new": true,
@@ -153,7 +170,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu E e und R r: oben die Anlautbilder Esel und Rose mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit E oder R beginnen (Ente, Elefant, Rad, Ring, Rakete neben Sofa und Maus). Unten liest es Silben (Re, Ro, Ra, se, le) und die Wörter Ro-se, E-sel, Ro-sa und Le-o und verbindet sie mit Bildern; ein Silbenbogen ist unter der zweiten Silbe heller gedruckt, weil das e dort leise klingt. Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben und Wörter lesen; Stufe 3: + zwei Sätze lesen und das passende Bild ankreuzen (Die Ro-se ist ro-sa.)."
+            "page": "Das Buchstabenblatt zu E e und R r: oben die Anlautbilder Esel und Rose mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit E oder R beginnen (Ente, Elefant, Rad, Ring, Rakete neben Sofa und Maus). Unten liest es Silben (Re, Ro, Ra, se, le) und die Wörter Ro-se, E-sel, Ro-sa und Le-o und verbindet sie mit Bildern; ein Silbenbogen ist unter der zweiten Silbe heller gedruckt, weil das e dort leise klingt. Stufe 1: nachspuren und einkreisen; Stufe 2: + Silben und Wörter lesen; Stufe 3: + zwei Sätze lesen und das passende Bild ankreuzen (Die Ro-se ist ro-sa.).",
+            "placed": "1:letter-sound-intro#e-und-r"
           },
           {
             "new": true,
@@ -162,7 +180,8 @@
             "standard": "D.3.1.2",
             "days": 2,
             "tool": "Merkwörter",
-            "source": "point:K:sight-words-reading"
+            "source": "point:K:sight-words-reading",
+            "placed": "K:sight-words-reading"
           },
           {
             "new": true,
@@ -172,7 +191,8 @@
             "days": 2,
             "tool": "Die Geschichtenleine",
             "source": "new",
-            "page": "Die Lehrkraft liest eine kurze Geschichte vor (die Builder schreiben einen deutschen Vorlesetext von etwa 150 Wörtern: ein kleiner Hase verliert seinen Ball und sucht ihn mit Hilfe eines Eichhörnchens). Das Blatt zeigt sechs Bilder (Aktionsbilder nötig); das Kind kreuzt die drei an, die in der Geschichte vorkamen, kreist bei zwei Bildfragen das richtige Bild ein (Wer hat geholfen? Wo lag der Ball?) und malt in einen Kasten, wie die Geschichte ausgeht. Stufe 1: drei Bilder ankreuzen; Stufe 2: + zwei Bildfragen; Stufe 3: + das Ende malen und im Kreis erzählen."
+            "page": "Die Lehrkraft liest eine kurze Geschichte vor (die Builder schreiben einen deutschen Vorlesetext von etwa 150 Wörtern: ein kleiner Hase verliert seinen Ball und sucht ihn mit Hilfe eines Eichhörnchens). Das Blatt zeigt sechs Bilder (Aktionsbilder nötig); das Kind kreuzt die drei an, die in der Geschichte vorkamen, kreist bei zwei Bildfragen das richtige Bild ein (Wer hat geholfen? Wo lag der Ball?) und malt in einen Kasten, wie die Geschichte ausgeht. Stufe 1: drei Bilder ankreuzen; Stufe 2: + zwei Bildfragen; Stufe 3: + das Ende malen und im Kreis erzählen.",
+            "placed": "K:story-questions"
           }
         ]
       },
@@ -189,7 +209,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu U u und N n: oben die Anlautbilder Uhu und Nase mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit U oder N beginnen (Uhr, Ufo, Nest, Nadel, Nuss neben Ente und Rose). Unten liest es die Wörter Na-se, Na-me, Son-ne, Me-lo-ne, Ro-si-ne und A-na-nas mit Silbenbögen und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + zweisilbige Wörter lesen; Stufe 3: + dreisilbige Wörter lesen und zwei abschreiben."
+            "page": "Das Buchstabenblatt zu U u und N n: oben die Anlautbilder Uhu und Nase mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit U oder N beginnen (Uhr, Ufo, Nest, Nadel, Nuss neben Ente und Rose). Unten liest es die Wörter Na-se, Na-me, Son-ne, Me-lo-ne, Ro-si-ne und A-na-nas mit Silbenbögen und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + zweisilbige Wörter lesen; Stufe 3: + dreisilbige Wörter lesen und zwei abschreiben.",
+            "placed": "1:letter-sound-intro#u-und-n"
           },
           {
             "new": true,
@@ -198,7 +219,8 @@
             "standard": "D.2.2.2",
             "days": 2,
             "tool": "Magnetbuchstaben",
-            "source": "point:K:cvc-build"
+            "source": "point:K:cvc-build",
+            "placed": "K:cvc-build"
           },
           {
             "new": true,
@@ -208,7 +230,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu T t und Ei ei: oben die Anlautbilder Tomate und Ei mit großem und kleinem Buchstaben und der Lautgebärde; ei steht in einem gemeinsamen Kästchen, weil zwei Buchstaben einen Laut machen. In der Mitte acht Bilder, das Kind kreist alle ein, die mit T oder Ei beginnen (Tasse, Turm, Tiger, Eimer, Eis neben Nase und Igel). Unten liest es die Wörter To-ma-te, Tas-se, Ei-mer, Lei-ter, Seil, rot und nein und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + zwei Sätze lesen und ankreuzen, ob sie zum Bild passen (Die To-ma-te ist rot.)."
+            "page": "Das Buchstabenblatt zu T t und Ei ei: oben die Anlautbilder Tomate und Ei mit großem und kleinem Buchstaben und der Lautgebärde; ei steht in einem gemeinsamen Kästchen, weil zwei Buchstaben einen Laut machen. In der Mitte acht Bilder, das Kind kreist alle ein, die mit T oder Ei beginnen (Tasse, Turm, Tiger, Eimer, Eis neben Nase und Igel). Unten liest es die Wörter To-ma-te, Tas-se, Ei-mer, Lei-ter, Seil, rot und nein und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + zwei Sätze lesen und ankreuzen, ob sie zum Bild passen (Die To-ma-te ist rot.).",
+            "placed": "1:letter-sound-intro#t-und-ei"
           },
           {
             "new": true,
@@ -217,7 +240,8 @@
             "standard": "Lesefertigkeiten: Flüssig lesen",
             "days": 2,
             "tool": "Bilder-Wortwand",
-            "source": "point:K:word-picture-match"
+            "source": "point:K:word-picture-match",
+            "placed": "K:word-picture-match"
           },
           {
             "new": true,
@@ -227,7 +251,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu F f und H h: oben die Anlautbilder Fisch und Hase mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit F oder H beginnen (Fuß, Feder, Fass, Hut, Hose neben Tasse und Ei). Unten liest es die Wörter Ha-se, Ho-se, Hut, O-fen, So-fa, Ha-fen und Ham-mer und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei kurze Sätze lesen und das passende Bild ankreuzen (Der Hut ist rot.)."
+            "page": "Das Buchstabenblatt zu F f und H h: oben die Anlautbilder Fisch und Hase mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit F oder H beginnen (Fuß, Feder, Fass, Hut, Hose neben Tasse und Ei). Unten liest es die Wörter Ha-se, Ho-se, Hut, O-fen, So-fa, Ha-fen und Ham-mer und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei kurze Sätze lesen und das passende Bild ankreuzen (Der Hut ist rot.).",
+            "placed": "1:letter-sound-intro#f-und-h"
           },
           {
             "new": true,
@@ -237,7 +262,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein kurzes Wintergedicht von vier Zeilen (die Builder schreiben ein deutsches Reimgedicht im Paarreim über Schnee, zum Beispiel mit den Reimpaaren Schnee und See, Mann und an) steht groß auf dem Blatt, neben jeder Zeile ein Bild. Darunter steht dieselbe Fassung, in der die Reimwörter durch Bilder ersetzt sind; das Kind spricht das Gedicht damit nach. Es malt die Reimwörter paarweise in einer Farbe an und malt zum Schluss ein eigenes Bild zum Gedicht. Stufe 1: Gedicht mit Bildern statt Reimwörtern nachsprechen; Stufe 2: + Reimwörter anmalen; Stufe 3: + das Gedicht aus einer Fassung mit nur noch den Anfangsbildern jeder Zeile auswendig sprechen."
+            "page": "Ein kurzes Wintergedicht von vier Zeilen (die Builder schreiben ein deutsches Reimgedicht im Paarreim über Schnee, zum Beispiel mit den Reimpaaren Schnee und See, Mann und an) steht groß auf dem Blatt, neben jeder Zeile ein Bild. Darunter steht dieselbe Fassung, in der die Reimwörter durch Bilder ersetzt sind; das Kind spricht das Gedicht damit nach. Es malt die Reimwörter paarweise in einer Farbe an und malt zum Schluss ein eigenes Bild zum Gedicht. Stufe 1: Gedicht mit Bildern statt Reimwörtern nachsprechen; Stufe 2: + Reimwörter anmalen; Stufe 3: + das Gedicht aus einer Fassung mit nur noch den Anfangsbildern jeder Zeile auswendig sprechen.",
+            "placed": "1:recite-poem"
           },
           {
             "new": true,
@@ -247,7 +273,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu W w und D d: oben die Anlautbilder Wal und Dose mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit W oder D beginnen (Wolke, Wurm, Dino, Delfin neben Hase und Tomate). Unten liest es die Wörter Wal, Wol-le, Do-se, Da-me, Wind, Nu-del und Rad und verbindet sie mit Bildern; bei Hund und Rad ist das d am Ende markiert, weil man dort t hört, aber d schreibt. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei Sätze mit den Merkwörtern der, die, das lesen und das passende Bild ankreuzen."
+            "page": "Das Buchstabenblatt zu W w und D d: oben die Anlautbilder Wal und Dose mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit W oder D beginnen (Wolke, Wurm, Dino, Delfin neben Hase und Tomate). Unten liest es die Wörter Wal, Wol-le, Do-se, Da-me, Wind, Nu-del und Rad und verbindet sie mit Bildern; bei Hund und Rad ist das d am Ende markiert, weil man dort t hört, aber d schreibt. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei Sätze mit den Merkwörtern der, die, das lesen und das passende Bild ankreuzen.",
+            "placed": "1:letter-sound-intro#w-und-d"
           },
           {
             "new": true,
@@ -256,7 +283,8 @@
             "standard": "D.2.1.1",
             "days": 2,
             "tool": "Buchstabenwerkstatt",
-            "source": "point:K:letter-formation"
+            "source": "point:K:letter-formation",
+            "placed": "K:letter-formation"
           }
         ]
       },
@@ -273,7 +301,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu Au au und P p: oben die Anlautbilder Auto und Puppe mit großem und kleinem Buchstaben und Lautgebärde; au steht in einem gemeinsamen Kästchen. In der Mitte acht Bilder, das Kind kreist alle ein, in denen es au hört oder die mit P beginnen (Auge, Maus, Haus, Pinsel, Pilz neben Wal und Dose). Unten liest es die Wörter Au-to, Maus, Haus, Rau-pe, Pau-se, O-pa und Tul-pe und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + einen kleinen Text von drei Sätzen lesen und eine Frage dazu mit einem Bild beantworten."
+            "page": "Das Buchstabenblatt zu Au au und P p: oben die Anlautbilder Auto und Puppe mit großem und kleinem Buchstaben und Lautgebärde; au steht in einem gemeinsamen Kästchen. In der Mitte acht Bilder, das Kind kreist alle ein, in denen es au hört oder die mit P beginnen (Auge, Maus, Haus, Pinsel, Pilz neben Wal und Dose). Unten liest es die Wörter Au-to, Maus, Haus, Rau-pe, Pau-se, O-pa und Tul-pe und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + einen kleinen Text von drei Sätzen lesen und eine Frage dazu mit einem Bild beantworten.",
+            "placed": "1:letter-sound-intro#au-und-p"
           },
           {
             "new": true,
@@ -283,7 +312,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu K k und B b: oben die Anlautbilder Kamel und Ball mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit K oder B beginnen (Kerze, Krone, Banane, Baum, Bus neben Auto und Puppe). Unten liest es die Wörter Ka-mel, Ki-no, Kamm, Ba-na-ne, Bus, Brot, Be-sen und Bi-ber und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei Sätze lesen und zu jedem Satz das passende Bild malen."
+            "page": "Das Buchstabenblatt zu K k und B b: oben die Anlautbilder Kamel und Ball mit großem und kleinem Buchstaben, Lautgebärde und Nachspurzeile. In der Mitte acht Bilder, das Kind kreist alle ein, die mit K oder B beginnen (Kerze, Krone, Banane, Baum, Bus neben Auto und Puppe). Unten liest es die Wörter Ka-mel, Ki-no, Kamm, Ba-na-ne, Bus, Brot, Be-sen und Bi-ber und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + drei Sätze lesen und zu jedem Satz das passende Bild malen.",
+            "placed": "1:letter-sound-intro#k-und-b"
           },
           {
             "new": true,
@@ -293,7 +323,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Die Lehrkraft zeigt eine Bildergeschichte Bild für Bild am Beamer, liest den Text vor und macht die Geräusche dazu (die Builder schreiben eine kurze deutsche Geschichte zu sechs Bildern: ein Kind geht im Regen mit seinem Hund nach Hause; Aktionsbilder nötig). Das Blatt zeigt vier Bildausschnitte und vier Geräusch-Symbole (Regentropfen, Hundebellen, Türklingel, Pfütze). Das Kind verbindet jedes Bild mit dem passenden Geräusch und kreist auf zwei Bildern ein, was das Bild zeigt, der Text aber nicht sagt (die gelbe Mütze, die Katze am Fenster). Stufe 1: Bild und Geräusch verbinden; Stufe 2: + Bilddetails einkreisen; Stufe 3: + zu einem fünften Bild ein eigenes Geräusch erfinden und malen."
+            "page": "Die Lehrkraft zeigt eine Bildergeschichte Bild für Bild am Beamer, liest den Text vor und macht die Geräusche dazu (die Builder schreiben eine kurze deutsche Geschichte zu sechs Bildern: ein Kind geht im Regen mit seinem Hund nach Hause; Aktionsbilder nötig). Das Blatt zeigt vier Bildausschnitte und vier Geräusch-Symbole (Regentropfen, Hundebellen, Türklingel, Pfütze). Das Kind verbindet jedes Bild mit dem passenden Geräusch und kreist auf zwei Bildern ein, was das Bild zeigt, der Text aber nicht sagt (die gelbe Mütze, die Katze am Fenster). Stufe 1: Bild und Geräusch verbinden; Stufe 2: + Bilddetails einkreisen; Stufe 3: + zu einem fünften Bild ein eigenes Geräusch erfinden und malen.",
+            "placed": "K:pictures-and-words"
           },
           {
             "new": true,
@@ -303,7 +334,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu Sch sch und G g: oben die Anlautbilder Schaf und Gabel; sch steht in einem gemeinsamen breiten Kästchen, weil drei Buchstaben einen Laut machen. In der Mitte acht Bilder, das Kind kreist alle ein, in denen es sch hört oder die mit G beginnen (Schuh, Schere, Fisch, Gans, Gurke neben Ball und Kamel). Unten liest es die Wörter Schaf, Schal, Ta-sche, Tisch, Ga-bel, Gras, I-gel und Re-gen und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + Wörter mit sch in drei Sätzen finden und unterstreichen."
+            "page": "Das Buchstabenblatt zu Sch sch und G g: oben die Anlautbilder Schaf und Gabel; sch steht in einem gemeinsamen breiten Kästchen, weil drei Buchstaben einen Laut machen. In der Mitte acht Bilder, das Kind kreist alle ein, in denen es sch hört oder die mit G beginnen (Schuh, Schere, Fisch, Gans, Gurke neben Ball und Kamel). Unten liest es die Wörter Schaf, Schal, Ta-sche, Tisch, Ga-bel, Gras, I-gel und Re-gen und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + Wörter mit sch in drei Sätzen finden und unterstreichen.",
+            "placed": "1:letter-sound-intro#sch-und-g"
           },
           {
             "new": true,
@@ -313,7 +345,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu ch und Z z: oben das Bild Buch und das Anlautbild Zebra; ch steht in einem breiten Kästchen mit zwei kleinen Symbolen für die zwei Laute (ach-Laut wie in Buch, Dach, Koch; ich-Laut wie in ich, Licht, Milch). Da ch am Wortanfang kaum vorkommt, sucht das Kind es in der Mitte und am Ende: Es kreist bei acht Bildern ein, wo es ch hört (Buch, Dach, Koch, Licht, Milch neben Ball und Schaf), und sortiert sie in zwei Spalten (wie in Buch, wie in ich). Unten liest es Wörter mit Z (Ze-bra, Zug, Zelt, Pilz, Herz) und verbindet sie mit Bildern. Stufe 1: nachspuren und ch-Bilder einkreisen; Stufe 2: + nach den zwei Lauten sortieren; Stufe 3: + Wörter lesen und zwei Sätze mit ich lesen."
+            "page": "Das Buchstabenblatt zu ch und Z z: oben das Bild Buch und das Anlautbild Zebra; ch steht in einem breiten Kästchen mit zwei kleinen Symbolen für die zwei Laute (ach-Laut wie in Buch, Dach, Koch; ich-Laut wie in ich, Licht, Milch). Da ch am Wortanfang kaum vorkommt, sucht das Kind es in der Mitte und am Ende: Es kreist bei acht Bildern ein, wo es ch hört (Buch, Dach, Koch, Licht, Milch neben Ball und Schaf), und sortiert sie in zwei Spalten (wie in Buch, wie in ich). Unten liest es Wörter mit Z (Ze-bra, Zug, Zelt, Pilz, Herz) und verbindet sie mit Bildern. Stufe 1: nachspuren und ch-Bilder einkreisen; Stufe 2: + nach den zwei Lauten sortieren; Stufe 3: + Wörter lesen und zwei Sätze mit ich lesen.",
+            "placed": "1:letter-sound-intro#ch-und-z"
           },
           {
             "new": true,
@@ -323,7 +356,8 @@
             "days": 2,
             "tool": "Lautboxen",
             "source": "new",
-            "page": "Das Blatt zeigt oben eine Hand vor einem Mund mit einem Papierstreifen, der bei p, t und k flattert und bei b, d und g still bleibt. Darunter stehen drei Felder (b oder p, d oder t, g oder k) mit je sechs Bildern (Ball, Banane, Buch, Puppe, Pinsel, Pilz; Dose, Dach, Dino, Tasse, Tomate, Turm; Gabel, Gans, Gurke, Kamel, Kerze, Krone). Das Kind spricht jedes Bildwort deutlich, prüft mit der Hand vor dem Mund und kreist den Anfangsbuchstaben ein. Stufe 1: nur b oder p am Wortanfang; Stufe 2: alle drei Paare gemischt; Stufe 3: + Wörter, in denen der Laut in der Mitte steht (Rau-pe, Ga-bel, Nu-del, Pup-pe, Bo-den, Ku-gel)."
+            "page": "Das Blatt zeigt oben eine Hand vor einem Mund mit einem Papierstreifen, der bei p, t und k flattert und bei b, d und g still bleibt. Darunter stehen drei Felder (b oder p, d oder t, g oder k) mit je sechs Bildern (Ball, Banane, Buch, Puppe, Pinsel, Pilz; Dose, Dach, Dino, Tasse, Tomate, Turm; Gabel, Gans, Gurke, Kamel, Kerze, Krone). Das Kind spricht jedes Bildwort deutlich, prüft mit der Hand vor dem Mund und kreist den Anfangsbuchstaben ein. Stufe 1: nur b oder p am Wortanfang; Stufe 2: alle drei Paare gemischt; Stufe 3: + Wörter, in denen der Laut in der Mitte steht (Rau-pe, Ga-bel, Nu-del, Pup-pe, Bo-den, Ku-gel).",
+            "placed": "1:similar-sounds"
           },
           {
             "new": true,
@@ -333,7 +367,8 @@
             "days": 2,
             "tool": "Die Geschichtenleine",
             "source": "new",
-            "page": "Die Lehrkraft liest eine Geschichte vor, in der ein Ort genau beschrieben wird (die Builder schreiben einen deutschen Vorlesetext von etwa 150 Wörtern: ein Igel sucht im Herbstwald einen Platz für den Winterschlaf und findet einen Laubhaufen am Bach unter einer alten Eiche). Das Blatt hat oben sechs kleine Hilfsbilder zum Ankreuzen (Igel, Bach, Laubhaufen, Eiche, dazu ein Schneemann und ein Strand, die nicht vorkommen) und darunter einen großen leeren Rahmen. Das Kind kreuzt an, was in der Geschichte vorkam, malt den Ort, wie es ihn sich vorstellt, und erzählt im Sitzkreis zu seinem Bild. Stufe 1: ankreuzen und ein Bild malen; Stufe 2: + alle angekreuzten Dinge im Bild; Stufe 3: + zwei Wörter zum Bild schreiben (Igel, Laub)."
+            "page": "Die Lehrkraft liest eine Geschichte vor, in der ein Ort genau beschrieben wird (die Builder schreiben einen deutschen Vorlesetext von etwa 150 Wörtern: ein Igel sucht im Herbstwald einen Platz für den Winterschlaf und findet einen Laubhaufen am Bach unter einer alten Eiche). Das Blatt hat oben sechs kleine Hilfsbilder zum Ankreuzen (Igel, Bach, Laubhaufen, Eiche, dazu ein Schneemann und ein Strand, die nicht vorkommen) und darunter einen großen leeren Rahmen. Das Kind kreuzt an, was in der Geschichte vorkam, malt den Ort, wie es ihn sich vorstellt, und erzählt im Sitzkreis zu seinem Bild. Stufe 1: ankreuzen und ein Bild malen; Stufe 2: + alle angekreuzten Dinge im Bild; Stufe 3: + zwei Wörter zum Bild schreiben (Igel, Laub).",
+            "placed": "K:story-who-where"
           }
         ]
       },
@@ -342,12 +377,30 @@
         "title": "Laute, Silben und erste Wörter schreiben",
         "why": "Nach den Weihnachtsferien, wenn sch, ch und au eingeführt sind, festigen die Kinder Reimen, Silbenschwingen und Lautieren und schreiben eigene Bildwörter.",
         "lessons": [
-          { "existing": "1:rhyming", "from": "g1-sounds-spelling-syllables" },
-          { "existing": "1:syllables-split", "from": "g1-sounds-spelling-syllables" },
-          { "existing": "1:word-families-syllable-reading", "from": "g1-sounds-spelling-syllables" },
-          { "existing": "1:phoneme-boxes", "from": "g1-sounds-spelling-syllables" },
-          { "existing": "1:digraphs", "from": "g1-sounds-spelling-syllables" },
-          { "existing": "1:spell-picture-words", "from": "g1-sounds-spelling-syllables" },
+          {
+            "existing": "1:rhyming",
+            "from": "g1-sounds-spelling-syllables"
+          },
+          {
+            "existing": "1:syllables-split",
+            "from": "g1-sounds-spelling-syllables"
+          },
+          {
+            "existing": "1:word-families-syllable-reading",
+            "from": "g1-sounds-spelling-syllables"
+          },
+          {
+            "existing": "1:phoneme-boxes",
+            "from": "g1-sounds-spelling-syllables"
+          },
+          {
+            "existing": "1:digraphs",
+            "from": "g1-sounds-spelling-syllables"
+          },
+          {
+            "existing": "1:spell-picture-words",
+            "from": "g1-sounds-spelling-syllables"
+          },
           {
             "new": true,
             "title": "Silbenkönige: Jede Silbe hat einen Selbstlaut",
@@ -355,13 +408,14 @@
             "standard": "D.3.1.1",
             "days": 2,
             "tool": "Silbenklatschen",
-            "source": "point:1:syllable-vowel"
+            "source": "point:1:syllable-vowel",
+            "placed": "1:syllable-vowel"
           }
         ]
       },
       {
         "id": "new:umlaute-und-seltene-buchstaben",
-        "title": "Umlaute, Zwielaute und seltene Buchstaben",
+        "title": "Umlaute, Buchstabengruppen und seltene Buchstaben",
         "why": "Bis Ostern lernen die Kinder die letzten Buchstaben und Buchstabengruppen, sodass sie danach jedes Wort selbstständig erlesen können.",
         "lessons": [
           {
@@ -372,7 +426,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu Ä, Ö und Ü: oben die Bilder Bär, Löwe und Tür mit großem und kleinem Buchstaben; die zwei Punkte sind farbig. Daneben stehen Wortpaare, bei denen die Punkte den Selbstlaut verändern (Hand und Hände, Hut und Hüte, Ton und Töne). In der Mitte acht Bilder; das Kind kreist ein, ob es ä, ö oder ü hört (Käse, Säge, Möwe, Öl, Mütze, Hüte neben Ball und Rose). Unten liest es Wörter (Bär, Kä-se, Hän-de, Lö-we, Kö-nig, Tür, mü-de) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + Wortpaare ohne und mit Punkten lesen und das passende Bild ankreuzen."
+            "page": "Das Buchstabenblatt zu Ä, Ö und Ü: oben die Bilder Bär, Löwe und Tür mit großem und kleinem Buchstaben; die zwei Punkte sind farbig. Daneben stehen Wortpaare, bei denen die Punkte den Selbstlaut verändern (Hand und Hände, Hut und Hüte, Ton und Töne). In der Mitte acht Bilder; das Kind kreist ein, ob es ä, ö oder ü hört (Käse, Säge, Möwe, Öl, Mütze, Hüte neben Ball und Rose). Unten liest es Wörter (Bär, Kä-se, Hän-de, Lö-we, Kö-nig, Tür, mü-de) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + Wortpaare ohne und mit Punkten lesen und das passende Bild ankreuzen.",
+            "placed": "1:letter-sound-intro#umlaute"
           },
           {
             "new": true,
@@ -382,7 +437,8 @@
             "days": 3,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu eu, äu und J j: oben die Bilder Eule, Mäuse und Jacke; eu und äu stehen nebeneinander in breiten Kästchen mit dem Hinweis, dass sie gleich klingen und äu oft von au kommt (Maus und Mäuse). In der Mitte acht Bilder, das Kind kreist ein, ob es eu oder äu hört oder J am Anfang (Feuer, Euro, Bäume, Häuser, Jo-Jo neben Bär und Tür). Unten liest es Wörter (Eu-le, Feu-er, heu-te, neun, Mäu-se, Bäu-me, Jä-ger, Ju-li) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + zu drei äu-Wörtern das Wort mit au schreiben."
+            "page": "Das Buchstabenblatt zu eu, äu und J j: oben die Bilder Eule, Mäuse und Jacke; eu und äu stehen nebeneinander in breiten Kästchen mit dem Hinweis, dass sie gleich klingen und äu oft von au kommt (Maus und Mäuse). In der Mitte acht Bilder, das Kind kreist ein, ob es eu oder äu hört oder J am Anfang (Feuer, Euro, Bäume, Häuser, Jo-Jo neben Bär und Tür). Unten liest es Wörter (Eu-le, Feu-er, heu-te, neun, Mäu-se, Bäu-me, Jä-ger, Ju-li) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + zu drei äu-Wörtern das Wort mit au schreiben.",
+            "placed": "1:letter-sound-intro#eu-aeu-und-j"
           },
           {
             "new": true,
@@ -392,7 +448,8 @@
             "days": 2,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu ie und V v: oben die Bilder Biene und Vogel; ie steht in einem breiten Kästchen, weil zwei Buchstaben ein langes i machen. In der Mitte acht Bilder, das Kind kreist ein, wo es ein langes i mit ie hört (Wiese, Ziege, Brief, Riese neben Fisch und Kiste). Darunter liest es die Wörter Vo-gel, Va-ter und Va-se und malt bei jedem ein f oder w, je nachdem, was es hört. Unten liest es Sätze mit die, sie, wie und viel. Stufe 1: nachspuren und einkreisen; Stufe 2: + v-Wörter nach f oder w sortieren; Stufe 3: + vier Sätze lesen und zu einem ein Bild malen."
+            "page": "Das Buchstabenblatt zu ie und V v: oben die Bilder Biene und Vogel; ie steht in einem breiten Kästchen, weil zwei Buchstaben ein langes i machen. In der Mitte acht Bilder, das Kind kreist ein, wo es ein langes i mit ie hört (Wiese, Ziege, Brief, Riese neben Fisch und Kiste). Darunter liest es die Wörter Vo-gel, Va-ter und Va-se und malt bei jedem ein f oder w, je nachdem, was es hört. Unten liest es Sätze mit die, sie, wie und viel. Stufe 1: nachspuren und einkreisen; Stufe 2: + v-Wörter nach f oder w sortieren; Stufe 3: + vier Sätze lesen und zu einem ein Bild malen.",
+            "placed": "1:letter-sound-intro#ie-und-v"
           },
           {
             "new": true,
@@ -402,7 +459,8 @@
             "days": 2,
             "tool": "Diktat-Pult",
             "source": "new",
-            "page": "Das Blatt zeigt oben die Bilder Stern und Spinne mit dem Hinweis: Man hört scht und schp, man schreibt St und Sp. In der Mitte zwölf Bilder (Stift, Stein, Stiefel, Stall, Spiegel, Spiel, Sport neben Schaf, Schal, Sonne, Kiste, Fenster); das Kind sortiert sie in drei Spalten (St am Anfang, Sp am Anfang, Sch am Anfang) und merkt, dass in Kis-te und Fens-ter s und t einzeln klingen. Unten ergänzt es St oder Sp in Lückenwörtern (_ern, _inne). Stufe 1: St oder Sp einkreisen; Stufe 2: drei Spalten sortieren; Stufe 3: + Lückenwörter und zwei Sätze schreiben."
+            "page": "Das Blatt zeigt oben die Bilder Stern und Spinne mit dem Hinweis: Man hört scht und schp, man schreibt St und Sp. In der Mitte zwölf Bilder (Stift, Stein, Stiefel, Stall, Spiegel, Spiel, Sport neben Schaf, Schal, Sonne, Kiste, Fenster); das Kind sortiert sie in drei Spalten (St am Anfang, Sp am Anfang, Sch am Anfang) und merkt, dass in Kis-te und Fens-ter s und t einzeln klingen. Unten ergänzt es St oder Sp in Lückenwörtern (_ern, _inne). Stufe 1: St oder Sp einkreisen; Stufe 2: drei Spalten sortieren; Stufe 3: + Lückenwörter und zwei Sätze schreiben.",
+            "placed": "1:letter-sound-intro#st-und-sp"
           },
           {
             "new": true,
@@ -412,7 +470,8 @@
             "days": 2,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu Pf pf und ck: oben die Bilder Pferd und Jacke; pf und ck stehen in breiten Kästchen. In der Mitte zwölf Bilder (Apfel, Kopf, Topf, Zopf, Pfanne, Socke, Glocke, Schnecke, Rock, Decke neben Ball und Kamel); das Kind kreist pf rot und ck blau ein. Unten liest es die Wörter in Silben (Ap-fel, Pfan-ne, Ja-cke, So-cke, Glo-cke), sieht, dass ck beim Trennen zusammenbleibt, und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + pf oder ck in Lückenwörter einsetzen."
+            "page": "Das Buchstabenblatt zu Pf pf und ck: oben die Bilder Pferd und Jacke; pf und ck stehen in breiten Kästchen. In der Mitte zwölf Bilder (Apfel, Kopf, Topf, Zopf, Pfanne, Socke, Glocke, Schnecke, Rock, Decke neben Ball und Kamel); das Kind kreist pf rot und ck blau ein. Unten liest es die Wörter in Silben (Ap-fel, Pfan-ne, Ja-cke, So-cke, Glo-cke), sieht, dass ck beim Trennen zusammenbleibt, und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + pf oder ck in Lückenwörter einsetzen.",
+            "placed": "1:letter-sound-intro#pf-und-ck"
           },
           {
             "new": true,
@@ -422,7 +481,8 @@
             "days": 3,
             "tool": "Magnetbuchstaben",
             "source": "new",
-            "page": "Das Buchstabenblatt zu ß, ng und nk: oben die Bilder Fuß, Ring und Bank; ß wird groß zum Nachspuren gezeigt, ng und nk in breiten Kästchen. In der Mitte zwölf Bilder (Straße, Strauß, Schlange, Finger, Zange, Schrank, Anker, Geschenk, Onkel neben Hase, Sonne und Tisch); das Kind kreist ein, ob es ß, ng oder nk hört. Unten liest es Wörter (Fuß, Stra-ße, groß, Ring, Schlan-ge, Fin-ger, Bank, Schrank, An-ker) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + ng oder nk in Lückenwörter einsetzen."
+            "page": "Das Buchstabenblatt zu ß, ng und nk: oben die Bilder Fuß, Ring und Bank; ß wird groß zum Nachspuren gezeigt, ng und nk in breiten Kästchen. In der Mitte zwölf Bilder (Straße, Strauß, Schlange, Finger, Zange, Schrank, Anker, Geschenk, Onkel neben Hase, Sonne und Tisch); das Kind kreist ein, ob es ß, ng oder nk hört. Unten liest es Wörter (Fuß, Stra-ße, groß, Ring, Schlan-ge, Fin-ger, Bank, Schrank, An-ker) und verbindet sie mit Bildern. Stufe 1: nachspuren und einkreisen; Stufe 2: + Wörter lesen; Stufe 3: + ng oder nk in Lückenwörter einsetzen.",
+            "placed": "1:letter-sound-intro#ss-ng-und-nk"
           },
           {
             "new": true,
@@ -432,7 +492,8 @@
             "days": 2,
             "tool": "Buchstabenwerkstatt",
             "source": "new",
-            "page": "Das Buchstabenblatt zu X, Y, Qu und C: vier kleine Felder mit je einem Anlautbild oder Merkbild (Hexe für x, Pony für y, Qualle für Qu, Clown für C), dem großen und kleinen Buchstaben zum Nachspuren und einem Hinweis, wie er klingt (x wie ks, y wie i oder ü, qu wie kw, c wie k oder z). Darunter acht Bilder (Taxi, Axt, Baby, Teddy, Quelle, Quark, Cent, Comic), die das Kind dem richtigen Buchstaben zuordnet. Stufe 1: nachspuren und zuordnen; Stufe 2: + Wörter lesen; Stufe 3: + mit allen vier Buchstaben das Abc-Plakat der Klasse ergänzen und ein Wort je Buchstabe schreiben."
+            "page": "Das Buchstabenblatt zu X, Y, Qu und C: vier kleine Felder mit je einem Anlautbild oder Merkbild (Hexe für x, Pony für y, Qualle für Qu, Clown für C), dem großen und kleinen Buchstaben zum Nachspuren und einem Hinweis, wie er klingt (x wie ks, y wie i oder ü, qu wie kw, c wie k oder z). Darunter acht Bilder (Taxi, Axt, Baby, Teddy, Quelle, Quark, Cent, Comic), die das Kind dem richtigen Buchstaben zuordnet. Stufe 1: nachspuren und zuordnen; Stufe 2: + Wörter lesen; Stufe 3: + mit allen vier Buchstaben das Abc-Plakat der Klasse ergänzen und ein Wort je Buchstabe schreiben.",
+            "placed": "1:letter-sound-intro#x-y-qu-und-c"
           },
           {
             "new": true,
@@ -441,7 +502,8 @@
             "standard": "Sprachliche Strukturen untersuchen und nutzen — Ressourcen zur deutschen Sprache",
             "days": 2,
             "tool": "Magnetbuchstaben",
-            "source": "point:K:alphabet-order"
+            "source": "point:K:alphabet-order",
+            "placed": "K:alphabet-order"
           }
         ]
       },
@@ -450,11 +512,26 @@
         "title": "Sätze und Geschichten lesen",
         "why": "Wenn alle Buchstaben bekannt sind, lesen die Kinder nach Ostern Sätze und kleine Geschichten sinnentnehmend, erzählen der Reihe nach und schreiben erste eigene Sätze.",
         "lessons": [
-          { "existing": "1:read-and-follow", "from": "g1-reading-sentences-and-stories" },
-          { "existing": "1:cloze", "from": "g1-reading-sentences-and-stories" },
-          { "existing": "1:unscramble-sentence", "from": "g1-reading-sentences-and-stories" },
-          { "existing": "1:question-words", "from": "g1-reading-sentences-and-stories" },
-          { "existing": "1:story-sequencing", "from": "g1-reading-sentences-and-stories" },
+          {
+            "existing": "1:read-and-follow",
+            "from": "g1-reading-sentences-and-stories"
+          },
+          {
+            "existing": "1:cloze",
+            "from": "g1-reading-sentences-and-stories"
+          },
+          {
+            "existing": "1:unscramble-sentence",
+            "from": "g1-reading-sentences-and-stories"
+          },
+          {
+            "existing": "1:question-words",
+            "from": "g1-reading-sentences-and-stories"
+          },
+          {
+            "existing": "1:story-sequencing",
+            "from": "g1-reading-sentences-and-stories"
+          },
           {
             "new": true,
             "title": "Erzählen: zuerst, dann, zum Schluss",
@@ -462,7 +539,8 @@
             "standard": "D.1.1.5",
             "days": 2,
             "tool": "Die Geschichtenleine",
-            "source": "point:K:story-sequencing"
+            "source": "point:K:story-sequencing",
+            "placed": "K:story-sequencing"
           },
           {
             "new": true,
@@ -472,7 +550,8 @@
             "days": 2,
             "tool": "Bilder-Wortwand",
             "source": "new",
-            "page": "Das Blatt zeigt vier Bilder, auf denen ein Kind oder ein Tier etwas tut (Aktionsbilder nötig: ein Hund rennt, ein Mädchen malt, eine Katze schläft, ein Junge isst einen Apfel), unter jedem Bild zwei Schreiblinien in der Lineatur für Klasse 1 und einen kleinen Wortspeicher mit dem Nomen und dem Verb zum Bild (der Hund, rennt). Das Kind schreibt zu jedem Bild einen Satz mit großem Anfang und Punkt und liest ihn einem Partner vor. Stufe 1: der Satzanfang steht schon da (Der Hund …), das Kind ergänzt ein Wort; Stufe 2: ganzer Satz mit Wortspeicher; Stufe 3: ohne Wortspeicher, dazu ein zweiter Satz, was danach passiert."
+            "page": "Das Blatt zeigt vier Bilder, auf denen ein Kind oder ein Tier etwas tut (Aktionsbilder nötig: ein Hund rennt, ein Mädchen malt, eine Katze schläft, ein Junge isst einen Apfel), unter jedem Bild zwei Schreiblinien in der Lineatur für Klasse 1 und einen kleinen Wortspeicher mit dem Nomen und dem Verb zum Bild (der Hund, rennt). Das Kind schreibt zu jedem Bild einen Satz mit großem Anfang und Punkt und liest ihn einem Partner vor. Stufe 1: der Satzanfang steht schon da (Der Hund …), das Kind ergänzt ein Wort; Stufe 2: ganzer Satz mit Wortspeicher; Stufe 3: ohne Wortspeicher, dazu ein zweiter Satz, was danach passiert.",
+            "placed": "1:write-a-sentence"
           }
         ]
       },
@@ -481,10 +560,22 @@
         "title": "Abc, Nomen, Begleiter und Gegenteile",
         "why": "Zum Schuljahresende entdecken die Kinder das Abc als Ordnung und die ersten Wortarten mit ihren Begleitern und bereiten so die Arbeit in Klasse 2 vor.",
         "lessons": [
-          { "existing": "1:alphabetical-order", "from": "g1-words-and-how-they-work" },
-          { "existing": "1:word-classes", "from": "g1-words-and-how-they-work" },
-          { "existing": "1:articles", "from": "g1-words-and-how-they-work" },
-          { "existing": "1:opposites", "from": "g1-words-and-how-they-work" },
+          {
+            "existing": "1:alphabetical-order",
+            "from": "g1-words-and-how-they-work"
+          },
+          {
+            "existing": "1:word-classes",
+            "from": "g1-words-and-how-they-work"
+          },
+          {
+            "existing": "1:articles",
+            "from": "g1-words-and-how-they-work"
+          },
+          {
+            "existing": "1:opposites",
+            "from": "g1-words-and-how-they-work"
+          },
           {
             "new": true,
             "title": "Nomen schreibt man groß",
@@ -493,7 +584,8 @@
             "days": 2,
             "tool": "Sortierreifen",
             "source": "new",
-            "page": "Das Blatt zeigt zwölf Wortkarten, alle kleingeschrieben (hund, laufen, rot, ball, malen, katze, groß, apfel, singen, tisch, klein, haus); in Stufe 1 haben die Nomen ein kleines Bild. Oben steht die Begleiterprobe als Sprechblase (Kann ich der, die oder das davorsetzen?). Das Kind macht die Probe, kreist die Nomen ein und schreibt sie mit Begleiter und großem Anfangsbuchstaben auf die Linien (der Hund). Stufe 1: mit Bildern, nur Nomen und Verben; Stufe 2: ohne Bilder, Nomen, Verben und Adjektive; Stufe 3: + drei kurze Sätze, die ganz kleingeschrieben sind, richtig abschreiben (Satzanfang und Nomen groß)."
+            "page": "Das Blatt zeigt zwölf Wortkarten, alle kleingeschrieben (hund, laufen, rot, ball, malen, katze, groß, apfel, singen, tisch, klein, haus); in Stufe 1 haben die Nomen ein kleines Bild. Oben steht die Begleiterprobe als Sprechblase (Kann ich der, die oder das davorsetzen?). Das Kind macht die Probe, kreist die Nomen ein und schreibt sie mit Begleiter und großem Anfangsbuchstaben auf die Linien (der Hund). Stufe 1: mit Bildern, nur Nomen und Verben; Stufe 2: ohne Bilder, Nomen, Verben und Adjektive; Stufe 3: + drei kurze Sätze, die ganz kleingeschrieben sind, richtig abschreiben (Satzanfang und Nomen groß).",
+            "placed": "1:capital-nouns"
           }
         ]
       }
@@ -504,11 +596,26 @@
   },
   "2": {
     "nonTeachingWeeks": [
-      { "weeks": "1", "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 1 und Lernstand" },
-      { "weeks": "16", "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)" },
-      { "weeks": "30", "what": "Projektwoche und Schulfest" },
-      { "weeks": "35", "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag" },
-      { "weeks": "38", "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)" }
+      {
+        "weeks": "1",
+        "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 1 und Lernstand"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "35",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
     ],
     "units": [
       {
@@ -573,12 +680,30 @@
         "title": "Rechtschreiben und Wörter bilden",
         "why": "Nach den Ferien beginnt das Rechtschreiben mit einer Wiederholung aus Klasse 1 und mit den Wortbausteinen, auf die das Ableiten im Frühjahr aufbaut.",
         "lessons": [
-          { "existing": "2:digraphs", "from": "g2-spelling-and-word-building" },
-          { "existing": "2:spelling-rules", "from": "g2-spelling-and-word-building" },
-          { "existing": "2:compound-words", "from": "g2-spelling-and-word-building" },
-          { "existing": "1:root-words", "from": "g2-spelling-and-word-building" },
-          { "existing": "2:root-words", "from": "g2-spelling-and-word-building" },
-          { "existing": "2:prefixes", "from": "g2-spelling-and-word-building" }
+          {
+            "existing": "2:digraphs",
+            "from": "g2-spelling-and-word-building"
+          },
+          {
+            "existing": "2:spelling-rules",
+            "from": "g2-spelling-and-word-building"
+          },
+          {
+            "existing": "2:compound-words",
+            "from": "g2-spelling-and-word-building"
+          },
+          {
+            "existing": "1:root-words",
+            "from": "g2-spelling-and-word-building"
+          },
+          {
+            "existing": "2:root-words",
+            "from": "g2-spelling-and-word-building"
+          },
+          {
+            "existing": "2:prefixes",
+            "from": "g2-spelling-and-word-building"
+          }
         ]
       },
       {
@@ -586,11 +711,26 @@
         "title": "Sätze und Grammatik",
         "why": "Im Herbst werden Wortarten, Begleiter, Satzanfang und Satzzeichen gesichert, weil das Schreiben eigener Texte sie braucht.",
         "lessons": [
-          { "existing": "2:sentence-boundaries", "from": "g2-sentences-and-grammar" },
-          { "existing": "2:word-classes", "from": "g2-sentences-and-grammar" },
-          { "existing": "2:plural-nouns", "from": "g2-sentences-and-grammar" },
-          { "existing": "2:verb-forms", "from": "g2-sentences-and-grammar" },
-          { "existing": "2:question-words", "from": "g2-sentences-and-grammar" },
+          {
+            "existing": "2:sentence-boundaries",
+            "from": "g2-sentences-and-grammar"
+          },
+          {
+            "existing": "2:word-classes",
+            "from": "g2-sentences-and-grammar"
+          },
+          {
+            "existing": "2:plural-nouns",
+            "from": "g2-sentences-and-grammar"
+          },
+          {
+            "existing": "2:verb-forms",
+            "from": "g2-sentences-and-grammar"
+          },
+          {
+            "existing": "2:question-words",
+            "from": "g2-sentences-and-grammar"
+          },
           {
             "new": true,
             "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz",
@@ -618,12 +758,30 @@
         "title": "Geschichten, Steckbriefe und Schreibschrift",
         "why": "Vor Weihnachten lesen die Kinder Geschichten und Sachtexte über Tiere, schreiben und sprechen darüber und lernen die ersten Verbindungen der Schreibschrift kennen.",
         "lessons": [
-          { "existing": "2:read-and-answer", "from": "g2-stories-facts-and-writing" },
-          { "existing": "2:cloze-context", "from": "g2-stories-facts-and-writing" },
-          { "existing": "2:describe-a-picture", "from": "g2-stories-facts-and-writing" },
-          { "existing": "2:retell-with-starters", "from": "g2-stories-facts-and-writing" },
-          { "existing": "2:animal-fact-file", "from": "g2-stories-facts-and-writing" },
-          { "existing": "2:cursive-writing", "from": "g2-stories-facts-and-writing" },
+          {
+            "existing": "2:read-and-answer",
+            "from": "g2-stories-facts-and-writing"
+          },
+          {
+            "existing": "2:cloze-context",
+            "from": "g2-stories-facts-and-writing"
+          },
+          {
+            "existing": "2:describe-a-picture",
+            "from": "g2-stories-facts-and-writing"
+          },
+          {
+            "existing": "2:retell-with-starters",
+            "from": "g2-stories-facts-and-writing"
+          },
+          {
+            "existing": "2:animal-fact-file",
+            "from": "g2-stories-facts-and-writing"
+          },
+          {
+            "existing": "2:cursive-writing",
+            "from": "g2-stories-facts-and-writing"
+          },
           {
             "new": true,
             "title": "Wer bin ich? Das Rätseltier",
@@ -888,10 +1046,22 @@
         "title": "Wortschatz: gleiche Bedeutung und Wortfelder",
         "why": "Im Frühjahr erweitern die Kinder ihren Wortschatz für das eigene Schreiben: Wörter mit gleicher Bedeutung, Abstufungen, Wortfelder, Oberbegriffe und Wörter in anderen Sprachen.",
         "lessons": [
-          { "existing": "1:synonyms", "from": "de2-wortschatz" },
-          { "existing": "2:synonyms", "from": "de2-wortschatz" },
-          { "existing": "1:shades-of-meaning", "from": "de2-wortschatz" },
-          { "existing": "2:synonyms~doing-stage", "from": "de2-wortschatz" },
+          {
+            "existing": "1:synonyms",
+            "from": "de2-wortschatz"
+          },
+          {
+            "existing": "2:synonyms",
+            "from": "de2-wortschatz"
+          },
+          {
+            "existing": "1:shades-of-meaning",
+            "from": "de2-wortschatz"
+          },
+          {
+            "existing": "2:synonyms~doing-stage",
+            "from": "de2-wortschatz"
+          },
           {
             "new": true,
             "title": "Oberbegriffe: Was gehört zusammen?",
@@ -1034,13 +1204,34 @@
   },
   "3": {
     "nonTeachingWeeks": [
-      { "weeks": "1", "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 2 und Lernstand" },
-      { "weeks": "16", "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)" },
-      { "weeks": "30", "what": "Projektwoche und Schulfest" },
-      { "weeks": "32", "what": "VERA 3: Vergleichsarbeiten in Mathematik und Deutsch mit Vorbereitung und Besprechung" },
-      { "weeks": "34", "what": "Klassenfahrt" },
-      { "weeks": "36", "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Bundesjugendspiele, Fasching, Zeugnisgespräche, beweglicher Ferientag" },
-      { "weeks": "38", "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)" }
+      {
+        "weeks": "1",
+        "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 2 und Lernstand"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "32",
+        "what": "VERA 3: Vergleichsarbeiten in Mathematik und Deutsch mit Vorbereitung und Besprechung"
+      },
+      {
+        "weeks": "34",
+        "what": "Klassenfahrt"
+      },
+      {
+        "weeks": "36",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Bundesjugendspiele, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
     ],
     "units": [
       {
@@ -1115,11 +1306,26 @@
         "title": "Wortfelder, Wortfamilien und Pronomen",
         "why": "Im Herbst erweitern die Kinder ihren Wortschatz mit Wortfeldern, Wortfamilien, Wortbausteinen und Pronomen, die sie für ihre eigenen Texte brauchen.",
         "lessons": [
-          { "existing": "3:word-fields", "from": "g3-words-and-their-meanings" },
-          { "existing": "3:person-words", "from": "g3-words-and-their-meanings" },
-          { "existing": "3:root-words-in-context", "from": "g3-words-and-their-meanings" },
-          { "existing": "1:pronouns", "from": "g3-words-and-their-meanings" },
-          { "existing": "2:pronouns", "from": "g3-words-and-their-meanings" },
+          {
+            "existing": "3:word-fields",
+            "from": "g3-words-and-their-meanings"
+          },
+          {
+            "existing": "3:person-words",
+            "from": "g3-words-and-their-meanings"
+          },
+          {
+            "existing": "3:root-words-in-context",
+            "from": "g3-words-and-their-meanings"
+          },
+          {
+            "existing": "1:pronouns",
+            "from": "g3-words-and-their-meanings"
+          },
+          {
+            "existing": "2:pronouns",
+            "from": "g3-words-and-their-meanings"
+          },
           {
             "new": true,
             "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen",
@@ -1672,20 +1878,72 @@
     "totalDays": 154,
     "leftOut": [],
     "notCovered": [
-      { "code": "D.1.1.8", "why": "Klasse 4: Die eigene Stimme digital aufzeichnen und Gesprächsregeln in Audio- und Videokonferenzen einhalten wird in Klasse 4 mit den Tablets der Schule in der Medienbildung erarbeitet; Klasse 3 übt das Vortragen ohne Aufnahme (Kurzreferat, Vorlesen)." },
-      { "code": "D.2.3.6", "why": "Klasse 4: Stoffsammlungen und Mindmaps mit digitalen Schreibwerkzeugen setzen Sicherheit mit Tastatur und Programm voraus; Klasse 3 plant auf Papier mit Cluster und Schreibplan („Gemeinsam eine Geschichte planen“, „Einen Sachtext schreiben“)." },
-      { "code": "D.2.4.5", "why": "Klasse 4: Digitale Textgestaltung (Schriftart, Bilder einfügen, Layout) wird mit dem Textverarbeitungsprogramm in Klasse 4 angeleitet; Klasse 3 gestaltet ihre Texte handschriftlich (Reinschrift mit Überschrift, Rand und Absätzen)." },
-      { "code": "D.2.5.4", "why": "Klasse 4: Überarbeiten am Bildschirm (Einfügen und Umstellen von Wörtern und Sätzen) folgt auf das Schreiben am Rechner in Klasse 4; Klasse 3 überarbeitet auf Papier mit Checkliste und Schreibkonferenz." },
-      { "code": "D.3.3.3", "why": "Klasse 4: Navigieren mit Hyperlinks auf Kinderseiten setzt eigenständiges Arbeiten im Internet voraus, das mit der Internetrecherche für das Referat in Klasse 4 kommt; Klasse 3 orientiert sich in gedruckten Sachtexten und Nachschlagewerken." },
-      { "code": "D.4.1.6", "why": "Klasse 4: Digitale Textstrukturierung (Links, Text-Bild-Kombinationen) beim Lesen und Recherchieren gehört zur Internetrecherche der Klasse 4; Klasse 3 nutzt Überschriften, Bilder und Kinderlexika auf Papier." },
-      { "code": "D.4.2.4", "why": "Klasse 4: Informationen kritisch auf ihre Aussagekraft prüfen (Quelle, Werbung, Meinung oder Tatsache) baut auf der Quellenwahl der Klasse 3 („Wo finde ich Informationen?“) auf und wird in Klasse 4 erarbeitet." },
-      { "code": "D.4.3.8", "why": "Klasse 4: Deutungen mit Textstellen belegen verlangt das sichere Lesen längerer Texte und das Angeben von Seite und Zeile; Klasse 3 spricht im literarischen Gespräch über Deutungen und sucht Antworten im Text." },
-      { "code": "D.4.3.10", "why": "Klasse 4: Bezüge zwischen Texten und Medien (ein Märchen als Buch und als Film, thematische Vergleiche) setzen die Gattungen aus Klasse 2 und 3 voraus und werden in Klasse 4 als eigene Einheit unterrichtet." },
-      { "code": "D.4.4.1", "why": "Klasse 4: Der Bereich Digitale Formate und Umgebungen wird in Klasse 4 zusammen mit der Medienbildung der Schule erarbeitet; Klasse 2 und 3 beschreiben Lese- und Hörerfahrungen (Lesetagebuch, Hörbuch)." },
-      { "code": "D.4.4.2", "why": "Klasse 4: Sich kritisch mit digitalen Formaten (Werbung, Apps, Videos) auseinandersetzen setzt eigene Erfahrungen mit diesen Formaten voraus und gehört zur Medienbildung der Klasse 4." },
-      { "code": "D.4.4.3", "why": "Klasse 4: Präsentationen mit digitalen Werkzeugen gestalten folgt auf das Kurzreferat mit Plakat und Stichwortkarten in Klasse 3." },
-      { "code": "D.5.1.4", "why": "Klasse 4: Der Austausch über digitale Technologien als Werkzeuge der Kommunikation und Informationsgewinnung gehört zur Medienbildung der Klasse 4, in der die Kinder diese Werkzeuge selbst benutzen." },
-      { "code": "D.5.2.2", "why": "Klasse 4: Die Rollen von Sprecher und Schreiber, Hörer und Leser zu untersuchen ist eine Reflexion über Kommunikation, die in Klasse 4 an Brief, Telefonat und Chat erarbeitet wird; Klasse 3 vergleicht gesprochene und geschriebene Sprache." }
+      {
+        "code": "D.1.1.8",
+        "why": "Klasse 4: Die eigene Stimme digital aufzeichnen und Gesprächsregeln in Audio- und Videokonferenzen einhalten wird in Klasse 4 mit den Tablets der Schule in der Medienbildung erarbeitet; Klasse 3 übt das Vortragen ohne Aufnahme (Kurzreferat, Vorlesen)."
+      },
+      {
+        "code": "D.2.3.6",
+        "why": "Klasse 4: Stoffsammlungen und Mindmaps mit digitalen Schreibwerkzeugen setzen Sicherheit mit Tastatur und Programm voraus; Klasse 3 plant auf Papier mit Cluster und Schreibplan („Gemeinsam eine Geschichte planen“, „Einen Sachtext schreiben“)."
+      },
+      {
+        "code": "D.2.4.5",
+        "why": "Klasse 4: Digitale Textgestaltung (Schriftart, Bilder einfügen, Layout) wird mit dem Textverarbeitungsprogramm in Klasse 4 angeleitet; Klasse 3 gestaltet ihre Texte handschriftlich (Reinschrift mit Überschrift, Rand und Absätzen)."
+      },
+      {
+        "code": "D.2.5.4",
+        "why": "Klasse 4: Überarbeiten am Bildschirm (Einfügen und Umstellen von Wörtern und Sätzen) folgt auf das Schreiben am Rechner in Klasse 4; Klasse 3 überarbeitet auf Papier mit Checkliste und Schreibkonferenz."
+      },
+      {
+        "code": "D.3.3.3",
+        "why": "Klasse 4: Navigieren mit Hyperlinks auf Kinderseiten setzt eigenständiges Arbeiten im Internet voraus, das mit der Internetrecherche für das Referat in Klasse 4 kommt; Klasse 3 orientiert sich in gedruckten Sachtexten und Nachschlagewerken."
+      },
+      {
+        "code": "D.4.1.6",
+        "why": "Klasse 4: Digitale Textstrukturierung (Links, Text-Bild-Kombinationen) beim Lesen und Recherchieren gehört zur Internetrecherche der Klasse 4; Klasse 3 nutzt Überschriften, Bilder und Kinderlexika auf Papier."
+      },
+      {
+        "code": "D.4.2.4",
+        "why": "Klasse 4: Informationen kritisch auf ihre Aussagekraft prüfen (Quelle, Werbung, Meinung oder Tatsache) baut auf der Quellenwahl der Klasse 3 („Wo finde ich Informationen?“) auf und wird in Klasse 4 erarbeitet."
+      },
+      {
+        "code": "D.4.3.8",
+        "why": "Klasse 4: Deutungen mit Textstellen belegen verlangt das sichere Lesen längerer Texte und das Angeben von Seite und Zeile; Klasse 3 spricht im literarischen Gespräch über Deutungen und sucht Antworten im Text."
+      },
+      {
+        "code": "D.4.3.10",
+        "why": "Klasse 4: Bezüge zwischen Texten und Medien (ein Märchen als Buch und als Film, thematische Vergleiche) setzen die Gattungen aus Klasse 2 und 3 voraus und werden in Klasse 4 als eigene Einheit unterrichtet."
+      },
+      {
+        "code": "D.4.4.1",
+        "why": "Klasse 4: Der Bereich Digitale Formate und Umgebungen wird in Klasse 4 zusammen mit der Medienbildung der Schule erarbeitet; Klasse 2 und 3 beschreiben Lese- und Hörerfahrungen (Lesetagebuch, Hörbuch)."
+      },
+      {
+        "code": "D.4.4.2",
+        "why": "Klasse 4: Sich kritisch mit digitalen Formaten (Werbung, Apps, Videos) auseinandersetzen setzt eigene Erfahrungen mit diesen Formaten voraus und gehört zur Medienbildung der Klasse 4."
+      },
+      {
+        "code": "D.4.4.3",
+        "why": "Klasse 4: Präsentationen mit digitalen Werkzeugen gestalten folgt auf das Kurzreferat mit Plakat und Stichwortkarten in Klasse 3."
+      },
+      {
+        "code": "D.5.1.4",
+        "why": "Klasse 4: Der Austausch über digitale Technologien als Werkzeuge der Kommunikation und Informationsgewinnung gehört zur Medienbildung der Klasse 4, in der die Kinder diese Werkzeuge selbst benutzen."
+      },
+      {
+        "code": "D.5.2.2",
+        "why": "Klasse 4: Die Rollen von Sprecher und Schreiber, Hörer und Leser zu untersuchen ist eine Reflexion über Kommunikation, die in Klasse 4 an Brief, Telefonat und Chat erarbeitet wird; Klasse 3 vergleicht gesprochene und geschriebene Sprache."
+      }
     ]
+  },
+  "pacing": {
+    "yearWeeks": 38,
+    "yearWeeksNote": "Planned like a Stoffverteilungsplan with 38 Schulwochen of 5 days for all Länder (about 190 Unterrichtstage a year; holidays and public holidays are already taken off).",
+    "teachingWeeks": {
+      "1": 32,
+      "2": 33,
+      "3": 31
+    },
+    "why": "Every grade loses the Adventswoche, a Projektwoche, the last school week and about one week of single days (Wandertag, Sportfest, Fasching, Zeugnisgespräche); Klasse 1 also loses two weeks of Einschulung und Ankommen, Klasse 2 and 3 one first week of Ankommen und Wiederholung. Klasse 3 additionally gives one week to VERA 3 and one to the Klassenfahrt, so the class days are 160, 165 and 155."
   }
 }

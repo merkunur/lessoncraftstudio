@@ -4182,9 +4182,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:story-who-where": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.1.3.g7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The child draws the place it heard described: «setzen Strategien ein, um gehörte Informationen zu memorieren und zu verstehen (nacherzählen, zusammenfassen, visualisieren)»; ticking what came in the story is «identifizieren Einzelinformationen beim Zuhören».",
+   "review": "year-design 2026-11-30"
   },
   "K:retell-beginning-middle-end": {
    "none": "not yet read against this curriculum",
@@ -4192,14 +4201,32 @@
    "review": "year-design 2026-11-17"
   },
   "K:story-questions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.1.3.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.g3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ticking who appears and answering where the ball lay is «identifizieren Einzelinformationen beim Zuhören»; drawing and telling how the story ends is «entwickeln ein Verständnis zum Gehörten als Ganzes».",
+   "review": "year-design 2026-11-30"
   },
   "K:pictures-and-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.1.3.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.g1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining each picture of the Bilderbuchkino to its sound is «identifizieren Einzelinformationen beim Zuhören»; the picture book as a form with «sprachlichen und klanglichen Besonderheiten» is begun. No Klasse 1/2 expectation names text-picture relations.",
+   "review": "year-design 2026-11-30"
   },
   "1:silent-e": {
    "none": "not yet read against this curriculum",
@@ -4472,9 +4499,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:spoken-written-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.4.2.g1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.2.s4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The lesson is the wording: «unterscheiden Buchstaben, Silben, Wörter und Sätze»; the three boxes name the cards with «Fachbegriffe zu Wörtern, Sätzen und Texten».",
+   "review": "year-design 2026-11-30"
   },
   "K:spaces-between-words": {
    "none": "not yet read against this curriculum",
@@ -5737,39 +5773,98 @@
    "review": "year-design 2026-11-26"
   },
   "1:talk-rules": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.1.1.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.s2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The class agrees on rules for the Sitzkreis and keeps them in the Erzählkreis: «formulieren eigene Gesprächsbeiträge unter Einhaltung gemeinsam vereinbarter Regeln» and «halten angeleitet ritualisierte Gesprächsformen … ein».",
+   "review": "year-design 2026-11-30"
   },
   "1:language-portrait": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.4.3.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The language portrait and the row of greetings in six languages are «beschreiben Erfahrungen mit verschiedenen Sprachen und finden Unterschiede in Klang und Aussprache».",
+   "review": "year-design 2026-11-30"
   },
   "1:letter-sound-intro": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.2.3.s1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.1.s2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.1.s1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Letter and sound with an Anlautbild, traced in print on the Lineatur, are «beherrschen sicher das Lautprinzip der deutschen Orthographie» and «schreiben flüssig und formklar in Druckschrift»; reading the first syllables with Silbenbögen leads to «identifizieren … Silben auf einen Blick».",
+   "review": "year-design 2026-11-30"
   },
   "1:recite-poem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.1.2.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Learning a four-line winter poem by heart and saying it to the class is «stellen Texte rezitierend vor (u. a. Reime, Gedichte)».",
+   "review": "year-design 2026-11-30"
   },
   "1:similar-sounds": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.1.1.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.s1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Speaking b/p, d/t and g/k clearly is «sprechen an der gesprochenen Standardsprache orientiert und verständlich in Hinblick auf Artikulation»; choosing the letter by the sound is part of «beherrschen sicher das Lautprinzip der deutschen Orthographie».",
+   "review": "year-design 2026-11-30"
   },
   "1:write-a-sentence": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.2.2.g3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.g1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A sentence to an action picture, first with a sentence start and a word box, then free: «verfassen Texte strategiegeleitet (Nutzung von … sprachlichen Mustern …, freie und nach Vorgaben verfasste Texte)», with «Bilder … als Impulse». Capital letters and punctuation are named only for Klasse 3/4 (D.2.3.k1).",
+   "review": "year-design 2026-11-30"
   },
   "1:capital-nouns": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D.4.2.g2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.k1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The Begleiterprobe sorts nouns from verbs and adjectives: «ordnen Wörtern Wortarten (u. a. Nomen, Verben, Adjektive, Artikel) zu»; writing nouns with a capital leads to the «Groß- und Kleinschreibung» that the plan sets for Klasse 3/4.",
+   "review": "year-design 2026-11-30"
   },
   "K:talk-rules": {
    "none": "not yet read against this curriculum",
@@ -5845,6 +5940,46 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-11-30 for the Swedish literacy year design (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:sentence-types": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:articles-definite-indefinite": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:copy-correctly": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:lengthen-to-spell": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:derive-to-spell": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:spelling-talk": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:reading-in-phrases": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:partner-reading": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
+   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
-  "_note": "LITERACY sort-by-beginning-sound (science-category-sort): pictures into initial-letter bins. en here. 2026-11-02 review: every picture STARTS WITH ITS BIN'S SOUND (ship/shoe, Speck, chou/chat/cerf, sjö/kök, no sky were the letter but not the sound) — replaced in place, so a page that never held one is unchanged. Second pass: a picture a child names with another first letter (an ox that reads as a cow, a sauce bottle as ketchup, a knee as a leg, a face for chin, a landscape for lake / trail) replaced the same way. Third pass (native + pedagogy review): no word twice in a bin; blocks, neck, bread, sofa, pig, head, cap, cabbage, lock, bacon replaced where a child names them with another letter.",
+  "_note": "LITERACY sort-by-beginning-sound (science-category-sort): pictures into initial-letter bins. en here. 2026-11-02 review: every picture STARTS WITH ITS BIN'S SOUND (ship/shoe, Speck, chou/chat/cerf, sjö/kök, no sky were the letter but not the sound) — replaced in place, so a page that never held one is unchanged. Second pass: a picture a child names with another first letter (an ox that reads as a cow, a sauce bottle as ketchup, a knee as a leg, a face for chin, a landscape for lake / trail) replaced the same way. Third pass (native + pedagogy review): no word twice in a bin; blocks, neck, bread, sofa, pig, head, cap, cabbage, lock, bacon replaced where a child names them with another letter. 2026-11-30 (a German teacher, then every locale checked): a picture another name of which starts with another letter on the page (the boat drawn as a ship: Schiff, skib, skip; the Norwegian broom, the Dutch bowl) and the salt jar with the English word SALT are RETIRED (retired: true, at, why): a bin whose draw holds one is drawn again, so a page that never held one is unchanged. Native review 2026-11-30: also retired, each for a second right bin: de Salat (Kohl) and Keks (Burger), nl sla (kool) and bol (cirkel), fi susi (koira), en can (soup can), fr bus (car).",
   "bins": [
     {
       "key": "B",
@@ -319,7 +319,10 @@
       {
         "theme": "vehicles",
         "noun": "boat",
-        "bin": "B"
+        "bin": "B",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the boat is drawn as a ship: a child says Schiff and puts it under S (two right bins)"
       },
       {
         "theme": "farm animals",
@@ -334,7 +337,10 @@
       {
         "theme": "breakfast",
         "noun": "biscuit",
-        "bin": "K"
+        "bin": "K",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "reads as a Burger or a Brötchen (B) as well as a Keks (K), two right bins"
       },
       {
         "theme": "around the house",
@@ -354,7 +360,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "lettuce",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "drawn as a Chinese cabbage: Kohl (K) as well as Salat (S), two right bins"
       },
       {
         "theme": "kitchen tools",
@@ -374,7 +383,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "salt",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the jar carries the English word SALT (English writing on a German page)"
       },
       {
         "theme": "beach",
@@ -483,7 +495,10 @@
       {
         "theme": "vehicles",
         "noun": "bus",
-        "bin": "B"
+        "bin": "B",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "French children also say car (C) as well as bus (B), two right bins"
       },
       {
         "theme": "body parts",
@@ -630,7 +645,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "salt",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the jar carries the English word SALT (English writing on an Italian page)"
       },
       {
         "theme": "shapes",
@@ -779,12 +797,18 @@
       {
         "theme": "shapes",
         "noun": "sphere",
-        "bin": "B"
+        "bin": "B",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "a flat disc: cirkel (heard with s, S) or rondje as well as bol (B), two right bins"
       },
       {
         "theme": "around the house",
         "noun": "bowl",
-        "bin": "K"
+        "bin": "K",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "a bowl is a kom (K), a schaal (S) and a bak(je) (B) to Dutch children: three right bins"
       },
       {
         "theme": "animals",
@@ -819,7 +843,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "lettuce",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "drawn as a Chinese cabbage: kool (K) as well as sla (S), two right bins"
       },
       {
         "theme": "accessories",
@@ -943,7 +970,10 @@
       {
         "theme": "vehicles",
         "noun": "boat",
-        "bin": "B"
+        "bin": "B",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the boat is drawn as a ship: a child says skib and puts it under S (two right bins)"
       },
       {
         "theme": "classroom",
@@ -1030,7 +1060,10 @@
       {
         "theme": "vehicles",
         "noun": "boat",
-        "bin": "B"
+        "bin": "B",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the boat is drawn as a ship: a child says skip and puts it under S (two right bins)"
       },
       {
         "theme": "classroom",
@@ -1085,7 +1118,10 @@
       {
         "theme": "around the house",
         "noun": "broom",
-        "bin": "K"
+        "bin": "K",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "a broom is a kost (K) and a sopelime (S) to Norwegian children: two right bins"
       },
       {
         "theme": "accessories",
@@ -1192,7 +1228,10 @@
       {
         "theme": "animals",
         "noun": "wolf",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "looks like a husky: koira (K) as well as susi (S), two right bins"
       },
       {
         "theme": "around the house",
@@ -1244,7 +1283,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "can",
-        "bin": "C"
+        "bin": "C",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "a soup can: soup can (S) as well as can (C), two right bins"
       },
       {
         "theme": "At the Supermarket",
@@ -1279,7 +1321,10 @@
       {
         "theme": "At the Supermarket",
         "noun": "salt",
-        "bin": "S"
+        "bin": "S",
+        "retired": true,
+        "at": "2026-11-30",
+        "why": "the jar carries the English word SALT: the printed word gives the first letter away, the child need not hear the sound"
       },
       {
         "theme": "ocean life",

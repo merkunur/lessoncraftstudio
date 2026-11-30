@@ -84,9 +84,12 @@ function load() {
     for (const [pid, v] of Object.entries(cw)) for (const r of (v.rows || [])) if (r.rel === 'teaches' && liveTaught.has(pid)) taughtLine.add(r.id);
     const byId = new Map(fw.nodes.map((n) => [n.id, n]));
     const under = (n, top) => { let p = n; while (p) { if (p.id === top) return true; p = byId.get(p.parent); } return false; };
-    bandLines = fw.nodes.filter((n) => (LITERACY_FRAMEWORKS[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content') && !/^[4-9]/.test(String(n.grade))
-      && (n.f !== 'lgr22-forskoleklass' || under(n, F_AREA.literacy)) && !taughtLine.has(n.id)).map((n) => String(n.id));
-    if (bandLines.length < 10) throw new Error('the band curriculum of ' + loc + ' literacy gave only ' + bandLines.length + ' untaught lines: D9 would measure nothing');
+    const allBand = fw.nodes.filter((n) => (LITERACY_FRAMEWORKS[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content') && !/^[4-9]/.test(String(n.grade))
+      && (n.f !== 'lgr22-forskoleklass' || under(n, F_AREA.literacy))).map((n) => String(n.id));
+    // 2026-11-30: the guard counts the band READ, not the lines still untaught. Untaught lines shrink to zero as the
+    // year's lessons go live (sv after F-4 of förskoleklass and åk 1: 6), and that is the goal, not a vacuous read.
+    if (allBand.length < 10) throw new Error('the band curriculum of ' + loc + ' literacy gave only ' + allBand.length + ' lines: D9 would measure nothing');
+    bandLines = allBand.filter((id) => !taughtLine.has(id));
   }
   return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, yearWeeks: pacing.yearWeeks || 36 };
 }

@@ -352,6 +352,71 @@
    ]
   },
   {
+   "id": "sv-f-sv-samtala-beratta",
+   "slug": "samtala-lyssna-och-beratta-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Samtala, lyssna och berätta",
+   "metaTitle": "Svenska förskoleklass: Samtala, lyssna och berätta | Lektionsplanering",
+   "metaDescription": "Svenska i förskoleklass: samtalsregler, att skriva sitt namn, berättarhanden, ord i meningen, ord för känslor och ord på två språk. 6 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-735"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:write-my-name",
+     "types": [
+      "K-736"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:tell-an-experience",
+     "types": [
+      "K-737"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:spoken-written-words",
+     "types": [
+      "K-738"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null
+    },
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-350"
+     ],
+     "titles": {
+      "K-350": "Tvåspråkiga bildkort: svenska och engelska"
+     },
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "sv-f-sv-spraklekar",
    "slug": "spraklekar-rim-stavelser-och-ljud-forskoleklass",
    "status": "live",
@@ -359,7 +424,7 @@
    "subject": "literacy",
    "title": "Språklekar: rim, stavelser och ljud",
    "metaTitle": "Svenska förskoleklass: Språklekar – rim, stavelser och ljud",
-   "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Språklekar: rim, stavelser och ljud”: 5 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Språklekar: rim, stavelser och ljud”: 6 lektioner med lärarkommentar och arbetsblad till varje lektion.",
    "weeks": 3,
    "lessons": [
     {
@@ -396,6 +461,14 @@
       "K-329"
      ],
      "activity": null
+    },
+    {
+     "point": "K:onset-rime-blend",
+     "types": [
+      "K-729"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -407,8 +480,8 @@
    "subject": "literacy",
    "title": "Ord, begrepp och berättande",
    "metaTitle": "Svenska förskoleklass: Ord, begrepp och berättande | Lektionsplanering",
-   "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Ord, begrepp och berättande”: 4 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 2,
+   "metaDescription": "Lektionsplanering i svenska för förskoleklass, arbetsområdet ”Ord, begrepp och berättande”: 6 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:category-sort",
@@ -435,6 +508,22 @@
       "K-379",
       "K-381"
      ]
+    },
+    {
+     "point": "K:ways-to-send-a-message",
+     "types": [
+      "K-739"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:what-to-share-online",
+     "types": [
+      "K-740"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -495,6 +584,118 @@
       "K-223",
       "K-309"
      ]
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-hoglasning-boksamtal",
+   "slug": "hoglasning-och-boksamtal-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Högläsning och boksamtal",
+   "metaTitle": "Svenska förskoleklass: Högläsning och boksamtal | Lektionsplanering",
+   "metaDescription": "Högläsning i förskoleklass: framsidan, vem som var med, var och vad som hände, sagor om tre bockar och tre björnar, faktabok eller sagobok. 4 lektioner, cirka två veckor.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:book-parts",
+     "types": [
+      "K-741"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-who-where",
+     "types": [
+      "K-742"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:story-sequencing",
+     "id": "K:story-sequencing#sagor-med-tre",
+     "types": [
+      "K-743"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "K:fact-book-or-story-book",
+     "types": [
+      "K-744"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-f-sv-forsta-bokstavsljuden",
+   "slug": "de-forsta-bokstavsljuden-forskoleklass",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "De första bokstavsljuden",
+   "metaTitle": "Svenska förskoleklass: De första bokstavsljuden | Lektionsplanering",
+   "metaDescription": "Svenska i förskoleklass: bokstäverna s, o, l, a, r, i och m, de första orden att ljuda ihop och bygga samt vokaler och konsonanter. 6 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#s-och-o",
+     "types": [
+      "K-730"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#l-och-a",
+     "types": [
+      "K-731"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:segment-phonemes",
+     "id": "K:segment-phonemes#sol-sal-och-ola",
+     "types": [
+      "K-732"
+     ],
+     "tool": "sound-boxes",
+     "activity": null
+    },
+    {
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#r-i-och-m",
+     "types": [
+      "K-733"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:cvc-build",
+     "id": "K:cvc-build#bygga-ord-med-magnetbokstaver",
+     "types": [
+      "K-734"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "K:vowels-consonants",
+     "types": [
+      "K-230"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -1082,6 +1283,69 @@
    ]
   },
   {
+   "id": "sv-1-sv-bokstaver-ljud-1",
+   "slug": "bokstaver-och-ljud-s-o-l-a-r-i-m-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bokstäver och ljud: s, o, l, a, r, i och m",
+   "metaTitle": "Svenska åk 1: Bokstäver och ljud – s, o, l, a, r, i och m",
+   "metaDescription": "Svenska åk 1: bokstäverna s, o, l, a, r, i och m, hjärteorden och, jag, är och det, de första orden att läsa och handstil. 5 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#s-o-l-och-a",
+     "types": [
+      "G1-710"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#r-i-och-m",
+     "types": [
+      "G1-711"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
+     "types": [
+      "G1-712"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "K:word-picture-match",
+     "id": "K:word-picture-match#de-forsta-orden",
+     "types": [
+      "G1-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
+    },
+    {
+     "point": "1:handwriting-start-and-line",
+     "types": [
+      "G1-731"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "sv-1-sv-ljuda-stava",
    "slug": "ljuda-lasa-och-stava-ord-ak-1",
    "status": "live",
@@ -1089,7 +1353,7 @@
    "subject": "literacy",
    "title": "Ljuda, läsa och stava ord",
    "metaTitle": "Svenska åk 1: Ljuda, läsa och stava ord | Lektionsplanering",
-   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Ljuda, läsa och stava ord”: 6 lektioner med lärarkommentar och arbetsblad till varje lektion, cirka fyra veckor.",
+   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Ljuda, läsa och stava ord”: 7 lektioner med lärarkommentar och arbetsblad till varje lektion, cirka fyra veckor.",
    "weeks": 4,
    "lessons": [
     {
@@ -1097,7 +1361,13 @@
      "types": [
       "K-231",
       "K-224"
-     ]
+     ],
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
     },
     {
      "point": "1:phoneme-boxes",
@@ -1125,7 +1395,15 @@
      "types": [
       "G1-309",
       "G1-343"
-     ]
+     ],
+     "standards": [
+      "SV.1-3.1.1",
+      "F.1.5"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches",
+      "F.1.5": "extends"
+     }
     },
     {
      "point": "1:syllables-split",
@@ -1133,6 +1411,206 @@
       "G1-305",
       "G1-325"
      ]
+    },
+    {
+     "point": "1:syllable-vowel",
+     "types": [
+      "G1-329"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-bokstaver-ljud-2",
+   "slug": "bokstaver-och-ljud-n-e-t-u-f-a-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bokstäver och ljud: n, e, t, u, f och å",
+   "metaTitle": "Svenska åk 1: Bokstäver och ljud – n, e, t, u, f och å",
+   "metaDescription": "Svenska åk 1: n, e, t, u, f och å, ord som börjar med två konsonanter, hjärteorden de, som, på och till samt stor bokstav och punkt. 5 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#n-e-och-t",
+     "types": [
+      "G1-714"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:blends-start",
+     "types": [
+      "G1-715"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#u-f-och-a",
+     "types": [
+      "G1-716"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
+     "types": [
+      "G1-717"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "K:capital-letter",
+     "types": [
+      "G1-718"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-hoglasning-berattande",
+   "slug": "hoglasning-boksamtal-och-berattande-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Högläsning, boksamtal och berättande",
+   "metaTitle": "Svenska åk 1: Högläsning, boksamtal och berättande | Lektionsplanering",
+   "metaDescription": "Svenska åk 1: samtalsregler, boksamtal, personer i berättelser, återberättande, ramsor, visa och berätta samt muntliga instruktioner. 7 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:talk-rules",
+     "types": [
+      "G1-732"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:book-talk",
+     "types": [
+      "G1-733"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:characters-setting-events",
+     "types": [
+      "G1-734"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:story-sequencing",
+     "id": "1:story-sequencing#lyssna-och-aterberatta",
+     "types": [
+      "G1-735"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "1:rhyming",
+     "id": "1:rhyming#sanger-ramsor-och-dikter",
+     "types": [
+      "G1-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "SV.1-3.3.1",
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.3.1": "teaches",
+      "SV.1-3.1.1": "teaches"
+     }
+    },
+    {
+     "point": "1:show-and-tell",
+     "types": [
+      "G1-737"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:follow-oral-instructions",
+     "types": [
+      "G1-738"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-bokstaver-ljud-3",
+   "slug": "bokstaver-och-ljud-k-a-v-h-j-d-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bokstäver och ljud: k, ä, v, h, j och d",
+   "metaTitle": "Svenska åk 1: Bokstäver och ljud – k, ä, v, h, j och d",
+   "metaDescription": "Svenska åk 1: bokstäverna k, ä, v, h, j och d, hjärteorden med, vad, hon, mig och dig, en liten text att läsa med flyt och diktamen. 5 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#k-a-och-v",
+     "types": [
+      "G1-719"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#h-j-och-d",
+     "types": [
+      "G1-720"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
+     "types": [
+      "G1-721"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "K:read-decodable-text",
+     "types": [
+      "G1-722"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:spell-picture-words",
+     "id": "1:spell-picture-words#diktamen",
+     "types": [
+      "G1-723"
+     ],
+     "tool": "dictation-desk",
+     "activity": null
     }
    ]
   },
@@ -1144,7 +1622,7 @@
    "subject": "literacy",
    "title": "Läsa och skriva ord och meningar",
    "metaTitle": "Svenska åk 1: Läsa och skriva ord och meningar | Lektionsplanering",
-   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Läsa och skriva ord och meningar”: 7 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "metaDescription": "Lektionsplanering i svenska för åk 1, arbetsområdet ”Läsa och skriva ord och meningar”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
    "weeks": 4,
    "lessons": [
     {
@@ -1152,14 +1630,26 @@
      "types": [
       "K-225",
       "K-347"
-     ]
+     ],
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
     },
     {
      "point": "K:sight-words-reading",
      "types": [
       "K-389",
       "K-392"
-     ]
+     ],
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
     },
     {
      "point": "1:read-and-follow",
@@ -1195,6 +1685,233 @@
       "G1-400",
       "G1-402"
      ]
+    },
+    {
+     "point": "1:story-key-details",
+     "types": [
+      "G1-739"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-bokstaver-ljud-4",
+   "slug": "bokstaver-och-ljud-g-y-p-b-o-och-de-ovanliga-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Bokstäver och ljud: g, y, p, b, ö och de ovanliga",
+   "metaTitle": "Svenska åk 1: Bokstäver och ljud – g, y, p, b, ö och de ovanliga",
+   "metaDescription": "Svenska åk 1: g, y, p, b och ö, de ovanliga c, x, z, w och q, att skilja b, d och p åt, sex hjärteord, alfabetet samt lång och kort vokal. 7 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#g-y-och-p",
+     "types": [
+      "G1-724"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#b-och-o",
+     "types": [
+      "G1-725"
+     ],
+     "tool": "letter-tiles",
+     "activity": null
+    },
+    {
+     "point": "K:letter-identification",
+     "id": "K:letter-identification#b-d-och-p",
+     "types": [
+      "G1-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
+    },
+    {
+     "point": "1:letter-sound-intro",
+     "id": "1:letter-sound-intro#c-x-z-w-och-q",
+     "types": [
+      "G1-727"
+     ],
+     "tool": "letter-studio",
+     "activity": null
+    },
+    {
+     "point": "1:tricky-words-said-was-of-could",
+     "id": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
+     "types": [
+      "G1-728"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "K:alphabet-order",
+     "id": "K:alphabet-order#alfabetet-fran-a-till-o",
+     "types": [
+      "K-223"
+     ],
+     "prefer": [
+      "bokstavskunskap-k223-3",
+      "bokstavskunskap-k223-4"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "SV.1-3.1.7"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.7": "teaches"
+     }
+    },
+    {
+     "point": "1:long-or-short-vowel",
+     "types": [
+      "G1-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "standards": [
+      "SV.1-3.1.1"
+     ],
+     "standardsRel": {
+      "SV.1-3.1.1": "teaches"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-skriva-egna-texter",
+   "slug": "skriva-egna-texter-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Skriva egna texter",
+   "metaTitle": "Svenska åk 1: Skriva egna texter | Lektionsplanering",
+   "metaDescription": "Svenska åk 1: skriva om sig själv, en lista, en lapp och en berättelse i tre bilder, mellanrum, tangentbordet samt läsa upp och lägga till. 6 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:spaces-between-words",
+     "types": [
+      "G1-730"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:write-about-myself",
+     "types": [
+      "G1-740"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:list-and-note",
+     "types": [
+      "G1-741"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:story-writing",
+     "types": [
+      "G1-750"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:revise-and-edit-checklist",
+     "types": [
+      "G1-742"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:keyboard-writing",
+     "types": [
+      "G1-743"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-1-sv-faktatexter-lasfixare",
+   "slug": "lasa-for-att-lara-faktatexter-och-lasfixare-ak-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Läsa för att lära: faktatexter och läsfixare",
+   "metaTitle": "Svenska åk 1: Läsa för att lära – faktatexter och läsfixare",
+   "metaDescription": "Svenska åk 1: berättelse eller faktatext, att läsa och skriva fakta om ett djur, rubrik och bildtext, läsfixarna och en bildinstruktion. 6 lektioner, cirka tre veckor.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:story-or-fact-text",
+     "types": [
+      "G1-744"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:info-text-key-details",
+     "types": [
+      "G1-745"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:text-features",
+     "types": [
+      "G1-746"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:fix-up-strategies",
+     "types": [
+      "G1-747"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:all-about-a-topic",
+     "types": [
+      "G1-748"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:read-picture-instructions",
+     "types": [
+      "G1-749"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2548,9 +3265,12 @@
    "metaTitle": "Svenska förskoleklass: planering för {weeks} veckor ({units} arbetsområden)",
    "metaDescription": "{units} arbetsområden i svenska för förskoleklass i undervisningsordning, cirka {weeks} veckor (inte ett helt läsår), med lektionerna i varje arbetsområde.",
    "units": [
+    "sv-f-sv-samtala-beratta",
     "sv-f-sv-spraklekar",
     "sv-f-sv-ord-berattande",
-    "sv-f-sv-bokstaver"
+    "sv-f-sv-bokstaver",
+    "sv-f-sv-hoglasning-boksamtal",
+    "sv-f-sv-forsta-bokstavsljuden"
    ]
   },
   {
@@ -2572,6 +3292,26 @@
     "sv-1-ma-raknehandelser-0-20",
     "sv-1-ma-utblick-100",
     "sv-1-ma-diagram"
+   ]
+  },
+  {
+   "id": "plan-1-literacy",
+   "slug": "planering-svenska-ak-1",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Svenska åk 1: planering för {weeks} veckor",
+   "metaTitle": "Svenska åk 1: planering för {weeks} veckor ({units} arbetsområden)",
+   "metaDescription": "{units} arbetsområden i svenska för åk 1 i den ordning de ska undervisas, cirka {weeks} veckor (inte ett helt läsår), med lektionerna i varje arbetsområde.",
+   "units": [
+    "sv-1-sv-bokstaver-ljud-1",
+    "sv-1-sv-ljuda-stava",
+    "sv-1-sv-bokstaver-ljud-2",
+    "sv-1-sv-hoglasning-berattande",
+    "sv-1-sv-bokstaver-ljud-3",
+    "sv-1-sv-ord-meningar",
+    "sv-1-sv-bokstaver-ljud-4",
+    "sv-1-sv-skriva-egna-texter",
+    "sv-1-sv-faktatexter-lasfixare"
    ]
   },
   {

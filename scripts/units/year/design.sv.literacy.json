@@ -1,285 +1,18 @@
 {
-  "pacing": {
-    "yearWeeks": 36,
-    "yearWeeksNote": "Ett svenskt läsår har minst 178 skoldagar, det vill säga ungefär 36 skolveckor när höstlov, jullov, sportlov och påsklov redan är borträknade.",
-    "teachingWeeks": {
-      "1": 32,
-      "2": 33,
-      "3": 31,
-      "K": 30
-    },
-    "daysPerWeek": {
-      "1": 5,
-      "2": 5,
-      "3": 5,
-      "K": 3
-    },
-    "why": "Från de 36 skolveckorna dras uppstart och inskolning, sista skolveckan och ungefär en vecka av utspridda friluftsdagar, temadagar, utvecklingssamtal och avslutningar; i årskurs 3 dessutom två veckor för de nationella proven i svenska. Förskoleklassen har längre inskolning och räknas med tre språkpass i veckan, årskurs 1–3 med fem svensklektioner i veckan."
-  },
-  "K": {
-    "nonTeachingWeeks": [
-      { "weeks": "1-3", "what": "Uppstart och inskolning: lära känna gruppen, rutinerna och lokalerna; den obligatoriska kartläggningen Hitta språket inleds" },
-      { "weeks": "17", "what": "Lucia, julpyssel och terminsavslutning" },
-      { "weeks": "27", "what": "Temadagar, friluftsdagar och utvecklingssamtal (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)" },
-      { "weeks": "36", "what": "Sista skolveckan: besök hos blivande ettan och skolavslutning" }
-    ],
-    "units": [
-      {
-        "id": "new:samtala-och-beratta",
-        "title": "Samtala, lyssna och berätta",
-        "why": "Förskoleklassen börjar med samtalsregler, barnens egna namn och berättande om det de varit med om, så att gruppen får ett gemensamt sätt att prata och lyssna innan språklekarna börjar.",
-        "lessons": [
-          {
-            "new": true,
-            "title": "Våra samtalsregler",
-            "objective": "Eleverna kommer överens om klassens samtalsregler, att lyssna, vänta på sin tur och titta på den som pratar, och övar dem i samtal i ring där alla får säga något.",
-            "standard": "F.1.1",
-            "days": 2,
-            "tool": "Namnpinnar",
-            "source": "new",
-            "page": "Bladet visar fyra samtalsregler som bilder med en kort text under: ett öra (Vi lyssnar), en hand i luften (Vi räcker upp handen), två barn som väntar (Vi väntar på vår tur) och ett barn som tittar på en kompis (Vi tittar på den som pratar). Eleven färglägger bilderna och ritar sig själv när hen lyssnar i en tom ruta. Nivå 1: eleven färglägger och pekar på regeln när läraren säger den; nivå 2: eleven drar streck från regeln till rätt bild; nivå 3: eleven kryssar efter samtalet i de regler hen klarade. Bladet behöver handlingsbilder av barn."
-          },
-          {
-            "new": true,
-            "title": "Mitt namn",
-            "objective": "Eleverna skriver sitt namn med stor första bokstav, hittar bokstäverna i namnet bland magnetbokstäver och jämför namnen i klassen: vilka som är långa och korta och vilka som börjar på samma bokstav.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Magnetbokstäver",
-            "source": "new",
-            "page": "Bladet har en namnrad där läraren skriver elevens namn med streckade bokstäver, en tom skrivrad med stödlinjer, en alfabetsrad där eleven ringar in bokstäverna som finns i namnet och en ruta där eleven ritar en prick för varje bokstav och räknar dem. Nivå 1: eleven spårar namnet; nivå 2: eleven skriver av namnet på den tomma raden; nivå 3: eleven skriver namnet själv och skriver också en kompis namn som börjar på samma bokstav."
-          },
-          {
-            "new": true,
-            "title": "Berättarhanden: berätta om något du har gjort",
-            "objective": "Eleverna berättar om något de varit med om med hjälp av berättarhanden (vem, var, när, vad som hände och hur det kändes), lyssnar på en kompis och ställer en fråga om det kompisen berättade.",
-            "standard": "F.1.1",
-            "days": 2,
-            "tool": "Namnpinnar",
-            "source": "new",
-            "page": "Bladet visar en stor hand där varje finger har en symbol: en person (vem), ett hus (var), en sol och en måne (när), en stjärna (vad hände) och ett hjärta (hur kändes det). Eleven ritar sin händelse i fingrarna, en sak i varje, och berättar sedan för en kompis med handen som stöd. Nivå 1: tre fingrar är öppna (vem, var, vad hände) och de andra är grå; nivå 2: alla fem fingrarna; nivå 3: eleven skriver ett ord eller lekskriver vid varje teckning."
-          },
-          {
-            "new": true,
-            "title": "Ord i meningen",
-            "objective": "Eleverna lyssnar på korta meningar, lägger en kloss för varje ord och upptäcker att en mening består av ord, att korta ord som i och på också är ord och att man kan byta ut ett ord mot ett annat.",
-            "standard": "F.1.5",
-            "days": 2,
-            "tool": null,
-            "source": "new",
-            "page": "Bladet har sex bildrutor med en mening till varje som läraren läser högt (Katten sover. Pojken äter en glass.) och en rad med tomma rutor under bilden. Eleven färglägger en ruta för varje ord hen hör. Nivå 1: meningar med två och tre ord; nivå 2: meningar med fyra och fem ord där korta ord som på och i ingår; nivå 3: eleven ringar in den mening som har flest ord och säger en egen mening om bilden med ett ord till. Eleven behöver inte kunna läsa meningarna."
-          },
-          {
-            "new": true,
-            "title": "Ord för känslor",
-            "objective": "Eleverna sätter ord på känslorna glad, ledsen, arg, rädd och förvånad, känner igen dem i ansikten och berättar om en gång de själva kände så.",
-            "standard": "F.1.8",
-            "days": 2,
-            "tool": "Känslokoll",
-            "source": "new",
-            "page": "Bladet visar sex tecknade ansikten med olika känslor och orden glad, ledsen, arg, rädd, förvånad och lugn med en liten bild bredvid varje ord. Eleven drar streck från varje ansikte till rätt ord och ritar sedan i en tom ruta en gång när hen själv var glad. Nivå 1: tre känslor (glad, ledsen, arg); nivå 2: alla sex känslorna; nivå 3: läraren läser korta händelser (Glassen ramlade i sanden. Mormor kom på besök.) och eleven ritar ett ansikte som passar. Bladet behöver tecknade känsloansikten."
-          },
-          {
-            "new": true,
-            "title": "Mina ord på två språk",
-            "objective": "Eleverna säger vad vardagliga saker heter på svenska och på ett annat språk som finns hemma eller i klassen, jämför orden och gör ordkort till klassens ordvägg.",
-            "standard": "Språk och kommunikation",
-            "days": 2,
-            "tool": "Säg-det-tavlan",
-            "source": "point:K:bilingual-cards"
-          }
-        ]
-      },
-      {
-        "id": "sv-f-sv-spraklekar",
-        "title": "Språklekar: rim, stavelser och ljud",
-        "why": "Under hösten leker gruppen med språkets form i den ordning som språklekarna bygger upp, från rim och stavelser till första ljudet och alla ljud i ordet.",
-        "lessons": [
-          { "existing": "K:rhyme" },
-          { "existing": "K:count-syllables" },
-          { "existing": "K:beginning-sounds" },
-          { "existing": "K:sound-position" },
-          { "existing": "K:segment-phonemes" },
-          {
-            "new": true,
-            "title": "Ljuda ihop ett ord",
-            "objective": "Eleverna lyssnar när läraren säger ett ord ljud för ljud, s–o–l, ljudar ihop ljuden till ett ord och pekar på rätt bild, först i ord med två ljud och sedan med tre och fyra ljud.",
-            "standard": "F.1.5",
-            "days": 2,
-            "tool": "Ljudrutor",
-            "source": "new",
-            "page": "Bladet har rader med tre bilder. Läraren säger ett av orden ljud för ljud och eleven ringar in bilden som ljuden bildar. Längst ner ritar eleven en egen sak och säger den ljud för ljud till en kompis, som ljudar ihop. Nivå 1: ord med två ljud (ko, is, bi, tå); nivå 2: ord med tre ljud där bilderna i raden börjar på olika ljud (sol, bil, hus); nivå 3: ord med tre och fyra ljud där alla bilder i raden börjar på samma ljud (sol, säl, sax), så att eleven måste lyssna på hela ordet."
-          }
-        ]
-      },
-      {
-        "id": "sv-f-sv-ord-berattande",
-        "title": "Ord, begrepp och berättande",
-        "why": "Efter språklekarna växer ordförrådet genom att sortera, jämföra och berätta i ordning, och gruppen samtalar om hur man skickar meddelanden och vad man får dela.",
-        "lessons": [
-          { "existing": "K:category-sort" },
-          { "existing": "K:category-odd-one-out" },
-          { "existing": "K:opposites" },
-          { "existing": "K:story-sequencing" },
-          {
-            "new": true,
-            "title": "Hur skickar vi ett meddelande?",
-            "objective": "Eleverna samtalar om olika sätt att berätta något för någon som inte är här, med lapp, brev, telefon, bildmeddelande eller videosamtal, och väljer ett sätt som passar till olika situationer.",
-            "standard": "F.1.6",
-            "days": 2,
-            "tool": null,
-            "source": "new",
-            "page": "Bladet visar sex sätt att skicka ett meddelande som bilder (en lapp, ett brev med frimärke, en telefon, en surfplatta med en bild på skärmen, en dator med ett videosamtal och två barn som pratar) och tre situationer (mormor bor långt bort, kompisen sitter bredvid, pappa är på jobbet). Eleven drar streck från situationen till ett sätt som passar. Nivå 1: tre sätt och tre situationer; nivå 2: alla sex sätten, och klassen samtalar om att flera sätt kan passa; nivå 3: eleven ritar och lekskriver ett eget meddelande till någon hemma i en tom pratbubbla."
-          },
-          {
-            "new": true,
-            "title": "Vad får man dela?",
-            "objective": "Eleverna samtalar om vad som är okej att visa och skicka till andra, att man frågar innan man tar eller delar en bild av någon och att man berättar för en vuxen om något på en skärm känns fel.",
-            "standard": "F.1.7",
-            "days": 2,
-            "tool": null,
-            "source": "new",
-            "page": "Bladet visar åtta tecknade situationer (ett barn fotograferar en kompis utan att fråga, ett barn visar en teckning för mormor i ett videosamtal, ett barn ser något läskigt på en surfplatta och går till en vuxen, ett barn skriver sin adress till någon okänd) med en grön och en röd ruta under varje. Eleven färglägger den gröna rutan om det är okej och den röda om man ska stanna och fråga en vuxen. Nivå 1: fyra situationer med tydliga svar; nivå 2: alla åtta; nivå 3: eleven ritar vad man kan göra i stället vid två av de röda situationerna. Bladet behöver handlingsbilder av barn med skärmar."
-          }
-        ]
-      },
-      {
-        "id": "sv-f-sv-bokstaver",
-        "title": "Bokstäver och första skrivandet",
-        "why": "Mitt i året övar barnen bokstävernas former, stora och små bokstäver och alfabetet och skriver sina första ord, som förberedelse för bokstavsljuden på våren.",
-        "lessons": [
-          { "existing": "K:pre-writing-strokes" },
-          { "existing": "K:letter-identification" },
-          { "existing": "K:letter-case" },
-          { "existing": "K:letter-formation" },
-          { "existing": "K:word-sentence-tracing" },
-          { "existing": "K:all-about-me-personal" },
-          { "existing": "K:alphabet-order" }
-        ]
-      },
-      {
-        "id": "new:hoglasning-och-boksamtal",
-        "title": "Högläsning och boksamtal",
-        "why": "På vårvintern samlas den dagliga högläsningen kring boksamtal om bokens delar, personerna och händelserna, sagor med tre och skillnaden mellan sagor och faktaböcker.",
-        "lessons": [
-          {
-            "new": true,
-            "title": "Bokens framsida: titel, författare och illustratör",
-            "objective": "Eleverna undersöker framsidan på en bilderbok, pekar ut titel, författare och illustratör och gissar utifrån titeln och bilden vad boken kommer att handla om innan läraren läser.",
-            "standard": "F.1.3",
-            "days": 2,
-            "tool": null,
-            "source": "new",
-            "page": "Bladet visar en påhittad bokframsida med titel, författarnamn, illustratörens namn och en stor bild. Eleven ringar in titeln med rött och författarens namn med blått och ritar sedan i en tom ram vad hen tror att boken handlar om. Nivå 1: pilar pekar på delarna och eleven färglägger rutan vid varje pil i rätt färg; nivå 2: eleven hittar delarna själv; nivå 3: eleven ritar en egen framsida till en bok klassen läst och lekskriver titeln. Framsidan behöver en tecknad bild och text."
-          },
-          {
-            "new": true,
-            "title": "Vem, var och vad hände?",
-            "objective": "Eleverna lyssnar på en berättelse och samtalar efteråt om vilka som var med, var den utspelade sig och vad som hände, och visar sina svar med bilder.",
-            "standard": "F.1.2",
-            "days": 2,
-            "tool": "Namnpinnar",
-            "source": "new",
-            "page": "Bladet följer med en kort berättelse som byggarna skriver på svenska (cirka 150 ord om en kanin som tappar sin mössa i skogen och får hjälp av en ekorre). Bladet har tre rutor med symboler överst, en person (Vem var med?), ett hus (Var var de?) och en stjärna (Vad hände?), och under varje ruta fyra bilder där eleven ringar in dem som stämmer med berättelsen. Nivå 1: en bild i varje ruta är rätt; nivå 2: två bilder i varje ruta kan vara rätt; nivå 3: rutorna är tomma och eleven ritar själv vem, var och vad som hände."
-          },
-          {
-            "new": true,
-            "title": "Sagor med tre: bockar och björnar",
-            "objective": "Eleverna lyssnar på folksagor där saker händer tre gånger, som Bockarna Bruse och Guldlock och de tre björnarna, ordnar sagans figurer från minst till störst och berättar sagan med figurerna som stöd.",
-            "standard": "F.1.3",
-            "days": 2,
-            "tool": "Sagolinan",
-            "source": "new",
-            "page": "Bladet har sagofigurer att klippa ut: tre bockar och tre björnar i liten, mellanstor och stor storlek, och björnarnas skålar, stolar och sängar. Eleven ordnar figurerna från minst till störst, klistrar dem i tre rutor och ritar till sist hur sagan slutade. Nivå 1: tre bockar som skiljer sig tydligt i storlek; nivå 2: björnarna paras ihop med sina skålar, stolar och sängar; nivå 3: eleven numrerar fyra bilder ur sagan i rätt ordning. Bladet behöver tecknade sagofigurer."
-          },
-          {
-            "new": true,
-            "title": "Faktabok eller sagobok?",
-            "objective": "Eleverna jämför en faktabok och en sagobok om samma djur, samtalar om vad som är på riktigt och vad som är påhittat och sorterar bilder till rätt bok.",
-            "standard": "F.1.3",
-            "days": 2,
-            "tool": "Sorteringsringar",
-            "source": "new",
-            "page": "Bladet visar två böcker överst, en faktabok med en björn i skogen och en sagobok med en björn i kläder, och åtta bilder nedanför (en björn som sover i ett ide, en björn som dricker te, en björn som fångar fisk, en björn som cyklar). Eleven drar streck från varje bild till den bok den hör hemma i. Nivå 1: fyra bilder med tydlig skillnad; nivå 2: åtta bilder; nivå 3: läraren läser korta meningar (Björnen sover hela vintern. Björnen bakar en tårta.) och eleven ringar in den bok som meningen hör till. Bladet behöver handlingsbilder av djur."
-          }
-        ]
-      },
-      {
-        "id": "new:forsta-bokstavsljuden",
-        "title": "De första bokstavsljuden",
-        "why": "På våren kopplas ljuden från språklekarna till de första bokstäverna, s, o, l, a, r, i och m, så att barnen kan ljuda ihop sina första ord inför årskurs 1.",
-        "lessons": [
-          {
-            "new": true,
-            "title": "Bokstäverna S och O",
-            "objective": "Eleverna lär sig ljuden och formerna för S s och O o, drar ut ljuden länge, sss och ooo, hittar saker som börjar på ljuden och formar bokstäverna med fingret och med pennan.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Bokstavsverkstaden",
-            "source": "new",
-            "page": "Bladet har en halva för S s och en för O o. Överst spårar eleven den stora och den lilla bokstaven med startprick och pil på skrivlinjer med stödlinjer; under ringar eleven in de bilder som börjar på ljudet (sol, säl, sax, sko och orm, ost, oliv bland bilder som börjar på andra ljud). Nivå 1: spåra och ringa in fyra av sex bilder; nivå 2: färglägga rutan som visar om ljudet hörs först eller sist i ordet (sol, glas, ko, orm); nivå 3: skriva bokstaven själv under varje bild som börjar på den."
-          },
-          {
-            "new": true,
-            "title": "Bokstäverna L och A",
-            "objective": "Eleverna lär sig ljuden och formerna för L l och A a, drar ut ljuden, hittar bilder som börjar på dem och skriver bokstäverna med rätt start.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Bokstavsverkstaden",
-            "source": "new",
-            "page": "Bladet har en halva för L l och en för A a, byggd som bladet för S och O: eleven spårar den stora och den lilla bokstaven med startprick och pil och ringar in bilderna som börjar på ljudet (lampa, lejon, lök, lamm och apa, anka, ananas, arm). Nivå 1: spåra och ringa in fyra av sex bilder; nivå 2: färglägga rutan som visar om ljudet hörs först eller sist i ordet (lök, boll, arm, gurka); nivå 3: skriva bokstaven själv under bilderna och läsa stavelserna la, lo, sa och so."
-          },
-          {
-            "new": true,
-            "title": "Ljuda ihop: sol, sal och Ola",
-            "objective": "Eleverna ljudar ihop sina första ord med S, O, L och A genom att dra ut varje ljud och glida över till nästa, och läser orden sol, sal, Ola och sola.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Ljudtavla",
-            "source": "new",
-            "page": "Bladet visar ord av bokstäverna s, o, l och a i ljudrutor med en pil under som visar hur fingret glider från ljud till ljud; till varje ord finns två bilder och eleven ringar in den som passar (sol eller säl). Nivå 1: eleven ljudar ihop två bokstäver till en stavelse (so, la, lo, sa) och säger den högt; nivå 2: ord med tre ljud (sol, sal) i ljudrutor; nivå 3: fyra ord utan ljudrutor (sol, sal, Ola, sola) som eleven läser och parar ihop med bilder. Ordet sola behöver en handlingsbild av någon som solar."
-          },
-          {
-            "new": true,
-            "title": "Bokstäverna R, I och M",
-            "objective": "Eleverna lär sig ljuden och formerna för R r, I i och M m, hör om ljuden finns först, i mitten eller sist i ord och skriver bokstäverna med rätt start.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Bokstavsverkstaden",
-            "source": "new",
-            "page": "Bladet har tre rutor, en för varje bokstav, med spårning av den stora och den lilla bokstaven med startprick och pil och tre bilder att ringa in som börjar på ljudet (ros, räv, ring; is, igelkott, isbjörn; mus, mössa, morot). Nivå 1: spåra och ringa in; nivå 2: färglägga rutan som visar om ljudet hörs först, i mitten eller sist (mus, lampa, lim); nivå 3: skriva bokstaven under bilderna och läsa orden ris, ros och lim."
-          },
-          {
-            "new": true,
-            "title": "Bygga ord med magnetbokstäver",
-            "objective": "Eleverna bygger ord med bokstäverna s, o, l, a, r, i och m, till exempel ris, ros, lim och ram, ljudar ihop dem och byter en bokstav för att göra ett nytt ord.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Magnetbokstäver",
-            "source": "new",
-            "page": "Bladet har bokstavskort att klippa ut (s, o, l, a, r, i, m) och sex bilder (ris, ros, lim, sil, ram, lama) med ljudrutor under, en ruta för varje ljud. Eleven lägger korten i rutorna, ljudar ihop och skriver sedan bokstäverna i rutorna. Nivå 1: den första bokstaven står redan i rutan; nivå 2: alla rutor är tomma; nivå 3: eleven byter en bokstav och skriver det nya ordet (ros blir ris, sal blir sol)."
-          },
-          {
-            "new": true,
-            "title": "Vokaler och konsonanter",
-            "objective": "Eleverna lär sig att vokalerna a, o, u, å, e, i, y, ä och ö är ljud man kan sjunga och hålla ut, sorterar bokstäver i vokaler och konsonanter och hittar vokalen i korta ord.",
-            "standard": "F.1.4",
-            "days": 2,
-            "tool": "Sorteringsringar",
-            "source": "point:K:vowels-consonants"
-          }
-        ]
-      }
-    ],
-    "totalDays": 88,
-    "leftOut": [],
-    "notCovered": []
-  },
   "1": {
     "nonTeachingWeeks": [
-      { "weeks": "1-2", "what": "Uppstart och inskolning i ettan: gruppen, rutinerna och arbetssätten" },
-      { "weeks": "17", "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)" },
-      { "weeks": "36", "what": "Sista skolveckan med skolavslutning" }
+      {
+        "weeks": "1-2",
+        "what": "Uppstart och inskolning i ettan: gruppen, rutinerna och arbetssätten"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
     ],
     "units": [
       {
@@ -295,7 +28,8 @@
             "days": 3,
             "tool": "Bokstavsverkstaden",
             "source": "new",
-            "page": "Bladet har fyra rutor, en för varje bokstav: eleven spårar och skriver stor och liten bokstav med startprick och pil på skrivlinjer och ringar in bilder som börjar på ljudet. Längst ner läser eleven fyra ord (sol, sal, Ola, sola) och drar streck till rätt bild. Nivå 1: spåra bokstäverna och ringa in bilderna; nivå 2: skriva bokstaven själv vid bilderna och läsa orden; nivå 3: skriva orden själv i ljudrutor under bilderna."
+            "page": "Bladet har fyra rutor, en för varje bokstav: eleven spårar och skriver stor och liten bokstav med startprick och pil på skrivlinjer och ringar in bilder som börjar på ljudet. Längst ner läser eleven fyra ord (sol, sal, Ola, sola) och drar streck till rätt bild. Nivå 1: spåra bokstäverna och ringa in bilderna; nivå 2: skriva bokstaven själv vid bilderna och läsa orden; nivå 3: skriva orden själv i ljudrutor under bilderna.",
+            "placed": "1:letter-sound-intro#s-o-l-och-a"
           },
           {
             "new": true,
@@ -305,7 +39,8 @@
             "days": 3,
             "tool": "Magnetbokstäver",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (ros, räv, ring; is, igelkott, isbjörn; mus, mössa, morot), och en ordrad där eleven bygger ord i ljudrutor till bilder (ris, ros, lim, ram). Nivå 1: den första bokstaven i varje ord står redan; nivå 2: alla ljudrutor är tomma; nivå 3: eleven byter en bokstav och skriver det nya ordet (ros blir ris, mor blir mos)."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (ros, räv, ring; is, igelkott, isbjörn; mus, mössa, morot), och en ordrad där eleven bygger ord i ljudrutor till bilder (ris, ros, lim, ram). Nivå 1: den första bokstaven i varje ord står redan; nivå 2: alla ljudrutor är tomma; nivå 3: eleven byter en bokstav och skriver det nya ordet (ros blir ris, mor blir mos).",
+            "placed": "1:letter-sound-intro#r-i-och-m"
           },
           {
             "new": true,
@@ -315,7 +50,8 @@
             "days": 2,
             "tool": "Hjärteord",
             "source": "new",
-            "page": "Bladet visar de fyra orden i ljudrutor med ett hjärta över den del som lärs utantill (och, som uttalas å eller ock, g i jag och t i det, som inte hörs, och ä i är, som ännu inte är införd). Eleven läser, spårar och skriver varje ord och färglägger sedan rutorna där ordet står i ett rutnät med tolv blandade ord. Nivå 1: ett ord i taget; nivå 2: alla fyra orden blandade i rutnätet; nivå 3: eleven läser korta meningar av införda bokstäver och hjärteord (Det är ris. Jag och Mia.) och stryker under hjärteorden."
+            "page": "Bladet visar de fyra orden i ljudrutor med ett hjärta över den del som lärs utantill (och, som uttalas å eller ock, g i jag och t i det, som inte hörs, och ä i är, som ännu inte är införd). Eleven läser, spårar och skriver varje ord och färglägger sedan rutorna där ordet står i ett rutnät med tolv blandade ord. Nivå 1: ett ord i taget; nivå 2: alla fyra orden blandade i rutnätet; nivå 3: eleven läser korta meningar av införda bokstäver och hjärteord (Det är ris. Jag och Mia.) och stryker under hjärteorden.",
+            "placed": "1:tricky-words-said-was-of-could#och-jag-ar-och-det"
           },
           {
             "new": true,
@@ -325,7 +61,8 @@
             "days": 2,
             "tool": "Ljudtavla",
             "source": "new",
-            "page": "Bladet är en läsmatta med tolv ord som bara innehåller s, o, l, a, r, i och m (sol, ris, ros, mor, lim, sil, ram, lama, Mia, Ola, rosa, mos). Eleven läser orden högt för en kompis, kryssar en ruta för varje läsning och drar sedan streck från sex av orden till rätt bild. Nivå 1: ord med tre ljud; nivå 2: även ord med fyra ljud; nivå 3: korta meningar med orden och hjärteorden (Det är ris. Jag och Ola.) som eleven läser och ritar."
+            "page": "Bladet är en läsmatta med tolv ord som bara innehåller s, o, l, a, r, i och m (sol, ris, ros, mor, lim, sil, ram, lama, Mia, Ola, rosa, mos). Eleven läser orden högt för en kompis, kryssar en ruta för varje läsning och drar sedan streck från sex av orden till rätt bild. Nivå 1: ord med tre ljud; nivå 2: även ord med fyra ljud; nivå 3: korta meningar med orden och hjärteorden (Det är ris. Jag och Ola.) som eleven läser och ritar.",
+            "placed": "K:word-picture-match#de-forsta-orden"
           },
           {
             "new": true,
@@ -335,7 +72,8 @@
             "days": 2,
             "tool": "Bokstavsverkstaden",
             "source": "new",
-            "page": "Bladet har skrivlinjer med stödlinjer och bokstavsfamiljer som skrivs på samma sätt: runda bokstäver (o, a, c, e), raka bokstäver (l, i, t) och bokstäver med båge (r, m, n). Varje bokstav har startprick och pil; eleven spårar en och skriver tre själv och ringar till sist in sin finaste bokstav på varje rad. Nivå 1: spåra hela raden; nivå 2: spåra en och skriva tre; nivå 3: skriva av korta ord med jämna mellanrum (sol, ris, mor)."
+            "page": "Bladet har skrivlinjer med stödlinjer och bokstavsfamiljer som skrivs på samma sätt: runda bokstäver (o, a, c, e), raka bokstäver (l, i, t) och bokstäver med båge (r, m, n). Varje bokstav har startprick och pil; eleven spårar en och skriver tre själv och ringar till sist in sin finaste bokstav på varje rad. Nivå 1: spåra hela raden; nivå 2: spåra en och skriva tre; nivå 3: skriva av korta ord med jämna mellanrum (sol, ris, mor).",
+            "placed": "1:handwriting-start-and-line"
           }
         ]
       },
@@ -344,12 +82,24 @@
         "title": "Ljuda, läsa och stava ord",
         "why": "När de första bokstäverna sitter övar eleverna att höra alla ljud i ett ord, ljuda ihop, stava ord till bilder, rimma och dela orden i stavelser.",
         "lessons": [
-          { "existing": "K:cvc-build" },
-          { "existing": "1:phoneme-boxes" },
-          { "existing": "1:word-families-syllable-reading" },
-          { "existing": "1:spell-picture-words" },
-          { "existing": "1:rhyming" },
-          { "existing": "1:syllables-split" },
+          {
+            "existing": "K:cvc-build"
+          },
+          {
+            "existing": "1:phoneme-boxes"
+          },
+          {
+            "existing": "1:word-families-syllable-reading"
+          },
+          {
+            "existing": "1:spell-picture-words"
+          },
+          {
+            "existing": "1:rhyming"
+          },
+          {
+            "existing": "1:syllables-split"
+          },
           {
             "new": true,
             "title": "En vokal i varje stavelse",
@@ -357,7 +107,8 @@
             "standard": "SV.1-3.1.1",
             "days": 2,
             "tool": "Klappa stavelser",
-            "source": "point:1:syllable-vowel"
+            "source": "point:1:syllable-vowel",
+            "placed": "1:syllable-vowel"
           }
         ]
       },
@@ -374,7 +125,8 @@
             "days": 3,
             "tool": "Bokstavsverkstaden",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in som börjar på ljudet (nål, nyckel, näsa; ek, elefant, ekorre; tå, tomte, tåg) och en läsrad med ord av de införda bokstäverna (ren, sten, tre, sol) som eleven läser och parar ihop med bilder. Nivå 1: spåra och ringa in; nivå 2: läsa orden och para ihop dem med bilderna; nivå 3: skriva orden i ljudrutor till bilderna."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in som börjar på ljudet (nål, nyckel, näsa; ek, elefant, ekorre; tå, tomte, tåg) och en läsrad med ord av de införda bokstäverna (ren, sten, tre, sol) som eleven läser och parar ihop med bilder. Nivå 1: spåra och ringa in; nivå 2: läsa orden och para ihop dem med bilderna; nivå 3: skriva orden i ljudrutor till bilderna.",
+            "placed": "1:letter-sound-intro#n-e-och-t"
           },
           {
             "new": true,
@@ -384,7 +136,8 @@
             "days": 2,
             "tool": "Ljudtavla",
             "source": "new",
-            "page": "Bladet visar sex bilder vars ord börjar med två konsonanter och bara innehåller införda bokstäver (sten, stol, tre, trana, trasa, tron). Eleven ringar in de två första bokstäverna, säger båda ljuden och skriver ordet. Nivå 1: eleven ringar in de två första ljuden bland tre par (st, tr, sn); nivå 2: eleven skriver de två första bokstäverna och läser ordet; nivå 3: eleven skriver hela ordet i ljudrutor."
+            "page": "Bladet visar sex bilder vars ord börjar med två konsonanter och bara innehåller införda bokstäver (sten, stol, tre, trana, trasa, tron). Eleven ringar in de två första bokstäverna, säger båda ljuden och skriver ordet. Nivå 1: eleven ringar in de två första ljuden bland tre par (st, tr, sn); nivå 2: eleven skriver de två första bokstäverna och läser ordet; nivå 3: eleven skriver hela ordet i ljudrutor.",
+            "placed": "1:blends-start"
           },
           {
             "new": true,
@@ -394,7 +147,8 @@
             "days": 3,
             "tool": "Magnetbokstäver",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (uggla, ur, ufo; fisk, fot, fjäril; ål, åra, åsna) och en sorteringsrad där eleven säger orden och sorterar bilderna efter om de har u, o eller å (mus, hus, sol, ros, tåg, båt). Nivå 1: spåra och ringa in; nivå 2: sortera bilderna efter vokalen; nivå 3: bygga och skriva ord i ljudrutor (mus, fot, får, tå, ful)."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (uggla, ur, ufo; fisk, fot, fjäril; ål, åra, åsna) och en sorteringsrad där eleven säger orden och sorterar bilderna efter om de har u, o eller å (mus, hus, sol, ros, tåg, båt). Nivå 1: spåra och ringa in; nivå 2: sortera bilderna efter vokalen; nivå 3: bygga och skriva ord i ljudrutor (mus, fot, får, tå, ful).",
+            "placed": "1:letter-sound-intro#u-f-och-a"
           },
           {
             "new": true,
@@ -404,7 +158,8 @@
             "days": 2,
             "tool": "Hjärteord",
             "source": "new",
-            "page": "Bladet visar de fyra orden i ljudrutor med hjärta över den del som lärs utantill (de som uttalas dom, o i som som låter som å, p i på som ännu inte är införd och dubbel-l i till). Eleven läser, spårar och skriver orden och fyller sedan i rätt hjärteord i meningar med bild (Ola står på en sten. De är ute. Lisa tar en ros till mor.). Nivå 1: ett ord i taget; nivå 2: välja rätt hjärteord i meningarna; nivå 3: skriva hjärteorden ur minnet efter diktamen."
+            "page": "Bladet visar de fyra orden i ljudrutor med hjärta över den del som lärs utantill (de som uttalas dom, o i som som låter som å, p i på som ännu inte är införd och dubbel-l i till). Eleven läser, spårar och skriver orden och fyller sedan i rätt hjärteord i meningar med bild (Ola står på en sten. De är ute. Lisa tar en ros till mor.). Nivå 1: ett ord i taget; nivå 2: välja rätt hjärteord i meningarna; nivå 3: skriva hjärteorden ur minnet efter diktamen.",
+            "placed": "1:tricky-words-said-was-of-could#de-som-pa-och-till"
           },
           {
             "new": true,
@@ -414,7 +169,8 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har sex korta meningar med bild som bara innehåller införda bokstäver och hjärteord (Lisa tar en ros. Nils är sur. Ola står på en sten. Mor får en fin ros.). Nivå 1: eleven läser meningen och drar streck till rätt bild; nivå 2: eleven ringar in den stora bokstaven och punkten i varje mening och skriver av en mening; nivå 3: meningarna saknar stor bokstav och punkt och eleven skriver dem rätt."
+            "page": "Bladet har sex korta meningar med bild som bara innehåller införda bokstäver och hjärteord (Lisa tar en ros. Nils är sur. Ola står på en sten. Mor får en fin ros.). Nivå 1: eleven läser meningen och drar streck till rätt bild; nivå 2: eleven ringar in den stora bokstaven och punkten i varje mening och skriver av en mening; nivå 3: meningarna saknar stor bokstav och punkt och eleven skriver dem rätt.",
+            "placed": "K:capital-letter"
           }
         ]
       },
@@ -431,7 +187,8 @@
             "days": 2,
             "tool": "Namnpinnar",
             "source": "new",
-            "page": "Bladet är ett samtalskort med fyra steg som bilder och korta texter (Jag lyssnar. Jag väntar på min tur. Jag frågar: Hur menar du? Jag lägger till: Jag tycker också …) och en ruta där eleven efter samtalet kryssar i vad hen gjorde. Nivå 1: läraren läser texterna och eleven pekar på bilderna; nivå 2: eleven läser texterna själv; nivå 3: eleven skriver en egen fråga som hen kan ställa till en kompis. Bladet behöver handlingsbilder av barn som samtalar."
+            "page": "Bladet är ett samtalskort med fyra steg som bilder och korta texter (Jag lyssnar. Jag väntar på min tur. Jag frågar: Hur menar du? Jag lägger till: Jag tycker också …) och en ruta där eleven efter samtalet kryssar i vad hen gjorde. Nivå 1: läraren läser texterna och eleven pekar på bilderna; nivå 2: eleven läser texterna själv; nivå 3: eleven skriver en egen fråga som hen kan ställa till en kompis. Bladet behöver handlingsbilder av barn som samtalar.",
+            "placed": "1:talk-rules"
           },
           {
             "new": true,
@@ -441,7 +198,8 @@
             "days": 2,
             "tool": "Namnpinnar",
             "source": "new",
-            "page": "Bladet har tre rutor: Före, där eleven ritar vad hen tror att boken handlar om; Under, där eleven ritar det viktigaste som hände; och Efter, där eleven ringar in ett ansikte för vad hen tyckte och ritar något i sitt eget liv som boken påminde om. Nivå 1: eleven ritar i alla rutorna; nivå 2: eleven skriver ett ord till varje teckning; nivå 3: eleven skriver en mening i rutan Efter (Boken var … för att …). Bladet passar till alla bilderböcker."
+            "page": "Bladet har tre rutor: Före, där eleven ritar vad hen tror att boken handlar om; Under, där eleven ritar det viktigaste som hände; och Efter, där eleven ringar in ett ansikte för vad hen tyckte och ritar något i sitt eget liv som boken påminde om. Nivå 1: eleven ritar i alla rutorna; nivå 2: eleven skriver ett ord till varje teckning; nivå 3: eleven skriver en mening i rutan Efter (Boken var … för att …). Bladet passar till alla bilderböcker.",
+            "placed": "1:book-talk"
           },
           {
             "new": true,
@@ -451,7 +209,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet följer med en kort berättelse som byggarna skriver på svenska (cirka 200 ord om Sam som är rädd för mörkret men ändå går ut med ficklampa för att leta efter sin katt). Eleven ritar Sam i en ram, ringar in ord som beskriver honom i en ordbank (rädd, modig, glad, ledsen, snäll) och drar streck från tre ansikten till hur Sam kände sig i början, i mitten och i slutet. Nivå 1: läraren läser berättelsen och ordbanken; nivå 2: eleven läser ordbanken själv; nivå 3: eleven skriver en mening om hur Sam ändrades."
+            "page": "Bladet följer med en kort berättelse som byggarna skriver på svenska (cirka 200 ord om Sam som är rädd för mörkret men ändå går ut med ficklampa för att leta efter sin katt). Eleven ritar Sam i en ram, ringar in ord som beskriver honom i en ordbank (rädd, modig, glad, ledsen, snäll) och drar streck från tre ansikten till hur Sam kände sig i början, i mitten och i slutet. Nivå 1: läraren läser berättelsen och ordbanken; nivå 2: eleven läser ordbanken själv; nivå 3: eleven skriver en mening om hur Sam ändrades.",
+            "placed": "1:characters-setting-events"
           },
           {
             "new": true,
@@ -461,7 +220,8 @@
             "days": 2,
             "tool": "Sagolinan",
             "source": "new",
-            "page": "Bladet följer med en kort saga som byggarna skriver på svenska (cirka 150 ord). Eleven klipper ut fyra bilder ur sagan, lägger dem i rätt ordning på en remsa märkt Början, Mitten och Slut och använder remsan när hen återberättar för en kompis, som kryssar i när alla delar har kommit med. Nivå 1: tre bilder; nivå 2: fyra bilder, varav en inte hör till sagan och ska tas bort; nivå 3: eleven ritar själv slutet innan hen återberättar."
+            "page": "Bladet följer med en kort saga som byggarna skriver på svenska (cirka 150 ord). Eleven klipper ut fyra bilder ur sagan, lägger dem i rätt ordning på en remsa märkt Början, Mitten och Slut och använder remsan när hen återberättar för en kompis, som kryssar i när alla delar har kommit med. Nivå 1: tre bilder; nivå 2: fyra bilder, varav en inte hör till sagan och ska tas bort; nivå 3: eleven ritar själv slutet innan hen återberättar.",
+            "placed": "1:story-sequencing#lyssna-och-aterberatta"
           },
           {
             "new": true,
@@ -471,7 +231,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en kort rimmande dikt på fyra rader som byggarna skriver på svenska, med bilder i marginalen. Eleven ringar in orden som rimmar med samma färg, sätter en prick över varje stavelse på första raden när klassen klappar och ritar en bild till dikten. Nivå 1: rimorden är fetstilta och eleven färglägger dem; nivå 2: eleven hittar rimorden själv; nivå 3: den sista raden saknar sitt rimord och eleven skriver ett eget som rimmar."
+            "page": "Bladet har en kort rimmande dikt på fyra rader som byggarna skriver på svenska, med bilder i marginalen. Eleven ringar in orden som rimmar med samma färg, sätter en prick över varje stavelse på första raden när klassen klappar och ritar en bild till dikten. Nivå 1: rimorden är fetstilta och eleven färglägger dem; nivå 2: eleven hittar rimorden själv; nivå 3: den sista raden saknar sitt rimord och eleven skriver ett eget som rimmar.",
+            "placed": "1:rhyming#sanger-ramsor-och-dikter"
           },
           {
             "new": true,
@@ -481,7 +242,8 @@
             "days": 2,
             "tool": "Namnpinnar",
             "source": "new",
-            "page": "Bladet är ett planeringskort för en kort muntlig berättelse: en stor ruta där eleven ritar sin sak och tre rader med frågorna Vad är det? Var kommer den ifrån? Varför tycker jag om den? där eleven ritar eller skriver stödord. Nivå 1: bara teckningen, och läraren läser frågorna; nivå 2: ett stödord på varje rad; nivå 3: en mening på varje rad och en fråga som eleven vill att klassen ställer."
+            "page": "Bladet är ett planeringskort för en kort muntlig berättelse: en stor ruta där eleven ritar sin sak och tre rader med frågorna Vad är det? Var kommer den ifrån? Varför tycker jag om den? där eleven ritar eller skriver stödord. Nivå 1: bara teckningen, och läraren läser frågorna; nivå 2: ett stödord på varje rad; nivå 3: en mening på varje rad och en fråga som eleven vill att klassen ställer.",
+            "placed": "1:show-and-tell"
           },
           {
             "new": true,
@@ -491,7 +253,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar en enkel bild av en gård med ett hus, ett träd och en väg som eleven ritar vidare på medan läraren läser instruktioner (Rita en sol över huset. Rita en katt under trädet och färglägg den svart.). Nedanför finns en tom ruta där eleven ritar efter en kompis instruktion. Nivå 1: instruktioner i ett steg; nivå 2: i två steg; nivå 3: i tre steg med lägesord som mellan, bakom och bredvid."
+            "page": "Bladet visar en enkel bild av en gård med ett hus, ett träd och en väg som eleven ritar vidare på medan läraren läser instruktioner (Rita en sol över huset. Rita en katt under trädet och färglägg den svart.). Nedanför finns en tom ruta där eleven ritar efter en kompis instruktion. Nivå 1: instruktioner i ett steg; nivå 2: i två steg; nivå 3: i tre steg med lägesord som mellan, bakom och bredvid.",
+            "placed": "1:follow-oral-instructions"
           }
         ]
       },
@@ -508,7 +271,8 @@
             "days": 3,
             "tool": "Bokstavsverkstaden",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (ko, kanin, katt; äpple, älg, ägg; val, vante, vas) och en läsrad med ord av de införda bokstäverna (ko, kul, val, vas, räv, säl, kvast) som eleven läser och parar ihop med bilder. Nivå 1: spåra och ringa in; nivå 2: läsa orden och para ihop dem med bilderna; nivå 3: skriva orden i ljudrutor och sortera dem efter om de har e eller ä (ren, räv, sten, säl)."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (ko, kanin, katt; äpple, älg, ägg; val, vante, vas) och en läsrad med ord av de införda bokstäverna (ko, kul, val, vas, räv, säl, kvast) som eleven läser och parar ihop med bilder. Nivå 1: spåra och ringa in; nivå 2: läsa orden och para ihop dem med bilderna; nivå 3: skriva orden i ljudrutor och sortera dem efter om de har e eller ä (ren, räv, sten, säl).",
+            "placed": "1:letter-sound-intro#k-a-och-v"
           },
           {
             "new": true,
@@ -518,7 +282,8 @@
             "days": 3,
             "tool": "Magnetbokstäver",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (hus, häst, hatt; jordgubbe, jacka, julgran; dörr, docka, delfin) och en byggrad där eleven bygger ord i ljudrutor till bilder (hus, duk, häst, hand). Nivå 1: den första bokstaven står redan; nivå 2: alla rutor är tomma; nivå 3: eleven byter den första bokstaven och skriver nya ord (hus blir mus, hand blir sand)."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (hus, häst, hatt; jordgubbe, jacka, julgran; dörr, docka, delfin) och en byggrad där eleven bygger ord i ljudrutor till bilder (hus, duk, häst, hand). Nivå 1: den första bokstaven står redan; nivå 2: alla rutor är tomma; nivå 3: eleven byter den första bokstaven och skriver nya ord (hus blir mus, hand blir sand).",
+            "placed": "1:letter-sound-intro#h-j-och-d"
           },
           {
             "new": true,
@@ -528,7 +293,8 @@
             "days": 2,
             "tool": "Hjärteord",
             "source": "new",
-            "page": "Bladet visar de fem orden i ljudrutor med hjärta över den del som lärs utantill (d i med och vad som ofta inte hörs, det korta o i hon och mig och dig som uttalas mej och dej). Eleven läser, spårar och skriver orden och fyller sedan i rätt ord i sex meningar med bild. Nivå 1: två ord i taget; nivå 2: alla fem orden i meningarna; nivå 3: eleven skriver en egen mening med två av hjärteorden."
+            "page": "Bladet visar de fem orden i ljudrutor med hjärta över den del som lärs utantill (d i med och vad som ofta inte hörs, det korta o i hon och mig och dig som uttalas mej och dej). Eleven läser, spårar och skriver orden och fyller sedan i rätt ord i sex meningar med bild. Nivå 1: två ord i taget; nivå 2: alla fem orden i meningarna; nivå 3: eleven skriver en egen mening med två av hjärteorden.",
+            "placed": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig"
           },
           {
             "new": true,
@@ -538,7 +304,8 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har en text på fem till sju meningar som byggarna skriver på svenska och som bara innehåller införda bokstäver och hjärteord (till exempel om Vera som tar en tur med sin häst), med bågar under orden som hör ihop, tre läsrutor att kryssa i, en för varje läsning, och två frågor med bildsvar. Nivå 1: tre meningar med bågar; nivå 2: sex meningar med bågar; nivå 3: sex meningar utan bågar och en fråga som eleven besvarar med en egen mening."
+            "page": "Bladet har en text på fem till sju meningar som byggarna skriver på svenska och som bara innehåller införda bokstäver och hjärteord (till exempel om Vera som tar en tur med sin häst), med bågar under orden som hör ihop, tre läsrutor att kryssa i, en för varje läsning, och två frågor med bildsvar. Nivå 1: tre meningar med bågar; nivå 2: sex meningar med bågar; nivå 3: sex meningar utan bågar och en fråga som eleven besvarar med en egen mening.",
+            "placed": "K:read-decodable-text"
           },
           {
             "new": true,
@@ -548,7 +315,8 @@
             "days": 2,
             "tool": "Diktamensbänken",
             "source": "new",
-            "page": "Bladet har tio rader med ljudrutor, en rad för varje diktamensord, där antalet rutor visar hur många ljud ordet har. Läraren säger ord med införda bokstäver (hus, val, duk, ko, häst, kvast), eleven skriver en bokstav i varje ruta och rättar sedan med grön penna när ordet visas på Diktamensbänken. Nivå 1: ord med tre ljud där den första bokstaven står; nivå 2: ord med tre och fyra ljud; nivå 3: en kort mening efter diktamen med stor bokstav och punkt."
+            "page": "Bladet har tio rader med ljudrutor, en rad för varje diktamensord, där antalet rutor visar hur många ljud ordet har. Läraren säger ord med införda bokstäver (hus, val, duk, ko, häst, kvast), eleven skriver en bokstav i varje ruta och rättar sedan med grön penna när ordet visas på Diktamensbänken. Nivå 1: ord med tre ljud där den första bokstaven står; nivå 2: ord med tre och fyra ljud; nivå 3: en kort mening efter diktamen med stor bokstav och punkt.",
+            "placed": "1:spell-picture-words#diktamen"
           }
         ]
       },
@@ -557,13 +325,27 @@
         "title": "Läsa och skriva ord och meningar",
         "why": "När eleverna kan de flesta bokstäverna läser och bygger de hela meningar, frågar och svarar och läser sina första korta berättelser på egen hand.",
         "lessons": [
-          { "existing": "K:word-picture-match" },
-          { "existing": "K:sight-words-reading" },
-          { "existing": "1:read-and-follow" },
-          { "existing": "1:cloze" },
-          { "existing": "1:unscramble-sentence" },
-          { "existing": "1:question-words" },
-          { "existing": "1:story-sequencing" },
+          {
+            "existing": "K:word-picture-match"
+          },
+          {
+            "existing": "K:sight-words-reading"
+          },
+          {
+            "existing": "1:read-and-follow"
+          },
+          {
+            "existing": "1:cloze"
+          },
+          {
+            "existing": "1:unscramble-sentence"
+          },
+          {
+            "existing": "1:question-words"
+          },
+          {
+            "existing": "1:story-sequencing"
+          },
           {
             "new": true,
             "title": "Läsa en kort berättelse",
@@ -572,7 +354,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en berättelse på åtta till tio meningar som byggarna skriver på svenska av ljudningsbara ord och hjärteord, med en bild, och fyra frågor (Vem? Var? Vad hände? Hur slutade det?) där eleven ringar in svaret bland tre bilder eller skriver det. Sist ringar eleven in ett ansikte och skriver ett ord om vad hen tyckte om slutet. Nivå 1: sex meningar och bildsvar; nivå 2: tio meningar och bildsvar; nivå 3: tio meningar och svar som eleven skriver själv."
+            "page": "Bladet har en berättelse på åtta till tio meningar som byggarna skriver på svenska av ljudningsbara ord och hjärteord, med en bild, och fyra frågor (Vem? Var? Vad hände? Hur slutade det?) där eleven ringar in svaret bland tre bilder eller skriver det. Sist ringar eleven in ett ansikte och skriver ett ord om vad hen tyckte om slutet. Nivå 1: sex meningar och bildsvar; nivå 2: tio meningar och bildsvar; nivå 3: tio meningar och svar som eleven skriver själv.",
+            "placed": "1:story-key-details"
           }
         ]
       },
@@ -589,7 +372,8 @@
             "days": 3,
             "tool": "Bokstavsverkstaden",
             "source": "new",
-            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (gurka, gris, gås; yxa, ylletröja; pil, pingvin, päron) och en sorteringsrad där eleven säger orden och sorterar bilderna efter om de har i eller y (bil, pil, ris, fyr, nyckel, fyra). Nivå 1: spåra och ringa in; nivå 2: sortera bilderna efter i och y; nivå 3: läsa och skriva ord i ljudrutor (gås, gul, pil, fyr, apa)."
+            "page": "Bladet har tre rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (gurka, gris, gås; yxa, ylletröja; pil, pingvin, päron) och en sorteringsrad där eleven säger orden och sorterar bilderna efter om de har i eller y (bil, pil, ris, fyr, nyckel, fyra). Nivå 1: spåra och ringa in; nivå 2: sortera bilderna efter i och y; nivå 3: läsa och skriva ord i ljudrutor (gås, gul, pil, fyr, apa).",
+            "placed": "1:letter-sound-intro#g-y-och-p"
           },
           {
             "new": true,
@@ -599,7 +383,8 @@
             "days": 2,
             "tool": "Magnetbokstäver",
             "source": "new",
-            "page": "Bladet har två rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (banan, bil, buss; öra, ö, örn) och en byggrad där eleven bygger ord i ljudrutor (bil, båt, ben, lök, öra). Nivå 1: den första bokstaven står redan; nivå 2: alla rutor är tomma; nivå 3: eleven sorterar bilder efter om de har o eller ö (sol, ros, bok, lök, kö, ö)."
+            "page": "Bladet har två rutor med spårning och skrivning av stor och liten bokstav och bilder att ringa in (banan, bil, buss; öra, ö, örn) och en byggrad där eleven bygger ord i ljudrutor (bil, båt, ben, lök, öra). Nivå 1: den första bokstaven står redan; nivå 2: alla rutor är tomma; nivå 3: eleven sorterar bilder efter om de har o eller ö (sol, ros, bok, lök, kö, ö).",
+            "placed": "1:letter-sound-intro#b-och-o"
           },
           {
             "new": true,
@@ -609,7 +394,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en minnesbild överst (b skrivs först med pinnen och sedan magen, d börjar med en båge som c och får sedan pinnen) och tre övningar: skriva rätt bokstav i ord där den saknas (_il med bild av en bil), sortera tolv ord efter första bokstaven i tre lådor och läsa ordpar som skiljer sig med en bokstav (bil och pil, bra och dra). Nivå 1: bara b och d; nivå 2: b, d och p; nivå 3: eleven skriver orden efter diktamen."
+            "page": "Bladet har en minnesbild överst (b skrivs först med pinnen och sedan magen, d börjar med en båge som c och får sedan pinnen) och tre övningar: skriva rätt bokstav i ord där den saknas (_il med bild av en bil), sortera tolv ord efter första bokstaven i tre lådor och läsa ordpar som skiljer sig med en bokstav (bil och pil, bra och dra). Nivå 1: bara b och d; nivå 2: b, d och p; nivå 3: eleven skriver orden efter diktamen.",
+            "placed": "K:letter-identification#b-d-och-p"
           },
           {
             "new": true,
@@ -619,7 +405,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har fem små rutor med spårning av stor och liten bokstav och en bild till varje (cykel, sax, zebra, wok, och för q en namnskylt), och en rad där eleven ringar in den bokstav som låter s eller ks i ord (cykel, citron, sax, lax). Nivå 1: spåra och para ihop bokstav och bild; nivå 2: ringa in ljuden i orden; nivå 3: leta efter de ovanliga bokstäverna i klassens namn och på skyltar och skriva av orden."
+            "page": "Bladet har fem små rutor med spårning av stor och liten bokstav och en bild till varje (cykel, sax, zebra, wok, och för q en namnskylt), och en rad där eleven ringar in den bokstav som låter s eller ks i ord (cykel, citron, sax, lax). Nivå 1: spåra och para ihop bokstav och bild; nivå 2: ringa in ljuden i orden; nivå 3: leta efter de ovanliga bokstäverna i klassens namn och på skyltar och skriva av orden.",
+            "placed": "1:letter-sound-intro#c-x-z-w-och-q"
           },
           {
             "new": true,
@@ -629,7 +416,8 @@
             "days": 2,
             "tool": "Hjärteord",
             "source": "new",
-            "page": "Bladet visar de sex orden i ljudrutor med hjärta över den del som lärs utantill (o i kom och också och e i dem, som alla låter som å, det korta a i hade, ck i mycket, som ännu inte är infört, och det sista t i mycket och g i någon, som oftast inte hörs). Eleven läser, spårar och skriver orden och ritar en bild till en mening med vart och ett. Nivå 1: tre ord; nivå 2: alla sex orden; nivå 3: eleven skriver orden ur minnet efter diktamen och en egen mening med två av dem."
+            "page": "Bladet visar de sex orden i ljudrutor med hjärta över den del som lärs utantill (o i kom och också och e i dem, som alla låter som å, det korta a i hade, ck i mycket, som ännu inte är infört, och det sista t i mycket och g i någon, som oftast inte hörs). Eleven läser, spårar och skriver orden och ritar en bild till en mening med vart och ett. Nivå 1: tre ord; nivå 2: alla sex orden; nivå 3: eleven skriver orden ur minnet efter diktamen och en egen mening med två av dem.",
+            "placed": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon"
           },
           {
             "new": true,
@@ -639,7 +427,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en alfabetsremsa från A till Ö med luckor där eleven skriver bokstäverna som fattas, tio rutor med tre bokstäver där mittenbokstaven saknas (k _ m, ä _ ö) och bilder som eleven numrerar efter första bokstaven. Nivå 1: fem luckor i remsan och fyra bilder; nivå 2: tolv luckor och rutorna med mittenbokstav; nivå 3: eleven skriver bokstaven både före och efter (_ p _) och numrerar sex bilder efter första bokstaven."
+            "page": "Bladet har en alfabetsremsa från A till Ö med luckor där eleven skriver bokstäverna som fattas, tio rutor med tre bokstäver där mittenbokstaven saknas (k _ m, ä _ ö) och bilder som eleven numrerar efter första bokstaven. Nivå 1: fem luckor i remsan och fyra bilder; nivå 2: tolv luckor och rutorna med mittenbokstav; nivå 3: eleven skriver bokstaven både före och efter (_ p _) och numrerar sex bilder efter första bokstaven.",
+            "placed": "K:alphabet-order#alfabetet-fran-a-till-o"
           },
           {
             "new": true,
@@ -649,7 +438,8 @@
             "days": 2,
             "tool": "Ljudrutor",
             "source": "new",
-            "page": "Bladet visar tolv bilder (sol, hus, bil, glas, tak, ko och katt, glass, buss, hatt, mössa, säck). Eleven säger ordet och färglägger en lång pil om vokalen är lång och en kort pil om den är kort. Nivå 1: sex bilder där skillnaden hörs tydligt; nivå 2: alla tolv bilderna; nivå 3: eleven skriver orden under bilderna och ringar in de två konsonanterna efter den korta vokalen."
+            "page": "Bladet visar tolv bilder (sol, hus, bil, glas, tak, ko och katt, glass, buss, hatt, mössa, säck). Eleven säger ordet och färglägger en lång pil om vokalen är lång och en kort pil om den är kort. Nivå 1: sex bilder där skillnaden hörs tydligt; nivå 2: alla tolv bilderna; nivå 3: eleven skriver orden under bilderna och ringar in de två konsonanterna efter den korta vokalen.",
+            "placed": "1:long-or-short-vowel"
           }
         ]
       },
@@ -666,7 +456,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har sex meningar där orden sitter ihop (Hundensover.) med en bild till varje; eleven drar streck mellan orden och skriver meningen rätt på linjen. Längst ner skriver eleven en egen mening och sätter en prick i varje mellanrum. Nivå 1: meningar med tre ord; nivå 2: meningar med fem ord; nivå 3: två ihopskrivna meningar där eleven också sätter stor bokstav och punkt."
+            "page": "Bladet har sex meningar där orden sitter ihop (Hundensover.) med en bild till varje; eleven drar streck mellan orden och skriver meningen rätt på linjen. Längst ner skriver eleven en egen mening och sätter en prick i varje mellanrum. Nivå 1: meningar med tre ord; nivå 2: meningar med fem ord; nivå 3: två ihopskrivna meningar där eleven också sätter stor bokstav och punkt.",
+            "placed": "K:spaces-between-words"
           },
           {
             "new": true,
@@ -676,7 +467,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en ram för ett självporträtt, tre rader med meningsstarter (Jag heter …, Jag kan …, Jag tycker om …) och en ordbank med bilder (cykla, simma, läsa, rita, glass, fotboll). Nivå 1: eleven skriver ett ord efter varje meningsstart; nivå 2: eleven skriver hela meningen; nivå 3: inga meningsstarter, eleven skriver tre egna meningar och en fråga till läsaren."
+            "page": "Bladet har en ram för ett självporträtt, tre rader med meningsstarter (Jag heter …, Jag kan …, Jag tycker om …) och en ordbank med bilder (cykla, simma, läsa, rita, glass, fotboll). Nivå 1: eleven skriver ett ord efter varje meningsstart; nivå 2: eleven skriver hela meningen; nivå 3: inga meningsstarter, eleven skriver tre egna meningar och en fråga till läsaren.",
+            "placed": "1:write-about-myself"
           },
           {
             "new": true,
@@ -686,7 +478,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två delar: en inköpslista med åtta tomma rader och en affärsbank med bilder på varor (mjölk, bröd, äpple, ost, banan, ägg) där eleven skriver det som ska köpas, och en lapp med Hej … och Hälsningar … där eleven skriver en kort mening till någon hemma. Nivå 1: listan har den första bokstaven given; nivå 2: listan utan stöd och en mening på lappen; nivå 3: lappen med två meningar och en fråga."
+            "page": "Bladet har två delar: en inköpslista med åtta tomma rader och en affärsbank med bilder på varor (mjölk, bröd, äpple, ost, banan, ägg) där eleven skriver det som ska köpas, och en lapp med Hej … och Hälsningar … där eleven skriver en kort mening till någon hemma. Nivå 1: listan har den första bokstaven given; nivå 2: listan utan stöd och en mening på lappen; nivå 3: lappen med två meningar och en fråga.",
+            "placed": "1:list-and-note"
           },
           {
             "new": true,
@@ -696,7 +489,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet har tre bildrutor märkta Början, Mitten och Slut med två skrivrader under varje och en ordbank med tidsord (Först, Sedan, Till sist) och bildord. Nivå 1: eleven ritar och skriver ett ord per ruta; nivå 2: eleven skriver en mening per ruta som börjar med tidsordet; nivå 3: eleven skriver två meningar per ruta och en titel."
+            "page": "Bladet har tre bildrutor märkta Början, Mitten och Slut med två skrivrader under varje och en ordbank med tidsord (Först, Sedan, Till sist) och bildord. Nivå 1: eleven ritar och skriver ett ord per ruta; nivå 2: eleven skriver en mening per ruta som börjar med tidsordet; nivå 3: eleven skriver två meningar per ruta och en titel.",
+            "placed": "1:story-writing"
           },
           {
             "new": true,
@@ -706,7 +500,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har överst en kort elevtext som byggarna skriver, med en mening utan punkt och en mening som behöver ett beskrivande ord; eleven sätter in punkten och skriver till ett ord med en insättningspil. Under finns en checklista med bilder (stor bokstav, punkt, mellanrum, läst upp för en kompis) som eleven kryssar i för sin egen text. Nivå 1: checklistan har tre punkter; nivå 2: fyra punkter och övningstexten; nivå 3: eleven skriver ner kompisens fråga och sin nya mening."
+            "page": "Bladet har överst en kort elevtext som byggarna skriver, med en mening utan punkt och en mening som behöver ett beskrivande ord; eleven sätter in punkten och skriver till ett ord med en insättningspil. Under finns en checklista med bilder (stor bokstav, punkt, mellanrum, läst upp för en kompis) som eleven kryssar i för sin egen text. Nivå 1: checklistan har tre punkter; nivå 2: fyra punkter och övningstexten; nivå 3: eleven skriver ner kompisens fråga och sin nya mening.",
+            "placed": "1:revise-and-edit-checklist"
           },
           {
             "new": true,
@@ -716,7 +511,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar ett svenskt tangentbord i naturlig storlek med å, ä och ö. Eleven färglägger bokstäverna i sitt namn, ringar in mellanslag, skifttangent och punkt och pekar ut en kort mening tangent för tangent innan hen skriver den på skärmen. Nivå 1: färglägga namnets bokstäver; nivå 2: hitta skifttangent och punkt och peka ut meningen; nivå 3: skriva en egen mening på skärmen och skriva ut den."
+            "page": "Bladet visar ett svenskt tangentbord i naturlig storlek med å, ä och ö. Eleven färglägger bokstäverna i sitt namn, ringar in mellanslag, skifttangent och punkt och pekar ut en kort mening tangent för tangent innan hen skriver den på skärmen. Nivå 1: färglägga namnets bokstäver; nivå 2: hitta skifttangent och punkt och peka ut meningen; nivå 3: skriva en egen mening på skärmen och skriva ut den.",
+            "placed": "1:keyboard-writing"
           }
         ]
       },
@@ -733,7 +529,8 @@
             "days": 2,
             "tool": "Sorteringsringar",
             "source": "new",
-            "page": "Bladet visar två kort överst, en saga om igelkotten Igge och en faktatext om igelkottar, och tio meningar som byggarna skriver (Igelkotten sover på vintern. Igge tappade sin mössa.). Eleven klipper ut meningarna och klistrar dem under rätt kort. Nivå 1: sex meningar med bild; nivå 2: tio meningar; nivå 3: eleven skriver en egen faktamening och en egen sagomening om igelkotten."
+            "page": "Bladet visar två kort överst, en saga om igelkotten Igge och en faktatext om igelkottar, och tio meningar som byggarna skriver (Igelkotten sover på vintern. Igge tappade sin mössa.). Eleven klipper ut meningarna och klistrar dem under rätt kort. Nivå 1: sex meningar med bild; nivå 2: tio meningar; nivå 3: eleven skriver en egen faktamening och en egen sagomening om igelkotten.",
+            "placed": "1:story-or-fact-text"
           },
           {
             "new": true,
@@ -743,7 +540,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en faktatext på sex meningar som byggarna skriver på svenska om ett nordiskt djur (räv, ekorre eller älg), en bild av djuret och tre frågor med symboler (ett hus för var det bor, ett äpple för vad det äter, ett öga för hur det ser ut). Eleven stryker under svaret i texten med samma färg som symbolen och ritar svaret. Nivå 1: fyra meningar där svaret står först i meningen; nivå 2: sex meningar; nivå 3: eleven skriver svaren med egna ord."
+            "page": "Bladet har en faktatext på sex meningar som byggarna skriver på svenska om ett nordiskt djur (räv, ekorre eller älg), en bild av djuret och tre frågor med symboler (ett hus för var det bor, ett äpple för vad det äter, ett öga för hur det ser ut). Eleven stryker under svaret i texten med samma färg som symbolen och ritar svaret. Nivå 1: fyra meningar där svaret står först i meningen; nivå 2: sex meningar; nivå 3: eleven skriver svaren med egna ord.",
+            "placed": "1:info-text-key-details"
           },
           {
             "new": true,
@@ -753,7 +551,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar en faktasida om katter med en rubrik, två bilder och två bildtexter; eleven ringar in rubriken med rött och bildtexterna med blått och parar sedan ihop tre bilder med tre bildtexter (Kattungen dricker mjölk. Katten klättrar i ett träd.). Nivå 1: para ihop bild och bildtext; nivå 2: skriva den bildtext som saknas; nivå 3: skriva en rubrik och en bildtext till en egen teckning. Bilderna behöver visa katter som gör något."
+            "page": "Bladet visar en faktasida om katter med en rubrik, två bilder och två bildtexter; eleven ringar in rubriken med rött och bildtexterna med blått och parar sedan ihop tre bilder med tre bildtexter (Kattungen dricker mjölk. Katten klättrar i ett träd.). Nivå 1: para ihop bild och bildtext; nivå 2: skriva den bildtext som saknas; nivå 3: skriva en rubrik och en bildtext till en egen teckning. Bilderna behöver visa katter som gör något.",
+            "placed": "1:text-features"
           },
           {
             "new": true,
@@ -763,7 +562,8 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har överst ett bokmärke med tre läsfixare som bilder att klippa ut (en mun för ljuda, en pil tillbaka för läsa om, ett öga för titta på bilden). Under finns en kort text som byggarna skriver, med bilder, där fyra svårare ord är understrukna; eleven läser och kryssar för varje understruket ord i vilken läsfixare som hjälpte. Nivå 1: tre understrukna ord med tydlig bild; nivå 2: fyra ord; nivå 3: eleven berättar för en kompis hur hen löste ett av orden."
+            "page": "Bladet har överst ett bokmärke med tre läsfixare som bilder att klippa ut (en mun för ljuda, en pil tillbaka för läsa om, ett öga för titta på bilden). Under finns en kort text som byggarna skriver, med bilder, där fyra svårare ord är understrukna; eleven läser och kryssar för varje understruket ord i vilken läsfixare som hjälpte. Nivå 1: tre understrukna ord med tydlig bild; nivå 2: fyra ord; nivå 3: eleven berättar för en kompis hur hen löste ett av orden.",
+            "placed": "1:fix-up-strategies"
           },
           {
             "new": true,
@@ -773,7 +573,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en rubrikrad, tre skrivrader med symbolerna hus, äpple och öga i marginalen, en bildruta med en rad för bildtext och en ordbank med djurord (skog, päls, svans, gräs, nötter). Nivå 1: meningsstarter (Den bor …, Den äter …, Den har …); nivå 2: bara symbolerna; nivå 3: eleven skriver också en mening om något hen undrar över djuret."
+            "page": "Bladet har en rubrikrad, tre skrivrader med symbolerna hus, äpple och öga i marginalen, en bildruta med en rad för bildtext och en ordbank med djurord (skog, päls, svans, gräs, nötter). Nivå 1: meningsstarter (Den bor …, Den äter …, Den har …); nivå 2: bara symbolerna; nivå 3: eleven skriver också en mening om något hen undrar över djuret.",
+            "placed": "1:all-about-a-topic"
           },
           {
             "new": true,
@@ -783,7 +584,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en instruktion i fyra steg som byggarna skriver på svenska, till exempel hur man gör en smörgås, med en bild vid varje steg. Eleven läser och följer stegen och numrerar sedan bilderna i rätt ordning och drar streck till rätt text. Nivå 1: tre steg med stora bilder; nivå 2: fyra steg där bilderna står i fel ordning; nivå 3: ett steg saknas och eleven ritar och skriver det."
+            "page": "Bladet är en instruktion i fyra steg som byggarna skriver på svenska, till exempel hur man gör en smörgås, med en bild vid varje steg. Eleven läser och följer stegen och numrerar sedan bilderna i rätt ordning och drar streck till rätt text. Nivå 1: tre steg med stora bilder; nivå 2: fyra steg där bilderna står i fel ordning; nivå 3: ett steg saknas och eleven ritar och skriver det.",
+            "placed": "1:read-picture-instructions"
           }
         ]
       }
@@ -794,9 +596,18 @@
   },
   "2": {
     "nonTeachingWeeks": [
-      { "weeks": "1", "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition" },
-      { "weeks": "17", "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)" },
-      { "weeks": "36", "what": "Sista skolveckan med skolavslutning" }
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
     ],
     "units": [
       {
@@ -881,13 +692,27 @@
         "title": "Läsa, förstå och skriva texter",
         "why": "Under hösten läser eleverna korta berättelser och svarar på frågor, skriver till bilder och bildserier och lär sig skiljetecknen och stor bokstav i namn.",
         "lessons": [
-          { "existing": "2:sentence-boundaries" },
-          { "existing": "2:question-words" },
-          { "existing": "2:read-and-answer" },
-          { "existing": "2:cloze-context" },
-          { "existing": "2:describe-a-picture" },
-          { "existing": "2:retell-with-starters" },
-          { "existing": "2:animal-fact-file" },
+          {
+            "existing": "2:sentence-boundaries"
+          },
+          {
+            "existing": "2:question-words"
+          },
+          {
+            "existing": "2:read-and-answer"
+          },
+          {
+            "existing": "2:cloze-context"
+          },
+          {
+            "existing": "2:describe-a-picture"
+          },
+          {
+            "existing": "2:retell-with-starters"
+          },
+          {
+            "existing": "2:animal-fact-file"
+          },
           {
             "new": true,
             "title": "Frågetecken och utropstecken",
@@ -992,11 +817,21 @@
         "title": "Substantiv, verb och adjektiv",
         "why": "Före jullovet samlas ordkunskapen kring ordklasserna: en- och ett-ord, singular och plural, bestämd form och adjektiv som jämför.",
         "lessons": [
-          { "existing": "K:articles" },
-          { "existing": "1:articles" },
-          { "existing": "K:singular-plural" },
-          { "existing": "2:plural-nouns" },
-          { "existing": "1:word-classes" },
+          {
+            "existing": "K:articles"
+          },
+          {
+            "existing": "1:articles"
+          },
+          {
+            "existing": "K:singular-plural"
+          },
+          {
+            "existing": "2:plural-nouns"
+          },
+          {
+            "existing": "1:word-classes"
+          },
           {
             "new": true,
             "title": "Obestämd och bestämd form: en katt och katten",
@@ -1157,13 +992,27 @@
         "title": "Ordkunskap och alfabetisk ordning",
         "why": "På våren fördjupar eleverna sin ordkunskap med alfabetisk ordning, motsatser, synonymer, sammansatta ord, släktord och ord som har två betydelser.",
         "lessons": [
-          { "existing": "1:alphabetical-order" },
-          { "existing": "1:opposites" },
-          { "existing": "1:synonyms" },
-          { "existing": "2:synonyms" },
-          { "existing": "1:shades-of-meaning" },
-          { "existing": "2:compound-words" },
-          { "existing": "1:root-words" },
+          {
+            "existing": "1:alphabetical-order"
+          },
+          {
+            "existing": "1:opposites"
+          },
+          {
+            "existing": "1:synonyms"
+          },
+          {
+            "existing": "2:synonyms"
+          },
+          {
+            "existing": "1:shades-of-meaning"
+          },
+          {
+            "existing": "2:compound-words"
+          },
+          {
+            "existing": "1:root-words"
+          },
           {
             "new": true,
             "title": "Ord med två betydelser",
@@ -1305,10 +1154,22 @@
   },
   "3": {
     "nonTeachingWeeks": [
-      { "weeks": "1", "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition" },
-      { "weeks": "17", "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)" },
-      { "weeks": "27-28", "what": "Nationella prov i svenska i årskurs 3 (delproven i läsning, skrivning och muntlig förmåga ligger utspridda under vårens provperiod och tar tillsammans ungefär två veckors svensklektioner)" },
-      { "weeks": "36", "what": "Sista skolveckan med skolavslutning" }
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "27-28",
+        "what": "Nationella prov i svenska i årskurs 3 (delproven i läsning, skrivning och muntlig förmåga ligger utspridda under vårens provperiod och tar tillsammans ungefär två veckors svensklektioner)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
     ],
     "units": [
       {
@@ -1373,10 +1234,18 @@
         "title": "Ordklasser, tempus och pronomen",
         "why": "Tidigt på hösten repeterar eleverna ordklasserna och lär sig verbens tempus och pronomen, så att de har orden för att prata om språket när de skriver och bearbetar texter.",
         "lessons": [
-          { "existing": "2:word-classes" },
-          { "existing": "2:verb-forms" },
-          { "existing": "1:pronouns" },
-          { "existing": "2:pronouns" },
+          {
+            "existing": "2:word-classes"
+          },
+          {
+            "existing": "2:verb-forms"
+          },
+          {
+            "existing": "1:pronouns"
+          },
+          {
+            "existing": "2:pronouns"
+          },
           {
             "new": true,
             "title": "Verb i futurum: ska och kommer att",
@@ -1568,13 +1437,27 @@
         "title": "Stavning, ordbildning och ordval",
         "why": "Efter jullovet arbetar eleverna med stavningsregler, släktord, förstavelser och mer exakta ord, som de sedan använder när de skriver och bearbetar sina texter.",
         "lessons": [
-          { "existing": "2:spelling-rules" },
-          { "existing": "2:root-words" },
-          { "existing": "3:root-words-in-context" },
-          { "existing": "2:prefixes" },
-          { "existing": "3:person-words" },
-          { "existing": "3:word-fields" },
-          { "existing": "2:synonyms~doing-stage" },
+          {
+            "existing": "2:spelling-rules"
+          },
+          {
+            "existing": "2:root-words"
+          },
+          {
+            "existing": "3:root-words-in-context"
+          },
+          {
+            "existing": "2:prefixes"
+          },
+          {
+            "existing": "3:person-words"
+          },
+          {
+            "existing": "3:word-fields"
+          },
+          {
+            "existing": "2:synonyms~doing-stage"
+          },
           {
             "new": true,
             "title": "Och eller att?",
@@ -1867,6 +1750,345 @@
       }
     ],
     "totalDays": 151,
+    "leftOut": [],
+    "notCovered": []
+  },
+  "pacing": {
+    "yearWeeks": 36,
+    "yearWeeksNote": "Ett svenskt läsår har minst 178 skoldagar, det vill säga ungefär 36 skolveckor när höstlov, jullov, sportlov och påsklov redan är borträknade.",
+    "teachingWeeks": {
+      "1": 32,
+      "2": 33,
+      "3": 31,
+      "K": 30
+    },
+    "daysPerWeek": {
+      "1": 5,
+      "2": 5,
+      "3": 5,
+      "K": 3
+    },
+    "why": "Från de 36 skolveckorna dras uppstart och inskolning, sista skolveckan och ungefär en vecka av utspridda friluftsdagar, temadagar, utvecklingssamtal och avslutningar; i årskurs 3 dessutom två veckor för de nationella proven i svenska. Förskoleklassen har längre inskolning och räknas med tre språkpass i veckan, årskurs 1–3 med fem svensklektioner i veckan."
+  },
+  "K": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-3",
+        "what": "Uppstart och inskolning: lära känna gruppen, rutinerna och lokalerna; den obligatoriska kartläggningen Hitta språket inleds"
+      },
+      {
+        "weeks": "17",
+        "what": "Lucia, julpyssel och terminsavslutning"
+      },
+      {
+        "weeks": "27",
+        "what": "Temadagar, friluftsdagar och utvecklingssamtal (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan: besök hos blivande ettan och skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:samtala-och-beratta",
+        "title": "Samtala, lyssna och berätta",
+        "why": "Förskoleklassen börjar med samtalsregler, barnens egna namn och berättande om det de varit med om, så att gruppen får ett gemensamt sätt att prata och lyssna innan språklekarna börjar.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Våra samtalsregler",
+            "objective": "Eleverna kommer överens om klassens samtalsregler, att lyssna, vänta på sin tur och titta på den som pratar, och övar dem i samtal i ring där alla får säga något.",
+            "standard": "F.1.1",
+            "days": 2,
+            "tool": "Namnpinnar",
+            "source": "new",
+            "page": "Bladet visar fyra samtalsregler som bilder med en kort text under: ett öra (Vi lyssnar), en hand i luften (Vi räcker upp handen), två barn som väntar (Vi väntar på vår tur) och ett barn som tittar på en kompis (Vi tittar på den som pratar). Eleven färglägger bilderna och ritar sig själv när hen lyssnar i en tom ruta. Nivå 1: eleven färglägger och pekar på regeln när läraren säger den; nivå 2: eleven drar streck från regeln till rätt bild; nivå 3: eleven kryssar efter samtalet i de regler hen klarade. Bladet behöver handlingsbilder av barn.",
+            "placed": "K:talk-rules"
+          },
+          {
+            "new": true,
+            "title": "Mitt namn",
+            "objective": "Eleverna skriver sitt namn med stor första bokstav, hittar bokstäverna i namnet bland magnetbokstäver och jämför namnen i klassen: vilka som är långa och korta och vilka som börjar på samma bokstav.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Magnetbokstäver",
+            "source": "new",
+            "page": "Bladet har en namnrad där läraren skriver elevens namn med streckade bokstäver, en tom skrivrad med stödlinjer, en alfabetsrad där eleven ringar in bokstäverna som finns i namnet och en ruta där eleven ritar en prick för varje bokstav och räknar dem. Nivå 1: eleven spårar namnet; nivå 2: eleven skriver av namnet på den tomma raden; nivå 3: eleven skriver namnet själv och skriver också en kompis namn som börjar på samma bokstav.",
+            "placed": "K:write-my-name"
+          },
+          {
+            "new": true,
+            "title": "Berättarhanden: berätta om något du har gjort",
+            "objective": "Eleverna berättar om något de varit med om med hjälp av berättarhanden (vem, var, när, vad som hände och hur det kändes), lyssnar på en kompis och ställer en fråga om det kompisen berättade.",
+            "standard": "F.1.1",
+            "days": 2,
+            "tool": "Namnpinnar",
+            "source": "new",
+            "page": "Bladet visar en stor hand där varje finger har en symbol: en person (vem), ett hus (var), en sol och en måne (när), en stjärna (vad hände) och ett hjärta (hur kändes det). Eleven ritar sin händelse i fingrarna, en sak i varje, och berättar sedan för en kompis med handen som stöd. Nivå 1: tre fingrar är öppna (vem, var, vad hände) och de andra är grå; nivå 2: alla fem fingrarna; nivå 3: eleven skriver ett ord eller lekskriver vid varje teckning.",
+            "placed": "K:tell-an-experience"
+          },
+          {
+            "new": true,
+            "title": "Ord i meningen",
+            "objective": "Eleverna lyssnar på korta meningar, lägger en kloss för varje ord och upptäcker att en mening består av ord, att korta ord som i och på också är ord och att man kan byta ut ett ord mot ett annat.",
+            "standard": "F.1.5",
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bladet har sex bildrutor med en mening till varje som läraren läser högt (Katten sover. Pojken äter en glass.) och en rad med tomma rutor under bilden. Eleven färglägger en ruta för varje ord hen hör. Nivå 1: meningar med två och tre ord; nivå 2: meningar med fyra och fem ord där korta ord som på och i ingår; nivå 3: eleven ringar in den mening som har flest ord och säger en egen mening om bilden med ett ord till. Eleven behöver inte kunna läsa meningarna.",
+            "placed": "K:spoken-written-words"
+          },
+          {
+            "new": true,
+            "title": "Ord för känslor",
+            "objective": "Eleverna sätter ord på känslorna glad, ledsen, arg, rädd och förvånad, känner igen dem i ansikten och berättar om en gång de själva kände så.",
+            "standard": "F.1.8",
+            "days": 2,
+            "tool": "Känslokoll",
+            "source": "new",
+            "page": "Bladet visar sex tecknade ansikten med olika känslor och orden glad, ledsen, arg, rädd, förvånad och lugn med en liten bild bredvid varje ord. Eleven drar streck från varje ansikte till rätt ord och ritar sedan i en tom ruta en gång när hen själv var glad. Nivå 1: tre känslor (glad, ledsen, arg); nivå 2: alla sex känslorna; nivå 3: läraren läser korta händelser (Glassen ramlade i sanden. Mormor kom på besök.) och eleven ritar ett ansikte som passar. Bladet behöver tecknade känsloansikten.",
+            "placed": "K:feelings"
+          },
+          {
+            "new": true,
+            "title": "Mina ord på två språk",
+            "objective": "Eleverna säger vad vardagliga saker heter på svenska och på ett annat språk som finns hemma eller i klassen, jämför orden och gör ordkort till klassens ordvägg.",
+            "standard": "Språk och kommunikation",
+            "days": 2,
+            "tool": "Säg-det-tavlan",
+            "source": "point:K:bilingual-cards",
+            "placed": "K:bilingual-cards"
+          }
+        ]
+      },
+      {
+        "id": "sv-f-sv-spraklekar",
+        "title": "Språklekar: rim, stavelser och ljud",
+        "why": "Under hösten leker gruppen med språkets form i den ordning som språklekarna bygger upp, från rim och stavelser till första ljudet och alla ljud i ordet.",
+        "lessons": [
+          {
+            "existing": "K:rhyme"
+          },
+          {
+            "existing": "K:count-syllables"
+          },
+          {
+            "existing": "K:beginning-sounds"
+          },
+          {
+            "existing": "K:sound-position"
+          },
+          {
+            "existing": "K:segment-phonemes"
+          },
+          {
+            "new": true,
+            "title": "Ljuda ihop ett ord",
+            "objective": "Eleverna lyssnar när läraren säger ett ord ljud för ljud, s–o–l, ljudar ihop ljuden till ett ord och pekar på rätt bild, först i ord med två ljud och sedan med tre och fyra ljud.",
+            "standard": "F.1.5",
+            "days": 2,
+            "tool": "Ljudrutor",
+            "source": "new",
+            "page": "Bladet har rader med tre bilder. Läraren säger ett av orden ljud för ljud och eleven ringar in bilden som ljuden bildar. Längst ner ritar eleven en egen sak och säger den ljud för ljud till en kompis, som ljudar ihop. Nivå 1: ord med två ljud (ko, is, bi, tå); nivå 2: ord med tre ljud där bilderna i raden börjar på olika ljud (sol, bil, hus); nivå 3: ord med tre och fyra ljud där alla bilder i raden börjar på samma ljud (sol, säl, sax), så att eleven måste lyssna på hela ordet.",
+            "placed": "K:onset-rime-blend"
+          }
+        ]
+      },
+      {
+        "id": "sv-f-sv-ord-berattande",
+        "title": "Ord, begrepp och berättande",
+        "why": "Efter språklekarna växer ordförrådet genom att sortera, jämföra och berätta i ordning, och gruppen samtalar om hur man skickar meddelanden och vad man får dela.",
+        "lessons": [
+          {
+            "existing": "K:category-sort"
+          },
+          {
+            "existing": "K:category-odd-one-out"
+          },
+          {
+            "existing": "K:opposites"
+          },
+          {
+            "existing": "K:story-sequencing"
+          },
+          {
+            "new": true,
+            "title": "Hur skickar vi ett meddelande?",
+            "objective": "Eleverna samtalar om olika sätt att berätta något för någon som inte är här, med lapp, brev, telefon, bildmeddelande eller videosamtal, och väljer ett sätt som passar till olika situationer.",
+            "standard": "F.1.6",
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bladet visar sex sätt att skicka ett meddelande som bilder (en lapp, ett brev med frimärke, en telefon, en surfplatta med en bild på skärmen, en dator med ett videosamtal och två barn som pratar) och tre situationer (mormor bor långt bort, kompisen sitter bredvid, pappa är på jobbet). Eleven drar streck från situationen till ett sätt som passar. Nivå 1: tre sätt och tre situationer; nivå 2: alla sex sätten, och klassen samtalar om att flera sätt kan passa; nivå 3: eleven ritar och lekskriver ett eget meddelande till någon hemma i en tom pratbubbla.",
+            "placed": "K:ways-to-send-a-message"
+          },
+          {
+            "new": true,
+            "title": "Vad får man dela?",
+            "objective": "Eleverna samtalar om vad som är okej att visa och skicka till andra, att man frågar innan man tar eller delar en bild av någon och att man berättar för en vuxen om något på en skärm känns fel.",
+            "standard": "F.1.7",
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bladet visar åtta tecknade situationer (ett barn fotograferar en kompis utan att fråga, ett barn visar en teckning för mormor i ett videosamtal, ett barn ser något läskigt på en surfplatta och går till en vuxen, ett barn skriver sin adress till någon okänd) med en grön och en röd ruta under varje. Eleven färglägger den gröna rutan om det är okej och den röda om man ska stanna och fråga en vuxen. Nivå 1: fyra situationer med tydliga svar; nivå 2: alla åtta; nivå 3: eleven ritar vad man kan göra i stället vid två av de röda situationerna. Bladet behöver handlingsbilder av barn med skärmar.",
+            "placed": "K:what-to-share-online"
+          }
+        ]
+      },
+      {
+        "id": "sv-f-sv-bokstaver",
+        "title": "Bokstäver och första skrivandet",
+        "why": "Mitt i året övar barnen bokstävernas former, stora och små bokstäver och alfabetet och skriver sina första ord, som förberedelse för bokstavsljuden på våren.",
+        "lessons": [
+          {
+            "existing": "K:pre-writing-strokes"
+          },
+          {
+            "existing": "K:letter-identification"
+          },
+          {
+            "existing": "K:letter-case"
+          },
+          {
+            "existing": "K:letter-formation"
+          },
+          {
+            "existing": "K:word-sentence-tracing"
+          },
+          {
+            "existing": "K:all-about-me-personal"
+          },
+          {
+            "existing": "K:alphabet-order"
+          }
+        ]
+      },
+      {
+        "id": "new:hoglasning-och-boksamtal",
+        "title": "Högläsning och boksamtal",
+        "why": "På vårvintern samlas den dagliga högläsningen kring boksamtal om bokens delar, personerna och händelserna, sagor med tre och skillnaden mellan sagor och faktaböcker.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Bokens framsida: titel, författare och illustratör",
+            "objective": "Eleverna undersöker framsidan på en bilderbok, pekar ut titel, författare och illustratör och gissar utifrån titeln och bilden vad boken kommer att handla om innan läraren läser.",
+            "standard": "F.1.3",
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bladet visar en påhittad bokframsida med titel, författarnamn, illustratörens namn och en stor bild. Eleven ringar in titeln med rött och författarens namn med blått och ritar sedan i en tom ram vad hen tror att boken handlar om. Nivå 1: pilar pekar på delarna och eleven färglägger rutan vid varje pil i rätt färg; nivå 2: eleven hittar delarna själv; nivå 3: eleven ritar en egen framsida till en bok klassen läst och lekskriver titeln. Framsidan behöver en tecknad bild och text.",
+            "placed": "K:book-parts"
+          },
+          {
+            "new": true,
+            "title": "Vem, var och vad hände?",
+            "objective": "Eleverna lyssnar på en berättelse och samtalar efteråt om vilka som var med, var den utspelade sig och vad som hände, och visar sina svar med bilder.",
+            "standard": "F.1.2",
+            "days": 2,
+            "tool": "Namnpinnar",
+            "source": "new",
+            "page": "Bladet följer med en kort berättelse som byggarna skriver på svenska (cirka 150 ord om en kanin som tappar sin mössa i skogen och får hjälp av en ekorre). Bladet har tre rutor med symboler överst, en person (Vem var med?), ett hus (Var var de?) och en stjärna (Vad hände?), och under varje ruta fyra bilder där eleven ringar in dem som stämmer med berättelsen. Nivå 1: en bild i varje ruta är rätt; nivå 2: två bilder i varje ruta kan vara rätt; nivå 3: rutorna är tomma och eleven ritar själv vem, var och vad som hände.",
+            "placed": "K:story-who-where"
+          },
+          {
+            "new": true,
+            "title": "Sagor med tre: bockar och björnar",
+            "objective": "Eleverna lyssnar på folksagor där saker händer tre gånger, som Bockarna Bruse och Guldlock och de tre björnarna, ordnar sagans figurer från minst till störst och berättar sagan med figurerna som stöd.",
+            "standard": "F.1.3",
+            "days": 2,
+            "tool": "Sagolinan",
+            "source": "new",
+            "page": "Bladet har sagofigurer att klippa ut: tre bockar och tre björnar i liten, mellanstor och stor storlek, och björnarnas skålar, stolar och sängar. Eleven ordnar figurerna från minst till störst, klistrar dem i tre rutor och ritar till sist hur sagan slutade. Nivå 1: tre bockar som skiljer sig tydligt i storlek; nivå 2: björnarna paras ihop med sina skålar, stolar och sängar; nivå 3: eleven numrerar fyra bilder ur sagan i rätt ordning. Bladet behöver tecknade sagofigurer.",
+            "placed": "K:story-sequencing#sagor-med-tre"
+          },
+          {
+            "new": true,
+            "title": "Faktabok eller sagobok?",
+            "objective": "Eleverna jämför en faktabok och en sagobok om samma djur, samtalar om vad som är på riktigt och vad som är påhittat och sorterar bilder till rätt bok.",
+            "standard": "F.1.3",
+            "days": 2,
+            "tool": "Sorteringsringar",
+            "source": "new",
+            "page": "Bladet visar två böcker överst, en faktabok med en björn i skogen och en sagobok med en björn i kläder, och åtta bilder nedanför (en björn som sover i ett ide, en björn som dricker te, en björn som fångar fisk, en björn som cyklar). Eleven drar streck från varje bild till den bok den hör hemma i. Nivå 1: fyra bilder med tydlig skillnad; nivå 2: åtta bilder; nivå 3: läraren läser korta meningar (Björnen sover hela vintern. Björnen bakar en tårta.) och eleven ringar in den bok som meningen hör till. Bladet behöver handlingsbilder av djur.",
+            "placed": "K:fact-book-or-story-book"
+          }
+        ]
+      },
+      {
+        "id": "new:forsta-bokstavsljuden",
+        "title": "De första bokstavsljuden",
+        "why": "På våren kopplas ljuden från språklekarna till de första bokstäverna, s, o, l, a, r, i och m, så att barnen kan ljuda ihop sina första ord inför årskurs 1.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Bokstäverna S och O",
+            "objective": "Eleverna lär sig ljuden och formerna för S s och O o, drar ut ljuden länge, sss och ooo, hittar saker som börjar på ljuden och formar bokstäverna med fingret och med pennan.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Bokstavsverkstaden",
+            "source": "new",
+            "page": "Bladet har en halva för S s och en för O o. Överst spårar eleven den stora och den lilla bokstaven med startprick och pil på skrivlinjer med stödlinjer; under ringar eleven in de bilder som börjar på ljudet (sol, säl, sax, sko och orm, ost, oliv bland bilder som börjar på andra ljud). Nivå 1: spåra och ringa in fyra av sex bilder; nivå 2: färglägga rutan som visar om ljudet hörs först eller sist i ordet (sol, glas, ko, orm); nivå 3: skriva bokstaven själv under varje bild som börjar på den.",
+            "placed": "K:beginning-sounds#s-och-o"
+          },
+          {
+            "new": true,
+            "title": "Bokstäverna L och A",
+            "objective": "Eleverna lär sig ljuden och formerna för L l och A a, drar ut ljuden, hittar bilder som börjar på dem och skriver bokstäverna med rätt start.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Bokstavsverkstaden",
+            "source": "new",
+            "page": "Bladet har en halva för L l och en för A a, byggd som bladet för S och O: eleven spårar den stora och den lilla bokstaven med startprick och pil och ringar in bilderna som börjar på ljudet (lampa, lejon, lök, lamm och apa, anka, ananas, arm). Nivå 1: spåra och ringa in fyra av sex bilder; nivå 2: färglägga rutan som visar om ljudet hörs först eller sist i ordet (lök, boll, arm, gurka); nivå 3: skriva bokstaven själv under bilderna och läsa stavelserna la, lo, sa och so.",
+            "placed": "K:beginning-sounds#l-och-a"
+          },
+          {
+            "new": true,
+            "title": "Ljuda ihop: sol, sal och Ola",
+            "objective": "Eleverna ljudar ihop sina första ord med S, O, L och A genom att dra ut varje ljud och glida över till nästa, och läser orden sol, sal, Ola och sola.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Ljudtavla",
+            "source": "new",
+            "page": "Bladet visar ord av bokstäverna s, o, l och a i ljudrutor med en pil under som visar hur fingret glider från ljud till ljud; till varje ord finns två bilder och eleven ringar in den som passar (sol eller säl). Nivå 1: eleven ljudar ihop två bokstäver till en stavelse (so, la, lo, sa) och säger den högt; nivå 2: ord med tre ljud (sol, sal) i ljudrutor; nivå 3: fyra ord utan ljudrutor (sol, sal, Ola, sola) som eleven läser och parar ihop med bilder. Ordet sola behöver en handlingsbild av någon som solar.",
+            "placed": "K:segment-phonemes#sol-sal-och-ola"
+          },
+          {
+            "new": true,
+            "title": "Bokstäverna R, I och M",
+            "objective": "Eleverna lär sig ljuden och formerna för R r, I i och M m, hör om ljuden finns först, i mitten eller sist i ord och skriver bokstäverna med rätt start.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Bokstavsverkstaden",
+            "source": "new",
+            "page": "Bladet har tre rutor, en för varje bokstav, med spårning av den stora och den lilla bokstaven med startprick och pil och tre bilder att ringa in som börjar på ljudet (ros, räv, ring; is, igelkott, isbjörn; mus, mössa, morot). Nivå 1: spåra och ringa in; nivå 2: färglägga rutan som visar om ljudet hörs först, i mitten eller sist (mus, lampa, lim); nivå 3: skriva bokstaven under bilderna och läsa orden ris, ros och lim.",
+            "placed": "K:beginning-sounds#r-i-och-m"
+          },
+          {
+            "new": true,
+            "title": "Bygga ord med magnetbokstäver",
+            "objective": "Eleverna bygger ord med bokstäverna s, o, l, a, r, i och m, till exempel ris, ros, lim och ram, ljudar ihop dem och byter en bokstav för att göra ett nytt ord.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Magnetbokstäver",
+            "source": "new",
+            "page": "Bladet har bokstavskort att klippa ut (s, o, l, a, r, i, m) och sex bilder (ris, ros, lim, sil, ram, lama) med ljudrutor under, en ruta för varje ljud. Eleven lägger korten i rutorna, ljudar ihop och skriver sedan bokstäverna i rutorna. Nivå 1: den första bokstaven står redan i rutan; nivå 2: alla rutor är tomma; nivå 3: eleven byter en bokstav och skriver det nya ordet (ros blir ris, sal blir sol).",
+            "placed": "K:cvc-build#bygga-ord-med-magnetbokstaver"
+          },
+          {
+            "new": true,
+            "title": "Vokaler och konsonanter",
+            "objective": "Eleverna lär sig att vokalerna a, o, u, å, e, i, y, ä och ö är ljud man kan sjunga och hålla ut, sorterar bokstäver i vokaler och konsonanter och hittar vokalen i korta ord.",
+            "standard": "F.1.4",
+            "days": 2,
+            "tool": "Sorteringsringar",
+            "source": "point:K:vowels-consonants",
+            "placed": "K:vowels-consonants"
+          }
+        ]
+      }
+    ],
+    "totalDays": 88,
     "leftOut": [],
     "notCovered": []
   }

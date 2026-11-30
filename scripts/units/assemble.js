@@ -107,7 +107,9 @@ function assemble(loc, opt = {}) {
   function lessonStandards(d, L, lw) {
     const e = cw[L.point] || {};
     const YEARS = ['P', 'K', '1', '2', '3', '4', '5', '6'];
-    const span = (g) => { const xs = String(g || '').split('-').map((x) => YEARS.indexOf(x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
+    // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every
+    // unit, so an åk 1 lesson showed a förskoleklass area as its own objective (native review of Stage F-4 sv).
+    const span = (g) => { const xs = String(g || '').split('-').map((x) => YEARS.indexOf(x === 'F' ? 'K' : x)); return xs.length && xs.every((x) => x >= 0) ? [Math.min(...xs), Math.max(...xs)] : null; };
     const unitYear = YEARS.indexOf(String(d.grade));
     const relIn = (r) => { if (r.rel !== 'teaches') return r.rel; const s = span(r.grade); if (!s || unitYear < 0) return 'teaches'; return s[1] < unitYear ? 'reviews' : s[0] > unitYear ? 'ahead' : 'teaches'; };
     const RANK = { teaches: 0, reviews: 1, ahead: 2, prepares: 3, extends: 4 };

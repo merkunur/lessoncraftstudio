@@ -2108,8 +2108,8 @@
      "rel": "prepares"
     }
    ],
-   "why": "Telling letters apart is work with «Bokstäver ... för att förmedla budskap» (F.1.4) and prepares the sound–letter link of årskurs 1.",
-   "review": "author-all"
+   "why": "Telling letters apart is work with «Bokstäver ... för att förmedla budskap» (F.1.4) and prepares the sound–letter link of årskurs 1. In årskurs 1 the lesson on b, d and p ties each of these letters to its sound, so it names SV.1-3.1.1 as taught («Sambandet mellan ljud och bokstav»); the row stays prepares for the förskoleklass lessons.",
+   "review": "year-design 2026-11-30"
   },
   "K:letter-formation": {
    "rows": [
@@ -2210,8 +2210,8 @@
      "rel": "prepares"
     }
    ],
-   "why": "Letters in the förskoleklass (F.1.4) leading to «Alfabetet och alfabetisk ordning» in årskurs 1–3.",
-   "review": "author-all"
+   "why": "Letters in the förskoleklass (F.1.4) leading to «Alfabetet och alfabetisk ordning» in årskurs 1–3. In årskurs 1 the lesson on the alphabet from a to ö is «Alfabetet och alfabetisk ordning» itself, so it names SV.1-3.1.7 as taught; the row stays prepares for the förskoleklass lessons.",
+   "review": "year-design 2026-11-30"
   },
   "K:story-sequencing": {
    "rows": [
@@ -2312,8 +2312,8 @@
      "rel": "prepares"
     }
    ],
-   "why": "Reading a word to find its picture: letters that «förmedla budskap» (F.1.4), on the way to decoding and understanding words in årskurs 1–3.",
-   "review": "author-all"
+   "why": "Reading a word to find its picture: letters that «förmedla budskap» (F.1.4), on the way to decoding and understanding words in årskurs 1–3. In årskurs 1 its lessons read decodable words to find their pictures, so they name SV.1-3.1.1 as taught («Sambandet mellan ljud och bokstav»); the row stays prepares for the förskoleklass lessons.",
+   "review": "year-design 2026-11-30"
   },
   "K:singular-plural": {
    "rows": [
@@ -2390,10 +2390,14 @@
     {
      "id": "F.1.5",
      "rel": "extends"
+    },
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting and writing rhymes ties the sound of a word ending to its letters («Sambandet mellan ljud och bokstav»). Rhyme itself is named only for the förskoleklass (F.1.5), which this goes beyond.",
-   "review": "author-all"
+   "why": "Sorting and writing rhymes ties the sound of a word ending to its letters («Sambandet mellan ljud och bokstav»). Rhyme itself is named only for the förskoleklass (F.1.5), which this goes beyond. Reading and saying ramsor and dikter together is work with children’s «lyrik» and «Sånger» (SV.1-3.3.1, Texter): the lesson on songs, ramsor and dikter names both SV rows, and the rhyme-sorting lesson (G1-309, G1-343) names its own two rows so that it does not show Texter.",
+   "review": "year-design 2026-11-30"
   },
   "1:phoneme-boxes": {
    "rows": [
@@ -4003,9 +4007,18 @@
    "review": "readers 2026-11-13"
   },
   "K:read-decodable-text": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-13 for the English mini-books (Part 8); a language gets its own books, and no unit of this language teaches the point yet. Read it against the wording when the first books of this language are written.",
-   "review": "readers 2026-11-13"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Swedish teaches the point in årskurs 1 (Läsa en liten text med flyt): reading a decodable text several times, first sounding out and then fluently, is «Gemensam och enskild läsning. Sambandet mellan ljud och bokstav. Strategier för att avkoda»; answering questions from the text is «Att återge delar av innehållet i olika texter».",
+   "review": "year-design 2026-11-30"
   },
   "2:chance-certain-possible": {
    "rows": [
@@ -4050,9 +4063,18 @@
    "review": "year-design 2026-11-14"
   },
   "1:info-text-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 1 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a short fact text about the fox and underlining where it lives, what it eats and what it looks like is work with «Sakprosatexter för barn. Beskrivande ... texter» and «Att återge delar av innehållet i olika texter».",
+   "review": "year-design 2026-11-30"
   },
   "1:main-topic-key-details": {
    "none": "not yet read against this curriculum",
@@ -4060,9 +4082,18 @@
    "review": "year-design 2026-11-15"
   },
   "1:text-features": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 1 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A fact page with a heading, pictures and captions is one of the «Texter som kombinerar ord och bild»; what the heading and the captions do is «hur deras innehåll kan organiseras» in «Sakprosatexter för barn».",
+   "review": "year-design 2026-11-30"
   },
   "K:fact-text-key-details": {
    "none": "not yet read against this curriculum",
@@ -4160,14 +4191,32 @@
    "review": "year-design 2026-11-16"
   },
   "1:story-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English stories of Grade 1 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a short decodable story alone and answering who, where and what happened from the text is «Att återge delar av innehållet i olika texter»; saying what one thought of the ending begins «resonera om budskap i texterna». The reading itself is «enskild läsning».",
+   "review": "year-design 2026-11-30"
   },
   "1:characters-setting-events": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English stories of Grade 1 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Describing Sam, what he does and how he feels at the beginning, in the middle and at the end, is «Berättande texters budskap, uppbyggnad och innehåll ... personbeskrivningar»; choosing the words that fit him (rädd, modig, snäll) is «Ord och begrepp för att på ett varierat sätt uttrycka känslor».",
+   "review": "year-design 2026-11-30"
   },
   "1:retell-and-lesson": {
    "none": "not yet read against this curriculum",
@@ -4185,9 +4234,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:story-who-where": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English read-aloud stories of Kindergarten (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "After a story read aloud the class says, and shows with pictures, who was in it, where they were and what happened: «Samtala om innehåll och budskap i olika typer av texter». It prepares «Att lyssna aktivt och återberätta viktiga delar av ett innehåll».",
+   "review": "year-design 2026-11-30"
   },
   "K:retell-beginning-middle-end": {
    "none": "not yet read against this curriculum",
@@ -4230,9 +4288,18 @@
    "review": "year-design 2026-11-17"
   },
   "1:blends-start": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English digraphs and consonant blends of Grade 1 (Part 12.3: ck, ng, and wh; blends at the start; blends at the end); they are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing and reading both consonants at the start of sten, stol, tre and snäcka without a vowel between them is «Sambandet mellan ljud och bokstav. Strategier för att avkoda»; writing the whole word one sound to a box is «stavning av vanligt förekommande ord i elevnära texter».",
+   "review": "year-design 2026-11-30"
   },
   "1:blends-end": {
    "none": "not yet read against this curriculum",
@@ -4245,9 +4312,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:capital-letter": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English Kindergarten unit Words and Sentences (Part 12.3: naming and action words, the capital at the start, the end mark, longer sentences). Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Swedish teaches the point in årskurs 1 (Läsa meningar med stor bokstav och punkt): ringing the capital and the full stop and writing sentences right is «Grundläggande skrivregler, med gemener och versaler, de vanligaste skiljetecknen»; reading the decodable sentences to their pictures is «Gemensam och enskild läsning».",
+   "review": "year-design 2026-11-30"
   },
   "K:period-or-question-mark": {
    "none": "not yet read against this curriculum",
@@ -4275,9 +4351,18 @@
    "review": "year-design 2026-11-26"
   },
   "1:long-or-short-vowel": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for an English literacy lesson (Part 12.3) on a page type that exists in this language too; no unit of this language teaches the point yet. Read it against the wording when the literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Hearing whether the vowel of sol, glas or katt is long or short is «Sambandet mellan ljud och bokstav»; it prepares the Swedish spelling of the short vowel with a double consonant, «stavning av vanligt förekommande ord i elevnära texter».",
+   "review": "year-design 2026-11-30"
   },
   "2:short-or-long-vowel": {
    "none": "not yet read against this curriculum",
@@ -4370,9 +4455,18 @@
    "review": "year-design 2026-11-18"
   },
   "1:tricky-words-said-was-of-could": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 1 (Part 12.3: compound and two-part words, the irregular words said, was, of, could); these are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In Swedish the point is taught as hjärteord (och, jag, är, det; de, som, på, till; med, vad, hon, mig, dig; kom, hade, dem, mycket, också, någon): frequent words read partly by heart beside sounding out, a decoding strategy, «Strategier för att avkoda, förstå och tolka ord». Writing them in gaps and from memory is «stavning av vanligt förekommande ord i elevnära texter».",
+   "review": "year-design 2026-11-30"
   },
   "3:closed-open-syllables": {
    "none": "not yet read against this curriculum",
@@ -4470,9 +4564,22 @@
    "review": "year-design 2026-11-17"
   },
   "K:book-parts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Finding the title, the author and the illustrator on a cover and guessing from title and picture what the book is about is «Samtala om innehåll och budskap i olika typer av texter»; a cover is one of the «texter som kombinerar ord, bild och ljud». Knowing what an author and an illustrator do prepares «Några skönlitterärt betydelsefulla barnboksförfattare och illustratörer».",
+   "review": "year-design 2026-11-30"
   },
   "K:left-to-right": {
    "none": "not yet read against this curriculum",
@@ -4480,14 +4587,32 @@
    "review": "year-design 2026-11-17"
   },
   "K:spoken-written-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The Swedish lesson (Ord i meningen) has the children listen to a sentence, lay a block for each word and notice that i and på are words too: a word game of the förskoleklass, «Rim, ramsor och andra ordlekar». That speech is made of separate words, which writing keeps apart, prepares «Skillnader mellan tal- och skriftspråk».",
+   "review": "year-design 2026-11-30"
   },
   "K:spaces-between-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the print concepts of Kindergarten (Part 12.3: the parts of a book, reading left to right and top to bottom, one written word for each spoken word, the spaces between words); the direction of print and the pages are those of English books. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Swedish teaches the point in årskurs 1 (Mellanrum mellan orden): splitting run-together sentences and writing them with spaces, at the top level also with capital and full stop, is «Grundläggande skrivregler, med gemener och versaler, de vanligaste skiljetecknen»; writing an own sentence with a dot in every space is «Strategier för att skriva ord, meningar».",
+   "review": "year-design 2026-11-30"
   },
   "3:opinion-and-reasons": {
    "none": "not yet read against this curriculum",
@@ -4605,14 +4730,32 @@
    "review": "year-design 2026-11-17"
   },
   "1:all-about-a-topic": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the writing of Grade 1 (Part 12.3: a true story with first, next and last, an opinion with a reason, an All About page, revising and editing with a checklist); the frames, the time words and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a short fact text about an animal with a heading, a sentence each on where it lives, what it eats and what it looks like, and a picture with a caption is «Strategier för att skriva ... olika typer av texter med anpassning till deras uppbyggnad ... Skapande av texter där ord och bild samspelar»; the text is a descriptive one, «Beskrivande ... texter och hur deras innehåll kan organiseras».",
+   "review": "year-design 2026-11-30"
   },
   "1:revise-and-edit-checklist": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the writing of Grade 1 (Part 12.3: a true story with first, next and last, an opinion with a reason, an All About page, revising and editing with a checklist); the frames, the time words and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "SV.1-3.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading one's own text to a friend, answering the friend's question by adding a word or a sentence and checking the text with a list is «Grundläggande textbearbetning»; the list checks capitals, full stops and spaces, «Grundläggande skrivregler, med gemener och versaler, de vanligaste skiljetecknen».",
+   "review": "year-design 2026-11-30"
   },
   "2:plan-informative-piece": {
    "none": "not yet read against this curriculum",
@@ -4680,9 +4823,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:onset-rime-blend": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English phonological awareness of Kindergarten (Part 12.3: blending a spoken first sound and the rest of a word, and saying a word in those two parts); the skill is not bound to English, but the words and their parts are. Read it against the wording when the sound units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "F.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "In Swedish the lesson (Ljuda ihop ett ord) blends a word the teacher says sound by sound, s – o – l, and the child says an own word the same way: a sound game, «Rim, ramsor och andra ordlekar». Blending is the first decoding strategy of årskurs 1: «Sambandet mellan ljud och bokstav. Strategier för att avkoda».",
+   "review": "year-design 2026-11-30"
   },
   "K:two-meanings": {
    "none": "not yet read against this curriculum",
@@ -5610,9 +5762,18 @@
    "review": "year-design 2026-11-25"
   },
   "1:book-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for an English lesson that waited for its page (acting out action words with close meanings; the rules of a book talk); read it against the wording when this language's units are designed.",
-   "review": "year-design 2026-11-25"
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "After the reading the children say what they thought and what the book reminded them of: «resonera om budskap i texterna och jämföra med egna erfarenheter». Guessing from the cover and stopping to say what happens now are reading strategies, «Strategier för att ... förstå och tolka ... texter».",
+   "review": "year-design 2026-11-30"
   },
   "3:mental-math-hundreds-tens": {
    "none": "not yet read against this curriculum",
@@ -5735,9 +5896,14 @@
    "review": "year-design 2026-11-26"
   },
   "1:talk-rules": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-29 for the German and Swedish literacy year designs (Stage F-3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-11-29: the line the native designer of the year gave the lesson (design.<loc>.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening, waiting for one's turn, asking ”Hur menar du?” and adding on to what a friend said is the wording itself: «Strukturerade samtal ... Att lyssna, ställa frågor och ge kommentarer».",
+   "review": "year-design 2026-11-30"
   },
   "1:language-portrait": {
    "none": "not yet read against this curriculum",

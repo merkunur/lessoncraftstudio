@@ -27,6 +27,9 @@ const OUT = path.join(REPO, 'out', 'units', 'shots');
     await page.setViewport({ width: w, height: 900, deviceScaleFactor: 1 });
     const errors = [];
     page.on('pageerror', (e) => errors.push(String(e.message).slice(0, 120)));
+    // since 2026-11-26 Cloudflare challenges headless Chrome on the live site; without the QA header every live render
+    // was the challenge page (900 px, a 12 px footer) and the measurements read nothing of the unit
+    await require('../lib/qa-header').apply(page);
     await page.goto(url, { waitUntil: 'networkidle2', timeout: 120000 });
     const m = await page.evaluate(() => {
       const root = document.querySelector('main.un') || document.body;

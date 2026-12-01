@@ -2858,3 +2858,68 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 - **While an agent edits the tree, run the deploy gates on a worktree at HEAD** (`LCS_REPO=<worktree> node lcs-stage-d/run-deploy-gates.js`). `check-looks-served` and `readers/gate-hubs` pass only on the server; check the looks pictures there directly.
 
 **Next:** fix round 7 (the fixer's final source; a native re-check; then the republish-7 chain with HANDOFF §6), then the operator's ruling on the held pages that have no fix (premise false, no route), the maker release, DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.
+
+### 2026-12-01: Live fix rounds 7-9 in eleven languages: 5,101 pages republished in place, 16 premise-false pages removed (deploys 78-79, commits `3a0300064`, `ee5ed05b1`, `caad07d21`)
+
+**What changed at the source** (records: `lcs-stage-d/stage-f/livefix-1130/LIVE-CHANGES-8.md`, `LIVE-CHANGES-9.md`):
+- **Rhyme by sound.** `lib/rhyme-sound.js` is the one sound-rime test of every rhyme type. It covers French spellings of one
+  sound, Spanish/Italian/Portuguese assonance and the near rhymes (fi -ukka/-ukko, pt -ino/-ina). Since round 9 it compares
+  every foil WORD with every target word on the page, not only class keys. 134 + 108 live rhyme pages carried a
+  non-rhyming choice that rhymed.
+- **Letter and syllable musts** are refused where the name is asked: the honey jar, the soccer ball, the finger drawn as a
+  hand, Giraffe as a G sound (/ʒ/), the fluffy sheep as sch (Lamm), Krug (Kanne), da Pen, no Kurv, fi Sämpylä, and the
+  REVIEW-10 to REVIEW-12 lines.
+- **Convergence** (`lib/converge.js`): a republished page draws only pictures read in their role, or its live page's own.
+- **Vocabulary**: sv Kälke, da Kælk, fi Korvalaput, de Tanne, fi Kivi, it Porridge, en Cookie, da Håndtaske, no Veske,
+  sv Åka pulka, es EE. UU., fr Camionnette (f). Every bank is fixed, gated by `qa/verify-bank-word-forms.js`.
+- **German Fibel banks**: another drawing of the same word first, else a new word the Buchstabenfolge can read.
+- **Rescue routes for held pages**:
+  - a smaller grid the type has, with the instruction's count following it;
+  - a reseed for base pages whose address names nothing the seed decides;
+  - K-324 hard cards fit their word inside the cut margin.
+- **Mini-tools**: the must drawings leave nine activities' lists (cache keys bumped).
+- **Reads**: REVIEW-9 to REVIEW-12 (one native multi-language reviewer, every tile in its role) plus my own read of each
+  sheet set.
+
+**Live:**
+- **Chain lf8**: 4,658 pages republished in place. The fi Thanksgiving copy was replaced
+  (`yksi-vai-monta-vihannekset-k307-2`, noindex) and its original unpublished (operator approval of 2026-11-30).
+- **Chain lf9**: 443 pages.
+- **HANDOFF §6 after each chain**:
+  - injections restored;
+  - identity restored (lf8: 437 titles and 316 descriptions; lf9: 39 and 12);
+  - the repoint's second pass changed 0, with 0 missing, in all 11 languages;
+  - IDENTITY PASS.
+- **16 premise-false pages unpublished** (operator 2026-12-01): fr/pt letter pages asking to hear an h or a silent final
+  letter, en pages asking to hear a final e.
+- **After the chains**:
+  - the screen flag of every republished page was read again (no change);
+  - `decks.tsv` −17/+1;
+  - the sv note «Ord på två språk» now says the hard page has eight cards (a smaller grid);
+  - the guides of 47 units and 43 sub packs that print a republished page were rebuilt and uploaded file by file;
+  - the class sheet of fi K-307 was checked (none exists).
+- Server cleaned (8.6 GB of staging); chain records in `livefix-1130/r{8,9}/server/`.
+
+**Still held: about 870 live pages** (D 814, C 56; 785 + 29 indexable in D) whose theme or letter has run out of
+pictures that pass. **Operator ruling 2026-12-01: they are NOT unpublished; the missing pictures are MADE.** Round 10
+measures the drawings each page needs: a redraw of the flagged picture first, else new pictures for the theme or letter
+(`livefix-1130/r10/DRAWINGS-NEEDED.md`). The art is made under the library rule: a trial batch is shown to the operator
+first; people and animals wait for the route the operator chooses.
+
+**Lessons:**
+- **Scan the staged descriptions with `scripts/publish-cli/scan-staged-desc-band.js` BEFORE the upload.** A title restored
+  by the compare can shorten the description that embeds it below 120 (es K-352, sv K-328); the chain stopped at its
+  first dry run. Patch with the live page's description (`livefix-1130/r8/patch-desc-lf8.js`).
+- **`guessfix-compare.js` reads the live `manifest.json` beside the live PDF.** Pull both.
+- **The compare drops pages whose fix it cannot see** (a word drawn as tracing strokes, a proper-noun capital). Keep those
+  pages: an unchanged republish does no harm, while a drop leaves the fault live.
+- **A hard-link backup of a staging folder shares `updates.json`.** The compare rewrites it in place, so rebuild dropped
+  entries from the republish list, not from the backup.
+- **`pgrep -f <name>` over ssh matches its own command line.** Use `ps aux | grep "[b]ash <name>"`.
+- **Guides and guest packs print each lesson's page thumbnail from the live site.** After a republish, rebuild every
+  guide and pack that uses a republished page.
+- **One `psql` with 4,769 pairs is too long an argument.** Batch it (`r8/screen-reread-lf8.sh`).
+
+**Next:** round 10 (the drawings), then the maker release (`build-bundles.js`, so the makers carry rounds 3-9), the phonics
+pipeline rerun for sv/da/de/fi (§A.13.44 snapshot; it clears the da «kælk» LOTW finding), then DE-2b, SV-2 a/b, DE-3 a/b/c,
+SV-3 a/b, F-4 for the other grades, F-5.

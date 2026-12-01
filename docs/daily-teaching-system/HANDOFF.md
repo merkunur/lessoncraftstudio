@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-12-01 after deploy 77 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-01 after deploy 79 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -8,7 +8,9 @@ next.
 **Where to start (2026-11-29):** Stage F (German and Swedish LITERACY to the whole year) is RUNNING on its approved
 plan `C:\Users\rkgen\.claude\plans\keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md`. F-0 tools, F-1
 year designs and F-2 matching are DONE and live (deploy 73); F-3 (new types in batches) is under way: read section 5,
-item 4, and the last PLAN.md entry. Working files: `C:\Users\rkgen\lcs-stage-d\stage-f\`.
+item 4, and the last PLAN.md entry. Working files: `C:\Users\rkgen\lcs-stage-d\stage-f\`. **2026-12-01:** live
+fix rounds 7-9 are live (deploys 78-79); round 10 = MAKE the pictures the ~870 held pages need (operator ruling: never
+unpublish them), measured in `lcs-stage-d\stage-f\livefix-1130\r10\`.
 
 ## 1. What the programme is and where its truth lives
 
@@ -129,8 +131,15 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
      check in F-5. PLAN.md entry of 2026-12-01.
    - Live fix rounds 3-6 DONE (deploy 77): chain lf6 republished 2,231 pages in place, published 21 replacement copies
      noindex and unpublished 21 approved copies (operator 2026-11-30); K-331 print only; Swedish åk 1 answers on a
-     «Till läraren» page; pictures named otherwise refused in 11 languages. Round 7 (the fixer's final source, the
-     fi K-307 / it K-288 replacements, held pages) is in progress: lcs-stage-d/stage-f/livefix-1130/r7.
+     «Till läraren» page; pictures named otherwise refused in 11 languages.
+   - Live fix rounds 7-9 DONE (deploys 78 + 79, 2026-12-01; PLAN.md entry of that day): chain lf8 republished 4,658
+     pages in place, chain lf9 443 more; rhyme by sound (lib/rhyme-sound.js, foil words against target words),
+     letter and syllable musts, convergence (lib/converge.js), German Fibel banks, rescue routes (smaller grid with
+     the count following it, reseed, K-324 fit). 16 premise-false pages unpublished (operator 2026-12-01).
+     **Operator ruling 2026-12-01: the ~870 still-held pages are NOT unpublished; their missing pictures are MADE**
+     (round 10: redraw the flagged picture first, else new pictures for the theme/letter; art under
+     memory feedback_new_art_must_match_the_library.md, a trial batch shown to the operator first).
+     Measurement: lcs-stage-d/stage-f/livefix-1130/r10/DRAWINGS-NEEDED.md. Records: livefix-1130/LIVE-CHANGES-{8,9}.md.
    - Each batch: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
      check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.

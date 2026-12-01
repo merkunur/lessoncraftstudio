@@ -72,6 +72,12 @@ function clash(ra, rb, loc) {
   const blank = (X) => { let i = -1; X.forEach((t, j) => { if (isV(t)) i = j; }); return i < 0 || groups(X) < 2 ? null : flat(X.slice(0, i)) + '_' + flat(X.slice(i + 1)); };
   const ba = blank(A), bb = blank(B);
   if (ba && ba === bb && ba !== '_') return 'near';
+  // (live fix round 9, 2026-12-01) es / it / pt: one rime is the other with a vowel before it (it «zaino» / «-ino», pt «-ueca» / «-eca»): the ending a child
+  // hears is the same — a near rhyme
+  if (L === 'es' || L === 'it' || L === 'pt') {
+    const sub = (X, Y) => { const x = flat(X), y = flat(Y); return X.length >= 2 && isV(X[0]) && Y.length > X.length && y.endsWith(x) && isV(Y[Y.length - X.length - 1]); };
+    if (sub(A, B) || sub(B, A)) return 'near';
+  }
   // one is the other plus a final vowel (klocka / stock)
   const dropV = (X) => (X.length > 1 && isV(X[X.length - 1]) ? flat(X.slice(0, -1)) : null);
   if ((dropV(A) && dropV(A) === b) || (dropV(B) && dropV(B) === a)) return 'near';
@@ -91,11 +97,14 @@ function clash(ra, rb, loc) {
 function rimeOfWord(word, loc) {
   const w = segs(word);
   if (!w.length) return null;
+  const L = String(loc || 'en').slice(0, 2);
+  // (live fix round 9, 2026-12-01) es / pt / fr / it: the u of «qu» / «gu» before a vowel is part of the consonant (panqueca → «-eca», not «-ueca»)
+  const glideU = (i) => (L === 'es' || L === 'pt' || L === 'fr' || L === 'it') && w[i] === 'u' && i > 0 && (w[i - 1] === 'q' || w[i - 1] === 'g') && i + 1 < w.length && isV(w[i + 1]);
+  const V = (i) => isV(w[i]) && !glideU(i);
   const groups = [];
-  for (let i = 0; i < w.length; ) { if (!isV(w[i])) { i++; continue; } let j = i; while (j < w.length && isV(w[j])) j++; groups.push(i); i = j; }
+  for (let i = 0; i < w.length; ) { if (!V(i)) { i++; continue; } let j = i; while (j < w.length && V(j)) j++; groups.push(i); i = j; }
   if (!groups.length) return null;
   const endsV = isV(w[w.length - 1]);
-  const L = String(loc || 'en').slice(0, 2);
   const start = endsV && groups.length > 1 && L !== 'fr' ? groups[groups.length - 2] : groups[groups.length - 1];
   return flat(w.slice(start));
 }

@@ -66,8 +66,8 @@
       "levels": {
         "short": [
           {
-            "id": "short-palla-0",
-            "chain": "palla > lama > mano"
+            "id": "short-stella-0",
+            "chain": "stella > lama > mano"
           },
           {
             "id": "short-ape-1",

@@ -158,7 +158,6 @@
           "chain": [
             "chain-muis-mus-bus-bos-vos",
             "chain-rok-sok-mok-kok-kom",
-            "chain-vos-bos-bol-bal-bel",
             "chain-lam-ham-kam-kom-kok",
             "chain-kaas-vaas-vis-vos-bos",
             "chain-kat-kan-pan-pen-pet",
@@ -436,7 +435,6 @@
           "first": [
             "first-tussi-b",
             "first-sukka-k",
-            "first-kana-h",
             "first-gekko-m",
             "first-kuu-s",
             "first-mekko-g",
@@ -446,12 +444,10 @@
             "first-pannu-k"
           ],
           "other": [
-            "other-pallo-u",
             "other-kana-i",
             "other-kala-n",
             "other-kirja-e",
             "other-takka-i",
-            "other-pullo-a",
             "other-kirje-a",
             "other-kukko-a",
             "other-takki-a",
@@ -460,7 +456,6 @@
           "swap": [
             "swap-kirja-kirje",
             "swap-kani-kana",
-            "swap-pallo-pullo",
             "swap-kiivi-liivi",
             "swap-lokki-kokki",
             "swap-takka-takki",

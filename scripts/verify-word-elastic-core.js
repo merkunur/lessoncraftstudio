@@ -41,7 +41,7 @@ const is = (c, m) => { if (c) PASS++; else { FAIL++; if (FAIL <= 60) console.err
 const LOCS = ['en', 'de', 'nl', 'da', 'sv', 'no', 'es', 'it', 'pt', 'fr', 'fi'];
 const BW = /\s(bw|sw|bn|nb|zw|sh|pb|mv|sv)(\s+\d+)?$/i;
 const REFUSED = ['camping/lake', 'easter/egg', 'At the Supermarket/egg', 'zoo animals/bear', 'forest creatures/bear', 'bakery/cake', 'At the Supermarket/cake', 'At the Supermarket/plum', 'At the Supermarket/butter', 'shapes/moon', 'kitchen tools/pan', 'around the house/glass', 'farm animals/ox', 'At the Supermarket/water', 'weather/sun', 'body parts/lip', 'clothing/pants', 'spring/rain', 'shapes/cone', 'colors/red', 'At the Supermarket/milk', 'At the Supermarket/juice'];   /* + milk and juice: plain bottles a child names «bottle» (row 56) */
-const REPOINT = { 'weather/sun': 'beach/sun', 'kitchen tools/pan': 'around the house/pan' };
+const REPOINT = { 'weather/sun': 'beach/sun', 'kitchen tools/pan': 'around the house/pan', 'farm animals/sheep': 'animals/sheep' };   /* (live fix round 9, REVIEW-12 R12-1: the fluffy lamb drawing reads as a lamb — sv / no / pt take the plain sheep, read and passed in the letter role) */
 const VOW = 'aeiouyäöüåæøéèêëàáâãíìîïóòôõúùûœ';
 /* letters that can spell the same sound — never a trap (the gate's own table) */
 const ALT = {

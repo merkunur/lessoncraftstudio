@@ -4484,5 +4484,2241 @@
   "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
   "slug": "veckans-bokstav-k328",
   "loc": "sv"
+ },
+ "K-348|da|classroom|2||3|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ordkort-med-billeder-klassevaerelse-k348-3",
+  "loc": "da",
+  "strings": {
+   "instruction": "Klip de fire kort ud. Sig hvert ord med sit kendeord, præcis som det står på kortet."
+  }
+ },
+ "K-350|fi|zoo animals|2||1|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 180,
+   "cap": 16,
+   "hostPx": 30,
+   "partnerPx": 24,
+   "partnerCap": 18
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-350, the task kept); the instruction follows it (the count word changed)",
+  "slug": "kuvakortit-elaintarhan-elaimet-k350",
+  "loc": "fi",
+  "strings": {
+   "instruction": "Leikkaa neljä korttia irti. Sano sana ensin suomeksi ja sitten englanniksi ja säilytä kortit sanaseinää varten."
+  }
+ },
+ "K-348|it|valentine bw|3||4|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the count word changed)",
+  "slug": "carte-illustrate-difficile-san-valentino-bn-k348-4",
+  "loc": "it",
+  "strings": {
+   "instruction": "Ritaglia le quattro carte. Scrivi l'articolo nel riquadro, poi di' ogni parola con il suo articolo."
+  }
+ },
+ "K-348|nl|valentine bw|2||6|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "woordkaartjes-valentijnsdag-zw-k348-6",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Knip de kaartjes uit. Zeg elk woord met zijn lidwoord, precies zoals het op het kaartje staat."
+  }
+ },
+ "K-348|no|weather|3||5|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the count word changed)",
+  "slug": "bildekort-vanskelig-vaer-k348-5",
+  "loc": "no",
+  "strings": {
+   "instruction": "Klipp ut de fire kortene. Skriv artikkelen i ruta, og si så hvert ord sammen med artikkelen sin."
+  }
+ },
+ "K-348|no|music|3||3|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the count word changed)",
+  "slug": "bildekort-vanskelig-musikk-k348-3",
+  "loc": "no",
+  "strings": {
+   "instruction": "Klipp ut de fire kortene. Skriv artikkelen i ruta, og si så hvert ord sammen med artikkelen sin."
+  }
+ },
+ "K-350|pt|zoo animals|2||1|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 180,
+   "cap": 16,
+   "hostPx": 30,
+   "partnerPx": 24,
+   "partnerCap": 18
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-350, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "cartoes-de-figura-e-palavra-animais-do-zoologico-k350",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Recorte os cartões. Fale a palavra em português e depois em inglês e guarde os cartões para o seu mural de palavras."
+  }
+ },
+ "K-325|da||3|r|37|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ugens-bogstav-svaer-k325-37-r",
+  "loc": "da",
+  "strings": {
+   "instruction": "Skriv bogstavet efter. Sæt en ring om de tre billeder, hvor du hører R inde i ordet og ikke forrest."
+  }
+ },
+ "K-317|da||3|v|42|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ugens-bogstav-svaer-k317-42-v",
+  "loc": "da",
+  "strings": {
+   "instruction": "Skriv oven i det store og det lille bogstav. Sæt en ring om de tre billeder, der begynder med V, og skriv så en række af hvert bogstav."
+  }
+ },
+ "K-325|da||2|r|13|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ugens-bogstav-k325-13-r",
+  "loc": "da",
+  "strings": {
+   "instruction": "Skriv bogstavet efter. Sæt en ring om de tre billeder, hvor du hører R inde i ordet og ikke forrest."
+  }
+ },
+ "K-317|da||2|v|14|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ugens-bogstav-k317-14-v",
+  "loc": "da",
+  "strings": {
+   "instruction": "Skriv oven i det store og det lille bogstav. Sæt en ring om de tre billeder, der begynder med V, og skriv så en række af hvert bogstav."
+  }
+ },
+ "K-325|da||2|y|17|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ugens-bogstav-k325-17-y",
+  "loc": "da",
+  "strings": {
+   "instruction": "Skriv bogstavet efter. Sæt en ring om de tre billeder, hvor du hører Y inde i ordet og ikke forrest."
+  }
+ },
+ "K-317|de||2|b|5|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "buchstabeneinfuehrung-k317-5-b",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure das große und das kleine B nach. Kreise die drei Bilder ein, die mit B beginnen, und schreibe dann jede Form eine Reihe lang."
+  }
+ },
+ "K-325|de||2|a|4|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-4-a",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du A irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-325|de||3|f|37|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-schwer-k325-37-f",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du F irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-325|de||2|b|5|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-5-b",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du B irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-325|de||2|d|6|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-6-d",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du D irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-325|de||2|ü|21|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-21-u",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du Ü irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-317|de||2|d|6|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "buchstabeneinfuehrung-k317-6-d",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure das große und das kleine D nach. Kreise die drei Bilder ein, die mit D beginnen, und schreibe dann jede Form eine Reihe lang."
+  }
+ },
+ "K-325|de||2|r|16|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-16-r",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du R irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-317|de||2|a|4|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "buchstabeneinfuehrung-k317-4-a",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure das große und das kleine A nach. Kreise die drei Bilder ein, die mit A beginnen, und schreibe dann jede Form eine Reihe lang."
+  }
+ },
+ "K-325|de||3|r|43|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-schwer-k325-43-r",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du R irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-325|de||2|u|17|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "buchstabeneinfuehrung-k325-17-u",
+  "loc": "de",
+  "strings": {
+   "instruction": "Spure den Buchstaben nach. Kreise dann die drei Bilder ein, in denen du U irgendwo im Wort hörst, aber nicht am Anfang."
+  }
+ },
+ "K-317|en||3|j|52|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-hard-k317-52-j",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with J, then write a row of each."
+  }
+ },
+ "K-317|en||2|v|19|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-k317-19-v",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with V, then write a row of each."
+  }
+ },
+ "K-325|en||3|v|49|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letter-of-the-week-hard-k325-49-v",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the letter, then circle the three pictures whose names have the V sound in the middle or at the end, not at the start."
+  }
+ },
+ "K-325|en||3|g|42|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letter-of-the-week-hard-k325-42-g",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the letter, then circle the three pictures whose names have the G sound in the middle or at the end, not at the start."
+  }
+ },
+ "K-317|en||2|j|12|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-k317-12-j",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with J, then write a row of each."
+  }
+ },
+ "K-325|en||3|c|38|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letter-of-the-week-hard-k325-38-c",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the letter, then circle the three pictures whose names have the C sound in the middle or at the end, not at the start."
+  }
+ },
+ "K-317|en||3|v|59|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-hard-k317-59-v",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with V, then write a row of each."
+  }
+ },
+ "K-325|es||2|f|7|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-k325-7-f",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido F dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||2|x|21|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-k325-21-x",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido X dentro de la palabra, no al principio."
+  }
+ },
+ "K-317|es||2|z|19|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "la-letra-de-la-semana-k317-19-z",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra mayúscula y la minúscula, encierra los tres dibujos que empiezan con Z y escribe una fila de cada una."
+  }
+ },
+ "K-325|es||3|g|39|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-dificil-k325-39-g",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido G dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||3|a|33|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-dificil-k325-33-a",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido A dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||3|n|42|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-dificil-k325-42-n",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido N dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||2|i|9|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-k325-9-i",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido I dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||3|e|37|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-dificil-k325-37-e",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido E dentro de la palabra, no al principio."
+  }
+ },
+ "K-317|es||2|o|13|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "la-letra-de-la-semana-k317-13-o",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra mayúscula y la minúscula, encierra los tres dibujos que empiezan con O y escribe una fila de cada una."
+  }
+ },
+ "K-325|es||2|o|14|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-k325-14-o",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido O dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|es||2|g|8|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-k325-8-g",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido G dentro de la palabra, no al principio."
+  }
+ },
+ "K-317|es||2|i|9|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "la-letra-de-la-semana-k317-9-i",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra mayúscula y la minúscula, encierra los tres dibujos que empiezan con I y escribe una fila de cada una."
+  }
+ },
+ "K-325|es||3|s|46|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "la-letra-de-la-semana-dificil-k325-46-s",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra y encierra los tres dibujos que tienen el sonido S dentro de la palabra, no al principio."
+  }
+ },
+ "K-325|fi||3|a|35|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "viikon-kirjain-vaikea-k325-35-a",
+  "loc": "fi",
+  "strings": {
+   "instruction": "Jäljennä kirjain. Ympyröi kolme kuvaa, joiden nimessä A-äänne kuuluu sanan sisällä, ei alussa."
+  }
+ },
+ "K-317|fi||2|d|4|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "viikon-kirjain-k317-4-d",
+  "loc": "fi",
+  "strings": {
+   "instruction": "Jäljennä iso ja pieni kirjain. Ympyröi kolme kuvaa, joiden nimi alkaa D-kirjaimella, ja kirjoita sitten rivi kumpaakin."
+  }
+ },
+ "K-325|fi||3|s|48|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "viikon-kirjain-vaikea-k325-48-s",
+  "loc": "fi",
+  "strings": {
+   "instruction": "Jäljennä kirjain. Ympyröi kolme kuvaa, joiden nimessä S-äänne kuuluu sanan sisällä, ei alussa."
+  }
+ },
+ "K-317|fr||3|n|48|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "lettre-de-la-semaine-difficile-k317-48-n",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse le grand N et le petit n. Entoure les trois images dont le nom commence par n, puis écris une ligne de chaque lettre."
+  }
+ },
+ "K-317|fr||2|n|14|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "lettre-de-la-semaine-k317-14-n",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse le grand N et le petit n. Entoure les trois images dont le nom commence par n, puis écris une ligne de chaque lettre."
+  }
+ },
+ "K-325|fr||2|x|21|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "lettre-de-la-semaine-k325-21-x",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse la lettre, puis entoure les trois images dont le nom cache un x au milieu ou à la fin, pas au début."
+  }
+ },
+ "K-325|fr||3|n|47|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "lettre-de-la-semaine-difficile-k325-47-n",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse la lettre, puis entoure les trois images dont le nom cache un n au milieu ou à la fin, pas au début."
+  }
+ },
+ "K-325|fr||3|s|50|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "lettre-de-la-semaine-difficile-k325-50-s",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse la lettre, puis entoure les trois images dont le nom cache un s au milieu ou à la fin, pas au début."
+  }
+ },
+ "K-325|fr||3|o|48|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "lettre-de-la-semaine-difficile-k325-48-o",
+  "loc": "fr",
+  "strings": {
+   "instruction": "Repasse la lettre, puis entoure les trois images dont le nom cache un o au milieu ou à la fin, pas au début."
+  }
+ },
+ "K-325|it||3|n|35|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "lettera-della-settimana-difficile-k325-35-n",
+  "loc": "it",
+  "strings": {
+   "instruction": "Ripassa la lettera, poi cerchia i tre disegni che hanno il suono N dentro la parola, non all'inizio."
+  }
+ },
+ "K-317|it||2|n|11|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "lettera-della-settimana-k317-11-n",
+  "loc": "it",
+  "strings": {
+   "instruction": "Ripassa la lettera grande e quella piccola, cerchia i tre disegni che iniziano con N e scrivi una riga di ognuna."
+  }
+ },
+ "K-317|it||3|n|49|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "lettera-della-settimana-difficile-k317-49-n",
+  "loc": "it",
+  "strings": {
+   "instruction": "Ripassa la lettera grande e quella piccola, cerchia i tre disegni che iniziano con N e scrivi una riga di ognuna."
+  }
+ },
+ "K-317|nl||2|v|18|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-van-de-week-k317-18-v",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Trek de hoofdletter en de kleine letter na, omcirkel de drie plaatjes die met de v beginnen en schrijf dan een rij van elke letter."
+  }
+ },
+ "K-317|nl||2|g|11|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-van-de-week-k317-11-g",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Trek de hoofdletter en de kleine letter na, omcirkel de drie plaatjes die met de g beginnen en schrijf dan een rij van elke letter."
+  }
+ },
+ "K-325|nl||2|r|18|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letter-van-de-week-k325-18-r",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Trek de letter na en omcirkel de drie plaatjes waarin je de r ergens in het woord hoort, maar niet vooraan."
+  }
+ },
+ "K-325|no||2|y|21|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ukens-bokstav-k325-21-y",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor bokstaven. Sett ring rundt de tre bildene der du hører y et sted inni ordet, ikke først."
+  }
+ },
+ "K-317|no||2|a|13|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ukens-bokstav-k317-13-a",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor stor og liten A. Sett ring rundt de tre bildene som begynner med a, og skriv så en rad av hver bokstav."
+  }
+ },
+ "K-317|no||2|j|17|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ukens-bokstav-k317-17-j",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor stor og liten J. Sett ring rundt de tre bildene som begynner med j, og skriv så en rad av hver bokstav."
+  }
+ },
+ "K-317|no||3|j|52|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ukens-bokstav-vanskelig-k317-52-j",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor stor og liten J. Sett ring rundt de tre bildene som begynner med j, og skriv så en rad av hver bokstav."
+  }
+ },
+ "K-325|no||3|n|45|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ukens-bokstav-vanskelig-k325-45-n",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor bokstaven. Sett ring rundt de tre bildene der du hører n et sted inni ordet, ikke først."
+  }
+ },
+ "K-317|no||3|a|48|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "ukens-bokstav-vanskelig-k317-48-a",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor stor og liten A. Sett ring rundt de tre bildene som begynner med a, og skriv så en rad av hver bokstav."
+  }
+ },
+ "K-325|no||3|j|54|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ukens-bokstav-vanskelig-k325-54-j",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor bokstaven. Sett ring rundt de tre bildene der du hører j et sted inni ordet, ikke først."
+  }
+ },
+ "K-325|pt||2|g|7|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-k325-7-g",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de G dentro da palavra, não no começo."
+  }
+ },
+ "K-317|pt||3|n|49|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letra-da-semana-dificil-k317-49-n",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra maiúscula e a minúscula, circule as três figuras cujo nome começa com N e escreva uma linha de cada."
+  }
+ },
+ "K-325|pt||2|p|14|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-k325-14-p",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de P dentro da palavra, não no começo."
+  }
+ },
+ "K-317|pt||2|n|12|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letra-da-semana-k317-12-n",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra maiúscula e a minúscula, circule as três figuras cujo nome começa com N e escreva uma linha de cada."
+  }
+ },
+ "K-317|pt||3|j|46|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letra-da-semana-dificil-k317-46-j",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra maiúscula e a minúscula, circule as três figuras cujo nome começa com J e escreva uma linha de cada."
+  }
+ },
+ "K-325|pt||3|s|37|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-dificil-k325-37-s",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de S dentro da palavra, não no começo."
+  }
+ },
+ "K-325|pt||3|g|30|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-dificil-k325-30-g",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de G dentro da palavra, não no começo."
+  }
+ },
+ "K-325|pt||2|f|6|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-k325-6-f",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de F dentro da palavra, não no começo."
+  }
+ },
+ "K-325|pt||2|o|13|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-k325-13-o",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de O dentro da palavra, não no começo."
+  }
+ },
+ "K-317|sv||3|n|47|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "veckans-bokstav-svar-k317-47-n",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra stora och lilla N, ringa in de tre bilderna som börjar på n och skriv sedan en rad av varje bokstav."
+  }
+ },
+ "K-325|sv||2|i|12|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "veckans-bokstav-k325-12-i",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra bokstaven. Ringa in de tre bilderna där du hör i någonstans inne i ordet, inte först."
+  }
+ },
+ "K-325|sv||3|m|41|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "veckans-bokstav-svar-k325-41-m",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra bokstaven. Ringa in de tre bilderna där du hör m någonstans inne i ordet, inte först."
+  }
+ },
+ "K-317|sv||2|n|13|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "veckans-bokstav-k317-13-n",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra stora och lilla N, ringa in de tre bilderna som börjar på n och skriv sedan en rad av varje bokstav."
+  }
+ },
+ "K-325|sv||2|x|21|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "veckans-bokstav-k325-21-x",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra bokstaven. Ringa in de tre bilderna där du hör x någonstans inne i ordet, inte först."
+  }
+ },
+ "K-325|sv||3|g|48|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "veckans-bokstav-svar-k325-48-g",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra bokstaven. Ringa in de tre bilderna där du hör g någonstans inne i ordet, inte först."
+  }
+ },
+ "K-350|da|4th of July|2|en|5|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 180,
+   "cap": 16,
+   "hostPx": 30,
+   "partnerPx": 24,
+   "partnerCap": 18
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-350, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ordkort-med-billeder-4-juli-k350-5-en",
+  "loc": "da",
+  "strings": {
+   "instruction": "Klip de fire kort ud. Sig ordet på dansk og så på engelsk, og gem kortene til din ordvæg."
+  }
+ },
+ "K-348|es|weather|2||3|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "tarjetas-de-dibujo-y-palabra-clima-k348-3",
+  "loc": "es",
+  "strings": {
+   "instruction": "Recorta las tarjetas. Di cada palabra con su artículo, tal como está escrita en la tarjeta."
+  }
+ },
+ "K-348|nl|valentine bw 2|3||2|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pad": 16,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-348, the task kept); the instruction follows it (the count word changed)",
+  "slug": "woordkaartjes-moeilijk-valentijnsdag-zw-2-k348-2",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Knip de vier kaartjes uit. Schrijf het lidwoord in het vakje en zeg dan elk woord met zijn lidwoord."
+  }
+ },
+ "K-317|en||3|o|56|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-hard-k317-56-o",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with O, then write a row of each."
+  }
+ },
+ "K-317|en||2|o|16|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "letter-of-the-week-k317-16-o",
+  "loc": "en",
+  "strings": {
+   "instruction": "Trace the uppercase and lowercase letters, circle the three pictures whose names begin with O, then write a row of each."
+  }
+ },
+ "K-317|es||3|i|47|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "la-letra-de-la-semana-dificil-k317-47-i",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra mayúscula y la minúscula, encierra los tres dibujos que empiezan con I y escribe una fila de cada una."
+  }
+ },
+ "K-317|es||3|n|50|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "la-letra-de-la-semana-dificil-k317-50-n",
+  "loc": "es",
+  "strings": {
+   "instruction": "Repasa la letra mayúscula y la minúscula, encierra los tres dibujos que empiezan con N y escribe una fila de cada una."
+  }
+ },
+ "K-325|nl||3|n|45|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letter-van-de-week-moeilijk-k325-45-n",
+  "loc": "nl",
+  "strings": {
+   "instruction": "Trek de letter na en omcirkel de drie plaatjes waarin je de n ergens in het woord hoort, maar niet vooraan."
+  }
+ },
+ "K-325|no||2|h|16|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ukens-bokstav-k325-16-h",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor bokstaven. Sett ring rundt de tre bildene der du hører h et sted inni ordet, ikke først."
+  }
+ },
+ "K-325|no||2|æ|22|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "ukens-bokstav-k325-22-ae",
+  "loc": "no",
+  "strings": {
+   "instruction": "Spor bokstaven. Sett ring rundt de tre bildene der du hører æ et sted inni ordet, ikke først."
+  }
+ },
+ "K-325|pt||3|p|36|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-dificil-k325-36-p",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de P dentro da palavra, não no começo."
+  }
+ },
+ "K-325|pt||2|i|8|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110,
+    "minMedial": 0
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-325, the task kept); the instruction follows it (the count word changed)",
+  "slug": "letra-da-semana-k325-8-i",
+  "loc": "pt",
+  "strings": {
+   "instruction": "Cubra a letra e circule as três figuras que têm o som de I dentro da palavra, não no começo."
+  }
+ },
+ "K-317|sv||2|r|15|1": {
+  "grid": {
+   "hunt": {
+    "n": 6,
+    "hits": 3,
+    "cols": 3,
+    "cardW": 212,
+    "cardH": 150,
+    "iconPx": 110
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "slug": "veckans-bokstav-k317-15-r",
+  "loc": "sv",
+  "strings": {
+   "instruction": "Spåra stora och lilla R, ringa in de tre bilderna som börjar på r och skriv sedan en rad av varje bokstav."
+  }
+ },
+ "K-324|da|bakery|3||212|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-bageri-k324-212",
+  "loc": "da"
+ },
+ "K-324|es|weather|3||273|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-clima-k324-273",
+  "loc": "es"
+ },
+ "K-324|es|nature bw|3||251|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-naturaleza-bn-k324-251",
+  "loc": "es"
+ },
+ "K-324|es|classroom|3||220|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-salon-de-clases-k324-220",
+  "loc": "es"
+ },
+ "K-324|es|food bw 2|3||236|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-comida-bn-2-k324-236",
+  "loc": "es"
+ },
+ "K-324|es|bakery|3||209|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-panaderia-k324-209",
+  "loc": "es"
+ },
+ "K-324|fr|weather|3||276|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-meteo-k324-276",
+  "loc": "fr"
+ },
+ "K-324|fr|accessories|3||202|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-accessoires-k324-202",
+  "loc": "fr"
+ },
+ "K-324|fr|dessert bw|3||228|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-dessert-n-b-k324-228",
+  "loc": "fr"
+ },
+ "K-324|fr|nature bw|3||254|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-nature-nb-k324-254",
+  "loc": "fr"
+ },
+ "K-324|it|Christmas bw|3||198|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-natale-b-n-k324-198",
+  "loc": "it"
+ },
+ "K-324|it|weather|3||275|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-meteo-k324-275",
+  "loc": "it"
+ },
+ "K-324|pt|weather|3||226|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-clima-k324-226",
+  "loc": "pt"
+ },
+ "K-324|sv|bakery|3||212|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-bageri-k324-212",
+  "loc": "sv"
+ },
+ "K-324|fr|pets|3||258|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-animaux-de-compagnie-k324-258",
+  "loc": "fr"
+ },
+ "K-324|it|pets|3||257|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-animali-domestici-k324-257",
+  "loc": "it"
+ },
+ "K-324|pt|sports bw|3||215|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-esportes-pb-k324-215",
+  "loc": "pt"
+ },
+ "G1-345|de||2||1|": {
+  "reseed": 10,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-10» (its copy seed builds no page on the rules)",
+  "slug": "reimwoerter-g1345",
+  "loc": "de"
+ },
+ "G1-345|no||3|okk|15|2": {
+  "reseed": 6,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-6» (its copy seed builds no page on the rules)",
+  "slug": "rimord-vanskelig-g1345-15-okk",
+  "loc": "no"
+ },
+ "G1-345|da||2|aal|6|2": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "rimord-g1345-6-aal",
+  "loc": "da"
+ },
+ "G1-345|da||2|us|3|12": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "rimord-g1345-3-us",
+  "loc": "da"
+ },
+ "G2-327|en||2||3|3": {
+  "reseed": 19,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-19» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-g2327-3",
+  "loc": "en"
+ },
+ "G2-327|en||1|c-k-ck|11|3": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-easy-g2327-11-ckck",
+  "loc": "en"
+ },
+ "G2-326|en||3||13|3": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-hard-g2326-13",
+  "loc": "en"
+ },
+ "G2-326|en||1||7|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-easy-g2326-7",
+  "loc": "en"
+ },
+ "G1-394|en||2||7|7": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "digraphs-g1394-7",
+  "loc": "en"
+ },
+ "G2-326|en||2|c-k-ck|4|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-g2326-4-ckck",
+  "loc": "en"
+ },
+ "G2-328|fi||2|astevaihtelu|3|1": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2328-3-astevaihtelu",
+  "loc": "fi"
+ },
+ "G2-328|fi||1|astevaihtelu|8|2": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2328-8-astevaihtelu",
+  "loc": "fi"
+ },
+ "G2-326|fi||1||8|2": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2326-8",
+  "loc": "fi"
+ },
+ "G2-328|fi||1|astevaihtelu|7|1": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2328-7-astevaihtelu",
+  "loc": "fi"
+ },
+ "G2-326|fi||1|kk|10|1": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2326-10-kk",
+  "loc": "fi"
+ },
+ "G2-326|fi||3|kk|15|2": {
+  "reseed": 5,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-5» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-vaikea-g2326-15-kk",
+  "loc": "fi"
+ },
+ "G2-328|fi||3||11|3": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-vaikea-g2328-11",
+  "loc": "fi"
+ },
+ "G2-326|fi||2||1|": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2326",
+  "loc": "fi"
+ },
+ "G2-328|fi||3|astevaihtelu|12|2": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-vaikea-g2328-12-astevaihtelu",
+  "loc": "fi"
+ },
+ "G2-326|fi||2|kk|4|1": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2326-4-kk",
+  "loc": "fi"
+ },
+ "G2-327|fi||2|kk|6|3": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2327-6-kk",
+  "loc": "fi"
+ },
+ "G2-328|fi||2||1|": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2328",
+  "loc": "fi"
+ },
+ "G2-326|fi||2|kk|6|3": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2326-6-kk",
+  "loc": "fi"
+ },
+ "G2-328|fi||2||2|2": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-g2328-2",
+  "loc": "fi"
+ },
+ "G2-328|fi||1||4|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2328-4",
+  "loc": "fi"
+ },
+ "G2-327|fi||1||7|1": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2327-7",
+  "loc": "fi"
+ },
+ "G2-326|fi||1|kk|11|3": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "oikeinkirjoitus-helppo-g2326-11-kk",
+  "loc": "fi"
+ },
+ "G2-327|fr||2|m-devant-mbp|3|3": {
+  "reseed": 11,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-11» (its copy seed builds no page on the rules)",
+  "slug": "regles-d-orthographe-g2327-3-mdevantmbp",
+  "loc": "fr"
+ },
+ "G2-316|fr||1|B|5|12": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "mots-de-la-meme-famille-facile-g2316-5-b",
+  "loc": "fr"
+ },
+ "G2-326|it||1|c-ch|10|2": {
+  "reseed": 8,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-8» (its copy seed builds no page on the rules)",
+  "slug": "regole-di-ortografia-facile-g2326-10-cch",
+  "loc": "it"
+ },
+ "G2-327|nl||2||3|3": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-g2327-3",
+  "loc": "nl"
+ },
+ "G2-326|nl||1||5|1": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-makkelijk-g2326-5",
+  "loc": "nl"
+ },
+ "G2-327|nl||2||1|": {
+  "reseed": 20,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-20» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-g2327",
+  "loc": "nl"
+ },
+ "G2-327|nl||1||7|3": {
+  "reseed": 4,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-4» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-makkelijk-g2327-7",
+  "loc": "nl"
+ },
+ "G2-326|nl||3|d-t|10|2": {
+  "reseed": 11,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-11» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-moeilijk-g2326-10-dt",
+  "loc": "nl"
+ },
+ "G2-326|nl||3|ei-ij|11|1": {
+  "reseed": 4,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-4» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-moeilijk-g2326-11-eiij",
+  "loc": "nl"
+ },
+ "G2-326|nl||2|ei-ij|4|1": {
+  "reseed": 4,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-4» (its copy seed builds no page on the rules)",
+  "slug": "spellingregels-g2326-4-eiij",
+  "loc": "nl"
+ },
+ "G2-327|no||1|k-eller-kk|10|1": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "rettskriving-lett-g2327-10-kellerkk",
+  "loc": "no"
+ },
+ "G2-327|no||2|k-eller-kk|6|3": {
+  "reseed": 7,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-7» (its copy seed builds no page on the rules)",
+  "slug": "rettskriving-g2327-6-kellerkk",
+  "loc": "no"
+ },
+ "G2-327|no||2|k-eller-kk|5|1": {
+  "reseed": 12,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-12» (its copy seed builds no page on the rules)",
+  "slug": "rettskriving-g2327-5-kellerkk",
+  "loc": "no"
+ },
+ "G1-345|no||2|opp|2|1": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "rimord-g1345-2-opp",
+  "loc": "no"
+ },
+ "G2-327|no||2||3|3": {
+  "reseed": 15,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-15» (its copy seed builds no page on the rules)",
+  "slug": "rettskriving-g2327-3",
+  "loc": "no"
+ },
+ "G2-327|pt||2||1|": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "regras-de-ortografia-g2327",
+  "loc": "pt"
+ },
+ "G2-326|pt||2||1|": {
+  "reseed": 11,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-11» (its copy seed builds no page on the rules)",
+  "slug": "regras-de-ortografia-g2326",
+  "loc": "pt"
+ },
+ "G2-327|sv||2|t-eller-tt|5|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "stavningsregler-g2327-5-tellertt",
+  "loc": "sv"
+ },
+ "G1-345|da||3|us|13|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "rimord-svaer-g1345-13-us",
+  "loc": "da"
+ },
+ "G1-345|da||1|us|9|10": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "rimord-let-g1345-9-us",
+  "loc": "da"
+ },
+ "G1-345|da||2|us|2|1": {
+  "reseed": 2,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-2» (its copy seed builds no page on the rules)",
+  "slug": "rimord-g1345-2-us",
+  "loc": "da"
+ },
+ "G2-326|de||2||1|": {
+  "reseed": 19,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-19» (its copy seed builds no page on the rules)",
+  "slug": "rechtschreibregeln-g2326",
+  "loc": "de"
+ },
+ "G2-326|en||3|c-k-ck|15|2": {
+  "reseed": 8,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-8» (its copy seed builds no page on the rules)",
+  "slug": "spelling-rules-hard-g2326-15-ckck",
+  "loc": "en"
+ },
+ "G2-326|fr||1||6|2": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "regles-d-orthographe-facile-g2326-6",
+  "loc": "fr"
+ },
+ "G2-326|fr||2||1|": {
+  "reseed": 3,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-3» (its copy seed builds no page on the rules)",
+  "slug": "regles-d-orthographe-g2326",
+  "loc": "fr"
+ },
+ "G2-326|fr||1|m-devant-mbp|7|3": {
+  "reseed": 1,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-1» (its copy seed builds no page on the rules)",
+  "slug": "regles-d-orthographe-facile-g2326-7-mdevantmbp",
+  "loc": "fr"
+ },
+ "G2-327|sv||1|t-eller-tt|10|1": {
+  "reseed": 17,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-17» (its copy seed builds no page on the rules)",
+  "slug": "stavningsregler-latt-g2327-10-tellertt",
+  "loc": "sv"
+ },
+ "G2-326|sv||1||3|1": {
+  "reseed": 6,
+  "why": "reseed: the page drawn from its own seed «|r9-reseed-6» (its copy seed builds no page on the rules)",
+  "slug": "stavningsregler-latt-g2326-3",
+  "loc": "sv"
+ },
+ "G1-259|en|weather|3||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-259, the task kept)",
+  "slug": "write-the-word-hard-weather-g1259",
+  "loc": "en"
+ },
+ "G1-259|es|sports bw|3||4|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-259, the task kept)",
+  "slug": "escribir-la-palabra-dificil-deportes-bn-g1259-4",
+  "loc": "es"
+ },
+ "G1-309|it||3|ino|15|3": {
+  "grid": {
+   "rows": 6,
+   "choices": 3
+  },
+  "why": "smaller grid: 7 → 6 (the level-2 grid of G1-309, the task kept)",
+  "slug": "parole-in-rima-difficile-g1309-15-ino",
+  "loc": "it"
+ },
+ "G1-309|it||3|ino|13|1": {
+  "grid": {
+   "rows": 6,
+   "choices": 3
+  },
+  "why": "smaller grid: 7 → 6 (the level-2 grid of G1-309, the task kept)",
+  "slug": "parole-in-rima-difficile-g1309-13-ino",
+  "loc": "it"
+ },
+ "G1-309|es||3|on|16|9": {
+  "grid": {
+   "rows": 5,
+   "choices": 2
+  },
+  "why": "smaller grid: 7 → 5 (the level-1 grid of G1-309, the task kept)",
+  "slug": "palabras-que-riman-dificil-g1309-16-on",
+  "loc": "es"
+ },
+ "G1-309|pt||3|ao|16|5": {
+  "grid": {
+   "rows": 5,
+   "choices": 2
+  },
+  "why": "smaller grid: 7 → 5 (the level-1 grid of G1-309, the task kept)",
+  "slug": "palavras-que-rimam-dificil-g1309-16-ao",
+  "loc": "pt"
+ },
+ "G1-309|pt||3|ao|14|3": {
+  "grid": {
+   "rows": 6,
+   "choices": 3
+  },
+  "why": "smaller grid: 7 → 6 (the level-2 grid of G1-309, the task kept)",
+  "slug": "palavras-que-rimam-dificil-g1309-14-ao",
+  "loc": "pt"
  }
 }

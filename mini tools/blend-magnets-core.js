@@ -69,7 +69,7 @@
     },
     pt: {
       pics: {'gato': 'animals/cat', 'rato': 'forest creatures/mouse', 'galo': 'farm animals/rooster', 'vaca': 'farm animals/cow', 'faca': 'around the house/knife', 'vela': 'christmas/candle', 'dente': 'body parts/tooth', 'pente': 'around the house/comb', 'dedo': 'body parts/finger', 'porta': 'around the house/door', 'torta': 'At the Supermarket/pie', 'pato': 'animals/duck', 'foca': 'zoo animals/seal', 'boca': 'body parts/mouth', 'bola': 'toys/ball', 'cola': 'classroom/glue', 'bolo': '4th of July/cake', 'janela': 'around the house/window', 'panela': 'around the house/pot', 'jarra': 'kitchen tools/jug', 'mão': 'body parts/hand', 'pão': 'At the Supermarket/bread', 'mapa': 'camping/map', 'capa': 'accessories/cape', 'mesa': 'around the house/table', 'rio': 'camping/river', 'lobo': 'animals/wolf', 'globo': 'classroom/globe', 'lua': 'camping/moon'},
-      l1: ['gato rato galo', 'vaca faca vela', 'dente pente dedo', 'porta torta pato', 'foca boca faca', 'bola cola bolo', 'janela panela jarra', 'mão pão mapa', 'mapa capa mesa', 'pato gato pão'],
+      l1: ['gato rato galo', 'vaca faca vela', 'porta torta pato', 'foca boca faca', 'bola cola bolo', 'janela panela jarra', 'mão pão mapa', 'mapa capa mesa', 'pato gato pão'],
       l2: ['g·a·t·o p·a·t·o g·a·l·o', 'v·a·c·a f·a·c·a v·e·l·a', 'b·o·l·a c·o·l·a b·o·l·o', 'd·en·t·e p·en·t·e d·e·d·o', 'm·a·p·a c·a·p·a m·e·s·a', 'f·o·c·a b·o·c·a f·a·c·a', 'r·a·t·o g·a·t·o r·i·o', 'l·o·b·o g·l·o·b·o l·u·a']
     },
     fr: {

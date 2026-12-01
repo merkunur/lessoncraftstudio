@@ -30,8 +30,14 @@ function wrap(spec) {
     // (WSG_NO_IN_PLACE_GRID=1: a type gate that measures the TYPE's design pages, not the republish list — round 8)
     const e = process.env.WSG_NO_IN_PLACE_GRID === '1' ? null : map()[keyOf(this && this.id, params, ctx)];
     if (!e || !this || !this.difficulty || !this.difficulty[params.difficulty]) return build0.call(this, params, ctx);
-    const self = { ...this, difficulty: { ...this.difficulty, [params.difficulty]: merge(this.difficulty[params.difficulty], e.grid) } };
-    return build0.call(self, params, ctx);
+    const self = e.grid ? { ...this, difficulty: { ...this.difficulty, [params.difficulty]: merge(this.difficulty[params.difficulty], e.grid) } } : this;
+    // (live fix round 9, 2026-12-01) reseed: the page drawn from another seed of its own (print, screen and key alike: one seed)
+    const ctx2 = e.reseed && ctx && ctx.rng && typeof ctx.rng.seed === 'string' ? { ...ctx, rng: require('./rng.js').makeRng(ctx.rng.seed + '|r9-reseed-' + e.reseed) } : ctx;
+    const r = build0.call(self, params, ctx2);
+    if (!e.strings) return r;
+    // (live fix round 9, 2026-12-01) the page's own words follow its grid: the entry's instruction (render/render-instance.js reads strings.__inPlace)
+    const put = (b) => { if (b && typeof b === 'object') b.strings = { ...(b.strings || {}), ...e.strings, __inPlace: true }; return b; };
+    return r && typeof r.then === 'function' ? r.then(put) : put(r);
   };
   inPlaceGridBuild.__inPlaceGrid = true;
   spec.build = inPlaceGridBuild;

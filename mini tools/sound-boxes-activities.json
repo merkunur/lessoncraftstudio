@@ -74,14 +74,14 @@
             "where-bench",
             "where-bag",
             "where-tooth",
-            "where-sheep",
+            "where-bat",
             "where-jug",
             "where-hen"
           ],
           "sort": [
             "sort-u",
             "sort-a",
-            "sort-sh",
+            "sort-n",
             "sort-t",
             "sort-m",
             "sort-s",
@@ -99,8 +99,6 @@
               "same-first-wal",
               "same-first-hahn",
               "same-first-nest",
-              "same-first-schiff",
-              "same-first-bus",
               "same-first-zelt",
               "same-first-bein",
               "same-first-koch",
@@ -108,8 +106,6 @@
             ],
             "middle": [
               "same-middle-ring",
-              "same-middle-ball",
-              "same-middle-hahn",
               "same-middle-bett",
               "same-middle-zahn",
               "same-middle-maus",
@@ -119,8 +115,6 @@
             ],
             "last": [
               "same-last-bein",
-              "same-last-wal",
-              "same-last-schaf",
               "same-last-buch",
               "same-last-zahn",
               "same-last-hut",
@@ -133,15 +127,15 @@
               "mixed-middle-ring",
               "mixed-last-bein",
               "mixed-first-hahn",
-              "mixed-middle-ball",
+              "mixed-middle-bett",
+              "mixed-last-buch",
               "mixed-first-nest",
-              "mixed-last-schaf",
-              "mixed-first-schiff",
-              "mixed-middle-bett"
+              "mixed-middle-zahn",
+              "mixed-first-zelt"
             ]
           },
           "where": [
-            "where-schaf",
+            "where-bein",
             "where-schiff",
             "where-kamm",
             "where-netz",
@@ -172,7 +166,6 @@
           ],
           "same": {
             "first": [
-              "same-first-rok",
               "same-first-bus",
               "same-first-boek",
               "same-first-pot",
@@ -187,7 +180,6 @@
               "same-middle-voet",
               "same-middle-ring",
               "same-middle-zak",
-              "same-middle-kat",
               "same-middle-mok",
               "same-middle-vaas",
               "same-middle-pot",
@@ -198,22 +190,21 @@
               "same-last-vos",
               "same-last-pot",
               "same-last-pan",
-              "same-last-bel",
               "same-last-kan",
               "same-last-kaas",
               "same-last-net",
               "same-last-vaas"
             ],
             "mixed": [
-              "mixed-first-rok",
+              "mixed-first-bus",
               "mixed-middle-ham",
               "mixed-last-hek",
-              "mixed-first-bus",
+              "mixed-first-boek",
               "mixed-middle-voet",
               "mixed-last-vos",
-              "mixed-first-boek",
+              "mixed-first-pot",
               "mixed-middle-ring",
-              "mixed-last-pot"
+              "mixed-first-kam"
             ]
           },
           "where": [
@@ -262,16 +253,13 @@
               "same-middle-hatt",
               "same-middle-mugg",
               "same-middle-bil",
-              "same-middle-kub",
               "same-middle-nät",
-              "same-middle-kopp",
               "same-middle-tupp",
               "same-middle-gås",
               "same-middle-sol"
             ],
             "last": [
               "same-last-gås",
-              "same-last-kål",
               "same-last-lim",
               "same-last-boll",
               "same-last-säl",
@@ -286,16 +274,16 @@
               "mixed-last-gås",
               "mixed-first-mopp",
               "mixed-middle-mugg",
-              "mixed-last-kål",
-              "mixed-first-lim",
+              "mixed-last-lim",
               "mixed-middle-bil",
+              "mixed-last-boll",
               "mixed-first-räv"
             ]
           },
           "where": [
             "where-katt",
             "where-mus",
-            "where-boll",
+            "where-ben",
             "where-lamm",
             "where-vas",
             "where-ris",
@@ -609,8 +597,7 @@
               "same-first-pato",
               "same-first-sino",
               "same-first-galo",
-              "same-first-lata",
-              "same-first-vela"
+              "same-first-lata"
             ],
             "last": [
               "same-last-bolo",

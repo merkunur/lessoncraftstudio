@@ -55,11 +55,11 @@
     },
     da: {
       pics: {'banan': 'fruits/banana', 'bille': 'Things That Fly/beetle', 'bold': 'toys/ball', 'bolt': 'tools/bolt', 'bord': 'around the house/table', 'bus': 'vehicles/bus', 'bæver': 'forest creatures/beaver', 'glad': 'emotions/happy', 'glas': 'kitchen tools/glass', 'grib': 'animals/vulture', 'gris': 'animals/pig', 'græs': 'spring/grass', 'hat': 'accessories/hat', 'hund': 'animals/dog', 'hus': 'miscellaneous/house', 'hytte': 'camping/cabin', 'hånd': 'body parts/hand', 'kam': 'around the house/comb', 'kamel': 'animals/camel', 'kanin': 'animals/rabbit', 'kat': 'animals/cat', 'kok': 'occupations/chef', 'kop': 'around the house/cup', 'krage': 'birds 2/crow', 'krans': 'christmas/wreath', 'krone': 'accessories/crown', 'krus': 'kitchen tools/mug', 'lam': 'easter/lamb', 'larve': 'forest creatures/caterpillar', 'mund': 'body parts/mouth', 'mus': 'pets/mouse', 'pose': 'At the Supermarket/bag', 'rose': 'flowers/rose', 'sand': 'summer/sand', 'skab': 'around the house/cabinet', 'ske': 'around the house/spoon', 'skib': 'vehicles/ship', 'sko': 'clothing/shoe', 'sky': 'beach/cloud', 'sok': 'accessories/sock', 'sol': 'beach/sun', 'sæk': 'christmas/sack', 'tand': 'body parts/tooth', 'vand': 'beach/water'},
-      look: ['*hus *mus *bus / *kam *lam ham / *sand *tand *vand', '*sok *sol sal / *bold *bolt *bord / *ske *sko *sky', '*gris *græs *grib / *kop *kok kor / *pose *rose rase'],
-      family: ['*sand *tand *vand land / *mus *hus lus *krus / *kat *hat mat sat'],
+      look: ['*hus *mus *bus / *kam *lam ham / *sand *tand *vand', '*sok *sol sal / bort *bolt *bord / *ske *sko *sky', '*gris *græs *grib / *kop *kok kor / *pose *rose rase'],
+      family: ['*sand *tand *vand land / *mus *hus lus *bus / *kat *hat mat sat'],
       blend: ['*krage *krans *krone / *skib *skab skal / *glas *glad glat'],
       syll: ['*ka·nin *ka·mel *ba·nan / *bæ·ver *lar·ve *hyt·te / *bil·le ka·ver ba·nin'],
-      call: ['hus|*mus *bus', 'hund|*mund *hånd', 'tand|*sand *vand', 'kat|*hat *kam', 'sok|*sol *sæk', 'bold|*bolt *bord', 'gris|*græs *grib', 'kop|*kok kor']
+      call: ['hus|*mus *bus', 'hund|*mund *hånd', 'tand|*sand *vand', 'kat|*hat *kam', 'sok|*sol *sæk', 'bord|*bolt bort', 'gris|*græs *grib', 'kop|*kok kor']
     },
     sv: {
       pics: {'banan': 'fruits/banana', 'band': 'accessories/ribbon', 'blus': 'clothing/blouse', 'bäver': 'forest creatures/beaver', 'glad': 'emotions/happy', 'glas': 'kitchen tools/glass', 'godis': 'At the Supermarket/candy', 'gris': 'animals/pig', 'gräs': 'spring/grass', 'hand': 'body parts/hand', 'hatt': 'accessories/hat', 'hund': 'animals/dog', 'hus': 'miscellaneous/house', 'hök': 'birds 2/hawk', 'kamel': 'animals/camel', 'kanin': 'animals/rabbit', 'katt': 'animals/cat', 'knopp': 'spring/bud', 'kopp': 'around the house/cup', 'korg': 'At the Supermarket/basket', 'kors': 'easter/cross', 'kort': 'toys/cards', 'korv': 'At the Supermarket/sausage', 'kran': 'around the house/faucet', 'krans': 'christmas/wreath', 'krona': 'accessories/crown', 'kök': 'around the house/kitchen', 'ljus': 'christmas/candle', 'lök': 'At the Supermarket/onion', 'mopp': 'around the house/mop', 'morot': 'At the Supermarket/carrot', 'mus': 'pets/mouse', 'sand': 'summer/sand', 'sko': 'clothing/shoe', 'skog': 'camping/forest', 'sol': 'beach/sun', 'stuga': 'camping/cabin', 'säl': 'ocean life/seal', 'tand': 'body parts/tooth'},
@@ -111,11 +111,11 @@
     },
     fi: {
       pics: {'bussi': 'vehicles/bus', 'hana': 'around the house/faucet', 'kakku': '4th of July/cake', 'kala': 'animals/fish', 'kana': 'farm animals/hen', 'kani': 'animals/rabbit', 'kauha': 'kitchen tools/ladle', 'kello': 'around the house/clock', 'kirja': 'classroom/book', 'kissa': 'animals/cat', 'kokki': 'occupations/chef', 'kukka': 'easter/flower', 'kukko': 'farm animals/rooster', 'kuu': 'camping/moon', 'lintu': 'spring/bird', 'lokki': 'animals/seagull', 'lukko': 'around the house/lock', 'maito': 'breakfast/milk', 'mato': 'insects and bugs/worm', 'matto': 'around the house/carpet', 'nauha': 'accessories/ribbon', 'pallo': 'toys/ball', 'pullo': 'kitchen tools/bottle', 'sukka': 'accessories/sock', 'suu': 'body parts/mouth', 'takka': 'around the house/fireplace', 'takki': 'clothing/coat', 'taksi': 'vehicles/taxi', 'tikka': 'animals/woodpecker', 'tuoli': 'around the house/chair', 'tussi': 'classroom/marker'},
-      look: ['*kana *kala *kani / *kukka *kukko *sukka / *pallo *pullo pulla', '*takka *takki *tikka / *maito *matto *mato / *kuu *suu muu', '*kauha *nauha rauha / *kokki *lokki kokko / *bussi *tussi pussi'],
+      look: ['*kana *kala *kani / *kukka *kukko *sukka / palla *pullo pulla', '*takka *takki *tikka / *maito *matto *mato / *kuu *suu muu', '*kauha *nauha rauha / *kokki *lokki kokko / *bussi *tussi pussi'],
       family: ['*sukka *kukka nukka / *kauha *nauha rauha / *bussi *tussi pussi', '*kuu *suu muu / *hana *kana sana / *lukko *kukko ukko'],
       blend: [],
       syll: ['*kis·sa *pal·lo *kak·ku / *tuo·li *lin·tu *kel·lo / *kir·ja kis·tu pal·ja'],
-      call: ['kana|*kala *kani', 'kukka|*kukko *sukka', 'pallo|*pullo pulla', 'takki|*takka *taksi', 'maito|*matto *mato', 'kuu|*suu muu', 'kauha|*nauha rauha', 'bussi|*tussi pussi']
+      call: ['kana|*kala *kani', 'kukka|*kukko *sukka', 'pullo|palla pulla', 'takki|*takka *taksi', 'maito|*matto *mato', 'kuu|*suu muu', 'kauha|*nauha rauha', 'bussi|*tussi pussi']
     }
   };
   /*DATA-END*/

@@ -254,6 +254,21 @@ function heardFirst(word, targets) {
   const lw = plain(word).toLowerCase();
   return targets.some((t) => t.pos === 'initial' && t.pieces.some((x) => (HEARD_IN[x] || []).some((y) => lw.startsWith(y))));
 }
+/** (live fix round 9, 2026-12-01) a foil whose picture a child names otherwise where the name is asked (lib/picture-rules-r4.js askPics, a MUST: not a
+ *  SHOULD line), and only where the Fibel shows it under the drawing's own vocabulary word (lib/ask-guard.js fibelAskView) */
+function mustAskedFoil(word) {
+  const p = B.PICS[word] && B.PICS[word].pic;
+  if (!p) return false;
+  const R4 = require('../../lib/picture-rules-r4.js');
+  const a = R4.askPics('de')[p];
+  if (!a || /^SHOULD/.test(String(a.why || ''))) return false;
+  const i = p.indexOf('/');
+  let vk = null;
+  try { vk = require('../../image-cache/resolve.js').manifest().themes[p.slice(0, i)]?.nouns[p.slice(i + 1)]?.vocabKey; } catch (e) { return false; }   // (no picture manifest: nothing is checked, as lib/ask-guard.js)
+  const e = vk && require('../../lib/b2-common.js').vocab()[vk];
+  const forms = e && e.de ? [e.de[0], e.de[1]].filter(Boolean).map((x) => String(x).toLowerCase()) : [];
+  return forms.includes(String(word).toLowerCase());
+}
 function foilOk(word, targets) {
   // every name of the picture (the bank's word and the other names a child may say) must pass
   if ((B.ALSO[word] || []).some((alt) => !foilOk(alt, targets))) return false;
@@ -303,9 +318,12 @@ function drawHunt(st, rng, used, level) {
   let foilW = foilPool.slice(0, n - hits.length);
   // a drawn foil whose first sound holds a target sound (Zebra in the S hunt) gives way to the next foil of the same shuffle
   // that does not — no new random draw, so a hunt that never drew one is the page it was
-  if (foilW.some((w) => heardFirst(w, H.targets))) {
-    const spare = foilPool.slice(n - hits.length).filter((w) => !heardFirst(w, H.targets));
-    foilW = foilW.map((w) => (heardFirst(w, H.targets) ? spare.shift() : w));
+  // (live fix round 9, 2026-12-01) and so does a foil whose drawing is a MUST where the name is asked, under the Fibel's own word (the ship a
+  // child calls «Boot», the fly agaric, the soccer ball): the list keeps its words, the shuffle its order
+  const gives = (w) => heardFirst(w, H.targets) || mustAskedFoil(w);
+  if (foilW.some(gives)) {
+    const spare = foilPool.slice(n - hits.length).filter((w) => !gives(w));
+    foilW = foilW.map((w) => (gives(w) ? spare.shift() : w));
     if (foilW.some((w) => !w)) throw new Error(`fibel stage ${st.n}: too few foils without a target sound at the start`);
   }
   const foils = foilW.map((w) => ({ w, hit: '' }));
@@ -662,7 +680,7 @@ function drawL3(st, level, rng, used, meta) {
     const takenPic = new Set([...used].map(picOf).filter(Boolean));
     const ok = ([a, b]) => free(plain(a)) && free(plain(b)) && !takenPic.has(picOf(plain(a)));
     const umlPl = rng.shuffle(st.pairs.filter(ok));
-    const KINDS = { umlMany: () => [umlPl, true], plainOne: () => [umlPl, false], umlOne: () => [rng.shuffle(st.pairsUml.filter(ok)), false], plainMany: () => [rng.shuffle(st.pairsPlain.filter(ok)), true] };
+    const KINDS = { umlMany: () => [umlPl, true], plainOne: () => [umlPl, false], umlOne: () => [rng.shuffle(st.pairsUml.filter(ok)), false], plainMany: () => [rng.shuffle(st.pairsPlain.filter(ok)).filter(([a]) => !((B.DOTS_ALSO || {})[plain(a)] || []).length), true] };   // (live fix round 9, 2026-12-01) (R12-1) the duckling «Küken»
     const kinds = rng.shuffle(Object.keys(KINDS)).slice(0, l3.n);
     const sides = balancedSides(l3.n, rng);
     const items = kinds.map((kind, k) => {

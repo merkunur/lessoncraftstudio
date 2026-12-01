@@ -50,7 +50,7 @@
   /* start link, then per step: answer · trick (ends with the clasp syllable; '' = none) · plain card(s). Every plain card that can
      STARTS WITH THE SAME SOUND as the clasp but a different syllable (lu·na for «la»), so matching the first letter never solves a step */
   var SHORT = [
-    ['palla', ['lama', 'scala', 'luna'], ['mano', 'piuma', 'mora']],
+    ['stella', ['lama', 'scala', 'luna'], ['mano', 'piuma', 'mora']],
     ['ape', ['pera', 'volpe', 'piuma'], ['rana', 'mora', 'regalo']],
     ['chiave', ['vestito', 'nave', 'volpe'], ['topo', 'letto', 'tazza']],
     ['luna', ['naso', 'rana', 'nido'], ['sole', 'vaso', 'sedia']],

@@ -49,7 +49,8 @@ const POISONS = {
   // (round 7: re-pointed — the twin set's own one-of rule is now part of the look-alike groups on every card sheet; the poison
   // removes the card sampler's look-alike test whole)
   P14: [F('types/k/K-324-picture-word-cards.js'), (s) => s.replace("loc, d.kind === 'twin'), pool, theme);", 'loc), pool, theme);').replace('  if (loc && R4.sheetClash(ks, loc)) return true;', ''), /^C20 /],
-  P15: [F('types/_shared/fibel-de.js'), (s) => s.replace("foilOk(w, H.targets))).filter((w) => w !== 'Tomate');", 'foilOk(w, H.targets)));'), /^C23 de G1-\d+ v\d+: the tomato/],
+  // (round 9: the tomato is kept off twice — the round-6 filter and the general MUST give-way, mustAskedFoil — so P15 removes both)
+  P15: [F('types/_shared/fibel-de.js'), (s) => { const t = s.replace("foilOk(w, H.targets))).filter((w) => w !== 'Tomate');", 'foilOk(w, H.targets)));'); const u = t.replace('const gives = (w) => heardFirst(w, H.targets) || mustAskedFoil(w);', 'const gives = (w) => heardFirst(w, H.targets);'); return t === s || u === t ? s : u; }, /^C23 de G1-\d+ v\d+: the tomato/],
   P17: [F('types/_shared/lit-vocab-match.js'), (s) => s.split('const off = (p) => !!p.retired || R4n.namedPic(').join('const off = (p) => !!p.retired || false && R4n.namedPic('), /^C25 K-225 /],
   P18: [F('types/g2/G2-530-short-or-long-vowel.js'), (s) => s.replace("require('../../lib/ask-guard.js').guard(module.exports, ['G2-530'], { ask: false, named: true });", ''), /^C25 G2-530 /],
   P19: [F('types/g3/G3-353-venn-sort.js'), (s) => s.replace("      if (require('../../lib/picture-rules-r4.js').namedPic(theme, k.noun, L)) continue;", ''), /^C25 G3-353 /],

@@ -110,11 +110,11 @@ const KINO = {
 const PAIRS_BPDTGK = {
   fields: [
     { id: 'bp', chips: ['b', 'p'], b: ['Banane', 'Buch', 'Bus', 'Bett', 'Brot', 'Besen', 'Birne'], p: ['Pinsel', 'Panda', 'Pinguin', 'Pizza', 'Papagei'] },
-    { id: 'dt', chips: ['d', 't'], d: ['Dino', 'Domino', 'Donut'], t: ['Tomate', 'Tiger', 'Teller', 'Tisch', 'Telefon', 'Traktor'] },
-    { id: 'gk', chips: ['g', 'k'], g: ['Gabel', 'Gurke', 'Geige', 'Giraffe', 'Gitarre'], k: ['Kamel', 'Kerze', 'Krone', 'Katze', 'Kiwi', 'Kissen'] },
+    { id: 'dt', chips: ['d', 't'], d: ['Dino', 'Domino', 'Donut'], t: ['Trommel', 'Tiger', 'Teller', 'Tisch', 'Telefon', 'Traktor'] },   // (live fix round 9, 2026-12-01) Tomate → Trommel («Paradeiser»: a P word to an Austrian child)
+    { id: 'gk', chips: ['g', 'k'], g: ['Gabel', 'Gurke', 'Geige', 'Globus', 'Gitarre'], k: ['Kamel', 'Kerze', 'Krone', 'Katze', 'Kiwi', 'Kissen'] },   // (live fix round 9, 2026-12-01) Giraffe → Globus (REVIEW-12 / R12-1: «Giraffe» begins with /ʒ/)
   ],
   // the sound in the middle (level 3): the word printed with its Silben, the gap the child fills with one of the two
-  medial: [['Rau-pe', 'p', 'bp'], ['Ga-bel', 'b', 'bp'], ['Schau-kel', 'k', 'gk'], ['Ti-ger', 'g', 'gk'], ['Fe-der', 'd', 'dt'], ['Na-gel', 'g', 'gk'], ['To-ma-te', 't', 'dt']],
+  medial: [['Rau-pe', 'p', 'bp'], ['Ga-bel', 'b', 'bp'], ['Schau-kel', 'k', 'gk'], ['Ti-ger', 'g', 'gk'], ['Fe-der', 'd', 'dt'], ['Na-gel', 'g', 'gk'], ['Lei-ter', 't', 'dt']],   // (live fix round 9, 2026-12-01) To-ma-te → Lei-ter
   pics: { Schaukel: 'toys/swing' },
 };
 

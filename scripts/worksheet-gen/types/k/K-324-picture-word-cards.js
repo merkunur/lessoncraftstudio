@@ -278,9 +278,17 @@ module.exports = {
     let bodyHtml, meta;
     if (d.kind === 'word') {
       const cards = picks.map((e, i) => {
-        const p = plateFor(e.lines, d);
+        let p = plateFor(e.lines, d), lines = e.lines;
+        // (live fix round 9, 2026-12-01) a reading card whose word would cross the 10 px cut margin beside its picture (two lines over
+        // the level-2 picture of an in-place grid: 2 × 36 + 6 + 6 + 104 > the card) takes ONE line, at the reading size or smaller as
+        // the card's width needs (about 0.56 em a letter in the display face, measured on the rendered cards). A card that fits — the
+        // padding's 2 px each side to spare, as the page check allows — is drawn exactly as before.
+        if (d.reading && lines.length > 1 && lines.length * p.lineH + 6 + 6 + p.pic > SHEET_H / d.rows - 2 * d.pad + 4) {
+          const px = Math.min(p.px, Math.floor((innerW - 20) / (glyphs(e.word) * 0.56)));
+          if (px >= 18) { lines = [e.word]; p = { ...p, px, lineH: px + 6 }; }
+        }
         return slot.stamp(ctx, 'pic', i, C3.wordCard({
-          src: fileUri(e.pictureTheme || theme, e.noun), vocabKey: e.vocabKey, word: e.word, lines: e.lines,
+          src: fileUri(e.pictureTheme || theme, e.noun), vocabKey: e.vocabKey, word: e.word, lines,
           pic: p.pic, px: p.px, lineH: p.lineH, pad: d.pad, innerW, kind: 'word',
           extra: `data-lcs-noun="${e.noun_ ? 1 : 0}"`, ...(d.reading ? { wordFirst: true } : {}),
         }));

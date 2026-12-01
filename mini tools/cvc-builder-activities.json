@@ -55,7 +55,6 @@
           ],
           "teams": [
             "Fisch",
-            "Schaf",
             "Schal",
             "Schuh",
             "Schiff",
@@ -74,7 +73,6 @@
             "Socke",
             "Jacke",
             "Rock",
-            "Ball",
             "Bett",
             "Kamm",
             "Tasse",
@@ -101,7 +99,6 @@
             "bus",
             "mok",
             "kip",
-            "bal",
             "bel",
             "ham",
             "hek",
@@ -186,8 +183,7 @@
             "säl",
             "vas",
             "lim",
-            "kam",
-            "kub"
+            "kam"
           ],
           "teams": [
             "katt",
@@ -196,7 +192,6 @@
             "lamm",
             "mugg",
             "dörr",
-            "boll",
             "kopp",
             "mopp",
             "buss",
@@ -265,7 +260,6 @@
             "mano",
             "mono",
             "cama",
-            "dedo",
             "toro",
             "loro",
             "cubo",
@@ -314,13 +308,11 @@
             "topo",
             "toro",
             "tubo",
-            "dito",
             "lama",
             "faro"
           ],
           "teams": [
             "gatto",
-            "palla",
             "penna",
             "mucca",
             "pesce",
@@ -335,7 +327,6 @@
           "simple": [
             "rato",
             "cama",
-            "dedo",
             "vela",
             "copo",
             "luva",
@@ -445,7 +436,6 @@
             "suu",
             "kukka",
             "kuppi",
-            "pallo",
             "kettu",
             "sukka",
             "lippu"

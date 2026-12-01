@@ -57,7 +57,7 @@ const ORACLE = {
 };
 /* every chain as words, start first */
 const CHAINS = {
-  short: ['palla lama mano', 'ape pera rana', 'chiave vestito topo', 'luna naso sole', 'gufo foca cane', 'lumaca carota tavolo', 'scopa pala lama', 'penna nave vestito'],
+  short: ['stella lama mano', 'ape pera rana', 'chiave vestito topo', 'luna naso sole', 'gufo foca cane', 'lumaca carota tavolo', 'scopa pala lama', 'penna nave vestito'],
   long: ['ape pecora rana nave', 'chitarra rana naso sole', 'gallina nave vestito topo', 'pera rana nave vestito', 'bruco corona naso sole', 'colomba banana naso sole', 'volpe pecora rana naso', 'stella lama matita tavolo', 'scopa pala lama mano']
 };
 const BUILD_WORDS = 'cane zebra farfalla fragola ombrello tartaruga girasole bicicletta arcobaleno elicottero';

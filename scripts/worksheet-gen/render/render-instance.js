@@ -37,7 +37,8 @@ async function renderInstance(o) {
   // a copy may bring its own instruction line (position words, 2026-11-17: the place a copy asks changes from copy to
   // copy, and the line names it), on every page (print, screen, key) and in the deck (r.strings). Only a type that
   // says so (type.copyInstruction): the own words of other types' copies reach the maker alone, as before.
-  if (type.copyInstruction && built.strings && built.strings.instruction) strings = { ...strings, instruction: built.strings.instruction };
+  // (live fix round 9: and an in-place page whose instruction follows its smaller grid — lib/in-place-grid.js strings)
+  if ((type.copyInstruction || (built.strings && built.strings.__inPlace)) && built.strings && built.strings.instruction) strings = { ...strings, instruction: built.strings.instruction };
   // the heading PRINTED on every page (a corrected printTitle when the face has one; the search title stays strings.title)
   const head = strings.printTitle || strings.title;
   const html = buildPage({

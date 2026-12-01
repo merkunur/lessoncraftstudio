@@ -71,7 +71,7 @@ const ORACLE = {
     l2: ['c·a·n·e p·a·n·e c·a·s·a', 'v·a·s·o n·a·s·o v·o·l·p·e', 'm·u·cc·a z·u·cc·a m·e·l·a', 't·o·r·t·a p·o·r·t·a t·a·zz·a', 'c·u·b·o t·u·b·o c·a·s·a', 'l·u·n·a l·u·p·o l·a·m·a', 'p·e·r·a p·a·n·e m·e·l·a', 'n·a·v·e n·a·s·o c·a·n·e']
   },
   pt: {
-    l1: ['gato rato galo', 'vaca faca vela', 'dente pente dedo', 'porta torta pato', 'foca boca faca', 'bola cola bolo', 'janela panela jarra', 'mão pão mapa', 'mapa capa mesa', 'pato gato pão'],
+    l1: ['gato rato galo', 'vaca faca vela', 'porta torta pato', 'foca boca faca', 'bola cola bolo', 'janela panela jarra', 'mão pão mapa', 'mapa capa mesa', 'pato gato pão'],
     l2: ['g·a·t·o p·a·t·o g·a·l·o', 'v·a·c·a f·a·c·a v·e·l·a', 'b·o·l·a c·o·l·a b·o·l·o', 'd·en·t·e p·en·t·e d·e·d·o', 'm·a·p·a c·a·p·a m·e·s·a', 'f·o·c·a b·o·c·a f·a·c·a', 'r·a·t·o g·a·t·o r·i·o', 'l·o·b·o g·l·o·b·o l·u·a']
   },
   fr: {

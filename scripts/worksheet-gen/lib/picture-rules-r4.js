@@ -669,6 +669,8 @@ SHEET_GROUPS.push({ id: 'r10s-turtle', keys: ['turtle','tortoise'], locales: nul
 SHEET_GROUPS.push({ id: 'r10s-ship', keys: ['ship','boat'], locales: null, should: true });
 SHEET_GROUPS.push({ id: 'r10s-train', keys: ['train','subway'], locales: null, should: true });
 SHEET_GROUPS.push({ id: 'r10s-peach', keys: ['apple','peach'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r12s-wardrobes', keys: ['closet','wardrobe'], locales: ['de'], should: true });
+SHEET_GROUPS.push({ id: 'r12s-wolf-dog', keys: ['wolf','dog'], locales: ['de'], should: true });
 // (a category word beside one of its members: the bird and the flamingo are both «a bird» — REVIEW-9 #34)
 SHEET_GROUPS.push({ id: 'r9h-bird', keys: ['bird','chicken','cardinal','canary','dove','crow','duck','eagle','falcon','finch','flamingo','goose','hen','hawk','heron','hummingbird','macaw','kingfisher','magpie','ostrich','owl','parrot','peacock','pelican','penguin','puffin','pigeon','quail','robin','rooster','seagull','sparrow','stork','swallow','swan','toucan','turkey','vulture','woodpecker','hornbill','duckling','chick'], locales: null, pairWith: 'bird', drop: ['bird'] });
 SHEET_GROUPS.push({ id: 'r9h-flower', keys: ['flower','aster','begonia','azalea','bluebell','buttercup','carnation','columbine','cornflower','crocus','daffodil','dahlia','dandelion','forget-me-not','forsythia','hibiscus','hydrangea','jasmine','lavender','lilac','lily','lotus','marigold','orchid','peony','petunia','phlox','snowdrop','rose','sunflower','trillium','tulip','violet','wisteria','zinnia','daisy','bud'], locales: null, pairWith: 'flower', drop: ['flower'] });

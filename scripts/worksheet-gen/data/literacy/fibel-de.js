@@ -79,7 +79,7 @@ const PICS = {
   Pferd: { pic: 'farm animals/horse' }, Kopf: { pic: 'body parts/head' }, Topf: { pic: 'kitchen tools/pot' }, Pfanne: { pic: 'around the house/pan' }, Pfau: { pic: 'birds/peacock' },
   Pfeife: { pic: 'accessories/whistle' }, Pfütze: { pic: 'spring/puddle' }, Glocke: { pic: 'christmas/bell' }, Schnecke: { pic: 'forest creatures/snail' },
   Rucksack: { pic: 'camping/backpack' }, Mücke: { pic: 'insects and bugs/mosquito' }, Deckel: { pic: 'kitchen tools/lid' }, Hocker: { pic: 'furniture/stool' },
-  Bank: { pic: 'furniture/bench' }, Schrank: { pic: 'furniture/cabinet' }, Geschenk: { pic: 'christmas/present' }, Schinken: { pic: 'At the Supermarket/ham' },
+  Bank: { pic: 'furniture/bench' }, Schrank: { pic: 'around the house/closet' } /* (live fix round 9, 2026-12-01) the cabinet reads as «Kleiderschrank» / «Kommode» (REVIEW must): the open wardrobe, read and passed in the sound role */, Geschenk: { pic: 'christmas/present' }, Schinken: { pic: 'At the Supermarket/ham' },
   Zange: { pic: 'tools/pliers' }, Kleiderschrank: { pic: 'around the house/wardrobe' }, Krankenwagen: { pic: 'vehicles/ambulance' }, Zunge: { pic: 'body parts/tongue' }, Känguru: { pic: 'zoo animals/kangaroo' }, Flamingo: { pic: 'birds/flamingo' },
   Schmetterling: { pic: 'forest creatures/butterfly' }, Strauß: { pic: 'birds/ostrich' }, Soße: { pic: 'At the Supermarket/sauce' }, Gießkanne: { pic: 'around the house/watering_can' },
   Taxi: { pic: 'vehicles/taxi' }, Saxophon: { pic: 'music/saxophone' }, Mixer: { pic: 'around the house/blender' }, Pyramide: { pic: 'shapes/pyramid' },
@@ -91,6 +91,8 @@ const PICS = {
   'U-Boot': { pic: 'vehicles/submarine' }, Nilpferd: { pic: 'zoo animals/hippopotamus' }, Wecker: { pic: 'around the house/alarm_clock' }, Joghurt: { pic: 'breakfast/yoghurt' }, Junge: { pic: 'classroom/student' },
   Bäume: { pic: 'tree/oak', n: 2, apart: true }, Liegestuhl: { pic: 'beach/chair' }, Zwiebel: { pic: 'vegetables/onion' }, Vögel: { pic: 'spring/bird', n: 2, apart: true },
   Schaukel: { pic: 'toys/swing' }, Sonnenblume: { pic: 'flowers/sunflower' }, Eis: { pic: 'summer/ice_cream' },
+  // (live fix round 9, 2026-12-01) the words that take the place of a must (r9/FIBEL-BANKS-9.md)
+  Roboter: { pic: 'toys/robot' }, Schwein: { pic: 'animals/pig' }, Sänger: { pic: 'music/singer' },
 };
 
 /** pictures a hunt may offer as a FOIL (the code drops every one that begins with or carries a target of the page) */
@@ -127,7 +129,8 @@ const STAGES = [
       { id: 'm', pieces: ['m'], pos: 'initial', pool: ['Mond', 'Mais', 'Maske', 'Mütze', 'Muschel', 'Messer'] },
       { id: 'a', pieces: ['a'], pos: 'initial', pool: ['Apfel', 'Affe', 'Ananas', 'Astronaut'] }] },
     syll: ['Ma', 'ma', 'am', 'Am', 'Ma', 'am', 'ma', 'Am'],
-    read: ['Ma-ma'], readFoils: ['Mond', 'Muschel', 'Mais', 'Mantel', 'Mund'],   // two always free beside the hunt (review: three pictures on Stufe 3)
+    read: ['Ma-ma'], readFoils: ['Mond', 'Muschel', 'Mais', 'Muffin', 'Mund'],   // (live fix round 9, 2026-12-01) Mantel → Muffin (the coat reads as «Jacke»)
+      // two always free beside the hunt (review: three pictures on Stufe 3)
     copy: ['Ma-ma'],
     l3: { kind: 'copy', n: 1 } },
   { n: 2, lesson: 'Die Buchstaben L l wie Löwe und I i wie Igel',
@@ -160,7 +163,7 @@ const STAGES = [
     units: [{ id: 'e', card: 'Ee', lanes: ['E', 'e'], anlaut: 'Elefant', lg: true }, { id: 'r', card: 'Rr', lanes: ['R', 'r'], anlaut: 'Rakete', lg: true }],
     hunt: { kind: 'circle', targets: [
       { id: 'e', pieces: ['e'], pos: 'initial', pool: ['Engel', 'Erdbeere', 'Erbsen'] },
-      { id: 'r', pieces: ['r'], pos: 'initial', pool: ['Ring', 'Rock', 'Raupe', 'Roller'] }] },
+      { id: 'r', pieces: ['r'], pos: 'initial', pool: ['Ring', 'Rock', 'Raupe', 'Roboter'] }] },   // (live fix round 9, 2026-12-01) Roller → Roboter
     syll: ['Re', 'Ro', 'Ra', 'se', 'le', 'ro', 're', 'ri', 'Ri', 'ler'],
     read: ['Rol-ler', 'Ses-sel', 'Mes-ser', 'ro-sa'],
     read3: ['Ro-se', 'Rol-ler', 'Ses-sel', 'Mes-ser'],
@@ -223,24 +226,24 @@ const STAGES = [
   { n: 11, lesson: 'Die Buchstaben Sch sch und G g',
     units: [{ id: 'sch', card: 'Sch sch', lanes: ['Sch', 'sch'], anlaut: 'Schere', lg: true, wide: true }, { id: 'g', card: 'Gg', lanes: ['G', 'g'], anlaut: 'Gabel', lg: true }],
     hunt: { kind: 'circle', targets: [
-      { id: 'sch', pieces: ['sch'], pos: 'any', pool: ['Schuh', 'Schere', 'Fisch', 'Schal', 'Schiff', 'Tisch', 'Frosch', 'Muschel'] },
-      { id: 'g', pieces: ['g'], pos: 'initial', pool: ['Gurke', 'Geige', 'Giraffe', 'Gras', 'Glas', 'Geist', 'Gitarre'] }] },
+      { id: 'sch', pieces: ['sch'], pos: 'any', pool: ['Schuh', 'Schere', 'Fisch', 'Schal', 'Schwein', 'Tisch', 'Frosch', 'Muschel'] },   // (live fix round 9, 2026-12-01) Schiff → Schwein
+      { id: 'g', pieces: ['g'], pos: 'initial', pool: ['Gurke', 'Geige', 'Globus', 'Gras', 'Glas', 'Geist', 'Gitarre'] }] },   // (live fix round 9, 2026-12-01) Giraffe → Globus (R12-1: /ʒ/, not /g/)
     read: ['Schaf', 'Schal', 'Tisch', 'Fisch', 'Ga-bel', 'Gras', 'I-gel', 'Sche-re', 'Gur-ke', 'Ti-ger', 'Gei-ge', 'Mu-schel', 'Frosch'],
     row: ['Ta-sche', 'Re-gen', 'Na-gel'],
     l3: { kind: 'underline', target: 'sch' } },
   { n: 12, lesson: 'Die Buchstabengruppe ch und der Buchstabe Z z',
     units: [{ id: 'ch', card: 'ch', lanes: ['ch'], anlaut: 'Buch', lg: true, wide: true, sounds: true }, { id: 'z', card: 'Zz', lanes: ['Z', 'z'], anlaut: 'Zebra', lg: true }],
     hunt: { kind: 'circle', targets: [
-      { id: 'ch', pieces: ['ch'], pos: 'any', pool: ['Koch', 'Drache', 'Milch', 'Eichel', 'Kirche', 'Küche', 'Eichhörnchen'] }],
+      { id: 'ch', pieces: ['ch'], pos: 'any', pool: ['Koch', 'Drache', 'Milch', 'Eichel', 'Kirche', 'Leuchtturm', 'Eichhörnchen'] }],   // (live fix round 9, 2026-12-01) Küche → Leuchtturm (ch after eu: the ich sound)
       foils: ['Ball', 'Schaf', 'Hund', 'Tisch', 'Fisch', 'Sonne', 'Hut', 'Igel', 'Löffel', 'Banane', 'Gabel', 'Kerze', 'Rose', 'Maus', 'Auto', 'Tiger', 'Eimer'] },
     // the two sounds of ch (the level-2 sort): ach after a, o, u, au; ich everywhere else
-    chSort: { ach: ['Koch', 'Drache'], ich: ['Milch', 'Eichel', 'Kirche', 'Küche', 'Eichhörnchen'] },
+    chSort: { ach: ['Koch', 'Drache'], ich: ['Milch', 'Eichel', 'Kirche', 'Leuchtturm', 'Eichhörnchen'] },   // (live fix round 9, 2026-12-01) Küche → Leuchtturm
     read: ['Zug', 'Zelt', 'Pilz', 'Herz', 'Zaun', 'Kat-ze', 'Ker-ze', 'Zi-tro-ne'],
     l3: { kind: 'ich' } },
   { n: 13, lesson: 'Die Umlaute Ä, Ö und Ü',
     units: [{ id: 'ä', card: 'Ää', lanes: ['Ä', 'ä'], anlaut: 'Bär', dots: true }, { id: 'ö', card: 'Öö', lanes: ['Ö', 'ö'], anlaut: 'Löwe', dots: true }, { id: 'ü', card: 'Üü', lanes: ['Ü', 'ü'], anlaut: 'Tür', dots: true }],
     hunt: { kind: 'chips', options: [
-      { chip: 'ä', pieces: ['ä'], pos: 'any', pool: ['Käse', 'Käfer', 'Hände', 'Bälle'] },
+      { chip: 'ä', pieces: ['ä'], pos: 'any', pool: ['Käse', 'Känguru', 'Hände', 'Sänger'] },   // (live fix round 9, 2026-12-01) Käfer → Känguru, Bälle → Sänger
       { chip: 'ö', pieces: ['ö'], pos: 'any', pool: ['Löffel', 'Schildkröte', 'Vögel'] },
       { chip: 'ü', pieces: ['ü'], pos: 'any', pool: ['Mütze', 'Küken', 'Würfel', 'Kürbis'] }] },
     read: ['Kä-se', 'Kü-ken', 'Löf-fel', 'Wür-fel', 'Kür-bis', 'Kä-fer', 'Müt-ze', 'Schild-krö-te'],
@@ -281,11 +284,11 @@ const STAGES = [
     units: [{ id: 'st', card: 'St st', lanes: ['St', 'st'], anlaut: 'Stern', wide: true }, { id: 'sp', card: 'Sp sp', lanes: ['Sp', 'sp'], anlaut: 'Spinne', wide: true }],
     hunt: { kind: 'chips', options: [
       { chip: 'St', pieces: ['st'], pos: 'initial', pool: ['Stiefel', 'Storch', 'Strand', 'Stuhl', 'Stein'] },
-      { chip: 'Sp', pieces: ['sp'], pos: 'initial', pool: ['Spiegel', 'Spielplatz'] }],
+      { chip: 'Sp', pieces: ['sp'], pos: 'initial', pool: ['Spiegel', 'Spritze'] }],   // (live fix round 9, 2026-12-01) Spielplatz → Spritze
       // level 2: Sch as the third column
-      third: { chip: 'Sch', pieces: ['sch'], pos: 'initial', pool: ['Schaf', 'Schal', 'Schere', 'Schiff', 'Schuh', 'Schnecke'] } },
+      third: { chip: 'Sch', pieces: ['sch'], pos: 'initial', pool: ['Schaf', 'Schal', 'Schere', 'Schwein', 'Schuh', 'Schnecke'] } },   // (live fix round 9, 2026-12-01) Schiff → Schwein
     row: ['Stern', 'Kis-te', 'Stift', 'Fens-ter', 'Spin-ne', 'Nest'],
-    gaps: [['Stie-fel', 'St'], ['Spie-gel', 'Sp'], ['Storch', 'St'], ['Spiel-platz', 'Sp'], ['Stein', 'St']],
+    gaps: [['Stie-fel', 'St'], ['Spie-gel', 'Sp'], ['Storch', 'St'], ['Sprit-ze', 'Sp'], ['Stein', 'St']],   // (live fix round 9, 2026-12-01) Spiel-platz → Sprit-ze
     l3: { kind: 'gap', n: 3, copy: ['Der Stift ist rot.', 'Die Spin-ne ist schwarz.', 'Der Stern ist gelb.', 'Der Stie-fel ist braun.'] } },
   { n: 17, lesson: 'Pf pf und ck',
     units: [{ id: 'pf', card: 'Pf pf', lanes: ['Pf', 'pf'], anlaut: 'Pferd', wide: true }, { id: 'ck', card: 'ck', lanes: ['ck'], anlaut: 'Jacke', wide: true }],
@@ -299,13 +302,13 @@ const STAGES = [
   { n: 18, lesson: 'ß, ng und nk',
     units: [{ id: 'ß', card: 'ß', lanes: ['ß'], anlaut: 'Fuß', rule: 'Nach einem langen Selbstlaut oder nach au, ei, eu schreibt man oft ß: Fuß, Straße, groß, Strauß.' }, { id: 'ng', card: 'ng', lanes: ['ng'], anlaut: 'Ring', wide: true }, { id: 'nk', card: 'nk', lanes: ['nk'], anlaut: 'Bank', wide: true }],
     hunt: { kind: 'chips', options: [
-      { chip: 'ng', pieces: ['ng'], pos: 'any', pool: ['Zange', 'Engel', 'Schlange', 'Finger', 'Schmetterling'] },
+      { chip: 'ng', pieces: ['ng'], pos: 'any', pool: ['Zange', 'Engel', 'Schlange', 'Känguru', 'Schmetterling'] },   // (live fix round 9, 2026-12-01) Finger → Känguru
       { chip: 'nk', pieces: ['nk'], pos: 'any', pool: ['Schrank', 'Geschenk', 'Krankenwagen'] }] },
     huntN: { 1: 6, 2: 4, 3: 4 }, huntFirst: { 2: true, 3: true },
-    read3Foils: ['Hut', 'Ball', 'Sonne', 'Apfel'],
-    read: ['Strauß', 'Gieß-kan-ne', 'Zan-ge', 'En-gel', 'Fin-ger', 'Schlan-ge'],
+    read3Foils: ['Hut', 'Hund', 'Sonne', 'Apfel'],   // (live fix round 9, 2026-12-01) Ball → Hund (the soccer ball)
+    read: ['Strauß', 'Gieß-kan-ne', 'Zan-ge', 'En-gel', 'Kän-gu-ru', 'Schlan-ge'],   // (live fix round 9, 2026-12-01) Fin-ger → Kän-gu-ru
     row: ['groß', 'Stra-ße', 'Fuß', 'Ring', 'Bank', 'An-ker', 'Jun-ge'],
-    gaps: [['Zan-ge', 'ng'], ['Schrank', 'nk'], ['Fin-ger', 'ng'], ['Ge-schenk', 'nk'], ['En-gel', 'ng'], ['Schlan-ge', 'ng'], ['Kran-ken-wa-gen', 'nk']],
+    gaps: [['Zan-ge', 'ng'], ['Schrank', 'nk'], ['Kän-gu-ru', 'ng'] /* (live fix round 9, 2026-12-01) Fin-ger → Kän-gu-ru */, ['Ge-schenk', 'nk'], ['En-gel', 'ng'], ['Schlan-ge', 'ng'], ['Kran-ken-wa-gen', 'nk']],
     l3: { kind: 'gap', n: 3 } },
   { n: 19, lesson: 'Seltene Buchstaben: X x, Y y, Qu qu und C c',
     units: [{ id: 'x', card: 'Xx', lanes: ['X', 'x'], anlaut: 'Xylophon', note: 'x wie ks' }, { id: 'y', card: 'Yy', lanes: ['Y', 'y'], anlaut: 'Baby', note: 'y wie ü oder i' },
@@ -329,7 +332,7 @@ const SENT = {
     { pic: 'Tasse', s: 'Das ist ei-ne Tas-se.', t: 1 }, { pic: 'Tasse', s: 'Das ist ein Tel-ler.', t: 0 },
     { pic: 'Eimer', s: 'Das ist ein Ei-mer.', t: 1 }, { pic: 'Eimer', s: 'Das ist ei-ne Tas-se.', t: 0 },
     { pic: 'Leiter', s: 'Das ist ei-ne Lei-ter.', t: 1 }, { pic: 'Leiter', s: 'Das ist ein Tor.', t: 0 },
-    { pic: 'Lamm', s: 'Das ist ein Lamm.', t: 1 }, { pic: 'Lamm', s: 'Das ist ein E-sel.', t: 0 },
+    { pic: 'Melone', s: 'Das ist ei-ne Me-lo-ne.', t: 1 }, { pic: 'Melone', s: 'Das ist ein E-sel.', t: 0 },   // (live fix round 9, 2026-12-01) the lamb drawn as a sheep → the melon
     { pic: 'Nest', s: 'Das ist ein Nest.', t: 1 }, { pic: 'Nest', s: 'Das ist ein Ei.', t: 0 },
     { pic: 'Tomate', s: 'Das ist ei-ne To-ma-te.', t: 1 }, { pic: 'Tomate', s: 'Das ist ein Ei.', t: 0 },
     { pic: 'Ameise', s: 'Das ist ei-ne A-mei-se.', t: 1 }, { pic: 'Ameise', s: 'Das ist ein Lamm.', t: 0 },
@@ -376,4 +379,7 @@ const SENT = {
   ie15: ['Die Bie-ne ist auf der Blu-me.', 'Die Zie-ge ist auf der Wie-se.', 'Sie hat vie-le Bü-cher.', 'Lie-se malt ei-nen Vo-gel.', 'Der Brief ist von O-ma.', 'Vier Bie-nen sind im Gras.', 'Wie vie-le Ei-er sind im Nest?'],
 };
 
-module.exports = { PICS, FOILS, ALSO, STAGES, SENT };
+/** (live fix round 9, 2026-12-01) (REVIEW-12 / R12-1) the other name a child gives a picture that carries dots: never the word «without dots» of
+ *  the stage-13 one-or-many groups (the duck drawing is a yellow duckling, «Küken») */
+const DOTS_ALSO = { Ente: ['Küken'] };
+module.exports = { PICS, FOILS, ALSO, DOTS_ALSO, STAGES, SENT };

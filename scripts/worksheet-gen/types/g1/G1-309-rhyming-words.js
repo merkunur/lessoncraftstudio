@@ -96,6 +96,19 @@ const BANK = 'rhyming-words';
 // shuffle: a page that held no such choice draws exactly as before
 const RS = require('../../lib/rhyme-sound.js');
 const soundsClash = (set, snd, loc) => [...set].some((x) => !!RS.clash(x, snd, loc));
+// (live fix round 9, 2026-12-01) REVIEW-12 / R12-2: a choice is compared with the WHOLE page — every row's class and every target word read by its own
+// spelling — and by its own word as well as its class, and by the other name a child gives its picture (fr «voilier» is a
+// «bateau» to a child, a target of the -eau pages). Skipped while picking, after the same shuffle: a page without such a choice
+// draws exactly as before
+// (a word is read by its spelling only where the banks spell their class sounds — es / it / pt / fi; elsewhere the class sounds
+// are IPA and a spelled rime would misread a mute e or a silent letter. The other name is given in the class notation: fr «bateau» = /o/)
+const SPELLED = new Set(['es', 'it', 'pt', 'fi']);
+const ALT_NAMES = { fr: { 'vehicles/sailboat': ['o'] } };
+const soundsOfMember = (m, clsSound, loc) => { const L = String(loc || 'en').slice(0, 2); const k = m && m.pic ? m.pic.theme + '/' + m.pic.noun : ''; return [clsSound, m && m.word && SPELLED.has(L) ? RS.rimeOfWord(m.word, loc) : null, ...(((ALT_NAMES[L] || {})[k]) || [])].filter(Boolean); };
+// (the RHYME tier across the page; `near` = the near tier as well, for two words judged against each other on one card)
+const meetsPage = (sounds, pageSnd, loc, near) => sounds.some((s) => pageSnd.some((p) => { const k = RS.clash(p, s, loc); return k === 'rhyme' || (near && k === 'near'); }));
+// (the faces that place a page class's members anywhere: those members' own words, where the class sounds are spelled)
+const classWords = (cs, loc) => (SPELLED.has(String(loc || 'en').slice(0, 2)) ? cs.flatMap((c) => ((c && c.members) || []).map((m) => RS.rimeOfWord(m.word, loc))).filter(Boolean) : []);
 // (R11-1 rule 5: the reviewer's foils refused on the pages it names — data/literacy/rhyme-page-foils-r8.json, by build key)
 let _pageFoilData = null, _pageFoils = null, _pageFoilByLoc = {};
 function pageFoilsFor(id, params, ctx) {
@@ -383,6 +396,8 @@ module.exports = {
         [r.anchor, r.partner] = rng.sample(w, 2);
         used.add(r.anchor.vocabKey); used.add(r.partner.vocabKey);
       }
+      // (R12-2) the page's rhyme sounds: every row's class and every target word's own rime
+      const pageSnd = rows.flatMap((r) => [r.cls.sound, ...(SPELLED.has(String(loc).slice(0, 2)) ? [RS.rimeOfWord(r.anchor.word, loc), RS.rimeOfWord(r.partner.word, loc)] : [])]).filter(Boolean);
       if (d.nearMiss) {
         // the foil: a near-miss of the class, preferring one that shares the ANCHOR's onset (cat → cap, not cat →
         // can-of-another-member); when only the partner's onset matches, the pair swaps roles so the anchor is the
@@ -390,7 +405,7 @@ module.exports = {
         const first = (w) => [...String(w)][0].toLocaleLowerCase(loc);
         for (const r of rows) {
           const nmSound = (x) => { const o = owner.get(x.vocabKey); return o ? byId.get(o).sound : RS.rimeOfWord(x.word, loc); };
-          const foils = rng.shuffle((r.cls.nearMiss || []).filter((x) => !used.has(x.vocabKey))).filter((x) => !RS.clash(r.cls.sound, nmSound(x), loc) && !pageFoilOff(x));
+          const foils = rng.shuffle((r.cls.nearMiss || []).filter((x) => !used.has(x.vocabKey))).filter((x) => !RS.clash(r.cls.sound, nmSound(x), loc) && !pageFoilOff(x) && !meetsPage(soundsOfMember(x, owner.get(x.vocabKey) || SPELLED.has(String(loc).slice(0, 2)) ? nmSound(x) : null, loc), pageSnd, loc));
           if (!foils.length) return null;
           let f = foils.find((x) => first(x.word) === first(r.anchor.word));
           if (!f) {
@@ -411,7 +426,7 @@ module.exports = {
         for (const x of cands) {
           if (regular === needRegular) break;
           if (takenCls.has(x.cls)) continue;
-          if (RS.clash(byId.get(x.cls).sound, r.cls.sound, loc) || pageFoilOff(x.m)) continue;
+          if (RS.clash(byId.get(x.cls).sound, r.cls.sound, loc) || pageFoilOff(x.m) || meetsPage(soundsOfMember(x.m, byId.get(x.cls).sound, loc), pageSnd, loc)) continue;
           taken.push({ m: x.m, cls: x.cls, foil: false }); takenCls.add(x.cls); used.add(x.m.vocabKey); regular++;
         }
         if (regular < needRegular) return null;
@@ -720,7 +735,7 @@ module.exports = {
         for (let i = 0; i < cands.length && out.length < need; i++) {
           const A = cands[i];
           if (usedW.has(A.m.vocabKey) || (strict && usedC.has(A.c.id)) || jrAny(A.m) || pageFoilOff(A.m)) continue;
-          const Bc = cands.find((x, j) => j !== i && !usedW.has(x.m.vocabKey) && x.c.id !== A.c.id && x.c.sound !== A.c.sound && !RS.clash(x.c.sound, A.c.sound, loc) && !pageFoilOff(x.m) &&
+          const Bc = cands.find((x, j) => j !== i && !usedW.has(x.m.vocabKey) && x.c.id !== A.c.id && x.c.sound !== A.c.sound && !RS.clash(x.c.sound, A.c.sound, loc) && !meetsPage(soundsOfMember(x.m, x.c.sound, loc), soundsOfMember(A.m, A.c.sound, loc), loc, true) && !pageFoilOff(x.m) &&
             !jrAny(x.m) && !tooNear(infoOf(A.m), infoOf(x.m)) &&
             !(strict && usedC.has(x.c.id)) && !nmOf(A.c).has(x.m.vocabKey) && !nmOf(x.c).has(A.m.vocabKey) &&
             !seenPair.has([A.c.id, x.c.id].sort().join('|')) && !pairSounds.has(x.c.sound) && !pairSounds.has(A.c.sound));
@@ -803,7 +818,7 @@ module.exports = {
         const pool = [];
         for (const c of classes) if (!ids.includes(c.id) && !binSounds.has(c.sound)) for (const m of c.members) if (!binNm.has(m.vocabKey) && !taken.has(m.vocabKey)) pool.push({ m, c });
         const usedC = new Set();
-        for (const x of rng.shuffle(pool)) { if (extras.length === d.extra) break; if (usedC.has(x.c.id) || soundsClash(binSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); extras.push(Object.assign(entry(x.m, x.c.id), { extra: true })); }
+        for (const x of rng.shuffle(pool)) { if (extras.length === d.extra) break; if (usedC.has(x.c.id) || soundsClash(binSounds, x.c.sound, loc) || meetsPage(soundsOfMember(x.m, x.c.sound, loc), [...binSounds, ...classWords(ids.map((id) => byId.get(id)), loc)], loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); extras.push(Object.assign(entry(x.m, x.c.id), { extra: true })); }
         if (extras.length < d.extra) throw new Error(`${who}: ${loc} has ${extras.length} pictures that rhyme with no bin, need ${d.extra} (refuse)`);
       }
       let bankItems;
@@ -877,7 +892,7 @@ module.exports = {
         const out = [];
         for (const x of rng.shuffle(otherPool)) {
           if (out.length === n) break;
-          if (usedC.has(x.c.id) || onPage.has(x.m.vocabKey) || soundsClash(pageSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue;
+          if (usedC.has(x.c.id) || onPage.has(x.m.vocabKey) || soundsClash(pageSounds, x.c.sound, loc) || meetsPage(soundsOfMember(x.m, x.c.sound, loc), [...pageSounds, ...classWords(rows.map((r) => byId.get(r.cls)), loc)], loc) || pageFoilOff(x.m)) continue;
           usedC.add(x.c.id); onPage.add(x.m.vocabKey); out.push(entry(x.m, x.c.id));
         }
         if (out.length < n) throw new Error(`${who}: ${loc} has too few words that rhyme with no verse on the page (refuse)`);
@@ -947,7 +962,7 @@ module.exports = {
           for (const c of classes) if (!idsX.includes(c.id) && !pageSoundsX.has(c.sound)) for (const m of c.members) if (!pageNmX.has(m.vocabKey) && !onPage.has(m.vocabKey) && !bankWordsX.has(lc(m.word)) && WORD_RE.test(m.word) && glyphs(m.word) <= d.maxLetters) foilPoolX.push({ m, c });
           foilsX = [];
           const usedCX = new Set();
-          for (const x of rng.shuffle(foilPoolX)) { if (foilsX.length === d.foils) break; if (usedCX.has(x.c.id) || soundsClash(pageSoundsX, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedCX.add(x.c.id); foilsX.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
+          for (const x of rng.shuffle(foilPoolX)) { if (foilsX.length === d.foils) break; if (usedCX.has(x.c.id) || soundsClash(pageSoundsX, x.c.sound, loc) || meetsPage(soundsOfMember(x.m, x.c.sound, loc), [...pageSoundsX, ...classWords(idsX.map((id) => byId.get(id)), loc)], loc) || pageFoilOff(x.m)) continue; usedCX.add(x.c.id); foilsX.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
           if (foilsX.length < d.foils) throw new Error(`${who}: ${loc} has ${foilsX.length} foil words from distinct classes off the page, need ${d.foils} (refuse)`);
           wordsX = [...anchorsX.flatMap((a) => a.answers.map((w) => Object.assign({}, w, { foil: false }))), ...foilsX];
           estX = wordsX.reduce((sum, w) => sum + pillEstimate(w.word, d.wordPx), 0);
@@ -981,7 +996,7 @@ module.exports = {
         });
         foils = [];
         const usedC = new Set();
-        for (const x of rng.shuffle(foilPool)) { if (foils.length === d.foils) break; if (usedC.has(x.c.id) || soundsClash(pageSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); foils.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
+        for (const x of rng.shuffle(foilPool)) { if (foils.length === d.foils) break; if (usedC.has(x.c.id) || soundsClash(pageSounds, x.c.sound, loc) || meetsPage(soundsOfMember(x.m, x.c.sound, loc), [...pageSounds, ...classWords(ids.map((id) => byId.get(id)), loc)], loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); foils.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
         if (foils.length < d.foils) throw new Error(`${who}: ${loc} has ${foils.length} foil words from distinct classes off the page, need ${d.foils} (refuse)`);
         words = [...anchors.flatMap((a) => a.answers.map((w) => Object.assign({}, w, { foil: false }))), ...foils];
         est = words.reduce((sum, w) => sum + pillEstimate(w.word, d.wordPx), 0);

@@ -45,6 +45,12 @@
  *       types are ask-guarded (no refused drawing asked without its word); the question-word pages never deal a refused place (the
  *       cottage drawn as a house above «cabin»); the rhyme pages never show a drawing named otherwise; the spelling pages never ask a
  *       letter-page must (the finger drawn as a hand)
+ *   C50 REVIEW-12 / R12-2: the escapes of the R11-1 sound test are closed — the u of «qu» / «gu» is no vowel (pt «panqueca»), a rime with a
+ *       vowel before it is a near rhyme in es / it / pt (it «zaino» / -ino); on the G1-309 rows face no choice rhymes with any row's class
+ *       on the page, nor (es / it / pt / fi) with any target word, nor by the other name a child gives it (fr «voilier»: «bateau»)
+ *   C51 (round 9, R12-1) the German Fibel hunts: a foil whose drawing is a MUST where the name is asked, under the Fibel's own word
+ *       (the ship a child calls «Boot», the fly agaric, the soccer ball, the lamb), gives way to the next foil of the same shuffle —
+ *       built unguarded, so the Fibel's own rule is what is measured; and every hunt still builds (the give-way takes no page away)
  *   C41 article pages: en mass nouns in a container (lemonade …), fr / es the footed bowl, the bookshelf with doors where the
  *       cupboard takes another article (sv de pt it da no; not nl fr), the sv school umbrella and the fi celery (SHOULD).
  *
@@ -89,7 +95,14 @@ const POISONS = {
   P26: [F('lib/picture-rules-r7-data.js'), (s) => s.replace(/"camping\/lake":\[\d+,"[^"]*"(,"[^"]*")?\],?/, ''), /^C45 /],
   P27: [F('lib/picture-rules-r4.js'), (s) => s.replace("a7[2] && a7[2].split(' ').includes(loc)", '/^SHOULD/.test(String(w7))'), /^C42 /],
   P28: [F('lib/load-types.js'), (s) => s.replace('  if (!spec || spec[CHAINED]) return spec;', '  if (!spec) return spec;'), /^C46 /],
-  P29: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace('          if (RS.clash(byId.get(x.cls).sound, r.cls.sound, loc) || pageFoilOff(x.m)) continue;', '          if (pageFoilOff(x.m)) continue;'), /^C47 /],
+  P29: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace('          if (RS.clash(byId.get(x.cls).sound, r.cls.sound, loc) || pageFoilOff(x.m) || meetsPage(', '          if (pageFoilOff(x.m) || meetsPage('), /^C47 /],
+  P41: [F('lib/rhyme-sound.js'), (s) => s.replace('  const V = (i) => isV(w[i]) && !glideU(i);', '  const V = (i) => isV(w[i]);'), /^C50 /],
+  P42: [F('lib/rhyme-sound.js'), (s) => s.replace("    if (sub(A, B) || sub(B, A)) return 'near';\n", ''), /^C50 /],
+  P43: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace(' || pageFoilOff(x.m) || meetsPage(soundsOfMember(x.m, byId.get(x.cls).sound, loc), pageSnd, loc)) continue;', ' || pageFoilOff(x.m)) continue;'), /^C50 /],
+  P44: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace(' && !meetsPage(soundsOfMember(x, owner.get(x.vocabKey) || SPELLED.has(String(loc).slice(0, 2)) ? nmSound(x) : null, loc), pageSnd, loc));', ');'), /^C50 /],
+  P45: [F('types/_shared/fibel-de.js'), (s) => s.replace('const gives = (w) => heardFirst(w, H.targets) || mustAskedFoil(w);', 'const gives = (w) => heardFirst(w, H.targets);'), /^C51 de G1-/],
+  // (the other direction: a give-way that takes every foil away leaves the hunt without foils — C51 sees the pages it costs)
+  P46: [F('types/_shared/fibel-de.js'), (s) => s.replace('const gives = (w) => heardFirst(w, H.targets) || mustAskedFoil(w);', 'const gives = (w) => heardFirst(w, H.targets) || mustAskedFoil(w) || /^[A-Z]/.test(w);'), /^C51 de G1-\d+ L\d v\d: does not build/],
   P30: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace("  return list.length ? new Set(list.map((p) => String(p).toLowerCase())) : null;", '  return null;'), /^C47 /],
   P31: [F('lib/rhyme-sound.js'), (s) => s.replace("    if ((gem(raw(ra)) && gem(raw(rb))) || (vv(A) && vv(B))) return 'near';", ''), /^C47 /],
   P32: [F('types/_shared/science-pair-match.js'), (s) => s.replace(" || (typeof cfg.badPage === 'function' && !!cfg.badPage(ps, loc2))", ''), /^C47 /],
@@ -100,7 +113,7 @@ const POISONS = {
   P39: [F('lib/ask-guard.js'), (s) => s.replace('  const hide = (key, own, stack) => {\n', '  const hide = (key, own, stack) => { return true;\n'), /^C49 Fibel: /],
   P40: [F('lib/ask-guard.js'), (s) => s.replace('  const hide = (key, own, stack) => {\n', '  const hide = (key, own, stack) => { return false;\n'), /^C49 Fibel role: /],
   P38: [F('types/g2/G2-315-spelling-rules.js'), (s) => s.replace('    .filter((it) => !noHelpAsked(it.theme, it.noun, l))\n', ''), /^C49 /],
-  P33: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace(' && !RS.clash(x.c.sound, A.c.sound, loc) && !pageFoilOff(x.m) &&', ' && !pageFoilOff(x.m) &&'), /^C47 /],
+  P33: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace(' && !RS.clash(x.c.sound, A.c.sound, loc) && !meetsPage(soundsOfMember(x.m, x.c.sound, loc), soundsOfMember(A.m, A.c.sound, loc), loc, true) && !pageFoilOff(x.m) &&', ' && !pageFoilOff(x.m) &&'), /^C47 /],
 };
 const poisonArg = (process.argv.find((a) => a.startsWith('--poison=')) || '').slice(9) || null;
 const TEXT_POISON = {};
@@ -427,6 +440,89 @@ async function checks() {
     const want = [['da', 'kitchen tools/mug'], ['es', 'around the house/couch'], ['pt', 'hospital/syringe'], ['sv', 'shapes/cube'], ['fi', 'body parts/finger']];
     for (const [L, p] of want) if (!AG.noHelp || !AG.noHelp(L, p)) f.push(`C48 ${L} ${p} is not refused whatever is printed`);
   }
+  if (on('C50')) {
+    const RS = require(F('lib/rhyme-sound.js'));
+    // (a) the rule on words
+    for (const [w, L, r] of [['panqueca', 'pt', 'eca'], ['boneca', 'pt', 'eca'], ['queso', 'es', 'eso'], ['guitarra', 'es', 'arra'], ['zaino', 'it', 'aino'], ['majava', 'fi', 'ava']]) {
+      const got = RS.rimeOfWord(w, L);
+      if (got !== r) f.push(`C50 ${L} «${w}» is read as «${got}», not «${r}»`);
+    }
+    for (const [a, b, L, k] of [['aino', 'ino', 'it', 'near'], ['ueca', 'eca', 'pt', 'near'], ['eca', 'eca', 'pt', 'rhyme'], ['ava', 'ava', 'fi', 'rhyme'], ['ucca', 'ucca', 'it', 'rhyme']])
+      if (RS.clash(a, b, L) !== k) f.push(`C50 ${L} «${a}» / «${b}»: ${RS.clash(a, b, L) || 'no rhyme'}, the reviewer's pair is ${k}`);
+    for (const [a, b, L] of [['aino', 'ano', 'it'], ['eca', 'ica', 'pt'], ['ino', 'ono', 'it'], ['ava', 'ova', 'fi'], ['æt', 'æp', 'en']])
+      if (RS.clash(a, b, L)) f.push(`C50 control: ${L} «${a}» / «${b}» are called a rhyme (${RS.clash(a, b, L)})`);
+    // (b) the rows face, read by the gate itself
+    const { instanceSeed } = require(F('lib/rng.js'));
+    const { bank } = require(F('lib/b3-common.js'));
+    const LSJ = JSON.parse(readText(F('data/b3/rhyming-words-levelset.json')));
+    const SPELLED = new Set(['es', 'it', 'pt', 'fi']);
+    const ALT = { fr: { 'vehicles/sailboat': ['o'] } };
+    const banks = {};
+    const BK = (L) => {
+      if (banks[L]) return banks[L];
+      const b = bank('rhyming-words', L), x = LSJ[L] || {};
+      const cls = [...b.classes, ...(x.classes || [])];
+      const o = { snd: new Map(cls.map((c) => [c.id, c.sound])), owner: new Map(), word: new Map(), pic: new Map() };
+      const add = (m, cid) => { if (cid) o.owner.set(m.vocabKey, cid); if (!o.word.has(m.vocabKey)) o.word.set(m.vocabKey, m.word); if (m.pic && !o.pic.has(m.vocabKey)) o.pic.set(m.vocabKey, m.pic.theme + '/' + m.pic.noun); };
+      for (const c of cls) for (const m of c.members) add(m, c.id);
+      for (const [cid, ms] of Object.entries(x.addMembers || {})) for (const m of ms) add(m, cid);
+      for (const c of cls) for (const m of [...(c.nearMiss || []), ...(((x.nearMissFor || {})[c.id]) || [])]) add(m, null);
+      return (banks[L] = o);
+    };
+    const t = loadType('G1-309');
+    let pages = 0, choices = 0;
+    const fails = [];
+    for (const L of ALL) for (const d of [1, 2, 3]) for (let v = 1; v <= 8; v++) {
+      let b; try { b = await t.build({ theme: null, difficulty: d, locale: L, unit: null }, { rng: makeRng(instanceSeed({ typeId: 'G1-309', theme: null, difficulty: d, seedEpoch: 1, variant: v })), variant: v }); } catch (e) { continue; }
+      const m = b.meta || {};
+      if (!m.rows) continue;
+      pages++;
+      const B = BK(L);
+      const page = m.rows.flatMap((r) => [B.snd.get(r.cls), ...(SPELLED.has(L) ? [RS.rimeOfWord(B.word.get(r.anchor) || '', L), RS.rimeOfWord(B.word.get(r.partner) || '', L)] : [])]).filter(Boolean);
+      for (const r of m.rows) for (const x of r.distractors || []) {
+        choices++;
+        const owned = x.cls || B.owner.get(x.key);
+        const own = [owned ? B.snd.get(owned) : (SPELLED.has(L) ? RS.rimeOfWord(B.word.get(x.key) || '', L) : null), SPELLED.has(L) ? RS.rimeOfWord(B.word.get(x.key) || '', L) : null, ...(((ALT[L] || {})[B.pic.get(x.key)]) || [])].filter(Boolean);
+        const hit = own.flatMap((s0) => page.map((p) => [p, RS.clash(p, s0, L)])).find(([, k]) => k === 'rhyme');
+        if (hit) fails.push(`G1-309 ${L} L${d} v${v}: «${B.word.get(x.key) || x.key}» (${x.foil ? 'near-miss foil' : 'choice'}) rhymes with «${hit[0]}» on the page`);
+      }
+    }
+    for (const x of fails.slice(0, 20)) f.push('C50 ' + x);
+    if (fails.length > 20) f.push(`C50 … and ${fails.length - 20} more`);
+    if (pages < 80 || choices < 600) f.push(`C50 the rows sweep read too little (${pages} pages, ${choices} choices): it measures nothing`);
+  }
+  // C51 — the German Fibel hunts never draw a MUST-asked foil under its own word (the round-9 give-way, measured unguarded)
+  if (on('C51')) {
+    const FB = require(F('data/literacy/fibel-de.js'));
+    // the gate's own reading of «a MUST where the name is asked, under the Fibel's own word» (never the type's function)
+    const mustFoil = (word) => {
+      const p = FB.PICS[word] && FB.PICS[word].pic; if (!p) return false;
+      const a = R4.askPics('de')[p]; if (!a || /^SHOULD/.test(String(a.why || ''))) return false;
+      const i = p.indexOf('/'); const vk = M.themes[p.slice(0, i)] && M.themes[p.slice(0, i)].nouns[p.slice(i + 1)] && M.themes[p.slice(0, i)].nouns[p.slice(i + 1)].vocabKey; const e = vk && V[vk];
+      return !!(e && e.de && [e.de[0], e.de[1]].filter(Boolean).map((x) => String(x).toLowerCase()).includes(String(word).toLowerCase()));
+    };
+    // (the give-way's subject exists: the Fibel's foil list holds MUST-asked words — else the check measures nothing)
+    const subj = FB.FOILS.filter(mustFoil);
+    if (subj.length < 2) f.push(`C51 the Fibel foil list holds ${subj.length} MUST-asked words: the check measures nothing`);
+    let pages = 0, hunts = 0, foils = 0; const bad = [];
+    for (let n = 681; n <= 707; n++) for (let v = 1; v <= 4; v++) for (const d of [1, 2, 3]) {
+      const id = 'G1-' + n; let b = null;
+      try { const T = loadType(id); b = await T.build.call({ ...T, id: 'C51-unguarded' }, { theme: null, difficulty: d, locale: 'de', unit: null }, { rng: makeRng(`gw9|${id}|${v}|${d}`), variant: v }); } catch (e) { bad.push(`${id} L${d} v${v}: does not build (${String(e.message).slice(0, 80)})`); continue; }
+      pages++;
+      const h = allHtml(b);
+      if (/data-fd-hunt=/.test(h)) hunts++;
+      for (const m of h.matchAll(/data-fd-word="([^"]+)" data-fd-hit="0"/g)) { foils++; if (mustFoil(m[1])) bad.push(`${id} L${d} v${v}: «${m[1]}» stands as a foil (a MUST where the name is asked)`); }
+    }
+    for (const x of bad.slice(0, 20)) f.push('C51 de ' + x);
+    if (bad.length > 20) f.push(`C51 … and ${bad.length - 20} more`);
+    // (measured 2026-12-01 on the round-9 source: 324 pages, 228 hunts, 600 foil cards; the floors are two-thirds of that)
+    if (hunts < 150 || foils < 400) f.push(`C51 the Fibel sweep read too little (${hunts} hunts, ${foils} foils): it measures nothing`);
+  }
+  // (round 9, R12-2) a named page the page test leaves unbuildable at its own grid is never rebuilt, so no refused foil is drawn on it.
+  // The two pt pages that were (G1-309|pt||3|ao|16|5, |14|3: too few classes rhyme with no row of the page) now build IN PLACE at the
+  // level-1 / level-2 grid (data/literacy/in-place-grid.json, round 9 group B) and are checked like every other named page — so the
+  // list is empty: a named page that stops building is a finding again.
+  const C47_CANNOT_BUILD = {};
   if (on('C47')) {
     // the gate's own reading of a page (the rule is lib/rhyme-sound.js; the faces are read from the page's meta and markup)
     const RS = require(F('lib/rhyme-sound.js'));
@@ -483,7 +579,7 @@ async function checks() {
     // (c) the pages the reviewer names, rebuilt from their build keys: the refused foils never drawn
     for (const key of Object.keys(PFJ.pages || {})) {
       const [id, L, th, d, unit, variant, sv] = key.split('|');
-      let b; try { b = await loadType(id).build({ theme: th || null, difficulty: Number(d), locale: L, unit: unit || null }, { rng: makeRng(instanceSeed({ typeId: id, theme: th || null, difficulty: Number(d), seedEpoch: 1, variant: Number(sv || variant), unit: unit || null })), variant: Number(variant), ...(sv ? { seedVariant: Number(sv) } : {}) }); } catch (e) { sweepFails.push(`${key}: the named page does not build (${e.message.slice(0, 80)})`); continue; }
+      let b; try { b = await loadType(id).build({ theme: th || null, difficulty: Number(d), locale: L, unit: unit || null }, { rng: makeRng(instanceSeed({ typeId: id, theme: th || null, difficulty: Number(d), seedEpoch: 1, variant: Number(sv || variant), unit: unit || null })), variant: Number(variant), ...(sv ? { seedVariant: Number(sv) } : {}) }); } catch (e) { if (C47_CANNOT_BUILD[key] && /cannot fill/.test(e.message)) { continue; } sweepFails.push(`${key}: the named page does not build (${e.message.slice(0, 80)})`); continue; }
       pages++;
       for (const x of read(id, L, b, key)) sweepFails.push(`${key}: ${x}`);
     }

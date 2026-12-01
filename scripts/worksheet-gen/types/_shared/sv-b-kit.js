@@ -142,7 +142,9 @@ function svbVerifyInPage() {
   });
   // the teacher's part: 11-12 pt, under everything the child does
   const tch = [...R.querySelectorAll('[data-sv-teacher]')];
-  if (tch.length !== 1) f.push(`${tch.length} teacher's parts (one)`);
+  // (BRIEF-3 item 8: a page whose every line is the teacher's own — dictation, answers, a text to listen to — has no strip, only
+  // the teacher's page after it)
+  if (tch.length > 1 || (!tch.length && !document.querySelector('[data-sv-tpage]'))) f.push(`${tch.length} teacher's parts (one)`);
   tch.forEach((t) => {
     const fs = parseFloat(getComputedStyle(t).fontSize);
     if (fs < 14.6 || fs > 16.1) f.push(`the teacher's text is ${fs} px (11-12 pt)`);
@@ -236,8 +238,10 @@ function makeSvbType(PAGES, { id, slug, mode, i18n, exerciseType }) {
       const level = Number(lv) || 2;
       const r = PAGES[mode](level, ctx.rng, { id, variant: ctx.variant });
       const tasks = [...r.html.matchAll(/data-svb-(?:pic|item)="([^"]*)"/g)].map((m) => m[1]);
+      const sp = SVA.splitTeach(r.teach);   // dictation words and answers: the teacher's page, never the child's
       return {
-        bodyHtml: `<style>${DK.CSS}${SVA.CSS}${CSS}</style><div class="dk-root" data-ws-content data-dk="sv-b" data-svb-type="${id}" data-svb-mode="${mode}" data-svb-grade="${F ? 'F' : '1'}" data-svb-stage="${stage}" data-svb-level="${level}" style="justify-content:space-between;gap:8px"><div data-svb-child="1" style="flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:8px">${r.html}</div>${r.teach && r.teach.length ? teacher(r.teach) : ''}</div>`,
+        bodyHtml: `<style>${DK.CSS}${SVA.CSS}${CSS}</style><div class="dk-root" data-ws-content data-dk="sv-b" data-svb-type="${id}" data-svb-mode="${mode}" data-svb-grade="${F ? 'F' : '1'}" data-svb-stage="${stage}" data-svb-level="${level}" style="justify-content:space-between;gap:8px"><div data-svb-child="1" style="flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:8px">${r.html}</div>${sp.strip.length ? teacher(sp.strip) : ''}</div>`,
+        ...(sp.off.length ? { extraPages: [SVA.teacherPage(sp.off)] } : {}),
         meta: { mode, ...r.meta, tasks },
       };
     },

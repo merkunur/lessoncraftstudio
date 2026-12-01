@@ -601,3 +601,6 @@ module.exports = {
     });
   },
 };
+// live fix round 4 (2026-11-30, BRIEF-4 item 16): sound boxes: the child says the word to write or count its sounds (K-330 gives the first sound and the boxes: not guarded, like the starter faces of G1-244); a drawing the child names otherwise is never shown without its
+// word (lib/ask-guard.js — a page that showed none keeps its draw)
+require('../../lib/ask-guard.js').guard(module.exports, ["K-318","K-329","G1-312","G1-313","G1-314"]);

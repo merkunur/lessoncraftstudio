@@ -327,7 +327,9 @@ const ok = (c, msg) => { if (c) pass++; else fails.push(msg); };
 const t0 = Date.now();
 function buildPage(t, lv, seed) {
   const b = t.build({ theme: null, difficulty: lv, locale: 'sv', unit: null }, { rng: makeRng(instanceSeed({ typeId: t.id, theme: null, difficulty: lv, seedEpoch: 1, variant: seed })), variant: seed, seedVariant: seed });
-  return { html: b.bodyHtml, meta: b.meta };
+  // (BRIEF-3 item 8: the dictation words and answers live on the teacher's page — the checks read it too, cheerio only)
+  const tp = (b.extraPages || []).map((x) => x.bodyHtml).join('');
+  return { html: b.bodyHtml, gateHtml: b.bodyHtml + (tp ? '<div data-gate-tpage="1">' + tp + '</div>' : ''), meta: b.meta };
 }
 const picOfSrc = (src) => { const m = /cache\/(?:themes-512|themes)\/([^/]+)\/([^/?]+?)(?:@\dx)?\.(?:png|webp|jpg)/.exec(decodeURIComponent(String(src).replace(/\\/g, '/'))); return m ? m[1] + '/' + m[2] : null; };
 /** the pictures a page may show twice (a bear in each row, the sign of a question, a cover) */
@@ -376,7 +378,7 @@ function pageFaults(id, lv, html, instruction = '') {
     if (new Set(cues).size !== cues.length) f.push('two scenes show the same cue');
   }
   if (mode === 'namn') { const L = txt('[data-svb-letter]'); if (L.join('') !== 'abcdefghijklmnopqrstuvwxyzåäö') f.push('the alphabet is not a-ö'); if (lv === 3 && !$('[data-svb-friendrow]').length) f.push('no row for a friend\'s name'); }
-  if (mode === 'hand') { if (!/det som barnet berättade/.test($('[data-sv-teacher]').text())) f.push('the teacher\'s part: the friend asks about what the child told'); if (lv === 3 && !$('[data-svb-thumbjoin]').length) f.push('level 3: the thumb\'s row is not joined to the thumb'); const open = $('[data-svb-open="1"]').length; if (open !== (lv === 1 ? 3 : 5)) f.push(`${open} open fingers`); if (lv === 1 && $('[data-svb-finger-sign="nar"]').attr('data-svb-open') !== '0') f.push('level 1: när is open'); if (lv === 3 && $('[data-svb-fingerwrite]').length !== 5) f.push('level 3: not a row in every finger'); }
+  if (mode === 'hand') { if (!/det som barnet berättade/.test($('[data-sv-teacher], [data-gate-tpage]').text())) f.push('the teacher\'s part: the friend asks about what the child told'); if (lv === 3 && !$('[data-svb-thumbjoin]').length) f.push('level 3: the thumb\'s row is not joined to the thumb'); const open = $('[data-svb-open="1"]').length; if (open !== (lv === 1 ? 3 : 5)) f.push(`${open} open fingers`); if (lv === 1 && $('[data-svb-finger-sign="nar"]').attr('data-svb-open') !== '0') f.push('level 1: när is open'); if (lv === 3 && $('[data-svb-fingerwrite]').length !== 5) f.push('level 3: not a row in every finger'); }
   if (mode === 'ordrad') {
     const cells = $('[data-svb-sent]').toArray();
     if (cells.length !== 6) f.push(`${cells.length} sentences`);
@@ -395,10 +397,10 @@ function pageFaults(id, lv, html, instruction = '') {
     for (const e of cards) { const sid = $(e).attr('data-svb-share'); if (SHARE_OK[sid] === undefined) f.push('an unknown situation ' + sid); const right = $(e).find('[data-svb-answer="right"]').attr('data-svb-colorbox'); if (right !== (SHARE_OK[sid] ? 'grön' : 'röd')) f.push(`${sid}: the right box is ${right}`); }
     if (lv === 3 && $('[data-svb-instead]').length !== 2) f.push('level 3: not two boxes for what to do instead');
     if (lv === 3 && cards.filter((e) => !SHARE_OK[$(e).attr('data-svb-share')]).length < 2) f.push('level 3: fewer than two red situations');
-    if (!/säg nej och berätta för en vuxen/.test($('[data-sv-teacher]').text())) f.push('the safety line (never to a stranger: say no and tell a grown-up) is not in the teacher\'s part');
-    if (!/stanna och fråga först, eller berätta för en vuxen/.test($('[data-sv-teacher]').text())) f.push('the teacher\'s part does not say «stanna och fråga först, eller berätta för en vuxen»');
+    if (!/säg nej och berätta för en vuxen/.test($('[data-sv-teacher], [data-gate-tpage]').text())) f.push('the safety line (never to a stranger: say no and tell a grown-up) is not in the teacher\'s part');
+    if (!/stanna och fråga först, eller berätta för en vuxen/.test($('[data-sv-teacher], [data-gate-tpage]').text())) f.push('the teacher\'s part does not say «stanna och fråga först, eller berätta för en vuxen»');
     if (instruction && lv < 3 && !/Ska du stanna och fråga först, eller berätta för en vuxen\?/.test(instruction)) f.push('the instruction does not ask «Ska du stanna och fråga först, eller berätta för en vuxen?»');
-    if (/vill ett spel något av dig/.test($('[data-sv-teacher]').text())) f.push('«vill ett spel något av dig»');
+    if (/vill ett spel något av dig/.test($('[data-sv-teacher], [data-gate-tpage]').text())) f.push('«vill ett spel något av dig»');
     if (instruction && !/^Lyssna när din lärare läser om bilden/.test(instruction)) f.push('the instruction does not start with the teacher\'s reading');
   }
   if (mode === 'framsida') {
@@ -408,7 +410,7 @@ function pageFaults(id, lv, html, instruction = '') {
     if (lv === 3 && !$('[data-svb-owncover]').length) f.push('level 3 without a cover of one\'s own');
   }
   if (mode === 'vemvar') {
-    const story = $('[data-sv-teacher]').text(); const sid = /Kaninen och mössan/.test(story) ? 'kanin' : /Grisen och ballongen/.test(story) ? 'gris' : null;
+    const story = $('[data-sv-teacher], [data-gate-tpage]').text(); const sid = /Kaninen och mössan/.test(story) ? 'kanin' : /Grisen och ballongen/.test(story) ? 'gris' : null;
     if (!sid) f.push('the teacher\'s part holds no known story');
     $('[data-svb-row]').each((i, e) => { const k = $(e).attr('data-svb-row'); $(e).find('[data-svb-option]').each((j, o) => { const p = $(o).attr('data-svb-option'), r = $(o).attr('data-svb-answer') === 'right'; if (sid && r !== STORY_F[sid][k].includes(p)) f.push(`${k}: ${p} stamped ${r ? 'right' : 'wrong'}`); }); });
     if (lv < 3 && $('[data-svb-option]').length !== 12) f.push('not four pictures a row');
@@ -423,7 +425,7 @@ function pageFaults(id, lv, html, instruction = '') {
   if (mode === 'faktasaga') {
     if ($('[data-svb-book="fakta"] img[data-svb-pic="björn"]').length || !$('[data-svb-book="fakta"] img[data-svb-pic="brunbjörn"]').length) f.push('the fact book shows the story book\'s teddy');
     if (lv < 3) $('[data-svb-bear]').each((i, e) => { const p = $(e).attr('data-svb-bear'); if (BEAR_BOOK[p] !== $(e).attr('data-svb-book-answer')) f.push(`${p} stamped ${$(e).attr('data-svb-book-answer')}`); });
-    else { const sents = ($('[data-sv-teacher]').text().match(/\d\. ([^.]+\.)/g) || []).map((x) => x.replace(/^\d\. /, '')); $('[data-svb-sentrow]').each((i, e) => { const s = sents[i]; const r = $(e).find('[data-svb-answer="right"]').find('[data-svb-minibook]').attr('data-svb-minibook'); if (BEAR_SENT_BOOK[s] !== r) f.push(`"${s}": the right book is ${r}`); }); }
+    else { const sents = ($('[data-sv-teacher], [data-gate-tpage]').text().match(/\d\. ([^.]+\.)/g) || []).map((x) => x.replace(/^\d\. /, '')); $('[data-svb-sentrow]').each((i, e) => { const s = sents[i]; const r = $(e).find('[data-svb-answer="right"]').find('[data-svb-minibook]').attr('data-svb-minibook'); if (BEAR_SENT_BOOK[s] !== r) f.push(`"${s}": the right book is ${r}`); }); }
   }
   if (mode === 'personer') {
     if (/ändrades/.test($.root().text() + instruction)) f.push('«ändrades» about a person');
@@ -433,8 +435,8 @@ function pageFaults(id, lv, html, instruction = '') {
     $('[data-svb-moment]').each((i, e) => { if (SAM_MOMENT[$(e).attr('data-svb-moment')] !== $(e).attr('data-svb-moment-face')) f.push('a moment with the wrong feeling'); });
   }
   if (mode === 'aterberatta') {
-    if (/\bsag(a|an|or)\b/i.test($('[data-sv-teacher]').text() + ' ' + instruction)) f.push('«saga» about a story (G1-735 tells berättelser)');
-    const story = $('[data-sv-teacher]').text(); const sid = Object.keys(SAGA_SEQ).find((k) => story.includes(SAGA_TITLE[k]));
+    if (/\bsag(a|an|or)\b/i.test($('[data-sv-teacher], [data-gate-tpage]').text() + ' ' + instruction)) f.push('«saga» about a story (G1-735 tells berättelser)');
+    const story = $('[data-sv-teacher], [data-gate-tpage]').text(); const sid = Object.keys(SAGA_SEQ).find((k) => story.includes(SAGA_TITLE[k]));
     const cut = txt('[data-svb-cutpic]');
     if (!sid) f.push('the teacher\'s part holds no known saga');
     else { const [seq, foil] = SAGA_SEQ[sid]; const want = lv === 1 ? seq : lv === 2 ? seq.concat(foil) : seq.slice(0, 2); if (cut.slice().sort().join() !== want.slice().sort().join()) f.push(`the pictures to cut ${cut}`); if (cut.filter((p) => seq.includes(p)).join() === seq.filter((p) => cut.includes(p)).join()) f.push('the pictures to cut are in order already'); }
@@ -479,7 +481,7 @@ function pageFaults(id, lv, html, instruction = '') {
   if (mode === 'bildtext') { if (lv === 2) { const m = $('[data-svb-missing]').attr('data-svb-missing'); if (!WRITE_CAP.includes(m)) f.push(`the caption to write is for ${m}`); } $('[data-svb-paircap]').each((i, e) => { const s = $(e).find('[data-sv-sentence]').attr('data-sv-sentence'); if (CAP_PIC[s.split(' ')[0]] !== $(e).attr('data-svb-paircap')) f.push(`"${s}" stamped for ${$(e).attr('data-svb-paircap')}`); }); }
   if (mode === 'lasfixare') { const u = $('[data-svb-under]').toArray().map((e) => $(e).attr('data-sv-read')); const rows = txt('[data-svb-hardrow]'); if (u.slice().sort().join() !== rows.slice().sort().join()) f.push('the underlined words are not the rows'); if (u.length !== (lv === 1 ? 3 : 4)) f.push(`${u.length} underlined words`); }
   if (mode === 'bildinstr') { $('[data-svb-stepno]').each((i, e) => { const p = $(e).closest('div').find('img').attr('data-svb-pic') || $(e).parent().find('img').attr('data-svb-pic'); if (p && STEP_OF[p] !== Number($(e).attr('data-svb-stepno'))) f.push(`${p} stamped step ${$(e).attr('data-svb-stepno')}`); }); if (lv === 3 && !$('[data-svb-missingstep]').length) f.push('level 3 without the missing step'); if (lv === 3 && $('[data-svb-dot]').length) f.push('level 3 with dots (the task asks for numbers only)'); }
-  if (mode === 'handstil') { if (/Alla bokstäver blir lika höga|skrivs på samma sätt/.test($('[data-sv-teacher]').text())) f.push('the teacher\'s part says every letter is as tall (l is not) or written alike'); $('[data-svb-lane]').each((i, e) => { const L = $(e).attr('data-svb-lane'); if (!FAMILY_OF[L]) f.push('a letter not taught by stage 2: ' + L); const fam = $(e).closest('[data-svb-family]').attr('data-svb-family'); if (fam !== 'all' && FAMILY_OF[L] !== fam) f.push(`${L} in the family ${fam}`); }); }
+  if (mode === 'handstil') { if (/Alla bokstäver blir lika höga|skrivs på samma sätt/.test($('[data-sv-teacher], [data-gate-tpage]').text())) f.push('the teacher\'s part says every letter is as tall (l is not) or written alike'); $('[data-svb-lane]').each((i, e) => { const L = $(e).attr('data-svb-lane'); if (!FAMILY_OF[L]) f.push('a letter not taught by stage 2: ' + L); const fam = $(e).closest('[data-svb-family]').attr('data-svb-family'); if (fam !== 'all' && FAMILY_OF[L] !== fam) f.push(`${L} in the family ${fam}`); }); }
   if (mode === 'tre') {
     const parts = txt('[data-svb-three]'); if (parts.join() !== 'borjan,mitten,slutet') f.push('the three pictures are not början, mitten, slutet: ' + parts);
     if ($('[data-svb-part3]').length !== 3) f.push('not three picture boxes');
@@ -563,10 +565,12 @@ function tellFaults(acc) {
       for (let s = 1; s <= SEEDS; s++) {
         let pg; try { pg = buildPage(t, lv, s); } catch (e) { ok(false, `${id} L${lv} seed ${s}: ${e.message}`); continue; }
         built++;
-        const pf = pageFaults(id, lv, pg.html, instr);
+        const pf = pageFaults(id, lv, pg.gateHtml, instr);
         ok(!pf.length, `${id} L${lv} seed ${s}: ${pf.slice(0, 4).join(' | ')}`);
         collect(id, lv, pg.html, acc);
-        seen.add(crypto.createHash('sha1').update(pg.html).digest('hex'));
+        // distinct DECKS: the child's page + the teacher's page (BRIEF-3 item 8 moved what the teacher reads aloud there —
+        // G1-738's instructions are the whole of its variety; the scene the child draws on is one page by design)
+        seen.add(crypto.createHash('sha1').update(pg.gateHtml).digest('hex'));
         if (s === 1) { pools[id + lv] = pg; pg.instruction = instr; const $s = cheerio.load(pg.html, null, false); sigs[id + lv] = $s('[data-svb-zone], [data-svb-part], [data-svb-q], [data-svb-row]').toArray().map((e) => Object.keys(e.attribs).filter((a) => a.startsWith('data-svb-')).join('.')).join(',') + '|' + ['[data-svb-draw]', '[data-svb-write]', '[data-sv-read]', '[data-svb-answer]', 'img', '[data-svb-tick]', '[data-svb-glue]'].map((q) => $s(q).length).join('.'); }
       }
       // G1-742: copy 1 and copy 2 of a level never print one text (a class hands out two copies)
@@ -621,8 +625,8 @@ function tellFaults(acc) {
     PB('PB30 a hare sentence filed under another group', (b) => { b.HARE_FACT[0].g = 'gras'; }, /group/);
     // page poisons: a real page, spoiled once
     const $do = (h, fn) => { const $ = cheerio.load(h, null, false); fn($); return $.html(); };
-    const PA = (name, id, lv, fn, re, instr) => { if (!pools[id + lv]) return; const h = $do(pools[id + lv].html, fn); if (h === pools[id + lv].html && instr === undefined) { judge(name, ['the spoil changed nothing'], /^$/); return; } judge(name, pageFaults(id, lv, h, instr === undefined ? pools[id + lv].instruction : instr), re); };
-    for (const [id, lv] of [['K-735', 2], ['K-738', 3], ['K-740', 2], ['K-742', 2], ['G1-736', 1], ['G1-739', 2], ['G1-742', 2], ['G1-744', 2], ['G1-745', 2], ['G1-749', 2], ['K-742', 1], ['K-743', 1], ['G1-740', 1], ['G1-746', 2], ['G1-749', 3], ['G1-750', 2], ['K-737', 3], ['G1-734', 3], ['G1-744', 1], ['G1-735', 2]]) if (pools[id + lv]) clean(`PA0 ${id} L${lv} as built`, pageFaults(id, lv, pools[id + lv].html, pools[id + lv].instruction));
+    const PA = (name, id, lv, fn, re, instr) => { if (!pools[id + lv]) return; const h = $do(pools[id + lv].gateHtml, fn); if (h === pools[id + lv].gateHtml && instr === undefined) { judge(name, ['the spoil changed nothing'], /^$/); return; } judge(name, pageFaults(id, lv, h, instr === undefined ? pools[id + lv].instruction : instr), re); };
+    for (const [id, lv] of [['K-735', 2], ['K-738', 3], ['K-740', 2], ['K-742', 2], ['G1-736', 1], ['G1-739', 2], ['G1-742', 2], ['G1-744', 2], ['G1-745', 2], ['G1-749', 2], ['K-742', 1], ['K-743', 1], ['G1-740', 1], ['G1-746', 2], ['G1-749', 3], ['G1-750', 2], ['K-737', 3], ['G1-734', 3], ['G1-744', 1], ['G1-735', 2]]) if (pools[id + lv]) clean(`PA0 ${id} L${lv} as built`, pageFaults(id, lv, pools[id + lv].gateHtml, pools[id + lv].instruction));
     PA('PA1 an untaught word printed for reading', 'G1-739', 2, ($) => { $('[data-sv-read]').first().attr('data-sv-read', 'katten'); }, /"katten" printed for read is not readable/);
     PA('PA2 a stamp that is not the drawn word', 'G1-745', 2, ($) => { $('[data-sv-read]').eq(2).attr('data-sv-read', 'mus'); }, /strokes drawn for "mus" are not the word/);
     PA('PA3 a word for a förskoleklass child to read', 'K-742', 1, ($) => { $('[data-svb-row]').first().append('<div data-sv-read="sol"></div>'); }, /a förskoleklass page prints/);
@@ -655,7 +659,7 @@ function tellFaults(acc) {
     PA('PA29 the teacher\'s part without the safety line', 'K-740', 2, ($) => { const t = $('[data-sv-teacher]'); t.html(t.html().replace('säg nej och berätta för en vuxen', 'fråga en kompis')); }, /safety line/);
     PA('PA34 a fact strip that starts with «Haren»', 'G1-744', 1, ($) => { $('[data-svb-stripkind="fakta"] [data-svb-strip]').first().attr('data-svb-strip', 'Haren har stora öron.'); }, /fact strip starts with «Haren»/);
     PA('PA35 a fact strip with the story card\'s single hare', 'G1-744', 1, ($) => { $('[data-svb-stripkind="fakta"]').first().prepend('<img class="ws-icon" data-svb-pic="hare" src="' + $('[data-svb-sortcard="saga"] img').first().attr('src') + '">'); }, /single hare/);
-    PA('PA36 «sagan» about the kite story', 'G1-735', 2, ($) => { const t = $('[data-sv-teacher]'); t.html(t.html().replace('Läs berättelsen', 'Läs sagan')); }, /«saga» about a story/);
+    PA('PA36 «sagan» about the kite story', 'G1-735', 2, ($) => { const t = $('[data-gate-tpage]'); t.html(t.html().replace('Läs berättelsen', 'Läs sagan')); }, /«saga» about a story/);
     PA('PA37 the food sign back to a picture', 'G1-745', 2, ($) => { $('[data-svb-q="äter"] [data-svb-sign="mat"]').replaceWith('<img class="ws-icon" data-svb-pic="äpple" data-svb-signpic="1" src="' + $('img[data-svb-pic="räv"]').attr('src') + '">'); }, /plate with knife and fork/);
     PA('PA38 the K-740 instruction without «först»', 'K-740', 2, () => {}, /does not ask «Ska du stanna och fråga först/, 'Lyssna när din lärare läser om bilden. Är det okej? Färglägg rutan med det glada ansiktet grön. Ska du stanna och fråga eller berätta för en vuxen? Färglägg rutan med stoppskylten röd.');
     PB('PB31 a generic singular fact back', (b) => { b.HARE_FACT.push({ s: 'Haren hör bra.', pic: null, g: 'hor' }); }, /starts with «Haren»/);

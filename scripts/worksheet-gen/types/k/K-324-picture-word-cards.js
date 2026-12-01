@@ -70,6 +70,51 @@ const slot = require('../../lib/slot.js');
 const tokens = require('../../primitives/_tokens.js');
 
 const BANK = 'picture-word-cards';
+// 2026-11-30 (native review, every locale): pictures a card sheet may not show together. RETIRED: the antelope — drawn
+// like the gazelle, and a gazelle IS an antelope (two right names). ONE_OF: the spotted big cats leopard, jaguar and
+// cheetah are near-identical drawings — never two on one sheet, the leopard is kept. A draw holding one of them is drawn
+// again without them (the rng runs on); a draw holding none keeps its pictures, so a published page keeps its draw.
+const RETIRED_KEYS = new Set(['antelope']);
+const ONE_OF = [['leopard', 'jaguar', 'cheetah']];
+const keyLc = (e) => String(e.vocabKey).toLowerCase();
+// live fix round 4 (2026-11-30, lib/picture-rules-r4.js): the look-alike groups of the locale (cattle — okse beside jak —
+// the jet beside the airplane, the kite beside a dragon or dinosaur in de / sv / da / no) never two on one sheet, and the
+// article cards never a word with two accepted genders (sv «keyboard»); held the same way: drawn again only when held
+const R4 = require('../../lib/picture-rules-r4.js');
+// (live fix round 6, read on the round-6 sheets: on the matching sheet — word cards apart from the picture cards — two round
+// orange fruits, or the swan beside the goose, cannot be told apart: one of each group at most; a printed label sheet keeps them)
+const TWIN_ONE_OF = [['orange', 'peach', 'apricot', 'clementine', 'nectarine', 'persimmon', 'mango'], ['goose', 'swan']];
+function badDraw(picks, loc, article, twin) {
+  const ks = new Set(picks.map(keyLc));
+  if ([...ks].some((k) => RETIRED_KEYS.has(k))) return true;
+  if (ONE_OF.some((g) => g.filter((k) => ks.has(k)).length > 1)) return true;
+  if (twin && TWIN_ONE_OF.some((g) => g.filter((k) => ks.has(k)).length > 1)) return true;
+  if (loc && R4.sheetClash(ks, loc)) return true;
+  return !!(article && (R4.DUAL_GENDER[loc] || []).some((k) => ks.has(k)));
+}
+/** the pool without the retired pictures and without every big cat but the first of its group (the leopard) */
+/** the sibling bird theme a short bird sheet borrows from, and the birds it may borrow (common birds a child names as
+ *  themselves; first that fits) — live fix round 5 */
+const BIRD_SIBLING = { birds: 'birds 2' };
+/** the sibling black-and-white sport sets a short syllable sheet borrows from (round 5, in place) */
+const SYLLABLE_SIBLING = { 'sports bw': ['sports bw 2', 'sports and play bw'] };
+// (opened 2026-11-30: the birds 2 duck is a yellow duckling, the swan reads as a goose, the robin is the European one — the
+// turkey, the woodpecker and the hummingbird read as themselves)
+// (round 6, opened 2026-11-30: the pigeon and the crow read as themselves too — after the three, so a sheet one short keeps the turkey)
+const BIRD_BORROW = ['turkey', 'woodpecker', 'hummingbird', 'pigeon', 'crow'];
+function cleanPool(pool, loc, article, twin) {
+  const drop = new Set(RETIRED_KEYS);
+  for (const g of ONE_OF) g.slice(1).forEach((k) => drop.add(k));
+  if (twin) for (const g of TWIN_ONE_OF) g.slice(1).forEach((k) => drop.add(k));
+  if (loc) R4.clashDrops(loc).forEach((k) => drop.add(k));
+  if (article) (R4.DUAL_GENDER[loc] || []).forEach((k) => drop.add(k));
+  return pool.filter((e) => !drop.has(keyLc(e)));
+}
+/** sampleEntries, then once more from the clean pool when the first draw holds a retired picture or two big cats */
+function keepSample(rng, pool, n, label, loc, twin) {
+  const first = sampleEntries(rng, pool, n, label);
+  return badDraw(first, loc, false, twin) ? sampleEntries(rng, cleanPool(pool, loc, false, twin), n, label + ' (redrawn: antelope / two big cats / look-alikes)') : first;
+}
 const SHEET_W = 674;
 const SHEET_H = 692;
 const BW_MARKER = /\b(BW|SW|BN|NB|ZW|SH|PB|MV|SV)$/i;
@@ -204,14 +249,38 @@ module.exports = {
     const refused = [];
     pool = pool.map((e) => ({ ...e, lines: C3.labelLines(e.word, { cap: d.cap, lineCap: d.lineCap, maxLines: d.maxLines }) }))
       .filter((e) => { if (!e.lines) { refused.push(e.word); return false; } return true; });
-    const picks = slot.pictures(ctx, sampleEntries(rng, pool, d.cards, `K-324 ${theme}/${loc} (${d.kind}, ${refused.length} refused by the label rule)`), pool, theme);   // a teacher's picture choice (maker)
+    // live fix round 5 (2026-11-30, in place): a bird theme left one card short by the round-4 refusals (the stork drawn for
+    // «pelican») fills the sheet from its sibling bird theme — a common bird that reads as itself, not on the sheet already —
+    // so the copy keeps its slug and its theme. A theme with enough nouns never borrows: its draw is unchanged.
+    // (one card short only: a sheet further short still refuses, as before)
+    // (live fix round 6, REVIEW-6: the yellow parrot is drawn twice — parrot and macaw never on one sheet — so a bird sheet
+    // whose pool holds both is short by the ones a redraw drops (the macaw, the hornbill): it may borrow as many common birds
+    // as it is short (the three of BIRD_BORROW at most), and only when it would refuse
+    // without them — a sheet that draws from more birds than it shows keeps its draw)
+    const needClean6 = pool.length <= d.cards && badDraw(pool, loc);        // every card is drawn, and the pool holds a pair
+    const have6 = needClean6 ? cleanPool(pool, loc) : pool;
+    const need6 = d.cards - have6.length;
+    if (BIRD_SIBLING[theme] && need6 >= 1 && ((!needClean6 && pool.length + 1 === d.cards) || (needClean6 && need6 <= BIRD_BORROW.length))) {
+      const words = new Set(pool.map((e) => e.word.toLocaleLowerCase(loc))), keys = new Set(pool.map((e) => keyLc(e)));
+      const sib = BIRD_SIBLING[theme];
+      const offer = entriesFor(sib, loc).filter((e) => !exclude.has(e.vocabKey)).map((e) => ({ ...e, word: labelFor(e, loc, cardCase), noun_: !!e.gender, pictureTheme: sib }))
+        .map((e) => ({ ...e, lines: C3.labelLines(e.word, { cap: d.cap, lineCap: d.lineCap, maxLines: d.maxLines }) }))
+        .filter((e) => e.lines && !words.has(e.word.toLocaleLowerCase(loc)) && !keys.has(keyLc(e)) && !R4.askKey(loc, e.vocabKey));
+      const took = [];
+      for (const k of BIRD_BORROW) {
+        if (took.length >= need6) break;
+        const e = offer.find((x) => keyLc(x) === k);
+        if (e && !badDraw(have6.concat(took, [e]), loc)) { pool.push(e); took.push(e); }
+      }
+    }
+    const picks = slot.pictures(ctx, keepSample(rng, pool, d.cards, `K-324 ${theme}/${loc} (${d.kind}, ${refused.length} refused by the label rule)`, loc, d.kind === 'twin'), pool, theme);   // a teacher's picture choice (maker)
 
     let bodyHtml, meta;
     if (d.kind === 'word') {
       const cards = picks.map((e, i) => {
         const p = plateFor(e.lines, d);
         return slot.stamp(ctx, 'pic', i, C3.wordCard({
-          src: fileUri(theme, e.noun), vocabKey: e.vocabKey, word: e.word, lines: e.lines,
+          src: fileUri(e.pictureTheme || theme, e.noun), vocabKey: e.vocabKey, word: e.word, lines: e.lines,
           pic: p.pic, px: p.px, lineH: p.lineH, pad: d.pad, innerW, kind: 'word',
           extra: `data-lcs-noun="${e.noun_ ? 1 : 0}"`, ...(d.reading ? { wordFirst: true } : {}),
         }));
@@ -224,7 +293,7 @@ module.exports = {
       let order;
       do { order = rng.shuffle(picks.map((_, i) => i)); }
       while (picks.length > 1 && order.some((v, i) => v === i));
-      const pictures = picks.map((e) => ({ src: fileUri(theme, e.noun), vocabKey: e.vocabKey }));
+      const pictures = picks.map((e) => ({ src: fileUri(e.pictureTheme || theme, e.noun), vocabKey: e.vocabKey }));
       const words = order.map((k) => { const e = picks[k]; const p = plateFor(e.lines, d); return { vocabKey: e.vocabKey, word: e.word, lines: e.lines, px: p.px, lineH: p.lineH }; });
       bodyHtml = C3.twinSheet({ pictures, words, cols: d.cols, rows: d.rows, w: SHEET_W, h: SHEET_H, pic: d.pic, pad: d.pad, innerW, extra: stamps });
       if (ctx && ctx.slotsOut) bodyHtml = bodyHtml.replace(/data-lcs-twin="p(\d+)"/g, (m, i) => m + slot.attr(ctx, 'pic', +i));   // the picture cards are the tap targets
@@ -248,7 +317,9 @@ module.exports = {
     const printElision = loc === 'fr' && a.elision === 'print' && !!a.elisionChip;
     const pool = entriesFor(theme, loc)
       .filter(countable)
-      .filter((e) => !exclude.has(e.vocabKey) && !refuse.has(String(e.vocabKey).toLowerCase()))
+      // (live fix round 6, REVIEW-6: never a bunch of balloons on a singular card, never a range where the oven and stove
+      // words differ in gender — da «en ovn» under «et komfur»; lib/picture-rules-r4.js articlePic, the word printed)
+      .filter((e) => !exclude.has(e.vocabKey) && !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, true))
       .map((e) => {
         let key = A.keyFor({ ...e, key: e.vocabKey }, { level });
         let chip;
@@ -268,19 +339,30 @@ module.exports = {
     const { pool: raw, chips, dots, level, legend } = this._articlePool(bank, theme, loc, cardCase, exclude);
     const refused = [];
     const pool = raw.map((e) => ({ ...e, lines: C3.labelLines(e.word, { cap: d.cap, lineCap: d.lineCap, maxLines: d.maxLines }) }))
-      .filter((e) => { if (!e.lines) { refused.push(e.word); return false; } return true; });
+      .filter((e) => { if (!e.lines) { refused.push(e.word); return false; } return true; })
+      // (live fix round 6, REVIEW-6: the level where the child WRITES the article asks «le ou la» — a noun that takes «l'»,
+      // «aubergine», is never on it)
+      .filter((e) => !(d.blankArticle && e.key === -1));
     // The face promises a CONTRAST ("en eller ett", "der, die oder das"): a page whose eight cards
     // all carry one article teaches nothing (sv/da/no shipped K-348 on vehicles = eight "en"
     // cards, read off the contact sheets 2026-09-14). A theme whose pool offers only one
     // article REFUSES (the wave re-pins); otherwise every article the pool offers is on the
     // page at least once, the rest sampled freely.
-    const byChip = new Map();
-    for (const e of pool) { if (!byChip.has(e.chip)) byChip.set(e.chip, []); byChip.get(e.chip).push(e); }
+    const byChipOf = (P) => { const m = new Map(); for (const e of P) { if (!m.has(e.chip)) m.set(e.chip, []); m.get(e.chip).push(e); } return m; };
+    const byChip = byChipOf(pool);
     if (byChip.size < 2) throw new Error(`K-324 ${theme}/${loc}: the article face needs two articles on the page, this theme offers only "${[...byChip.keys()][0]}" (${pool.length} words) — refuse the theme`);
-    const seedPicks = [...byChip.values()].slice(0, d.cards).map((g) => sampleEntries(rng, g, 1, 'K-324 article contrast')[0]);
-    const seeded = new Set(seedPicks.map((e) => e.vocabKey));
-    const rest = pool.filter((e) => !seeded.has(e.vocabKey));
-    const drawn = rng.shuffle([...seedPicks, ...sampleEntries(rng, rest, d.cards - seedPicks.length, `K-324 ${theme}/${loc} (article, ${refused.length} refused by the label rule)`)]);
+    const contrastDraw = (P, B) => {
+      const seedPicks = [...B.values()].slice(0, d.cards).map((g) => sampleEntries(rng, g, 1, 'K-324 article contrast')[0]);
+      const seeded = new Set(seedPicks.map((e) => e.vocabKey));
+      const rest = P.filter((e) => !seeded.has(e.vocabKey));
+      return rng.shuffle([...seedPicks, ...sampleEntries(rng, rest, d.cards - seedPicks.length, `K-324 ${theme}/${loc} (article, ${refused.length} refused by the label rule)`)]);
+    };
+    let drawn = contrastDraw(pool, byChip);
+    // (the antelope / two big cats: drawn again from the clean pool, every article it offers still on the page)
+    if (badDraw(drawn, loc, true)) { const P2 = cleanPool(pool, loc, true), B2 = byChipOf(P2); if (B2.size >= 2) drawn = contrastDraw(P2, B2); }
+    // (live fix round 4, 2026-11-30: a theme whose clean pool cannot keep two articles on the page REFUSES — never a card
+    // with two accepted genders or two look-alikes kept for want of another; the wave takes an everyday theme)
+    if (drawn.some((e) => (R4.DUAL_GENDER[loc] || []).includes(keyLc(e))) || R4.sheetClash(new Set(drawn.map(keyLc)), loc)) throw new Error(`K-324 ${theme}/${loc}: the article cards keep a word with two accepted genders or two look-alikes, and the theme has no clean contrast — refuse the theme`);
     // a teacher's picture choice (maker) — refused when it would take an article off the page (the contrast the face promises)
     let picks = slot.pictures(ctx, drawn, pool, theme);
     if (new Set(picks.map((e) => e.chip)).size < byChip.size) { picks = slot.pictures(ctx && { ...ctx, overrides: null }, drawn, pool, theme); slot.refuse(ctx, 'pic'); }
@@ -314,7 +396,8 @@ module.exports = {
     const refused = [];
     let pool = entriesFor(theme, loc)
       .filter(countable)
-      .filter((e) => !exclude.has(e.vocabKey))
+      // (live fix round 6: a drawing that shows a bunch — two or three balloons — is never the «one» of a one-and-many card)
+      .filter((e) => !exclude.has(e.vocabKey) && !R4.bunchPic(theme, e.noun))
       .map((e) => ({ ...e, word: labelFor(e, loc, cardCase), plural_: labelForForm(e.plural, e, loc, cardCase), noun_: !!e.gender }));
     pool = distinctByWord(pool, (e) => e.word);
     pool = distinctByWord(pool, (e) => e.plural_);
@@ -327,7 +410,7 @@ module.exports = {
     const clones = d.clones || (bank.plural && bank.plural.clones) || 3;
     if (clones < 2) throw new Error(`K-324: plural clones ${clones} < 2 (one and MANY)`);
     const { pool, refused } = this._pluralPool(bank, d, theme, loc, cardCase, exclude);
-    const picks = slot.pictures(ctx, sampleEntries(rng, pool, d.cards, `K-324 ${theme}/${loc} (plural, ${refused.length} refused by the label rule)`), pool, theme);
+    const picks = slot.pictures(ctx, keepSample(rng, pool, d.cards, `K-324 ${theme}/${loc} (plural, ${refused.length} refused by the label rule)`, loc), pool, theme);
     const cards = [];
     for (const [pi, e] of picks.entries()) {
       const sp = plateFor(e.sLines, d), pp = plateFor(e.pLines, d);
@@ -375,7 +458,7 @@ module.exports = {
   _buildBilingual(bank, { d, theme, loc, rng, cardCase, exclude, innerW, stamps, ctx }, unit) {
     const P = this._partnerFor(bank, loc, unit);
     const { pool, refused } = this._bilingualPool(bank, d, theme, loc, cardCase, exclude, P.unit);
-    const picks = slot.pictures(ctx, sampleEntries(rng, pool, d.cards, `K-324 ${theme}/${loc}+${P.unit} (bilingual, ${refused.length} refused by the label rule)`), pool, theme);
+    const picks = slot.pictures(ctx, keepSample(rng, pool, d.cards, `K-324 ${theme}/${loc}+${P.unit} (bilingual, ${refused.length} refused by the label rule)`, loc), pool, theme);
     const cards = picks.map((e, i) => slot.stamp(ctx, 'pic', i, C3.bilingualCard({
       src: fileUri(theme, e.noun), vocabKey: e.vocabKey, host: e.word, partner: e.partner, pic: d.pic, hostPx: d.hostPx, partnerPx: d.partnerPx,
       pad: d.pad, innerW, gap: d.gap, extra: `data-lcs-noun="${e.noun_ ? 1 : 0}"`,
@@ -420,11 +503,26 @@ module.exports = {
   _buildSyllable(bank, { d, theme, loc, rng, cardCase, exclude, innerW, stamps, ctx }) {
     const sp = this._syllablePool(bank, d, theme, loc, cardCase, exclude);
     const { pool, hyphen } = sp;
+    // live fix round 5 (2026-11-30, in place): a sheet left short by the round-4/5 refusals (the rosette, the dartboard,
+    // the cricket bat) fills from its sibling theme of the same black-and-white set — a word of the same syllable rule,
+    // not on the sheet already — so the copy keeps its slug and its theme. A sheet with enough words never borrows.
+    // (one card short only: a sheet further short still refuses, as before)
+    if (pool.length + 1 === d.cards && SYLLABLE_SIBLING[theme]) {
+      const words = new Set(pool.map((e) => e.word.toLocaleLowerCase(loc))), keys = new Set(pool.map((e) => keyLc(e)));
+      for (const sib of SYLLABLE_SIBLING[theme]) {
+        let sp2; try { sp2 = this._syllablePool(bank, d, sib, loc, cardCase, exclude); } catch (e) { continue; }
+        for (const e of sp2.pool) {
+          if (pool.length >= d.cards) break;
+          if (words.has(e.word.toLocaleLowerCase(loc)) || keys.has(keyLc(e)) || R4.askKey(loc, e.vocabKey) || badDraw(pool.concat([e]), loc)) continue;
+          pool.push({ ...e, pictureTheme: sib }); words.add(e.word.toLocaleLowerCase(loc)); keys.add(keyLc(e));
+        }
+      }
+    }
     const mark = d.mark === 'none' ? 'none' : sp.mark;   // Level Set: the harder level prints no split (the child draws the arcs)
-    const picks = slot.pictures(ctx, sampleEntries(rng, pool, d.cards, `K-324 ${theme}/${loc} (syllable, pool ${d.pool}, count ${d.minCount}-${d.maxCount}, <= ${d.maxLetters} letters)`), pool, theme);
+    const picks = slot.pictures(ctx, keepSample(rng, pool, d.cards, `K-324 ${theme}/${loc} (syllable, pool ${d.pool}, count ${d.minCount}-${d.maxCount}, <= ${d.maxLetters} letters)`, loc), pool, theme);
     const p = plateFor([''], d);
     const cards = picks.map((e, i) => slot.stamp(ctx, 'pic', i, C3.syllableCard({
-      src: fileUri(theme, e.noun), vocabKey: e.vocabKey, word: e.word, split: e.split, pic: mark === 'hyphen' ? (d.hyphenPic || d.pic) : d.pic,
+      src: fileUri(e.pictureTheme || theme, e.noun), vocabKey: e.vocabKey, word: e.word, split: e.split, pic: mark === 'hyphen' ? (d.hyphenPic || d.pic) : d.pic,
       mark, cell: d.cell, fontPx: d.fontPx, arcH: d.arcH, hyphen, px: p.px, lineH: p.lineH, pad: d.pad, innerW, extra: `data-lcs-noun="${e.noun_ ? 1 : 0}"`,
     })));
     const bodyHtml = C3.cardSheet({ cards, cols: d.cols, rows: d.rows, w: SHEET_W, h: SHEET_H, kind: 'syllable', extra: stamps + ` data-lcs-mark="${mark}" data-lcs-pool="${d.pool}"` });

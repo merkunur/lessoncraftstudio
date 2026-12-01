@@ -64,7 +64,8 @@ function makeLitSort(cfg) {
       // draw holds one is drawn again from the live pictures, so a page that never held one keeps the draw it shipped with
       const loc2 = String(locale || 'en').slice(0, 2);
       // (REVIEW-5: and every picture a child of the language names with another word, `cfg.namedOtherwise`)
-      const namedHere = (cfg.namedOtherwise && cfg.namedOtherwise[loc2]) || {};
+      // (live fix round 4, 2026-11-30: and the drawings of lib/picture-rules-r4.js askPics)
+      const namedHere = { ...require('../../lib/picture-rules-r4.js').askPics(loc2), ...((cfg.namedOtherwise && cfg.namedOtherwise[loc2]) || {}) };
       const retiredItem = (it) => it.retired === true || (Array.isArray(it.retired) && it.retired.includes(loc2));
       const named = (it) => !!namedHere[it.theme + '/' + it.noun];
       const retired = (it) => retiredItem(it) || named(it);

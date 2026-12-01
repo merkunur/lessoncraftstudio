@@ -120,6 +120,17 @@ function mergedBank(loc) {
   return { ...b, levelSetStrictSpelling: true, classes: [...classes, ...(x.classes || [])], couplets: [...(b.couplets || []), ...(x.couplets || [])] };
 }
 const RHY_SCREEN = require('../../lib/rhyming-words-screen.js');
+// live fix round 4 (2026-11-30, lib/ask-guard.js): while a page is drawn again without the drawings a child names
+// otherwise, the pinned rhyme classes leave them out too (members and near-miss foils)
+function askBank(bank, loc) {
+  const B2 = require('../../lib/b2-common.js');
+  if (!B2.askOffOn(loc)) return bank;
+  const A = require('../../lib/picture-rules-r4.js').askPics(loc);
+  // (round 6, REVIEW-6: and, when the redraw is for an answer named otherwise, the drawings of the rhyme lists — the manta
+  // ray «rocka», read as a fish; lib/ask-guard.js refuses that list only when an answer needs it)
+  const off = (m) => !!(m && m.pic && (A[m.pic.theme + '/' + m.pic.noun] || B2.askExtraHas(m.pic.theme, m.pic.noun)));
+  return { ...bank, classes: (bank.classes || []).map((c) => ({ ...c, members: (c.members || []).filter((m) => !off(m)), ...(c.nearMiss ? { nearMiss: c.nearMiss.filter((m) => !off(m)) } : {}) })) };
+}
 /** The screen-version contract per mode (tap-choice); the oracle re-derives every answer from the merged bank. */
 function interactiveFor(mode) {
   return {
@@ -233,8 +244,8 @@ module.exports = {
     // Level Set 2026-09-30: the published page (core level, copy 1) reads the published bank ONLY, byte-identical;
     // every other copy reads the bank merged with the native panels' additions (data/b3/rhyming-words-levelset.json)
     const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1;
-    if (published) return this._buildWith(loadBank(BANK, loc), { theme, difficulty, locale: loc, unit }, ctx);
-    const bank = mergedBank(loc);
+    if (published) return this._buildWith(askBank(loadBank(BANK, loc), loc), { theme, difficulty, locale: loc, unit }, ctx);
+    const bank = askBank(mergedBank(loc), loc);
     // the screen version / answer key wrap the SAME printed instance (the print build, then its meta drives both)
     if (this.interactive && ctx && (ctx.interactive || ctx.answerKey)) {
       const built = this._buildWith(bank, { theme, difficulty, locale: loc, unit }, { ...ctx, interactive: false, answerKey: false });
@@ -1474,3 +1485,8 @@ module.exports = {
     });
   },
 };
+// live fix round 4 (2026-11-30, BRIEF-4 item 16): rhyming: the child says the word to hear the rhyme (K-352 keeps its own judgeRetired); a drawing the child names otherwise is never shown without its
+// word (lib/ask-guard.js — a page that showed none keeps its draw)
+// (live fix round 6, 2026-11-30, REVIEW-6: and never a drawing the rhyme lists name otherwise — data/literacy/named-otherwise.json,
+// the K-221 / K-352 reviewers' list: the manta ray «rocka» a child reads as a fish cannot be rhymed with «docka»)
+require('../../lib/ask-guard.js').guard(module.exports, ["G1-309","G1-343","G1-344","G1-345","G1-346"], { extra: (loc) => require('../../data/literacy/named-otherwise.json')[loc] || {} });

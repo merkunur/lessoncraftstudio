@@ -177,7 +177,8 @@ const SPELLING_RULES = {
         { theme: 'At the Supermarket', noun: 'popcorn', vocabKey: 'popcorn', word: 'popcorn', gaps: [{ from: 3, len: 1 }], g: 'c', side: 'rule', plural: 'popcorn', pluralGap: null },
         { theme: 'At the Supermarket', noun: 'pumpkin', vocabKey: 'pumpkin', word: 'pumpkin', gaps: [{ from: 4, len: 1 }], g: 'k', side: 'contrast', plural: 'pumpkins', pluralGap: null },
         { theme: 'forest creatures', noun: 'hawk', vocabKey: 'hawk', word: 'hawk', gaps: [{ from: 3, len: 1 }], g: 'k', side: 'contrast', plural: 'hawks', pluralGap: null },
-        { theme: 'Things That Fly', noun: 'pelican', vocabKey: 'pelican', word: 'pelican', gaps: [{ from: 4, len: 1 }], g: 'c', side: 'rule', plural: 'pelicans', pluralGap: null },
+        // (2026-11-30, BRIEF-4 item 18: the pelican is drawn as a stork — helicopter keeps the same c rule, c before o)
+        { theme: 'Things That Fly', noun: 'helicopter', vocabKey: 'helicopter', word: 'helicopter', gaps: [{ from: 4, len: 1 }], g: 'c', side: 'rule', plural: 'helicopters', pluralGap: null },
         { theme: 'Things That Fly', noun: 'rocket', vocabKey: 'rocket', word: 'rocket', gaps: [{ from: 2, len: 2 }], g: 'ck', side: 'rule', plural: 'rockets', pluralGap: null },
         { theme: 'Things That Fly', noun: 'toucan', vocabKey: 'toucan', word: 'toucan', gaps: [{ from: 3, len: 1 }], g: 'c', side: 'rule', plural: 'toucans', pluralGap: null },
         { theme: 'accessories', noun: 'cap', vocabKey: 'cap', word: 'cap', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'caps', pluralGap: null },

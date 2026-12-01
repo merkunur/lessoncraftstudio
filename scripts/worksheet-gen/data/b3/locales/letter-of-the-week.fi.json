@@ -642,21 +642,20 @@
           ]
         },
         {
-          "theme": "kitchen tools",
-          "noun": "pan",
-          "key": "pan",
-          "word": "pannu",
+          "theme": "farm animals",
+          "noun": "hen",
+          "key": "hen",
+          "word": "kana",
           "graphemes": [
-            "p",
+            "k",
             "a",
             "n",
-            "n",
-            "u"
+            "a"
           ],
           "pos": 2,
           "split": [
-            "pan",
-            "nu"
+            "ka",
+            "na"
           ]
         },
         {

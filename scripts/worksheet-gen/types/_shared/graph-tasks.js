@@ -254,7 +254,7 @@ function makeGraphType(cfg) {
       // the class survey names its choices (a class votes for a WORD it can read aloud, not a picture to guess): only
       // pictures with a word in the page's language (and not a word the vocabulary has wrong there: lib/b2-common.js)
       const L2 = (locale || 'en').slice(0, 2);
-      const wordOf = (n) => { const e = !B2.excluded(n.vocabKey, L2) && B2.vocab()[n.vocabKey] && B2.vocab()[n.vocabKey][L2]; return e && e[0] ? B2.displayWord(e[0], L2) : null; };
+      const wordOf = (n) => { const e = !B2.excluded(n.vocabKey, L2) && !B2.picExcluded(theme, n.noun, L2) && B2.vocab()[n.vocabKey] && B2.vocab()[n.vocabKey][L2]; return e && e[0] ? B2.displayWord(e[0], L2) : null; };
       const pool = mode === 'survey' ? labelSafeNouns(theme).filter((n) => (SURVEY_CHOICES[theme] || []).includes(n.vocabKey) && wordOf(n)) : labelSafeNouns(theme);
       if (mode === 'survey' && pool.length < d.cats + 2) throw new Error(`${id}: theme ${theme} has no class-survey choices (${pool.length} everyday pictures with a word in ${L2})`);
       let nouns = rng.sample(pool, d.cats);

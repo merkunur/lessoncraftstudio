@@ -161,6 +161,25 @@ function teacher(lines, attrs = '') {
   return `<div class="sv-teach" data-dk-box data-sv-teacher="1"${attrs ? ' ' + attrs : ''}>${html}</div>`;
 }
 
+/**
+ * The strip lines that stay on the child's page, and the ones for the teacher's page (`off: true`: dictation words, answers,
+ * a read-aloud text the child of a reader's page must listen to — 2026-11-30 native review, livefix BRIEF-3 item 8).
+ */
+function splitTeach(lines) {
+  const L = lines || [];
+  const strip = L.filter((l) => !(l && l.off)), off = L.filter((l) => l && l.off);
+  // the strip says the teacher's page is there (and keeps the child's page as full as it was)
+  // (2026-11-30, BRIEF-4 item 2: the page is headed «Till läraren»; a teacher prints the whole PDF and hands out the child's page)
+  if (off.length) strip.push({ b: 'Nästa sida, Till läraren,', t: 'är bara för dig. Dela inte ut den till barnen.' });
+  return { strip, off };
+}
+/** the teacher's page: a page of its own after the child's (the same PDF, printed separately), the lines at 12 pt */
+function teacherPage(lines) {
+  const body = lines.map((l) => `<div data-sv-tpage-line="1" style="font-family:'Nunito',sans-serif;font-weight:700;font-size:16px;line-height:24px;color:#4E483F">` +
+    (typeof l === 'string' ? esc(l) : `<b style="color:#146B5E">${esc(l.b)}</b> ${esc(l.t)}`) + '</div>').join('');
+  return { title: 'Till läraren', bodyHtml: `<div data-sv-tpage="1" style="display:flex;flex-direction:column;gap:12px;width:${W}px;padding-top:6px">${body}</div>` };
+}
+
 /* ================================================================ sound boxes (ljudrutor) */
 /**
  * One box per sound. o.letters: the letters to print in the boxes (an array as long as the sounds; '' = empty);
@@ -254,4 +273,4 @@ function svVerifyInPage() {
   return f;
 }
 
-module.exports = { CSS, W, T, esc, f1, src, textSvg, readWord, fitText, pic, picPath, cell, row, col, tick, chip, head, drawBox, svgWrap, teacher, soundBoxes, heartPath, heartSvg, letterLane, wordLane, writeLine, svVerifyInPage, letterStrokes, UNIT };
+module.exports = { CSS, W, T, esc, f1, src, textSvg, readWord, fitText, pic, picPath, cell, row, col, tick, chip, head, drawBox, svgWrap, teacher, splitTeach, teacherPage, soundBoxes, heartPath, heartSvg, letterLane, wordLane, writeLine, svVerifyInPage, letterStrokes, UNIT };

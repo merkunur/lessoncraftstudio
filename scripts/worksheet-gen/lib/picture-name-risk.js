@@ -24,6 +24,9 @@ const loc2 = (l) => String(l || 'en').slice(0, 2);
 function nameRisky(locale, key) {
   const l = loc2(locale), k = String(key);
   if (UNAIDED_KEYS.has(k) || REFUSED_NOUNS.has(k)) return true;
+  // live fix round 4 (2026-11-30, lib/picture-rules-r4.js): round orange look-alike fruits, two regional names, the
+  // drawings named otherwise (a dartboard, an award rosette, nl «straaljager», the pelican drawn as a stork), pt «clementina»
+  if (require('./picture-rules-r4.js').askKey(l, k)) return true;
   if ((NAME_RISK[l] || {})[k] != null) return true;
   return ['beginning', 'ending', 'middle'].some((b) => ((SOUND[b] || {})[l] || {})[k] != null);
 }

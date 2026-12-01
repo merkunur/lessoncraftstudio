@@ -1231,3 +1231,6 @@ const TYPE = {
 
 TYPE._helpers = { itemFitsPage, countVectors, orderTell, SPARSE_MAX, positionOf, printFits, seqTell, matchTell, countTell, targetHits, FACE_MODES, FILL_MIN };
 module.exports = TYPE;
+// live fix round 4 (2026-11-30, BRIEF-4 item 16): letter teams: the child sorts or marks the picture by the letters of its word (G1-392 prints the word with a gap: not guarded); a drawing the child names otherwise is never shown without its
+// word (lib/ask-guard.js — a page that showed none keeps its draw)
+require('../../lib/ask-guard.js').guard(module.exports, ["G1-380","K-378","G1-393","G1-394","G2-372"]);

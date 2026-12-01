@@ -220,17 +220,19 @@ const DICT6 = {
  * over them (the part learned by heart), with the teacher's note on why (scope.sv.js and the line's designer).
  */
 const HEART_WORDS = {
-  och: { boxes: ['o', 'c', 'h'], hearts: [0, 1, 2], why: 'hela ordet: det sägs å eller ock' },
+  och: { boxes: ['o', 'c', 'h'], hearts: [0, 1, 2], why: 'hela ordet – vi säger å (ibland ock)' },
   jag: { boxes: ['j', 'a', 'g'], hearts: [2], why: 'g hörs inte' },
-  'är': { boxes: ['ä', 'r'], hearts: [], why: 'läses som helhet tills ä är införd' },
+  // 2026-11-30 (native review): a word with no heart reads as soundable; är, på and och are learned whole — hearts over
+  // every letter, as on och — and till takes its heart over the double l
+  'är': { boxes: ['ä', 'r'], hearts: [0, 1], why: 'hela ordet – vi säger ä, r hörs sällan, och ä är inte infört än' },
   det: { boxes: ['d', 'e', 't'], hearts: [2], why: 't hörs inte' },
   de: { boxes: ['d', 'e'], hearts: [1], why: 'uttalas dom' },
   som: { boxes: ['s', 'o', 'm'], hearts: [1], why: 'o låter som å' },
-  'på': { boxes: ['p', 'å'], hearts: [], why: 'p är inte införd än' },
-  till: { boxes: ['t', 'i', 'll'], hearts: [], why: 'två l (dubbelteckning)' },
+  'på': { boxes: ['p', 'å'], hearts: [0, 1], why: 'hela ordet – p är inte infört än' },
+  till: { boxes: ['t', 'i', 'll'], hearts: [2], why: 'två l (dubbelteckning)' },
   med: { boxes: ['m', 'e', 'd'], hearts: [2], why: 'd hörs ofta inte' },
   vad: { boxes: ['v', 'a', 'd'], hearts: [2], why: 'd hörs ofta inte' },
-  hon: { boxes: ['h', 'o', 'n'], hearts: [1], why: 'o är kort och låter som å' },
+  hon: { boxes: ['h', 'o', 'n'], hearts: [1], why: 'o är kort, som i ost, fast det bara står ett n efter' },
   mig: { boxes: ['m', 'i', 'g'], hearts: [1, 2], why: 'uttalas mej (ig låter som ej)' },
   dig: { boxes: ['d', 'i', 'g'], hearts: [1, 2], why: 'uttalas dej (ig låter som ej)' },
   kom: { boxes: ['k', 'o', 'm'], hearts: [1], why: 'o låter som å' },
@@ -238,7 +240,7 @@ const HEART_WORDS = {
   dem: { boxes: ['d', 'e', 'm'], hearts: [1], why: 'uttalas dom (e låter som å)' },
   mycket: { boxes: ['m', 'y', 'ck', 'e', 't'], hearts: [4], why: 'sista t hörs oftast inte (ck är inte infört än)' },
   'också': { boxes: ['o', 'ck', 's', 'å'], hearts: [0], why: 'o låter som å (ck är inte infört än)' },
-  'någon': { boxes: ['n', 'å', 'g', 'o', 'n'], hearts: [2, 3], why: 'uttalas nån eller någån, g och o läses inte som de stavas' },
+  'någon': { boxes: ['n', 'å', 'g', 'o', 'n'], hearts: [2, 3], why: 'vi säger oftast nån – o låter som å, och i nån hörs inte g' },
 };
 /** the four hjärteord sets: the words, the scope stage of the page, the sentences (with the heart words they hold) */
 const HEART_SETS = {
@@ -314,7 +316,9 @@ const BDP = {
   sort: { b: ['bra', 'bär', 'bo', 'bil', 'bok', 'ben'], d: ['dra', 'du', 'då', 'dal', 'dag', 'där'], p: ['pil', 'pris', 'par', 'pip', 'puma', 'pumpa'] },
   pairs: { bd: [['bra', 'dra'], ['bär', 'där']], bdp: [['bil', 'pil'], ['bar', 'par'], ['bär', 'där'], ['bra', 'dra']] },
   // the dictation: three b, three d and two p words a page
-  dict: { b: ['bil', 'båt', 'bok', 'ben', 'bra'], d: ['dal', 'dra', 'du', 'dag'], p: ['pil', 'pris', 'par'] },
+  // (live fix round 6, REVIEW-6: «dop» is rare in a child's speech and heard as «dopp»; «bad» holds b and d in one word,
+  // written by sound — in «dop»'s place, so a page that drew neither keeps its draw)
+  dict: { b: ['bil', 'båt', 'bok', 'ben', 'bra'], d: ['dal', 'dra', 'du', 'bad'], p: ['pil', 'pris', 'par'] },
 };
 
 /** G1-729 long or short vowel (stage 10, heard): the pictures whose stressed vowel is long, and those where it is short */

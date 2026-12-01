@@ -40,6 +40,14 @@ const { W, T, esc, cell, row, col, pic, readWord, textSvg, soundBoxes, teacher, 
 const LOOK_ALIKE = { 'tå': ['fot'], fot: ['tå'] };
 /** take a word for the page: it and the pictures that look like it are used */
 function take(ctx, w) { ctx.used.add(w); for (const x of LOOK_ALIKE[w] || []) ctx.used.add(x); }
+/** live fix round 6 (2026-11-30, REVIEW-6): a picture word whose drawing a page that asks for the name must not show unnamed
+ *  in sv (lib/picture-rules-r4.js askPics: the round orange, «apelsin» — a child says mandarin or clementin) */
+let _askSv = null;
+function askRefusedSv(w) {
+  if (!_askSv) { try { _askSv = new Set(Object.keys(require('../../lib/picture-rules-r4.js').askPics('sv')).map((k) => k.toLowerCase())); } catch (e) { _askSv = new Set(); } }
+  const p = B.PICS[w];
+  return !!p && _askSv.has(String(p).toLowerCase());
+}
 
 /* ================================================================ sounds of a word (for positions and boxes) */
 /** the sounds of a word, one per box: a doubled consonant, ck, ng is one sound; x is two (k s) */
@@ -118,6 +126,8 @@ function buildZone(words, px, given, ctx, o = {}) {
   }).join('');
   return `<div data-sv-zone="build" style="display:flex;justify-content:space-around;align-items:flex-end;width:${W}px">${html}</div>`;
 }
+/** pictures a child names otherwise as the target of a change: the teacher says the word (2026-11-30, BRIEF-4 item 11) */
+const SAID_ONLY = new Set(['ram']);
 /** change one letter: word A in boxes (printed) → word B (written), with B's picture when the bank has one */
 function changeZone(pairs, ctx, o = {}) {
   const box = o.box || 40;
@@ -127,8 +137,10 @@ function changeZone(pairs, ctx, o = {}) {
     const A = soundBoxes(sa, { box, letters: sa, word: a, attrs: `data-sv-read="${esc(a)}"` });
     const Bx = soundBoxes(sb, { box, word: b });
     const px = o.px || 62;
-    const picB = B.PICS[b] && !ctx.used.has(b) ? cell(pic(b, px - 6), px, px) : `<div data-dk-box data-sv-said="1" style="width:${px}px;height:${px}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex-shrink:0">${K.head(String(k + 1), 'style="font-size:24px;line-height:26px"')}${saidBubble(Math.round(px * 0.5))}</div>`;
-    if (B.PICS[b] && !ctx.used.has(b)) take(ctx, b); else lines.push(`${k + 1}: ${a} blir ${b}`);
+    // «ram» (an empty gold frame) is read as tavla or tavelram: the teacher says it (BRIEF-4 item 11)
+    const shown = B.PICS[b] && !ctx.used.has(b) && !SAID_ONLY.has(b);
+    const picB = shown ? cell(pic(b, px - 6), px, px) : `<div data-dk-box data-sv-said="1" style="width:${px}px;height:${px}px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex-shrink:0">${K.head(String(k + 1), 'style="font-size:24px;line-height:26px"')}${saidBubble(Math.round(px * 0.5))}</div>`;
+    if (shown) take(ctx, b); else lines.push(`${k + 1}: ${a} blir ${b}`);
     return `<div class="${o.band ? 'sv-band' : 'sv-row'}"${o.band ? ' data-dk-box' : ''} data-sv-change="${esc(a)}>${esc(b)}" data-sv-write="${esc(b)}" style="${o.band ? 'flex-direction:row;align-items:center;justify-content:center;' : ''}gap:22px">${picB}${A.html}${arrow()}${Bx.html}</div>`;
   }).join('');
   return { html: `<div data-sv-zone="change" style="display:flex;flex-direction:column;gap:8px;align-items:center;${o.grow ? 'flex:1 1 auto;justify-content:space-between;' : ''}width:${W}px">${html}</div>`, lines };
@@ -238,7 +250,9 @@ function hitsFor(n, rng, write = false) {
 /** the ring or write items of a letter's hunt (pictures, and a box under each for 'write') */
 function huntItems(letter, n, nHits, px, rng, ctx, box) {
   const H = B.HUNT[letter];
-  const hits = rng.shuffle(H.pool.filter((w) => !ctx.used.has(w))).slice(0, nHits);
+  // (live fix round 6, REVIEW-6: never a picture a child names otherwise standing unnamed — the round orange, «apelsin»,
+  // which a child calls mandarin or clementin; filtered AFTER the shuffle, so a page that drew none keeps its draw)
+  const hits = rng.shuffle(H.pool.filter((w) => !ctx.used.has(w))).filter((w) => !askRefusedSv(w)).slice(0, nHits);
   hits.forEach((w) => take(ctx, w));
   const foils = rng.shuffle(B.FOILS.filter((w) => !ctx.used.has(w) && foilOk(w, letter, ctx.letters))).slice(0, n - hits.length);
   foils.forEach((w) => take(ctx, w));
@@ -253,7 +267,7 @@ function huntItems(letter, n, nHits, px, rng, ctx, box) {
 }
 /** the position items of a letter: picture and the strip of three cells (the start, the middle, the end) */
 function placeItems(letter, n, px, cw, rng, ctx) {
-  const pool = rng.shuffle(B.POSITION[letter].filter((w) => !ctx.used.has(w) && B.PICS[w] && placeOf(w, letter)));
+  const pool = rng.shuffle(B.POSITION[letter].filter((w) => !ctx.used.has(w) && B.PICS[w] && placeOf(w, letter))).filter((w) => !askRefusedSv(w));
   const out = [];
   // one of each place first (when the bank has it), then the rest: never every word with its sound in one place
   for (const where of rng.shuffle(['först', 'mitten', 'sist'])) { const w = pool.find((x) => placeOf(x, letter) === where && !out.includes(x)); if (w && out.length < n) out.push(w); }
@@ -333,13 +347,15 @@ function bottomZone(id, kind, ctx, rng) {
     const must = (cfg.buildMust || []).concat((cfg.buildPick || []).map((g) => rng.pick(g)));
     const words = pickBuild(cfg.build || cfg.read, 5, 38, ctx, rng, must);
     out.html = buildZone(words, 76, kind === 'build1' ? 1 : 0, ctx, { box: 38 }); out.h = 76 + 6 + 38; out.write = words;
+    // (live fix round 6, REVIEW-6: the write-row pictures, named for the teacher — the empty frame «ram», the llama «lama»)
+    out.teach.push({ b: 'Skriv-raden:', t: words.join(', ') + '.', off: true });
   } else if (kind === 'change') {
     const pairs = [];
     for (const p of rng.shuffle(cfg.change)) if (pairs.length < 3 && !pairs.some((q) => q.includes(p[0]) || q.includes(p[1]))) pairs.push(p);
     for (const [a, b] of pairs) { take(ctx, a); take(ctx, b); }
     const z = changeZone(pairs, { used: new Set() }, { box: 40 });
     out.html = z.html; out.h = 3 * 62 + 2 * 8; out.read = pairs.map((p) => p[0]); out.write = pairs.map((p) => p[1]);
-    if (z.lines.length) out.teach.push({ b: 'Säg orden:', t: z.lines.join('. ') + '.' });
+    if (z.lines.length) out.teach.push({ b: 'Säg orden:', t: z.lines.join('. ') + '.', off: true });
   } else if (kind === 'sort') {
     // a sort of three vowels (u, o, å): six pictures, two per vowel, in two rows of three (the framed chips keep their size)
     const three = cfg.sort.opts.length === 3;
@@ -349,12 +365,13 @@ function bottomZone(id, kind, ctx, rng) {
     const words = pickBuild(cfg.read, 4, 36, ctx, rng);
     out.html = buildZone(words, 66, 0, ctx, { box: 36 }) + sortZone(cfg.sort, 4, 66, rng, ctx);
     out.h = (66 + 6 + 36) + GAP + (66 + 6 + 46); out.write = words;
+    out.teach.push({ b: 'Skriv-raden:', t: words.join(', ') + '.', off: true });   // (round 6, REVIEW-6)
   } else if (kind === 'readdraw') {
     out.html = readDrawZone(cfg.drawRead, 150); out.h = 150; out.read = cfg.drawRead.slice();
   } else if (kind === 'dict') {
     const words = rng.shuffle(cfg.dict).slice(0, 4);
     out.html = dictZone(words, 44); out.h = 2 * 44 + 10; out.write = words;
-    out.teach.push({ b: 'Säg orden ett i taget:', t: words.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Barnen skriver ett ljud i varje ruta.' + (words.includes('Ola') ? ' Ola är ett namn: säg att det börjar med stor bokstav.' : '') });
+    out.teach.push({ b: 'Säg orden ett i taget:', t: words.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Barnen skriver ett ljud i varje ruta.' + (words.includes('Ola') ? ' Ola är ett namn: säg att det börjar med stor bokstav.' : ''), off: true });
   }
   return out;
 }
@@ -373,7 +390,12 @@ function buildSheet(id, level, rng) {
   const bottom = bottomZone(id, bottomTask(id, level), ctx, rng);
   const task = F ? (level === 1 ? 'ring' : level === 2 ? 'place' : 'write') : 'ring';
   const nPics = letters.length * (task === 'place' ? 4 : 6) + (bottom.html.includes('data-sv-zone="sort"') ? 6 : 0);
-  const tH = teacherH(14 + nPics * 10 + bottom.teach.reduce((a, l) => a + l.b.length + l.t.length + 2, 0)) + (bottom.teach.length ? 19 : 0);
+  // åk 1 (2026-11-30, BRIEF-4 item 1): the picture names, listed under their letter, go to the teacher's page — a child who
+  // reads would see which pictures start with the letter without listening; the strip keeps its other lines and the
+  // pointer to the teacher's page (sv-a-kit splitTeach), and the bands take the room the names left
+  const stripLines = F ? null : bottom.teach.filter((l) => !l.off);
+  const tH = F ? teacherH(14 + nPics * 10 + bottom.teach.reduce((a, l) => a + l.b.length + l.t.length + 2, 0)) + (bottom.teach.length ? 19 : 0)
+    : teacherH(72 + stripLines.reduce((a, l) => a + l.b.length + l.t.length + 2, 0)) + 19 * stripLines.length;
   const zonesN = letters.length + (bottom.html ? 1 : 0) + 1;
   const room = TARGET - bottom.h - tH - GAP * (zonesN - 1);
   const bands = [];
@@ -386,9 +408,12 @@ function buildSheet(id, level, rng) {
   }
   const parts = ctx.names.filter(([L]) => L !== 'sort').map(([L, ws]) => `${L.toUpperCase()}: ${ws.join(', ')}`);
   const sortPart = ctx.names.filter(([L]) => L === 'sort').map(([, ws]) => `sortera: ${ws.join(', ')}`);
-  const teach = [{ b: 'Bilderna:', t: parts.concat(sortPart).join(' · ') }].concat(bottom.teach);
-  const html = bands.join('') + bottom.html + teacher(teach);
-  return { html, meta: { letters, task, bottom: bottomTask(id, level), read: bottom.read, write: bottom.write, words: [...ctx.used] } };
+  // (live fix round 6, REVIEW-6: on the teacher's page the names say how to use them — named together before the child starts)
+  const picsHead = F ? 'Bilderna:' : task === 'ring' ? 'Bilderna (gå igenom namnen tillsammans innan barnen ringar in):' : 'Bilderna (gå igenom namnen tillsammans innan barnen börjar):';
+  const teach = [{ b: picsHead, t: parts.concat(sortPart).join(' · '), ...(F ? {} : { off: true }) }].concat(bottom.teach);
+  const sp = K.splitTeach(teach);
+  const html = bands.join('') + bottom.html + teacher(sp.strip);
+  return { html, off: sp.off, meta: { letters, task, bottom: bottomTask(id, level), read: bottom.read, write: bottom.write, words: [...ctx.used] } };
 }
 
 /* ================================================================ G1-727 the rare letters */
@@ -433,12 +458,14 @@ function buildRare(id, level, rng) {
     }
   }
   meta.signs = things.filter((t) => !t.pic).map((t) => t.w);
-  const teach = [{ b: 'Bilderna:', t: things.map((t) => `${t.c.toUpperCase()}: ${t.w}${t.pic ? '' : ' (en namnskylt)'}`).join(' · ') }];
+  // level 1 joins each letter to its thing: the names under their letters are the answers (BRIEF-4 item 1) — the teacher's page
+  const teach = [{ b: 'Bilderna:', t: things.map((t) => `${t.c.toUpperCase()}: ${t.w}${t.pic ? '' : ' (en namnskylt)'}`).join(' · '), ...(level === 1 ? { off: true } : {}) }];
   if (level === 2) teach.push({ b: 'Ljuden:', t: 'c låter s före e, i och y (cykla), x låter ks (sax), z låter s (zebra).' });
   if (level === 3) teach.push({ b: 'Klassen letar', t: 'i barnens namn, på skyltar och i böcker. Barnen skriver av orden de hittar, ett ord på varje rad.' });
-  zones.push(teacher(teach));
+  const sp = K.splitTeach(teach);
+  zones.push(teacher(sp.strip));
   meta.words = [...ctx.used].concat(things.map((t) => t.w));
-  return { html: zones.join(''), meta };
+  return { html: zones.join(''), meta, off: sp.off };
 }
 
 /* ================================================================ the type */
@@ -457,11 +484,12 @@ function makeBokstavType({ id, slug, i18n, exerciseType = 'letter-of-the-week' }
       const L = String(locale || 'en').slice(0, 2);
       if (L !== 'sv') throw new Error(`${id}: printed in Swedish only (no ${locale} page; the type teaches a Swedish letter lesson)`);
       const level = Number(lv) || 2;
-      const { html, meta } = buildSheet(id, level, ctx.rng);
+      const { html, meta, off } = buildSheet(id, level, ctx.rng);
       // the page's tasks in page order: every picture and name sign it shows (a level set tells its copies apart by them)
       const tasks = [...html.matchAll(/data-sv-(?:pic|thing)="([^"]*)"/g)].map((m) => m[1]);
       return {
         bodyHtml: `<style>${DK.CSS}${K.CSS}</style><div class="dk-root" data-ws-content data-dk="sv-a" data-sv-type="${id}" data-sv-grade="${F ? 'F' : '1'}" data-sv-stage="${cfg.stage}" data-sv-level="${level}" style="justify-content:space-between;gap:8px">${html}</div>`,
+        ...(off && off.length ? { extraPages: [K.teacherPage(off)] } : {}),   // dictation words: the teacher's page
         meta: { mode: 'bokstavsblad', ...meta, tasks },
       };
     },

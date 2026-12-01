@@ -5,6 +5,17 @@ const base = require('../g1/G1-309-rhyming-words.js');
 // render identically whichever level is asked for. Spreading the base entry
 // (not a JSON literal) carries function-valued params through intact.
 const D = { ...base.difficulty[2], ...{"mode":"judge","cards":8,"yes":4,"picPx":72,"chipPx":56,"nearMiss":false,"sameSpellingOnly":false,"maxLetters":12} };
+// live fix round 4 (2026-11-30): the retired list = data/b3/rhyme-judge-retired.json + the drawings of
+// lib/picture-rules-r4.js askPics in every language, read when a page is built — never at load (a type module loads
+// without the picture cache, and without it the list is the data file alone)
+let _jr = null;
+function judgeRetiredAll() {
+  if (_jr) return _jr;
+  const base0 = require('../../data/b3/rhyme-judge-retired.json');
+  const out = { ...base0 };
+  try { const R4 = require('../../lib/picture-rules-r4.js'); for (const L of R4.ALL) out[L] = { ...R4.askPics(L), ...(base0[L] || {}) }; } catch (e) { return base0; }
+  return (_jr = out);
+}
 module.exports = {
   ...base,
   id: 'K-352',
@@ -13,7 +24,8 @@ module.exports = {
   difficulty: { 1: { ...D, cards: 6, yes: 3, picPx: 84 }, 2: D, 3: { ...D, nearMiss: true } },
   interactive: base.interactiveFor('judge'),
   // live fix 2026-11-30: pictures a child names with another word never stand in a RHYMING pair (the lamb is «Schaf»)
-  judgeRetired: require('../../data/b3/rhyme-judge-retired.json'),
+  // (live fix round 4, 2026-11-30: and the drawings of lib/picture-rules-r4.js askPics in every language)
+  get judgeRetired() { return judgeRetiredAll(); },
   i18n: { en: { title: "Rhyme or Not?", instruction: "Say both pictures out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X." } },
   gradeBand: "K",
 };

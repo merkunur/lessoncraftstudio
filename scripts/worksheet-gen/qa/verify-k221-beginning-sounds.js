@@ -124,7 +124,9 @@ async function checkPages(src, seeds) {
     const listHeld = (data.items[L] || []).some((it) => retiredIn(R, it.theme + '/' + it.noun, L) || letterOff(src.type, L, it.answer));
     const marks = marksOf(L);
     const seenPics = new Set();
-    const expected = (data.items[L] || []).filter((it) => !retiredIn(R, it.theme + '/' + it.noun, L) && !letterOff(src.type, L, it.answer)).map((it) => it.theme + '/' + it.noun);
+    // (live fix round 4: and never a drawing of lib/picture-rules-r4.js askPics — a round orange fruit, a picture named otherwise)
+    const ask4 = require('../lib/picture-rules-r4.js').askPics(L);
+    const expected = (data.items[L] || []).filter((it) => !retiredIn(R, it.theme + '/' + it.noun, L) && !letterOff(src.type, L, it.answer) && !ask4[it.theme + '/' + it.noun]).map((it) => it.theme + '/' + it.noun);
     for (const lv of [1, 2, 3]) for (let s = 1; s <= seeds; s++) for (const mode of ['print', 'key', 'screen']) {
       const ctx = () => ({ rng: makeRng('k221|' + L + '|' + lv + '|' + s), variant: 1, ...(mode === 'key' ? { answerKey: true } : mode === 'screen' ? { screen: true } : {}) });
       let r;

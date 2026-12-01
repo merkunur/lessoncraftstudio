@@ -332,6 +332,8 @@ function drawOnce(b, mode, lv, rng) {
   const ok = (w) => !seen(w) && !banned.has(w) && !banned.has(stem(w));
   const use = (...ws) => ws.forEach((w) => used.add(w));
   use(...say);
+  // (live fix round 6, C24) a redraw (lib/ask-guard.js { named: true }) takes no word whose picture a child names otherwise
+  if (b.namedOff) use(...b.namedOff);
   const take = (list, n, more = () => true) => { const got = shuffle(list.filter((w) => ok(w) && more(w)), rng).slice(0, n); if (got.length < n) throw new Error(`fewer than ${n} words left of ${list.slice(0, 4).join(', ')}…`); use(...got); return got; };
   /** a sentence can stand on the page: its words are free and nothing that fits it is printed */
   const sentFree = (s) => ok(s.right) && (!s.wrong || ok(s.wrong)) && textWords(s, U).every((w) => ok(w)) && !s.fits.some((w) => seen(w));
@@ -661,6 +663,13 @@ function fRoom(html) {
   }
   return out;
 }
+// (live fix round 6, C24) the bank a redraw takes: every word whose picture a child names otherwise (lib/picture-rules-r4.js
+// NAMED_PIC: the net) is used up from the start; a page that showed no such picture is never drawn again
+function g2BankFor() {
+  if (!require('../../lib/b2-common.js').askOffOn('en')) return BANK;
+  const R4 = require('../../lib/picture-rules-r4.js');
+  return { ...BANK, namedOff: Object.keys(PICS).filter((w) => R4.namedPic(PICS[w][0], PICS[w][1], 'en')) };
+}
 const img = (w, size) => `<img class="ws-icon" data-lcs-pic="${esc(w)}" src="${fileUri(PICS[w][0], PICS[w][1])}" alt="" style="flex:0 0 auto;width:${size}px;height:${size}px;display:block;object-fit:contain">`;
 const cream = (attrs, inner, pad = 8, gap = 6) => `<div ${attrs} style="display:flex;flex-direction:column;gap:${gap}px;padding:${pad}px 12px;border-radius:14px;background:${T.cream};min-width:0">${inner}</div>`;
 const label = (html, px = 20) => `<div data-lcs-label data-lcs-read style="font:700 ${px}px/1.25 'Nunito',sans-serif;color:${T.ink}">${html}</div>`;
@@ -806,7 +815,7 @@ function makeVowelG2Type({ id, slug, mode, i18n }) {
       if (String(locale || 'en').slice(0, 2) !== 'en') throw new Error(`${id}: the words are English words (no ${locale} bank)`);
       const lv = Number(difficulty) || 2, d = D[lv] || D[2], rng = ctx.rng;
       const key = !!(ctx && ctx.answerKey);
-      const plan = drawPage(BANK, mode, lv, rng);
+      const plan = drawPage(g2BankFor(), mode, lv, rng);
       const inner = W - 24;
       const blocks = plan.tasks.map((t, i) => renderTask(t, i + 1, mode, lv, d, key, inner));
       return {

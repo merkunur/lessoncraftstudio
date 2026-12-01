@@ -268,7 +268,7 @@ const SYLLABLE_READING = {
       { key: 'pencil', word: 'pencil', split: ['pen', 'cil'] },
       { key: 'penguin', word: 'penguin', split: ['pen', 'guin'] },
       { key: 'pepper', word: 'pepper', split: ['pep', 'per'] },
-      { key: 'picnic', word: 'picnic', split: ['pic', 'nic'] },
+      // (picnic: 2026-11-30, live fix round 4 — the only colour picnic shows a wine bottle and glass; refused on every page)
       { key: 'pillow', word: 'pillow', split: ['pil', 'low'] },
       { key: 'pizza', word: 'pizza', split: ['piz', 'za'] },
       { key: 'planet', word: 'planet', split: ['plan', 'et'] },

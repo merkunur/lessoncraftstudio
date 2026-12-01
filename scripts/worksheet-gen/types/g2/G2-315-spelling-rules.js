@@ -145,6 +145,25 @@ function reviewFix(picks, pool, loc, ruleId) {
     return r;
   });
 }
+// live fix round 4 (2026-11-30, BRIEF-4 item 16): the two faces that show a picture WITHOUT its word — bins (sort the
+// pictures by their spelling) and anchor (write the whole word) — never show a drawing a child names otherwise in loc
+// (lib/picture-rules-r4.js askKey: the round orange fruits, two regional names, a drawing that shows something else).
+// A word held is swapped in place, like reviewFix — same spelling side first — so a page that held none keeps its draw.
+const ASK_FACES = new Set(['bins', 'anchor']);
+function askFix(picks, pool, loc, ruleId, face) {
+  const R4 = require('../../lib/picture-rules-r4.js');
+  const asks = (p) => R4.askKey(loc, p.vocabKey);
+  if (!ASK_FACES.has(face) || !picks.some(asks)) return picks;
+  const used = new Set(picks.map((p) => p.vocabKey));
+  const ok = (x) => !used.has(x.vocabKey) && !asks(x) && !badOnPage(loc, ruleId, x);
+  return picks.map((p) => {
+    if (!asks(p)) return p;
+    const r = pool.find((x) => ok(x) && x.g === p.g) || pool.find(ok);
+    if (!r) throw new Error(`G2-315: no replacement for "${p.word}", a picture named otherwise (${ruleId}/${loc}, ${face})`);
+    used.add(r.vocabKey);
+    return r;
+  });
+}
 const isFresh = (difficulty, ctx) => !(Number(difficulty) === 2 && ((ctx && ctx.variant) || 1) === 1);
 const itemMeta = (it) => ({ key: it.vocabKey, theme: it.theme, noun: it.noun, word: it.word, gaps: it.gaps, g: it.g, ...(it.plural ? { plural: it.plural } : {}), ...(it.foil ? { foil: true } : {}) });
 const gapLetters = (word, gaps) => (gaps || []).map((g) => [...word].slice(g.from, g.from + g.len).join(''));
@@ -182,12 +201,15 @@ function eligible(loc, ruleId, opts) {
   const rule = ruleOf(b, ruleId);
   if (rule.gap.kind === 'plural') return [];
   const notFace = o.face ? (it) => !(Array.isArray(it.not) && it.not.includes(o.face)) : () => true;   // an item kept off a named face   // a plural-form rule has no gap page (eligiblePlural is its pool)
-  const models = new Set((rule.models || []).map((m) => m.word));
+  const models = new Set(modelsOf(rule, l).map((m) => m.word));
   const maxCells = Math.floor((o.rowMax || CELL_ROW_MAX) / CELL_MIN);
   const re = onceRe(rule.gap.re);
   const exclRe = b.exclude && b.exclude.re ? new RegExp(b.exclude.re, 'u') : null;   // an item family the locale refuses
   const pool = itemsFor(rule, !!o.published)
     .filter(notFace)
+    // (live fix round 6, REVIEW-6: an item pinned to a drawing a child names otherwise in this language — the dip net read as
+    // a racket «Netz», a stovetop kettle «Wasserkocher», kitchen tongs «pinça», a duckling «and» — is never on a page)
+    .filter((it) => !require('../../lib/picture-rules-r4.js').namedPic(it.theme, it.noun, l, it.vocabKey))
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
     // body-parts skeleton is refused as "a whole body for a body part", and is exactly a Skelett (de tt, 2026-11-15)
     .filter((it) => !o.fresh || !refusedPicture(it.theme, it.noun) || !!it.pictureOk)
@@ -203,6 +225,25 @@ function eligible(loc, ruleId, opts) {
   return distinctByWord(pool, (it) => it.word);
 }
 
+/**
+ * live fix round 6 (2026-11-30, REVIEW-6): a rule's models with a drawing a child names otherwise in loc (de «Netz» under the
+ * dip net that reads as a racket) swapped for the first item of the same spelling side that is not — the model words are
+ * printed with their pictures in the rule box on every page of the rule. A rule whose models are all fine is unchanged.
+ */
+function modelsOf(rule, loc) {
+  const R4 = require('../../lib/picture-rules-r4.js');
+  const L = String(loc || 'en').slice(0, 2);
+  const ms = rule.models || [];
+  const bad = (m) => !!(m && m.theme && R4.namedPic(m.theme, m.noun, L, m.vocabKey));
+  if (!ms.some(bad)) return ms;
+  const used = new Set(ms.filter((m) => !bad(m)).map((m) => m.word));
+  return ms.map((m) => {
+    if (!bad(m)) return m;
+    const r = (rule.items || []).find((it) => it.g === m.g && !bad(it) && !used.has(it.word) && it.theme);
+    if (r) { used.add(r.word); return { theme: r.theme, noun: r.noun, vocabKey: r.vocabKey, word: r.word, gaps: r.gaps, g: r.g }; }
+    return null;
+  }).filter(Boolean);
+}
 /** The pinned picture must be a colour-index candidate for the key (BW dirs, blocked, excluded, uncached all refuse). */
 function pictureOf(p, loc) {
   const ok = candidates(p.vocabKey, loc).some((c) => c.theme === p.theme && c.noun === p.noun);
@@ -298,7 +339,7 @@ function eligiblePlural(loc, ruleId, opts) {
   const rule = ruleOf(b, ruleId);
   if (!rule.gap || rule.gap.kind !== 'plural') return [];
   const re = onceRe(rule.gap.re);
-  const models = new Set((rule.models || []).map((m) => m.word));
+  const models = new Set(modelsOf(rule, l).map((m) => m.word));
   const exclRe = b.exclude && b.exclude.re ? new RegExp(b.exclude.re, 'u') : null;
   const fixed = o.padL + o.pic + 3 * o.gap + (3 * o.clonePx + 2 * 4) + o.maxSingular * o.singCell;   // the singular column is fixed-width so the rows align
   const pool = itemsFor(rule, !!o.published)
@@ -379,7 +420,7 @@ module.exports = {
     const refused = faceRefusal(rule, null);
     if (refused) throw new Error(`${ID}: rule ${ruleId}/${loc} cannot carry the base page (${refused}) — REFUSED`);
     if (d.mode !== 'gap') throw new Error(`${ID}: the base renders mode 'gap' only (got ${d.mode})`);
-    if ((rule.models || []).length < d.models) throw new Error(`${ID}: rule ${ruleId}/${loc} has ${(rule.models || []).length} models < ${d.models} — REFUSED`);
+    if (modelsOf(rule, loc).length < d.models) throw new Error(`${ID}: rule ${ruleId}/${loc} has ${modelsOf(rule, loc).length} models < ${d.models} — REFUSED`);
     // ONE box width for a rule whose letters differ in length (de t / tt, en c / k / ck, sv l / ll): a box as wide as its
     // grapheme gave the answer away (2026-11-15, de check review: «Man_el» one letter wide, «Bu__er» two) — every box is as
     // wide as the rule's longest candidate (the choice face's rule, G1-305's); a rule of one length keeps 'len'
@@ -393,7 +434,7 @@ module.exports = {
     const seenK = new Set();
     for (const p of picks) { if (seenK.has(p.vocabKey)) throw new Error(`${ID}: duplicate vocab key on the page: ${p.vocabKey}`); seenK.add(p.vocabKey); }
 
-    const models = (rule.models || []).slice(0, d.models).map((m) => ({
+    const models = modelsOf(rule, loc).slice(0, d.models).map((m) => ({
       src: pictureOf(m, loc), word: displayWord(m.word, loc, bank.capital), gaps: m.gaps,
     }));
     const chips = String(rule.chip || '').split(/\s+/).filter(Boolean);
@@ -447,7 +488,7 @@ module.exports = {
     // a card's box never shows a model word of the card's OWN pattern when the rule has models of other patterns
     // (2026-11-15, en check review: form A asked «face» under the model «cake», a_e worked out; form B's u_e was not shown)
     const rule = ruleOf(bank, unit || bank.exemplar);
-    const allModels = rule.models || [];
+    const allModels = modelsOf(rule, loc);
     const boxFor = (gs) => {
       if (!d0.models) return small;
       const others = allModels.filter((m) => !gs.includes(m.g));
@@ -494,7 +535,7 @@ module.exports = {
     const why = faceRefusal(rule, face);
     if (why) throw new Error(`${ID}: rule ${ruleId}/${loc} cannot carry the ${face} face (${why}) — REFUSED`);
     const chips = String(rule.chip || '').split(/\s+/).filter(Boolean);
-    const models = (rule.models || []).slice(0, d.models);
+    const models = modelsOf(rule, loc).slice(0, d.models);
     if (models.length < d.models) throw new Error(`${ID}: rule ${ruleId}/${loc} has ${models.length} models < ${d.models} — REFUSED`);
     switch (face) {
       case 'choice': return this._buildChoice(bank, d, loc, rule, ruleId, ctx);
@@ -595,7 +636,7 @@ module.exports = {
     if (nB < c.split[0] || nB > c.split[1]) throw new Error(`${ID}: bins split ${nA}/${nB} outside ${c.split.join('-')}`);
     if (A.length < nA || B.length < nB) throw new Error(`${ID}: rule ${ruleId}/${loc} bins: sides ${A.length}/${B.length} < the drawn split ${nA}/${nB} — REFUSED`);
     const picks0 = rng.shuffle([...sampleEntries(rng, A, nA, ID), ...sampleEntries(rng, B, nB, ID)]);
-    const SP = slotPicks(ctx, ctx.fresh ? picks0 : reviewFix(picks0, pool, loc, ruleId), pool, loc, (p, o) => p.g === o.g), picks = SP.picks;
+    const SP = slotPicks(ctx, askFix(ctx.fresh ? picks0 : reviewFix(picks0, pool, loc, ruleId), pool, loc, ruleId, 'bins'), pool, loc, (p, o) => p.g === o.g), picks = SP.picks;
     const seenK = new Set();
     for (const p of picks) { if (seenK.has(p.vocabKey)) throw new Error(`${ID}: duplicate vocab key on the page: ${p.vocabKey}`); seenK.add(p.vocabKey); }
     const box = ruleBox({ chips: order, models: [], w: 675, h: 60 });
@@ -613,7 +654,7 @@ module.exports = {
     const floor = Math.max(d.cards, d.minPool || 0);
     if (pool.length < floor) throw new Error(`${ID}: rule ${ruleId}/${loc} anchor has ${pool.length} eligible words < ${floor} — REFUSED`);
     const picks0 = rng.shuffle(sampleEntries(rng, pool, d.cards, ID));
-    const SP = slotPicks(ctx, ctx.fresh ? picks0 : reviewFix(picks0, pool, loc, ruleId), pool, loc), picks = SP.picks;
+    const SP = slotPicks(ctx, askFix(ctx.fresh ? picks0 : reviewFix(picks0, pool, loc, ruleId), pool, loc, ruleId, 'anchor'), pool, loc), picks = SP.picks;
     const seenK = new Set();
     for (const p of picks) { if (seenK.has(p.vocabKey)) throw new Error(`${ID}: duplicate vocab key on the page: ${p.vocabKey}`); seenK.add(p.vocabKey); }
     const modelPills = models.map((m) => ({ src: pictureOf(m, loc), word: displayWord(m.word, loc, bank.capital), gaps: m.gaps }));

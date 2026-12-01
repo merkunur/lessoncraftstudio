@@ -118,7 +118,13 @@ module.exports = {
     if (nouns.length < this.themeAxis.minNouns) {
       throw new Error(`G1-213: theme ${theme} has ${nouns.length} nouns < 3`);
     }
-    const pickNouns = rng.sample(nouns, d.problems);
+    let pickNouns = rng.sample(nouns, d.problems);
+    // live fix round 4 (2026-11-30): a picture refused in this language on every label page (the plum drawn as an apple,
+    // a drawing named otherwise — lib/b2-common.js excluded / picExcluded) is never counted here either: a draw that holds
+    // one is drawn again without them; a draw that holds none keeps the June draw
+    const B2 = require('../../lib/b2-common.js');
+    const off = (n) => B2.excluded(n.vocabKey, loc) || B2.picExcluded(theme, n.noun, loc);
+    if (pickNouns.some(off)) { const ok = nouns.filter((n) => !off(n)); if (ok.length >= d.problems) pickNouns = rng.sample(ok, d.problems); }
     const usedFrames = new Set();
 
     const blocks = [];

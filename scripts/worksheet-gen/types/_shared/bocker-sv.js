@@ -181,7 +181,7 @@ PAGES.sagotre = (lv, rng) => {
     const ord = shuffleNot(rng, B.GULDLOCK_ORDER, sameOrder(B.GULDLOCK_ORDER));
     html += card(row(ord.map((p) => col(pic(p, 128) + numBox(48, `data-svb-order="${B.GULDLOCK_ORDER.indexOf(p) + 1}"`), 6)).join(''), 22, 'justify-content:center'), W, 'auto', 'data-svb-number="1"', 'padding:10px');
     html += card(growRow(label('Så slutade sagan:', 17, { wrap: true, width: 130, align: 'left' }) + drawBox(W - 170, 160, '', 'v')), W, 'auto', 'data-svb-end="1"', 'padding:6px;' + GROW, true);
-    teach.push({ b: 'Guldlock och de tre björnarna:', t: 'läs sagan. Guldlock hittar ett hus i skogen, smakar på gröten, sätter sig på stolarna och lägger sig i sängarna. Barnen numrerar bilderna 1–4 i sagans ordning och ritar hur sagan slutade.' });
+    teach.push({ b: 'Guldlock och de tre björnarna:', t: 'läs sagan. Guldlock hittar ett hus i skogen, smakar på gröten, sätter sig på stolarna och lägger sig i sängarna. Barnen numrerar bilderna 1–4 i sagans ordning och ritar hur sagan slutade.', off: true });   // the order IS the answer
   }
   return { html, teach, meta: { items: lv === 3 ? B.GULDLOCK_ORDER.slice() : lv === 1 ? ['get'] : ['björn', 'skål', 'stol', 'säng'] } };
 };
@@ -235,9 +235,11 @@ PAGES.personer = (lv, rng) => {
   html += card(`<div style="display:flex;justify-content:space-between;align-items:center;width:100%"><div style="display:flex;flex-direction:column;gap:${lv === 3 ? 4 : 10}px">${faces.map((f) => row(faceImg(f) + dot(), 10)).join('')}</div><div style="width:140px"></div><div style="display:flex;flex-direction:column;gap:${lv === 3 ? 6 : 22}px">${S.moments.map((m, k) => row(dot() + `<div data-dk-box data-svb-moment="${m.id}" data-svb-moment-face="${m.face}" style="box-sizing:border-box;width:190px;padding:6px 10px;border:2.5px solid ${T.teal};border-radius:12px;display:flex;gap:8px;align-items:center">${label(String(k + 1), 20, { head: true })}${label(m.name, 20)}</div>`, 10)).join('')}</div></div>`, W, 'auto', 'data-svb-faces="1"', 'padding:8px 12px');
   if (lv === 3) html += card(label('Först var Sam … men till sist …', 17, { align: 'left' }) + writeRows(2, W - 40, 46), W, 'auto', 'data-svb-changed="1"', 'padding:4px 12px;gap:2px;align-items:flex-start', true);
   const teach = [
-    { b: `Läs berättelsen ”${S.title}”:`, t: S.text },
+    { b: `Läs berättelsen ”${S.title}”:`, t: S.text, off: true },
     { b: 'Orden:', t: words.map((x) => x.w).join(', ') + '. Läs orden högt; barnen ringar in de ord som passar Sam och berättar var i berättelsen de fick veta det.' },
-    { b: 'Ansiktena:', t: 'Början: rädd. Mitten: ledsen (rädd går också att försvara). Slutet: glad.' },
+    { b: 'Ansiktena:', t: 'Början: rädd. Mitten: ledsen (rädd går också att försvara). Slutet: glad.', off: true },
+    // the words of THIS page that fit Sam (BRIEF-4 item 8): snäll is defensible, never required
+    { b: 'Orden som passar Sam:', t: (() => { const fit = words.filter((x) => x.ok && x.w !== 'snäll').map((x) => x.w), sn = words.some((x) => x.ok && x.w === 'snäll'); return (fit.length ? fit.join(', ') + (sn ? ' (snäll går att försvara)' : '') : 'snäll (det går att försvara)') + '.'; })(), off: true },
   ];
   return { html, teach, meta: { items: words.map((x) => x.w).concat(faces) } };
 };
@@ -252,11 +254,14 @@ PAGES.aterberatta = (lv, rng, ctx) => {
   const px = lv === 2 ? 108 : 124;
   let html = card(label('Klipp ut bilderna.', 17) + row(order.map((p) => cutPiece(pic(p, px), px + 26, px + 26, `data-svb-cutpic="${esc(p)}" data-svb-place="${sg.seq.indexOf(p)}"`)).join(''), 18), W, 'auto', 'data-svb-cutstrip="1"', 'padding:8px', true);
   const gw = Math.floor((W - 40) / 3);
-  html += `<div data-svb-zone="strip" style="display:flex;gap:10px;width:${W}px">${parts.map((p, k) => col(label(`${k + 1}. ${p}`, 19, { head: true }) + (lv === 3 && k === 2 ? drawBox(gw, 190) : glueBox(gw, 190, `data-svb-glueplace="${k}"`)), 6)).join('')}</div>`;
+  // (2026-11-30: the story went to the teacher's page — the glue boxes take the room it left, 190 → 260 px)
+  html += `<div data-svb-zone="strip" style="display:flex;gap:10px;width:${W}px">${parts.map((p, k) => col(label(`${k + 1}. ${p}`, 19, { head: true }) + (lv === 3 && k === 2 ? drawBox(gw, 260) : glueBox(gw, 260, `data-svb-glueplace="${k}"`)), 6)).join('')}</div>`;
   html += card(row(label('Min kompis kryssar för de delar jag berättade:', 17, { wrap: true, width: 220, align: 'left' }) + parts.map((p) => row(tickBox(34) + label(p, 17), 6)).join(''), 18, 'width:100%;justify-content:flex-start'), W, 'auto', 'data-svb-partner="1"', 'padding:8px 12px');
   const teach = [
-    { b: `Läs berättelsen ”${sg.title}”:`, t: sg.text },
-    { b: 'Bilderna:', t: sg.seq.map((p, k) => `${parts[k].toLowerCase()}: ${sg.partText[p]}`).join(' · ') + (lv === 2 ? ' En bild hör inte till berättelsen: barnet lägger den åt sidan.' : '') },
+    { b: `Läs berättelsen ”${sg.title}”:`, t: sg.text, off: true },
+    // the cards as they are drawn (BRIEF-4 item 10): what each card shows, the part of the story it stands for, and the
+    // card that does not belong
+    { b: 'Korten:', t: sg.seq.map((p, k) => `${parts[k].toLowerCase()} – ${lv === 3 && k === 2 ? 'inget kort, barnet ritar själv' : sg.drawn[p]} (${sg.partText[p].replace(/\.$/, '')})`).join(' · ') + '. Korten visar inte ' + (sg.id === 'grodan' ? 'grodan' : 'Ali och morfar') + '.' + (lv === 2 ? ` ${sg.drawn[sg.foil].charAt(0).toUpperCase() + sg.drawn[sg.foil].slice(1)} hör inte till berättelsen: barnet lägger den åt sidan.` : ''), off: true },
     { b: 'Återberätta:', t: 'barnen klistrar bilderna på remsan och återberättar berättelsen för en kompis med remsan som stöd. Kompisen kryssar när början, mitten och slutet har kommit med.' + (lv === 3 ? ' På nivå 3 ritar barnet själv slutet.' : '') },
   ];
   return { html, teach, meta: { items: cut.slice(), saga: sg.id } };
@@ -266,6 +271,7 @@ PAGES.aterberatta = (lv, rng, ctx) => {
 PAGES.dikt = (lv, rng, ctx) => {
   const p = B.POEMS[((Number(ctx.variant) || rng.int(1, 3)) - 1 + rng.int(0, 2)) % B.POEMS.length];
   const rhymeWords = new Set(p.pairs.flat());
+  const boldWords = new Set((p.rhymes || p.pairs).flat());
   // one printed line per rhyme line: the largest cap height (≤ 42, L3 ≤ 38) at which the longest line fits beside the pictures
   const picW = p.pics.length > 2 ? 100 : 116;
   const avail = W - 36 - 12 - picW - 8;
@@ -274,17 +280,22 @@ PAGES.dikt = (lv, rng, ctx) => {
   while (capH > 26 && p.lines.some((l, li) => lineW(l, li, capH) > avail)) capH--;
   const lines = p.lines.map((l, li) => {
     const ws = l.split(/\s+/);
-    const bold = lv === 1 ? ws.map((w, i) => (rhymeWords.has(w.replace(/[.,!?]+$/, '')) ? i : -1)).filter((i) => i >= 0) : [];
+    // (live fix round 6, REVIEW-6: every word that rhymes is bold — «ror» with «stor» and «mor», as the teacher's page lists them)
+    const bold = lv === 1 ? ws.map((w, i) => (boldWords.has(w.replace(/[.,!?]+$/, '')) ? i : -1)).filter((i) => i >= 0) : [];
     const gap = lv === 3 && li === 3 ? [ws.length - 1] : [];
-    const line = readLine(l, capH, { bold, gap, attrs: `data-svb-poemline="${li}"`, wordAttrs: (i, w) => (rhymeWords.has(w) ? `data-svb-rhyme="${p.pairs.findIndex((pr) => pr.includes(w))}"` : '') });
+    // (round 6: on level 1, where the rhymes are bold, every rhyming word carries its rhyme group — «ror» with «stor» and
+    // «mor»; levels 2 and 3 keep their marks as they were)
+    const marks = lv === 1 ? boldWords : rhymeWords, groups = lv === 1 ? (p.rhymes || p.pairs) : p.pairs;
+    const line = readLine(l, capH, { bold, gap, attrs: `data-svb-poemline="${li}"`, wordAttrs: (i, w) => (marks.has(w) ? `data-svb-rhyme="${groups.findIndex((pr) => pr.includes(w))}"` : '') });
     return li === 0 ? `<div data-svb-dots="1" style="display:flex;flex-direction:column;gap:2px"><div data-dk-box data-svb-dotspace="1" style="height:34px;border-bottom:2px dotted ${T.grid};width:100%"></div>${line}</div>` : line;
   }).join('');
   const pics = p.pics.map((q) => pic(q, picW)).join('');
   let html = card(`<div style="display:flex;justify-content:space-between;align-items:center;width:100%;gap:12px"><div style="display:flex;flex-direction:column;gap:${capH < 36 ? 20 : 14}px">${lines}</div><div style="display:flex;flex-direction:column;gap:14px">${pics}</div></div>`, W, 'auto', 'data-svb-poem="1"', 'padding:14px 18px;align-items:flex-start', true);
   html += card(growRow(label('Min bild till ramsan:', 17, { wrap: true, width: 130, align: 'left' }) + drawBox(W - 170, 110, '', 'v')), W, 'auto', 'data-svb-picture="1"', 'padding:6px;' + GROW);
   const teach = [
-    { b: 'Ramsan:', t: p.lines.join(' / ') + (lv === 3 ? ` (det sista ordet är ”${p.lines[3].split(/\s+/).pop().replace(/[.,!?]+$/, '')}”; alla ord som rimmar på ”${p.pairs[1][0]}” är rätt)` : '') },
-    { b: 'Så gör ni:', t: 'läs ramsan i kör, lär er den utantill och klappa rytmen. Barnen sätter en prick över varje stavelse på första raden när klassen klappar (' + p.syll.map((s) => s.join('-')).join(' ') + ': ' + p.syll.flat().length + ' prickar).' },
+    { b: 'Ramsan:', t: p.lines.join(' / ') + (lv === 3 ? ` (det sista ordet är ”${p.lines[3].split(/\s+/).pop().replace(/[.,!?]+$/, '')}”; alla ord som rimmar på ”${p.pairs[1][0]}” är rätt)` : ''), off: true },
+    { b: 'Rimorden:', t: p.rhymes.map((r) => r.join(' – ')).join(' · ') + '.', off: true },   // BRIEF-4 item 9
+    { b: 'Så gör ni:', t: 'läs ramsan i kör, lär er den utantill och klappa rytmen. Barnen sätter en prick över varje stavelse på första raden när klassen klappar (' + p.syll.map((s) => s.join('-')).join(' ') + ': ' + p.syll.flat().length + ' prickar).', off: true },
   ];
   return { html, teach, meta: { read: p.lines.slice(), items: [p.id] } };
 };
@@ -306,7 +317,7 @@ PAGES.berattelse = (lv, rng, ctx) => {
   html += card(row(label('Slutet:', 17) + ['glad', 'mellan', 'ledsen'].map((f) => art(A.smiley(f, 46), `data-svb-face="${f}"`)).join('') + writeRows(1, 250, 50, 'data-svb-endword="1"'), 14, 'width:100%;justify-content:flex-start'), W, 'auto', 'data-svb-ending="1"', 'padding:6px 12px');
   const teach = [
     { b: 'Texten:', t: `${idx.length} meningar med bokstäverna till och med h, j och d och hjärteorden till och med hon, mig och dig. Barnet läser först tyst, sedan högt för en kompis.` },
-    { b: 'Svaren:', t: st.q.map((q) => `${q.q} ${q.ans}`).join(' · ') },
+    { b: 'Svaren:', t: st.q.map((q) => `${q.q} ${q.ans}`).join(' · '), off: true },
   ];
   return { html, teach, meta: { read: [st.title, text].concat(st.q.map((q) => q.q)), items: st.q.map((q) => q.q), story: st.id } };
 };
@@ -337,7 +348,7 @@ PAGES.sortera = (lv, rng) => {
   if (lv === 3) html += `<div data-svb-zone="own" style="display:flex;gap:14px;width:${W}px">${['Min faktamening:', 'Min berättelsemening:'].map((t) => card(label(t, 16, { align: 'left' }) + writeRows(2, cw - 20, 48), cw, 'auto', 'data-svb-ownsentence="1"', 'padding:6px;align-items:flex-start', true)).join('')}</div>`;
   const teach = [
     { b: 'Sortera:', t: 'en berättelse berättar vad som hände haren Hugo, en enda hare med namn. En faktamening gäller för alla harar. Barnen klipper ut remsorna och klistrar in dem under rätt kort. Läs korten Berättelse och Fakta för barnen.' },
-    { b: 'Facit:', t: 'berättelse: ' + items.filter((x) => x.kind === 'saga').map((x) => x.s).join(' ') + ' Fakta: ' + items.filter((x) => x.kind === 'fakta').map((x) => x.s).join(' ') },
+    { b: 'Facit:', t: 'berättelse: ' + items.filter((x) => x.kind === 'saga').map((x) => x.s).join(' ') + ' Fakta: ' + items.filter((x) => x.kind === 'fakta').map((x) => x.s).join(' '), off: true },
   ];
   return { html, teach, meta: { read: items.map((x) => x.s).concat(['Haren Hugo', 'Harar']), items: items.map((x) => x.s) } };
 };
@@ -357,7 +368,7 @@ PAGES.faktatext = (lv, rng) => {
       (lv === 3 ? writeRows(2, W - 350, 46, `data-svb-answerline="${q.q}"`) : drawBox(W - 350, 70, '', 'v')), 10, 'justify-content:flex-start'), W, 'auto', `data-svb-q="${q.q}"`, 'padding:4px 10px;' + GROW);
   }).join('');
   const teach = [
-    { b: 'Svaren:', t: Fx.questions.map((q) => `${q.text} ${Fx.facts.find((f) => f.q === q.q).ans} (${q.color})`).join(' · ') },
+    { b: 'Svaren:', t: Fx.questions.map((q) => `${q.text} ${Fx.facts.find((f) => f.q === q.q).ans} (${q.color})`).join(' · '), off: true },
     { b: 'Så gör barnet:', t: 'läser texten, letar upp svaret och stryker under det med den färg som står vid frågan.' + (lv === 3 ? ' Sedan skriver barnet svaren med egna ord.' : ' Sedan ritar barnet svaret i rutan.') },
   ];
   return { html, teach, meta: { read: [Fx.title].concat(sentences.map((f) => f.s), Fx.questions.map((q) => q.text), Fx.questions.map((q) => q.color)), items: sentences.map((f) => f.s) } };
@@ -382,7 +393,7 @@ PAGES.bildtext = (lv, rng) => {
   }
   const teach = [
     { b: 'Faktasidan:', t: `rubriken ”${B.FARM.heading}” berättar vad sidan handlar om. Bildtexten står under bilden och berättar vad bilden visar.` },
-    { b: 'Så gör barnet:', t: 'ringar in rubriken med rött och bildtexterna på faktasidan med blått.' + (lv === 1 ? ' Sedan drar barnet ett streck från varje bild till rätt bildtext.' : lv === 2 ? ` Sedan drar barnet ett streck från varje bild till rätt bildtext och skriver bildtexten till ${({ gris: 'grisen', ko: 'kon', 'häst': 'hästen', 'höna': 'hönan', 'får': 'fåret' })[pairs[2].pic]} (till exempel ”${pairs[2].s}”).` : ' Sedan ritar barnet ett djur och skriver en rubrik och en bildtext.') },
+    { b: 'Så gör barnet:', t: 'ringar in rubriken med rött och bildtexterna på faktasidan med blått.' + (lv === 1 ? ' Sedan drar barnet ett streck från varje bild till rätt bildtext.' : lv === 2 ? ` Sedan drar barnet ett streck från varje bild till rätt bildtext och skriver bildtexten till ${({ gris: 'grisen', ko: 'kon', 'häst': 'hästen', 'höna': 'hönan', 'får': 'fåret' })[pairs[2].pic]} (till exempel ”${pairs[2].s}”).` : ' Sedan ritar barnet ett djur och skriver en rubrik och en bildtext.'), off: lv === 2 },
   ];
   return { html, teach, meta: { read: [B.FARM.heading].concat(page2.map((c) => c.s), lv < 3 ? pairs.slice(0, lv === 1 ? 3 : 2).map((c) => c.s) : []), items: caps.map((c) => c.pic) } };
 };
@@ -406,8 +417,11 @@ PAGES.bildinstr = (lv, rng) => {
   html += `<div data-svb-zone="steps" style="display:flex;justify-content:space-between;align-items:stretch;width:${W}px;${GROW}"><div style="display:flex;flex-direction:column;gap:12px;width:${sw}px">${stepRows.join('')}</div>` +
     `<div style="display:flex;flex-direction:column;justify-content:space-around;gap:8px">${pics}</div></div>`;
   const teach = [
-    { b: 'Instruktionen:', t: Br.steps.map((s, k) => `${k + 1}. ${s.s}`).join(' ') + (lv === 1 ? ' (nivå 1: de tre första stegen)' : '') },
-    { b: 'Samtal:', t: 'följ stegen i ordning och prata om varför ordningen är viktig: man kan inte borsta tänderna innan det är tandkräm på borsten.' + (lv === 3 ? ` På nivå 3 saknas steg ${missing + 1} (”${Br.steps[missing].s}”): barnet ritar och skriver det.` : '') },
+    { b: 'Instruktionen:', t: Br.steps.map((s, k) => `${k + 1}. ${s.s}`).join(' ') + (lv === 1 ? ' (nivå 1: de tre första stegen)' : ''), off: lv === 3 },   // level 3: the missing step
+    { b: 'Samtal:', t: 'följ stegen i ordning och prata om varför ordningen är viktig: man kan inte borsta tänderna innan det är tandkräm på borsten.' + (lv === 3 ? (missing === Br.steps.length - 1
+      // the last step (BRIEF-4 item 7): every sensible last step is right
+      ? ` På nivå 3 saknas steg ${missing + 1}: alla rimliga sista steg är rätt (till exempel ”${Br.steps[missing].s}” eller ”Skölj munnen.”).`
+      : ` På nivå 3 saknas steg ${missing + 1} (”${Br.steps[missing].s}”): barnet ritar och skriver det.`) : ''), off: lv === 3 },
   ];
   return { html, teach, meta: { read: [Br.title].concat(steps.filter((_, k) => k !== missing).map((s) => s.s)), items: steps.map((s) => s.pic) } };
 };

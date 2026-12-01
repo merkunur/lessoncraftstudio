@@ -297,7 +297,9 @@ function drawHunt(st, rng, used, level) {
   for (let guard = 0; left > 0 && guard < 100; guard++) for (let k = 0; k < targets.length && left > 0; k++) if (take[k] < pools[k].length && (take[k] < 3 || targets.length === 1)) { take[k]++; left--; }
   const hits = [];
   targets.forEach((t, k) => pools[k].slice(0, take[k]).forEach((w) => hits.push({ w, hit: t.id })));
-  const foilPool = rng.shuffle((H.foils || B.FOILS).filter((w) => !used.has(w) && !hits.some((h) => h.w === w) && foilOk(w, H.targets)));
+  // (live fix round 6, REVIEW-6: the tomato is a «Paradeiser» to an Austrian child — a P word — so it is never a foil; taken out
+  // AFTER the shuffle, so a hunt that never drew it keeps its page)
+  const foilPool = rng.shuffle((H.foils || B.FOILS).filter((w) => !used.has(w) && !hits.some((h) => h.w === w) && foilOk(w, H.targets))).filter((w) => w !== 'Tomate');
   let foilW = foilPool.slice(0, n - hits.length);
   // a drawn foil whose first sound holds a target sound (Zebra in the S hunt) gives way to the next foil of the same shuffle
   // that does not — no new random draw, so a hunt that never drew one is the page it was

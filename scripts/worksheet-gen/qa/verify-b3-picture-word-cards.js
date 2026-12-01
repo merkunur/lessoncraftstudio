@@ -459,7 +459,11 @@ async function main() {
       const pool = entriesFor(t, 'en').map((e) => TYPE.labelFor(e, 'en', en.cardCase)).filter((w) => C3.labelLines(w, { cap: 20, lineCap: 16, maxLines: 2 }));
       if (new Set(pool).size < 8) short.push(t + ':' + new Set(pool).size);
     }
-    ok(short.length === 0, `en themes below 8 under the base rule: ${short.join(' ')}`);
+    // re-measured 2026-12-01 (live fix round 6): post office holds 7 en labels — the delivery drawing is named otherwise
+    // (lib/picture-rules-r4.js NAMED_PIC, every language); its one live sheet that cannot build is held. A ratchet: the
+    // list may only shrink.
+    const KNOWN_SHORT = ['post office:7'];
+    ok(JSON.stringify(short) === JSON.stringify(KNOWN_SHORT), `en themes below 8 under the base rule: ${short.join(' ')} (expected ${KNOWN_SHORT.join(' ')})`);
     console.log(`pools: ${themes.length} colour themes, ${themes.length - short.length} >= 8 in en`);
   }
 
@@ -502,12 +506,18 @@ async function main() {
     // refusals are throws, never fillers
     {
       let msg = '';
-      try { FACE.twin._buildWith(en, { theme: 'post office', difficulty: 2, locale: 'en' }, { rng: makeRng('x') }); } catch (e) { msg = e.message; }
-      // post office has exactly 8 en labels; the twin's 13-cap keeps them all → must build; a 9-card demand must throw
-      ok(msg === '', `post office twin (K-347 level 2) must build (8 = 8): ${msg}`);
+      // re-measured 2026-12-01 (live fix round 6): post office held exactly 8 en labels until the delivery drawing was refused
+      // (KNOWN_SHORT), and tree keeps 8 but its twin sheet may hold one round orange fruit only (K-324 TWIN_ONE_OF). The
+      // boundary now stands on reptiles and Amphibians (9 en labels): a 9-card demand must build (9 = 9), a 10-card demand
+      // must throw; post office (7) must refuse the twin (7 < 8)
       const nine = Object.assign({}, TYPE, { difficulty: { ...TYPE.difficulty, 9: { ...TYPE.difficulty[2], cards: 9, rows: 4.5 } } });
-      try { nine._buildWith(en, { theme: 'post office', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
-      ok(/only 8 eligible nouns, need 9/.test(msg), `a short pool must REFUSE (throw): ${msg}`);
+      const ten = Object.assign({}, TYPE, { difficulty: { ...TYPE.difficulty, 9: { ...TYPE.difficulty[2], cards: 10, rows: 5 } } });
+      try { nine._buildWith(en, { theme: 'reptiles and Amphibians', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); } catch (e) { msg = e.message; }
+      ok(msg === '', `reptiles and Amphibians, 9 cards, must build (9 = 9): ${msg}`);
+      try { FACE.twin._buildWith(en, { theme: 'post office', difficulty: 2, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
+      ok(/only 7 eligible nouns, need 8/.test(msg), `post office twin (7 < 8) must REFUSE (throw): ${msg}`);
+      try { ten._buildWith(en, { theme: 'reptiles and Amphibians', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
+      ok(/only 9 eligible nouns, need 10/.test(msg), `a short pool must REFUSE (throw): ${msg}`);
       try { TYPE._buildWith(en, { theme: null, difficulty: 2, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
       ok(/theme is required/.test(msg), `a themeless build must refuse: ${msg}`);
       try { TYPE.build({ theme: EXEMPLAR_THEME, difficulty: 2, locale: 'xx' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }

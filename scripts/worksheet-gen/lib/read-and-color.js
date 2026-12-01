@@ -115,8 +115,9 @@ function avoidNatural(keys, colors, pool) {
 // one THING under two keys, or a young animal and its parent: two targets of one page may never be such a pair, even on
 // different cards ("Find 2 pigs" next to "Make 3 piglets" - landing panel 2026-09-30)
 const SAME_THING = [['cat', 'kitten'], ['dog', 'puppy'], ['duck', 'duckling'], ['hen', 'chicken', 'chick', 'rooster'], ['sheep', 'lamb'],
-  ['horse', 'foal', 'pony'], ['goat', 'kid'], ['pig', 'piglet'], ['bull', 'cow', 'calf'], ['bunny', 'rabbit'], ['couch', 'sofa'],
-  ['cup', 'teacup'], ['shoe', 'sneaker'], ['boat', 'sailboat', 'yacht']];
+  ['horse', 'foal', 'pony'], ['goat', 'kid'], ['pig', 'piglet'], ['bull', 'cow', 'calf', 'ox', 'yak', 'bison'], ['bunny', 'rabbit'], ['couch', 'sofa'],
+  ['cup', 'teacup'], ['shoe', 'sneaker'], ['boat', 'sailboat', 'yacht'],
+  ['airplane', 'jet']];   // ox, yak, bison and the jet: 2026-11-30, BRIEF-4 items 15 and 19
 function sameThing(a, b) { return a !== b && SAME_THING.some((g) => g.includes(a) && g.includes(b)); }
 
 function confusable(a, b) { return a === b || CONFUSABLES.some((g) => g.includes(a) && g.includes(b)); }

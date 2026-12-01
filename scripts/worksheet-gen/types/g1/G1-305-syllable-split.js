@@ -995,3 +995,6 @@ module.exports = {
     });
   },
 };
+// live fix round 6 (2026-11-30, REVIEW-6): the goldfish drawn twice (sv «guldfisk» and «fisk»: two right syllable counts) — a page holding two look-alikes of one group (lib/picture-rules-r4.js
+// SHEET_GROUPS) is drawn again without them (lib/ask-guard.js { clash }); a page that holds none keeps its draw, byte for byte
+require('../../lib/ask-guard.js').guard(module.exports, ["G1-305","G1-325","G1-326","G1-327","G1-328","G1-329"], { ask: false, clash: true });

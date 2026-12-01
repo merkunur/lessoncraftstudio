@@ -1,5 +1,5 @@
 {
- "_note": "Grade 1 Word Meanings and Word Parts (English literacy year, Part 12.3; types/_shared/word-meanings-g1.js). General American. `cats`, `pairs`, `triples`, `things`, `odd`: the sort page G1-608 (cards with a picture and its word; every card belongs to exactly ONE category of the page; `odd` = cards of level 3 that fit no box, with the reason). `facts` + things[].main/sample/also: the definition page G1-609 (every attribute phrase with the things it is TRUE of and those a teacher might argue about). `bases`, `noEnding`, `sentences`, `read`, `names`, `own`: the endings pages G1-610 and G1-611 (each sentence judged against every form of its base). `say`: examples of the instructions. `bad`: words no page may print.",
+ "_note": "Grade 1 Word Meanings and Word Parts (English literacy year, Part 12.3; types/_shared/word-meanings-g1.js). General American. `cats`, `pairs`, `triples`, `things`, `odd`: the sort page G1-608 (cards with a picture and its word; every card belongs to exactly ONE category of the page; `odd` = cards of level 3 that fit no box, with the reason). `facts` + things[].main/sample/also: the definition page G1-609 (every attribute phrase with the things it is TRUE of and those a teacher might argue about). `bases`, `noEnding`, `sentences`, `read`, `names`, `own`: the endings pages G1-610 and G1-611 (each sentence judged against every form of its base). `say`: examples of the instructions. `bad`: words no page may print. 2026-11-30 (live fix round 4, BRIEF-4 item 18): no «pelican» thing — the library's four colour pelicans are drawn as storks (no pouch).",
  "cats": {
   "bird": {
    "head": "Birds",
@@ -205,15 +205,6 @@
    "main": "has a big, bright bill",
    "sample": "has a big bill",
    "also": "flies, has a bright bill"
-  },
-  "pelican": {
-   "cat": "bird",
-   "pic": [
-    "birds",
-    "pelican"
-   ],
-   "kind": "pelican",
-   "printOnly": true
   },
   "goose": {
    "cat": "bird",
@@ -842,7 +833,6 @@
    "swan",
    "goose",
    "duck",
-   "pelican",
    "flamingo",
    "ostrich",
    "frog",
@@ -936,7 +926,6 @@
    "hen",
    "rooster",
    "toucan",
-   "pelican",
    "goose",
    "woodpecker",
    "duck",
@@ -952,7 +941,6 @@
    "teddy bear",
    "robot",
    "toucan",
-   "pelican",
    "swan",
    "goose",
    "duck",
@@ -1011,7 +999,6 @@
    "ostrich",
    "swan",
    "goose",
-   "pelican",
    "toucan",
    "peacock",
    "pineapple",
@@ -1105,7 +1092,6 @@
    "hen",
    "rooster",
    "toucan",
-   "pelican",
    "goose",
    "woodpecker",
    "duck",
@@ -1347,7 +1333,6 @@
     "toucan"
    ],
    "unsure": [
-    "pelican",
     "flamingo",
     "parrot",
     "duck",
@@ -1368,8 +1353,7 @@
    ],
    "unsure": [
     "goose",
-    "ostrich",
-    "pelican"
+    "ostrich"
    ]
   },
   "has rows of sharp teeth": {
@@ -1648,7 +1632,6 @@
     "swan",
     "robin",
     "toucan",
-    "pelican",
     "goose",
     "woodpecker",
     "duck",

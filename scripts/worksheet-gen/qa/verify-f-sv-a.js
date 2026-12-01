@@ -86,7 +86,9 @@ const STRESS2 = new Set(['banan', 'tomat', 'tomaten', 'citron', 'salami', 'piano
  * The words the gate has CONFIRMED long (read with a long stressed vowel before at most one consonant): every word of
  * that shape must be here, or it is not read before stage 10 (a word nobody confirmed is a word nobody checked).
  */
-const LONG = new Set(('al ali apa apan as av banan bar ben bil bilen bo bok bra bär båt båten citron dag dal delfin doris dra drake draken druvor du duk ' +
+// (dop: 2026-11-30, live fix round 4 — the G1-726 dictation word that replaced «dag»; o is long, [duːp])
+// (bad: 2026-11-30, live fix round 6 — the G1-726 dictation word that replaced «dop»; a is long, [bɑːd])
+const LONG = new Set(('al ali apa apan as av bad banan bar ben bil bilen bo bok bra bär båt båten citron dag dal delfin dop doris dra drake draken druvor du duk ' +
   'duva där då felix fenor fin fot fyr får fåret glas gris grisen groda grå grön gul har heter hur hus huset här hö i kaka kakor ko kon ' +
   'krona kul la lama laman leran lila lim lisa liten lo läser lås lök maria mia mira mjuk mor mos mosa mus musen ol ola os par pia ' +
   'päron piano pil pip pris puma raja ram rami rider rim ris ror ros rosa rosen rosor räv rävar röd röda sa sal salami se ser sil slem ' +
@@ -217,7 +219,9 @@ const NEAR = { s: 'szcx', o: 'ouåö', l: 'l', a: 'aåä', r: 'r', i: 'iye', m: 
 const ODD_START = /^(sj|sk[eiyäö]|stj|skj|tj|kj|k[eiyäö]|g[eiyäö]|hj|dj|lj|c|z|x|ch)/;
 /** the hearts of each hjärteord (the line rulings: the part learned by heart), as the boxes it covers */
 // a heart only over what is never read as it is spelled; a letter not yet taught gets a note, no heart (the review)
-const HEARTS = { och: [0, 1, 2], jag: [2], 'är': [], det: [2], de: [1], som: [1], 'på': [], till: [], med: [2], vad: [2], hon: [1], mig: [1, 2], dig: [1, 2], kom: [1], hade: [1], dem: [1], mycket: [4], 'också': [0], 'någon': [2, 3] };
+// 2026-11-30 (native Swedish teacher, livefix BRIEF-3 item 5): a word with NO heart reads as soundable — är and på are
+// learned whole before ä and p are taught, so they carry hearts over every letter as och does; till a heart over ll
+const HEARTS = { och: [0, 1, 2], jag: [2], 'är': [0, 1], det: [2], de: [1], som: [1], 'på': [0, 1], till: [2], med: [2], vad: [2], hon: [1], mig: [1, 2], dig: [1, 2], kom: [1], hade: [1], dem: [1], mycket: [4], 'också': [0], 'någon': [2, 3] };
 /** every answer a child could defend in each gap sentence, among the page's four or five heart words */
 const DEFEND = {
   '__ är ute.': ['de'], 'Ola står __ stenen.': ['på'], 'Rosen är __ mor.': ['till'], 'Det är Ola __ ror.': ['som'], 'Mia står __ stolen.': ['på'], '__ ror ut.': ['de'],
@@ -394,7 +398,9 @@ const ok = (c, msg) => { if (c) pass++; else fails.push(msg); };
 const t0 = Date.now();
 function buildPage(t, lv, seed) {
   const b = t.build({ theme: null, difficulty: lv, locale: 'sv', unit: null }, { rng: makeRng(instanceSeed({ typeId: t.id, theme: null, difficulty: lv, seedEpoch: 1, variant: seed })), variant: seed, seedVariant: seed });
-  return { html: b.bodyHtml, meta: b.meta };
+  // (BRIEF-3 item 8: the dictation words and answers live on the teacher's page — the checks read it too, cheerio only)
+  const tp = (b.extraPages || []).map((x) => x.bodyHtml).join('');
+  return { html: b.bodyHtml, gateHtml: b.bodyHtml + (tp ? '<div data-gate-tpage="1">' + tp + '</div>' : ''), meta: b.meta };
 }
 const picOfSrc = (src) => { const m = /cache\/(?:themes-512|themes)\/([^/]+)\/([^/?]+?)(?:@\dx)?\.(?:png|webp|jpg)/.exec(decodeURIComponent(String(src).replace(/\\/g, '/'))); return m ? m[1] + '/' + m[2] : null; };
 function pageFaults(id, lv, html, instruction = '') {
@@ -552,7 +558,7 @@ function pageFaults(id, lv, html, instruction = '') {
   $('[data-sv-firstword]').each((i, e) => { const w = $(e).attr('data-sv-firstword'); if ($(e).attr('data-sv-first') !== w[0] || $(e).find('[data-sv-fragment]').attr('data-sv-fragment') !== w.slice(1)) f.push(`bdp: ${w} printed without its first letter wrongly`); });
   $('[data-sv-ringword]').each((i, e) => { const w = $(e).attr('data-sv-ringword').toLowerCase(), c = $(e).attr('data-sv-ringletter'); const n = w[w.indexOf(c) + 1] || ''; const says = c === 'x' ? 'ks' : c === 'z' ? 's' : /[eiy]/.test(n) ? 's' : 'k'; const r = $(e).find('[data-sv-answer="right"]').attr('data-sv-chip'); if (r !== says) f.push(`rare: ${w}: ${c} says ${says}, the right chip is ${r}`); });
   // a page has a teacher's part where the teacher must say something (picture names, the words to say)
-  if (['oral', 'dictation', 'heart'].includes(kind) && !$('[data-sv-teacher]').length) f.push('no teacher\'s part');
+  if (['oral', 'dictation', 'heart'].includes(kind) && !$('[data-sv-teacher], [data-gate-tpage]').length) f.push('no teacher\'s part');
   return f;
 }
 /** the tells pooled over the seeds of a type and level */
@@ -630,7 +636,7 @@ function tellFaults(acc) {
       for (let s = 1; s <= SEEDS; s++) {
         let pg; try { pg = buildPage(t, lv, s); } catch (e) { ok(false, `${id} L${lv} seed ${s}: ${e.message}`); continue; }
         built++;
-        const pf = pageFaults(id, lv, pg.html, withLevelInstruction(resolveStrings(id, 'sv', t), id, lv, 'sv').instruction);
+        const pf = pageFaults(id, lv, pg.gateHtml, withLevelInstruction(resolveStrings(id, 'sv', t), id, lv, 'sv').instruction);
         ok(!pf.length, `${id} L${lv} seed ${s}: ${pf.slice(0, 4).join(' | ')}`);
         collect(id, lv, pg.html, acc);
         seen.add(crypto.createHash('sha1').update(pg.html).digest('hex'));
@@ -677,8 +683,8 @@ function tellFaults(acc) {
     PB('PB20 a black-and-white picture', (b) => { b.PICS.mus = 'animals bw/mouse'; }, /no colour picture/);
     // page poisons: a real page, spoiled once
     const $do = (h, fn) => { const $ = cheerio.load(h, null, false); fn($); return $.html(); };
-    const PA = (name, id, lv, fn, re, instr) => { if (!pools[id + lv]) return; const h = $do(pools[id + lv].html, fn); if (h === pools[id + lv].html && instr === undefined) { judge(name, ['the spoil changed nothing'], /^$/); return; } judge(name, pageFaults(id, lv, h, instr === undefined ? pools[id + lv].instruction : instr), re); };
-    for (const id of IDS) for (const lv of [1, 2, 3]) if (pools[id + lv] && (['K-730', 'G1-712', 'G1-722'].includes(id) && lv === 1 || ['G1-711', 'K-734', 'G1-726', 'G1-723', 'G1-716', 'K-729'].includes(id) && lv === 3)) clean(`PA0 ${id} L${lv} as built`, pageFaults(id, lv, pools[id + lv].html, pools[id + lv].instruction));
+    const PA = (name, id, lv, fn, re, instr) => { if (!pools[id + lv]) return; const h = $do(pools[id + lv].gateHtml, fn); if (h === pools[id + lv].gateHtml && instr === undefined) { judge(name, ['the spoil changed nothing'], /^$/); return; } judge(name, pageFaults(id, lv, h, instr === undefined ? pools[id + lv].instruction : instr), re); };
+    for (const id of IDS) for (const lv of [1, 2, 3]) if (pools[id + lv] && (['K-730', 'G1-712', 'G1-722'].includes(id) && lv === 1 || ['G1-711', 'K-734', 'G1-726', 'G1-723', 'G1-716', 'K-729'].includes(id) && lv === 3)) clean(`PA0 ${id} L${lv} as built`, pageFaults(id, lv, pools[id + lv].gateHtml, pools[id + lv].instruction));
     PA('PA1 a hunt card stamped hit that is a foil', 'K-730', 1, ($) => { $('[data-sv-hit="0"]').first().attr('data-sv-hit', '1'); }, /stamped hit but by its sound/);
     PA('PA2 an untaught word printed for reading', 'G1-713', 1, ($) => { $('[data-sv-read]').first().attr('data-sv-read', 'katt'); }, /"katt" printed for read is not readable/);
     PA('PA3 a stamp that is not the drawn word', 'G1-713', 2, ($) => { const e = $('[data-sv-match]').first(); e.attr('data-sv-read', 'mos'); }, /strokes drawn for "mos" are not the word/);

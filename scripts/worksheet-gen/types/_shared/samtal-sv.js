@@ -124,6 +124,7 @@ function meansCard(m, w, h) {
   let inner;
   if (m.kind === 'pic') inner = pic(m.pic, Math.min(ph, w - 10));
   else if (m.kind === 'letter') inner = `<div style="position:relative;width:${Math.min(ph, w - 10)}px;height:${ph}px">${pic('brev', Math.min(ph, w - 10))}<div style="position:absolute;right:-4px;top:-2px">${pic('frimärke', Math.max(30, Math.round(ph * 0.46)), 'data-svb-signpic="1"')}</div></div>`;
+  else if (m.kind === 'mobile') { const sz = Math.min(ph, w - 10); inner = art(A.svg(sz, sz, A.phone(0, 0, sz)), 'data-svb-drawn="mobiltelefon"'); }
   else if (m.kind === 'tabletpic') inner = art(A.svg(w - 10, ph, A.tablet(4, (ph - (w - 18) * 0.68) / 2, w - 18, A.SCREEN.drawing())), 'data-svb-drawn="surfplatta"');
   else if (m.kind === 'videocall') inner = art(A.svg(w - 10, ph, `<rect x="4" y="2" width="${w - 18}" height="${ph * 0.72}" rx="5" fill="#3B3F46" stroke="${A.OUT}" stroke-width="1.6"/><g transform="translate(10 8) scale(${((w - 30) / 100).toFixed(3)} ${((ph * 0.72 - 12) / 64).toFixed(3)})">${A.SCREEN.grandma()}</g><rect x="${(w - 10) / 2 - 8}" y="${ph * 0.74}" width="16" height="${ph * 0.14}" fill="#3B3F46"/><rect x="${(w - 10) / 2 - 28}" y="${ph * 0.88}" width="56" height="7" rx="3" fill="#3B3F46"/>`), 'data-svb-drawn="dator"');
   else inner = art(A.shareScene('talk', w - 8, ph, 2), 'data-svb-drawn="prata"');
@@ -260,7 +261,7 @@ PAGES.instruktion = (lv, rng) => {
     `<div style="position:absolute;left:${Math.round(sw * 0.62)}px;top:${sh - tree - Math.round(sh * 0.18)}px">${pic('träd', tree)}</div></div>`;
   const html = scene + card(growRow(label('Rita det din kompis säger.', 18, { wrap: true, width: 150, align: 'left' }) + drawBox(W - 200, 110, '', 'v')), W, 'auto', 'data-svb-partner="1"', 'padding:6px 10px;' + GROW, true);
   const teach = [
-    { b: `Läs en instruktion i taget (${lv === 1 ? 'ett steg' : lv === 2 ? 'två steg' : 'tre steg'}), säg den en gång och vänta tills alla har ritat:`, t: instr.map((x, k) => `${k + 1}. ${x}`).join(' ') },
+    { b: `Läs en instruktion i taget (${lv === 1 ? 'ett steg' : lv === 2 ? 'två steg' : 'tre steg'}), säg den en gång och vänta tills alla har ritat:`, t: instr.map((x, k) => `${k + 1}. ${x}`).join(' '), off: true },
     { b: 'Sist:', t: 'barnen arbetar i par. Den ena säger en instruktion med ett lägesord (över, under, bredvid, mellan, bakom), den andra ritar i rutan.' },
   ];
   return { html, teach, meta: { items: instr } };
@@ -281,7 +282,7 @@ PAGES.tangent = (lv, rng) => {
   const teach = [
     { b: 'Tangentbordet:', t: 'ett svenskt tangentbord med Å, Ä och Ö (lite mindre än ett riktigt). Visa en riktig dator eller surfplatta bredvid.' },
     lv === 1 ? { b: 'Nivå 1:', t: 'barnet skriver sitt namn, färglägger bokstäverna i namnet på tangentbordet och räknar dem. Stor bokstav: håll ned skift.' }
-      : { b: `Nivå ${lv}:`, t: `barnet ringar in skift, mellanslag och punkt och kryssar i rutan när hen har hittat dem. Meningen: ”${sentence}” Barnet pekar ut den tangent för tangent innan hen skriver den på skärmen.${lv === 3 ? ' Sist skriver barnet en egen mening, skriver den på skärmen och klistrar in utskriften.' : ''}` },
+      : { b: `Nivå ${lv}:`, t: `barnet ringar in skift, mellanslag och punkt och kryssar i rutan när hen har hittat dem. Meningen: ”${sentence}” Barnet pekar ut den tangent för tangent innan hen skriver den på skärmen.${lv === 3 ? ' Sist skriver barnet en egen mening, skriver den på skärmen och klistrar in utskriften.' : ''}`, off: true /* G1-743 off */ },
   ];
   return { html, teach, meta: { read: lv >= 2 ? [sentence] : [], items: lv >= 2 ? [sentence] : ['namn'] } };
 };

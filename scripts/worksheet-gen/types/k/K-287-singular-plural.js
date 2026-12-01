@@ -90,7 +90,18 @@ module.exports = {
       .filter((e) => published || !(SP_EXCLUDE.has(e.vocabKey) || refusedPicture(theme, e.noun) || (SP_EXCLUDE_LOC[loc] || []).includes(e.vocabKey)));
     pool = distinctByWord(pool, (e) => e.sing);
     if (pool.length < d.rows) throw new Error(`K-287: theme ${theme}/${loc} has ${pool.length} regular traceable plurals < ${d.rows}`);
-    const picks = slot.pictures(ctx, rng.sample(pool, d.rows), pool, theme);   // a teacher's pictures (maker)
+    // live fix round 4 (2026-11-30, BRIEF-4 item 17, lib/picture-rules-r4.js): a one-or-many page never counts an abstract
+    // or mass picture (a camp, a harvest, a picnic, rain, sand …; fi «limonadit»): a draw that holds one is drawn again
+    // from the pool without them, so a page that held none keeps its draw
+    const R4 = require('../../lib/picture-rules-r4.js');
+    const r4Off = (e) => { const k = String(e.vocabKey).toLowerCase(); return R4.ABSTRACT.has(k) || (loc === 'fi' && R4.FI_MASS.has(k)); };
+    let drawn = rng.sample(pool, d.rows);
+    if (drawn.some(r4Off)) {
+      const P2 = pool.filter((e) => !r4Off(e));
+      if (P2.length < d.rows) throw new Error(`K-287: theme ${theme}/${loc} has ${P2.length} countable pictures < ${d.rows} without the abstract ones — refuse`);
+      drawn = rng.sample(P2, d.rows);
+    }
+    const picks = slot.pictures(ctx, drawn, pool, theme);   // a teacher's pictures (maker)
     const rowMeta = [];
     const rows = picks.map((e, ei) => {
       const n = rng.pick(d.clones);

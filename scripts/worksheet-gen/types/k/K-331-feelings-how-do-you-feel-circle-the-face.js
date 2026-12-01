@@ -11,6 +11,9 @@ module.exports = {
   slug: 'feelings-how-do-you-feel-circle-the-face',
   // Level Set 2026-09-28: L1 two faces, never a near feeling · L2 published · L3 near feelings offered first
   difficulty: { 1: { ...D, choices: 2, decoy: 'far' }, 2: D, 3: { ...D, decoy: 'near' } },
-  interactive: base.interactiveFor('scene'),
+  // 2026-11-30 (native review): the page asks how the CHILD would feel — an opinion, no single right face. A screen that
+  // marks one face right tells an honest child they are wrong, and so does a key: printable only, like K-332 (operator rule
+  // 2026-09-27; frontend/config/interactive-level-set-types.ts LEVEL_SET_PRINT_ONLY_VARIATIONS.feelings)
+  interactive: undefined,
   i18n: { en: { title: "How Do You Feel? Circle the Face", instruction: "Look at the picture, think how you would feel, and circle the face that matches." } },
 };

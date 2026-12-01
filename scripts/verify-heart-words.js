@@ -140,7 +140,7 @@ const GRAPHEMES = {
   nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng','nk',
        /* heart-word additions */ 'eeu','ieu','aai','ooi','oei'],
   sv: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','ck','ng','sj','skj','stj','kj','tj','hj','lj','dj','gj',
-       /* heart-word additions */ 'rs','rt','rd','rn','rl'],
+       /* heart-word additions */ 'rs','rt','rd','rn','rl','ig'],
   da: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng','sk','sj','hj','aa',
        /* heart-word additions */ 'hv','ej','øj','av'],
   no: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng','sj','skj','kj','gj','hj','øy','ei','au',
@@ -354,6 +354,15 @@ function containsWord(sentence, word) {
    words inline would double the tool file for no pedagogical gain. Every
    STRUCTURAL invariant (reassembly, heart validity, graphemes, sentences,
    images) still applies to it. */
+/* D8 EXEMPTIONS — the WHOLE-WORD hearts, an auditable list (never a loosened ratio). A word in which no letter says its
+   taught sound has nothing for the ratio rule to protect; each entry names the word, why, and the ruling. Every other
+   whole-word heart is still refused by D8, and a listed word must be hearted WHOLE (every box). */
+const WHOLE_WORD = {
+  sv: {
+    och: 'o says å, c says k, h is silent — native Swedish teacher review, livefix BRIEF-3 item 4 (2026-11-30); the pages heart it whole',
+    'är': 'ä is not yet taught on its shelf and the r is hardly said — the same review; the pages heart it whole',
+  },
+};
 function checkBank(locale, bank, vocab, pww, graphemeInventory, label, opts) {
   opts = opts || {};
   const tag = (w) => `[${label}:${locale}:${w && (w.id || w.display) || '?'}]`;
@@ -458,14 +467,17 @@ function checkBank(locale, bank, vocab, pww, graphemeInventory, label, opts) {
         else if (h[i] < 0 || h[i] >= n) err(`${tag(w)} D8 heart index ${h[i]} out of range 0..${n - 1}`);
         if (i && h[i] <= h[i - 1]) err(`${tag(w)} D8 heart[] must be ascending + deduped`);
       }
+      /* a listed WHOLE-WORD heart: every box, and the ratio / K-band rules do not apply */
+      const whole = (WHOLE_WORD[locale] || {})[w.display];
+      if (whole && h.length !== n) err(`${tag(w)} D8 listed as a WHOLE-WORD heart (${whole.slice(0, 40)}…) but hearts ${h.length} of ${n} boxes`);
       /* the ratio. `heart < boxes` passed 2-of-3, which is the defect. */
       const cap = Math.min(2, Math.floor(n / 2));
-      if (h.length > cap)
+      if (!whole && h.length > cap)
         err(`${tag(w)} D8 heart covers ${h.length} of ${n} boxes (max ${cap}) — at that ratio the child ` +
             `learns the SHAPE, which is the whole-word memorisation SoR replaced`);
       /* the K band gets ONE heart. A five-year-old holding two arbitrary
          parts of one word is holding the word. */
-      if (shelfOf.band === 'k' && h.length > 1)
+      if (!whole && shelfOf.band === 'k' && h.length > 1)
         err(`${tag(w)} D8 ${h.length} hearts on a K-band shelf — the K band allows exactly one`);
     }
 

@@ -37402,21 +37402,6 @@
     ],
     "items": [
      {
-      "theme": "At the Supermarket",
-      "noun": "water",
-      "key": "water",
-      "word": "eau",
-      "graphemes": [
-       "e",
-       "a",
-       "u"
-      ],
-      "pos": 0,
-      "split": [
-       "eau"
-      ]
-     },
-     {
       "theme": "emotions",
       "noun": "excited",
       "key": "excited",
@@ -37459,52 +37444,25 @@
       ]
      },
      {
-      "theme": "post office",
-      "noun": "envelope",
-      "key": "envelope",
-      "word": "enveloppe",
+      "theme": "around the house",
+      "noun": "stairs",
+      "key": "stairs",
+      "word": "escalier",
       "graphemes": [
        "e",
-       "n",
-       "v",
-       "e",
-       "l",
-       "o",
-       "p",
-       "p",
-       "e"
-      ],
-      "pos": 0,
-      "split": [
-       "en",
-       "ve",
-       "lop",
-       "pe"
-      ]
-     },
-     {
-      "theme": "weather",
-      "noun": "sunny",
-      "key": "sunny",
-      "word": "ensoleillé",
-      "graphemes": [
-       "e",
-       "n",
        "s",
-       "o",
+       "c",
+       "a",
        "l",
-       "e",
        "i",
-       "l",
-       "l",
-       "é"
+       "e",
+       "r"
       ],
       "pos": 0,
       "split": [
-       "en",
-       "so",
-       "leil",
-       "lé"
+       "es",
+       "ca",
+       "lier"
       ]
      },
      {
@@ -37553,22 +37511,6 @@
       ]
      },
      {
-      "theme": "colors",
-      "noun": "blue",
-      "key": "blue",
-      "word": "bleu",
-      "graphemes": [
-       "b",
-       "l",
-       "e",
-       "u"
-      ],
-      "pos": 2,
-      "split": [
-       "bleu"
-      ]
-     },
-     {
       "theme": "camping",
       "noun": "deer",
       "key": "deer",
@@ -37585,38 +37527,6 @@
       ]
      },
      {
-      "theme": "body parts",
-      "noun": "tooth",
-      "key": "tooth",
-      "word": "dent",
-      "graphemes": [
-       "d",
-       "e",
-       "n",
-       "t"
-      ],
-      "pos": 1,
-      "split": [
-       "dent"
-      ]
-     },
-     {
-      "theme": "beach",
-      "noun": "bucket",
-      "key": "bucket",
-      "word": "seau",
-      "graphemes": [
-       "s",
-       "e",
-       "a",
-       "u"
-      ],
-      "pos": 1,
-      "split": [
-       "seau"
-      ]
-     },
-     {
       "theme": "colors",
       "noun": "green",
       "key": "green",
@@ -37630,138 +37540,6 @@
       "pos": 1,
       "split": [
        "vert"
-      ]
-     },
-     {
-      "theme": "Things That Fly",
-      "noun": "goose",
-      "key": "goose",
-      "word": "oie",
-      "graphemes": [
-       "o",
-       "i",
-       "e"
-      ],
-      "pos": 2,
-      "split": [
-       "oie"
-      ]
-     },
-     {
-      "theme": "animals",
-      "noun": "donkey",
-      "key": "donkey",
-      "word": "âne",
-      "graphemes": [
-       "â",
-       "n",
-       "e"
-      ],
-      "pos": 2,
-      "split": [
-       "â",
-       "ne"
-      ]
-     },
-     {
-      "theme": "beach",
-      "noun": "island",
-      "key": "island",
-      "word": "île",
-      "graphemes": [
-       "î",
-       "l",
-       "e"
-      ],
-      "pos": 2,
-      "split": [
-       "î",
-       "le"
-      ]
-     },
-     {
-      "theme": "christmas",
-      "noun": "angel",
-      "key": "angel",
-      "word": "ange",
-      "graphemes": [
-       "a",
-       "n",
-       "g",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "an",
-       "ge"
-      ]
-     },
-     {
-      "theme": "shapes",
-      "noun": "cube",
-      "key": "cube",
-      "word": "cube",
-      "graphemes": [
-       "c",
-       "u",
-       "b",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "cu",
-       "be"
-      ]
-     },
-     {
-      "theme": "shapes",
-      "noun": "cone",
-      "key": "cone",
-      "word": "cône",
-      "graphemes": [
-       "c",
-       "ô",
-       "n",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "cô",
-       "ne"
-      ]
-     },
-     {
-      "theme": "clothing",
-      "noun": "skirt",
-      "key": "skirt",
-      "word": "jupe",
-      "graphemes": [
-       "j",
-       "u",
-       "p",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "ju",
-       "pe"
-      ]
-     },
-     {
-      "theme": "winter",
-      "noun": "sled",
-      "key": "sled",
-      "word": "luge",
-      "graphemes": [
-       "l",
-       "u",
-       "g",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "lu",
-       "ge"
       ]
      }
     ],
@@ -39234,21 +39012,6 @@
     ],
     "items": [
      {
-      "theme": "At the Supermarket",
-      "noun": "garlic",
-      "key": "garlic",
-      "word": "ail",
-      "graphemes": [
-       "a",
-       "i",
-       "l"
-      ],
-      "pos": 1,
-      "split": [
-       "ail"
-      ]
-     },
-     {
       "theme": "around the house",
       "noun": "bed",
       "key": "bed",
@@ -39276,21 +39039,6 @@
       "pos": 1,
       "split": [
        "nid"
-      ]
-     },
-     {
-      "theme": "Things That Fly",
-      "noun": "goose",
-      "key": "goose",
-      "word": "oie",
-      "graphemes": [
-       "o",
-       "i",
-       "e"
-      ],
-      "pos": 1,
-      "split": [
-       "oie"
       ]
      },
      {
@@ -39327,22 +39075,6 @@
       ]
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "milk",
-      "key": "milk",
-      "word": "lait",
-      "graphemes": [
-       "l",
-       "a",
-       "i",
-       "t"
-      ],
-      "pos": 2,
-      "split": [
-       "lait"
-      ]
-     },
-     {
       "theme": "vehicles",
       "noun": "taxi",
       "key": "taxi",
@@ -39357,24 +39089,6 @@
       "split": [
        "ta",
        "xi"
-      ]
-     },
-     {
-      "theme": "around the house",
-      "noun": "broom",
-      "key": "broom",
-      "word": "balai",
-      "graphemes": [
-       "b",
-       "a",
-       "l",
-       "a",
-       "i"
-      ],
-      "pos": 4,
-      "split": [
-       "ba",
-       "lai"
       ]
      },
      {
@@ -41098,40 +40812,6 @@
     ],
     "items": [
      {
-      "theme": "camping",
-      "noun": "bear",
-      "key": "bear",
-      "word": "ours",
-      "graphemes": [
-       "o",
-       "u",
-       "r",
-       "s"
-      ],
-      "pos": 0,
-      "split": [
-       "ours"
-      ]
-     },
-     {
-      "theme": "body parts",
-      "noun": "nail",
-      "key": "nail",
-      "word": "ongle",
-      "graphemes": [
-       "o",
-       "n",
-       "g",
-       "l",
-       "e"
-      ],
-      "pos": 0,
-      "split": [
-       "on",
-       "gle"
-      ]
-     },
-     {
       "theme": "weather",
       "noun": "thunderstorm",
       "key": "thunderstorm",
@@ -41344,85 +41024,6 @@
       ]
      },
      {
-      "theme": "body parts",
-      "noun": "neck",
-      "key": "neck",
-      "word": "cou",
-      "graphemes": [
-       "c",
-       "o",
-       "u"
-      ],
-      "pos": 1,
-      "split": [
-       "cou"
-      ]
-     },
-     {
-      "theme": "vegetables",
-      "noun": "cabbage",
-      "key": "cabbage",
-      "word": "chou",
-      "graphemes": [
-       "c",
-       "h",
-       "o",
-       "u"
-      ],
-      "pos": 2,
-      "split": [
-       "chou"
-      ]
-     },
-     {
-      "theme": "around the house",
-      "noun": "oven",
-      "key": "oven",
-      "word": "four",
-      "graphemes": [
-       "f",
-       "o",
-       "u",
-       "r"
-      ],
-      "pos": 1,
-      "split": [
-       "four"
-      ]
-     },
-     {
-      "theme": "zoo animals",
-      "noun": "lion",
-      "key": "lion",
-      "word": "lion",
-      "graphemes": [
-       "l",
-       "i",
-       "o",
-       "n"
-      ],
-      "pos": 2,
-      "split": [
-       "lion"
-      ]
-     },
-     {
-      "theme": "animals",
-      "noun": "wolf",
-      "key": "wolf",
-      "word": "loup",
-      "graphemes": [
-       "l",
-       "o",
-       "u",
-       "p"
-      ],
-      "pos": 1,
-      "split": [
-       "loup"
-      ]
-     },
-     {
       "theme": "vehicles",
       "noun": "motorcycle",
       "key": "motorcycle",
@@ -41437,22 +41038,6 @@
       "split": [
        "mo",
        "to"
-      ]
-     },
-     {
-      "theme": "colors",
-      "noun": "black",
-      "key": "black",
-      "word": "noir",
-      "graphemes": [
-       "n",
-       "o",
-       "i",
-       "r"
-      ],
-      "pos": 1,
-      "split": [
-       "noir"
       ]
      },
      {
@@ -43186,22 +42771,6 @@
       ]
      },
      {
-      "theme": "around the house",
-      "noun": "oven",
-      "key": "oven",
-      "word": "four",
-      "graphemes": [
-       "f",
-       "o",
-       "u",
-       "r"
-      ],
-      "pos": 2,
-      "split": [
-       "four"
-      ]
-     },
-     {
       "theme": "clothing",
       "noun": "skirt",
       "key": "skirt",
@@ -43216,22 +42785,6 @@
       "split": [
        "ju",
        "pe"
-      ]
-     },
-     {
-      "theme": "animals",
-      "noun": "wolf",
-      "key": "wolf",
-      "word": "loup",
-      "graphemes": [
-       "l",
-       "o",
-       "u",
-       "p"
-      ],
-      "pos": 2,
-      "split": [
-       "loup"
       ]
      },
      {
@@ -43269,153 +42822,142 @@
       ]
      },
      {
-      "theme": "camping",
-      "noun": "bear",
-      "key": "bear",
-      "word": "ours",
+      "theme": "animals",
+      "noun": "turtle",
+      "key": "turtle",
+      "word": "tortue",
       "graphemes": [
+       "t",
        "o",
-       "u",
        "r",
-       "s"
-      ],
-      "pos": 1,
-      "split": [
-       "ours"
-      ]
-     },
-     {
-      "theme": "body parts",
-      "noun": "neck",
-      "key": "neck",
-      "word": "cou",
-      "graphemes": [
-       "c",
-       "o",
-       "u"
-      ],
-      "pos": 2,
-      "split": [
-       "cou"
-      ]
-     },
-     {
-      "theme": "At the Supermarket",
-      "noun": "water",
-      "key": "water",
-      "word": "eau",
-      "graphemes": [
-       "e",
-       "a",
-       "u"
-      ],
-      "pos": 2,
-      "split": [
-       "eau"
-      ]
-     },
-     {
-      "theme": "colors",
-      "noun": "blue",
-      "key": "blue",
-      "word": "bleu",
-      "graphemes": [
-       "b",
-       "l",
-       "e",
-       "u"
-      ],
-      "pos": 3,
-      "split": [
-       "bleu"
-      ]
-     },
-     {
-      "theme": "vegetables",
-      "noun": "cabbage",
-      "key": "cabbage",
-      "word": "chou",
-      "graphemes": [
-       "c",
-       "h",
-       "o",
-       "u"
-      ],
-      "pos": 3,
-      "split": [
-       "chou"
-      ]
-     },
-     {
-      "theme": "beach",
-      "noun": "bucket",
-      "key": "bucket",
-      "word": "seau",
-      "graphemes": [
-       "s",
-       "e",
-       "a",
-       "u"
-      ],
-      "pos": 3,
-      "split": [
-       "seau"
-      ]
-     },
-     {
-      "theme": "Things That Fly",
-      "noun": "owl",
-      "key": "owl",
-      "word": "hibou",
-      "graphemes": [
-       "h",
-       "i",
-       "b",
-       "o",
-       "u"
+       "t",
+       "u",
+       "e"
       ],
       "pos": 4,
       "split": [
-       "hi",
-       "bou"
+       "tor",
+       "tue"
       ]
      },
      {
       "theme": "easter",
-      "noun": "lamb",
-      "key": "lamb",
-      "word": "agneau",
+      "noun": "feather",
+      "key": "feather",
+      "word": "plume",
       "graphemes": [
-       "a",
-       "g",
-       "n",
-       "e",
-       "a",
-       "u"
+       "p",
+       "l",
+       "u",
+       "m",
+       "e"
       ],
-      "pos": 5,
+      "pos": 2,
       "split": [
-       "a",
-       "gneau"
+       "plu",
+       "me"
       ]
      },
      {
-      "theme": "beach",
-      "noun": "boat",
-      "key": "boat",
-      "word": "bateau",
+      "theme": "vehicles",
+      "noun": "car",
+      "key": "car",
+      "word": "voiture",
       "graphemes": [
-       "b",
-       "a",
+       "v",
+       "o",
+       "i",
        "t",
+       "u",
+       "r",
+       "e"
+      ],
+      "pos": 4,
+      "split": [
+       "voi",
+       "tu",
+       "re"
+      ]
+     },
+     {
+      "theme": "flowers",
+      "noun": "tulip",
+      "key": "tulip",
+      "word": "tulipe",
+      "graphemes": [
+       "t",
+       "u",
+       "l",
+       "i",
+       "p",
+       "e"
+      ],
+      "pos": 1,
+      "split": [
+       "tu",
+       "li",
+       "pe"
+      ]
+     },
+     {
+      "theme": "space",
+      "noun": "rocket",
+      "key": "rocket",
+      "word": "fusée",
+      "graphemes": [
+       "f",
+       "u",
+       "s",
+       "é",
+       "e"
+      ],
+      "pos": 1,
+      "split": [
+       "fu",
+       "sée"
+      ]
+     },
+     {
+      "theme": "desserts and sweets",
+      "noun": "lollipop",
+      "key": "lollipop",
+      "word": "sucette",
+      "graphemes": [
+       "s",
+       "u",
+       "c",
        "e",
-       "a",
-       "u"
+       "t",
+       "t",
+       "e"
+      ],
+      "pos": 1,
+      "split": [
+       "su",
+       "cet",
+       "te"
+      ]
+     },
+     {
+      "theme": "clothing",
+      "noun": "belt",
+      "key": "belt",
+      "word": "ceinture",
+      "graphemes": [
+       "c",
+       "e",
+       "i",
+       "n",
+       "t",
+       "u",
+       "r",
+       "e"
       ],
       "pos": 5,
       "split": [
-       "ba",
-       "teau"
+       "cein",
+       "tu",
+       "re"
       ]
      }
     ],
@@ -43467,12 +43009,6 @@
       "noun": "nail",
       "key": "nail",
       "word": "ongle"
-     },
-     {
-      "theme": "weather",
-      "noun": "thunderstorm",
-      "key": "thunderstorm",
-      "word": "orage"
      },
      {
       "theme": "shapes",
@@ -57080,14 +56616,16 @@
       ]
      },
      {
-      "theme": "Things That Fly",
-      "noun": "kite",
-      "key": "kite",
-      "word": "pipa",
+      "theme": "At the Supermarket",
+      "noun": "popcorn",
+      "key": "popcorn",
+      "word": "pipoca",
       "graphemes": [
        "p",
        "i",
        "p",
+       "o",
+       "c",
        "a"
       ]
      },
@@ -60423,20 +59961,23 @@
       ]
      },
      {
-      "theme": "Things That Fly",
-      "noun": "kite",
-      "key": "kite",
-      "word": "pipa",
+      "theme": "At the Supermarket",
+      "noun": "popcorn",
+      "key": "popcorn",
+      "word": "pipoca",
       "graphemes": [
        "p",
        "i",
        "p",
+       "o",
+       "c",
        "a"
       ],
       "pos": 1,
       "split": [
        "pi",
-       "pa"
+       "po",
+       "ca"
       ]
      },
      {
@@ -63604,20 +63145,23 @@
       ]
      },
      {
-      "theme": "Things That Fly",
-      "noun": "kite",
-      "key": "kite",
-      "word": "pipa",
+      "theme": "At the Supermarket",
+      "noun": "popcorn",
+      "key": "popcorn",
+      "word": "pipoca",
       "graphemes": [
        "p",
        "i",
        "p",
+       "o",
+       "c",
        "a"
       ],
       "pos": 0,
       "split": [
        "pi",
-       "pa"
+       "po",
+       "ca"
       ]
      },
      {
@@ -89822,25 +89366,19 @@
       ]
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "orange",
-      "key": "orange",
-      "word": "appelsin",
+      "theme": "zoo animals",
+      "noun": "monkey",
+      "key": "monkey",
+      "word": "abe",
       "graphemes": [
        "a",
-       "p",
-       "p",
-       "e",
-       "l",
-       "s",
-       "i",
-       "n"
+       "b",
+       "e"
       ],
       "pos": 0,
       "split": [
-       "ap",
-       "pels",
-       "in"
+       "a",
+       "be"
       ]
      },
      {
@@ -95020,10 +94558,10 @@
       "word": "arm"
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "orange",
-      "key": "orange",
-      "word": "appelsin"
+      "theme": "zoo animals",
+      "noun": "monkey",
+      "key": "monkey",
+      "word": "abe"
      },
      {
       "theme": "hospital",
@@ -97669,10 +97207,10 @@
       "word": "arm"
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "orange",
-      "key": "orange",
-      "word": "appelsin"
+      "theme": "zoo animals",
+      "noun": "monkey",
+      "key": "monkey",
+      "word": "abe"
      },
      {
       "theme": "hospital",
@@ -98310,10 +97848,10 @@
       "word": "arm"
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "orange",
-      "key": "orange",
-      "word": "appelsin"
+      "theme": "zoo animals",
+      "noun": "monkey",
+      "key": "monkey",
+      "word": "abe"
      },
      {
       "theme": "hospital",

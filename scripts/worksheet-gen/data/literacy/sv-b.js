@@ -116,7 +116,9 @@ const SITUATIONS = [
 const MEANS = [
   { id: 'lapp', name: 'en lapp', kind: 'pic', pic: 'lapp', l1: true },
   { id: 'brev', name: 'ett brev med frimärke', kind: 'letter' },
-  { id: 'telefon', name: 'en telefon', kind: 'pic', pic: 'telefon', l1: true },
+  // 2026-11-30 (native review): the library telefon is a red rotary desk phone a child today does not know — a drawn
+  // mobile phone (sv-b-art.js phone) on every level; the way is still called «en telefon»
+  { id: 'telefon', name: 'en mobiltelefon', kind: 'mobile', l1: true },   // BRIEF-4 item 13: the drawing is a smartphone
   { id: 'bild', name: 'en surfplatta med en bild', kind: 'tabletpic' },
   { id: 'video', name: 'ett videosamtal på datorn', kind: 'videocall' },
   { id: 'prata', name: 'två barn som pratar', kind: 'talk', l1: true },
@@ -240,6 +242,9 @@ const SAGAS = [
       'Till sist kom hon till stranden. Där låg havet, stort och blått, och vågorna slog mot sanden. Groda satte sig på en sten och tittade länge. ' +
       '– Havet är stort och vackert, sa hon. Nu vet jag hur det ser ut!',
     seq: ['sjö', 'å', 'strand'], foil: 'bil',
+    // the cards as they are drawn (BRIEF-4 item 10): no card shows the frog; the lake (still water and a shore between
+    // mountains) and the river (a winding stream with stones) are two different drawings
+    drawn: { 'sjö': 'en sjö mellan bergen', 'å': 'en å som slingrar sig mellan bergen', strand: 'havet och en strand med parasoll', bil: 'en bil' },
     partText: { 'sjö': 'Groda bor i sjön.', 'å': 'Groda hoppar längs ån.', strand: 'Groda kommer till havet.' },
   },
   {
@@ -249,6 +254,7 @@ const SAGAS = [
       'Ali blev ledsen. Men morfar hämtade en lång stege, klättrade försiktigt upp och lossade draken. ' +
       'Ali kramade morfar. Sedan flög draken igen, ända tills det blev kväll och månen kom fram.',
     seq: ['drake', 'träd', 'måne'], foil: 'båt',
+    drawn: { drake: 'en drake', 'träd': 'ett träd', 'måne': 'månen', 'båt': 'en båt' },
     partText: { drake: 'Ali och morfar flyger drake.', 'träd': 'Draken fastnar i trädet.', 'måne': 'Draken flyger tills månen kommer fram.' },
   },
 ];
@@ -256,11 +262,12 @@ const SAGAS = [
 /* ================================================================ G1-736 Sånger, ramsor och dikter (stage 4: the child reads) */
 /** four-line rhyming ramsor written within stage 4; rhymes: the line ends that rhyme (pairs); syll: the syllables of line 1 */
 const POEMS = [
-  { id: 'solen', lines: ['Ute i solen,', 'Lisa står på stolen.', 'Ola är så stor,', 'nu ror Ola och mor.'], pairs: [['solen', 'stolen'], ['stor', 'mor']],
+  // rhymes (BRIEF-4 item 9): every word of the ramsa that rhymes, for the teacher's page (ror rhymes with stor and mor too)
+  { id: 'solen', lines: ['Ute i solen,', 'Lisa står på stolen.', 'Ola är så stor,', 'nu ror Ola och mor.'], pairs: [['solen', 'stolen'], ['stor', 'mor']], rhymes: [['solen', 'stolen'], ['stor', 'ror', 'mor']],
     syll: [['U', 'te'], ['i'], ['so', 'len']], pics: ['sol', 'stol'] },
-  { id: 'musen', lines: ['Musen ser på lusen,', 'lusen ser på musen.', 'Musen tar rosen', 'och står på nosen.'], pairs: [['lusen', 'musen'], ['rosen', 'nosen']],
+  { id: 'musen', lines: ['Musen ser på lusen,', 'lusen ser på musen.', 'Musen tar rosen', 'och står på nosen.'], pairs: [['lusen', 'musen'], ['rosen', 'nosen']], rhymes: [['musen', 'lusen'], ['rosen', 'nosen']],
     syll: [['Mu', 'sen'], ['ser'], ['på'], ['lu', 'sen']], pics: ['mus', 'ros'] },
-  { id: 'tur', lines: ['Ute på tur,', 'Nils är inte sur.', 'Mia står på stenen,', 'Ola ser på renen.'], pairs: [['tur', 'sur'], ['stenen', 'renen']],
+  { id: 'tur', lines: ['Ute på tur,', 'Nils är inte sur.', 'Mia står på stenen,', 'Ola ser på renen.'], pairs: [['tur', 'sur'], ['stenen', 'renen']], rhymes: [['tur', 'sur'], ['stenen', 'renen']],
     syll: [['U', 'te'], ['på'], ['tur']], pics: ['sten'] },
 ];
 
@@ -346,7 +353,9 @@ const CHECKLIST = [
 ];
 
 /* ================================================================ G1-743 Skriva på tangentbord (stage 9) */
-const KEY_SENTENCES = ['Vi har rast.', 'Solen är varm.', 'Jag är sex år.', 'Mor läser.', 'Vi åker bil.', 'Mira ritar.'];
+// (2026-11-30, BRIEF-4 item 6: «Jag är sex år.» is false for åk 1, and «sju» holds sj, read only from stage 13 — the page is
+// stage 9 and the drawn keyboard has no digits: a sentence true for every åk 1 child, readable at stage 9)
+const KEY_SENTENCES = ['Vi har rast.', 'Solen är varm.', 'Jag är stor.', 'Mor läser.', 'Vi åker bil.', 'Mira ritar.'];
 
 /* ================================================================ G1-744 Berättelse eller faktatext? (stage 9) */
 const HARE_SAGA = [

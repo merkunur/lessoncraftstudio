@@ -37,6 +37,8 @@ const NEVER = new Set(['tree', 'tree bw']);
 const all = Object.keys(m.themes).filter((t) => TAX.axes.theme[themeAxisKey(t)] && !NEVER.has(t.toLowerCase()) && (!cfg.themeAllow || cfg.themeAllow.includes(t)) && !(cfg.themeDeny || []).includes(t)).sort();
 const colour = all.filter((t) => !m.themes[t].bw), bw = all.filter((t) => m.themes[t].bw);
 const TINY = { dataUri: 'data:,', width: 1, height: 1 };
+const LIT_HOLIDAY_DENY = (loc) => [...(['en', 'de'].includes(loc) ? [] : ['thanksgivinng']), ...(loc === 'en' ? [] : ['4th of July'])];
+const isLiteracy = (spec) => { const a = TAX.apps && TAX.apps[spec.exerciseType]; return !!(a && a.default_subject === 'letters'); };
 // themes are near-twins when their NOUNS overlap, whatever their names say ("education bw" vs
 // "classroom", "farm bw" vs "farm animals") — measured on the vocab keys each theme carries
 const nounsOf = new Map(all.map((t) => [t, new Set(Object.values(m.themes[t].nouns).map((n) => n.vocabKey).filter(Boolean))]));
@@ -260,6 +262,12 @@ for (const loc of LOCALES) {
           for (const avoidOthers of [true, false]) {
             for (let i = 0; i < pool.length && !pick; i++) {
               const t = pool[(off + i) % pool.length];
+              // cfg.themeDenyByLoc (2026-11-30, native review): a theme a language's school does not live by (Thanksgiving in
+              // Swedish) is never a face copy's theme there; the every-theme materials set (copies === 'all') is not touched
+              if (cfg.themeDenyByLoc && cfg.themeDenyByLoc(loc, id).includes(t)) continue;
+              // every literacy face (taxonomy subject «letters», 2026-11-30, BRIEF-4 item 22): the 4th of July only in en,
+              // Thanksgiving only in en / de — for the waves built from now on (a wave file on disk keeps its copies)
+              if (isLiteracy(spec) && LIT_HOLIDAY_DENY(loc).includes(t)) continue;
               if (usedInFace.some((u) => twin(u, t))) continue;
               if (themeAtCopy[copy] && themeAtCopy[copy].includes(t)) continue;   // same theme + same set number = same title
               // first pass: no near-twin of another face's theme at this level; the fallback still

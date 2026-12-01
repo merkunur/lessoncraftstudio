@@ -41,8 +41,47 @@ const B2_EXCLUDE = { crane: ['es', 'no', 'da', 'sv', 'fi', 'de', 'pt', 'nl'], ta
   // 2026-11-04: the pictures show another animal / flower than the word (lib/picture-refusals.js says which)
   deinonychus: ALL_LOCALES, parasaurolophus: ALL_LOCALES, snowdrop: ALL_LOCALES };
 function excluded(vocabKey, loc) { const l = B2_EXCLUDE[String(vocabKey).toLowerCase()]; return !!(l && l.includes(loc)); }
+// 2026-11-30 (native review, BRIEF-3 item 7): the drawings filed as "scooter" in vehicles, toys, sports bw and vehicles bw
+// are a MOPED (a Vespa), and fr it pt nl sv da no fi name "scooter" with their word for a KICK scooter (trottinette,
+// monopattino, patinete, step, sparkcykel, løbehjul, sparkesykkel, potkulauta): a picture named otherwise — refused there,
+// on every page that names it. (en Scooter, de Roller and es-MX scooter name the moped too; the kick scooter of
+// things that go bw is no label picture.) By theme + noun: the vocabulary entry itself is right for a kick scooter.
+const KICK_SCOOTER = ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'];
+const B2_EXCLUDE_PIC = { 'vehicles/scooter': KICK_SCOOTER, 'toys/scooter': KICK_SCOOTER, 'sports bw/scooter': KICK_SCOOTER, 'vehicles bw/scooter': KICK_SCOOTER };
+// 2026-11-30 (BRIEF-4 items 18-21, lib/picture-rules-r4.js NAMED_PIC): a dartboard printed «pil» / «Dartpfeil», a bat
+// printed «baseboll», four storks filed as «pelican», nl «straaljager» under a cartoon plane, pt «clementina»
+const R4 = require('./picture-rules-r4.js');
+let _M = null;
+const keyOfPic = (theme, noun) => { if (!_M) _M = require('../image-cache/resolve.js').manifest(); const t = _M.themes[theme]; const e = t && t.nouns[noun]; return e ? e.vocabKey : null; };
+// live fix round 4 (2026-11-30, lib/ask-guard.js): while a naming page that showed a drawing the child names otherwise
+// is drawn again, every shared pool refuses those drawings too (lib/picture-rules-r4.js askPics); off at all other times
+let _askOff = null;
+const _askSets = {};
+// live fix round 6 (2026-11-30, REVIEW-6): a guard may add its own list (the rhyme pages: data/literacy/named-otherwise.json)
+// and, for a page drawn again because it held two look-alikes, the look-alikes a redraw drops (picture-rules-r4 clashDrops)
+let _askExtra = null, _askClash = false;
+function askOff(loc, on, extra, clash) {
+  _askOff = on ? loc : null;
+  _askExtra = on && extra ? new Set(Object.keys(extra).map((k) => k.toLowerCase())) : null;
+  _askClash = !!(on && clash);
+}
+function askOffOn(loc) { return _askOff === loc; }
+/** round 6: the drawing theme/noun is on the list a guard asked this redraw to refuse too (the rhyme lists) */
+function askExtraHas(theme, noun) { return !!(_askExtra && _askExtra.has((String(theme) + '/' + String(noun)).toLowerCase())); }
+function askOffHas(theme, noun, loc) {
+  if (!_askSets[loc]) _askSets[loc] = new Set(Object.keys(R4.askPics(loc)).map((k) => k.toLowerCase()));
+  return _askSets[loc].has((String(theme) + '/' + String(noun)).toLowerCase());
+}
+function picExcluded(theme, noun, loc) {
+  const l = B2_EXCLUDE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
+  if (l && l.includes(loc)) return true;
+  if (_askOff && _askOff === loc && askOffHas(theme, noun, loc)) return true;
+  if (_askOff && _askOff === loc && _askExtra && _askExtra.has((String(theme) + '/' + String(noun)).toLowerCase())) return true;
+  if (_askOff && _askOff === loc && _askClash) { const k = keyOfPic(theme, noun); if (k && R4.clashDrops(loc).has(String(k).toLowerCase())) return true; }
+  return R4.namedPic(theme, noun, loc, keyOfPic(theme, noun));
+}
 /** labelSafeNouns minus the locale's exclusions — every b2 type that picks nouns goes through this. */
-function safeNouns(theme, loc) { return labelSafeNouns(theme).filter((n) => !excluded(n.vocabKey, loc)); }
+function safeNouns(theme, loc) { return labelSafeNouns(theme).filter((n) => !excluded(n.vocabKey, loc) && !picExcluded(theme, n.noun, loc)); }
 
 function entriesFor(theme, loc) {
   const v = vocab();
@@ -54,7 +93,8 @@ function entriesFor(theme, loc) {
 }
 
 /** True when the entry has a distinct plural — an invariant-plural noun (dice, chess, lego; es dados/ajedrez) never enters a counted sentence slot. */
-function countable(e) { return !!(e && e.singular && e.plural && e.plural.trim().toLocaleLowerCase() !== e.singular.trim().toLocaleLowerCase()); }
+// (2026-11-30, BRIEF-4 item 17: nor an abstract or mass noun — «vapaudet», a harvest, a sunrise — lib/picture-rules-r4.js)
+function countable(e) { return !!(e && e.singular && e.plural && e.plural.trim().toLocaleLowerCase() !== e.singular.trim().toLocaleLowerCase()) && !(e.vocabKey && R4.ABSTRACT.has(String(e.vocabKey).toLowerCase())); }
 
 /** True when every code point of `word` has centreline stroke data. */
 function traceable(word) {
@@ -73,4 +113,4 @@ function sampleEntries(rng, entries, n, who) {
   return rng.sample(entries, n);
 }
 
-module.exports = { countable, excluded, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri, KEEP_CASE };
+module.exports = { countable, excluded, picExcluded, askOff, askOffOn, askExtraHas, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri, KEEP_CASE };

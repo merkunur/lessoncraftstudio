@@ -167,19 +167,19 @@
           "pluralGap": null
         },
         {
-          "theme": "birds 2",
-          "noun": "dove",
-          "vocabKey": "dove",
-          "word": "colombe",
+          "theme": "occupations",
+          "noun": "firefighter",
+          "vocabKey": "firefighter",
+          "word": "pompier",
           "gaps": [
             {
-              "from": 4,
+              "from": 2,
               "len": 1
             }
           ],
           "g": "m",
           "side": "rule",
-          "plural": "colombes",
+          "plural": "pompiers",
           "pluralGap": null
         },
         {

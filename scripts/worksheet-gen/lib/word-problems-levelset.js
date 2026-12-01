@@ -67,8 +67,11 @@ function nounsFor(theme, loc) {
   const allow = ALLOW_SET[theme];
   if (!allow) throw new Error(`word-problems Level Set: theme "${theme}" is not on the allow-list`);
   const out = [];
+  const B2 = require('./b2-common.js');
   for (const n of labelSafeNouns(theme)) {
     if (!allow.has(n.noun)) continue;
+    // (2026-11-30, BRIEF-4 item 21: the locale's exclusions of every label page — the plum drawn as an apple, pt «clementina»)
+    if (B2.excluded(n.vocabKey, loc) || B2.picExcluded(theme, n.noun, loc)) continue;
     const en = labels(n.vocabKey, 'en');
     if (!en || !en[0] || !en[1] || en[0].trim().toLowerCase() === en[1].trim().toLowerCase()) continue;   // dice, chess, lego
     const l = labels(n.vocabKey, loc);

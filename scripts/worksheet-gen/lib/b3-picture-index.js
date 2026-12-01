@@ -30,7 +30,7 @@
  */
 'use strict';
 const resolve = require('../image-cache/resolve.js');
-const { excluded, fileUri } = require('./b2-common.js');
+const { excluded, picExcluded, fileUri } = require('./b2-common.js');
 
 // opened-picture rulings from the design session (memory project_nt20c_design):
 // 'space/sun' renders as a black square — never a usable picture of the sun.
@@ -67,7 +67,8 @@ function pictureIndex() {
 }
 function candidates(key, loc) {
   if (loc && excluded(key, loc)) return [];
-  return pictureIndex().get(key) || [];
+  // (2026-11-30: a picture named otherwise in the locale — the moped drawings filed as scooter — is no candidate there)
+  return (pictureIndex().get(key) || []).filter((x) => !(loc && picExcluded(x.theme, x.noun, loc)));
 }
 function hasPicture(key, loc) { return candidates(key, loc).length > 0; }
 function pictureFor(rng, key, loc) {

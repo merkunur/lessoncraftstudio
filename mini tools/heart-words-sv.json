@@ -76,18 +76,22 @@
       "display": "och",
       "boxes": [
         "o",
-        "c"
+        "c",
+        "h"
       ],
-      "silentTail": "h",
       "heart": [
-        1
+        0,
+        1,
+        2
       ],
       "heartKind": "irregular",
-      "note": "c:et låter som k, och h:et sist är alldeles tyst",
+      "note": "hela ordet är ett hjärta: vi säger å (ibland ock)",
       "noteFocus": [
-        1
+        0,
+        1,
+        2
       ],
-      "heartOverride": "c is not a letter Swedish spells with on its own; here it carries the k sound while the h beside it carries none",
+      "heartOverride": "no letter says its taught sound here: o says å, c (not a Swedish letter on its own) says k, h is silent — the whole word is learned by heart, as the pages heart it",
       "sentence": "Jag ritar en katt och en hund.",
       "noImage": true,
       "shelf": "fk-forsta"
@@ -183,14 +187,16 @@
         "r"
       ],
       "heart": [
+        0,
         1
       ],
-      "heartKind": "silent",
-      "note": "r:et hörs nästan aldrig — vi säger ä",
+      "heartKind": "irregular",
+      "note": "hela ordet är ett hjärta tills ä är infört, och r:et hörs nästan aldrig — vi säger ä",
       "noteFocus": [
+        0,
         1
       ],
-      "heartOverride": "r is a clear sound in djur and tjur; in this word it is written and hardly ever said",
+      "heartOverride": "ä is not yet taught on this shelf and the r is hardly ever said: the whole word is learned by heart, as the pages heart it",
       "sentence": "Min lillebror är fyra år.",
       "noImage": true,
       "shelf": "fk-forsta"
@@ -200,16 +206,15 @@
       "display": "mig",
       "boxes": [
         "m",
-        "i",
-        "g"
+        "ig"
       ],
       "heart": [
-        2
+        1
       ],
       "heartKind": "irregular",
-      "note": "g:et låter som j — vi säger mej",
+      "note": "ig låter som ej: i:et låter som e och g:et som j — vi säger mej",
       "noteFocus": [
-        2
+        1
       ],
       "heartOverride": "g takes the j sound in this small family only, and nothing in the spelling shows it",
       "sentence": "Kan du vänta på mig?",
@@ -221,16 +226,15 @@
       "display": "dig",
       "boxes": [
         "d",
-        "i",
-        "g"
+        "ig"
       ],
       "heart": [
-        2
+        1
       ],
       "heartKind": "irregular",
-      "note": "g:et låter som j — vi säger dej",
+      "note": "ig låter som ej: i:et låter som e och g:et som j — vi säger dej",
       "noteFocus": [
-        2
+        1
       ],
       "heartOverride": "the same j-sounding g as in mig, and just as invisible",
       "sentence": "Jag ser dig bakom trädet.",
@@ -242,16 +246,15 @@
       "display": "sig",
       "boxes": [
         "s",
-        "i",
-        "g"
+        "ig"
       ],
       "heart": [
-        2
+        1
       ],
       "heartKind": "irregular",
-      "note": "g:et låter som j — vi säger sej",
+      "note": "ig låter som ej: i:et låter som e och g:et som j — vi säger sej",
       "noteFocus": [
-        2
+        1
       ],
       "heartOverride": "the third word in the mig, dig, sig family where g says j",
       "sentence": "Musen gömmer sig under bordet.",

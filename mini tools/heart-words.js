@@ -205,7 +205,7 @@ var HeartWords = {
     pt: ['ch','lh','nh','rr','ss','qu','gu','ão','ãe','õe','á','é','í','ó','ú','â','ê','ô','ç','ã','õ'],
     it: ['ch','gh','gn','gl','sc','ci','gi','ll','tt','ss','nn','mm','rr','pp','cc','bb','zz','ff','gg','dd','sci','cqu','gli','à','è','é','ì','ò','ù'],
     nl: ['aa','ee','oo','uu','oe','ie','ij','ei','ui','eu','ou','au','ch','ng','nk','eeu','ieu','aai','ooi','oei'],
-    sv: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','ck','ng','sj','skj','stj','kj','tj','hj','lj','dj','gj','rs','rt','rd','rn','rl'],
+    sv: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','ck','ng','sj','skj','stj','kj','tj','hj','lj','dj','gj','rs','rt','rd','rn','rl','ig'],
     da: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng','sk','sj','hj','aa','hv','ej','øj','av'],
     no: ['ll','tt','ss','nn','mm','pp','rr','kk','gg','dd','bb','ng','sj','skj','kj','gj','hj','øy','ei','au','hv','rs','rt','eg']
   },
@@ -558,7 +558,7 @@ var HeartWords = {
 
   _fetchBank: function () {
     var self = this;
-    var url = '/mini-tools/heart-words-' + this.api.lang + '.json?v=2';
+    var url = '/mini-tools/heart-words-' + this.api.lang + '.json?v=3';
     fetch(url, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
       .catch(function () { return self.FALLBACK_BANK; })

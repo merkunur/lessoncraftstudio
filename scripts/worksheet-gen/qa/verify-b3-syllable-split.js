@@ -463,7 +463,10 @@ function sectionFaceData() {
   // re-measured 2026-11-03: fi vehicles SHIPS — the vocabulary split gave the vehicles crane its own key
   // (construction-crane = nosturi, nos-tu-ri), the 8th TeX-agreed word of the cell (bussi kanootti nosturi trukki
   // raketti laiva taksi traktori)
-  const KINGS_REFUSED = { de: [], pt: [], nl: ['body parts'], fi: ['ocean life', 'pets'] };
+  // re-measured 2026-12-01 (live fix round 6): pt pets REFUSED — the pets finch is a drawing a child names otherwise
+  // (lib/picture-rules-r4.js NAMED_PIC, every language), so the TeX-agreed pool fell from 8 to 7. No live pt pets kings
+  // page exists (measured on the live catalogue), so nothing published moves.
+  const KINGS_REFUSED = { de: [], pt: ['pets'], nl: ['body parts'], fi: ['ocean life', 'pets'] };
   for (const loc of ['de', 'pt', 'nl', 'fi']) for (const t of WAVE_THEMES) {
     const want = KINGS_REFUSED[loc].includes(t);
     ok(!!rec[`kings|${t}|${loc}`].refused === want, `design: kings ${loc} ${t} ${want ? 'REFUSED' : 'ships'} (${rec[`kings|${t}|${loc}`].why})`);

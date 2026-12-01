@@ -166,7 +166,7 @@ function pageMagnet(level, rng) {
     read = pairs.map((p) => p[0]); write = pairs.map((p) => p[1]);
     const z = BB.changeZone(pairs, { used: new Set() }, { box: 64, px: 104, band: true, grow: true });
     html = z.html;
-    if (z.lines.length) teach.push({ b: 'Säg orden:', t: z.lines.join('. ') + '.' });
+    if (z.lines.length) teach.push({ b: 'Säg orden:', t: z.lines.join('. ') + '.', off: true });
     teach.push({ b: 'Så gör barnet:', t: 'bygger det första ordet med korten, läser det, byter en bokstav och skriver det nya ordet.' });
   }
   return { html: tiles + html, teach, meta: { read, write } };
@@ -247,7 +247,7 @@ function pageHeart(id, level, rng) {
       const order = rng.shuffle(words);
       write = order;
       html += `<div data-sv-zone="dict" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;flex:1 1 auto;width:${W}px">${order.map((w, k) => `<div class="sv-row" data-sv-dictword="${esc(w)}" data-sv-write="${esc(w)}" style="gap:14px">${head(String(k + 1) + '.')}${lineRow(W - 60, 96)}</div>`).join('')}</div>`;
-      teach.push({ b: 'Diktamen:', t: 'vik bakåt vid strecket. Säg orden i den här ordningen: ' + order.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Vik sedan fram orden och låt barnen rätta.' });
+      teach.push({ b: 'Diktamen:', t: 'vik bakåt vid strecket. Säg orden i den här ordningen: ' + order.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Vik sedan fram orden och låt barnen rätta.', off: true });
     }
     teach.unshift(heartNote(words));
   } else if (id === 'G1-721') {
@@ -292,7 +292,7 @@ function pageHeart(id, level, rng) {
       write = order;
       html += `<div data-sv-zone="dict" style="display:grid;grid-template-columns:1fr 1fr;row-gap:10px;column-gap:20px;width:${W}px">${order.map((w, k) => `<div class="sv-row" data-sv-dictword="${esc(w)}" data-sv-write="${esc(w)}" style="gap:10px">${head(String(k + 1) + '.')}${lineRow(280, 58)}</div>`).join('')}</div>`;
       html += `<div data-sv-zone="own" class="sv-band" data-dk-box style="gap:8px">${lineRow(W - 20, 58)}${drawBox(W - 20, 110)}</div>`;
-      teach.push(heartNote(words), { b: 'Diktamen:', t: 'vik bakåt vid strecket. Säg orden: ' + order.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Sedan skriver barnen en egen mening med två av orden.' });
+      teach.push(heartNote(words), { b: 'Diktamen:', t: 'vik bakåt vid strecket. Säg orden: ' + order.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Sedan skriver barnen en egen mening med två av orden.', off: true });
     }
   }
   return { html, teach, meta: { read, write, ...meta } };
@@ -374,7 +374,8 @@ function pageCluster(level, rng) {
       return `<div class="sv-col" ${level === 1 ? `data-sv-one="cluster ${esc(w)}"` : ''} data-sv-clusterword="${esc(w)}" data-sv-cluster="${cl}" style="gap:8px">${cell(pic(w, 120), 132, 132)}${under}</div>`;
     }).join('');
     html = `<div data-sv-zone="cluster" style="display:grid;grid-template-columns:repeat(3, 1fr);row-gap:16px;justify-items:center;align-content:space-between;flex:1 1 auto;width:${W}px">${cards}</div>`;
-    teach.push({ b: 'Bilderna:', t: items.map((x) => x[0]).join(', ') + '.' });
+    // the spelled names give the two first letters away to a reader (BRIEF-4 item 1): the teacher's page
+    teach.push({ b: 'Bilderna:', t: items.map((x) => x[0]).join(', ') + '.', off: true });
   } else {
     // whole words in sound boxes: the pictured words of stage 3 (sten, stol) and the teacher's words
     const pics = rng.shuffle(['sten', 'stol']);
@@ -382,7 +383,7 @@ function pageCluster(level, rng) {
     const rows = pics.map((w) => ({ w, pic: true })).concat(said.map((w) => ({ w, pic: false })));
     write = rows.map((r) => r.w);
     html = `<div data-sv-zone="dict" style="display:grid;grid-template-columns:1fr 1fr;row-gap:12px;column-gap:16px;align-content:space-between;flex:1 1 auto;width:${W}px">${rows.map((r, k) => `<div class="sv-row" data-sv-dict="${esc(r.w)}" data-sv-write="${esc(r.w)}" style="gap:12px">${r.pic ? cell(pic(r.w, 100), 110, 110) : `<div data-dk-box style="width:110px;height:110px;display:flex;align-items:center;justify-content:center;flex-shrink:0">${head(String(k + 1) + '.', 'style="font-size:26px;line-height:30px"')}</div>`}${soundBoxes(soundsOf(r.w), { box: soundsOf(r.w).length > 4 ? 40 : 48, word: r.w }).html}</div>`).join('')}</div>`;
-    teach.push({ b: '1 och 2:', t: `barnen säger själva vad bilden heter (${pics.join(', ')}).` }, { b: 'Säg orden:', t: rows.map((r, k) => (r.pic ? null : `${k + 1} ${r.w}`)).filter(Boolean).join(', ') + '. Barnet skriver ett ljud i varje ruta.' });
+    teach.push({ b: '1 och 2:', t: `barnen säger själva vad bilden heter (${pics.join(', ')}).`, off: true }, { b: 'Säg orden:', t: rows.map((r, k) => (r.pic ? null : `${k + 1} ${r.w}`)).filter(Boolean).join(', ') + '. Barnet skriver ett ljud i varje ruta.', off: true });
   }
   return { html, teach, meta: { read, write } };
 }
@@ -446,7 +447,7 @@ function pageFluency(level, rng) {
     qZone = `<div data-sv-zone="questions" style="display:flex;justify-content:space-between;align-items:flex-start;width:${W}px">${qHtml}<div class="sv-col" data-sv-open="${esc(t.open.q)}" style="gap:10px;align-items:flex-start">${readWord(t.open.q, { capH: 24, kind: 'sentence' }).html}${lineRow(330, 58)}${lineRow(330, 58)}</div></div>`;
   }
   const teach = [{ b: 'Läsbågarna:', t: arcs ? 'bågen visar ord som läses ihop. Barnet läser texten flera gånger: först ljudande, sedan med flyt.' : 'texten har inga bågar. Barnet läser den flera gånger: först ljudande, sedan med flyt.' }];
-  if (level === 3) teach.push({ b: 'Svar på den öppna frågan:', t: t.open.a });
+  if (level === 3) teach.push({ b: 'Svar på den öppna frågan:', t: t.open.a, off: true });
   // level 1 (three sentences): the child draws the text as well
   const draw = level === 1 ? `<div data-sv-zone="draw" style="display:flex;justify-content:center;width:${W}px">${drawBox(W - 40, 150)}</div>` : '';
   return { html: textBox + tk + qZone + draw, teach, meta: { read, write: [], text: t.id } };
@@ -460,14 +461,14 @@ function pageDictation(level, rng) {
   const rows = words.slice(0, n).map((w, k) => { const s = soundsOf(w); return `<div class="sv-row" data-sv-dict="${esc(w)}" data-sv-write="${esc(w)}" data-sv-given="${level === 1 ? 1 : 0}" style="gap:12px">${head(String(k + 1) + '.', 'style="font-size:22px;line-height:26px;width:34px"')}${soundBoxes(s, { box: level === 3 ? 54 : 62, letters: s.map((x, i) => (level === 1 && i === 0 ? x : '')), word: w }).html}</div>`; }).join('');
   let html = `<div data-sv-zone="dict" style="display:grid;grid-template-columns:1fr 1fr;row-gap:14px;column-gap:20px;align-content:space-between;flex:1 1 auto;width:${W}px">${rows}</div>`;
   const write = words.slice(0, n);
-  const teach = [{ b: 'Säg orden:', t: write.map((w, k) => `${k + 1} ${w}`).join(', ') + '.' }];
+  const teach = [{ b: 'Säg orden:', t: write.map((w, k) => `${k + 1} ${w}`).join(', ') + '.', off: true }];
   if (level === 3) {
     const s = rng.pick(D.sentences);
     write.push(s);
     html += `<div data-sv-zone="sentence" class="sv-band" data-dk-box style="gap:6px">${head('Meningen:')}${lineRow(W - 20, 72, `data-sv-write="${esc(s)}"`)}${lineRow(W - 20, 72)}</div>`;
-    teach.push({ b: 'Meningen:', t: s });
+    teach.push({ b: 'Meningen:', t: s, off: true });
   }
-  teach.push({ b: 'Rätta:', t: 'visa orden på tavlan (Diktamensbänken). Barnen jämför ljud för ljud och rättar med grön penna.' });
+  teach.push({ b: 'Rätta:', t: 'visa orden på tavlan, till exempel med verktyget Diktamensbänken. Barnen jämför ljud för ljud och rättar med grön penna.' });
   return { html, teach, meta: { read: [], write } };
 }
 
@@ -503,13 +504,14 @@ function pageBdp(level, rng) {
     const pairs = rng.shuffle(level === 1 ? D.pairs.bd : D.pairs.bdp);
     pairs.forEach((p) => read.push(...p));
     html += `<div data-sv-zone="pairs" style="display:flex;justify-content:space-around;width:${W}px">${pairs.map((p) => `<div class="sv-col" data-sv-pair="${esc(p.join('/'))}" style="gap:6px">${row(readWord(p[0], { capH: 24 }).html + `<span class="sv-head" data-dk-box>–</span>` + readWord(p[1], { capH: 24 }).html, 8)}<div class="sv-row" style="gap:6px">${tick(20)}${tick(20)}${tick(20)}</div></div>`).join('')}</div>`;
-    teach.push({ b: 'Bilderna:', t: gaps.join(', ') + '.' });
+    // the spelled names give the missing first letter away (BRIEF-4 item 1): the teacher's page
+    teach.push({ b: 'Bilderna:', t: gaps.join(', ') + '.', off: true });
   } else {
     // three b, three d and two p words: every letter as often as the others (d is the one a child turns round)
     const words = rng.shuffle(rng.shuffle(D.dict.b).slice(0, 3).concat(rng.shuffle(D.dict.d).slice(0, 3), rng.shuffle(D.dict.p).slice(0, 2)));
     write = words;
     html += `<div data-sv-zone="dict" style="display:grid;grid-template-columns:1fr 1fr;row-gap:16px;column-gap:24px;align-content:space-between;flex:1 1 auto;width:${W}px">${words.map((w, k) => `<div class="sv-row" data-sv-dictword="${esc(w)}" data-sv-write="${esc(w)}" style="gap:10px">${head(String(k + 1) + '.')}${lineRow(280, 86)}</div>`).join('')}</div>`;
-    teach.push({ b: 'Diktamen:', t: 'säg orden: ' + words.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Barnen tittar på minnesbilden och rättar själva.' });
+    teach.push({ b: 'Diktamen:', t: 'säg orden: ' + words.map((w, k) => `${k + 1} ${w}`).join(', ') + '. Barnen tittar på minnesbilden och rättar själva.', off: true });
   }
   return { html, teach, meta: { read, write } };
 }
@@ -532,7 +534,10 @@ function pageLength(level, rng) {
   const px = level === 1 ? 150 : level === 2 ? 104 : 84;
   const write = level === 3 ? items.filter((x) => x.a === 'long').map((x) => x.w) : [];
   const html = items.map((x) => `<div class="sv-col" data-sv-one="length ${esc(x.w)}" data-sv-lengthword="${esc(x.w)}" data-sv-length="${x.a}" style="gap:6px">${cell(pic(x.w, px - 10), px, px)}${arrowsPair(x.a, x.w, level === 3)}${level === 3 ? lineRow(140, 46, x.a === 'long' ? `data-sv-write="${esc(x.w)}"` : 'data-sv-emptyline="1"') : ''}</div>`).join('');
-  const teach = [{ b: 'Bilderna:', t: items.map((x) => x.w).join(', ') + '.' }, { b: 'Så gör barnet:', t: 'säger ordet, drar ut en lång vokal (sooool) och klipper av en kort (katt).' }];
+  // the spelled names give the vowel length away (katt, glas) (BRIEF-4 item 1): the teacher's page
+  // (live fix round 6, REVIEW-6: «sol» and «katt» are items on most of these pages — the example line on the child's page
+  // gave their answers away; it goes to the teacher's page too)
+  const teach = [{ b: 'Bilderna:', t: items.map((x) => x.w).join(', ') + '.', off: true }, { b: 'Så gör barnet:', t: 'säger ordet, drar ut en lång vokal (sooool) och klipper av en kort (katt).', off: true }];
   return { html: `<div data-sv-zone="length" style="display:grid;grid-template-columns:repeat(${cols}, 1fr);row-gap:${level === 1 ? 26 : 14}px;justify-items:center;align-content:space-between;flex:1 1 auto;width:${W}px">${html}</div>`, teach, meta: { read: [], write } };
 }
 
@@ -559,7 +564,7 @@ function pageSpaces(level, rng) {
     }).join('');
   }
   html += `<div data-sv-zone="own" class="sv-band" data-dk-box style="gap:6px">${head('Min egen mening:')}${lineRow(W - 20, 60)}</div>`;
-  const teach = [{ b: 'Meningarna:', t: write.join(' ') }];
+  const teach = [{ b: 'Meningarna:', t: write.join(' '), off: true }];
   return { html, teach, meta: { read, write } };
 }
 
@@ -584,8 +589,10 @@ function makeLasaType({ id, slug, mode, i18n, exerciseType }) {
       const r = mode === 'heart' ? pageHeart(id, level, ctx.rng) : PAGES[mode](level, ctx.rng);
       // the page's tasks in page order: every picture and every heart word it shows (a level set tells its copies apart by them)
       const tasks = [...r.html.matchAll(/data-sv-(?:pic|heartword)="([^"]*)"/g)].map((m) => m[1]);
+      const sp = K.splitTeach(r.teach);   // dictation words and answers: the teacher's page, never the child's
       return {
-        bodyHtml: `<style>${DK.CSS}${K.CSS}</style><div class="dk-root" data-ws-content data-dk="sv-a" data-sv-type="${id}" data-sv-mode="${mode}" data-sv-grade="${F ? 'F' : '1'}" data-sv-stage="${stage}" data-sv-level="${level}" style="justify-content:space-between;gap:${GAP}px"><div data-sv-child="1" style="flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:${GAP}px">${r.html}</div>${r.teach && r.teach.length ? teacher(r.teach) : ''}</div>`,
+        bodyHtml: `<style>${DK.CSS}${K.CSS}</style><div class="dk-root" data-ws-content data-dk="sv-a" data-sv-type="${id}" data-sv-mode="${mode}" data-sv-grade="${F ? 'F' : '1'}" data-sv-stage="${stage}" data-sv-level="${level}" style="justify-content:space-between;gap:${GAP}px"><div data-sv-child="1" style="flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:${GAP}px">${r.html}</div>${sp.strip.length ? teacher(sp.strip) : ''}</div>`,
+        ...(sp.off.length ? { extraPages: [K.teacherPage(sp.off)] } : {}),
         meta: { mode, ...r.meta, tasks },
       };
     },

@@ -167,6 +167,10 @@ module.exports = {
     const pool = poolOf(theme);
     let kind = null, clean = [];
     for (const k of rng.shuffle(pool)) {
+      // (live fix round 6, C24) the circle's kind prints its word above the circle: never a drawing a child of the language
+      // names otherwise (lib/picture-rules-r4.js NAMED_PIC, fi: the stand mixer) — passed over in the shuffled order, so a
+      // page whose kind is another keeps its draw
+      if (require('../../lib/picture-rules-r4.js').namedPic(theme, k.noun, L)) continue;
       clean = pool.filter((n) => !related(theme, k.noun, n.noun, L));
       if (clean.length >= 2) { kind = k; break; }
     }
@@ -175,7 +179,7 @@ module.exports = {
     // tap-to-edit (lib/slot.js, no random call added): the teacher may change the circle's kind and the other things, but
     // only to a picture that keeps every region true — a kind unrelated to the other things (and with its word), another
     // thing unrelated to the kind — so the answer key cannot break
-    kind = slot.pictures(ctx, [kind], pool.filter((n) => (labelsForKey(n.vocabKey, L) || [])[1] && !related(theme, n.noun, other1.noun, L) && !related(theme, n.noun, other2.noun, L)), theme, 'kind')[0];
+    kind = slot.pictures(ctx, [kind], pool.filter((n) => (labelsForKey(n.vocabKey, L) || [])[1] && !require('../../lib/picture-rules-r4.js').namedPic(theme, n.noun, L) && !related(theme, n.noun, other1.noun, L) && !related(theme, n.noun, other2.noun, L)), theme, 'kind')[0];
     const kindWord = (labelsForKey(kind.vocabKey, L) || [])[1];
     if (!kindWord || !BIG_LABEL[L]) throw new Error(`G3-353: no ${L} word for ${kind.noun} or for "big pictures" — REFUSED`);
     // how many pictures each region gets: at least one, at most ⌈n/4⌉+1

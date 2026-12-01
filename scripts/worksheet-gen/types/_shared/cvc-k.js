@@ -359,6 +359,18 @@ function drawPairs(B, lv, rng) {
 
 { const fb = faultsOf(BANK); if (fb.length) throw new Error('cvc-k.en.json: ' + fb.join('; ')); }
 const BK = { list: new Map(VOWELS.flatMap((v) => (BANK.words[v] || []).map((w) => [w, v]))), pics: BANK.pics, write: new Set(BANK.write), banned: new Set(BANK.banned), apart: BANK.apart, noGap: new Set(BANK.noGap), noPrint: new Set(BANK.noPrint), worked: BANK.worked };
+// (live fix round 6, C24) the bank a redraw takes (lib/ask-guard.js { named: true }): without the pictures a child names
+// otherwise (lib/picture-rules-r4.js NAMED_PIC: the net, which reads as a racket or a fishing net) — the word stays a
+// printed word; a page that showed no such picture is never drawn again, so it keeps its draw
+let _bkNamedOff = null;
+function bankFor() {
+  if (!require('../../lib/b2-common.js').askOffOn('en')) return BK;
+  if (_bkNamedOff) return _bkNamedOff;
+  const R4 = require('../../lib/picture-rules-r4.js');
+  const off = (w) => !!(BK.pics[w] && R4.namedPic(BK.pics[w][0], BK.pics[w][1], 'en'));
+  _bkNamedOff = { ...BK, pics: Object.fromEntries(Object.entries(BK.pics).filter(([w]) => !off(w))), write: new Set([...BK.write].filter((w) => !off(w))), apart: BK.apart.filter((pr) => !pr.some(off)) };
+  return _bkNamedOff;
+}
 // the first-letter twins every kind of match page needs (verify() checks the printed column against them)
 for (const [cfg, kinds] of [[SETS.ai, [[1, ['a']], [2, ['a', 'i']], [3, ['a', 'i']]]], [SETS.oue, [[1, ['o']], [1, ['u']], [1, ['e']], [2, ['o', 'u']], [2, ['o', 'e']], [2, ['u', 'e']], [3, ['o', 'u', 'e']]]]]) for (const [lv, vs] of kinds) twinNeed(BK, cfg, lv, vs);
 
@@ -418,7 +430,7 @@ function makeCvcKType({ id, slug, mode, set, exerciseType, i18n }) {
       let blocks = [], items = [], rootAttr = '';
 
       if (mode === 'vowel') {
-        const { vs, writes, pick, ex, gaps, worked, sort } = drawVowel(BK, cfg, lv, d, rng);
+        const { vs, writes, pick, ex, gaps, worked, sort } = drawVowel(bankFor(), cfg, lv, d, rng);
         rootAttr = ` data-lcs-vowels="${vs.join('')}"`;
         // task 1: six rows of words, four rows of pictures; the first and last word have a picture, the two words without a
         // picture are no neighbours; no word straight across from its picture, not all one distance away; the pictures never
@@ -471,7 +483,7 @@ function makeCvcKType({ id, slug, mode, set, exerciseType, i18n }) {
       }
 
       if (mode === 'chain') {
-        const { words, places } = drawChain(BK, lv, rng);
+        const { words, places } = drawChain(bankFor(), lv, rng);
         rootAttr = ` data-lcs-chain="${words.join(' ')}"`;
         const rung = (w, i) => {
           const top = i === 0;
@@ -499,7 +511,7 @@ function makeCvcKType({ id, slug, mode, set, exerciseType, i18n }) {
       }
 
       if (mode === 'pair') {
-        const picks = drawPairs(BK, lv, rng);
+        const picks = drawPairs(bankFor(), lv, rng);
         rootAttr = ` data-lcs-pos="${d.pos}"`;
         // the key's ring goes round the word AND the line under its letter (the line never sits on the ring)
         const ringOver = (on) => (on ? `<span data-lcs-ringmark style="position:absolute;left:-6px;right:-6px;top:-3px;bottom:-3px;border:3px solid ${T.teal};border-radius:999px"></span>` : '');

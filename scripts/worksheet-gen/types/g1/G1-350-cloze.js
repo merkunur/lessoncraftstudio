@@ -321,6 +321,9 @@ function compose(rng, frames, cfg, loc, globals) {
     const a = answerFor(loc, f.noun, f.form);
     if (answers.has(a.toLocaleLowerCase(loc))) continue;
     if ((themes.get(f.pic.theme) || 0) >= 2) continue;
+    // (live fix round 6, C24) a frame whose pinned picture a child of the language names otherwise (lib/picture-rules-r4.js
+    // NAMED_PIC: the lime that reads as a lemon) is passed over — in the shuffled order, so a page that took none keeps its rows
+    if (require('../../lib/picture-rules-r4.js').namedPic(f.pic.theme, f.pic.noun, String(loc || 'en').slice(0, 2))) continue;
     const g = twinGroupOf(f.noun, twins);
     if (g >= 0 && groups.has(g)) continue;
     if ([...nouns].some((n) => confusable.includes([n, f.noun].sort().join('|')))) continue;

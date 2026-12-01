@@ -2804,32 +2804,30 @@
       "picOpened": true
      },
      {
-      "vocabKey": "pancake",
-      "theme": "breakfast",
-      "noun": "pancake",
-      "word": "Pfannkuchen",
+      "vocabKey": "icicle",
+      "theme": "winter",
+      "noun": "icicle",
+      "word": "Eiszapfen",
       "seg": [
-       "Pf",
+       "Ei",
+       "s",
+       "z",
        "a",
-       "nn",
-       "k",
-       "u",
-       "ch",
+       "pf",
        "e",
        "n"
       ],
       "snd": [
-       "pf",
+       "aɪ",
+       "s",
+       "ts",
        "a",
-       "n",
-       "k",
-       "uː",
-       "x",
+       "pf",
        "ə",
        "n"
       ],
       "silent": [],
-      "stem": "pfannkuchen",
+      "stem": "eiszapfen",
       "picOpened": true
      }
     ]

@@ -360,24 +360,24 @@
           ]
         },
         {
-          "theme": "birds 2",
-          "noun": "pelican",
-          "key": "pelican",
-          "word": "pélican",
+          "theme": "At the Supermarket",
+          "noun": "broccoli",
+          "key": "broccoli",
+          "word": "brocoli",
           "graphemes": [
-            "p",
-            "é",
-            "l",
-            "i",
+            "b",
+            "r",
+            "o",
             "c",
-            "a",
-            "n"
+            "o",
+            "l",
+            "i"
           ],
-          "pos": 2,
+          "pos": 5,
           "split": [
-            "pé",
-            "li",
-            "can"
+            "bro",
+            "co",
+            "li"
           ]
         },
         {
@@ -4922,23 +4922,24 @@
           ]
         },
         {
-          "theme": "birds 2",
-          "noun": "pelican",
-          "key": "pelican",
-          "word": "pélican",
+          "theme": "camping",
+          "noun": "lantern",
+          "key": "lantern",
+          "word": "lanterne",
           "graphemes": [
-            "p",
-            "é",
             "l",
-            "i",
-            "c",
-            "an"
+            "an",
+            "t",
+            "e",
+            "r",
+            "n",
+            "e"
           ],
-          "pos": 5,
+          "pos": 1,
           "split": [
-            "pé",
-            "li",
-            "can"
+            "lan",
+            "ter",
+            "ne"
           ]
         },
         {

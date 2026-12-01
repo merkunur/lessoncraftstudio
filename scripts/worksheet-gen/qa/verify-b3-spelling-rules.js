@@ -178,7 +178,8 @@ function validateBank(b, loc, env) {
       if (!it.theme || !it.noun) out.push(`${tag}: ${role} "${it.word}": no pinned picture`);
       else {
         if (BW_MARK.test(it.theme)) out.push(`${tag}: ${role} "${it.word}": BW theme ${it.theme}`);
-        if (!E.candidates(it.vocabKey, loc).some((c) => c.theme === it.theme && c.noun === it.noun)) out.push(`${tag}: ${role} "${it.word}": picture ${it.theme}/${it.noun} is not a colour-index candidate`);
+        // (live fix round 6: a pin refused only by the named-otherwise rule is retired, not broken — lib/retired-pin.js)
+        if (!E.candidates(it.vocabKey, loc).some((c) => c.theme === it.theme && c.noun === it.noun) && !require('../lib/retired-pin.js').retiredPin(it.theme, it.noun, loc, it.vocabKey)) out.push(`${tag}: ${role} "${it.word}": picture ${it.theme}/${it.noun} is not a colour-index candidate`);
       }
       // (9) the case rule
       if ((loc === 'de') !== /^\p{Lu}/u.test(it.word)) out.push(`${tag}: ${role} "${it.word}": case rule (${loc}) violated`);

@@ -48,11 +48,17 @@ function themeEntry(theme) {
   return t;
 }
 
-/** All nouns of a theme that resolve to a vocab key (label-safe). */
+/**
+ * Drawings RETIRED from every page in every language (live fix round 5, 2026-11-30): the picnic spread shows a wine bottle
+ * and a wine glass — wine has no place on a K-3 page, named or not. A retired drawing is never a noun of its theme.
+ */
+const RETIRED_PICTURES = new Set(['activities/picnic']);
+const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/' + String(noun)).toLowerCase());
+/** All nouns of a theme that resolve to a vocab key (label-safe), retired drawings left out. */
 function labelSafeNouns(theme) {
   const t = themeEntry(theme);
   return Object.entries(t.nouns)
-    .filter(([, v]) => v.vocabKey)
+    .filter(([noun, v]) => v.vocabKey && !retiredPicture(theme, noun))
     .map(([noun, v]) => ({ noun, vocabKey: v.vocabKey, px: v.px }));
 }
 
@@ -95,4 +101,4 @@ function labelsForKey(vocabKey, locale) {
   return (v && v[locale]) || null;
 }
 
-module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, labels, labelsForKey };
+module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, labels, labelsForKey, retiredPicture, RETIRED_PICTURES };

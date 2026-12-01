@@ -66,17 +66,21 @@ function makeLitVocabMatch(cfg) {
       // a RETIRED pair (its picture is not what the word says: en hot under a sun, de kalt / pt frio under a penguin; Stage F
       // 2026-11-29) stays in the list, so every sheet that did not draw it keeps its draw, and leaves the sheet it was drawn
       // onto: the first pair of the list (no rng) that is not retired, not on the sheet and clashes with none of it
-      if (drawn.some((p) => p.retired)) {
+      // (live fix round 6, C24: a pair whose drawing a child of the language names otherwise — lib/picture-rules-r4.js
+      // NAMED_PIC: the net, the lime — is retired the same way in that language)
+      const R4n = require('../../lib/picture-rules-r4.js');
+      const off = (p) => !!p.retired || R4n.namedPic(p.theme, p.noun, String(locale || 'en').slice(0, 2));
+      if (drawn.some(off)) {
         drawn = drawn.map((p, i) => {
-          if (!p.retired) return p;
-          const rest = drawn.filter((q, j) => j !== i && !q.retired);
-          const r = all.find((x) => !x.retired && !drawn.includes(x) && rest.every((q) => !clash(x, q)));
+          if (!off(p)) return p;
+          const rest = drawn.filter((q, j) => j !== i && !off(q));
+          const r = all.find((x) => !off(x) && !drawn.includes(x) && rest.every((q) => !clash(x, q)));
           if (!r) throw new Error(`${this.id}: no pair left to replace the retired "${p.word}" in ${locale}`);
           drawn = drawn.map((q, j) => (j === i ? r : q));
           return r;
         });
       }
-      const pairs = slot.anyPictures(ctx, drawn, all.filter((p) => !p.retired), 'pic');
+      const pairs = slot.anyPictures(ctx, drawn, all.filter((p) => !off(p)), 'pic');
 
       let order;
       do { order = rng.shuffle(pairs.map((_, i) => i)); }
@@ -121,7 +125,12 @@ function makeLitVocabMatch(cfg) {
       const rng = ctx.rng;
       const all = pairsByLocale[locale] || pairsByLocale.en || [];
       if (all.length < 8) throw new Error(`${this.id} checkPage: ${all.length} pairs < 8`);
+      // (live fix round 6, C24: a retired pair — and one whose drawing is named otherwise in the language — leaves the page
+      // for the first pair of the list that is not on it; no new random draw, so a page that drew none keeps its draw)
+      const R4n = require('../../lib/picture-rules-r4.js');
+      const off = (p) => !!p.retired || R4n.namedPic(p.theme, p.noun, String(locale || 'en').slice(0, 2));
       const pairs = rng.sample(all, 8);
+      for (let i = 0; i < pairs.length; i++) if (off(pairs[i])) { const r = all.find((x) => !off(x) && !pairs.includes(x)); if (!r) throw new Error(`${this.id} checkPage: no pair left to replace "${pairs[i].word}"`); pairs[i] = r; }
       const blocks = pairs.map((p, i) => {
         // the two other pictures come from other themes when the draw has them (a cap beside "hat", a jug beside "jar":
         // two pictures a child may name with the same word)

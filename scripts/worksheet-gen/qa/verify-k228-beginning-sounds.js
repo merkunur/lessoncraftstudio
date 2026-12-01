@@ -108,11 +108,27 @@ async function checkPages(data, factorySrc, seeds) {
     for (const b of r.meta.bins) { const n = r.meta.items.filter((x) => x.bin === b).length; if (n !== per) f.push(`R2 ${L} L${lv} #${s}: bin ${b} has ${n} pictures, the level asks for ${per}`); }
   }
   const old = fresh(undone, factorySrc, true);
+  // (live fix round 6) the page's FIRST draw: no retirement, no list and no askPics rule of round 4 (lib/picture-rules-r4.js).
+  // A first draw that held an askPics drawing is drawn again from the pictures still live — and which are live depends on the
+  // retirements — so such a page may change without holding a retired picture; R3 holds every OTHER page to its draw. (Round 6
+  // widened askPics, e.g. it: the boombox, the coconut, the hanger.)
+  const NO_ASK = "{ ...require('../../lib/picture-rules-r4.js').askPics(loc2), ";
+  const srcNow = factorySrc || fs.readFileSync(FACTORY, 'utf8');
+  if (!srcNow.includes(NO_ASK)) f.push('R3 the first-draw build cannot switch the askPics rule off (needle moved)');
+  const bare = fresh(undone, srcNow.replace(NO_ASK, '{ '), true);
+  const R4X = require(path.join(WG, 'lib', 'picture-rules-r4.js'));
+  let exempt = 0;
   for (const b of builds) {
     const o = await old.build({ theme: null, difficulty: b.lv, locale: b.L, unit: null }, b.ctx());
     const held = o.meta.items.some((x) => { const it = truth.itemsByLocale[b.L].find((i) => i.noun === x.noun && i.bin === x.bin); return it && (isRetired(it, b.L) || !!(NAMED_OTHERWISE[b.L] || {})[it.theme + '/' + it.noun]); });
-    if (!held && o.bodyHtml !== b.r.bodyHtml) f.push(`R3 ${b.L} L${b.lv} #${b.s} ${b.mode}: the page never held a retired picture but changed`);
+    if (!held && o.bodyHtml !== b.r.bodyHtml) {
+      const b0 = await bare.build({ theme: null, difficulty: b.lv, locale: b.L, unit: null }, b.ctx());
+      const A = R4X.askPics(b.L);
+      if (b0.meta.items.some((x) => { const it = truth.itemsByLocale[b.L].find((i) => i.noun === x.noun && i.bin === x.bin); return it && A[it.theme + '/' + it.noun]; })) { exempt++; continue; }
+      f.push(`R3 ${b.L} L${b.lv} #${b.s} ${b.mode}: the page never held a retired picture but changed`);
+    }
   }
+  if (!factorySrc) console.log(`R3: ${exempt} pages redrawn by the round-4 askPics rule on their first draw (exempt), the rest held to their draw`);
   delete require.cache[NAMED_F]; delete require.cache[SIB_F]; delete require.cache[HELPER_F];
   fresh(JSON.parse(fs.readFileSync(DATA, 'utf8')), null);
   return { f, pages };

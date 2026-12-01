@@ -96,7 +96,8 @@ async function runLints(page, { gradeBand }) {
         const r = visRect(el);
         if (r.width === 0 || r.height === 0) return;
         // an element of an extra page is measured against the footer of its own page (one page: the same footer)
-        const own = el.closest('[data-lcs-page]'), of = own && own !== pageEl ? own.querySelector('.ws-foot') : foot;
+        // (a type's own data-lcs-page marker inside the body — G2-278's scene stage — has no footer: the page's footer counts)
+        const own = el.closest('[data-lcs-page]'), of = (own && own !== pageEl && own.querySelector('.ws-foot')) || foot;
         if (of && of !== foot && (el === of || of.contains(el))) return;
         const t = of === foot ? ft : of.getBoundingClientRect().top;
         if (r.bottom > t + 0.6 && (!worst || r.bottom > worst.bottom)) {

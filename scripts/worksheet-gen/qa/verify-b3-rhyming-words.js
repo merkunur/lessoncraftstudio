@@ -277,9 +277,11 @@ function validateBank(bank, loc, opts = {}) {
     if (excluded(m.vocabKey, loc)) push(tag(`B2_EXCLUDE'd in ${loc}`));
     let entry = null;
     try { entry = entriesFor(m.pic.theme, loc).find((e) => e.vocabKey === m.vocabKey) || null; } catch (e) { push(tag(`theme does not resolve: ${e.message}`)); }
-    if (!entry) push(tag(`vocabKey is not an entry of ${m.pic.theme} in ${loc} (not pictured / excluded / uncached)`));   // rule 1
+    // (live fix round 6: a pin refused only by the named-otherwise rule is retired, not broken — lib/retired-pin.js)
+    const retired6 = require('../lib/retired-pin.js').retiredPin(m.pic.theme, m.pic.noun, loc, m.vocabKey);
+    if (!entry) { if (!retired6) push(tag(`vocabKey is not an entry of ${m.pic.theme} in ${loc} (not pictured / excluded / uncached)`)); }   // rule 1
     else if (lower(displayWord(entry.singular, loc)) !== lower(m.word) && RHYME_WORD_OK[`${loc}|${m.vocabKey}|${lower(m.word)}`] === undefined) push(tag(`word "${m.word}" ≠ displayWord "${displayWord(entry.singular, loc)}"`));
-    if (!candidates(m.vocabKey, loc).some((c) => c.theme === m.pic.theme && c.noun === m.pic.noun)) push(tag(`picture ${ref} is not a colour-index candidate`));
+    if (!retired6 && !candidates(m.vocabKey, loc).some((c) => c.theme === m.pic.theme && c.noun === m.pic.noun)) push(tag(`picture ${ref} is not a colour-index candidate`));
     if (m.picOpened !== true) push(tag('picOpened is not true'));
     if (!(ref in OPENED_LOC)) push(tag(`picture ${ref} was never OPENED (the human open is the gate — a locale block records its own opens under "opened")`));
     else if (OPENED_LOC[ref] !== m.vocabKey) push(tag(`picture ${ref} was opened and is NOT an honest "${m.vocabKey}" (opened as: ${OPENED_LOC[ref] || 'refused'})`));

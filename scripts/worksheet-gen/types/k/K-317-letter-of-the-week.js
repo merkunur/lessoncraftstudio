@@ -73,6 +73,16 @@ function levelSetData() {
   LS_CACHE = platform.exists(f) ? platform.readJson(f) : null;
   return LS_CACHE;
 }
+// live fix round 4 (2026-11-30, lib/ask-guard.js): while a page is drawn again without the drawings a child names
+// otherwise, every letter and unit block leaves them out (the items to find and the foils)
+function askBank(bank, loc) {
+  const B2 = require('../../lib/b2-common.js');
+  if (!B2.askOffOn(loc)) return bank;
+  const A = require('../../lib/picture-rules-r4.js').askPics(loc);
+  const ok = (x) => !(x && x.theme && A[x.theme + '/' + x.noun]);
+  const blk = (b) => ({ ...b, ...(b.items ? { items: b.items.filter(ok) } : {}), ...(b.foils ? { foils: b.foils.filter(ok) } : {}) });
+  return { ...bank, letters: (bank.letters || []).map(blk), ...(bank.units ? { units: bank.units.map(blk) } : {}) };
+}
 function mergedBank(loc) {
   const b = loadBank(BANK, loc);
   const x = (levelSetData() || {})[loc];
@@ -348,7 +358,7 @@ module.exports = {
     const pubBank = loadBank(BANK, loc);
     const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1 && (!unit || pubBank.letters.some((l) => l.L === unit) || (pubBank.units || []).some((u) => u.u === unit));
     _published = published;
-    try { return this._buildWith(published ? pubBank : mergedBank(loc), { theme, difficulty, locale: loc, unit }, ctx); } finally { _published = false; }
+    try { return this._buildWith(askBank(published ? pubBank : mergedBank(loc), loc), { theme, difficulty, locale: loc, unit }, ctx); } finally { _published = false; }
   },
   levelSetData, mergedBank,
 
@@ -746,3 +756,7 @@ module.exports = {
     });
   },
 };
+// live fix round 4 (2026-11-30, BRIEF-4 item 16): letter / sound of the week: the child hears the first sound of every picture; a drawing the child names otherwise is never shown without its
+// word (lib/ask-guard.js — a page that showed none keeps its draw)
+// (live fix round 6, C24: the bank pins each word to one drawing; a drawing named otherwise is refused even with its word printed)
+require('../../lib/ask-guard.js').guard(module.exports, ["K-317","K-325","K-326","K-327","K-328","G1-311"], { named: true });

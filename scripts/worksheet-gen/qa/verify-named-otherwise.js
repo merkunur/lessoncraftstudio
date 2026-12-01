@@ -225,6 +225,16 @@ async function checkPages(src, seeds, pools) {
   const empty = JSON.stringify(Object.fromEntries(LOCS.map((L) => [L, {}])));
   // the pages as they were: the REAL code (never the code under test) with an empty list
   const old = load({ data: empty, sib: '{}', sm: REAL.sm, sort: REAL.sort, helper: REAL.helper });
+  // (live fix round 6) the page's FIRST draw: neither the list nor the askPics rule of round 4 (lib/picture-rules-r4.js) acts.
+  // A first draw that held an askPics drawing is drawn again by the round-4 rule from the pictures still live — and which
+  // pictures are live depends on the list — so such a page may change with the list without drawing one of its pictures;
+  // N3 holds every OTHER page to its draw. (Round 6 widened askPics, e.g. it: the boombox, the coconut, the hanger.)
+  const NO_ASK_SM = "const r4 = require('../../lib/picture-rules-r4.js').askPics(String(locale || 'en').slice(0, 2));";
+  const NO_ASK_SORT = "{ ...require('../../lib/picture-rules-r4.js').askPics(loc2), ";
+  if (!REAL.sm.includes(NO_ASK_SM) || !REAL.sort.includes(NO_ASK_SORT)) f.push('N3 the first-draw build cannot switch the askPics rule off (needle moved)');
+  const bare = load({ data: empty, sib: '{}', sm: REAL.sm.replace(NO_ASK_SM, 'const r4 = {};'), sort: REAL.sort.replace(NO_ASK_SORT, '{ '), helper: REAL.helper });
+  const R4X = require(path.join(WG, 'lib', 'picture-rules-r4.js'));
+  let exempt = 0;
   for (const [id, t] of Object.entries(now)) for (const L of SERVES[id] || LOCS) for (const lv of [1, 2, 3]) for (let s = 1; s <= seeds; s++) for (const mode of ['print', 'key', 'screen']) {
     const ctx = () => ({ rng: makeRng(id + '|' + L + '|' + lv + '|' + s), variant: 1, ...(mode === 'key' ? { answerKey: true } : mode === 'screen' ? { screen: true } : {}) });
     let r;
@@ -233,12 +243,16 @@ async function checkPages(src, seeds, pools) {
     const named = namedFor(id, L);
     for (const p of picsOf(r.bodyHtml)) if (named[p]) f.push(`N2 ${id} ${L} L${lv} #${s} ${mode}: ${p} is on the page — ${named[p].why.slice(0, 60)}`);
     let o; try { o = await old[id].build({ theme: null, difficulty: lv, locale: L, unit: null }, ctx()); } catch (e) { o = null; }
-    if (o && !picsOf(o.bodyHtml).some((p) => named[p]) && o.bodyHtml !== r.bodyHtml) f.push(`N3 ${id} ${L} L${lv} #${s} ${mode}: no named picture drawn, but the page changed`);
+    let b0 = null; if (o && o.bodyHtml !== r.bodyHtml && !picsOf(o.bodyHtml).some((p) => named[p])) { try { b0 = await bare[id].build({ theme: null, difficulty: lv, locale: L, unit: null }, ctx()); } catch (e) { b0 = null; } }
+    const askFirst = !!(b0 && picsOf(b0.bodyHtml).some((p) => R4X.askPics(L)[p]));
+    if (askFirst) exempt++;
+    if (o && !askFirst && !picsOf(o.bodyHtml).some((p) => named[p]) && o.bodyHtml !== r.bodyHtml) f.push(`N3 ${id} ${L} L${lv} #${s} ${mode}: no named picture drawn, but the page changed`);
   }
   if (pools) for (const [id, t] of Object.entries(now)) {
     const d = (t.difficulty && (t.difficulty[2] || t.difficulty[1])) || {};
     void d;
   }
+  if (src === REAL) console.log(`N3: ${exempt} pages redrawn by the round-4 askPics rule on their first draw (exempt), the rest held to their draw`);
   load(REAL);
   return { f, pages };
 }

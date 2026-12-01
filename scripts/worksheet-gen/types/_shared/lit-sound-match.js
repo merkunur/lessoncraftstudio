@@ -77,7 +77,11 @@ function makeLitSoundMatch(cfg) {
       // data/literacy/named-otherwise.json) never stands on the page. A card that drew one takes the first live picture of the
       // list with its own answer (else with an answer the page lacks, else any) — no new random draw, so a page that drew none
       // keeps the draw it shipped with. The picker of a maker never offers one either.
-      const named = (cfg.namedOtherwise && cfg.namedOtherwise[locale]) || null;
+      // (live fix round 4, 2026-11-30: and in every sound-match type the drawings of lib/picture-rules-r4.js askPics — a round
+      // orange fruit, a picture with two regional names, a dartboard / bat / rosette / stork-pelican named otherwise)
+      const named0 = (cfg.namedOtherwise && cfg.namedOtherwise[locale]) || null;
+      const r4 = require('../../lib/picture-rules-r4.js').askPics(String(locale || 'en').slice(0, 2));
+      const named = (named0 || Object.keys(r4).length) ? { ...r4, ...(named0 || {}) } : null;
       const isNamed = (it) => !!(named && named[it.theme + '/' + it.noun]);
       if (named && chosen.some(isNamed)) {
         const wdOf = (it) => it.word || it.noun;

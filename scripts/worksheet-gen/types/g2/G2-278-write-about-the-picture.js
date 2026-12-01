@@ -59,7 +59,13 @@ module.exports = {
     }
     if (pool.length < d.nouns) throw new Error(`G2-278: theme ${theme}/${loc} has ${pool.length} nouns < ${d.nouns}`);
     const picks = slot.pictures(ctx, rng.sample(pool, d.nouns), pool, theme);   // a teacher's pictures (maker): the scene and its word bank follow
-    const scene = sceneStage({ theme, nouns: picks, w: 660, h: d.sceneH, rng, heroIndex: 0, repeats: d.repeats });
+    // live fix round 5 (2026-11-30, in place): a scene the stage cannot place (the round-4 refusals changed which nouns a
+    // copy draws) drops one mirrored repeat at a time — every word of the bank still stands in the picture. A scene that
+    // places at the first try keeps its draw byte for byte.
+    let scene = null;
+    for (let rep = d.repeats; !scene; rep--) {
+      try { scene = sceneStage({ theme, nouns: picks, w: 660, h: d.sceneH, rng, heroIndex: 0, repeats: rep }); } catch (e) { if (!/cannot place/.test(e.message) || rep <= 0) throw e; }
+    }
     const bank = wordBank({ words: picks.map((e) => ({ word: e.word, vocabKey: e.vocabKey, src: fileUri(theme, e.noun) })), wordPx: 15, withIcons: true, ...(d.tick ? { tick: true } : {}) });
     const starters = {};
     if (d.starters === 'd1') L.d1.forEach((s, i) => { if (i < d.rows) starters[i] = s; });
@@ -133,3 +139,6 @@ module.exports = {
     });
   },
 };
+// live fix round 6 (2026-11-30, REVIEW-6): the yellow parrot drawn twice (sv «papegoja» / «ara»), the gerbil beside the mouse (de «Rennmaus» / «Maus») — a page holding two look-alikes of one group (lib/picture-rules-r4.js
+// SHEET_GROUPS) is drawn again without them (lib/ask-guard.js { clash }); a page that holds none keeps its draw, byte for byte
+require('../../lib/ask-guard.js').guard(module.exports, ["G2-278","G2-299","G2-300"], { ask: false, clash: true });

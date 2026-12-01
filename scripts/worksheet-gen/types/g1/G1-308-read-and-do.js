@@ -308,12 +308,19 @@ function select(rng, cands, d) {
 
 /** A strip: nounsMin..nounsMax distinct nouns (no lookalike pair), multiplicities >= 1 and <= maxCount summing to pics, shuffled.
  *  d.want (the base page's "write how many" answer, 2026-11-17): the first noun is shown exactly that many times. */
-function sampleStrip(rng, pool, d) {
+// live fix round 4 (2026-11-30, BRIEF-4 item 12): «Stryk under alla drakar» counts a kite AND a green dinosaur a child
+// calls «drake»: a strip never holds two pictures one word names (singular or plural: de «Drachen» is the kite and the
+// dragons), nor the look-alike groups of lib/picture-rules-r4.js (the kite beside a dragon or dinosaur in de/sv/da/no)
+const R4 = require('../../lib/picture-rules-r4.js');
+const wordsOf = (e) => [e.singular, e.plural].filter(Boolean).map((x) => String(x).trim().toLowerCase());
+const sameWord = (a, b) => { const A = wordsOf(a); return wordsOf(b).some((x) => A.includes(x)); };
+function sampleStrip(rng, pool, d, loc) {
   const nNouns = rng.int(d.nounsMin, d.want ? Math.min(d.nounsMax, d.pics - d.want + 1) : d.nounsMax);
   if (nNouns > d.pics) throw new Error(`G1-308: ${nNouns} nouns > ${d.pics} pictures`);
   for (let t = 0; t < 100; t++) {
     const picked = rng.sample(pool, nNouns);
     if (picked.some((a, i) => picked.some((b, j) => j > i && lookalike(a.vocabKey, b.vocabKey)))) continue;
+    if (picked.some((a, i) => picked.some((b, j) => j > i && sameWord(a, b))) || (loc && R4.sheetClash(picked.map((e) => e.vocabKey), loc))) continue;
     const counts = picked.map(() => 1);
     if (d.want) counts[0] = d.want;
     let rest = d.pics - counts.reduce((a, b) => a + b, 0);
@@ -784,7 +791,7 @@ module.exports = {
     const dw = want ? { ...d, want, countMin: 1 } : d;
     let rows = null, strip = null, lastCands = null;
     for (let s = 0; s < MAX_STRIPS && !rows; s++) {
-      const items = sampleStrip(rng, pool, dw);
+      const items = sampleStrip(rng, pool, dw, loc);
       strip = items.map((e) => e.vocabKey);
       const cands = candidates(bankLoc, strip, dw);
       lastCands = cands;
@@ -922,7 +929,7 @@ module.exports = {
 
     let rows = null, strip = null, lastCands = null;
     for (let s = 0; s < MAX_STRIPS && !rows; s++) {
-      const its = sampleStrip(rng, pool, d);
+      const its = sampleStrip(rng, pool, d, loc);
       strip = its.map((e) => e.vocabKey);
       // countMin 1 (2026-11-03): a write step whose noun is a group of 3 never completed a page (the noun cap leaves its
       // tiles uncovered), so every two-step "write how many" answered 2 — the counted noun may now be a single picture too
@@ -1065,7 +1072,7 @@ module.exports = {
 
     let rows = null, strip = null;
     for (let s = 0; s < MAX_STRIPS && !rows; s++) {
-      const its = sampleStrip(rng, pool, d);
+      const its = sampleStrip(rng, pool, d, loc);
       strip = its.map((e) => e.vocabKey);
       rows = pick(this._truthCandidates(bankLoc, strip, d));
       if (rows) rows = rows.map((r, i) => ({ ...r, n: i + 1 }));

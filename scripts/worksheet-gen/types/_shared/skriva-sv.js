@@ -171,7 +171,7 @@ PAGES.lagga = (lv, rng, ctx) => {
   html += card(label('Min text', 18, { head: true }) + items.map((c) => row(art(c.icon === 'kompis' ? A.shareScene('talk', lv === 3 ? 60 : 72, lv === 3 ? 48 : 60, 1) : A.checkSign(c.icon, lv === 3 ? 48 : 60), `data-svb-checksign="${c.id}"`) + label(c.name, 20, { align: 'left', width: 380 }) + tickBox(40, `data-svb-check="${c.id}"`), 18, 'width:100%;justify-content:flex-start')).join(''), W, 'auto', 'data-svb-checklist="1"', `padding:8px 16px;gap:${lv === 3 ? 4 : 10}px;justify-content:space-around;${lv < 3 ? GROW : ''}`);
   if (lv === 3) html += card(row(label('Kompisens fråga:', 17, { align: 'left', width: 150 }) + writeRows(1, W - 200, 48), 8) + row(label('Min nya mening:', 17, { align: 'left', width: 150 }) + writeRows(1, W - 200, 48), 8), W, 'auto', 'data-svb-revise="1"', 'padding:4px 14px;gap:4px;align-items:flex-start', true);
   const teach = [
-    { b: 'Övningstexten:', t: `en punkt saknas efter meningen ”${shown[stopAt].replace(/\.$/, '')}”` + (lv >= 2 ? `; vid pilen passar ett beskrivande ord före ”${tx.add[1]}” (till exempel stora, små eller fina).` : '.') },
+    { b: 'Övningstexten:', t: `en punkt saknas efter meningen ”${shown[stopAt].replace(/\.$/, '')}”` + (lv >= 2 ? `; vid pilen passar ett beskrivande ord före ”${tx.add[1]}” (till exempel stora, små eller fina).` : '.'), off: true },
     { b: 'Läsa upp:', t: 'barnet läser upp sin egen text för en kompis. Kompisen ställer en fråga, och barnet lägger till ett ord eller en mening som gör texten tydligare. Sist kontrollerar barnet stor bokstav, punkt och mellanrum och kryssar i listan.' },
   ];
   return { html, teach, meta: { read: shown.slice(), items: [tx.id, String(stopAt)], adj: lv === 1 ? tx.add[2] : null } };
@@ -202,7 +202,7 @@ PAGES.tre = (lv) => {
   const html = `<div data-svb-zone="three" style="display:flex;flex-direction:column;gap:${gap}px;width:${W}px;${GROW}">${P.map((p, k) => card(`<div style="display:flex;gap:12px;width:100%;flex:1 1 auto;align-items:stretch"><div style="display:flex;flex-direction:column;gap:4px;width:${pw}px">${row(num(k) + label(p.name, 22, { head: true }), 8, 'justify-content:flex-start')}${drawBox(pw, 120, `data-svb-part3="${p.id}" data-svb-landscape="1"`, 'c')}</div><div style="display:flex;flex-direction:column;justify-content:flex-end;gap:2px;width:${lw}px">${rows(p)}</div></div>`, W, 'auto', `data-svb-three="${p.id}"`, 'padding:6px 8px;' + GROW, true)).join('')}</div>`;
   const teach = [
     { b: 'Så gör ni:', t: 'berätta en kort berättelse och rita den i tre bilder på tavlan: början, mitten och slutet. Barnen tänker ut en egen berättelse, berättar den för en kompis och ritar den sedan i de tre rutorna.' },
-    { b: 'En berättelse i tre bilder:', t: P.map((p) => `${p.name}: ${B.THREE_MODEL[p.name]}`).join(' ') },
+    { b: 'En berättelse i tre bilder:', t: P.map((p) => `${p.name}: ${B.THREE_MODEL[p.name]}`).join(' '), off: true },
     lv === 1 ? { b: 'Nivå 1:', t: 'barnet skriver ett ord vid varje bild. Barnet kan också berätta sin mening, så skriver du ner den.' }
       : lv === 2 ? { b: 'Nivå 2:', t: 'barnet skriver en mening vid varje bild och börjar med Först, Sedan och Sist. Ljudenlig stavning är bra.' }
         : { b: 'Nivå 3:', t: 'barnet skriver två meningar vid varje bild. Den första börjar med Först, Sedan och Sist. Ljudenlig stavning är bra.' },

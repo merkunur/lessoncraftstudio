@@ -20,5 +20,9 @@ module.exports = {
       unitsByLoc: (loc) => (['en', 'fr', 'nl'].includes(loc) ? null : ['en']), levels: { 1: ALL, 2: CORE, 3: ALL } },
     'G1-324': { published: 'animals', levels: { 1: ALL, 2: CORE, 3: ALL } },
   },
+  // 2026-11-30 (native review): no face copy on Thanksgiving where the school does not celebrate it (de keeps it: the theme
+  // is «Erntedankfest» there, a German school harvest festival)
+  // and no copy on the 4th of July outside en (2026-11-30, BRIEF-4 item 22; the live copies stay)
+  themeDenyByLoc: (loc) => [...(['en', 'de'].includes(loc) ? [] : ['thanksgivinng']), ...(loc === 'en' ? [] : ['4th of July'])],
   include: (loc, id) => !(id === 'K-348' && loc === 'fi'),
 };

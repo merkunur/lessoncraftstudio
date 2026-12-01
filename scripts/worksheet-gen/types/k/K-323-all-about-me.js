@@ -258,6 +258,9 @@ module.exports = {
       const heading = literal(L, 'favHeading.' + cat, loc);
       // every option that resolves AND carries a label in this locale; the label is a whole literal (no slot, no digit)
       const live = [];
+      // (live fix round 6, C24: an option whose drawing a child of the language names otherwise — lib/picture-rules-r4.js
+      // NAMED_PIC, e.g. it: the chess set — is noted here and leaves the row after the draw)
+      const R4fav = require('../../lib/picture-rules-r4.js'), namedOpt = new Set();
       for (const o of c.options || []) {
         if (o.color != null) {
           const w = COLOR_WORDS[loc] && COLOR_WORDS[loc][o.color];
@@ -278,9 +281,11 @@ module.exports = {
         if (bw) {
           const t = bwSibling(o.theme, o.noun, key);
           if (!t) continue;                                     // no line-art sibling: the option drops on a line-art copy
+          if (R4fav.namedPic(t, o.noun, loc, key)) namedOpt.add(key);
           live.push({ key, src: fileUri(t, o.noun), label: w, word: w });
           continue;
         }
+        if (R4fav.namedPic(o.theme, o.noun, loc, key)) namedOpt.add(key);
         live.push({ key, src: fileUri(o.theme, o.noun), label: w, word: w });
       }
       if (live.length < perRow) {
@@ -288,8 +293,15 @@ module.exports = {
         continue;                                               // the category drops (design §3 F1 refusal)
       }
       let chosen = rng.sample(live, perRow);
+      // (C24) a drawn option named otherwise gives way to the first live option of the list not in the row — no new random
+      // draw, so a row that drew none keeps its draw
+      for (let i = 0; i < chosen.length; i++) if (namedOpt.has(chosen[i].key)) {
+        const r = live.find((x) => !namedOpt.has(x.key) && !chosen.includes(x));
+        if (!r) throw new Error(`K-323 favourites: ${loc} "${cat}" has no option left to replace ${chosen[i].key} (named otherwise)`);
+        chosen[i] = r;
+      }
       // a teacher's favourites (maker): the row's own options; never a picture or a word another row already shows
-      const role = 'row' + rows.length, mine = slot.words(ctx, chosen, live, role);
+      const role = 'row' + rows.length, mine = slot.words(ctx, chosen, live.filter((x) => !namedOpt.has(x.key)), role);
       if (mine.some((o, i) => o !== chosen[i] && (usedKeys.has(o.key) || usedLabels.has(String(o.label).toLocaleLowerCase(loc))))) { slot.words(ctx && { ...ctx, overrides: null }, chosen, live, role); slot.refuse(ctx, role); } else chosen = mine;
       chosen.forEach((o) => { usedKeys.add(o.key); usedLabels.add(String(o.label).toLocaleLowerCase(loc)); });
       rows.push({ cat, heading, options: chosen, role });

@@ -439,3 +439,6 @@ module.exports = {
     });
   },
 };
+// live fix round 6 (2026-11-30, REVIEW-6): the yellow parrot drawn twice (sv «aror» / «papegojor») — a page holding two look-alikes of one group (lib/picture-rules-r4.js
+// SHEET_GROUPS) is drawn again without them (lib/ask-guard.js { clash }); a page that holds none keeps its draw, byte for byte
+require('../../lib/ask-guard.js').guard(module.exports, ["G2-274","G2-281","G2-282","G2-307","G2-311"], { ask: false, clash: true });

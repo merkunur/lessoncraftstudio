@@ -26,7 +26,7 @@ const PICS = {
   Löwe: { pic: 'zoo animals/lion' }, Igel: { pic: 'forest creatures/hedgehog' }, Lampe: { pic: 'around the house/lamp' }, Löffel: { pic: 'around the house/spoon' },
   Leiter: { pic: 'tools/ladder' }, Laterne: { pic: 'camping/lantern' }, Libelle: { pic: 'insects and bugs/dragonfly' }, Lineal: { pic: 'classroom/ruler' },
   Insel: { pic: 'beach/island' }, Iglu: { pic: 'winter/igloo' }, Lama: { pic: 'farm animals/llama' }, Lamm: { pic: 'farm animals/lamb' }, lila: { pic: 'colors/purple' },
-  Ohr: { pic: 'body parts/ear' }, Orange: { pic: 'fruits/orange' }, Sonne: { pic: 'weather/sun' }, Salat: { pic: 'vegetables/lettuce' }, Socke: { pic: 'accessories/sock' },
+  Ohr: { pic: 'body parts/ear' }, Orange: { pic: 'fruits/orange' }, Oktopus: { pic: 'ocean life/octopus' }, Sonne: { pic: 'weather/sun' }, Salat: { pic: 'vegetables/lettuce' }, Socke: { pic: 'accessories/sock' },
   Sand: { pic: 'summer/sand' }, Saft: { pic: 'breakfast/juice' }, Sessel: { pic: 'furniture/armchair' }, Sieb: { pic: 'kitchen tools/colander' },
   Esel: { pic: 'animals/donkey' }, Rose: { pic: 'flowers/rose' }, Ente: { pic: 'animals/duck' }, Elefant: { pic: 'animals/elephant' }, Engel: { pic: 'christmas/angel' },
   Erdbeere: { pic: 'fruits/strawberry' }, Erbsen: { pic: 'At the Supermarket/peas' }, Ring: { pic: 'accessories/ring' }, Rakete: { pic: 'space/rocket' },
@@ -142,7 +142,11 @@ const STAGES = [
   { n: 3, lesson: 'Die Buchstaben O o und S s',
     units: [{ id: 'o', card: 'Oo', lanes: ['O', 'o'], anlaut: 'Ohr', lg: true }, { id: 's', card: 'Ss', lanes: ['S', 's'], anlaut: 'Sonne', lg: true }],
     hunt: { kind: 'circle', targets: [
-      { id: 'o', pieces: ['o'], pos: 'initial', pool: ['Orange', 'Oma'] },
+      // (live fix round 4, 2026-11-30, BRIEF-4 item 16: the orange drawn alone is a guess — Mandarine, Pfirsich, Aprikose,
+      // in the north Apfelsine — so it never stands in a hunt by first sound)
+      // (live fix round 6, REVIEW-6: the binder is drawn upright and reads as a «Buch» — on g1684-7 a red book lies beside it;
+      // the octopus, «Oktopus», is the O picture)
+      { id: 'o', pieces: ['o'], pos: 'initial', pool: ['Oktopus', 'Oma'] },
       { id: 's', pieces: ['s'], pos: 'initial', pool: ['Socke', 'Sessel', 'Säge', 'Sofa', 'Sonnenblume'] }] },
     syll: ['So', 'Sa', 'Si', 'Mo', 'Lo', 'so', 'sa', 'lo', 'mo', 'si'],
     read: ['O-ma', 'Ma-ma', 'La-ma', 'Lamm', 'li-la'],

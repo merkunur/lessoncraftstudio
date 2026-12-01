@@ -138,9 +138,23 @@ module.exports = {
     // by another word that takes ANOTHER article — "a deer" for an antelope is right for the child and wrong in the key
     // (2026-11-03, final-phase review + native review: data/b2/article-name-risk.js)
     if (!d.showWord && !d.sortWords && A.mode !== 'form') for (const k of Object.keys(NAME_RISK[loc] || {})) refuse.add(String(k).toLowerCase());
-    let pool = distinctByWord(entriesFor(theme, loc).filter(countable).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase())), (e) => e.singular.toLocaleLowerCase(loc));
+    // live fix round 4 (2026-11-30, lib/picture-rules-r4.js): a word with two accepted genders on every article page (both
+    // columns right); where the child names the picture, never a round orange look-alike fruit or a picture with two
+    // regional names; fi «limonadit»; the jet never beside the airplane
+    const R4 = require('../../lib/picture-rules-r4.js');
+    const r4 = new Set((R4.DUAL_GENDER[loc] || []).concat(!d.showWord && !d.sortWords && A.mode !== 'form' ? [...(R4.ASK_KEYS[loc] || [])] : [], A.mode === 'form' ? [...R4.FI_MASS] : []));
+    const themeKeys = new Set(entriesFor(theme, loc).map((e) => String(e.vocabKey).toLowerCase()));
+    if (themeKeys.has('airplane') && themeKeys.has('jet')) r4.add('jet');
+    r4.forEach((k) => refuse.add(k));
+    // live fix round 6 (2026-11-30, REVIEW-6, lib/picture-rules-r4.js articlePic): a bunch of balloons on a singular page; a
+    // range where the oven and stove words differ in gender; where no word is printed, the curtains drawn in a window, the
+    // black-and-white pomegranate, the es-MX beach chair — a drawing a child names with a word of another gender
+    const named6 = !!(d.showWord || d.sortWords);
+    let pool = distinctByWord(entriesFor(theme, loc).filter(countable).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6)), (e) => e.singular.toLocaleLowerCase(loc));
     // the name-risk filter took a noun of THIS theme: the published page changes anyway, so it may borrow too (below)
-    const riskCut = !d.showWord && !d.sortWords && A.mode !== 'form' && entriesFor(theme, loc).some((e) => (NAME_RISK[loc] || {})[e.vocabKey] != null);
+    // (round 4: a round-4 refusal that took a noun of THIS theme changes the published page too, so it may borrow)
+    const riskCut = (!d.showWord && !d.sortWords && A.mode !== 'form' && entriesFor(theme, loc).some((e) => (NAME_RISK[loc] || {})[e.vocabKey] != null))
+      || [...themeKeys].some((k) => r4.has(k)) || entriesFor(theme, loc).some((e) => R4.articlePic(theme, e.noun, loc, named6));
     // fi form mode: each card shows 1 or 3 pictures; chips = [singular, plural]
     const isForm = A.mode === 'form';
     // a word chip holds its word (2026-11-03, the collision gate: fi "granaattiomenat" / "karhunvatukka" ran out of their
@@ -162,7 +176,9 @@ module.exports = {
       if (short.length) {
         const M = require('../../image-cache/resolve.js').manifest();
         const bwOf = (t) => !!(M.themes[t] && M.themes[t].bw);
-        const others = Object.keys(M.themes).filter((t) => t !== theme && bwOf(t) === bwOf(theme)).sort();
+        // (live fix round 6, the coordinator's ruling 4: only from the page's own KIND — food on food, fruit on fruit, music on
+        // music, animals on animals; a theme of no kind, a holiday or a season, borrows nothing — lib/picture-rules-r4.js)
+        const others = R4.borrowThemes(theme, Object.keys(M.themes)).filter((t) => t !== theme && bwOf(t) === bwOf(theme)).sort();
         const have = new Set(pool.map((e) => e.singular.toLocaleLowerCase(loc)));
         for (const k of short) {
           const extra = [];
@@ -170,7 +186,7 @@ module.exports = {
             let es; try { es = entriesFor(t, loc); } catch (e) { continue; }
             for (const e of es.filter(countable)) {
               const w = e.singular.toLocaleLowerCase(loc);
-              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k) continue;
+              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k || !R4.borrowOk(theme, e.vocabKey) || R4.articlePic(t, e.noun, loc, named6)) continue;
               extra.push({ ...e, _theme: t }); have.add(w);
             }
           }
@@ -243,7 +259,9 @@ module.exports = {
         const n = chipLabels.length, bw = Math.floor((440 - (n - 1) * 12) / n);
         const bigChips = articleChips({ chips: chipLabels, correctIndex: key, w: bw, h: 104, fontPx: isForm ? 26 : 38, dots: A.chipDots });
         return `<div style="display:flex;align-items:center;gap:14px;width:660px;height:128px;padding:0 8px;background:#FFFDF8;border:2px solid #EFE4D2;border-radius:16px" data-lcs-item${picTap(ci)} data-lcs-vocab="${e.vocabKey}" data-lcs-key="${key}" data-lcs-count="${count}">` +
-          `<div style="width:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">${pics.replace(/width:(\d+)px;height:(\d+)px/g, (m0, a) => `width:${Math.min(+a, count > 1 ? 56 : (d.showWord ? 72 : 92))}px;height:${Math.min(+a, count > 1 ? 56 : (d.showWord ? 72 : 92))}px`)}${word.replace(/font-size:(\d+)px;/, (m0, px) => `font-size:${Math.min(+px, Math.floor(184 / (0.6 * [...displayWord(e.singular, loc)].length)))}px;white-space:nowrap;`)}</div>` +
+          // (2026-11-30: MANY pictures — two or three 56 px copies — sit side by side in one line; stacked they rose to 172 px
+          // and ran out of the 128 px row, top and bottom — the frame lint on the Finnish K-307 screen)
+          `<div style="width:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">${count > 1 ? '<div style="display:flex;align-items:center;justify-content:center;gap:2px">' : ''}${pics.replace(/width:(\d+)px;height:(\d+)px/g, (m0, a) => `width:${Math.min(+a, count > 1 ? 56 : (d.showWord ? 72 : 92))}px;height:${Math.min(+a, count > 1 ? 56 : (d.showWord ? 72 : 92))}px`)}${count > 1 ? '</div>' : ''}${word.replace(/font-size:(\d+)px;/, (m0, px) => `font-size:${Math.min(+px, Math.floor(184 / (0.6 * [...displayWord(e.singular, loc)].length)))}px;white-space:nowrap;`)}</div>` +
           `<div style="flex:1;display:flex;justify-content:center">${bigChips.replace('class="ws-achips"', 'class="ws-achips" style="gap:12px;flex-wrap:nowrap"')}</div></div>`;
       }
       return `<div class="ws-card-stage" style="flex-direction:column;gap:6px" data-lcs-item${picTap(ci)} data-lcs-vocab="${e.vocabKey}" data-lcs-key="${key}" data-lcs-count="${count}">` +

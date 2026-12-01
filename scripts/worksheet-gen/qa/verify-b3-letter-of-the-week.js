@@ -148,7 +148,9 @@ function validateBank(bank, loc) {
     if (!traceable(w)) push(tag(`"${w}" is not traceable()`));
     // rule 6: picture pinned to a colour (theme, noun) carrying the key
     if (BW_MARKER.test(String(x.theme))) push(tag(`"${w}" pinned to a BW theme "${x.theme}" (localized BW marker)`));
-    else if (!candidates(x.key, loc).some((c) => c.theme === x.theme && c.noun === x.noun)) push(tag(`"${w}" picture ${x.theme}/${x.noun} does not carry key ${x.key} in the colour picture index`));
+    // (live fix round 6: a pin refused only by the named-otherwise rule is retired, not broken — the ask-guard keeps it off
+    // every page; lib/retired-pin.js)
+    else if (!candidates(x.key, loc).some((c) => c.theme === x.theme && c.noun === x.noun) && !require('../lib/retired-pin.js').retiredPin(x.theme, x.noun, loc, x.key)) push(tag(`"${w}" picture ${x.theme}/${x.noun} does not carry key ${x.key} in the colour picture index`));
     return !!e;
   };
   for (const l of bank.letters) {

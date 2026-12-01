@@ -239,7 +239,11 @@ async function checkPages(src, seeds, quick) {
   let pages = 0;
   const jr = JSON.parse(src.data);
   const now = load(src);
-  const old = load({ ...src, base: REAL.base, type: REAL.type.replace(/\n  judgeRetired: require\([^)]*\),/, '') });
+  // (round 4: the list is a lazy getter — stripped the same way)
+  const old = load({ ...src, base: REAL.base, type: REAL.type.replace(/\n  judgeRetired: require\([^)]*\),/, '').replace(/\n  get judgeRetired\(\) \{[^\n]*\},/, '') });
+  // (round 4: the type also retires every lib/picture-rules-r4.js askPics drawing — a page that held one may move)
+  const R4 = require('../lib/picture-rules-r4.js');
+  const jrAll = (L) => ({ ...R4.askPics(L), ...(jr[L] || {}) });
   const locs = quick ? ['de', 'it', 'es', 'pt', 'nl', 'sv', 'no'] : LOCS;
   // the unit pages (a class that must be on the page as a rhyming pair): every class whose pictures hold a retired one and
   // still has two live pictures, seeds 1-3 at level 2
@@ -281,9 +285,9 @@ async function checkPages(src, seeds, quick) {
       // (REVIEW-3: a retired picture on ANY card, or in es / it / pt an assonant non-rhyming card, lets the page move)
       held = cardsOf(o.bodyHtml).some((c) => {
         if (c.pics.length !== 2) return false;
-        if (c.pics.some((p) => offEvery((jr[L] || {})[p]))) return true;
+        if (c.pics.some((p) => offEvery(jrAll(L)[p]))) return true;
         const rh = classesOf(L, c.pics[0]).some((x) => classesOf(L, c.pics[1]).includes(x));
-        if (rh && c.pics.some((p) => offRhyming((jr[L] || {})[p]))) return true;
+        if (rh && c.pics.some((p) => offRhyming(jrAll(L)[p]))) return true;
         if (!rh && Object.entries(NO_FOIL[L] || {}).some(([k, cids]) => c.pics.includes(k) && cids.some((cid) => classesOf(L, c.pics.find((p) => p !== k) || '').includes(cid)))) return true;
         if (rh || !ASSONANCE[L]) return false;
         return nearPair(L, c.pics[0], c.pics[1]);

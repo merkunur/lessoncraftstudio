@@ -36,6 +36,9 @@ function ringCorrect(html) {
 
 module.exports = {
   id: 'K-288',
+  // the answer key keeps the page's own title; «Answer Key» stands in the name line (render-instance.js keyHead) — live fix round 7:
+  // «title — Answer Key» took one more title line on the fi K-307 and it K-288 keys and ran them past the page box / the footer
+  keyLabelOnKey: true,
   slug: 'circle-the-article',
   gradeBand: 'K',
   assetClass: 'icon-placement',
@@ -150,11 +153,11 @@ module.exports = {
     // range where the oven and stove words differ in gender; where no word is printed, the curtains drawn in a window, the
     // black-and-white pomegranate, the es-MX beach chair — a drawing a child names with a word of another gender
     const named6 = !!(d.showWord || d.sortWords);
-    let pool = distinctByWord(entriesFor(theme, loc).filter(countable).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6)), (e) => e.singular.toLocaleLowerCase(loc));
+    let pool = distinctByWord(entriesFor(theme, loc).filter(countable).filter((e) => !refuse.has(String(e.vocabKey).toLowerCase()) && !R4.articlePic(theme, e.noun, loc, named6, level)), (e) => e.singular.toLocaleLowerCase(loc));
     // the name-risk filter took a noun of THIS theme: the published page changes anyway, so it may borrow too (below)
     // (round 4: a round-4 refusal that took a noun of THIS theme changes the published page too, so it may borrow)
     const riskCut = (!d.showWord && !d.sortWords && A.mode !== 'form' && entriesFor(theme, loc).some((e) => (NAME_RISK[loc] || {})[e.vocabKey] != null))
-      || [...themeKeys].some((k) => r4.has(k)) || entriesFor(theme, loc).some((e) => R4.articlePic(theme, e.noun, loc, named6));
+      || [...themeKeys].some((k) => r4.has(k)) || entriesFor(theme, loc).some((e) => R4.articlePic(theme, e.noun, loc, named6, level));
     // fi form mode: each card shows 1 or 3 pictures; chips = [singular, plural]
     const isForm = A.mode === 'form';
     // a word chip holds its word (2026-11-03, the collision gate: fi "granaattiomenat" / "karhunvatukka" ran out of their
@@ -186,13 +189,31 @@ module.exports = {
             let es; try { es = entriesFor(t, loc); } catch (e) { continue; }
             for (const e of es.filter(countable)) {
               const w = e.singular.toLocaleLowerCase(loc);
-              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k || !R4.borrowOk(theme, e.vocabKey) || R4.articlePic(t, e.noun, loc, named6)) continue;
+              if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) !== k || !R4.borrowOk(theme, e.vocabKey) || R4.articlePic(t, e.noun, loc, named6, level)) continue;
               extra.push({ ...e, _theme: t }); have.add(w);
             }
           }
           pool = pool.concat(rng.shuffle(extra).slice(0, want - (hist[k] || 0)));
         }
       }
+    }
+    // live fix round 7 (2026-12-01, REVIEW-7 in place first): a theme the refusals left smaller than one page of cards borrows from
+    // its own kind (lib/picture-rules-r4.js borrowThemes / borrowOk, colour from colour) up to one page, any article
+    if ((!isPublished || riskCut) && !isForm && pool.length < d.cards) {
+      const M = require('../../image-cache/resolve.js').manifest();
+      const bwOf = (t) => !!(M.themes[t] && M.themes[t].bw);
+      const keyOf = (e) => A.keyFor({ ...e, key: e.vocabKey }, { level, count: 1 });
+      const have = new Set(pool.map((e) => e.singular.toLocaleLowerCase(loc)));
+      const extra = [];
+      for (const t of R4.borrowThemes(theme, Object.keys(M.themes)).filter((x) => x !== theme && bwOf(x) === bwOf(theme)).sort()) {
+        let es; try { es = entriesFor(t, loc); } catch (e) { continue; }
+        for (const e of es.filter(countable)) {
+          const w = e.singular.toLocaleLowerCase(loc);
+          if (refuse.has(String(e.vocabKey).toLowerCase()) || have.has(w) || keyOf(e) == null || !R4.borrowOk(theme, e.vocabKey) || R4.articlePic(t, e.noun, loc, named6, level)) continue;
+          extra.push({ ...e, _theme: t }); have.add(w);
+        }
+      }
+      pool = pool.concat(rng.shuffle(extra).slice(0, d.cards - pool.length));
     }
     let cardsData = null, guard = 0, relaxed = false;
     while (!cardsData && guard++ < 400) {
@@ -222,6 +243,16 @@ module.exports = {
       const okMix = keys.length >= Math.min(2, nChips) && keys.every((k) => hist[k] >= floor) &&
         (nChips <= 2 || keys.length >= 2) && (published || guard > 300 || keys.every((k) => hist[k] <= ceil));
       if (!okMix) continue;
+      // live fix round 7 (2026-12-01, REVIEW-7 #19 the hornbill beside the toucan, #43 «sofa» and «couch»): never two look-alikes
+      // of one group on an article page (lib/picture-rules-r4.js SHEET_GROUPS): the group keeps its first member in the pool, the
+      // next draw takes the page
+      const clash7 = R4.sheetClash(new Set(cand.map((c) => String(c.e.vocabKey).toLowerCase())), loc);
+      if (clash7) {
+        const g = R4.SHEET_GROUPS.find((x) => x.id === clash7), kOf = (e) => String(e.vocabKey).toLowerCase();
+        const inPool = new Set(pool.map(kOf)), keep = g.keys.find((x) => inPool.has(x));
+        pool = pool.filter((e) => !g.keys.includes(kOf(e)) || kOf(e) === keep);
+        continue;
+      }
       cardsData = rng.shuffle(cand);
       // a NEW page never in a tapping rhythm (a, an, a, an …)
       if (!isPublished) { const { tappingRhythm } = require('../../lib/answer-slots.js'); for (let g = 0; g < 50 && tappingRhythm(cardsData.map((c) => c.key), isForm ? 2 : chips.length); g++) cardsData = rng.shuffle(cand); }

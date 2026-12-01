@@ -135,7 +135,8 @@ module.exports = {
   },
 
   async verify(page) {
-    return page.evaluate(() => {
+    return page.evaluate((PNT) => {
+      const __pnDisp = (w, L) => { const lo = String(w).toLocaleLowerCase(L); return ((PNT && PNT.byWord[L]) || {})[lo] || ((PNT && PNT.whole[L]) || {})[lo] || lo.replace(/\p{L}+/gu, (t) => ((PNT && PNT.tokens[L]) || {})[t] || t); };   // (round 8: a name keeps its capital — lib/proper-nouns.js)
       const fails = [];
       const lang = (document.documentElement.lang || 'en').slice(0, 2);
       const rows = [...document.querySelectorAll('[data-lcs-word]')];
@@ -159,7 +160,7 @@ module.exports = {
           if ([...word].some((ch) => ch.toLocaleLowerCase(lang) === ch && ch.toLocaleUpperCase(lang) !== ch)) {
             fails.push(`row ${i + 1}: "${word}" is not all capitals`);
           }
-        } else if ((lang === 'de') !== isUpper) fails.push(`row ${i + 1}: case rule (${lang}) violated for "${word}"`);
+        } else if (lang === 'de' ? !isUpper : __pnDisp(word, lang) !== word) fails.push(`row ${i + 1}: case rule (${lang}) violated for "${word}"`);
         if (row.dataset.lcsCase !== (isUpper ? 'upper' : 'lower')) fails.push(`row ${i + 1}: case stamp mismatch`);
         const img = row.querySelectorAll('img');
         if (img.length !== 1 || !img[0].complete || img[0].naturalWidth === 0) fails.push(`row ${i + 1}: picture missing/broken`);
@@ -189,6 +190,6 @@ module.exports = {
         if (!main.dataset.lcsEmptySlot) fails.push(`row ${i + 1}: no empty writing trio`);
       });
       return fails;
-    });
+    }, require('../../lib/proper-nouns.js').tables());
   },
 };

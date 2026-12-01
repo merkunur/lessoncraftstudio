@@ -1,0 +1,299 @@
+{
+ "_note": "Round 7 (REVIEW-7 #12 fr p «loup», #42 en e «pie, tie, blue, bear, earth»), generalised to every letter bank: the words of a letter-of-the-week block (K-317 family) in which the page's letter is NOT HEARD where the page counts it. Mode: all = not heard anywhere (or heard only where the page does not look: es «higo», da/no «hval» — the h is silent, so the letter sounds FIRST); initial = the first letter is not heard, a later one is (no «kikkert»). Judged by me, word by word, as a K-1 teacher of the language would hear them; the faces that PRINT the word and ask the child to READ it (K-327 every language, fr K-326 «Lis le mot») are exempt. de, it, sv, fi: none found (de final -e and sv/no retroflex r are heard and taught; devoicing is a heard sound).",
+ "_readPositions": [
+  "fr"
+ ],
+ "_spareNote": "In place first: when a page runs out of its own words in which the letter is heard, the swap may take a word of ANOTHER block of the same bank (its picture and graphemes as the native panel wrote them), only from this list — each judged by me: the letter heard, at that place, in an everyday word.",
+ "_spare": {
+  "en": {
+   "g": [
+    "dragon",
+    "kangaroo",
+    "flamingo"
+   ]
+  },
+  "no": {
+   "g": [
+    "kenguru",
+    "flamingo",
+    "mango"
+   ]
+  },
+  "fr": {
+   "c": [
+    "brocoli",
+    "avocat",
+    "toucan",
+    "tracteur",
+    "escargot",
+    "biscuit",
+    "placard"
+   ],
+   "g": [
+    "tigre",
+    "dragon",
+    "kangourou",
+    "escargot",
+    "toboggan",
+    "règle",
+    "rectangle"
+   ],
+   "n": [
+    "banane",
+    "canard",
+    "renard",
+    "domino",
+    "téléphone",
+    "ananas",
+    "robinet",
+    "bonnet",
+    "canapé",
+    "dinosaure",
+    "ordinateur",
+    "astronaute",
+    "tournesol",
+    "muffin"
+   ],
+   "s": [
+    "ananas",
+    "diplodocus"
+   ]
+  }
+ },
+ "_silentStartNote": "A first letter that is written but not heard (or heard as another sound): never a spare at the start of a word in that language.",
+ "_silentStart": {
+  "fr": "^h",
+  "pt": "^h",
+  "es": "^h",
+  "it": "^h",
+  "en": "^(kn|wr|wh|gn|ps)",
+  "da": "^h[vj]",
+  "no": "^(h[vj]|gj|kj|sk[jiyøe])",
+  "sv": "^(sj|skj|stj|tj|kj|lj|dj|gj|hj|sk[eiyäö])",
+  "nl": "^$",
+  "de": "^$",
+  "fi": "^$"
+ },
+ "fr": {
+  "t": {
+   "chat": "all",
+   "lit": "all",
+   "lait": "all",
+   "bonnet": "all",
+   "biscuit": "all",
+   "croissant": "all",
+   "éléphant": "all"
+  },
+  "d": {
+   "nid": "all",
+   "gland": "all",
+   "canard": "all",
+   "lézard": "all",
+   "renard": "all",
+   "placard": "all"
+  },
+  "c": {
+   "bûche": "all",
+   "pince": "all",
+   "pouce": "all",
+   "scène": "all",
+   "banc": "all"
+  },
+  "g": {
+   "ange": "all",
+   "luge": "all",
+   "doigt": "all"
+  },
+  "f": {
+   "cerf": "all"
+  },
+  "h": {
+   "hamac": "all",
+   "harpe": "all",
+   "herbe": "all",
+   "hibou": "all",
+   "huile": "all",
+   "héron": "all",
+   "hockey": "all",
+   "hamster": "all",
+   "heureux": "all",
+   "horloge": "all",
+   "hérisson": "all",
+   "hamburger": "all",
+   "hirondelle": "all",
+   "chat": "all",
+   "chou": "all",
+   "bûche": "all",
+   "chien": "all",
+   "phare": "all",
+   "short": "all",
+   "vache": "all"
+  },
+  "m": {
+   "jambe": "all",
+   "lampe": "all"
+  },
+  "n": {
+   "ange": "all",
+   "banc": "all",
+   "dent": "all",
+   "gant": "all",
+   "cygne": "all",
+   "danse": "all",
+   "dinde": "all",
+   "lion": "all",
+   "main": "all",
+   "pain": "all",
+   "avion": "all",
+   "bison": "all",
+   "chien": "all",
+   "héron": "all",
+   "lapin": "all",
+   "lutin": "all"
+  },
+  "p": {
+   "loup": "all"
+  },
+  "s": {
+   "rose": "all",
+   "vase": "all",
+   "bison": "all",
+   "fusée": "all",
+   "bras": "all",
+   "blocs": "all",
+   "colis": "all",
+   "gants": "all"
+  },
+  "x": {
+   "cheveux": "all",
+   "ciseaux": "all",
+   "heureux": "all",
+   "rideaux": "all",
+   "paresseux": "all"
+  },
+  "z": {
+   "nez": "all"
+  },
+  "y": {
+   "hockey": "all"
+  }
+ },
+ "en": {
+  "s": {
+   "fish": "all",
+   "rose": "all"
+  },
+  "b": {
+   "lamb": "all",
+   "thumb": "all",
+   "comb": "all"
+  },
+  "a": {
+   "ear": "all"
+  },
+  "e": {
+   "eye": "all",
+   "earth": "all",
+   "earthworm": "all",
+   "bear": "all",
+   "pie": "all",
+   "tie": "all",
+   "toe": "all",
+   "blue": "all"
+  },
+  "g": {
+   "stage": "all"
+  },
+  "i": {
+   "bird": "all",
+   "oil": "all"
+  },
+  "o": {
+   "owl": "all",
+   "oven": "all",
+   "oil": "all",
+   "cow": "all",
+   "book": "all"
+  }
+ },
+ "es": {
+  "i": {
+   "higo": "all"
+  },
+  "o": {
+   "hoja": "all"
+  }
+ },
+ "pt": {
+  "h": {
+   "harpa": "all",
+   "hambúrguer": "all",
+   "hipopótamo": "all",
+   "helicóptero": "all"
+  }
+ },
+ "nl": {
+  "w": {
+   "erwten": "all"
+  }
+ },
+ "da": {
+  "e": {
+   "cykel": "all"
+  },
+  "v": {
+   "hval": "all",
+   "hveps": "all",
+   "hvalros": "all"
+  }
+ },
+ "no": {
+  "d": {
+   "hund": "all",
+   "hånd": "all",
+   "and": "all",
+   "brød": "all",
+   "bord": "all",
+   "blad": "all",
+   "sand": "all",
+   "rød": "all",
+   "glad": "all",
+   "strand": "all",
+   "bånd": "all",
+   "bonde": "all",
+   "gjerde": "all",
+   "sandkasse": "all",
+   "jordbær": "all",
+   "slede": "all"
+  },
+  "g": {
+   "geit": "all",
+   "fugl": "all",
+   "negl": "all",
+   "regn": "all",
+   "tunge": "all",
+   "finger": "all",
+   "slange": "all",
+   "engel": "all",
+   "stige": "all"
+  },
+  "n": {
+   "tunge": "all",
+   "finger": "all",
+   "slange": "all",
+   "engel": "all",
+   "kenguru": "all",
+   "mango": "all",
+   "benk": "all"
+  },
+  "k": {
+   "kirke": "all",
+   "kylling": "all",
+   "kikkert": "initial"
+  },
+  "v": {
+   "hval": "all",
+   "hvit": "all"
+  }
+ }
+}

@@ -24,6 +24,10 @@
 'use strict';
 
 const ALL = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi'];
+// live fix round 7 (2026-12-01, REVIEW-7): my per-language judgments of every drawing an article or a naming page can show
+const R7D = require('./picture-rules-r7-data.js');
+/** round 7: refused on a naming page in loc (r7 data ask) */
+const askR7 = (theme, noun, loc) => { const a = R7D.ask[(String(theme) + '/' + String(noun)).toLowerCase()]; return !!(a && a[1].split(' ').includes(loc)); };
 
 /** words with two accepted genders (article pages refuse them) — vocab keys per locale */
 const DUAL_GENDER = {
@@ -75,18 +79,38 @@ for (const p of PELICANS) NAMED_PIC[p] = { locales: ALL, why: 'a white bird with
 /** pt clementina (Brazil: tangerina / mexerica) — every clementine picture, filled in from the library */
 const PT_CLEMENTINE = { key: 'clementine', locales: ['pt'], why: '«clementina» is rare in Brazil, where a child says tangerina or mexerica' };
 
+// live fix round 8 (2026-12-01): the SHOULD fallback switch (lib/should-fallback.js). On: the should refusals are lifted for the
+// retry of a page that refuses to build without them (every must stays). A counter, so a nested retry restores it.
+let _shouldOff = 0;
+function setShouldFallback(on) { _shouldOff = Math.max(0, _shouldOff + (on ? 1 : -1)); }
+const shouldOff = () => _shouldOff > 0;
+// live fix round 8 (2026-12-01, REVIEW-10 ruling 1): the CARD context (lib/card-context.js). A page that PRINTS a word under a
+// picture (the card types, CARD_TYPES) prints the everyday NOUN for the drawn object: an activity or verb word under an object or a
+// person («singing» under a microphone, «skating» under one skate, «reading» under a reading girl), a weather adjective under a cloud
+// or a sun («cloudy», «sunny»), an abstract word under a fir («evergreen») is refused there (CARD_NAMED, filled by the block). The
+// same drawings stay where their word IS the lesson (the verb-form pages, the weather-symbol pages): outside a card build the context
+// is off. A counter, as the should switch.
+let _cardCtx = 0;
+function setCardContext(on) { _cardCtx = Math.max(0, _cardCtx + (on ? 1 : -1)); }
+const cardContext = () => _cardCtx > 0;
+const CARD_NAMED = {};
+const CARD_TYPES = new Set(['K-284', 'K-287', 'K-302', 'K-303', 'K-313', 'K-324', 'K-347', 'K-348', 'K-349', 'K-350', 'G1-242', 'G1-251', 'G1-252', 'G1-305', 'G1-308',
+  'G1-324', 'G1-325', 'G1-326', 'G1-327', 'G1-328', 'G1-329', 'G1-338', 'G1-339', 'G1-340', 'G1-341', 'G1-409', 'G1-410', 'G1-411', 'G2-274', 'G2-278', 'G2-281', 'G2-282',
+  'G2-299', 'G2-300', 'G2-307', 'G2-311']);
 /** true when the drawing theme/noun is named otherwise in loc (printing and asking types refuse it) */
 function namedPic(theme, noun, loc, vocabKey) {
   const k = (String(theme) + '/' + String(noun)).toLowerCase();
   const e = NAMED_PIC[k];
-  if (e && e.locales.includes(loc)) return true;
+  if (e && e.locales.includes(loc) && !(e.should && shouldOff())) return true;
+  { const c = _cardCtx > 0 && CARD_NAMED[k]; if (c && c.locales.includes(loc) && !(c.should && shouldOff())) return true; }   // (round 8: on a card page)
   if (vocabKey && String(vocabKey).toLowerCase() === PT_CLEMENTINE.key && PT_CLEMENTINE.locales.includes(loc)) return true;
   return false;
 }
 function namedPicWhy(theme, noun, loc, vocabKey) {
   const k = (String(theme) + '/' + String(noun)).toLowerCase();
   const e = NAMED_PIC[k];
-  if (e && e.locales.includes(loc)) return e.why;
+  if (e && e.locales.includes(loc) && !(e.should && shouldOff())) return e.why;
+  { const c = _cardCtx > 0 && CARD_NAMED[k]; if (c && c.locales.includes(loc) && !(c.should && shouldOff())) return c.why; }   // (round 8: on a card page)
   if (vocabKey && String(vocabKey).toLowerCase() === PT_CLEMENTINE.key && PT_CLEMENTINE.locales.includes(loc)) return PT_CLEMENTINE.why;
   return null;
 }
@@ -101,7 +125,7 @@ const SHEET_GROUPS = [
   { id: 'kite', keys: ['kite'].concat(DINO), locales: ['de', 'sv', 'da', 'no'], pairWith: 'kite' },
 ];
 /** the groups of a locale */
-const groupsOf = (loc) => SHEET_GROUPS.filter((g) => !g.locales || g.locales.includes(loc));
+const groupsOf = (loc) => SHEET_GROUPS.filter((g) => (!g.locales || g.locales.includes(loc)) && !(g.should && shouldOff()));
 /** the id of the first look-alike group a set of vocab keys holds two of (the kite group: the kite and any of the others) */
 function sheetClash(keys, loc) {
   const ks = new Set([...keys].map((k) => String(k).toLowerCase()));
@@ -114,7 +138,7 @@ function sheetClash(keys, loc) {
 /** the keys a redraw drops so no group can clash: every member but the first (the kite group: every dragon and dinosaur) */
 function clashDrops(loc) {
   const out = new Set();
-  for (const g of groupsOf(loc)) g.keys.slice(1).forEach((k) => out.add(k));
+  for (const g of groupsOf(loc)) (g.drop || g.keys.slice(1)).forEach((k) => out.add(k));   // (round 8: a category group drops its word)
   return out;
 }
 
@@ -125,7 +149,8 @@ function clashDrops(loc) {
  */
 const _ask = {};
 function askPics(loc) {
-  if (_ask[loc]) return _ask[loc];
+  const _ck = loc + (shouldOff() ? '~should-lifted' : '');
+  if (_ask[_ck]) return _ask[_ck];
   const M = require('../image-cache/resolve.js').manifest();
   const out = {};
   const keys = ASK_KEYS[loc] || new Set();
@@ -139,10 +164,11 @@ function askPics(loc) {
       if (np) why = np;
       const ap = ASK_PIC[(t + '/' + n).toLowerCase()];   // round 6: refused only where the name is asked
       if (!why && ap && ap.locales.includes(loc)) why = ap.why;
+      if (!why && askR7(t, n, loc)) { const a7 = R7D.ask[(t + '/' + n).toLowerCase()], w7 = R7D.why[a7[0]]; if (!(shouldOff() && a7[2] && a7[2].split(' ').includes(loc))) why = w7 + ' (round 7)'; }
       if (why) out[t + '/' + n] = { at: '2026-11-30', from: 'BRIEF-4', why };
     }
   }
-  return (_ask[loc] = out);
+  return (_ask[_ck] = out);
 }
 /** the vocab keys of the asking families that refuse by key (lib/picture-name-risk.js nameRisky): ASK_KEYS + the keys whose
  *  every drawing is named otherwise in loc (the dartboard, the award rosette, nl «straaljager», the pelican) */
@@ -169,7 +195,7 @@ function everyDrawingRefused(loc, k) {
     if (String(e.vocabKey || '').toLowerCase() !== k) continue;
     n++;
     const ap = ASK_PIC[(t + '/' + nn).toLowerCase()];
-    if (namedPic(t, nn, loc, k) || (ap && ap.locales.includes(loc))) refused++;
+    if (namedPic(t, nn, loc, k) || (ap && ap.locales.includes(loc)) || askR7(t, nn, loc)) refused++;
   }
   return (c[k] = n > 0 && refused === n);
 }
@@ -272,7 +298,11 @@ const ARTICLE_PIC = {
 };
 const BUNCH = new Set(Object.keys(ARTICLE_PIC).filter((k) => ARTICLE_PIC[k].always));
 /** true when an article page refuses the drawing theme/noun in loc (named: the page prints the word) */
-function articlePic(theme, noun, loc, named) {
+function articlePic(theme, noun, loc, named, level) {
+  // (level: the page's article level — 3 = the it il / lo / la / l' pages; a D entry is refused there only)
+  // round 7: my per-language judgments — A (a pair, a bunch, a mass noun) on every article page, U where no word is printed
+  const a7 = (R7D.article[loc] || {})[(String(theme) + '/' + String(noun)).toLowerCase()];
+  if (a7 && !(a7[0] === 'S' && shouldOff()) && (a7[0] === 'A' || (!named && (a7[0] !== 'D' || level === 3)))) return true;
   const e = ARTICLE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
   if (!e) return false;
   if (e.always) return true;
@@ -284,7 +314,7 @@ function articlePic(theme, noun, loc, named) {
   return e.alt.some((a) => { const ga = V[a] && V[a][loc] && V[a][loc][2]; return !!ga && ga !== g; });
 }
 /** a drawing that shows several of its thing (never on a one-or-many card) */
-const bunchPic = (theme, noun) => BUNCH.has((String(theme) + '/' + String(noun)).toLowerCase());
+const bunchPic = (theme, noun) => { const k = (String(theme) + '/' + String(noun)).toLowerCase(); return BUNCH.has(k) || R7D.bunch.includes(k); };
 // look-alikes never two on one sheet: the goldfish drawn twice (pets/fish is the goldfish again), the yellow parrot drawn
 // twice (the macaw), the toucan and the hornbill, three motor boats (a ship, a boat, a yacht), the gerbil and the mouse
 SHEET_GROUPS.push(
@@ -333,6 +363,315 @@ function borrowThemes(theme, allThemes) {
   return allThemes.filter((t) => src.has(t.toLowerCase()));
 }
 /** may an article page on `theme` borrow a noun of this vocab key (the things of a kind's themes that are not of the kind) */
-const borrowOk = (theme, vocabKey) => { const k = kindOf(theme); return !!k && !(NOT_OF_KIND[k] || []).includes(String(vocabKey).toLowerCase()); };
+const borrowOk = (theme, vocabKey) => { const k = kindOf(theme); const v = String(vocabKey).toLowerCase(); return !!k && !(NOT_OF_KIND[k] || []).includes(v) && (!KIND_ONLY[k] || KIND_ONLY[k].includes(v)); };   // (round 7: KIND_ONLY)
 
-module.exports = { ALL, DUAL_GENDER, ABSTRACT, FI_MASS, FRUIT_LOOKALIKE, REGIONAL, ASK_KEYS, NAMED_PIC, PT_CLEMENTINE, namedPic, namedPicWhy, SHEET_GROUPS, sheetClash, clashDrops, askPics, askKey, ASK_PIC, ARTICLE_PIC, articlePic, bunchPic, KIND_THEMES, kindOf, borrowThemes, borrowOk };
+// ── live fix round 7 (2026-12-01, REVIEW-7-RESULT: the native re-check of round 6) ─────────────────────────────────────
+// Every drawing below was opened (r7/q-review.png, r7/gsheet.png, the 2,084 drawings of r7/vis-1..14.png) before its rule was
+// written; the per-language judgments live in lib/picture-rules-r7-data.js (article pages, naming pages, the bunches).
+const SEVEN = (locales, why, should) => ({ locales, why, ...(should ? { should: true } : {}) });   // should: the coordinator's SHOULD class
+const NOT = (...ls) => ALL.filter((l) => !ls.includes(l));
+Object.assign(NAMED_PIC, {
+  // one giant berry that reads as a plum (REVIEW-7 #10, #30, #33): never printed «blueberry», never asked
+  'fruits/blueberry': SEVEN(ALL, 'one giant blue berry: a child says plum (prugna, plommon, Pflaume …), not blueberry'),
+  'breakfast/blueberry': SEVEN(ALL, 'one giant blue berry: a child says plum, not blueberry'),
+  'at the supermarket/blueberry': SEVEN(ALL, 'one giant blue berry: a child says plum, not blueberry'),
+  // a heart with wings printed or asked as «angel» (REVIEW-7 #6); the Easter egg with wings the same
+  'valentine bw/angel': SEVEN(ALL, 'a heart with wings: a child says heart (hjärta, Herz, cœur …), not angel'),
+  'easter bw 2/angel': SEVEN(ALL, 'an egg with wings: a child says egg, not angel'),
+  // a TREE under the fruit's word (r7 contact sheets): a child says tree
+  'tree/apple': SEVEN(ALL, 'an apple tree under the word for the fruit'), 'tree/banana': SEVEN(ALL, 'a banana palm under the word for the fruit'),
+  'tree/cherry': SEVEN(ALL, 'a cherry tree under the word for the fruit'), 'tree/coconut': SEVEN(ALL, 'a coconut palm under the word for the fruit'),
+  'tree/lemon': SEVEN(ALL, 'a lemon tree under the word for the fruit'), 'tree/pear': SEVEN(ALL, 'a pear tree under the word for the fruit'),
+  // a football HELMET printed «football» (r7/gsheet.png)
+  'sports bw/football': SEVEN(ALL, 'a football helmet printed with the word for the ball or the game: a child says helmet'),
+  // the American football elsewhere than the US: the game is unknown, its name is long (Football américain, Amerikansk fotboll …)
+  'activities/football': SEVEN(NOT('en'), 'an American football printed «Football américain» / «Amerikansk fotboll»: a game a child here does not know', true),
+  'sports bw 2/football': SEVEN(NOT('en'), 'an American football printed «Football américain» / «Amerikansk fotboll»: a game a child here does not know', true),
+  // a ball printed with the name of the GAME (REVIEW-7 #39 it «calcio» → «pallone»): en «soccer», fr «football», es «fútbol»,
+  // pt «futebol», it «calcio» (de Fußball, nl voetbal, sv fotboll … name the ball too); basketball and volleyball the same in
+  // fr «basket», es «básquetbol», pt «basquete», it «pallacanestro» / «pallavolo», es «voleibol», pt «vôlei»
+  'activities/soccer': SEVEN(['en', 'fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game (soccer, football, fútbol, futebol, calcio): a child says ball'),
+  'sports bw/soccer': SEVEN(['en', 'fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game: a child says ball'),
+  'activities/basketball': SEVEN(['fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game (básquetbol, basquete, pallacanestro): a child says ball'),
+  'sports bw/basketball': SEVEN(['fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game: a child says ball'),
+  'sports bw 2/basketball': SEVEN(['fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game: a child says ball'),
+  'sports bw/volleyball': SEVEN(['fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game (voleibol, vôlei, pallavolo): a child says ball'),
+  'sports bw 2/volleyball': SEVEN(['fr', 'es', 'pt', 'it'], 'a ball printed with the name of the game: a child says ball'),
+  // es-MX: a Vespa is «motoneta» (REVIEW-7 #38); the library's «scooter» word is the kick scooter
+  'vehicles/scooter': SEVEN(['es'], 'a Vespa printed «scooter»: a Mexican child says motoneta (REVIEW-7 should, es-MX)', true), 'toys/scooter': SEVEN(['es'], 'a Vespa printed «scooter»: a Mexican child says motoneta (REVIEW-7 should, es-MX)', true),
+  'vehicles bw/scooter': SEVEN(['es'], 'a Vespa printed «scooter»: a Mexican child says motoneta (REVIEW-7 should, es-MX)', true), 'sports bw/scooter': SEVEN(['es'], 'a Vespa printed «scooter»: a Mexican child says motoneta (REVIEW-7 should, es-MX)', true),
+  // the cardinal: a bird unknown in Europe (REVIEW-7 #32 sv «kardinal» → domherre / rödhake); known in the Americas
+  'birds 2/cardinal': SEVEN(['de', 'fr', 'it', 'nl', 'sv', 'da', 'no', 'fi'], 'a cardinal: a bird a European child does not know', true),
+  'forest creatures/cardinal': SEVEN(['de', 'fr', 'it', 'nl', 'sv', 'da', 'no', 'fi'], 'a cardinal: a bird a European child does not know', true),
+  // sv: «jumpsuit», «snödräkt», «sweatshirt» are not a Swedish child's words (REVIEW-7 #24, #28: overall, tröja); da «sweatshirt» (#35)
+  'clothing/jumpsuit': SEVEN(['sv'], 'dungarees printed «jumpsuit»: a Swedish child says hängselbyxor (plural) or overall'),
+  'clothing/snowsuit': SEVEN(['sv'], '«snödräkt»: a Swedish child says overall', true),
+  'clothing/sweatshirt': SEVEN(['sv', 'da'], '«sweatshirt»: a Swedish child says tröja, a Danish child trøje', true),
+  'apparel bw/sweatshirt': SEVEN(['sv', 'da'], '«sweatshirt»: a Swedish child says tröja, a Danish child trøje', true),
+});
+// two accepted genders: de «das / der Croissant» (REVIEW-7 #15)
+DUAL_GENDER.de.push('croissant');
+// look-alikes never two on one sheet (r7 contact sheets, CLASH; REVIEW-7 #19 the toucan and the hornbill on an ARTICLE page,
+// #30/#34 the round orange fruits on every card sheet, #31 «brev» and «kuvert», #35 the two tops, #24 the overalls, #43 the sofas)
+SHEET_GROUPS.push(
+  { id: 'roundorange', keys: ['orange', 'clementine', 'peach', 'apricot', 'nectarine', 'persimmon', 'mango', 'grapefruit'], locales: null },
+  { id: 'envelope', keys: ['envelope', 'letter'], locales: null },
+  { id: 'top', keys: ['sweater', 'sweatshirt', 'hoodie'], locales: null },
+  { id: 'overall', keys: ['snowsuit', 'jumpsuit', 'overalls'], locales: null },
+  { id: 'sofa', keys: ['sofa', 'couch'], locales: null },
+  { id: 'swan', keys: ['swan', 'goose'], locales: null },
+  { id: 'antelope', keys: ['antelope', 'gazelle'], locales: null },
+  { id: 'bag', keys: ['handbag', 'purse'], locales: null },
+  { id: 'beewasp', keys: ['bee', 'wasp'], locales: null },
+  { id: 'bigcat', keys: ['leopard', 'jaguar', 'cheetah'], locales: null },
+  { id: 'canoe', keys: ['canoe', 'kayak'], locales: null },
+  { id: 'cook', keys: ['chef', 'cook', 'baker'], locales: null },
+  { id: 'crawler', keys: ['caterpillar', 'centipede', 'millipede'], locales: null },
+  { id: 'crown', keys: ['crown', 'tiara'], locales: null },
+  { id: 'digger', keys: ['excavator', 'bulldozer'], locales: null },
+  { id: 'fridge', keys: ['fridge', 'refrigerator'], locales: null },
+  { id: 'frog', keys: ['frog', 'toad'], locales: null },
+  { id: 'jug', keys: ['jug', 'pitcher'], locales: null },
+  { id: 'lizard', keys: ['lizard', 'gecko', 'iguana', 'chameleon', 'salamander'], locales: null },
+  { id: 'longleg', keys: ['stork', 'crane', 'heron'], locales: null },
+  { id: 'muffin', keys: ['muffin', 'cupcake'], locales: null },
+  { id: 'octo', keys: ['octopus', 'squid'], locales: null },
+  { id: 'pigeon', keys: ['dove', 'pigeon'], locales: null },
+  { id: 'pillow', keys: ['pillow', 'cushion'], locales: null },
+  { id: 'ringbread', keys: ['donut', 'doughnut', 'bagel'], locales: null },
+  { id: 'shoe', keys: ['shoe', 'sneaker'], locales: null },
+  { id: 'shovel', keys: ['shovel', 'spade'], locales: null },
+  { id: 'sled', keys: ['sled', 'sleigh'], locales: null },
+  { id: 'turtle', keys: ['turtle', 'tortoise'], locales: null },
+  { id: 'umbrella', keys: ['umbrella', 'parasol'], locales: null },
+);
+SHEET_GROUPS.find((g) => g.id === 'mouse').keys.push('hamster');
+// borrowing (REVIEW-7 #19, #29, #40: a butterfly and a ray on the birds page, a donkey on the dinosaurs page, an apron, a fence
+// and a window on the furniture page, a parsnip on the sweets page, an onion on the bakery page, shampoo on kitchen tools, a
+// cactus among the toys): the page's OWN kind, narrower — birds from birds, dinosaurs from dinosaurs, the sea from the sea, the
+// farm from the farm …; a general animals page from every animal theme; sweets and bakery from sweets and bakery only (the
+// sweet and baked things of the black-and-white food sets too, never their pizza or soup); breakfast from breakfast, bakery and
+// fruit; fruit and vegetables apart; furniture and kitchen from their own; the house from the house, furniture and kitchen
+const ANIMAL_THEMES = KIND_THEMES.animals.slice();
+const FOOD_BW = ['food bw', 'food bw 2', 'food bw 3', 'yummy food bw'];
+delete KIND_THEMES.animals; delete KIND_THEMES.food; delete KIND_THEMES.fruit; delete KIND_THEMES.home;
+Object.assign(KIND_THEMES, {
+  birds: ['birds', 'birds 2', 'birds bw', 'birds bw 2'],
+  dinosaurs: ['dinosaurs', 'dinosaurs bw'],
+  sea: ['ocean life', 'sea life bw', 'sea life bw 2', 'ocean friends bw'],
+  bugs: ['insects and bugs', 'bugs bw'],
+  reptiles: ['reptiles and amphibians'],
+  farm: ['farm animals', 'farm animals bw', 'farm friends bw'],
+  pets: ['pets', 'pets bw'],
+  zoo: ['zoo animals', 'zoo animals bw', 'safari friends bw', 'polar friends bw'],
+  forest: ['forest creatures', 'forest friends bw'],
+  animals: ['animals', 'animals bw', 'animals bw 2', 'animals bw 3', 'animals bw 4', 'animals bw 5'],
+  fruit: ['fruits', 'fruits bw'],
+  vegetables: ['vegetables', 'vegetables bw', 'vegetables bw 2'],
+  sweets: ['desserts and sweets', 'dessert bw'],
+  bakery: ['bakery'],
+  breakfast: ['breakfast'],
+  food: FOOD_BW.slice(),
+  furniture: ['furniture', 'furniture bw'],
+  kitchen: ['kitchen tools', 'kitchen bw'],
+  home: ['around the house', 'household bw', 'home bw', 'home bw 2', 'home friends bw'],
+});
+for (const k of Object.keys(KIND_SOURCES)) delete KIND_SOURCES[k];
+Object.assign(KIND_SOURCES, {
+  animals: ANIMAL_THEMES,
+  sweets: ['desserts and sweets', 'dessert bw', 'bakery'].concat(FOOD_BW),
+  bakery: ['bakery', 'desserts and sweets', 'dessert bw'].concat(FOOD_BW),
+  breakfast: ['breakfast', 'bakery', 'fruits'],
+  food: FOOD_BW.concat(['fruits bw', 'vegetables bw', 'vegetables bw 2', 'dessert bw']),
+  home: ['around the house', 'household bw', 'home bw', 'home bw 2', 'home friends bw', 'furniture', 'furniture bw', 'kitchen tools', 'kitchen bw'],
+});
+// the only things a sweets or a bakery page takes from another set (vocab keys)
+const SWEET_KEYS = ['biscuit', 'brownie', 'cake', 'candy', 'cheesecake', 'chocolate', 'cookie', 'cupcake', 'donut', 'doughnut', 'eclair', 'ice-cream',
+  'lollipop', 'macaron', 'milkshake', 'muffin', 'pancake', 'pie', 'popsicle', 'pudding', 'sundae', 'tart', 'waffle'];
+const KIND_ONLY = { sweets: SWEET_KEYS, bakery: SWEET_KEYS.concat(['bagel', 'baguette', 'bread', 'bun', 'croissant', 'pretzel', 'toast']) };
+delete NOT_OF_KIND.food;
+Object.assign(NOT_OF_KIND, { sea: ['coral', 'seaweed'], food: ['glass'], breakfast: ['glass'], toys: NOT_OF_KIND.toys.concat(['cactus']) });
+
+// ── REVIEW-8 (2026-12-01, the native read of the pool sheets; r7/review8-rules.js): every must in its language, its class in every
+// language. The per-language refusals are in lib/picture-rules-r7-data.js; here the drawings named otherwise everywhere, the two-
+// gender words, and the look-alike groups the reviewer listed (one of each per sheet, naming and article pages included).
+Object.assign(NAMED_PIC, {
+  'around the house/glass': SEVEN(ALL, 'REVIEW-8: a WINE glass with red wine (retired from the sound pages since round 2): never on a sheet for six-year-olds'),
+  'farm animals bw/antelope': SEVEN(ALL, 'REVIEW-8: the antelope retired in round 3: still in the article pools (es, fi)'),
+  'valentine bw 2/diamond': SEVEN(ALL, 'REVIEW-8: a ring with a diamond printed «diamond» / «rhombus» / «romb»: a child says ring'),
+  'beach bw 2/cocktail': SEVEN(ALL, 'REVIEW-8: a cocktail glass with an umbrella: not a children\'s drink or word'),
+  'miscellaneous/orchard': SEVEN(ALL, 'REVIEW-8: ONE apple tree printed «orchard»: a child says tree'),
+  'clothing/jumpsuit': SEVEN(ALL.filter((l) => l !== 'pt' && l !== 'fi'), 'REVIEW-8: dungarees printed «jumpsuit» (en: overalls, it: salopette, sv: hängselbyxor)'),
+  'toys bw 2/guitar': SEVEN(['pt'], 'pt-BR: an electric guitar is «a guitarra»; «o violão» (the printed word) is the acoustic one'),
+  'toys bw/guitar': SEVEN(['pt'], 'pt-BR: an electric guitar is «a guitarra»; «o violão» (the printed word) is the acoustic one'),
+  'objects bw/guitar': SEVEN(['pt'], 'pt-BR: an electric guitar is «a guitarra»; «o violão» (the printed word) is the acoustic one'),
+});
+if (!DUAL_GENDER.es.includes('macaw')) DUAL_GENDER.es.push('macaw');   // es-MX «la guacamaya» beside «el guacamayo»
+if (!DUAL_GENDER.de.includes('sock')) DUAL_GENDER.de.push('sock');   // de «der Socken» (south, AT, CH) beside «die Socke»
+for (const keys of [["chick","duckling","duck"],["chicken","hen"],["pot","saucepan","pan"],["cup","mug"],["jug","pitcher"],["couch","sofa"],["fridge","refrigerator"],["clock","alarm-clock"],["carpet","rug"],["cushion","pillow"],["kettle","teapot"],["envelope","letter"],["shovel","spade"],["cheetah","jaguar","leopard"],["gerbil","hamster","mouse"],["gecko","lizard","iguana"],["tortoise","turtle"],["goldfish","fish","clownfish"],["eagle","hawk","falcon"],["macaw","parrot"],["moose","reindeer","deer"],["wasp","bee"],["slug","snail"],["frog","toad"],["orca","dolphin"],["octopus","squid"],["hamburger","cheeseburger"],["bagel","donut","doughnut"],["muffin","cupcake"],["pie","tart","cheesecake"],["oatmeal","porridge"],["hoodie","sweatshirt","sweater"],["pants","trousers","jeans","sweatpants"],["sled","sleigh"],["bonfire","campfire"],["bulldozer","excavator","loader"],["ship","boat","ferry","yacht"]]) {
+  const g = SHEET_GROUPS.find((x) => !x.locales && !x.pairWith && x.keys.some((k) => keys.includes(k)));
+  if (g) { for (const k of keys) if (!g.keys.includes(k)) g.keys.push(k); } else SHEET_GROUPS.push({ id: 'r8-' + keys[0], keys: keys.slice(), locales: null });
+}
+
+// ── REVIEW-9 (2026-12-01, round 8: the native re-check of round 7; r8/review9-rules.js): every must class in all 11 languages (the
+// per-language refusals and their other names are in lib/picture-rules-r7-data.js); here the drawings named otherwise wherever printed
+// or asked — the abstract words under a picture (a season, a holiday, an event), the bow printed «barrette», the earmuffs drawn as
+// headphones … —, the look-alike groups, the SHOULD groups, and the category word beside its members.
+Object.assign(NAMED_PIC, {
+  'miscellaneous/autumn': SEVEN(ALL, 'REVIEW-9: an autumn tree printed «autumn» / «höst»: a child says tree (it came back in place of the refused orchard)'),
+  'thanksgivinng/autumn': SEVEN(ALL, 'REVIEW-9: a maple leaf printed «autumn»: a child says leaf'),
+  'travel and holiday bw/camp': SEVEN(ALL, 'REVIEW-9: a tent printed «camp»: a child says tent'),
+  'activities/camping': SEVEN(ALL, 'REVIEW-9: a tent printed «camping»: a child says tent'),
+  'christmas bw/christmas': SEVEN(ALL, 'REVIEW-9: a Christmas tree printed «Christmas» / «jul»: a child says tree'),
+  'weather/cold': SEVEN(ALL, 'REVIEW-9: a penguin in a scarf printed «cold»: a child says penguin'),
+  'post office/delivery': SEVEN(ALL, 'REVIEW-9: a delivery man with a box printed «delivery»: a child says postman'),
+  'easter bw/easter': SEVEN(ALL, 'REVIEW-9: a bunny with eggs printed «Easter» / «påsk»: a child says rabbit'),
+  'miscellaneous/halloween': SEVEN(ALL, 'REVIEW-9: a jack-o\'-lantern printed «Halloween»: a child says pumpkin'),
+  'thanksgivinng/harvest': SEVEN(ALL, 'REVIEW-9: a sheaf of wheat printed «harvest»: a child says wheat'),
+  'weather/hot': SEVEN(ALL, 'REVIEW-9: a sun printed «hot»: a child says sun'),
+  '4th of july/liberty': SEVEN(ALL, 'REVIEW-9: the Statue of Liberty printed «liberty» / «Freiheit»: a child says statue'),
+  'activities/science': SEVEN(ALL, 'REVIEW-9: a microscope printed «science»: a child says microscope'),
+  'accessories/barrette': SEVEN(ALL, 'REVIEW-9: a red bow printed «barrette» / «hårspänne»: a hair clip is not a bow (REVIEW-9 #36)'),
+  'accessories/earmuffs': SEVEN(ALL, 'REVIEW-9: earmuffs drawn as headphones (REVIEW-9 #41: «kuulokkeet»)'),
+  'winter/earmuffs': SEVEN(ALL, 'REVIEW-9: earmuffs drawn as headphones (REVIEW-9 #41: «kuulokkeet»)'),
+  'fruits bw/apricot': SEVEN(ALL, 'REVIEW-9: the black-and-white apricot is the round outline of an apple with a leaf (REVIEW-9 #39)'),
+  'tree/cherry': SEVEN(ALL, 'REVIEW-9: a blossoming tree printed «cherry»: a child says tree'),
+  'fruits/cherry': SEVEN(ALL, 'REVIEW-9: a cherry drawn as one big round fruit with a leaf: a child says apple, also under the word'),
+  'at the supermarket/cherry': SEVEN(ALL, 'REVIEW-9: a cherry drawn as one big round fruit with a leaf: a child says apple, also under the word'),
+  'camping/cabin': SEVEN(ALL, 'REVIEW-9: a holiday cottage drawn as an ordinary house: a child says house, also under the word'),
+  'winter/cabin': SEVEN(ALL, 'REVIEW-9: a holiday cottage drawn as an ordinary house: a child says house, also under the word'),
+  'camping/rope': SEVEN(ALL, 'REVIEW-9: the rope reads as a plunger or a ladle, also under the word'),
+  'around the house/heater': SEVEN(['sv'], 'REVIEW-9: sv «värmare» is not what a Swedish child calls an oil radiator: «element» (REVIEW-9 #35)'),
+  'post office/truck': SEVEN(['sv'], 'REVIEW-9: sv «lastbil» printed under a post van: «postbil» (REVIEW-9 #52)', true),
+  'at the supermarket/butter': SEVEN(ALL, 'REVIEW-10: a yellow block with holes: cheese'),
+  'breakfast/butter': SEVEN(ALL, 'REVIEW-10: a yellow block with holes: cheese'),
+  'bakery/eclair': SEVEN(ALL, 'REVIEW-10: a bun with a red line: a hot dog'),
+  'birds 2/magpie': SEVEN(ALL, 'REVIEW-10: a black bird with an orange breast: not a magpie'),
+  'birds 2/sparrow': SEVEN(ALL, 'REVIEW-10: a black, white and orange bird: a swallow'),
+  'accessories/ribbon': SEVEN(ALL, 'REVIEW-10: a bow, not a ribbon'),
+  'weather/puddle': SEVEN(ALL, 'REVIEW-10: water with a grass rim: a pond'),
+  'spring/puddle': SEVEN(ALL, 'REVIEW-10: water with a grass rim: a pond'),
+  'accessories/badge': SEVEN(ALL, 'REVIEW-10: a medal rosette, not a badge'),
+  'around the house/curtains': SEVEN(ALL, 'REVIEW-10: a window with curtains: a window'),
+  'zoo animals/otter': SEVEN(ALL, 'REVIEW-10: an upright animal: a meerkat'),
+  'zoo animals/armadillo': SEVEN(ALL, 'REVIEW-10: a striped rat-like animal: not an armadillo'),
+  'fruits/fig': SEVEN(ALL, 'REVIEW-10: reads as an onion or a plum'),
+  'around the house/rug': SEVEN(ALL, 'REVIEW-10: a framed square with dots: a picture'),
+  'classroom/eraser': SEVEN(ALL, 'REVIEW-10: a red-and-navy block: not an eraser'),
+  'music/trombone': SEVEN(ALL, 'REVIEW-10: reads as a trumpet'),
+  'accessories/cape': SEVEN(ALL, 'REVIEW-10: a purple garment with a collar and buttons: a coat'),
+  'food bw 2/sausage': SEVEN(ALL, 'REVIEW-10: a chain of beads: a necklace or a caterpillar'),
+  'accessories/purse': SEVEN(['de','fr','es','pt','it','nl','sv','fi'], 'REVIEW-10: a handbag under a coin-purse word (Geldbörse, porte-monnaie, monedero, portemonnee, portmonnä, kukkaro …)'),
+  'at the supermarket/pretzels': SEVEN(['en','sv'], 'REVIEW-10: a plural word under one pretzel', true),
+  'easter bw/cookie': SEVEN(['en','fr','es','sv','da','no'], 'REVIEW-10: the B&W cookie reads as a pizza', true),
+  'things that fly/pegasus': SEVEN(['de'], 'REVIEW-10: a child says «Einhorn»', true),
+  'breakfast/pancake': SEVEN(['fr'], 'REVIEW-10: a thick pancake is not a «crêpe»', true),
+  'birds 2/quail': SEVEN(['fr'], 'REVIEW-10: unknown to a child', true),
+  'pets/gerbil': SEVEN(['fr'], 'REVIEW-10: reads as a hamster', true),
+  'weather/mittens': SEVEN(['es'], 'REVIEW-10: Mexican children say «guantes»', true),
+  'vehicles/boat': SEVEN(['es'], 'REVIEW-10: a ship: «barco»', true),
+  'pets/cockatiel': SEVEN(['es','it','fi'], 'REVIEW-10: unknown to a child', true),
+  'camping/firefly': SEVEN(['es'], 'REVIEW-10: reads as a fly', true),
+  'toys bw 2/ufo': SEVEN(['pt'], 'REVIEW-10: Brazilian children say «disco voador»', true),
+  'bakery/toast': SEVEN(['pt'], 'REVIEW-10: a plain bread slice', true),
+  'at the supermarket/can': SEVEN(['it'], 'REVIEW-10: a soup tin is «barattolo»', true),
+  'camping/rock': SEVEN(['it'], 'REVIEW-10: one stone: «sasso»', true),
+  'accessories/headband': SEVEN(['nl'], 'REVIEW-10: «haarband» / «diadeem»', true),
+  'at the supermarket/sauce': SEVEN(['sv'], 'REVIEW-10: a ketchup bottle: «ketchup»', true),
+  'beach bw 2/umbrella': SEVEN(['sv'], 'REVIEW-10: a beach umbrella is «parasoll»', true),
+  'clothing/jeans': SEVEN(['sv'], 'REVIEW-10: knee-length: «jeansshorts»', true),
+  'vehicles/subway': SEVEN(['sv'], 'REVIEW-10: an overground train: «tåg»', true),
+  'fruits/persimmon': SEVEN(['sv'], 'REVIEW-10: reads as a tomato; unknown to a child', true),
+  'valentine bw/card': SEVEN(['sv'], 'REVIEW-10: an envelope, the same drawing as valentine bw 2/letter', true),
+  'kitchen tools/jar': SEVEN(['da'], 'REVIEW-10: a glass jar: «glas»', true),
+  'at the supermarket/water': SEVEN(['it'], 'REVIEW-10: a water bottle; the object is «bottiglia» («Acqua»)', true),
+  'christmas/bell': SEVEN(['nl'], 'REVIEW-10: a church bell is «klok»; «bel» is a doorbell or bike bell («Bel»)', true),
+});
+// REVIEW-10 ruling 1: a card page prints the everyday NOUN for the drawn object — an activity / verb word, a weather adjective or an
+// abstract word under a picture is refused on the card pages (CARD_TYPES), and only there (namedPic in the card context)
+Object.assign(CARD_NAMED, {
+  '4th of july/baseball': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/baking': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/biking': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/baseball': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/dancing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/fishing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/gymnastics': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/hiking': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/jumping': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/knitting': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/painting': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/photography': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/pottery': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/reading': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/running': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/sewing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/singing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/skating': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/skiing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/theater': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/swimming': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/tennis': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'activities/writing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'summer/swimming': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'winter/hockey': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'winter/skating': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'winter/sledding': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'winter/skiing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'winter/snowboarding': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/baseball': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/bowling': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/boxing': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/golf': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/hockey': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'sports bw/tennis': { locales: ALL, why: 'REVIEW-10: an activity or verb word under an object or a person: a card prints the everyday noun («singing» under a microphone, «skating» under one skate)' },
+  'weather/cloudy': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'weather/partly_cloudy': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'weather/rainy': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'weather/stormy': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'weather/sunny': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'nature bw/cloudy': { locales: ALL, why: 'REVIEW-10: a weather adjective under a cloud or a sun: a card prints the noun («cloudy», «rainy», «sunny», «stormy»)' },
+  'winter/evergreen': { locales: ['en','fr','es','pt','it','nl','sv','da','no','fi'], why: 'REVIEW-10: an abstract or plant word under a fir (en «evergreen», sv «vintergröna» = periwinkle): a child says pine / fir / tree (de now «Tanne»)' },
+});
+for (const keys of [['gerbil','hamster','mouse','chinchilla'],['dresser','nightstand'],['wardrobe','cabinet'],['cookie','biscuit']]) {
+  const g = SHEET_GROUPS.find((x) => !x.locales && !x.pairWith && !x.should && x.keys.some((k) => keys.includes(k)));
+  if (g) { for (const k of keys) if (!g.keys.includes(k)) g.keys.push(k); } else SHEET_GROUPS.push({ id: 'r9-' + keys[0], keys: keys.slice(), locales: null });
+}
+SHEET_GROUPS.push({ id: 'r10-van-fr', keys: ['van','mail-truck'], locales: ['fr'] });
+// (should: new sheets avoid the pair — the guard draws again without the second key —, a live page is not listed for it)
+SHEET_GROUPS.push({ id: 'r9s-vulture', keys: ['eagle','vulture'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-jeep', keys: ['car','jeep'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-waffle', keys: ['pie','waffle'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-robin', keys: ['bird','robin'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-bud', keys: ['tulip','bud'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-trombone', keys: ['trumpet','trombone'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r9s-mitten', keys: ['mittens','mitten'], locales: ['nl'], should: true });
+SHEET_GROUPS.push({ id: 'r10s-jaguar', keys: ['leopard','jaguar'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-purse', keys: ['handbag','purse'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-badge', keys: ['medal','badge'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-closet', keys: ['wardrobe','closet'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-kettle', keys: ['teapot','kettle'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-chef', keys: ['cook','chef'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-farmer', keys: ['farmer','gardener'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-hanger', keys: ['towel','hanger'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-card', keys: ['letter','card'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-porridge', keys: ['porridge','oatmeal','cereal'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-spade', keys: ['shovel','spade'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-parasol', keys: ['umbrella','parasol'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-snail', keys: ['snail','slug'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-meerkat', keys: ['meerkat','otter'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-sunny', keys: ['sun','sunny'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-cloudy', keys: ['cloud','cloudy'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-stormy', keys: ['thunderstorm','stormy'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-swallow', keys: ['swallow','sparrow'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-pigeon', keys: ['pigeon','dove'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-turtle', keys: ['turtle','tortoise'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-ship', keys: ['ship','boat'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-train', keys: ['train','subway'], locales: null, should: true });
+SHEET_GROUPS.push({ id: 'r10s-peach', keys: ['apple','peach'], locales: null, should: true });
+// (a category word beside one of its members: the bird and the flamingo are both «a bird» — REVIEW-9 #34)
+SHEET_GROUPS.push({ id: 'r9h-bird', keys: ['bird','chicken','cardinal','canary','dove','crow','duck','eagle','falcon','finch','flamingo','goose','hen','hawk','heron','hummingbird','macaw','kingfisher','magpie','ostrich','owl','parrot','peacock','pelican','penguin','puffin','pigeon','quail','robin','rooster','seagull','sparrow','stork','swallow','swan','toucan','turkey','vulture','woodpecker','hornbill','duckling','chick'], locales: null, pairWith: 'bird', drop: ['bird'] });
+SHEET_GROUPS.push({ id: 'r9h-flower', keys: ['flower','aster','begonia','azalea','bluebell','buttercup','carnation','columbine','cornflower','crocus','daffodil','dahlia','dandelion','forget-me-not','forsythia','hibiscus','hydrangea','jasmine','lavender','lilac','lily','lotus','marigold','orchid','peony','petunia','phlox','snowdrop','rose','sunflower','trillium','tulip','violet','wisteria','zinnia','daisy','bud'], locales: null, pairWith: 'flower', drop: ['flower'] });
+SHEET_GROUPS.push({ id: 'r9h-fish', keys: ['fish','angelfish','clownfish','goldfish','pufferfish','tuna','shark','salmon','trout'], locales: null, pairWith: 'fish', drop: ['fish'] });
+
+module.exports = { setShouldFallback, shouldOff, setCardContext, cardContext, CARD_NAMED, CARD_TYPES, ALL, DUAL_GENDER, ABSTRACT, FI_MASS, FRUIT_LOOKALIKE, REGIONAL, ASK_KEYS, NAMED_PIC, PT_CLEMENTINE, namedPic, namedPicWhy, SHEET_GROUPS, sheetClash, clashDrops, askPics, askKey, ASK_PIC, ARTICLE_PIC, articlePic, bunchPic, KIND_THEMES, kindOf, borrowThemes, borrowOk };

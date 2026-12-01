@@ -234,7 +234,9 @@ const SPELLING_RULES = {
         { theme: 'ocean life', noun: 'orca', vocabKey: 'orca', word: 'orca', gaps: [{ from: 2, len: 1 }], g: 'c', side: 'rule', plural: 'orcas', pluralGap: null },
         { theme: 'ocean life', noun: 'shark', vocabKey: 'shark', word: 'shark', gaps: [{ from: 4, len: 1 }], g: 'k', side: 'contrast', plural: 'sharks', pluralGap: null },
         { theme: 'pets', noun: 'gecko', vocabKey: 'gecko', word: 'gecko', gaps: [{ from: 2, len: 2 }], g: 'ck', side: 'rule', plural: 'geckos', pluralGap: null },
-        { theme: 'post office', noun: 'truck', vocabKey: 'truck', word: 'truck', gaps: [{ from: 3, len: 2 }], g: 'ck', side: 'rule', plural: 'trucks', pluralGap: null },
+        // (live fix round 8, REVIEW-10: the post office drawing is a mail van lettered POST — image-cache/resolve.js keys it «mail-truck»;
+        // the word «truck» is pinned to the vehicles truck, in the same place of the list so the published draws keep their order)
+        { theme: 'vehicles', noun: 'truck', vocabKey: 'truck', word: 'truck', gaps: [{ from: 3, len: 2 }], g: 'ck', side: 'rule', plural: 'trucks', pluralGap: null },
         { theme: 'reptiles and Amphibians', noun: 'cobra', vocabKey: 'cobra', word: 'cobra', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'cobras', pluralGap: null },
         { theme: 'shapes', noun: 'cone', vocabKey: 'cone', word: 'cone', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'cones', pluralGap: null },
         { theme: 'shapes', noun: 'cube', vocabKey: 'cube', word: 'cube', gaps: [{ from: 0, len: 1 }], g: 'c', side: 'rule', plural: 'cubes', pluralGap: null },

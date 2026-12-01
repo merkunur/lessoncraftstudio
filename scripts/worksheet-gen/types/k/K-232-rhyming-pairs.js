@@ -24,7 +24,10 @@ function forLocale(L) {
   if (!_byLoc[L]) {
     const d = NATIVE.locales && NATIVE.locales[L];
     if (!d || !Array.isArray(d.pairs) || !d.pairs.length) throw new Error('K-232: no native rhyme pairs for ' + L + ' (refuse: never the English pairs)');
-    _byLoc[L] = makeSciencePairMatch({ ...CFG, data: d });
+    // (live fix round 8, R11-1: two pairs whose classes rhyme or near-rhyme BY SOUND never share a page — lib/rhyme-sound.js)
+    const RS = require('../../lib/rhyme-sound.js');
+    const badPage = (ps, loc) => ps.some((p, i) => ps.some((q, j) => j > i && p.sound && q.sound && !!RS.clash(p.sound, q.sound, loc)));
+    _byLoc[L] = makeSciencePairMatch({ ...CFG, data: d, badPage });
   }
   return _byLoc[L];
 }

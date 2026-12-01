@@ -37,20 +37,24 @@ const POISONS = {
   P3: [F('lib/picture-rules-r4.js'), (s) => s.replace('  const e = ARTICLE_PIC[(String(theme) + \'/\' + String(noun)).toLowerCase()];\n  if (!e) return false;', '  const e = null;\n  if (!e) return false;'), /^C18 /],
   P4: [F('lib/picture-rules-r4.js'), (s) => s.replace("DUAL_GENDER.sv.push('skateboard');", ''), /^C18 /],
   P5: [F('lib/picture-rules-r4.js'), (s) => s.replace('  if (!k) return [];\n  const src', '  if (!k) return allThemes;\n  const src'), /^C19 /],
-  P6: [F('lib/picture-rules-r4.js'), (s) => s.replace("{ id: 'goldfish', keys: ['goldfish', 'fish'], locales: null },", ''), /^C20 /],
-  P7: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace("{ extra: (loc) => require('../../data/literacy/named-otherwise.json')[loc] || {} }", '{}'), /^C21 /],
+  // (round 7: re-pointed — REVIEW-8 lists the same groups, merged by the round-7 block, so the poison removes both)
+  // (round 8: the fish category group — the word «fish» beside its members — also keeps goldfish and fish apart; the poison drops both)
+  P6: [F('lib/picture-rules-r4.js'), (s) => s.replace("{ id: 'goldfish', keys: ['goldfish', 'fish'], locales: null },", '').replace('["goldfish","fish","clownfish"]', '["goldfish-off"]').replace(/SHEET_GROUPS\.push\(\{ id: 'r9h-fish',[^\n]*\n/, ''), /^C20 /],
+  P7: [F('types/g1/G1-309-rhyming-words.js'), (s) => s.replace("{ named: true, extra: (loc) => require('../../data/literacy/named-otherwise.json')[loc] || {} }", '{ named: true }'), /^C21 /],
   P8: [F('types/_shared/lasa-sv.js'), (s) => s.replace("och klipper av en kort (katt).', off: true }", "och klipper av en kort (katt).' }"), /^C22 /],
   P9: [F('types/_shared/bokstavsblad-sv.js'), (s) => s.replace('.filter((w) => !askRefusedSv(w)).slice(0, nHits)', '.slice(0, nHits)'), /^C22 /],
   P10: [F('types/k/K-324-picture-word-cards.js'), (s) => s.replace('.filter((e) => !(d.blankArticle && e.key === -1))', ''), /^C23 /],
   P11: [F('types/_shared/bocker-sv.js'), (s) => s.replace('const boldWords = new Set((p.rhymes || p.pairs).flat());', 'const boldWords = new Set(p.pairs.flat());'), /^C22 /],
-  P13: [F('lib/picture-rules-r4.js'), (s) => s.replace("{ id: 'chick', keys: ['duck', 'duckling', 'chick'], locales: null },", ''), /^C20 /],
-  P14: [F('types/k/K-324-picture-word-cards.js'), (s) => s.replace("loc, d.kind === 'twin'), pool, theme);", 'loc), pool, theme);'), /^C20 /],
+  P13: [F('lib/picture-rules-r4.js'), (s) => s.replace("{ id: 'chick', keys: ['duck', 'duckling', 'chick'], locales: null },", '').replace('["chick","duckling","duck"]', '["chick-off"]'), /^C20 /],
+  // (round 7: re-pointed — the twin set's own one-of rule is now part of the look-alike groups on every card sheet; the poison
+  // removes the card sampler's look-alike test whole)
+  P14: [F('types/k/K-324-picture-word-cards.js'), (s) => s.replace("loc, d.kind === 'twin'), pool, theme);", 'loc), pool, theme);').replace('  if (loc && R4.sheetClash(ks, loc)) return true;', ''), /^C20 /],
   P15: [F('types/_shared/fibel-de.js'), (s) => s.replace("foilOk(w, H.targets))).filter((w) => w !== 'Tomate');", 'foilOk(w, H.targets)));'), /^C23 de G1-\d+ v\d+: the tomato/],
   P17: [F('types/_shared/lit-vocab-match.js'), (s) => s.split('const off = (p) => !!p.retired || R4n.namedPic(').join('const off = (p) => !!p.retired || false && R4n.namedPic('), /^C25 K-225 /],
   P18: [F('types/g2/G2-530-short-or-long-vowel.js'), (s) => s.replace("require('../../lib/ask-guard.js').guard(module.exports, ['G2-530'], { ask: false, named: true });", ''), /^C25 G2-530 /],
   P19: [F('types/g3/G3-353-venn-sort.js'), (s) => s.replace("      if (require('../../lib/picture-rules-r4.js').namedPic(theme, k.noun, L)) continue;", ''), /^C25 G3-353 /],
   P20: [F('types/g1/G1-350-cloze.js'), (s) => s.replace("if (require('../../lib/picture-rules-r4.js').namedPic(f.pic.theme, f.pic.noun, String(loc || 'en').slice(0, 2))) continue;", ''), /^C25 G2-349 /],
-  P21: [F('types/k/K-317-letter-of-the-week.js'), (s) => s.replace('["K-317","K-325","K-326","K-327","K-328","G1-311"], { named: true });', '["K-317","K-325","K-326","K-327","K-328","G1-311"]);'), /^C24 K-3/],
+  P21: [F('types/k/K-317-letter-of-the-week.js'), (s) => s.replace('["K-317","K-325","K-326","K-327","K-328","G1-311"], { named: true, clash: true });', '["K-317","K-325","K-326","K-327","K-328","G1-311"], { clash: true });'), /^C24 K-3/],
   P16: [F('lib/retired-pin.js'), (s) => s.replace('  if (!e || !e.vocabKey || String(e.vocabKey).toLowerCase() !== k) return false;', ''), /^C24 /],
   P12: [F('types/k/K-288-articles.js'), (s) => s.replace('const others = R4.borrowThemes(theme, Object.keys(M.themes))', 'const others = Object.keys(M.themes)'), /^C19 /],
 };
@@ -106,10 +110,10 @@ const NOT_SHOWN = [
   ['wsg-wpwcsv-k324-activities-d3-sv-v203', ['activities/science'], 'C17'], ['wsg-wpwcnl-k347-animals_bw_2-d2-nl-v6', ['animals bw 2/porcupine'], 'C17'],
   ['wsg-wartes-k307-beach-d2-es-v5', ['beach/chair', 'beach/sunscreen', 'beach/snorkel', 'beach/net'], 'C18'],
   ['wsg-wartit-k307-food_bw-d2-it-v2', ['home and nature bw/boombox'], 'C18'],
-  ['wsg-wsyles-g1329-accessories-d1-es-v4', ['accessories/goggles'], 'C17'], ['wsg-wpwcda-k348-kitchen_tools-d2-da-v4', ['kitchen tools/spatula', 'kitchen tools/oven'], 'C17'],
-  ['wsg-wartit-k288-fruits-d3-it-v3', ['fruits/coconut'], 'C18'], ['wsg-wrhysv-g1309-nothm-d2-sv-v6-uatt', ['ocean life/ray'], 'C21'],
+  ['wsg-wsyles-g1329-accessories-d1-es-v4', ['accessories/goggles'], 'C17', 'held' /* (round 8: held-8 — 3 king-eligible words < 6) */], ['wsg-wpwcda-k348-kitchen_tools-d2-da-v4', ['kitchen tools/spatula', 'kitchen tools/oven'], 'C17'],
+  ['wsg-wartit-k288-fruits-d3-it-v3', ['fruits/coconut'], 'C18', 'held' /* (round 8: held-8 — the gender mix at d3) */], ['wsg-wrhysv-g1309-nothm-d2-sv-v6-uatt', ['ocean life/ray'], 'C21'],
   ['wsg-wlotwpt-k317-nothm-d3-pt-v51-up', ['breakfast/honey'], 'C17'], ['wsg-wlotwpt-k328-nothm-d2-pt-v2-ub', ['kitchen tools/jar', 'beach/boat'], 'C17'],
-  ['wsg-wpwcpt-k347-sports_bw-d2-pt-v2', ['sports bw/badminton'], 'C17'], ['wsg-wyfade-g1684-nothm-d3-de-v7', ['classroom/binder'], 'C23'],
+  ['wsg-wpwcpt-k347-sports_bw-d2-pt-v2', ['sports bw/badminton'], 'C17'], ['wsg-wyfade-g1684-nothm-d3-de-v7', ['classroom/binder'], 'C23', true /* (round 7: held — its live page shows the octopus, and the round-7 refusals leave its Fibel redraw no word for the house) */],
   ['wsg-wpwcde-k347-birds_2-d3-de', ['birds 2/finch'], 'C17'], ['wsg-wpwcen-k347-sports_bw-d3-en-v2', ['sports bw/rosette'], 'C17'],
   ['wsg-wpwces-k324-sports_bw-d3-es-v260', ['sports bw/goggles'], 'C17'], ['wsg-wsrlfr-g2327-nothm-d2-fr-v2', ['birds 2/dove'], 'C23'],
   ['wsg-wartfr-k307-4th_of_july-d2-fr-v3', ['4th of July/balloon'], 'C18', 'held'], ['wsg-wartit-k288-4th_of_july-d3-it-v5', ['4th of July/balloon'], 'C18', 'held'],
@@ -123,11 +127,15 @@ const NOT_SHOWN = [
 const NO_CLASH = ['wsg-wsylsv-g1305-pets-d3-sv-v4', 'wsg-wpwcpt-k350-vehicles-d3-pt-v3-uen', 'wsg-wpwcno-k324-vehicles-d3-no-v273', 'wsg-wpwcit-k324-birds-d1-it-v22',
   'wsg-wpwpde-g2299-pets-d3-de', 'wsg-wpwpsv-g2278-birds-d2-sv-v121'];
 
+const SF6 = require(F('lib/should-fallback.js'));
 async function checks() {
   const f = [];
   // C17 — the pools, then the pages
   {
     let n = 0;
+    // (round 7: the lime is also refused on the round-7 article pages, so its page check no longer shows the NAMED rule alone —
+    // the pools are checked by name too)
+    for (const L of ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi']) if (B2.entriesFor('fruits', L).some((x) => x.noun === 'lime')) f.push(`C17 ${L}: the fruits/lime drawing (named otherwise) is still in the fruits pool`);
     for (const [k, e] of Object.entries(R4.NAMED_PIC)) {
       const th = Object.keys(M.themes).find((t) => t.toLowerCase() === k.slice(0, k.lastIndexOf('/'))), noun = k.slice(k.lastIndexOf('/') + 1);
       if (!th) continue;
@@ -306,12 +314,15 @@ async function checks() {
     const FD = require(F('data/literacy/fibel-de.js'));
     const st = (FD.STAGES || []).find((s) => s && s.n === 3);
     const o = st && st.hunt.targets.find((t) => t.id === 'o');
-    if (!o || o.pool.includes('Ordner') || !o.pool.includes('Oktopus')) f.push('C23 de G1-684: the O hunt is not «Oktopus», «Oma»');
+    // (round 7, REVIEW-7 #33: many children say «Krake» / «Tintenfisch» for the octopus and lose the O — the O hunt is Opa / Oma)
+    if (!o || o.pool.includes('Ordner') || o.pool.includes('Oktopus') || !o.pool.includes('Opa')) f.push('C23 de G1-684: the O hunt is not «Opa», «Oma»');
     // the tomato is a «Paradeiser» to an Austrian child: never a foil of a German Fibel hunt
     let hunts = 0;
     for (let n = 681; n <= 707; n++) for (let v = 1; v <= 6; v++) {
       const id = 'G1-' + n;
-      const b = await tryBuild(id, { theme: null, difficulty: 1 + (v % 3), locale: 'de', unit: null }, { rng: makeRng(`c23t|${id}|${v}`), variant: v });
+      // (round 8: built past the ask guard — every Fibel type is guarded now — so the Fibel's own tomato filter is what is measured)
+      let b = null;
+      try { const T = loadType(id); b = await T.build.call({ ...T, id: 'C23-unguarded' }, { theme: null, difficulty: 1 + (v % 3), locale: 'de', unit: null }, { rng: makeRng(`c23t|${id}|${v}`), variant: v }); } catch (e) { b = null; }
       if (!b) continue;
       const h = allHtml(b);
       if (/data-fd-hunt=/.test(h)) hunts++;
@@ -333,7 +344,8 @@ async function checks() {
       const b = await tryBuild(id, { theme: null, difficulty: lv, locale: L, unit: u }, { rng: makeRng(`c24|${id}|${L}|${u}|${lv}|${v}`), variant: v });
       if (!b) continue;
       built++;
-      for (const p of picsOf(allHtml(b))) { const i = p.lastIndexOf('/'); if (R4.namedPic(p.slice(0, i), p.slice(i + 1), L, keyOf(p))) f.push(`C24 ${id} ${L} ${u} L${lv} v${v}: ${p} (named otherwise in ${L}) is on the page`); }
+      // (round 8: a page built through the SHOULD fallback is read with the should refusals lifted — lib/should-fallback.js readAs)
+      for (const p of picsOf(allHtml(b))) { const i = p.lastIndexOf('/'); if (SF6.readAs(b, () => R4.namedPic(p.slice(0, i), p.slice(i + 1), L, keyOf(p)))) f.push(`C24 ${id} ${L} ${u} L${lv} v${v}: ${p} (named otherwise in ${L}) is on the page`); }
     }
     if (built < 150) f.push(`C24 only ${built} letter pages built (vacuous)`);
   }

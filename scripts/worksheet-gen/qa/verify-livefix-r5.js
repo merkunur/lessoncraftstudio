@@ -101,15 +101,21 @@ async function checks() {
   }
   // C14
   {
-    const b = await liveBuild('wsg-wpwcen-k324-birds-d3-en-v217');
-    if (b.err) f.push('C14 the K-324 en hard birds sheet does not build in place: ' + b.err.slice(0, 100));
+    // (round 7, REVIEW-8: the en bird pools lost their look-alikes — eagle / falcon / hawk, swan / goose … — and the en hard birds
+    // sheet of round 5 can no longer reach 12 cards with three borrowed birds; its live page shows no picture round 7 refuses, so it
+    // stays live as it is, unlisted. The borrowing is measured on the hard birds sheet that still borrows: fr birds level 3.)
+    const en = await liveBuild('wsg-wpwcen-k324-birds-d3-en-v217');
+    if (!en.err) f.push('C14 the en hard birds sheet builds again: measure it here again (round 7 recorded it refused)');
+    else if (!/only 1[01] eligible nouns, need 12/.test(en.err)) f.push('C14 the en hard birds sheet refuses for another reason: ' + en.err.slice(0, 100));
+    let b; try { b = await loadType('K-324').build({ theme: 'birds', difficulty: 3, locale: 'fr', unit: null }, { rng: makeRng('c14|birds|fr|3'), variant: 1 }); } catch (e) { b = { err: String(e.message || e) }; }
+    if (b.err) f.push('C14 the K-324 fr hard birds sheet does not build in place: ' + b.err.slice(0, 100));
     else {
       const p = picsOf(b.bodyHtml);
-      if (p.length !== 12) f.push(`C14 the K-324 en hard birds sheet has ${p.length} pictures, not 12`);
+      if (p.length !== 12) f.push(`C14 the K-324 fr hard birds sheet has ${p.length} pictures, not 12`);
       // (round 6: the parrot and the macaw, the toucan and the hornbill never on one sheet — the sheet borrows the three it is short)
       const nb = p.filter((x) => x.startsWith('birds 2/')).length;
-      if (nb < 1 || nb > 3) f.push('C14 the K-324 en hard birds sheet borrows ' + nb + ' birds (one to three)');
-      if (p.some((x) => /pelican/.test(x))) f.push('C14 the K-324 en hard birds sheet shows the stork-pelican');
+      if (nb < 1 || nb > 3) f.push('C14 the K-324 fr hard birds sheet borrows ' + nb + ' birds (one to three)');
+      if (p.some((x) => /pelican/.test(x))) f.push('C14 the K-324 fr hard birds sheet shows the stork-pelican');
     }
     // a bird sheet with enough birds never borrows
     for (const [L, th, lv] of [['de', 'birds 2', 3], ['en', 'birds 2', 2], ['fr', 'birds', 1]]) for (let v = 1; v <= 3; v++) {
@@ -120,13 +126,21 @@ async function checks() {
   }
   // C14 (b): the no sport syllable sheet, in place — 7 words + one borrowed from its sibling black-and-white set
   {
+    // (round 8: on held-8 — REVIEW-10 ruling 1 refuses the activity words under the sport drawings; 4 syllable nouns < 8: it must refuse)
     const b = await liveBuild('wsg-wpwcno-g1324-sports_bw-d1-no-v2');
-    if (b.err) f.push('C14 the no G1-324 sport syllable sheet does not build in place: ' + b.err.slice(0, 100));
-    else {
+    if (!b.err) f.push('C14 the no G1-324 sport syllable sheet builds, but held-8 holds it (4 syllable nouns after the round-8 card rule)');
+    else if (false) {
       const p = picsOf(b.bodyHtml);
       if (p.length !== 8) f.push('C14 the no G1-324 sport syllable sheet has ' + p.length + ' pictures, not 8');
       if (p.filter((x) => !x.startsWith('sports bw/')).length !== 1) f.push('C14 the no G1-324 sport syllable sheet borrows ' + p.filter((x) => !x.startsWith('sports bw/')).length + ' words, not one');
       if (p.some((x) => /\/(rosette|dart|cricket)$/.test(x))) f.push('C14 the no G1-324 sport syllable sheet shows a refused drawing');
+    }
+    // (round 8: the borrow-one rule where it still acts — nl sports bw level 1 is one word short and borrows exactly one)
+    for (let v = 1; v <= 3; v++) {
+      const c = await tryBuild('G1-324', { theme: 'sports bw', difficulty: 1, locale: 'nl', unit: null }, { rng: makeRng('c14b|nl|' + v), variant: v });
+      if (!c) { f.push('C14 G1-324 nl sports bw v' + v + ' does not build (one word short: it must borrow one)'); continue; }
+      const bor = picsOf(c.bodyHtml).filter((x) => !x.startsWith('sports bw/'));
+      if (bor.length !== 1) f.push('C14 G1-324 nl sports bw v' + v + ' borrows ' + bor.length + ' words, not one');
     }
     // a sheet with enough words (de: 12 for 8 cards) never borrows; a sheet short by more than one (da: 3) still refuses
     for (let v = 1; v <= 3; v++) {
@@ -143,7 +157,9 @@ async function checks() {
     if (b.err) { f.push(`C15 ${id} does not build in place: ${b.err.slice(0, 90)}`); continue; }
     const bank = [...b.bodyHtml.matchAll(/data-lcs-bank="([^"]+)"/g)].map((m) => m[1]);
     const scene = new Set([...b.bodyHtml.matchAll(/data-lcs-noun="([^"]+)"/g)].map((m) => m[1]));
-    if (bank.length < 6) f.push(`C15 ${id}: the bank holds ${bank.length} words (vacuous)`);
+    // (round 8: the fi / nl sport scenes are republished in place at the level-1 grid of 4 words — their floor is that grid's)
+    const IN_PLACE_4 = new Set(['wsg-wpwpfi-g2278-sports_bw-d2-fi-v175', 'wsg-wpwpnl-g2278-sports_bw-d2-nl-v175']);
+    if (bank.length < (IN_PLACE_4.has(id) ? 4 : 6)) f.push(`C15 ${id}: the bank holds ${bank.length} words (vacuous)`);
     for (const k of bank) if (!scene.has(k)) f.push(`C15 ${id}: the bank word «${k}» is not in the picture`);
     if (picsOf(b.bodyHtml).some((p) => R4.namedPic(...p.split('/'), id.split('-')[5], null))) f.push(`C15 ${id}: a drawing named otherwise is in the scene`);
   }

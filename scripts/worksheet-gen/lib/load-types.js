@@ -5,6 +5,26 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+// live fix round 7 (2026-12-01): a live page listed in data/literacy/in-place-grid.json builds at the smaller grid its type
+// already has (lib/in-place-grid.js); every other page builds as before
+const { wrap: wrapInPlace0 } = require('./in-place-grid.js');
+// live fix round 8 (2026-12-01): a page the reviewers' SHOULD refusals alone leave unbuildable builds once more with them lifted
+// (lib/should-fallback.js; every «must» still in force); a page that builds the first time is unchanged
+const { wrap: wrapShould } = require('./should-fallback.js');
+// (REVIEW-10) a card type builds in the card context: the everyday NOUN under each picture (lib/card-context.js)
+const { wrap: wrapCard } = require('./card-context.js');
+// (REVIEW-10 ruling 6) a page fix round 8 republishes draws a replacement only from read drawings or its live page's (lib/converge.js)
+const { wrap: wrapConverge } = require('./converge.js');
+// The chain is put on a spec ONCE: each wrapper only sees its own flag on the OUTERMOST function, so a spec wrapped a second time
+// (loadAllTypes re-wraps every spec it loads) stacked a second chain — measured 2026-12-01: 104 chains on K-318 after one long run, the
+// nested fallbacks retrying the page a hundred times, and a page's result depending on what was built before it in the process.
+const CHAINED = Symbol.for('lcs.load-types.chained');
+const wrapInPlace = (spec) => {
+  if (!spec || spec[CHAINED]) return spec;
+  const s = wrapShould(wrapCard(wrapConverge(wrapInPlace0(spec))));
+  Object.defineProperty(s, CHAINED, { value: true });
+  return s;
+};
 
 const TYPE_DIRS = ['k', 'g1', 'g2', 'g3'];
 const _typeCache = new Map();
@@ -20,7 +40,7 @@ function loadType(typeId) {
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir)) {
       if (f.startsWith(typeId + '-') || f === typeId + '.js') {
-        const t = require(path.join(dir, f));
+        const t = wrapInPlace(require(path.join(dir, f)));
         _typeCache.set(typeId, t);
         return t;
       }
@@ -37,7 +57,7 @@ function loadAllTypes() {
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir).sort()) {
       if (SKIP.size && SKIP.has(idOfFile(f))) continue;
-      const spec = require(path.join(dir, f));
+      const spec = wrapInPlace(require(path.join(dir, f)));
       out.push(spec);
       if (spec.id) _typeCache.set(spec.id, spec);
     }

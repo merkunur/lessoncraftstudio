@@ -787,9 +787,16 @@ function fibelVerifyInPage() {
 }
 
 /** makeFibelType({ id, slug, stage, i18n }) */
+
+// (live fix round 8: every German Fibel type is ask-guarded like G1-684 — lib/ask-guard.js; G1-684 guards itself)
+function fibelGuard(spec) {
+  // (the asked check reads the Fibel's own words: lib/ask-guard.js fibelAskView — a must is refused in its role)
+  if (/^G1-(679|6[89]\d|70\d)$/.test(spec.id) && spec.id !== 'G1-684') { const AG = require('../../lib/ask-guard.js'); AG.guard(spec, [spec.id], { view: AG.fibelAskView }); }
+  return spec;
+}
 function makeFibelType({ id, slug, stage, i18n, exerciseType = 'letter-of-the-week' }) {
   if (!B.STAGES[stage]) throw new Error('fibel-de: no stage ' + stage);
-  return {
+  return fibelGuard({
     id, slug, gradeBand: 'G1', assetClass: 'icon-placement', exerciseType,
     themeAxis: { applicable: false },
     onlyLocales: ['de'],
@@ -812,7 +819,7 @@ function makeFibelType({ id, slug, stage, i18n, exerciseType = 'letter-of-the-we
       const G = require('./dk-g1.js');
       return [].concat(await page.evaluate(DK.dkVerifyInPage), await page.evaluate(G.g1VerifyInPage), await page.evaluate(fibelVerifyInPage));
     },
-  };
+  });
 }
 
 module.exports = { matchZoneFor: (words, pics, level) => matchZone(words, pics, level), makeFibelType, buildFibel, textSvg, readWord, hitsTarget, foilOk, fibelBankFaults, fibelVerifyInPage, quietSyllables, CSS, W };

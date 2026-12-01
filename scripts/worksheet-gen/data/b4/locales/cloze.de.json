@@ -534,20 +534,19 @@
       "signedExclusive": true
     },
     {
-      "id": "blueberries-blue",
-      "noun": "blueberry",
+      "id": "elephants-trunk",
+      "noun": "elephant",
       "form": "pl",
       "case": "nom",
-      "text": "Die {gap} sind klein, rund und blau.",
+      "text": "Die {gap} haben einen langen Rüssel.",
       "clones": null,
       "fits": [
-        "blueberry"
+        "elephant"
       ],
-      "predicateKind": "copula",
-      "exclusiveWhy": "die einzige blaue Frucht im Pool; die Brombeere ist schwarz und ein Zwilling (nie auf derselben Seite)",
+      "predicateKind": "verb",
       "pic": {
-        "theme": "fruits",
-        "noun": "blueberry"
+        "theme": "animals",
+        "noun": "elephant"
       },
       "picOpened": true,
       "signedExclusive": true

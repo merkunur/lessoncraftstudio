@@ -24,8 +24,11 @@ const MANIFEST = path.join(CACHE, 'manifest.json');
 // (space/venus, a banded orange planet, was weighed and KEPT: Venus is drawn with swirled cloud bands in picture books
 // too; a stylized look-alike, as lib/picture-refusals.js treats the squids.)
 // The live printable pages that showed a wrong picture were regenerated and republished in place (11 languages).
+//   2026-12-01 (live fix round 8, the native read REVIEW-10): post office/truck is a mail VAN lettered POST, not a lorry: it prints
+//   the key «mail-truck» (de/nl Postauto, sv/da/no Postbil, it Furgone postale, fr Camion postal …); the key «truck» stays right for
+//   the vehicles and toys trucks.
 const WRONG_PICTURES = { 'Things That Fly': ['firefly'], 'kitchen tools': ['timer'], vegetables: ['turnip'] };
-const RENAMED_PICTURES = { 'space bw': { sky: 'moon' } };
+const RENAMED_PICTURES = { 'space bw': { sky: 'moon' }, 'post office': { truck: 'mail-truck' } };
 let _manifest = null;
 function manifest() {
   if (!_manifest) {

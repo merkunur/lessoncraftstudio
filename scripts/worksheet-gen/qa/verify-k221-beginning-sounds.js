@@ -162,11 +162,17 @@ async function checkPages(src, seeds) {
   const GLASS = { theme: 'around the house', noun: 'glass', key: 'glass', word: 'Glas', answer: 'G' };
   const JEEP = { theme: 'vehicles', noun: 'jeep', key: 'jeep', word: 'Jeep', answer: 'J' };
   const LAMB = { theme: 'easter', noun: 'lamb', key: 'lamb', word: 'Lamm', answer: 'L' };
+  // (live fix round 7: the jeep and the wine glass are now refused by the shared rules too — named otherwise, asked on every naming
+  // page — so they no longer show what the TYPE's own retire list does; the ball is retired for de by the type alone: P2 / P3)
+  const BALL = { theme: 'toys', noun: 'ball', key: 'ball', word: 'Ball', answer: 'B' };
+  // (live fix round 8: R11-2 refuses the soccer ball by the shared rules in de as well; the picture retired by the type alone is now the
+  // de bird, «Vogel» — V heard as /f/)
+  const BIRD = { theme: 'Things That Fly', noun: 'bird', key: 'bird', word: 'Vogel', answer: 'V' };
   const unRetire = (t, k) => t.replace(new RegExp(`\\n    '${k.replace('/', '\\/')}': \\{[^\\n]*\\},?`), '');
   const P = [
     ['P1 the wine glass back and un-retired', { ...REAL, data: withItems([GLASS]), type: unRetire(REAL.type, 'around the house/glass') }, /A2 de around the house\/glass|R1 de .*around the house\/glass/],
-    ['P2 the jeep back, the type retiring nothing', { ...REAL, data: withItems([JEEP]), type: REAL.type.replace(/retired: \{[\s\S]*?\n  \},/, 'retired: {},') }, /R1 de .*vehicles\/jeep/],
-    ['P3 the factory without its filter', { ...REAL, data: withItems([GLASS, JEEP]), factory: REAL.factory.replace(FILTER, '') }, /R1 de .*(around the house\/glass|vehicles\/jeep)/],
+    ['P2 the bird back, the type retiring nothing', { ...REAL, data: withItems([BIRD]), type: REAL.type.replace(/retired: \{[\s\S]*?\n  \},/, 'retired: {},') }, /R1 de .*Things That Fly\/bird/],
+    ['P3 the factory without its filter', { ...REAL, data: withItems([GLASS, JEEP, BALL, BIRD]), factory: REAL.factory.replace(FILTER, '') }, /R1 de .*(around the house\/glass|vehicles\/jeep|toys\/ball|Things That Fly\/bird)/],
     ['P4 a retired entry without why', { ...REAL, type: REAL.type.replace(/why: 'a jeep[^']*' /, '') }, /A1 vehicles\/jeep: retired without at \+ why/],
     ['P5 the builder without RETIRED_PICS', { ...REAL, builder: REAL.builder.replace(' || RETIRED_PICS.has(theme + \'/\' + noun)', '') }, /A1 the bank builder has no RETIRED_PICS/],
     ['P6 a factory dropping one more picture', { ...REAL, factory: REAL.factory.replace(FILTER, FILTER + '.slice(1)') }, /R3 |R7 .*no page drew it/],

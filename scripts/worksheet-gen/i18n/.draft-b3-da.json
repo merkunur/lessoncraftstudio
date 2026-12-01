@@ -938,24 +938,6 @@
        ]
       },
       {
-       "theme": "winter",
-       "noun": "sled",
-       "key": "sled",
-       "word": "slæde",
-       "graphemes": [
-        "s",
-        "l",
-        "æ",
-        "d",
-        "e"
-       ],
-       "pos": 0,
-       "split": [
-        "slæ",
-        "de"
-       ]
-      },
-      {
        "theme": "accessories",
        "noun": "tie",
        "key": "tie",
@@ -2764,7 +2746,7 @@
        "theme": "winter",
        "noun": "sled",
        "key": "sled",
-       "word": "slæde"
+       "word": "kælk"
       },
       {
        "theme": "ocean life",
@@ -7331,14 +7313,6 @@
      "split": [
       "pøl",
       "se"
-     ]
-    },
-    {
-     "key": "sled",
-     "word": "slæde",
-     "split": [
-      "slæ",
-      "de"
      ]
     },
     {
@@ -16099,7 +16073,7 @@
       "vocabKey": "truck",
       "scale": 1,
       "pic": {
-       "theme": "post office",
+       "theme": "vehicles",
        "noun": "truck"
       }
      },

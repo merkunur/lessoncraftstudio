@@ -52,9 +52,12 @@ module.exports = {
       if (two.length < 2) continue;
       // the odd one: level 3 a near miss of this class (never a member of it), else a member of another class
       let odd = null;
-      if (d.near) odd = rng.shuffle((c.nearMiss || []).filter((m) => ok(m) && !used.has(m.vocabKey) && memberOf.get(m.vocabKey) !== c.id))[0] || null;
+      // (live fix round 8, R11-1: never a near-miss that rhymes or near-rhymes the row BY SOUND — lib/rhyme-sound.js)
+      const RSn = require('../../lib/rhyme-sound.js'), byIdN = new Map((R.classes || []).map((x) => [x.id, x]));
+      const rimeN = (m) => (memberOf.get(m.vocabKey) ? byIdN.get(memberOf.get(m.vocabKey)).sound : RSn.rimeOfWord(m.word, L));
+      if (d.near) odd = rng.shuffle((c.nearMiss || []).filter((m) => ok(m) && !used.has(m.vocabKey) && memberOf.get(m.vocabKey) !== c.id && !RSn.clash(c.sound, rimeN(m), L)))[0] || null;
       if (!odd) {
-        const others = rng.shuffle(classes.filter((x) => x.id !== c.id && vowelOf(x.sound) !== vowelOf(c.sound)).flatMap((x) => x.members.filter((m) => ok(m) && !used.has(m.vocabKey))));
+        const others = rng.shuffle(classes.filter((x) => x.id !== c.id && vowelOf(x.sound) !== vowelOf(c.sound) && !require('../../lib/rhyme-sound.js').clash(x.sound, c.sound, L)).flatMap((x) => x.members.filter((m) => ok(m) && !used.has(m.vocabKey))));
         odd = others[0] || null;
       }
       if (!odd) continue;

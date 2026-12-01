@@ -147,9 +147,9 @@ const CLOZE = {
         predicateKind: 'verb', pic: { theme: 'Things That Fly', noun: 'bat' }, picOpened: true, signedExclusive: true },
       { id: 'monkeys-swing', noun: 'monkey', form: 'pl', text: 'The {gap} swing from tree to tree.', clones: null, fits: ['monkey', 'chimpanzee', 'orangutan', 'gorilla', 'lemur'],
         predicateKind: 'verb', pic: { theme: 'zoo animals', noun: 'monkey' }, picOpened: true, signedExclusive: true },
-      { id: 'blueberries-blue', noun: 'blueberry', form: 'pl', text: 'The {gap} are small, round and blue.', clones: null, fits: ['blueberry'],
-        predicateKind: 'copula', exclusiveWhy: 'the only blue fruit in the pool; blackberry is black and a twin (never on the same page)',
-        pic: { theme: 'fruits', noun: 'blueberry' }, picOpened: true, signedExclusive: true },
+      // (live fix round 7: «The {gap} are small, round and blue.» removed — every blueberry drawing reads as a plum, REVIEW-7 #10; the elephant's trunk in its place, as fr ships it)
+      { id: 'elephants-trunk', noun: 'elephant', form: 'pl', text: 'The {gap} have long trunks.', clones: null, fits: ['elephant'],
+        predicateKind: 'verb', pic: { theme: 'animals', noun: 'elephant' }, picOpened: true, signedExclusive: true },
       { id: 'airplanes-runway', noun: 'airplane', form: 'pl', text: 'Two {gap} land on the runway.', clones: 2, fits: ['airplane', 'jet'],
         predicateKind: 'verb', pic: { theme: 'vehicles', noun: 'airplane' }, picOpened: true, signedExclusive: true },
       { id: 'lions-roar', noun: 'lion', form: 'pl', text: 'The {gap} roar loudly in the grass.', clones: null, fits: ['lion', 'tiger', 'jaguar', 'leopard'],

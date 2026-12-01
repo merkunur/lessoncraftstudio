@@ -608,7 +608,8 @@ module.exports = {
   },
 
   async verify(page) {
-    return page.evaluate(() => {
+    return page.evaluate((PNT) => {
+      const __pnDisp = (w, L) => { const lo = String(w).toLocaleLowerCase(L); return ((PNT && PNT.byWord[L]) || {})[lo] || ((PNT && PNT.whole[L]) || {})[lo] || lo.replace(/\p{L}+/gu, (t) => ((PNT && PNT.tokens[L]) || {})[t] || t); };   // (round 8: a name keeps its capital — lib/proper-nouns.js)
       const fails = [];
       const lang = (document.documentElement.lang || 'en').slice(0, 2);
       const root = document.querySelector('[data-lcs-type="G1-305"]');
@@ -639,7 +640,7 @@ module.exports = {
         if (!/^\p{L}+$/u.test(word)) fails.push(`${tag}: word is not letters only`);
         // de keeps the capital; every other locale prints lowercase
         const upper = /^\p{Lu}/u.test(word);
-        if ((lang === 'de') !== upper) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
+        if (lang === 'de' ? !upper : __pnDisp(word, lang) !== word) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
         // the word svg: n cells of `cell`, one <text> per letter, letters === word
         const ws = st.querySelector('[data-lcs-prim="syllable-word"]');
         if (!ws) { fails.push(`${tag}: no word cells`); return; }
@@ -740,7 +741,7 @@ module.exports = {
           if (count < minC || count > maxC) fails.push(`${tag}: count ${count} outside ${minC}-${maxC}`);
           if ([...word].length > maxL) fails.push(`${tag}: ${[...word].length} letters > ${maxL}`);
           if (!/^\p{L}+$/u.test(word)) fails.push(`${tag}: word is not letters only`);
-          if ((lang === 'de') !== /^\p{Lu}/u.test(word)) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
+          if (lang === 'de' ? !/^\p{Lu}/u.test(word) : __pnDisp(word, lang) !== word) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
           return { word, split, count };
         };
         const visibleText = (el, skipSel) => [...el.querySelectorAll('*')]
@@ -992,7 +993,7 @@ module.exports = {
         return fails;
       }
       return fails;
-    });
+    }, require('../../lib/proper-nouns.js').tables());
   },
 };
 // live fix round 6 (2026-11-30, REVIEW-6): the goldfish drawn twice (sv «guldfisk» and «fisk»: two right syllable counts) — a page holding two look-alikes of one group (lib/picture-rules-r4.js

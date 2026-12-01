@@ -208,6 +208,15 @@ function tryAnswer(loc, noun, form, opts) { try { return answerOf(loc, noun, for
 function objFormsOf(loc, opts) { return (opts && opts.objForms) || b3Bank('instructions', loc).objForms || {}; }
 function entryOf(loc, key) { const e = vocab()[key] && vocab()[key][loc]; return e ? { key, singular: e[0], plural: e[1] || '', gender: e[2] || null } : null; }
 function isPoolNoun(loc, key, opts) { return !!(entryOf(loc, key) && hasPicture(key, loc) && objFormsOf(loc, opts)[key]); }
+// (live fix round 8) a key whose every colour drawing is refused by the named-otherwise rule in the language is a RETIRED pin
+// (lib/retired-pin.js): the builder never draws it, the bank keeps it so the published draws keep their places — not a defect
+function retiredKeyC(loc, key) {
+  const M = require('../image-cache/resolve.js').manifest();
+  const ds = [];
+  for (const t of Object.keys(M.themes)) if (!/(^|[\s_])(bw|sw|bn|nb|zw|sh|pb|mv|sv)(\s*\d+)?$/i.test(t)) for (const [n, e] of Object.entries(M.themes[t].nouns)) if (String(e.vocabKey || '').toLowerCase() === String(key).toLowerCase()) ds.push([t, n]);
+  return ds.length > 0 && ds.every(([t, n]) => require('../lib/retired-pin.js').retiredPin(t, n, loc, key));
+}
+const poolOrRetired = (loc, key, opts) => isPoolNoun(loc, key, opts) || (!!entryOf(loc, key) && retiredKeyC(loc, key));
 
 /** Flat list of every article literal a locale's table carries (+ the fr / it elided and d3 forms). */
 function articleLiterals(loc, table) {
@@ -351,7 +360,7 @@ function validateBank(block, loc, opts = {}) {
     if (f.case && !['nom', 'acc', 'dat'].includes(f.case)) push(`rule 3: ${L} case "${f.case}"`);
     checkText(f.text, L, cap, false);
     if (!Array.isArray(f.fits) || !f.fits.includes(f.noun)) push(`rule 7: ${L} fits does not contain its noun`);
-    for (const x of f.fits || []) if (x !== f.noun && !isPoolNoun(loc, x, opts)) push(`rule 2: ${L} fits member "${x}" is not a pool noun`);
+    for (const x of f.fits || []) if (x !== f.noun && !poolOrRetired(loc, x, opts)) push(`rule 2: ${L} fits member "${x}" is not a pool noun`);
     if (['def', 'defPl'].includes(f.form)) {
       if (!(typeof f.defWhy === 'string' && f.defWhy.trim())) push(`rule 9: ${L} form ${f.form} without defWhy`);
       const lit = tryAnswer(loc, f.noun, f.form, opts);
@@ -381,7 +390,7 @@ function validateBank(block, loc, opts = {}) {
       const L7 = `rule 7: ${L} foil "${f.foil}"`;
       if (f.foil === f.noun) push(`${L7} is the noun`);
       if ((f.fits || []).includes(f.foil)) push(`${L7} is in fits`);
-      if (!isPoolNoun(loc, f.foil, opts)) push(`${L7} is not a pool noun (picture + objForms)`);
+      if (!poolOrRetired(loc, f.foil, opts)) push(`${L7} is not a pool noun (picture + objForms)`);
       const fe = entryOf(loc, f.foil);
       if (e && fe && e.gender && fe.gender && e.gender !== fe.gender) push(`${L7} gender ${fe.gender} != ${e.gender}`);
       if (confusable.includes([f.noun, f.foil].sort().join('|'))) push(`${L7} is the confusable partner`);

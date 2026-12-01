@@ -81,6 +81,40 @@ const { loadType } = require('../lib/load-types.js');
 const { compare } = require('../data/b2/collation.js');
 const VOWELS = require('../data/literacy/letter-knowledge.json').vowels;
 const { makeRng } = require('../lib/rng.js');
+// (live fix round 7, REVIEW-8: a page is drawn again without the asked drawings and the later member of each look-alike group —
+// lib/ask-guard.js { clash } — so a theme whose pool reaches the floor may still refuse on the redraw: its redraw pool, measured
+// here the same way, is recorded and such a cell is checked as a refusal, never rendered)
+const R4g = require('../lib/picture-rules-r4.js');
+const MFg = require('../image-cache/resolve.js').manifest();
+const askedKeys = (theme, loc) => { const out = new Set(); const T = MFg.themes[theme]; if (!T) return out; for (const p of Object.keys(R4g.askPics(loc))) if (p.startsWith(theme + '/')) { const e = T.nouns[p.slice(theme.length + 1)]; if (e && e.vocabKey) out.add(String(e.vocabKey).toLowerCase()); } return out; };
+// (2026-12-01, corrected: the G1-305 family PRINTS every word, so lib/ask-guard.js runs it { ask: false, clash: true } — a page is
+// drawn again only when it holds a look-alike pair, and that redraw (B2.askOff) leaves out the asked drawings AND the later
+// look-alikes, so the redraw pool is the pool less both (measured: fruits/d2 en refuses at 7 of 8 on that redraw). A page that
+// needed no redraw keeps its asked drawings beside their printed word — named. So a page built in a redraw-short cell is checked
+// for an asked drawing WITHOUT its word (the page text read here, the vocabulary words matched letter by letter) and for a
+// look-alike pair; the first version failed pages that print an asked drawing's word correctly.)
+const REDRAW_ASKS = true;
+const Vg = require('../lib/b2-common.js').vocab();
+const reEscG = (c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const unnamedOn = (html, loc) => {
+  const t = (String(html).replace(/<[^>]+>/g, ' ') + ' ' + [...String(html).matchAll(/data-lcs-text="([^"]*)"/g)].map((x) => x[1]).join(' ')).toLowerCase();
+  const ask = R4g.askPics(loc);
+  return [...new Set([...String(html).matchAll(/themes-512\/([^"@]+)@/g)].map((m) => decodeURIComponent(m[1])))].filter((p) => ask[p]).filter((p) => {
+    const i = p.lastIndexOf('/'), T = MFg.themes[p.slice(0, i)], e = T && T.nouns[p.slice(i + 1)], v = e && Vg[e.vocabKey] && Vg[e.vocabKey][loc];
+    const ws = v ? [v[0], v[1]].filter(Boolean).map((w) => String(w).toLowerCase()) : [];
+    return !ws.some((w) => new RegExp('(?<!\\p{L})' + [...w].map(reEscG).join('[\\s·‧•|\\-_]*') + '(?!\\p{L})', 'u').test(t));
+  });
+};
+const keysOn = (html) => [...String(html).matchAll(/themes-512\/([^"@]+)@/g)].map((m) => { const p = decodeURIComponent(m[1]), i = p.lastIndexOf('/'), T = MFg.themes[p.slice(0, i)], e = T && T.nouns[p.slice(i + 1)]; return e ? e.vocabKey : null; }).filter(Boolean);
+// (the two checks proven both ways before any page is read: the en manatee — asked in en — beside its word split into syllable
+// cells is named, alone it is not; a boat beside a ship is a look-alike pair, a cat alone is none)
+{
+  const img = '<img src="x/themes-512/ocean%20life/manatee@2x.webp">';
+  if (!R4g.askPics('en')['ocean life/manatee']) throw new Error('control: ocean life/manatee is no longer asked in en — pick another asked drawing');
+  if (unnamedOn(img + '<span>man</span><span>a</span><span>tee</span>', 'en').length) throw new Error('control: a drawing beside its printed word counted unnamed');
+  if (unnamedOn(img + '<span>whale</span>', 'en').join() !== 'ocean life/manatee') throw new Error('control: a drawing without its word counted named');
+  if (!R4g.sheetClash(['boat', 'ship'], 'en') || R4g.sheetClash(['cat'], 'en')) throw new Error('control: the look-alike check');
+}
 
 const ID = 'G1-305';
 const OUT = path.join(__dirname, '..', 'out', 'dev');
@@ -168,7 +202,9 @@ function sectionData() {
         const { cfg: dcfg, pool } = poolFor(loc, theme, d, b);
         const long = pool.filter((e) => e.count >= 3).length;
         const refused = pool.length < floor;
-        record[`${theme}|d${d}|${loc}`] = { pool: pool.length, long, refused };
+        const ak = REDRAW_ASKS ? askedKeys(theme, loc) : new Set(), drops = R4g.clashDrops(loc);
+        const redraw = pool.filter((e) => !ak.has(String(e.vocabKey).toLowerCase()) && !drops.has(String(e.vocabKey).toLowerCase())).length;
+        record[`${theme}|d${d}|${loc}`] = { pool: pool.length, long, refused, redrawShort: !refused && redraw < floor, redraw };
         line.push(`${loc}:${String(pool.length).padStart(2)}${refused ? '✗' : ' '}`);
         // rules 1-6 on every pooled entry (0 checked = FAIL)
         const bad = checkStamps(pool.map((e) => ({ vocab: e.vocabKey, word: e.word, split: e.split, count: e.count })), loc, dcfg, b);
@@ -182,8 +218,10 @@ function sectionData() {
   // may only refuse in the locales listed here, and MUST refuse there — either drift means
   // the data moved and the table is re-measured, never the assertion loosened.
   const d2 = (t, l) => record[`${t}|d2|${l}`];
+  // (re-measured 2026-12-01, live fix round 7: the cardinal — a bird a European child does not know, REVIEW-7 #32, a SHOULD that new
+  // draws avoid — leaves the da forest-creatures pool at 7 of the floor's 8, so da refuses there; no other cell moved)
   const SHIP_TABLE = {
-    'around the house': [], 'forest creatures': [], 'animals': [],
+    'around the house': [], 'forest creatures': ['da'], 'animals': [],
     'At the Supermarket': ['da'], 'zoo animals': ['da'], 'clothing': ['fr'], 'toys': ['da'],
     'fruits': ['fr', 'da'], 'vehicles': ['da'], 'ocean life': ['fr', 'da', 'fi'],
     'pets': ['sv', 'da', 'no'], 'body parts': ['en', 'nl', 'sv', 'da'],
@@ -418,7 +456,10 @@ function facePool(face, loc, theme, b) {
   if (face === 'scramble' && pool.filter((e) => e.count >= 3).length < (d.min3 || 0)) { refused = true; why = `t3 ${pool.filter((e) => e.count >= 3).length} < min3 ${d.min3}`; }
   if (face === 'sort') { const c2 = pool.filter((e) => e.count === 2).length, c3 = pool.filter((e) => e.count === 3).length; if (c2 < d.perCol || c3 < d.perCol) { refused = true; why = `c2 ${c2} / c3 ${c3} < ${d.perCol}`; } }
   if (face === 'kings' && !b.kings) { refused = true; why = 'bank kings:false'; }
-  return { pool, refused, why, d, opts };
+  // (live fix round 7, redraw-short face: the pool once the asked drawings and the later look-alikes are out — the redraw's pool)
+  const ak = REDRAW_ASKS ? askedKeys(theme, loc) : new Set(), drops = R4g.clashDrops(loc);
+  const redraw = pool.filter((e) => !ak.has(String(e.vocabKey).toLowerCase()) && !drops.has(String(e.vocabKey).toLowerCase())).length;
+  return { pool, refused, why, d, opts, redraw, redrawShort: !refused && redraw < floor };
 }
 
 // ---------------------------------------------------------------- E. FACE DATA
@@ -450,7 +491,7 @@ function sectionFaceData() {
   // design §3 ship lines for en (the real bank), cell for cell
   const clozeShip = ['animals', 'clothing', 'around the house', 'At the Supermarket'];
   for (const t of WAVE_THEMES) ok(en('cloze', t).refused === !clozeShip.includes(t), `design: cloze en ${t} ${clozeShip.includes(t) ? 'ships' : 'refused'} (pool ${en('cloze', t).pool.length})`);
-  ok(en('cloze', 'animals').pool.length === 9 && en('cloze', 'clothing').pool.length === 8 && en('cloze', 'around the house').pool.length === 16 && en('cloze', 'At the Supermarket').pool.length === 18, 'design: cloze en animals 9 / clothing 8 / house 16 / supermarket 18');
+  ok(en('cloze', 'animals').pool.length === 9 && en('cloze', 'clothing').pool.length === 8 && en('cloze', 'around the house').pool.length === 15 && en('cloze', 'At the Supermarket').pool.length === 15, 'design: cloze en animals 9 / clothing 8 / house 15 / supermarket 15 (round 8: the curtains, the butter, the cherry, the pretzels refused — REVIEW-9 / REVIEW-10)');
   for (const t of WAVE_THEMES) ok(en('scramble', t).refused, `design: scramble en ${t} REFUSED (t3 ${en('scramble', t).pool.filter((e) => e.count >= 3).length})`);
   const sortShip = ['fruits', 'vehicles', 'zoo animals', 'clothing', 'around the house', 'At the Supermarket', 'forest creatures', 'ocean life'];
   for (const t of WAVE_THEMES) ok(en('sort', t).refused === !sortShip.includes(t), `design: sort en ${t} ${sortShip.includes(t) ? 'ships' : 'refused'} (${en('sort', t).why})`);
@@ -466,7 +507,9 @@ function sectionFaceData() {
   // re-measured 2026-12-01 (live fix round 6): pt pets REFUSED — the pets finch is a drawing a child names otherwise
   // (lib/picture-rules-r4.js NAMED_PIC, every language), so the TeX-agreed pool fell from 8 to 7. No live pt pets kings
   // page exists (measured on the live catalogue), so nothing published moves.
-  const KINGS_REFUSED = { de: [], pt: ['pets'], nl: ['body parts'], fi: ['ocean life', 'pets'] };
+  // re-measured 2026-12-01 (live fix round 8): fi fruits REFUSED — the cherry «kirsikka» is drawn as one big fruit (REVIEW-9, every
+  // language), so the TeX-agreed pool fell from 8 to 7. No live fi fruits kings page exists, so nothing published moves.
+  const KINGS_REFUSED = { de: [], pt: ['pets'], nl: ['body parts'], fi: ['ocean life', 'pets', 'fruits'] };
   for (const loc of ['de', 'pt', 'nl', 'fi']) for (const t of WAVE_THEMES) {
     const want = KINGS_REFUSED[loc].includes(t);
     ok(!!rec[`kings|${t}|${loc}`].refused === want, `design: kings ${loc} ${t} ${want ? 'REFUSED' : 'ships'} (${rec[`kings|${t}|${loc}`].why})`);
@@ -752,7 +795,24 @@ async function sectionFacePoisons(page, poison) {
     // a level the exemplar theme REFUSES (its new-page pool below the floor) is checked as a refusal below, never rendered
     for (const d of [1, 2, 3]) if (!record[`${EXEMPLAR}|d${d}|en`].refused) jobs.push({ theme: EXEMPLAR, d });
     if (!QUICK) {
-      for (const theme of THEMES) for (const d of [1, 2, 3]) if (theme !== EXEMPLAR && !record[`${theme}|d${d}|en`].refused) jobs.push({ theme, d });
+      for (const theme of THEMES) for (const d of [1, 2, 3]) {
+        const rec = record[`${theme}|d${d}|en`];
+        if (theme === EXEMPLAR || rec.refused) continue;
+        if (rec.redrawShort) {
+          // (round 7) the cell may refuse on the redraw: a build that succeeds must show no asked drawing and no look-alike pair
+          let b = null, err = null; try { b = await loadType('G1-305').build({ theme, difficulty: d, locale: 'en', unit: null }, { rng: makeRng('ss7|' + theme + '|' + d), variant: 1 }); } catch (e) { err = String(e.message || e); }
+          if (err) { ok(/REFUSED|eligible|refus/.test(err), `${theme}/d${d}/en: threw ${err.slice(0, 120)}`); console.log(`  ${(theme + '/d' + d).padEnd(30)} REFUSED on the redraw (${rec.redraw} of ${rec.pool} once the asked drawings and the later look-alikes are out)`); }
+          else {
+            const html = String(b.bodyHtml) + (b.extraPages || []).map((x) => x.bodyHtml).join('');
+            const shown = unnamedOn(html, 'en'), clash = R4g.sheetClash(keysOn(html), 'en');
+            ok(!shown.length, `${theme}/d${d}/en built with asked drawings without their word: ${shown.join(', ')}`);
+            ok(!clash, `${theme}/d${d}/en built with a look-alike pair: ${JSON.stringify(clash)}`);
+            console.log(`  ${(theme + '/d' + d).padEnd(30)} built (every asked drawing beside its word, no look-alike pair)`);
+          }
+          continue;
+        }
+        jobs.push({ theme, d });
+      }
       for (let e = 2; e <= EPOCHS; e++) jobs.push({ theme: EXEMPLAR, d: 2, epoch: e });
     }
     const widest = {};
@@ -785,6 +845,15 @@ async function sectionFacePoisons(page, poison) {
     const frec = sectionFaceData();
     console.log('\n== F. FACE RENDER (real pipeline; en where the face ships in en, else a SYNTHETIC block through _buildWith) ==');
     for (const [face, theme, loc] of facePlan(frec)) {
+      // (round 7) a cell whose redraw pool is below its floor may refuse on the redraw: a refusal there is recorded, never a crash
+      const fr = frec[`${face}|${theme}|${loc}`];
+      if (fr && fr.redrawShort) {
+        let r0 = null, err = null; try { r0 = await renderFace(page, face, theme, loc); } catch (e) { err = String(e.message || e); }
+        if (err) { ok(/REFUSED|eligible|refus/.test(err), `${face}/${theme}/${loc}: threw ${err.slice(0, 120)}`); console.log(`  ${(FACE_IDS[face] + ' ' + face + '/' + theme + '/' + loc).padEnd(44)} REFUSED on the redraw (${fr.redraw} of ${fr.pool.length})`); continue; }
+        await checkFaceRender(page, face, theme, loc, r0);
+        console.log(`  ${(FACE_IDS[face] + ' ' + face + '/' + theme + '/' + loc).padEnd(44)} built on its first draw`);
+        continue;
+      }
       const res = await renderFace(page, face, theme, loc);
       const m = await checkFaceRender(page, face, theme, loc, res);
       const words = face === 'sort' ? m.bank.map((x) => x.word) : m.stamps.map((s) => s.word);

@@ -439,9 +439,16 @@ function litVerifyInPage() {
 }
 
 /** makeLitDe1Type({ id, slug, mode, exerciseType, i18n }) */
+
+// (live fix round 8: every German Fibel type is ask-guarded like G1-684 — lib/ask-guard.js; G1-684 guards itself)
+function fibelGuard(spec) {
+  // (the asked check reads the Fibel's own words: lib/ask-guard.js fibelAskView — a must is refused in its role)
+  if (/^G1-(679|6[89]\d|70\d)$/.test(spec.id) && spec.id !== 'G1-684') { const AG = require('../../lib/ask-guard.js'); AG.guard(spec, [spec.id], { view: AG.fibelAskView }); }
+  return spec;
+}
 function makeLitDe1Type({ id, slug, mode, exerciseType, i18n }) {
   if (!MODES[mode]) throw new Error('lit-de-1: unknown mode ' + mode);
-  return {
+  return fibelGuard({
     id, slug, gradeBand: 'G1', assetClass: 'icon-placement', exerciseType,
     themeAxis: { applicable: false },
     onlyLocales: ['de'],
@@ -465,7 +472,7 @@ function makeLitDe1Type({ id, slug, mode, exerciseType, i18n }) {
       const G = require('./dk-g1.js');
       return [].concat(await page.evaluate(DK.dkVerifyInPage), await page.evaluate(G.g1VerifyInPage), await page.evaluate(litVerifyInPage));
     },
-  };
+  });
 }
 
 module.exports = { makeLitDe1Type, MODES, STAGE, litVerifyInPage, kinoScene, teacherStrip, teacherPage };

@@ -87,6 +87,26 @@ function makeLitSort(cfg) {
         }
         slot.anyPictures(ctx, drawn, live, 'bin' + k).forEach((it, j) => { chosen.push(it); tapOf.set(it, slot.attr(ctx, 'bin' + k, j)); });
       });
+      // (live fix round 7, REVIEW-8 «all»: one of each look-alike group per page — lib/picture-rules-r4.js SHEET_GROUPS. A picture
+      // that makes a second member of a group takes the first live picture of its own bin that does not — no new draw)
+      {
+        const R4c = require('../../lib/picture-rules-r4.js');
+        // (the sort lists carry theme + noun, no key: the drawing's own vocab key, as the look-alike groups are keyed)
+        const MFc = require('../../image-cache/resolve.js').manifest();
+        const kOf = (it) => { const th = MFc.themes[it.theme], e = th && th.nouns[it.noun]; return String(it.key || (e && e.vocabKey) || it.noun || '').toLowerCase(); };
+        const gOf = (it) => R4c.SHEET_GROUPS.find((g) => !g.pairWith && (!g.locales || g.locales.includes(loc2)) && g.keys.includes(kOf(it)));
+        if (R4c.sheetClash(chosen.map(kOf), loc2)) {
+          const kept = new Set();
+          for (let i = 0; i < chosen.length; i++) {
+            const it = chosen[i], g = gOf(it);
+            if (!g || !kept.has(g.id)) { if (g) kept.add(g.id); continue; }
+            const alt = (itemsByBin[it.bin] || []).find((x) => !retired(x) && !chosen.includes(x) && !(gOf(x) && kept.has(gOf(x).id)));
+            if (!alt) throw new Error(cfg.id + ' ' + loc2 + ': bin ' + it.bin + ' has no picture left to replace the look-alike ' + (it.word || it.noun) + ' (refuse)');
+            if (gOf(alt)) kept.add(gOf(alt).id);
+            tapOf.set(alt, tapOf.get(it)); chosen[i] = alt;
+          }
+        }
+      }
       const strip = rng.shuffle(chosen);
 
       // the page fills its body (2026-11-03, final-phase review — as types/_shared/science-category-sort.js): six pictures

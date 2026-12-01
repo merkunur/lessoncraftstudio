@@ -15,9 +15,11 @@ function vocab() { if (!_vocab) _vocab = loadVocab(); return _vocab; }
 /** Locales that keep the vocab capital on a bare noun (Nomen großschreiben). */
 const KEEP_CASE = new Set(['de']);
 
+// (live fix round 8: a lower-case label keeps the capitals of a name — «US», «Halloween», «Rudolf», «Jorden» — lib/proper-nouns.js)
+const { lowerLabel } = require('./proper-nouns.js');
 function displayWord(word, loc, mode) {
   const m = mode || (KEEP_CASE.has(loc) ? 'keep' : 'lower');
-  return m === 'keep' ? word : word.toLocaleLowerCase(loc);
+  return m === 'keep' ? word : lowerLabel(word, loc);
 }
 
 /** Label-safe nouns of a theme with singular/plural/gender for `loc`. */
@@ -69,10 +71,14 @@ function askOffOn(loc) { return _askOff === loc; }
 /** round 6: the drawing theme/noun is on the list a guard asked this redraw to refuse too (the rhyme lists) */
 function askExtraHas(theme, noun) { return !!(_askExtra && _askExtra.has((String(theme) + '/' + String(noun)).toLowerCase())); }
 function askOffHas(theme, noun, loc) {
-  if (!_askSets[loc]) _askSets[loc] = new Set(Object.keys(R4.askPics(loc)).map((k) => k.toLowerCase()));
-  return _askSets[loc].has((String(theme) + '/' + String(noun)).toLowerCase());
+  // (round 8: one set per state of the SHOULD fallback switch — lib/should-fallback.js)
+  const ck = loc + (typeof R4.shouldOff === 'function' && R4.shouldOff() ? '~should-lifted' : '');
+  if (!_askSets[ck]) _askSets[ck] = new Set(Object.keys(R4.askPics(loc)).map((k) => k.toLowerCase()));
+  return _askSets[ck].has((String(theme) + '/' + String(noun)).toLowerCase());
 }
 function picExcluded(theme, noun, loc) {
+  // (live fix round 8, REVIEW-10 ruling 6) a page round 8 republishes draws only read drawings or its live page's (lib/converge.js)
+  if (!require('./converge.js').allows(theme, noun)) return true;
   const l = B2_EXCLUDE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
   if (l && l.includes(loc)) return true;
   if (_askOff && _askOff === loc && askOffHas(theme, noun, loc)) return true;

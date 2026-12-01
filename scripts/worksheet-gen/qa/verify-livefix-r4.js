@@ -81,6 +81,10 @@ const R4 = require(F('lib/picture-rules-r4.js'));
 const B2 = require(F('lib/b2-common.js'));
 const M = require(F('image-cache/resolve.js')).manifest();
 const picsOf = (html) => [...new Set([...String(html).matchAll(/themes-512\/([^"@]+)@/g)].map((m) => decodeURIComponent(m[1])))];
+// (live fix round 7: a model pill of the spelling rule box prints its whole word beside its picture — the picture is named there;
+// only the card pictures, whose word the child spells into gaps, stand without their word. vehicles/ship, refused in every language
+// since REVIEW-8, is an es rule model)
+const cardPicsOf = (html) => { const $ = require('cheerio').load(String(html), null, false); $('[data-lcs-model]').remove(); return picsOf($.html()); };
 const keyOf = (p) => { const [t, n] = p.split('/'); const e = M.themes[t] && M.themes[t].nouns[n]; return e && e.vocabKey ? String(e.vocabKey).toLowerCase() : null; };
 const text = (h) => String(h).replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 const themesWith = (keys, bw) => Object.keys(M.themes).filter((t) => (bw === undefined || !!M.themes[t].bw === bw) && Object.values(M.themes[t].nouns).some((e) => e.vocabKey && keys.includes(String(e.vocabKey).toLowerCase())));
@@ -339,7 +343,9 @@ async function checks() {
     const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const unnamed = (b, L) => {
       const html = b.bodyHtml + (b.extraPages || []).map((x) => x.bodyHtml).join('');
-      const t = (text(html) + ' ' + [...html.matchAll(/data-lcs-text="([^"]*)"/g)].map((x) => x[1]).join(' ')).toLowerCase();   // a traced word is printed
+      // a traced word is printed; so is a word the Fibel draws as letter paths (data-fd-read / -write / -sentence — live fix
+      // round 7: the G1-684 level-2 read-and-match prints «Lamm» and «li-la» beside their pictures; a hunt's data-fd-word is not)
+      const t = (text(html) + ' ' + [...html.matchAll(/data-lcs-text="([^"]*)"/g)].map((x) => x[1]).join(' ') + ' ' + [...html.matchAll(/data-fd-(?:read|write|sentence)="([^"]*)"/g)].map((x) => x[1]).join(' ')).toLowerCase();
       return picsOf(html).filter((p) => R4.askPics(L)[p]).filter((p) => {
         const e = V[keyOf(p)] && V[keyOf(p)][L];
         const ws = e ? [e[0], e[1]].filter(Boolean).map((w) => String(w).toLowerCase()) : [];
@@ -347,16 +353,19 @@ async function checks() {
       });
     };
     // the live pages the reverse scan found (their decks rebuilt from their waves)
+    // (round 8: a page held-8 holds because the fixed source cannot build it is expected to REFUSE — it is never published with its fault)
+    const HELD_R8 = new Set(['wsg-wlotwda-k317-nothm-d1-da-v17-ua']);
     for (const id of ['wsg-wrhyfr-g1309-nothm-d2-fr-v5-ueau', 'wsg-wlotwda-k317-nothm-d1-da-v17-ua', 'wsg-wyfade-g1684-nothm-d2-de', 'wsg-wdigfi-k378-nothm-d2-fi-v6']) {
       const L = id.split('-')[5];
       const b = await safeLive(id);
+      if (HELD_R8.has(id)) { if (!b.err) f.push(`C11 ${id}: builds, but held-8 holds it (it cannot be built without its fault)`); continue; }
       if (b.err) f.push(`C11 ${id} does not build: ${b.err.slice(0, 100)}`);
       else for (const p of unnamed(b, L)) f.push(`C11 ${id}: ${p} without its word`);
     }
     for (const id of ['wsg-wsrlen-g2326-nothm-d2-en-v6-uckck', 'wsg-wsrlen-g2327-nothm-d3-en-v13-uckck']) {
       const b = await safeLive(id);
       if (b.err) f.push(`C11 ${id} does not build: ${b.err.slice(0, 100)}`);
-      else if (picsOf(b.bodyHtml).some((p) => R4.askKey('en', keyOf(p)))) f.push(`C11 ${id}: a refused-name picture without its word (spelling)`);
+      else if (cardPicsOf(b.bodyHtml).some((p) => R4.askKey('en', keyOf(p)))) f.push(`C11 ${id}: a refused-name picture without its word (spelling)`);
     }
     { const b = await safeLive('wsg-wsplit-k303-travel_and_holiday_bw-d3-it-v4'); if (b.err) f.push('C11 the it travel one-or-many page (K-303) does not build: ' + b.err.slice(0, 100)); else if (picsOf(b.bodyHtml).some((p) => R4.ABSTRACT.has(keyOf(p)))) f.push('C11 the it travel one-or-many page (K-303) still counts an abstract picture'); }
     // the two article-card copies (now replaced in their waves): built on their old theme and seed, they must refuse
@@ -376,7 +385,7 @@ async function checks() {
           try { b = await T.build.call({ ...T, id: 'C11-unguarded' }, { theme: null, difficulty: lv, locale: L, unit: null }, { rng: makeRng(`c11t|${id}|${L}|${lv}|${v}`), variant: v }); } catch (e) { b = null; }
           if (!b) continue;
           tpages++;
-          for (const p of picsOf(b.bodyHtml + (b.extraPages || []).map((x) => x.bodyHtml).join(''))) if (R4.askPics(L)[p]) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} drawn while the redraw toggle is on (a pinned list ignores it)`);
+          for (const p of picsOf(b.bodyHtml + (b.extraPages || []).map((x) => x.bodyHtml).join(''))) if (require(F('lib/should-fallback.js')).readAs(b, () => !!R4.askPics(L)[p])) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} drawn while the redraw toggle is on (a pinned list ignores it)`);
         }
       } finally { B2.askOff(L, false); }
     }
@@ -388,13 +397,13 @@ async function checks() {
       const b = await tryBuild(id, { theme: null, difficulty: lv, locale: L, unit: null }, { rng: makeRng(`c11|${id}|${L}|${lv}|${v}`), variant: v });
       if (!b) continue;
       pages++;
-      for (const p of unnamed(b, L)) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} without its word`);
+      for (const p of require(F('lib/should-fallback.js')).readAs(b, () => unnamed(b, L))) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} without its word`);
     }
     for (const id of ['G2-326', 'G2-327']) for (const L of ['en', 'fr', 'it', 'pt', 'es']) for (const lv of [1, 2, 3]) for (let v = 1; v <= 8; v++) {
       const b = await tryBuild(id, { theme: null, difficulty: lv, locale: L, unit: null }, { rng: makeRng(`c11|${id}|${L}|${lv}|${v}`), variant: v });
       if (!b) continue;
       pages++;
-      for (const p of picsOf(b.bodyHtml)) if (R4.askKey(L, keyOf(p))) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} without its word (spelling)`);
+      for (const p of cardPicsOf(b.bodyHtml)) if (R4.askKey(L, keyOf(p))) f.push(`C11 ${id} ${L} L${lv} v${v}: ${p} without its word (spelling)`);
     }
     for (const id of ['K-287', 'K-302', 'K-303', 'K-313']) for (const L of ['it', 'en', 'fi', 'de']) for (const th of ['travel and holiday bw', 'camping', 'weather', 'activities', 'summer']) for (let v = 1; v <= 3; v++) {
       const b = await tryBuild(id, { theme: th, difficulty: 3, locale: L, unit: null }, { rng: makeRng(`c11|${id}|${L}|${th}|${v}`), variant: v });

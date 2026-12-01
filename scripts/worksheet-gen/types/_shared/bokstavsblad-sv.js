@@ -42,12 +42,26 @@ const LOOK_ALIKE = { 'tå': ['fot'], fot: ['tå'] };
 function take(ctx, w) { ctx.used.add(w); for (const x of LOOK_ALIKE[w] || []) ctx.used.add(x); }
 /** live fix round 6 (2026-11-30, REVIEW-6): a picture word whose drawing a page that asks for the name must not show unnamed
  *  in sv (lib/picture-rules-r4.js askPics: the round orange, «apelsin» — a child says mandarin or clementin) */
-let _askSv = null;
+// (live fix round 8: one set per state of the SHOULD fallback switch, lib/should-fallback.js)
+const _askSv = {};
 function askRefusedSv(w) {
-  if (!_askSv) { try { _askSv = new Set(Object.keys(require('../../lib/picture-rules-r4.js').askPics('sv')).map((k) => k.toLowerCase())); } catch (e) { _askSv = new Set(); } }
+  let R4 = null; try { R4 = require('../../lib/picture-rules-r4.js'); } catch (e) { /* no picture rules */ }
+  const ck = R4 && typeof R4.shouldOff === 'function' && R4.shouldOff() ? 'lifted' : 'strict';
+  if (!_askSv[ck]) { try { _askSv[ck] = new Set(Object.keys(R4.askPics('sv')).map((k) => k.toLowerCase())); } catch (e) { _askSv[ck] = new Set(); } }
   const p = B.PICS[w];
-  return !!p && _askSv.has(String(p).toLowerCase());
+  return !!p && _askSv[ck].has(String(p).toLowerCase());
 }
+
+/** the hunt words a letter has left for its hunt (the sort and build zones leave the hunt four of them) — counted as before round 8:
+ *  the reserve (live fix round 8) is drawn only when the hunt comes up short, so the budgets of the other zones stay as they were */
+// A letter with a reserve (round 8: å, b — their pool lost the boat) is counted as it truly stands: its refused words out, its reserve in;
+// every other letter as before, so no other sheet's draws move
+function huntLeft(L, ctx) {
+  const H = B.HUNT[L];
+  if (!Array.isArray(H.reserve)) return H.pool.filter((w) => !ctx.used.has(w)).length;
+  return [...H.pool, ...H.reserve].filter((w) => !ctx.used.has(w) && !askRefusedSv(w)).length;
+}
+const huntOwns = (L, w) => (Array.isArray(B.HUNT[L].reserve) ? (B.HUNT[L].pool.includes(w) || B.HUNT[L].reserve.includes(w)) && !askRefusedSv(w) : B.HUNT[L].pool.includes(w));
 
 /* ================================================================ sounds of a word (for positions and boxes) */
 /** the sounds of a word, one per box: a doubled consonant, ck, ng is one sound; x is two (k s) */
@@ -155,13 +169,13 @@ function sortZone(sort, n, px, rng, ctx, cols = 0) {
   let items = [];
   // never a word the letter hunts of the page need (each hunt keeps four of its pool words)
   const keep = {};
-  for (const L of ctx.letters || []) keep[L] = B.HUNT[L].pool.filter((w) => !ctx.used.has(w)).length - 4;
+  for (const L of ctx.letters || []) keep[L] = huntLeft(L, ctx) - 4;
   for (const v of opts) {
     const got = [];
     for (const w of rng.shuffle(sort[v].filter((x) => !ctx.used.has(x)))) {
       if (got.length >= per) break;
       if ((LOOK_ALIKE[w] || []).some((x) => got.includes(x) || items.some((it) => it.w === x))) continue;
-      const owners = (ctx.letters || []).filter((L) => B.HUNT[L].pool.includes(w));
+      const owners = (ctx.letters || []).filter((L) => huntOwns(L, w));
       if (owners.some((L) => keep[L] <= 0)) continue;
       owners.forEach((L) => keep[L]--);
       got.push(w);
@@ -252,11 +266,17 @@ function huntItems(letter, n, nHits, px, rng, ctx, box) {
   const H = B.HUNT[letter];
   // (live fix round 6, REVIEW-6: never a picture a child names otherwise standing unnamed — the round orange, «apelsin»,
   // which a child calls mandarin or clementin; filtered AFTER the shuffle, so a page that drew none keeps its draw)
-  const hits = rng.shuffle(H.pool.filter((w) => !ctx.used.has(w))).filter((w) => !askRefusedSv(w)).slice(0, nHits);
+  let hits = rng.shuffle(H.pool.filter((w) => !ctx.used.has(w))).filter((w) => !askRefusedSv(w)).slice(0, nHits);
+  // (live fix round 8, 2026-12-01: a hunt the refusals left short — REVIEW-10 refused the ship-like boat, «båt», the å and b hunts'
+  // word — draws the rest from the letter's RESERVE: words read and passed in the letter role (data/literacy/sv-a.js HUNT.reserve).
+  // Drawn only on that path, so a page that drew enough keeps its draw byte for byte)
+  if (hits.length < nHits && Array.isArray(H.reserve)) {
+    hits = hits.concat(rng.shuffle(H.reserve.filter((w) => !ctx.used.has(w) && !hits.includes(w))).filter((w) => !askRefusedSv(w))).slice(0, nHits);
+  }
   hits.forEach((w) => take(ctx, w));
   const foils = rng.shuffle(B.FOILS.filter((w) => !ctx.used.has(w) && foilOk(w, letter, ctx.letters))).slice(0, n - hits.length);
   foils.forEach((w) => take(ctx, w));
-  if (hits.length < nHits || foils.length < n - nHits) throw new Error(`bokstavsblad-sv: the ${letter} hunt has ${hits.length} hits and ${foils.length} foils`);
+  if (hits.length < nHits || foils.length < n - nHits) throw new Error(`bokstavsblad-sv: the ${letter} hunt has ${hits.length} hits and ${foils.length} foils (refuse)`);
   const cards = rng.shuffle(hits.map((w) => ({ w, hit: 1 })).concat(foils.map((w) => ({ w, hit: 0 }))));
   ctx.names.push([letter, cards.map((c) => c.w)]);
   return cards.map((c, i) => {
@@ -309,14 +329,14 @@ function pickBuild(list, n, box, ctx, rng, must = []) {
   // a few draws: the first that seats at least four words (long words take the room of two short ones)
   for (let t = 0; t < 30 && best.length < Math.min(4, n); t++) {
     const keep = {};
-    for (const L of ctx.letters) keep[L] = B.HUNT[L].pool.filter((w) => !ctx.used.has(w)).length - 4;
+    for (const L of ctx.letters) keep[L] = huntLeft(L, ctx) - 4;
     const out = [];
     let width = 0;
     const firsts = must.filter((x) => B.PICS[x] && !ctx.used.has(x));
     for (const w of firsts.concat(rng.shuffle(list.filter((x) => B.PICS[x] && !ctx.used.has(x) && !firsts.includes(x))))) {
       if (out.length >= n) break;
       if ((LOOK_ALIKE[w] || []).some((x) => out.includes(x))) continue;
-      const owners = ctx.letters.filter((L) => B.HUNT[L].pool.includes(w));
+      const owners = ctx.letters.filter((L) => huntOwns(L, w));
       if (owners.some((L) => keep[L] <= 0)) continue;
       const ww = Math.max(76, soundsOf(w).length * box) + (out.length ? 18 : 0);
       if (width + ww > W - 10) continue;

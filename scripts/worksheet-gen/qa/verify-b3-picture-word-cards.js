@@ -462,7 +462,9 @@ async function main() {
     // re-measured 2026-12-01 (live fix round 6): post office holds 7 en labels — the delivery drawing is named otherwise
     // (lib/picture-rules-r4.js NAMED_PIC, every language); its one live sheet that cannot build is held. A ratchet: the
     // list may only shrink.
-    const KNOWN_SHORT = ['post office:7'];
+    // re-measured 2026-12-01 (live fix round 7, REVIEW-7): tree holds 2 en labels — its fruit trees are named otherwise (a child
+    // says «tree» / «apple»; NAMED_PIC, every language); its live sheets that print a fruit tree are on republish-7 / held-7
+    const KNOWN_SHORT = ['post office:7', 'tree:2'];
     ok(JSON.stringify(short) === JSON.stringify(KNOWN_SHORT), `en themes below 8 under the base rule: ${short.join(' ')} (expected ${KNOWN_SHORT.join(' ')})`);
     console.log(`pools: ${themes.length} colour themes, ${themes.length - short.length} >= 8 in en`);
   }
@@ -512,11 +514,14 @@ async function main() {
       // must throw; post office (7) must refuse the twin (7 < 8)
       const nine = Object.assign({}, TYPE, { difficulty: { ...TYPE.difficulty, 9: { ...TYPE.difficulty[2], cards: 9, rows: 4.5 } } });
       const ten = Object.assign({}, TYPE, { difficulty: { ...TYPE.difficulty, 9: { ...TYPE.difficulty[2], cards: 10, rows: 5 } } });
-      try { nine._buildWith(en, { theme: 'reptiles and Amphibians', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); } catch (e) { msg = e.message; }
-      ok(msg === '', `reptiles and Amphibians, 9 cards, must build (9 = 9): ${msg}`);
+      // (re-measured 2026-12-01, live fix round 7, REVIEW-8: reptiles and Amphibians keeps one of each look-alike group — lizard /
+      // gecko / iguana, tortoise / turtle — and has 4 eligible; the boundary moved to birds: 9 eligible after the look-alikes)
+      // (re-measured 2026-12-01, live fix round 8: birds holds 8 after a REVIEW-10 refusal; the boundary moved to miscellaneous, 9)
+      try { nine._buildWith(en, { theme: 'miscellaneous', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); } catch (e) { msg = e.message; }
+      ok(msg === '', `miscellaneous, 9 cards, must build (9 = 9): ${msg}`);
       try { FACE.twin._buildWith(en, { theme: 'post office', difficulty: 2, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
       ok(/only 7 eligible nouns, need 8/.test(msg), `post office twin (7 < 8) must REFUSE (throw): ${msg}`);
-      try { ten._buildWith(en, { theme: 'reptiles and Amphibians', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
+      try { ten._buildWith(en, { theme: 'miscellaneous', difficulty: 9, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
       ok(/only 9 eligible nouns, need 10/.test(msg), `a short pool must REFUSE (throw): ${msg}`);
       try { TYPE._buildWith(en, { theme: null, difficulty: 2, locale: 'en' }, { rng: makeRng('x') }); msg = ''; } catch (e) { msg = e.message; }
       ok(/theme is required/.test(msg), `a themeless build must refuse: ${msg}`);
@@ -871,7 +876,9 @@ async function main() {
       const sv = shaped('sv');
       const svPool = TYPE._articlePool(sv, 'toys', 'sv', 'lower', new Set()).pool.map((e) => e.vocabKey);
       const enPool = TYPE._articlePool(en, 'toys', 'en', 'lower', new Set()).pool.map((e) => e.vocabKey);
-      ok(enPool.includes('domino'), 'P20 control: the en toys article pool keeps domino (no refuseKeys)');
+      // (round 7: the domino drawing is a set of dominoes — «a domino» on a singular page is refused on article pages; the control is
+      // the lego, which sv refuses by its refuseKeys and en keeps)
+      ok(enPool.includes('lego'), 'P20 control: the en toys article pool keeps lego (no refuseKeys)');
       const a = judge('P20 pool', ['blocks', 'lego', 'domino', 'crayons', 'chess'].filter((k) => svPool.includes(k)).length ? [] : ['sv refuseKeys dropped'], /sv refuseKeys dropped/, `sv toys pool ${svPool.length}`);
       const strings = { title: 'En eller ett: bildkort', instruction: 'Klipp ut de åtta korten.' };
       const t = faceWith('article', sv, (o) => {

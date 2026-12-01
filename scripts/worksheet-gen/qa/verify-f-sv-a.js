@@ -268,7 +268,8 @@ function bankFaults(Bk) {
   for (const [L, H] of Object.entries(Bk.HUNT)) {
     if (H.mode !== MODE[L]) f.push(`hunt ${L}: mode ${H.mode}, the gate says ${MODE[L]}`);
     if (H.pool.length < 4) f.push(`hunt ${L}: only ${H.pool.length} pictures (a page asks up to four)`);
-    for (const w of H.pool) {
+    // (live fix round 8: the reserve a short hunt draws from is held to the same rules as the pool)
+    for (const w of [...H.pool, ...(H.reserve || [])]) {
       if (!Bk.PICS[w]) { f.push(`hunt ${L}: no picture for ${w}`); continue; }
       const s = soundsG(w);
       const hit = MODE[L] === 'initial' ? s[0] === L : s.includes(L);
@@ -667,6 +668,8 @@ function tellFaults(acc) {
     PB('PB4 a hunt hit that does not begin with its letter', (b) => { b.HUNT.s.pool.push('katt'); }, /katt is no s word/);
     PB('PB5 a sj-word in the s hunt', (b) => { b.PICS.sked = 'kitchen tools/spoon'; b.HUNT.s.pool.push('sked'); }, /sked begins with a sound|shows/);
     PB('PB6 o read as å in the o hunt', (b) => { b.PICS.boll = 'toys/ball'; b.HUNT.o.pool.push('boll'); }, /reads o as å|refused/);
+    PB('PB6b a reserve word that does not hold its letter', (b) => { b.HUNT['å'].reserve = ['bil']; }, /bil is no å word/);
+    PB('PB6c a reserve word without a picture', (b) => { b.HUNT.b.reserve = ['bläckfisk']; }, /no picture for bläckfisk/);
     PB('PB7 a position word with its sound twice', (b) => { b.POSITION.a.push('banan'); }, /banan holds the sound 2 times/);
     PB('PB8 an untaught letter at stage 1', (b) => { b.BLEND.four.push('sten'); }, /"sten" is not readable at stage 1/);
     PB('PB9 a doubled consonant before stage 11', (b) => { b.DICT6.three.push('katt'); }, /"katt" is not readable at stage 6/);

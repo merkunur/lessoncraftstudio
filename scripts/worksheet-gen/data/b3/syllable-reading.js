@@ -297,7 +297,7 @@ const SYLLABLE_READING = {
       { key: 'slippers', word: 'slippers', split: ['slip', 'pers'] },
       { key: 'snowman', word: 'snowman', split: ['snow', 'man'] },
       { key: 'snowsuit', word: 'snowsuit', split: ['snow', 'suit'] },
-      { key: 'soccer', word: 'soccer', split: ['soc', 'cer'] },
+      // (live fix round 7, REVIEW-7 #36: a ball printed with the name of its game is named otherwise — en «soccer» has no picture now)
       { key: 'squirrel', word: 'squirrel', split: ['squir', 'rel'] },
       { key: 'statue', word: 'statue', split: ['stat', 'ue'] },
       { key: 'strawberry', word: 'strawberry', split: ['straw', 'ber', 'ry'] },

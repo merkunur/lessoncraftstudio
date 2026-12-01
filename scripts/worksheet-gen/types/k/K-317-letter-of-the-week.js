@@ -79,9 +79,64 @@ function askBank(bank, loc) {
   const B2 = require('../../lib/b2-common.js');
   if (!B2.askOffOn(loc)) return bank;
   const A = require('../../lib/picture-rules-r4.js').askPics(loc);
-  const ok = (x) => !(x && x.theme && A[x.theme + '/' + x.noun]);
+  const ok = (x) => !(x && x.theme && (A[x.theme + '/' + x.noun] || B2.picExcluded(x.theme, x.noun, loc)));   // (round 7: + the look-alikes of the redraw)
   const blk = (b) => ({ ...b, ...(b.items ? { items: b.items.filter(ok) } : {}), ...(b.foils ? { foils: b.foils.filter(ok) } : {}) });
-  return { ...bank, letters: (bank.letters || []).map(blk), ...(bank.units ? { units: bank.units.map(blk) } : {}) };
+  // live fix round 7 (2026-12-01, in place first): in this redraw a block may run short of pictures; it takes, after its own, the
+  // words of the bank's OTHER blocks that BEGIN with its letter, heard there (data/literacy/unheard-letters.json, _silentStart),
+  // each with its own picture and graphemes — and a pair block the same for the pair letter's foils (askBank spare)
+  const level = bank.level === 'sound' ? 'sound' : 'letter';
+  const firstOf = (x) => (level === 'sound' ? x.graphemes[0] : [...x.word.toLocaleLowerCase()][0]);
+  const U7 = unheardMap(), silent = new RegExp(((U7._silentStart || {})[loc]) || '^$', 'u');
+  const heardAt0 = (x, L) => firstOf(x) === L && !silent.test(x.word.toLocaleLowerCase()) && !['all', 'initial'].includes((((U7[loc] || {})[L]) || {})[x.word]);
+  const all = [];
+  for (const b of bank.letters || []) for (const x of [...(b.items || []), ...(b.foils || [])]) if (x && x.word && Array.isArray(x.graphemes) && ok(x) && !all.some((y) => y.word === x.word)) all.push(x);
+  const blk7 = (b) => {
+    const b2 = blk(b);
+    if (!b2.L || !b2.items) return b2;
+    const have = new Set([...(b2.items || []), ...(b2.foils || [])].map((x) => x.word));
+    const sp = all.filter((x) => !have.has(x.word) && heardAt0(x, b2.L));
+    const spF = b2.pair && b2.foils ? all.filter((x) => !have.has(x.word) && heardAt0(x, b2.pair) && ![...x.word.toLocaleLowerCase()].includes(b2.L)) : [];
+    return { ...b2, items: b2.items.concat(sp), ...(b2.foils ? { foils: b2.foils.concat(spF) } : {}) };
+  };
+  return { ...bank, letters: (bank.letters || []).map(blk7), ...(bank.units ? { units: bank.units.map(blk) } : {}) };
+}
+// live fix round 7 (2026-12-01, REVIEW-7 #12 fr «loup» on «le p caché dans le mot», #42 en «pie, tie, blue» on «Where is the
+// E?»): a word in which the child does not HEAR the page's letter where the page looks for it (data/literacy/unheard-letters.json,
+// judged word by word in every language) never stands as a word that has the letter there. It is swapped off the page AFTER the
+// draw for the first word of its own list the same rule takes (no rng), so a page that drew none keeps its draw byte for byte.
+// The faces that PRINT the word and ask the child to READ it (K-327 everywhere, fr K-326 «Lis le mot») keep it.
+let _unheardMap = null, _uLoc = 'en', _uRead = false, _uBank = null;   // set per build by _buildWith (build() is synchronous)
+function unheardMap() {
+  if (_unheardMap) return _unheardMap;
+  const platform = require('../../lib/platform/index.js');
+  const f = require('path').join(__dirname, '..', '..', 'data', 'literacy', 'unheard-letters.json');
+  return (_unheardMap = platform.exists(f) ? platform.readJson(f) : {});
+}
+/** the letter L is not heard in item's word where the page looks: at the start ('initial') or inside ('inner') */
+function deaf(item, L, where) {
+  if (_uRead || !item || !item.word) return false;
+  const m = ((unheardMap()[_uLoc] || {})[L] || {})[item.word];
+  return m === 'all' || (m === 'initial' && where === 'initial');
+}
+/** a hit: heard at the start (an initial hit, or an 'any' hit that begins with the letter), else inside */
+const deafHit = (item, L, hitPos) => deaf(item, L, hitPos === 'initial' || (hitPos === 'any' && (item.graphemes || [])[0] === L) ? 'initial' : 'inner');
+/** in place first: the judged spare words of letter L (another block of the same bank, data _spare) — only when the page's own run out */
+function spareFor(L) {
+  const words = (((unheardMap()._spare || {})[_uLoc] || {})[L]) || [];
+  if (!words.length || !_uBank) return [];
+  const out = [];
+  for (const w of words) for (const b of _uBank.letters || []) { const it = (b.items || []).find((i) => i.word === w && Array.isArray(i.graphemes)); if (it) { out.push(it); break; } }
+  return out;
+}
+/** the words in which the letter is not heard → the first word of pool (its own order) that passes ok, is heard, is not on the page */
+function swapDeaf(list, pool, ok, isDeaf, used) {
+  return list.map((x) => {
+    if (!isDeaf(x)) return x;
+    const r = pool.find((y) => !isDeaf(y) && ok(y) && !used.has(y.word));
+    if (!r) throw new Error(`K-317: no word left in which the letter is heard, to replace "${x.word}" (refuse)`);
+    used.add(r.word);
+    return r;
+  });
 }
 function mergedBank(loc) {
   const b = loadBank(BANK, loc);
@@ -141,7 +196,7 @@ function huntKinds(face, block, d, level, hitPos) {
     return { kindOf: (c) => (c.hit ? 'hit' : 'foil'), is: { hit, foil } };
   }
   const L = block.L, policy = cfg.foilPolicy || 'any';
-  const isH = (i) => items.includes(i) && isHit(i, L, level, hitPos);
+  const isH = (i) => items.includes(i) && isHit(i, L, level, hitPos) && !deafHit(i, L, hitPos);
   const medial = (i) => i.graphemes.indexOf(L) < i.graphemes.length - 1;
   const clean = (x) => foilsAll.includes(x) && !fold(x.word).includes(L);
   const first = (x) => [...x.word.toLocaleLowerCase()][0];
@@ -149,7 +204,7 @@ function huntKinds(face, block, d, level, hitPos) {
     hit: isH,
     'hit-medial': (i) => isH(i) && medial(i),
     foil: policy === 'avoid' ? (x) => clean(x) && (block.avoid || []).includes(first(x))
-      : policy === 'initial' ? (i) => items.includes(i) && i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1
+      : policy === 'initial' ? (i) => items.includes(i) && i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !deaf(i, L, 'initial')
         : clean,
     'foil-pair': (x) => clean(x) && first(x) === block.pair,
     'foil-carrier': (i) => items.includes(i) && i.graphemes.indexOf(L) > 0,
@@ -212,10 +267,15 @@ function pickHits(rng, block, cfg, level) {
     const med = rng.sample(medial, cfg.minMedial);
     const usedW = new Set(med.map((i) => i.word));
     const rest = rng.sample(cand.filter((i) => !usedW.has(i.word)), cfg.hits - cfg.minMedial);
-    return rng.shuffle([...med, ...rest]);
+    const isDeaf = (x) => deafHit(x, block.L, cfg.hitPos), used = new Set([...med, ...rest].map((x) => x.word));   // round 7
+    const sp = spareFor(block.L).filter((i) => isHit(i, block.L, level, cfg.hitPos)), spMed = sp.filter((i) => i.graphemes.indexOf(block.L) < i.graphemes.length - 1);
+    const med2 = swapDeaf(med, medial.concat(spMed), () => true, isDeaf, used), rest2 = swapDeaf(rest, cand.concat(sp), () => true, isDeaf, used);
+    return rng.shuffle([...med2, ...rest2]);
   }
   if (cand.length < cfg.hits) throw new Error(`K-317: letter ${block.L} has ${cand.length} ${cfg.hitPos || 'initial'} items < ${cfg.hits} hits`);
-  return rng.sample(cand, cfg.hits);
+  const hits = rng.sample(cand, cfg.hits);   // round 7: a word whose letter is not heard there → swapped after the draw
+  const sp = spareFor(block.L).filter((i) => isHit(i, block.L, level, cfg.hitPos || 'initial'));
+  return swapDeaf(hits, cand.concat(sp), () => true, (x) => deafHit(x, block.L, cfg.hitPos || 'initial'), new Set(hits.map((x) => x.word)));
 }
 function pickFoils(rng, block, cfg, hits) {
   const L = block.L;
@@ -229,7 +289,9 @@ function pickFoils(rng, block, cfg, hits) {
   // folded initial: verify() folds too; an un-folded de capital never matched an avoid letter (de panel 2026-09-14)
   if (policy === 'initial') {
     const usedW = new Set(hits.map((x) => x.word));
-    return want(block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !usedW.has(i.word)), nFoils, 'letter-initial');
+    const pool = block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0 && [...fold(i.word)].filter((c) => c === L).length === 1 && !usedW.has(i.word));
+    const got = want(pool, nFoils, 'letter-initial');   // round 7: the letter heard at the start of every one
+    return swapDeaf(got, pool, () => true, (x) => deaf(x, L, 'initial'), new Set([...hits, ...got].map((x) => x.word)));
   }
   if (policy === 'avoid') return want(clean.filter((f) => (block.avoid || []).includes([...f.word.toLocaleLowerCase()][0])), nFoils, `avoid-initial (${(block.avoid || []).join('/')})`);
   if (policy === 'pair-noninitial') {
@@ -289,7 +351,17 @@ function pickPositions(rng, block, cfg, mode) {
     if (cand.length < n) throw new Error(`K-317: letter ${L} has ${cand.length} once-only ${['beginning', 'middle', 'end'][p]} items (${mode}) < ${n}`);
     for (const it of rng.sample(cand, n)) { used.add(it.word); out.push({ ...it, pos3: p }); }
   });
-  return rng.shuffle(out);
+  // round 7: a word whose letter is not heard at its place → the first once-only word of the same place in which it is
+  const used2 = new Set(out.map((x) => x.word));
+  const out2 = out.map((x) => {
+    const where = x.pos3 === 0 ? 'initial' : 'inner';
+    if (!deaf(x, L, where)) return x;
+    const r = once.concat(spareFor(L).filter((i) => occursOnce(i, L, mode))).find((y) => positionOf(y, L, mode) === x.pos3 && !deaf(y, L, where) && !used2.has(y.word));
+    if (!r) throw new Error(`K-317: no once-only word left in which ${L} is heard at the ${['beginning', 'middle', 'end'][x.pos3]}, to replace "${x.word}" (refuse)`);
+    used2.add(r.word);
+    return { ...r, pos3: x.pos3 };
+  });
+  return rng.shuffle(out2);
 }
 
 /* ----------------------------------------- face 4: circle it in the words */
@@ -300,6 +372,9 @@ function letterCount(item, L, chunkLayer) {
   if (chunkLayer && inGraph !== inWord) return -1;
   return inWord;
 }
+/** a word that is a name in loc (lib/proper-nouns.js): it never stands lower-case */
+const { properCase } = require('../../lib/proper-nouns.js');
+function isName(word, loc) { const p = properCase(word, loc); return p !== null && p !== String(word).toLocaleLowerCase(loc); }
 function pickWordHunt(rng, block, cfg, chunkLayer) {
   const L = block.L;
   const [lo, hi] = cfg.occ;
@@ -318,6 +393,14 @@ function pickWordHunt(rng, block, cfg, chunkLayer) {
   const rows = rng.shuffle([...rich, ...rest]);
   // capsRows rows in block capitals: re-check traceable() AFTER uppercasing (K-284 lesson)
   const capIdx = new Set(rng.sample(rows.map((_, k) => k), cfg.capsRows));
+  // (live fix round 8: a name — «Earth», «Terra», «Maa», «Neptun» — on a lower-case row would print without its capital; it takes
+  // a capitals row instead, the row it displaces goes lower-case. The draw is untouched on every page that holds no name.)
+  for (let k = 0; k < rows.length; k++) {
+    if (capIdx.has(k) || !isName(rows[k].word, cfg.locale)) continue;
+    const j = [...capIdx].find((x) => !isName(rows[x].word, cfg.locale));
+    if (j === undefined) throw new Error(`K-317: letter ${L}: more names than capitals rows (refuse)`);
+    capIdx.delete(j); capIdx.add(k);
+  }
   return rows.map((r, k) => {
     const upper = capIdx.has(k);
     const text = upper ? r.word.toLocaleUpperCase(cfg.locale) : r.word;
@@ -365,12 +448,15 @@ module.exports = {
   /** The whole build over an INJECTED bank (the gate's poison seam); build() passes the real one. */
   _buildWith(bank, { difficulty, locale, unit }, ctx) {
     _own = bank.own || '';
+    _uLoc = (locale || 'en').slice(0, 2); _uBank = bank;
     const d = this.difficulty[difficulty];
     if (!d) throw new Error('K-317: no difficulty ' + difficulty);
     const rng = ctx.rng;
     const loc = (locale || 'en').slice(0, 2);
     const level = bank.level === 'sound' ? 'sound' : 'letter';
     const face = d.unit ? 'unit' : d.positions ? 'positions' : d.wordHunt ? 'word-hunt' : d.pair ? 'pair' : null;
+    // (round 7) a face that prints the word and asks the child to READ where the letter is keeps the words whose letter is not heard
+    _uRead = face === 'word-hunt' || (face === 'positions' && (unheardMap()._readPositions || []).includes(_uLoc));
 
     // the page's target: a letter block (base + faces 2/3/4/6) or a unit block (face 5)
     let block, L, U;
@@ -391,7 +477,7 @@ module.exports = {
       const p = d.positions;
       const mode = p.mode || bank.positionMode || 'letter';
       const showWord = !!bank.showWordInPositions;
-      const posPred = (q) => (x) => block.items.includes(x) && Array.isArray(x.graphemes) && occursOnce(x, L, mode) && positionOf(x, L, mode) === q;
+      const posPred = (q) => (x) => block.items.includes(x) && Array.isArray(x.graphemes) && occursOnce(x, L, mode) && positionOf(x, L, mode) === q && !deaf(x, L, q === 0 ? 'initial' : 'inner');
       const items = slotCards(ctx, pickPositions(rng, block, p, mode).map((it) => ({ ...it, _kind: 'pos' + it.pos3 })), { pos0: posPred(0), pos1: posPred(1), pos2: posPred(2) }, block.items, (old) => ({ pos3: old.pos3 }));
       const html = items.map((it, ii) => stampOf(items, ii, positionCard({
         src: fileUri(it.theme, it.noun), vocabKey: it.key, word: it.word, graphemes: it.graphemes, pos: it.pos3,
@@ -409,7 +495,7 @@ module.exports = {
       const chunkLayer = bank.level === 'sound' && ['de', 'nl', 'sv', 'no'].includes(loc);
       const drawnRows = pickWordHunt(rng, block, { ...w, locale: loc }, chunkLayer).map((r) => ({ ...r, _kind: 'n' + r.count + (r.upper ? 'U' : '') }));
       const huntPred = {};   // a row's word: as many letters to circle as the one it replaces (the page's total stays), traceable in capitals on a capitals row
-      for (const r of drawnRows) huntPred[r._kind] = (x) => block.items.includes(x) && [...x.word].length <= w.maxLetters && letterCount(x, L, chunkLayer) === r.count && (!r.upper || traceable(x.word.toLocaleUpperCase(loc)));
+      for (const r of drawnRows) huntPred[r._kind] = (x) => block.items.includes(x) && [...x.word].length <= w.maxLetters && letterCount(x, L, chunkLayer) === r.count && (!r.upper || traceable(x.word.toLocaleUpperCase(loc))) && (r.upper || !isName(x.word, loc));
       const rows = slotCards(ctx, drawnRows, huntPred, block.items, (old, x) => ({ count: old.count, upper: old.upper, text: old.upper ? x.word.toLocaleUpperCase(loc) : x.word }));
       const total = rows.reduce((n, r) => n + r.count, 0);
       const html = rows.map((r, ri) => {
@@ -436,7 +522,7 @@ module.exports = {
       if (aItems.length < na) throw new Error(`K-317: letter ${a} has ${aItems.length} initial items < ${na}`);
       if (bItems.length < nb) throw new Error(`K-317: pair letter ${b} has ${bItems.length} initial foils < ${nb}`);
       // Level Set L1: a KEY picture per letter (a legend row), never one of the cards
-      let legend = '';
+      let legend = '', legendOf = null, legKeys = null;
       let aPool = aItems, bPool = bItems;
       if (p.legend) {
         if (aItems.length < na + 1 || bItems.length < nb + 1) throw new Error(`K-317: letter ${a}/${b} cannot spare a key picture for the legend`);
@@ -445,14 +531,21 @@ module.exports = {
         const key = (x, t) => `<div data-lcs-legend="${t}" data-lcs-legend-word="${x.word}" style="display:flex;align-items:center;gap:10px;padding:6px 14px;border:2px dashed #D8CFBE;border-radius:14px">` +
           `<span data-lcs-legend-letter="${t}" style="display:inline-flex;align-items:center;justify-content:center;width:${p.chipPx}px;height:${p.chipPx}px;box-sizing:border-box;border:2px solid #D8CFBE;border-radius:10px;background:#FFF;font-family:'Baloo 2',cursive;font-weight:700;font-size:${Math.round(p.chipPx * 0.58)}px;color:#146B5E">${t}</span>` +
           `<img class="ws-icon" src="${fileUri(x.theme, x.noun)}" alt="" style="width:${p.legendPx}px;height:${p.legendPx}px;flex:0 0 auto"></div>`;
-        legend = `<div data-lcs-zone="legend" style="display:flex;gap:28px;justify-content:center;width:${COLUMN}px">${key(ka, a)}${key(kb, b)}</div>`;
+        legendOf = (xa, xb) => `<div data-lcs-zone="legend" style="display:flex;gap:28px;justify-content:center;width:${COLUMN}px">${key(xa, a)}${key(xb, b)}</div>`;
+        legKeys = [ka, kb];
       }
+      // (round 7) the same draw; a word whose first letter is not heard is swapped after it (no rng)
+      const sa0 = rng.sample(aPool, na), sb0 = rng.sample(bPool, nb);
+      const usedP = new Set([...sa0, ...sb0].map((x) => x.word));
+      const deafA = (x) => deaf(x, a, 'initial'), deafB = (x) => deaf(x, b, 'initial');
+      const sa = swapDeaf(sa0, aPool, () => true, deafA, usedP), sb = swapDeaf(sb0, bPool, () => true, deafB, usedP);
+      if (legendOf) legend = legendOf(...swapDeaf([legKeys[0]], aItems, () => true, deafA, usedP), ...swapDeaf([legKeys[1]], bItems, () => true, deafB, usedP));
       let cards = rng.shuffle([
-        ...rng.sample(aPool, na).map((i) => ({ ...i, answer: a, _kind: 'a' })),
-        ...rng.sample(bPool, nb).map((f) => ({ ...f, graphemes: f.graphemes || [...f.word.toLocaleLowerCase(loc)], answer: b, _kind: 'b' })),
+        ...sa.map((i) => ({ ...i, answer: a, _kind: 'a' })),
+        ...sb.map((f) => ({ ...f, graphemes: f.graphemes || [...f.word.toLocaleLowerCase(loc)], answer: b, _kind: 'b' })),
       ]);
       // a teacher's pictures (maker): a card keeps its letter — an a-word for an a-word, a b-word for a b-word (never a legend picture)
-      cards = slotCards(ctx, cards, { a: (x) => aPool.includes(x), b: (x) => bPool.includes(x) }, [...aPool, ...bPool], (old, x) => ({ answer: old.answer, graphemes: x.graphemes || [...x.word.toLocaleLowerCase(loc)] }));
+      cards = slotCards(ctx, cards, { a: (x) => aPool.includes(x) && !deafA(x), b: (x) => bPool.includes(x) && !deafB(x) }, [...aPool, ...bPool], (old, x) => ({ answer: old.answer, graphemes: x.graphemes || [...x.word.toLocaleLowerCase(loc)] }));
       const seen = new Set();
       for (const c of cards) { if (seen.has(c.word)) throw new Error('K-317: duplicate word on the page: ' + c.word); seen.add(c.word); }
       const html = cards.map((c, ci) => `<div class="ws-card"${tapOf(cards, ci)} style="width:${p.cardW}px;height:${p.cardH}px;flex:0 0 auto;padding:8px;align-items:center;justify-content:space-between" ` +
@@ -759,4 +852,5 @@ module.exports = {
 // live fix round 4 (2026-11-30, BRIEF-4 item 16): letter / sound of the week: the child hears the first sound of every picture; a drawing the child names otherwise is never shown without its
 // word (lib/ask-guard.js — a page that showed none keeps its draw)
 // (live fix round 6, C24: the bank pins each word to one drawing; a drawing named otherwise is refused even with its word printed)
-require('../../lib/ask-guard.js').guard(module.exports, ["K-317","K-325","K-326","K-327","K-328","G1-311"], { named: true });
+// (live fix round 7, REVIEW-8: one of each look-alike group per sheet on the letter pages too)
+require('../../lib/ask-guard.js').guard(module.exports, ["K-317","K-325","K-326","K-327","K-328","G1-311"], { named: true, clash: true });

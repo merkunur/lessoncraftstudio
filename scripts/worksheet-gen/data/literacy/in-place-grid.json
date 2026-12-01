@@ -1,0 +1,4488 @@
+{
+ "K-307|fr|4th of July|2||3|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 8 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "le-ou-la-4-juillet-k307-3",
+  "loc": "fr"
+ },
+ "K-324|da|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-postkontor-k324-167",
+  "loc": "da"
+ },
+ "K-324|de|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-postamt-k324-167",
+  "loc": "de"
+ },
+ "K-324|en|4th of July|3||197|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-4th-of-july-k324-197",
+  "loc": "en"
+ },
+ "K-324|en|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-post-office-k324-167",
+  "loc": "en"
+ },
+ "K-324|es|post office|2||166|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-oficina-de-correos-k324-166",
+  "loc": "es"
+ },
+ "K-324|fr|4th of July|3||196|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-4-juillet-k324-196",
+  "loc": "fr"
+ },
+ "K-324|it|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-ufficio-postale-k324-167",
+  "loc": "it"
+ },
+ "K-324|nl|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-postkantoor-k324-167",
+  "loc": "nl"
+ },
+ "K-324|no|4th of July|3||197|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-4-juli-k324-197",
+  "loc": "no"
+ },
+ "K-324|no|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildekort-postkontor-k324-167",
+  "loc": "no"
+ },
+ "K-324|pt|post office|2||138|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-correios-k324-138",
+  "loc": "pt"
+ },
+ "K-324|sv|post office|2||167|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildordkort-postkontor-k324-167",
+  "loc": "sv"
+ },
+ "K-284|da|music|3||249|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "skriv-ordene-efter-svaer-musik-k284-249",
+  "loc": "da"
+ },
+ "G2-278|da|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-natur-sh-g2278-163",
+  "loc": "da"
+ },
+ "G2-278|da|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-svaer-forar-g2278-275",
+  "loc": "da"
+ },
+ "G2-278|da|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-svaer-natur-sh-g2278-261",
+  "loc": "da"
+ },
+ "K-324|da|music|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-musik-k324-161",
+  "loc": "da"
+ },
+ "K-324|da|classroom|2||128|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-klassevaerelse-k324-128",
+  "loc": "da"
+ },
+ "K-284|da|4th of July|3||190|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "skriv-ordene-efter-svaer-4-juli-k284-190",
+  "loc": "da"
+ },
+ "K-324|da|music|3||252|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-musik-k324-252",
+  "loc": "da"
+ },
+ "K-302|da|music|3||1|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-302, the task kept)",
+  "slug": "ental-og-flertal-svaer-musik-k302",
+  "loc": "da"
+ },
+ "G2-278|da|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-svaer-4-juli-g2278-198",
+  "loc": "da"
+ },
+ "K-303|da|music|3||3|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "ental-og-flertal-svaer-musik-k303-3",
+  "loc": "da"
+ },
+ "G2-278|da|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-4-juli-g2278-100",
+  "loc": "da"
+ },
+ "K-324|da|classroom|3||223|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-klassevaerelse-k324-223",
+  "loc": "da"
+ },
+ "K-324|da|nature bw|2||162|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-natur-sh-k324-162",
+  "loc": "da"
+ },
+ "K-347|da|summer|3||3|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-sommer-k347-3",
+  "loc": "da"
+ },
+ "K-324|da|weather|3||274|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-vejr-k324-274",
+  "loc": "da"
+ },
+ "K-347|da|music|3||1|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-musik-k347",
+  "loc": "da"
+ },
+ "K-324|da|spring|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-forar-k324-175",
+  "loc": "da"
+ },
+ "G2-278|da|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-sommer-g2278-178",
+  "loc": "da"
+ },
+ "K-324|da|spring|3||263|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-forar-k324-263",
+  "loc": "da"
+ },
+ "K-318|de|clothing|3||3|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "laute-hoeren-und-schreiben-schwer-kleidung-k318-3",
+  "loc": "de"
+ },
+ "K-324|de|activities|3||202|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-aktivitaten-k324-202",
+  "loc": "de"
+ },
+ "K-324|de|bakery|3||211|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-backerei-k324-211",
+  "loc": "de"
+ },
+ "K-284|de|zoo animals|3||283|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woerter-nachspuren-schwer-zootiere-k284-283",
+  "loc": "de"
+ },
+ "K-324|de|weather|3||272|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-wetter-k324-272",
+  "loc": "de"
+ },
+ "K-324|de|music|3||250|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-musik-k324-250",
+  "loc": "de"
+ },
+ "K-324|de|fruits bw|3||241|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-fruchte-sw-k324-241",
+  "loc": "de"
+ },
+ "G2-278|de|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-sommer-g2278-178",
+  "loc": "de"
+ },
+ "G2-278|de|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-schwer-zootiere-g2278-295",
+  "loc": "de"
+ },
+ "G2-278|de|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-schwer-natur-sw-g2278-261",
+  "loc": "de"
+ },
+ "K-350|de|Christmas bw|3|en|2|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "bildkarten-schwer-weihnachten-s-w-k350-2-en",
+  "loc": "de"
+ },
+ "G2-278|de|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-natur-sw-g2278-163",
+  "loc": "de"
+ },
+ "K-324|de|nature bw|3||251|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-natur-sw-k324-251",
+  "loc": "de"
+ },
+ "K-284|de|4th of July|2||96|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woerter-nachspuren-4-juli-k284-96",
+  "loc": "de"
+ },
+ "G2-278|de|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-zootiere-g2278-196",
+  "loc": "de"
+ },
+ "G2-278|de|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-4-juli-g2278-100",
+  "loc": "de"
+ },
+ "K-318|de|furniture|3||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "laute-hoeren-und-schreiben-schwer-mobel-k318",
+  "loc": "de"
+ },
+ "K-324|de|classroom|2||128|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-klassenzimmer-k324-128",
+  "loc": "de"
+ },
+ "G2-278|de|around the house|2||116|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-rund-ums-haus-g2278-116",
+  "loc": "de"
+ },
+ "K-324|de|food bw 2|3||237|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-essen-sw-2-k324-237",
+  "loc": "de"
+ },
+ "G1-328|de|music|2||5|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "silbenboegen-musik-g1328-5",
+  "loc": "de"
+ },
+ "K-324|de|spring|3||260|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-fruhling-k324-260",
+  "loc": "de"
+ },
+ "K-324|de|nature bw|2||162|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-natur-sw-k324-162",
+  "loc": "de"
+ },
+ "K-284|de|4th of July|3||190|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woerter-nachspuren-schwer-4-juli-k284-190",
+  "loc": "de"
+ },
+ "K-350|de|thanksgivinng|3|en|5|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "bildkarten-schwer-erntedankfest-k350-5-en",
+  "loc": "de"
+ },
+ "K-324|de|music|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-musik-k324-161",
+  "loc": "de"
+ },
+ "K-284|de|activities|2||104|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woerter-nachspuren-aktivitaten-k284-104",
+  "loc": "de"
+ },
+ "G2-278|de|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-schwer-4-juli-g2278-198",
+  "loc": "de"
+ },
+ "K-324|de|around the house|3||210|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-rund-ums-haus-k324-210",
+  "loc": "de"
+ },
+ "K-284|de|music|3||249|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woerter-nachspuren-schwer-musik-k284-249",
+  "loc": "de"
+ },
+ "G2-278|en|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-zoo-animals-g2278-196",
+  "loc": "en"
+ },
+ "K-324|en|weather|3||281|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-weather-k324-281",
+  "loc": "en"
+ },
+ "K-324|en|summer|3||269|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-summer-k324-269",
+  "loc": "en"
+ },
+ "K-324|en|miscellaneous|3||256|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-miscellaneous-k324-256",
+  "loc": "en"
+ },
+ "K-324|en|dessert bw|3||230|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-dessert-b-w-k324-230",
+  "loc": "en"
+ },
+ "K-324|en|accessories|2||107|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-accessories-k324-107",
+  "loc": "en"
+ },
+ "G2-278|en|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-4th-of-july-g2278-100",
+  "loc": "en"
+ },
+ "K-324|en|spring|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-spring-k324-175",
+  "loc": "en"
+ },
+ "K-350|en|music|3|pt|3|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "picture-word-cards-hard-music-k350-3-pt",
+  "loc": "en"
+ },
+ "G2-278|en|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-hard-zoo-animals-g2278-295",
+  "loc": "en"
+ },
+ "K-347|en|activities|2||3|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-347, the task kept)",
+  "slug": "picture-word-cards-activities-k347-3",
+  "loc": "en"
+ },
+ "G2-278|en|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-nature-bw-g2278-163",
+  "loc": "en"
+ },
+ "K-284|en|spring|2||168|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-spring-k284-168",
+  "loc": "en"
+ },
+ "K-284|en|zoo animals|3||283|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-hard-zoo-animals-k284-283",
+  "loc": "en"
+ },
+ "K-284|en|music|3||249|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-hard-music-k284-249",
+  "loc": "en"
+ },
+ "K-284|en|post office|3||255|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-hard-post-office-k284-255",
+  "loc": "en"
+ },
+ "K-347|en|bakery|3||1|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "picture-word-cards-hard-bakery-k347",
+  "loc": "en"
+ },
+ "G2-300|en|activities|3||3|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 5 → 4 (the level-1 grid of G2-300, the task kept)",
+  "slug": "picture-writing-hard-activities-g2300-3",
+  "loc": "en"
+ },
+ "K-324|en|music|3||257|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-music-k324-257",
+  "loc": "en"
+ },
+ "K-324|en|classroom|2||128|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-classroom-k324-128",
+  "loc": "en"
+ },
+ "K-324|en|music|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-music-k324-161",
+  "loc": "en"
+ },
+ "G2-278|en|accessories|2||107|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-accessories-g2278-107",
+  "loc": "en"
+ },
+ "G2-278|en|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-hard-nature-bw-g2278-261",
+  "loc": "en"
+ },
+ "K-324|en|furniture bw|3||247|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-furniture-bw-k324-247",
+  "loc": "en"
+ },
+ "G2-278|en|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-hard-spring-g2278-275",
+  "loc": "en"
+ },
+ "K-324|en|thanksgivinng|3||270|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-thanksgiving-k324-270",
+  "loc": "en"
+ },
+ "K-324|en|spring|3||268|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-spring-k324-268",
+  "loc": "en"
+ },
+ "G2-278|en|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-summer-g2278-178",
+  "loc": "en"
+ },
+ "K-324|en|bakery|3||213|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-bakery-k324-213",
+  "loc": "en"
+ },
+ "K-284|en|post office|2||160|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-post-office-k284-160",
+  "loc": "en"
+ },
+ "K-284|en|4th of July|2||96|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "word-tracing-4th-of-july-k284-96",
+  "loc": "en"
+ },
+ "K-324|en|nature bw|3||258|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-nature-bw-k324-258",
+  "loc": "en"
+ },
+ "G2-278|en|activities|3||206|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-hard-activities-g2278-206",
+  "loc": "en"
+ },
+ "K-324|en|activities|3||204|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-activities-k324-204",
+  "loc": "en"
+ },
+ "K-303|en|activities|3||3|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "singular-plural-hard-activities-k303-3",
+  "loc": "en"
+ },
+ "K-324|es|music|3||250|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-musica-k324-250",
+  "loc": "es"
+ },
+ "G2-278|es|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-verano-g2278-178",
+  "loc": "es"
+ },
+ "K-303|es|weather|2||3|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "singular-y-plural-clima-k303-3",
+  "loc": "es"
+ },
+ "G1-304|es|activities|3||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of G1-304, the task kept)",
+  "slug": "escribir-la-palabra-dificil-actividades-g1304",
+  "loc": "es"
+ },
+ "K-324|es|activities|2||107|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-actividades-k324-107",
+  "loc": "es"
+ },
+ "G1-328|es|summer|3||3|": {
+  "grid": {
+   "cards": 8,
+   "bank": 8,
+   "perCol": 4
+  },
+  "why": "smaller grid: 10 → 8 (the level-2 grid of G1-328, the task kept)",
+  "slug": "separar-en-silabas-dificil-verano-g1328-3",
+  "loc": "es"
+ },
+ "G1-328|es|music|2||5|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "separar-en-silabas-musica-g1328-5",
+  "loc": "es"
+ },
+ "K-324|es|dessert bw|3||225|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-postre-b-n-k324-225",
+  "loc": "es"
+ },
+ "K-324|es|spring|3||261|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-primavera-k324-261",
+  "loc": "es"
+ },
+ "G2-278|es|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-naturaleza-bn-g2278-163",
+  "loc": "es"
+ },
+ "K-347|es|music|3||5|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-musica-k347-5",
+  "loc": "es"
+ },
+ "K-303|es|food bw 2|2||4|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "singular-y-plural-comida-bn-2-k303-4",
+  "loc": "es"
+ },
+ "K-290|es|sports bw|3||229|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 210,
+   "pic": 120,
+   "cardW": 170
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-290, the task kept)",
+  "slug": "palabras-punteadas-dificil-deportes-bn-k290-229",
+  "loc": "es"
+ },
+ "K-324|es|summer|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-verano-k324-175",
+  "loc": "es"
+ },
+ "K-284|es|activities|3||197|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palabras-punteadas-dificil-actividades-k284-197",
+  "loc": "es"
+ },
+ "K-284|es|activities|2||103|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palabras-punteadas-actividades-k284-103",
+  "loc": "es"
+ },
+ "G2-278|es|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-dificil-primavera-g2278-275",
+  "loc": "es"
+ },
+ "G2-278|es|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-dificil-4-de-julio-g2278-198",
+  "loc": "es"
+ },
+ "K-324|es|food bw 2|2||144|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-comida-bn-2-k324-144",
+  "loc": "es"
+ },
+ "K-314|es|weather|3||5|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 222
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-314, the task kept)",
+  "slug": "singular-y-plural-dificil-clima-k314-5",
+  "loc": "es"
+ },
+ "K-324|es|pets|3||255|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-dificil-mascotas-k324-255",
+  "loc": "es"
+ },
+ "K-324|es|nature bw|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "tarjetas-de-dibujo-y-palabra-naturaleza-bn-k324-161",
+  "loc": "es"
+ },
+ "K-284|es|4th of July|3||189|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palabras-punteadas-dificil-4-de-julio-k284-189",
+  "loc": "es"
+ },
+ "G1-305|es|fruits|3||1|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 120,
+   "cellMax": 36,
+   "arcH": 36,
+   "minLongCards": 0
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of G1-305, the task kept)",
+  "slug": "separar-en-silabas-dificil-frutas-g1305",
+  "loc": "es"
+ },
+ "G2-278|es|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-4-de-julio-g2278-100",
+  "loc": "es"
+ },
+ "G2-278|es|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "escribir-sobre-la-imagen-dificil-naturaleza-bn-g2278-261",
+  "loc": "es"
+ },
+ "K-324|fi|bakery|2||114|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-leipomo-k324-114",
+  "loc": "fi"
+ },
+ "G2-278|fi|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-vaikea-heinakuun-4-g2278-198",
+  "loc": "fi"
+ },
+ "G2-278|fi|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-luonto-mv-g2278-163",
+  "loc": "fi"
+ },
+ "G2-278|fi|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-heinakuun-4-g2278-100",
+  "loc": "fi"
+ },
+ "K-324|fi|activities|2||106|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-aktiviteetit-k324-106",
+  "loc": "fi"
+ },
+ "G2-278|fi|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-vaikea-luonto-mv-g2278-261",
+  "loc": "fi"
+ },
+ "G1-328|fi|camping|3||3|": {
+  "grid": {
+   "cards": 8,
+   "bank": 8,
+   "perCol": 4
+  },
+  "why": "smaller grid: 10 → 8 (the level-2 grid of G1-328, the task kept)",
+  "slug": "tavutus-vaikea-leirielama-g1328-3",
+  "loc": "fi"
+ },
+ "K-324|fi|classroom|3||206|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-luokkahuone-k324-206",
+  "loc": "fi"
+ },
+ "G2-278|fi|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-vaikea-elaintarhan-elaimet-g2278-295",
+  "loc": "fi"
+ },
+ "K-347|fi|food bw 2|3||4|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "kuvakortit-vaikea-ruoka-mv-2-k347-4",
+  "loc": "fi"
+ },
+ "K-324|fi|sports bw|2||164|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-urheilu-mv-k324-164",
+  "loc": "fi"
+ },
+ "K-284|fi|activities|3||197|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "sanojen-jaljentaminen-vaikea-aktiviteetit-k284-197",
+  "loc": "fi"
+ },
+ "K-324|fi|food bw 2|2||140|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-ruoka-mv-2-k324-140",
+  "loc": "fi"
+ },
+ "G1-328|fi|zoo animals|2||3|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "tavutus-elaintarhan-elaimet-g1328-3",
+  "loc": "fi"
+ },
+ "K-324|fi|zoo animals|2||184|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-elaintarhan-elaimet-k324-184",
+  "loc": "fi"
+ },
+ "G2-278|fi|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-kesa-g2278-178",
+  "loc": "fi"
+ },
+ "K-324|fi|classroom|2||126|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-luokkahuone-k324-126",
+  "loc": "fi"
+ },
+ "K-324|fi|food bw 2|3||218|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-ruoka-mv-2-k324-218",
+  "loc": "fi"
+ },
+ "G2-278|fi|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-elaintarhan-elaimet-g2278-196",
+  "loc": "fi"
+ },
+ "K-324|fi|spring|3||233|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-kevat-k324-233",
+  "loc": "fi"
+ },
+ "K-284|fi|summer|2||168|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "sanojen-jaljentaminen-kesa-k284-168",
+  "loc": "fi"
+ },
+ "K-324|fr|accessories|2||107|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-accessoires-k324-107",
+  "loc": "fr"
+ },
+ "K-350|fr|miscellaneous|3|pt|1|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "imagier-difficile-divers-k350-pt",
+  "loc": "fr"
+ },
+ "K-324|fr|summer|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-ete-k324-175",
+  "loc": "fr"
+ },
+ "K-324|fr|zoo animals|3||278|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-animaux-du-zoo-k324-278",
+  "loc": "fr"
+ },
+ "K-324|fr|classroom|2||128|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-salle-de-classe-k324-128",
+  "loc": "fr"
+ },
+ "K-287|fr|weather|3||5|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-287, the task kept)",
+  "slug": "singulier-et-pluriel-difficile-meteo-k287-5",
+  "loc": "fr"
+ },
+ "K-284|fr|4th of July|3||190|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-difficile-4-juillet-k284-190",
+  "loc": "fr"
+ },
+ "K-284|fr|zoo animals|3||283|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-difficile-animaux-du-zoo-k284-283",
+  "loc": "fr"
+ },
+ "G2-278|fr|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-ete-g2278-178",
+  "loc": "fr"
+ },
+ "K-284|fr|activities|3||198|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-difficile-activites-k284-198",
+  "loc": "fr"
+ },
+ "G2-278|fr|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-difficile-animaux-du-zoo-g2278-295",
+  "loc": "fr"
+ },
+ "G2-300|fr|activities|3||1|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 5 → 4 (the level-1 grid of G2-300, the task kept)",
+  "slug": "production-d-ecrit-difficile-activites-g2300",
+  "loc": "fr"
+ },
+ "G2-278|fr|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-4-juillet-g2278-100",
+  "loc": "fr"
+ },
+ "K-303|fr|activities|3||1|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "singulier-et-pluriel-difficile-activites-k303",
+  "loc": "fr"
+ },
+ "K-324|fr|music|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-musique-k324-161",
+  "loc": "fr"
+ },
+ "G2-278|fr|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-animaux-du-zoo-g2278-196",
+  "loc": "fr"
+ },
+ "K-324|fr|spring|3||264|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-printemps-k324-264",
+  "loc": "fr"
+ },
+ "G2-278|fr|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-difficile-4-juillet-g2278-198",
+  "loc": "fr"
+ },
+ "G2-278|fr|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-nature-nb-g2278-163",
+  "loc": "fr"
+ },
+ "G2-278|fr|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-difficile-nature-nb-g2278-261",
+  "loc": "fr"
+ },
+ "K-324|fr|bakery|3||212|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-boulangerie-k324-212",
+  "loc": "fr"
+ },
+ "G2-278|fr|accessories|2||107|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-accessoires-g2278-107",
+  "loc": "fr"
+ },
+ "G2-278|fr|activities|3||206|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-difficile-activites-g2278-206",
+  "loc": "fr"
+ },
+ "K-284|fr|activities|2||104|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-activites-k284-104",
+  "loc": "fr"
+ },
+ "K-284|fr|music|3||249|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-difficile-musique-k284-249",
+  "loc": "fr"
+ },
+ "K-284|fr|zoo animals|2||188|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "ecriture-des-mots-animaux-du-zoo-k284-188",
+  "loc": "fr"
+ },
+ "K-324|fr|food bw 2|3||239|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-nourriture-nb-2-k324-239",
+  "loc": "fr"
+ },
+ "K-350|fr|dessert bw|3|sv|4|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "imagier-difficile-dessert-n-b-k350-4-sv",
+  "loc": "fr"
+ },
+ "K-290|fr|fruits|3||208|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 210,
+   "pic": 120,
+   "cardW": 170
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-290, the task kept)",
+  "slug": "ecriture-des-mots-difficile-fruits-k290-208",
+  "loc": "fr"
+ },
+ "K-347|fr|pets|3||5|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "imagier-difficile-animaux-de-compagnie-k347-5",
+  "loc": "fr"
+ },
+ "K-324|it|desserts and sweets|3||228|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-dolci-e-dolciumi-k324-228",
+  "loc": "it"
+ },
+ "G2-278|it|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-estate-g2278-178",
+  "loc": "it"
+ },
+ "K-284|it|post office|2||158|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-ufficio-postale-k284-158",
+  "loc": "it"
+ },
+ "G2-278|it|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-4-luglio-g2278-100",
+  "loc": "it"
+ },
+ "G2-278|it|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-difficile-4-luglio-g2278-198",
+  "loc": "it"
+ },
+ "G1-326|it|fruits|3||5|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 88,
+   "cellMax": 32
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-326, the task kept)",
+  "slug": "divisione-in-sillabe-difficile-frutta-g1326-5",
+  "loc": "it"
+ },
+ "K-347|it|music|3||3|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "carte-illustrate-difficile-musica-k347-3",
+  "loc": "it"
+ },
+ "K-324|it|sports bw 2|2||174|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-sport-bn-2-k324-174",
+  "loc": "it"
+ },
+ "K-324|it|classroom|2||128|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-aula-k324-128",
+  "loc": "it"
+ },
+ "K-324|it|spring|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-primavera-k324-175",
+  "loc": "it"
+ },
+ "K-284|it|spring|3||261|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-difficile-primavera-k284-261",
+  "loc": "it"
+ },
+ "K-324|it|nature bw|3||253|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-natura-bn-k324-253",
+  "loc": "it"
+ },
+ "G2-278|it|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-difficile-natura-bn-g2278-261",
+  "loc": "it"
+ },
+ "K-284|it|post office|3||253|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-difficile-ufficio-postale-k284-253",
+  "loc": "it"
+ },
+ "K-284|it|activities|2||102|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-attivita-k284-102",
+  "loc": "it"
+ },
+ "G2-278|it|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-natura-bn-g2278-163",
+  "loc": "it"
+ },
+ "K-324|it|bakery|3||212|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-panetteria-k324-212",
+  "loc": "it"
+ },
+ "K-284|it|activities|3||196|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-difficile-attivita-k284-196",
+  "loc": "it"
+ },
+ "G2-278|it|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-difficile-primavera-g2278-275",
+  "loc": "it"
+ },
+ "K-291|it|activities|3||178|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 120,
+   "cardW": 210
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-291, the task kept)",
+  "slug": "parole-tratteggiate-difficile-attivita-k291-178",
+  "loc": "it"
+ },
+ "K-350|it|weather|3|en|3|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "carte-illustrate-difficile-meteo-k350-3-en",
+  "loc": "it"
+ },
+ "K-284|it|4th of July|2||94|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-4-luglio-k284-94",
+  "loc": "it"
+ },
+ "G2-278|it|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-animali-dello-zoo-g2278-196",
+  "loc": "it"
+ },
+ "G2-278|it|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-difficile-animali-dello-zoo-g2278-295",
+  "loc": "it"
+ },
+ "K-290|it|fruits|3||223|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 210,
+   "pic": 120,
+   "cardW": 170
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-290, the task kept)",
+  "slug": "parole-tratteggiate-difficile-frutta-k290-223",
+  "loc": "it"
+ },
+ "K-284|it|zoo animals|2||186|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "parole-tratteggiate-animali-dello-zoo-k284-186",
+  "loc": "it"
+ },
+ "K-324|nl|birds 2|3||216|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-vogels-2-k324-216",
+  "loc": "nl"
+ },
+ "K-284|nl|spring|2||168|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woorden-overtrekken-lente-k284-168",
+  "loc": "nl"
+ },
+ "K-324|nl|weather|3||273|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-weer-k324-273",
+  "loc": "nl"
+ },
+ "G2-278|nl|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-moeilijk-dierentuindieren-g2278-295",
+  "loc": "nl"
+ },
+ "K-324|nl|music|2||161|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-muziek-k324-161",
+  "loc": "nl"
+ },
+ "G1-328|nl|zoo animals|2||5|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "lettergrepen-verdelen-dierentuindieren-g1328-5",
+  "loc": "nl"
+ },
+ "K-324|nl|spring|3||261|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-lente-k324-261",
+  "loc": "nl"
+ },
+ "G2-278|nl|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-4-juli-g2278-100",
+  "loc": "nl"
+ },
+ "K-284|nl|4th of July|3||190|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woorden-overtrekken-moeilijk-4-juli-k284-190",
+  "loc": "nl"
+ },
+ "G2-278|nl|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-natuur-zw-g2278-163",
+  "loc": "nl"
+ },
+ "K-318|nl|furniture|3||2|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "hakken-en-plakken-moeilijk-meubels-k318-2",
+  "loc": "nl"
+ },
+ "K-324|nl|nature bw|2||162|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-natuur-zw-k324-162",
+  "loc": "nl"
+ },
+ "K-284|nl|zoo animals|3||282|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woorden-overtrekken-moeilijk-dierentuindieren-k284-282",
+  "loc": "nl"
+ },
+ "G1-328|nl|birds 2|3||5|": {
+  "grid": {
+   "cards": 8,
+   "bank": 8,
+   "perCol": 4
+  },
+  "why": "smaller grid: 10 → 8 (the level-2 grid of G1-328, the task kept)",
+  "slug": "lettergrepen-verdelen-moeilijk-vogels-2-g1328-5",
+  "loc": "nl"
+ },
+ "G2-278|nl|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-moeilijk-natuur-zw-g2278-261",
+  "loc": "nl"
+ },
+ "K-284|nl|activities|2||104|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woorden-overtrekken-activiteiten-k284-104",
+  "loc": "nl"
+ },
+ "K-284|nl|4th of July|2||96|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "woorden-overtrekken-4-juli-k284-96",
+  "loc": "nl"
+ },
+ "K-324|nl|bakery|3||212|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-bakkerij-k324-212",
+  "loc": "nl"
+ },
+ "K-324|nl|music|3||250|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-muziek-k324-250",
+  "loc": "nl"
+ },
+ "G2-278|nl|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-zomer-g2278-178",
+  "loc": "nl"
+ },
+ "G2-278|nl|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-dierentuindieren-g2278-196",
+  "loc": "nl"
+ },
+ "K-324|nl|zoo animals|3||275|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-dierentuindieren-k324-275",
+  "loc": "nl"
+ },
+ "G2-278|nl|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-moeilijk-lente-g2278-275",
+  "loc": "nl"
+ },
+ "G2-278|nl|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-moeilijk-4-juli-g2278-198",
+  "loc": "nl"
+ },
+ "K-318|nl|classroom|3||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "hakken-en-plakken-moeilijk-klaslokaal-k318",
+  "loc": "nl"
+ },
+ "K-350|nl|bakery|3|en|5|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "woordkaartjes-moeilijk-bakkerij-k350-5-en",
+  "loc": "nl"
+ },
+ "K-303|nl|music|3||5|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-303, the task kept)",
+  "slug": "enkelvoud-en-meervoud-moeilijk-muziek-k303-5",
+  "loc": "nl"
+ },
+ "K-324|nl|nature bw|3||251|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-natuur-zw-k324-251",
+  "loc": "nl"
+ },
+ "K-324|nl|spring|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-lente-k324-175",
+  "loc": "nl"
+ },
+ "G2-278|no|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-4-juli-g2278-100",
+  "loc": "no"
+ },
+ "K-284|no|zoo animals|3||283|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spor-ord-vanskelig-dyrehagedyr-k284-283",
+  "loc": "no"
+ },
+ "K-324|no|bakery|3||213|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-bakeri-k324-213",
+  "loc": "no"
+ },
+ "G2-278|no|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-vanskelig-4-juli-g2278-198",
+  "loc": "no"
+ },
+ "G2-278|no|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-dyrehagedyr-g2278-196",
+  "loc": "no"
+ },
+ "K-284|no|spring|2||168|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spor-ord-var-k284-168",
+  "loc": "no"
+ },
+ "K-324|no|nature bw|2||162|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildekort-natur-sh-k324-162",
+  "loc": "no"
+ },
+ "K-324|no|spring|2||175|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildekort-var-k324-175",
+  "loc": "no"
+ },
+ "G2-278|no|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-vanskelig-var-g2278-275",
+  "loc": "no"
+ },
+ "G2-278|no|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-natur-sh-g2278-163",
+  "loc": "no"
+ },
+ "G2-278|no|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-sommer-g2278-178",
+  "loc": "no"
+ },
+ "G2-278|no|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-vanskelig-natur-sh-g2278-261",
+  "loc": "no"
+ },
+ "K-324|no|nature bw|3||254|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-natur-sh-k324-254",
+  "loc": "no"
+ },
+ "K-284|no|music|3||249|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spor-ord-vanskelig-musikk-k284-249",
+  "loc": "no"
+ },
+ "G2-278|no|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-vanskelig-dyrehagedyr-g2278-295",
+  "loc": "no"
+ },
+ "K-324|no|weather|3||275|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-vaer-k324-275",
+  "loc": "no"
+ },
+ "K-324|no|food bw 2|3||239|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-mat-sh-2-k324-239",
+  "loc": "no"
+ },
+ "K-284|no|activities|2||104|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spor-ord-aktiviteter-k284-104",
+  "loc": "no"
+ },
+ "K-284|pt|summer|2||168|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palavras-pontilhadas-verao-k284-168",
+  "loc": "pt"
+ },
+ "G2-278|pt|zoo animals|3||295|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-dificil-animais-do-zoologico-g2278-295",
+  "loc": "pt"
+ },
+ "K-284|pt|weather|2||185|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palavras-pontilhadas-clima-k284-185",
+  "loc": "pt"
+ },
+ "G1-328|pt|Things That Fly|2||2|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "separacao-de-silabas-coisas-que-voam-g1328-2",
+  "loc": "pt"
+ },
+ "K-284|pt|post office|3||254|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palavras-pontilhadas-dificil-correios-k284-254",
+  "loc": "pt"
+ },
+ "G2-300|pt|nature bw|2||4|": {
+  "grid": {
+   "nouns": 5,
+   "rowH": 50
+  },
+  "why": "smaller grid: 6 → 5 (the level-3 grid of G2-300, the task kept)",
+  "slug": "producao-de-texto-com-imagem-natureza-pb-g2300-4",
+  "loc": "pt"
+ },
+ "G2-278|pt|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-animais-do-zoologico-g2278-196",
+  "loc": "pt"
+ },
+ "G2-278|pt|spring|3||275|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-dificil-primavera-g2278-275",
+  "loc": "pt"
+ },
+ "G1-328|pt|zoo animals|3||3|": {
+  "grid": {
+   "cards": 8,
+   "bank": 8,
+   "perCol": 4
+  },
+  "why": "smaller grid: 10 → 8 (the level-2 grid of G1-328, the task kept)",
+  "slug": "separacao-de-silabas-dificil-animais-do-zoologico-g1328-3",
+  "loc": "pt"
+ },
+ "K-347|pt|music|3||3|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-musica-k347-3",
+  "loc": "pt"
+ },
+ "K-324|pt|music|3||207|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-musica-k324-207",
+  "loc": "pt"
+ },
+ "K-350|pt|activities|3|en|5|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 180
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-350, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-atividades-k350-5-en",
+  "loc": "pt"
+ },
+ "K-324|pt|miscellaneous|3||206|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-diversos-k324-206",
+  "loc": "pt"
+ },
+ "K-284|pt|post office|2||159|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "palavras-pontilhadas-correios-k284-159",
+  "loc": "pt"
+ },
+ "G2-278|pt|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-natureza-pb-g2278-163",
+  "loc": "pt"
+ },
+ "K-324|pt|bakery|3||175|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-padaria-k324-175",
+  "loc": "pt"
+ },
+ "G2-278|pt|activities|3||206|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-dificil-atividades-g2278-206",
+  "loc": "pt"
+ },
+ "K-324|pt|spring|2||144|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-primavera-k324-144",
+  "loc": "pt"
+ },
+ "K-324|pt|activities|3||166|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-dificil-atividades-k324-166",
+  "loc": "pt"
+ },
+ "K-324|pt|food bw 2|2||120|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-comida-pb-2-k324-120",
+  "loc": "pt"
+ },
+ "K-287|pt|spring|2||5|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 232
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-287, the task kept)",
+  "slug": "singular-e-plural-primavera-k287-5",
+  "loc": "pt"
+ },
+ "G1-304|pt|activities|2||5|": {
+  "grid": {
+   "cards": 4,
+   "cols": 1,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G1-304, the task kept)",
+  "slug": "escreva-o-nome-da-figura-atividades-g1304-5",
+  "loc": "pt"
+ },
+ "K-324|pt|classroom|2||109|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-sala-de-aula-k324-109",
+  "loc": "pt"
+ },
+ "G2-278|pt|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-dificil-natureza-pb-g2278-261",
+  "loc": "pt"
+ },
+ "G2-278|pt|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-verao-g2278-178",
+  "loc": "pt"
+ },
+ "K-290|pt|sports bw|3||236|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 210,
+   "pic": 120,
+   "cardW": 170
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-290, the task kept)",
+  "slug": "palavras-pontilhadas-dificil-esportes-pb-k290-236",
+  "loc": "pt"
+ },
+ "G1-328|pt|At the Supermarket|2||1|": {
+  "grid": {
+   "cards": 6,
+   "bank": 6,
+   "perCol": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G1-328, the task kept)",
+  "slug": "separacao-de-silabas-no-supermercado-g1328",
+  "loc": "pt"
+ },
+ "K-284|sv|4th of July|3||190|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spara-ord-svar-4-juli-k284-190",
+  "loc": "sv"
+ },
+ "G2-278|sv|summer|2||178|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-sommar-g2278-178",
+  "loc": "sv"
+ },
+ "K-318|sv|accessories|3||2|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "ljuda-ord-svar-tillbehor-k318-2",
+  "loc": "sv"
+ },
+ "G2-278|sv|nature bw|2||163|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-natur-sv-g2278-163",
+  "loc": "sv"
+ },
+ "K-324|sv|fruits bw|3||242|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-frukter-sv-k324-242",
+  "loc": "sv"
+ },
+ "K-324|sv|weather|3||275|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-vader-k324-275",
+  "loc": "sv"
+ },
+ "K-350|sv|dessert bw|3|en|2|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 84
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-350, the task kept)",
+  "slug": "bildordkort-svar-efterratt-s-v-k350-2-en",
+  "loc": "sv"
+ },
+ "G2-278|sv|zoo animals|2||196|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-djurparksdjur-g2278-196",
+  "loc": "sv"
+ },
+ "K-284|sv|activities|2||104|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 150,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-284, the task kept)",
+  "slug": "spara-ord-aktiviteter-k284-104",
+  "loc": "sv"
+ },
+ "K-318|sv|breakfast|3||3|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "ljuda-ord-svar-frukost-k318-3",
+  "loc": "sv"
+ },
+ "K-324|sv|nature bw|2||162|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildordkort-natur-sv-k324-162",
+  "loc": "sv"
+ },
+ "G2-278|sv|4th of July|3||198|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-svar-4-juli-g2278-198",
+  "loc": "sv"
+ },
+ "K-324|sv|music|3||252|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-musik-k324-252",
+  "loc": "sv"
+ },
+ "K-318|sv|Things That Fly|3||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 104,
+   "box": 48
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-318, the task kept)",
+  "slug": "ljuda-ord-svar-saker-som-flyger-k318",
+  "loc": "sv"
+ },
+ "G2-278|sv|4th of July|2||100|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-4-juli-g2278-100",
+  "loc": "sv"
+ },
+ "G2-278|sv|nature bw|3||261|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-svar-natur-sv-g2278-261",
+  "loc": "sv"
+ },
+ "G1-304|sv|weather|3||5|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of G1-304, the task kept)",
+  "slug": "skriv-ordet-svar-vader-g1304-5",
+  "loc": "sv"
+ },
+ "K-311|sv|winter|3||241|": {
+  "grid": {
+   "rows": 3,
+   "rowH": 218,
+   "pic": 130,
+   "cardW": 176
+  },
+  "why": "smaller grid: 4 → 3 (the level-1 grid of K-311, the task kept)",
+  "slug": "spara-ord-svar-vinter-k311-241",
+  "loc": "sv"
+ },
+ "K-328|da||2||1|": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "ugens-bogstav-k328",
+  "loc": "da"
+ },
+ "K-328|da||2|v|12|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "ugens-bogstav-k328-12-v",
+  "loc": "da"
+ },
+ "K-328|da||2|b|3|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "ugens-bogstav-k328-3-b",
+  "loc": "da"
+ },
+ "K-328|de||2|r|15|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "buchstabeneinfuehrung-k328-15-r",
+  "loc": "de"
+ },
+ "G2-327|de||2|ck|5|1": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "rechtschreibregeln-g2327-5-ck",
+  "loc": "de"
+ },
+ "G1-350|en||2||4|4": {
+  "grid": {
+   "rows": 6,
+   "picPx": 64
+  },
+  "why": "smaller grid: 7 → 6 (the level-1 grid of G1-350, the task kept)",
+  "slug": "cloze-g1350-4",
+  "loc": "en"
+ },
+ "K-328|en||2|o|16|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letter-of-the-week-k328-16-o",
+  "loc": "en"
+ },
+ "K-328|en||2|j|12|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letter-of-the-week-k328-12-j",
+  "loc": "en"
+ },
+ "K-328|en||2|g|10|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letter-of-the-week-k328-10-g",
+  "loc": "en"
+ },
+ "G2-327|en||2|c-k-ck|5|1": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "spelling-rules-g2327-5-ckck",
+  "loc": "en"
+ },
+ "G2-327|en||2||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "spelling-rules-g2327",
+  "loc": "en"
+ },
+ "G1-350|en||3||11|4": {
+  "grid": {
+   "rows": 6,
+   "picPx": 64
+  },
+  "why": "smaller grid: 7 → 6 (the level-1 grid of G1-350, the task kept)",
+  "slug": "cloze-hard-g1350-11",
+  "loc": "en"
+ },
+ "K-328|en||2|f|9|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letter-of-the-week-k328-9-f",
+  "loc": "en"
+ },
+ "K-328|en||2|v|19|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letter-of-the-week-k328-19-v",
+  "loc": "en"
+ },
+ "K-328|es||2|n|10|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "la-letra-de-la-semana-k328-10-n",
+  "loc": "es"
+ },
+ "K-328|es||2|m|9|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "la-letra-de-la-semana-k328-9-m",
+  "loc": "es"
+ },
+ "K-326|es||3|z|28|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "la-letra-de-la-semana-dificil-k326-28-z",
+  "loc": "es"
+ },
+ "K-326|es||3|e|21|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "la-letra-de-la-semana-dificil-k326-21-e",
+  "loc": "es"
+ },
+ "K-326|fi||3|n|26|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "viikon-kirjain-vaikea-k326-26-n",
+  "loc": "fi"
+ },
+ "K-328|fi||2|d|4|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "viikon-kirjain-k328-4-d",
+  "loc": "fi"
+ },
+ "K-328|fr||2|m|11|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "lettre-de-la-semaine-k328-11-m",
+  "loc": "fr"
+ },
+ "K-328|it||2|m|9|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "lettera-della-settimana-k328-9-m",
+  "loc": "it"
+ },
+ "K-326|it||3|o|19|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "lettera-della-settimana-difficile-k326-19-o",
+  "loc": "it"
+ },
+ "K-328|it||2|n|10|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "lettera-della-settimana-k328-10-n",
+  "loc": "it"
+ },
+ "K-326|it||3|e|16|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "lettera-della-settimana-difficile-k326-16-e",
+  "loc": "it"
+ },
+ "K-326|no||3|p|33|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "ukens-bokstav-vanskelig-k326-33-p",
+  "loc": "no"
+ },
+ "G2-349|no||2||3|3": {
+  "grid": {
+   "rows": 6,
+   "bank": true,
+   "clonePx": 58,
+   "colW": 190,
+   "textW": 397
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-349, the task kept)",
+  "slug": "sett-inn-riktig-ord-g2349-3",
+  "loc": "no"
+ },
+ "G2-327|no||3|sj-lyden|15|1": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "rettskriving-vanskelig-g2327-15-sjlyden",
+  "loc": "no"
+ },
+ "G2-327|no||3|ng-lyden|14|1": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "rettskriving-vanskelig-g2327-14-nglyden",
+  "loc": "no"
+ },
+ "K-326|no||3|g|35|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "ukens-bokstav-vanskelig-k326-35-g",
+  "loc": "no"
+ },
+ "K-326|no||3|k|30|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "ukens-bokstav-vanskelig-k326-30-k",
+  "loc": "no"
+ },
+ "K-326|pt||3|u|11|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "letra-da-semana-dificil-k326-11-u",
+  "loc": "pt"
+ },
+ "K-326|sv||3|g|36|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "veckans-bokstav-svar-k326-36-g",
+  "loc": "sv"
+ },
+ "K-326|sv||3|m|29|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "veckans-bokstav-svar-k326-29-m",
+  "loc": "sv"
+ },
+ "K-326|sv||3|b|31|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "veckans-bokstav-svar-k326-31-b",
+  "loc": "sv"
+ },
+ "K-328|sv||2|n|12|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "veckans-bokstav-k328-12-n",
+  "loc": "sv"
+ },
+ "G2-278|da|activities|2||108|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-aktiviteter-g2278-108",
+  "loc": "da"
+ },
+ "G2-278|da|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-postkontor-g2278-168",
+  "loc": "da"
+ },
+ "K-350|da|activities|3|en|3|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 180
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-350, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-aktiviteter-k350-3-en",
+  "loc": "da"
+ },
+ "K-324|da|activities|3||203|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-aktiviteter-k324-203",
+  "loc": "da"
+ },
+ "K-324|da|activities|2||108|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-aktiviteter-k324-108",
+  "loc": "da"
+ },
+ "K-324|da|pets|3||257|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-kaeledyr-k324-257",
+  "loc": "da"
+ },
+ "G2-278|da|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-billedet-svaer-postkontor-g2278-266",
+  "loc": "da"
+ },
+ "K-324|da|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-4-juli-k324-100",
+  "loc": "da"
+ },
+ "K-288|da|post office|1||5|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 6 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "en-eller-et-let-postkontor-k288-5",
+  "loc": "da"
+ },
+ "K-288|da|fruits bw|2||6|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 6 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "en-eller-et-frugter-sh-k288-6",
+  "loc": "da"
+ },
+ "K-324|da|sports bw|3||262|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "ordkort-med-billeder-svaer-sport-sh-k324-262",
+  "loc": "da"
+ },
+ "K-324|de|zoo animals|3||274|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-zootiere-k324-274",
+  "loc": "de"
+ },
+ "K-324|de|sports bw|3||259|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-sport-sw-k324-259",
+  "loc": "de"
+ },
+ "K-324|de|pets|3||255|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildkarten-schwer-haustiere-k324-255",
+  "loc": "de"
+ },
+ "G2-278|de|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-postamt-g2278-168",
+  "loc": "de"
+ },
+ "K-288|de|desserts and sweets|2||3|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 6 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "der-die-das-desserts-und-sussigkeiten-k288-3",
+  "loc": "de"
+ },
+ "G2-278|de|sports bw|3||273|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-schwer-sport-sw-g2278-273",
+  "loc": "de"
+ },
+ "K-324|de|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildkarten-4-juli-k324-100",
+  "loc": "de"
+ },
+ "G2-278|de|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schreiben-zum-bild-schwer-postamt-g2278-266",
+  "loc": "de"
+ },
+ "K-324|en|zoo animals|3||283|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-zoo-animals-k324-283",
+  "loc": "en"
+ },
+ "K-324|en|pets|3||262|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-hard-pets-k324-262",
+  "loc": "en"
+ },
+ "G2-278|en|activities|2||108|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "picture-writing-activities-g2278-108",
+  "loc": "en"
+ },
+ "K-324|en|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-4th-of-july-k324-100",
+  "loc": "en"
+ },
+ "K-324|en|activities|2||108|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "picture-word-cards-activities-k324-108",
+  "loc": "en"
+ },
+ "G2-278|fi|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-vaikea-postitoimisto-g2278-266",
+  "loc": "fi"
+ },
+ "G2-278|fi|activities|2||108|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-aktiviteetit-g2278-108",
+  "loc": "fi"
+ },
+ "K-324|fi|zoo animals|3||243|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-elaintarhan-elaimet-k324-243",
+  "loc": "fi"
+ },
+ "G2-278|fi|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-postitoimisto-g2278-168",
+  "loc": "fi"
+ },
+ "K-324|fi|sports bw|3||232|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-urheilu-mv-k324-232",
+  "loc": "fi"
+ },
+ "K-324|fi|pets|2||160|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "kuvakortit-lemmikit-k324-160",
+  "loc": "fi"
+ },
+ "G2-278|fi|sports bw|2||175|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "kuvasta-kirjoittaminen-urheilu-mv-g2278-175",
+  "loc": "fi"
+ },
+ "K-324|fi|pets|3||230|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-lemmikit-k324-230",
+  "loc": "fi"
+ },
+ "K-324|fi|fruits|3||220|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "kuvakortit-vaikea-hedelmat-k324-220",
+  "loc": "fi"
+ },
+ "K-307|fr|food bw|1||4|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 cards (the K-288 grid, the task kept)",
+  "slug": "le-ou-la-facile-nourriture-nb-k307-4",
+  "loc": "fr"
+ },
+ "K-307|fr|sports bw|2||6|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 cards (the K-288 grid, the task kept)",
+  "slug": "le-ou-la-sports-nb-k307-6",
+  "loc": "fr"
+ },
+ "G2-278|fr|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "production-d-ecrit-bureau-de-poste-g2278-168",
+  "loc": "fr"
+ },
+ "K-324|fr|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-4-juillet-k324-100",
+  "loc": "fr"
+ },
+ "K-324|fr|activities|3||203|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "imagier-difficile-activites-k324-203",
+  "loc": "fr"
+ },
+ "K-307|fr|furniture bw|2||4|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 8 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "le-ou-la-meubles-nb-k307-4",
+  "loc": "fr"
+ },
+ "K-307|it|breakfast|2||5|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 cards (the K-288 grid, the task kept)",
+  "slug": "articoli-determinativi-colazione-k307-5",
+  "loc": "it"
+ },
+ "K-324|it|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-4-luglio-k324-100",
+  "loc": "it"
+ },
+ "K-307|it|miscellaneous|1||1|": {
+  "grid": {
+   "cards": 6,
+   "rows": 3
+  },
+  "why": "smaller grid: 8 → 6 cards (the K-288 grid, the task kept)",
+  "slug": "articoli-determinativi-facile-varie-k307",
+  "loc": "it"
+ },
+ "K-324|it|activities|3||203|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "carte-illustrate-difficile-attivita-k324-203",
+  "loc": "it"
+ },
+ "G2-278|it|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-difficile-ufficio-postale-g2278-266",
+  "loc": "it"
+ },
+ "G2-278|it|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "produzione-scritta-ufficio-postale-g2278-168",
+  "loc": "it"
+ },
+ "K-324|nl|pets|3||255|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-huisdieren-k324-255",
+  "loc": "nl"
+ },
+ "K-324|nl|sports bw|3||260|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-moeilijk-sport-zw-k324-260",
+  "loc": "nl"
+ },
+ "G2-278|nl|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-postkantoor-g2278-168",
+  "loc": "nl"
+ },
+ "G2-278|nl|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-moeilijk-postkantoor-g2278-266",
+  "loc": "nl"
+ },
+ "K-324|nl|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-4-juli-k324-100",
+  "loc": "nl"
+ },
+ "K-347|nl|pets|3||3|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "woordkaartjes-moeilijk-huisdieren-k347-3",
+  "loc": "nl"
+ },
+ "G2-278|nl|sports bw|2||175|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "schrijven-bij-een-plaatje-sport-zw-g2278-175",
+  "loc": "nl"
+ },
+ "K-324|nl|sports bw|2||173|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "woordkaartjes-sport-zw-k324-173",
+  "loc": "nl"
+ },
+ "K-288|nl|food bw|2||6|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 6 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "de-of-het-voedsel-zw-k288-6",
+  "loc": "nl"
+ },
+ "G2-278|no|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-vanskelig-postkontor-g2278-266",
+  "loc": "no"
+ },
+ "K-324|no|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildekort-4-juli-k324-100",
+  "loc": "no"
+ },
+ "K-324|no|zoo animals|3||277|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-dyrehagedyr-k324-277",
+  "loc": "no"
+ },
+ "G2-278|no|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-til-bildet-postkontor-g2278-168",
+  "loc": "no"
+ },
+ "K-288|no|spring|1||5|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2
+  },
+  "why": "smaller grid: 6 → 4 cards (the K-306 grid, the task kept)",
+  "slug": "en-eller-et-lett-var-k288-5",
+  "loc": "no"
+ },
+ "K-324|no|pets|3||258|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-kjaeledyr-k324-258",
+  "loc": "no"
+ },
+ "K-324|no|activities|3||204|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildekort-vanskelig-aktiviteter-k324-204",
+  "loc": "no"
+ },
+ "K-347|no|pets|3||1|": {
+  "grid": {
+   "cards": 8,
+   "rows": 4,
+   "pic": 120
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-347, the task kept)",
+  "slug": "bildekort-vanskelig-kjaeledyr-k347",
+  "loc": "no"
+ },
+ "K-324|pt|activities|2||90|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "cartoes-de-figura-e-palavra-atividades-k324-90",
+  "loc": "pt"
+ },
+ "G2-278|pt|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-correios-g2278-168",
+  "loc": "pt"
+ },
+ "G2-278|pt|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-dificil-correios-g2278-266",
+  "loc": "pt"
+ },
+ "G2-278|pt|activities|2||108|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "producao-de-texto-com-imagem-atividades-g2278-108",
+  "loc": "pt"
+ },
+ "G2-278|sv|sports bw|2||175|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-sport-sv-g2278-175",
+  "loc": "sv"
+ },
+ "G2-278|sv|post office|2||168|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-postkontor-g2278-168",
+  "loc": "sv"
+ },
+ "K-324|sv|sports bw|2||173|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildordkort-sport-sv-k324-173",
+  "loc": "sv"
+ },
+ "G2-278|sv|post office|3||266|": {
+  "grid": {
+   "rows": 4,
+   "nouns": 4,
+   "rowH": 72,
+   "sceneH": 290
+  },
+  "why": "smaller grid: 6 → 4 (the level-1 grid of G2-278, the task kept)",
+  "slug": "skriv-till-bilden-svar-postkontor-g2278-266",
+  "loc": "sv"
+ },
+ "K-324|sv|sports bw|3||262|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-sport-sv-k324-262",
+  "loc": "sv"
+ },
+ "K-324|sv|activities|3||203|": {
+  "grid": {
+   "cards": 4,
+   "cols": 2,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 12 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-aktiviteter-k324-203",
+  "loc": "sv"
+ },
+ "K-324|sv|pets|3||257|": {
+  "grid": {
+   "cards": 8,
+   "cols": 2,
+   "pic": 104
+  },
+  "why": "smaller grid: 12 → 8 (the level-2 grid of K-324, the task kept)",
+  "slug": "bildordkort-svar-husdjur-k324-257",
+  "loc": "sv"
+ },
+ "K-324|sv|4th of July|2||100|": {
+  "grid": {
+   "cards": 4,
+   "rows": 2,
+   "pic": 220
+  },
+  "why": "smaller grid: 8 → 4 (the level-1 grid of K-324, the task kept)",
+  "slug": "bildordkort-4-juli-k324-100",
+  "loc": "sv"
+ },
+ "G1-328|sv|vehicles|3||1|": {
+  "grid": {
+   "cards": 8,
+   "bank": 8,
+   "perCol": 4
+  },
+  "why": "smaller grid: 10 → 8 (the level-2 grid of G1-328, the task kept)",
+  "slug": "dela-upp-ord-i-stavelser-svar-fordon-g1328",
+  "loc": "sv"
+ },
+ "G2-327|de||2|tz|6|1": {
+  "grid": {
+   "cards": 6,
+   "rows": 3,
+   "pic": 96
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of G2-327, the task kept)",
+  "slug": "rechtschreibregeln-g2327-6-tz",
+  "loc": "de"
+ },
+ "K-328|es||2|i|7|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "la-letra-de-la-semana-k328-7-i",
+  "loc": "es"
+ },
+ "K-328|no||2|h|15|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "ukens-bokstav-k328-15-h",
+  "loc": "no"
+ },
+ "K-328|no||2|a|13|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "ukens-bokstav-k328-13-a",
+  "loc": "no"
+ },
+ "K-326|pt||3|i|9|1": {
+  "grid": {
+   "positions": {
+    "cards": 6,
+    "split": [
+     2,
+     2,
+     2
+    ],
+    "cardH": 180,
+    "iconPx": 96
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-2 grid of K-326, the task kept)",
+  "slug": "letra-da-semana-dificil-k326-9-i",
+  "loc": "pt"
+ },
+ "K-328|pt||2|n|10|1": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "letra-da-semana-k328-10-n",
+  "loc": "pt"
+ },
+ "K-328|sv||2||1|": {
+  "grid": {
+   "pair": {
+    "cards": 6,
+    "cols": 3,
+    "split": [
+     3,
+     3
+    ],
+    "cardW": 212
+   }
+  },
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
+  "slug": "veckans-bokstav-k328",
+  "loc": "sv"
+ }
+}

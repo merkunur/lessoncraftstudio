@@ -61,6 +61,15 @@ const puppeteer = require('puppeteer');
 const { renderInstance } = require('../render/render-instance.js');
 const { approvedByKey, texAgreed } = require('../lib/b3-common.js');
 const { hasPicture, candidates } = require('../lib/b3-picture-index.js');
+// (live fix round 8) a word whose every colour library drawing is refused by the named-otherwise rule in the language is a RETIRED pin
+// (lib/retired-pin.js): the builder skips it and the bank keeps it so the published draws keep their places — not a missing picture
+const retiredKey = (key, loc) => {
+  const M = require('../image-cache/resolve.js').manifest();
+  const ds = [];
+  for (const t of Object.keys(M.themes)) if (!/(^|[\s_])(bw|sw|bn|nb|zw|sh|pb|mv|sv)(\s*\d+)?$/i.test(t)) for (const [n, e] of Object.entries(M.themes[t].nouns)) if (String(e.vocabKey || '').toLowerCase() === String(key).toLowerCase()) ds.push([t, n]);
+  return ds.length > 0 && ds.every(([t, n]) => require('../lib/retired-pin.js').retiredPin(t, n, loc, key));
+};
+const pictured = (key, loc) => hasPicture(key, loc) || retiredKey(key, loc);
 const { excluded } = require('../lib/b2-common.js');
 const { manifest } = require('../image-cache/resolve.js');
 const { makeRng, instanceSeed } = require('../lib/rng.js');
@@ -135,7 +144,7 @@ function dataChecks(loc, cfg) {
       }
       check(/^\p{L}+$/u.test(String(w.word)), `${loc} ${row.id}: word "${w.word}" is not letters`, fails);
       check(!banned.has(w.key), `${loc} ${row.id}: banned key "${w.key}" is fanned`, fails);
-      check(hasPicture(w.key, loc), `${loc} ${row.id}: "${w.word}" has no colour picture`, fails);                              // rule 12
+      check(pictured(w.key, loc), `${loc} ${row.id}: "${w.word}" has no colour picture`, fails);                              // rule 12
       check(!excluded(w.key, loc), `${loc} ${row.id}: "${w.key}" is B2-excluded in ${loc}`, fails);
       if (w.pictureTheme) check(candidates(w.key, loc).some((c) => c.theme === w.pictureTheme), `${loc} ${row.id}: "${w.word}" pictureTheme "${w.pictureTheme}" holds no picture of it`, fails);
       // rule 2: the unit is a cell of its row exactly once
@@ -241,7 +250,7 @@ function complexDataChecks(loc, cfg) {
       }
       check(lettersOnly(w.word), `${loc} complex ${row.id}: word "${w.word}" is not letters`, fails);
       check(!banned.has(w.key), `${loc} complex ${row.id}: banned key "${w.key}" is fanned`, fails);
-      check(hasPicture(w.key, loc), `${loc} complex ${row.id}: "${w.word}" has no colour picture`, fails);
+      check(pictured(w.key, loc), `${loc} complex ${row.id}: "${w.word}" has no colour picture`, fails);
       if (w.pictureTheme) check(candidates(w.key, loc).some((c) => c.theme === w.pictureTheme), `${loc} complex ${row.id}: "${w.word}" pictureTheme "${w.pictureTheme}" holds no picture of it`, fails);
       let hits;
       if (cfg.shape === 'rime') {
@@ -308,23 +317,24 @@ function multiDataChecks(loc, cfg) {
     check([...String(w.word)].length <= MULTI_MAX_LETTERS, `${loc} multi: "${w.word}" has more than ${MULTI_MAX_LETTERS} letters`, fails);
     check(Array.isArray(w.split) && w.split.join('').toLocaleLowerCase(loc) === String(w.word).toLocaleLowerCase(loc), `${loc} multi: split of "${w.word}" does not join to the word`, fails);
     check(!banned.has(w.key), `${loc} multi: banned key "${w.key}" is listed`, fails);
-    check(hasPicture(w.key, loc), `${loc} multi: "${w.word}" has no colour picture`, fails);
+    check(pictured(w.key, loc), `${loc} multi: "${w.word}" has no colour picture`, fails);
     check(!excluded(w.key, loc), `${loc} multi: "${w.key}" is B2-excluded in ${loc}`, fails);
-    if (w.pictureTheme) check(candidates(w.key, loc).some((c) => c.theme === w.pictureTheme), `${loc} multi: "${w.word}" pictureTheme "${w.pictureTheme}" holds no picture of it`, fails);
+    if (w.pictureTheme && !retiredKey(w.key, loc)) check(candidates(w.key, loc).some((c) => c.theme === w.pictureTheme), `${loc} multi: "${w.word}" pictureTheme "${w.pictureTheme}" holds no picture of it`, fails);
     if (muteE && Array.isArray(w.split)) check(!/e$/i.test(w.split[w.split.length - 1]), `${loc} multi: "${w.word}" ends in a mute e but refuse.finalMuteE is set`, fails);
     words.add(String(w.word).toLocaleLowerCase(loc));
   }
   // derivation: every approved count-2/3 TeX pictured letters-only word ≤ MULTI_MAX_LETTERS, minus ban
-  const derived = new Set();
+  const derived = new Set(), retiredWords = new Set();
   for (const e of approved.values()) {
     if (!(e.count === 2 || e.count === 3) || !texAgreed(e) || !lettersOnly(e.word)) continue;
     if ([...e.word].length > MULTI_MAX_LETTERS) continue;
+    if (!hasPicture(e.key, loc) && retiredKey(e.key, loc)) { retiredWords.add(e.word.toLocaleLowerCase(loc)); continue; }   // (a retired key: neither required nor extra)
     if (!hasPicture(e.key, loc) || banned.has(e.key) || excluded(e.key, loc)) continue;
     if (cfg.strictPool === 'policy_managed_absent' && e.policy_managed !== undefined) continue;
     derived.add(e.word.toLocaleLowerCase(loc));
   }
   const missing = [...derived].filter((w) => !words.has(w));
-  const extra = [...words].filter((w) => !derived.has(w));
+  const extra = [...words].filter((w) => !derived.has(w) && !retiredWords.has(w));
   check(!missing.length && !extra.length, `${loc}: multi pool differs from the approved derivation (missing [${missing.join(' ')}] extra [${extra.join(' ')}])`, fails);
   check(pool.length > 0, `${loc}: 0 multi words checked`, fails);
   return fails;

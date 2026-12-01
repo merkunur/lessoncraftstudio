@@ -22,6 +22,66 @@ const htmlOf = (r) => [r && r.bodyHtml, ...((r && r.extraPages) || []).map((x) =
 const textOf = (html) => String(html).replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/\s+/g, ' ').toLowerCase();
 let _M = null;
 const keyOfPic = (t, n) => { if (!_M) _M = require('../image-cache/resolve.js').manifest(); const th = _M.themes[t]; const e = th && th.nouns[n]; return e ? e.vocabKey : null; };
+/**
+ * live fix round 8 (2026-12-01, REVIEW-11 / the coordinator's R11-2 and R11-4): the letter-page MUSTs the reviewer refuses on the
+ * letter pages whatever the page prints — a child says the other word, which lacks the page's letter (da «krus»: a Danish child says «kop»; es «sofá»: «sillón»; the finger drawn as a whole hand: «mano»,
+ * «hand» in every language; pt «seringa»: «injeção»; sv «romb», «kub»: «ruter», «kloss»)
+ */
+const TEACHER_WORD_NO_HELP = {
+  da: ['kitchen tools/mug'], es: ['around the house/couch'], pt: ['hospital/syringe'], sv: ['shapes/diamond', 'shapes/cube'],
+  all: ['body parts/finger'],
+};
+const noHelp = (loc, key) => [...(TEACHER_WORD_NO_HELP[loc] || []), ...TEACHER_WORD_NO_HELP.all].some((p) => p.toLowerCase() === String(key).toLowerCase());
+/**
+ * live fix round 8 (2026-12-01, the coordinator's R11-2: every must refused IN ITS ROLE). The German Fibel names its pictures with
+ * its OWN reviewed words — data-fd-pic / data-fd-word stamped on the picture or on its card. A drawing is refused where asked
+ * because it does not read as its VOCABULARY word («Schüler», «Felsen», «Verband», «Regentropfen», «Kobra», «Apfel»); a Fibel page
+ * that names it with another word («Junge», «Stein», «Pflaster», «Tropfen», «Schlange», «Apfelbaum») does not ask for that word.
+ * A picture that carries no word at all (a sentence picture the child writes about, the rain sound symbol) is not asked by name,
+ * and an Anlautbild (data-fd-anlaut) is learned with its table word (round 6: «Tomate» is refused only as a hunt foil).
+ * fibelAskView(built, loc) returns the page with those pictures taken out, for the asked check only (guard opts.view); a drawing
+ * refused «whatever is printed» (noHelp) is never taken out. Plain string work (no DOM): the generator's HTML is well formed.
+ */
+const VOID_TAGS = new Set(['img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'col', 'wbr', 'area', 'base', 'embed', 'param', 'track']);
+const attrOf = (attrs, name) => { const m = new RegExp('\\s' + name + '="([^"]*)"').exec(attrs || ''); return m ? m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'") : null; };
+function fibelAskView(built, loc) {
+  let A;
+  try { A = R4.askPics(loc); } catch (e) { return built; }
+  const V = B2.vocab();
+  const hide = (key, own, stack) => {
+    if (noHelp(loc, key)) return false;
+    if (attrOf(own, 'data-fd-anlaut') !== null) return true;
+    let word = attrOf(own, 'data-fd-pic');
+    for (let i = stack.length - 1; word === null && i >= 0; i--) word = attrOf(stack[i].attrs, 'data-fd-pic') || attrOf(stack[i].attrs, 'data-fd-word');
+    if (!word) return true;
+    const [t, n] = key.split('/');
+    const vk = keyOfPic(t, n);
+    const e = vk && V[vk] && V[vk][loc];
+    const forms = e ? [e[0], e[1]].filter(Boolean).map((w) => String(w).toLowerCase()) : [];
+    return !forms.includes(word.replace(/~.*$/, '').toLowerCase());
+  };
+  const fix = (html) => {
+    if (!html) return html;
+    const stack = [];
+    let out = '', last = 0;
+    for (const m of String(html).matchAll(/<(\/?)([a-zA-Z][\w:-]*)([^>]*)>/g)) {
+      const [tag, close, nameRaw, attrs] = m;
+      const name = nameRaw.toLowerCase();
+      if (close) { for (let i = stack.length - 1; i >= 0; i--) if (stack[i].name === name) { stack.length = i; break; } continue; }
+      if (name === 'img' || name === 'image') {
+        const p = /themes-512\/([^/"'()]+)\/([^/"'()@]+)@/.exec(attrs);
+        if (p) {
+          const key = decodeURIComponent(p[1]) + '/' + decodeURIComponent(p[2]);
+          if (A[key] && hide(key, attrs, stack)) { out += html.slice(last, m.index); last = m.index + tag.length; }
+        }
+      }
+      if (!VOID_TAGS.has(name) && !/\/\s*$/.test(attrs)) stack.push({ name, attrs });
+    }
+    return out + html.slice(last);
+  };
+  if (!built || typeof built !== 'object') return built;
+  return { ...built, bodyHtml: fix(built.bodyHtml), extraPages: (built.extraPages || []).map((x) => (x && typeof x === 'object' ? { ...x, bodyHtml: fix(x.bodyHtml) } : x)) };
+}
 /** the refused-name drawings (theme/noun) a built page shows without printing their word */
 function unnamedAsk(built, loc, extra) {
   let A;
@@ -32,8 +92,11 @@ function unnamedAsk(built, loc, extra) {
   for (const m of html.matchAll(PIC_RE)) {
     const key = decodeURIComponent(m[1]) + '/' + decodeURIComponent(m[2]);
     if (!A[key] || out.includes(key)) continue;
+    if (noHelp(loc, key)) { out.push(key); continue; }   // (refused on these pages whatever is printed — REVIEW-11 «refuse on letter pages»)
     // (a traced word — the trace-word primitive, data-lcs-text — is printed: the child traces it)
-    if (text === null) text = textOf(html) + ' ' + [...html.matchAll(/data-lcs-text="([^"]*)"/g)].map((x) => x[1].toLowerCase()).join(' ');
+    // (live fix round 7: and a word the Fibel prints as letter paths — stamped data-fd-read / -write / -sentence — is printed; the
+    // hunt picture's own data-fd-word is not)
+    if (text === null) text = textOf(html) + ' ' + [...html.matchAll(/data-lcs-text="([^"]*)"/g)].map((x) => x[1].toLowerCase()).join(' ') + ' ' + [...html.matchAll(/data-fd-(?:read|write|sentence)="([^"]*)"/g)].map((x) => x[1].toLowerCase()).join(' ');
     const e = (B2.vocab()[keyOfPic(...key.split('/'))] || {})[loc];
     const words = e ? [e[0], e[1]].filter(Boolean).map((w) => String(w).toLowerCase()) : [];
     const printed = words.some((w) => w.length > 1 && new RegExp('(?<!\\p{L})' + [...w].map(reEsc).join('[\\s·‧•|\\-_]*') + '(?!\\p{L})', 'u').test(text));
@@ -107,11 +170,13 @@ function guard(spec, ids, opts) {
   const only = new Set(ids);
   const o = opts || {};
   const askOn = o.ask !== false, clashOn = !!o.clash, namedOn = !!o.named;
+  // (round 8: opts.view(built, loc) — the view of the page the asked check reads; the Fibel's fibelAskView. Default: the page)
+  const VW = typeof o.view === 'function' ? o.view : (x) => x;
   spec.build = function askGuardedBuild(params, ctx) {
     if (!only.has(this && this.id)) return build0.call(this, params, ctx);
     const loc = String((params && params.locale) || 'en').slice(0, 2);
     const extra = o.extra ? o.extra(loc) : null;
-    const needs = (x) => (askOn && unnamedAsk(x, loc).length > 0) || unnamedAnswer(x, loc, extra).length > 0 || (clashOn && !!clashOf(x, loc)) || (namedOn && namedShown(x, loc).length > 0);
+    const needs = (x) => (askOn && unnamedAsk(VW(x, loc), loc).length > 0) || unnamedAnswer(x, loc, extra).length > 0 || (clashOn && !!clashOf(x, loc)) || (namedOn && namedShown(x, loc).length > 0);
     const seed = ctx && ctx.rng && typeof ctx.rng.seed === 'string' ? ctx.rng.seed : null;
     const plain = !(ctx && (ctx.answerKey || ctx.interactive || ctx.screen || ctx.keyFill));
     const before = ctx && ctx.slotsOut ? new Set(Object.keys(ctx.slotsOut)) : null;
@@ -128,7 +193,7 @@ function guard(spec, ids, opts) {
       return r2 && typeof r2.then === 'function' ? r2.then(off, (e) => { B2.askOff(loc, false); throw e; }) : off(r2);
     };
     const done = (x) => {
-      const still = (askOn ? unnamedAsk(x, loc) : []).concat(unnamedAnswer(x, loc, extra));
+      const still = (askOn ? unnamedAsk(VW(x, loc), loc) : []).concat(unnamedAnswer(x, loc, extra));
       if (still.length) throw new Error(this.id + ': ' + loc + ' still shows ' + still.join(', ') + ' without its word after the redraw (BRIEF-4 item 16) — refuse');
       const nm = namedOn ? namedShown(x, loc) : [];
       if (nm.length) throw new Error(this.id + ': ' + loc + ' still shows ' + nm.join(', ') + ' (named otherwise, round 6) after the redraw — refuse');
@@ -160,4 +225,4 @@ function guard(spec, ids, opts) {
   };
   return spec;
 }
-module.exports = { guard, unnamedAsk, unnamedAnswer, answerKeys, clashOf, namedShown };
+module.exports = { guard, unnamedAsk, unnamedAnswer, answerKeys, clashOf, namedShown, noHelp, TEACHER_WORD_NO_HELP, fibelAskView };

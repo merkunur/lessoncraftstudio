@@ -438,19 +438,18 @@
       "signedExclusive": true
     },
     {
-      "id": "blueberries-blauw",
-      "noun": "blueberry",
+      "id": "elephants-trunk",
+      "noun": "elephant",
       "form": "pl",
-      "text": "De {gap} zijn klein, rond en blauw.",
+      "text": "De {gap} hebben een lange slurf.",
       "clones": null,
       "fits": [
-        "blueberry"
+        "elephant"
       ],
-      "predicateKind": "copula",
-      "exclusiveWhy": "de enige blauwe vrucht in de pool; de braam is zwart en is een tweeling (nooit op dezelfde bladzijde)",
+      "predicateKind": "verb",
       "pic": {
-        "theme": "fruits",
-        "noun": "blueberry"
+        "theme": "animals",
+        "noun": "elephant"
       },
       "picOpened": true,
       "signedExclusive": true

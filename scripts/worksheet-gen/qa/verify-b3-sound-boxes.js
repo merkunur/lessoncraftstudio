@@ -59,6 +59,10 @@
  * Exit 1 on any real failure OR any silent poison.
  */
 'use strict';
+// (live fix round 8: this gate measures the TYPE's design pages, not the round-8 republish list. Convergence (lib/converge.js) narrows
+// a build whose key is a listed live page — the en zoo animals strip page at copy 1 is one — to the drawings read for that page, and
+// that page is held for it; the design render must see the type itself)
+process.env.WSG_NO_CONVERGE = '1';
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
@@ -74,6 +78,13 @@ const BANK_FILE = path.join(ROOT, 'data', 'b3', 'sound-boxes.js');
 const WAVE_THEMES = { en: ['animals', 'around the house', 'forest creatures', 'toys', 'zoo animals', 'farm animals', 'vehicles', 'clothing'] };
 const EXEMPLAR = { en: 'animals' };
 const FLOOR = 8;
+// (live fix round 7, REVIEW-8: the page is drawn again without the asked drawings and without the later member of each look-alike
+// group — lib/ask-guard.js { clash } — so a pool that holds enough pictures can still refuse ON THE REDRAW. A refusal is
+// accepted where the redraw pool, measured here the same way, is below what the page needs; never elsewhere.)
+const R4g = require('../lib/picture-rules-r4.js');
+const B2g = require('../lib/b2-common.js');
+const redrawLen = (p, loc, theme) => { const ask = R4g.askPics(loc), drops = R4g.clashDrops(loc); return p.filter((e) => !ask[theme + '/' + e.noun] && !drops.has(String(e.vocabKey).toLowerCase())).length; };
+const redrawRefusal = (thrown) => /eligible|refused|distractors|segmentable/.test(String(thrown || ''));
 const CARD_INNER = 302;
 const ROW_INNER = 647, ROW_BADGE = 20, ROW_GAP = 16, CHOICE_GAP = 12;   // the spec's row geometry (types/k/K-318-sound-boxes.js)
 const BOX_FLOOR = 44;
@@ -391,6 +402,9 @@ async function main() {
         let r;
         try { r = await renderCheck(page, type, null, job); } catch (e) { r = { thrown: e.message }; }
         if (expectRefusal) { note(!!r.thrown, `${job.baseName}: rendered although the pool is ${p.length} (should refuse)`); console.log(`[C] ${job.baseName}: REFUSED (${p.length} eligible)`); continue; }
+        // (the redraw pool measured exactly: the gate's own pool with the shared pools switched to the redraw — lib/b2-common.js askOff)
+        const rdN = (() => { B2g.askOff(loc, true, null, true); try { return poolFor(cfg, loc, job.theme, d).length; } finally { B2g.askOff(loc, false); } })();
+        if (r.thrown && redrawRefusal(r.thrown) && rdN < Math.max(d.cards, d.poolFloor || 0)) { console.log(`[C] ${job.baseName}: REFUSED on the redraw (${rdN} once the asked drawings and the look-alikes are out)`); continue; }
         note(!r.thrown, `${job.baseName}: threw ${r.thrown}`);
         if (r.thrown) continue;
         assertions += 8 * r.cards.length;
@@ -418,6 +432,11 @@ async function main() {
         for (const job of jobs) {
           let r;
           try { r = await renderCheck(page, f.type, null, job, { face: f.face, ap }); } catch (e) { r = { thrown: e.message }; }
+          // (live fix round 8: the face's redraw pool measured exactly as the main pages' is — the gate's own pool with the shared pools
+          // switched to the redraw, lib/b2-common.js askOff — not by subtracting the asked keys one by one: the redraw also drops every
+          // member of a look-alike group it refuses (the jet beside the refused airplane, the closet), which the subtraction missed)
+          const rp = cells[job.theme] && cells[job.theme].pool ? (() => { B2g.askOff(loc, true, null, true); try { return poolFor(cfg, loc, job.theme, f.type.difficulty[2], f.face, tex).length; } finally { B2g.askOff(loc, false); } })() : Infinity;
+          if (r.thrown && redrawRefusal(r.thrown) && rp < Math.max(FLOOR, (f.type.difficulty[2] && f.type.difficulty[2].cards) || 0) + (f.face === 'blend' ? 4 : 0)) { console.log(`[C] ${job.baseName}: REFUSED on the redraw (${rp} once the asked drawings and the look-alikes are out)`); continue; }
           note(!r.thrown, `${job.baseName}: threw ${r.thrown}`);
           if (r.thrown) continue;
           assertions += 8 * r.cards.length;

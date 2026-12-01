@@ -96,6 +96,26 @@ function makeLitSoundMatch(cfg) {
           return alt;
         });
       }
+      // (live fix round 7, REVIEW-8 «all»: one of each look-alike group per page — lib/picture-rules-r4.js SHEET_GROUPS: the cup or
+      // the mug, the bee or the wasp; on a sound page the child cannot tell which drawing carries the sound. A card that makes a
+      // second member of a group takes the first live picture of the list with its own answer, then any — no new draw)
+      {
+        const R4c = require('../../lib/picture-rules-r4.js'), L2 = String(locale || 'en').slice(0, 2);
+        const kOf = (it) => String(it.key || '').toLowerCase(), wd2 = (it) => it.word || it.noun;
+        const gOf = (it) => R4c.SHEET_GROUPS.find((g) => !g.pairWith && (!g.locales || g.locales.includes(L2)) && g.keys.includes(kOf(it)));
+        if (R4c.sheetClash(chosen.map(kOf), L2)) {
+          const kept = new Set(), taken = new Set(chosen.map(wd2));
+          chosen = chosen.map((it) => {
+            const g = gOf(it);
+            if (!g || !kept.has(g.id)) { if (g) kept.add(g.id); return it; }
+            const free = pool.filter((x) => !(named && isNamed(x)) && !taken.has(wd2(x)) && !(gOf(x) && kept.has(gOf(x).id)));
+            const alt = free.find((x) => String(x.answer) === String(it.answer)) || free[0];
+            if (!alt) throw new Error(`${cfg.id}: ${locale} has no picture left to replace the look-alike ${wd2(it)} (refuse)`);
+            taken.add(wd2(alt)); if (gOf(alt)) kept.add(gOf(alt).id);
+            return alt;
+          });
+        }
+      }
       const pickPool = named ? pool.filter((it) => !isNamed(it)) : pool;
       // a teacher's pictures (maker): any picture of the reviewed list; a page that spreads its answers keeps each card's answer,
       // so there the picker offers, card by card, only the pictures with THAT card's answer (one role per answer, slot.byKind —

@@ -127,7 +127,10 @@ async function checks() {
     const { safeNouns } = require(F('lib/b2-common.js'));
     for (const th of ['vehicles', 'toys', 'sports bw', 'vehicles bw']) {
       for (const L of ['fr', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi']) if (safeNouns(th, L).some((n) => n.noun === 'scooter')) f.push(`C6 ${L} ${th}: the moped drawing is still served as «scooter»`);
-      for (const L of ['en', 'de', 'es']) if (!safeNouns(th, L).some((n) => n.noun === 'scooter')) f.push(`C6 ${L} ${th}: the moped refused where its word names it (over-refusal)`);
+      // (re-measured 2026-12-01, live fix round 7, REVIEW-7 #35: es-MX calls the Vespa «motoneta» — new es draws avoid it (SHOULD);
+      // en and de keep it)
+      for (const L of ['en', 'de']) if (!safeNouns(th, L).some((n) => n.noun === 'scooter')) f.push(`C6 ${L} ${th}: the moped refused where its word names it (over-refusal)`);
+      if (safeNouns(th, 'es').some((n) => n.noun === 'scooter')) f.push(`C6 es ${th}: the Vespa printed «scooter» is still served (es-MX «motoneta», round 7)`);
     }
     // the cross-theme picture index (themeless types) and the class survey (G1-481 prints the choices' words)
     const IDX = require(F('lib/b3-picture-index.js'));

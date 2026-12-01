@@ -220,7 +220,7 @@ const FRAMES = {
       "sub": [
         "{name} har {n1} {noun} och ger bort {n2} {noun}. Hur många {noun} har {name} kvar?",
         "{name} har {n1} {noun}. {name} tappar bort {n2} {noun}. Hur många {noun} finns kvar?",
-        "{name} har {n1} {noun}. Sedan försvinner {n2} {noun}. Hur många {noun} är kvar?"
+        "Det ligger {n1} {noun} på bordet. {n2} {noun} ramlar ner. Hur många {noun} ligger kvar på bordet?"
       ]
     }
   },

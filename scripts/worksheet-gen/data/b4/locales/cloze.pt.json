@@ -437,19 +437,18 @@
       "signedExclusive": true
     },
     {
-      "id": "blueberries-blue",
-      "noun": "blueberry",
+      "id": "elephants-trunk",
+      "noun": "elephant",
       "form": "pl",
-      "text": "Os {gap} são pequenos, redondos e azuis.",
+      "text": "Os {gap} têm uma tromba comprida.",
       "clones": null,
       "fits": [
-        "blueberry"
+        "elephant"
       ],
-      "predicateKind": "copula",
-      "exclusiveWhy": "a única fruta azul do conjunto; a amora é escura e é gêmea do mirtilo, por isso nunca aparece na mesma página",
+      "predicateKind": "verb",
       "pic": {
-        "theme": "fruits",
-        "noun": "blueberry"
+        "theme": "animals",
+        "noun": "elephant"
       },
       "picOpened": true,
       "signedExclusive": true

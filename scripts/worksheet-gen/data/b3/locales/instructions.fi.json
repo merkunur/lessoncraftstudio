@@ -8049,21 +8049,21 @@
       "reviewed": true
     },
     "rock": {
-      "unique": "kallio",
-      "all": "kaikki kalliot",
-      "allDef": "kaikki kalliot",
-      "pl": "kalliot",
+      "unique": "kivi",
+      "all": "kaikki kivet",
+      "allDef": "kaikki kivet",
+      "pl": "kivet",
       "ord": {
-        "2": "toinen kallio",
-        "3": "kolmas kallio",
-        "4": "neljäs kallio",
-        "5": "viides kallio"
+        "2": "toinen kivi",
+        "3": "kolmas kivi",
+        "4": "neljäs kivi",
+        "5": "viides kivi"
       },
       "dat": null,
       "def": null,
       "defPl": null,
-      "part": "kalliota",
-      "gen": "kallion",
+      "part": "kiveä",
+      "gen": "kiven",
       "a2": null,
       "reviewed": true
     },

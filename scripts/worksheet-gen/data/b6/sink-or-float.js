@@ -118,7 +118,7 @@ const LEVEL_BY_LOC = {
  *  condemned the correct labels (2026-11-04), so each trap is now the wrong word itself. */
 const LABEL_TRAPS = {
   nail: { es: 'uña', pt: 'unha', fr: 'ongle', it: 'unghia', da: 'negl', no: 'negl', fi: 'kynsi' },
-  rock: { de: 'Felsen', es: 'roca', fr: 'rocher', it: 'roccia', nl: 'rots', sv: 'klippa', da: 'klippe', fi: 'kallio' },
+  rock: { de: 'Felsen', es: 'roca', fr: 'rocher', it: 'roccia', nl: 'rots', sv: 'klippa', da: 'klippe', fi: 'kivi' },
 };
 
 const SINK_OR_FLOAT_NEUTRAL = { CLAIMS, EXCLUDED, PAIRS, SHAPES, TF, QUESTIONS, QUESTION_TESTS, LEVEL_BY_LOC, LABEL_TRAPS, FACE_OF_ID };

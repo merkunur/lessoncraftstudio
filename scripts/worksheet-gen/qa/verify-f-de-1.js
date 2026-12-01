@@ -651,8 +651,10 @@ function tellFaults(acc, n) {
     PB('PB21 the detail of the cinema named in the text', (fb, lb) => { lb.KINO.pictures[1].text += ' Lena hat eine gelbe Mütze.'; }, /the detail "die gelbe Mütze" is named/);
     // page poisons: a real page, spoiled once
     const $do = (h, fn) => { const $ = cheerio.load(h, null, false); fn($); return $.html(); };
-    const PA = (name, id, lv, fn, re) => { if (!IDS.includes(id)) return; const h = $do(pools[id + lv].html, fn); judge(name, h === pools[id + lv].html ? ['the spoil changed nothing'] : pageFaults(id, lv, h, pools[id + lv].extra), re); };
-    const PX = (name, id, lv, fn, re) => { if (!IDS.includes(id)) return; const x = $do(pools[id + lv].extra, fn); judge(name, x === pools[id + lv].extra ? ['the spoil changed nothing'] : pageFaults(id, lv, pools[id + lv].html, x), re); };
+    // (live fix round 8: a level whose every seed refused has no page to spoil — a failure on the record, not a crash)
+    const noPage = (name, id, lv) => { if (pools[id + lv]) return false; ok(false, `${name}: no ${id} L${lv} page was built to spoil`); return true; };
+    const PA = (name, id, lv, fn, re) => { if (!IDS.includes(id) || noPage(name, id, lv)) return; const h = $do(pools[id + lv].html, fn); judge(name, h === pools[id + lv].html ? ['the spoil changed nothing'] : pageFaults(id, lv, h, pools[id + lv].extra), re); };
+    const PX = (name, id, lv, fn, re) => { if (!IDS.includes(id) || noPage(name, id, lv)) return; const x = $do(pools[id + lv].extra, fn); judge(name, x === pools[id + lv].extra ? ['the spoil changed nothing'] : pageFaults(id, lv, pools[id + lv].html, x), re); };
     PA('PA1 a hunt card stamped hit that is a foil', 'G1-681', 1, ($) => { const c = $('[data-fd-hit="0"]').first(); c.attr('data-fd-hit', '1'); }, /stamped hit but by its sound/);
     PA('PA2 an untaught word printed for reading', 'G1-682', 2, ($) => { $('[data-fd-read]').first().attr('data-fd-read', 'Ro-se'); }, /"Ro-se" printed for reading is not readable at stage 2/);
     PA('PA3 a word that is not in the bank', 'G1-688', 2, ($) => { $('[data-fd-read]').first().attr('data-fd-read', 'Lo-li'); }, /no word of the bank/);
@@ -769,7 +771,9 @@ function tellFaults(acc, n) {
           // the layout sweep: every distinct page of seeds 1..SWEEP in the rendered page, judged by the type's verify
           const seen = new Set(); const faults = [];
           for (let s = 1; s <= SWEEP; s++) {
-            const b = buildPage(t, lv, s); const h = crypto.createHash('sha1').update(b.html).digest('hex'); if (seen.has(h)) continue; seen.add(h);
+            // (live fix round 8: a seed the source refuses is already on the record from the build sweep — skipped here, not a crash)
+            let b; try { b = buildPage(t, lv, s); } catch (e) { continue; }
+            const h = crypto.createHash('sha1').update(b.html).digest('hex'); if (seen.has(h)) continue; seen.add(h);
             await page.evaluate((html) => { document.querySelector('main.ws-body').innerHTML = html; }, b.html);
             await page.evaluate(() => Promise.all([...document.images].map((im) => (im.complete ? 1 : new Promise((r) => { im.onload = im.onerror = r; })))));
             for (const x of await t.verify(page)) faults.push(`seed ${s}: ${x}`);
@@ -783,7 +787,11 @@ function tellFaults(acc, n) {
       if (!NO_POISON) {
         const t = loadType('G1-681');
         const strings = withLevelInstruction(resolveStrings('G1-681', 'de', t), 'G1-681', 2, 'de');
-        await renderInstance({ type: t, theme: null, difficulty: 2, locale: 'de', strings, variant: 1, page, outDir: OUTD, baseName: 'poison' });
+        // (live fix round 8: the first copy that builds — G1-681 L2 copy 1 now refuses its «Mantel», a must in the hunt; any clean
+        // page serves as the poisons' control)
+        let rpOk = false;
+        for (let v = 1; v <= 20 && !rpOk; v++) { try { await renderInstance({ type: t, theme: null, difficulty: 2, locale: 'de', strings, variant: v, page, outDir: OUTD, baseName: 'poison' }); rpOk = true; } catch (e) { if (!/refuse/i.test(e.message)) throw e; } }
+        ok(rpOk, 'render poisons: no G1-681 L2 copy of 20 builds');
         const base = await page.evaluate(() => document.querySelector('main.ws-body').innerHTML);
         const RP = async (name, fn, re) => { await page.evaluate((h) => { document.querySelector('main.ws-body').innerHTML = h; }, base); await page.evaluate(fn); const v = await t.verify(page); judge(name, v, re); };
         { await page.evaluate((h) => { document.querySelector('main.ws-body').innerHTML = h; }, base); clean('PR0 the clean page', await t.verify(page)); }

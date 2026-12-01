@@ -439,19 +439,18 @@
       "signedExclusive": true
     },
     {
-      "id": "blueberries-blue",
-      "noun": "blueberry",
+      "id": "elephants-trunk",
+      "noun": "elephant",
       "form": "pl",
-      "text": "I {gap} sono piccoli, tondi e blu.",
+      "text": "Gli {gap} hanno una lunga proboscide.",
       "clones": null,
       "fits": [
-        "blueberry"
+        "elephant"
       ],
-      "predicateKind": "copula",
-      "exclusiveWhy": "l'unico frutto blu del gruppo; la mora è nera e non compare mai nella stessa pagina",
+      "predicateKind": "verb",
       "pic": {
-        "theme": "fruits",
-        "noun": "blueberry"
+        "theme": "animals",
+        "noun": "elephant"
       },
       "picOpened": true,
       "signedExclusive": true

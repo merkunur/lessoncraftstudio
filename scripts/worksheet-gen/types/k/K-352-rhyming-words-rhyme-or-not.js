@@ -8,13 +8,16 @@ const D = { ...base.difficulty[2], ...{"mode":"judge","cards":8,"yes":4,"picPx":
 // live fix round 4 (2026-11-30): the retired list = data/b3/rhyme-judge-retired.json + the drawings of
 // lib/picture-rules-r4.js askPics in every language, read when a page is built — never at load (a type module loads
 // without the picture cache, and without it the list is the data file alone)
-let _jr = null;
+// (live fix round 8: one map per state of the SHOULD fallback switch, lib/should-fallback.js)
+const _jr = {};
 function judgeRetiredAll() {
-  if (_jr) return _jr;
+  let R4 = null; try { R4 = require('../../lib/picture-rules-r4.js'); } catch (e) { /* no picture rules */ }
+  const ck = R4 && typeof R4.shouldOff === 'function' && R4.shouldOff() ? 'lifted' : 'strict';
+  if (_jr[ck]) return _jr[ck];
   const base0 = require('../../data/b3/rhyme-judge-retired.json');
   const out = { ...base0 };
-  try { const R4 = require('../../lib/picture-rules-r4.js'); for (const L of R4.ALL) out[L] = { ...R4.askPics(L), ...(base0[L] || {}) }; } catch (e) { return base0; }
-  return (_jr = out);
+  try { for (const L of R4.ALL) out[L] = { ...R4.askPics(L), ...(base0[L] || {}) }; } catch (e) { return base0; }
+  return (_jr[ck] = out);
 }
 module.exports = {
   ...base,

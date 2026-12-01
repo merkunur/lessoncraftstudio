@@ -378,7 +378,8 @@ function validateBank(block, loc, opts = {}) {
     if (/^\p{Lu}/u.test(p.text)) push(`rule 6: place ${p.key} "${p.text}" starts with a capital`);
     if (!p.pic || !p.pic.theme || !p.pic.noun) { push(`rule 6: place ${p.key} has no pic`); continue; }
     if (BW_MARKER.test(p.pic.theme)) push(`rule 6: place ${p.key} pins a B&W theme "${p.pic.theme}"`);
-    if (!candidates(p.pic.noun, loc).some((c) => c.theme === p.pic.theme && c.noun === p.pic.noun)) push(`rule 6: place ${p.key} ${p.pic.theme}/${p.pic.noun} is not a colour-index candidate in ${loc}`);
+    // (a retired pin (round 8): the drawing refused by the named-otherwise rule in this language — never dealt, kept in the bank)
+    if (!candidates(p.pic.noun, loc).some((c) => c.theme === p.pic.theme && c.noun === p.pic.noun) && !require('../lib/retired-pin.js').retiredPin(p.pic.theme, p.pic.noun, loc, p.key)) push(`rule 6: place ${p.key} ${p.pic.theme}/${p.pic.noun} is not a colour-index candidate in ${loc}`);
     if (!fileExists(p.pic.theme, p.pic.noun)) push(`rule 6: place ${p.key} picture ${p.pic.theme}/${p.pic.noun} does not exist`);
     if (p.picOpened !== true) push(`rule 6: place ${p.key} picOpened is not true`);
     if (isFi && p.static !== true) push(`rule 13: fi place ${p.key} is not static:true`);
@@ -721,7 +722,7 @@ async function main() {
   { const svForms = objFormsOf('sv'); if (Object.keys(svForms).length) { const clash = TYPE.clashKeys('sv', svForms); ok(clash.has('cow'), `sv clash keys ${[...clash].join(',')} (design: cow → "kon" === cone)`); const svPool = TYPE.thingPool('sv', synthetic('sv', en), svForms); ok(!svPool.some((t) => t.key === 'cow'), 'sv pool excludes cow'); console.log(`sv thing pool ${svPool.length} (clash ${[...clash].join(',') || 'none'})`); } }
   // design 133 → 131: crane is the BIRD since 2026-11-01 (birds 2, not a thing theme; the vehicle became construction-crane)
   // and plum is excluded in every locale (2026-09-30: its picture is a red apple)
-  ok(TYPE.thingPool('en', en, objEn).length === 129, `en thing pool ${TYPE.thingPool('en', en, objEn).length} (design 133, 131 after crane + plum, 129 after the lime and the cranberry — drawings named otherwise, live fix round 6)`);
+  ok(TYPE.thingPool('en', en, objEn).length === 124, `en thing pool ${TYPE.thingPool('en', en, objEn).length} (design 133, 131 after crane + plum, 129 after the lime and the cranberry — drawings named otherwise, live fix round 6; 124 after round 8: the armadillo, the cherry drawn as one big fruit, the fig, the otter — REVIEW-9 / REVIEW-10; 128 after the giant blueberry, named otherwise in every language, live fix round 7)`);
   ok(TYPE.difficulty[2].botMax === 0.35 && TYPE.difficulty[2].kinds.who / TYPE.difficulty[2].rows <= 0.35, 'd2: botMax 0.35 and who rows / rows <= 0.35');
   ok(TYPE.difficulty[2].picOf === 'subject' && TYPE.difficulty[2].picPx === 56, 'd2: the subject portrait at 56 (critic #1)');
 
@@ -932,7 +933,7 @@ async function main() {
         const pool = TYPE.thingPool('es', esBlock, esForms);
         const genderOf = new Map(pool.map((t) => [t.key, t.gender]));
         // masculine 58 → 57 with the es-MX vocabulary (2026-10-18: boat is la lancha, lime el limón)
-        ok(pool.length === 87 && pool.filter((t) => t.gender === 'm').length === 56, `es thing pool ${pool.length} / masculine ${pool.filter((t) => t.gender === 'm').length} (design 88 / 58; es-MX 88 / 57; 87 / 56 after el limón — a drawing named otherwise, live fix round 6)`);
+        ok(pool.length === 85 && pool.filter((t) => t.gender === 'm').length === 55, `es thing pool ${pool.length} / masculine ${pool.filter((t) => t.gender === 'm').length} (design 88 / 58; es-MX 88 / 57; 87 / 56 after el limón — a drawing named otherwise, live fix round 6; 85 / 55 after round 8: the armadillo and the otter — REVIEW-10)`);
         const draw = (block) => { const out = []; for (let sd = 1; sd <= 30; sd++) { const rng = makeRng(instanceSeed({ typeId: TYPE.id, theme: null, difficulty: 3, seedEpoch: 1, variant: sd })); const bb = TYPE._buildWith(block, TYPE.difficulty[3], { locale: 'es', pron: pronEn, objForms: esForms }, { rng }); bb.meta.rows.filter((r) => r.kind === 'count').forEach((r) => out.push(genderOf.get(r.thing))); } return out; };
         const withF = draw(esBlock), without = draw({ ...esBlock, genderFilter: {} });
         ok(withF.length >= 30 && withF.every((g) => g === 'm'), `es genderFilter.count: ${withF.filter((g) => g !== 'm').length} of ${withF.length} count rows non-masculine (want 0)`);

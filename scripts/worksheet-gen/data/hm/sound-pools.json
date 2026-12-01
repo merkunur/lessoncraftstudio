@@ -510,7 +510,7 @@
    },
    {
     "src": "breakfast/biscuit",
-    "word": "Biscuit",
+    "word": "Cookie",
     "laterL": false
    },
    {
@@ -8170,8 +8170,8 @@
    },
    {
     "src": "beach/rock",
-    "word": "Kallio",
-    "laterL": true
+    "word": "Kivi",
+    "laterL": false
    },
    {
     "src": "beach/sailboat",
@@ -8525,7 +8525,7 @@
    },
    {
     "src": "winter/earmuffs",
-    "word": "Korvalapput",
+    "word": "Korvalaput",
     "laterL": true
    },
    {

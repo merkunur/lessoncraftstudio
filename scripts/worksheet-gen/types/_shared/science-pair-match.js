@@ -43,7 +43,8 @@ function makeSciencePairMatch(cfg) {
       // again, so a page that never held them keeps the draw it shipped with
       const conflicts = cfg.data.conflicts || [];
       const clash = (ps) => conflicts.some((c) => c.every((noun) => ps.some((p) => p.left.noun === noun)));
-      const bad = (ps) => clash(ps) || ps.some(retired);
+      // (live fix round 8, R11-1: and what the type itself refuses on one page — K-232: two pairs that rhyme BY SOUND)
+      const bad = (ps) => clash(ps) || ps.some(retired) || (typeof cfg.badPage === 'function' && !!cfg.badPage(ps, loc2));
       let pairs = rng.sample(allPairs, n);
       for (let g = 0; g < 200 && bad(pairs); g++) pairs = rng.sample(allPairs, n);
       for (let g = 0; g < 200 && bad(pairs); g++) pairs = rng.sample(livePairs, n);

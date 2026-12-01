@@ -82,6 +82,8 @@ delete PICS.mössan;
  * has fewer than three clear initial pictures of, the pictures whose word HAS the sound (mode 'hear': the child rings
  * every picture where it hears the vowel; the hits are words where the letter says its own sound, never o read as å).
  * `near`: letters a foil may not contain beside this letter (a sound or a shape a child mixes up with it).
+ * `reserve` (live fix round 8, 2026-12-01): words drawn only when the refusals leave the pool short of a page's hits — REVIEW-10
+ *   refused the ship-like boat («båt»); våg (a wave) and ben (a leg) were read and passed in the letter role (REVIEW-10).
  */
 const HUNT = {
   s: { mode: 'initial', pool: ['säl', 'sax', 'soffa', 'snigel', 'svan', 'säng'], near: ['s', 'z', 'c', 'x'] },
@@ -96,7 +98,7 @@ const HUNT = {
   t: { mode: 'initial', pool: ['tåg', 'tält', 'tand', 'tomat', 'tiger', 'tårta', 'tröja', 'tulpan', 'traktor', 'trumma'], near: ['t', 'd'] },
   u: { mode: 'hear', pool: ['uggla', 'ubåt', 'mus', 'hus', 'buss', 'duva', 'gurka', 'pumpa'], near: ['u', 'o', 'y', 'å', 'ö'] },
   f: { mode: 'initial', pool: ['fisk', 'fot', 'fjäril', 'flygplan', 'fönster', 'fyr', 'flamingo'], near: ['f', 'v'] },
-  å: { mode: 'hear', pool: ['åsna', 'båt', 'tåg', 'lås', 'tårta', 'måne'], near: ['å', 'o', 'a'] },
+  å: { mode: 'hear', pool: ['åsna', 'båt', 'tåg', 'lås', 'tårta', 'måne'], reserve: ['våg'], near: ['å', 'o', 'a'] },
   k: { mode: 'initial', pool: ['ko', 'katt', 'kaka', 'kopp', 'kotte', 'kvast', 'krona', 'korv'], near: ['k', 'g', 'c'] },
   ä: { mode: 'initial', pool: ['äpple', 'älg', 'ägg', 'ängel', 'ärtor'], near: ['ä', 'e', 'a'] },
   v: { mode: 'initial', pool: ['val', 'vante', 'väst', 'våffla', 'vattenmelon', 'våg'], near: ['v', 'f', 'w'] },
@@ -106,7 +108,7 @@ const HUNT = {
   g: { mode: 'initial', pool: ['gurka', 'gris', 'groda', 'gaffel', 'gunga', 'glas', 'gräs'], near: ['g', 'k', 'j'] },
   y: { mode: 'hear', pool: ['fyr', 'cykel', 'nyckel', 'flygplan', 'nyckelpiga', 'myra'], near: ['y', 'i', 'u', 'ö'] },
   p: { mode: 'initial', pool: ['päron', 'pumpa', 'penna', 'panda', 'paraply', 'piano', 'pingvin'], near: ['p', 'b', 'd'] },
-  b: { mode: 'initial', pool: ['banan', 'bil', 'buss', 'båt', 'bok', 'blomma', 'bord'], near: ['b', 'd', 'p'] },
+  b: { mode: 'initial', pool: ['banan', 'bil', 'buss', 'båt', 'bok', 'blomma', 'bord'], reserve: ['ben'], near: ['b', 'd', 'p'] },
   ö: { mode: 'initial', pool: ['öra', 'öga', 'ö', 'ödla'], near: ['ö', 'o', 'u', 'y'] },
 };
 /** the foils a hunt may draw (every one a clear picture; a hunt drops those that hold a letter of the page or its near letters) */

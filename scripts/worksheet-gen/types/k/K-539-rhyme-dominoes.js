@@ -26,6 +26,21 @@ const D = {
   3: { tiles: 10, words: false },
 };
 
+// live fix round 8 (R11-1): the classes of a page, in their shuffled order, skipping one that rhymes or near-rhymes BY SOUND with a class
+// already taken (lib/rhyme-sound.js) — two such classes would give a picture two partners
+function rhymeDistinct(classes, n, L) {
+  const RS = require('../../lib/rhyme-sound.js');
+  const out = [];
+  for (const c of classes) { if (out.length === n) break; if (out.some((x) => RS.clash(x.sound, c.sound, L))) continue; out.push(c); }
+  return out;
+}
+
+// (live fix round 8, R11-1: the level-set classes of a language — reviewed, on the live level-set pages — the extra classes a page
+// draws when the bank's own classes hold too few that do not rhyme with each other)
+function levelSetClasses(L) {
+  try { return ((require('../../data/b3/rhyming-words-levelset.json')[L] || {}).classes) || []; } catch (e) { return []; }
+}
+
 module.exports = {
   id: 'K-539',
   slug: 'rhyme-dominoes',
@@ -39,11 +54,18 @@ module.exports = {
 
   build({ difficulty, locale }, ctx) {
     const d = D[difficulty] || D[2], rng = ctx.rng, L = A.loc2(locale);
-    const R = bank('rhyming-words', L);
+    let R = bank('rhyming-words', L);
     const ok = (m) => m && m.pic && m.picOpened;
     const classes = rng.shuffle((R.classes || []).filter((c) => c.members.filter(ok).length >= 2));
     if (classes.length < d.tiles) throw new Error(`K-539: ${L} has ${classes.length} rhyme classes (< ${d.tiles})`);
-    const ring = classes.slice(0, d.tiles).map((c) => ({ id: c.id, two: rng.sample(c.members.filter(ok), 2) }));
+    let pickT = rhymeDistinct(classes, d.tiles, L);
+    if (pickT.length < d.tiles) {
+      const lsc = levelSetClasses(L).filter((c) => c.members.filter(ok).length >= 2);
+      pickT = rhymeDistinct([...pickT, ...rng.shuffle(lsc)], d.tiles, L);
+      R = { ...R, classes: [...(R.classes || []), ...lsc] };
+    }
+    if (pickT.length < d.tiles) throw new Error(`K-539: ${L} has ${pickT.length} rhyme classes that do not rhyme with each other (< ${d.tiles})`);
+    const ring = pickT.map((c) => ({ id: c.id, two: rng.sample(c.members.filter(ok), 2) }));
     // a teacher's pictures (maker): another member of the same rhyme class, never one already on the page
     const RS = rhymeSlots(ctx, ring.flatMap((c) => c.two.map((m) => ({ m, cls: c.id }))), R, ok, ring.flatMap((c) => c.two), L);
     ring.forEach((c, i) => { c.two = [RS.ms[2 * i], RS.ms[2 * i + 1]]; });

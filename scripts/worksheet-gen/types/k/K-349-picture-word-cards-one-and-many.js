@@ -11,5 +11,11 @@ module.exports = {
   slug: 'picture-word-cards-one-and-many',
   // Level Set 2026-09-29: L1 2 rows, big pictures · L3 the plural is an empty box to write in; level 2 = the published D
   difficulty: { 1: { ...D, cards: 2, cols: 2, rows: 2, pic: 96, pad: 16 }, 2: D, 3: { ...D, blankPlural: true } },
+  // (live fix round 8, REVIEW-9 #40: a colour drop is no one-or-many noun — pt «lima», «laranja» are the fruits, and «limas» under
+  // three drops teaches a fruit; the colours theme is refused here)
+  build(args, ctx) {
+    if (/^colou?rs$/i.test(String((args && args.theme) || '').replace(/_/g, ' ').trim())) throw new Error('K-349: the colour drops are no one-or-many nouns (REVIEW-9 #40) — refuse');
+    return base.build.call(this, args, ctx);
+  },
   i18n: { en: { title: "One and Many: Singular and Plural Cards", instruction: "Cut out the cards. Say the word for one and the word for many, then match each pair." } },
 };

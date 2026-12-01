@@ -23,6 +23,21 @@ const D = {
   3: { pairs: 10, cols: 4, words: false },
 };
 
+// live fix round 8 (R11-1): the classes of a page, in their shuffled order, skipping one that rhymes or near-rhymes BY SOUND with a class
+// already taken (lib/rhyme-sound.js) — two such classes would give a picture two partners
+function rhymeDistinct(classes, n, L) {
+  const RS = require('../../lib/rhyme-sound.js');
+  const out = [];
+  for (const c of classes) { if (out.length === n) break; if (out.some((x) => RS.clash(x.sound, c.sound, L))) continue; out.push(c); }
+  return out;
+}
+
+// (live fix round 8, R11-1: the level-set classes of a language — reviewed, on the live level-set pages — the extra classes a page
+// draws when the bank's own classes hold too few that do not rhyme with each other)
+function levelSetClasses(L) {
+  try { return ((require('../../data/b3/rhyming-words-levelset.json')[L] || {}).classes) || []; } catch (e) { return []; }
+}
+
 module.exports = {
   id: 'K-537',
   slug: 'rhyme-memory-cards',
@@ -36,10 +51,17 @@ module.exports = {
 
   build({ difficulty, locale }, ctx) {
     const d = D[difficulty] || D[2], rng = ctx.rng, L = A.loc2(locale);
-    const R = bank('rhyming-words', L);
+    let R = bank('rhyming-words', L);
     const classes = rng.shuffle((R.classes || []).filter((c) => c.members.filter((m) => m.pic && m.picOpened).length >= 2));
     if (classes.length < d.pairs) throw new Error(`K-537: ${L} has ${classes.length} rhyme classes with two pictures (< ${d.pairs})`);
-    const pairs = classes.slice(0, d.pairs).map((c, i) => { const two = rng.sample(c.members.filter((m) => m.pic && m.picOpened), 2); return { id: 'p' + (i + 1), cls: c.id, two }; });
+    let pick = rhymeDistinct(classes, d.pairs, L);
+    if (pick.length < d.pairs) {
+      const lsc = levelSetClasses(L).filter((c) => c.members.filter((m) => m.pic && m.picOpened).length >= 2);
+      pick = rhymeDistinct([...pick, ...rng.shuffle(lsc)], d.pairs, L);
+      R = { ...R, classes: [...(R.classes || []), ...lsc] };
+    }
+    if (pick.length < d.pairs) throw new Error(`K-537: ${L} has ${pick.length} rhyme classes that do not rhyme with each other (< ${d.pairs})`);
+    const pairs = pick.map((c, i) => { const two = rng.sample(c.members.filter((m) => m.pic && m.picOpened), 2); return { id: 'p' + (i + 1), cls: c.id, two }; });
     // a teacher's pictures (maker): another member of the same rhyme class, never one already on the page
     const RS = rhymeSlots(ctx, pairs.flatMap((p) => p.two.map((m) => ({ m, cls: p.cls }))), R, (m) => m.pic && m.picOpened, pairs.flatMap((p) => p.two), L);
     pairs.forEach((p, i) => { p.two = [RS.ms[2 * i], RS.ms[2 * i + 1]]; });

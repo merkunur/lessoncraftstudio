@@ -427,22 +427,21 @@
       "signedExclusive": true
     },
     {
-      "id": "blueberries-blue",
-      "noun": "blueberry",
+      "id": "giraffes-neck",
+      "noun": "giraffe",
       "form": "pl",
-      "text": "Kuvassa {gap} ovat pieniä ja sinisiä.",
+      "text": "Savannilla {gap} venyttävät pitkiä kaulojaan.",
       "clones": null,
       "fits": [
-        "blueberry"
+        "giraffe"
       ],
-      "predicateKind": "copula",
+      "predicateKind": "verb",
       "pic": {
-        "theme": "fruits",
-        "noun": "blueberry"
+        "theme": "animals",
+        "noun": "giraffe"
       },
       "picOpened": true,
-      "signedExclusive": true,
-      "exclusiveWhy": "Mustikka on kuvapankin ainoa pieni sininen marja: vadelma ja mansikka ovat punaisia eikä mustaherukkaa ole mukana."
+      "signedExclusive": true
     },
     {
       "id": "airplanes-runway",

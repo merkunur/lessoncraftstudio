@@ -91,6 +91,19 @@ const { rhymeRow, pairCardRhyme, rhymeBank, rhymeBins, coupletCard, stringBank, 
 const tokens = require('../../primitives/_tokens.js');
 
 const BANK = 'rhyming-words';
+// live fix round 8 (2026-12-01, REVIEW-11 / R11-1): a non-rhyming choice never rhymes or near-rhymes BY SOUND with the rhyming words
+// it stands beside — not only another class id or another sound string (lib/rhyme-sound.js). Skipped while picking, after the same
+// shuffle: a page that held no such choice draws exactly as before
+const RS = require('../../lib/rhyme-sound.js');
+const soundsClash = (set, snd, loc) => [...set].some((x) => !!RS.clash(x, snd, loc));
+// (R11-1 rule 5: the reviewer's foils refused on the pages it names — data/literacy/rhyme-page-foils-r8.json, by build key)
+let _pageFoilData = null, _pageFoils = null, _pageFoilByLoc = {};
+function pageFoilsFor(id, params, ctx) {
+  if (_pageFoilData === null) { try { const J = require('../../data/literacy/rhyme-page-foils-r8.json'); _pageFoilData = J.pages || {}; _pageFoilByLoc = J.byLoc || {}; } catch (e) { _pageFoilData = {}; } }
+  const list = [...(_pageFoilData[require('../../lib/in-place-grid.js').keyOf(id, params, ctx)] || []), ...(_pageFoilByLoc[String((params && params.locale) || 'en').slice(0, 2)] || [])];
+  return list.length ? new Set(list.map((p) => String(p).toLowerCase())) : null;
+}
+const pageFoilOff = (m) => !!_pageFoils && !!m && !!m.pic && _pageFoils.has((m.pic.theme + '/' + m.pic.noun).toLowerCase());
 const WHO = 'G1-309';
 
 /*
@@ -128,7 +141,9 @@ function askBank(bank, loc) {
   const A = require('../../lib/picture-rules-r4.js').askPics(loc);
   // (round 6, REVIEW-6: and, when the redraw is for an answer named otherwise, the drawings of the rhyme lists — the manta
   // ray «rocka», read as a fish; lib/ask-guard.js refuses that list only when an answer needs it)
-  const off = (m) => !!(m && m.pic && (A[m.pic.theme + '/' + m.pic.noun] || B2.askExtraHas(m.pic.theme, m.pic.noun)));
+  // (live fix round 8: and a drawing named otherwise in the language — printed or asked, lib/picture-rules-r4.js namedPic)
+  const R4n = require('../../lib/picture-rules-r4.js');
+  const off = (m) => !!(m && m.pic && (A[m.pic.theme + '/' + m.pic.noun] || B2.askExtraHas(m.pic.theme, m.pic.noun) || R4n.namedPic(m.pic.theme, m.pic.noun, loc, m.vocabKey)));
   return { ...bank, classes: (bank.classes || []).map((c) => ({ ...c, members: (c.members || []).filter((m) => !off(m)), ...(c.nearMiss ? { nearMiss: c.nearMiss.filter((m) => !off(m)) } : {}) })) };
 }
 /** The screen-version contract per mode (tap-choice); the oracle re-derives every answer from the merged bank. */
@@ -239,7 +254,13 @@ module.exports = {
     },
   },
 
-  build({ theme, difficulty, locale, unit }, ctx) {
+  build(params, ctx) {
+    const pf = pageFoilsFor((this && this.id) || WHO, params, ctx);
+    if (!pf) return this._buildEntry(params, ctx);
+    const was = _pageFoils; _pageFoils = pf;
+    try { return this._buildEntry(params, ctx); } finally { _pageFoils = was; }
+  },
+  _buildEntry({ theme, difficulty, locale, unit }, ctx) {
     const loc = (locale || 'en').slice(0, 2);
     // Level Set 2026-09-30: the published page (core level, copy 1) reads the published bank ONLY, byte-identical;
     // every other copy reads the bank merged with the native panels' additions (data/b3/rhyming-words-levelset.json)
@@ -328,9 +349,20 @@ module.exports = {
       }
     }
     if (new Set(set).size !== set.length) throw new Error(`${who}: a class twice on the page (${set.join(',')})`);
+    // (live fix round 8, R11-1: at level 3 a class whose every near-miss foil rhymes or near-rhymes BY SOUND cannot anchor a row — the
+    // es exemplar «-ol» and its one foil «flor»; it leaves the page and an eligible class with a clean foil takes its place)
+    const nmSoundOf = (x) => { const o = owner.get(x.vocabKey); return o ? byId.get(o).sound : RS.rimeOfWord(x.word, loc); };
+    const noCleanFoil = (id) => !!d.nearMiss && !(byId.get(id).nearMiss || []).some((x) => !RS.clash(byId.get(id).sound, nmSoundOf(x), loc));
+    if (set.some(noCleanFoil)) {
+      if (unit && noCleanFoil(unit)) throw new Error(`${who}: unit "${unit}" has no near-miss foil that does not rhyme by sound (refuse)`);
+      const kept = set.filter((id) => !noCleanFoil(id));
+      const more = rng.sample(eligible.filter((c) => !kept.includes(c.id) && !noCleanFoil(c.id)).map((c) => c.id), set.length - kept.length);
+      if (kept.length + more.length < set.length) throw new Error(`${who}: ${loc} has too few classes with a near-miss foil that does not rhyme by sound (refuse)`);
+      set = [...kept, ...more];
+    }
     const allMembers = [];
     for (const c of classes) for (const m of c.members) allMembers.push({ m, cls: c.id });
-    const fixed = unit ? [unit] : set.slice(0, Math.min(d.rows, (bank.exemplar || []).length));
+    const fixed = unit ? [unit] : set.slice(0, Math.min(d.rows, (bank.exemplar || []).length)).filter((id) => (bank.exemplar || []).includes(id));
     const extraPool = eligible.filter((c) => !fixed.includes(c.id)).map((c) => c.id);
 
     /**
@@ -357,7 +389,8 @@ module.exports = {
         // word the foil is nearest to
         const first = (w) => [...String(w)][0].toLocaleLowerCase(loc);
         for (const r of rows) {
-          const foils = rng.shuffle((r.cls.nearMiss || []).filter((x) => !used.has(x.vocabKey)));
+          const nmSound = (x) => { const o = owner.get(x.vocabKey); return o ? byId.get(o).sound : RS.rimeOfWord(x.word, loc); };
+          const foils = rng.shuffle((r.cls.nearMiss || []).filter((x) => !used.has(x.vocabKey))).filter((x) => !RS.clash(r.cls.sound, nmSound(x), loc) && !pageFoilOff(x));
           if (!foils.length) return null;
           let f = foils.find((x) => first(x.word) === first(r.anchor.word));
           if (!f) {
@@ -378,6 +411,7 @@ module.exports = {
         for (const x of cands) {
           if (regular === needRegular) break;
           if (takenCls.has(x.cls)) continue;
+          if (RS.clash(byId.get(x.cls).sound, r.cls.sound, loc) || pageFoilOff(x.m)) continue;
           taken.push({ m: x.m, cls: x.cls, foil: false }); takenCls.add(x.cls); used.add(x.m.vocabKey); regular++;
         }
         if (regular < needRegular) return null;
@@ -503,7 +537,20 @@ module.exports = {
     const ex = Array.isArray(bank.exemplar) ? bank.exemplar : [];
     for (const id of ex) if (!byId.has(id)) throw new Error(`${who}: exemplar class "${id}" is not a ${loc} class`);
     /** The page's class set: the unit first (must qualify), else the exemplar classes that qualify in order, then sampled. */
-    const chooseClasses = (eligible, n) => {
+    // (live fix round 8, R11-1: `distinctSounds` — the classes of one page never rhyme or near-rhyme BY SOUND with each other; the
+    // first draw is kept when it is clean, otherwise the non-fixed classes are drawn again; no clean draw refuses)
+    const soundsMeet = (ids) => ids.some((x, i) => ids.some((y, j) => j > i && !!RS.clash(byId.get(x).sound, byId.get(y).sound, loc)));
+    const chooseClasses = (eligible, n, distinctSounds = false) => {
+      if (distinctSounds) {
+        let ids = chooseClasses(eligible, n);
+        const keep = unit ? 1 : ex.filter((id) => eligible.some((c) => c.id === id)).slice(0, n).length;
+        // the fixed classes that meet an earlier fixed one leave the fixed set (never a unit)
+        const fixedClean = [];
+        for (const id of ids.slice(0, keep)) if (unit === id || !fixedClean.some((x) => soundsMeet([x, id]))) fixedClean.push(id);
+        for (let t = 0; t < 80 && soundsMeet(ids); t++) ids = [...fixedClean, ...rng.sample(eligible.filter((c) => !fixedClean.includes(c.id)).map((c) => c.id), n - fixedClean.length)];
+        if (soundsMeet(ids)) throw new Error(`${who}: ${loc} cannot draw ${n} classes that do not rhyme with each other by sound (refuse)`);
+        return ids;
+      }
       const elig = new Set(eligible.map((c) => c.id));
       if (eligible.length < n) throw new Error(`${who}: ${loc} has ${eligible.length} classes that qualify for this face, need ${n} (refuse)`);
       if (unit) {
@@ -672,8 +719,8 @@ module.exports = {
         const cands = rng.shuffle(pool);
         for (let i = 0; i < cands.length && out.length < need; i++) {
           const A = cands[i];
-          if (usedW.has(A.m.vocabKey) || (strict && usedC.has(A.c.id)) || jrAny(A.m)) continue;
-          const Bc = cands.find((x, j) => j !== i && !usedW.has(x.m.vocabKey) && x.c.id !== A.c.id && x.c.sound !== A.c.sound &&
+          if (usedW.has(A.m.vocabKey) || (strict && usedC.has(A.c.id)) || jrAny(A.m) || pageFoilOff(A.m)) continue;
+          const Bc = cands.find((x, j) => j !== i && !usedW.has(x.m.vocabKey) && x.c.id !== A.c.id && x.c.sound !== A.c.sound && !RS.clash(x.c.sound, A.c.sound, loc) && !pageFoilOff(x.m) &&
             !jrAny(x.m) && !tooNear(infoOf(A.m), infoOf(x.m)) &&
             !(strict && usedC.has(x.c.id)) && !nmOf(A.c).has(x.m.vocabKey) && !nmOf(x.c).has(A.m.vocabKey) &&
             !seenPair.has([A.c.id, x.c.id].sort().join('|')) && !pairSounds.has(x.c.sound) && !pairSounds.has(A.c.sound));
@@ -698,7 +745,7 @@ module.exports = {
           if (!foils.length || !mems.length) continue;
           let pick = null;
           // (REVIEW-3: never a retired picture, never an assonant foil in es / it / pt — skipped here, not filtered above)
-          const okM = (x) => !jrAny(x), okF = (f) => !jrAny(f) && !((jrEntry(f) || {}).noFoilOf || []).includes(c.id) && !tooNear({ rime: c.sound, vowels: ipaVowels(c.sound) }, infoOf(f));
+          const okM = (x) => !jrAny(x), okF = (f) => !jrAny(f) && !((jrEntry(f) || {}).noFoilOf || []).includes(c.id) && !tooNear({ rime: c.sound, vowels: ipaVowels(c.sound) }, infoOf(f)) && !RS.clash(c.sound, infoOf(f).rime || RS.rimeOfWord(f.word, loc), loc);
           for (const f of foils) { if (!okF(f)) continue; const m = mems.find((x) => okM(x) && first(x.word) === first(f.word)); if (m) { pick = [m, f]; break; } }
           if (!pick) { const m0 = mems.find(okM), f0 = foils.find(okF); if (!m0 || !f0) continue; pick = [m0, f0]; }
           usedW.add(pick[0].vocabKey); usedW.add(pick[1].vocabKey);
@@ -738,7 +785,7 @@ module.exports = {
       // written under it, so they alone must be writable — a class like -ee (bee tree + key) heads with key
       const headable = (c) => (c.members || []).filter((m) => WORD_RE.test(m.word));
       const eligible = classes.filter((c) => writable(c, bank, d, loc).length >= d.perBin && headable(c).length >= d.perBin + 1);
-      const ids = chooseClasses(eligible, d.bins);
+      const ids = chooseClasses(eligible, d.bins, true);
       const bins = rng.shuffle(ids).map((id) => {
         const c = byId.get(id);
         const members = rng.sample(writable(c, bank, d, loc), d.perBin);
@@ -756,7 +803,7 @@ module.exports = {
         const pool = [];
         for (const c of classes) if (!ids.includes(c.id) && !binSounds.has(c.sound)) for (const m of c.members) if (!binNm.has(m.vocabKey) && !taken.has(m.vocabKey)) pool.push({ m, c });
         const usedC = new Set();
-        for (const x of rng.shuffle(pool)) { if (extras.length === d.extra) break; if (usedC.has(x.c.id)) continue; usedC.add(x.c.id); extras.push(Object.assign(entry(x.m, x.c.id), { extra: true })); }
+        for (const x of rng.shuffle(pool)) { if (extras.length === d.extra) break; if (usedC.has(x.c.id) || soundsClash(binSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); extras.push(Object.assign(entry(x.m, x.c.id), { extra: true })); }
         if (extras.length < d.extra) throw new Error(`${who}: ${loc} has ${extras.length} pictures that rhyme with no bin, need ${d.extra} (refuse)`);
       }
       let bankItems;
@@ -801,6 +848,8 @@ module.exports = {
         for (const cp of rng.shuffle(usable)) {
           if (out.length === d.rows) break;
           if (seenA.has(cp.answer.vocabKey) || seenR.has(lower(cp.rhymeWith)) || (strict && seenC.has(cp.cls))) continue;
+          // (live fix round 8, R11-1: on a page of choices no two verses rhyme BY SOUND — an answer would complete both)
+          if (strict && out.some((o) => RS.clash(byId.get(o.cls).sound, byId.get(cp.cls).sound, loc))) continue;
           // no verse may print another verse's answer on the same page (a give-away): checked both ways
           const printed = (x) => `${lower(x.line1)} ${lower(x.pre)} ${lower(x.post)}`;
           if (out.some((o) => wordRe(lower(o.answer.word)).test(printed(cp)) || wordRe(lower(cp.answer.word)).test(printed(o)))) continue;
@@ -828,7 +877,7 @@ module.exports = {
         const out = [];
         for (const x of rng.shuffle(otherPool)) {
           if (out.length === n) break;
-          if (usedC.has(x.c.id) || onPage.has(x.m.vocabKey)) continue;
+          if (usedC.has(x.c.id) || onPage.has(x.m.vocabKey) || soundsClash(pageSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue;
           usedC.add(x.c.id); onPage.add(x.m.vocabKey); out.push(entry(x.m, x.c.id));
         }
         if (out.length < n) throw new Error(`${who}: ${loc} has too few words that rhyme with no verse on the page (refuse)`);
@@ -879,7 +928,7 @@ module.exports = {
         const poolOf = (c) => [...writable(c, bank, d, loc).map((m) => ({ m, x: false })),
           ...(c.extra || []).filter((w) => WORD_RE.test(w) && glyphs(w) <= d.maxLetters && !c.members.some((m) => lc(m.word) === lc(w))).map((w) => ({ m: { vocabKey: `x:${c.id}:${w}`, word: w }, x: true }))];
         const eligX = classes.filter((c) => anchorable(c).length >= 1 && poolOf(c).length >= d.per + 1);
-        const idsX = chooseClasses(eligX, d.anchors);
+        const idsX = chooseClasses(eligX, d.anchors, true);
         const pageSoundsX = new Set(idsX.map((id) => byId.get(id).sound));
         const pageNmX = new Set(idsX.flatMap((id) => [...nmOf(byId.get(id))]));
         // (a bank wider than two rows draws its words again before it refuses — as level 2 below; 2026-11-05)
@@ -898,7 +947,7 @@ module.exports = {
           for (const c of classes) if (!idsX.includes(c.id) && !pageSoundsX.has(c.sound)) for (const m of c.members) if (!pageNmX.has(m.vocabKey) && !onPage.has(m.vocabKey) && !bankWordsX.has(lc(m.word)) && WORD_RE.test(m.word) && glyphs(m.word) <= d.maxLetters) foilPoolX.push({ m, c });
           foilsX = [];
           const usedCX = new Set();
-          for (const x of rng.shuffle(foilPoolX)) { if (foilsX.length === d.foils) break; if (usedCX.has(x.c.id)) continue; usedCX.add(x.c.id); foilsX.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
+          for (const x of rng.shuffle(foilPoolX)) { if (foilsX.length === d.foils) break; if (usedCX.has(x.c.id) || soundsClash(pageSoundsX, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedCX.add(x.c.id); foilsX.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
           if (foilsX.length < d.foils) throw new Error(`${who}: ${loc} has ${foilsX.length} foil words from distinct classes off the page, need ${d.foils} (refuse)`);
           wordsX = [...anchorsX.flatMap((a) => a.answers.map((w) => Object.assign({}, w, { foil: false }))), ...foilsX];
           estX = wordsX.reduce((sum, w) => sum + pillEstimate(w.word, d.wordPx), 0);
@@ -913,7 +962,7 @@ module.exports = {
         }
         return done({ face, band: B, unit: unit || null, anchors: anchorsX, foils: foilsX, bankItems: bankX });
       }
-      const ids = chooseClasses(eligible, d.anchors);
+      const ids = chooseClasses(eligible, d.anchors, true);
       const pageSounds = new Set(ids.map((id) => byId.get(id).sound));
       const pageNm = new Set(ids.flatMap((id) => [...nmOf(byId.get(id))]));
       const foilPool = [];
@@ -932,7 +981,7 @@ module.exports = {
         });
         foils = [];
         const usedC = new Set();
-        for (const x of rng.shuffle(foilPool)) { if (foils.length === d.foils) break; if (usedC.has(x.c.id)) continue; usedC.add(x.c.id); foils.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
+        for (const x of rng.shuffle(foilPool)) { if (foils.length === d.foils) break; if (usedC.has(x.c.id) || soundsClash(pageSounds, x.c.sound, loc) || pageFoilOff(x.m)) continue; usedC.add(x.c.id); foils.push(Object.assign(entry(x.m, x.c.id), { foil: true })); }
         if (foils.length < d.foils) throw new Error(`${who}: ${loc} has ${foils.length} foil words from distinct classes off the page, need ${d.foils} (refuse)`);
         words = [...anchors.flatMap((a) => a.answers.map((w) => Object.assign({}, w, { foil: false }))), ...foils];
         est = words.reduce((sum, w) => sum + pillEstimate(w.word, d.wordPx), 0);
@@ -1489,4 +1538,4 @@ module.exports = {
 // word (lib/ask-guard.js — a page that showed none keeps its draw)
 // (live fix round 6, 2026-11-30, REVIEW-6: and never a drawing the rhyme lists name otherwise — data/literacy/named-otherwise.json,
 // the K-221 / K-352 reviewers' list: the manta ray «rocka» a child reads as a fish cannot be rhymed with «docka»)
-require('../../lib/ask-guard.js').guard(module.exports, ["G1-309","G1-343","G1-344","G1-345","G1-346"], { extra: (loc) => require('../../data/literacy/named-otherwise.json')[loc] || {} });
+require('../../lib/ask-guard.js').guard(module.exports, ["G1-309","G1-343","G1-344","G1-345","G1-346"], { named: true, extra: (loc) => require('../../data/literacy/named-otherwise.json')[loc] || {} });

@@ -1,0 +1,112 @@
+{
+ "_about": "live fix round 8 (2026-12-01), REVIEW-11 / ruling R11-1 rule 5: the drawings refused as a FOIL (a non-rhyming choice) on the named G1-309 pages, by build key (lib/in-place-grid.js keyOf). Read by types/g1/G1-309-rhyming-words.js; written by livefix-1130/r8/make-rhyme-page-foils8.js.",
+ "pages": {
+  "G1-309|fr||2|eau|5|5": [
+   "forest creatures/snail"
+  ],
+  "G1-309|fr||2||1|": [
+   "toys/robot"
+  ],
+  "G1-309|fr||1|eau|9|5": [
+   "toys/robot"
+  ],
+  "G1-309|fr||3|eau|15|8": [
+   "accessories/hat"
+  ],
+  "G1-309|fr||3|on|16|4": [
+   "fruits/lemon"
+  ],
+  "G1-309|fr||3|eau|13|2": [
+   "fruits/lemon"
+  ],
+  "G1-309|fr||1||7|1": [
+   "music/piano"
+  ],
+  "G1-309|pt||1|ao|9|3": [
+   "music/violin"
+  ],
+  "G1-309|pt||3|ao|16|5": [
+   "vegetables/tomato"
+  ],
+  "G1-309|pt||3|ao|14|3": [
+   "clothing/jacket",
+   "furniture/stool"
+  ],
+  "G1-309|nl||3|as|15|6": [
+   "space/moon"
+  ],
+  "G1-309|sv||3|att|13|2": [
+   "farm animals/goat"
+  ],
+  "G1-309|fi||3|ikka|16|4": [
+   "around the house/fork",
+   "At the Supermarket/potato",
+   "At the Supermarket/strawberry"
+  ],
+  "G1-309|fi||3|ikka|13|1": [
+   "spring/flower",
+   "around the house/vase"
+  ],
+  "G1-309|fi||3|ikka|15|3": [
+   "shapes/cube"
+  ],
+  "G1-309|fi||2|ikka|2|1": [
+   "beach/seashell"
+  ]
+ },
+ "why": {
+  "G1-309|fr||2|eau|5|5": [
+   "REVIEW-11 l.24 «escargot» /o/ beside «râteau»"
+  ],
+  "G1-309|fr||2||1|": [
+   "REVIEW-11 l.25 (page) «robot» /o/ beside «cerveau»/«gâteau»"
+  ],
+  "G1-309|fr||1|eau|9|5": [
+   "REVIEW-11 l.25 (page)"
+  ],
+  "G1-309|fr||3|eau|15|8": [
+   "REVIEW-11 l.26 (page) «chapeau» beside «gâteau»"
+  ],
+  "G1-309|fr||3|on|16|4": [
+   "REVIEW-11 l.27 (page) «citron» beside «camion»/«mouton»"
+  ],
+  "G1-309|fr||3|eau|13|2": [
+   "REVIEW-11 l.27 (page) «citron» beside «ballon»/«mouton»"
+  ],
+  "G1-309|fr||1||7|1": [
+   "REVIEW-11 l.28 (page) «piano» /o/ beside «marteau»/«râteau»"
+  ],
+  "G1-309|pt||1|ao|9|3": [
+   "REVIEW-11 l.35 «violino» beside «bailarina»/«piscina»"
+  ],
+  "G1-309|pt||3|ao|16|5": [
+   "REVIEW-11 l.36 (page) «tomate» beside «abacate»/«chocolate»"
+  ],
+  "G1-309|pt||3|ao|14|3": [
+   "REVIEW-11 l.37 (page) «jaqueta»/«banqueta» beside «camiseta»/«borboleta»"
+  ],
+  "G1-309|nl||3|as|15|6": [
+   "REVIEW-11 l.43 (page) «maan» beside «kraan»"
+  ],
+  "G1-309|sv||3|att|13|2": [
+   "REVIEW-11 l.47 «get» beside «raket»/«staket»"
+  ],
+  "G1-309|fi||3|ikka|16|4": [
+   "REVIEW-11 l.59/63/64 «haarukka», (page) «peruna», «mansikka»"
+  ],
+  "G1-309|fi||3|ikka|13|1": [
+   "REVIEW-11 l.60/64 «kukka», «maljakko» beside «kukko»/«lumiukko»"
+  ],
+  "G1-309|fi||3|ikka|15|3": [
+   "REVIEW-11 l.61 «kuutio» beside «kolmio»/«solmio»"
+  ],
+  "G1-309|fi||2|ikka|2|1": [
+   "REVIEW-11 l.64 (page) «simpukka» beside «takka»"
+  ]
+ },
+ "byLoc": {
+  "sv": [
+   "summer/beach"
+  ]
+ }
+}

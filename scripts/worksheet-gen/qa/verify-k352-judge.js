@@ -247,7 +247,11 @@ async function checkPages(src, seeds, quick) {
   const locs = quick ? ['de', 'it', 'es', 'pt', 'nl', 'sv', 'no'] : LOCS;
   // the unit pages (a class that must be on the page as a rhyming pair): every class whose pictures hold a retired one and
   // still has two live pictures, seeds 1-3 at level 2
-  const units = (L) => CLASSES[L].filter((c) => c.members.some((m) => (jr[L] || {})[keyOf(m)]) && c.members.filter((m) => !(jr[L] || {})[keyOf(m)]).length >= 2).map((c) => c.id);
+  // (live fix round 7: «retired» as the page reads it — the data file AND lib/picture-rules-r4.js askPics, as K-352's
+  // judgeRetired; with the data file alone es ls-al / ls-aya and da akke counted two live pictures the page does not have, and
+  // the page rightly refused them)
+  // (an entry with noFoilOf only keeps a foil off some classes: not retired from a rhyming pair — as the page's own `jr`)
+  const units = (L) => { const J = jrAll(L); const off = (m) => { const e = J[keyOf(m)]; return !!e && !e.noFoilOf; }; return CLASSES[L].filter((c) => c.members.some((m) => !!J[keyOf(m)]) && c.members.filter((m) => !off(m)).length >= 2).map((c) => c.id); };
   const runs = [];
   for (const L of locs) for (const lv of [1, 2, 3]) for (let s = 1; s <= seeds; s++) runs.push([L, lv, s, null]);
   for (const L of locs) for (const u of units(L)) for (let s = 1; s <= 3; s++) runs.push([L, 2, s, u]);

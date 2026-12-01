@@ -78824,24 +78824,6 @@
       ]
      },
      {
-      "theme": "winter",
-      "noun": "sled",
-      "key": "sled",
-      "word": "släde",
-      "graphemes": [
-       "s",
-       "l",
-       "ä",
-       "d",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "slä",
-       "de"
-      ]
-     },
-     {
       "theme": "around the house",
       "noun": "shovel",
       "key": "shovel",
@@ -79530,18 +79512,18 @@
       "theme": "winter",
       "noun": "sled",
       "key": "sled",
-      "word": "släde",
+      "word": "kälke",
       "graphemes": [
-       "s",
-       "l",
+       "k",
        "ä",
-       "d",
+       "l",
+       "k",
        "e"
       ],
       "pos": 4,
       "split": [
-       "slä",
-       "de"
+       "käl",
+       "ke"
       ]
      },
      {
@@ -90384,24 +90366,6 @@
       ]
      },
      {
-      "theme": "winter",
-      "noun": "sled",
-      "key": "sled",
-      "word": "slæde",
-      "graphemes": [
-       "s",
-       "l",
-       "æ",
-       "d",
-       "e"
-      ],
-      "pos": 3,
-      "split": [
-       "slæ",
-       "de"
-      ]
-     },
-     {
       "theme": "vegetables",
       "noun": "radish",
       "key": "radish",
@@ -97147,18 +97111,16 @@
       "theme": "winter",
       "noun": "sled",
       "key": "sled",
-      "word": "slæde",
+      "word": "kælk",
       "graphemes": [
-       "s",
-       "l",
+       "k",
        "æ",
-       "d",
-       "e"
+       "l",
+       "k"
       ],
-      "pos": 2,
+      "pos": 1,
       "split": [
-       "slæ",
-       "de"
+       "kælk"
       ]
      },
      {

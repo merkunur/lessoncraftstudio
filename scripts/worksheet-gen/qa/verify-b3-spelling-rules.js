@@ -78,6 +78,10 @@
  *  Final line: PASS (N assertions, M/M poisons killed) | FAIL.
  */
 'use strict';
+// (live fix round 8: the type's design pages — the in-place grid and convergence act only on listed live pages, which this gate
+// does not measure: the en exemplar G2-327 L2 copy 1 is republished in place at 6 cards)
+process.env.WSG_NO_IN_PLACE_GRID = '1';
+process.env.WSG_NO_CONVERGE = '1';
 const path = require('path');
 const puppeteer = require('puppeteer');
 const { renderInstance } = require('../render/render-instance.js');
@@ -885,7 +889,13 @@ async function checkFace(page, face, out, en, job) {
       ok(!!e && e.word === w.word && e.plural === w.plural && w.gap === e.gaps.map((g) => g.from + ':' + g.len).join(',') && w.cell === e.cell && w.cells === e.cells, `${tag}: ${w.vocab} singular/plural/gap/cell not re-derived from eligiblePlural()`);
     }
     ok(m.words.length === f.rows && m.extra.clones === 3 * f.rows && m.extra.minClone >= f.clonePx - 0.6, `${tag}: ${m.words.length} rows, ${m.extra.clones} clones @ ${m.extra.minClone}`);
-    ok(m.models.join(',') === r.models.slice(0, d.models).map((x) => displayWord(x.word, 'en', en.capital) + '→' + displayWord(x.plural, 'en', en.capital)).join(','), `${tag}: models ${m.models.join(',')} ≠ the bank's singular→plural`);
+    // (round 8: a model refused in en — REVIEW-10 retired the cherry — is swapped by the type's documented rule (round 6): the first
+    // item of the same ending that is not refused and not already a model; derived here, not read off the type)
+    const R4m = require('../lib/picture-rules-r4.js'), AGm = require('../lib/ask-guard.js');
+    const refusedM = (x) => !!(x && x.theme && (R4m.namedPic(x.theme, x.noun, 'en', x.vocabKey) || (AGm.noHelp('en', x.theme + '/' + x.noun) && R4m.askPics('en')[x.theme + '/' + x.noun])));
+    const usedM = new Set(r.models.filter((x) => !refusedM(x)).map((x) => x.word));
+    const expModels = r.models.map((x) => { if (!refusedM(x)) return x; const sw = (r.items || []).find((it) => it.g === x.g && !refusedM(it) && !usedM.has(it.word) && it.theme); if (sw) usedM.add(sw.word); return sw || null; }).filter(Boolean);
+    ok(m.models.join(',') === expModels.slice(0, d.models).map((x) => displayWord(x.word, 'en', en.capital) + '→' + displayWord(x.plural, 'en', en.capital)).join(','), `${tag}: models ${m.models.join(',')} ≠ the bank's singular→plural (refused models swapped: ${r.models.filter(refusedM).map((x) => x.word).join(',') || 'none'})`);
     ok(m.extra.maxRight <= 703 - 14 - 12 - 2 + 0.6, `${tag}: a plural row reaches ${m.extra.maxRight} past the card`);
   } else {
     const pool = spec.eligible('en', unit, { minLetters: d.minLetters, maxLetters: d.maxLetters, gapCells: 'len', bank: en, face });

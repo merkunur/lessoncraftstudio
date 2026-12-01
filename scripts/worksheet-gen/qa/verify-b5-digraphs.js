@@ -402,7 +402,9 @@ async function main() {
     await rp('PR-col bead 3 px off its column', doctored((h) => h.replace(/(left:)([\d.]+)(px;top:50%;margin-top:-22px;width:76px;height:44px;line-height:0" data-lcs-bead="ch")/, (m, a, x, b) => a + (+x + 3) + b)), /sits 3\.00 px off its key column/);
     await rp('PR-rail a wire short of the rail', doctored((h) => h.replace('data-lcs-rowwire style="position:absolute;left:0;right:0', 'data-lcs-rowwire style="position:absolute;left:0;right:12px')), /not rail to rail/);
     await rp('PR-word a printed word', doctored((h) => h.replace(/(<div data-lcs-cap [^>]*>)/, '$1<span style="font-size:14px">ship</span>')), /text printed outside the numerals and beads/);
-    await rp('PR-foil a wire holding a foil sound', doctored((h) => h.replace(/data-lcs-snd="([^"]*)"/, (m, s) => `data-lcs-snd="${s}|tʃ"`).replace(/data-lcs-seg="([^"]*)"/, (m, s) => `data-lcs-seg="${s}|"`)), /holds the foil team (sh|ch|th)'s sound/);
+    // (live fix round 7: the round-7 refusals moved the d2 draw so its first wire is the ch wire, where tʃ is no foil — the poison
+    // adds two teams' sounds, so one of them is a foil whatever team the first wire holds)
+    await rp('PR-foil a wire holding a foil sound', doctored((h) => h.replace(/data-lcs-snd="([^"]*)"/, (m, s) => `data-lcs-snd="${s}|tʃ|ʃ"`).replace(/data-lcs-seg="([^"]*)"/, (m, s) => `data-lcs-seg="${s}||"`)), /holds the foil team (sh|ch|th)'s sound/);
     // the pictures withdrawn from the English pages (review en-1119-lit, 2026-11-19): the ship back on a page
     await rp('PR-withdrawn the ship on an English page', doctored((h) => h.replace(/src="[^"]*"/, () => 'src="' + require('../image-cache/resolve.js').fileUri('vehicles', 'ship') + '"')), /a withdrawn picture on the page: vehicles\/ship/);
     // SPARSE both ways: d1 with the row ceiling removed stretches its six rows over the body

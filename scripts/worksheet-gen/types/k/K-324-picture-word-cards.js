@@ -530,7 +530,8 @@ module.exports = {
   },
 
   async verify(page) {
-    return page.evaluate(() => {
+    return page.evaluate((PNT) => {
+      const __pnDisp = (w, L) => { const lo = String(w).toLocaleLowerCase(L); return ((PNT && PNT.byWord[L]) || {})[lo] || ((PNT && PNT.whole[L]) || {})[lo] || lo.replace(/\p{L}+/gu, (t) => ((PNT && PNT.tokens[L]) || {})[t] || t); };   // (round 8: a name keeps its capital — lib/proper-nouns.js)
       const f = [];
       const lang = (document.documentElement.lang || 'en').slice(0, 2);
       const BW = /\b(bw|sw|bn|nb|zw|sh|pb|mv|sv)(\/|%20|$)/i;
@@ -626,7 +627,7 @@ module.exports = {
           if (noun === '1' && !isUpper) f.push(`card ${i + 1}: de noun "${caseWord}" lower-cased`);
         } else {
           if (cardCase === 'keep') f.push(`card ${i + 1}: cardCase keep outside de`);
-          if (isUpper) f.push(`card ${i + 1}: "${caseWord}" capitalised under cardCase lower`);
+          if (isUpper && __pnDisp(caseWord, lang) !== caseWord) f.push(`card ${i + 1}: "${caseWord}" capitalised under cardCase lower`);
         }
       };
       const checkStamped = (c, i) => {
@@ -804,6 +805,6 @@ module.exports = {
         if (Math.min(b.width, b.height) < 56) f.push(`picture ${i + 1} ${Math.round(b.width)} px < 56`);
       });
       return f;
-    });
+    }, require('../../lib/proper-nouns.js').tables());
   },
 };

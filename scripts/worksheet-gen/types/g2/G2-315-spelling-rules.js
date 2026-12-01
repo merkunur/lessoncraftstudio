@@ -152,7 +152,9 @@ function reviewFix(picks, pool, loc, ruleId) {
 const ASK_FACES = new Set(['bins', 'anchor']);
 function askFix(picks, pool, loc, ruleId, face) {
   const R4 = require('../../lib/picture-rules-r4.js');
-  const asks = (p) => R4.askKey(loc, p.vocabKey);
+  // (live fix round 7: and the drawings of askPics — the round-7 naming-page refusals, keyed by drawing, not by vocab key)
+  const A7 = R4.askPics(String(loc || 'en').slice(0, 2));
+  const asks = (p) => R4.askKey(loc, p.vocabKey) || !!(p.theme && A7[p.theme + '/' + p.noun]);
   if (!ASK_FACES.has(face) || !picks.some(asks)) return picks;
   const used = new Set(picks.map((p) => p.vocabKey));
   const ok = (x) => !used.has(x.vocabKey) && !asks(x) && !badOnPage(loc, ruleId, x);
@@ -194,6 +196,11 @@ function onceRe(re) { return new RegExp(re, 'gu'); }
  * passes 246) under the config's gapCells → not a model word → distinct by word.
  * @returns {Array<{theme, noun, vocabKey, word, gaps, g, side, cells, gapCells}>}
  */
+/** a REVIEW-11 letter-page must refused where the name is asked, whatever is printed (lib/ask-guard.js TEACHER_WORD_NO_HELP) */
+function noHelpAsked(theme, noun, loc) {
+  const AG = require('../../lib/ask-guard.js'), k = theme + '/' + noun;
+  return !!(AG.noHelp && AG.noHelp(loc, k) && require('../../lib/picture-rules-r4.js').askPics(loc)[k]);
+}
 function eligible(loc, ruleId, opts) {
   const l = String(loc || 'en').slice(0, 2);
   const o = Object.assign({ minLetters: 3, maxLetters: 12, gapCells: 'len' }, opts || {});
@@ -210,6 +217,8 @@ function eligible(loc, ruleId, opts) {
     // (live fix round 6, REVIEW-6: an item pinned to a drawing a child names otherwise in this language — the dip net read as
     // a racket «Netz», a stovetop kettle «Wasserkocher», kitchen tongs «pinça», a duckling «and» — is never on a page)
     .filter((it) => !require('../../lib/picture-rules-r4.js').namedPic(it.theme, it.noun, l, it.vocabKey))
+    // (live fix round 8, REVIEW-11 R11-2: and a letter-page must refused where the name is asked — the finger drawn as a hand)
+    .filter((it) => !noHelpAsked(it.theme, it.noun, l))
     // `pictureOk` (an item's own reviewed note): a picture the general refusals keep out is right for THIS word — the
     // body-parts skeleton is refused as "a whole body for a body part", and is exactly a Skelett (de tt, 2026-11-15)
     .filter((it) => !o.fresh || !refusedPicture(it.theme, it.noun) || !!it.pictureOk)
@@ -234,13 +243,15 @@ function modelsOf(rule, loc) {
   const R4 = require('../../lib/picture-rules-r4.js');
   const L = String(loc || 'en').slice(0, 2);
   const ms = rule.models || [];
-  const bad = (m) => !!(m && m.theme && R4.namedPic(m.theme, m.noun, L, m.vocabKey));
+  const bad = (m) => !!(m && m.theme && (R4.namedPic(m.theme, m.noun, L, m.vocabKey) || noHelpAsked(m.theme, m.noun, L)));
   if (!ms.some(bad)) return ms;
   const used = new Set(ms.filter((m) => !bad(m)).map((m) => m.word));
   return ms.map((m) => {
     if (!bad(m)) return m;
     const r = (rule.items || []).find((it) => it.g === m.g && !bad(it) && !used.has(it.word) && it.theme);
-    if (r) { used.add(r.word); return { theme: r.theme, noun: r.noun, vocabKey: r.vocabKey, word: r.word, gaps: r.gaps, g: r.g }; }
+    // (live fix round 8: a plural rule's model carries its plural — the plural face prints «baby → babies»; the swap dropped it, so
+    // en y-ies-f-ves refused every plural page once REVIEW-10 retired the cherry model)
+    if (r) { used.add(r.word); return { theme: r.theme, noun: r.noun, vocabKey: r.vocabKey, word: r.word, gaps: r.gaps, g: r.g, ...(r.plural ? { plural: r.plural } : {}) }; }
     return null;
   }).filter(Boolean);
 }
@@ -729,7 +740,8 @@ module.exports = {
   async verify(page) {
     const face = await page.evaluate(() => { const r = document.querySelector('[data-lcs-type="G2-315"]'); return r ? (r.dataset.lcsFace || 'base') : 'base'; });
     if (face !== 'base') return this._verifyFace(page, face);
-    return page.evaluate(() => {
+    return page.evaluate((PNT) => {
+      const __pnDisp = (w, L) => { const lo = String(w).toLocaleLowerCase(L); return ((PNT && PNT.byWord[L]) || {})[lo] || ((PNT && PNT.whole[L]) || {})[lo] || lo.replace(/\p{L}+/gu, (t) => ((PNT && PNT.tokens[L]) || {})[t] || t); };   // (round 8: a name keeps its capital — lib/proper-nouns.js)
       const fails = [];
       const lang = (document.documentElement.lang || 'en').slice(0, 2);
       const root = document.querySelector('[data-lcs-type="G2-315"]');
@@ -813,7 +825,7 @@ module.exports = {
           if (lang === 'de' && g.from === 0) fails.push(`${tag}: de gap in cell 0 (the capital)`);
         });
         // the case rule: de keeps the capital, everyone else prints lowercase
-        if ((lang === 'de') !== /^\p{Lu}/u.test(word)) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
+        if (lang === 'de' ? !/^\p{Lu}/u.test(word) : __pnDisp(word, lang) !== word) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
         // g re-derived from the stamps
         const gIdx = [];
         for (const g of gaps) for (let k = 0; k < g.len; k++) gIdx.push(g.from + k);
@@ -901,11 +913,12 @@ module.exports = {
         if (t && cardWords.has(t)) fails.push(`text node prints a card word: "${t}"`);
       }
       return fails;
-    });
+    }, require('../../lib/proper-nouns.js').tables());
   },
   /** verify() for a face page — branches on the root's data-lcs-face; everything re-derived from the stamps. */
   async _verifyFace(page, face) {
-    return page.evaluate((face) => {
+    return page.evaluate((face, PNT) => {
+      const __pnDisp = (w, L) => { const lo = String(w).toLocaleLowerCase(L); return ((PNT && PNT.byWord[L]) || {})[lo] || ((PNT && PNT.whole[L]) || {})[lo] || lo.replace(/\p{L}+/gu, (t) => ((PNT && PNT.tokens[L]) || {})[t] || t); };   // (round 8: a name keeps its capital — lib/proper-nouns.js)
       const fails = [];
       const CORAL = '#F2784B';
       const lang = (document.documentElement.lang || 'en').slice(0, 2);
@@ -1044,7 +1057,7 @@ module.exports = {
         if (seenK.has(st.dataset.lcsVocab)) fails.push(`${tag}: duplicate vocab key`);
         seenK.add(st.dataset.lcsVocab);
         if (modelWords.has(low(word))) fails.push(`${tag}: "${word}" is a model word`);
-        if ((lang === 'de') !== /^\p{Lu}/u.test(word)) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
+        if (lang === 'de' ? !/^\p{Lu}/u.test(word) : __pnDisp(word, lang) !== word) fails.push(`${tag}: case rule (${lang}) violated for "${word}"`);
         const card = st.closest('.ws-card');
         const img = st.querySelector('img');
         picOk(img, 36, tag);
@@ -1244,7 +1257,7 @@ module.exports = {
           if (seenK.has(st.dataset.lcsVocab)) fails.push(`${tag}: duplicate vocab key`);
           seenK.add(st.dataset.lcsVocab);
           if (modelWords.has(low(word)) || modelWords.has(low(plural))) fails.push(`${tag}: "${word}" is a model word`);
-          if ((lang === 'de') !== /^\p{Lu}/u.test(word)) fails.push(`${tag}: case rule (${lang}) violated`);
+          if (lang === 'de' ? !/^\p{Lu}/u.test(word) : __pnDisp(word, lang) !== word) fails.push(`${tag}: case rule (${lang}) violated`);
           if (low(word) === low(plural)) fails.push(`${tag}: plural equals the singular`);
           const gaps = parseGaps(st.dataset.lcsGap), cell = +st.dataset.lcsCell;
           if (!gaps.length) { fails.push(`${tag}: no gap stamp`); return; }
@@ -1295,6 +1308,6 @@ module.exports = {
         if (t && cardWords.has(t)) fails.push(`text node prints an answer word: "${t}"`);
       }
       return fails;
-    }, face);
+    }, face, require('../../lib/proper-nouns.js').tables());
   },
 };

@@ -146,7 +146,8 @@ const STAGES = [
       // in the north Apfelsine — so it never stands in a hunt by first sound)
       // (live fix round 6, REVIEW-6: the binder is drawn upright and reads as a «Buch» — on g1684-7 a red book lies beside it;
       // the octopus, «Oktopus», is the O picture)
-      { id: 'o', pieces: ['o'], pos: 'initial', pool: ['Oktopus', 'Oma'] },
+      // (live fix round 7, REVIEW-7 #36: many children say «Krake» or «Tintenfisch» for the octopus and lose the O — Opa instead)
+      { id: 'o', pieces: ['o'], pos: 'initial', pool: ['Opa', 'Oma'] },
       { id: 's', pieces: ['s'], pos: 'initial', pool: ['Socke', 'Sessel', 'Säge', 'Sofa', 'Sonnenblume'] }] },
     syll: ['So', 'Sa', 'Si', 'Mo', 'Lo', 'so', 'sa', 'lo', 'mo', 'si'],
     read: ['O-ma', 'Ma-ma', 'La-ma', 'Lamm', 'li-la'],

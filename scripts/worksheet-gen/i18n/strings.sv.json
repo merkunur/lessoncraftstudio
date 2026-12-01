@@ -2036,8 +2036,8 @@
     "instruction": "Spåra {L}, ringa in de fyra bilderna där du hör {L} och skriv sedan en rad."
   },
   "K-328": {
-    "title": "Börjar ordet på {U}? Välj rätt bokstav",
-    "instruction": "Säg varje ord. Ringa in den bokstav som ordet börjar på."
+    "title": "Börjar ordet på {U} eller {PU}? Välj rätt bokstav",
+    "instruction": "Säg varje ord. Ringa in den bokstav som ordet börjar på: {L} eller {P}."
   },
   "K-329": {
     "title": "Räkna ljuden i ordet",

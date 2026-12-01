@@ -145,6 +145,15 @@ function interactiveFor(mode) {
   };
 }
 const ID = 'G1-353';
+// live fix round 8 (2026-12-01, REVIEW-9 ruling 3): a place whose drawing a child names otherwise in the language — printed or asked —
+// is never dealt (the holiday cottage drawn as an ordinary house above «cabin»); skipped after the same shuffle
+function placeRefused(p, loc) {
+  if (!p || !p.pic || !p.pic.theme || !p.pic.noun) return false;
+  let R4 = null; try { R4 = require('../../lib/picture-rules-r4.js'); } catch (e) { return false; }
+  const L = String(loc || 'en').slice(0, 2), k = p.pic.theme + '/' + p.pic.noun;
+  const e = (vocab()[p.key] ? p.key : null);
+  return !!(R4.namedPic(p.pic.theme, p.pic.noun, L, e) || R4.askPics(L)[k]);
+}
 const MAX_TRIES = 400;
 const KIND_ORDER = ['who', 'what', 'where', 'when', 'howmany'];             // the fixed chip order (design §1 table B)
 const KIND_ASK = { thing: 'what', place: 'where', time: 'when', count: 'howmany' };
@@ -418,7 +427,7 @@ function compose(rng, bank, cfg, loc, data) {
     const usedPlaces = new Set();
     for (const r of placeRows) {
       // placeBan (Level Set 2026-09-29, new pages only): a place the frame's verb cannot take ("reads in the pool")
-      const p = shuffledPlaces.find((x) => !usedPlaces.has(x.key) && !(twinOf.has(x.key) && usedGroups.has(twinOf.get(x.key))) && !(bank.placeBan && (bank.placeBan[r.frame.id] || []).includes(x.key)));
+      const p = shuffledPlaces.find((x) => !placeRefused(x, loc) && !usedPlaces.has(x.key) && !(twinOf.has(x.key) && usedGroups.has(twinOf.get(x.key))) && !(bank.placeBan && (bank.placeBan[r.frame.id] || []).includes(x.key)));
       if (!p) { ok = false; break; }
       usedPlaces.add(p.key); if (twinOf.has(p.key)) usedGroups.add(twinOf.get(p.key));
       r.place = p;
@@ -745,7 +754,7 @@ function dealFace(rng, bank, opts, loc, data) {
     const usedPlaces = new Set();
     for (const r of placeRows) {
       // placeBan (Level Set 2026-09-29, new pages only): a place the frame's verb cannot take ("reads in the pool")
-      const p = shuffledPlaces.find((x) => !usedPlaces.has(x.key) && !(twinOf.has(x.key) && usedGroups.has(twinOf.get(x.key))) && !(bank.placeBan && (bank.placeBan[r.frame.id] || []).includes(x.key)));
+      const p = shuffledPlaces.find((x) => !placeRefused(x, loc) && !usedPlaces.has(x.key) && !(twinOf.has(x.key) && usedGroups.has(twinOf.get(x.key))) && !(bank.placeBan && (bank.placeBan[r.frame.id] || []).includes(x.key)));
       if (!p) { ok = false; break; }
       usedPlaces.add(p.key); if (twinOf.has(p.key)) usedGroups.add(twinOf.get(p.key));
       r.place = p;
@@ -1813,7 +1822,7 @@ module.exports = {
         }
       } else if (f.kind === 'place') {
         for (const p of places.slice(fi % places.length).concat(places.slice(0, fi % places.length))) {
-          if ((bank.placeBan && (bank.placeBan[f.id] || []).includes(p.key))) continue;
+          if ((bank.placeBan && (bank.placeBan[f.id] || []).includes(p.key)) || placeRefused(p, loc)) continue;
           if ((row = tryCtx({ name, place: p, loc }))) break;
         }
       } else if (f.kind === 'time') {

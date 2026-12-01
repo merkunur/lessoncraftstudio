@@ -137,7 +137,11 @@ function validateBank(bank, loc) {
     const e = byKey && byKey.get(x.key);
     if (!e) push(tag(`"${w}" (key ${x.key}) is not in approved-words-${loc}.json`));
     else {
-      if (displayWord(e.word, loc) !== w) push(tag(`"${w}" ≠ approved word "${displayWord(e.word, loc)}" for key ${x.key}`));
+      // (live fix round 8: a printed label keeps a name's capital — lib/proper-nouns.js «Earth», «Mars», «Rudolf». This bank's words
+      // are lookup keys in their lower-case form (data/literacy/unheard-letters.json «earth», the spare and retired lists) and K-317 /
+      // G1-311 print letters, not these words: the lower-case form of a NAME is the same word. Every other word compares as before.)
+      const sameWord = displayWord(e.word, loc) === w || (require('../lib/proper-nouns.js').properCase(e.word, loc) !== null && String(e.word).toLocaleLowerCase(loc) === w);
+      if (!sameWord) push(tag(`"${w}" ≠ approved word "${displayWord(e.word, loc)}" for key ${x.key}`));
       if (loc === 'da' && !daStrict(e)) push(tag(`"${w}" is policy-managed (da strict pool)`));
       if (kind === 'item' && JSON.stringify(x.split) !== JSON.stringify(e.split)) push(tag(`"${w}" split ${JSON.stringify(x.split)} ≠ approved ${JSON.stringify(e.split)}`));
     }
@@ -437,7 +441,9 @@ async function main() {
       if (L === en.exemplar) continue;
       if (!pubLetters.has(L)) {
         try { TYPE.build({ theme: null, difficulty: 2, locale: 'en', unit: L }, { rng: makeRng('probe-' + L), variant: 2 }); }
-        catch (e) { if (/ < \d+/.test(e.message)) { console.log(`render d2 ${L}: main page dropped (${e.message.replace(/^K-317: /, '')})`); continue; } throw e; }
+        // (live fix round 8: the builder's other refusal — no word left in which the letter is heard — is the same «page not made»:
+        // en «o» lost its last heard replacement for «oil» when REVIEW-10 retired the otter)
+        catch (e) { if (/ < \d+|\(refuse\)$/.test(e.message)) { console.log(`render d2 ${L}: main page dropped (${e.message.replace(/^K-317: /, '')})`); continue; } throw e; }
       }
       const r = await renderWith(page, TYPE, { difficulty: 2, unit: L, baseName: `K-317-gate-d2-en-u${L}` });
       const mi = assertRender(`d2 unit ${L}`, r, 2);
@@ -459,14 +465,81 @@ async function main() {
 
     // 2b. the faces — exemplar at d2 (every letter for the letter faces, every unit for G1-311) + long chrome
     const faceLetters = TYPE.unitAxis.units('en');
+    // live fix round 7: a word whose letter is not heard at its place on the positions face (data/literacy/unheard-letters.json) is
+    // replaced, and a place with too few words in which the letter IS heard there refuses («no once-only word left in which e is
+    // heard at the end» — English e: pie, tie, toe, blue). The gate's OWN count (the letter's block + its judged spares, the letter
+    // once, at that place, not marked unheard there) must agree the place is short, or the refusal is a fault.
+    const UNHEARD = require('../data/literacy/unheard-letters.json');
+    // (the letters a new page draws from: the published blocks, less their pubDrop words, and the Level Set's new letters — as
+    // K-317 mergedBank; the published blocks alone hold only m, s, t, b, and any other letter would count 0 and read «short»)
+    const LSen = (JSON.parse(require('fs').readFileSync(path.join(__dirname, '..', 'data', 'b3', 'letter-of-the-week-levelset.json'), 'utf8')).en) || {};
+    const dropLS = LSen.pubDrop || {};
+    const mergedLetters = [...en.letters.map((l) => (dropLS[l.L] ? { ...l, items: l.items.filter((i) => !dropLS[l.L].includes(i.word)) } : l)), ...(LSen.letters || []).filter((l) => !en.letters.some((b) => b.L === l.L))];
+    const heardShort = (L, p, type) => {
+      const spare = (((UNHEARD._spare || {}).en || {})[L] || []).map((w) => { for (const b of mergedLetters) { const it = (b.items || []).find((i) => i.word === w && Array.isArray(i.graphemes)); if (it) return it; } return null; }).filter(Boolean);
+      const blk = mergedLetters.find((b) => b.L === L);
+      if (!blk) throw new Error('heard count: no ' + L + ' block in the merged en bank');
+      const heard = [...blk.items, ...spare].filter((i) => Array.isArray(i.graphemes) && i.graphemes.filter((g) => g === L).length === 1 && [...String(i.word).toLowerCase()].filter((c) => c === L).length === 1)
+        .filter((i) => { const at = i.graphemes.indexOf(L); return (at === 0 ? 0 : at === i.graphemes.length - 1 ? 2 : 1) === p; })
+        .filter((i) => { const d = ((UNHEARD.en || {})[L] || {})[i.word]; return !(d === 'all' || (d === 'initial' && p === 0)); });
+      return heard.length < type.difficulty[2].positions.split[p];
+    };
+    // the count tells the two cases apart (poisoned both ways): English e at the end is short, o at the start is not
+    ok(heardShort('e', 2, FACES['K-326']) === true, 'heard count: English e at the end must be short (pie, tie, toe, blue are unheard)');
+    ok(heardShort('o', 0, FACES['K-326']) === false, 'heard count: English o at the start must not be short');
+    // the unit face (G1-311): its «components» foils (every letter of the unit in the word, the unit itself not) in the bank, less
+    // the drawings en avoids in new draws (lib/picture-rules-r4.js askPics — MUST and SHOULD) — short below hunt.n − hunt.hits
+    const R4lw = require('../lib/picture-rules-r4.js');
+    const unitFoilShort = (U, type) => {
+      const ub = (en.units || []).find((x) => x.u === U);
+      if (!ub) return false;
+      const fold = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+      const avoid = R4lw.askPics('en');
+      const ok2 = (ub.foils || []).filter((f) => !fold(f.word).includes(U) && !(f.graphemes || []).includes(U) && [...U].every((c) => fold(f.word).includes(c)))
+        .filter((f) => !(f.theme && avoid[f.theme + '/' + f.noun]));
+      const h = type.difficulty[2].hunt;
+      return ok2.length < h.n - h.hits;
+    };
+    ok(unitFoilShort('ch', FACES['G1-311']) === true, 'unit foil count: en ch must be short (hibiscus, hockey, pharmacist avoided)');
+    ok(unitFoilShort('sh', FACES['G1-311']) === false, 'unit foil count: en sh must not be short');
     const runFace = async (id, assertFn, units, band) => {
       const type = FACES[id];
       for (const u of units) {
         if (id !== 'G1-311' && !pubLetters.has(u)) {   // a new letter below this face's floor: the page is not made
           try { type.build({ theme: null, difficulty: 2, locale: 'en', unit: u }, { rng: makeRng('probe-' + id + u), variant: 2 }); }
-          catch (e) { if (/ < \d+|no pair letter|cannot (spare|reach)|has \d+ (once-only|words)/.test(e.message)) { console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; } throw e; }
+          catch (e) {
+            if (/ < \d+|no pair letter|cannot (spare|reach)|has \d+ (once-only|words)/.test(e.message)) { console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
+            const h = /no once-only word left in which (\S+) is heard at the (beginning|middle|end)/.exec(e.message);
+            if (h && id === 'K-326') { const s = heardShort(h[1], ['beginning', 'middle', 'end'].indexOf(h[2]), type); ok(s, `${id} ${u}: refuses although the gate counts enough words with ${h[1]} heard at the ${h[2]} (${e.message})`); console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
+            // (round 7, a new letter below the face's floor: its pool has no word left in which the letter is HEARD to replace a
+            // word marked unheard — en a on the a/o pair face, «oil» — so the page is not made. Accepted only where the word it
+            // could not replace really is marked unheard in data/literacy/unheard-letters.json)
+            const hw = /no word left in which the letter is heard, to replace "([^"]+)"/.exec(e.message);
+            if (hw) { ok(Object.values(UNHEARD.en || {}).some((m) => m && typeof m === 'object' && m[hw[1]]), `${id} ${u}: refuses over «${hw[1]}», which no en letter marks unheard`); console.log(`render ${id} ${u}: dropped (${e.message.replace(/^K-317: /, '')})`); continue; }
+            throw e;
+          }
         }
-        const r = await renderWith(page, type, { difficulty: 2, unit: u === en.exemplar || u === (en.unitExemplar || '') ? null : u, baseName: `${id}-gate-d2-en${u === en.exemplar || u === en.unitExemplar ? '' : '-u' + u}` });
+        let r;
+        try { r = await renderWith(page, type, { difficulty: 2, unit: u === en.exemplar || u === (en.unitExemplar || '') ? null : u, baseName: `${id}-gate-d2-en${u === en.exemplar || u === en.unitExemplar ? '' : '-u' + u}` }); }
+        catch (e) {
+          const h = /no once-only word left in which (\S+) is heard at the (beginning|middle|end)/.exec(e.message);
+          if (h && id === 'K-326') {
+            const s = heardShort(h[1], ['beginning', 'middle', 'end'].indexOf(h[2]), type);
+            ok(s, `${id} ${u}: refuses although the gate counts enough words with ${h[1]} heard at the ${h[2]} (${e.message})`);
+            console.log(`render ${id} ${u}: dropped — a published letter, its live page held in round 7 (${e.message.replace(/^K-317: /, '')})`);
+            continue;
+          }
+          // (round 7: new draws avoid every drawing a child names otherwise, MUST and SHOULD — lib/ask-guard.js. The en ch unit's
+          // «components» foils (a c and an h, no ch) are hammock, helicopter, hibiscus, hockey, rhinoceros, pharmacist, and three
+          // of them are now avoided (hibiscus «flower», hockey a scene, pharmacist «doctor»): 3 left of the 4 a page needs, so a NEW
+          // ch page refuses — «unit ch has 3 components foils < 4». The live ch page shows none of them and stays as it is. Accepted
+          // only where the gate's own count agrees: the unit's components foils in the bank, less the drawings en avoids)
+          const uf = /unit (\S+) has \d+ components foils < (\d+)/.exec(e.message);
+          if (!uf || id !== 'G1-311') throw e;
+          ok(unitFoilShort(uf[1], type), `G1-311 ${u}: refuses although the gate counts enough components foils (${e.message})`);
+          console.log(`render ${id} ${u}: dropped — a new page cannot be made; the live page is unchanged (${e.message.replace(/^K-317: /, '')})`);
+          continue;
+        }
         const floor = assertFn(`${id} ${u}`, r, type);
         pngs.push(r.png);
         console.log(`render ${id} ${u}: verify ${r.verify.length} lints ${r.lints.length} icons>=${Math.min(...r.m.icons)} floor ${floor} stack ${Math.round(Math.max(...r.m.zones.map((z) => z.bottom)) - Math.min(...r.m.zones.map((z) => z.bottom - z.h)))} px`);

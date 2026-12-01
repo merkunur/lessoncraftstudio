@@ -2080,11 +2080,6 @@
       "slug": "kanslokoll",
       "name": "Känslokoll"
      },
-     "screen": {
-      "kind": "page",
-      "slug": "kanslor-k331-2",
-      "title": "Hur känner du dig? Ringa in ansiktet"
-     },
      "maker": {
       "id": "me-family-feelings",
       "name": "Jag, min familj och mina känslor",
@@ -2094,7 +2089,7 @@
      "note": {
       "mistake": "Barnen blandar ihop rädd och förvånad, som båda har stora ögon och öppen mun, och kallar arg för sur och trött för ledsen. På bladet med situationer tror många att det finns ett rätt svar och tittar på kompisen. Ett barn kan välja glad vid sprutan, för att det var modigt hos doktorn.",
       "words": "Säg: ”Titta på ögonbrynen och munnen. Vad gör ögonen?” ”Hur skulle du känna dig om du fick en medalj? Det finns inget fel svar, men berätta varför.” I Känslokoll trycker ett barn på hur det känner sig i dag (lugn, glad, ledsen, arg eller trött); tavlan svarar med en vänlig mening och visar Vad kan hjälpa?",
-      "watch": "Bladet med ansikten och ord: Lättare blad har fyra ansikten och orden glad, ledsen, arg och trött, Grundblad sex med rädd och förvånad, Svårare blad fyra ansikten och sex ord, så att två ord blir över. Läs orden för barnen. Bladet med situationer har sex bilder, till exempel åska och en spruta, med två ansikten att välja mellan på Lättare blad och tre på de andra. På skärmen godtar Kontrollera varje ansikte, så fråga alltid barnet varför det valde just det; ett oväntat svar med ett bra skäl är också rätt."
+      "watch": "Bladet med ansikten och ord: Lättare blad har fyra ansikten och orden glad, ledsen, arg och trött, Grundblad sex med rädd och förvånad, Svårare blad fyra ansikten och sex ord, så att två ord blir över. Läs orden för barnen. Bladet med situationer har sex bilder, till exempel åska och en spruta, med två ansikten att välja mellan på Lättare blad och tre på de andra. Varje ansikte kan vara rätt, så fråga alltid barnet varför det valde just det; ett oväntat svar med ett bra skäl är också rätt."
      },
      "days": 2
     },

@@ -297,7 +297,7 @@
      "point": "K:rhyme",
      "type": "K-232",
      "title": "Rhyming Pairs",
-     "instruction": "Draw a line between the two pictures that rhyme.",
+     "instruction": "Draw a line from each picture to the picture that rhymes with it.",
      "core": "phonological-awareness-k232",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",
@@ -4722,7 +4722,7 @@
      "point": "K:rhyme",
      "type": "K-232",
      "title": "Rhyming Pairs",
-     "instruction": "Draw a line between the two pictures that rhyme.",
+     "instruction": "Draw a line from each picture to the picture that rhymes with it.",
      "core": "phonological-awareness-k232-3",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",
@@ -5815,7 +5815,7 @@
      "point": "K:rhyme",
      "type": "K-232",
      "title": "Rhyming Pairs",
-     "instruction": "Draw a line between the two pictures that rhyme.",
+     "instruction": "Draw a line from each picture to the picture that rhymes with it.",
      "core": "phonological-awareness-k232-5",
      "script": {
       "say": "\"Rhyming words sound the same at the end, like cat and hat. Draw a line from each picture on the left to the picture on the right that rhymes with it.\"",

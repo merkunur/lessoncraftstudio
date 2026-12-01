@@ -21888,11 +21888,6 @@
       "slug": "feelings-check-in",
       "name": "Feelings Check-In"
      },
-     "screen": {
-      "kind": "page",
-      "slug": "feelings-k331-2",
-      "title": "How Do You Feel? Circle the Face"
-     },
      "maker": {
       "id": "me-family-feelings",
       "name": "Me, My Family & Feelings",
@@ -29830,8 +29825,7 @@
        "type": "K-331",
        "title": "How Do You Feel? Circle the Face",
        "core": "feelings-easy-k331-8",
-       "level": 1,
-       "screen": 1
+       "level": 1
       },
       {
        "type": "K-333",

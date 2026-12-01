@@ -2828,3 +2828,33 @@ Every lesson of the German and Swedish mathematics year designs now has its page
 - **An approved unpublish shrinks sitemap shards 0/1:** record exactly those counts in the identity baseline.
 
 **Next:** the maker release (the Cursive font and the changed banks reach the makers), then DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.
+
+### 2026-12-01: Stage F-4 Swedish förskoleklass and åk 1 svenska units; live fix rounds 3-6 in eleven languages (deploy 77, commits `3078e2181`, `e98e21997`, `03bbfe4b6`, `dfcf4b21e`, `18ed4495c`)
+
+**F-4 Swedish F + åk 1 (svenska):** 62 lessons placed (`scripts/units/year/place-ready-stage-f1.sv.literacy.js`).
+- 10 new units: in förskoleklass «Samtala, lyssna och berätta», «Högläsning och boksamtal», «De första bokstavsljuden»; in åk 1 four «Bokstäver och ljud» units (s o l a r i m; n e t u f å; k ä v h j d; g y p b ö and the rare letters), «Högläsning, boksamtal och berättande», «Skriva egna texter», «Läsa för att lära: faktatexter och läsfixare». Four live units got lessons appended at the END (no lesson number moves).
+- New plan «Svenska åk 1: planering för 29 veckor» (`plan-1-literacy`): 9 units, 56 lessons.
+- Notes (`scripts/units/notes/sv-literacy-f1.js`) by one native note writer, reviewed by one native teacher with the page pictures: 13 must and 40 should, each reproduced on the page before it was applied. Crosswalk entries merged (22).
+- Root fixes: `assemble.js` span() reads Lgr22 grade "F" as K (förskoleklass rows had shown as "teaches" in åk 1 units, mathematics too); `check-design.js` D9 counts the band read, not the untaught lines.
+- All 52 Swedish guides and the 7 year plans rebuilt; the 252 Swedish teacher files uploaded. The 10 new units get their unit check in F-5.
+
+**Live fix rounds 3-6** (REVIEW-5 to REVIEW-7 in `lcs-stage-d/stage-f/livefix-1130`; every finding reproduced on the page before it was applied; native check before the republish):
+- Swedish åk 1: dictation words, answers, read-aloud texts and picture names by answer group moved from the child's sheet to a «Till läraren» page; hjärta notes and the Hjärteord tool (TOOL_WRAPPER_VERSION 8.03); G1-743, G1-734, G1-736, G1-735, G1-749, K-734, K-739, G1-729.
+- Pictures in eleven languages: two accepted genders or two everyday names refused on article pages; look-alike groups never on one sheet; pictures named otherwise retired (stork as pelican, dartboard as dart, cricket bat as the insect, plum drawn as an apple, and more); letter banks hold only letters a child hears. `lib/picture-rules-r4.js`, `lib/ask-guard.js`, `lib/retired-pin.js`.
+- K-331 «How do you feel?» is print only (its screen accepted every face). No 4th of July literacy copy outside en, no Thanksgiving outside en/de.
+- Chain lf6: **2,231 pages republished in place**, 21 replacement copies published noindex, **21 approved copies unpublished** (operator 2026-11-30: 8 Thanksgiving copies and 13 of the 22 approved that night; the fi and it Thanksgiving originals stay until their replacements pass QA in round 7). The nl hub «woordkaartjes het weer» lists one card fewer. HANDOFF §6 in order: injections restored, identity restored, the repoint's second pass changed 0 in all 11 languages, IDENTITY PASS.
+- After the chain: `decks.tsv` −21/+21 and the screen flag of every republished page read again from the live file (187 K-331 pages 1 → 0); the German «Zu einem Bild schreiben» hard copy moves to the new pets copy (unit and sub pack); the en/sv feelings lessons no longer offer K-331 as their screen page; the Swedish note «På skärmen godtar Kontrollera …» became «Varje ansikte kan vara rätt …»; class sheets for the 11 codes uploaded.
+
+**Also in this deploy:** the weekly backup is a full base plus increments and runs without a window (`65a5f9e61`); `looks.de.json` follows the current Klasse 3 check and the KMK maths overview (`dfcf4b21e`).
+
+**Live (deploy 77):** smoke OK (the two known warnings of deploy 76). Identity PASS (287 pages, 11 shards). `units/live-check.js`: de 687 and sv 669 checks pass. Assessments: de 27 of 27 unit checks live (507 checks), sv 35 of 37 (661; the two maths pilots stay pilots). The 10 new Swedish units and the new plan answer 200, are indexable and self-canonical, and are in the sitemap. I read the 360 and 1024 renders.
+
+**Lessons:**
+- **The description check counts ARCHIVED rows.** A replacement copy whose description equals the page it replaces is refused even after that page is unpublished. Give the copy its own description inside 120-170 before the upload.
+- **A republish that changes whether a page plays must refresh the screen flag in `decks.tsv`.** The K-331 change doubled `screen-rule.txt` (143 → 330) until the flags were read again from the live files.
+- **A type that becomes print only can make a teacher note false.** Search the notes of every lesson that names it for screen words.
+- **`upload-teacher-files.sh` replaces the whole language folder.** When the PC holds pilot files that are not live, or lacks files the server has, upload file by file.
+- **Headless renders of the live site need the QA header since 2026-11-26** (`shots.js` measured the Cloudflare page).
+- **While an agent edits the tree, run the deploy gates on a worktree at HEAD** (`LCS_REPO=<worktree> node lcs-stage-d/run-deploy-gates.js`). `check-looks-served` and `readers/gate-hubs` pass only on the server; check the looks pictures there directly.
+
+**Next:** fix round 7 (the fixer's final source; a native re-check; then the republish-7 chain with HANDOFF §6), then the operator's ruling on the held pages that have no fix (premise false, no route), the maker release, DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.

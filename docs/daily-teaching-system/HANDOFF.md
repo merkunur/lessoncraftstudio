@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-11-30 after deploy 76 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-01 after deploy 77 (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -124,6 +124,13 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
      the next step.
    - F-4 German Klasse 1 DONE (deploy 76): 42 lessons, 5 new units + 3 appended; Klasse 1 Deutsch 8 units, 57 lessons,
      plan «Stoffverteilung für 29 Wochen»; the 5 new units get their unit check in F-5.
+   - F-4 Swedish F + åk 1 DONE (deploy 77, 2026-12-01): 62 lessons, 10 new units + 4 appended, new plan
+     «Svenska åk 1: planering för 29 veckor» (plan-1-literacy, 9 units, 56 lessons); the 10 new units get their unit
+     check in F-5. PLAN.md entry of 2026-12-01.
+   - Live fix rounds 3-6 DONE (deploy 77): chain lf6 republished 2,231 pages in place, published 21 replacement copies
+     noindex and unpublished 21 approved copies (operator 2026-11-30); K-331 print only; Swedish åk 1 answers on a
+     «Till läraren» page; pictures named otherwise refused in 11 languages. Round 7 (the fixer's final source, the
+     fi K-307 / it K-288 replacements, held pages) is in progress: lcs-stage-d/stage-f/livefix-1130/r7.
    - Each batch: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
      check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.

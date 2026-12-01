@@ -134,6 +134,36 @@ else
   echo "   (no live image cache)"
 fi
 
+# 8. (2026-11-30, operator: "Don't keep the garbage anywhere. Neither on the server nor on the pc.") Four more classes
+#    our own work creates and nothing removed; a one-off clean that day freed 6 GB of them.
+#    8a. decks/.archived/<loc>/<slug>-unpublished-*|-pruned-*  > 14 d — unpublish.js and KEEP_VERSIONS pruning move
+#        folders here; no script reads them back (scan-lost-tails / restore-update-identity use the retained
+#        versions beside the live deck, not this tree).
+#    8b. /root/staging/<tag> > 14 d and loose /root files (not dotfiles) > 30 d — chain records, one-off scripts,
+#        lists; the PLAN.md entry is the record. Dotfiles hold credentials and shell state: never touched.
+#    8c. /root/nginx-backups: the newest backup of each file kind is kept (the patch-nginx-*.py rollback point);
+#        the live config's off-server copy is on the PC (lcs-backups/server-config).
+#    8d. untracked docs/audit-results/* > 14 d — reports the deploy-time audits write into the server checkout.
+echo ""
+echo "8a. decks/.archived entries > 14 d"
+find "$DECKS/.archived" -mindepth 2 -maxdepth 2 -mtime +14 -print0 2>/dev/null |
+while IFS= read -r -d '' a; do echo "   $a"; if [ $DRY = 0 ]; then rm -rf -- "$a"; fi; done | wc -l | sed 's/^/   entries: /'
+echo "8b. /root/staging/* > 14 d; /root loose files > 30 d"
+find /root/staging -mindepth 1 -maxdepth 1 -mtime +14 -print0 2>/dev/null |
+while IFS= read -r -d '' a; do if [ $DRY = 0 ]; then rm -rf -- "$a"; fi; echo x; done | wc -l | sed 's/^/   staging entries: /'
+find /root -maxdepth 1 -type f ! -name '.*' -mtime +30 -printf '%s\0' | sum_files; echo
+if [ $DRY = 0 ]; then find /root -maxdepth 1 -type f ! -name '.*' -mtime +30 -delete; fi
+echo "8c. /root/nginx-backups: newest of each kind kept"
+if [ -d /root/nginx-backups ]; then
+  for k in $(ls -1 /root/nginx-backups | sed -E 's/\.[0-9]{8}T[0-9]{6}Z\.bak$//' | sort -u); do
+    # newest by the UTC stamp in the name, never by mtime (a copy made today of an old backup would win by mtime)
+    ls -1 /root/nginx-backups/"$k".*.bak 2>/dev/null | sort -r | tail -n +2 | while read -r f; do echo "   $f"; if [ $DRY = 0 ]; then rm -f -- "$f"; fi; done
+  done
+fi
+echo "8d. untracked docs/audit-results/* > 14 d"
+( cd /opt/lessoncraftstudio && git ls-files --others -z -- docs/audit-results |
+  while IFS= read -r -d '' f; do if [ -n "$(find "$f" -maxdepth 0 -mtime +14 2>/dev/null)" ]; then echo x; if [ $DRY = 0 ]; then rm -f -- "$f"; fi; fi; done | wc -l | sed 's/^/   files: /' )
+
 echo ""
 echo "7. origin firewall (80/443 only from Cloudflare) — report only"
 bash /opt/lessoncraftstudio/server-scripts/cf-origin-firewall.sh --check 2>&1 | tail -3 | sed 's/^/   /'

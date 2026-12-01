@@ -78,19 +78,28 @@ The one-shot backlog cleanup that preceded these is `/root/lcs-disk-cleanup-2026
 ## Deck backup — the PC pulls it (2026-09-11)
 
 **No deck tarball lives on the server any more.** Every Sunday 03:00 (local) the PC's Task Scheduler job
-`LCS deck backup pull` runs `scripts/ops/pull-deck-backup.sh` (Git Bash), which streams
-`tar -czf - decks` over SSH straight into `C:Userskgenlcs-backupsdecks_<UTC>.tar.gz` (~40 GB,
-~75 min at the measured 9 MB/s), verifies it (`gzip -t` + full listing + deck.html count vs the
-server's live count), keeps the newest 4, and copies the newest `db_*.sql.gz` + `studio_*.tar.gz`
-alongside. Log: `C:Userskgenlcs-backupspull.log`. Re-register the task with
-`powershell -ExecutionPolicy Bypass -File scriptsopsinstall-pull-deck-backup-task.ps1`.
-`backup-decks.sh` on the server is retired (manual use only; its cron line and the broken
-`backup-samples.sh` line were removed — the samples dir has been empty since the seller-era teardown).
+`LCS deck backup pull` runs `scripts/ops/pull-deck-backup.sh` (Git Bash, started hidden), which streams `tar` over
+SSH straight into `C:/Users/rkgen/lcs-backups/` (shape below), verifies it (`gzip -t` + full listing; a full copy
+also its deck.html count vs the server), and copies the new `db_*.sql.gz` + `studio_*.tar.gz` alongside. Log:
+`C:/Users/rkgen/lcs-backups/pull.log`. Re-register the task with
+`powershell -ExecutionPolicy Bypass -File scripts/ops/install-pull-deck-backup-task.ps1`. `backup-decks.sh` on the
+server is retired (manual use only).
 
-**Restore** (a lost deck tree; the DB rows are in the daily `db_*.sql.gz`):
+**Since 2026-11-30: one full base + weekly increments, run without a window.** A full stream of the tree (267 GB,
+174 GB compressed) took 6-9 hours; the operator closed the terminal and the runs of 22 and 29 Nov were killed (no
+dump reached the PC for two weeks). Now the task starts `scripts/ops/pull-deck-backup-hidden.vbs` (wscript, no
+window, 12 h limit). The script copies the DB dumps and the studio archive FIRST, then pulls only what changed since
+the start of the previous good run (`tar --newer`: data or status changed) into `decks-inc_<UTC>.tar.gz`. A new full
+base `decks_<UTC>.tar.gz` is taken with `--full`, or by itself when the increments since the base hold more than 70%
+of its size; after it passes its checks the older base and every increment are removed. `--dumps-only` copies just
+the dumps. A `.part` a killed run left (no writes for 2 h) is removed at the next start.
+
+**Restore** (a lost deck tree; the DB rows are in the daily `db_*.sql.gz`): the base first, then every increment
+newer than it, oldest first (each overwrites what changed; a folder deleted on the server after the base comes back,
+which is harmless: the `<slug>` symlinks of the newest increment decide what is served):
 ```
-scp -i %USERPROFILE%/.ssh/id_ed25519 C:Userskgenlcs-backupsdecks_<stamp>.tar.gz root@65.108.5.250:/tmp/
-ssh -i %USERPROFILE%/.ssh/id_ed25519 root@65.108.5.250 "tar -xzf /tmp/decks_<stamp>.tar.gz -C /var/www/lcs-media/ && chown -R lcs-media:lcs-media /var/www/lcs-media/decks && rm /tmp/decks_<stamp>.tar.gz && find /var/www/lcs-media/decks -maxdepth 2 -xtype l | wc -l"
+scp -i %USERPROFILE%/.ssh/id_ed25519 C:/Users/rkgen/lcs-backups/decks_<stamp>.tar.gz C:/Users/rkgen/lcs-backups/decks-inc_*.tar.gz root@65.108.5.250:/tmp/
+ssh -i %USERPROFILE%/.ssh/id_ed25519 root@65.108.5.250 "cd /var/www/lcs-media && tar -xzf /tmp/decks_<stamp>.tar.gz && for f in $(ls /tmp/decks-inc_*.tar.gz | sort); do tar -xzf $f; done && chown -R lcs-media:lcs-media decks && rm /tmp/decks_*.tar.gz /tmp/decks-inc_*.tar.gz && find decks -maxdepth 2 -xtype l | wc -l"
 ```
 (The last command counts dangling symlinks — expect 0 or 1; the archive preserves the `<slug> → <slug>-vN`
 symlinks.) A single deck can be pulled out with `tar -xzf … decks/<locale>/<slug>-vN`. The archive

@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-12-01 after deploy 79 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-02 after deploy 81 and chain lf10a (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -8,9 +8,12 @@ next.
 **Where to start (2026-11-29):** Stage F (German and Swedish LITERACY to the whole year) is RUNNING on its approved
 plan `C:\Users\rkgen\.claude\plans\keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md`. F-0 tools, F-1
 year designs and F-2 matching are DONE and live (deploy 73); F-3 (new types in batches) is under way: read section 5,
-item 4, and the last PLAN.md entry. Working files: `C:\Users\rkgen\lcs-stage-d\stage-f\`. **2026-12-01:** live
-fix rounds 7-9 are live (deploys 78-79); round 10 = MAKE the pictures the ~870 held pages need (operator ruling: never
-unpublish them), measured in `lcs-stage-d\stage-f\livefix-1130\r10\`.
+item 4, and the last PLAN.md entry. Working files: `C:\Users\rkgen\lcs-stage-d\stage-f\`. **2026-12-02:** live
+fix rounds 7-10a are live (deploys 78-81; chains lf8, lf9, lf10a). The pictures the ~650 still-held pages need are DRAWN
+(283 drawings, owner-approved style) but NOT yet integrated or read. **Start with
+`C:\Users\rkgen\lcs-stage-d\stage-f\livefix-1130\r10\NEXT-SESSION.md`:** it holds the state, the owner's round-10 rulings
+and the exact order of work (integrate the art, read it, rule, republish lf10b, maker release, phonics rerun, then
+Stage F proper).
 
 ## 1. What the programme is and where its truth lives
 
@@ -136,10 +139,20 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
      pages in place, chain lf9 443 more; rhyme by sound (lib/rhyme-sound.js, foil words against target words),
      letter and syllable musts, convergence (lib/converge.js), German Fibel banks, rescue routes (smaller grid with
      the count following it, reseed, K-324 fit). 16 premise-false pages unpublished (operator 2026-12-01).
-     **Operator ruling 2026-12-01: the ~870 still-held pages are NOT unpublished; their missing pictures are MADE**
-     (round 10: redraw the flagged picture first, else new pictures for the theme/letter; art under
-     memory feedback_new_art_must_match_the_library.md, a trial batch shown to the operator first).
-     Measurement: lcs-stage-d/stage-f/livefix-1130/r10/DRAWINGS-NEEDED.md. Records: livefix-1130/LIVE-CHANGES-{8,9}.md.
+     **Operator ruling 2026-12-01: the still-held pages are NOT unpublished; their missing pictures are MADE.**
+   - Live fix round 10 (deploys 80-81, 2026-12-02; PLAN.md entry of that day):
+     - REVIEW-13/14 applied (commit 71f9c92a7), with vocabulary corrections (singer, bobble cap, log, Tacker, donut,
+       basketboll, a new stovetop-kettle key);
+     - the activities follow them (W4 sweep, commit a46575370);
+     - chain lf10a republished 440 pages (IDENTITY PASS).
+     - **The art:** a colour trial was judged by the owner, then the style was approved for objects, animals, people,
+       body parts and scenes; black-and-white themes get line art. 283 drawings are in
+       `lcs-stage-d/stage-f/livefix-1130/r10/art/` (backup: `C:\Users\rkgen\lcs-backups\images\round10-art\`), with the
+       style notes and production briefs beside them.
+     - **Still to do:** integration (r10/INTEGRATION.md, approved), the native read of the new drawings (rsheet-12), the
+       open rulings, then republish (lf10b).
+     - Held: `livefix-1130/held-10a.jsonl` (651 pages; 2 more after lf10a).
+     - Order of work: `r10/NEXT-SESSION.md`. Records: `livefix-1130/LIVE-CHANGES-{8,9}.md`, `r10/LIVE-CHANGES-10a.md`.
    - Each batch: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a
      check, 2 sv pilots) and week sub packs (de lesson form, sv vikariedag, noindex), coverage gate de/sv.
@@ -201,6 +214,16 @@ Each stage ends deployed, verified live and recorded (PLAN.md entry, memory chec
   than the count needs the owner.
 
 ## 6. Rules and traps the next session needs at once
+
+- **A page short of good pictures gets its pictures MADE, never unpublished** (operator, furious, 2026-12-01). Removal is
+  only for a page whose task cannot exist in its language, and only with the owner's yes. New art follows
+  docs/makers/ART-BRIEF.md and `lcs-stage-d/stage-f/livefix-1130/r10/art/STYLE-NOTES.md`. Give one fresh artist agent
+  per batch, briefed from the written style.
+- **Before uploading a republish, scan the staged descriptions** with
+  `scripts/publish-cli/scan-staged-desc-band.js <folder>`. A title restored by the compare can push a description below 120,
+  and the chain then stops at its first dry run.
+- **Over ssh, check a process with `pgrep -f "^bash <script>"`.** A plain `pgrep -f <name>`, or
+  `ps aux | grep "[b]ash x"`, matches the ssh command's own text.
 
 - **Before a deploy that carries a new or changed page type, run `node scripts/worksheet-gen/tools/check-types-load-without-cache.js`** (and `--poison`). The server has no picture cache. A type that looks a picture up while its module loads crashes deploy.sh's content-graph gate, and the deploy stops. It did so on 2026-11-15 and on 2026-11-24 (the first run of deploy 56). **Wait for a deploy by watching the process** (`pgrep -f "[b]ash deploy.sh"`), never by grepping the log for "complete" or "FAILED": the first wait of deploy 56 sat 57 minutes on a deploy that had already stopped.
 - No Fable agents. Agents: `model: opus`, `subagent_type: general-purpose`, at most 2 at a time (operator 2026-11-18; the session itself runs on Opus 5.5), each with its own

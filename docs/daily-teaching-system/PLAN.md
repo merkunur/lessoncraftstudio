@@ -2923,3 +2923,73 @@ first; people and animals wait for the route the operator chooses.
 **Next:** round 10 (the drawings), then the maker release (`build-bundles.js`, so the makers carry rounds 3-9), the phonics
 pipeline rerun for sv/da/de/fi (§A.13.44 snapshot; it clears the da «kælk» LOTW finding), then DE-2b, SV-2 a/b, DE-3 a/b/c,
 SV-3 a/b, F-4 for the other grades, F-5.
+
+### 2026-12-02: Live fix round 10: the held pages get their pictures made (283 drawings drawn); chain lf10a republishes 440 pages; the activities follow the vocabulary (deploys 80-81, commits `1afc81510`, `71f9c92a7`, `a46575370`)
+
+**The owner's ruling (2026-12-01).** I recommended unpublishing 785 held Level Set pages whose theme or letter had run out of
+good pictures. The owner refused angrily: "Is it so difficult to create some images …". A page short of good pictures gets
+its pictures MADE, never unpublished (memory `feedback_make_pictures_never_unpublish.md`). Only the 16 premise-false pages
+were removed, with the owner's yes (fr/pt pages asking to hear an h or a silent final letter; en pages asking to hear a
+final e).
+
+**The measurement** (`lcs-stage-d/stage-f/livefix-1130/r10/DRAWINGS-NEEDED.md`, every page built, not estimated). Of the
+870 held pages:
+- 265 needed no drawing, only reads of tiles nobody had read in their role;
+- 570 are rescued by 295 redraws of the flagged library picture (same key, same word);
+- 20 need 25 new drawings;
+- 15 need a word, bank or rule fix.
+
+**The art** (`r10\art\`, backed up once to `C:\Users\rkgen\lcs-backups\images\round10-art\`).
+- A colour trial of 8 was judged by the owner: the objects were accepted; scarf, otter and bison were redrawn to the
+  library's charm, and the owner then approved animals, people, body parts and scenes in that style with no further stop.
+- The style is written down in `r10\art\STYLE-NOTES.md`; the production briefs are `r10\ART-PRODUCTION-10-BRIEF.md` and
+  `r10\ART-LINEART-10-BRIEF.md` (the black-and-white themes are line art).
+- 283 drawings in all: objects (batches A-C, E, H-J2), animals (D, F, G), people and body parts (K), scenes (S1, S2), line
+  art (L) and the round-10b additions (X). The owner asked for every batch to be finished before this deploy.
+- About 27,000 Opus tokens per drawing once the style was fixed: one artist agent per batch, two at a time.
+- Each batch records its honest skips: mass nouns, a liquid named by its container, a word children replace, same-word sheet
+  groups, adjectives and colours, Spanish infinitives. These need word, rule or sheet fixes, not drawings.
+- **Not yet integrated and not yet read:** `r10\INTEGRATION.md` (approved) is the route, and `r10\NEXT-SESSION.md` is the
+  order of work.
+
+**Reviews:**
+- REVIEW-13 (rsheet-10, 776 tiles: 28 must, 30 should);
+- REVIEW-14 (rsheet-11, 140 tiles and 14 word questions: 10 must, 6 should).
+
+**Source (commit `71f9c92a7`):**
+- the musts refused in their role, generalised;
+- vocabulary corrections: the woman singer (de Sängerin, fr chanteuse, pt Cantora, nl zangeres, sv Sångerska); the
+  bobble cap (de Mütze, fi Pipo, nl muts); pt Tronco; de Tacker; pt Donut; sv Basketboll; a new key stovetop-kettle;
+- no-drawing rescues: letter-bank words read in their role, capitals faces, near-miss rhyme foils that pass the sound test;
+- the pair rule never refuses a plural-only word;
+- same-word sheet groups;
+- convergence for the own-bank pickers;
+- gate `qa/verify-livefix-r10.js`.
+
+**Activities (commit `a46575370`, the W4 sweep).** The round-10b words reach the activities' own picture lists, word-wall
+indexes and cores, including the mail van they still labelled «Lastwagen». Cache keys: mirror-chart ?v=3, otto-pins ?v=3,
+picture-story ?v=4. The 27 changed files were copied to the server before deploy 81.
+
+**Live:**
+- **Chain lf10a:** 440 of the 442 pages on republish-10a republished in place: 265 rescued from round 9's held list and 175 with a round-10 defect. The two G1-259 pages that fail «picture outside its frame» stay held. HANDOFF §6 in order: injections restored; identity restored (76 titles and 55 descriptions); the repoint's second pass changed 0, with 0 missing, in all 11 languages; IDENTITY PASS.
+- **After the chain:** no screen flag changed (decks.tsv, assets and gates unchanged and passing). The 12 guides and 5 sub packs that print an lf10a page were rebuilt and uploaded file by file; no lesson page changed its shape, so every teacher note stays true. Server cleaned (chain staging, and the old chain records moved to the PC); PC cleaned (about 27 GB of published staging, renders and live copies).
+
+**Lessons:**
+- **Measure what each held page needs before deciding its fate.** The build-based measurement turned "no route" into 265
+  pages needing only reads and 570 needing one redraw.
+- **Fresh artist agents per batch, briefed from a written style sheet,** hold the style and cost far less than one artist
+  resumed over and over (its transcript grows with every image).
+- **The compare drops pages whose fix sits outside the printed page:** a word on the teacher page, in the answer key or in
+  the alt text. Keep them (an unchanged republish is harmless).
+- **The activities key pictures by file name,** so the generator's renames (winter/hat → beanie …) must be added to their
+  builders' alias tables, or the words never arrive.
+- **`pgrep -f` matches its own command line over ssh,** and so does `ps aux | grep "[b]ash x"` when the remote command text
+  contains "bash x". Use `pgrep -f "^bash x"`.
+
+**Next:** `r10\NEXT-SESSION.md`:
+1. integrate the art;
+2. the native read of the new drawings (rsheet-12);
+3. the open rulings;
+4. republish the rescued pages (lf10b);
+5. the maker release and the phonics pipeline rerun;
+6. then Stage F: DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.

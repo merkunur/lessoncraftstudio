@@ -4264,7 +4264,9 @@
       "ctaMonthly": "Oder $8.99/Monat",
       "microcopy": "Keine Testphasen-Tricks — der kostenlose Katalog ist die Testphase. Verlängerung jederzeit kündbar. MwSt. inklusive, wo anwendbar.",
       "familyTeaser": "Ein Familien-Tarif für zu Hause kommt bald.",
-      "item0": "Unbegrenzt spielen und herunterladen — keine Tages- oder Monatslimits"
+      "item0": "Unbegrenzt spielen und herunterladen — keine Tages- oder Monatslimits",
+      "checkoutError": "Die Bezahlseite konnte nicht geöffnet werden. Bitte versuche es in einer Minute noch einmal.",
+      "alreadySubscribed": "Du hast das Lehrkraft-Abo bereits. Du kannst es in deinem Arbeitsbereich verwalten."
     },
     "faq": {
       "title": "Fragen & Antworten",
@@ -4278,7 +4280,7 @@
       "a4": "Nie. Kinder melden sich auf LessonCraftStudio nie an. Du teilst einen Link, sie spielen los. Wir erheben keinerlei Schülerdaten.",
       "a4Classes": "Nie. Kinder melden sich auf LessonCraftStudio nie an. Du teilst einen Link, sie spielen los. Ohne Klassenlink speichern wir nichts über ein Kind. Mit einem Klassenlink speichern wir die Ergebnisse jedes Platzes unter einer Nummer und einem Tierbild, nie unter einem Namen, damit du sehen kannst, wie deine Klasse abgeschnitten hat.",
       "q5": "Welche Zahlungsmethoden und welche Währung nutzt ihr?",
-      "a5": "Die Zahlung läuft über Lemon Squeezy (Karten, in vielen Regionen PayPal) und wird in US-Dollar abgebucht — deine Bank rechnet zum Tageskurs um."
+      "a5": "Die Zahlung läuft über Stripe; verkauft wird das Abo über Link, die Bezahlseite von Stripe, die sich auch um Mehrwertsteuer und Belege kümmert. Du kannst mit Karte, Apple Pay, Google Pay oder Link bezahlen, und die Bezahlseite zeigt den Preis nach Möglichkeit in deiner Währung (sonst in US-Dollar). Auf deinem Kontoauszug beginnt der Buchungstext mit LINK.COM."
     }
   },
   "subscribeThanks": {

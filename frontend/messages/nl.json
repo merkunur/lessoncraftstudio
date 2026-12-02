@@ -433,7 +433,7 @@
     "dataCollection": {
       "title": "3. VERZAMELDE GEGEVENS",
       "intro": "Wij verzamelen:",
-      "personal": "Aankoopgegevens (e-mailadres, naam) — verstrekt bij aankoop van een product via Lemon Squeezy",
+      "personal": "Aankoopgegevens (e-mailadres, naam) — verstrekt bij het afsluiten van een abonnement via Link, de betaalpagina van onze betaaldienst Stripe",
       "usage": "Gebruiksanalyses",
       "technical": "Technische gegevens (IP, browser)",
       "cookies": "Cookievoorkeuren"
@@ -457,8 +457,8 @@
     "dataSharing": {
       "title": "6. GEGEVENSDELING",
       "intro": "Beperkt delen met:",
-      "providers": "Lemon Squeezy (betalingsverwerking en orderafhandeling)",
-      "payment": "Belangrijkste creditcards en PayPal (betalingsverwerking via Lemon Squeezy)",
+      "providers": "Stripe (betalingsverwerking, abonnementen en ontvangstbewijzen); tot en met 31 maart 2027 ook Lemon Squeezy, voor abonnementen die daar zijn afgesloten",
+      "payment": "Kaarten, Apple Pay, Google Pay en Link (betalingsverwerking via Stripe)",
       "legal": "Autoriteiten indien vereist",
       "consent": "Derden met toestemming"
     },
@@ -495,7 +495,7 @@
     },
     "international": {
       "title": "12. INTERNATIONALE DOORGIFTEN",
-      "content": "Gegevens worden voornamelijk opgeslagen in de EU/EER. Wanneer gegevens buiten de EU worden overgedragen (bijvoorbeeld naar Lemon Squeezy in de VS), zijn passende waarborgen zoals standaardcontractbepalingen van toepassing."
+      "content": "Gegevens worden voornamelijk opgeslagen in de EU/EER. Wanneer gegevens buiten de EU worden overgedragen (bijvoorbeeld naar Stripe of Lemon Squeezy in de VS), zijn passende waarborgen zoals standaardcontractbepalingen van toepassing."
     },
     "changes": {
       "title": "13. WIJZIGINGEN",
@@ -2943,7 +2943,9 @@
       "ctaMonthly": "Of $8.99/maand",
       "microcopy": "Geen trucjes met proefkaarten — de gratis catalogus ís de proefperiode. Verlenging altijd opzegbaar. Inclusief btw waar van toepassing.",
       "familyTeaser": "Een gezinsabonnement voor thuis komt binnenkort.",
-      "item0": "Onbeperkt spelen en downloaden — geen dag- of maandlimieten"
+      "item0": "Onbeperkt spelen en downloaden — geen dag- of maandlimieten",
+      "checkoutError": "De betaalpagina kon niet worden geopend. Probeer het over een minuut opnieuw.",
+      "alreadySubscribed": "Je hebt het Leerkracht-abonnement al. Je kunt het beheren in je werkruimte."
     },
     "faq": {
       "title": "Vragen & antwoorden",
@@ -2957,7 +2959,7 @@
       "a4": "Nooit. Kinderen loggen nooit in op LessonCraftStudio. Jij deelt een link; zij spelen. We verzamelen helemaal geen leerlinggegevens.",
       "a4Classes": "Nooit. Kinderen loggen nooit in op LessonCraftStudio. Jij deelt een link; zij spelen. Zonder klaslink bewaren we niets over een kind. Met een klaslink bewaren we de resultaten van elke plek onder een nummer en een dierenplaatje, nooit onder een naam, zodat jij kunt zien hoe je klas het heeft gedaan.",
       "q5": "Welke betaalmethoden en valuta gebruiken jullie?",
-      "a5": "De betaling loopt via Lemon Squeezy (kaarten, in veel regio's PayPal) en wordt afgeschreven in Amerikaanse dollars — je bank rekent om tegen de dagkoers."
+      "a5": "De betaling wordt verwerkt door Stripe, en het abonnement wordt verkocht via Link, de betaalpagina van Stripe, die ook de btw en de ontvangstbewijzen regelt. Je kunt betalen met een kaart, Apple Pay, Google Pay of Link, en de betaalpagina toont de prijs waar mogelijk in je eigen valuta (anders in Amerikaanse dollars). Op je afschrift begint de omschrijving van de betaling met LINK.COM."
     }
   },
   "subscribeThanks": {

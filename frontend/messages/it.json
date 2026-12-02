@@ -469,7 +469,7 @@
     "dataCollection": {
       "title": "3. DATI RACCOLTI",
       "intro": "Raccogliamo:",
-      "personal": "Dati di acquisto (email, nome) — forniti al momento dell'acquisto di un prodotto tramite Lemon Squeezy",
+      "personal": "Dati di acquisto (email, nome) — forniti al momento della sottoscrizione dell'abbonamento tramite Link, il checkout del nostro fornitore di pagamenti Stripe",
       "usage": "Analisi di utilizzo",
       "technical": "Dati tecnici (IP, browser)",
       "cookies": "Preferenze sui cookie"
@@ -493,8 +493,8 @@
     "dataSharing": {
       "title": "6. CONDIVISIONE DEI DATI",
       "intro": "Condivisione limitata con:",
-      "providers": "Lemon Squeezy (elaborazione pagamenti ed evasione ordini)",
-      "payment": "Principali carte di credito e PayPal (elaborazione pagamenti tramite Lemon Squeezy)",
+      "providers": "Stripe (elaborazione dei pagamenti, abbonamenti e ricevute); fino al 31 marzo 2027 anche Lemon Squeezy, per gli abbonamenti sottoscritti lì",
+      "payment": "Carte, Apple Pay, Google Pay e Link (elaborazione dei pagamenti tramite Stripe)",
       "legal": "Autorità quando richiesto",
       "consent": "Terze parti con consenso"
     },
@@ -531,7 +531,7 @@
     },
     "international": {
       "title": "12. TRASFERIMENTI INTERNAZIONALI",
-      "content": "I dati sono archiviati principalmente nell'UE/SEE. Quando i dati vengono trasferiti al di fuori dell'UE (ad esempio, a Lemon Squeezy negli Stati Uniti), sono in atto adeguate garanzie come le clausole contrattuali standard."
+      "content": "I dati sono archiviati principalmente nell'UE/SEE. Quando i dati vengono trasferiti al di fuori dell'UE (ad esempio, a Stripe o a Lemon Squeezy negli Stati Uniti), sono in atto adeguate garanzie come le clausole contrattuali standard."
     },
     "changes": {
       "title": "13. MODIFICHE",
@@ -4464,7 +4464,9 @@
       "ctaMonthly": "Oppure $8.99/mese",
       "microcopy": "Nessuna prova con carta a trabocchetto: il catalogo gratuito è la prova. Annulla il rinnovo quando vuoi. IVA inclusa dove applicabile.",
       "familyTeaser": "Presto in arrivo un piano Famiglia per l'uso a casa.",
-      "item0": "Gioco e download illimitati — senza limiti giornalieri o mensili"
+      "item0": "Gioco e download illimitati — senza limiti giornalieri o mensili",
+      "checkoutError": "Non è stato possibile aprire il checkout. Riprova tra un minuto.",
+      "alreadySubscribed": "Hai già il piano Insegnante. Puoi gestirlo nella tua area di lavoro."
     },
     "faq": {
       "title": "Domande e risposte",
@@ -4478,7 +4480,7 @@
       "a4": "Mai. I bambini non accedono mai a LessonCraftStudio. Tu condividi un link; loro giocano. Non raccogliamo alcun dato sugli alunni.",
       "a4Classes": "Mai. I bambini non accedono mai a LessonCraftStudio. Tu condividi un link; loro giocano. Senza un link della classe non salviamo nulla su un bambino. Con un link della classe salviamo i risultati di ogni posto con un numero e una figura di animale, mai con un nome, così puoi vedere com'è andata la tua classe.",
       "q5": "Quali metodi di pagamento e quale valuta usate?",
-      "a5": "Il pagamento è gestito da Lemon Squeezy (carte, PayPal in molti Paesi) e addebitato in dollari USA — la tua banca converte al cambio del giorno."
+      "a5": "Il pagamento è gestito da Stripe e l'abbonamento è venduto tramite Link, il checkout di Stripe, che si occupa anche dell'IVA e delle ricevute. Puoi pagare con carta, Apple Pay, Google Pay o Link, e il checkout mostra il prezzo nella tua valuta quando possibile (altrimenti in dollari USA). Nell'estratto conto la descrizione dell'addebito inizia con LINK.COM."
     }
   },
   "subscribeThanks": {

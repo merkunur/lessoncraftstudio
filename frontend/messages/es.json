@@ -4462,7 +4462,9 @@
       "ctaMonthly": "O $8.99/mes",
       "microcopy": "Sin trucos de tarjeta en la prueba — el catálogo gratuito es la prueba. Cancela la renovación cuando quieras. IVA incluido donde aplica.",
       "familyTeaser": "Muy pronto: un plan Familiar para usar en casa.",
-      "item0": "Juego y descargas ilimitados — sin límites diarios ni mensuales"
+      "item0": "Juego y descargas ilimitados — sin límites diarios ni mensuales",
+      "checkoutError": "No se pudo abrir la página de pago. Vuelve a intentarlo en un minuto.",
+      "alreadySubscribed": "Ya tienes el plan Docente. Puedes administrarlo en tu espacio de trabajo."
     },
     "faq": {
       "title": "Preguntas y respuestas",
@@ -4476,7 +4478,7 @@
       "a4": "Nunca. Los niños nunca inician sesión en LessonCraftStudio. Tú compartes un enlace; ellos juegan. No recopilamos ningún dato de los alumnos.",
       "a4Classes": "Nunca. Los niños nunca inician sesión en LessonCraftStudio. Tú compartes un enlace; ellos juegan. Sin un enlace de grupo no guardamos nada de un niño. Con un enlace de grupo guardamos los resultados de cada lugar con un número y un dibujo de un animal, nunca con un nombre, para que puedas ver cómo le fue a tu grupo.",
       "q5": "¿Qué métodos de pago y qué moneda usan?",
-      "a5": "El pago lo procesa Lemon Squeezy (tarjetas, PayPal en muchas regiones) y se cobra en dólares estadounidenses — tu banco convierte al tipo de cambio del día."
+      "a5": "El pago lo procesa Stripe, y la suscripción se vende a través de Link, la plataforma de pago de Stripe, que también se encarga de los impuestos y los recibos. Puedes pagar con tarjeta, Apple Pay, Google Pay o Link, y la página de pago muestra el precio en tu moneda cuando es posible (si no, en dólares estadounidenses). En tu estado de cuenta, la descripción del cargo empieza con LINK.COM."
     }
   },
   "subscribeThanks": {

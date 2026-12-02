@@ -7,9 +7,13 @@
  * /api/webhooks/lemonsqueezy/route.ts on subscription_* events.
  */
 
+import { hasLcsBilling } from './entitlements';
+
 interface SubscriptionShape {
   status?: string | null;
   lsSubscriptionId?: string | null;
+  stripeSubscriptionId?: string | null;
+  planName?: string | null;
 }
 
 interface SessionLikeShape {
@@ -25,7 +29,8 @@ interface SessionLikeShape {
  *      plans, themed bundles, workspace tooling) without holding a paid subscription.
  *   2. Active LCS subscription — the subscription row exists, has status='active',
  *      AND has lsSubscriptionId populated (i.e., it was created via the Lemon Squeezy
- *      webhook, not legacy Stripe-era data).
+ *      webhook, not legacy Stripe-era data) — or, since the 2026-12 move to Stripe Managed Payments, a Stripe
+ *      subscription with planName 'lcs-subscription' (hasLcsBilling in lib/entitlements.ts).
  *
  * Per SUBSCRIPTION-SCOPE.md: "the active-LCS-subscription predicate matches against
  * lsSubscriptionId !== null AND status === 'active'."
@@ -40,5 +45,5 @@ export function isLcsSubscriptionActive(
   if (session?.isAdmin === true) return true;
   const sub = session?.subscription;
   if (!sub) return false;
-  return sub.status === 'active' && !!sub.lsSubscriptionId;
+  return sub.status === 'active' && hasLcsBilling(sub);
 }

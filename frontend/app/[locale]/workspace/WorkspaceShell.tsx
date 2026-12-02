@@ -7,6 +7,7 @@ import WorkspaceTabs from './WorkspaceTabs';
 import { QuotaMeter, SectionIconDisc, CARD_FRAME } from './WorkspaceSection';
 import { useWorkspaceData, type AuthUser } from './useWorkspaceData';
 import { WORKSPACE_TABS, type WorkspaceTab } from './constants';
+import { hasLcsBilling } from '@/lib/entitlements';
 import HostedWorksheetsSection from './sections/HostedWorksheetsSection';
 import SharedActivitiesSection from './sections/SharedActivitiesSection';
 import CollectionsSection from './sections/CollectionsSection';
@@ -63,8 +64,7 @@ export default function WorkspaceShell({
   // If the active tab just disappeared, fall back to the overview.
   const activeTab: WorkspaceTab = tabs.includes(tab) ? tab : 'overview';
 
-  const showBilling =
-    !!user.subscription?.lsSubscriptionId && user.subscription?.status === 'active';
+  const showBilling = hasLcsBilling(user.subscription) && user.subscription?.status === 'active';
 
   const anyReady =
     data.worksheets.status !== 'loading' ||
@@ -324,7 +324,11 @@ function PlanUsageCard({
         </div>
       )}
 
-      {showBilling && (
+      {/* A row Lemon Squeezy moved to Stripe keeps its lsSubscriptionId as history: the Stripe id decides. */}
+      {showBilling && user.subscription?.stripeSubscriptionId && (
+        <StripeBillingButton locale={locale} label={t('billing.manage')} />
+      )}
+      {showBilling && user.subscription?.lsSubscriptionId && !user.subscription?.stripeSubscriptionId && (
         <a
           href="https://lessoncraftstudio-com.lemonsqueezy.com/billing"
           target="_blank"
@@ -337,5 +341,43 @@ function PlanUsageCard({
         </a>
       )}
     </section>
+  );
+}
+
+/**
+ * "Manage billing" for a Stripe-billed subscription (Stripe Managed Payments, from 2026-12): asks the site for a
+ * Stripe customer-portal session and goes there in the same tab (a tab opened after an await is popup-blocked); the
+ * portal returns to the workspace. If the session cannot be made, Link's own page is the fallback, where Managed
+ * Payments customers can manage the subscription too.
+ */
+function StripeBillingButton({ locale, label }: { locale: string; label: string }) {
+  const [busy, setBusy] = useState(false);
+  async function go() {
+    if (busy) return;
+    setBusy(true);
+    try {
+      const token = localStorage.getItem('accessToken');
+      const res = await fetch('/api/billing/portal', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token ?? ''}` },
+        body: JSON.stringify({ locale }),
+      });
+      const json = res.ok ? await res.json() : null;
+      window.location.href = json?.url || 'https://link.com/';
+    } catch {
+      window.location.href = 'https://link.com/';
+    }
+  }
+  return (
+    <button
+      type="button"
+      onClick={go}
+      disabled={busy}
+      aria-busy={busy}
+      /* same look as the Lemon Squeezy link it replaces for Stripe-billed rows */
+      className="-mb-2 mt-3 inline-flex min-h-[44px] items-center rounded-full font-lcsBody text-[0.8125rem] font-bold text-lcs-teal underline-offset-4 transition-colors hover:text-lcs-teal-deep hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lcs-coral focus-visible:ring-offset-2 focus-visible:ring-offset-[#FFFDF8] disabled:opacity-60"
+    >
+      {label}
+    </button>
   );
 }

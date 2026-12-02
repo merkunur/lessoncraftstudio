@@ -15,6 +15,8 @@ export interface AuthUser {
     status: string;
     currentPeriodEnd: string;
     lsSubscriptionId?: string | null;
+    stripeSubscriptionId?: string | null;
+    planName?: string;
   };
 }
 

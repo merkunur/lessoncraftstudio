@@ -65,6 +65,8 @@ export async function POST(request: NextRequest) {
           select: {
             status: true,
             lsSubscriptionId: true,
+            stripeSubscriptionId: true,
+            planName: true,
             pastDueAt: true,
             currentPeriodEnd: true,
           },

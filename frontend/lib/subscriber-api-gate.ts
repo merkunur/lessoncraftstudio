@@ -30,6 +30,8 @@ interface SubscriberContext {
     subscription: {
       status: string | null;
       lsSubscriptionId: string | null;
+      stripeSubscriptionId: string | null;
+      planName: string;
       pastDueAt: Date | null;
       currentPeriodEnd: Date | null;
     } | null;
@@ -89,6 +91,8 @@ export async function requireAuthenticatedUser(
         select: {
           status: true,
           lsSubscriptionId: true,
+          stripeSubscriptionId: true,
+          planName: true,
           pastDueAt: true,
           currentPeriodEnd: true,
         },

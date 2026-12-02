@@ -7,7 +7,7 @@
  * (lib/subscription-helpers.ts, which stays untouched for billing surfaces):
  *
  *   1. Admin bypass (operational affordance, same as isLcsSubscriptionActive).
- *   2. status === 'active' with an LS-originated row → usable.
+ *   2. status === 'active' with an LCS-billed row (LS, or Stripe since 2026-12; hasLcsBilling) → usable.
  *   3. status === 'past_due' within SUBSCRIPTION_GRACE_DAYS of pastDueAt →
  *      usable (dunning grace: LS retries cards for ~2 weeks; a teacher whose
  *      card bounced mid-term must not lose their class links overnight).
@@ -22,9 +22,28 @@
 
 export const SUBSCRIPTION_GRACE_DAYS = 14;
 
-interface EntitlementSubscriptionShape {
-  status?: string | null;
+/** planName every LCS Teacher subscription row carries (LS and Stripe alike). */
+export const LCS_PLAN_SLUG = 'lcs-subscription';
+
+interface BillingIdentityShape {
   lsSubscriptionId?: string | null;
+  stripeSubscriptionId?: string | null;
+  planName?: string | null;
+}
+
+/**
+ * True when the row was written by one of the LCS subscription webhooks: a Lemon Squeezy subscription, or (from the
+ * 2026-12 move to Stripe Managed Payments) a Stripe subscription with the LCS plan slug. The slug condition keeps the
+ * one seller-era row that still carries an old Stripe id (plan 'lifetime_full', Feb 2026) out, as it was before.
+ */
+export function hasLcsBilling(sub: BillingIdentityShape | null | undefined): boolean {
+  if (!sub) return false;
+  if (sub.lsSubscriptionId) return true;
+  return !!sub.stripeSubscriptionId && sub.planName === LCS_PLAN_SLUG;
+}
+
+interface EntitlementSubscriptionShape extends BillingIdentityShape {
+  status?: string | null;
   pastDueAt?: Date | string | null;
   currentPeriodEnd?: Date | string | null;
 }
@@ -45,7 +64,7 @@ export function isSubscriptionUsable(
 ): boolean {
   if (session?.isAdmin === true) return true;
   const sub = session?.subscription;
-  if (!sub || !sub.lsSubscriptionId) return false;
+  if (!sub || !hasLcsBilling(sub)) return false;
 
   if (sub.status === 'active') return true;
 

@@ -31,6 +31,9 @@ interface User {
      *  (subscription_created) when a user subscribes to the $69/year LCS subscription.
      *  Used by !! to gate Subscribe-CTA branch 3. */
     lsSubscriptionId?: string | null;
+    /** Stripe subscription ID (Stripe Managed Payments, from 2026-12). Counts as LCS billing only with
+     *  planName 'lcs-subscription' — see hasLcsBilling in lib/entitlements.ts. */
+    stripeSubscriptionId?: string | null;
   };
 }
 

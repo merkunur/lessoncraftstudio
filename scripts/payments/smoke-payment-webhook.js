@@ -10,6 +10,13 @@
  *      subscription upsert + the subscriptionTier bridge all still work.)
  *   2. A BAD-signature event → the webhook must return 401 (signature enforcement intact —
  *      a forged webhook is still rejected).
+ *   3. [2026-12] The LS-shutdown guard: once the row carries a Stripe subscription id (a subscription Lemon
+ *      Squeezy moved to Stripe), a signed LS subscription_cancelled for it → 200 and the row stays ACTIVE with
+ *      tier 'full'. Without the guard, LS cancelling every migrated subscription turns each subscriber free.
+ *   4. [2026-12] Stripe, when the sandbox webhook secret + product ids are set (LCS_STRIPE_TEST_*): a signed
+ *      sandbox customer.subscription.created from our checkout (metadata user_id = the smoke user) → 200, the
+ *      row carries the Stripe id + plan, tier 'full'; a replay → 200 and nothing new; a bad signature → 400.
+ *      Without those vars it prints SKIP (the Stripe case is required once Stripe sells; see deploy.sh).
  * Then it cleans up its own smoke Subscription + webhook-event rows, leaving only a single
  * bare internal user `deploy-smoke@lcs.internal` (created emailVerified so no setup email is
  * ever sent; the account has a non-bcrypt passwordHash so it can never be logged into).
@@ -30,6 +37,9 @@ const path = require('path');
 const { PrismaClient } = require(path.resolve(__dirname, '..', '..', 'frontend', 'node_modules', '@prisma', 'client'));
 
 const SECRET = process.env.LEMONSQUEEZY_WEBHOOK_SECRET;
+const STRIPE_TEST_SECRET = process.env.LCS_STRIPE_TEST_WEBHOOK_SECRET;
+const STRIPE_TEST_PRODUCT = String(process.env.LCS_STRIPE_TEST_PRODUCT_IDS || '').split(',').map((x) => x.trim()).filter(Boolean)[0];
+const STRIPE_ROUTE = '/api/webhooks/stripe';
 const PORT = Number(process.env.PORT) || 3000;
 const ROUTE = '/api/webhooks/lemonsqueezy';
 const EMAIL = 'deploy-smoke@lcs.internal';
@@ -54,6 +64,26 @@ function post(bodyObj, eventId, { badSig = false } = {}) {
           'X-Event-Id': eventId,
           'Content-Length': Buffer.byteLength(body),
         },
+      },
+      (res) => { let d = ''; res.on('data', (c) => (d += c)); res.on('end', () => resolve({ code: res.statusCode, body: d.slice(0, 80) })); }
+    );
+    req.on('error', (e) => resolve({ code: 0, body: e.message }));
+    req.write(body);
+    req.end();
+  });
+}
+
+/** POST a Stripe-style event: Stripe-Signature t=<now>,v1=HMAC-SHA256(secret, "<t>.<body>"). */
+function postStripe(eventObj, { badSig = false } = {}) {
+  return new Promise((resolve) => {
+    const body = JSON.stringify(eventObj);
+    const t = Math.floor(Date.now() / 1000);
+    let sig = crypto.createHmac('sha256', STRIPE_TEST_SECRET).update(t + '.' + body).digest('hex');
+    if (badSig) sig = sig.slice(0, -1) + (sig.slice(-1) === 'a' ? 'b' : 'a');
+    const req = http.request(
+      {
+        host: '127.0.0.1', port: PORT, path: STRIPE_ROUTE, method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Stripe-Signature': 't=' + t + ',v1=' + sig, 'Content-Length': Buffer.byteLength(body) },
       },
       (res) => { let d = ''; res.on('data', (c) => (d += c)); res.on('end', () => resolve({ code: res.statusCode, body: d.slice(0, 80) })); }
     );
@@ -133,14 +163,70 @@ function post(bodyObj, eventId, { badSig = false } = {}) {
     const r2 = await post(evt, `${stamp}-badsig`, { badSig: true });
     if (r2.code !== 401) fails.push(`bad-signature event → HTTP ${r2.code} (expected 401)`);
 
+    // 4. Stripe (sandbox), when configured: our checkout's subscription for the smoke user. The user holds the LS
+    //    row from step 2, so this also proves a Stripe purchase takes over an LS-paid account (the PayPal case).
+    const stripeSubId = `sub_smoke${Date.now()}`;
+    const stripeEventIds = [];
+    if (STRIPE_TEST_SECRET && STRIPE_TEST_PRODUCT) {
+      const now = Math.floor(Date.now() / 1000);
+      const sevt = {
+        id: `evt_smoke${Date.now()}`, type: 'customer.subscription.created', livemode: false, object: 'event',
+        data: { object: {
+          id: stripeSubId, object: 'subscription', status: 'active', customer: null,
+          cancel_at_period_end: false, cancel_at: null, canceled_at: null, trial_end: null,
+          metadata: { user_id: user.id, locale: 'en', source: 'lcs-checkout' },
+          items: { data: [{ current_period_start: now, current_period_end: now + 365 * 86400,
+            price: { id: 'price_smoke', product: STRIPE_TEST_PRODUCT, recurring: { interval: 'year' } } }] },
+        } },
+      };
+      stripeEventIds.push(sevt.id, `${sevt.id}x`);
+      const s1 = await postStripe(sevt);
+      if (s1.code !== 200) fails.push(`Stripe signed customer.subscription.created → HTTP ${s1.code} (expected 200): ${s1.body}`);
+      await new Promise((r) => setTimeout(r, 800));
+      const st = await prisma.user.findUnique({ where: { email: EMAIL }, include: { subscription: true } });
+      const row = st && st.subscription;
+      if (!row || row.stripeSubscriptionId !== stripeSubId || row.planName !== 'lcs-subscription' || row.status !== 'active') {
+        fails.push(`Stripe subscription not filed (stripe id=${row && row.stripeSubscriptionId}, plan=${row && row.planName}, status=${row && row.status})`);
+      }
+      if (!st || st.subscriptionTier !== 'full') fails.push(`Stripe: tier not 'full' (got '${st && st.subscriptionTier}')`);
+      const s2 = await postStripe(sevt);
+      if (s2.code !== 200 || !/Already processed/.test(s2.body)) fails.push(`Stripe replay → HTTP ${s2.code} "${s2.body}" (expected 200 Already processed)`);
+      const s3 = await postStripe({ ...sevt, id: `${sevt.id}x` }, { badSig: true });
+      if (s3.code !== 400) fails.push(`Stripe bad-signature event → HTTP ${s3.code} (expected 400)`);
+    } else {
+      console.log('PAYMENT CANARY: SKIP Stripe case (LCS_STRIPE_TEST_WEBHOOK_SECRET / LCS_STRIPE_TEST_PRODUCT_IDS not set)');
+    }
+
+    // 5. The LS-shutdown guard. Make the row look like one Lemon Squeezy moved to Stripe (if step 4 did not already),
+    //    then send LS's own cancellation for it: the row must stay active and the tier full.
+    const rowNow = await prisma.subscription.findUnique({ where: { userId: user.id } });
+    if (rowNow) {
+      if (!rowNow.stripeSubscriptionId) {
+        await prisma.subscription.update({ where: { id: rowNow.id }, data: { stripeSubscriptionId: stripeSubId, planName: 'lcs-subscription', status: 'active', pastDueAt: null } });
+      }
+      const cancel = { meta: { event_name: 'subscription_cancelled', test_mode: false }, data: { id: lsSubId, attributes: { product_id: LIVE_YEARLY_PRODUCT_ID, variant_id: LIVE_YEARLY_VARIANT_ID, status: 'cancelled', user_email: EMAIL, ends_at: new Date().toISOString() } } };
+      const r4 = await post(cancel, `${stamp}-guard`);
+      if (r4.code !== 200) fails.push(`LS subscription_cancelled on a Stripe row → HTTP ${r4.code} (expected 200): ${r4.body}`);
+      await new Promise((r) => setTimeout(r, 800));
+      const guarded = await prisma.user.findUnique({ where: { email: EMAIL }, include: { subscription: true } });
+      const g = guarded && guarded.subscription;
+      if (!g || g.status !== 'active' || g.cancelAtPeriodEnd || g.canceledAt) {
+        fails.push(`LS-shutdown guard: an LS cancellation changed a Stripe row (status=${g && g.status}, cancelAtPeriodEnd=${g && g.cancelAtPeriodEnd})`);
+      }
+      if (!guarded || guarded.subscriptionTier !== 'full') fails.push(`LS-shutdown guard: tier changed to '${guarded && guarded.subscriptionTier}'`);
+    } else {
+      fails.push('no subscription row left to test the LS-shutdown guard on');
+    }
+
     // 4. cleanup — remove the smoke subscription, reset the bridged tier, drop this run's
     //    event rows; leave only a bare internal free-tier user (no active-sub/full-tier drift).
     await prisma.subscription.deleteMany({ where: { userId: user.id } });
-    await prisma.user.update({ where: { id: user.id }, data: { subscriptionTier: 'free' } });
+    await prisma.user.update({ where: { id: user.id }, data: { subscriptionTier: 'free', stripeCustomerId: null } });
     try {
       await prisma.lSWebhookEvent.deleteMany({
-        where: { eventId: { in: [`ls_event_${stamp}-created`, `ls_event_${stamp}-paid`, `ls_event_${stamp}-badsig`] } },
+        where: { eventId: { in: [`ls_event_${stamp}-created`, `ls_event_${stamp}-paid`, `ls_event_${stamp}-badsig`, `ls_event_${stamp}-guard`] } },
       });
+      if (stripeEventIds.length) await prisma.webhookEvent.deleteMany({ where: { stripeEventId: { in: stripeEventIds } } });
     } catch (_) { /* event-log cleanup is best-effort */ }
   } catch (e) {
     fails.push(`canary threw: ${e.message}`);
@@ -152,6 +238,6 @@ function post(bodyObj, eventId, { badSig = false } = {}) {
     console.error('PAYMENT CANARY FAILED:\n  - ' + fails.join('\n  - '));
     process.exit(1);
   }
-  console.log('PAYMENT CANARY: OK — signed activation + tier-bridge + renewal reactivation + bad-signature rejection all verified.');
+  console.log('PAYMENT CANARY: OK — LS activation + tier-bridge + renewal reactivation + bad-signature rejection + LS-shutdown guard' + (STRIPE_TEST_SECRET && STRIPE_TEST_PRODUCT ? ' + Stripe sandbox activation/replay/bad-signature' : '') + ' verified.');
   process.exit(0);
 })();

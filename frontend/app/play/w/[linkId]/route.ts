@@ -82,6 +82,8 @@ export async function GET(
             select: {
               status: true,
               lsSubscriptionId: true,
+              stripeSubscriptionId: true,
+              planName: true,
               pastDueAt: true,
               currentPeriodEnd: true,
             },

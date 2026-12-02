@@ -469,7 +469,7 @@
     "dataCollection": {
       "title": "3. KERÄTTÄVÄT TIEDOT",
       "intro": "Keräämme:",
-      "personal": "Ostotiedot (sähköpostiosoite, nimi) — annetaan ostaessasi tuotteen Lemon Squeezyn kautta",
+      "personal": "Ostotiedot (sähköpostiosoite, nimi) — annetaan, kun teet tilauksen Linkin kautta, joka on maksupalveluntarjoajamme Stripen maksusivu",
       "usage": "Käyttöanalytiikka",
       "technical": "Tekniset tiedot (IP, selain)",
       "cookies": "Evästeasetukset"
@@ -493,8 +493,8 @@
     "dataSharing": {
       "title": "6. TIETOJEN JAKAMINEN",
       "intro": "Rajoitettu jakaminen:",
-      "providers": "Lemon Squeezy (maksun käsittely ja tilausten täyttäminen)",
-      "payment": "Suuret luottokortit ja PayPal (maksun käsittely Lemon Squeezyn kautta)",
+      "providers": "Stripe (maksujen käsittely, tilaukset ja kuitit); 31.3.2027 asti myös Lemon Squeezy niiden tilausten osalta, jotka on tehty siellä",
+      "payment": "Kortit, Apple Pay, Google Pay ja Link (maksun käsittely Stripen kautta)",
       "legal": "Viranomaiset tarvittaessa",
       "consent": "Kolmannet osapuolet suostumuksella"
     },
@@ -531,7 +531,7 @@
     },
     "international": {
       "title": "12. KANSAINVÄLISET SIIRROT",
-      "content": "Tiedot säilytetään pääasiassa EU/ETA-alueella. Kun tietoja siirretään EU:n ulkopuolelle (esim. Lemon Squeezylle Yhdysvaltoihin), käytössä on asianmukaiset suojatoimet, kuten vakiosopimuslausekkeet."
+      "content": "Tiedot säilytetään pääasiassa EU/ETA-alueella. Kun tietoja siirretään EU:n ulkopuolelle (esim. Stripelle tai Lemon Squeezylle Yhdysvaltoihin), käytössä on asianmukaiset suojatoimet, kuten vakiosopimuslausekkeet."
     },
     "changes": {
       "title": "13. MUUTOKSET",
@@ -2932,7 +2932,9 @@
       "ctaMonthly": "Tai $8.99/kk",
       "microcopy": "Ei korttitemppuja kokeilujaksolla — ilmainen kirjasto on kokeilujakso. Peru uusiminen milloin tahansa. Alv sisältyy hintaan soveltuvin osin.",
       "familyTeaser": "Perhetilaus kotikäyttöön on tulossa pian.",
-      "item0": "Rajaton pelaaminen ja lataukset — ei päivä- tai kuukausirajoja"
+      "item0": "Rajaton pelaaminen ja lataukset — ei päivä- tai kuukausirajoja",
+      "checkoutError": "Maksusivua ei voitu avata. Yritä uudelleen minuutin kuluttua.",
+      "alreadySubscribed": "Sinulla on jo Opettaja-tilaus. Voit hallita sitä työtilassasi."
     },
     "faq": {
       "title": "Kysymyksiä ja vastauksia",
@@ -2946,7 +2948,7 @@
       "a4": "Eivät koskaan. Lapset eivät kirjaudu LessonCraftStudioon. Sinä jaat linkin; he pelaavat. Emme kerää oppilaista mitään tietoja.",
       "a4Classes": "Eivät koskaan. Lapset eivät kirjaudu LessonCraftStudioon. Sinä jaat linkin; he pelaavat. Ilman luokan linkkiä emme tallenna lapsesta mitään. Kun käytössä on luokan linkki, tallennamme jokaisen paikan tulokset numerolla ja eläinkuvalla, emme koskaan nimellä, jotta näet, miten luokallasi sujui.",
       "q5": "Mitä maksutapoja ja valuuttaa käytätte?",
-      "a5": "Maksun käsittelee Lemon Squeezy (kortit, monissa maissa myös PayPal), ja veloitus tapahtuu Yhdysvaltain dollareina — pankkisi muuntaa summan päivän kurssiin."
+      "a5": "Maksun käsittelee Stripe, ja tilaus myydään Stripen maksusivun Linkin kautta, joka huolehtii myös arvonlisäverosta ja kuiteista. Voit maksaa kortilla, Apple Paylla, Google Paylla tai Linkillä, ja maksusivu näyttää hinnan mahdollisuuksien mukaan omassa valuutassasi (muuten Yhdysvaltain dollareina). Tiliotteella maksun selite alkaa tekstillä LINK.COM."
     }
   },
   "subscribeThanks": {

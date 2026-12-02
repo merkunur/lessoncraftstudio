@@ -527,6 +527,28 @@ for V in LEMONSQUEEZY_WEBHOOK_SECRET LEMONSQUEEZY_API_KEY LEMONSQUEEZY_STORE_ID;
 done
 echo "✅ Payment env present (webhook secret + API key + store id)"
 
+# Stripe Managed Payments (2026-12; LS closed to new orders on 2 Dec 2026 and stops processing on 31 Mar 2027).
+# The live set is all-or-nothing: a partial set means checkout or the webhook breaks for real buyers -> FATAL.
+# None at all only WARNs (the site cannot sell, but nothing that worked is broken). LCS_-prefixed on purpose: the
+# seller era left stale STRIPE_* values in this file. TODO at launch: make the live set required (FATAL when absent).
+STRIPE_LIVE_VARS="LCS_STRIPE_SECRET_KEY LCS_STRIPE_WEBHOOK_SECRET LCS_STRIPE_PRICE_YEARLY LCS_STRIPE_PRICE_MONTHLY LCS_STRIPE_PRODUCT_IDS"
+STRIPE_SET=0; STRIPE_MISSING=""
+for V in $STRIPE_LIVE_VARS; do
+    VAL=$(grep -m1 "^${V}=" "$PAY_ENV" | sed "s/^${V}=//")
+    if [ -n "$VAL" ]; then STRIPE_SET=$((STRIPE_SET+1)); else STRIPE_MISSING="$STRIPE_MISSING $V"; fi
+done
+if [ "$STRIPE_SET" -eq 0 ]; then
+    echo "⚠️  WARN: no live Stripe env (LCS_STRIPE_*) — the pricing page cannot sell until it is set"
+elif [ -n "$STRIPE_MISSING" ]; then
+    echo ""
+    echo "⛔ FATAL: the live Stripe env is incomplete in ${PAY_ENV}; missing:${STRIPE_MISSING}"
+    echo "   Refusing to deploy — checkout or the Stripe webhook would fail for real buyers."
+    echo ""
+    exit 1
+else
+    echo "✅ Stripe env present (secret key + webhook secret + prices + products)"
+fi
+
 # Disk-space guard (added 2026-09-11 after the disk audit). A Next build writes several GB
 # (.next/cache alone is ~2.6 GB) and the 2026-06-16 full disk crashed Postgres. Abort well
 # before that; warn early so the weekly housekeeping/backup trend is visible at every deploy.

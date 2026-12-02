@@ -2963,7 +2963,9 @@
       "ctaMonthly": "Ou $8.99/mois",
       "microcopy": "Pas d'essai piégé par carte bancaire — le catalogue gratuit fait office d'essai. Résiliez le renouvellement à tout moment. TVA incluse le cas échéant.",
       "familyTeaser": "Une offre Famille pour la maison arrive bientôt.",
-      "item0": "Jeu et téléchargements illimités — sans limite quotidienne ni mensuelle"
+      "item0": "Jeu et téléchargements illimités — sans limite quotidienne ni mensuelle",
+      "checkoutError": "La page de paiement n'a pas pu s'ouvrir. Veuillez réessayer dans une minute.",
+      "alreadySubscribed": "Vous avez déjà l'abonnement Enseignant. Vous pouvez le gérer dans votre espace de travail."
     },
     "faq": {
       "title": "Questions et réponses",
@@ -2977,7 +2979,7 @@
       "a4": "Jamais. Les enfants ne se connectent jamais sur LessonCraftStudio. Vous partagez un lien ; ils jouent. Nous ne collectons aucune donnée sur les élèves.",
       "a4Classes": "Jamais. Les enfants ne se connectent jamais sur LessonCraftStudio. Vous partagez un lien ; ils jouent. Sans lien de classe, nous n'enregistrons rien sur un enfant. Avec un lien de classe, nous enregistrons les résultats de chaque place sous un numéro et une image d'animal, jamais sous un nom, pour que vous puissiez voir comment votre classe a réussi.",
       "q5": "Quels moyens de paiement et quelle devise utilisez-vous ?",
-      "a5": "Le paiement est géré par Lemon Squeezy (cartes, PayPal dans de nombreux pays) et facturé en dollars US — votre banque convertit au taux du jour."
+      "a5": "Le paiement est géré par Stripe, et l'abonnement est vendu via Link, la solution de paiement de Stripe, qui s'occupe aussi de la TVA et des reçus. Vous pouvez payer par carte, Apple Pay, Google Pay ou Link, et la page de paiement affiche le prix dans votre devise lorsque c'est possible (sinon en dollars US). Sur votre relevé bancaire, le libellé du paiement commence par LINK.COM."
     }
   },
   "subscribeThanks": {

@@ -439,7 +439,7 @@
     "dataCollection": {
       "title": "3. DATA COLLECTED",
       "intro": "We collect:",
-      "personal": "Purchase data (email address, name) — provided when you buy a product via Lemon Squeezy",
+      "personal": "Purchase data (email address, name) — provided when you subscribe through Link, the checkout run by our payment provider, Stripe",
       "usage": "Usage analytics (pages visited, generators used, session duration)",
       "technical": "Technical data (IP address, browser type, device information)",
       "cookies": "Cookie preferences (language selection, locale)"
@@ -463,8 +463,8 @@
     "dataSharing": {
       "title": "6. DATA SHARING",
       "intro": "Limited sharing with:",
-      "providers": "Lemon Squeezy (payment processing and order fulfillment)",
-      "payment": "Major credit cards and PayPal (payment processing via Lemon Squeezy)",
+      "providers": "Stripe (payment processing, subscriptions, and receipts); until March 31, 2027, also Lemon Squeezy, for subscriptions that started there",
+      "payment": "Cards, Apple Pay, Google Pay, and Link (payment processing via Stripe)",
       "legal": "Legal authorities when required by law",
       "consent": "Third parties only with your explicit consent"
     },
@@ -501,7 +501,7 @@
     },
     "international": {
       "title": "12. INTERNATIONAL TRANSFERS",
-      "content": "Data is primarily stored in the EU/EEA. When data is transferred outside the EU (e.g., to Lemon Squeezy in the US), appropriate safeguards such as Standard Contractual Clauses are in place."
+      "content": "Data is primarily stored in the EU/EEA. When data is transferred outside the EU (e.g., to Stripe or Lemon Squeezy in the US), appropriate safeguards such as Standard Contractual Clauses are in place."
     },
     "changes": {
       "title": "13. POLICY CHANGES",
@@ -4463,7 +4463,9 @@
       "ctaMonthly": "Or $8.99/month",
       "microcopy": "No trial card tricks — the free catalog is the trial. Cancel renewal anytime. VAT included where applicable.",
       "familyTeaser": "A Family plan for home use is coming soon.",
-      "item0": "Unlimited play and downloads — no daily or monthly limits"
+      "item0": "Unlimited play and downloads — no daily or monthly limits",
+      "checkoutError": "The checkout page couldn't open. Please try again in a minute.",
+      "alreadySubscribed": "You already have the Teacher plan. You can manage it in your workspace."
     },
     "faq": {
       "title": "Questions & answers",
@@ -4477,7 +4479,7 @@
       "a4": "Never. Children never sign in on LessonCraftStudio. You share a link; they play. We collect no student data at all.",
       "a4Classes": "Never. Children never sign in on LessonCraftStudio. You share a link; they play. Without a class link we store nothing about a child. With a class link we store each seat's results under a number and an animal picture, never a name, so that you can see how your class did.",
       "q5": "What payment methods and currency do you use?",
-      "a5": "Payment is handled by Lemon Squeezy (cards, PayPal in many regions) and charged in US dollars — your bank converts at the day's rate."
+      "a5": "Payments are processed by Stripe, and the subscription is sold through Link, Stripe's checkout, which also takes care of sales tax, VAT, and receipts. You can pay with a card, Apple Pay, Google Pay, or Link, and checkout shows the price in your own currency where possible (otherwise in US dollars). On your card or bank statement, the charge starts with LINK.COM."
     }
   },
   "subscribeThanks": {

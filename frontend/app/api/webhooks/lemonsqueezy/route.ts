@@ -16,6 +16,11 @@
  * predicate at lib/subscription-helpers.ts matches on lsSubscriptionId IS NOT NULL AND
  * status = 'active'.
  *
+ * [2026-12] Stripe Managed Payments takes over (LS stops processing on 31 Mar 2027). LS cancels every subscription it
+ * hands to Stripe; a row that already carries a stripeSubscriptionId belongs to Stripe, so every LS event for it is
+ * logged and changes nothing (rowMovedToStripe below). Without that guard every migrated subscriber would turn free.
+ * The account/e-mail/tier helpers now live in lib/subscription-sync.ts, shared with the Stripe webhook.
+ *
  * Removed Pass 7: order_created / order_refunded handlers (seller-era one-time-purchase
  * events). Storefront is off; no real seller customers ever existed (Pass 1 §8 confirmed
  * purchases table = 0 rows). Inbound legacy events log-and-ignore via the default case.
@@ -23,12 +28,9 @@
 
 import { NextRequest, NextResponse } from 'next/server';
 import crypto from 'crypto';
-import bcrypt from 'bcryptjs';
 import { prisma } from '@/lib/prisma';
 import { SUBSCRIPTION_PRODUCT, isLcsSubscriptionProduct } from '@/config/lemonsqueezy-product-config';
-import { generatePasswordResetToken, hashToken } from '@/lib/auth-utils';
-import { sendPasswordResetEmail } from '@/lib/email';
-import { isSubscriptionUsable } from '@/lib/entitlements';
+import { resolveSubscriber, sendAccountSetupEmail, syncUserTierForUser } from '@/lib/subscription-sync';
 
 export const dynamic = 'force-dynamic';
 
@@ -98,6 +100,21 @@ export async function POST(request: NextRequest) {
         status: 'processing',
       },
     });
+
+    // A subscription Lemon Squeezy handed to Stripe: LS still reports on it (above all its own cancellation once
+    // the move is done), but Stripe is now the truth for that row. Record the event and change nothing.
+    const attrsForGuard = payload.data?.attributes || {};
+    const guardSubId = String(
+      String(eventName || '').startsWith('subscription_payment_') ? attrsForGuard.subscription_id || '' : payload.data?.id || ''
+    );
+    if (String(eventName || '').startsWith('subscription_') && (await rowMovedToStripe(guardSubId))) {
+      console.info(`[webhooks/lemonsqueezy] ${eventName} for LS subscription ${guardSubId} ignored: the row now belongs to Stripe`);
+      await prisma.lSWebhookEvent.update({
+        where: { eventId },
+        data: { status: 'processed', errorMessage: 'ignored: subscription moved to Stripe' },
+      });
+      return NextResponse.json({ message: 'OK' }, { status: 200 });
+    }
 
     // Route event
     switch (eventName) {
@@ -174,96 +191,26 @@ function mapLsStatusToSchemaStatus(lsStatus: string): string {
 }
 
 /**
- * Resolve-or-create a user account by buyer email. Mirrors the auto-account-creation
- * pattern in handleOrderCreated. Used by handleSubscriptionCreated only; subscription
- * updates against missing users are logged and skipped (webhook ordering issue).
+ * True when our row for this LS subscription already carries a Stripe subscription id — the subscription moved to
+ * Stripe Managed Payments (2026-12), so LS events must no longer touch it.
  */
-async function resolveOrCreateUserByEmail(buyerEmail: string, buyerName: string | null) {
-  let user = await prisma.user.findUnique({ where: { email: buyerEmail } });
-  let isNewAccount = false;
-
-  if (!user) {
-    const nameParts = (buyerName || '').trim().split(/\s+/);
-    const tempPassword = crypto.randomBytes(24).toString('hex');
-    const passwordHash = await bcrypt.hash(tempPassword, 12);
-
-    user = await prisma.user.create({
-      data: {
-        email: buyerEmail,
-        passwordHash,
-        firstName: nameParts[0] || null,
-        lastName: nameParts.slice(1).join(' ') || null,
-        emailVerified: true,
-        emailVerifiedAt: new Date(),
-      },
-    });
-    isNewAccount = true;
-    console.log(`LS subscription webhook: created account for ${buyerEmail}`);
-  }
-
-  return { user, isNewAccount };
+async function rowMovedToStripe(lsSubscriptionId: string): Promise<boolean> {
+  if (!lsSubscriptionId) return false;
+  const row = await (prisma.subscription as any).findFirst({
+    where: { lsSubscriptionId, stripeSubscriptionId: { not: null } },
+    select: { id: true },
+  });
+  return !!row;
 }
 
-/**
- * The account a new subscription belongs to. The pricing page sends the signed-in account's id as checkout
- * custom data (lib/checkout.ts → meta.custom_data.user_id); when it names an existing account, that account
- * gets the subscription whatever email the buyer typed at checkout. Without it a buyer who typed another
- * address got a second, unused account holding the subscription while the one they sign in with stayed
- * walled (2026-11-03). The account is skipped when it already holds a DIFFERENT subscription that still
- * grants access (a second purchase must not overwrite a live one) — the email path files that one.
- */
-async function resolveSubscriber(customUserId: string, lsSubscriptionId: string, buyerEmail: string, buyerName: string | null) {
-  if (customUserId) {
-    const signedIn = await prisma.user.findUnique({ where: { id: customUserId }, include: { subscription: true } });
-    const held = signedIn?.subscription as any;
-    if (signedIn && (!held || held.lsSubscriptionId === lsSubscriptionId || !isSubscriptionUsable({ subscription: held }))) {
-      if (signedIn.email.toLowerCase() !== buyerEmail) {
-        console.log(`LS subscription_created: checkout email ${buyerEmail} differs from the signed-in account ${signedIn.email} — filing under the signed-in account`);
-      }
-      return { user: signedIn, isNewAccount: false };
-    }
-    if (!signedIn) console.warn(`LS subscription_created: checkout user_id ${customUserId} names no account — falling back to ${buyerEmail}`);
-  }
-  return resolveOrCreateUserByEmail(buyerEmail, buyerName);
-}
-
-/**
- * Bridge the LS Subscription state onto the legacy `user.subscriptionTier` field.
- *
- * The 2026-07 subscription launch writes the `Subscription` table, but the admin
- * panel (/api/admin/users), the me-route limits, and ~50 other legacy surfaces
- * still read `user.subscriptionTier` (free/core/full). Without this bridge a
- * paying subscriber keeps displaying as "free" everywhere. We reuse the existing
- * top tier value 'full' (all legacy read-sites already treat it as full access,
- * so no new enum) and the grace-aware `isSubscriptionUsable` predicate so the
- * tier tracks real entitlement: active / dunning-grace / paid-through-cancel →
- * 'full', otherwise 'free'. Non-fatal: the Subscription row stays authoritative
- * for feature gating.
- */
+/** The tier bridge (lib/subscription-sync.ts) for the account holding this LS subscription. */
 async function syncUserTierForSubscription(lsSubscriptionId: string) {
-  try {
-    if (!lsSubscriptionId) return;
-    const sub = await (prisma.subscription as any).findUnique({
-      where: { lsSubscriptionId },
-      select: {
-        userId: true,
-        status: true,
-        lsSubscriptionId: true,
-        pastDueAt: true,
-        currentPeriodEnd: true,
-      },
-    });
-    if (!sub?.userId) return;
-    const tier = isSubscriptionUsable({ subscription: sub }) ? 'full' : 'free';
-    await prisma.user.update({
-      where: { id: sub.userId },
-      data: { subscriptionTier: tier },
-    });
-    console.log(`LS tier bridge: user ${sub.userId} → subscriptionTier='${tier}' (sub ${lsSubscriptionId}, status=${sub.status})`);
-  } catch (err) {
-    console.error(`LS tier bridge: failed to sync subscriptionTier for ${lsSubscriptionId}:`, err);
-    // Non-fatal — the Subscription table is authoritative for feature gating.
-  }
+  if (!lsSubscriptionId) return;
+  const sub = await (prisma.subscription as any).findUnique({
+    where: { lsSubscriptionId },
+    select: { userId: true },
+  });
+  if (sub?.userId) await syncUserTierForUser(sub.userId, `LS (sub ${lsSubscriptionId})`);
 }
 
 async function handleSubscriptionCreated(payload: any, eventId: string) {
@@ -296,7 +243,21 @@ async function handleSubscriptionCreated(payload: any, eventId: string) {
     const billingInterval = Number(lsProductId) === SUBSCRIPTION_PRODUCT.monthlyProductId ? 'monthly' : 'yearly';
 
     const customUserId = String(payload.meta?.custom_data?.user_id || '').trim();
-    const { user, isNewAccount } = await resolveSubscriber(customUserId, lsSubscriptionId, buyerEmail, buyerName);
+    const { user, isNewAccount } = await resolveSubscriber({
+      customUserId,
+      buyerEmail,
+      buyerName,
+      holdsThis: (held) => held.lsSubscriptionId === lsSubscriptionId,
+      source: 'LS subscription_created',
+    });
+
+    // The account's row already belongs to a Stripe subscription that still grants access: do not overwrite it.
+    const existingRow = await (prisma.subscription as any).findUnique({ where: { userId: user.id } });
+    if (existingRow?.stripeSubscriptionId && existingRow.planName === SUBSCRIPTION_PRODUCT.slug && existingRow.status === 'active') {
+      console.warn(`LS subscription_created: user ${user.id} already holds Stripe subscription ${existingRow.stripeSubscriptionId}; LS subscription ${lsSubscriptionId} not filed`);
+      await prisma.lSWebhookEvent.update({ where: { eventId }, data: { status: 'processed', errorMessage: 'not filed: account holds a Stripe subscription' } });
+      return;
+    }
 
     // Upsert the Subscription row keyed by userId (User has @unique on userId in Subscription).
     // The lsSubscriptionId @unique constraint also catches duplicate-create races.
@@ -331,30 +292,13 @@ async function handleSubscriptionCreated(payload: any, eventId: string) {
     console.log(`LS subscription_created: ${buyerEmail} subscribed to ${SUBSCRIPTION_PRODUCT.slug} (user: ${user.id}, sub: ${lsSubscriptionId})`);
 
     if (isNewAccount) {
-      try {
-        const resetToken = generatePasswordResetToken();
-        const hashedToken = hashToken(resetToken);
-
-        await prisma.passwordReset.create({
-          data: {
-            userId: user.id,
-            token: hashedToken,
-            expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000),
-          },
-        });
-
-        await sendPasswordResetEmail({
-          email: buyerEmail,
-          firstName: user.firstName || 'there',
-          token: resetToken,
-          language: buyerLocale,
-        });
-
-        console.log(`LS subscription webhook: sent password setup email to ${buyerEmail}`);
-      } catch (emailErr) {
-        console.error(`LS subscription webhook: failed to send email to ${buyerEmail}:`, emailErr);
-        // Don't fail the webhook — subscription is recorded.
-      }
+      await sendAccountSetupEmail({
+        userId: user.id,
+        firstName: user.firstName,
+        buyerEmail,
+        locale: buyerLocale,
+        source: 'LS subscription webhook',
+      });
     }
 
     await syncUserTierForSubscription(lsSubscriptionId);
@@ -384,7 +328,8 @@ async function handleSubscriptionUpdated(payload: any, eventId: string) {
     // Update the Subscription row keyed by lsSubscriptionId. If no row exists, log and skip
     // (webhook ordering issue: subscription_created should arrive first).
     const result = await (prisma.subscription as any).updateMany({
-      where: { lsSubscriptionId },
+      // stripeSubscriptionId: null — a row that moved to Stripe is never changed by LS (see rowMovedToStripe)
+      where: { lsSubscriptionId, stripeSubscriptionId: null },
       data: {
         status: mapLsStatusToSchemaStatus(lsStatus),
         currentPeriodEnd: renewsAt,
@@ -426,7 +371,8 @@ async function handleSubscriptionCancelled(payload: any, eventId: string) {
     // 'canceled' only at expiry (which fires a separate subscription_updated event with
     // status='expired', mapped to our 'canceled').
     const result = await (prisma.subscription as any).updateMany({
-      where: { lsSubscriptionId },
+      // stripeSubscriptionId: null — a row that moved to Stripe is never changed by LS (see rowMovedToStripe)
+      where: { lsSubscriptionId, stripeSubscriptionId: null },
       data: {
         status: mapLsStatusToSchemaStatus(String(attrs.status || 'cancelled')),
         cancelAtPeriodEnd: true,
@@ -508,7 +454,8 @@ async function handleSubscriptionPaymentSuccess(payload: any, eventId: string) {
     // the date waits for the next event (scripts/payments/resync-period-end.js repairs rows).
     const renewsAt = await fetchLsRenewsAt(lsSubscriptionId);
     const result = await (prisma.subscription as any).updateMany({
-      where: { lsSubscriptionId },
+      // stripeSubscriptionId: null — a row that moved to Stripe is never changed by LS (see rowMovedToStripe)
+      where: { lsSubscriptionId, stripeSubscriptionId: null },
       data: {
         status: 'active',
         pastDueAt: null,
@@ -545,7 +492,8 @@ async function handleSubscriptionPaymentFailed(payload: any, eventId: string) {
     }
 
     const result = await (prisma.subscription as any).updateMany({
-      where: { lsSubscriptionId },
+      // stripeSubscriptionId: null — a row that moved to Stripe is never changed by LS (see rowMovedToStripe)
+      where: { lsSubscriptionId, stripeSubscriptionId: null },
       data: {
         status: 'past_due',
         pastDueAt: new Date(),

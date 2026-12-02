@@ -469,7 +469,7 @@
     "dataCollection": {
       "title": "3. INDSAMLEDE DATA",
       "intro": "Vi indsamler:",
-      "personal": "Købsdata (e-mailadresse, navn) — opgives når du køber et produkt via Lemon Squeezy",
+      "personal": "Købsdata (e-mailadresse, navn) — opgives når du tegner abonnement via Link, betalingssiden hos vores betalingsudbyder Stripe",
       "usage": "Brugsanalyser",
       "technical": "Tekniske data (IP, browser)",
       "cookies": "Cookie-præferencer"
@@ -493,8 +493,8 @@
     "dataSharing": {
       "title": "6. DATADELING",
       "intro": "Begrænset deling med:",
-      "providers": "Lemon Squeezy (betalingsbehandling og ordrelevering)",
-      "payment": "Større kreditkort og PayPal (betalingsbehandling via Lemon Squeezy)",
+      "providers": "Stripe (betalingsbehandling, abonnementer og kvitteringer); til og med 31. marts 2027 også Lemon Squeezy for abonnementer, som er oprettet dér",
+      "payment": "Kort, Apple Pay, Google Pay og Link (betalingsbehandling via Stripe)",
       "legal": "Myndigheder når påkrævet",
       "consent": "Tredjeparter med samtykke"
     },
@@ -531,7 +531,7 @@
     },
     "international": {
       "title": "12. INTERNATIONALE OVERFØRSLER",
-      "content": "Data opbevares primært i EU/EØS. Når data overføres uden for EU (f.eks. til Lemon Squeezy i USA), er der passende sikkerhedsforanstaltninger såsom standardkontraktbestemmelser på plads."
+      "content": "Data opbevares primært i EU/EØS. Når data overføres uden for EU (f.eks. til Stripe eller Lemon Squeezy i USA), er der passende sikkerhedsforanstaltninger såsom standardkontraktbestemmelser på plads."
     },
     "changes": {
       "title": "13. ÆNDRINGER",
@@ -2940,7 +2940,9 @@
       "ctaMonthly": "Eller $8.99/md.",
       "microcopy": "Ingen kort-tricks med prøveperioder — det gratis katalog er prøveperioden. Opsig fornyelsen når som helst. Moms er inkluderet, hvor det er relevant.",
       "familyTeaser": "En familieplan til derhjemme er på vej.",
-      "item0": "Ubegrænset spil og downloads — ingen dags- eller månedsgrænser"
+      "item0": "Ubegrænset spil og downloads — ingen dags- eller månedsgrænser",
+      "checkoutError": "Betalingssiden kunne ikke åbnes. Prøv igen om et minut.",
+      "alreadySubscribed": "Du har allerede Lærerabonnementet. Du kan administrere det i dit arbejdsområde."
     },
     "faq": {
       "title": "Spørgsmål og svar",
@@ -2954,7 +2956,7 @@
       "a4": "Aldrig. Børn logger aldrig ind på LessonCraftStudio. Du deler et link; de spiller. Vi indsamler slet ingen elevdata.",
       "a4Classes": "Aldrig. Børn logger aldrig ind på LessonCraftStudio. Du deler et link; de spiller. Uden et klasselink gemmer vi intet om et barn. Med et klasselink gemmer vi resultaterne for hver plads under et nummer og et dyrebillede, aldrig under et navn, så du kan se, hvordan det gik for din klasse.",
       "q5": "Hvilke betalingsmetoder og hvilken valuta bruger I?",
-      "a5": "Betalingen håndteres af Lemon Squeezy (kort, PayPal i mange lande) og trækkes i amerikanske dollars — din bank omregner til dagens kurs."
+      "a5": "Betalingen håndteres af Stripe, og abonnementet sælges via Link, Stripes betalingsside, som også tager sig af moms og kvitteringer. Du kan betale med kort, Apple Pay, Google Pay eller Link, og betalingssiden viser prisen i din egen valuta, hvor det er muligt (ellers i amerikanske dollars). På kontoudtoget begynder posteringsteksten med LINK.COM."
     }
   },
   "subscribeThanks": {

@@ -22,7 +22,7 @@ export async function generateMetadata({
 }
 
 /**
- * Lemon Squeezy checkout redirect target (checkout[redirect_url], lib/checkout.ts).
+ * Checkout return page: Stripe Checkout's success_url since 2026-12 (app/api/checkout/route.ts); before that the Lemon Squeezy redirect_url.
  * The webhook may land a few seconds after the redirect — copy manages that
  * expectation. New buyers (no account pre-checkout) get a password-setup email.
  */

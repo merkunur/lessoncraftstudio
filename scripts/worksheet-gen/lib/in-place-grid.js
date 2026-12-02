@@ -22,6 +22,13 @@ function merge(cfg, g) {
   for (const [k, v] of Object.entries(g || {})) out[k] = v && typeof v === 'object' && !Array.isArray(v) && cfg && cfg[k] && typeof cfg[k] === 'object' ? { ...cfg[k], ...v } : v;
   return out;
 }
+// (live fix round 10a, 2026-12-01) while a LISTED page builds, its entry is the current one: a type reads `bankAdd` (words of the
+// library added to that page's own bank — K-317), and every shared pool refuses the drawings of `drop` (lib/b2-common.js picExcluded)
+let _cur = null;
+/** the in-place entry of the page being built, or null */
+const current = () => _cur;
+/** true while a listed page that drops theme/noun is building */
+const dropped = (theme, noun) => !!(_cur && _cur.drop && _cur.drop.some((k) => k.toLowerCase() === (String(theme) + '/' + String(noun)).toLowerCase()));
 /** wrap a type spec's build once: a listed page builds with its in-place grid, every other page untouched */
 function wrap(spec) {
   if (!spec || typeof spec.build !== 'function' || spec.build.__inPlaceGrid) return spec;
@@ -33,7 +40,10 @@ function wrap(spec) {
     const self = e.grid ? { ...this, difficulty: { ...this.difficulty, [params.difficulty]: merge(this.difficulty[params.difficulty], e.grid) } } : this;
     // (live fix round 9, 2026-12-01) reseed: the page drawn from another seed of its own (print, screen and key alike: one seed)
     const ctx2 = e.reseed && ctx && ctx.rng && typeof ctx.rng.seed === 'string' ? { ...ctx, rng: require('./rng.js').makeRng(ctx.rng.seed + '|r9-reseed-' + e.reseed) } : ctx;
-    const r = build0.call(self, params, ctx2);
+    const prev = _cur;
+    let r;
+    _cur = e;
+    try { r = build0.call(self, params, ctx2); } finally { _cur = prev; }
     if (!e.strings) return r;
     // (live fix round 9, 2026-12-01) the page's own words follow its grid: the entry's instruction (render/render-instance.js reads strings.__inPlace)
     const put = (b) => { if (b && typeof b === 'object') b.strings = { ...(b.strings || {}), ...e.strings, __inPlace: true }; return b; };
@@ -43,4 +53,4 @@ function wrap(spec) {
   spec.build = inPlaceGridBuild;
   return spec;
 }
-module.exports = { wrap, keyOf, merge, map };
+module.exports = { wrap, keyOf, merge, map, current, dropped };

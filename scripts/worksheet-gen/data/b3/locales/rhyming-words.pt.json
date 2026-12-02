@@ -338,17 +338,6 @@
           "picOpened": true
         },
         {
-          "vocabKey": "doughnut",
-          "word": "rosquinha",
-          "pic": {
-            "theme": "bakery",
-            "noun": "doughnut"
-          },
-          "sameSpelling": true,
-          "productive": true,
-          "picOpened": true
-        },
-        {
           "vocabKey": "pinecone",
           "word": "pinha",
           "pic": {

@@ -217,6 +217,17 @@ function huntKinds(face, block, d, level, hitPos) {
   };
   return { kindOf, is };
 }
+/**
+ * (live fix round 10a, 2026-12-01) a LISTED page's own extra words (data/literacy/in-place-grid.json `bankAdd`: { L, items, foils }):
+ * drawings the library already holds, with the page's letter where the page needs it, added to that page's bank only — every other
+ * page reads the bank as it is (lib/in-place-grid.js current() is null outside a listed build).
+ */
+function withBankAdd(bank) {
+  const ip = require('../../lib/in-place-grid.js').current();
+  const a = ip && ip.bankAdd;
+  if (!a) return bank;
+  return { ...bank, letters: (bank.letters || []).map((l) => (l.L === a.L ? { ...l, items: [...(l.items || []), ...(a.items || [])], foils: [...(l.foils || []), ...(a.foils || [])] } : l)) };
+}
 function letterBlock(bank, L) {
   const b = (bank.letters || []).find((x) => x.L === L);
   if (!b) throw new Error(`K-317: letter "${L}" is not in the bank (letters: ${(bank.letters || []).map((x) => x.L).join(',')})`);
@@ -398,7 +409,17 @@ function pickWordHunt(rng, block, cfg, chunkLayer) {
   for (let k = 0; k < rows.length; k++) {
     if (capIdx.has(k) || !isName(rows[k].word, cfg.locale)) continue;
     const j = [...capIdx].find((x) => !isName(rows[x].word, cfg.locale));
-    if (j === undefined) throw new Error(`K-317: letter ${L}: more names than capitals rows (refuse)`);
+    if (j === undefined) {
+      // (live fix round 10a, 2026-12-01) more names than capitals rows, on a LISTED page (data/literacy/in-place-grid.json `capsSwap`):
+      // the name gives its row to the first unused word of the same letter count that is no name (no new draw). Every other page
+      // refuses here as before — a page whose guard redrew it after this refusal stays the page it was.
+      const ip = require('../../lib/in-place-grid.js').current();
+      const inRows = new Set(rows.map((x) => x.word));
+      const sub = ip && ip.capsSwap ? cand.find((x) => !inRows.has(x.word) && x.count === rows[k].count && !isName(x.word, cfg.locale)) : null;
+      if (!sub) throw new Error(`K-317: letter ${L}: more names than capitals rows (refuse)`);
+      rows[k] = sub;
+      continue;
+    }
     capIdx.delete(j); capIdx.add(k);
   }
   return rows.map((r, k) => {
@@ -441,7 +462,7 @@ module.exports = {
     const pubBank = loadBank(BANK, loc);
     const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1 && (!unit || pubBank.letters.some((l) => l.L === unit) || (pubBank.units || []).some((u) => u.u === unit));
     _published = published;
-    try { return this._buildWith(askBank(published ? pubBank : mergedBank(loc), loc), { theme, difficulty, locale: loc, unit }, ctx); } finally { _published = false; }
+    try { return this._buildWith(askBank(withBankAdd(published ? pubBank : mergedBank(loc)), loc), { theme, difficulty, locale: loc, unit }, ctx); } finally { _published = false; }
   },
   levelSetData, mergedBank,
 

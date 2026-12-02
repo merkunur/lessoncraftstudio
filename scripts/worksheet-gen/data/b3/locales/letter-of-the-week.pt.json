@@ -1885,27 +1885,6 @@
           ]
         },
         {
-          "theme": "bakery",
-          "noun": "doughnut",
-          "key": "doughnut",
-          "word": "rosquinha",
-          "graphemes": [
-            "r",
-            "o",
-            "s",
-            "qu",
-            "i",
-            "nh",
-            "a"
-          ],
-          "pos": 5,
-          "split": [
-            "ros",
-            "qui",
-            "nha"
-          ]
-        },
-        {
           "theme": "vehicles",
           "noun": "truck",
           "key": "truck",

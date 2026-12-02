@@ -92,7 +92,7 @@ const PICS = {
   Bäume: { pic: 'tree/oak', n: 2, apart: true }, Liegestuhl: { pic: 'beach/chair' }, Zwiebel: { pic: 'vegetables/onion' }, Vögel: { pic: 'spring/bird', n: 2, apart: true },
   Schaukel: { pic: 'toys/swing' }, Sonnenblume: { pic: 'flowers/sunflower' }, Eis: { pic: 'summer/ice_cream' },
   // (live fix round 9, 2026-12-01) the words that take the place of a must (r9/FIBEL-BANKS-9.md)
-  Roboter: { pic: 'toys/robot' }, Schwein: { pic: 'animals/pig' }, Sänger: { pic: 'music/singer' },
+  Roboter: { pic: 'toys/robot' }, Schwein: { pic: 'animals/pig' }, Sängerin: { pic: 'music/singer' },   // (live fix round 10b, REVIEW-13: the drawing is a woman)
 };
 
 /** pictures a hunt may offer as a FOIL (the code drops every one that begins with or carries a target of the page) */
@@ -243,7 +243,7 @@ const STAGES = [
   { n: 13, lesson: 'Die Umlaute Ä, Ö und Ü',
     units: [{ id: 'ä', card: 'Ää', lanes: ['Ä', 'ä'], anlaut: 'Bär', dots: true }, { id: 'ö', card: 'Öö', lanes: ['Ö', 'ö'], anlaut: 'Löwe', dots: true }, { id: 'ü', card: 'Üü', lanes: ['Ü', 'ü'], anlaut: 'Tür', dots: true }],
     hunt: { kind: 'chips', options: [
-      { chip: 'ä', pieces: ['ä'], pos: 'any', pool: ['Käse', 'Känguru', 'Hände', 'Sänger'] },   // (live fix round 9, 2026-12-01) Käfer → Känguru, Bälle → Sänger
+      { chip: 'ä', pieces: ['ä'], pos: 'any', pool: ['Käse', 'Känguru', 'Hände', 'Sängerin'] },   // (live fix round 9, 2026-12-01) Käfer → Känguru, Bälle → Sänger; (round 10b, REVIEW-13) → Sängerin: the drawing is a woman
       { chip: 'ö', pieces: ['ö'], pos: 'any', pool: ['Löffel', 'Schildkröte', 'Vögel'] },
       { chip: 'ü', pieces: ['ü'], pos: 'any', pool: ['Mütze', 'Küken', 'Würfel', 'Kürbis'] }] },
     read: ['Kä-se', 'Kü-ken', 'Löf-fel', 'Wür-fel', 'Kür-bis', 'Kä-fer', 'Müt-ze', 'Schild-krö-te'],

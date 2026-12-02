@@ -512,6 +512,11 @@ for (const keys of [["chick","duckling","duck"],["chicken","hen"],["pot","saucep
   const g = SHEET_GROUPS.find((x) => !x.locales && !x.pairWith && x.keys.some((k) => keys.includes(k)));
   if (g) { for (const k of keys) if (!g.keys.includes(k)) g.keys.push(k); } else SHEET_GROUPS.push({ id: 'r8-' + keys[0], keys: keys.slice(), locales: null });
 }
+// (round 10b, the coordinator's ruling 4) the sled / sleigh look-alike is about the WORDS: only where ONE word names both drawings
+// (de Schlitten, es trineo, it slitta, pt trenó, nl slee) may a sheet carry just one of them; where each has its own right word
+// (sv kälke / släde, da kælk / slæde, no kjelke / slede, fi kelkka / reki, en sled / sleigh, fr luge / traîneau) both may stand
+// (qa/verify-livefix-r10.js C59 recomputes these languages from the vocabulary)
+SHEET_GROUPS.find((g) => g.id === 'sled').locales = ['de', 'es', 'it', 'pt', 'nl'];
 
 // ── REVIEW-9 (2026-12-01, round 8: the native re-check of round 7; r8/review9-rules.js): every must class in all 11 languages (the
 // per-language refusals and their other names are in lib/picture-rules-r7-data.js); here the drawings named otherwise wherever printed
@@ -586,6 +591,15 @@ Object.assign(NAMED_PIC, {
   'kitchen tools/jar': SEVEN(['da'], 'REVIEW-10: a glass jar: «glas»', true),
   'at the supermarket/water': SEVEN(['it'], 'REVIEW-10: a water bottle; the object is «bottiglia» («Acqua»)', true),
   'christmas/bell': SEVEN(['nl'], 'REVIEW-10: a church bell is «klok»; «bel» is a doorbell or bike bell («Bel»)', true),
+  'zoo animals/antelope': SEVEN(ALL, 'REVIEW-13: the antelope drawing reads as a deer / fawn (it «cerbiatto»): retired in every language, printed or asked'),
+  'animals/antelope': SEVEN(ALL, 'REVIEW-13: the antelope drawing reads as a deer / fawn (it «cerbiatto»): retired in every language, printed or asked'),
+  'spring/garden': SEVEN(['fr'], 'REVIEW-13: a flower bed reads as «fleurs»', true),
+  'bakery/tart': SEVEN(['en'], 'REVIEW-13: a slice that reads as cake / pie', true),
+  'sports bw/badminton': SEVEN(['sv'], 'REVIEW-13: a sport printed under a shuttlecock («fjäderboll»)', true),
+  'vehicles/bulldozer': SEVEN(['en','de','es','pt','it','sv','da','no','fi'], 'REVIEW-14: the drawing is a yellow WHEEL LOADER: no bulldozer (no «gravemaskin» / «traktor»); batch B\'s crawler bulldozer replaces it once integrated (fr nl sound passed)'),
+  'camping/deer': SEVEN(['fr','de'], 'REVIEW-14: the drawing is a spotted FAWN without antlers: «cerf» / «Hirsch» name the antlered adult (fr K-327 «Cerf»); redraw queued'),
+  'music/cymbals': SEVEN(ALL, 'REVIEW-14: the drawing is a whole DRUM KIT, not a pair of cymbals (pt «Pratos»: a child says «bateria»); redraw queued'),
+  'winter/coat': SEVEN(['it'], 'REVIEW-14: a padded hooded jacket is «giubbotto» / «piumino»', true),
 });
 // REVIEW-10 ruling 1: a card page prints the everyday NOUN for the drawn object — an activity / verb word, a weather adjective or an
 // abstract word under a picture is refused on the card pages (CARD_TYPES), and only there (namedPic in the card context)

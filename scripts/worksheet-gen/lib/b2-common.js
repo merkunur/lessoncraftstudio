@@ -79,6 +79,8 @@ function askOffHas(theme, noun, loc) {
 function picExcluded(theme, noun, loc) {
   // (live fix round 8, REVIEW-10 ruling 6) a page round 8 republishes draws only read drawings or its live page's (lib/converge.js)
   if (!require('./converge.js').allows(theme, noun)) return true;
+  // (live fix round 10a) a listed page that drops a drawing (data/literacy/in-place-grid.json `drop`: a word fault its face kept)
+  if (require('./in-place-grid.js').dropped(theme, noun)) return true;
   const l = B2_EXCLUDE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
   if (l && l.includes(loc)) return true;
   if (_askOff && _askOff === loc && askOffHas(theme, noun, loc)) return true;

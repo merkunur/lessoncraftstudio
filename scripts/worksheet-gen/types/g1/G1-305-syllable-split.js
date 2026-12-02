@@ -206,7 +206,7 @@ function eligible(loc, theme, opts) {
   if (b.strictPool === 'policy_managed_absent' || l === 'da') pool = pool.filter((e) => daStrict(e.approved));
   if (b.refuse && b.refuse.finalMuteE) pool = pool.filter((e) => !MUTE_E.test(e.split[e.split.length - 1]));
   if (o.pool === 'tex') pool = pool.filter((e) => texAgreed(e.approved));
-  if (o.fresh) pool = pool.filter((e) => !refusedPicture(theme, e.noun) && !(LEVEL_SET_EXCLUDE[l] || []).includes(fold(e.word)));
+  if (o.fresh) pool = pool.filter((e) => !refusedPicture(theme, e.noun, l) && !(LEVEL_SET_EXCLUDE[l] || []).includes(fold(e.word)));
   if (o.fresh && o.kings && !KINGS_TEAMS_OK.includes(l)) pool = pool.filter((e) => e.split.every((syl) => kingRuns(syl, o.kings.vowels, o.kings.extra).every((r) => r.len === 1)));
   if (o.dots) pool = pool.filter((e) => !dotOnBoundary(e));
   if (o.blankLen) pool = pool.filter((e) => e.split.some((syl) => [...syl].length >= o.blankLen[0] && [...syl].length <= o.blankLen[1]));

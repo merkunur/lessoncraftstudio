@@ -12589,25 +12589,6 @@
       ]
      },
      {
-      "theme": "classroom",
-      "noun": "stapler",
-      "key": "stapler",
-      "word": "Hefter",
-      "graphemes": [
-       "h",
-       "e",
-       "f",
-       "t",
-       "e",
-       "r"
-      ],
-      "pos": 2,
-      "split": [
-       "hef",
-       "ter"
-      ]
-     },
-     {
       "theme": "around the house",
       "noun": "spoon",
       "key": "spoon",
@@ -21396,20 +21377,23 @@
      {
       "theme": "music",
       "noun": "singer",
-      "key": "singer",
-      "word": "Sänger",
+      "key": "female-singer",
+      "word": "Sängerin",
       "graphemes": [
        "s",
        "ä",
        "n",
        "g",
        "e",
-       "r"
+       "r",
+       "i",
+       "n"
       ],
       "pos": 1,
       "split": [
        "sän",
-       "ger"
+       "ge",
+       "rin"
       ]
      },
      {
@@ -57140,18 +57124,6 @@
       ]
      },
      {
-      "theme": "camping",
-      "noun": "log",
-      "key": "log",
-      "word": "tora",
-      "graphemes": [
-       "t",
-       "o",
-       "r",
-       "a"
-      ]
-     },
-     {
       "theme": "toys",
       "noun": "train",
       "key": "train",
@@ -57714,12 +57686,14 @@
       "theme": "camping",
       "noun": "log",
       "key": "log",
-      "word": "tora",
+      "word": "tronco",
       "graphemes": [
        "t",
-       "o",
        "r",
-       "a"
+       "o",
+       "n",
+       "c",
+       "o"
       ]
      },
      {
@@ -63396,12 +63370,14 @@
       "theme": "camping",
       "noun": "log",
       "key": "log",
-      "word": "tora",
+      "word": "tronco",
       "graphemes": [
        "t",
-       "o",
        "r",
-       "a"
+       "o",
+       "n",
+       "c",
+       "o"
       ]
      },
      {
@@ -77113,20 +77089,23 @@
      {
       "theme": "music",
       "noun": "singer",
-      "key": "singer",
-      "word": "zanger",
+      "key": "female-singer",
+      "word": "zangeres",
       "graphemes": [
        "z",
        "a",
        "n",
        "g",
        "e",
-       "r"
+       "r",
+       "e",
+       "s"
       ],
       "pos": 0,
       "split": [
        "zan",
-       "ger"
+       "ge",
+       "res"
       ]
      },
      {

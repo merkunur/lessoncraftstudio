@@ -14787,6 +14787,22 @@
       "e"
      ]
     ],
+    "female-singer": [
+     [
+      "c",
+      "a",
+      "n"
+     ],
+     [
+      "t",
+      "a",
+      "n"
+     ],
+     [
+      "t",
+      "e"
+     ]
+    ],
     "singing": [
      [
       "c",
@@ -18025,6 +18041,7 @@
     "sickle",
     "signpost",
     "singer",
+    "female-singer",
     "singing",
     "sink",
     "skating",

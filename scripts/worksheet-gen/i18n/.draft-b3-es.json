@@ -3307,6 +3307,7 @@
     "shrimp",
     "shy",
     "singer",
+    "female-singer",
     "singing",
     "sink",
     "skateboard",
@@ -11587,6 +11588,22 @@
      ]
     ],
     "singer": [
+     [
+      "c",
+      "a",
+      "n"
+     ],
+     [
+      "t",
+      "a",
+      "n"
+     ],
+     [
+      "t",
+      "e"
+     ]
+    ],
+    "female-singer": [
      [
       "c",
       "a",

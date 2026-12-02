@@ -6697,11 +6697,6 @@
     "laterL": false
    },
    {
-    "src": "camping/kettle",
-    "word": "Elkedel",
-    "laterL": true
-   },
-   {
     "src": "camping/map",
     "word": "Kort",
     "laterL": false

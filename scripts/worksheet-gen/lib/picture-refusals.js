@@ -295,5 +295,19 @@ const WORD_TRACING_REVIEW = [
   "christmas|mistletoe",
 ];
 if (typeof process === 'undefined' || !process.env || !process.env.LCS_OLD_REFUSALS) for (const r of WORD_TRACING_REVIEW) PICTURE_REFUSALS.add(r);
-const refusedPicture = (theme, noun) => PICTURE_REFUSALS.has(theme + '|' + noun);
-module.exports = { PICTURE_REFUSALS, refusedPicture };
+// live fix round 10b (2026-12-02, the coordinator's ruling 3): the drawings above refused because they show a PAIR — a pair is the
+// honest picture of a word that is PLURAL in the language. The vocabulary marks a plural-only word by giving its singular slot the
+// plural form (mittens «Fäustlinge / Fäustlinge», «Luvas», «Lapaset»): there the pair is kept. Every other refusal stands, and a
+// caller that passes no language is unchanged (refusedPicture(theme, noun) — the published-page tools that never asked).
+const PAIR_PICS = new Set(['winter|mittens', 'weather|mittens', 'winter|boots', 'camping|boots', 'clothing|boots', 'beach|sandals', 'summer|sandals',
+  'beach|flip-flops', 'clothing|flip-flops', 'summer|flip-flops', 'clothing|slippers', 'hospital|gloves', 'hospital|crutches']);
+let _M = null, _V = null;
+function pluralOnly(theme, noun, loc) {
+  if (!_M) _M = require('../image-cache/resolve.js').manifest();
+  if (!_V) _V = require('./b2-common.js').vocab();
+  const th = _M.themes && _M.themes[theme], e = th && th.nouns[noun];
+  const w = e && e.vocabKey && _V[e.vocabKey] && _V[e.vocabKey][loc];
+  return !!(w && w[0] && w[0] === w[1]);
+}
+const refusedPicture = (theme, noun, loc) => PICTURE_REFUSALS.has(theme + '|' + noun) && !(loc && PAIR_PICS.has(theme + '|' + noun) && pluralOnly(theme, noun, loc));
+module.exports = { PICTURE_REFUSALS, PAIR_PICS, refusedPicture };

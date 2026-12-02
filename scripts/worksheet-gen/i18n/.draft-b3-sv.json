@@ -4797,26 +4797,6 @@
        ]
       },
       {
-       "theme": "music",
-       "noun": "singer",
-       "key": "singer",
-       "word": "sångare",
-       "graphemes": [
-        "s",
-        "å",
-        "ng",
-        "a",
-        "r",
-        "e"
-       ],
-       "pos": 2,
-       "split": [
-        "sång",
-        "a",
-        "re"
-       ]
-      },
-      {
        "theme": "accessories",
        "noun": "suspenders",
        "key": "suspenders",
@@ -21241,7 +21221,7 @@
     "saxophone": "saxofon",
     "soccer": "fotboll",
     "tennis": "tennis",
-    "basketball": "basket",
+    "basketball": "basketboll",
     "swimming": "simning",
     "skating": "skridskoåkning",
     "biking": "cykla",
@@ -24579,8 +24559,8 @@
       {
        "theme": "music",
        "noun": "singer",
-       "vocabKey": "singer",
-       "word": "sångare",
+       "vocabKey": "female-singer",
+       "word": "sångerska",
        "gaps": [
         {
          "from": 2,
@@ -24589,7 +24569,7 @@
        ],
        "g": "ng",
        "side": "rule",
-       "plural": "sångare",
+       "plural": "sångerskor",
        "pluralGap": null
       }
      ],

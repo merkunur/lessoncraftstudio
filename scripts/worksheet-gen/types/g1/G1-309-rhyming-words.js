@@ -145,6 +145,23 @@ function mergedBank(loc) {
   // answer the child WRITES, even where the locale's spelling is otherwise trusted (German panel audit 2026-09-30)
   return { ...b, levelSetStrictSpelling: true, classes: [...classes, ...(x.classes || [])], couplets: [...(b.couplets || []), ...(x.couplets || [])] };
 }
+/**
+ * (live fix round 10a, 2026-12-01) a LISTED page's own extra rhyme classes (data/literacy/in-place-grid.json `rhymeAdd`: classes of
+ * words and drawings the library already holds, each pair rhyming by sound and meeting no class of the bank): added to that page's
+ * bank only — every other page reads the bank as it is (lib/in-place-grid.js current() is null outside a listed build).
+ */
+function withRhymeAdd(bank) {
+  const ip = require('../../lib/in-place-grid.js').current();
+  const a = ip && ip.rhymeAdd;
+  if (!a || !a.length) return bank;
+  // an entry with the id of a bank class adds members / near-miss foils to it; any other entry is a class of its own
+  const ids = new Set((bank.classes || []).map((c) => c.id));
+  const classes = (bank.classes || []).map((c) => {
+    const x = a.filter((e) => e.id === c.id);
+    return x.length ? { ...c, members: [...c.members, ...x.flatMap((e) => e.members || [])], nearMiss: [...(c.nearMiss || []), ...x.flatMap((e) => e.nearMiss || [])] } : c;
+  });
+  return { ...bank, classes: [...classes, ...a.filter((e) => !ids.has(e.id))] };
+}
 const RHY_SCREEN = require('../../lib/rhyming-words-screen.js');
 // live fix round 4 (2026-11-30, lib/ask-guard.js): while a page is drawn again without the drawings a child names
 // otherwise, the pinned rhyme classes leave them out too (members and near-miss foils)
@@ -278,8 +295,8 @@ module.exports = {
     // Level Set 2026-09-30: the published page (core level, copy 1) reads the published bank ONLY, byte-identical;
     // every other copy reads the bank merged with the native panels' additions (data/b3/rhyming-words-levelset.json)
     const published = difficulty === 2 && ((ctx && ctx.variant) || 1) === 1;
-    if (published) return this._buildWith(askBank(loadBank(BANK, loc), loc), { theme, difficulty, locale: loc, unit }, ctx);
-    const bank = askBank(mergedBank(loc), loc);
+    if (published) return this._buildWith(askBank(withRhymeAdd(loadBank(BANK, loc)), loc), { theme, difficulty, locale: loc, unit }, ctx);
+    const bank = askBank(withRhymeAdd(mergedBank(loc)), loc);
     // the screen version / answer key wrap the SAME printed instance (the print build, then its meta drives both)
     if (this.interactive && ctx && (ctx.interactive || ctx.answerKey)) {
       const built = this._buildWith(bank, { theme, difficulty, locale: loc, unit }, { ...ctx, interactive: false, answerKey: false });

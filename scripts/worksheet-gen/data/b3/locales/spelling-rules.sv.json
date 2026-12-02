@@ -2721,8 +2721,8 @@
         {
           "theme": "music",
           "noun": "singer",
-          "vocabKey": "singer",
-          "word": "sångare",
+          "vocabKey": "female-singer",
+          "word": "sångerska",
           "gaps": [
             {
               "from": 2,
@@ -2731,7 +2731,7 @@
           ],
           "g": "ng",
           "side": "rule",
-          "plural": "sångare",
+          "plural": "sångerskor",
           "pluralGap": null
         }
       ],

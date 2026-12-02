@@ -70,7 +70,7 @@
       "picOpened": true
      },
      {
-      "vocabKey": "singer",
+      "vocabKey": "female-singer",
       "theme": "music",
       "noun": "singer",
       "word": "singer",
@@ -2921,24 +2921,30 @@
       "picOpened": true
      },
      {
-      "vocabKey": "singer",
+      "vocabKey": "female-singer",
       "theme": "music",
       "noun": "singer",
-      "word": "Sänger",
+      "word": "Sängerin",
       "seg": [
        "S",
        "ä",
        "ng",
-       "er"
+       "e",
+       "r",
+       "i",
+       "n"
       ],
       "snd": [
        "z",
        "ɛ",
        "ŋ",
-       "ɐ"
+       "ə",
+       "r",
+       "ɪ",
+       "n"
       ],
       "silent": [],
-      "stem": "sänger",
+      "stem": "sängerin",
       "picOpened": true
      },
      {

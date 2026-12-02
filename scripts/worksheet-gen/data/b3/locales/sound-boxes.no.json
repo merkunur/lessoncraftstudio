@@ -415,6 +415,7 @@
     "shoulder",
     "shovel",
     "singer",
+    "female-singer",
     "skeleton",
     "sled",
     "sleigh",
@@ -4860,6 +4861,18 @@
       ]
     ],
     "singer": [
+      [
+        "s",
+        "a",
+        "n"
+      ],
+      [
+        "g",
+        "e",
+        "r"
+      ]
+    ],
+    "female-singer": [
       [
         "s",
         "a",

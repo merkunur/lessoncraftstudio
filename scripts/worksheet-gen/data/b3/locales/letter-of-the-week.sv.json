@@ -4134,26 +4134,6 @@
           ]
         },
         {
-          "theme": "music",
-          "noun": "singer",
-          "key": "singer",
-          "word": "sångare",
-          "graphemes": [
-            "s",
-            "å",
-            "ng",
-            "a",
-            "r",
-            "e"
-          ],
-          "pos": 2,
-          "split": [
-            "sång",
-            "a",
-            "re"
-          ]
-        },
-        {
           "theme": "accessories",
           "noun": "suspenders",
           "key": "suspenders",

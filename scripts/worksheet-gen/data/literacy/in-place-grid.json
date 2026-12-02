@@ -3372,7 +3372,31 @@
   },
   "why": "smaller grid: 8 → 6 (the level-1 grid of K-328, the task kept)",
   "slug": "lettre-de-la-semaine-k328-11-m",
-  "loc": "fr"
+  "loc": "fr",
+  "bankAdd": {
+   "L": "n",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "cloud",
+     "key": "cloud",
+     "word": "nuage",
+     "graphemes": [
+      "n",
+      "u",
+      "a",
+      "g",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "nuage"
+     ],
+     "_r10a": true
+    }
+   ]
+  },
+  "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
  },
  "K-328|it||2|m|9|1": {
   "grid": {
@@ -5322,7 +5346,31 @@
   "loc": "fr",
   "strings": {
    "instruction": "Repasse le grand N et le petit n. Entoure les trois images dont le nom commence par n, puis écris une ligne de chaque lettre."
-  }
+  },
+  "bankAdd": {
+   "L": "n",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "cloud",
+     "key": "cloud",
+     "word": "nuage",
+     "graphemes": [
+      "n",
+      "u",
+      "a",
+      "g",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "nuage"
+     ],
+     "_r10a": true
+    }
+   ]
+  },
+  "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
  },
  "K-317|fr||2|n|14|1": {
   "grid": {
@@ -5340,7 +5388,31 @@
   "loc": "fr",
   "strings": {
    "instruction": "Repasse le grand N et le petit n. Entoure les trois images dont le nom commence par n, puis écris une ligne de chaque lettre."
-  }
+  },
+  "bankAdd": {
+   "L": "n",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "cloud",
+     "key": "cloud",
+     "word": "nuage",
+     "graphemes": [
+      "n",
+      "u",
+      "a",
+      "g",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "nuage"
+     ],
+     "_r10a": true
+    }
+   ]
+  },
+  "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
  },
  "K-325|fr||2|x|21|1": {
   "grid": {
@@ -5377,7 +5449,31 @@
   "loc": "fr",
   "strings": {
    "instruction": "Repasse la lettre, puis entoure les trois images dont le nom cache un n au milieu ou à la fin, pas au début."
-  }
+  },
+  "bankAdd": {
+   "L": "n",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "cloud",
+     "key": "cloud",
+     "word": "nuage",
+     "graphemes": [
+      "n",
+      "u",
+      "a",
+      "g",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "nuage"
+     ],
+     "_r10a": true
+    }
+   ]
+  },
+  "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
  },
  "K-325|fr||3|s|50|1": {
   "grid": {
@@ -6720,5 +6816,360 @@
   "why": "smaller grid: 7 → 6 (the level-2 grid of G1-309, the task kept)",
   "slug": "palavras-que-rimam-dificil-g1309-14-ao",
   "loc": "pt"
+ },
+ "K-327|da||1|d|13|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ]
+    }
+   ]
+  },
+  "why": "round 10a: the letter block lacks the words this page needs; the library's «dør» (around the house/door) join this page's own bank (read where the page shows them)",
+  "slug": "ugens-bogstav-let-k327-13-d",
+  "loc": "da"
+ },
+ "K-327|fr||1|i|20|1": {
+  "bankAdd": {
+   "L": "i",
+   "items": [
+    {
+     "theme": "At the Supermarket",
+     "noun": "oil",
+     "key": "oil",
+     "word": "huile",
+     "graphemes": [
+      "h",
+      "u",
+      "i",
+      "l",
+      "e"
+     ],
+     "pos": 2,
+     "split": [
+      "huile"
+     ]
+    },
+    {
+     "theme": "around the house",
+     "noun": "carpet",
+     "key": "carpet",
+     "word": "tapis",
+     "graphemes": [
+      "t",
+      "a",
+      "p",
+      "i",
+      "s"
+     ],
+     "pos": 3,
+     "split": [
+      "tapis"
+     ]
+    }
+   ]
+  },
+  "why": "round 10a: the letter block lacks the words this page needs; the library's «huile» (At the Supermarket/oil), «tapis» (around the house/carpet) join this page's own bank (read where the page shows them)",
+  "slug": "lettre-de-la-semaine-facile-k327-20-i",
+  "loc": "fr"
+ },
+ "K-327|fr||1|e|16|1": {
+  "bankAdd": {
+   "L": "e",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "crab",
+     "key": "crab",
+     "word": "crabe",
+     "graphemes": [
+      "c",
+      "r",
+      "a",
+      "b",
+      "e"
+     ],
+     "pos": 4,
+     "split": [
+      "crabe"
+     ]
+    },
+    {
+     "theme": "zoo animals",
+     "noun": "tiger",
+     "key": "tiger",
+     "word": "tigre",
+     "graphemes": [
+      "t",
+      "i",
+      "g",
+      "r",
+      "e"
+     ],
+     "pos": 4,
+     "split": [
+      "tigre"
+     ]
+    },
+    {
+     "theme": "animals",
+     "noun": "dog",
+     "key": "dog",
+     "word": "chien",
+     "graphemes": [
+      "c",
+      "h",
+      "i",
+      "e",
+      "n"
+     ],
+     "pos": 3,
+     "split": [
+      "chien"
+     ]
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "apple",
+     "key": "apple",
+     "word": "pomme",
+     "graphemes": [
+      "p",
+      "o",
+      "m",
+      "m",
+      "e"
+     ],
+     "pos": 4,
+     "split": [
+      "pom",
+      "me"
+     ]
+    }
+   ]
+  },
+  "why": "round 10a: the letter block lacks the words this page needs; the library's «crabe» (beach/crab) join this page's own bank (read where the page shows them) · round 10b: REVIEW-14 names the fawn «cerf» in fr (camping/deer), so the page is drawn again with every asked drawing refused (lib/ask-guard.js) and loses «sel» and «vert» too: «tigre» (zoo animals/tiger), «chien» (animals/dog) and «pomme» (At the Supermarket/apple), each read in the fr letter role, take the three rows",
+  "slug": "lettre-de-la-semaine-facile-k327-16-e",
+  "loc": "fr"
+ },
+ "K-327|fr||3|e|32|1": {
+  "bankAdd": {
+   "L": "e",
+   "items": [
+    {
+     "theme": "bakery",
+     "noun": "pretzel",
+     "key": "pretzel",
+     "word": "bretzel",
+     "graphemes": [
+      "b",
+      "r",
+      "e",
+      "t",
+      "z",
+      "e",
+      "l"
+     ],
+     "pos": 2,
+     "split": [
+      "bretzel"
+     ]
+    }
+   ]
+  },
+  "why": "round 10a: the letter block lacks the words this page needs; the library's «bretzel» (bakery/pretzel) join this page's own bank (read where the page shows them)",
+  "slug": "lettre-de-la-semaine-difficile-k327-32-e",
+  "loc": "fr"
+ },
+ "G1-313|it|At the Supermarket|1||4|": {
+  "drop": [
+   "At the Supermarket/peach"
+  ],
+  "pending": [
+   "At the Supermarket/sauce (a redraw: the ketchup bottle drawn as a plain sauce)"
+  ],
+  "why": "round 10a: the sound-box face kept the round orange fruit (a word fault: pesca, albicocca, mandarino); the page drops it — it builds once the sauce is redrawn",
+  "slug": "scatole-dei-suoni-facile-al-supermercato-g1313-4",
+  "loc": "it"
+ },
+ "G1-313|pt|bakery|3||5|": {
+  "drop": [
+   "bakery/bun"
+  ],
+  "pending": [
+   "bakery/doughnut (a redraw, DOUBTFUL: Brazilian children say «donut», the bank word is «rosquinha»)"
+  ],
+  "why": "round 10a: the sound-box face kept the bun (two regional names: pão francês, pãozinho, cacetinho); the page drops it — it builds once the doughnut is redrawn and its word settled",
+  "slug": "caixinhas-de-sons-dificil-padaria-g1313-5",
+  "loc": "pt"
+ },
+ "G1-309|it||3||12|1": {
+  "rhymeAdd": [
+   {
+    "id": "one",
+    "nearMiss": [
+     {
+      "vocabKey": "eagle",
+      "word": "aquila",
+      "pic": {
+       "theme": "4th of July",
+       "noun": "eagle"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   },
+   {
+    "id": "etto",
+    "nearMiss": [
+     {
+      "vocabKey": "crow",
+      "word": "corvo",
+      "pic": {
+       "theme": "birds 2",
+       "noun": "crow"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   },
+   {
+    "id": "ello",
+    "nearMiss": [
+     {
+      "vocabKey": "camper",
+      "word": "camper",
+      "pic": {
+       "theme": "camping",
+       "noun": "camper"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   },
+   {
+    "id": "ana",
+    "nearMiss": [
+     {
+      "vocabKey": "shirt",
+      "word": "camicia",
+      "pic": {
+       "theme": "clothing",
+       "noun": "shirt"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   }
+  ],
+  "why": "round 10a: the page test (R12-2) left a row class without a near-miss foil; library words that begin like a member and do not rhyme join this page's near-miss foils: one «aquila», etto «corvo», ello «colibrì», ana «camicia»",
+  "slug": "parole-in-rima-difficile-g1309-12",
+  "loc": "it"
+ },
+ "G1-309|fr||3||12|1": {
+  "rhymeAdd": [
+   {
+    "id": "ee",
+    "nearMiss": [
+     {
+      "vocabKey": "panda",
+      "word": "panda",
+      "pic": {
+       "theme": "zoo animals",
+       "noun": "panda"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   },
+   {
+    "id": "in",
+    "nearMiss": [
+     {
+      "vocabKey": "tractor",
+      "word": "tracteur",
+      "pic": {
+       "theme": "vehicles",
+       "noun": "tractor"
+      },
+      "sameSpelling": true,
+      "productive": true,
+      "picOpened": true
+     }
+    ],
+    "members": []
+   }
+  ],
+  "why": "round 10a: the page test (R12-2) left a row class without a near-miss foil; library words that begin like a member and do not rhyme join this page's near-miss foils: ee «canoë», in «maïs»",
+  "slug": "mots-qui-riment-difficile-g1309-12",
+  "loc": "fr"
+ },
+ "K-327|it||1|t|23|1": {
+  "capsSwap": true,
+  "why": "round 10a: the page drew more names than capitals rows; the name gives its row to the first unused word of the same letter count that is no name (K-317 capsSwap)",
+  "slug": "lettera-della-settimana-facile-k327-23-t",
+  "loc": "it"
+ },
+ "K-327|nl||1|d|14|1": {
+  "capsSwap": true,
+  "why": "round 10a: the page drew more names than capitals rows; the name gives its row to the first unused word of the same letter count that is no name (K-317 capsSwap)",
+  "slug": "letter-van-de-week-makkelijk-k327-14-d",
+  "loc": "nl"
+ },
+ "K-317|fr||1|n|32|1": {
+  "bankAdd": {
+   "L": "n",
+   "items": [
+    {
+     "theme": "beach",
+     "noun": "cloud",
+     "key": "cloud",
+     "word": "nuage",
+     "graphemes": [
+      "n",
+      "u",
+      "a",
+      "g",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "nuage"
+     ],
+     "_r10a": true
+    }
+   ]
+  },
+  "loc": "fr",
+  "slug": "lettre-de-la-semaine-facile-k317-32-n",
+  "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
  }
 }

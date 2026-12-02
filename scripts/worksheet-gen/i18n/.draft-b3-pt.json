@@ -1999,7 +1999,7 @@
         "biking": "ciclismo",
         "chess": "xadrez",
         "cupcake": "cupcake",
-        "donut": "rosquinha",
+        "donut": "donut",
         "lollipop": "pirulito",
         "popsicle": "picolé",
         "waffle": "waffle",
@@ -4275,27 +4275,6 @@
               ]
             },
             {
-              "theme": "bakery",
-              "noun": "doughnut",
-              "key": "doughnut",
-              "word": "rosquinha",
-              "graphemes": [
-                "r",
-                "o",
-                "s",
-                "qu",
-                "i",
-                "nh",
-                "a"
-              ],
-              "pos": 5,
-              "split": [
-                "ros",
-                "qui",
-                "nha"
-              ]
-            },
-            {
               "theme": "vehicles",
               "noun": "truck",
               "key": "truck",
@@ -5567,9 +5546,7 @@
         "doll",
         "dolphin",
         "domino",
-        "donut",
         "door",
-        "doughnut",
         "dove",
         "dragon",
         "dragonfly",
@@ -8694,21 +8671,6 @@
             "o"
           ]
         ],
-        "donut": [
-          [
-            "r",
-            "o",
-            "s"
-          ],
-          [
-            "qu",
-            "i"
-          ],
-          [
-            "nh",
-            "a"
-          ]
-        ],
         "door": [
           [
             "p",
@@ -8717,21 +8679,6 @@
           ],
           [
             "t",
-            "a"
-          ]
-        ],
-        "doughnut": [
-          [
-            "r",
-            "o",
-            "s"
-          ],
-          [
-            "qu",
-            "i"
-          ],
-          [
-            "nh",
             "a"
           ]
         ],
@@ -10824,11 +10771,12 @@
         "log": [
           [
             "t",
-            "o"
+            "r",
+            "on"
           ],
           [
-            "r",
-            "a"
+            "c",
+            "o"
           ]
         ],
         "lollipop": [
@@ -17838,15 +17786,6 @@
           ]
         },
         {
-          "key": "doughnut",
-          "word": "rosquinha",
-          "split": [
-            "ros",
-            "qui",
-            "nha"
-          ]
-        },
-        {
           "key": "dove",
           "word": "pomba",
           "split": [
@@ -20036,17 +19975,6 @@
               "pic": {
                 "theme": "around the house",
                 "noun": "kitchen"
-              },
-              "sameSpelling": true,
-              "productive": true,
-              "picOpened": true
-            },
-            {
-              "vocabKey": "doughnut",
-              "word": "rosquinha",
-              "pic": {
-                "theme": "bakery",
-                "noun": "doughnut"
               },
               "sameSpelling": true,
               "productive": true,

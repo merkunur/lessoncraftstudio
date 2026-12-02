@@ -19,6 +19,10 @@ const MANIFEST = path.join(CACHE, 'manifest.json');
 //   vegetables/turnip is a solid red BEET (the black-and-white turnip, a white bulb, stays; the letter-of-the-week rows
 //   that pinned the colour one for "nauris" and "navet" left their banks).
 // A picture that shows a thing the vocabulary HAS a word for keeps its place under that word instead (RENAMED_PICTURES):
+//   (live fix round 10b, REVIEW-13: the winter hat is a knitted bobble cap — the beanie of clothing / accessories; the music singer
+//   is a woman — female-singer, de «Sängerin», fr «Chanteuse», pt «Cantora», nl «Zangeres»; occupations/singer, a man, keeps singer)
+//   (REVIEW-14: the camping kettle is a STOVETOP kettle — stovetop-kettle, de «Wasserkessel», nl «fluitketel», sv «kittel», da «kedel»,
+//   no «kjele», fi «pannu»; it stays off the naming pages there: children say «teapot»)
 // its pages keep their layout and print the right word.
 //   2026-11-25: space bw/sky is a crescent MOON with two stars (the theme has no other moon).
 // (space/venus, a banded orange planet, was weighed and KEPT: Venus is drawn with swirled cloud bands in picture books
@@ -28,7 +32,7 @@ const MANIFEST = path.join(CACHE, 'manifest.json');
 //   the key «mail-truck» (de/nl Postauto, sv/da/no Postbil, it Furgone postale, fr Camion postal …); the key «truck» stays right for
 //   the vehicles and toys trucks.
 const WRONG_PICTURES = { 'Things That Fly': ['firefly'], 'kitchen tools': ['timer'], vegetables: ['turnip'] };
-const RENAMED_PICTURES = { 'space bw': { sky: 'moon' }, 'post office': { truck: 'mail-truck' } };
+const RENAMED_PICTURES = { 'space bw': { sky: 'moon' }, 'post office': { truck: 'mail-truck' }, winter: { hat: 'beanie' }, music: { singer: 'female-singer' }, camping: { kettle: 'stovetop-kettle' } };
 let _manifest = null;
 function manifest() {
   if (!_manifest) {

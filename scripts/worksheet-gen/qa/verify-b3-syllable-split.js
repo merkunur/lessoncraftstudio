@@ -493,7 +493,9 @@ function sectionFaceData() {
   for (const t of WAVE_THEMES) ok(en('cloze', t).refused === !clozeShip.includes(t), `design: cloze en ${t} ${clozeShip.includes(t) ? 'ships' : 'refused'} (pool ${en('cloze', t).pool.length})`);
   ok(en('cloze', 'animals').pool.length === 9 && en('cloze', 'clothing').pool.length === 8 && en('cloze', 'around the house').pool.length === 15 && en('cloze', 'At the Supermarket').pool.length === 15, 'design: cloze en animals 9 / clothing 8 / house 15 / supermarket 15 (round 8: the curtains, the butter, the cherry, the pretzels refused — REVIEW-9 / REVIEW-10)');
   for (const t of WAVE_THEMES) ok(en('scramble', t).refused, `design: scramble en ${t} REFUSED (t3 ${en('scramble', t).pool.filter((e) => e.count >= 3).length})`);
-  const sortShip = ['fruits', 'vehicles', 'zoo animals', 'clothing', 'around the house', 'At the Supermarket', 'forest creatures', 'ocean life'];
+  // (round 10b, REVIEW-14: the en vehicles/bulldozer is a wheel loader, named otherwise until batch B's crawler bulldozer is integrated —
+  // the sort face loses its fourth three-syllable word, «bulldozer», and en vehicles is refused; it ships again with the new drawing)
+  const sortShip = ['fruits', 'zoo animals', 'clothing', 'around the house', 'At the Supermarket', 'forest creatures', 'ocean life'];
   for (const t of WAVE_THEMES) ok(en('sort', t).refused === !sortShip.includes(t), `design: sort en ${t} ${sortShip.includes(t) ? 'ships' : 'refused'} (${en('sort', t).why})`);
   for (const t of WAVE_THEMES) ok(en('kings', t).refused && en('kings', t).why === 'bank kings:false', `design: kings en ${t} REFUSED by the bank`);
   for (const t of WAVE_THEMES) ok(en('rewrite', t).refused === (t === 'body parts'), `design: rewrite en ${t} (full pool, same cells as the base)`);

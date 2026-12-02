@@ -66,7 +66,7 @@ const lookAlike = (a, b) => RAC.confusable(a, b) || BLEND_LOOKALIKE.some((g) => 
  */
 const SB_EXCLUDE = {};
 const isFresh = (difficulty, ctx) => !(Number(difficulty) === 2 && ((ctx && ctx.variant) || 1) === 1);
-const levelSetPool = (pool, theme, loc) => pool.filter((e) => !refusedPicture(theme, e.noun) && !(SB_EXCLUDE[loc] || []).includes(e.vocabKey));
+const levelSetPool = (pool, theme, loc) => pool.filter((e) => !refusedPicture(theme, e.noun, loc) && !(SB_EXCLUDE[loc] || []).includes(e.vocabKey));
 /**
  * A word whose boxes have two right fillings, kept off EVERY page, the published ones too (2026-11-15, de check review):
  * a picture every child names otherwise (lib/picture-name-risk.js UNAIDED_KEYS: the wolf is «Hund», the hen «Huhn»), and
@@ -290,7 +290,7 @@ module.exports = {
       const targetKeys = new Set(picks.map((e) => e.vocabKey)), targetWords = new Set(picks.map((e) => e.word.toLocaleLowerCase(loc)));
       const foils = distinctByWord(entriesFor(theme, loc).map((x) => ({ ...x, word: displayWord(x.singular, loc) }))
         .filter((x) => !targetKeys.has(x.vocabKey) && !targetWords.has(x.word.toLocaleLowerCase(loc)))
-        .filter((x) => !fresh || !refusedPicture(theme, x.noun)), (x) => x.word.toLocaleLowerCase(loc));
+        .filter((x) => !fresh || !refusedPicture(theme, x.noun, loc)), (x) => x.word.toLocaleLowerCase(loc));
       const need = d.cards * (d.choices - 1);
       // new pages: each row's pictures are pairwise NOT look-alikes (two right answers otherwise — the Müsli row: muesli
       // beside porridge); the published pages keep their own draw
@@ -306,7 +306,7 @@ module.exports = {
       const deal = (picks) => {
         const targetKeys = new Set(picks.map((e) => e.vocabKey)), targetWords = new Set(picks.map((e) => e.word.toLocaleLowerCase(loc)));
         const lc = (w) => w.toLocaleLowerCase(loc);
-        const all = distinctByWord(entriesFor(theme, loc).map((x) => ({ ...x, word: displayWord(x.singular, loc) })).filter((x) => !refusedPicture(theme, x.noun)), (x) => lc(x.word));
+        const all = distinctByWord(entriesFor(theme, loc).map((x) => ({ ...x, word: displayWord(x.singular, loc) })).filter((x) => !refusedPicture(theme, x.noun, loc)), (x) => lc(x.word));
         const outside = (es) => { const ks = new Set(es.flatMap((e) => [e.vocabKey, lc(e.word)])); return all.filter((x) => !ks.has(x.vocabKey) && !ks.has(lc(x.word))); };
         const kindOf = (e) => e.chunks.length + '|' + (e.wideCount > 0), pageKinds = new Set(picks.map(kindOf));
         const off = outside(pool), offKind = outside(pool.filter((e) => pageKinds.has(kindOf(e))));

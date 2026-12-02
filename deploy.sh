@@ -528,18 +528,16 @@ done
 echo "✅ Payment env present (webhook secret + API key + store id)"
 
 # Stripe Managed Payments (2026-12; LS closed to new orders on 2 Dec 2026 and stops processing on 31 Mar 2027).
-# The live set is all-or-nothing: a partial set means checkout or the webhook breaks for real buyers -> FATAL.
-# None at all only WARNs (the site cannot sell, but nothing that worked is broken). LCS_-prefixed on purpose: the
-# seller era left stale STRIPE_* values in this file. TODO at launch: make the live set required (FATAL when absent).
+# Stripe sells since 3 Dec 2026: every live var is required -> FATAL when any is missing (a deploy without them would
+# leave the pricing page unable to sell and every Stripe renewal unrecorded). LCS_-prefixed on purpose: the seller
+# era left stale STRIPE_* values in this file. The sandbox set (LCS_STRIPE_TEST_*) is optional (admin tests + canary).
 STRIPE_LIVE_VARS="LCS_STRIPE_SECRET_KEY LCS_STRIPE_WEBHOOK_SECRET LCS_STRIPE_PRICE_YEARLY LCS_STRIPE_PRICE_MONTHLY LCS_STRIPE_PRODUCT_IDS"
-STRIPE_SET=0; STRIPE_MISSING=""
+STRIPE_MISSING=""
 for V in $STRIPE_LIVE_VARS; do
     VAL=$(grep -m1 "^${V}=" "$PAY_ENV" | sed "s/^${V}=//")
-    if [ -n "$VAL" ]; then STRIPE_SET=$((STRIPE_SET+1)); else STRIPE_MISSING="$STRIPE_MISSING $V"; fi
+    [ -z "$VAL" ] && STRIPE_MISSING="$STRIPE_MISSING $V"
 done
-if [ "$STRIPE_SET" -eq 0 ]; then
-    echo "⚠️  WARN: no live Stripe env (LCS_STRIPE_*) — the pricing page cannot sell until it is set"
-elif [ -n "$STRIPE_MISSING" ]; then
+if [ -n "$STRIPE_MISSING" ]; then
     echo ""
     echo "⛔ FATAL: the live Stripe env is incomplete in ${PAY_ENV}; missing:${STRIPE_MISSING}"
     echo "   Refusing to deploy — checkout or the Stripe webhook would fail for real buyers."

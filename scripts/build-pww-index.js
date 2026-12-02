@@ -88,7 +88,10 @@ const THEME_KEY_ALIAS = {
 /* One filename, two pictures (2026-11-03: the wall still printed the bird word «Kranich / Trane» under the vehicles
    crane and the fingernail word «Negl» under the tools nail). Keyed "folder|noun"; the same table as
    build-activity-picture-index.js KEY_ALIAS and worksheet-gen image-cache/pull-themes.js THEME_NOUN_KEY. */
-const NOUN_KEY_ALIAS = { 'tools|nail': 'metal-nail', 'vehicles|crane': 'construction-crane' };
+const NOUN_KEY_ALIAS = { 'tools|nail': 'metal-nail', 'vehicles|crane': 'construction-crane',
+  /* (live fix rounds 8 and 10b: the drawings the worksheet generator re-keys — scripts/worksheet-gen/image-cache/resolve.js
+     RENAMED_PICTURES) the mail van, the bobble cap, the woman singer, the stovetop camping kettle */
+  'post office|truck': 'mail-truck', 'winter|hat': 'beanie', 'music|singer': 'female-singer', 'camping|kettle': 'stovetop-kettle' };
 /* Cards the wall must not show: the colours violet drop is the purple drop's twin (a child cannot tell them apart) and
    its vocab key names the FLOWER (Veilchen, Viol, Orvokki — the flowers theme owns that picture). */
 const SKIP_CARDS = new Set(['colors|violet']);

@@ -50,7 +50,11 @@ function loadVocab() {
 const nounOf = (stem) => stem.replace(/\s*\d+$/, '').trim().toLowerCase();
 /* A file stem that names a DIFFERENT vocab entry than its own spelling: tools/nail is a metal nail, but
    vocab `nail` is the fingernail (fr Ongle, es Uña, da Negl …) — the metal one is `metal-nail` (fr Clou, da Søm). */
-const KEY_ALIAS = { 'tools|nail': 'metal-nail', 'around the house|brush': 'paint-brush', 'vehicles|crane': 'construction-crane' };
+const KEY_ALIAS = { 'tools|nail': 'metal-nail', 'around the house|brush': 'paint-brush', 'vehicles|crane': 'construction-crane',
+  /* (live fix rounds 8 and 10b: the drawings the worksheet generator re-keys — scripts/worksheet-gen/image-cache/resolve.js
+     RENAMED_PICTURES; the native reads REVIEW-10, REVIEW-13, REVIEW-14) the mail VAN lettered POST, the knitted bobble cap, the
+     woman singer, the stovetop camping kettle */
+  'post office|truck': 'mail-truck', 'winter|hat': 'beanie', 'music|singer': 'female-singer', 'camping|kettle': 'stovetop-kettle' };
 
 function build() {
   const vocab = loadVocab();

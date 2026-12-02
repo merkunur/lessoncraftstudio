@@ -163,6 +163,9 @@ export async function GET(request: NextRequest) {
         // home page Subscribe CTA branch 3 ("already subscribed"). Cast at the seam: the
         // local Prisma client predates the migration; production builds regenerate it.
         lsSubscriptionId: (user.subscription as any).lsSubscriptionId ?? null,
+        // Stripe subscription identifier (Stripe Managed Payments, from 2026-12). With planName above it lets the
+        // same predicates count a Stripe-billed subscriber (hasLcsBilling, lib/entitlements.ts).
+        stripeSubscriptionId: user.subscription.stripeSubscriptionId ?? null,
         limits: userLimits,
       } : null,
       usage: {

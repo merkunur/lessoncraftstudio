@@ -85,11 +85,28 @@ pull_dumps() {
   $SSH 'find /opt/lessoncraftstudio/backups -maxdepth 1 -type d -name ".pull.??????" -mmin +60 -exec rm -rf {} +'
 
   prune_dumps
+  pull_server_env
   # Class results (Daily Teaching System, Part 9): a dump kept longer than 35 days holds no class data, so what a teacher
   # deleted is gone from every copy within five weeks (scripts/class-results/strip-class-data.js; counts only).
   node "$(dirname "$0")/../class-results/strip-class-data.js" "$BACKUP_DIR" || { say "FAIL: class data could not be removed from the old database copies"; DUMPS_FAILED=1; }
 }
 
+
+# The server's settings files (2026-12-03 payment review): the Stripe / Lemon Squeezy keys, webhook secrets, SMTP and
+# database passwords exist only on the server; a lost or damaged file would stop payments until each secret is found
+# again in four dashboards. A copy goes to the PC's secrets folder (never to git, never to the backup folder): the
+# current one, plus the previous one when it changed (no duplicates).
+pull_server_env() {
+  local DEST="$HOME/.lcs-secrets/server-env"
+  mkdir -p "$DEST"
+  for f in /opt/lessoncraftstudio/frontend/.env.production /opt/lessoncraftstudio/.deploy-env; do
+    local name; name=$(basename "$f")
+    if ! scp -q -o BatchMode=yes -i "$KEY" "$HOST:$f" "$DEST/$name.new"; then say "WARN: could not copy the server's $name"; rm -f "$DEST/$name.new"; continue; fi
+    if [ -f "$DEST/$name" ] && cmp -s "$DEST/$name" "$DEST/$name.new"; then rm -f "$DEST/$name.new"; continue; fi
+    [ -f "$DEST/$name" ] && mv -f "$DEST/$name" "$DEST/$name.previous"
+    mv -f "$DEST/$name.new" "$DEST/$name" && say "copied the server's $name to $DEST"
+  done
+}
 
 say "=== deck backup pull start (dry-run=$DRY) → $OUT"
 # a .part a KILLED run left behind (a killed run cannot reach fail(), which removes it): 297 GB of them on 2026-11-30

@@ -14,6 +14,7 @@ import {
   encodeStripeForm,
   billingIntervalOf,
   productIdOf,
+  stillBills,
 } from '../../frontend/lib/stripe.ts';
 import { hasLcsBilling, isSubscriptionUsable } from '../../frontend/lib/entitlements.ts';
 
@@ -65,6 +66,17 @@ check('invoice sub legacy', subscriptionIdOfInvoice({ subscription: 'sub_2' }), 
 check('invoice sub none', subscriptionIdOfInvoice({}), null);
 check('cancel_at_period_end', cancelsAtPeriodEnd({ cancel_at_period_end: true, status: 'active' }), true);
 check('cancel_at set, active', cancelsAtPeriodEnd({ cancel_at: 1_800_000_000, status: 'active' }), true);
+// stillBills — the paying-twice guard (a second purchase is refused only while the first still takes money)
+check('stillBills active', stillBills({ status: 'active', cancel_at_period_end: false }), true);
+check('stillBills trialing', stillBills({ status: 'trialing' }), true);
+check('stillBills past_due', stillBills({ status: 'past_due' }), true);
+check('stillBills unpaid', stillBills({ status: 'unpaid' }), true);
+check('stillBills active but ending', stillBills({ status: 'active', cancel_at_period_end: true }), false);
+check('stillBills active with cancel_at', stillBills({ status: 'active', cancel_at: 1_800_000_000 }), false);
+check('stillBills canceled', stillBills({ status: 'canceled' }), false);
+check('stillBills incomplete', stillBills({ status: 'incomplete' }), false);
+check('stillBills incomplete_expired', stillBills({ status: 'incomplete_expired' }), false);
+check('stillBills nothing', stillBills(null), false);
 check('cancel_at set, canceled', cancelsAtPeriodEnd({ cancel_at: 1_800_000_000, status: 'canceled' }), false);
 check('not cancelling', cancelsAtPeriodEnd({ cancel_at_period_end: false, cancel_at: null, status: 'active' }), false);
 

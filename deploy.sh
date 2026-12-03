@@ -43,6 +43,14 @@ echo "LessonCraftStudio Deployment Script"
 echo "=========================================="
 echo ""
 
+# Deploy lock (2026-12-03, payment review): two deploys at once would build into the same .next, stage the same
+# release and switch twice — the second could put half-built files live. The lock is released when this script ends.
+exec 9>/var/lock/lcs-deploy.lock
+if ! flock -n 9; then
+    echo "⛔ FATAL: another deploy is running (lock /var/lock/lcs-deploy.lock). Wait for it to finish, then deploy again."
+    exit 1
+fi
+
 # ============================================
 # SAMPLE PROTECTION - ISOLATED STORAGE
 # ============================================
@@ -547,6 +555,21 @@ else
     echo "✅ Stripe env present (secret key + webhook secret + prices + products)"
 fi
 
+# Payment protection (2026-12-03 payment review, docs/ops/payments-runbook.md). Before the build:
+#  - the payment settings have the right SHAPE (no quotes, live key in the live slot, written once, e-mail on, mode 600);
+#  - the payment wiring is intact (an unrelated edit to middleware, Cloudflare rules, schema, routes or this script
+#    could stop payments being recorded): payment-contract.test.js;
+#  - the Stripe helper functions still compute the right answers (signature, status, periods, paying-twice rule).
+echo "💳 Payment settings shape, payment wiring contract, Stripe helper tests..."
+node /opt/lessoncraftstudio/scripts/payments/check-payment-env.js --file="$PAY_ENV" || { echo "⛔ FATAL: the payment settings are malformed (see above). Refusing to deploy."; exit 1; }
+node /opt/lessoncraftstudio/scripts/payments/payment-contract.test.js || { echo "⛔ FATAL: a change would break the payment system (see above). Refusing to deploy."; exit 1; }
+# the checks themselves still work: each must FAIL on a deliberately broken copy
+node /opt/lessoncraftstudio/scripts/payments/payment-contract.test.js --poison > /dev/null || { echo "⛔ FATAL: payment-contract.test.js --poison: a payment check can no longer fail"; exit 1; }
+node /opt/lessoncraftstudio/scripts/payments/check-payment-env.js --poison > /dev/null || { echo "⛔ FATAL: check-payment-env.js --poison: a settings check can no longer fail"; exit 1; }
+bash /opt/lessoncraftstudio/scripts/payments/scan-bundle-secrets.sh --poison > /dev/null || { echo "⛔ FATAL: scan-bundle-secrets.sh --poison: the secret scan can no longer find a secret"; exit 1; }
+node --experimental-transform-types /opt/lessoncraftstudio/scripts/payments/test-stripe-lib.mts 2>/dev/null | tail -1
+[ "${PIPESTATUS[0]}" -eq 0 ] || { echo "⛔ FATAL: the Stripe helper tests fail (scripts/payments/test-stripe-lib.mts). Refusing to deploy."; exit 1; }
+
 # Disk-space guard (added 2026-09-11 after the disk audit). A Next build writes several GB
 # (.next/cache alone is ~2.6 GB) and the 2026-06-16 full disk crashed Postgres. Abort well
 # before that; warn early so the weekly housekeeping/backup trend is visible at every deploy.
@@ -601,6 +624,10 @@ done
 rm -f "$BUILD_LOG"
 [ "$BUILD_RC" -eq 0 ] || { echo "BUILD FAILED (OOM or >90 min) — check the log for 'heap out of memory' vs a genuine hang. Aborting."; exit 1; }
 
+# No payment secret may be in the files browsers download (2026-12-03 payment review).
+echo "🔎 Payment secrets in the browser files..."
+bash /opt/lessoncraftstudio/scripts/payments/scan-bundle-secrets.sh .next/static .env.production || { echo "⛔ FATAL: a secret would be published to every visitor (see above). Refusing to deploy."; exit 1; }
+
 # 4b. Stage new release under releases/<BUILD_ID> (zero-downtime)
 # The running server continues serving from releases/current/ while we prepare
 echo ""
@@ -646,7 +673,8 @@ echo "   → Copying config + env into staged release"
 cp package.json "$RELEASE_DIR/package.json"
 cp next.config.js "$RELEASE_DIR/next.config.js"
 cp .env.production "$RELEASE_DIR/.env.production"
-[ -f .env ] && cp .env "$RELEASE_DIR/.env"
+chmod 600 "$RELEASE_DIR/.env.production"   # it holds the payment secrets: root only (2026-12-03)
+[ -f .env ] && cp .env "$RELEASE_DIR/.env" && chmod 600 "$RELEASE_DIR/.env"
 if [ ! -L "$RELEASE_DIR/public" ] || [ ! -L "$RELEASE_DIR/node_modules" ]; then
     echo "FATAL: release symlinks missing"; rm -rf "$RELEASE_DIR"; exit 1
 fi
@@ -676,6 +704,23 @@ for prev in $(ls -1dt "$ARCHIVE"/*/ 2>/dev/null); do
 done
 for old in $(ls -1dt "$ARCHIVE"/*/ 2>/dev/null | tail -n +$((KEEP+1))); do rm -rf "${old%/}"; done
 echo "   ✅ staged static = current + ${RETAINED} previous build(s)"
+
+# 5b. Pre-switch payment gate (2026-12-03 payment review): the NEW release is started on 127.0.0.1:3099 and the full
+#     payment canary + a live checkout probe run against it. A failure means the switch does NOT happen: the live site
+#     keeps the old code, and the operator is e-mailed. A genuine emergency during a Stripe outage (checkout cannot
+#     open, so the gate fails for a reason outside our code): PAYMENT_GATE_OVERRIDE=1 bash deploy.sh — warns instead.
+echo ""
+echo "💳 Pre-switch payment gate (the new release on 127.0.0.1:3099)..."
+if bash /opt/lessoncraftstudio/scripts/payments/preflip-payment-gate.sh "$(cd "$RELEASE_DIR" && pwd)" 9>&-; then
+    ( set -a; . ./.env.production; set +a; node /opt/lessoncraftstudio/scripts/ops/notify-operator.js --clear=payment-preflip --subject="Deploys pass the payment test again" ) > /dev/null 2>&1 || true
+elif [ "${PAYMENT_GATE_OVERRIDE:-0}" = "1" ]; then
+    echo "   !!! PAYMENT GATE FAILED but PAYMENT_GATE_OVERRIDE=1 — switching anyway (emergency)."
+else
+    ( set -a; . ./.env.production; set +a
+      node /opt/lessoncraftstudio/scripts/ops/notify-operator.js --key=payment-preflip         --subject="A deploy was stopped: the new version failed the payment test"         --line="The new version of the website was tested before going live and payments did not work in it, so it was NOT put live. The website keeps running the previous version; buyers are not affected."         --line="What to do: ask Claude to look at the deploy output and fix it." ) || true
+    echo "⛔ FATAL: the new release failed the payment gate — NOT switched. The live site keeps the previous release."
+    exit 1
+fi
 
 # 6. Atomic flip: releases/current → the new release (symlink+rename, kernel-atomic —
 #    the §15.5 pattern; NOT ln -sfn). Old pm2 workers keep serving the old realpath
@@ -966,11 +1011,8 @@ echo "💳 Payment webhook canary (signed activation + tier-bridge + bad-sig rej
 # secret + DATABASE_URL; runs from frontend/ so @prisma/client resolves. Cleans up its own
 # smoke rows (leaves only a bare internal user deploy-smoke@lcs.internal). Cannot un-deploy
 # post-flip, so WARN + loud "!!!" (never silent). See CLAUDE.md §A payment protection.
-( set +e
-  set -a; . /opt/lessoncraftstudio/frontend/.env.production 2>/dev/null; set +a
-  node /opt/lessoncraftstudio/scripts/payments/smoke-payment-webhook.js
-  [ $? -ne 0 ] && echo "   !!! PAYMENT CANARY FAILED — live purchases may NOT be activating. Investigate the webhook/secret NOW."
-) || true
+# 2026-12-03: the canary + a checkout probe, retried once, and a failure is e-mailed to the operator.
+bash /opt/lessoncraftstudio/scripts/payments/postflip-payment-canary.sh 9>&- || true
 
 # Post-flip (Daily Teaching System, PLAN.md §5 rule 1): did an EXISTING indexed page keep its search identity? The
 # script fetches a fixed sample of about 280 live URLs (every sitemap shard + the hubs) from nginx directly and compares

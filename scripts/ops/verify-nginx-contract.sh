@@ -18,6 +18,9 @@
 #   - lcsperip zone + enforcement (bot defense)   [heal: patch-nginx-bot-limits.py]
 #   - lcsasset zone (asset fan-out zone)          [heal: patch-nginx-studio-limits.py]
 #   - @next_static_miss (stale-chunk login fix, §A.14.11) [check-only; server-side block]
+#   - BEHAVIORAL (2026-12-03, payments): nginx must hand both payment webhooks to the website. A POST with a
+#     bad signature must get the WEBSITE's own refusal (Stripe 400 "Invalid signature", Lemon Squeezy 401) —
+#     a 404/403/5xx/HTML here means a real payment notification would not reach the code.
 #   - BEHAVIORAL: 48 concurrent /_next/image requests from one IP must produce
 #     zero 429 (config greps can lie; the limiter's behavior cannot). Only 429
 #     counts as a violation — other non-200s are the site checks' business.
@@ -94,5 +97,19 @@ if [ "${RATE_LIMITED:-0}" -gt 0 ]; then
 else
   echo "   ok  behavioral: 120-request /_next/image burst, zero 429"
 fi
+
+# Payment webhooks reach the website through nginx (2026-12-03 payment review)
+for PAIR in "stripe|400|Invalid signature|Stripe-Signature: t=1,v1=00" "lemonsqueezy|401|nvalid|X-Signature: 00"; do
+  IFS='|' read -r WH WANT_CODE WANT_TEXT HDR <<< "$PAIR"
+  RESP=$(curl -sk -m 20 -o - -w '
+%{http_code}' -X POST -H 'Host: www.lessoncraftstudio.com' -H 'Content-Type: application/json'     -H "$HDR" --data '{}' "https://127.0.0.1/api/webhooks/$WH" 2>/dev/null)
+  CODE=$(printf '%s' "$RESP" | tail -1)
+  if [ "$CODE" = "$WANT_CODE" ] && printf '%s' "$RESP" | grep -q "$WANT_TEXT"; then
+    echo "   ok  payment webhook /api/webhooks/$WH reaches the website (HTTP $CODE)"
+  else
+    echo "!!! NGINX CONTRACT: payment webhook /api/webhooks/$WH answered HTTP ${CODE:-none}, not the website's $WANT_CODE — payment notifications would be lost !!!"
+    FAIL=1
+  fi
+done
 
 exit $FAIL

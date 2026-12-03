@@ -9,6 +9,10 @@
  *       account, API version, products + prices (tax behaviour, tax code), webhook endpoints, portal configs
  *   node scripts/payments/stripe-ops.js <live|sandbox> get </v1/path> [k=v …]
  *   node scripts/payments/stripe-ops.js <live|sandbox> post </v1/path> k=v [k=v …]   (writes; say what and why first)
+ *   node scripts/payments/stripe-ops.js <live|sandbox> refund-and-cancel <sub_…> [--confirm]
+ *       a refund request (the 14-day rule, or a double purchase): ends the subscription NOW and refunds its latest
+ *       payment in full. Without --confirm it only shows what it would do. A refund alone does NOT stop renewals or
+ *       access, so the two always go together (docs/ops/payments-runbook.md).
  *
  * The website itself never uses this key; it holds LCS_STRIPE_SECRET_KEY (restricted) in the server env.
  */
@@ -103,10 +107,39 @@ async function overview(key) {
   console.log(`CUSTOMERS (first 100): ${cust.data.length}${cust.has_more ? '+' : ''}`);
 }
 
+async function refundAndCancel(key, subId, confirm) {
+  if (!/^sub_[A-Za-z0-9]+$/.test(String(subId || ''))) throw new Error('give a subscription id: refund-and-cancel sub_… [--confirm]');
+  const sub = await stripe(key, 'GET', `/v1/subscriptions/${subId}`, { 'expand[]': 'customer' });
+  const inv = sub.latest_invoice ? await stripe(key, 'GET', `/v1/invoices/${sub.latest_invoice}`) : null;
+  const pays = inv ? await stripe(key, 'GET', '/v1/invoice_payments', { invoice: inv.id }) : { data: [] };
+  const paid = pays.data.find((x) => x.status === 'paid' && x.payment?.payment_intent);
+  const pi = paid ? paid.payment.payment_intent : null;
+  const amount = inv ? `${(inv.amount_paid / 100).toFixed(2)} ${String(inv.currency).toUpperCase()}` : '-';
+  const charge = pi ? (await stripe(key, 'GET', `/v1/payment_intents/${pi}`, { 'expand[]': 'latest_charge' })).latest_charge : null;
+  const left = charge ? charge.amount - (charge.amount_refunded || 0) : 0;
+  const leftText = `${(left / 100).toFixed(2)} ${String(charge?.currency || inv?.currency || '').toUpperCase()}`;
+  console.log(`subscription ${sub.id}: status ${sub.status}${sub.cancel_at_period_end ? ' (ends at period end)' : ''}, customer ${sub.customer?.email || sub.customer?.id}`);
+  console.log(`latest invoice ${inv ? inv.id : '-'}: paid ${amount} on ${inv?.status_transitions?.paid_at ? new Date(inv.status_transitions.paid_at * 1000).toISOString().slice(0, 10) : '-'}; payment ${pi || 'none found'}${charge?.amount_refunded ? `; already refunded ${(charge.amount_refunded / 100).toFixed(2)}` : ''}`);
+  if (!confirm) {
+    console.log(`
+would: ${sub.status === 'canceled' ? 'leave the subscription (already ended)' : 'end the subscription now'}; ${left > 0 ? `refund ${leftText} (everything not yet refunded)` : 'refund nothing (no payment, or already refunded in full)'}`);
+    console.log('run again with --confirm to do it');
+    return;
+  }
+  if (sub.status !== 'canceled') {
+    const c = await stripe(key, 'DELETE', `/v1/subscriptions/${sub.id}`, { prorate: 'false' });
+    console.log(`ended the subscription: status ${c.status}`);
+  }
+  if (pi && left > 0) {
+    const r = await stripe(key, 'POST', '/v1/refunds', { payment_intent: pi, 'metadata[reason]': 'lcs refund-and-cancel' });
+    console.log(`refund ${r.id}: ${r.status}, ${(r.amount / 100).toFixed(2)} ${String(r.currency).toUpperCase()}`);
+  }
+}
+
 (async () => {
   const [mode, cmd, p, ...rest] = process.argv.slice(2);
   if (!['live', 'sandbox'].includes(mode) || !cmd) {
-    console.error('usage: stripe-ops.js <live|sandbox> <overview|get|post|delete> [path] [k=v …]');
+    console.error('usage: stripe-ops.js <live|sandbox> <overview|get|post|delete|refund-and-cancel> [path|sub_…] [k=v …|--confirm]');
     process.exit(2);
   }
   const secrets = readSecrets(mode);
@@ -114,6 +147,7 @@ async function overview(key) {
   if (!key) throw new Error(`no STRIPE_ADMIN_KEY in the ${mode} file`);
   console.log(`[${mode}] admin key ${mask(key)}; other entries: ${Object.keys(secrets).filter((k) => k !== 'STRIPE_ADMIN_KEY').map((k) => `${k}=${mask(secrets[k])}`).join(', ') || '(none)'}\n`);
   if (cmd === 'overview') return overview(key);
+  if (cmd === 'refund-and-cancel') return refundAndCancel(key, p, rest.includes('--confirm'));
   if (cmd === 'get' || cmd === 'post' || cmd === 'delete') {
     // Git Bash rewrites a leading /v1/… into a Windows path (C:/Program Files/Git/v1/…): keep only the API path.
     const slashed = String(p || '').split('\\').join('/');

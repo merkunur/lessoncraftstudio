@@ -210,6 +210,14 @@ export function cancelsAtPeriodEnd(sub: any): boolean {
   return sub?.cancel_at_period_end === true || (typeof sub?.cancel_at === 'number' && sub?.status !== 'canceled');
 }
 
+/**
+ * True when a subscription will still take money: it is running (active, trialing, past_due or unpaid) and has not
+ * been set to stop at the end of its period. Two of these on one account = the teacher pays twice.
+ */
+export function stillBills(sub: any): boolean {
+  return ['active', 'trialing', 'past_due', 'unpaid'].includes(String(sub?.status || '')) && !cancelsAtPeriodEnd(sub);
+}
+
 export function canceledAtOf(sub: any): Date | null {
   return dateFromUnix(sub?.canceled_at);
 }

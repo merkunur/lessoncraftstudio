@@ -1883,11 +1883,11 @@ Match existing migration-directory timestamp format exactly.
 
 **THREE-STEP post-`655e786c`:** (1) Migration apply (manual): `npx prisma migrate deploy`. (2) Client regenerate (automatic at deploy.sh): `npx prisma generate`. (3) Code deploy (existing): `git pull` + build + smoke.
 
-### A.6 Lemon Squeezy (current payment integration)
+### A.6 Lemon Squeezy (payment integration until 31 Mar 2027; NEW sales go through Stripe since 2026-12-03, §A.6.2)
 - **Source of truth:** `frontend/config/lemonsqueezy-product-config.ts` (singular; defines `SUBSCRIPTION_PRODUCT` for $69/year). Plural `lemonsqueezy-products.ts` deleted Pass 8.
 - **Webhook handler:** `frontend/app/api/webhooks/lemonsqueezy/route.ts` (HMAC-SHA256, idempotent via `ls_webhook_events.event_id`)
 - **Required env:** `LEMONSQUEEZY_WEBHOOK_SECRET`, `LEMONSQUEEZY_API_KEY`, `LEMONSQUEEZY_STORE_ID`, `LEMONSQUEEZY_STORE_SLUG`, plus `SMTP_*` / `EMAIL_PROVIDER`.
-- Stripe is **not** active. Backup at `/opt/lessoncraftstudio/stripe-backup/` is immutable historical reference.
+- ~~Stripe is **not** active.~~ **Stripe Managed Payments is LIVE since 2026-12-03 (§A.6.2).** The old Stripe backup at `/opt/lessoncraftstudio/stripe-backup/` stays an immutable historical reference.
 
 #### A.6.1 Payment-system protection (redeploy-safe) — payments LIVE 2026-07-12
 Subscription payments went live 2026-07-12 (full record: [[project-ls-payments-live-2026-07-12]]). A redeploy CANNOT break payments, by construction + two guards:
@@ -1896,6 +1896,14 @@ Subscription payments went live 2026-07-12 (full record: [[project-ls-payments-l
 - **Guard 2 — post-flip canary** `scripts/payments/smoke-payment-webhook.js` (WARN + loud `!!! PAYMENT CANARY FAILED`): signs a synthetic `subscription_created` (LIVE product `1194166`) → asserts HTTP 200 + active `Subscription` + `subscriptionTier='full'`, asserts a bad signature → 401, then cleans up (leaves only a bare internal `deploy-smoke@lcs.internal` user). Proves signature-verify + product-allowlist + subscription-upsert + the tier-bridge still work on EVERY deploy.
 - **Webhook secret** = `LEMONSQUEEZY_WEBHOOK_SECRET` in prod `.env.production` (must match the LS **live** webhook's signing secret). **The LIVE webhook must subscribe to the `subscription_*` events** (created/updated/cancelled/payment_success/payment_failed) — NOT just `order_*` (the handler log-and-ignores `order_*`). Live product ids: `1194166` (yearly) / `1194171` (monthly).
 - **Payment-critical files (treat with care; a break = lost revenue):** `frontend/app/api/webhooks/lemonsqueezy/route.ts` (incl. `syncUserTierForSubscription` — bridges the LS subscription onto the legacy `user.subscriptionTier` that ~51 admin/UI read-sites use), `frontend/config/lemonsqueezy-product-config.ts`, `frontend/lib/entitlements.ts` (`isSubscriptionUsable`), `frontend/lib/subscription-helpers.ts` (`isLcsSubscriptionActive`).
+
+#### A.6.2 Stripe Managed Payments protection (2026-12-03 payment review) → `docs/ops/payments-runbook.md`
+Every risk found in the review and its fix is in the runbook; the plan file `recently-you-completed-the-crispy-elephant-*.md` holds the risk register. Forward rules:
+- **A deploy cannot put broken payment code live.** `deploy.sh`: deploy lock (`flock`) → env shape + mode 600 (`check-payment-env.js`) → wiring contract (`payment-contract.test.js`, 10 checks incl. the ORDER of these steps in deploy.sh) → Stripe unit tests → each check poisoned → build → secret scan of `.next/static` → **pre-switch gate** (`preflip-payment-gate.sh`: the new release on `127.0.0.1:3099` must pass the full canary + a live checkout probe, else NO switch; emergency `PAYMENT_GATE_OVERRIDE=1`) → switch → after-switch canary (alerts). Proven 2026-12-03: the gate refused the then-live release because it lacked the sandbox limit.
+- **Between deploys** `payment-monitor.js` on cron (`install-payment-monitor.sh`): 15-min (webhook reachable from outside, key, prices = pricing page incl. VAT-inclusive, clock, failed events), hourly reconcile + REPAIR (replays Stripe's current state through the website's own webhook; also corrects `user.subscriptionTier`, which is only re-derived when an event arrives — 6 ended LS subscribers still had `full` on 2026-12-03), daily live checkout probe. Alerts e-mail the operator via `scripts/ops/notify-operator.js` (de-duplicated, "back to normal" mail).
+- **In the webhook:** paying twice → the new subscription is cancelled + alert; sandbox events only touch admins / `@lcs.internal`; handlers write Stripe's CURRENT state (never an old event copy); account deletion stops billing first (else 409); refunds + disputes alert. ⚠ The website key (`rk_live_…`) cannot cancel subscriptions until the operator grants Subscriptions: Write — until then those paths alert instead.
+- **A change to `deploy.sh` itself:** `git pull` on the server BEFORE `bash deploy.sh` (it pulls inside itself, after bash read the old file). Rollback: `server-scripts/rollback-release.sh`. Refund rule (operator 2026-12-03): full refund on request within 14 days of the FIRST payment; none for renewals → `stripe-ops.js live refund-and-cancel <sub>` (a refund alone never stops a subscription).
+- Commit guard: every payment file (`lib/(stripe|checkout|entitlements|subscription-*|subscriber-api-gate|payment-alerts)`, `app/api/(webhooks|checkout|billing|stripe|payments)/`, the product configs, `CheckoutButtons`, `scripts/payments/`) needs the `[PAYMENT]` override with operator approval.
 
 ### A.7 Diacritics (image translations)
 `image_library_items.translations` fully corrected 2026-03-03. `deploy.sh` runs auto-healing every deployment; Test 13 is smoke test.

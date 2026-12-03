@@ -97,8 +97,10 @@ const DESIRED = {
   ],
   http_ratelimit: [
     // Measured 2026-11-25: real visitors send at most 4 of these a day per IP. Our own checks skip this.
-    { description: 'Rate-limit sign-in, sign-up and password endpoints', action: 'block',
-      expression: 'starts_with(' + P + ', "/api/auth/signin") or starts_with(' + P + ', "/api/auth/register") or starts_with(' + P + ', "/api/auth/forgot-password") or starts_with(' + P + ', "/api/auth/reset-password")',
+    // 2026-12-03: also the checkout and the billing portal (card testing, or a flood of checkout sessions that would
+    // use up Stripe's API allowance for real buyers). A buyer needs 1-3 of these. One rule: Pro allows few.
+    { description: 'Rate-limit sign-in, sign-up, password, checkout and billing endpoints', action: 'block',
+      expression: 'starts_with(' + P + ', "/api/auth/signin") or starts_with(' + P + ', "/api/auth/register") or starts_with(' + P + ', "/api/auth/forgot-password") or starts_with(' + P + ', "/api/auth/reset-password") or starts_with(' + P + ', "/api/checkout") or starts_with(' + P + ', "/api/billing/")',
       ratelimit: { characteristics: ['ip.src', 'cf.colo.id'], period: 60, requests_per_period: 20, mitigation_timeout: 600 } },
   ],
   http_request_late_transform: [

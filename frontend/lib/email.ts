@@ -147,7 +147,9 @@ export async function sendPasswordResetEmail(params: {
 }): Promise<void> {
   const { email, firstName, token, language } = params;
 
-  const resetUrl = `${process.env.NEXT_PUBLIC_APP_URL}/auth/reset-password?token=${token}`;
+  // The password page in the reader's language (it was English-only and language-less until 2026-12-03).
+  const pageLang = ['en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'sv', 'da', 'no', 'fi'].includes(language) ? language : 'en';
+  const resetUrl = `${process.env.NEXT_PUBLIC_APP_URL}/${pageLang}/auth/reset-password?token=${token}`;
 
   // Language-specific subjects
   const subjects: Record<string, string> = {

@@ -534,7 +534,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       const response = await fetch('/api/auth/forgot-password', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, language: user?.language || 'en' }),
+        // The page's language: a reader who forgot the password is signed out, so user?.language was always null → 'en'.
+        body: JSON.stringify({ email, language: getCurrentLocale() }),
       });
 
       const data = await response.json();

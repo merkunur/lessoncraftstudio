@@ -137,6 +137,7 @@ const CHECKS = [
       const marks = {
         'const sub = await currentSubscription(mode, eventSub)': 'subscription events no longer use the current state from Stripe (out-of-order events could take access from a payer)',
         'await heldStillBills(mode, before.stripeSubscriptionId)': 'the paying-twice guard is gone',
+        'await heldStillBills(mode, held.stripeSubscriptionId)': 'the signed-in paying-twice guard is gone (two checkouts opened at once would leave a second account charging)',
         'if (ctx.mode === \'test\' && !(await sandboxMayChange(userId)))': 'the sandbox limit is gone (a test payment could unlock a real account)',
         "existing?.status === 'processing' && Date.now()": 'the in-flight guard is gone',
         "existing?.status === 'processed'": 'the already-processed check is gone (a replay would run twice)',

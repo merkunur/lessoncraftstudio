@@ -223,15 +223,17 @@ async function quick(prisma) {
     'What to do: ask Claude to fix the time sync on the server (timedatectl / chrony).',
   ]);
 
-  // 4. no payment event failed or got stuck in the last 3 days
+  // 4. no payment event failed or got stuck in the last 3 days. processed_at holds UTC wall time (Prisma) while the
+  //    database session runs in Europe/Berlin, so compare against now() AT TIME ZONE 'UTC' (a bare now() is 1-2 h off).
   const stuck = await prisma.$queryRaw`
     SELECT stripe_event_id AS id, event_type AS type, status, error_message AS err, processed_at AS at
       FROM webhook_events
-     WHERE status IN ('failed', 'processing') AND processed_at < now() - interval '10 minutes' AND processed_at > now() - interval '3 days'
+     WHERE processed_at > (now() AT TIME ZONE 'UTC') - interval '3 days'
+       AND (status = 'failed' OR (status = 'processing' AND processed_at < (now() AT TIME ZONE 'UTC') - interval '10 minutes'))
      ORDER BY processed_at DESC LIMIT 10`;
   const lsStuck = await prisma.$queryRaw`
     SELECT event_id AS id, event_type AS type, status, error_message AS err FROM ls_webhook_events
-     WHERE status = 'failed' AND processed_at > now() - interval '3 days' LIMIT 5`;
+     WHERE status = 'failed' AND processed_at > (now() AT TIME ZONE 'UTC') - interval '3 days' LIMIT 5`;
   const all = [...stuck.map((e) => ({ ...e, src: 'Stripe' })), ...lsStuck.map((e) => ({ ...e, src: 'Lemon Squeezy' }))];
   out.push(all.length ? `events FAILED (${all.length})` : 'events ok');
   await report('pm-events', all.length > 0, 'A payment event could not be processed', [

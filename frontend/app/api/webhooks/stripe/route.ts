@@ -357,6 +357,19 @@ async function handleCheckoutCompleted(session: any, ctx: Ctx): Promise<string |
     }
   }
 
+  // Paying twice while signed in: the pricing page refuses a signed-in subscriber (409), so a signed-in account that
+  // already holds ANOTHER usable subscription here means two checkouts were opened before the first one finished.
+  // resolveSubscriber would skip that account and file the purchase under the checkout address — a second account,
+  // charging, nobody told (found by the sandbox end-to-end test, 2026-12-03). Treat it as the double purchase it is.
+  if (customUserId) {
+    const signedIn = await prisma.user.findUnique({ where: { id: customUserId }, include: { subscription: true } });
+    const held = signedIn?.subscription as any;
+    if (signedIn && held?.stripeSubscriptionId && held.stripeSubscriptionId !== subscriptionId && held.planName === LCS_PLAN_SLUG && isSubscriptionUsable({ subscription: held })) {
+      const stillBills = await heldStillBills(mode, held.stripeSubscriptionId);
+      if (stillBills !== 'no') return handleDuplicatePurchase(session, sub, ctx, signedIn.email, held.stripeSubscriptionId, stillBills);
+    }
+  }
+
   const { user, isNewAccount } = await resolveSubscriber({
     customUserId,
     buyerEmail,

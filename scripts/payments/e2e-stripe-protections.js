@@ -133,9 +133,13 @@ async function buy(userId, tag) {
   // 1. the test account, with a throwaway password the test signs in with
   const password = crypto.randomBytes(18).toString('base64url');
   const hash = remote(`cd /opt/lessoncraftstudio/frontend && node -e "process.stdout.write(require('bcryptjs').hashSync(process.argv[1], 10))" ${password}`);
+  const CHECKOUT_EMAIL = EMAIL.replace('@lcs.internal', '@example.com');
   if (!/^\$2[aby]\$/.test(hash)) throw new Error('could not hash the test password on the server');
   sql(`delete from users where email='${EMAIL}'`);
-  sql(`insert into users (id, email, password_hash, first_name, last_name, email_verified, email_verified_at, created_at, updated_at) values ('stripe_guard_' || substr(md5(random()::text),1,12), '${EMAIL}', '${hash}', 'Stripe', 'Guard', true, now(), now(), now())`);
+  // the hash holds '$' signs: send it base64-encoded so no shell on the way can expand them
+  const hash64 = Buffer.from(hash).toString('base64');
+  sql(`insert into users (id, email, password_hash, first_name, last_name, email_verified, email_verified_at, created_at, updated_at) values ('stripe_guard_' || substr(md5(random()::text),1,12), '${EMAIL}', convert_from(decode('${hash64}','base64'),'UTF8'), 'Stripe', 'Guard', true, now(), now(), now())`);
+  if (sql(`select password_hash from users where email='${EMAIL}'`) !== hash) throw new Error('the test password hash did not arrive intact');
   const userId = sql(`select id from users where email='${EMAIL}'`);
   console.log(`test account ready (${userId.slice(0, 16)}…)`);
   const made = [];
@@ -154,6 +158,7 @@ async function buy(userId, tag) {
     ok(cancelled === 'canceled', 'the second subscription was cancelled in Stripe by the website');
     ok(sql(`select stripe_subscription_id from subscriptions where user_id='${userId}'`) === sub1, 'the account still holds the first subscription');
     ok(sql(`select status from subscriptions where user_id='${userId}'`) === 'active', 'and it is still active');
+    ok(sql(`select count(*) from users where email='${CHECKOUT_EMAIL}'`) === '0', 'no second account was created for the checkout address');
     ok((await stripe('GET', `/v1/subscriptions/${sub1}`)).status === 'active', 'the first subscription still runs in Stripe');
 
     // 4. refund of the first payment
@@ -164,7 +169,8 @@ async function buy(userId, tag) {
     if (pi) {
       const since = Math.floor(Date.now() / 1000);
       await stripe('POST', '/v1/refunds', { payment_intent: pi });
-      const seen = await waitFor(() => (Number(sql(`select count(*) from webhook_events where event_type='charge.refunded' and status='processed' and processed_at > to_timestamp(${since})`)) > 0 ? 'yes' : null), 'charge.refunded processed', 60000);
+      // processed_at holds UTC wall time; the database session runs in Europe/Berlin
+      const seen = await waitFor(() => (Number(sql(`select count(*) from webhook_events where event_type='charge.refunded' and status='processed' and processed_at > (to_timestamp(${since}) at time zone 'UTC')`)) > 0 ? 'yes' : null), 'charge.refunded processed', 60000);
       ok(seen === 'yes', 'the website processed the refund event (alert sent: a [TEST] "Refund" e-mail)');
       ok(sql(`select status from subscriptions where user_id='${userId}'`) === 'active', 'a refund alone does not end the subscription');
     }
@@ -178,7 +184,7 @@ async function buy(userId, tag) {
       ok(del.code === 200, `the account deleted itself (HTTP ${del.code} ${del.body.slice(0, 120)})`);
       ok((await stripe('GET', `/v1/subscriptions/${sub1}`)).status === 'canceled', 'its running subscription was cancelled in Stripe before the deletion');
       ok(sql(`select count(*) from users where email='${EMAIL}'`) === '0', 'the account is gone');
-      const left = sql(`select count(*) from webhook_events where position('${EMAIL.replace('@lcs.internal', '@example.com')}' in lower(payload::text)) > 0`);
+      const left = sql(`select count(*) from webhook_events where position('${CHECKOUT_EMAIL}' in lower(payload::text)) > 0`);
       ok(left === '0', `its stored payment events no longer hold the address (${left} left)`);
     }
   } finally {
@@ -187,7 +193,7 @@ async function buy(userId, tag) {
       const s = await stripe('GET', `/v1/subscriptions/${id}`).catch(() => null);
       if (s && s.status !== 'canceled') await stripe('DELETE', `/v1/subscriptions/${id}`).catch(() => {});
     }
-    sql(`delete from users where email='${EMAIL}'`);
+    sql(`delete from users where email in ('${EMAIL}', '${CHECKOUT_EMAIL}')`);
   }
   console.log(fails.length ? `\nPROTECTIONS E2E FAILED: ${fails.length} check(s)` : '\nPROTECTIONS E2E PASSED');
   process.exit(fails.length ? 1 : 0);

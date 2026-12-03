@@ -134,6 +134,7 @@ async function buy(userId, tag) {
   const password = crypto.randomBytes(18).toString('base64url');
   const hash = remote(`cd /opt/lessoncraftstudio/frontend && node -e "process.stdout.write(require('bcryptjs').hashSync(process.argv[1], 10))" ${password}`);
   const CHECKOUT_EMAIL = EMAIL.replace('@lcs.internal', '@example.com');
+  const STARTED = Math.floor(Date.now() / 1000) - 5; // only this run's events count below
   if (!/^\$2[aby]\$/.test(hash)) throw new Error('could not hash the test password on the server');
   sql(`delete from users where email='${EMAIL}'`);
   // the hash holds '$' signs: send it base64-encoded so no shell on the way can expand them
@@ -176,15 +177,15 @@ async function buy(userId, tag) {
     }
 
     // 5. the account deletes itself
-    const signin = sitePost('/api/auth/signin', { email: EMAIL, password });
+    const signin = sitePost('/api/auth/signin', { email: EMAIL, password, deviceId: 'lcs-e2e-' + crypto.randomBytes(6).toString('hex') });
     const token = (() => { try { return JSON.parse(signin.body).accessToken; } catch { return null; } })();
-    ok(signin.code === 200 && !!token, `the test account signed in (HTTP ${signin.code})`);
+    ok(signin.code === 200 && !!token, `the test account signed in (HTTP ${signin.code}${signin.code === 200 ? '' : ' ' + signin.body.slice(0, 120)})`);
     if (token) {
       const del = sitePost('/api/gdpr/delete', { confirmEmail: EMAIL.toUpperCase() }, token);
       ok(del.code === 200, `the account deleted itself (HTTP ${del.code} ${del.body.slice(0, 120)})`);
       ok((await stripe('GET', `/v1/subscriptions/${sub1}`)).status === 'canceled', 'its running subscription was cancelled in Stripe before the deletion');
       ok(sql(`select count(*) from users where email='${EMAIL}'`) === '0', 'the account is gone');
-      const left = sql(`select count(*) from webhook_events where position('${CHECKOUT_EMAIL}' in lower(payload::text)) > 0`);
+      const left = sql(`select count(*) from webhook_events where processed_at > (to_timestamp(${STARTED}) at time zone 'UTC') and position('${CHECKOUT_EMAIL}' in lower(payload::text)) > 0`);
       ok(left === '0', `its stored payment events no longer hold the address (${left} left)`);
     }
   } finally {

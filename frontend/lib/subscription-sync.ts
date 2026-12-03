@@ -8,7 +8,10 @@ import crypto from 'crypto';
 import bcrypt from 'bcryptjs';
 import { prisma } from '@/lib/prisma';
 import { generatePasswordResetToken, hashToken } from '@/lib/auth-utils';
-import { sendPasswordResetEmail } from '@/lib/email';
+import { render } from '@react-email/render';
+import { sendEmail } from '@/lib/email';
+import { AccountSetupEmail, accountSetupText } from '@/lib/email/templates/account-setup-email';
+import { SITE_LOCALES } from '@/lib/stripe';
 import { isSubscriptionUsable } from '@/lib/entitlements';
 
 /**
@@ -78,12 +81,13 @@ export async function resolveSubscriber(opts: {
  */
 export async function sendAccountSetupEmail(opts: {
   userId: string;
-  firstName: string | null;
+  /** Kept for callers; the email greets without a name (it would be the cardholder name). */
+  firstName?: string | null;
   buyerEmail: string;
   locale: string;
   source: string;
 }) {
-  const { userId, firstName, buyerEmail, locale, source } = opts;
+  const { userId, buyerEmail, locale, source } = opts;
   try {
     const resetToken = generatePasswordResetToken();
     const hashedToken = hashToken(resetToken);
@@ -96,12 +100,12 @@ export async function sendAccountSetupEmail(opts: {
       },
     });
 
-    await sendPasswordResetEmail({
-      email: buyerEmail,
-      firstName: firstName || 'there',
-      token: resetToken,
-      language: locale,
-    });
+    // Its own email, not the password-RESET one: the buyer asked for nothing, they subscribed. The link opens the
+    // password page in the buyer's language; the token lasts 24 hours (the text says so).
+    const language = (SITE_LOCALES as readonly string[]).includes(locale) ? locale : 'en';
+    const setupUrl = `${process.env.NEXT_PUBLIC_APP_URL}/${language}/auth/reset-password?token=${resetToken}`;
+    const html = await render(AccountSetupEmail({ setupUrl, language }));
+    await sendEmail({ to: buyerEmail, subject: accountSetupText(language).subject, html });
 
     console.log(`${source}: sent password setup email to ${buyerEmail}`);
   } catch (emailErr) {

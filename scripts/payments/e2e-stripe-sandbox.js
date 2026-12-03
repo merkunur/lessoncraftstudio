@@ -170,6 +170,12 @@ async function waitFor(fn, label, ms = 60000) {
     await stripe('DELETE', `/v1/subscriptions/${subId}`);
     const ended = await waitFor(() => (sql(`select status from subscriptions where user_id='${userId}'`) === 'canceled' ? 'canceled' : null), 'canceled', 40000);
     ok(ended === 'canceled', 'deleted subscription → canceled');
+    // An ended subscription grants nothing, even though its item period still names next month (a refunded live
+    // buyer kept access until the old renewal date before this was checked, 2026-12-03).
+    const freed = await waitFor(() => (sql(`select subscription_tier from users where id='${userId}'`) === 'free' ? 'free' : null), 'tier free after delete', 20000);
+    ok(freed === 'free', 'access ends when the subscription is deleted (tier free)');
+    const end = sql(`select current_period_end < now() + interval '1 minute' from subscriptions where user_id='${userId}'`);
+    ok(end === 't', 'period end moved to the moment it ended');
   }
 
   // 6. clean up

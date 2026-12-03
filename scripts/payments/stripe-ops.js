@@ -106,7 +106,7 @@ async function overview(key) {
 (async () => {
   const [mode, cmd, p, ...rest] = process.argv.slice(2);
   if (!['live', 'sandbox'].includes(mode) || !cmd) {
-    console.error('usage: stripe-ops.js <live|sandbox> <overview|get|post> [path] [k=v …]');
+    console.error('usage: stripe-ops.js <live|sandbox> <overview|get|post|delete> [path] [k=v …]');
     process.exit(2);
   }
   const secrets = readSecrets(mode);
@@ -114,7 +114,7 @@ async function overview(key) {
   if (!key) throw new Error(`no STRIPE_ADMIN_KEY in the ${mode} file`);
   console.log(`[${mode}] admin key ${mask(key)}; other entries: ${Object.keys(secrets).filter((k) => k !== 'STRIPE_ADMIN_KEY').map((k) => `${k}=${mask(secrets[k])}`).join(', ') || '(none)'}\n`);
   if (cmd === 'overview') return overview(key);
-  if (cmd === 'get' || cmd === 'post') {
+  if (cmd === 'get' || cmd === 'post' || cmd === 'delete') {
     // Git Bash rewrites a leading /v1/… into a Windows path (C:/Program Files/Git/v1/…): keep only the API path.
     const slashed = String(p || '').split('\\').join('/');
     const at = slashed.indexOf('v1/');

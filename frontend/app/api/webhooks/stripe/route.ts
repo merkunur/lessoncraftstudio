@@ -44,6 +44,7 @@ import {
 import { isLcsStripeProduct } from '@/config/stripe-product-config';
 import { LCS_PLAN_SLUG, isSubscriptionUsable } from '@/lib/entitlements';
 import { resolveSubscriber, sendAccountSetupEmail, syncUserTierForUser } from '@/lib/subscription-sync';
+import { sendEmail } from '@/lib/email';
 
 export const dynamic = 'force-dynamic';
 
@@ -133,6 +134,16 @@ async function writeStripeSubscription(userId: string, sub: any, label: string) 
   const status = mapStripeStatus(sub?.status);
   const current = await (prisma.subscription as any).findUnique({ where: { userId } });
   const pastDueAt = status === 'past_due' ? current?.pastDueAt || new Date() : null;
+  // A Stripe subscription only reaches status `canceled` when it has ENDED (a cancel-at-period-end one stays `active`
+  // until then). Its item period still names the old renewal date, and our predicate grants access to a canceled row
+  // until currentPeriodEnd — so an immediate cancel or a refund + cancel kept access for the rest of the month
+  // (measured 2026-12-03 on the live test purchase). For an ended subscription access stops when it ended.
+  let periodEnd: Date | null = periodEndOf(sub) || current?.currentPeriodEnd || null;
+  if (status === 'canceled') {
+    const endedSec = Number(sub?.ended_at || sub?.canceled_at || 0);
+    const ended = endedSec > 0 ? new Date(endedSec * 1000) : new Date();
+    if (!periodEnd || ended < periodEnd) periodEnd = ended;
+  }
   const data = {
     stripeSubscriptionId: String(sub.id),
     stripePriceId: priceIdOf(sub),
@@ -140,7 +151,7 @@ async function writeStripeSubscription(userId: string, sub: any, label: string) 
     status,
     billingInterval: billingIntervalOf(sub) || current?.billingInterval || null,
     currentPeriodStart: periodStartOf(sub) || current?.currentPeriodStart || null,
-    currentPeriodEnd: periodEndOf(sub) || current?.currentPeriodEnd || null,
+    currentPeriodEnd: periodEnd,
     trialEnd: trialEndOf(sub),
     cancelAtPeriodEnd: cancelsAtPeriodEnd(sub),
     canceledAt: canceledAtOf(sub),
@@ -236,7 +247,72 @@ async function handleCheckoutCompleted(session: any, mode: StripeMode): Promise<
   if (lsToStop) await cancelLemonSqueezySubscription(lsToStop);
 
   await syncUserTierForUser(user.id, `Stripe (sub ${subscriptionId})`);
+  await notifyOperatorOfSale(session, sub, mode, { isNewAccount, locale, buyerEmail, accountEmail: user.email, replacedLs: !!lsToStop });
   return null;
+}
+
+/**
+ * One e-mail to the operator per new paid subscription, as Lemon Squeezy sent one per order (Stripe sends none by
+ * default). A sandbox purchase (admin test, scripts/payments/e2e-stripe-sandbox.js) sends it marked [TEST]; the deploy
+ * canary sends no checkout event, and migrated subscriptions never come through checkout, so neither triggers it. Goes to EMAIL_REPLY_TO (support@ → the operator's inbox) with the
+ * buyer as reply-to. Never throws: the sale is already recorded.
+ */
+async function notifyOperatorOfSale(
+  session: any,
+  sub: any,
+  mode: StripeMode,
+  info: { isNewAccount: boolean; locale: string; buyerEmail: string; accountEmail: string; replacedLs: boolean },
+) {
+  const to = process.env.EMAIL_REPLY_TO || 'support@lessoncraftstudio.com';
+  try {
+    const price = sub?.items?.data?.[0]?.price;
+    const currency = String(price?.currency || session?.currency || 'usd').toUpperCase();
+    const money = (cents: number) => {
+      try {
+        return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
+      } catch {
+        return `${(cents / 100).toFixed(2)} ${currency}`;
+      }
+    };
+    const interval = billingIntervalOf(sub) === 'yearly' ? 'year' : 'month';
+    const planPrice = `${money(Number(price?.unit_amount || 0))} / ${interval}`;
+    const charged = Number(session?.amount_total ?? 0);
+    const trialEnd = trialEndOf(sub);
+    const countryCode = String(session?.customer_details?.address?.country || '').toUpperCase();
+    let country = countryCode || 'unknown';
+    try {
+      if (countryCode) country = `${new Intl.DisplayNames(['en'], { type: 'region' }).of(countryCode)} (${countryCode})`;
+    } catch {
+      /* keep the code */
+    }
+    const rows: Array<[string, string]> = [
+      ['Plan', planPrice],
+      ['Charged today', trialEnd ? `${money(charged)} (free until ${trialEnd.toISOString().slice(0, 10)})` : `${money(charged)} incl. VAT`],
+      ['Country', country],
+      ['Site language', info.locale],
+      ['Buyer e-mail', info.buyerEmail || '-'],
+      ['Account', info.isNewAccount ? 'new account (a "choose a password" e-mail was sent)' : `existing account ${info.accountEmail}`],
+    ];
+    if (info.replacedLs) rows.push(['Lemon Squeezy', 'the old Lemon Squeezy renewal was stopped (moved to Stripe)']);
+    rows.push(['Stripe', `https://dashboard.stripe.com/subscriptions/${sub?.id}`]);
+    const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const html =
+      `<!DOCTYPE html><html><body style="font-family:Arial,sans-serif;color:#222">` +
+      `<h2 style="color:#146B5E">New subscriber</h2><table cellpadding="6" style="border-collapse:collapse">` +
+      rows.map(([k, v]) => `<tr><td style="font-weight:bold;border-bottom:1px solid #ddd">${esc(k)}</td><td style="border-bottom:1px solid #ddd">${esc(v)}</td></tr>`).join('') +
+      `</table><p style="color:#666;font-size:13px">Sent by the website for every new paid subscription. Reply to write to the buyer.</p></body></html>`;
+    const text = `New subscriber\n\n${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n`;
+    await sendEmail({
+      to,
+      subject: `${mode === 'live' ? '' : '[TEST] '}New subscriber: ${planPrice}${countryCode ? ` (${country.replace(/ \([A-Z]{2}\)$/, '')})` : ''}`,
+      html,
+      text,
+      replyTo: info.buyerEmail || undefined,
+      metadata: { source: 'stripe_new_subscriber' },
+    });
+  } catch (e: any) {
+    console.error(`Stripe: could not send the new-subscriber notice for ${sub?.id}: ${e?.message || e}`);
+  }
 }
 
 async function handleSubscriptionEvent(sub: any, mode: StripeMode, eventType: string): Promise<string | null> {

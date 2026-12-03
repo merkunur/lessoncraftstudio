@@ -248,7 +248,7 @@ export const DELETE = withAdminAuth(async (request: NextRequest, adminUser: any,
     });
 
     // Remove the person's personal data from the stored payment events (the events stay as the record)
-    await scrubPaymentEventsFor(user.email, 'admin delete');
+    await scrubPaymentEventsFor(user.email, 'admin delete', [user.stripeCustomerId, user.id]);
 
     // Log the deletion
     await prisma.activityLog.create({

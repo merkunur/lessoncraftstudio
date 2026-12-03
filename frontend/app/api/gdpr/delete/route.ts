@@ -108,7 +108,7 @@ export async function POST(req: NextRequest) {
     });
 
     // Remove the person's name, address and e-mail from the stored payment events (the events stay as the record)
-    await scrubPaymentEventsFor(user.email, 'GDPR delete');
+    await scrubPaymentEventsFor(user.email, 'GDPR delete', [user.stripeCustomerId, user.id]);
 
     // Return success
     return NextResponse.json({

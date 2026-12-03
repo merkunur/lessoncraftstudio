@@ -273,18 +273,27 @@ export async function stopBillingBeforeAccountDeletion(userId: string, label: st
  * record of what happened (id, type, status), but every event that names the address loses its body (name, address,
  * country, e-mail). Never throws.
  */
-export async function scrubPaymentEventsFor(email: string, label: string) {
-  const needle = String(email || '').toLowerCase().trim();
-  if (!needle) return;
+export async function scrubPaymentEventsFor(email: string, label: string, otherIds: Array<string | null | undefined> = []) {
+  // The account's address, plus its Stripe customer id and its account id: a buyer may have typed another address
+  // at checkout, and those events name the customer id or carry the account id (client_reference_id, metadata
+  // user_id), not the account's address (2026-12-03).
+  const needles = [email, ...otherIds]
+    .map((n) => String(n || '').toLowerCase().trim())
+    .filter((n, i, all) => n.length >= 8 && all.indexOf(n) === i);
+  if (!needles.length) return;
+  let stripeRows = 0;
+  let lsRows = 0;
   try {
-    const stripeRows = await prisma.$executeRaw`
-      UPDATE webhook_events
-         SET payload = jsonb_build_object('scrubbed', true, 'id', payload->'id', 'type', payload->'type')
-       WHERE payload IS NOT NULL AND position(${needle} in lower(payload::text)) > 0`;
-    const lsRows = await prisma.$executeRaw`
-      UPDATE ls_webhook_events
-         SET payload = jsonb_build_object('scrubbed', true, 'meta', jsonb_build_object('event_name', payload->'meta'->'event_name'))
-       WHERE payload IS NOT NULL AND position(${needle} in lower(payload::text)) > 0`;
+    for (const needle of needles) {
+      stripeRows += await prisma.$executeRaw`
+        UPDATE webhook_events
+           SET payload = jsonb_build_object('scrubbed', true, 'id', payload->'id', 'type', payload->'type')
+         WHERE payload IS NOT NULL AND NOT (payload ? 'scrubbed') AND position(${needle} in lower(payload::text)) > 0`;
+      lsRows += await prisma.$executeRaw`
+        UPDATE ls_webhook_events
+           SET payload = jsonb_build_object('scrubbed', true, 'meta', jsonb_build_object('event_name', payload->'meta'->'event_name'))
+         WHERE payload IS NOT NULL AND NOT (payload ? 'scrubbed') AND position(${needle} in lower(payload::text)) > 0`;
+    }
     console.log(`${label}: scrubbed personal data from ${stripeRows} Stripe and ${lsRows} Lemon Squeezy payment events`);
   } catch (e: any) {
     console.error(`${label}: could not scrub payment events: ${e?.message || e}`);

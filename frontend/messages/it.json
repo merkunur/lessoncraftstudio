@@ -383,14 +383,14 @@
   "terms": {
     "title": "Termini di servizio",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "Gennaio 2025",
+    "effectiveDate": "dicembre 2026",
     "acceptance": {
       "title": "1. ACCETTAZIONE",
       "content": "Utilizzando LessonCraftStudio, accettate questi termini. Se non siete d'accordo, vi preghiamo di non utilizzare il nostro servizio."
     },
     "serviceDescription": {
       "title": "2. DESCRIZIONE DEL SERVIZIO",
-      "content": "LessonCraftStudio fornisce strumenti gratuiti per la creazione di schede e generatori di schede per classi K-3 multilingui. Tutti i generatori e le schede generate sono gratuiti e disponibili sotto una licenza uniforme (si veda le Condizioni di Licenza). Al momento non è offerto alcun livello a pagamento; qualora venga introdotto in futuro, si applicherà la stessa licenza uniforme indipendentemente dal livello."
+      "content": "LessonCraftStudio fornisce schede e generatori di schede per classi K-3 multilingui. Con il piano gratuito si possono utilizzare entro i limiti di utilizzo previsti; il piano Insegnante, a pagamento, elimina questi limiti e aggiunge funzionalità (si veda la sezione 4). La stessa licenza si applica a tutti i piani (si vedano i Termini di licenza)."
     },
     "userAccounts": {
       "title": "3. ACCOUNT UTENTE",
@@ -402,10 +402,10 @@
     },
     "paymentTerms": {
       "title": "4. CONDIZIONI DI PAGAMENTO",
-      "pricing": "Al momento non è offerto alcun livello a pagamento.",
-      "billing": "Le condizioni di pagamento saranno pubblicate prima dell'introduzione di qualsiasi prodotto a pagamento.",
-      "refunds": "Le condizioni di rimborso saranno pubblicate con l'eventuale prodotto a pagamento.",
-      "changes": "Forniremo un preavviso adeguato nel caso in cui venga introdotto un livello a pagamento e queste condizioni cambino."
+      "pricing": "Il piano Insegnante costa 8,99 dollari USA al mese o 69 dollari USA all'anno. I prezzi sono comprensivi di IVA o delle altre imposte applicabili. Al momento del pagamento, il prezzo può essere indicato nella vostra valuta locale.",
+      "billing": "L'abbonamento è venduto tramite Link, il checkout di Stripe, che si occupa del pagamento, delle imposte e delle ricevute. L'addebito compare sull'estratto conto della carta con la dicitura LINK.COM. L'abbonamento si rinnova automaticamente ogni mese o ogni anno finché non lo disdite. Potete disdirlo in qualsiasi momento dalla pagina di fatturazione del vostro account o in Link. Manterrete l'accesso fino alla fine del periodo già pagato e non vi sarà addebitato nient'altro. Gli abbonamenti sottoscritti tramite Lemon Squeezy, il nostro precedente sistema di pagamento, continuano a essere fatturati da Lemon Squeezy finché non vengono trasferiti a Stripe.",
+      "refunds": "Se ne fate richiesta scrivendo a support@lessoncraftstudio.com entro 14 giorni dal primo pagamento, vi rimborseremo per intero quel pagamento e l'abbonamento cesserà. I pagamenti di rinnovo non sono rimborsabili, né lo è il primo pagamento una volta trascorsi i 14 giorni, salvo nei casi previsti dalla legge.",
+      "changes": "Se il prezzo cambia, ve lo comunicheremo via email prima del prossimo rinnovo, così potrete disdire l'abbonamento prima di allora, se lo desiderate."
     },
     "acceptableUse": {
       "title": "5. USO ACCETTABILE",
@@ -548,13 +548,13 @@
   "license": {
     "title": "Termini di licenza",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "Gennaio 2025",
+    "effectiveDate": "dicembre 2026",
     "grantOfLicense": {
       "title": "1. CONCESSIONE DI LICENZA",
-      "intro": "LessonCraftStudio concede una licenza per utilizzare i propri generatori di schede e i contenuti generati. La stessa licenza si applica a tutti gli utenti e a tutti i livelli attualmente disponibili:",
-      "freeTier": "Uso gratuito (attualmente l'unico livello disponibile): Tutti i generatori e le schede generate sono gratuiti. Le schede possono essere utilizzate per fini personali, didattici, di istruzione parentale e altri fini educativi — incluse attività di insegnamento a pagamento come ripetizioni o corsi a pagamento. Le schede NON possono essere rivendute, ridistribuite o ripubblicate come prodotto autonomo.",
-      "coreBundle": "Livelli a pagamento (non attualmente disponibili): Al momento non è offerto alcun livello a pagamento. Qualora in futuro venisse introdotto un livello a pagamento, si applicherà la stessa licenza uniforme sopra indicata — i livelli a pagamento potranno aggiungere funzionalità o limiti, ma non concedono ulteriori diritti di licenza o di rivendita.",
-      "fullAccess": "Chiave di licenza (se applicabile): Qualora venga introdotto un livello a pagamento e l'utente ne acquisti l'accesso, la chiave di licenza sarà collegata all'indirizzo email utilizzato per l'acquisto. Le condizioni di licenza uniformi sopra indicate si applicano indipendentemente dal livello."
+      "intro": "LessonCraftStudio concede una licenza per utilizzare le proprie schede, i propri generatori di schede e le schede create con essi. La stessa licenza si applica a tutti gli utenti e a tutti i piani:",
+      "freeTier": "Piano gratuito: Le schede, i generatori di schede e le schede create con essi sono utilizzabili gratuitamente entro i limiti di utilizzo del piano gratuito. Le schede possono essere utilizzate per fini personali, didattici, di istruzione parentale e altri fini educativi — incluse attività di insegnamento a pagamento come ripetizioni o corsi a pagamento. Le schede NON possono essere rivendute, ridistribuite o ripubblicate come prodotto autonomo.",
+      "coreBundle": "Piano Insegnante (a pagamento): Elimina i limiti di utilizzo del piano gratuito e aggiunge funzionalità. La licenza sopra indicata si applica invariata — un piano a pagamento non concede ulteriori diritti di licenza o di rivendita.",
+      "fullAccess": "Abbonamento: Un abbonamento a pagamento è collegato all'account e all'indirizzo email utilizzati per l'acquisto; non è necessaria alcuna chiave di licenza. Le condizioni di licenza sopra indicate si applicano indipendentemente dal piano."
     },
     "intellectualProperty": {
       "title": "2. PROPRIETÀ INTELLETTUALE",

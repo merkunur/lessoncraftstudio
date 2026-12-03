@@ -383,14 +383,14 @@
   "terms": {
     "title": "Termos de Serviço",
     "lastUpdated": "Última atualização",
-    "effectiveDate": "Janeiro 2025",
+    "effectiveDate": "dezembro de 2026",
     "acceptance": {
       "title": "1. ACEITAÇÃO",
       "content": "Ao utilizar o LessonCraftStudio, você aceita estes termos. Se não concordar, por favor não utilize nosso serviço."
     },
     "serviceDescription": {
       "title": "2. DESCRIÇÃO DO SERVIÇO",
-      "content": "O LessonCraftStudio oferece ferramentas gratuitas de criação de fichas e geradores de fichas para salas de aula K-3 multilíngues. Todos os geradores e as fichas geradas são gratuitos e disponibilizados sob uma licença uniforme (consulte as Condições de Licença). No momento, nenhum nível pago é oferecido; caso seja introduzido no futuro, a mesma licença uniforme se aplica independentemente do nível."
+      "content": "O LessonCraftStudio oferece fichas e geradores de fichas para salas de aula K-3 multilíngues. No plano gratuito, você pode usá-los dentro dos limites de uso; o plano Professor, pago, remove esses limites e acrescenta recursos (consulte a seção 4). A mesma licença se aplica a todos os planos (consulte os Termos de Licença)."
     },
     "userAccounts": {
       "title": "3. CONTAS DE USUÁRIO",
@@ -402,10 +402,10 @@
     },
     "paymentTerms": {
       "title": "4. CONDIÇÕES DE PAGAMENTO",
-      "pricing": "No momento, nenhum nível pago é oferecido.",
-      "billing": "As condições de pagamento serão publicadas antes da introdução de qualquer produto pago.",
-      "refunds": "As condições de reembolso serão publicadas com qualquer produto pago.",
-      "changes": "Forneceremos aviso prévio caso um nível pago seja introduzido e estas condições mudem."
+      "pricing": "O plano Professor custa US$ 8,99 por mês ou US$ 69 por ano. Os preços já incluem os impostos aplicáveis. No checkout, o preço pode ser exibido na moeda do seu país.",
+      "billing": "A assinatura é vendida pelo Link, o checkout da Stripe, que cuida do pagamento, dos impostos e dos recibos. A cobrança aparece na fatura do seu cartão como LINK.COM. A assinatura é renovada automaticamente todo mês ou todo ano até que você a cancele. Você pode cancelar a qualquer momento pela página de cobrança da sua conta ou pelo Link. O acesso continua até o fim do período já pago, e nenhuma nova cobrança é feita. As assinaturas feitas pelo Lemon Squeezy, nossa plataforma de pagamento anterior, continuam sendo cobradas pelo Lemon Squeezy até serem transferidas para a Stripe.",
+      "refunds": "Se você pedir o reembolso escrevendo para support@lessoncraftstudio.com em até 14 dias após o primeiro pagamento, devolveremos o valor integral desse pagamento e sua assinatura será encerrada. Pagamentos de renovação não são reembolsados, nem o primeiro pagamento depois de passados esses 14 dias, exceto quando a lei exigir.",
+      "changes": "Se o preço mudar, avisaremos você por e-mail antes da próxima renovação, para que você possa cancelar antes disso, se quiser."
     },
     "acceptableUse": {
       "title": "5. USO ACEITÁVEL",
@@ -548,13 +548,13 @@
   "license": {
     "title": "Termos de Licença",
     "lastUpdated": "Última atualização",
-    "effectiveDate": "Janeiro 2025",
+    "effectiveDate": "dezembro de 2026",
     "grantOfLicense": {
       "title": "1. CONCESSÃO DE LICENÇA",
-      "intro": "O LessonCraftStudio concede a você uma licença para usar seus geradores de fichas e o conteúdo gerado. A mesma licença se aplica a todos os usuários e a todos os níveis atualmente disponíveis:",
-      "freeTier": "Uso gratuito (atualmente o único nível disponível): Todos os geradores e as fichas geradas são gratuitos. As fichas podem ser usadas para fins pessoais, em sala de aula, em ensino domiciliar e outros fins educacionais — incluindo atividades de ensino remuneradas como aulas particulares ou cursos pagos. As fichas NÃO podem ser revendidas, redistribuídas ou republicadas como produto autônomo.",
-      "coreBundle": "Níveis pagos (não disponíveis atualmente): No momento, nenhum nível pago é oferecido. Caso um nível pago seja introduzido no futuro, a mesma licença uniforme acima se aplica — níveis pagos podem acrescentar recursos ou limites, mas não concedem direitos adicionais de licenciamento ou revenda.",
-      "fullAccess": "Chave de licença (quando aplicável): Caso um nível pago seja introduzido e você adquira acesso, sua chave de licença será vinculada ao endereço de email utilizado na compra. As condições de licença uniformes acima se aplicam independentemente do nível."
+      "intro": "O LessonCraftStudio concede a você uma licença para usar suas fichas, seus geradores de fichas e as fichas que você cria com eles. A mesma licença se aplica a todos os usuários e a todos os planos:",
+      "freeTier": "Plano gratuito: As fichas, os geradores de fichas e as fichas que você cria com eles podem ser usados gratuitamente dentro dos limites de uso do plano gratuito. As fichas podem ser usadas para fins pessoais, em sala de aula, em ensino domiciliar e outros fins educacionais — incluindo atividades de ensino remuneradas como aulas particulares ou cursos pagos. As fichas NÃO podem ser revendidas, redistribuídas ou republicadas como produto autônomo.",
+      "coreBundle": "Plano Professor (pago): Remove os limites de uso do plano gratuito e acrescenta recursos. A licença acima continua valendo sem alterações — um plano pago não concede direitos adicionais de licenciamento ou revenda.",
+      "fullAccess": "Sua assinatura: Uma assinatura paga fica vinculada à conta de usuário e ao endereço de e-mail usados na compra; não é preciso chave de licença. As condições de licença acima se aplicam independentemente do plano."
     },
     "intellectualProperty": {
       "title": "2. PROPRIEDADE INTELECTUAL",

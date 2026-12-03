@@ -383,14 +383,14 @@
   "terms": {
     "title": "Användarvillkor",
     "lastUpdated": "Senast uppdaterad",
-    "effectiveDate": "Januari 2025",
+    "effectiveDate": "december 2026",
     "acceptance": {
       "title": "1. GODKÄNNANDE",
       "content": "Genom att använda LessonCraftStudio godkänner du dessa villkor. Om du inte samtycker, använd inte vår tjänst."
     },
     "serviceDescription": {
       "title": "2. TJÄNSTEBESKRIVNING",
-      "content": "LessonCraftStudio tillhandahåller gratis arbetsblads- och arbetsbladsgeneratorverktyg för flerspråkiga F-3-klassrum. Alla generatorer och genererade arbetsblad är gratis att använda under en enhetlig licens (se Licensvillkor). Ingen betald nivå erbjuds för närvarande; om en sådan införs i framtiden gäller samma enhetliga licens oavsett nivå."
+      "content": "LessonCraftStudio tillhandahåller arbetsblad och arbetsbladsgeneratorer för flerspråkiga F-3-klassrum. På gratisnivån kan du använda dem inom dess användningsgränser; den betalda Lärarplanen tar bort de gränserna och lägger till funktioner (se avsnitt 4). Samma licens gäller både gratisnivån och Lärarplanen (se Licensvillkor)."
     },
     "userAccounts": {
       "title": "3. ANVÄNDARKONTON",
@@ -402,10 +402,10 @@
     },
     "paymentTerms": {
       "title": "4. BETALNINGSVILLKOR",
-      "pricing": "Ingen betald nivå erbjuds för närvarande.",
-      "billing": "Betalningsvillkor kommer att publiceras innan någon betald produkt introduceras.",
-      "refunds": "Återbetalningsvillkor kommer att publiceras tillsammans med eventuella betalda produkter.",
-      "changes": "Vi kommer att meddela i förväg om en betald nivå införs och dessa villkor ändras."
+      "pricing": "Lärarplanen kostar 8,99 amerikanska dollar per månad eller 69 amerikanska dollar per år. Priserna inkluderar moms och eventuella andra skatter. I kassan kan priset visas i din egen valuta.",
+      "billing": "Abonnemanget säljs via Link, Stripes kassa, som sköter betalning, skatt och kvitton. På ditt kortutdrag visas debiteringen som LINK.COM. Abonnemanget förnyas automatiskt varje månad eller varje år tills du säger upp det. Du kan säga upp det när som helst på din betalningssida på vår webbplats eller i Link. Du behåller då åtkomsten till slutet av den period du redan har betalat för och debiteras inte igen. Abonnemang som tecknades via Lemon Squeezy, vår tidigare betaltjänst, debiteras av Lemon Squeezy tills de har flyttats till Stripe.",
+      "refunds": "Om du mejlar support@lessoncraftstudio.com och begär återbetalning inom 14 dagar efter din första betalning får du tillbaka hela beloppet för den betalningen, och abonnemanget avslutas. Förnyelsebetalningar återbetalas inte, och inte heller den första betalningen när de 14 dagarna har gått, utom när lagen kräver det.",
+      "changes": "Om priset ändras meddelar vi dig via mejl före din nästa förnyelse, så att du kan säga upp abonnemanget innan dess om du vill."
     },
     "acceptableUse": {
       "title": "5. ACCEPTABEL ANVÄNDNING",
@@ -548,13 +548,13 @@
   "license": {
     "title": "Licensvillkor",
     "lastUpdated": "Senast uppdaterad",
-    "effectiveDate": "Januari 2025",
+    "effectiveDate": "december 2026",
     "grantOfLicense": {
       "title": "1. LICENSBEVILJANDE",
-      "intro": "LessonCraftStudio beviljar dig en licens att använda sina arbetsbladsgeneratorer och genererat innehåll. Samma licens gäller alla användare och alla nuvarande nivåer:",
-      "freeTier": "Gratis användning (för närvarande den enda tillgängliga nivån): Alla generatorer och genererade arbetsblad är gratis att använda. Arbetsbladen får användas för personliga, klassrums-, hemundervisnings- och andra utbildningsändamål — inklusive betald undervisning som handledning eller betalda kurser. Arbetsbladen får INTE säljas vidare, distribueras om eller publiceras på nytt som en fristående produkt.",
-      "coreBundle": "Betalda nivåer (för närvarande inte tillgängliga): Ingen betald nivå erbjuds för närvarande. Om en betald nivå införs i framtiden gäller samma enhetliga licens som ovan — betalda nivåer kan lägga till funktioner eller begränsningar men ger inga ytterligare licens- eller vidareförsäljningsrättigheter.",
-      "fullAccess": "Licensnyckel (vid behov): Om en betald nivå införs och du köper åtkomst kommer din licensnyckel att vara kopplad till den e-postadress som användes vid köpet. De enhetliga licensvillkoren ovan gäller oavsett nivå."
+      "intro": "LessonCraftStudio beviljar dig en licens att använda LessonCraftStudios arbetsblad och arbetsbladsgeneratorer samt de arbetsblad du skapar med dem. Samma licens gäller alla användare, både på gratisnivån och med Lärarplanen:",
+      "freeTier": "Gratisnivån: Arbetsbladen, arbetsbladsgeneratorerna och de arbetsblad du skapar med dem är gratis att använda inom gratisnivåns användningsgränser. Arbetsbladen får användas för personliga, klassrums-, hemundervisnings- och andra utbildningsändamål — inklusive betald undervisning som privatlektioner eller betalda kurser. Arbetsbladen får INTE säljas vidare, distribueras om eller publiceras på nytt som en fristående produkt.",
+      "coreBundle": "Lärarplanen (betald): Tar bort gratisnivåns användningsgränser och lägger till funktioner. Licensen ovan gäller oförändrat — en betald plan ger inga ytterligare licens- eller vidareförsäljningsrättigheter.",
+      "fullAccess": "Ditt abonnemang: Ett betalt abonnemang är kopplat till det användarkonto och den e-postadress som användes vid köpet; ingen licensnyckel behövs. Licensvillkoren ovan gäller oavsett nivå."
     },
     "intellectualProperty": {
       "title": "2. IMMATERIELLA RÄTTIGHETER",

@@ -388,14 +388,14 @@
   "terms": {
     "title": "Nutzungsbedingungen",
     "lastUpdated": "Zuletzt aktualisiert",
-    "effectiveDate": "Januar 2025",
+    "effectiveDate": "Dezember 2026",
     "acceptance": {
       "title": "1. ANNAHME",
       "content": "Mit der Nutzung von LessonCraftStudio akzeptieren Sie diese Bedingungen. Bei Nichteinverständnis nutzen Sie unseren Service bitte nicht."
     },
     "serviceDescription": {
       "title": "2. LEISTUNGSBESCHREIBUNG",
-      "content": "LessonCraftStudio bietet kostenlose Arbeitsblätter und Arbeitsblatt-Generatoren für mehrsprachige K-3 Klassen. Alle Generatoren und erzeugten Arbeitsblätter sind kostenlos nutzbar unter einer einheitlichen Lizenz (siehe Lizenzbedingungen). Derzeit wird kein kostenpflichtiger Tarif angeboten; falls künftig ein kostenpflichtiger Tarif eingeführt wird, gilt dieselbe einheitliche Lizenz unabhängig vom Tarif."
+      "content": "LessonCraftStudio bietet Arbeitsblätter und Arbeitsblatt-Generatoren für mehrsprachige K-3-Klassen. Im kostenlosen Angebot können Sie sie innerhalb der Nutzungsgrenzen verwenden; das kostenpflichtige Lehrkraft-Abo hebt diese Grenzen auf und bietet zusätzliche Funktionen (siehe Abschnitt 4). Für alle Angebote gilt dieselbe Lizenz (siehe Lizenzbedingungen)."
     },
     "userAccounts": {
       "title": "3. BENUTZERKONTEN",
@@ -407,10 +407,10 @@
     },
     "paymentTerms": {
       "title": "4. ZAHLUNGSBEDINGUNGEN",
-      "pricing": "Derzeit wird kein kostenpflichtiger Tarif angeboten.",
-      "billing": "Zahlungsbedingungen werden veröffentlicht, bevor ein kostenpflichtiges Produkt eingeführt wird.",
-      "refunds": "Rückerstattungsbedingungen werden mit jedem kostenpflichtigen Produkt veröffentlicht.",
-      "changes": "Wir informieren rechtzeitig im Voraus, falls ein kostenpflichtiger Tarif eingeführt wird und sich diese Bedingungen ändern."
+      "pricing": "Das Lehrkraft-Abo kostet 8,99 US-Dollar im Monat oder 69 US-Dollar im Jahr. Die Preise verstehen sich inklusive der jeweils geltenden Mehrwertsteuer. Auf der Bezahlseite kann der Preis in Ihrer Landeswährung angezeigt werden.",
+      "billing": "Das Abo wird über Link, die Bezahlseite von Stripe, verkauft; Link wickelt Zahlung, Steuern und Belege ab. Auf Ihrer Kartenabrechnung erscheint die Zahlung als LINK.COM. Das Abo verlängert sich automatisch um jeweils einen Monat bzw. ein Jahr, bis Sie es kündigen. Sie können jederzeit über die Abrechnungsseite Ihres Kontos oder in Link kündigen. Sie behalten den Zugang bis zum Ende des bereits bezahlten Zeitraums, und es wird nichts mehr abgebucht. Abos, die über Lemon Squeezy, unsere frühere Bezahlseite, abgeschlossen wurden, rechnet weiterhin Lemon Squeezy ab, bis sie zu Stripe übertragen werden.",
+      "refunds": "Wenn Sie innerhalb von 14 Tagen nach Ihrer ersten Zahlung per E-Mail an support@lessoncraftstudio.com eine Erstattung verlangen, erstatten wir Ihnen diese Zahlung vollständig; Ihr Abo endet damit. Verlängerungszahlungen werden nicht erstattet, ebenso wenig die erste Zahlung nach Ablauf dieser 14 Tage, es sei denn, dies ist gesetzlich vorgeschrieben.",
+      "changes": "Ändert sich der Preis, informieren wir Sie vor Ihrer nächsten Verlängerung per E-Mail, damit Sie vorher kündigen können, wenn Sie möchten."
     },
     "acceptableUse": {
       "title": "5. ZULÄSSIGE NUTZUNG",
@@ -554,13 +554,13 @@
     "title": "Lizenzbedingungen",
     "metaDescription": "LessonCraftStudio Lizenzbedingungen. Kostenlose K-3 Arbeitsblätter und Aktivitäten; eine einheitliche Lizenz für alle Nutzer; private, schulische und entgeltliche Unterrichtsnutzung erlaubt; kein Weiterverkauf der Arbeitsblatt-Dateien.",
     "lastUpdated": "Zuletzt aktualisiert",
-    "effectiveDate": "Januar 2025",
+    "effectiveDate": "Dezember 2026",
     "grantOfLicense": {
       "title": "1. LIZENZGEWÄHRUNG",
-      "intro": "LessonCraftStudio gewährt Ihnen eine Lizenz zur Nutzung seiner Arbeitsblatt-Generatoren und der erzeugten Inhalte. Dieselbe Lizenz gilt für alle Nutzer und alle aktuellen Tarife:",
-      "freeTier": "Kostenlose Nutzung (derzeit der einzige verfügbare Tarif): Alle Generatoren und erzeugten Arbeitsblätter sind kostenlos nutzbar. Die Arbeitsblätter dürfen für private, schulische, häusliche und sonstige Bildungszwecke verwendet werden — einschließlich entgeltlichem Unterricht wie Nachhilfe oder bezahlten Kursen. Die Arbeitsblätter dürfen NICHT als eigenständiges Produkt weiterverkauft, weiterverbreitet oder neu veröffentlicht werden.",
-      "coreBundle": "Kostenpflichtige Tarife (derzeit nicht verfügbar): Derzeit wird kein kostenpflichtiger Tarif angeboten. Falls künftig ein kostenpflichtiger Tarif eingeführt wird, gilt dieselbe einheitliche Lizenz wie oben — kostenpflichtige Tarife können Funktionen oder Limits hinzufügen, gewähren jedoch keine zusätzlichen Lizenz- oder Weiterverkaufsrechte.",
-      "fullAccess": "Lizenzschlüssel (sofern zutreffend): Falls künftig ein kostenpflichtiger Tarif eingeführt wird und Sie Zugang erwerben, ist Ihr Lizenzschlüssel an die beim Kauf verwendete E-Mail-Adresse gebunden. Die oben genannten einheitlichen Lizenzbedingungen gelten unabhängig vom Tarif."
+      "intro": "LessonCraftStudio gewährt Ihnen eine Lizenz zur Nutzung seiner Arbeitsblätter, seiner Arbeitsblatt-Generatoren und der damit erstellten Arbeitsblätter. Dieselbe Lizenz gilt für alle Nutzer und alle Angebote:",
+      "freeTier": "Kostenloses Angebot: Die Arbeitsblätter, die Arbeitsblatt-Generatoren und die damit erstellten Arbeitsblätter können Sie im Rahmen der Nutzungsgrenzen dieses Angebots kostenlos nutzen. Die Arbeitsblätter dürfen für private, schulische, häusliche und sonstige Bildungszwecke verwendet werden — einschließlich entgeltlichen Unterrichts wie Nachhilfe oder bezahlter Kurse. Die Arbeitsblätter dürfen NICHT als eigenständiges Produkt weiterverkauft, weiterverbreitet oder neu veröffentlicht werden.",
+      "coreBundle": "Lehrkraft-Abo (kostenpflichtig): Damit entfallen die Nutzungsgrenzen des kostenlosen Angebots, und es kommen zusätzliche Funktionen hinzu. Die oben genannte Lizenz gilt unverändert — ein kostenpflichtiges Abo gewährt keine zusätzlichen Lizenz- oder Weiterverkaufsrechte.",
+      "fullAccess": "Ihr Abo: Ein kostenpflichtiges Abo ist an das Benutzerkonto und die E-Mail-Adresse gebunden, mit denen es abgeschlossen wurde; ein Lizenzschlüssel ist nicht erforderlich. Die oben genannten Lizenzbedingungen gelten unabhängig vom Angebot."
     },
     "intellectualProperty": {
       "title": "2. GEISTIGES EIGENTUM",

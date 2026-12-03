@@ -295,14 +295,14 @@
     "metaDescription": "LessonCraftStudio terms of service — usage rights for free K-3 worksheets, interactive activities, and downloadable resources, under Swedish law.",
     "title": "Terms of Service",
     "lastUpdated": "Last Updated",
-    "effectiveDate": "February 2027",
+    "effectiveDate": "December 2026",
     "acceptance": {
       "title": "1. ACCEPTANCE",
       "content": "By accessing LessonCraftStudio, you agree to these terms. If you disagree, do not use our service."
     },
     "serviceDescription": {
       "title": "2. SERVICE DESCRIPTION",
-      "content": "LessonCraftStudio provides free worksheet and worksheet-generator tools for K-3 multilingual classrooms. All generators and generated worksheets are free to use under a uniform license (see License Terms). No paid tier is currently offered; if introduced in the future, the same uniform license applies regardless of tier."
+      "content": "LessonCraftStudio provides worksheets and worksheet makers for multilingual K-3 classrooms. You can use them free of charge within the usage limits of the free plan; the paid Teacher plan removes those limits and adds features (see section 4, Payment Terms). The same license applies to every plan (see License Terms)."
     },
     "userAccounts": {
       "title": "3. USER ACCOUNTS",
@@ -314,10 +314,10 @@
     },
     "paymentTerms": {
       "title": "4. PAYMENT TERMS",
-      "pricing": "No paid tier is currently offered.",
-      "billing": "Payment terms will be published before any paid product is introduced.",
-      "refunds": "Refund terms will be published with any paid product.",
-      "changes": "We will provide advance notice if a paid tier is introduced and these terms change."
+      "pricing": "The Teacher plan costs US$8.99 a month or US$69 a year. These prices include any applicable VAT or sales tax. At checkout, the price may be shown in your local currency.",
+      "billing": "The subscription is sold through Link, Stripe's checkout, which handles payment, tax, and receipts. The charge appears on your card statement as LINK.COM. Your subscription renews automatically every month or every year until you cancel it. You can cancel at any time from your billing page on our website or in Link. You keep access until the end of the period you have already paid for, and you will not be charged again. Subscriptions that began through Lemon Squeezy, our previous checkout, continue to be billed by Lemon Squeezy until they move to Stripe.",
+      "refunds": "If you write to support@lessoncraftstudio.com within 14 days after your first payment and ask for a refund, we will refund that payment in full and your subscription will end. Renewal payments are not refunded, and neither is your first payment once those 14 days have passed, except where required by law.",
+      "changes": "If the price changes, we will let you know by email before your next renewal, so you can cancel beforehand if you wish."
     },
     "acceptableUse": {
       "title": "5. ACCEPTABLE USE",
@@ -334,9 +334,9 @@
     },
     "termination": {
       "title": "7. TERMINATION",
-      "user": "Your license is permanent for the product(s) you purchased",
-      "company": "We may revoke a license for violations of these terms with 30 days written notice",
-      "effect": "Content created before termination remains licensed for continued use and sale"
+      "user": "You can cancel your subscription at any time from your billing page or in Link",
+      "company": "We may close your account if you break these terms",
+      "effect": "When an account is closed, access to it ends; worksheets you have already downloaded may still be used in your classroom"
     },
     "disclaimers": {
       "title": "8. DISCLAIMERS",
@@ -371,13 +371,13 @@
     "metaDescription": "LessonCraftStudio license terms. Free K-3 worksheets and activities; one uniform license for all users; personal, classroom, and paid-instruction use permitted; no resale of the worksheet files.",
     "title": "License Terms",
     "lastUpdated": "Last Updated",
-    "effectiveDate": "February 2027",
+    "effectiveDate": "December 2026",
     "grantOfLicense": {
       "title": "1. GRANT OF LICENSE",
-      "intro": "LessonCraftStudio grants you a license to use its worksheet generators and generated content. The same license applies to all users and all current tiers:",
-      "freeTier": "Free Use (currently the only available tier): All generators and generated worksheets are free to use. Worksheets may be used for personal, classroom, homeschool, and other educational purposes — including paid instruction such as tutoring or paid courses. Worksheets may NOT be resold, redistributed, or republished as a standalone product.",
-      "coreBundle": "Paid tiers (not currently available): No paid tier is currently offered. If a paid tier is introduced in the future, the same uniform license above applies — paid tiers may add features or limits but do not grant additional licensing or resale rights.",
-      "fullAccess": "License key (when applicable): If a paid tier is introduced and you purchase access, your license key will be tied to the email address used at purchase. The uniform license terms above apply regardless of tier."
+      "intro": "LessonCraftStudio grants you a license to use its worksheets, its worksheet makers, and the worksheets you create with them. The same license applies to all users and every plan:",
+      "freeTier": "Free plan: The worksheets, the worksheet makers, and the worksheets you create with them are free to use within the free plan's usage limits. Worksheets may be used for personal, classroom, homeschool, and other educational purposes — including paid instruction such as tutoring or paid courses. Worksheets may NOT be resold, redistributed, or republished as a standalone product.",
+      "coreBundle": "Teacher plan (paid): Removes the free plan's usage limits and adds features. The license above applies unchanged — a paid plan does not grant additional licensing or resale rights.",
+      "fullAccess": "Your subscription: A paid subscription is tied to the LessonCraftStudio account and the email address used to buy it; no license key is needed. The license terms above apply regardless of plan."
     },
     "intellectualProperty": {
       "title": "2. INTELLECTUAL PROPERTY",

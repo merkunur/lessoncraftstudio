@@ -383,14 +383,14 @@
   "terms": {
     "title": "Bruksvilkår",
     "lastUpdated": "Sist oppdatert",
-    "effectiveDate": "Januar 2025",
+    "effectiveDate": "desember 2026",
     "acceptance": {
       "title": "1. AKSEPT",
       "content": "Ved å bruke LessonCraftStudio godtar du disse vilkårene. Hvis du ikke er enig, vennligst ikke bruk tjenesten vår."
     },
     "serviceDescription": {
       "title": "2. TJENESTEBESKRIVELSE",
-      "content": "LessonCraftStudio leverer gratis arbeidsark og arbeidsarkgeneratorverktøy for flerspråklige K-3-klasserom. Alle generatorer og genererte arbeidsark er gratis å bruke under én ensartet lisens (se Lisensvilkår). Det tilbys for øyeblikket ingen betalt nivå; hvis et slikt introduseres i fremtiden, gjelder den samme ensartede lisensen uavhengig av nivå."
+      "content": "LessonCraftStudio leverer arbeidsark og arbeidsarkgeneratorer for flerspråklige K-3-klasserom. På det gratis nivået kan du bruke dem innenfor nivåets bruksbegrensninger; det betalte Lærerabonnementet fjerner disse begrensningene og legger til funksjoner (se punkt 4). Den samme lisensen gjelder uansett nivå og abonnement (se Lisensvilkår)."
     },
     "userAccounts": {
       "title": "3. BRUKERKONTOER",
@@ -402,10 +402,10 @@
     },
     "paymentTerms": {
       "title": "4. BETALINGSVILKÅR",
-      "pricing": "Det tilbys for øyeblikket ingen betalt nivå.",
-      "billing": "Betalingsvilkår vil bli publisert før et betalt produkt introduseres.",
-      "refunds": "Refusjonsvilkår vil bli publisert sammen med eventuelle betalte produkter.",
-      "changes": "Vi vil gi forhåndsvarsel hvis et betalt nivå introduseres og disse vilkårene endres."
+      "pricing": "Lærerabonnementet koster 8,99 amerikanske dollar i måneden eller 69 amerikanske dollar i året. Prisene er inkludert mva. og eventuelle andre avgifter. På betalingssiden kan prisen vises i din egen valuta.",
+      "billing": "Abonnementet selges via Link, Stripes betalingsside, som håndterer betaling, avgifter og kvitteringer. Trekket vises som LINK.COM på kontoutskriften din. Abonnementet fornyes automatisk hver måned eller hvert år til du sier det opp. Du kan si det opp når som helst på faktureringssiden på nettstedet vårt eller i Link. Du beholder da tilgangen ut perioden du har betalt for, og du blir ikke belastet igjen. Abonnementer som ble opprettet via Lemon Squeezy, vår tidligere betalingsløsning, faktureres av Lemon Squeezy til de er flyttet til Stripe.",
+      "refunds": "Skriver du til support@lessoncraftstudio.com og ber om refusjon innen 14 dager etter den første betalingen din, refunderer vi hele beløpet for den betalingen, og abonnementet avsluttes. Fornyelsesbetalinger refunderes ikke, og heller ikke den første betalingen når de 14 dagene har gått, med mindre loven krever det.",
+      "changes": "Hvis prisen endres, gir vi deg beskjed på e-post før neste fornyelse, slik at du kan si opp abonnementet før det hvis du vil."
     },
     "acceptableUse": {
       "title": "5. AKSEPTABEL BRUK",
@@ -548,13 +548,13 @@
   "license": {
     "title": "Lisensvilkår",
     "lastUpdated": "Sist oppdatert",
-    "effectiveDate": "Januar 2025",
+    "effectiveDate": "desember 2026",
     "grantOfLicense": {
       "title": "1. LISENSTILDELING",
-      "intro": "LessonCraftStudio gir deg en lisens til å bruke sine arbeidsarkgeneratorer og det genererte innholdet. Samme lisens gjelder for alle brukere og alle nåværende nivåer:",
-      "freeTier": "Gratis bruk (for øyeblikket det eneste tilgjengelige nivået): Alle generatorer og genererte arbeidsark er gratis å bruke. Arbeidsarkene kan brukes til personlige, klasseroms-, hjemmeundervisnings- og andre utdanningsformål — inkludert betalt undervisning som tutoring eller betalte kurs. Arbeidsarkene kan IKKE videreselges, omdistribueres eller publiseres på nytt som et frittstående produkt.",
-      "coreBundle": "Betalte nivåer (ikke tilgjengelige for øyeblikket): Det tilbys for øyeblikket ingen betalt nivå. Hvis et betalt nivå introduseres i fremtiden, gjelder den samme ensartede lisensen som ovenfor — betalte nivåer kan legge til funksjoner eller begrensninger, men gir ingen ytterligere lisens- eller videresalgsrettigheter.",
-      "fullAccess": "Lisensnøkkel (når aktuelt): Hvis et betalt nivå introduseres og du kjøper tilgang, vil lisensnøkkelen din være knyttet til e-postadressen som ble brukt ved kjøpet. De ensartede lisensvilkårene ovenfor gjelder uavhengig av nivå."
+      "intro": "LessonCraftStudio gir deg en lisens til å bruke LessonCraftStudios arbeidsark og arbeidsarkgeneratorer og arbeidsarkene du lager med dem. Den samme lisensen gjelder for alle brukere, både på det gratis nivået og med Lærerabonnementet:",
+      "freeTier": "Gratis nivå: Arbeidsarkene, arbeidsarkgeneratorene og arbeidsarkene du lager med dem, er gratis å bruke innenfor bruksbegrensningene på det gratis nivået. Arbeidsarkene kan brukes til personlige, klasseroms-, hjemmeundervisnings- og andre utdanningsformål — inkludert betalt undervisning som privattimer eller betalte kurs. Arbeidsarkene må IKKE videreselges, omdistribueres eller publiseres på nytt som et frittstående produkt.",
+      "coreBundle": "Lærerabonnementet (betalt): Fjerner bruksbegrensningene på det gratis nivået og legger til funksjoner. Lisensen ovenfor gjelder uendret — et betalt abonnement gir ingen ytterligere lisens- eller videresalgsrettigheter.",
+      "fullAccess": "Abonnementet ditt: Et betalt abonnement er knyttet til brukerkontoen og e-postadressen som ble brukt ved kjøpet; det trengs ingen lisensnøkkel. Lisensvilkårene ovenfor gjelder uavhengig av nivå."
     },
     "intellectualProperty": {
       "title": "2. IMMATERIELLE RETTIGHETER",

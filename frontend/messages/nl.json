@@ -292,14 +292,14 @@
   "terms": {
     "title": "Gebruiksvoorwaarden",
     "lastUpdated": "Laatst bijgewerkt",
-    "effectiveDate": "Januari 2025",
+    "effectiveDate": "december 2026",
     "acceptance": {
       "title": "1. AANVAARDING",
       "content": "Door LessonCraftStudio te gebruiken, accepteert u deze voorwaarden. Als u niet akkoord gaat, gebruik onze dienst dan niet."
     },
     "serviceDescription": {
       "title": "2. DIENSTOMSCHRIJVING",
-      "content": "LessonCraftStudio biedt gratis hulpmiddelen voor het maken van werkbladen en werkbladgeneratoren voor meertalige K-3-klassen. Alle generatoren en de gegenereerde werkbladen zijn gratis te gebruiken onder een uniforme licentie (zie de Licentievoorwaarden). Er wordt momenteel geen betaald niveau aangeboden; mocht dat in de toekomst worden geïntroduceerd, dan geldt dezelfde uniforme licentie ongeacht het niveau."
+      "content": "LessonCraftStudio biedt werkbladen en werkbladgeneratoren voor meertalige K-3-klassen. Met het gratis niveau kunt u ze gebruiken binnen de gebruikslimieten; het betaalde Leerkracht-abonnement heft die limieten op en voegt functies toe (zie artikel 4). Dezelfde licentie geldt met en zonder betaald abonnement (zie de Licentievoorwaarden)."
     },
     "userAccounts": {
       "title": "3. GEBRUIKERSACCOUNTS",
@@ -311,10 +311,10 @@
     },
     "paymentTerms": {
       "title": "4. BETALINGSVOORWAARDEN",
-      "pricing": "Er wordt momenteel geen betaald niveau aangeboden.",
-      "billing": "Betalingsvoorwaarden worden gepubliceerd voordat een betaald product wordt geïntroduceerd.",
-      "refunds": "Voorwaarden voor terugbetaling worden gepubliceerd bij elk betaald product.",
-      "changes": "Wij geven tijdig kennisgeving als er een betaald niveau wordt geïntroduceerd en deze voorwaarden wijzigen."
+      "pricing": "Het Leerkracht-abonnement kost 8,99 Amerikaanse dollar per maand of 69 Amerikaanse dollar per jaar. De prijzen zijn inclusief btw of andere toepasselijke belastingen. Op de betaalpagina kan de prijs in uw eigen valuta worden getoond.",
+      "billing": "Het abonnement wordt verkocht via Link, de betaalpagina van Stripe, die de betaling, de belastingen en de betaalbewijzen afhandelt. Op het afschrift van uw kaart staat de betaling vermeld als LINK.COM. Het abonnement wordt elke maand of elk jaar automatisch verlengd tot u het opzegt. U kunt op elk moment opzeggen via de factuurpagina van uw account of in Link. U houdt dan toegang tot het einde van de periode waarvoor u al hebt betaald, en er wordt niets meer afgeschreven. Abonnementen die via Lemon Squeezy, onze vorige betaaldienst, zijn afgesloten, worden door Lemon Squeezy gefactureerd totdat ze naar Stripe zijn overgezet.",
+      "refunds": "Vraagt u binnen 14 dagen na uw eerste betaling om terugbetaling door te mailen naar support@lessoncraftstudio.com, dan krijgt u het volledige bedrag van die betaling terug en eindigt uw abonnement. Verlengingsbetalingen worden niet terugbetaald, en de eerste betaling ook niet meer zodra die 14 dagen voorbij zijn, behalve als de wet dat voorschrijft.",
+      "changes": "Als de prijs verandert, laten we u dat vóór uw volgende verlenging per e-mail weten, zodat u desgewenst eerst kunt opzeggen."
     },
     "acceptableUse": {
       "title": "5. ACCEPTABEL GEBRUIK",
@@ -366,13 +366,13 @@
   "license": {
     "title": "Licentievoorwaarden",
     "lastUpdated": "Laatst bijgewerkt",
-    "effectiveDate": "Januari 2025",
+    "effectiveDate": "december 2026",
     "grantOfLicense": {
       "title": "1. LICENTIEVERLENING",
-      "intro": "LessonCraftStudio verleent u een licentie om de werkbladgeneratoren en gegenereerde inhoud te gebruiken. Dezelfde licentie geldt voor alle gebruikers en alle momenteel beschikbare niveaus:",
-      "freeTier": "Gratis gebruik (momenteel het enige beschikbare niveau): Alle generatoren en de gegenereerde werkbladen zijn gratis te gebruiken. Werkbladen mogen worden gebruikt voor persoonlijke, klassikale, thuisonderwijs- en andere educatieve doeleinden — met inbegrip van betaald onderwijs zoals bijles of betaalde cursussen. Werkbladen mogen NIET worden doorverkocht, herverspreid of opnieuw gepubliceerd als zelfstandig product.",
-      "coreBundle": "Betaalde niveaus (momenteel niet beschikbaar): Er wordt momenteel geen betaald niveau aangeboden. Als er in de toekomst een betaald niveau wordt geïntroduceerd, geldt dezelfde uniforme licentie als hierboven — betaalde niveaus kunnen functies of limieten toevoegen, maar verlenen geen aanvullende licentie- of doorverkooprechten.",
-      "fullAccess": "Licentiesleutel (indien van toepassing): Als er een betaald niveau wordt geïntroduceerd en u toegang aanschaft, wordt uw licentiesleutel gekoppeld aan het bij de aankoop gebruikte e-mailadres. De hierboven beschreven uniforme licentievoorwaarden gelden ongeacht het niveau."
+      "intro": "LessonCraftStudio verleent u een licentie om de werkbladen, de werkbladgeneratoren en de daarmee gemaakte werkbladen te gebruiken. Dezelfde licentie geldt voor alle gebruikers, met of zonder betaald abonnement:",
+      "freeTier": "Gratis niveau: De werkbladen, de werkbladgeneratoren en de werkbladen die u ermee maakt, zijn gratis te gebruiken binnen de gebruikslimieten van het gratis niveau. Werkbladen mogen worden gebruikt voor persoonlijke, klassikale, thuisonderwijs- en andere educatieve doeleinden — met inbegrip van betaald onderwijs zoals bijles of betaalde cursussen. Werkbladen mogen NIET worden doorverkocht, herverspreid of opnieuw gepubliceerd als zelfstandig product.",
+      "coreBundle": "Leerkracht-abonnement (betaald): Heft de gebruikslimieten van het gratis niveau op en voegt functies toe. De licentie hierboven blijft ongewijzigd van toepassing — een betaald abonnement geeft geen aanvullende licentie- of doorverkooprechten.",
+      "fullAccess": "Uw abonnement: Een betaald abonnement is gekoppeld aan het account en het e-mailadres waarmee het is afgesloten; een licentiesleutel is niet nodig. De hierboven beschreven licentievoorwaarden gelden ongeacht het niveau."
     },
     "intellectualProperty": {
       "title": "2. INTELLECTUEEL EIGENDOM",

@@ -292,14 +292,14 @@
   "terms": {
     "title": "Términos de servicio",
     "lastUpdated": "Última actualización",
-    "effectiveDate": "Enero 2025",
+    "effectiveDate": "diciembre de 2026",
     "acceptance": {
       "title": "1. ACEPTACIÓN",
       "content": "Al utilizar LessonCraftStudio, acepta estos términos. Si no está de acuerdo, no use nuestro servicio."
     },
     "serviceDescription": {
       "title": "2. DESCRIPCIÓN DEL SERVICIO",
-      "content": "LessonCraftStudio ofrece hojas de trabajo y generadores de hojas de trabajo gratuitos para aulas K-3 multilingües. Todos los generadores y las hojas de trabajo generadas son de uso gratuito bajo una licencia uniforme (véanse las Condiciones de licencia). No se ofrece actualmente ningún plan de pago; si se introduce uno en el futuro, se aplicará la misma licencia uniforme independientemente del plan."
+      "content": "LessonCraftStudio ofrece hojas de trabajo y generadores de hojas de trabajo para aulas K-3 multilingües. Con el plan gratuito puede usarlos dentro de sus límites de uso; el plan Docente, de pago, elimina esos límites y agrega funciones (consulte la sección 4). La misma licencia se aplica a todos los planes (consulte los Términos de licencia)."
     },
     "userAccounts": {
       "title": "3. CUENTAS DE USUARIO",
@@ -311,10 +311,10 @@
     },
     "paymentTerms": {
       "title": "4. CONDICIONES DE PAGO",
-      "pricing": "No se ofrece actualmente ningún plan de pago.",
-      "billing": "Las condiciones de pago se publicarán antes de introducir cualquier producto de pago.",
-      "refunds": "Las condiciones de reembolso se publicarán junto con cualquier producto de pago.",
-      "changes": "Avisaremos con la debida antelación si se introduce un plan de pago y estas condiciones cambian."
+      "pricing": "El plan Docente cuesta 8.99 dólares estadounidenses al mes o 69 dólares estadounidenses al año. Los precios incluyen el IVA u otros impuestos que correspondan. En la página de pago, el precio puede aparecer en su moneda local.",
+      "billing": "La suscripción se vende a través de Link, la plataforma de pago de Stripe, que se encarga del cobro, los impuestos y los recibos. El cargo aparece en el estado de cuenta de su tarjeta como LINK.COM. La suscripción se renueva automáticamente cada mes o cada año hasta que usted la cancele. Puede cancelarla en cualquier momento desde la página de facturación de su cuenta o en Link. Conservará el acceso hasta el final del periodo que ya pagó y no se le hará ningún otro cargo. Lemon Squeezy, nuestra plataforma de pago anterior, seguirá cobrando las suscripciones que se contrataron a través de ella hasta que se transfieran a Stripe.",
+      "refunds": "Si solicita un reembolso escribiendo a support@lessoncraftstudio.com dentro de los 14 días posteriores a su primer pago, le reembolsaremos el monto completo de ese pago y su suscripción terminará. Los pagos de renovación no se reembolsan, ni tampoco el primer pago una vez transcurridos esos 14 días, salvo cuando la ley lo exija.",
+      "changes": "Si el precio cambia, se lo avisaremos por correo electrónico antes de su próxima renovación, para que pueda cancelar su suscripción antes, si así lo desea."
     },
     "acceptableUse": {
       "title": "5. USO ACEPTABLE",
@@ -367,13 +367,13 @@
     "title": "Términos de licencia",
     "metaDescription": "Términos de licencia de LessonCraftStudio. Hojas de trabajo y actividades K-3 gratis; una licencia uniforme para todos los usuarios; uso personal, en el aula y en enseñanza remunerada permitido; sin reventa de los archivos de las hojas de trabajo.",
     "lastUpdated": "Última actualización",
-    "effectiveDate": "Enero 2025",
+    "effectiveDate": "diciembre de 2026",
     "grantOfLicense": {
       "title": "1. CONCESIÓN DE LICENCIA",
-      "intro": "LessonCraftStudio le otorga una licencia para usar sus generadores de hojas de trabajo y los contenidos generados. La misma licencia se aplica a todos los usuarios y a todos los planes actuales:",
-      "freeTier": "Uso gratuito (actualmente el único plan disponible): Todos los generadores y las hojas de trabajo generadas son de uso gratuito. Las hojas de trabajo pueden utilizarse con fines personales, escolares, de educación en casa y otros fines educativos — incluida la enseñanza remunerada, como clases particulares o cursos pagos. Las hojas de trabajo NO pueden revenderse, redistribuirse ni reeditarse como producto autónomo.",
-      "coreBundle": "Planes de pago (no disponibles actualmente): Actualmente no se ofrece ningún plan de pago. Si se introduce un plan de pago en el futuro, se aplicará la misma licencia uniforme anterior — los planes de pago podrán añadir funciones o límites, pero no otorgan derechos adicionales de licencia ni de reventa.",
-      "fullAccess": "Clave de licencia (cuando proceda): Si se introduce un plan de pago y usted adquiere acceso, su clave de licencia quedará vinculada a la dirección de correo electrónico utilizada en la compra. Las condiciones de licencia uniforme anteriores se aplican con independencia del plan."
+      "intro": "LessonCraftStudio le otorga una licencia para usar sus hojas de trabajo, sus generadores de hojas de trabajo y las hojas de trabajo que usted crea con ellos. La misma licencia se aplica a todos los usuarios y a todos los planes:",
+      "freeTier": "Plan gratuito: Las hojas de trabajo, los generadores de hojas de trabajo y las hojas de trabajo que usted crea con ellos son de uso gratuito dentro de los límites de uso del plan gratuito. Las hojas de trabajo pueden utilizarse con fines personales, escolares, de educación en casa y otros fines educativos — incluida la enseñanza remunerada, como clases particulares o cursos pagados. Las hojas de trabajo NO pueden revenderse, redistribuirse ni volver a publicarse como producto independiente.",
+      "coreBundle": "Plan Docente (de pago): Elimina los límites de uso del plan gratuito y agrega funciones. La licencia anterior se aplica sin cambios — un plan de pago no otorga derechos adicionales de licencia ni de reventa.",
+      "fullAccess": "Su suscripción: Una suscripción de pago queda vinculada a la cuenta de usuario y a la dirección de correo electrónico que se usaron para la compra; no se necesita una clave de licencia. Las condiciones de licencia anteriores se aplican con independencia del plan."
     },
     "intellectualProperty": {
       "title": "2. PROPIEDAD INTELECTUAL",

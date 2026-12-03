@@ -383,14 +383,14 @@
   "terms": {
     "title": "Conditions d'utilisation",
     "lastUpdated": "Dernière mise à jour",
-    "effectiveDate": "Janvier 2025",
+    "effectiveDate": "décembre 2026",
     "acceptance": {
       "title": "1. ACCEPTATION",
       "content": "En utilisant LessonCraftStudio, vous acceptez ces conditions. Si vous n'êtes pas d'accord, veuillez ne pas utiliser notre service."
     },
     "serviceDescription": {
       "title": "2. DESCRIPTION DU SERVICE",
-      "content": "LessonCraftStudio propose des fiches et des générateurs de fiches gratuits pour les classes K-3 multilingues. Tous les générateurs et les fiches générées sont gratuits sous une licence uniforme (voir Conditions de licence). Aucune formule payante n'est actuellement proposée ; si une formule payante est introduite à l'avenir, la même licence uniforme s'applique quelle que soit la formule."
+      "content": "LessonCraftStudio propose des fiches et des générateurs de fiches pour les classes K-3 multilingues. Avec l'offre gratuite, vous pouvez les utiliser dans les limites d'utilisation prévues. L'abonnement Enseignant, payant, supprime ces limites et ajoute des fonctionnalités (voir la section 4). La même licence s'applique à toutes les formules (voir les Conditions de licence)."
     },
     "userAccounts": {
       "title": "3. COMPTES UTILISATEURS",
@@ -402,10 +402,10 @@
     },
     "paymentTerms": {
       "title": "4. CONDITIONS DE PAIEMENT",
-      "pricing": "Aucune formule payante n'est actuellement proposée.",
-      "billing": "Les conditions de paiement seront publiées avant l'introduction de tout produit payant.",
-      "refunds": "Les conditions de remboursement seront publiées avec tout produit payant.",
-      "changes": "Nous fournirons un préavis suffisant si une formule payante est introduite et que ces conditions changent."
+      "pricing": "L'abonnement Enseignant coûte 8,99 dollars US par mois ou 69 dollars US par an. Les prix s'entendent toutes taxes comprises (TVA ou autres taxes applicables). Sur la page de paiement, le prix peut être affiché dans votre devise locale.",
+      "billing": "L'abonnement est vendu via Link, la solution de paiement de Stripe, qui gère le paiement, les taxes et les reçus. Le débit apparaît sur votre relevé bancaire sous le libellé LINK.COM. L'abonnement se renouvelle automatiquement chaque mois ou chaque année jusqu'à sa résiliation. Vous pouvez le résilier à tout moment depuis la page de facturation de votre compte ou dans Link. Vous conservez alors l'accès jusqu'à la fin de la période déjà payée, et aucun autre montant n'est prélevé. Les abonnements souscrits via Lemon Squeezy, notre ancienne solution de paiement, restent facturés par Lemon Squeezy jusqu'à leur transfert vers Stripe.",
+      "refunds": "Si vous en faites la demande en écrivant à support@lessoncraftstudio.com dans les 14 jours suivant votre premier paiement, nous vous remboursons intégralement ce paiement et votre abonnement prend fin. Les paiements de renouvellement ne sont pas remboursés, pas plus que le premier paiement une fois ce délai de 14 jours écoulé, sauf si la loi l'exige.",
+      "changes": "Si le prix change, nous vous en informerons par e-mail avant votre prochain renouvellement, afin que vous puissiez résilier au préalable si vous le souhaitez."
     },
     "acceptableUse": {
       "title": "5. UTILISATION ACCEPTABLE",
@@ -549,13 +549,13 @@
     "title": "Conditions de licence",
     "metaDescription": "Conditions de licence LessonCraftStudio. Fiches et activités K-3 gratuites ; une licence uniforme pour tous les utilisateurs ; usage personnel, en classe et en enseignement rémunéré autorisé ; pas de revente des fichiers de fiches.",
     "lastUpdated": "Dernière mise à jour",
-    "effectiveDate": "Janvier 2025",
+    "effectiveDate": "décembre 2026",
     "grantOfLicense": {
       "title": "1. OCTROI DE LICENCE",
-      "intro": "LessonCraftStudio vous accorde une licence d'utilisation de ses générateurs de fiches et des contenus générés. La même licence s'applique à tous les utilisateurs et à toutes les formules actuelles :",
-      "freeTier": "Utilisation gratuite (actuellement la seule formule disponible) : Tous les générateurs et les fiches générées sont gratuits. Les fiches peuvent être utilisées à des fins personnelles, scolaires, d'instruction à domicile et à d'autres fins éducatives — y compris l'enseignement rémunéré comme le tutorat ou les cours payants. Les fiches ne peuvent PAS être revendues, redistribuées ni republiées comme produit autonome.",
-      "coreBundle": "Formules payantes (non disponibles actuellement) : Aucune formule payante n'est actuellement proposée. Si une formule payante est introduite à l'avenir, la même licence uniforme ci-dessus s'applique — les formules payantes peuvent ajouter des fonctionnalités ou des limites, mais n'accordent aucun droit de licence ou de revente supplémentaire.",
-      "fullAccess": "Clé de licence (le cas échéant) : Si une formule payante est introduite et que vous achetez un accès, votre clé de licence sera liée à l'adresse e-mail utilisée lors de l'achat. Les conditions de licence uniforme ci-dessus s'appliquent quelle que soit la formule."
+      "intro": "LessonCraftStudio vous accorde une licence d'utilisation de ses fiches, de ses générateurs de fiches et des fiches que vous créez avec eux. La même licence s'applique à tous les utilisateurs et à toutes les formules :",
+      "freeTier": "Offre gratuite : Les fiches, les générateurs de fiches et les fiches que vous créez avec eux sont utilisables gratuitement dans les limites d'utilisation de cette offre. Les fiches peuvent être utilisées à des fins personnelles, scolaires, d'instruction à domicile et à d'autres fins éducatives — y compris l'enseignement rémunéré comme le tutorat ou les cours payants. Les fiches ne peuvent PAS être revendues, redistribuées ni republiées comme produit autonome.",
+      "coreBundle": "Abonnement Enseignant (payant) : Il supprime les limites d'utilisation de l'offre gratuite et ajoute des fonctionnalités. La licence ci-dessus s'applique sans changement — un abonnement payant n'accorde aucun droit de licence ou de revente supplémentaire.",
+      "fullAccess": "Votre abonnement : Un abonnement payant est lié au compte LessonCraftStudio et à l'adresse e-mail utilisés lors de l'achat. Aucune clé de licence n'est nécessaire. Les conditions de licence ci-dessus s'appliquent quelle que soit la formule."
     },
     "intellectualProperty": {
       "title": "2. PROPRIÉTÉ INTELLECTUELLE",

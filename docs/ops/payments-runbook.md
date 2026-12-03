@@ -32,7 +32,7 @@ Logs on the server: `/var/log/lcs-payment-monitor.log` (one line per run), `/var
 |---|---|---|
 | Stripe may not be able to reach the website | a test call to `/api/webhooks/stripe` from outside did not get the website's own answer | Cloudflare (`node scripts/ops/cloudflare-rules.js --check`), nginx (`bash scripts/ops/verify-nginx-contract.sh`), the site. Stripe retries for 3 days, and the hourly repair catches up afterwards. |
 | The website is not answering on the server | the health check failed | `pm2 status`, `pm2 logs`, the last deploy; roll back if a deploy caused it (§3). |
-| Stripe refuses the website key | 401/403 on the website's restricted key | make a new restricted key in Stripe (same permissions as `lessoncraft-website`), put it in `frontend/.env.production` as `LCS_STRIPE_SECRET_KEY`, deploy. |
+| Stripe refuses the website key | 401/403 on the website's restricted key | first check the server's IP still is `65.108.5.250` (the key only works from there, §4). Otherwise make a new restricted key in Stripe (same permissions as `lessoncraft-website`, same access policy), put it in `frontend/.env.production` as `LCS_STRIPE_SECRET_KEY`, deploy. |
 | The Stripe prices do not match the pricing page | a price was changed, archived, or set to exclude VAT | compare Stripe with `frontend/config/lemonsqueezy-product-config.ts`; fix whichever side is wrong. |
 | The server's clock is wrong | more than 2 minutes off Stripe; above 5 minutes every webhook is refused | `timedatectl status`; restart time sync. |
 | A payment event could not be processed | a webhook event failed or got stuck | read the error in the e-mail; Stripe retries for 3 days and the hourly repair fixes the subscription itself. |
@@ -92,9 +92,14 @@ change to the webhook, the checkout or the account deletion.
 
 ## 4. Operator settings in the Stripe dashboard
 
-- The `lessoncraft-website` restricted key: restrict it to the server IP `65.108.5.250`.
-- Give it **Subscriptions: Write**: without it the website cannot cancel a double purchase or the subscription of a
-  deleted account by itself (it then alerts instead).
+- ✅ DONE 2026-12-03: the `lessoncraft-website` restricted key carries the access policy **"LessonCraft server only"**
+  (IP `65.108.5.250`). Verified: it works from the server and is refused anywhere else ("does not allow requests from
+  your IP address"). ⚠ If the server ever moves to a new IP, edit that policy FIRST or every payment call fails (the
+  15-minute check then alerts "Stripe refuses the website key"). A replacement website key must be added to the same
+  policy. Do NOT put `claude-ops` (the PC key) under it.
+- ✅ DONE 2026-12-03: it has **Subscriptions: Write** (verified: a cancel of a non-existent subscription answers
+  "no such subscription", not "permission denied"), so the website cancels a double purchase and a deleted account's
+  subscription by itself.
 - Two-step login on the Stripe account.
 - Act on every Stripe e-mail that says "action required": unanswered verification requests pause payouts.
 

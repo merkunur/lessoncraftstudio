@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAuthUser } from '@/lib/server-auth';
 import { prisma } from '@/lib/prisma';
+import { scrubPaymentEventsFor, stopBillingBeforeAccountDeletion } from '@/lib/subscription-sync';
 
 export const dynamic = 'force-dynamic';
 
@@ -26,8 +27,8 @@ export async function POST(req: NextRequest) {
     // Parse request body
     const { confirmEmail } = await req.json();
 
-    // Verify email confirmation
-    if (confirmEmail !== currentUser.email) {
+    // Verify email confirmation (capital letters ignored: sign-in ignores them too)
+    if (String(confirmEmail || '').trim().toLowerCase() !== String(currentUser.email || '').toLowerCase()) {
       return NextResponse.json(
         {
           success: false,
@@ -49,6 +50,21 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         { success: false, error: 'User not found' },
         { status: 404 }
+      );
+    }
+
+    // Stop the subscription first: an account that no longer exists must not keep being charged. When billing
+    // cannot be stopped the account is NOT deleted (the operator is alerted and does it by hand).
+    const billing = await stopBillingBeforeAccountDeletion(currentUser.id, 'GDPR delete');
+    if (!billing.ok) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'subscription_active',
+          message:
+            'Your subscription could not be stopped automatically, so your account was not deleted yet. Please cancel it first under "Manage subscription" in your workspace, or wait for us: we have been notified and will cancel it and delete your account.',
+        },
+        { status: 409 }
       );
     }
 
@@ -90,6 +106,9 @@ export async function POST(req: NextRequest) {
     await prisma.user.delete({
       where: { id: currentUser.id },
     });
+
+    // Remove the person's name, address and e-mail from the stored payment events (the events stay as the record)
+    await scrubPaymentEventsFor(user.email, 'GDPR delete');
 
     // Return success
     return NextResponse.json({

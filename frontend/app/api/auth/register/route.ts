@@ -22,12 +22,14 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
     
-    // Validate input
-    const validatedData = registerSchema.parse(body);
+    // Validate input. The address is stored in lower case: sign-in, password reset and the payment webhooks look it
+    // up in lower case, so an address stored with capitals could never sign in (189 such accounts, 2026-12-03).
+    const parsedData = registerSchema.parse(body);
+    const validatedData = { ...parsedData, email: parsedData.email.trim().toLowerCase() };
     
-    // Check if user already exists
-    const existingUser = await prisma.user.findUnique({
-      where: { email: validatedData.email }
+    // Check if user already exists (capital letters ignored)
+    const existingUser = await prisma.user.findFirst({
+      where: { email: { equals: validatedData.email, mode: 'insensitive' } }
     });
     
     if (existingUser) {

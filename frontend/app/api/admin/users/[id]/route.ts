@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { withAdminAuth } from '@/lib/admin-auth';
 import { prisma } from '@/lib/prisma';
+import { scrubPaymentEventsFor, stopBillingBeforeAccountDeletion } from '@/lib/subscription-sync';
 import { z } from 'zod';
 import bcrypt from 'bcryptjs';
 
@@ -231,15 +232,23 @@ export const DELETE = withAdminAuth(async (request: NextRequest, adminUser: any,
       );
     }
 
+    // Stop the subscription first: a deleted account must not keep being charged. When billing cannot be stopped
+    // the account is NOT deleted (the operator is alerted with what to do).
+    const billing = await stopBillingBeforeAccountDeletion(userId, `admin delete by ${adminUser.email}`);
+    if (!billing.ok) {
+      return NextResponse.json(
+        { error: `Not deleted: the subscription could not be stopped (${billing.reason}). Cancel it in Stripe or Lemon Squeezy first, then delete again.` },
+        { status: 409 }
+      );
+    }
+
     // Delete the user (hard delete since no deletedAt field exists)
     await prisma.user.delete({
       where: { id: userId },
     });
 
-    // Cancel any active subscriptions
-    if (user.stripeCustomerId) {
-      // In production, cancel Stripe subscription here
-    }
+    // Remove the person's personal data from the stored payment events (the events stay as the record)
+    await scrubPaymentEventsFor(user.email, 'admin delete');
 
     // Log the deletion
     await prisma.activityLog.create({

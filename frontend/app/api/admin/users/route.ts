@@ -154,11 +154,12 @@ export const POST = withAdminAuth(async (request: NextRequest) => {
       );
     }
 
-    const data = validationResult.data;
+    // stored in lower case: sign-in looks addresses up in lower case
+    const data = { ...validationResult.data, email: validationResult.data.email.trim().toLowerCase() };
 
-    // Check if user already exists
-    const existing = await prisma.user.findUnique({
-      where: { email: data.email },
+    // Check if user already exists (capital letters ignored)
+    const existing = await prisma.user.findFirst({
+      where: { email: { equals: data.email, mode: 'insensitive' } },
     });
 
     if (existing) {

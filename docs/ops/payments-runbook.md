@@ -81,6 +81,12 @@ scripts/payments/payment-monitor.js --reconcile --dry-run`. Install / remove the
 `bash server-scripts/install-payment-monitor.sh [--remove]`. Test alert e-mail:
 `set -a; . frontend/.env.production; set +a; node scripts/ops/notify-operator.js --test`.
 
+**Test the whole purchase path without real money (PC, Stripe sandbox, production site):**
+`node scripts/payments/e2e-stripe-sandbox.js` (buy → cancel at period end → end) and
+`node scripts/payments/e2e-stripe-protections.js` (buy → buy again, the second is cancelled → refund alert → the
+account deletes itself, billing stopped first). The second sends one `[TEST] … Refund` e-mail. Run both after any
+change to the webhook, the checkout or the account deletion.
+
 **Lost server settings:** the latest copy is on the PC in `C:\Users\rkgen\.lcs-secrets\server-env\` (and
 `.previous`). Copy it back to `/opt/lessoncraftstudio/frontend/.env.production`, `chmod 600`, deploy.
 

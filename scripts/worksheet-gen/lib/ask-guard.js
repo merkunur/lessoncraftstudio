@@ -262,14 +262,36 @@ function guard(spec, ids, opts) {
   // (2026-12-04, the makers' slots gate) the picker never offers a picture the guard refuses: a role's pool (lib/slot.js
   // pictures / anyPictures — keys a picture can be found for) loses what the redraw itself would never draw (B2.askOff:
   // picture-rules-r4 askPics), the page's own pictures kept. G1-394 offered the thumb, always refused as a swap.
+  // (2026-12-04, own-input: a WORD slot — lib/slot.js words, keyed by the word — names no picture, so the filter below kept
+  // G1-306 fi «murot» and «mehujää», the cereal and the popsicle askPics, which the page then refused as a swap). Its pool
+  // loses every word (or vocab key) an askPic of the language is named by; the page's own words kept.
+  const askWords = (loc) => {
+    const out = new Set();
+    let A; try { A = R4.askPics(loc); } catch (e) { return out; }
+    for (const key of Object.keys(A)) {
+      const i = key.indexOf('/'); if (i < 0) continue;
+      const vk = keyOfPic(key.slice(0, i), key.slice(i + 1)); if (!vk) continue;
+      out.add(String(vk).toLowerCase());
+      const e = (B2.vocab()[vk] || {})[loc];
+      if (e) for (const w of [e[0], e[1]]) if (w) out.add(String(w).toLowerCase());
+    }
+    return out;
+  };
   const prunePools = (ctx, loc, before) => {
     if (o.ask === false || !ctx || !ctx.slotsOut) return;
+    let words = null;
     B2.askOff(loc, true, null, false);
     try {
       for (const [role, sl] of Object.entries(ctx.slotsOut)) {
         if ((before && before.has(role)) || !sl || !Array.isArray(sl.pool) || !sl.pool.length || !Array.isArray(sl.values)) continue;
         const picOf = (k) => { const t = String(k); if (sl.multi) { const i = t.indexOf('/'); return i > 0 ? [t.slice(0, i), t.slice(i + 1)] : null; } return sl.theme ? [sl.theme, t] : null; };
-        sl.pool = sl.pool.filter((k) => { if (sl.values.includes(k)) return true; const pc = picOf(k); return !pc || !B2.picExcluded(pc[0], pc[1], loc); });
+        sl.pool = sl.pool.filter((k) => {
+          if (sl.values.includes(k)) return true;
+          const pc = picOf(k);
+          if (pc) return !B2.picExcluded(pc[0], pc[1], loc);
+          if (!words) words = askWords(loc);
+          return !words.has(String(k).toLowerCase());
+        });
         // … and from the choices the slot says fit an item (lib/slot.js fits / fitsLater), which must stay inside the pool
         const keep = new Set(sl.pool);
         if (sl.fits) for (const i of Object.keys(sl.fits)) sl.fits[i] = sl.fits[i].filter((k) => keep.has(k));

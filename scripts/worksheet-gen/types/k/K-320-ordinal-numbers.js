@@ -306,6 +306,9 @@ function buildWhere(bankLoc, d, { theme, loc, pool }, ctx) {
     let items = slot.pictures(ctx, drawn, pool, theme, 's' + s);
     const groups = items.map((e) => groupOf[e.noun]).filter((g) => g != null);
     if (new Set(groups).size !== groups.length) { items = slot.pictures(ctx && { ...ctx, overrides: null }, drawn, pool, theme, 's' + s); slot.refuse(ctx, 's' + s); }
+    // … and the picker greys every such choice (slot.fits — the own-input gate, 2026-12-04: G1-317 fi offered the apricot and
+    // the clementine beside the grapefruit and the peach, and refused both)
+    slot.fits(ctx, 's' + s, items, pool, (ws) => { const g = ws.map((e) => groupOf[e.noun]).filter((x) => x != null); return new Set(g).size === g.length; });
     const start = sides[s];
     const qs = rng.sample(items.map((_, i) => i), d.queries).sort((a, b) => a - b);
     const cells = qs.map((idx) => {

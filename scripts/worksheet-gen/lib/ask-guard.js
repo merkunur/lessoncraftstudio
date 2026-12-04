@@ -270,6 +270,10 @@ function guard(spec, ids, opts) {
         if ((before && before.has(role)) || !sl || !Array.isArray(sl.pool) || !sl.pool.length || !Array.isArray(sl.values)) continue;
         const picOf = (k) => { const t = String(k); if (sl.multi) { const i = t.indexOf('/'); return i > 0 ? [t.slice(0, i), t.slice(i + 1)] : null; } return sl.theme ? [sl.theme, t] : null; };
         sl.pool = sl.pool.filter((k) => { if (sl.values.includes(k)) return true; const pc = picOf(k); return !pc || !B2.picExcluded(pc[0], pc[1], loc); });
+        // … and from the choices the slot says fit an item (lib/slot.js fits / fitsLater), which must stay inside the pool
+        const keep = new Set(sl.pool);
+        if (sl.fits) for (const i of Object.keys(sl.fits)) sl.fits[i] = sl.fits[i].filter((k) => keep.has(k));
+        if (typeof sl.fitsFor === 'function') { const f0 = sl.fitsFor; sl.fitsFor = (i) => f0(i).filter((k) => keep.has(k)); }
       }
     } finally { B2.askOff(loc, false); }
   };

@@ -198,6 +198,9 @@ function prepareCarpet({ d, cfg, loc, unitId, difficulty, rng, ctx }) {
     const perRow = (ws) => carpetRows.every((r) => ws.filter((w) => w.rowId === r.id).length >= d.perRowMin);
     const ok = chosen.every((w, i) => w === picks[i]) || (perRow(chosen) && (!d.colourMode || new Set(chosen.map(unitOf)).size === chosen.length));
     if (ok) picks = chosen; else { slot.words(ctx && { ...ctx, overrides: null }, picks, pool, 'word'); slot.refuse(ctx, 'word'); }
+    // the picker greys every word the page would refuse (slot.fits — the own-input gate, 2026-12-04: G1-332 fi offered nine
+    // words for a carpet card and every one was refused)
+    slot.fits(ctx, 'word', picks, pool, (ws) => perRow(ws) && (!d.colourMode || new Set(ws.map(unitOf)).size === ws.length));
   }
 
   // the carpet
@@ -370,6 +373,7 @@ function buildSyllabified({ d, cfg, loc, rng, difficulty, fresh, ctx }) {
     const chosen = slot.words(ctx, rows, pool, 'word');
     if (chosen.every((w, i) => w === rows[i] || (w.count >= 3) === (rows[i].count >= 3))) rows = chosen;
     else { slot.words(ctx && { ...ctx, overrides: null }, rows, pool, 'word'); slot.refuse(ctx, 'word'); }
+    slot.fits(ctx, 'word', rows, pool, (ws, i) => (ws[i].count >= 3) === (rows[i].count >= 3));   // as above: greyed when refused
   }
   // the decoys are drawn for the rows AS DRAWN, so a teacher's swap leaves them (2026-11-04, own-input: drawn after the
   // swap, every decoy of the bank changed); where the new word was a decoy, the word it replaced takes its place. With no

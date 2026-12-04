@@ -57,7 +57,13 @@ function makeSciencePairMatch(cfg) {
       pairs = slot.anyPictures(ctx, drawn.map(asItem), livePairs.map(asItem), 'pair').map((x) => x.p);
       // a pair brings its partner (the doctor her thermometer): the gates read the partner as part of the swapped item
       if (ctx && ctx.slotsOut && ctx.slotsOut.pair) ctx.slotsOut.pair.partners = Object.fromEntries(allPairs.map((p) => [p.left.theme + '/' + p.left.noun, [p.right.noun]]));
-      if (clash(pairs)) { pairs = slot.anyPictures(ctx && { ...ctx, overrides: null }, drawn.map(asItem), livePairs.map(asItem), 'pair').map((x) => x.p); slot.refuse(ctx, 'pair'); }
+      // a swap is refused when it brings what a drawn page may not hold: a conflict, or what the type itself refuses on one
+      // page (cfg.badPage — 2026-12-04: the swap checked the conflict only, so a teacher could put two sound-rhyming pairs
+      // on a K-232 page); the picker greys every choice that would be refused (slot.fits — the own-input gate, 2026-12-04:
+      // K-213 fi level 3 offered the doctor and the farmer beside the nurse and the gardener, and refused both)
+      const badSwap = (ps) => clash(ps) || (typeof cfg.badPage === 'function' && !!cfg.badPage(ps, loc2));
+      if (badSwap(pairs)) { pairs = slot.anyPictures(ctx && { ...ctx, overrides: null }, drawn.map(asItem), livePairs.map(asItem), 'pair').map((x) => x.p); slot.refuse(ctx, 'pair'); }
+      slot.fits(ctx, 'pair', pairs.map(asItem), livePairs.map(asItem), (items) => !badSwap(items.map((x) => x.p)));
       const key = !!(ctx && ctx.answerKey), scr = !key && !!(ctx && ctx.screen);
 
       // right column deranged: no baby sits straight across from its grown-up

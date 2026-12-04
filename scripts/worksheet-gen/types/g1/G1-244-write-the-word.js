@@ -119,6 +119,8 @@ module.exports = {
       return Math.round(6 + (it.x + Math.max(...xs)) * sc + 5);
     };
     const answerOn = (ans, left) => `<span${mark ? ` data-lcs-answer="${ans}"` : ''} style="position:absolute;left:${left}px;right:4px;top:4px;bottom:${Math.round(64 * 0.22)}px;display:flex;align-items:flex-end;font-family:'Baloo 2',cursive;font-weight:700;font-size:${Math.round(d.glyphH * 0.95)}px;line-height:1;white-space:nowrap"></span>`;
+    // d.gap / d.rowPad (2026-12-04, the makers' collision gate): a level whose card is too short to hold its picture below
+    // the card's number badge moves the row in (G1-304 level 3); unset everywhere else, those pages are byte-identical
     const cards = order.map((e) => {
       let right;
       if (d.starter) {
@@ -130,7 +132,7 @@ module.exports = {
       }
       const boxes = d.boxes ? `<div style="display:flex;justify-content:center;padding-top:2px">${letterBoxes({ n: [...e.word.replace(/[ ]/g, '')].length, box: Math.min(24, Math.floor(280 / [...e.word].length) - 4) })}</div>` : '';
       return `<div class="ws-card-stage" style="flex-direction:column;gap:4px;padding:6px 6px 2px" data-lcs-word="${e.word}" data-lcs-vocab="${e.vocabKey}"${slot.attr(ctx, 'pic', picks.indexOf(e))}>` +
-        `<div style="display:flex;${d.stackCard ? 'flex-direction:column;' : ''}align-items:center;gap:12px;width:100%;justify-content:center">` +
+        `<div style="display:flex;${d.stackCard ? 'flex-direction:column;' : ''}align-items:center;gap:${d.gap != null ? d.gap : 12}px;width:100%;justify-content:center${d.rowPad ? `;padding-left:${d.rowPad}px;box-sizing:border-box` : ''}">` +
         `<img class="ws-icon" src="${fileUri(theme, e.noun)}" alt="" style="width:${d.pic}px;height:${d.pic}px;flex:0 0 auto">${right}</div>${boxes}</div>`;
     });
     const bank = d.bank ? wordBank({ words: sorted.map((e) => ({ word: e.word, vocabKey: e.vocabKey })), wordPx: 17 }) : '';

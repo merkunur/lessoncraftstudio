@@ -10,6 +10,8 @@ module.exports = {
   id: 'G1-304',
   slug: 'write-the-word-every-clue',
   // Level Set 2026-10-03: real easier / harder levels (level 2 = the published config); PDF only
-  difficulty: { 1: { ...D, cards: 4, cols: 1, rows: 4, maxLetters: 5, pic: 120, glyphH: 40, rulingW: 380 }, 2: D, 3: { ...D, cards: 8, rows: 4, maxLetters: 12 } },
+  // level 3 (2026-12-04, the makers' collision gate): 8 cards under a word bank leave a 124 px card — the picture (64 px),
+  // the gap (8) and the line (201) fit the card, and the row starts 18 px in, so no picture sits under the card's badge
+  difficulty: { 1: { ...D, cards: 4, cols: 1, rows: 4, maxLetters: 5, pic: 120, glyphH: 40, rulingW: 380 }, 2: D, 3: { ...D, cards: 8, rows: 4, maxLetters: 12, pic: 64, gap: 8, rowPad: 18, rulingW: 201 } },
   i18n: { en: { title: "Write the Word: Every Clue", instruction: "Write each word using the bank, the boxes and the first letter." } },
 };

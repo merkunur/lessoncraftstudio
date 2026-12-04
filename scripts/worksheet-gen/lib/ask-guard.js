@@ -177,8 +177,7 @@ function guard(spec, ids, opts) {
   const askOn = o.ask !== false, clashOn = !!o.clash, namedOn = !!o.named;
   // (round 8: opts.view(built, loc) — the view of the page the asked check reads; the Fibel's fibelAskView. Default: the page)
   const VW = typeof o.view === 'function' ? o.view : (x) => x;
-  spec.build = function askGuardedBuild(params, ctx) {
-    if (!only.has(this && this.id)) return build0.call(this, params, ctx);
+  const guarded = function (params, ctx) {
     const loc = String((params && params.locale) || 'en').slice(0, 2);
     const extra = o.extra ? o.extra(loc) : null;
     const needs = (x) => (askOn && unnamedAsk(VW(x, loc), loc).length > 0) || unnamedAnswer(x, loc, extra).length > 0 || (clashOn && !!clashOf(x, loc)) || (namedOn && namedShown(x, loc).length > 0);
@@ -188,15 +187,17 @@ function guard(spec, ids, opts) {
     const chain = (r, fn) => (r && typeof r.then === 'function' ? r.then(fn) : fn(r));
     // one redraw: every shared pool refuses askPics (and, withExtra, the family's own list; with clash, the look-alikes)
     const printCtx = { answerKey: false, interactive: false, screen: false, keyFill: false, slotsOut: null };
-    const tryOnce = (withExtra, asPrint) => {
+    // (cx: the build's own ctx, or for a teacher's swap the unedited page's — the same slotsOut object either way)
+    const tryWith = (cx, withExtra, asPrint) => {
       if (!asPrint && before) for (const k of Object.keys(ctx.slotsOut)) if (!before.has(k)) delete ctx.slotsOut[k];
       B2.askOff(loc, true, withExtra ? extra : null, clashOn);
       let r2;
-      const c2 = { ...ctx, ...(seed ? { rng: makeRng(seed + '|ask') } : {}), ...(asPrint ? printCtx : {}) };
+      const c2 = { ...cx, ...(seed ? { rng: makeRng(seed + '|ask') } : {}), ...(asPrint ? printCtx : {}) };
       try { r2 = build0.call(this, params, c2); } catch (e) { B2.askOff(loc, false); throw e; }
       const off = (x) => { B2.askOff(loc, false); return x; };
       return r2 && typeof r2.then === 'function' ? r2.then(off, (e) => { B2.askOff(loc, false); throw e; }) : off(r2);
     };
+    const tryOnce = (withExtra, asPrint) => tryWith(ctx, withExtra, asPrint);
     const done = (x) => {
       const still = (askOn ? unnamedAsk(VW(x, loc), loc) : []).concat(unnamedAnswer(x, loc, extra));
       if (still.length) throw new Error(this.id + ': ' + loc + ' still shows ' + still.join(', ') + ' without its word after the redraw (BRIEF-4 item 16) — refuse');
@@ -219,6 +220,36 @@ function guard(spec, ids, opts) {
         return chain(tryOnce(second), done);
       });
     };
+    // a teacher's swap (the makers' tap-to-edit, ctx.overrides) changes its own item and nothing else (2026-12-04, the
+    // makers' slots gate: on a page the guard had redrawn, a swap rebuilt the plain draw — every other picture moved — or
+    // brought a refused picture and was redrawn away, the choice lost). The UNEDITED page decides the path — the plain draw,
+    // or the redraw and its withExtra, by the same decisions as again() — and the edited page is built on that same path.
+    // A swap that would leave a refused picture on the printed page is refused: the page as drawn, the role marked refused
+    // (lib/slot.js refuse()).
+    const edits = !!(ctx && ctx.overrides && Object.keys(ctx.overrides).length);
+    if (edits && seed) {
+      const bare = { ...ctx, overrides: null };
+      const printOf = (cx, w) => (w == null ? build0.call(this, params, { ...cx, rng: makeRng(seed), ...printCtx }) : tryWith(cx, w, true));
+      const onPath = (cx, w) => (w == null ? build0.call(this, params, { ...cx, rng: makeRng(seed) }) : tryWith(cx, w));
+      const pathOf = chain(printOf(bare, null), (x0) => {
+        if (!needs(x0)) return null;
+        const first = !!(extra && unnamedAnswer(x0, loc, extra).length);
+        if (!extra || first) return first;
+        return chain(tryWith(bare, false, true), (x1) => unnamedAnswer(x1, loc, extra).length > 0);
+      });
+      const fine = (x, w) => { if (w == null) return !needs(x); try { done(x); return true; } catch (e) { return false; } };
+      const refused = (w) => {
+        if (before) for (const k of Object.keys(ctx.slotsOut)) if (!before.has(k)) delete ctx.slotsOut[k];
+        return chain(onPath(bare, w), (x) => {
+          for (const role of Object.keys(ctx.overrides)) if (ctx.slotsOut && ctx.slotsOut[role]) ctx.slotsOut[role].refused = true;
+          return w == null ? x : done(x);
+        });
+      };
+      return chain(pathOf, (w) => {
+        if (plain) return chain(onPath(ctx, w), (x) => (fine(x, w) ? x : refused(w)));
+        return chain(printOf(ctx, w), (p) => (fine(p, w) ? onPath(ctx, w) : refused(w)));
+      });
+    }
     if (!plain && seed) {
       const probe = build0.call(this, params, { ...ctx, rng: makeRng(seed), answerKey: false, interactive: false, screen: false, keyFill: false, slotsOut: null });
       const decide = (x) => (needs(x) ? again(x) : build0.call(this, params, ctx));
@@ -227,6 +258,28 @@ function guard(spec, ids, opts) {
     const r = build0.call(this, params, ctx);
     if (r && typeof r.then === 'function') return r.then((x) => (needs(x) ? again(x) : x));
     return needs(r) ? again(r) : r;
+  };
+  // (2026-12-04, the makers' slots gate) the picker never offers a picture the guard refuses: a role's pool (lib/slot.js
+  // pictures / anyPictures — keys a picture can be found for) loses what the redraw itself would never draw (B2.askOff:
+  // picture-rules-r4 askPics), the page's own pictures kept. G1-394 offered the thumb, always refused as a swap.
+  const prunePools = (ctx, loc, before) => {
+    if (o.ask === false || !ctx || !ctx.slotsOut) return;
+    B2.askOff(loc, true, null, false);
+    try {
+      for (const [role, sl] of Object.entries(ctx.slotsOut)) {
+        if ((before && before.has(role)) || !sl || !Array.isArray(sl.pool) || !sl.pool.length || !Array.isArray(sl.values)) continue;
+        const picOf = (k) => { const t = String(k); if (sl.multi) { const i = t.indexOf('/'); return i > 0 ? [t.slice(0, i), t.slice(i + 1)] : null; } return sl.theme ? [sl.theme, t] : null; };
+        sl.pool = sl.pool.filter((k) => { if (sl.values.includes(k)) return true; const pc = picOf(k); return !pc || !B2.picExcluded(pc[0], pc[1], loc); });
+      }
+    } finally { B2.askOff(loc, false); }
+  };
+  spec.build = function askGuardedBuild(params, ctx) {
+    if (!only.has(this && this.id)) return build0.call(this, params, ctx);
+    const loc = String((params && params.locale) || 'en').slice(0, 2);
+    const before = ctx && ctx.slotsOut ? new Set(Object.keys(ctx.slotsOut)) : null;
+    const r = guarded.call(this, params, ctx);
+    const after = (x) => { prunePools(ctx, loc, before); return x; };
+    return r && typeof r.then === 'function' ? r.then(after) : after(r);
   };
   // what a redraw refuses, for the makers' option probe (scripts/makers/build-bundles.js): the template ids this guard acts
   // on and whether its redraw drops the look-alikes too (B2.askOff's `clash`)

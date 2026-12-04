@@ -33,7 +33,8 @@ const NODE_ONLY = /^(fs|crypto|vm|sharp|child_process|puppeteer|url|os|zlib|http
 const MINI_CORES = ['alphabet-trace-core.js'];
 // the copies a teacher reaches in a session (the maker's "New version" moves a page's copy by 1-97 a click): an option of
 // an ask-guarded template whose redraw cannot build is offered only if it builds at all of them (see the theme probe)
-const REACH = [3, 5, 8, 13, 21, 29, 34, 50, 55, 89, 97, 144, 150, 233, 301, 377, 610, 1000];
+// (2026-12-04) the copies a guarded option's share of refused first draws is measured on (build-bundles guardOk)
+const SHARE_COPIES = 60, SHARE_MAX = 0.15;
 const ANSWER_KEY = { en: 'Answer Key', de: 'Lösungen', fr: 'Corrigé', es: 'Respuestas', pt: 'Respostas', it: 'Soluzioni', nl: 'Antwoorden', sv: 'Facit', da: 'Facit', no: 'Fasit', fi: 'Vastaukset' };
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const m = a.match(/^--([^=]+)=(.*)$/); return m ? [m[1], m[2]] : [a.replace(/^--/, ''), true]; }));
@@ -136,23 +137,40 @@ function record(types) {
       // option builds only on the seeds whose draw happens to miss every refused picture: the copy-range gate measured
       // 13-62 % of copies refused after the maker's retries (G1-394 fr L1, G1-345 no "okk", K-318 da / no / nl animals).
       // An option of a guarded template is offered when it builds with those pictures off from the start (the pools every
-      // redraw draws from: the redraw can always succeed), or else when it builds at every copy of REACH, the copies a
-      // teacher's "New version" clicks reach (1 + 1-97 a click), each with the maker's fresh-seed retries. Requiring the
+      // redraw draws from: the redraw can always succeed), or else (below) by its measured share of refused first draws (the
+      // maker's fresh-seed retries then almost never all fail). Requiring the
       // first alone removed 3,099 options of which a sample of 30 showed 26 that never refused in 30 copies: their pages
       // rarely need a redraw (a guard on look-alikes or on unprinted answers only).
       const guard = spec.build && spec.build.askGuard && spec.build.askGuard.ids.has(spec.id) ? spec.build.askGuard : null;
-      const askOffToo = (fn) => { if (!guard) return true; B2.askOff(loc, true, null, guard.clash); try { return fn(); } finally { B2.askOff(loc, false); } };
-      const guardMemo = new Map();
-      const guardOk = (key, atCopy) => {
+      // the redraw's strictest pools: the refused pictures, the guard's own list (extra: G1-309's named-otherwise words) and
+      // its look-alikes — HELD on for the whole probe (2026-12-04, settings-space: each guarded build switches the refusal off
+      // as it ends — the redraw, the picker's pool filter — so the probe tested its first build only, and G1-345 en «og» L1,
+      // refused on ~58 % of seeds, was offered)
+      const askOffToo = (fn) => {
         if (!guard) return true;
-        if (!guardMemo.has(key)) guardMemo.set(key, askOffToo(() => [1, 2].every(atCopy)) || REACH.every(atCopy));
+        const set = B2.askOff;
+        set(loc, true, guard.extra ? guard.extra(loc) : null, guard.clash);
+        B2.askOff = () => {};
+        try { return fn(); } finally { B2.askOff = set; set(loc, false); }
+      };
+      const guardMemo = new Map();
+      const refusedShare = (once) => { let bad = 0; for (let v = 1; v <= SHARE_COPIES; v++) if (!once(v)) bad++; return bad / SHARE_COPIES; };
+      const guardOk = (key, atCopy, once) => {
+        if (!guard) return true;
+        // … or, when the redraw cannot build it (its page then exists only when the first draw needs no redraw), when the
+        // share of copies whose FIRST seed is refused stays ≤ SHARE_MAX over SHARE_COPIES copies: the maker's 5 seeds then
+        // all fail on a copy less than once in 3,000 (0.15^5). 2026-12-04, settings-space: the earlier sample of 18 copies
+        // passed G1-345 fi «eri» L1 (58 % of first seeds refused, 7 copies in 40 refused after every retry) and
+        // G1-305 en «ocean life» L3 (copy 37 refused).
+        if (!guardMemo.has(key)) guardMemo.set(key, askOffToo(() => [1, 2].every(atCopy)) || refusedShare(once) <= SHARE_MAX);
         return guardMemo.get(key);
       };
       const builds = (theme, d, variant, sv) => { try { spec.build({ theme, difficulty: d, locale: loc, unit: null }, { rng: makeRng(`fits|${spec.id}|${loc}|${theme}|${d}|${variant}|${sv || ''}`), variant, ...(sv ? { retry: variant + sv } : {}) }); return true; } catch (e) { lastErr = e; noteDefect(e, spec.id + ' ' + loc + ' ' + theme); return false; } };
       const pageBuilds0 = (theme, d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme, variant, ...(sv ? { seedVariant: variant + sv } : {}), answerKey: true, answerKeySuffix: ANSWER_KEY[loc] }); return true; } catch (e) { lastErr = e; noteDefect(e, spec.id + ' ' + loc + ' ' + theme); return false; } });
-      const pageBuilds = (theme, d, variant) => pageBuilds0(theme, d, variant) && guardOk('p|' + theme + '|' + d, (v) => pageBuilds0(theme, d, v));
+      const pageOnce = (theme, d, variant) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme, variant, answerKey: true, answerKeySuffix: ANSWER_KEY[loc] }); return true; } catch (e) { return false; } };
+      const pageBuilds = (theme, d, variant) => pageBuilds0(theme, d, variant) && guardOk('p|' + theme + '|' + d, (v) => pageBuilds0(theme, d, v), (v) => pageOnce(theme, d, v));
       const seedBuilds = (theme, d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => builds(theme, d, variant, sv));
-      const fitsAt = (theme, d) => fast ? [1, 2].every((variant) => seedBuilds(theme, d, variant)) && guardOk('b|' + theme + '|' + d, (v) => seedBuilds(theme, d, v)) : pageBuilds(theme, d, 1);
+      const fitsAt = (theme, d) => fast ? [1, 2].every((variant) => seedBuilds(theme, d, variant)) && guardOk('b|' + theme + '|' + d, (v) => seedBuilds(theme, d, v), (v) => builds(theme, d, v, null)) : pageBuilds(theme, d, 1);
       let good = candidates.slice();
       if (themed) {
         const at = Object.fromEntries(lvls.map((d) => [d, candidates.filter((th) => fitsAt(th, d))]));
@@ -222,7 +240,8 @@ function record(types) {
             try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme: themed ? good[0] : null, unit: u.id, variant }); return true; } catch (e) { noteDefect(e, spec.id + ' ' + loc + ' unit ' + u.id); return false; }
           });
           const unitAt = (d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme: themed ? good[0] : null, unit: u.id, variant, ...(sv ? { seedVariant: variant + sv } : {}) }); return true; } catch (e) { return false; } });
-          ul[u.id] = lvls.filter((d) => (!entry.unitLevels || entry.unitLevels[u.id] === d) && unitBuilds(d) && guardOk('u|' + u.id + '|' + d, (v) => unitAt(d, v)));
+          const unitOnce = (d, variant) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme: themed ? good[0] : null, unit: u.id, variant }); return true; } catch (e) { return false; } };
+          ul[u.id] = lvls.filter((d) => (!entry.unitLevels || entry.unitLevels[u.id] === d) && unitBuilds(d) && guardOk('u|' + u.id + '|' + d, (v) => unitAt(d, v), (v) => unitOnce(d, v)));
         }
         current = null;
         entry.units[loc] = entry.units[loc].filter((u) => ul[u.id].length);

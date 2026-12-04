@@ -286,8 +286,8 @@ function guard(spec, ids, opts) {
     return r && typeof r.then === 'function' ? r.then(after) : after(r);
   };
   // what a redraw refuses, for the makers' option probe (scripts/makers/build-bundles.js): the template ids this guard acts
-  // on and whether its redraw drops the look-alikes too (B2.askOff's `clash`)
-  spec.build.askGuard = { ids: only, clash: clashOn };
+  // on, whether its redraw drops the look-alikes too (B2.askOff's `clash`) and its own list (`extra`, by language)
+  spec.build.askGuard = { ids: only, clash: clashOn, extra: o.extra || null };
   return spec;
 }
 module.exports = { guard, unnamedAsk, unnamedAnswer, answerKeys, clashOf, namedShown, noHelp, TEACHER_WORD_NO_HELP, fibelAskView };

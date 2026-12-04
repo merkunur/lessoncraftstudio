@@ -207,6 +207,7 @@
   "many-answers": {
     "reason": "more than one right answer: no key can mark it",
     "ids": [
+      "K-331",
       "K-012",
       "K-335",
       "K-345",

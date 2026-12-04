@@ -119,8 +119,11 @@ module.exports = {
       }
       return true;
     };
+    // (2026-12-03) 3000 draws, was 300: a pool where a fitting set is rare (es «animals bw 5» at d3, ~0.14 % of draws) gave
+    // up on two seeds in three and the maker refused 13 % of its copies after its retries. A seed that found its set within
+    // 300 draws finds the same set now — every page that built is the same page.
     let picks = null, guard = 0;
-    while (!picks && guard++ < 300) {
+    while (!picks && guard++ < 3000) {
       const cand = rng.sample(pool, Math.min(pool.length, d.cards));
       if (cand.length < d.cards) break;
       if (fits(cand)) picks = cand;

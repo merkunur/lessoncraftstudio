@@ -25,7 +25,7 @@ function wrap(spec) {
   const build0 = spec.build;
   const { keyOf } = require('./in-place-grid.js');
   const convergeBuild = function convergeBuild(params, ctx) {
-    if (_allowed || process.env.WSG_NO_CONVERGE === '1') return build0.call(this, params, ctx);
+    if (_allowed || (typeof process !== 'undefined' && process.env && process.env.WSG_NO_CONVERGE === '1')) return build0.call(this, params, ctx);
     const D = data();
     const id = (this && this.id) || spec.id;
     const page = D.pages[keyOf(id, params, ctx)];

@@ -38,7 +38,6 @@
     "dragonfly",
     "dresser",
     "drum",
-    "evergreen",
     "excavator",
     "finger",
     "flag",
@@ -152,6 +151,7 @@
     "dustpan",
     "ear",
     "earmuffs",
+    "evergreen",
     "faucet",
     "ferry",
     "firefly",
@@ -2499,22 +2499,6 @@
         "l",
         "a",
         "g"
-      ]
-    ],
-    "evergreen": [
-      [
-        "i"
-      ],
-      [
-        "mm",
-        "e",
-        "r"
-      ],
-      [
-        "g",
-        "r",
-        "ü",
-        "n"
       ]
     ],
     "excavator": [

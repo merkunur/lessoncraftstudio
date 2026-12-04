@@ -103,4 +103,20 @@ function assertNoUnitTokens(strings, where) {
   }
 }
 
-module.exports = { hasAxis, unitKey, unitListFor, assertUnitKnobsReach, unitTokens, resolveUnitTokens, assertNoUnitTokens, TOKEN_RE };
+/**
+ * The text a teacher reads for a unit in the maker's picker (scripts/makers/build-bundles.js → shell.js). Display only:
+ * a page, a title and a saved recipe carry the unit id, never this text. A spec whose ids are internal keys (the
+ * animal table's English keys, the cursive script codes) declares `unitAxis.word(unit, locale)` with its native name;
+ * every other axis shows its UNIT token as before (a sight word, a letter, a number range IS its own name).
+ * 2026-12-03: the Animal Fact File picker listed "hedgehog, squirrel …" on every language's page.
+ */
+function unitWord(spec, unit, locale) {
+  if (spec.unitAxis && typeof spec.unitAxis.word === 'function') {
+    const w = spec.unitAxis.word(unit, locale);
+    if (typeof w !== 'string' || !w.trim()) throw new Error('unit-axis: ' + spec.id + ' has no picker word for "' + unit + '" in ' + locale);
+    return w;
+  }
+  return String(unitTokens(spec, unit, locale).UNIT);
+}
+
+module.exports = { hasAxis, unitKey, unitListFor, assertUnitKnobsReach, unitTokens, unitWord, resolveUnitTokens, assertNoUnitTokens, TOKEN_RE };

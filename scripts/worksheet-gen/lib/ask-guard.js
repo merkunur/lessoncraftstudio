@@ -16,7 +16,12 @@
 const R4 = require('./picture-rules-r4.js');
 const B2 = require('./b2-common.js');
 const { makeRng } = require('./rng.js');
-const PIC_RE = /themes-512\/([^/"'()]+)\/([^/"'()@]+)@/g;
+// a picture address: `…/themes-512/<theme>/<noun>@3x.webp`. In a maker (the browser) the address is URL-encoded, the `@`
+// written `%40` (lib/platform/browser.js assetUrl) — the guard must see that page's pictures too (2026-12-03: it matched the
+// literal `@` only, so every maker page skipped the check — Node refused the fr lamb-like sheep on G1-306, the browser
+// printed it: a parity-gate difference)
+const PIC_SRC = /themes-512\/([^/"'()]+)\/([^/"'()@]+?)(?:@|%40)/.source;
+const PIC_RE = new RegExp(PIC_SRC, 'g');
 const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const htmlOf = (r) => [r && r.bodyHtml, ...((r && r.extraPages) || []).map((x) => x && x.bodyHtml)].filter(Boolean).join('');
 const textOf = (html) => String(html).replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/\s+/g, ' ').toLowerCase();
@@ -69,7 +74,7 @@ function fibelAskView(built, loc) {
       const name = nameRaw.toLowerCase();
       if (close) { for (let i = stack.length - 1; i >= 0; i--) if (stack[i].name === name) { stack.length = i; break; } continue; }
       if (name === 'img' || name === 'image') {
-        const p = /themes-512\/([^/"'()]+)\/([^/"'()@]+)@/.exec(attrs);
+        const p = new RegExp(PIC_SRC).exec(attrs);
         if (p) {
           const key = decodeURIComponent(p[1]) + '/' + decodeURIComponent(p[2]);
           if (A[key] && hide(key, attrs, stack)) { out += html.slice(last, m.index); last = m.index + tag.length; }
@@ -223,6 +228,9 @@ function guard(spec, ids, opts) {
     if (r && typeof r.then === 'function') return r.then((x) => (needs(x) ? again(x) : x));
     return needs(r) ? again(r) : r;
   };
+  // what a redraw refuses, for the makers' option probe (scripts/makers/build-bundles.js): the template ids this guard acts
+  // on and whether its redraw drops the look-alikes too (B2.askOff's `clash`)
+  spec.build.askGuard = { ids: only, clash: clashOn };
   return spec;
 }
 module.exports = { guard, unnamedAsk, unnamedAnswer, answerKeys, clashOf, namedShown, noHelp, TEACHER_WORD_NO_HELP, fibelAskView };

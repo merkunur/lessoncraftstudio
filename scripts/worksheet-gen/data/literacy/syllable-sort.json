@@ -6431,6 +6431,13 @@
     "bin": "2"
    },
    {
+    "theme": "christmas",
+    "noun": "sleigh",
+    "key": "sleigh",
+    "word": "släde",
+    "bin": "2"
+   },
+   {
     "theme": "around the house",
     "noun": "couch",
     "key": "couch",
@@ -6484,13 +6491,6 @@
     "noun": "owl",
     "key": "owl",
     "word": "uggla",
-    "bin": "2"
-   },
-   {
-    "theme": "accessories",
-    "noun": "mitten",
-    "key": "mitten",
-    "word": "vante",
     "bin": "2"
    },
    {
@@ -7252,6 +7252,13 @@
     "bin": "2"
    },
    {
+    "theme": "christmas",
+    "noun": "sleigh",
+    "key": "sleigh",
+    "word": "slæde",
+    "bin": "2"
+   },
+   {
     "theme": "tools",
     "noun": "ladder",
     "key": "ladder",
@@ -7326,13 +7333,6 @@
     "noun": "dolphin",
     "key": "dolphin",
     "word": "delfin",
-    "bin": "2"
-   },
-   {
-    "theme": "body parts",
-    "noun": "finger",
-    "key": "finger",
-    "word": "finger",
     "bin": "2"
    },
    {

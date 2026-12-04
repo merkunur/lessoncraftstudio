@@ -6142,6 +6142,13 @@
     "answer": "2"
    },
    {
+    "theme": "christmas",
+    "noun": "sleigh",
+    "key": "sleigh",
+    "word": "släde",
+    "answer": "2"
+   },
+   {
     "theme": "around the house",
     "noun": "couch",
     "key": "couch",
@@ -6195,13 +6202,6 @@
     "noun": "owl",
     "key": "owl",
     "word": "uggla",
-    "answer": "2"
-   },
-   {
-    "theme": "accessories",
-    "noun": "mitten",
-    "key": "mitten",
-    "word": "vante",
     "answer": "2"
    },
    {
@@ -6963,6 +6963,13 @@
     "answer": "2"
    },
    {
+    "theme": "christmas",
+    "noun": "sleigh",
+    "key": "sleigh",
+    "word": "slæde",
+    "answer": "2"
+   },
+   {
     "theme": "tools",
     "noun": "ladder",
     "key": "ladder",
@@ -7037,13 +7044,6 @@
     "noun": "dolphin",
     "key": "dolphin",
     "word": "delfin",
-    "answer": "2"
-   },
-   {
-    "theme": "body parts",
-    "noun": "finger",
-    "key": "finger",
-    "word": "finger",
     "answer": "2"
    },
    {

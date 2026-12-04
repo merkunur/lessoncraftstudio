@@ -25,7 +25,8 @@ const OUT = path.join(REPO, 'out', 'makers', 'ui-strings.js');
 const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi'];
 // the same as English on purpose: in every language (paper names), or in one language where the word is the same
 const SAME_EVERYWHERE = new Set(['a4', 'letter', 'makers.tangram']);   // Tangram is the puzzle's name in every one of the 11 languages
-const SAME_IN = { fr: new Set(['page', 'border_double', 'ink_orange']), es: new Set(['color']), de: new Set(['ink_orange']), sv: new Set(['ink_orange']), da: new Set(['ink_orange']) };
+// "animal" (the Animal Fact File picker, 2026-12-03) is the same word in fr, es and pt
+const SAME_IN = { fr: new Set(['page', 'border_double', 'ink_orange', 'animal']), es: new Set(['color', 'animal']), pt: new Set(['animal']), de: new Set(['ink_orange']), sv: new Set(['ink_orange']), da: new Set(['ink_orange']) };
 // Bingo is the game's name in de pt it nl sv da no fi — what those languages' bingo pages call it (es Lotería, fr Loto)
 for (const l of ['de', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi']) (SAME_IN[l] = SAME_IN[l] || new Set()).add('makers.bingo');
 

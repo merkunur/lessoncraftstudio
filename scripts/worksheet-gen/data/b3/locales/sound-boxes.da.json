@@ -135,6 +135,7 @@
     "sewing",
     "shorts",
     "singing",
+    "sled",
     "sleigh",
     "snail",
     "sponge",
@@ -1993,17 +1994,6 @@
         "k"
       ]
     ],
-    "sled": [
-      [
-        "s",
-        "l",
-        "æ"
-      ],
-      [
-        "d",
-        "e"
-      ]
-    ],
     "snorkel": [
       [
         "s",
@@ -2424,7 +2414,6 @@
     "raindrop",
     "robin",
     "sausage",
-    "sled",
     "snorkel",
     "sphere",
     "stamp",

@@ -31,6 +31,9 @@ const WG = path.join(REPO, 'scripts', 'worksheet-gen');
 const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'sv', 'da', 'no', 'fi'];
 const NODE_ONLY = /^(fs|crypto|vm|sharp|child_process|puppeteer|url|os|zlib|http|https|stream|util|worker_threads)$/;
 const MINI_CORES = ['alphabet-trace-core.js'];
+// the copies a teacher reaches in a session (the maker's "New version" moves a page's copy by 1-97 a click): an option of
+// an ask-guarded template whose redraw cannot build is offered only if it builds at all of them (see the theme probe)
+const REACH = [3, 5, 8, 13, 21, 29, 34, 50, 55, 89, 97, 144, 150, 233, 301, 377, 610, 1000];
 const ANSWER_KEY = { en: 'Answer Key', de: 'Lösungen', fr: 'Corrigé', es: 'Respuestas', pt: 'Respostas', it: 'Soluzioni', nl: 'Antwoorden', sv: 'Facit', da: 'Facit', no: 'Fasit', fi: 'Vastaukset' };
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const m = a.match(/^--([^=]+)=(.*)$/); return m ? [m[1], m[2]] : [a.replace(/^--/, ''), true]; }));
@@ -105,6 +108,7 @@ function record(types) {
     current = null;
     const entry = { id: spec.id, file: t.file, family: t.family, grade: spec.gradeBand, levels: allLevels.slice(), themed, interactive: !!spec.interactive, locales: [], refused: {} };
     const { makeRng } = require(path.join(WG, 'lib', 'rng.js'));
+    const B2 = require(path.join(WG, 'lib', 'b2-common.js'));
     const fast = themed && !(spec.unitAxis && spec.unitAxis.applicable);
     const goodOf = {}, levelsOf = {};
     for (const loc of LOCALES) {
@@ -127,9 +131,28 @@ function record(types) {
       // type's own build for a themed template (< 1 ms), the full page for one with a unit axis (its build needs the
       // unit the page resolves)
       let lastErr = null;
+      // (2026-12-03) a template the ask-guard wraps (lib/ask-guard.js) draws its page again, without the pictures its
+      // language refuses, when the page shows one, and that redraw refuses when a pool is too small without them. Such an
+      // option builds only on the seeds whose draw happens to miss every refused picture: the copy-range gate measured
+      // 13-62 % of copies refused after the maker's retries (G1-394 fr L1, G1-345 no "okk", K-318 da / no / nl animals).
+      // An option of a guarded template is offered when it builds with those pictures off from the start (the pools every
+      // redraw draws from: the redraw can always succeed), or else when it builds at every copy of REACH, the copies a
+      // teacher's "New version" clicks reach (1 + 1-97 a click), each with the maker's fresh-seed retries. Requiring the
+      // first alone removed 3,099 options of which a sample of 30 showed 26 that never refused in 30 copies: their pages
+      // rarely need a redraw (a guard on look-alikes or on unprinted answers only).
+      const guard = spec.build && spec.build.askGuard && spec.build.askGuard.ids.has(spec.id) ? spec.build.askGuard : null;
+      const askOffToo = (fn) => { if (!guard) return true; B2.askOff(loc, true, null, guard.clash); try { return fn(); } finally { B2.askOff(loc, false); } };
+      const guardMemo = new Map();
+      const guardOk = (key, atCopy) => {
+        if (!guard) return true;
+        if (!guardMemo.has(key)) guardMemo.set(key, askOffToo(() => [1, 2].every(atCopy)) || REACH.every(atCopy));
+        return guardMemo.get(key);
+      };
       const builds = (theme, d, variant, sv) => { try { spec.build({ theme, difficulty: d, locale: loc, unit: null }, { rng: makeRng(`fits|${spec.id}|${loc}|${theme}|${d}|${variant}|${sv || ''}`), variant, ...(sv ? { retry: variant + sv } : {}) }); return true; } catch (e) { lastErr = e; noteDefect(e, spec.id + ' ' + loc + ' ' + theme); return false; } };
-      const pageBuilds = (theme, d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme, variant, ...(sv ? { seedVariant: variant + sv } : {}), answerKey: true, answerKeySuffix: ANSWER_KEY[loc] }); return true; } catch (e) { lastErr = e; noteDefect(e, spec.id + ' ' + loc + ' ' + theme); return false; } });
-      const fitsAt = (theme, d) => fast ? [1, 2].every((variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => builds(theme, d, variant, sv))) : pageBuilds(theme, d, 1);
+      const pageBuilds0 = (theme, d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme, variant, ...(sv ? { seedVariant: variant + sv } : {}), answerKey: true, answerKeySuffix: ANSWER_KEY[loc] }); return true; } catch (e) { lastErr = e; noteDefect(e, spec.id + ' ' + loc + ' ' + theme); return false; } });
+      const pageBuilds = (theme, d, variant) => pageBuilds0(theme, d, variant) && guardOk('p|' + theme + '|' + d, (v) => pageBuilds0(theme, d, v));
+      const seedBuilds = (theme, d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => builds(theme, d, variant, sv));
+      const fitsAt = (theme, d) => fast ? [1, 2].every((variant) => seedBuilds(theme, d, variant)) && guardOk('b|' + theme + '|' + d, (v) => seedBuilds(theme, d, v)) : pageBuilds(theme, d, 1);
       let good = candidates.slice();
       if (themed) {
         const at = Object.fromEntries(lvls.map((d) => [d, candidates.filter((th) => fitsAt(th, d))]));
@@ -172,8 +195,12 @@ function record(types) {
       // (unitAxis.makerCopies: no list — a copy picks its own unit, a published scene first, then the Level Set's:
       // Find the Differences, How to Draw; a list would offer a drawing the face cannot use)
       if (spec.unitAxis && spec.unitAxis.applicable && !spec.unitAxis.makerCopies) {
-        const { unitTokens } = require(path.join(WG, 'lib', 'unit-axis.js'));
-        (entry.units = entry.units || {})[loc] = (spec.unitAxis.units(loc) || []).map((id) => ({ id, word: String(unitTokens(spec, id, loc).UNIT) }));
+        // the option text is the unit's native name (unitAxis.word: the animal's name, the script's name), never an
+        // internal key (2026-12-03: "hedgehog" on the German page) — gates/unit-words.js
+        const { unitWord } = require(path.join(WG, 'lib', 'unit-axis.js'));
+        (entry.units = entry.units || {})[loc] = (spec.unitAxis.units(loc) || []).map((id) => ({ id, word: unitWord(spec, id, loc) }));
+        // what the picker is called ("Animal", "Handwriting"; default "Word") — a UI key of frontend/messages/makers
+        if (spec.unitAxis.pickerLabel) entry.unitLabel = spec.unitAxis.pickerLabel;
         // a unit drawn for one level (Color by Number's designs): the screen lists a page's level's units only
         if (spec.unitAxis.hideInMaker) entry.hideUnits = true;
         // a calendar month axis (K-613 Color the Days, 2026-11-10): the screen opens on the visitor's current month and
@@ -191,9 +218,11 @@ function record(types) {
         // printed the published title "Trace the Numbers 0 to 9" over a page of 0 while Node printed the copy's own)
         current = spec.id + '|' + loc;
         for (const u of entry.units[loc]) {
-          ul[u.id] = lvls.filter((d) => (!entry.unitLevels || entry.unitLevels[u.id] === d) && [1, 2].some((variant) => {
+          const unitBuilds = (d) => [1, 2].some((variant) => {
             try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme: themed ? good[0] : null, unit: u.id, variant }); return true; } catch (e) { noteDefect(e, spec.id + ' ' + loc + ' unit ' + u.id); return false; }
-          }));
+          });
+          const unitAt = (d, variant) => [null, '.1', '.2', '.3', '.4'].some((sv) => { try { makePage({ type: spec, strings: sdOf[d], locale: loc, difficulty: d, theme: themed ? good[0] : null, unit: u.id, variant, ...(sv ? { seedVariant: variant + sv } : {}) }); return true; } catch (e) { return false; } });
+          ul[u.id] = lvls.filter((d) => (!entry.unitLevels || entry.unitLevels[u.id] === d) && unitBuilds(d) && guardOk('u|' + u.id + '|' + d, (v) => unitAt(d, v)));
         }
         current = null;
         entry.units[loc] = entry.units[loc].filter((u) => ul[u.id].length);

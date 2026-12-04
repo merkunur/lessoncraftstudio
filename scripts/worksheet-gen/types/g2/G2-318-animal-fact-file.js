@@ -101,6 +101,8 @@ const G23_FLOOR = tokens.density.G23.minElement;   // 36 — the .ws-icon floor
 const GLYPH_FLOOR = 24;                             // the G2 school-line floor (design §2)
 const BW_MARKER = /\b(BW|SW|BN|NB|ZW|SH|PB|MV|SV)$/i;
 const TRIES = 200;                                  // every face composer's re-sample budget (design §3), then REFUSE
+// the maker picker's name for the blank unit (UI only, never printed; native review 2026-12-03)
+const PICKER_BLANK = { en: 'Blank (any animal)', de: 'Leere Vorlage', fr: 'Modèle vierge', es: 'Plantilla en blanco', pt: 'Modelo em branco', it: 'Scheda vuota', nl: 'Leeg paspoort', sv: 'Tom mall', da: 'Tomt faktakort', no: 'Tom mal', fi: 'Tyhjä pohja' };
 const T = tokens.color;
 const F = tokens.font;
 
@@ -185,6 +187,17 @@ module.exports = {
       if (typeof t !== 'string' || !t.trim()) throw new Error(`G2-318: ${loc} has no title literal for unit "${unit}" (refuse)`);
       return { U: t, L: t.toLocaleLowerCase(loc), UNIT: unit };
     },
+    // the maker's picker (display only — never printed): the animal's native name, the one its name banner prints;
+    // the blank unit reads as an EMPTY fact file (2026-12-03: the picker listed the table's English keys; the native
+    // reviewer: de "Vorlage" / pt "Modelo" at the end of an animal list read as "a filled-in example", so the picker has
+    // its own words — the printed title keeps `blankTitle`, published pages unchanged)
+    word: (unit, loc) => {
+      const b = loadBank(BANK, loc);
+      const w = unit === 'blank' ? (PICKER_BLANK[loc] || (typeof b.blankTitle === 'string' ? upperFirst(b.blankTitle.trim(), loc) : '')) : (b.animals && b.animals[unit] && b.animals[unit].name);
+      if (typeof w !== 'string' || !w.trim()) throw new Error(`G2-318: ${loc} has no name literal for unit "${unit}" (refuse)`);
+      return w;
+    },
+    pickerLabel: 'animal',
   },
   difficulty: {
     1: { fields: ['class', 'habitat', 'diet', 'covering'], rowMin: 76, glyphH: 32, labelPx: 18, laneH: 68, hero: 260, pic: 236, drawH: 172, lane: false, special: null },

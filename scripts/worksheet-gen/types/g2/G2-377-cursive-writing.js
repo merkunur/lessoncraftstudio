@@ -1091,6 +1091,15 @@ const TYPE = {
       if (!name) throw new Error(`${ID}: ${loc} has no unitLabel / scriptName for ${unit}`);
       return { U: name, L: name.toLocaleLowerCase(loc), UNIT: unit };
     },
+    // the maker's picker (display only — never printed): the script's full native name, never its code
+    // (2026-12-03: the picker read "us-trad", "de-va", "dk-uloopet")
+    word: (unit, loc) => {
+      const b = loadBank(KEY, String(loc).slice(0, 2));
+      const name = b.scriptName && b.scriptName[unit];
+      if (typeof name !== 'string' || !name.trim()) throw new Error(`${ID}: ${loc} has no scriptName for ${unit}`);
+      return name;
+    },
+    pickerLabel: 'handwriting',
   },
   difficulty: {
     // d1 keeps the WHOLE lesson (the sheet's title names its letters) at a larger X where it fits

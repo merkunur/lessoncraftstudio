@@ -35,7 +35,7 @@ function wrap(spec) {
   const build0 = spec.build;
   const inPlaceGridBuild = function inPlaceGridBuild(params, ctx) {
     // (WSG_NO_IN_PLACE_GRID=1: a type gate that measures the TYPE's design pages, not the republish list — round 8)
-    const e = process.env.WSG_NO_IN_PLACE_GRID === '1' ? null : map()[keyOf(this && this.id, params, ctx)];
+    const e = (typeof process !== 'undefined' && process.env && process.env.WSG_NO_IN_PLACE_GRID === '1') ? null : map()[keyOf(this && this.id, params, ctx)];
     if (!e || !this || !this.difficulty || !this.difficulty[params.difficulty]) return build0.call(this, params, ctx);
     const self = e.grid ? { ...this, difficulty: { ...this.difficulty, [params.difficulty]: merge(this.difficulty[params.difficulty], e.grid) } } : this;
     // (live fix round 9, 2026-12-01) reseed: the page drawn from another seed of its own (print, screen and key alike: one seed)

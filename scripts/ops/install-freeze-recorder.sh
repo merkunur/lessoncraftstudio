@@ -1,31 +1,38 @@
 #!/bin/bash
-# install-freeze-recorder.sh — load scripts/ops/freeze-recorder.js into the live website process.
+# install-freeze-recorder.sh — switch the freeze recorder (scripts/ops/freeze-recorder.js) on or off
+# in the live website process.
 #
 # Run on the server from the git checkout:  bash scripts/ops/install-freeze-recorder.sh
-#   --remove   take it out again (reload without NODE_OPTIONS)
+#   --remove   switch it off (deletes the installed copy, reloads)
 #
-# The files are copied OUTSIDE the repo (/usr/local/lib/lcs) so a later git pull that moves or
-# deletes them can never make `node --require` fail at the next start. pm2 keeps NODE_OPTIONS in
-# the app's stored env, so deploy.sh's own `pm2 reload --update-env` carries it forward.
-# Records go to /var/log/lcs-freeze/ (freeze.log + freeze-<time>.txt/.cpuprofile).
+# How it loads: frontend/next.config.js requires /usr/local/lib/lcs/freeze-recorder.js when that
+# file exists and the process is the pm2-run `next start`. The copy lives OUTSIDE the repo so a
+# later git pull can never break a start. (NODE_OPTIONS does not work: in pm2 cluster mode the
+# app env reaches process.env after Node has started.) A plain `pm2 reload` (zero downtime)
+# applies either change. Records go to /var/log/lcs-freeze/.
 set -euo pipefail
 SRC="$(cd "$(dirname "$0")" && pwd)"
 LIB=/usr/local/lib/lcs
 APP=lessoncraftstudio
+LIVE_CFG=/opt/lessoncraftstudio/frontend/releases/current/next.config.js
 
 if [ "${1:-}" = "--remove" ]; then
-  pm2 unset "$APP" NODE_OPTIONS >/dev/null 2>&1 || true
-  env -u NODE_OPTIONS pm2 reload "$APP" --kill-timeout 3000
-  echo "freeze recorder removed from the running process (files left in $LIB)"
+  rm -f "$LIB/freeze-recorder.js" "$LIB/freeze-recorder-worker.js"
+  pm2 reload "$APP" --kill-timeout 3000
+  echo "freeze recorder switched off (logs kept in /var/log/lcs-freeze)"
   exit 0
 fi
 
+if ! grep -q "freeze-recorder.js" "$LIVE_CFG"; then
+  echo "!!! the live release's next.config.js has no freeze-recorder hook yet — it arrives with the next deploy" >&2
+  exit 1
+fi
 mkdir -p "$LIB" /var/log/lcs-freeze
 cp "$SRC/freeze-recorder.js" "$SRC/freeze-recorder-worker.js" "$LIB/"
-node -e "require('$LIB/freeze-recorder.js')" # syntax check; inert outside pm2 (no pm_id)
+node -e "require('$LIB/freeze-recorder.js')"   # syntax check; inert outside pm2 (no pm_id)
 
-NODE_OPTIONS="--require $LIB/freeze-recorder.js" pm2 reload "$APP" --update-env --kill-timeout 3000
-sleep 8
+pm2 reload "$APP" --kill-timeout 3000
+sleep 10
 PID=$(pm2 pid "$APP")
 if grep -q "pid=$PID recorder on" /var/log/lcs-freeze/freeze.log 2>/dev/null; then
   echo "OK freeze recorder running in pid $PID"

@@ -1,3 +1,15 @@
+// 2026-12-05: freeze recorder (scripts/ops/freeze-recorder.js) — records what the server is
+// doing when it stops answering. Loads only inside the pm2-run `next start` (pm2 sets pm_id;
+// builds and the deploy's pre-switch check have none) and only when installed on the server by
+// scripts/ops/install-freeze-recorder.sh. NODE_OPTIONS cannot carry it: in pm2 cluster mode the
+// app env reaches process.env after Node has started.
+if (process.env.pm_id && process.argv.includes('start')) {
+  try {
+    const recorder = '/usr/local/lib/lcs/freeze-recorder.js';
+    if (require('fs').existsSync(recorder)) require(recorder);
+  } catch (e) { console.error('freeze recorder not loaded:', e && e.message); }
+}
+
 const createNextIntlPlugin = require('next-intl/plugin');
 
 const withNextIntl = createNextIntlPlugin('./i18n/request.ts');

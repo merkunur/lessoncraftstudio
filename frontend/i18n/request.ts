@@ -33,6 +33,13 @@ function deepMerge(base: Record<string, unknown>, override: Record<string, unkno
   return result;
 }
 
+// The merged tree per locale, built once per process (2026-12-05). The merge copies the whole
+// 370 KB EN tree; React's request cache dedupes it only inside one page render, so code that
+// runs outside a render (the sitemap rebuild) re-merged it on every call and froze the server.
+// Message files change only with a deploy (a new process), so this is exact. Callers never
+// mutate `messages`.
+const mergedMessagesCache = new Map<string, Record<string, unknown>>();
+
 export default getRequestConfig(async ({ locale }) => {
   const currentLocale = locale || defaultLocale;
 
@@ -47,10 +54,15 @@ export default getRequestConfig(async ({ locale }) => {
   }
 
   try {
-    const localeMessages = (await import(`../messages/${currentLocale}.json`)).default as Record<string, unknown>;
+    let merged = mergedMessagesCache.get(currentLocale);
+    if (!merged) {
+      const localeMessages = (await import(`../messages/${currentLocale}.json`)).default as Record<string, unknown>;
+      merged = deepMerge(baseMessages, localeMessages);
+      mergedMessagesCache.set(currentLocale, merged);
+    }
     return {
       locale: currentLocale,
-      messages: deepMerge(baseMessages, localeMessages),
+      messages: merged,
     };
   } catch {
     return { locale: defaultLocale, messages: baseMessages };

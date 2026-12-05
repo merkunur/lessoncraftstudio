@@ -18,6 +18,29 @@ import { intersectionOverrideAuthored } from '@/lib/seo/topic-overrides';
  * Mirrors the miss-detection in the route's getIntersectionProse/getIntersectionMeta
  * (rejects both next-intl miss forms: bare-key and namespaced-path).
  */
+// One translator per (locale, namespace) for the life of the process.
+// 2026-12-05: the sitemap calls this ~17,700 pairs x 2 namespaces x up to 11 locales, and a
+// sitemap route has no React request cache, so every getTranslations() call re-ran the whole
+// next-intl config — a deep merge of the 370 KB en.json with the locale file. That froze the
+// server for 9-44 s at each background sitemap rebuild (freeze recorder profile, 18:19 UTC:
+// 80 % of samples in that merge). Messages only change with a deploy (a new process), so
+// keeping the translator is exact. A namespace that fails to load is cached as null (= the
+// old catch branch: "not authored via this namespace").
+type Translator = Awaited<ReturnType<typeof getTranslations>>;
+const translatorCache = new Map<string, Promise<Translator | null>>();
+function translatorFor(locale: string, ns: 'topicProse' | 'topicMeta'): Promise<Translator | null> {
+  const key = `${locale}\u0000${ns}`;
+  let p = translatorCache.get(key);
+  if (!p) {
+    p = getTranslations({ locale, namespace: ns }).then(
+      (t) => t as Translator,
+      () => null,
+    );
+    translatorCache.set(key, p);
+  }
+  return p;
+}
+
 export async function intersectionIsAuthored(
   locale: string,
   axisKey1: string,
@@ -31,7 +54,8 @@ export async function intersectionIsAuthored(
   const sorted = [axisKey1, axisKey2].sort().join('__');
   for (const ns of ['topicProse', 'topicMeta'] as const) {
     try {
-      const t = await getTranslations({ locale, namespace: ns });
+      const t = await translatorFor(locale, ns);
+      if (!t) continue;
       // has() first — this runs for every (pair × ns × locale) while a sitemap
       // shard renders; a bare t() miss logs a full MISSING_MESSAGE stack each
       // time (2026-09-11: ~38k/hour — the pm2 error log's entire growth).

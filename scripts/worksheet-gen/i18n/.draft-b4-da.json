@@ -143,11 +143,11 @@
     },
     "G2-351": {
       "title": "Lige eller ulige? Skriv tallet som to ens dele",
-      "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er tilovers."
+      "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er til overs."
     },
     "G1-369": {
       "title": "Kan to venner dele ligeligt?",
-      "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er tilovers. Lige eller ulige? Sæt ring om det rigtige ord."
+      "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er til overs. Lige eller ulige? Sæt ring om det rigtige ord."
     },
     "G2-352": {
       "title": "Lige og ulige tal op til 100: se på enerfeltet",
@@ -1330,7 +1330,7 @@
         "odd"
       ],
       "rule": "Lige tal ender på 0, 2, 4, 6 eller 8. Ulige tal ender på 1, 3, 5, 7 eller 9.",
-      "leftover": "tilovers",
+      "leftover": "til overs",
       "pairs": "par",
       "placeHeads": [
         "T",
@@ -1344,11 +1344,11 @@
         },
         "proof": {
           "title": "Lige eller ulige? Skriv tallet som to ens dele",
-          "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er tilovers."
+          "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er til overs."
         },
         "share": {
           "title": "Kan to venner dele ligeligt?",
-          "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er tilovers. Lige eller ulige? Sæt ring om det rigtige ord."
+          "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er til overs. Lige eller ulige? Sæt ring om det rigtige ord."
         },
         "ones": {
           "title": "Lige og ulige tal op til 100: se på enerfeltet",

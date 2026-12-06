@@ -103,13 +103,32 @@ function picExcluded(theme, noun, loc) {
 /** labelSafeNouns minus the locale's exclusions — every b2 type that picks nouns goes through this. */
 function safeNouns(theme, loc) { return labelSafeNouns(theme).filter((n) => !excluded(n.vocabKey, loc) && !picExcluded(theme, n.noun, loc)); }
 
+// (live fix round 10b, RULINGS-10b B: a listed page's `poolAdd` — lib/in-place-grid.js added — joins drawings of another theme to
+// its theme pool; every other page: none, its pool as before)
+function addedNouns(theme, loc) {
+  const IPG = require('./in-place-grid.js');
+  const a = IPG.added(theme);
+  if (!a.length) return [];
+  const M = require('../image-cache/resolve.js').manifest();
+  return a.map((x) => { const t = M.themes[x.theme]; const e = t && t.nouns[x.noun]; return e && e.vocabKey ? { noun: x.noun, vocabKey: e.vocabKey, px: e.px, src: x.theme } : null; })
+    .filter((n) => n && !excluded(n.vocabKey, loc) && !picExcluded(n.src, n.noun, loc));
+}
 function entriesFor(theme, loc) {
   const v = vocab();
-  return safeNouns(theme, loc).map((n) => {
+  const own = safeNouns(theme, loc);
+  const add = addedNouns(theme, loc).filter((n) => !own.some((o) => o.noun === n.noun));
+  return [...own, ...add].map((n) => {
     const e = v[n.vocabKey] && v[n.vocabKey][loc];
     if (!e || !e[0]) return null;
     return { noun: n.noun, vocabKey: n.vocabKey, px: n.px, singular: e[0], plural: e[1] || '', gender: e[2] || null };
   }).filter(Boolean);
+}
+/** fileUri, with a `poolAdd` noun of the page building now read from its own theme */
+function fileUriAdded(theme, noun, ...rest) {
+  const a = require('./in-place-grid.js').added(theme);
+  const hit = a.length ? a.find((x) => x.noun === noun) : null;
+  if (hit) { const t = require('../image-cache/resolve.js').manifest().themes[theme]; if (!(t && t.nouns[noun])) return fileUri(hit.theme, noun, ...rest); }
+  return fileUri(theme, noun, ...rest);
 }
 
 /** True when the entry has a distinct plural — an invariant-plural noun (dice, chess, lego; es dados/ajedrez) never enters a counted sentence slot. */
@@ -133,4 +152,4 @@ function sampleEntries(rng, entries, n, who) {
   return rng.sample(entries, n);
 }
 
-module.exports = { countable, excluded, picExcluded, askOff, askOffOn, askExtraHas, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri, KEEP_CASE };
+module.exports = { countable, excluded, picExcluded, askOff, askOffOn, askExtraHas, safeNouns, vocab, entriesFor, displayWord, traceable, distinctByWord, sampleEntries, labels, fileUri: fileUriAdded, KEEP_CASE };

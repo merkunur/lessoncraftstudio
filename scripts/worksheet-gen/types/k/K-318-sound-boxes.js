@@ -114,6 +114,43 @@ function slotCards(ctx, picks, pool, theme, derives) {
   return { items: KS.items, tapOf: (e) => KS.tap(KS.items.indexOf(e)) };
 }
 
+// live fix round 10b (2026-12-06, REVIEW-10B): a word whose boxes would teach a letter-sound link the child does not hear —
+// en x (two sounds, /k/+/s/, in one box: taxi, fox), de final b/d/g and nl final b/d (heard /p t k/: Wald, Mond, Berg,
+// potlood), pt English loanwords spelled as English (waffle, brownie, cupcake, pretzel) — never stands on a page. Swapped
+// AFTER the draw for the first pool word of the same kind (sounds, wide box) not on the page, so a page that drew none keeps
+// its draw byte for byte; no such word → the next unflagged word of the pool; none → refused for pt (a must: the boxes teach
+// false English letter-sound links), KEPT for en x and de/nl final b/d/g (a should: the letters in the boxes are right, the
+// spelling rule is taught later — a theme with no other word keeps its page rather than hold it).
+const PT_LOAN = new Set(['waffle', 'brownie', 'cupcake', 'pretzel', 'muffin', 'cookie', 'donut', 'doughnut', 'hot-dog', 'sandwich', 'milkshake', 'popcorn', 'cheeseburger', 'hamburger']);
+// (re-check, REVIEW-10E): qu is two sounds in one box (en squirrel, de Qualle); nl b/d before a consonant is devoiced too
+// (badkuip, aardbei); nl «pauw» is split p·au·w (auw is one sound); de initial st/sp is TWO sounds (sch+t) — on a page that
+// COUNTS the sounds it gives a wrong count (Stiefel 5, not 6). 'hard' = refused when the theme has no other word.
+const VOW = /^[aeiouyäöüåæøéèêàáíóú]/;
+function mistaught(e, loc, face) {
+  const g = e.chunks || [], last = g[g.length - 1];
+  // devoiced = the b/d CLOSES a syllable: at the end, or before a consonant it does not begin a syllable with (b+l/r and d+r/w
+  // start the next syllable and stay voiced: blik, kolibrie, tablet)
+  const ONSET = { b: ['l', 'r'], d: ['r', 'w'] };
+  const devoiced = (set) => g.some((c, i) => set.includes(c) && (i === g.length - 1 || (!VOW.test(g[i + 1] || '') && !(ONSET[c] || []).includes(g[i + 1]))));
+  if (loc === 'en') return g.includes('qu') || g.includes('x') || e.vocabKey === 'squirrel' ? 'hard' : false;   // (REVIEW-10F: x is a must too)
+  if (loc === 'de') return face === 'count' && /^(st|sp)$/.test(g[0] || '') ? 'hard' : g.includes('qu') ? 'soft' : ['b', 'd', 'g'].includes(last) ? 'soft' : false;
+  if (loc === 'nl') return devoiced(['b', 'd']) || e.vocabKey === 'peacock' || e.vocabKey === 'swimsuit' ? 'hard' : false;   // swimsuit: drawn as a bikini (REVIEW-10F)
+  if (loc === 'pt') return PT_LOAN.has(e.vocabKey) || /[wky]/.test(e.word) ? 'hard' : false;
+  return false;
+}
+function swapMistaught(picks, pool, loc, face) {
+  if (!picks.some((e) => mistaught(e, loc, face))) return picks;
+  const used = new Set(picks.map((e) => e.word)), kind = (e) => e.chunks.length + '|' + (e.wideCount > 0);
+  return picks.map((e) => {
+    const m = mistaught(e, loc, face);
+    if (!m) return e;
+    const ok = (y) => !mistaught(y, loc, face) && !used.has(y.word);
+    const r = pool.find((y) => ok(y) && kind(y) === kind(e)) || pool.find(ok);
+    if (!r) { if (m === 'soft') return e; throw new Error('K-318: no word left whose boxes teach what the child hears, to replace "' + e.word + '" (refused)'); }
+    used.add(r.word);
+    return r;
+  });
+}
 function pickCards(rng, pool, d) {
   const wide = pool.filter((e) => e.wideCount > 0);
   const need = Math.min(d.cards, d.minWideCards || Math.min(d.wantWide || 0, wide.length));
@@ -145,6 +182,7 @@ module.exports = {
   exerciseType: 'sound-boxes',
   interactive: SBS.interactiveFor('base'),
   levelSetWords: (m) => m.words || [],
+  mistaught,   // (2026-12-06) the gate measures the pool without the words whose boxes would mis-teach
   themeAxis: { applicable: true, minNouns: 8, excludeBw: true },
   difficulty: {
     1: { cards: 4, cols: 2, rows: 2, pic: 160, box: 60, gap: 12, minG: 2, maxG: 4, maxWide: 0, minWideCards: 0, dots: 'every', band: 'K' },
@@ -200,7 +238,7 @@ module.exports = {
     if (d.poolFloor && pool.length < d.poolFloor) {
       throw new Error(`K-318: theme ${theme}/${loc} has ${pool.length} segmentable nouns < ${d.poolFloor} (refused)`);
     }
-    const SC = slotCards(ctx, pickCards(rng, pool, d), pool, theme), picks = SC.items;
+    const SC = slotCards(ctx, swapMistaught(pickCards(rng, pool, d), pool, loc, 'base'), pool, theme), picks = SC.items;
     const dots = d.dots === 'every' || (d.dots === 'locale' && !!cfg.dots);
     const pic = dots && d.picWithDots ? d.picWithDots : d.pic;   // the dot row costs 12 + 8 px of the 191 px a d2 stage holds
     const cards = picks.map((e) => {
@@ -243,7 +281,9 @@ module.exports = {
     }
     // Count the Sounds on a NEW page: the counts dealt evenly (2026-10-06: a page of mostly 3- or 4-sound words let
     // "always 3" score twice chance); every other face draws as before
-    const drawn = fresh && face === 'count' ? require('../../lib/answer-slots.js').balancedPick(rng, pool, d.cards, (e) => e.chunks.length) : pickCards(rng, pool, d);
+    // (re-check: the swap is applied to the DRAW itself — the slot code below compares the page with the draw, and a swap made
+    //  after it read as a teacher's override and rebuilt the page from the unswapped draw: a blend card printed b-l-a-d under «wolk»)
+    const drawn = swapMistaught(fresh && face === 'count' ? require('../../lib/answer-slots.js').balancedPick(rng, pool, d.cards, (e) => e.chunks.length) : pickCards(rng, pool, d), pool, loc, face);
     const derives = fresh && face === 'blend' ? ['distractors'] : null;
     let SC = slotCards(ctx, drawn, pool, theme, derives), picks = SC.items;
     const img = (noun, key, px) => `<img class="ws-icon" src="${fileUri(theme, noun)}" alt="" data-lcs-pic="${key}" style="width:${px}px;height:${px}px">`;

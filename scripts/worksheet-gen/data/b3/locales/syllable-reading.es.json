@@ -449,12 +449,13 @@
       "words": [
         {
           "key": "lizard",
-          "word": "lagarto",
+          "word": "lagartija",
           "unit": "la",
           "split": [
             "la",
             "gar",
-            "to"
+            "ti",
+            "ja"
           ]
         },
         {
@@ -3233,11 +3234,12 @@
     },
     {
       "key": "lizard",
-      "word": "lagarto",
+      "word": "lagartija",
       "split": [
         "la",
         "gar",
-        "to"
+        "ti",
+        "ja"
       ]
     },
     {

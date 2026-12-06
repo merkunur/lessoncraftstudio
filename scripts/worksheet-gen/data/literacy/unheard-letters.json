@@ -10,6 +10,51 @@
     "dragon",
     "kangaroo",
     "flamingo"
+   ],
+   "f": [
+    "sofa",
+    "butterfly"
+   ],
+   "s": [
+    "mask",
+    "basket",
+    "desk",
+    "nest",
+    "pasta",
+    "vest",
+    "wasp",
+    "whisk",
+    "hamster",
+    "toaster",
+    "artist",
+    "ostrich"
+   ],
+   "p": [
+    "spoon",
+    "spider",
+    "grapes",
+    "octopus",
+    "teapot",
+    "trumpet",
+    "apron",
+    "airplane",
+    "eggplant",
+    "carpet",
+    "jumpsuit"
+   ],
+   "t": [
+    "star",
+    "strawberry",
+    "octopus",
+    "guitar",
+    "doctor",
+    "ostrich",
+    "pasta",
+    "stamp",
+    "hamster",
+    "boots",
+    "underpants",
+    "stage"
    ]
   },
   "no": {
@@ -17,6 +62,20 @@
     "kenguru",
     "flamingo",
     "mango"
+   ],
+   "n": [
+    "manet",
+    "kniv",
+    "krone",
+    "hanske",
+    "panda",
+    "vindu",
+    "genser",
+    "svane",
+    "jente",
+    "tunfisk",
+    "domino",
+    "dinosaur"
    ]
   },
   "fr": {
@@ -57,6 +116,12 @@
    "s": [
     "ananas",
     "diplodocus"
+   ]
+  },
+  "pt": {
+   "u": [
+    "unha",
+    "uvas"
    ]
   }
  },
@@ -181,7 +246,8 @@
  "en": {
   "s": {
    "fish": "all",
-   "rose": "all"
+   "rose": "all",
+   "spade": "all"
   },
   "b": {
    "lamb": "all",
@@ -202,7 +268,40 @@
    "blue": "all"
   },
   "g": {
-   "stage": "all"
+   "stage": "all",
+   "giraffe": "all",
+   "giant": "all",
+   "gem": "all",
+   "gym": "all",
+   "germ": "all",
+   "ginger": "all",
+   "gingerbread": "all",
+   "gingerbread man": "all",
+   "orange": "all",
+   "cage": "all",
+   "page": "all",
+   "bridge": "all",
+   "sponge": "all",
+   "badge": "all",
+   "hinge": "all",
+   "fudge": "all",
+   "judge": "all",
+   "edge": "all",
+   "hedge": "all",
+   "wedge": "all",
+   "village": "all",
+   "cabbage": "all",
+   "sausage": "all",
+   "vegetable": "all",
+   "vegetables": "all",
+   "magic": "all",
+   "engine": "all",
+   "angel": "all",
+   "carriage": "all",
+   "porridge": "all",
+   "fridge": "all",
+   "large": "all",
+   "giraffes": "all"
   },
   "i": {
    "bird": "all",
@@ -214,6 +313,74 @@
    "oil": "all",
    "cow": "all",
    "book": "all"
+  },
+  "c": {
+   "circle": "all",
+   "city": "all",
+   "cereal": "all",
+   "celery": "all",
+   "cylinder": "all",
+   "cymbals": "all",
+   "cymbal": "all",
+   "cell": "all",
+   "centipede": "all",
+   "cement": "all",
+   "ceiling": "all",
+   "cinnamon": "all",
+   "cent": "all",
+   "pencil": "all",
+   "rice": "all",
+   "ice": "all",
+   "juice": "all",
+   "face": "all",
+   "dice": "all",
+   "fence": "all",
+   "mice": "all",
+   "price": "all",
+   "lace": "all",
+   "race": "all",
+   "space": "all",
+   "palace": "all",
+   "necklace": "all",
+   "princess": "all",
+   "police": "all",
+   "office": "all",
+   "lettuce": "all",
+   "spice": "all",
+   "slice": "all",
+   "ice cream": "all",
+   "dancer": "all",
+   "parcel": "all",
+   "saucer": "all",
+   "pace": "all",
+   "circus": "initial",
+   "bicycle": "initial",
+   "cycle": "initial"
+  },
+  "t": {
+   "lettuce": "all",
+   "otter": "all",
+   "butter": "all",
+   "water": "all",
+   "letter": "all",
+   "bottle": "all",
+   "kettle": "all",
+   "battery": "all",
+   "waiter": "all",
+   "computer": "all",
+   "sweater": "all",
+   "heater": "all",
+   "scooter": "all",
+   "helicopter": "all"
+  },
+  "k": {
+   "biking": "all"
+  },
+  "p": {
+   "spade": "all"
+  },
+  "d": {
+   "spade": "all"
   }
  },
  "es": {
@@ -295,5 +462,20 @@
    "hval": "all",
    "hvit": "all"
   }
- }
+ },
+ "_carries": {
+  "_note": "round 10b (REVIEW-10B da «grankogle» on the ng page): a foil whose word CARRIES the page's sound without writing it — never a foil (K-317 foilSounds).",
+  "da": {
+   "ng": [
+    "grankogle"
+   ]
+  }
+ },
+ "_note10b": "round 10b (2026-12-06, REVIEW-10B): en soft g / soft c words (g said /j/, c said /s/) never stand as g or c words; (fi «yllättynyt» kept: fi has only three colour y-initial pictures — a colour unicorn «yksisarvinen» is queued, r10/NEW-DRAWINGS-10b.md.)",
+ "_spareNote10b": "round 10b (2026-12-06): spares added after the heard-position rule (K-317 heardPos) left pages short — en f/s/p in the middle (a consonant before a silent final e is heard LAST: knife, rose, tape, house), no n in the middle, pt u at the start (urso is heard u…u). Each judged: the letter heard, at that place, once, in an everyday word.",
+ "_spareItems": {
+  "_note": "round 10b (2026-12-06): judged spare words that sit in no letter block — a full item (picture, graphemes), read like _spare."
+ },
+ "_note10e": "round 10b re-check (REVIEW-10E): en «lettuce» (tt said as a flap d), «biking» (said bike / riding), «spade» (a shovel to an American child).",
+ "_note10f": "round 10b second re-check (REVIEW-10F): en flapped t (otter, butter, water … said with a d sound) never a T word; «camper» leaves the p spares (a child says RV / van)."
 }

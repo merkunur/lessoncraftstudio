@@ -40,7 +40,8 @@
     "around the house/fence": "fence",
     "around the house/hose": "hose",
     "tools/pliers": "pliers",
-    "beach/shovel": "shovel"
+    "beach/shovel": "shovel",
+    "clothing/cardigan": "cardigan"
   },
   "classes": [
     {
@@ -687,11 +688,11 @@
           "picOpened": true
         },
         {
-          "vocabKey": "vest",
+          "vocabKey": "cardigan",
           "word": "vest",
           "pic": {
             "theme": "clothing",
-            "noun": "vest"
+            "noun": "cardigan"
           },
           "sameSpelling": true,
           "productive": true,
@@ -1133,7 +1134,7 @@
         "de jongen draagt een warm ___"
       ],
       "answer": {
-        "vocabKey": "vest"
+        "vocabKey": "cardigan"
       },
       "rhymeWith": "nest",
       "cueFree": false

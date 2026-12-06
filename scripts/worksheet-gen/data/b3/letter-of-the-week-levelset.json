@@ -28461,9 +28461,9 @@
       ]
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "lemon",
-      "key": "lemon",
+      "theme": "fruits",
+      "noun": "lime",
+      "key": "lime",
       "word": "limón",
       "graphemes": [
        "l",
@@ -29322,9 +29322,9 @@
       ]
      },
      {
-      "theme": "At the Supermarket",
-      "noun": "lemon",
-      "key": "lemon",
+      "theme": "fruits",
+      "noun": "lime",
+      "key": "lime",
       "word": "limón",
       "graphemes": [
        "l",

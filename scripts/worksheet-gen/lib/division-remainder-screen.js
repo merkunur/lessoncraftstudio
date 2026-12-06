@@ -69,9 +69,19 @@ function optionsFor(tpl, it, at, page = '') {
   return { opts: o, right };
 }
 
+// The page records each item's VOCAB KEY (meta.items[].noun), not the drawing's name. They are the same word except for a
+// renamed picture (beach/chair → deck-chair, winter/hat → beanie, post office/truck → mail-truck) and a drawing stored
+// under another name: there the key named no drawing and the screen threw «noun not cached» (2026-12-06, lf10b). The
+// drawing of that name keeps its place when its key matches (every page built before stays byte-identical).
+function drawingOf(theme, key) {
+  const nouns = require('../image-cache/resolve.js').themeEntry(theme).nouns || {};
+  if (nouns[key] && (!nouns[key].vocabKey || nouns[key].vocabKey === key)) return key;
+  const hit = Object.keys(nouns).find((n) => nouns[n].vocabKey === key);
+  return hit || key;
+}
 function pictures(theme, noun, n) {
   if (!theme || !noun) return '';
-  const src = fileUri(theme, noun);
+  const src = fileUri(theme, drawingOf(theme, noun));
   const imgs = Array.from({ length: n }, () => `<img src="${src}" alt="" style="width:40px;height:40px;object-fit:contain">`).join('');
   return `<div style="display:grid;grid-template-columns:repeat(10,40px);gap:6px;justify-content:center">${imgs}</div>`;
 }

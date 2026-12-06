@@ -63,7 +63,7 @@
     },
     "G2-380": {
       "title": "Dyrs tilpasninger til levestedet",
-      "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver tilovers."
+      "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver til overs."
     },
     "G1-407": {
       "title": "Hvad har dyr brug for? Mad og et hjem",
@@ -810,7 +810,7 @@
         },
         "G2-380": {
           "title": "Dyrs tilpasninger til levestedet",
-          "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver tilovers."
+          "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver til overs."
         },
         "G1-407": {
           "title": "Hvad har dyr brug for? Mad og et hjem",

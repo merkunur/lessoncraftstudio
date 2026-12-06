@@ -148,6 +148,8 @@ const READ = (E) => {
 const WORLDS = {
   none: { file: path.join(TMP, 'absent.json') },
   real: { file: DATA },
+  // the real list with every review cleared: the world before any native read (the real file carries passed reads since 2026-12-06)
+  empty: { file: fixture('empty', (E) => { for (const e of Object.values(E)) if (e && typeof e === 'object') e.review = {}; }) },
   read: { file: fixture('read', READ) },
   // poisons
   wordoff: { file: fixture('read2', READ), poison: 'wordoff' },
@@ -167,28 +169,28 @@ fs.rmSync(TMP, { recursive: true, force: true });
 const val = (w, p) => res[w][p];
 // [check, probe, pass world → expected, poison world (must NOT give the expected value)]; `eq` = compare with another world
 const CHECKS = [
-  ['no passed read: on() is false', 'on', 'real', false, 'read'],
-  ['no passed read: askPics answers as with no colour art', 'ask_hash', 'real', { eq: 'none' }, 'read'],
-  ['no passed read: namedPic answers as with no colour art (every drawing × 11)', 'named_hash', 'real', { eq: 'none' }, 'read'],
+  ['no passed read: on() is false', 'on', 'empty', false, 'read'],
+  ['no passed read: askPics answers as with no colour art', 'ask_hash', 'empty', { eq: 'none' }, 'read'],
+  ['no passed read: namedPic answers as with no colour art (every drawing × 11)', 'named_hash', 'empty', { eq: 'none' }, 'read'],
   ['a redraw points at its overlay render (Node)', 'fileuri_overlay', 'real', true, 'none'],
   ['a drawing with no redraw keeps the library file', 'fileuri_lib', 'real', false, 'renamed'],
   ['a redraw keeps the library file name; a new noun is new', 'names_kept', 'real', true, 'renamed'],
-  ['named otherwise: lifted where the read passed (fr)', 'barrette_fr_named', 'read', false, 'real'],
+  ['named otherwise: lifted where the read passed (fr)', 'barrette_fr_named', 'read', false, 'empty'],
   ['named otherwise: kept in a language whose read did not pass (de)', 'barrette_de_named', 'read', true, 'liftall'],
-  ['asked name, picture reason: lifted (en fig)', 'fig_en_ask', 'read', false, 'real'],
+  ['asked name, picture reason: lifted (en fig)', 'fig_en_ask', 'read', false, 'empty'],
   ['asked name, WORD reason (two regional names): never lifted (de bun)', 'bun_de_ask', 'read', true, 'bunkey'],
-  ['article page, picture reason: lifted in its role (en domino)', 'domino_article', 'read', false, 'real'],
+  ['article page, picture reason: lifted in its role (en domino)', 'domino_article', 'read', false, 'empty'],
   ['article page, WORD reason (mass noun): never lifted (en juice)', 'juice_article', 'read', true, 'wordoff'],
-  ['picture refusal: lifted where the read passed (de rain)', 'rain_refused_de', 'read', false, 'real'],
-  ['a retired picture stays off until its read (picnic, en page)', 'picnic_retired', 'real', true, 'read'],
-  ['a retired picture comes back where its read passed (en page)', 'picnic_retired', 'read', false, 'real'],
+  ['picture refusal: lifted where the read passed (de rain)', 'rain_refused_de', 'read', false, 'empty'],
+  ['a retired picture stays off until its read (picnic, en page)', 'picnic_retired', 'empty', true, 'read'],
+  ['a retired picture comes back where its read passed (en page)', 'picnic_retired', 'read', false, 'empty'],
   ['... and only there (de page)', 'picnic_retired_de', 'read', true, 'liftall'],
-  ['... so an en page may pick it (labelSafeNouns)', 'picnic_safe_en', 'read', true, 'real'],
-  ['a new drawing is absent until read (louse)', 'louse_manifest', 'real', false, 'read'],
-  ['a new drawing appears in the role its read passed (no rhyme)', 'louse_unread_no_rhyme', 'read', false, 'real'],
+  ['... so an en page may pick it (labelSafeNouns)', 'picnic_safe_en', 'read', true, 'empty'],
+  ['a new drawing is absent until read (louse)', 'louse_manifest', 'empty', false, 'read'],
+  ['a new drawing appears in the role its read passed (no rhyme)', 'louse_unread_no_rhyme', 'read', false, 'empty'],
   ['a new drawing stays out of another role (no letter)', 'louse_unread_no_letter', 'read', true, 'louseall'],
   ['a new drawing stays out of another language (de rhyme)', 'louse_unread_de_rhyme', 'read', true, 'louseall'],
-  ['the B2 picture fault (plum) is lifted where its redraw passed', 'plum_excluded_de', 'read', false, 'real'],
+  ['the B2 picture fault (plum) is lifted where its redraw passed', 'plum_excluded_de', 'read', false, 'empty'],
   ['the OLD drawings of a lifted B2 key stay refused (tree/plum)', 'plum_tree_refused_de', 'read', true, 'treeplum'],
 ];
 for (const [name, p, pw, exp, poisonW] of CHECKS) {

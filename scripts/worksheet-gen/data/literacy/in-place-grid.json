@@ -5832,12 +5832,58 @@
     "iconPx": 110
    }
   },
-  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task))",
+  "why": "smaller grid: 8 → 6 (the level-1 grid of K-317, the task kept); the instruction follows it (the level-1 instruction (the same task)) · RULINGS-10b B (pt jacket «casaco» lacks j): drop the jacket; «joaninha» + «juiz» · RULINGS-10b B (pt jacket «casaco» lacks j): drop the jacket; «joaninha» + «juiz»",
   "slug": "letra-da-semana-dificil-k317-46-j",
   "loc": "pt",
   "strings": {
    "instruction": "Cubra a letra maiúscula e a minúscula, circule as três figuras cujo nome começa com J e escreva uma linha de cada."
-  }
+  },
+  "bankAdd": {
+   "L": "j",
+   "items": [
+    {
+     "theme": "forest creatures",
+     "noun": "ladybug",
+     "key": "ladybug",
+     "word": "joaninha",
+     "graphemes": [
+      "j",
+      "o",
+      "a",
+      "n",
+      "i",
+      "n",
+      "h",
+      "a"
+     ],
+     "pos": 0,
+     "split": [
+      "joaninha"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "occupations",
+     "noun": "judge",
+     "key": "judge",
+     "word": "juiz",
+     "graphemes": [
+      "j",
+      "u",
+      "i",
+      "z"
+     ],
+     "pos": 0,
+     "split": [
+      "juiz"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "drop": [
+   "clothing/jacket"
+  ]
  },
  "K-325|pt||3|s|37|1": {
   "grid": {
@@ -6998,10 +7044,7 @@
   "drop": [
    "At the Supermarket/peach"
   ],
-  "pending": [
-   "At the Supermarket/sauce (a redraw: the ketchup bottle drawn as a plain sauce)"
-  ],
-  "why": "round 10a: the sound-box face kept the round orange fruit (a word fault: pesca, albicocca, mandarino); the page drops it — it builds once the sauce is redrawn",
+  "why": "round 10a: the sound-box face kept the round orange fruit (a word fault: pesca, albicocca, mandarino); the page drops it — it builds once the sauce is redrawn · round 10b (2026-12-06): builds after the rsheet-12 read — pending lifted",
   "slug": "scatole-dei-suoni-facile-al-supermercato-g1313-4",
   "loc": "it"
  },
@@ -7009,12 +7052,10 @@
   "drop": [
    "bakery/bun"
   ],
-  "pending": [
-   "bakery/doughnut (a redraw, DOUBTFUL: Brazilian children say «donut», the bank word is «rosquinha»)"
-  ],
-  "why": "round 10a: the sound-box face kept the bun (two regional names: pão francês, pãozinho, cacetinho); the page drops it — it builds once the doughnut is redrawn and its word settled",
+  "why": "round 10a: the sound-box face kept the bun (two regional names: pão francês, pãozinho, cacetinho); the page drops it — it builds once the doughnut is redrawn and its word settled · round 10b (2026-12-06): builds after the rsheet-12 read — pending lifted · REVIEW-10E: held again (waffle)",
   "slug": "caixinhas-de-sons-dificil-padaria-g1313-5",
-  "loc": "pt"
+  "loc": "pt",
+  "pending": "REVIEW-10E (2026-12-06): «waffle» is an English loanword whose boxes do not teach a Brazilian child the sounds they hear, and the bakery theme has no other sound-box word — held for a word"
  },
  "G1-309|it||3||12|1": {
   "rhymeAdd": [
@@ -7171,5 +7212,2089 @@
   "loc": "fr",
   "slug": "lettre-de-la-semaine-facile-k317-32-n",
   "reason": "round 10b: REVIEW-13 refuses the birdhouse («nichoir»: a child says «maison») — the n block takes «nuage»"
+ },
+ "G2-327|es||3|g-gu|15|1": {
+  "grid": {
+   "maxLetters": 9
+  },
+  "why": "es lizard: «lagarto» became «lagartija» (9 letters, over the level-3 maximum of 8, and the page has no other g/gu word to take its place); the page keeps its draw with a 9-letter maximum",
+  "slug": "reglas-de-ortografia-dificil-g2327-15-ggu",
+  "loc": "es"
+ },
+ "G1-313|de|classroom|3||4|": {
+  "poolAdd": {
+   "classroom": [
+    "around the house/window"
+   ]
+  },
+  "why": "RULINGS-10b B: the stapler «Tacker» left the page (a word fault); the classroom pool is one noun short — «Fenster» (around the house/window) joins it, read in the sound role",
+  "slug": "laute-hoeren-und-schreiben-schwer-klassenzimmer-g1313-4",
+  "loc": "de"
+ },
+ "G1-312|de|classroom|3||2|": {
+  "poolAdd": {
+   "classroom": [
+    "around the house/lamp"
+   ]
+  },
+  "why": "RULINGS-10b B: the stapler «Tacker» left the page (a word fault); the classroom pool is one noun short — «Lampe» (around the house/lamp, read in the de sound role) joins it",
+  "slug": "laute-hoeren-und-schreiben-schwer-klassenzimmer-g1312-2",
+  "loc": "de"
+ },
+ "G1-325|de|bakery|2||3|": {
+  "poolAdd": {
+   "bakery": [
+    "kitchen tools/whisk",
+    "desserts and sweets/pancake"
+   ]
+  },
+  "why": "RULINGS-10b D: the bakery pool has 7 eligible words < 8 (de); measured: «Schneebesen» (kitchen tools/whisk) and «Pfannkuchen» (desserts and sweets/pancake), library drawings, close the page — no new drawing needed; each read in the syllable role first",
+  "slug": "silbenboegen-backerei-g1325-3",
+  "loc": "de"
+ },
+ "G1-328|da|camping|1||3|": {
+  "poolAdd": {
+   "camping": [
+    "forest creatures/grasshopper"
+   ]
+  },
+  "why": "RULINGS-10b D: camping/da has 2 three-syllable words, needs 3; the library lantern «Lanterne» is outside the da strict pool (policy-managed). Measured: «græshoppe» (forest creatures/grasshopper, græs-hop-pe, TeX-agreed, da strict) closes the page — no new drawing; read in the syllable role first",
+  "slug": "stavelser-let-camping-g1328-3",
+  "loc": "da"
+ },
+ "K-317|da||2|d|4|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d, the dragon left): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-k317-4-d",
+  "loc": "da"
+ },
+ "K-317|da||3|d|33|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-svaer-k317-33-d",
+  "loc": "da"
+ },
+ "K-317|da||1|d|19|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d): «dør»",
+  "slug": "ugens-bogstav-let-k317-19-d",
+  "loc": "da"
+ },
+ "K-328|da||2|d|4|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-k328-4-d",
+  "loc": "da"
+ },
+ "K-328|da||2|t|11|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d, the t/d pair): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-k328-11-t",
+  "loc": "da"
+ },
+ "K-328|da||1|t|23|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d, the t/d pair): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-let-k328-23-t",
+  "loc": "da"
+ },
+ "K-328|da||1|b|15|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "around the house",
+     "noun": "door",
+     "key": "door",
+     "word": "dør",
+     "graphemes": [
+      "d",
+      "ø",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "dør"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "grapes",
+     "key": "grapes",
+     "word": "druer",
+     "graphemes": [
+      "d",
+      "r",
+      "u",
+      "e",
+      "r"
+     ],
+     "pos": 0,
+     "split": [
+      "druer"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (da d, the b/d pair): «dør» + «druer» (REVIEW-10 should: the dove «due» stays off)",
+  "slug": "ugens-bogstav-let-k328-15-b",
+  "loc": "da"
+ },
+ "K-328|no||1|h|30|1": {
+  "bankAdd": {
+   "L": "h",
+   "foils": [
+    {
+     "theme": "christmas",
+     "noun": "elf",
+     "key": "elf",
+     "word": "nisse",
+     "graphemes": [
+      "n",
+      "i",
+      "ss",
+      "e"
+     ],
+     "pos": -1,
+     "split": [
+      "nis",
+      "se"
+     ],
+     "_r10b": true
+    }
+   ],
+   "items": []
+  },
+  "why": "RULINGS-10b C (no n, neptune left): «nisse» · RULINGS-10b C (no n, neptune left): «nisse» · RULINGS-10b C (no n, neptune left): «nisse» · RULINGS-10b C (no n, neptune left): «nisse»",
+  "slug": "ukens-bokstav-lett-k328-30-h",
+  "loc": "no"
+ },
+ "K-325|de||2|f|8|1": {
+  "bankAdd": {
+   "L": "f",
+   "items": [
+    {
+     "theme": "zoo animals",
+     "noun": "monkey",
+     "key": "monkey",
+     "word": "Affe",
+     "graphemes": [
+      "a",
+      "f",
+      "f",
+      "e"
+     ],
+     "pos": 1,
+     "split": [
+      "affe"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "animals",
+     "noun": "elephant",
+     "key": "elephant",
+     "word": "Elefant",
+     "graphemes": [
+      "e",
+      "l",
+      "e",
+      "f",
+      "a",
+      "n",
+      "t"
+     ],
+     "pos": 2,
+     "split": [
+      "elefant"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "drop": [
+   "around the house/pen",
+   "around the house/spoon"
+  ],
+  "why": "RULINGS-10b B (de pen «Kuli» lacks f): drop the pen; «Affe» (ff heard in the middle) · RULINGS-10b B (de pen «Kuli» lacks f): drop the pen; «Affe» (ff heard in the middle) · RULINGS-10b B (de pen «Kuli» lacks f): drop the pen; «Affe» (ff heard in the middle) · RULINGS-10b B (de pen «Kuli» lacks f): drop the pen; «Affe» (ff heard in the middle) · REVIEW-10 should (the spoon «Löffel»): the page drops around the house/spoon; «Elefant» (f in the middle, read in the de letter role) takes its place",
+  "slug": "buchstabeneinfuehrung-k325-8-f",
+  "loc": "de"
+ },
+ "K-326|de||1|a|13|1": {
+  "bankAdd": {
+   "L": "a",
+   "items": [
+    {
+     "theme": "zoo animals",
+     "noun": "monkey",
+     "key": "monkey",
+     "word": "Affe",
+     "graphemes": [
+      "a",
+      "f",
+      "f",
+      "e"
+     ],
+     "pos": 0,
+     "split": [
+      "affe"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (de a): «Affe» · RULINGS-10b C (de a): «Affe» · RULINGS-10b C (de a): «Affe» · RULINGS-10b C (de a): «Affe» · RULINGS-10b (REVIEW-10 should: the supermarket apple) the page drops At the Supermarket/apple; it draws the fruits apple (read) in its place",
+  "slug": "buchstabeneinfuehrung-leicht-k326-13-a",
+  "loc": "de",
+  "drop": [
+   "At the Supermarket/apple"
+  ]
+ },
+ "K-317|de||3|e|44|1": {
+  "bankAdd": {
+   "L": "e",
+   "foils": [
+    {
+     "theme": "fruits",
+     "noun": "pineapple",
+     "key": "pineapple",
+     "word": "Ananas",
+     "graphemes": [
+      "a",
+      "n",
+      "a",
+      "n",
+      "a",
+      "s"
+     ],
+     "pos": -1,
+     "split": [
+      "ananas"
+     ],
+     "_r10b": true
+    }
+   ],
+   "items": [
+    {
+     "theme": "animals",
+     "noun": "elephant",
+     "key": "elephant",
+     "word": "Elefant",
+     "graphemes": [
+      "e",
+      "l",
+      "e",
+      "f",
+      "a",
+      "n",
+      "t"
+     ],
+     "pos": 0,
+     "split": [
+      "elefant"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b (REVIEW-10 should: the meerkat) the page drops zoo animals/meerkat; «Elefant» (animals/elephant, read in the de letter role) takes its e-initial item place",
+  "slug": "buchstabeneinfuehrung-schwer-k317-44-e",
+  "loc": "de",
+  "drop": [
+   "zoo animals/meerkat"
+  ]
+ },
+ "K-325|de||1|e|26|1": {
+  "bankAdd": {
+   "L": "e",
+   "foils": [
+    {
+     "theme": "fruits",
+     "noun": "pineapple",
+     "key": "pineapple",
+     "word": "Ananas",
+     "graphemes": [
+      "a",
+      "n",
+      "a",
+      "n",
+      "a",
+      "s"
+     ],
+     "pos": -1,
+     "split": [
+      "ananas"
+     ],
+     "_r10b": true
+    }
+   ],
+   "items": []
+  },
+  "why": "RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas» · RULINGS-10b C (de e, an a-initial foil): «Ananas»",
+  "slug": "buchstabeneinfuehrung-leicht-k325-26-e",
+  "loc": "de"
+ },
+ "K-325|de||1|z|30|1": {
+  "bankAdd": {
+   "L": "z",
+   "items": [
+    {
+     "theme": "easter",
+     "noun": "cross",
+     "key": "cross",
+     "word": "Kreuz",
+     "graphemes": [
+      "k",
+      "r",
+      "eu",
+      "z"
+     ],
+     "pos": 3,
+     "split": [
+      "kreuz"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (de z final): «Kreuz» · RULINGS-10b C (de z final): «Kreuz» · RULINGS-10b C (de z final): «Kreuz» · RULINGS-10b C (de z final): «Kreuz»",
+  "slug": "buchstabeneinfuehrung-leicht-k325-30-z",
+  "loc": "de"
+ },
+ "K-325|de||3|l|40|1": {
+  "bankAdd": {
+   "L": "l",
+   "items": [
+    {
+     "theme": "camping",
+     "noun": "tent",
+     "key": "tent",
+     "word": "Zelt",
+     "graphemes": [
+      "z",
+      "e",
+      "l",
+      "t"
+     ],
+     "pos": 2,
+     "split": [
+      "zelt"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "kitchen tools",
+     "noun": "glass",
+     "key": "glass",
+     "word": "Glas",
+     "graphemes": [
+      "g",
+      "l",
+      "a",
+      "s"
+     ],
+     "pos": 1,
+     "split": [
+      "glas"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "milk",
+     "key": "milk",
+     "word": "Milch",
+     "graphemes": [
+      "m",
+      "i",
+      "l",
+      "ch"
+     ],
+     "pos": 2,
+     "split": [
+      "milch"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "4th of July",
+     "noun": "eagle",
+     "key": "eagle",
+     "word": "Adler",
+     "graphemes": [
+      "a",
+      "d",
+      "l",
+      "e",
+      "r"
+     ],
+     "pos": 2,
+     "split": [
+      "ad",
+      "ler"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (de l medial): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l medial): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l medial): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l medial): «Zelt» + «Glas» + «Milch» + «Adler»",
+  "slug": "buchstabeneinfuehrung-schwer-k325-40-l",
+  "loc": "de"
+ },
+ "K-326|de||3|l|23|1": {
+  "bankAdd": {
+   "L": "l",
+   "items": [
+    {
+     "theme": "camping",
+     "noun": "tent",
+     "key": "tent",
+     "word": "Zelt",
+     "graphemes": [
+      "z",
+      "e",
+      "l",
+      "t"
+     ],
+     "pos": 2,
+     "split": [
+      "zelt"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "kitchen tools",
+     "noun": "glass",
+     "key": "glass",
+     "word": "Glas",
+     "graphemes": [
+      "g",
+      "l",
+      "a",
+      "s"
+     ],
+     "pos": 1,
+     "split": [
+      "glas"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "At the Supermarket",
+     "noun": "milk",
+     "key": "milk",
+     "word": "Milch",
+     "graphemes": [
+      "m",
+      "i",
+      "l",
+      "ch"
+     ],
+     "pos": 2,
+     "split": [
+      "milch"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "4th of July",
+     "noun": "eagle",
+     "key": "eagle",
+     "word": "Adler",
+     "graphemes": [
+      "a",
+      "d",
+      "l",
+      "e",
+      "r"
+     ],
+     "pos": 2,
+     "split": [
+      "ad",
+      "ler"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (de l once-only middle): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l once-only middle): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l once-only middle): «Zelt» + «Glas» + «Milch» + «Adler» · RULINGS-10b C (de l once-only middle): «Zelt» + «Glas» + «Milch» + «Adler» · REVIEW-10 should (the supermarket apple): the page drops At the Supermarket/apple",
+  "slug": "buchstabeneinfuehrung-schwer-k326-23-l",
+  "loc": "de",
+  "drop": [
+   "At the Supermarket/apple"
+  ]
+ },
+ "K-325|es||1|r|29|1": {
+  "bankAdd": {
+   "L": "r",
+   "items": [
+    {
+     "theme": "occupations",
+     "noun": "doctor",
+     "key": "doctor",
+     "word": "doctor",
+     "graphemes": [
+      "d",
+      "o",
+      "c",
+      "t",
+      "o",
+      "r"
+     ],
+     "pos": 5,
+     "split": [
+      "doc",
+      "tor"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "music",
+     "noun": "drum",
+     "key": "drum",
+     "word": "tambor",
+     "graphemes": [
+      "t",
+      "a",
+      "m",
+      "b",
+      "o",
+      "r"
+     ],
+     "pos": 5,
+     "split": [
+      "tam",
+      "bor"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "vegetables",
+     "noun": "cauliflower",
+     "key": "cauliflower",
+     "word": "coliflor",
+     "graphemes": [
+      "c",
+      "o",
+      "l",
+      "i",
+      "f",
+      "l",
+      "o",
+      "r"
+     ],
+     "pos": 7,
+     "split": [
+      "co",
+      "li",
+      "flor"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "unresolved 15 (es r final): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r final): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r final): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r final): «doctor» + «tambor» + «coliflor»",
+  "slug": "la-letra-de-la-semana-facil-k325-29-r",
+  "loc": "es"
+ },
+ "K-326|es||1|r|16|1": {
+  "bankAdd": {
+   "L": "r",
+   "items": [
+    {
+     "theme": "occupations",
+     "noun": "doctor",
+     "key": "doctor",
+     "word": "doctor",
+     "graphemes": [
+      "d",
+      "o",
+      "c",
+      "t",
+      "o",
+      "r"
+     ],
+     "pos": 5,
+     "split": [
+      "doc",
+      "tor"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "music",
+     "noun": "drum",
+     "key": "drum",
+     "word": "tambor",
+     "graphemes": [
+      "t",
+      "a",
+      "m",
+      "b",
+      "o",
+      "r"
+     ],
+     "pos": 5,
+     "split": [
+      "tam",
+      "bor"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "vegetables",
+     "noun": "cauliflower",
+     "key": "cauliflower",
+     "word": "coliflor",
+     "graphemes": [
+      "c",
+      "o",
+      "l",
+      "i",
+      "f",
+      "l",
+      "o",
+      "r"
+     ],
+     "pos": 7,
+     "split": [
+      "co",
+      "li",
+      "flor"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "unresolved 15 (es r once-only end): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r once-only end): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r once-only end): «doctor» + «tambor» + «coliflor» · unresolved 15 (es r once-only end): «doctor» + «tambor» + «coliflor»",
+  "slug": "la-letra-de-la-semana-facil-k326-16-r",
+  "loc": "es"
+ },
+ "K-325|es||3|f|38|1": {
+  "bankAdd": {
+   "L": "f",
+   "items": [
+    {
+     "theme": "animals",
+     "noun": "elephant",
+     "key": "elephant",
+     "word": "elefante",
+     "graphemes": [
+      "e",
+      "l",
+      "e",
+      "f",
+      "a",
+      "n",
+      "t",
+      "e"
+     ],
+     "pos": 3,
+     "split": [
+      "e",
+      "le",
+      "fan",
+      "te"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "unresolved 15 (es f medial): «elefante» · unresolved 15 (es f medial): «elefante» · unresolved 15 (es f medial): «elefante» · unresolved 15 (es f medial): «elefante»",
+  "slug": "la-letra-de-la-semana-dificil-k325-38-f",
+  "loc": "es"
+ },
+ "K-325|fr||2|e|8|1": {
+  "bankAdd": {
+   "L": "e",
+   "items": [
+    {
+     "theme": "At the Supermarket",
+     "noun": "melon",
+     "key": "melon",
+     "word": "melon",
+     "graphemes": [
+      "m",
+      "e",
+      "l",
+      "on"
+     ],
+     "pos": 1,
+     "split": [
+      "me",
+      "lon"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "animals",
+     "noun": "fox",
+     "key": "fox",
+     "word": "renard",
+     "graphemes": [
+      "r",
+      "e",
+      "n",
+      "ard"
+     ],
+     "pos": 1,
+     "split": [
+      "re",
+      "nard"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (fr e non-initial, a heard e — ruling 2): «melon» + «renard» · RULINGS-10b C (fr e non-initial, a heard e — ruling 2): «melon» + «renard» · RULINGS-10b C (fr e non-initial, a heard e — ruling 2): «melon» + «renard» · RULINGS-10b C (fr e non-initial, a heard e — ruling 2): «melon» + «renard»",
+  "slug": "lettre-de-la-semaine-k325-8-e",
+  "loc": "fr"
+ },
+ "K-326|en||3|f|36|1": {
+  "bankAdd": {
+   "L": "f",
+   "items": [
+    {
+     "theme": "ocean life",
+     "noun": "jellyfish",
+     "key": "jellyfish",
+     "word": "jellyfish",
+     "graphemes": [
+      "j",
+      "e",
+      "l",
+      "l",
+      "y",
+      "f",
+      "i",
+      "s",
+      "h"
+     ],
+     "pos": 5,
+     "split": [
+      "jel",
+      "lyf",
+      "ish"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b B (en sofa = «couch», f lost): «jellyfish» (one f, heard in the middle) · RULINGS-10b B (en sofa = «couch», f lost): «jellyfish» (one f, heard in the middle) · RULINGS-10b B (en sofa = «couch», f lost): «jellyfish» (one f, heard in the middle) · RULINGS-10b B (en sofa = «couch», f lost): «jellyfish» (one f, heard in the middle) · REVIEW-10 should (the farmer): the page drops occupations/farmer",
+  "slug": "letter-of-the-week-hard-k326-36-f",
+  "loc": "en",
+  "drop": [
+   "occupations/farmer"
+  ]
+ },
+ "K-328|fi||1|d|15|1": {
+  "bankAdd": {
+   "L": "d",
+   "items": [
+    {
+     "theme": "toys",
+     "noun": "dinosaur",
+     "key": "dinosaur",
+     "word": "dinosaurus",
+     "graphemes": [
+      "d",
+      "i",
+      "n",
+      "o",
+      "s",
+      "a",
+      "u",
+      "r",
+      "u",
+      "s"
+     ],
+     "pos": 0,
+     "split": [
+      "di",
+      "no",
+      "sau",
+      "rus"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "dinosaurs",
+     "noun": "diplodocus",
+     "key": "diplodocus",
+     "word": "diplodocus",
+     "graphemes": [
+      "d",
+      "i",
+      "p",
+      "l",
+      "o",
+      "d",
+      "o",
+      "c",
+      "u",
+      "s"
+     ],
+     "pos": 0,
+     "split": [
+      "dip",
+      "lo",
+      "do",
+      "cus"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b B (fi doughnut «munkki»; «delfiini» is in the bank already): «dinosaurus» · RULINGS-10b B (fi doughnut «munkki»; «delfiini» is in the bank already): «dinosaurus» · RULINGS-10b B (fi doughnut «munkki»; «delfiini» is in the bank already): «dinosaurus» · RULINGS-10b B (fi doughnut «munkki»; «delfiini» is in the bank already): «dinosaurus»",
+  "slug": "viikon-kirjain-helppo-k328-15-d",
+  "loc": "fi"
+ },
+ "K-317|de||2|h|10|1": {
+  "bankAdd": {
+   "L": "h",
+   "foils": [
+    {
+     "theme": "animals",
+     "noun": "cat",
+     "key": "cat",
+     "word": "Katze",
+     "graphemes": [
+      "k",
+      "a",
+      "tz",
+      "e"
+     ],
+     "pos": -1,
+     "split": [
+      "kat",
+      "ze"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "animals",
+     "noun": "camel",
+     "key": "camel",
+     "word": "Kamel",
+     "graphemes": [
+      "k",
+      "a",
+      "m",
+      "e",
+      "l"
+     ],
+     "pos": -1,
+     "split": [
+      "ka",
+      "mel"
+     ],
+     "_r10b": true
+    }
+   ],
+   "items": []
+  },
+  "why": "unresolved 15 (de h, k/f-initial foils): «Katze» + «Kamel» · unresolved 15 (de h, k/f-initial foils): «Katze» + «Kamel» · unresolved 15 (de h, k/f-initial foils): «Katze» + «Kamel»",
+  "slug": "buchstabeneinfuehrung-k317-10-h",
+  "loc": "de"
+ },
+ "G1-314|pt|clothing|3||4|": {
+  "poolAdd": {
+   "clothing": [
+    "accessories/necklace"
+   ]
+  },
+  "why": "RULINGS-10b B (pt knitted cap «touca/gorro»): the cap leaves the page; the clothing pool is one noun short — «colar» (accessories/necklace, c.o.l.a.r) joins it, read in the sound role first",
+  "slug": "caixinhas-de-sons-dificil-roupas-g1314-4",
+  "loc": "pt"
+ },
+ "G1-304|es|beach|3||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escribir-la-palabra-dificil-playa-g1304-5",
+  "loc": "es"
+ },
+ "K-324|es|beach|2||116|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tarjetas-de-dibujo-y-palabra-playa-k324-116",
+  "loc": "es"
+ },
+ "G2-300|fi|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "kuvasta-kirjoittaminen-helppo-ranta-g2300-3",
+  "loc": "fi"
+ },
+ "K-069|fr|beach|2||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "discrimination-visuelle-plage-k069-2",
+  "loc": "fr"
+ },
+ "G2-281|fr|beach|3||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "majuscules-et-ponctuation-difficile-plage-g2281-4",
+  "loc": "fr"
+ },
+ "G1-326|it|beach|3||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisione-in-sillabe-difficile-spiaggia-g1326",
+  "loc": "it"
+ },
+ "G1-334|fi||2||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tavutaulukko-g1334",
+  "loc": "fi"
+ },
+ "G1-244|es|beach|1||7|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escribir-la-palabra-facil-playa-g1244-7",
+  "loc": "es"
+ },
+ "G1-244|no|beach|1||7|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "skriv-ordet-lett-strand-g1244-7",
+  "loc": "no"
+ },
+ "G3-377|en|beach|2||52|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-with-remainder-beach-g3377-52",
+  "loc": "en"
+ },
+ "G1-244|en|beach|1||7|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "write-the-word-easy-beach-g1244-7",
+  "loc": "en"
+ },
+ "G1-245|pt|beach|1||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "ordem-alfabetica-facil-praia-g1245",
+  "loc": "pt"
+ },
+ "K-302|no|beach|1||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "entall-og-flertall-lett-strand-k302",
+  "loc": "no"
+ },
+ "G3-377|pt|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisao-com-resto-facil-praia-g3377-8",
+  "loc": "pt"
+ },
+ "G1-332|es||3||16|5": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "lectura-de-silabas-dificil-g1332-16",
+  "loc": "es"
+ },
+ "G1-244|es|beach|3||77|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escribir-la-palabra-dificil-playa-g1244-77",
+  "loc": "es"
+ },
+ "G1-244|es|beach|2||41|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escribir-la-palabra-playa-g1244-41",
+  "loc": "es"
+ },
+ "G1-328|fi|beach|2||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tavutus-ranta-g1328-5",
+  "loc": "fi"
+ },
+ "K-324|fi|beach|3||198|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): refuses with the new word",
+  "slug": "kuvakortit-vaikea-ranta-k324-198",
+  "loc": "fi"
+ },
+ "K-330|sv|beach|1||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "ljuda-ord-latt-strand-k330-4",
+  "loc": "sv"
+ },
+ "G1-329|fi|beach|3||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tavutus-vaikea-ranta-g1329-5",
+  "loc": "fi"
+ },
+ "K-324|nl|beach|2||117|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "woordkaartjes-strand-k324-117",
+  "loc": "nl"
+ },
+ "G1-244|nl|beach|3||83|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "schrijf-het-woord-moeilijk-strand-g1244-83",
+  "loc": "nl"
+ },
+ "G3-380|da|beach|2||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-med-rest-strand-g3380-2",
+  "loc": "da"
+ },
+ "G1-244|fr|beach|1||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "dictee-muette-facile-plage-g1244-6",
+  "loc": "fr"
+ },
+ "G1-244|it|beach|2||38|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "dettato-muto-spiaggia-g1244-38",
+  "loc": "it"
+ },
+ "K-289|no|beach|1||19|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "spor-ord-lett-strand-k289-19",
+  "loc": "no"
+ },
+ "G1-244|sv|beach|2||46|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "skriv-ordet-strand-g1244-46",
+  "loc": "sv"
+ },
+ "G1-305|de|beach|2||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "silbenboegen-strand-g1305-6",
+  "loc": "de"
+ },
+ "K-245|fi|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "kynaharjoitukset-helppo-ranta-k245-3",
+  "loc": "fi"
+ },
+ "K-284|sv|beach|2||113|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "spara-ord-strand-k284-113",
+  "loc": "sv"
+ },
+ "G1-244|de|beach|2||45|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "bilder-beschriften-strand-g1244-45",
+  "loc": "de"
+ },
+ "K-284|de|beach|2||113|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "woerter-nachspuren-strand-k284-113",
+  "loc": "de"
+ },
+ "G1-244|fr|beach|3||76|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "dictee-muette-difficile-plage-g1244-76",
+  "loc": "fr"
+ },
+ "G1-244|en|beach|3||89|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "write-the-word-hard-beach-g1244-89",
+  "loc": "en"
+ },
+ "G3-377|de|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "teilen-mit-rest-leicht-strand-g3377-8",
+  "loc": "de"
+ },
+ "G1-327|fi|beach|1||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tavutus-helppo-ranta-g1327-5",
+  "loc": "fi"
+ },
+ "G3-377|fi|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "jakojaannos-helppo-ranta-g3377-8",
+  "loc": "fi"
+ },
+ "G3-377|nl|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "delen-met-rest-makkelijk-strand-g3377-8",
+  "loc": "nl"
+ },
+ "G3-377|sv|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-med-rest-latt-strand-g3377-8",
+  "loc": "sv"
+ },
+ "K-311|es|beach|1||19|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "palabras-punteadas-facil-playa-k311-19",
+  "loc": "es"
+ },
+ "G3-377|it|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisioni-con-il-resto-facile-spiaggia-g3377-8",
+  "loc": "it"
+ },
+ "G1-305|it|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisione-in-sillabe-spiaggia-g1305-4",
+  "loc": "it"
+ },
+ "G3-377|no|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisjon-med-rest-lett-strand-g3377-8",
+  "loc": "no"
+ },
+ "G1-315|no|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "ordenstall-strand-g1315-4",
+  "loc": "no"
+ },
+ "G3-377|da|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-med-rest-let-strand-g3377-8",
+  "loc": "da"
+ },
+ "G1-244|fi|beach|1||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "kirjoita-kuvan-sana-helppo-ranta-g1244-6",
+  "loc": "fi"
+ },
+ "K-284|fr|beach|2||113|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "ecriture-des-mots-plage-k284-113",
+  "loc": "fr"
+ },
+ "K-044|no|beach|1||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "finn-forskjeller-lett-strand-k044",
+  "loc": "no"
+ },
+ "G1-244|pt|beach|3||83|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escreva-o-nome-da-figura-dificil-praia-g1244-83",
+  "loc": "pt"
+ },
+ "G1-326|fi|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "tavutus-helppo-ranta-g1326-3",
+  "loc": "fi"
+ },
+ "G1-244|fr|beach|2||39|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "dictee-muette-plage-g1244-39",
+  "loc": "fr"
+ },
+ "K-330|it|beach|2||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): refuses with the new word · FIX-10b: with the deck chair «sdraio» (6 sounds) the beach pool has 7 segmentable nouns < 8 — «polpo» (ocean life/octopus, p·o·l·p·o) joins it, measured r10/pool10c.js, builds ON",
+  "slug": "scatole-dei-suoni-spiaggia-k330-6",
+  "loc": "it",
+  "poolAdd": {
+   "beach": [
+    "ocean life/octopus"
+   ]
+  }
+ },
+ "K-324|no|beach|3||214|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "bildekort-vanskelig-strand-k324-214",
+  "loc": "no"
+ },
+ "G3-377|sv|beach|2||52|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-med-rest-strand-g3377-52",
+  "loc": "sv"
+ },
+ "G1-305|en|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "syllable-split-beach-g1305-4",
+  "loc": "en"
+ },
+ "G3-377|en|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-with-remainder-easy-beach-g3377-8",
+  "loc": "en"
+ },
+ "K-284|es|beach|3||207|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "palabras-punteadas-dificil-playa-k284-207",
+  "loc": "es"
+ },
+ "G1-244|it|beach|3||75|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "dettato-muto-difficile-spiaggia-g1244-75",
+  "loc": "it"
+ },
+ "K-284|pt|beach|3||207|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "palavras-pontilhadas-dificil-praia-k284-207",
+  "loc": "pt"
+ },
+ "G1-244|de|beach|3||82|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "bilder-beschriften-schwer-strand-g1244-82",
+  "loc": "de"
+ },
+ "K-039|es|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "discriminacion-visual-facil-playa-k039-3",
+  "loc": "es"
+ },
+ "K-287|es|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "singular-y-plural-facil-playa-k287-3",
+  "loc": "es"
+ },
+ "K-284|fi|beach|3||207|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "sanojen-jaljentaminen-vaikea-ranta-k284-207",
+  "loc": "fi"
+ },
+ "K-324|it|beach|2||117|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "carte-illustrate-spiaggia-k324-117",
+  "loc": "it"
+ },
+ "G1-328|pt|beach|3||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "separacao-de-silabas-dificil-praia-g1328-5",
+  "loc": "pt"
+ },
+ "K-324|en|beach|3||214|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "picture-word-cards-hard-beach-k324-214",
+  "loc": "en"
+ },
+ "G1-328|it|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisione-in-sillabe-spiaggia-g1328-4",
+  "loc": "it"
+ },
+ "G1-326|pt|beach|2||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "separacao-de-silabas-praia-g1326-3",
+  "loc": "pt"
+ },
+ "G1-312|en|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "sound-boxes-beach-g1312-4",
+  "loc": "en"
+ },
+ "G1-244|fi|beach|2||37|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "kirjoita-kuvan-sana-ranta-g1244-37",
+  "loc": "fi"
+ },
+ "G3-377|fr|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "division-avec-reste-facile-plage-g3377-8",
+  "loc": "fr"
+ },
+ "G1-258|nl|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "schrijf-het-woord-makkelijk-strand-g1258-3",
+  "loc": "nl"
+ },
+ "G2-299|nl|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "schrijven-bij-een-plaatje-makkelijk-strand-g2299-3",
+  "loc": "nl"
+ },
+ "G1-244|pt|beach|2||44|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "escreva-o-nome-da-figura-praia-g1244-44",
+  "loc": "pt"
+ },
+ "K-324|en|beach|2||117|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "picture-word-cards-beach-k324-117",
+  "loc": "en"
+ },
+ "G3-377|es|beach|1||8|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisiones-con-residuo-facil-playa-g3377-8",
+  "loc": "es"
+ },
+ "G3-377|no|beach|2||52|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "divisjon-med-rest-strand-g3377-52",
+  "loc": "no"
+ },
+ "G1-244|no|beach|2||43|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): live page shows the beach chair (its word «chair» was the wrong thing): rebuilt with the new word",
+  "slug": "skriv-ordet-strand-g1244-43",
+  "loc": "no"
+ },
+ "K-318|pt|beach|1||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "caixinhas-de-sons-facil-praia-k318",
+  "loc": "pt"
+ },
+ "G1-313|de|beach|2||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "laute-hoeren-und-schreiben-strand-g1313-6",
+  "loc": "de"
+ },
+ "G1-312|es|beach|1||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "cajas-de-sonidos-facil-playa-g1312-2",
+  "loc": "es"
+ },
+ "K-318|fi|beach|2||5|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "aannelaatikot-ranta-k318-5",
+  "loc": "fi"
+ },
+ "G1-312|fr|beach|2||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "boites-a-sons-plage-g1312-2",
+  "loc": "fr"
+ },
+ "G1-313|it|beach|2||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "scatole-dei-suoni-spiaggia-g1313-4",
+  "loc": "it"
+ },
+ "G1-313|no|beach|3||1|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "lydering-vanskelig-strand-g1313",
+  "loc": "no"
+ },
+ "G1-313|sv|beach|2||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "ljuda-ord-strand-g1313-2",
+  "loc": "sv"
+ },
+ "K-329|es|beach|1||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "cajas-de-sonidos-facil-playa-k329-2",
+  "loc": "es"
+ },
+ "K-329|it|beach|2||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "scatole-dei-suoni-spiaggia-k329-6",
+  "loc": "it"
+ },
+ "K-329|nl|beach|1||3|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "hakken-en-plakken-makkelijk-strand-k329-3",
+  "loc": "nl"
+ },
+ "K-318|da|beach|1||4|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "lydkasser-let-strand-k318-4",
+  "loc": "da"
+ },
+ "G1-314|it|beach|2||6|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "scatole-dei-suoni-spiaggia-g1314-6",
+  "loc": "it"
+ },
+ "G1-312|sv|beach|1||2|": {
+  "rename": [
+   "beach/chair"
+  ],
+  "why": "RULINGS-10b B (beach/chair → deck-chair): held-10a beach page (rebuilt by the close)",
+  "slug": "ljuda-ord-latt-strand-g1312-2",
+  "loc": "sv"
+ },
+ "G1-324|pt|clothing|1||5|": {
+  "poolAdd": {
+   "clothing": [
+    "accessories/necklace"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: pt G1-324 d1 clothing, 7 two-syllable words < 8): «colar» (accessories/necklace, co·lar) joins the clothing pool — measured r10/pool10c.js, builds ON (read in its role)",
+  "slug": "cartoes-de-figura-e-palavra-facil-roupas-g1324-5",
+  "loc": "pt"
+ },
+ "K-284|es|activities|1||9|": {
+  "poolAdd": {
+   "activities": [
+    "toys/dice"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: es K-284 d1 activities, 2 short traceable words < 3): «dado» (toys/dice, a board-game piece) joins the activities pool — measured r10/pool10c.js, builds ON",
+  "slug": "palabras-punteadas-facil-actividades-k284-9",
+  "loc": "es"
+ },
+ "K-284|it|activities|1||9|": {
+  "poolAdd": {
+   "activities": [
+    "camping/kayak"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: it K-284 d1 attività, 2 short traceable words < 3): «kayak» (camping/kayak, an activity) joins the activities pool — measured r10/pool10c.js, builds ON",
+  "slug": "parole-tratteggiate-facile-attivita-k284-9",
+  "loc": "it"
+ },
+ "G1-263|fr|thanksgivinng|1||5|": {
+  "poolAdd": {
+   "thanksgivinng": [
+    "vegetables/beetroot"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: fr G1-263 d1 Action de grâce, the first-letter rule): «betterave» (vegetables/beetroot, a harvest vegetable) joins the pool — measured r10/pool10c.js, builds ON",
+  "slug": "ordre-alphabetique-facile-action-de-grace-g1263-5",
+  "loc": "fr"
+ },
+ "G1-312|da|At the Supermarket|2||1|": {
+  "poolAdd": {
+   "At the Supermarket": [
+    "kitchen tools/bottle"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: da G1-312 d2 supermarket, 7 segmentable nouns < 8): «flaske» (kitchen tools/bottle) joins the pool — measured r10/pool10c.js, builds OFF; read in the sound role first (rsheet-12b)",
+  "slug": "lydkasser-i-supermarkedet-g1312",
+  "loc": "da"
+ },
+ "G1-312|no|vehicles|2||6|": {
+  "poolAdd": {
+   "vehicles": [
+    "winter/sled"
+   ]
+  },
+  "why": "FIX-10b task 1 (unresolved 15: no G1-312 d2 vehicles, 7 segmentable nouns < 8): «kjelke» (winter/sled) joins the vehicles pool — measured r10/pool10c.js, builds ON (read in the sound role)",
+  "slug": "lydering-kjoretoy-g1312-6",
+  "loc": "no"
+ },
+ "K-328|es||1|i|21|1": {
+  "bankAdd": {
+   "L": "i",
+   "items": [
+    {
+     "theme": "winter",
+     "noun": "igloo",
+     "key": "igloo",
+     "word": "iglú",
+     "graphemes": [
+      "i",
+      "g",
+      "l",
+      "ú"
+     ],
+     "pos": 0,
+     "split": [
+      "i",
+      "glú"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "unresolved 15 (es i/e pair, i cannot spare a key picture): «iglú»",
+  "slug": "la-letra-de-la-semana-facil-k328-21-i",
+  "loc": "es"
+ },
+ "G2-326|it||2|g-gh|6|3": {
+  "ruleAdd": {
+   "g-gh": [
+    {
+     "theme": "summer",
+     "noun": "popsicle",
+     "vocabKey": "popsicle",
+     "word": "ghiacciolo",
+     "gaps": [
+      {
+       "from": 0,
+       "len": 2
+      }
+     ],
+     "g": "gh",
+     "side": "contrast",
+     "plural": "ghiaccioli",
+     "pluralGap": null
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (it g-gh, the gh side 5 < 6): «ghiacciolo» (summer/popsicle, gh·iacciolo) joins the rule's items on this page — measured r10/fix10c (probe10m), builds OFF; «ghianda» and «ghirlanda» (the wreath) do not reach the pool; read in the spelling role first (rsheet-12b)",
+  "slug": "regole-di-ortografia-g2326-6-ggh",
+  "loc": "it"
+ },
+ "G2-326|it||2|g-gh|5|1": {
+  "ruleAdd": {
+   "g-gh": [
+    {
+     "theme": "summer",
+     "noun": "popsicle",
+     "vocabKey": "popsicle",
+     "word": "ghiacciolo",
+     "gaps": [
+      {
+       "from": 0,
+       "len": 2
+      }
+     ],
+     "g": "gh",
+     "side": "contrast",
+     "plural": "ghiaccioli",
+     "pluralGap": null
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (it g-gh, the gh side 5 < 6): «ghiacciolo» (summer/popsicle, gh·iacciolo) joins the rule's items on this page — measured r10/fix10c (probe10m), builds OFF; «ghianda» and «ghirlanda» (the wreath) do not reach the pool; read in the spelling role first (rsheet-12b)",
+  "slug": "regole-di-ortografia-g2326-5-ggh",
+  "loc": "it"
+ },
+ "K-325|pt||2|x|19|1": {
+  "bankAdd": {
+   "L": "x",
+   "items": [
+    {
+     "theme": "animals",
+     "noun": "raccoon",
+     "key": "raccoon",
+     "word": "guaxinim",
+     "graphemes": [
+      "g",
+      "u",
+      "a",
+      "x",
+      "i",
+      "n",
+      "i",
+      "m"
+     ],
+     "pos": 3,
+     "split": [
+      "guaxinim"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "fruits",
+     "noun": "plum",
+     "key": "plum",
+     "word": "ameixa",
+     "graphemes": [
+      "a",
+      "m",
+      "e",
+      "i",
+      "x",
+      "a"
+     ],
+     "pos": 4,
+     "split": [
+      "ameixa"
+     ],
+     "_r10b": true
+    }
+   ],
+   "foils": [
+    {
+     "theme": "At the Supermarket",
+     "noun": "bag",
+     "key": "bag",
+     "word": "sacola",
+     "graphemes": [
+      "s",
+      "a",
+      "c",
+      "o",
+      "l",
+      "a"
+     ],
+     "pos": -1,
+     "split": [
+      "sacola"
+     ],
+     "_r10b": true
+    },
+    {
+     "theme": "tools",
+     "noun": "handsaw",
+     "key": "handsaw",
+     "word": "serrote",
+     "graphemes": [
+      "s",
+      "e",
+      "r",
+      "r",
+      "o",
+      "t",
+      "e"
+     ],
+     "pos": -1,
+     "split": [
+      "serrote"
+     ],
+     "_r10b": true
+    }
+   ]
+  },
+  "why": "RULINGS-10b C (pt x, s/z foils): «guaxinim» + «ameixa» (x heard in the middle) and the s-initial foils «sacola» + «serrote» (read in the letter role) — measured, builds OFF; the two x words are read in the letter role first (rsheet-12b)",
+  "slug": "letra-da-semana-k325-19-x",
+  "loc": "pt"
  }
 }

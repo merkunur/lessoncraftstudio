@@ -53,7 +53,7 @@
   },
   "K-016": {
     "title": "Lige eller ulige?",
-    "instruction": "Sæt dem sammen to og to! Bliver en tilovers, er tallet ulige."
+    "instruction": "Sæt dem sammen to og to! Bliver en til overs, er tallet ulige."
   },
   "K-017": {
     "title": "Hurtigt kig!",
@@ -2015,7 +2015,7 @@
   },
   "G3-377": {
     "title": "Division med rest: sæt ring om grupperne",
-    "instruction": "Sæt ring om grupper med lige så mange billeder, som det andet tal viser. Skriv, hvor mange grupper du lavede, og hvor mange billeder der er tilovers."
+    "instruction": "Sæt ring om grupper med lige så mange billeder, som det andet tal viser. Skriv, hvor mange grupper du lavede, og hvor mange billeder der er til overs."
   },
   "K-325": {
     "title": "Ord med {U}: hør lyden inde i ordet",
@@ -2568,11 +2568,11 @@
   },
   "G2-351": {
     "title": "Lige eller ulige? Skriv tallet som to ens dele",
-    "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er tilovers."
+    "instruction": "Sæt ring om prikkerne to og to. Skriv så tallet som to ens dele, og skriv i det lille felt, hvad der er til overs."
   },
   "G1-369": {
     "title": "Kan to venner dele ligeligt?",
-    "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er tilovers. Lige eller ulige? Sæt ring om det rigtige ord."
+    "instruction": "Del billederne mellem vennerne, én ad gangen. Skriv hvor mange hver får, og hvad der er til overs. Lige eller ulige? Sæt ring om det rigtige ord."
   },
   "G2-352": {
     "title": "Lige og ulige tal op til 100: se på enerfeltet",
@@ -2934,7 +2934,7 @@
   },
   "G2-380": {
     "title": "Dyrs tilpasninger til levestedet",
-    "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver tilovers."
+    "instruction": "Skriv i feltet ved hver sætning bogstavet for det dyr, sætningen handler om; ét dyr bliver til overs."
   },
   "G1-407": {
     "title": "Hvad har dyr brug for? Mad og et hjem",
@@ -4354,7 +4354,7 @@
   },
   "K-560": {
     "title": "Bogstavbrikker og ordkort",
-    "instruction": "Klip bogstavbrikkerne ud. Sig, hvad billedet hedder, og byg ordet i felterne. Nogle bogstaver bliver tilovers."
+    "instruction": "Klip bogstavbrikkerne ud. Sig, hvad billedet hedder, og byg ordet i felterne. Nogle bogstaver bliver til overs."
   },
   "G1-521": {
     "title": "Kort med ordenstal",

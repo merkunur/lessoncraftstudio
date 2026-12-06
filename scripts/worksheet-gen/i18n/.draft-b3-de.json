@@ -5903,12 +5903,12 @@
         "dragonfly",
         "dresser",
         "drum",
+        "evergreen",
         "excavator",
         "finger",
         "flag",
         "folder",
         "gazelle",
-        "giraffe",
         "goggles",
         "gorilla",
         "guitar",
@@ -6016,7 +6016,6 @@
         "dustpan",
         "ear",
         "earmuffs",
-        "evergreen",
         "faucet",
         "ferry",
         "firefly",
@@ -6110,7 +6109,8 @@
         "wheelchair",
         "whisk",
         "writing",
-        "zinnia"
+        "zinnia",
+        "giraffe"
       ],
       "bank": {
         "acorn": [
@@ -8816,20 +8816,6 @@
             "ch",
             "e",
             "n"
-          ]
-        ],
-        "giraffe": [
-          [
-            "g",
-            "i"
-          ],
-          [
-            "r",
-            "a"
-          ],
-          [
-            "ff",
-            "e"
           ]
         ],
         "girl": [
@@ -13353,6 +13339,16 @@
             "b",
             "r",
             "a"
+          ]
+        ],
+        "evergreen": [
+          [
+            "t",
+            "a"
+          ],
+          [
+            "nn",
+            "e"
           ]
         ]
       },

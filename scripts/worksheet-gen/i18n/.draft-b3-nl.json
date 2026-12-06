@@ -2617,8 +2617,8 @@
       },
       {
        "theme": "clothing",
-       "noun": "vest",
-       "key": "vest",
+       "noun": "cardigan",
+       "key": "cardigan",
        "word": "vest",
        "graphemes": [
         "v",
@@ -5213,7 +5213,6 @@
     "campfire",
     "camping",
     "capricious",
-    "cardigan",
     "carnotaurus",
     "cast",
     "cheeks",
@@ -5394,7 +5393,9 @@
     "writing",
     "xylophone",
     "yacht",
-    "yellow"
+    "yellow",
+    "handbag",
+    "vest"
    ],
    "bank": {
     "acorn": [
@@ -7868,19 +7869,6 @@
       "a",
       "n",
       "d"
-     ]
-    ],
-    "handbag": [
-     [
-      "h",
-      "a",
-      "n",
-      "d"
-     ],
-     [
-      "t",
-      "a",
-      "s"
      ]
     ],
     "handsaw": [
@@ -11238,14 +11226,6 @@
       "s"
      ]
     ],
-    "vest": [
-     [
-      "v",
-      "e",
-      "s",
-      "t"
-     ]
-    ],
     "veterinarian": [
      [
       "d",
@@ -11503,6 +11483,14 @@
       "r",
       "a"
      ]
+    ],
+    "cardigan": [
+     [
+      "v",
+      "e",
+      "s",
+      "t"
+     ]
     ]
    },
    "texBoundary": [
@@ -11611,7 +11599,6 @@
     "hammer",
     "hammock",
     "hamster",
-    "handbag",
     "handsaw",
     "hawk",
     "haystack",
@@ -12761,7 +12748,7 @@
        ]
       },
       {
-       "key": "vest",
+       "key": "cardigan",
        "word": "vest",
        "unit": "vest",
        "chunks": [
@@ -19127,7 +19114,8 @@
     "around the house/fence": "fence",
     "around the house/hose": "hose",
     "tools/pliers": "pliers",
-    "beach/shovel": "shovel"
+    "beach/shovel": "shovel",
+    "clothing/cardigan": "cardigan"
    },
    "classes": [
     {
@@ -19774,11 +19762,11 @@
        "picOpened": true
       },
       {
-       "vocabKey": "vest",
+       "vocabKey": "cardigan",
        "word": "vest",
        "pic": {
         "theme": "clothing",
-        "noun": "vest"
+        "noun": "cardigan"
        },
        "sameSpelling": true,
        "productive": true,
@@ -20220,7 +20208,7 @@
       "de jongen draagt een warm ___"
      ],
      "answer": {
-      "vocabKey": "vest"
+      "vocabKey": "cardigan"
      },
      "rhymeWith": "nest",
      "cueFree": false
@@ -20765,8 +20753,8 @@
       },
       {
        "theme": "clothing",
-       "noun": "vest",
-       "vocabKey": "vest",
+       "noun": "cardigan",
+       "vocabKey": "cardigan",
        "word": "vest",
        "gaps": [
         {

@@ -92,7 +92,6 @@
     "campfire",
     "camping",
     "capricious",
-    "cardigan",
     "carnotaurus",
     "cast",
     "cheeks",
@@ -273,7 +272,9 @@
     "writing",
     "xylophone",
     "yacht",
-    "yellow"
+    "yellow",
+    "handbag",
+    "vest"
   ],
   "bank": {
     "acorn": [
@@ -2747,19 +2748,6 @@
         "a",
         "n",
         "d"
-      ]
-    ],
-    "handbag": [
-      [
-        "h",
-        "a",
-        "n",
-        "d"
-      ],
-      [
-        "t",
-        "a",
-        "s"
       ]
     ],
     "handsaw": [
@@ -6117,14 +6105,6 @@
         "s"
       ]
     ],
-    "vest": [
-      [
-        "v",
-        "e",
-        "s",
-        "t"
-      ]
-    ],
     "veterinarian": [
       [
         "d",
@@ -6382,6 +6362,14 @@
         "r",
         "a"
       ]
+    ],
+    "cardigan": [
+      [
+        "v",
+        "e",
+        "s",
+        "t"
+      ]
     ]
   },
   "texBoundary": [
@@ -6490,7 +6478,6 @@
     "hammer",
     "hammock",
     "hamster",
-    "handbag",
     "handsaw",
     "hawk",
     "haystack",

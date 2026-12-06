@@ -403,7 +403,10 @@ async function main() {
         try { r = await renderCheck(page, type, null, job); } catch (e) { r = { thrown: e.message }; }
         if (expectRefusal) { note(!!r.thrown, `${job.baseName}: rendered although the pool is ${p.length} (should refuse)`); console.log(`[C] ${job.baseName}: REFUSED (${p.length} eligible)`); continue; }
         // (the redraw pool measured exactly: the gate's own pool with the shared pools switched to the redraw — lib/b2-common.js askOff)
-        const rdN = (() => { B2g.askOff(loc, true, null, true); try { return poolFor(cfg, loc, job.theme, d).length; } finally { B2g.askOff(loc, false); } })();
+        // (2026-12-06, REVIEW-10E/10F: a word whose boxes would teach a sound the child does not hear — en x/qu, nl devoiced b/d,
+        //  pt loanwords — is swapped after the draw and REFUSED when the theme has no other word; the measured pool leaves them out)
+        const MT = require('../types/k/K-318-sound-boxes.js').mistaught;
+        const rdN = (() => { B2g.askOff(loc, true, null, true); try { return poolFor(cfg, loc, job.theme, d).filter((e) => !(MT && MT(e, loc, 'base') === 'hard')).length; } finally { B2g.askOff(loc, false); } })();
         if (r.thrown && redrawRefusal(r.thrown) && rdN < Math.max(d.cards, d.poolFloor || 0)) { console.log(`[C] ${job.baseName}: REFUSED on the redraw (${rdN} once the asked drawings and the look-alikes are out)`); continue; }
         note(!r.thrown, `${job.baseName}: threw ${r.thrown}`);
         if (r.thrown) continue;

@@ -169,7 +169,10 @@ async function checks() {
     for (const [k, [t, n]] of Object.entries(DROP)) {
       const b = await build(k);
       if (!b.err && new RegExp(`${t.replace(/ /g, '(?:%20| )')}/${n}@`).test(html(b))) f.push(`C53 ${k}: shows the dropped ${t}/${n}`);
-      if (!b.err) f.push(`C53 ${k}: builds before its pending redraw — the entry's «pending» no longer holds (check the page)`);
+      // (round 10b: a page whose redraw passed its read has «pending» lifted from its entry and must BUILD; while «pending» stands it must not)
+      const pend = !!(IPG.map()[k] && IPG.map()[k].pending);
+      if (pend && !b.err) f.push(`C53 ${k}: builds before its pending redraw — the entry's «pending» no longer holds (check the page)`);
+      if (!pend && b.err) f.push(`C53 ${k}: its «pending» was lifted but the page still refuses (${String(b.err).slice(0, 120)})`);
     }
   }
   if (on('C54')) {

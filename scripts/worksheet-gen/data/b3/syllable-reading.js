@@ -191,7 +191,6 @@ const SYLLABLE_READING = {
       { key: 'barber', word: 'barber', split: ['bar', 'ber'] },
       { key: 'basket', word: 'basket', split: ['bas', 'ket'] },
       { key: 'basketball', word: 'basketball', split: ['bas', 'ket', 'ball'] },
-      { key: 'biscuit', word: 'biscuit', split: ['bis', 'cuit'] },
       { key: 'bonfire', word: 'bonfire', split: ['bon', 'fire'] },
       { key: 'bookcase', word: 'bookcase', split: ['book', 'case'] },
       { key: 'buttercup', word: 'buttercup', split: ['but', 'ter', 'cup'] },

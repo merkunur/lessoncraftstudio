@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 289,
+ "count": 291,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -36,7 +36,11 @@
      "foot": 0.474
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "4th of July/drum": {
@@ -73,7 +77,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "4th of July/lemonade": {
@@ -110,7 +118,11 @@
      "foot": 0.478
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "4th of July/star": {
@@ -147,7 +159,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "accessories/barrette": {
@@ -184,7 +200,11 @@
      "foot": 0.226
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "accessories/bracelet": {
@@ -258,7 +278,12 @@
      "foot": 0.421
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "accessories/earmuffs": {
@@ -295,7 +320,11 @@
      "foot": 0.525
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "accessories/ribbon": {
@@ -303,10 +332,10 @@
    "vocabKey": "ribbon",
    "set": "colour",
    "file": "ribbon@3x.webp",
-   "svgSha1": "5903bfa34f0f03e840dc7305f58c6ca92c0607ed",
+   "svgSha1": "7717b1c6d0a0936f44153981e25fac7473636e3e",
    "render": {
-    "512": "853515a6a9c573fa15fd35234c7705652eb84fa7",
-    "3x": "069894236224a02aaaabca4308ce62276b35e2e3"
+    "512": "021591a9d9a97ad2dacb4ca448ac40cfcd375491",
+    "3x": "0814c4624d75f652190bbe2896e766400688e2ef"
    },
    "frame": {
     "long": 0.9408,
@@ -315,21 +344,21 @@
    },
    "derived": {
     "extent": [
-     0.9407552083333334,
-     0.029947916666666668,
-     0.5924479166666666,
-     0.20768229166666666
+     0.7272135416666666,
+     0.13671875,
+     0.9401041666666666,
+     0.033203125
     ],
     "masks": {
-     "a": "0000000000000000000000000000007f80003fe0007ff0007ff80003f800000f000007c00003e00003f80000fc00007e00001e00000c000002000000000000000000000000000000",
-     "i": "ff0000ffc0007fe0007ff000fff800fff8003ff80003f8000038000007000007800007e00003f00003f80001fc0001fc0000fe00007f00003f00001f00000e000006000003000001"
+     "a": "0000000f81f01fc3f81ffff81ffff81ffff80ffff007ffe0007e00007f0000e70000e38000438001c38001c18001e18000e38000e78000670000e30000e700006700004200000000",
+     "i": "7e007eff81ffffc3ffffffffffffff7ffffe3ffffc0cff3000ff8001f78001e3c001c3e00181e00381e003c04003c0e003c1e001e3e001c3c000c38003e38003c7c000c300000180"
     },
     "ink": {
-     "l": 0.03,
-     "t": 0.208,
-     "w": 0.941,
-     "h": 0.592,
-     "foot": 0.953
+     "l": 0.137,
+     "t": 0.033,
+     "w": 0.727,
+     "h": 0.94,
+     "foot": 0.507
     }
    },
    "review": {},
@@ -369,7 +398,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "accessories/tights": {
@@ -406,7 +439,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/basketball": {
@@ -443,7 +480,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/camping": {
@@ -480,7 +521,20 @@
      "foot": 0.495
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/chess": {
@@ -517,7 +571,21 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word",
+     "sound"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/picnic": {
@@ -555,7 +623,21 @@
      "foot": 0.512
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word",
+     "sound"
+    ],
+    "nl": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/pottery": {
@@ -592,7 +674,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/running": {
@@ -629,7 +715,11 @@
      "foot": 0.501
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/singing": {
@@ -666,7 +756,12 @@
      "foot": 0.317
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/skating": {
@@ -703,7 +798,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/soccer": {
@@ -740,7 +839,23 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/swimming": {
@@ -777,7 +892,14 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/tennis": {
@@ -814,7 +936,20 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "activities/writing": {
@@ -851,7 +986,24 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word",
+     "digraph"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/antelope": {
@@ -888,7 +1040,41 @@
      "foot": 0.633
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/dog": {
@@ -925,7 +1111,11 @@
      "foot": 0.549
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/dolphin": {
@@ -962,7 +1152,17 @@
      "foot": 0.134
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ],
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/pig": {
@@ -1036,7 +1236,11 @@
      "foot": 0.788
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/wolf": {
@@ -1073,7 +1277,20 @@
      "foot": 0.529
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "es": [
+     "letter"
+    ],
+    "it": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/curtains": {
@@ -1110,7 +1327,12 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter",
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/fire_extinguisher": {
@@ -1147,7 +1369,11 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/kettle": {
@@ -1184,7 +1410,11 @@
      "foot": 0.941
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/kitchen": {
@@ -1221,7 +1451,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/mop": {
@@ -1258,7 +1492,11 @@
      "foot": 0.413
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/nightstand": {
@@ -1295,7 +1533,11 @@
      "foot": 0.445
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/oven": {
@@ -1332,7 +1574,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/pan": {
@@ -1369,7 +1615,41 @@
      "foot": 0.331
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "around the house/sink": {
@@ -1406,7 +1686,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "At the Supermarket/bagel": {
@@ -1480,7 +1767,14 @@
      "foot": 0.333
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "At the Supermarket/fish": {
@@ -1517,7 +1811,11 @@
      "foot": 0.476
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "At the Supermarket/ham": {
@@ -1525,10 +1823,10 @@
    "vocabKey": "ham",
    "set": "colour",
    "file": "ham@3x.webp",
-   "svgSha1": "88b122a9c2155a4f66e3256c4cb64437808ff660",
+   "svgSha1": "21776691c84f2cc3806b73a84769238f76de84d4",
    "render": {
-    "512": "070c34877677a17e45f60681b45389a72b61c2ba",
-    "3x": "d3931a2e64f6b8bbd9e2b522a822e857bf31c6fc"
+    "512": "dbadd25ff3613681a30be05e01cec5affdeb0767",
+    "3x": "46cbf03195ed8ff8091a2c1c21d160d239eb3b1e"
    },
    "frame": {
     "long": 0.9538,
@@ -1537,24 +1835,34 @@
    },
    "derived": {
     "extent": [
-     0.888671875,
-     0.0546875,
      0.9537760416666666,
-     0.026692708333333332
+     0.022135416666666668,
+     0.5618489583333334,
+     0.22265625
     ],
     "masks": {
-     "a": "00000400001e00001e00003c0000700000f00003e0000fe0007fe003ffe00fffe01fffe03fffe03fffc07fffc07fffe07fffe07fffe07fffe03fffc01fffc00fff8007ff0000f800",
-     "i": "00000700000f00000f00001e0000780001f00003f0001ff000fff007fff01ffff03ffff07fffe0ffffe0ffffe0ffffe0fffff0fffff0ffffe0ffffe07fffe03fffc00fff8003fe00"
+     "a": "000000000000000000000000000000007c0001fe0007ff800fff800fffc01fffc01fffc01fffc03fffc07ffffe7ffffe7ffffeffffffffffff000000000000000000000000000000",
+     "i": "007e0001fe0003ff0007ff0007ff800fffc00fffc01fffc01fffc01fffe01fffe03fffe03fffc03fffc03fffc07ffffe7ffffe7ffffeffffffffffffffffffffffffffffffffffff"
     },
     "ink": {
-     "l": 0.055,
-     "t": 0.027,
-     "w": 0.889,
-     "h": 0.954,
-     "foot": 0.439
+     "l": 0.022,
+     "t": 0.223,
+     "w": 0.954,
+     "h": 0.562,
+     "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "rhyme"
+    ],
+    "da": [
+     "sound"
+    ],
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "At the Supermarket/juice": {
@@ -1591,7 +1899,14 @@
      "foot": 0.479
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "At the Supermarket/mushroom": {
@@ -1628,7 +1943,21 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "it": [
+     "letter",
+     "sound"
+    ],
+    "da": [
+     "sound"
+    ],
+    "no": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/apron": {
@@ -1665,7 +1994,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/bagel": {
@@ -1702,7 +2035,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/basket": {
@@ -1739,7 +2076,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/bread": {
@@ -1776,7 +2117,11 @@
      "foot": 0.674
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/bun": {
@@ -1784,10 +2129,10 @@
    "vocabKey": "bun",
    "set": "colour",
    "file": "bun@3x.webp",
-   "svgSha1": "5d8bd051c0b7cc10e63d9c3dbb39cab6816e17dc",
+   "svgSha1": "6dcc34c54d7e45f81ba40b9b2cb79fab87de14bf",
    "render": {
-    "512": "d60a7a4e3175529dee7f530ae9f1bde788cd3aa0",
-    "3x": "20893cea1ae706e28378b9f9ad1d96008c25ee9f"
+    "512": "f82616345ce0d01333e1d8e5a5c2c332f7354688",
+    "3x": "bbef65897b0638dda53cbd15975c107f7167612a"
    },
    "frame": {
     "long": 0.9557,
@@ -1796,21 +2141,21 @@
    },
    "derived": {
     "extent": [
-     0.9557291666666666,
+     0.955078125,
      0.022135416666666668,
-     0.6555989583333334,
-     0.177734375
+     0.81640625,
+     0.09765625
     ],
     "masks": {
-     "a": "00000000000000000000000000ff0003ffc007fff01ffff83ffffc3ffffe7ffffe7ffffe7fffffffffffffffffffffff7ffffe7ffffe3ffffc0ffff0000000000000000000000000",
-     "i": "00ff0003ffc007ffe00ffff01ffff81ffffc3ffffe7ffffe7ffffe7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffc1ffff807ffe0"
+     "a": "000000000000007e0003ffc00ffff01ffff83ffffc3ffffc7ffffe7ffffe7ffffefffffffffffffffffffffffffffffe7ffffe7ffffe7ffffe3ffffc3ffffc07ffe0000000000000",
+     "i": "00ff0007ffe00ffff01ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe3ffffc3ffffc0ffff0"
     },
     "ink": {
      "l": 0.022,
-     "t": 0.178,
-     "w": 0.956,
-     "h": 0.656,
-     "foot": 0.494
+     "t": 0.098,
+     "w": 0.955,
+     "h": 0.816,
+     "foot": 0.499
     }
    },
    "review": {},
@@ -1850,7 +2195,11 @@
      "foot": 0.846
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/eclair": {
@@ -1858,10 +2207,10 @@
    "vocabKey": "eclair",
    "set": "colour",
    "file": "eclair@3x.webp",
-   "svgSha1": "f93e63b7393a3de3dbd03a7d5bcefcfb694f3062",
+   "svgSha1": "dbada06576e1efa75220e92c90f8f3ae56a51d95",
    "render": {
-    "512": "3db697f2bbeb5745894d7e10945a080e438af269",
-    "3x": "034b52d90c07788c47e71277099ef6fa7c20210d"
+    "512": "0d34cf8dd5e1d4b7a462c0b17661c6b878d088bd",
+    "3x": "a70fb702f3b643165a45d3a64f31cebd29ed827c"
    },
    "frame": {
     "long": 0.9557,
@@ -1870,21 +2219,21 @@
    },
    "derived": {
     "extent": [
-     0.9557291666666666,
-     0.022135416666666668,
-     0.5149739583333334,
-     0.248046875
+     0.9563802083333334,
+     0.021484375,
+     0.4375,
+     0.287109375
     ],
     "masks": {
-     "a": "0000000000000000000000000000000000000003fc003ffe01fffe1ffffe3fffff7ffffffffffefffffe7ffff87fffc07ffc003fc000180000000000000000000000000000000000",
-     "i": "0000fc0003fe000ffe003ffe00ffff03ffff0fffff3fffff7fffff7ffffffffffffffffffffffffffffffffffefffffcfffff8fffff0ffffc0ffff007ff8007fe0007f80003e0000"
+     "a": "0000000000000000000000000000000000000000000000f8001ffc01fffe0ffffe3ffffe7ffffffffffe7fff807ff8007fc000180000000000000000000000000000000000000000",
+     "i": "0000380000fc0003fc000ffe003ffe00fffe01fffe07fffe1ffffe3ffffe7ffffe7ffffffffffffffffffffffffffffeffffe0ffff80fffe00fff8007ff0007fc0007f00003c0000"
     },
     "ink": {
-     "l": 0.022,
-     "t": 0.248,
+     "l": 0.021,
+     "t": 0.287,
      "w": 0.956,
-     "h": 0.515,
-     "foot": 0.191
+     "h": 0.438,
+     "foot": 0.181
     }
    },
    "review": {},
@@ -1924,7 +2273,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/oven": {
@@ -1961,7 +2314,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "bakery/whisk": {
@@ -1998,7 +2355,14 @@
      "foot": 0.166
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "beach/boat": {
@@ -2035,7 +2399,20 @@
      "foot": 0.096
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "spelling"
+    ],
+    "fr": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ],
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "beach/fish": {
@@ -2072,7 +2449,17 @@
      "foot": 0.491
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "sound"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "beach/net": {
@@ -2080,10 +2467,10 @@
    "vocabKey": "net",
    "set": "colour",
    "file": "net@3x.webp",
-   "svgSha1": "8aba56056129245ace99f6a0123ae79b2647d68b",
+   "svgSha1": "50974fa07e5468e0dbcb355f2e60713f386e3bb5",
    "render": {
-    "512": "47817db44ed78d6f57c3a223c33b825a5e9e8cc6",
-    "3x": "34a4987d477ce14b993a87e79f59ad882e2ac982"
+    "512": "84953f8a64426673d44524d06b799b361403ad7f",
+    "3x": "977aaf952912947b2ba98ed82fcb7418d865b46a"
    },
    "frame": {
     "long": 0.9531,
@@ -2093,23 +2480,30 @@
    "derived": {
     "extent": [
      0.9537760416666666,
-     0.022786458333333332,
-     0.828125,
-     0.08919270833333333
+     0.022135416666666668,
+     0.927734375,
+     0.039713541666666664
     ],
     "masks": {
-     "a": "000000000000001800003c00007e0000ff0000ff0001ff0001ff8003ffc003ffc007ffe00fffe00ffff01ffff01ffff83ffffc7ffffc7ffffe7fffff3ffffa033f30000000000000",
-     "i": "003800003c00007e0000ff0000ff0000ff0001ff8003ff8003ffc003ffc007ffc007ffe00bfff01ffff80bfff01ffff83ffffc7ffffefffffeffffffffffffffffff7ffff8033310"
+     "a": "0000000000fe0007fe000fff001ffe003ffe003ffc003ffc007ff8007ff800fff801bff8019ff8031ff8061ff8060ff00c07f00803f01801c0300000700000600000e00000000000",
+     "i": "0000fe0003ff000fff001fff003ffe003ffe007ffc007ffc007ffc00fff800fff801bff8031ff8031ff8061ff8060ff80c07f81803f01801e0300000700000600000e00000c00000"
     },
     "ink": {
-     "l": 0.023,
-     "t": 0.089,
+     "l": 0.022,
+     "t": 0.04,
      "w": 0.954,
-     "h": 0.828,
-     "foot": 0.531
+     "h": 0.928,
+     "foot": 0.064
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "beach/rock": {
@@ -2146,7 +2540,14 @@
      "foot": 0.496
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "beach/snorkel": {
@@ -2154,10 +2555,10 @@
    "vocabKey": "snorkel",
    "set": "colour",
    "file": "snorkel@3x.webp",
-   "svgSha1": "9b2af3594af7951c931893b70e32d937d167c30f",
+   "svgSha1": "0466ae51a9bd8f27ba905268e425583f65319124",
    "render": {
-    "512": "0bcac887ed7c639760b94bcf83a09479e414d172",
-    "3x": "e0ee54217a5a6f3a5d592b4e4a51154b0a0e339d"
+    "512": "7c7f8ddca2d861524f3a458b4533e48c8f76162d",
+    "3x": "504a34fbc411470b5f0438924f2a42fc87394b9b"
    },
    "frame": {
     "long": 0.9531,
@@ -2166,21 +2567,21 @@
    },
    "derived": {
     "extent": [
-     0.4459635416666667,
-     0.2766927083333333,
+     0.8033854166666666,
+     0.09830729166666667,
      0.953125,
-     0.026692708333333332
+     0.02734375
     ],
     "masks": {
-     "a": "001000003c00003c00003c00003c0000780000700000700000700000f00001fc0000fc0000e00001e00001c00001c00001c00003c00003c00001c78001ef8001ff8000ff80003800",
-     "i": "00fe0000ff0001ff0001fe0001fe0003f80003f00007f0001fe0003ff0003fff001fff003f80003f00007f00007e0000fe0000fc0000fc0000fe03fcff07ff7ffffe1ffffc07fffc"
+     "a": "000000380000380000380000380000387f8039ffe03bc0703f00183e00183ffffc3ffffc3ffffc3ffffc3ffff83ffff83ffff83bfff039ffe0180e001830001cf0000ff000038000",
+     "i": "c00000e00000e00000e00000e01f00e1ffe0e3fff8ef001cec0006f87fe7ffffffffffffffffffffffffffffffefffffeffffee7fffce3fff8e01f00e0340070f8003ff0001f8000"
     },
     "ink": {
-     "l": 0.277,
+     "l": 0.098,
      "t": 0.027,
-     "w": 0.445,
+     "w": 0.803,
      "h": 0.953,
-     "foot": 0.529
+     "foot": 0.303
     }
    },
    "review": {},
@@ -2220,7 +2621,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/canary": {
@@ -2257,7 +2665,11 @@
      "foot": 0.732
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/falcon": {
@@ -2368,7 +2780,17 @@
      "foot": 0.535
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "sv": [
+     "sound"
+    ],
+    "da": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/hawk": {
@@ -2413,10 +2835,10 @@
    "vocabKey": "hen",
    "set": "colour",
    "file": "hen@3x.webp",
-   "svgSha1": "33dd6b39ec7f2de5c7f82d4ec2d3a83f4d61c85b",
+   "svgSha1": "1cb5e7d1b9527e79671eb3b0f407df25092486d0",
    "render": {
-    "512": "109aa828bd5599fea93cd0ac58b22b73fbbccb73",
-    "3x": "3f634b5b2971a4ae20a5e405468496e5d1d0794d"
+    "512": "a98a010df1a78b6a9c2bbcb6744fc7bcd2db8e5b",
+    "3x": "508a6076e362d98902197c5e28c6995aa98c0906"
    },
    "frame": {
     "long": 0.9564,
@@ -2425,24 +2847,28 @@
    },
    "derived": {
     "extent": [
-     0.9557291666666666,
-     0.022786458333333332,
-     0.8580729166666666,
-     0.076171875
+     0.95703125,
+     0.022135416666666668,
+     0.8736979166666666,
+     0.068359375
     ],
     "masks": {
-     "a": "0000000000003800047c000e7f001e7fff3e7fffff7ffffe7ffffcfffff83ffffc37fffc07fff803fff803fff805fff00f7fc01e1f001e13003e13001e12000c7f00040000000000",
-     "i": "3000007800067e000f7f801f7fff9ffffffffffffffffffefffffcfffffc3ffffc27fffc07fffc07fffc03fff801fff00cffe01e7fc01e1b003e1b003e1b003e13001c3f000c7f00"
+     "a": "0000000000000e00001f00041f800e3f801e7fff3e3fffff3ffffe3ffffc1ffff80ffff80ffff80ffff807fff803fff803fff000ffe0003f00001200001200007f00001600000000",
+     "i": "0e00001e00001f00063f800f7f801fffff1f7fffff7fffff7ffffe3ffffc1ffffc0ffffc0ffffc0ffffc0ffffc07fff803fff801fff000ffc0003f00003300003200007f0000ff00"
     },
     "ink": {
-     "l": 0.023,
-     "t": 0.076,
-     "w": 0.956,
-     "h": 0.858,
-     "foot": 0.416
+     "l": 0.022,
+     "t": 0.068,
+     "w": 0.957,
+     "h": 0.873,
+     "foot": 0.509
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/magpie": {
@@ -2479,7 +2905,18 @@
      "foot": 0.606
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word",
+     "sound"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "da": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/pelican": {
@@ -2516,7 +2953,11 @@
      "foot": 0.588
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/sparrow": {
@@ -2553,7 +2994,17 @@
      "foot": 0.44
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/swallow": {
@@ -2590,7 +3041,18 @@
      "foot": 0.767
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ],
+    "da": [
+     "letter",
+     "sound"
+    ],
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/turkey": {
@@ -2627,7 +3089,11 @@
      "foot": 0.381
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/vulture": {
@@ -2664,7 +3130,11 @@
      "foot": 0.447
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds/hornbill": {
@@ -2738,7 +3208,11 @@
      "foot": 0.849
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/arm": {
@@ -2775,7 +3249,23 @@
      "foot": 0.099
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "nl": [
+     "letter"
+    ],
+    "sv": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/face": {
@@ -2783,10 +3273,10 @@
    "vocabKey": "face",
    "set": "colour",
    "file": "face@3x.webp",
-   "svgSha1": "9a4aaaf4378f749c7afce2cebe0c26f691705404",
+   "svgSha1": "340b62c53ffefa776d5c1175f525cfe7a10657b4",
    "render": {
-    "512": "fbc7d945adedcf1757b7ea624e723fefa6665a8c",
-    "3x": "935f17c7fec2d3ec385c1c187a020551652427df"
+    "512": "b72118424fb503c1a842819a8da59a4e5c3b4590",
+    "3x": "becf5cce93b448860fb928b4d82074296b574007"
    },
    "frame": {
     "long": 0.9551,
@@ -2795,20 +3285,20 @@
    },
    "derived": {
     "extent": [
-     0.927734375,
-     0.033203125,
+     0.6946614583333334,
+     0.14973958333333334,
      0.955078125,
      0.026041666666666668
     ],
     "masks": {
-     "a": "00ff001ffff87ffffc7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffc3ffffc3ffffc1ffff81ffff80ffff007ffe003ffc001ff8000ff00003c00",
-     "i": "1ffff87ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe7ffffe7ffffe3ffffc1ffff81ffff80ffff007ffe003ffc001ff80007e00"
+     "a": "003c0001ff8003ffc007ffe00ffff00ffff00ffff00ffff00ffff00ffff00ffff01ffff01ffff00ffff007ffc003ffc001ff8000ff00007e00003c00007e0001ff0001ff8001ff80",
+     "i": "03ffc00ffff83ffffc7ffffe7ffffe7ffffeffffffffffffffffff7ffffeffffffffffffffffffffffff1ffff81ffff80ffff007ffe001ff80007e00007e0003ffc007ffe00ffff0"
     },
     "ink": {
-     "l": 0.033,
-     "t": 0.026,
-     "w": 0.928,
-     "h": 0.955,
+     "l": 0.15,
+     "t": 0.027,
+     "w": 0.695,
+     "h": 0.954,
      "foot": 0.497
     }
    },
@@ -2849,7 +3339,16 @@
      "foot": 0.477
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word",
+     "letter"
+    ],
+    "pt": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/nail": {
@@ -2857,10 +3356,10 @@
    "vocabKey": "nail",
    "set": "colour",
    "file": "nail@3x.webp",
-   "svgSha1": "a670c3712cd1658052d32de080133bc78b681067",
+   "svgSha1": "7a31d91d68a58b252c296bfc7244a95e54a9983f",
    "render": {
-    "512": "b48ba017114f9db9c3f2bd666700602213e32a4c",
-    "3x": "2aee0e4a646d0316f003ce99ccc014e4a23eccbb"
+    "512": "8123157922516905b32828556d382f0f82a48d3a",
+    "3x": "20055c324a13d89bb87180f61e29e11aa8b5c0d2"
    },
    "frame": {
     "long": 0.9551,
@@ -2869,24 +3368,46 @@
    },
    "derived": {
     "extent": [
-     0.5208333333333334,
-     0.23697916666666666,
-     0.9557291666666666,
+     0.6048177083333334,
+     0.19466145833333334,
+     0.955078125,
      0.026041666666666668
     ],
     "masks": {
-     "a": "00300000fc0001fe0003fe0003ff0003ff0003ff0007ff8007ff8007ff8007ff8003ff8003ff8003ff8003ff8003ffc003ffc003ffc003ffc003ffc003ffc003ffc003ffc003c000",
-     "i": "07fe001fff003fffc07fffe0ffffe0fffff0fffff0fffff8fffff8fffff8fffffcfffffcfffffcfffffcfffffcfffffc7ffffe7ffffe7ffffe7ffffe7ffffe3ffffe3fffff7fff80"
+     "a": "00180000ff0001ff8003ffc003ffc007ffc007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe0",
+     "i": "01ff8007ffe01ffff83ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
     },
     "ink": {
-     "l": 0.237,
+     "l": 0.195,
      "t": 0.026,
-     "w": 0.521,
+     "w": 0.605,
      "h": 0.955,
-     "foot": 0.435
+     "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "fr": [
+     "digraph"
+    ],
+    "pt": [
+     "letter"
+    ],
+    "it": [
+     "letter"
+    ],
+    "nl": [
+     "letter"
+    ],
+    "sv": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/neck": {
@@ -2923,7 +3444,18 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter",
+     "rhyme"
+    ],
+    "nl": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/thumb": {
@@ -2931,10 +3463,10 @@
    "vocabKey": "thumb",
    "set": "colour",
    "file": "thumb@3x.webp",
-   "svgSha1": "5145596a922f4ff700265cca01960fdad2117cba",
+   "svgSha1": "449def925f17665865ace869da898522ffc40640",
    "render": {
-    "512": "9a5dadd4812910067c9a576daee87cc2ad9e0f40",
-    "3x": "38b5a6ad3eb7d51891189f5494cfeae7656bf8f7"
+    "512": "8f4eb2212050c263e79f71752a4e1c492698dbe2",
+    "3x": "2da947b62d36c691a09ceb7702d24a1c7d6e9418"
    },
    "frame": {
     "long": 0.9551,
@@ -2943,24 +3475,31 @@
    },
    "derived": {
     "extent": [
-     0.7213541666666666,
-     0.13671875,
-     0.955078125,
+     0.4889322916666667,
+     0.2526041666666667,
+     0.9544270833333334,
      0.026041666666666668
     ],
     "masks": {
-     "a": "0000400001f00003f80003f80007f80007f0000ff0000fe0001fc0003fc000ffc001ff8003ff8007ff000fff000fff000ffe000ffe000ffe000ffe001ffe001ffe0007fe00000e00",
-     "i": "00007e0000ff0001ff0003ff0003ff0007fe000ffc001ff8003ff8007ff003fff00fffe01fffe03fffc03fffc07fff807fff807fff80ffff00ffff00ffff00ffff00ffff0000ff00"
+     "a": "001000003800007c00007c00007c00007800007800007800007e0003ff8003ffc003ffc003ffc003ffc003ffc001ffc001ff8000ff80007f80001f80001f80001f80001f80001f80",
+     "i": "00fc0001fe0003fe0003fe0003fe0003fe0003fe0003fe0007fff07ffffcfffffeffffffffffffffffff7fffff7fffff3ffffe1ffffe03fffc007ff8001ff8003ffc003ffc003ffc"
     },
     "ink": {
-     "l": 0.137,
+     "l": 0.253,
      "t": 0.026,
-     "w": 0.721,
-     "h": 0.955,
-     "foot": 0.502
+     "w": 0.489,
+     "h": 0.954,
+     "foot": 0.585
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "digraph"
+    ],
+    "fr": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "body parts/toe": {
@@ -2968,10 +3507,10 @@
    "vocabKey": "toe",
    "set": "colour",
    "file": "toe@3x.webp",
-   "svgSha1": "4ed87dcee8fb0256f95db53207c805b5bc8ae10f",
+   "svgSha1": "de64c52a3f7b963095ab677d1e7117516ebd728e",
    "render": {
-    "512": "39413498386a77feb548a282edc51a8261889aa5",
-    "3x": "ceb0a370ed30e3b1ae7f4dc8aa6e3fe609d5cff0"
+    "512": "7930125cbd0608b1f296536ce182ae20946c809a",
+    "3x": "94e9670a6021a45ba60f5b1a4c217032713c0cf4"
    },
    "frame": {
     "long": 0.9551,
@@ -2981,20 +3520,20 @@
    "derived": {
     "extent": [
      0.955078125,
-     0.020182291666666668,
-     0.70703125,
-     0.14973958333333334
+     0.01953125,
+     0.6881510416666666,
+     0.15950520833333334
     ],
     "masks": {
-     "a": "00000000000000000000ff001ffff81ffff83ffffc3ffffc7ffffcfffffcfffffefffffeffffff7fffff7ffffe7ffffe7ffff03fffa03fbd801f88000f0000000000000000000000",
-     "i": "1ffff83ffffc3ffffc3ffffc3ffffc7ffffe7ffffefffffefffffefffffeffffffffffffffffffffffffffffffffffffffffff7ffffa7ffff87fffd07fbd803f9c003f88001f0000"
+     "a": "0000000000000000000000003f80003f80003f80003f80003f800e3fc03f3fe07f3ffdfe3ffffc3ffff07ffff07fffe0ffffe0ffffe0fffff07c3ff80006c0000000000000000000",
+     "i": "3f80003f80003f80003f80003f80003f80003f80063fc00f3fc01f3fe03f3ff87f3ffffe3ffffc7ffff87ffff87ffff0fffff0ffffe0ffffe0ffffe0fffff0fffff8fe3ff8780ff8"
     },
     "ink": {
      "l": 0.02,
-     "t": 0.15,
-     "w": 0.955,
-     "h": 0.707,
-     "foot": 0.239
+     "t": 0.16,
+     "w": 0.954,
+     "h": 0.688,
+     "foot": 0.454
     }
    },
    "review": {},
@@ -3034,7 +3573,11 @@
      "foot": 0.42
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "breakfast/butter": {
@@ -3071,7 +3614,11 @@
      "foot": 0.505
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "breakfast/honey": {
@@ -3108,7 +3655,11 @@
      "foot": 0.507
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "breakfast/juice": {
@@ -3145,7 +3696,14 @@
      "foot": 0.437
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ],
+    "pt": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/boots": {
@@ -3182,7 +3740,11 @@
      "foot": 0.616
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/bottle": {
@@ -3219,7 +3781,11 @@
      "foot": 0.494
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/cabin": {
@@ -3256,7 +3822,19 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word",
+     "letter"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/deer": {
@@ -3293,7 +3871,14 @@
      "foot": 0.613
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "letter"
+    ],
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/fish": {
@@ -3330,7 +3915,14 @@
      "foot": 0.448
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "sound"
+    ],
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/forest": {
@@ -3367,7 +3959,14 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/kayak": {
@@ -3404,7 +4003,15 @@
      "foot": 0.217
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "sound"
+    ],
+    "da": [
+     "printed under its word",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/lake": {
@@ -3441,7 +4048,20 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "letter"
+    ],
+    "es": [
+     "letter"
+    ],
+    "pt": [
+     "sound"
+    ],
+    "it": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/mountain": {
@@ -3478,7 +4098,41 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/nest": {
@@ -3515,7 +4169,17 @@
      "foot": 0.926
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "it": [
+     "sound"
+    ],
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/oar": {
@@ -3523,10 +4187,10 @@
    "vocabKey": "oar",
    "set": "colour",
    "file": "oar@3x.webp",
-   "svgSha1": "d50e6d1a34b86fc41f62946fc7e42ce678981b09",
+   "svgSha1": "f39d78772aad80da31919b94ea07630ddef94d42",
    "render": {
-    "512": "3a45665ee314a919f43163fccd3fde2ab0b43455",
-    "3x": "005d91c8d60e8a15f17f3a73a9ae71a0172d58d9"
+    "512": "679e6cfd743bae47c0dcec5300a0376750975fad",
+    "3x": "7aaf4c73160883c5db934703bd712f8efb98038a"
    },
    "frame": {
     "long": 0.9583,
@@ -3535,21 +4199,21 @@
    },
    "derived": {
     "extent": [
-     0.8782552083333334,
-     0.059244791666666664,
      0.9583333333333334,
-     0.025390625
+     0.01953125,
+     0.7701822916666666,
+     0.119140625
     ],
     "masks": {
-     "a": "00000800001c00003e00003c0000780000f00003c00003c00007c0000f00000e00001c0000380000700000e00001e00007c0000f80001f80003f00007f00007e00007c0000380000",
-     "i": "00000600000f00001f00001e00003c0000700003e00003c00007c0000f80000f00001c0000380000700000e00003c0000f80001f80003f80007f0000fe0000fe0000fc0000700000"
+     "a": "00000000000000000000000700000e00001c0000300000600001c0000300000f00000c8000300000600000c0000380000f00003e00007c0000f80000700000000000000000000000",
+     "i": "00000300000700000e00001c0000380000700000e00001c0000380000700000f80001c8000300000600000c0000180000700000e00003e00007c0000fc0000f80000f00000600000"
     },
     "ink": {
-     "l": 0.059,
-     "t": 0.025,
-     "w": 0.878,
-     "h": 0.958,
-     "foot": 0.15
+     "l": 0.02,
+     "t": 0.119,
+     "w": 0.958,
+     "h": 0.77,
+     "foot": 0.089
     }
    },
    "review": {},
@@ -3589,7 +4253,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/rock": {
@@ -3663,7 +4334,17 @@
      "foot": 0.552
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "printed under its word"
+    ],
+    "sv": [
+     "letter"
+    ],
+    "da": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/trail": {
@@ -3700,7 +4381,14 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "letter"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "camping/vest": {
@@ -3737,7 +4425,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Christmas bw/angel": {
@@ -3771,7 +4463,11 @@
      "foot": 0.501
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "christmas/reindeer": {
@@ -3808,7 +4504,11 @@
      "foot": 0.63
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "christmas/ribbon": {
@@ -3816,10 +4516,10 @@
    "vocabKey": "ribbon",
    "set": "colour",
    "file": "ribbon@3x.webp",
-   "svgSha1": "d4b848e8cd8e441688e78757b437eb08fd9f0c6c",
+   "svgSha1": "014145ebe6a38b906e3e65592ddeab9ed82848b3",
    "render": {
-    "512": "d6a9adb81f051ab32f7e0af708a781b31954d030",
-    "3x": "6890b7b386a5587bbac9ff47da16eace4a574e62"
+    "512": "9769d5cc2942508edd09183e1d13593a35feb378",
+    "3x": "e909e669e7c1213191858b28e79b7a7952a6eaae"
    },
    "frame": {
     "long": 0.957,
@@ -3828,21 +4528,21 @@
    },
    "derived": {
     "extent": [
-     0.845703125,
-     0.07486979166666667,
-     0.95703125,
-     0.026041666666666668
+     0.9166666666666666,
+     0.0390625,
+     0.9576822916666666,
+     0.025390625
     ],
     "masks": {
-     "a": "07c0000ff0001ff0003ff8003ff8003ff8f03ffff83ffffc3ffffc3fffbc3fffbc3fffbc1ffbfc1ffff80ffff8007ff0001ff00000f800007800003c00003c00003c00003c000000",
-     "i": "1fe0003ff0007ff800fff800fffc00fffcfcfffdfeffffffffffffffffcfffffcffffbdf7ffbff3ffffe1ffffc007ff8001ffc00007e00003e00001e00001e00001e00001e000012"
+     "a": "0200c00781e007c3e007c7c03fe7fc7fe7fe7ffffe7ffffe7ffffe3ffffc1ffff800ff0000e78001e78001c3c001c3c000808001c38001c3c000c18001e38001e380004300000000",
+     "i": "0700e00781e007c3e03fe7fc7fe7feffffffffffffffffffffffff7ffffe1eff7800ff8001e78001e3c003c3c001c1c00180c001c1c001c3c000c1c001c18001e3c000c30000c100"
     },
     "ink": {
-     "l": 0.075,
-     "t": 0.026,
-     "w": 0.846,
-     "h": 0.957,
-     "foot": 0.817
+     "l": 0.039,
+     "t": 0.025,
+     "w": 0.917,
+     "h": 0.958,
+     "foot": 0.512
     }
    },
    "review": {},
@@ -3882,7 +4582,11 @@
      "foot": 0.615
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "christmas/sack": {
@@ -3919,7 +4623,11 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "christmas/tree": {
@@ -3956,7 +4664,14 @@
      "foot": 0.506
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "classroom/binder": {
@@ -4030,7 +4745,14 @@
      "foot": 0.104
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ],
+    "sv": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "classroom/paper": {
@@ -4067,7 +4789,11 @@
      "foot": 0.36
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "classroom/scissors": {
@@ -4104,7 +4830,11 @@
      "foot": 0.396
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "classroom/shelf": {
@@ -4141,7 +4871,11 @@
      "foot": 0.511
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "classroom/student": {
@@ -4178,7 +4912,41 @@
      "foot": 0.483
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/blouse": {
@@ -4186,10 +4954,10 @@
    "vocabKey": "blouse",
    "set": "colour",
    "file": "blouse@3x.webp",
-   "svgSha1": "baf299aa32931d63e570430e3dacccc399a54e47",
+   "svgSha1": "811ede9516de06a8c09793b836d468428744cf9d",
    "render": {
-    "512": "6dcdd6e5d298f0f60209c6c3769fd5b264e9ecfe",
-    "3x": "e466fb555ab6bc4ce2f78b100493639edefaf0f4"
+    "512": "d0c0381bc6f4ecd7dec5c78590246264c97f32bd",
+    "3x": "ab42a07d5cafac0b916bcdf2d3211d0cd8e5e999"
    },
    "frame": {
     "long": 0.959,
@@ -4198,21 +4966,21 @@
    },
    "derived": {
     "extent": [
+     0.9270833333333334,
+     0.034505208333333336,
      0.9596354166666666,
-     0.018229166666666668,
-     0.7962239583333334,
-     0.10416666666666667
+     0.022135416666666668
     ],
     "masks": {
-     "a": "0000000000000ffff03ffffc7ffffe7ffffefffffffffffffffffe7ffffe0fffe00fffe00fffe00fffe00fffe007ffe00ffff00ffff01ffff83ffffc3ffffc037fe0000000000000",
-     "i": "1ffff87ffffc7ffffeffffffffffffffffffffffffffffff7ffffe0ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff00ffff01ffff81ffff83ffffc3ffffc3ffffc3ffffc"
+     "a": "0100800ffff01ffff83ffffc7ffffe7ffffe7ffffe7ffffe47ffe207ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe007ffe00fffe003ffc0",
+     "i": "0ffff01ffff87ffffe7ffffeffffffffffffffffffffffff0ffff00ffff00ffff00ffff007ffe007ffe007ffe007ffe007ffe00ffff00ffff00ffff00ffff00ffff00ffff00ffff0"
     },
     "ink": {
-     "l": 0.018,
-     "t": 0.104,
-     "w": 0.96,
-     "h": 0.796,
-     "foot": 0.502
+     "l": 0.035,
+     "t": 0.022,
+     "w": 0.927,
+     "h": 0.96,
+     "foot": 0.498
     }
    },
    "review": {},
@@ -4252,7 +5020,41 @@
      "foot": 0.268
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/cardigan": {
@@ -4289,7 +5091,12 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/coat": {
@@ -4326,7 +5133,14 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "spelling"
+    ],
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/flip-flops": {
@@ -4363,7 +5177,11 @@
      "foot": 0.519
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/jeans": {
@@ -4400,7 +5218,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/jumpsuit": {
@@ -4437,7 +5259,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/leggings": {
@@ -4511,7 +5337,14 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "rhyme"
+    ],
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/slippers": {
@@ -4548,7 +5381,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/sweatpants": {
@@ -4585,7 +5422,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "clothing/sweatshirt": {
@@ -4622,7 +5463,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "colors/coral": {
@@ -4696,7 +5541,11 @@
      "foot": 0.35
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "colors/palette": {
@@ -4733,7 +5582,11 @@
      "foot": 0.172
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "colors/violet": {
@@ -4804,7 +5657,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "dessert bw/candy": {
@@ -4838,7 +5695,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "desserts and sweets/pancake": {
@@ -4912,7 +5773,11 @@
      "foot": 0.635
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/chick": {
@@ -4949,7 +5814,11 @@
      "foot": 0.58
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/cross": {
@@ -4986,7 +5855,41 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/daffodil": {
@@ -5060,7 +5963,17 @@
      "foot": 0.424
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "pt": [
+     "sound"
+    ],
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/flower": {
@@ -5097,7 +6010,17 @@
      "foot": 0.496
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "es": [
+     "letter"
+    ],
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/lamb": {
@@ -5134,7 +6057,14 @@
      "foot": 0.643
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "rhyme"
+    ],
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "easter/ribbon": {
@@ -5142,33 +6072,33 @@
    "vocabKey": "ribbon",
    "set": "colour",
    "file": "ribbon@3x.webp",
-   "svgSha1": "5f5798eda3ca1e9f8a8691eb602165185de8b174",
+   "svgSha1": "4a7aaea1a2759289d1142556cafc028c6921e3ee",
    "render": {
-    "512": "418d2d6ca20091a8afb4401e0e81c5096d3f59e6",
-    "3x": "bfdd358fe9d4c99c707600c31ff73c3b1f4fc273"
+    "512": "6165d32d0eeec18e3f2ab1fc6b3de6a379a7db08",
+    "3x": "b5beb5d59cac30edfffea1461fefcc78829ec3de"
    },
    "frame": {
     "long": 0.9609,
-    "n": 13,
+    "n": 12,
     "scope": "theme"
    },
    "derived": {
     "extent": [
-     0.9296875,
-     0.035807291666666664,
-     0.9596354166666666,
-     0.024739583333333332
+     0.8841145833333334,
+     0.057942708333333336,
+     0.9609375,
+     0.024088541666666668
     ],
     "masks": {
-     "a": "7800007f00003f80007fc0007fe00003e000003000001800001c00001c00000e00000e000004000003800003e00001f00001f80000f800007c00003e00001e00000c000004000000",
-     "i": "fe00007f80007fc000ffc0001fe00001e000001800001c00001c00001e00000e00000e000006000003c00003e00001f00001f80000fc00007e00001e00000f000006000006000000"
+     "a": "0000300000fc0c01fc3f03fe7f83fe7fc7fc7ffffc7ffff83ffff01fff00073f00007f80007fe000f3f001f1f801e07001e01c01803c03803c03c03c03c01003c01002c000000000",
+     "i": "00003c0000fe7c01ffff03ffff83fffffffffffffefffffc7ffff03fff00007f80007fc000fff000f3f801f0fc03e07803c00e01801e07801e07801f07c01903c00806c000008000"
     },
     "ink": {
-     "l": 0.036,
-     "t": 0.025,
-     "w": 0.93,
-     "h": 0.96,
-     "foot": 0.927
+     "l": 0.058,
+     "t": 0.024,
+     "w": 0.885,
+     "h": 0.962,
+     "foot": 0.382
     }
    },
    "review": {},
@@ -5205,7 +6135,14 @@
      "foot": 0.419
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/bull": {
@@ -5242,7 +6179,11 @@
      "foot": 0.601
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/calf": {
@@ -5279,7 +6220,11 @@
      "foot": 0.675
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/chick": {
@@ -5316,7 +6261,14 @@
      "foot": 0.521
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "fr": [
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/donkey": {
@@ -5353,7 +6305,11 @@
      "foot": 0.575
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/duck": {
@@ -5390,7 +6346,12 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound",
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/duckling": {
@@ -5427,7 +6388,15 @@
      "foot": 0.525
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "pt": [
+     "sound",
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/goose": {
@@ -5464,7 +6433,12 @@
      "foot": 0.446
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound",
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/hen": {
@@ -5575,7 +6549,17 @@
      "foot": 0.55
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "it": [
+     "sound"
+    ],
+    "no": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "farm animals/sheep": {
@@ -5612,7 +6596,13 @@
      "foot": 0.568
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter",
+     "sound",
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "flowers/clover": {
@@ -5649,7 +6639,11 @@
      "foot": 0.507
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "flowers/lilac": {
@@ -5686,7 +6680,11 @@
      "foot": 0.57
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "flowers/orchid": {
@@ -5723,7 +6721,11 @@
      "foot": 0.394
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "flowers/violet": {
@@ -5760,7 +6762,41 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "forest creatures/snail": {
@@ -5797,7 +6833,15 @@
      "foot": 0.392
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "letter",
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/blueberry": {
@@ -5805,10 +6849,10 @@
    "vocabKey": "blueberry",
    "set": "colour",
    "file": "blueberry@3x.webp",
-   "svgSha1": "7a4e3bbf95ba9a530dd5aafaca65f1677d7cd1eb",
+   "svgSha1": "adb9f9f9e3ead8fdc8fd40ed5fa0f0c6d039a8b6",
    "render": {
-    "512": "d465da581e3442d64312a336e2493f44354c03bb",
-    "3x": "4dbe803d1ecd5f4d9885797e7d091e8e2c132a41"
+    "512": "b61cf1d8c3c15c70c9b5abeba1e495b889dcda76",
+    "3x": "9c3bb28958e64a6e198916f3db0c200920e2f3be"
    },
    "frame": {
     "long": 0.9616,
@@ -5817,24 +6861,34 @@
    },
    "derived": {
     "extent": [
-     0.962890625,
-     0.018229166666666668,
-     0.9524739583333334,
-     0.029296875
+     0.8079427083333334,
+     0.095703125,
+     0.9615885416666666,
+     0.024739583333333332
     ],
     "masks": {
-     "a": "0000000000780001f80fc1f00fe3f007f3e003f78001fdc003eff007f7f00ffff80ffff80ffff80ff7f83ffbfc7ffffeffffffffffffffffff7ffffe7ffffc3eff38007e00003c00",
-     "i": "0000780000f80f81f80fc3f00fe3e007f3c003f78001ffe007eff00ff7f80ffff80ffff80ffff80ff7f87ff3fe7fffffffffffffffffffffffffffff7ffffe3ffffc08ff00007e00"
+     "a": "0000300000f00003f00007f00007e0000fc000ff0003ffc007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffc3ffffc3ffffc1ffff81ffff80ffff00ffff007ffe001ff80007e00",
+     "i": "00007c0000fc0003fc0007f80007f0003fe003ffc00ffff01ffff83ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffff7ffffe7ffffe3ffffc1ffff807ffe001ff80"
     },
     "ink": {
-     "l": 0.018,
-     "t": 0.029,
-     "w": 0.962,
-     "h": 0.952,
-     "foot": 0.502
+     "l": 0.096,
+     "t": 0.025,
+     "w": 0.808,
+     "h": 0.962,
+     "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/cherry": {
@@ -5871,7 +6925,14 @@
      "foot": 0.65
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/fig": {
@@ -5908,7 +6969,21 @@
      "foot": 0.686
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word",
+     "letter"
+    ],
+    "pt": [
+     "printed under its word",
+     "letter"
+    ],
+    "it": [
+     "printed under its word",
+     "article page",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/grapefruit": {
@@ -5945,7 +7020,11 @@
      "foot": 0.685
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/lime": {
@@ -5982,7 +7061,14 @@
      "foot": 0.344
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/papaya": {
@@ -6019,7 +7105,14 @@
      "foot": 0.233
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "letter"
+    ],
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "fruits/plum": {
@@ -6056,7 +7149,11 @@
      "foot": 0.715
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "furniture/curtains": {
@@ -6093,7 +7190,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "furniture/ottoman": {
@@ -6130,7 +7231,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "furniture/table": {
@@ -6167,7 +7272,17 @@
      "foot": 0.4
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "sound"
+    ],
+    "es": [
+     "sound"
+    ],
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "hospital/bandage": {
@@ -6175,10 +7290,10 @@
    "vocabKey": "bandage",
    "set": "colour",
    "file": "bandage@3x.webp",
-   "svgSha1": "d7087c58a2fa4132faea620c459bc1a9fd6eacef",
+   "svgSha1": "8f27cbcce010a0c9f91cea82aa795abf5c8f5df2",
    "render": {
-    "512": "8ad89fed4b9bcdacd746669dec946f4efe5f42c3",
-    "3x": "03dd3c201e9140fa2805b6ad4034e1684fcf8b47"
+    "512": "8de9780d288bb8937d0b61eb3a35280670c3f00f",
+    "3x": "ee5957d70584c07c194a0461120503962497dd14"
    },
    "frame": {
     "long": 0.9538,
@@ -6188,20 +7303,20 @@
    "derived": {
     "extent": [
      0.9537760416666666,
-     0.022786458333333332,
-     0.8958333333333334,
-     0.057291666666666664
+     0.022135416666666668,
+     0.3723958333333333,
+     0.318359375
     ],
     "masks": {
-     "a": "000000001ffc003ffe003ffe003ffe003fff003fff003fff003fff003ffe003ffe001ffe001ffc001ff8003ff800fff003ffe00fffe03fff807fff001ffc0007f00000e000000000",
-     "i": "001ffe003fff003fff003fff003fff003fff003fff003fff003fff003fff003fff001ffe001ffc001ff8003ff800fff803fff007ffe01fffc0ffff807fff001ffc0007f00000e000"
+     "a": "00000000000000000000000000000000000000000000000800003e00ffff7ffffefffffe7fffe07fff807ffc00710000600000000000000000000000000000000000000000000000",
+     "i": "00000c00001c00003f0003bf003fff01ffff03ffffe7fffffffffffffffefffffefffffcfffff0ffffe0ffffc0ffffc0ffff80fffe00fff800ffe000f30000f00000700000400000"
     },
     "ink": {
-     "l": 0.023,
-     "t": 0.057,
+     "l": 0.022,
+     "t": 0.318,
      "w": 0.954,
-     "h": 0.896,
-     "foot": 0.384
+     "h": 0.373,
+     "foot": 0.084
     }
    },
    "review": {},
@@ -6249,10 +7364,10 @@
    "vocabKey": "louse",
    "set": "colour",
    "file": "louse@3x.webp",
-   "svgSha1": "292076a358789bec08ec4002078eac66c455ec63",
+   "svgSha1": "06306ae82a1eb5e8238d8ca5ce3c9c7bfc8a218b",
    "render": {
-    "512": "64c71f4863f69b02ae5949bdb7b1b7e20026d1d6",
-    "3x": "a79e0343d9cd4342941428dfb5e7ae74e5a498df"
+    "512": "36be1b28d8ecaf3fe54ad179fe9bf56379094457",
+    "3x": "9bc5e65cb8703f6e4966e8760b4424229d75b5b0"
    },
    "frame": {
     "long": 0.9466,
@@ -6261,21 +7376,21 @@
    },
    "derived": {
     "extent": [
-     0.6022135416666666,
-     0.19856770833333334,
+     0.767578125,
+     0.11588541666666667,
      0.9466145833333334,
      0.0390625
     ],
     "masks": {
-     "a": "000000000c00000800005800007e0000ff0000bd0000bd0000ff0000ff0003ffc004ff2001ff8001ff8001ff8003ffc001ff8000ff0000ff00007e00003c00001000001000002000",
-     "i": "000400000c0000bd0000ff0003dfc0027e40067e60067ee003ff801ffff833ffccc7ffe30ffff01ffff81ffff81ffff807ffe007ffe003ffc001ff8000ff00003800003000006000"
+     "a": "000000004200004200007e00043c20047e20067e6007ffe003ffc007ffe00ffff01ffff81ffff80ffff00ffff00ffff007ffe007ffe003ffc003ffc003ffc001ff8000ff00003c00",
+     "i": "00810000c300007e00187e18187e1818ff181cff380ffff00ffff03ffffc7ffffeffffff3ffffc3ffffc3ffffc7ffffe1ffff81ffff80ffff00ffff007ffe007ffe001ff8000ff00"
     },
     "ink": {
-     "l": 0.199,
+     "l": 0.116,
      "t": 0.039,
-     "w": 0.602,
+     "w": 0.768,
      "h": 0.947,
-     "foot": 0.429
+     "foot": 0.5
     }
    },
    "review": {},
@@ -6315,7 +7430,11 @@
      "foot": 0.382
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "insects and bugs/worm": {
@@ -6352,7 +7471,41 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/colander": {
@@ -6389,7 +7542,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/jar": {
@@ -6426,7 +7583,11 @@
      "foot": 0.522
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/jug": {
@@ -6463,7 +7624,14 @@
      "foot": 0.478
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/mixer": {
@@ -6500,7 +7668,11 @@
      "foot": 0.564
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/mug": {
@@ -6537,7 +7709,11 @@
      "foot": 0.39
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/pan": {
@@ -6574,7 +7750,11 @@
      "foot": 0.673
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/sponge": {
@@ -6611,7 +7791,11 @@
      "foot": 0.448
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "kitchen tools/teapot": {
@@ -6685,7 +7869,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "miscellaneous/fountain": {
@@ -6722,7 +7910,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "miscellaneous/orchard": {
@@ -6759,7 +7951,11 @@
      "foot": 0.566
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "miscellaneous/shield": {
@@ -6796,7 +7992,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "miscellaneous/straw": {
@@ -6833,7 +8033,11 @@
      "foot": 0.618
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "miscellaneous/tube": {
@@ -6870,7 +8074,11 @@
      "foot": 0.416
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "music/cymbals": {
@@ -6907,7 +8115,24 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "sound"
+    ],
+    "it": [
+     "printed under its word",
+     "sound"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "music/flute": {
@@ -6944,7 +8169,20 @@
      "foot": 0.083
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "music/stage": {
@@ -6981,7 +8219,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "music/trombone": {
@@ -7018,7 +8260,11 @@
      "foot": 0.093
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "nature bw/rabbit": {
@@ -7052,7 +8298,11 @@
      "foot": 0.514
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "occupations/chef": {
@@ -7089,7 +8339,14 @@
      "foot": 0.506
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "rhyme"
+    ],
+    "fi": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "ocean life/dolphin": {
@@ -7126,7 +8383,11 @@
      "foot": 0.88
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "ocean life/narwhal": {
@@ -7200,7 +8461,11 @@
      "foot": 0.381
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "pets/ferret": {
@@ -7237,7 +8502,11 @@
      "foot": 0.553
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "pets/gecko": {
@@ -7274,7 +8543,12 @@
      "foot": 0.593
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "printed under its word",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/letter": {
@@ -7282,10 +8556,10 @@
    "vocabKey": "letter",
    "set": "colour",
    "file": "letter@3x.webp",
-   "svgSha1": "d2d522835d3daeeeff6a720403c57f407fb3981c",
+   "svgSha1": "2422856dc1240309010948e8f6697bfe02d34e7f",
    "render": {
-    "512": "3f9eac3e885b17072e0798527c1dd4e9bb170108",
-    "3x": "f44fb9ce3c8b120d6532052c6ebf504b8ffaf5df"
+    "512": "c7d3c2881531b8dcb40de105714908d018c5bb2e",
+    "3x": "b1e842719a257329d2f50fddfb24bd9872ecc104"
    },
    "frame": {
     "long": 0.9557,
@@ -7294,24 +8568,37 @@
    },
    "derived": {
     "extent": [
-     0.8463541666666666,
-     0.07747395833333333,
+     0.9225260416666666,
+     0.0390625,
      0.9557291666666666,
-     0.024739583333333332
+     0.026041666666666668
     ],
     "masks": {
-     "a": "00003001fff83ffff83ffff83ffff83ffff83ffff83ffff83ffff83ffff83ffff83ffffc3ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1fffe00f0000",
-     "i": "001ffcfffffcfffffcfffffcfffffefffffefffffefffffefffffefffffe7ffffe7ffffe7ffffe7ffffe7fffff7fffff7fffff7fffff7fffff7fffff3fffff3fffff3fffff3ff800"
+     "a": "000080007f801fffc01fffc01fffc01fffc01fffc01fffc00fffe00ffff81ffffc3ffffc7ffffc7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe3ffffe3ffffe3ffe00380000",
+     "i": "001fc00fffc03fffc03fffc03fffc01fffc01fffe01fffe01ffff01ffffc3ffffe7ffffefffffefffffefffffeffffffffffffffffffffffff7fffff7fffff7fffff7fffe07f8000"
     },
     "ink": {
-     "l": 0.077,
-     "t": 0.025,
-     "w": 0.846,
+     "l": 0.039,
+     "t": 0.026,
+     "w": 0.923,
      "h": 0.956,
-     "foot": 0.332
+     "foot": 0.224
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "no": [
+     "letter"
+    ],
+    "nl": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/package": {
@@ -7348,7 +8635,14 @@
      "foot": 0.384
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "rhyme"
+    ],
+    "nl": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/scissors": {
@@ -7385,7 +8679,11 @@
      "foot": 0.339
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/stamp": {
@@ -7422,7 +8720,25 @@
      "foot": 0.52
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word",
+     "article page"
+    ],
+    "fi": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/tape": {
@@ -7459,7 +8775,11 @@
      "foot": 0.302
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "post office/truck": {
@@ -7496,7 +8816,18 @@
      "foot": 0.496
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word",
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "reptiles and Amphibians/cobra": {
@@ -7533,7 +8864,14 @@
      "foot": 0.41
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "letter"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "shapes/diamond": {
@@ -7641,7 +8979,11 @@
      "foot": 0.549
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/boxing": {
@@ -7675,7 +9017,11 @@
      "foot": 0.524
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/cricket": {
@@ -7743,7 +9089,11 @@
      "foot": 0.072
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/rosette": {
@@ -7777,7 +9127,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/soccer": {
@@ -7811,7 +9165,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/tennis": {
@@ -7845,7 +9203,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/towel": {
@@ -7879,7 +9244,11 @@
      "foot": 0.573
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/volleyball": {
@@ -7913,7 +9282,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "sports bw/whistle": {
@@ -7947,7 +9320,14 @@
      "foot": 0.702
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "article page"
+    ],
+    "no": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/bird": {
@@ -7984,7 +9364,14 @@
      "foot": 0.067
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/chick": {
@@ -8021,7 +9408,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/duckling": {
@@ -8058,7 +9452,11 @@
      "foot": 0.478
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/ladybug": {
@@ -8095,7 +9493,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/lamb": {
@@ -8169,7 +9571,17 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "digraph"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/rain": {
@@ -8206,7 +9618,26 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "pt": [
+     "rhyme"
+    ],
+    "nl": [
+     "letter"
+    ],
+    "sv": [
+     "sound"
+    ],
+    "da": [
+     "letter"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/snail": {
@@ -8243,7 +9674,17 @@
      "foot": 0.481
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ],
+    "sv": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "spring/sun": {
@@ -8280,7 +9721,17 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "nl": [
+     "sound"
+    ],
+    "da": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "summer/flower": {
@@ -8317,7 +9768,11 @@
      "foot": 0.489
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "summer/popsicle": {
@@ -8428,7 +9883,11 @@
      "foot": 0.309
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "summer/swimming": {
@@ -8465,7 +9924,17 @@
      "foot": 0.479
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "thanksgivinng/apple": {
@@ -8502,7 +9971,11 @@
      "foot": 0.519
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "thanksgivinng/cranberry": {
@@ -8539,7 +10012,11 @@
      "foot": 0.634
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "thanksgivinng/harvest": {
@@ -8576,7 +10053,11 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/bird": {
@@ -8613,7 +10094,24 @@
      "foot": 0.125
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "letter"
+    ],
+    "it": [
+     "letter"
+    ],
+    "nl": [
+     "letter",
+     "sound"
+    ],
+    "da": [
+     "letter"
+    ],
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/goose": {
@@ -8650,7 +10148,17 @@
      "foot": 0.471
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "printed under its word"
+    ],
+    "no": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/hawk": {
@@ -8761,7 +10269,14 @@
      "foot": 0.494
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "digraph"
+    ],
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/parrot": {
@@ -8872,7 +10387,11 @@
      "foot": 0.813
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/pigeon": {
@@ -8909,7 +10428,17 @@
      "foot": 0.388
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ],
+    "pt": [
+     "sound"
+    ],
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/seagull": {
@@ -8946,7 +10475,11 @@
      "foot": 0.812
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "Things That Fly/wasp": {
@@ -8983,7 +10516,11 @@
      "foot": 0.483
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "toys bw 2/skateboard": {
@@ -9017,7 +10554,11 @@
      "foot": 0.294
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "toys/ball": {
@@ -9054,7 +10595,17 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "rhyme"
+    ],
+    "it": [
+     "sound"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "toys/domino": {
@@ -9091,7 +10642,14 @@
      "foot": 0.432
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "sound"
+    ],
+    "sv": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "toys/girl": {
@@ -9128,7 +10686,11 @@
      "foot": 0.538
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "travel and holiday bw/umbrella": {
@@ -9162,7 +10724,11 @@
      "foot": 0.502
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "valentine bw 2/diamond": {
@@ -9196,7 +10762,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "valentine bw/angel": {
@@ -9230,7 +10800,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "valentine bw/heart": {
@@ -9264,7 +10838,14 @@
      "foot": 0.557
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "article page"
+    ],
+    "no": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vegetables/beetroot": {
@@ -9301,7 +10882,11 @@
      "foot": 0.804
     }
    },
-   "review": {},
+   "review": {
+    "fi": [
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vegetables/cabbage": {
@@ -9338,7 +10923,11 @@
      "foot": 0.712
     }
    },
-   "review": {},
+   "review": {
+    "da": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vegetables/celery": {
@@ -9375,7 +10964,88 @@
      "foot": 0.502
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "letter"
+    ],
+    "da": [
+     "letter"
+    ],
+    "no": [
+     "letter"
+    ]
+   },
+   "since": "2026-12-06"
+  },
+  "vegetables/garlic": {
+   "kind": "redraw",
+   "vocabKey": "garlic",
+   "set": "colour",
+   "file": "garlic@3x.webp",
+   "svgSha1": "88359357e8dcc730fe8c1d53b6f97a5756176cde",
+   "render": {
+    "512": "995efef7c30bc4cac67d9095649703f2ff317abb",
+    "3x": "0c47cf2e136cca3ba314bd455484ab3195cc6277"
+   },
+   "frame": {
+    "long": 0.9557,
+    "n": 20,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.7740885416666666,
+     0.11197916666666667,
+     0.955078125,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00000000200000200000300000300000700000f80001fc0003fe0007ff000fff801fff801fffc03fffc03fffc01fffc81ffff81ffff80ffff803fff801fff0007fd00003c0000180",
+     "i": "00200000600000600000600000700000f00001fc0007fe000fff003fff807fffc0ffffe0ffffe0fffff0fffff0fffff3ffffff7fffff3ffffe0ffffe07fffe00fffc0053f00001f0"
+    },
+    "ink": {
+     "l": 0.112,
+     "t": 0.028,
+     "w": 0.774,
+     "h": 0.955,
+     "foot": 0.6
+    }
+   },
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "rhyme"
+    ],
+    "it": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vegetables/mushroom": {
@@ -9412,7 +11082,17 @@
      "foot": 0.51
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "digraph"
+    ],
+    "fr": [
+     "digraph"
+    ],
+    "da": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/boat": {
@@ -9449,7 +11129,11 @@
      "foot": 0.041
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/bulldozer": {
@@ -9486,7 +11170,11 @@
      "foot": 0.473
     }
    },
-   "review": {},
+   "review": {
+    "no": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/scooter": {
@@ -9523,7 +11211,11 @@
      "foot": 0.479
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/ship": {
@@ -9560,7 +11252,24 @@
      "foot": 0.492
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word",
+     "letter"
+    ],
+    "pt": [
+     "letter"
+    ],
+    "it": [
+     "letter"
+    ],
+    "nl": [
+     "sound"
+    ],
+    "da": [
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/train": {
@@ -9597,7 +11306,17 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "sv": [
+     "letter"
+    ],
+    "nl": [
+     "sound"
+    ],
+    "no": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "vehicles/van": {
@@ -9634,7 +11353,12 @@
      "foot": 0.51
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/boots": {
@@ -9671,7 +11395,14 @@
      "foot": 0.353
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/coat": {
@@ -9708,7 +11439,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/hat": {
@@ -9745,7 +11480,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/jacket": {
@@ -9782,7 +11521,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/lightning": {
@@ -9819,7 +11565,11 @@
      "foot": 0.371
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/moon": {
@@ -9856,7 +11606,11 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/pinwheel": {
@@ -9893,7 +11647,11 @@
      "foot": 0.526
     }
    },
-   "review": {},
+   "review": {
+    "nl": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/puddle": {
@@ -9930,7 +11688,21 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word",
+     "article page"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/sun": {
@@ -9967,7 +11739,14 @@
      "foot": 0.499
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "weather/thunderstorm": {
@@ -10004,7 +11783,18 @@
      "foot": 0.504
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "printed under its word"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/cabin": {
@@ -10041,7 +11831,23 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "sv": [
+     "sound"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/coat": {
@@ -10078,7 +11884,14 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "printed under its word"
+    ],
+    "fi": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/earmuffs": {
@@ -10115,7 +11928,17 @@
      "foot": 0.505
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "letter"
+    ],
+    "da": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/fox": {
@@ -10152,7 +11975,14 @@
      "foot": 0.545
     }
    },
-   "review": {},
+   "review": {
+    "pt": [
+     "sound"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/hockey": {
@@ -10189,7 +12019,17 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ],
+    "es": [
+     "letter"
+    ],
+    "fi": [
+     "digraph"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/scarf": {
@@ -10226,7 +12066,11 @@
      "foot": 0.47
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "article page"
+    ]
+   },
    "since": "2026-12-06"
   },
   "winter/sledding": {
@@ -10263,7 +12107,11 @@
      "foot": 0.542
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/armadillo": {
@@ -10300,7 +12148,15 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "letter"
+    ],
+    "pt": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/bison": {
@@ -10337,7 +12193,83 @@
      "foot": 0.643
     }
    },
-   "review": {},
+   "review": {
+    "fr": [
+     "sound"
+    ]
+   },
+   "since": "2026-12-06"
+  },
+  "zoo animals/cheetah": {
+   "kind": "redraw",
+   "vocabKey": "cheetah",
+   "set": "colour",
+   "file": "cheetah@3x.webp",
+   "svgSha1": "317b5a9b3e61a545aa6266c93eb2993304c75005",
+   "render": {
+    "512": "78873a77085c3de570b50f7cb3e37d3b27da3d1a",
+    "3x": "e82bb169b300e73cd28b8042c98efdc8e99631a8"
+   },
+   "frame": {
+    "long": 0.959,
+    "n": 20,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.9583333333333334,
+     0.018880208333333332,
+     0.7955729166666666,
+     0.10872395833333333
+    ],
+    "masks": {
+     "a": "000000000000440000fe00007c0000fc00007c00007f00003ffe001fffe00fffe00ffff007fff803c3e803c1e801c1e801c1e801c1c801c1cc01c1c701c1c003c3c0000000000000",
+     "i": "fc0000fc0000fc0000fc0000fc0000fe00007f00007fff003fffe01ffff00ffff00ffff807f7f803c1fc03c1ec03c1ec03c1ec03c1ec03c1ec03c1e403c1c603c1c303c1c003c1c0"
+    },
+    "ink": {
+     "l": 0.019,
+     "t": 0.109,
+     "w": 0.958,
+     "h": 0.796,
+     "foot": 0.501
+    }
+   },
+   "review": {
+    "en": [
+     "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
+    ],
+    "fr": [
+     "printed under its word"
+    ],
+    "es": [
+     "printed under its word"
+    ],
+    "pt": [
+     "printed under its word"
+    ],
+    "it": [
+     "printed under its word",
+     "spelling"
+    ],
+    "nl": [
+     "printed under its word"
+    ],
+    "sv": [
+     "printed under its word"
+    ],
+    "da": [
+     "printed under its word"
+    ],
+    "no": [
+     "printed under its word"
+    ],
+    "fi": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/chimpanzee": {
@@ -10411,7 +12343,11 @@
      "foot": 0.602
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/jaguar": {
@@ -10448,7 +12384,15 @@
      "foot": 0.508
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "sound"
+    ],
+    "pt": [
+     "printed under its word",
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/lemur": {
@@ -10485,7 +12429,12 @@
      "foot": 0.498
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "printed under its word",
+     "letter"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/moose": {
@@ -10522,7 +12471,11 @@
      "foot": 0.693
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/otter": {
@@ -10559,7 +12512,35 @@
      "foot": 0.526
     }
    },
-   "review": {},
+   "review": {
+    "en": [
+     "printed under its word",
+     "letter"
+    ],
+    "de": [
+     "printed under its word",
+     "letter",
+     "sound",
+     "spelling"
+    ],
+    "es": [
+     "letter",
+     "sound"
+    ],
+    "pt": [
+     "sound"
+    ],
+    "it": [
+     "sound"
+    ],
+    "nl": [
+     "letter"
+    ],
+    "sv": [
+     "letter",
+     "spelling"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/reindeer": {
@@ -10596,7 +12577,11 @@
      "foot": 0.594
     }
    },
-   "review": {},
+   "review": {
+    "it": [
+     "sound"
+    ]
+   },
    "since": "2026-12-06"
   },
   "zoo animals/snake": {
@@ -10633,7 +12618,11 @@
      "foot": 0.493
     }
    },
-   "review": {},
+   "review": {
+    "es": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   }
  }

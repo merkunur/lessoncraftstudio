@@ -71,7 +71,7 @@ for (const d of live) {
   };
   const sameWords = words(a) === words(b);
   const same = sameWords && pics(await pdfpics(fs.readFileSync(old))) === pics(await pdfpics(fs.readFileSync(fresh))) && (!POSITIONS || boxes(old) === boxes(fresh));
-  if (same && !KEEP_ALL) { s.same++; drop.push({ dir, d }); continue; }
+  if (same && !KEEP_ALL) { s.same++; drop.push({ dir, d }); console.log('same ' + d.loc + ' ' + d.slug); continue; }
   if (same) s.same++; else s.changed++;   // --keep-all: kept, but counted as unchanged
   if (!sameWords) { wordsChanged++; s.words = (s.words || 0) + 1; if (wordsChanged <= 10 || process.argv.includes('--list-words')) console.log('words differ ' + d.loc + ' ' + d.deck_id); }
   const m = JSON.parse(zip.readAsText('manifest.json'));

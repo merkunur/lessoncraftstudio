@@ -125,7 +125,7 @@ const CLOZE = {
         predicateKind: 'verb', pic: { theme: 'Things That Fly', noun: 'helicopter' }, picOpened: true, signedExclusive: true },
       { id: 'sailboat-lake', noun: 'sailboat', form: 'sg', text: 'The {gap} sails across the lake.', fits: ['sailboat', 'boat', 'ship', 'yacht'], foil: 'canoe',
         predicateKind: 'verb', pic: { theme: 'beach', noun: 'sailboat' }, picOpened: true, signedExclusive: true },
-      { id: 'train-tracks', noun: 'train', form: 'sg', text: 'The {gap} rolls along the railway tracks.', fits: ['train', 'subway'], foil: 'bus',
+      { id: 'train-tracks', noun: 'train', form: 'sg', text: 'The {gap} rolls along the railroad tracks.', fits: ['train', 'subway'], foil: 'bus',
         predicateKind: 'verb', pic: { theme: 'vehicles', noun: 'train' }, picOpened: true, signedExclusive: true },
       { id: 'kite-wind', noun: 'kite', form: 'sg', text: '{name} flies the {gap} on a windy day.', fits: ['kite'], foil: 'ball',
         predicateKind: 'verb', pic: { theme: 'toys', noun: 'kite' }, picOpened: true, signedExclusive: true },

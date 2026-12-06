@@ -1665,7 +1665,7 @@
           "theme": "pets",
           "noun": "lizard",
           "vocabKey": "lizard",
-          "word": "lagarto",
+          "word": "lagartija",
           "gaps": [
             {
               "from": 2,
@@ -1674,7 +1674,7 @@
           ],
           "g": "g",
           "side": "rule",
-          "plural": "lagartos",
+          "plural": "lagartijas",
           "pluralGap": null
         },
         {

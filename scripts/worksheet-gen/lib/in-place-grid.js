@@ -53,4 +53,14 @@ function wrap(spec) {
   spec.build = inPlaceGridBuild;
   return spec;
 }
-module.exports = { wrap, keyOf, merge, map, current, dropped };
+/**
+ * (live fix round 10b, 2026-12-06, RULINGS-10b B) `poolAdd`: { "<page theme>": ["<theme>/<noun>", …] } — library drawings of another
+ * theme that join that page's theme pool (lib/b2-common.js entriesFor), drawn from their own file (b2-common fileUri). A theme
+ * pool one noun short for a page whose word fault left it (de classroom: the stapler «Tacker») takes a measured, read noun.
+ * Returns [{ theme, noun }] for the page building now, or [].
+ */
+const added = (theme) => {
+  const a = _cur && _cur.poolAdd && _cur.poolAdd[theme];
+  return Array.isArray(a) ? a.map((k) => { const i = k.lastIndexOf('/'); return { theme: k.slice(0, i), noun: k.slice(i + 1) }; }) : [];
+};
+module.exports = { wrap, keyOf, merge, map, current, dropped, added };

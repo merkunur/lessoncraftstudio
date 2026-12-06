@@ -119,13 +119,54 @@ function deaf(item, L, where) {
   return m === 'all' || (m === 'initial' && where === 'initial');
 }
 /** a hit: heard at the start (an initial hit, or an 'any' hit that begins with the letter), else inside */
-const deafHit = (item, L, hitPos) => deaf(item, L, hitPos === 'initial' || (hitPos === 'any' && (item.graphemes || [])[0] === L) ? 'initial' : 'inner');
+const deafHit = (item, L, hitPos) => deaf(item, L, hitPos === 'initial' || (hitPos === 'any' && (item.graphemes || [])[0] === L) ? 'initial' : 'inner')
+  || (hitPos === 'medial' && misheardAt(item, L, 1)) || (hitPos === 'final' && misheardAt(item, L, 2));   // round 10b: heard there (heardPos below)
+// live fix round 10b (2026-12-06, REVIEW-10B: en «knife» f keyed middle, no «blad» a keyed middle, pt «urso» u keyed at the
+// start, pt foils «vaso», «oval» on «termina com o som de U»): where the child HEARS the letter can differ from where it is
+// written. (1) heard last: the letter is followed only by a silent letter (en a consonant before a final silent e; da/no a
+// letter before a final letter unheard-letters.json marks 'all' for that word, «blad») — so it is heard at the END, not in the
+// middle. (2) heard again: pt final unstressed -o/-os/-l is said [u]/[w], -e/-es [i] — the sound of u / i heard at the end of
+// a word that does not write it there. A position card is keyed only where the letter is heard and nowhere else; a foil never
+// carries the page's sound. Swapped after the draw like round 7, so a page that drew none keeps its draw byte for byte.
+const VOWELS = 'aeiouyæøåäö';
+function heardPos(item, L) {
+  if (_uRead || !item || !item.word || !Array.isArray(item.graphemes)) return null;
+  const g = item.graphemes, at = g.indexOf(L), n = g.length;
+  if (at < 0) return null;
+  let pos = at === 0 ? 0 : at === n - 1 ? 2 : 1;
+  if (at === n - 2 && n >= 3) {
+    const last = g[n - 1];
+    if (_uLoc === 'en' && last === 'e' && !VOWELS.includes(L)) pos = 2;
+    if ((_uLoc === 'da' || _uLoc === 'no') && ((unheardMap()[_uLoc] || {})[last] || {})[item.word] === 'all') pos = 2;
+  }
+  const out = new Set([pos]);
+  for (const q of alsoHeard(item, L)) out.add(q);
+  return out;
+}
+/** the positions (2 = end) where L's SOUND is heard in a word that does not write L there (pt final -o/-l → u, -e → i) */
+function alsoHeard(item, L) {
+  if (_uRead || !item || !item.word) return [];
+  if ((((unheardMap()._carries || {})[_uLoc] || {})[L] || []).includes(item.word)) return [1];   // da «grankogle» carries ng
+  if (_uLoc === 'en' && L === 's' && /x/.test(String(item.word).toLowerCase()) && !String(item.word).toLowerCase().startsWith('x')) return [1];   // x is said k+s: saxophone (REVIEW-10F)
+  if (_uLoc !== 'pt') return [];
+  const w = String(item.word).toLocaleLowerCase('pt');
+  if (L === 'u' && !w.endsWith('u') && /(o|os|l)$/.test(w)) return [2];
+  if (L === 'i') { const q = []; if (!w.startsWith('i') && /^e[sx]/.test(w)) q.push(0); if (!w.endsWith('i') && /(e|es)$/.test(w)) q.push(2); return q; }   // re-check: pt «esponja», «escadas» begin [is]
+  return [];
+}
+/** a position card keyed at p: the letter is heard at p and nowhere else */
+const misheardAt = (item, L, p) => { const h = heardPos(item, L); return !!h && (h.size !== 1 || !h.has(p)); };
+/** a foil that carries the page's sound where the word does not write the letter */
+const foilSounds = (item, L) => alsoHeard(item, L).length > 0;
+const swapFoils = (list, pool, L, used) => swapDeaf(list, pool, () => true, (x) => foilSounds(x, L), used);
 /** in place first: the judged spare words of letter L (another block of the same bank, data _spare) — only when the page's own run out */
 function spareFor(L) {
   const words = (((unheardMap()._spare || {})[_uLoc] || {})[L]) || [];
-  if (!words.length || !_uBank) return [];
+  if ((!words.length && !(((unheardMap()._spareItems || {})[_uLoc] || {})[L])) || !_uBank) return [];
   const out = [];
   for (const w of words) for (const b of _uBank.letters || []) { const it = (b.items || []).find((i) => i.word === w && Array.isArray(i.graphemes)); if (it) { out.push(it); break; } }
+  // round 10b: judged spare words that sit in no block of the bank (data _spareItems: full items, picture + graphemes)
+  for (const it of (((unheardMap()._spareItems || {})[_uLoc] || {})[L]) || []) if (!out.some((x) => x.word === it.word)) out.push(it);
   return out;
 }
 /** the words in which the letter is not heard → the first word of pool (its own order) that passes ok, is heard, is not on the page */
@@ -289,6 +330,12 @@ function pickHits(rng, block, cfg, level) {
   return swapDeaf(hits, cand.concat(sp), () => true, (x) => deafHit(x, block.L, cfg.hitPos || 'initial'), new Set(hits.map((x) => x.word)));
 }
 function pickFoils(rng, block, cfg, hits) {
+  const got = pickFoils0(rng, block, cfg, hits), L = block.L;   // round 10b: a foil never carries the page's sound
+  if (!got.some((x) => foilSounds(x, L))) return got;
+  const pool = (cfg.foilPolicy === 'initial' ? block.items.filter((i) => i.graphemes[0] === L && i.graphemes.indexOf(L, 1) < 0) : block.foils.filter((f) => !fold(f.word).includes(L)));
+  return swapFoils(got, pool, L, new Set([...hits, ...got].map((x) => x.word)));
+}
+function pickFoils0(rng, block, cfg, hits) {
   const L = block.L;
   const clean = block.foils.filter((f) => !fold(f.word).includes(L));
   const nFoils = cfg.n - cfg.hits;
@@ -366,8 +413,9 @@ function pickPositions(rng, block, cfg, mode) {
   const used2 = new Set(out.map((x) => x.word));
   const out2 = out.map((x) => {
     const where = x.pos3 === 0 ? 'initial' : 'inner';
-    if (!deaf(x, L, where)) return x;
-    const r = once.concat(spareFor(L).filter((i) => occursOnce(i, L, mode))).find((y) => positionOf(y, L, mode) === x.pos3 && !deaf(y, L, where) && !used2.has(y.word));
+    const bad = (y) => deaf(y, L, where) || (mode !== 'syllable' && misheardAt(y, L, x.pos3));   // round 10b: heard there, and only there
+    if (!bad(x)) return x;
+    const r = once.concat(spareFor(L).filter((i) => occursOnce(i, L, mode))).find((y) => positionOf(y, L, mode) === x.pos3 && !bad(y) && !used2.has(y.word));
     if (!r) throw new Error(`K-317: no once-only word left in which ${L} is heard at the ${['beginning', 'middle', 'end'][x.pos3]}, to replace "${x.word}" (refuse)`);
     used2.add(r.word);
     return { ...r, pos3: x.pos3 };
@@ -498,7 +546,7 @@ module.exports = {
       const p = d.positions;
       const mode = p.mode || bank.positionMode || 'letter';
       const showWord = !!bank.showWordInPositions;
-      const posPred = (q) => (x) => block.items.includes(x) && Array.isArray(x.graphemes) && occursOnce(x, L, mode) && positionOf(x, L, mode) === q && !deaf(x, L, q === 0 ? 'initial' : 'inner');
+      const posPred = (q) => (x) => block.items.includes(x) && Array.isArray(x.graphemes) && occursOnce(x, L, mode) && positionOf(x, L, mode) === q && !deaf(x, L, q === 0 ? 'initial' : 'inner') && !(mode !== 'syllable' && misheardAt(x, L, q));
       const items = slotCards(ctx, pickPositions(rng, block, p, mode).map((it) => ({ ...it, _kind: 'pos' + it.pos3 })), { pos0: posPred(0), pos1: posPred(1), pos2: posPred(2) }, block.items, (old) => ({ pos3: old.pos3 }));
       const html = items.map((it, ii) => stampOf(items, ii, positionCard({
         src: fileUri(it.theme, it.noun), vocabKey: it.key, word: it.word, graphemes: it.graphemes, pos: it.pos3,
@@ -582,6 +630,10 @@ module.exports = {
       // zone 2 — the hunt (base / face 2 / face 5)
       let hits = face === 'unit' ? unitHits(rng, block, d.hunt, d.unit) : pickHits(rng, block, d.hunt, level);
       let foils = face === 'unit' ? unitFoils(rng, block, d.hunt, d.unit) : pickFoils(rng, block, d.hunt, hits);
+      if (face === 'unit' && foils.some((x) => foilSounds(x, L))) {   // round 10b: a foil never carries the unit's sound
+        const uPool = (block.foils || []).filter((f) => !fold(f.word).includes(L) && !(f.graphemes || []).includes(L));
+        foils = swapFoils(foils, uPool, L, new Set([...hits, ...foils].map((x) => x.word)));
+      }
       if (face === 'unit' && [...hits, ...foils].some((x) => x.retired)) {
         // a published page that drew a retired word: the same draw's rule, the first word of the list not on the page
         const K = huntKinds('unit', block, d, level, hitPos), used = new Set([...hits, ...foils].filter((x) => !x.retired).map((x) => x.word));

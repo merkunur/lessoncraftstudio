@@ -23,6 +23,8 @@ const MANIFEST = path.join(CACHE, 'manifest.json');
 //   is a woman — female-singer, de «Sängerin», fr «Chanteuse», pt «Cantora», nl «Zangeres»; occupations/singer, a man, keeps singer)
 //   (REVIEW-14: the camping kettle is a STOVETOP kettle — stovetop-kettle, de «Wasserkessel», nl «fluitketel», sv «kittel», da «kedel»,
 //   no «kjele», fi «pannu»; it stays off the naming pages there: children say «teapot»)
+//   (RULINGS-10b B: the beach chair is a folding DECK chair — deck-chair, de «Liegestuhl», it «Sdraio», nl «Ligstoel», sv/no «Solstol»,
+//   da «Liggestol», fi «Aurinkotuoli»; the plain chair stays right for the house and classroom chairs)
 // its pages keep their layout and print the right word.
 //   2026-11-25: space bw/sky is a crescent MOON with two stars (the theme has no other moon).
 // (space/venus, a banded orange planet, was weighed and KEPT: Venus is drawn with swirled cloud bands in picture books
@@ -32,7 +34,14 @@ const MANIFEST = path.join(CACHE, 'manifest.json');
 //   the key «mail-truck» (de/nl Postauto, sv/da/no Postbil, it Furgone postale, fr Camion postal …); the key «truck» stays right for
 //   the vehicles and toys trucks.
 const WRONG_PICTURES = { 'Things That Fly': ['firefly'], 'kitchen tools': ['timer'], vegetables: ['turnip'] };
-const RENAMED_PICTURES = { 'space bw': { sky: 'moon' }, 'post office': { truck: 'mail-truck' }, winter: { hat: 'beanie' }, music: { singer: 'female-singer' }, camping: { kettle: 'stovetop-kettle' } };
+const RENAMED_PICTURES = { 'space bw': { sky: 'moon' }, 'post office': { truck: 'mail-truck' }, winter: { hat: 'beanie' }, music: { singer: 'female-singer' }, camping: { kettle: 'stovetop-kettle' }, beach: { chair: 'deck-chair' } };
+// A rename that acts on LISTED pages only (live fix round 10b, FIX-10b): the drawing takes its new key while a page whose
+// data/literacy/in-place-grid.json entry names it in `rename` builds; every other build reads the old key, as before. Measured
+// (r10/fix10c): the global beach/chair → deck-chair rename moved 96 live beach pages that never show the chair, because the new
+// word («Liegestuhl», «Deck chair» …) leaves or enters a word-length / phrase / sound-box pool and every draw after it shifts.
+// The pages that show the chair, and the held pages of the ruling, are listed (r10/rename10c.js).
+const RENAMED_ON_LISTED = { 'beach/chair': true };
+const renamedHere = (pic) => { const c = require('../lib/in-place-grid.js').current(); return !!(c && Array.isArray(c.rename) && c.rename.includes(pic)); };
 let _manifest = null;
 function manifest() {
   if (!_manifest) {
@@ -44,7 +53,14 @@ function manifest() {
     }
     for (const [theme, names] of Object.entries(RENAMED_PICTURES)) {
       const t = _manifest.themes && _manifest.themes[theme];
-      if (t && t.nouns) for (const [n, key] of Object.entries(names)) if (t.nouns[n]) t.nouns[n] = Object.assign({}, t.nouns[n], { vocabKey: key });
+      if (t && t.nouns) for (const [n, key] of Object.entries(names)) {
+        if (!t.nouns[n]) continue;
+        if (!RENAMED_ON_LISTED[theme + '/' + n]) { t.nouns[n] = Object.assign({}, t.nouns[n], { vocabKey: key }); continue; }
+        const e = Object.assign({}, t.nouns[n]), old = e.vocabKey, pic = theme + '/' + n;
+        delete e.vocabKey;
+        Object.defineProperty(e, 'vocabKey', { enumerable: true, configurable: true, get: () => (renamedHere(pic) ? key : old) });
+        t.nouns[n] = e;
+      }
     }
     applyColourArt(_manifest, removed);
   }

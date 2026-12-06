@@ -214,7 +214,7 @@
           "theme": "pets",
           "noun": "lizard",
           "key": "lizard",
-          "word": "lagarto",
+          "word": "lagartija",
           "graphemes": [
             "l",
             "a",
@@ -222,12 +222,15 @@
             "a",
             "r",
             "t",
-            "o"
+            "i",
+            "j",
+            "a"
           ],
           "split": [
             "la",
             "gar",
-            "to"
+            "ti",
+            "ja"
           ],
           "pos": 0
         },

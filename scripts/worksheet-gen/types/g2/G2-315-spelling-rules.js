@@ -128,7 +128,11 @@ const badOnPage = (loc, ruleId, p) => !!p.retired || reviewExcluded(loc, ruleId,
  * draw (the REVIEW_EXCLUDE contract above).
  */
 function itemsFor(rule, published) {
-  const items = rule.items || [];
+  // (live fix round 10b, RULINGS-10b C: a LISTED page's own extra items of a rule — data/literacy/in-place-grid.json
+  // `ruleAdd: { <rule id>: [items] }`, library drawings in the bank's item shape; every other page reads the rule as it is)
+  const ip = require('../../lib/in-place-grid.js').current();
+  const add = ip && ip.ruleAdd && rule && ip.ruleAdd[rule.id];
+  const items = Array.isArray(add) && add.length ? [...(rule.items || []), ...add] : (rule.items || []);
   if (!published || !Array.isArray(rule.retired) || !rule.retired.length) return items;
   const out = items.slice();
   for (const r of rule.retired.slice().sort((a, b) => a.at - b.at)) out.splice(r.at, 0, { ...r.item, retired: true });

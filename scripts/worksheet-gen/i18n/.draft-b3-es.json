@@ -877,7 +877,7 @@
        "theme": "pets",
        "noun": "lizard",
        "key": "lizard",
-       "word": "lagarto",
+       "word": "lagartija",
        "graphemes": [
         "l",
         "a",
@@ -885,12 +885,15 @@
         "a",
         "r",
         "t",
-        "o"
+        "i",
+        "j",
+        "a"
        ],
        "split": [
         "la",
         "gar",
-        "to"
+        "ti",
+        "ja"
        ],
        "pos": 0
       },
@@ -8824,7 +8827,11 @@
      ],
      [
       "t",
-      "o"
+      "i"
+     ],
+     [
+      "j",
+      "a"
      ]
     ],
     "llama": [
@@ -15437,12 +15444,13 @@
      "words": [
       {
        "key": "lizard",
-       "word": "lagarto",
+       "word": "lagartija",
        "unit": "la",
        "split": [
         "la",
         "gar",
-        "to"
+        "ti",
+        "ja"
        ]
       },
       {
@@ -18221,11 +18229,12 @@
     },
     {
      "key": "lizard",
-     "word": "lagarto",
+     "word": "lagartija",
      "split": [
       "la",
       "gar",
-      "to"
+      "ti",
+      "ja"
      ]
     },
     {
@@ -24650,7 +24659,7 @@
        "theme": "pets",
        "noun": "lizard",
        "vocabKey": "lizard",
-       "word": "lagarto",
+       "word": "lagartija",
        "gaps": [
         {
          "from": 2,
@@ -24659,7 +24668,7 @@
        ],
        "g": "g",
        "side": "rule",
-       "plural": "lagartos",
+       "plural": "lagartijas",
        "pluralGap": null
       },
       {
@@ -28006,9 +28015,9 @@
      "reviewed": true
     },
     "lizard": {
-     "name": "Lagarto",
-     "title": "Lagarto",
-     "def": "El lagarto",
+     "name": "Lagartija",
+     "title": "Lagartija",
+     "def": "La lagartija",
      "nom": null,
      "ade": null,
      "reviewed": true

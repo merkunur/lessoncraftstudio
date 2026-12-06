@@ -1,14 +1,14 @@
 {
   "locale": "fi",
-  "generated_at": "2026-11-04T12:44:13.416Z",
+  "generated_at": "2026-12-06T17:38:53.479Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
     "rule-based-phonotactic-syllabifier",
     "vocabulary-phonics-syl-cross-check"
   ],
-  "count_approved": 1122,
-  "count_quarantined": 143,
+  "count_approved": 1124,
+  "count_quarantined": 150,
   "entries": [
     {
       "key": "accordion",
@@ -7849,18 +7849,18 @@
     },
     {
       "key": "earmuffs",
-      "word": "korvalapput",
+      "word": "korvalaput",
       "split": [
         "kor",
         "va",
-        "lap",
+        "la",
         "put"
       ],
       "count": 4,
       "chunks": [
         "kor",
         "va",
-        "lap",
+        "la",
         "put"
       ],
       "sources_agreed": [
@@ -8514,6 +8514,28 @@
       "chunks": [
         "höy",
         "hen"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 3,
+      "rule_authoritative": true
+    },
+    {
+      "key": "female-singer",
+      "word": "laulaja",
+      "split": [
+        "lau",
+        "la",
+        "ja"
+      ],
+      "count": 3,
+      "chunks": [
+        "lau",
+        "la",
+        "ja"
       ],
       "sources_agreed": [
         "TeX",
@@ -18844,6 +18866,31 @@
       ],
       "total_agreed": 3,
       "rule_authoritative": true
+    },
+    {
+      "key": "rock",
+      "word": "kivi",
+      "split": [
+        "ki",
+        "vi"
+      ],
+      "count": 2,
+      "chunks": [
+        "ki",
+        "vi"
+      ],
+      "sources_agreed": [
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 2,
+      "rule_authoritative": true,
+      "notes": {
+        "tex_disagreed_with_rule": true,
+        "tex_split": [
+          "kivi"
+        ]
+      }
     },
     {
       "key": "rocket",

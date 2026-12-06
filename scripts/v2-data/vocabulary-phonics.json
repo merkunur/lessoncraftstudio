@@ -4475,9 +4475,9 @@
       "lc": 9
     },
     "sv": {
-      "syl": 2,
-      "pat": "CVCVC",
-      "lc": 6
+      "syl": 3,
+      "pat": "CVCCVCCVCC",
+      "lc": 10
     },
     "da": {
       "syl": 3,
@@ -23617,9 +23617,9 @@
       "lc": 9
     },
     "de": {
-      "syl": 3,
-      "pat": "VCCVCCCVC",
-      "lc": 9
+      "syl": 2,
+      "pat": "CVCCV",
+      "lc": 5
     },
     "fr": {
       "syl": 4,
@@ -39373,9 +39373,9 @@
       "lc": 6
     },
     "es": {
-      "syl": 3,
-      "pat": "CVCVCCV",
-      "lc": 7
+      "syl": 4,
+      "pat": "CVCVCCVCV",
+      "lc": 9
     },
     "pt": {
       "syl": 3,
@@ -53199,9 +53199,9 @@
       "lc": 9
     },
     "da": {
-      "syl": 1,
-      "pat": "CVC",
-      "lc": 4
+      "syl": 3,
+      "pat": "CVCCCVCCV",
+      "lc": 9
     },
     "no": {
       "syl": 3,
@@ -57124,9 +57124,9 @@
       "lc": 8
     },
     "da": {
-      "syl": 4,
-      "pat": "CVCVCVCCVC",
-      "lc": 10
+      "syl": 3,
+      "pat": "CVCVCVCC",
+      "lc": 8
     },
     "no": {
       "syl": 4,
@@ -57190,9 +57190,9 @@
       "lc": 8
     },
     "da": {
-      "syl": 4,
-      "pat": "CVCVCVCCVC",
-      "lc": 10
+      "syl": 3,
+      "pat": "CVCVCVCC",
+      "lc": 8
     },
     "no": {
       "syl": 4,
@@ -60325,6 +60325,41 @@
       "lc": 12
     }
   },
+  "female-singer": {
+    "en": {
+      "syl": 2,
+      "pat": "CVCVC",
+      "lc": 6,
+      "onset": "s",
+      "rime": "inger",
+      "vs": "short_i"
+    },
+    "es": {
+      "syl": 3,
+      "pat": "CVCCVCCV",
+      "lc": 8
+    },
+    "it": {
+      "syl": 3,
+      "pat": "CVCCVCCV",
+      "lc": 8
+    },
+    "da": {
+      "syl": 2,
+      "pat": "CVCVC",
+      "lc": 6
+    },
+    "no": {
+      "syl": 2,
+      "pat": "CVCVC",
+      "lc": 6
+    },
+    "fi": {
+      "syl": 3,
+      "pat": "CVCVCV",
+      "lc": 7
+    }
+  },
   "singer": {
     "en": {
       "syl": 2,
@@ -60962,9 +60997,9 @@
       "lc": 5
     },
     "da": {
-      "syl": 2,
-      "pat": "CCVCV",
-      "lc": 5
+      "syl": 1,
+      "pat": "CVCC",
+      "lc": 4
     },
     "no": {
       "syl": 2,
@@ -72679,9 +72714,9 @@
       "lc": 5
     },
     "nl": {
-      "syl": 1,
-      "pat": "CVCC",
-      "lc": 4
+      "syl": 2,
+      "pat": "CVCVC",
+      "lc": 5
     },
     "sv": {
       "syl": 1,

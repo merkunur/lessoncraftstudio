@@ -1,14 +1,14 @@
 {
   "locale": "es",
-  "generated_at": "2026-11-04T12:44:12.659Z",
+  "generated_at": "2026-12-06T17:38:53.286Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
     "rule-based-phonotactic-syllabifier",
     "vocabulary-phonics-syl-cross-check"
   ],
-  "count_approved": 945,
-  "count_quarantined": 320,
+  "count_approved": 946,
+  "count_quarantined": 328,
   "entries": [
     {
       "key": "acorn",
@@ -7373,6 +7373,28 @@
       "rule_authoritative": true
     },
     {
+      "key": "female-singer",
+      "word": "cantante",
+      "split": [
+        "can",
+        "tan",
+        "te"
+      ],
+      "count": 3,
+      "chunks": [
+        "can",
+        "tan",
+        "te"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 3,
+      "rule_authoritative": true
+    },
+    {
       "key": "fence",
       "word": "cerca",
       "split": [
@@ -11630,17 +11652,19 @@
     },
     {
       "key": "lizard",
-      "word": "lagarto",
+      "word": "lagartija",
       "split": [
         "la",
         "gar",
-        "to"
+        "ti",
+        "ja"
       ],
-      "count": 3,
+      "count": 4,
       "chunks": [
         "la",
         "gar",
-        "to"
+        "ti",
+        "ja"
       ],
       "sources_agreed": [
         "TeX",
@@ -20673,15 +20697,15 @@
     },
     {
       "key": "us",
-      "word": "eE.UU.",
+      "word": "eE. UU.",
       "split": [
-        "ee",
-        ".uu."
+        "ee.",
+        "uu."
       ],
       "count": 2,
       "chunks": [
-        "ee",
-        ".uu."
+        "ee.",
+        "uu."
       ],
       "sources_agreed": [
         "rule",
@@ -20692,7 +20716,7 @@
       "notes": {
         "tex_disagreed_with_rule": true,
         "tex_split": [
-          "ee.uu."
+          "ee. uu."
         ]
       }
     },

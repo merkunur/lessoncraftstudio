@@ -1,14 +1,14 @@
 {
   "locale": "en",
-  "generated_at": "2026-11-04T12:44:12.437Z",
+  "generated_at": "2026-12-06T17:38:53.150Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
     "rule-based-phonotactic-syllabifier",
     "vocabulary-phonics-syl-cross-check"
   ],
-  "count_approved": 912,
-  "count_quarantined": 353,
+  "count_approved": 913,
+  "count_quarantined": 361,
   "entries": [
     {
       "key": "acorn",
@@ -1757,15 +1757,15 @@
     },
     {
       "key": "biscuit",
-      "word": "biscuit",
+      "word": "cookie",
       "split": [
-        "bis",
-        "cuit"
+        "cook",
+        "ie"
       ],
       "count": 2,
       "chunks": [
-        "bis",
-        "cuit"
+        "cook",
+        "ie"
       ],
       "sources_agreed": [
         "TeX",
@@ -6772,6 +6772,31 @@
         "tex_split": [
           "feath",
           "er"
+        ]
+      }
+    },
+    {
+      "key": "female-singer",
+      "word": "singer",
+      "split": [
+        "sin",
+        "ger"
+      ],
+      "count": 2,
+      "chunks": [
+        "sin",
+        "ger"
+      ],
+      "sources_agreed": [
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 2,
+      "rule_authoritative": true,
+      "notes": {
+        "tex_disagreed_with_rule": true,
+        "tex_split": [
+          "singer"
         ]
       }
     },

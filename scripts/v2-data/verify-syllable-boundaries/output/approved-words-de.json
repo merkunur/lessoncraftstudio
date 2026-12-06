@@ -1,6 +1,6 @@
 {
   "locale": "de",
-  "generated_at": "2026-11-04T22:26:24.749Z",
+  "generated_at": "2026-12-06T17:38:53.224Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -9,7 +9,7 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-de"
   ],
-  "count_approved": 1032,
+  "count_approved": 1041,
   "count_quarantined": 233,
   "entries": [
     {
@@ -3507,6 +3507,33 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/bʁoːt/"
+    },
+    {
+      "key": "bridge",
+      "word": "Brücke",
+      "split": [
+        "brü",
+        "cke"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "ü"
+        ],
+        [
+          "ck",
+          "e"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈbʁʏkə/"
     },
     {
       "key": "briefcase",
@@ -10137,28 +10164,21 @@
     },
     {
       "key": "evergreen",
-      "word": "Immergrün",
+      "word": "Tanne",
       "split": [
-        "im",
-        "mer",
-        "grün"
+        "tan",
+        "ne"
       ],
-      "count": 3,
+      "count": 2,
       "chunks": [
         [
-          "i",
-          "m"
-        ],
-        [
-          "m",
-          "e",
-          "r"
-        ],
-        [
-          "g",
-          "r",
-          "ü",
+          "t",
+          "a",
           "n"
+        ],
+        [
+          "n",
+          "e"
         ]
       ],
       "sources_agreed": [
@@ -10168,7 +10188,7 @@
         "Wiktionary-syl-count"
       ],
       "total_agreed": 4,
-      "wiktionary_ipa": "[ˈʔɪmərˌɡryːn]"
+      "wiktionary_ipa": "/ˈtanə/"
     },
     {
       "key": "excavator",
@@ -10510,6 +10530,39 @@
       "wiktionary_ipa": "/ˈfeːdəʁ/"
     },
     {
+      "key": "female-singer",
+      "word": "Sängerin",
+      "split": [
+        "sän",
+        "ge",
+        "rin"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "s",
+          "ä",
+          "n"
+        ],
+        [
+          "g",
+          "e"
+        ],
+        [
+          "r",
+          "i",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈzɛŋɡəʁɪn/"
+    },
+    {
       "key": "fence",
       "word": "Zaun",
       "split": [
@@ -10732,6 +10785,43 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/ˈtanə/"
+    },
+    {
+      "key": "fire-extinguisher",
+      "word": "Feuerlöscher",
+      "split": [
+        "feu",
+        "er",
+        "lö",
+        "scher"
+      ],
+      "count": 4,
+      "chunks": [
+        [
+          "f",
+          "eu"
+        ],
+        [
+          "e",
+          "r"
+        ],
+        [
+          "l",
+          "ö"
+        ],
+        [
+          "sch",
+          "e",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈfɔɪ̯ɐˌlœʃɐ/"
     },
     {
       "key": "firefly",
@@ -11480,6 +11570,35 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/ˈɡaːbl̩ˌʃtaːplɐ/"
+    },
+    {
+      "key": "fountain",
+      "word": "Brunnen",
+      "split": [
+        "brun",
+        "nen"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "u",
+          "n"
+        ],
+        [
+          "n",
+          "e",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈbʁʊnən/"
     },
     {
       "key": "fox",
@@ -17114,6 +17233,28 @@
         "vocab-phonics-syl"
       ],
       "total_agreed": 3
+    },
+    {
+      "key": "louse",
+      "word": "Laus",
+      "split": [
+        "laus"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "l",
+          "au",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/laʊ̯s/"
     },
     {
       "key": "love-letter",
@@ -25249,6 +25390,29 @@
       "wiktionary_ipa": "/ʁeˈɡaːl/"
     },
     {
+      "key": "shield",
+      "word": "Schild",
+      "split": [
+        "schild"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "sch",
+          "i",
+          "l",
+          "d"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ʃɪlt/"
+    },
+    {
       "key": "ship",
       "word": "Schiff",
       "split": [
@@ -27351,20 +27515,19 @@
     },
     {
       "key": "stapler",
-      "word": "Hefter",
+      "word": "Tacker",
       "split": [
-        "hef",
-        "ter"
+        "ta",
+        "cker"
       ],
       "count": 2,
       "chunks": [
         [
-          "h",
-          "e",
-          "f"
+          "t",
+          "a"
         ],
         [
-          "t",
+          "ck",
           "e",
           "r"
         ]
@@ -27372,9 +27535,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "Wiktionary-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "wiktionary_ipa": "/ˈtakɐ/"
     },
     {
       "key": "star",
@@ -27670,6 +27835,76 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/heːrt/"
+    },
+    {
+      "key": "stovetop-kettle",
+      "word": "Wasserkessel",
+      "split": [
+        "was",
+        "ser",
+        "kes",
+        "sel"
+      ],
+      "count": 4,
+      "chunks": [
+        [
+          "w",
+          "a",
+          "s"
+        ],
+        [
+          "s",
+          "e",
+          "r"
+        ],
+        [
+          "k",
+          "e",
+          "s"
+        ],
+        [
+          "s",
+          "e",
+          "l"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈva.sɐˌkɛsl̩/"
+    },
+    {
+      "key": "straw",
+      "word": "Strohhalm",
+      "split": [
+        "stroh",
+        "halm"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "st",
+          "r",
+          "o",
+          "h"
+        ],
+        [
+          "h",
+          "a",
+          "l",
+          "m"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈʃtʁoː.halm/"
     },
     {
       "key": "strawberry",
@@ -30185,6 +30420,29 @@
         "vocab-phonics-syl"
       ],
       "total_agreed": 3
+    },
+    {
+      "key": "tube",
+      "word": "Rohr",
+      "split": [
+        "rohr"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "r",
+          "o",
+          "h",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ʁoːɐ̯/"
     },
     {
       "key": "tulip",

@@ -1,14 +1,14 @@
 {
   "locale": "it",
-  "generated_at": "2026-11-04T12:44:12.633Z",
+  "generated_at": "2026-12-06T17:38:53.268Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
     "rule-based-phonotactic-syllabifier",
     "vocabulary-phonics-syl-cross-check"
   ],
-  "count_approved": 980,
-  "count_quarantined": 285,
+  "count_approved": 982,
+  "count_quarantined": 292,
   "entries": [
     {
       "key": "accordion",
@@ -7628,6 +7628,28 @@
       "rule_authoritative": true
     },
     {
+      "key": "female-singer",
+      "word": "cantante",
+      "split": [
+        "can",
+        "tan",
+        "te"
+      ],
+      "count": 3,
+      "chunks": [
+        "can",
+        "tan",
+        "te"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 3,
+      "rule_authoritative": true
+    },
+    {
       "key": "fence",
       "word": "recinto",
       "split": [
@@ -13552,6 +13574,28 @@
           "remo"
         ]
       }
+    },
+    {
+      "key": "oatmeal",
+      "word": "porridge",
+      "split": [
+        "por",
+        "rid",
+        "ge"
+      ],
+      "count": 3,
+      "chunks": [
+        "por",
+        "rid",
+        "ge"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl"
+      ],
+      "total_agreed": 3,
+      "rule_authoritative": true
     },
     {
       "key": "octagon",

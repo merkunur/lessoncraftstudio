@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-11-04T12:44:13.419Z",
-  "total_quarantined": 3543,
+  "generated_at": "2026-12-06T17:38:53.481Z",
+  "total_quarantined": 3616,
   "summary": {
     "en": {
-      "approved": 912,
-      "quarantined": 353
+      "approved": 913,
+      "quarantined": 361
     },
     "de": {
-      "approved": 1032,
+      "approved": 1041,
       "quarantined": 233
     },
     "fr": {
       "approved": 811,
-      "quarantined": 454
+      "quarantined": 463
     },
     "it": {
-      "approved": 980,
-      "quarantined": 285
+      "approved": 982,
+      "quarantined": 292
     },
     "es": {
-      "approved": 945,
-      "quarantined": 320
+      "approved": 946,
+      "quarantined": 328
     },
     "pt": {
-      "approved": 893,
-      "quarantined": 372
+      "approved": 891,
+      "quarantined": 383
     },
     "nl": {
-      "approved": 1063,
-      "quarantined": 202
+      "approved": 1070,
+      "quarantined": 204
     },
     "sv": {
-      "approved": 995,
-      "quarantined": 270
+      "approved": 998,
+      "quarantined": 276
     },
     "da": {
       "approved": 791,
-      "quarantined": 474
+      "quarantined": 483
     },
     "no": {
-      "approved": 828,
-      "quarantined": 437
+      "approved": 831,
+      "quarantined": 443
     },
     "fi": {
-      "approved": 1122,
-      "quarantined": 143
+      "approved": 1124,
+      "quarantined": 150
     }
   },
   "entries": [
@@ -1177,6 +1177,32 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "en",
+      "key": "bridge",
+      "word": "bridge",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "bridge"
+      ],
+      "source_outputs": {
+        "T": [
+          "bridge"
+        ],
+        "R": [
+          "bridge"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -3516,6 +3542,36 @@
     },
     {
       "locale": "en",
+      "key": "fire-extinguisher",
+      "word": "fire Extinguisher",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX"
+      ],
+      "min_required": 3,
+      "total_agreed": 1,
+      "top_split": [
+        "fire ex",
+        "tin",
+        "guish",
+        "er"
+      ],
+      "source_outputs": {
+        "T": [
+          "fire ex",
+          "tin",
+          "guish",
+          "er"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "en",
       "key": "fire-truck",
       "word": "fire Truck",
       "verdict": "QUARANTINE",
@@ -3742,6 +3798,35 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "en",
+      "key": "fountain",
+      "word": "fountain",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "foun",
+        "tain"
+      ],
+      "source_outputs": {
+        "T": [
+          "foun",
+          "tain"
+        ],
+        "R": [
+          "foun",
+          "tain"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -5725,6 +5810,32 @@
         "N": null,
         "W": null,
         "S": 1
+      }
+    },
+    {
+      "locale": "en",
+      "key": "louse",
+      "word": "louse",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "louse"
+      ],
+      "source_outputs": {
+        "T": [
+          "louse"
+        ],
+        "R": [
+          "louse"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -8492,6 +8603,32 @@
     },
     {
       "locale": "en",
+      "key": "shield",
+      "word": "shield",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "shield"
+      ],
+      "source_outputs": {
+        "T": [
+          "shield"
+        ],
+        "R": [
+          "shield"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "en",
       "key": "shopping-bag",
       "word": "shopping Bag",
       "verdict": "QUARANTINE",
@@ -9000,6 +9137,61 @@
         ],
         "R": [
           "stand"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "en",
+      "key": "stovetop-kettle",
+      "word": "kettle",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ket",
+        "tle"
+      ],
+      "source_outputs": {
+        "T": [
+          "ket",
+          "tle"
+        ],
+        "R": [
+          "ket",
+          "tle"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "en",
+      "key": "straw",
+      "word": "straw",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "straw"
+      ],
+      "source_outputs": {
+        "T": [
+          "straw"
+        ],
+        "R": [
+          "straw"
         ],
         "N": null,
         "W": null,
@@ -9822,6 +10014,32 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "en",
+      "key": "tube",
+      "word": "pipe",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pipe"
+      ],
+      "source_outputs": {
+        "T": [
+          "pipe"
+        ],
+        "R": [
+          "pipe"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -21763,6 +21981,32 @@
     },
     {
       "locale": "fr",
+      "key": "bridge",
+      "word": "pont",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pont"
+      ],
+      "source_outputs": {
+        "T": [
+          "pont"
+        ],
+        "R": [
+          "pont"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
       "key": "brother",
       "word": "frère",
       "verdict": "QUARANTINE",
@@ -25257,6 +25501,69 @@
     },
     {
       "locale": "fr",
+      "key": "female-singer",
+      "word": "chanteuse",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "chan",
+        "teu",
+        "se"
+      ],
+      "source_outputs": {
+        "T": [
+          "chan",
+          "teuse"
+        ],
+        "R": [
+          "chan",
+          "teu",
+          "se"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
+      "key": "fire-extinguisher",
+      "word": "extincteur",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ex",
+        "tinc",
+        "teur"
+      ],
+      "source_outputs": {
+        "T": [
+          "ex",
+          "tinc",
+          "teur"
+        ],
+        "R": [
+          "ex",
+          "tinc",
+          "teur"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
       "key": "fire-truck",
       "word": "camion de pompiers",
       "verdict": "QUARANTINE",
@@ -25717,6 +26024,37 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "fr",
+      "key": "fountain",
+      "word": "fontaine",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "fon",
+        "tai",
+        "ne"
+      ],
+      "source_outputs": {
+        "T": [
+          "fon",
+          "taine"
+        ],
+        "R": [
+          "fon",
+          "tai",
+          "ne"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -28764,6 +29102,32 @@
     },
     {
       "locale": "fr",
+      "key": "louse",
+      "word": "pou",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pou"
+      ],
+      "source_outputs": {
+        "T": [
+          "pou"
+        ],
+        "R": [
+          "pou"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
       "key": "love-letter",
       "word": "lettre d'amour",
       "verdict": "QUARANTINE",
@@ -28897,33 +29261,33 @@
     {
       "locale": "fr",
       "key": "mail-truck",
-      "word": "camion postal",
+      "word": "camionnette",
       "verdict": "QUARANTINE",
       "reason": "rule_vs_vocab_phonics_count_disagreement",
       "top_split": [
         "ca",
         "mion",
-        "pos",
-        "tal"
+        "net",
+        "te"
       ],
       "top_split_count": 4,
       "vocab_phonics_syl": 2,
       "tex_split": [
         "ca",
-        "mion pos",
-        "tal"
+        "mion",
+        "nette"
       ],
       "source_outputs": {
         "T": [
           "ca",
-          "mion pos",
-          "tal"
+          "mion",
+          "nette"
         ],
         "R": [
           "ca",
           "mion",
-          "pos",
-          "tal"
+          "net",
+          "te"
         ],
         "N": null,
         "W": null,
@@ -32805,6 +33169,37 @@
     },
     {
       "locale": "fr",
+      "key": "shield",
+      "word": "bouclier",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "bou",
+        "cli",
+        "er"
+      ],
+      "source_outputs": {
+        "T": [
+          "bou",
+          "clier"
+        ],
+        "R": [
+          "bou",
+          "cli",
+          "er"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
       "key": "shopping-bag",
       "word": "sac de courses",
       "verdict": "QUARANTINE",
@@ -34046,6 +34441,66 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "fr",
+      "key": "stovetop-kettle",
+      "word": "bouilloire",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "bou",
+        "il",
+        "loi",
+        "re"
+      ],
+      "source_outputs": {
+        "T": [
+          "bouilloire"
+        ],
+        "R": [
+          "bou",
+          "il",
+          "loi",
+          "re"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fr",
+      "key": "straw",
+      "word": "paille",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pail",
+        "le"
+      ],
+      "source_outputs": {
+        "T": [
+          "paille"
+        ],
+        "R": [
+          "pail",
+          "le"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -35314,6 +35769,34 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "fr",
+      "key": "tube",
+      "word": "tuyau",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "tuy",
+        "au"
+      ],
+      "source_outputs": {
+        "T": [
+          "tuyau"
+        ],
+        "R": [
+          "tuy",
+          "au"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -37195,6 +37678,35 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "it",
+      "key": "bridge",
+      "word": "ponte",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pon",
+        "te"
+      ],
+      "source_outputs": {
+        "T": [
+          "pon",
+          "te"
+        ],
+        "R": [
+          "pon",
+          "te"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -39452,6 +39964,40 @@
     },
     {
       "locale": "it",
+      "key": "fire-extinguisher",
+      "word": "estintore",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "e",
+        "stin",
+        "to",
+        "re"
+      ],
+      "source_outputs": {
+        "T": [
+          "estin",
+          "to",
+          "re"
+        ],
+        "R": [
+          "e",
+          "stin",
+          "to",
+          "re"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "it",
       "key": "firefighter",
       "word": "vigile del fuoco",
       "verdict": "QUARANTINE",
@@ -39750,6 +40296,38 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "it",
+      "key": "fountain",
+      "word": "fontana",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "fon",
+        "ta",
+        "na"
+      ],
+      "source_outputs": {
+        "T": [
+          "fon",
+          "ta",
+          "na"
+        ],
+        "R": [
+          "fon",
+          "ta",
+          "na"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -42074,6 +42652,38 @@
     },
     {
       "locale": "it",
+      "key": "louse",
+      "word": "pidocchio",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pi",
+        "doc",
+        "chio"
+      ],
+      "source_outputs": {
+        "T": [
+          "pi",
+          "doc",
+          "chio"
+        ],
+        "R": [
+          "pi",
+          "doc",
+          "chio"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "it",
       "key": "love-letter",
       "word": "lettera d'amore",
       "verdict": "QUARANTINE",
@@ -42741,50 +43351,6 @@
           "ri",
           "ca",
           "no"
-        ],
-        "N": null,
-        "W": null,
-        "S": 3
-      }
-    },
-    {
-      "locale": "it",
-      "key": "oatmeal",
-      "word": "farina d'avena",
-      "verdict": "QUARANTINE",
-      "reason": "rule_vs_vocab_phonics_count_disagreement",
-      "top_split": [
-        "fa",
-        "ri",
-        "na d",
-        "'a",
-        "ve",
-        "na"
-      ],
-      "top_split_count": 6,
-      "vocab_phonics_syl": 3,
-      "tex_split": [
-        "fa",
-        "ri",
-        "na d'a",
-        "ve",
-        "na"
-      ],
-      "source_outputs": {
-        "T": [
-          "fa",
-          "ri",
-          "na d'a",
-          "ve",
-          "na"
-        ],
-        "R": [
-          "fa",
-          "ri",
-          "na d",
-          "'a",
-          "ve",
-          "na"
         ],
         "N": null,
         "W": null,
@@ -45039,6 +45605,35 @@
     },
     {
       "locale": "it",
+      "key": "shield",
+      "word": "scudo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "scu",
+        "do"
+      ],
+      "source_outputs": {
+        "T": [
+          "scu",
+          "do"
+        ],
+        "R": [
+          "scu",
+          "do"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "it",
       "key": "shopping-bag",
       "word": "borsa della spesa",
       "verdict": "QUARANTINE",
@@ -46005,6 +46600,73 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "it",
+      "key": "stovetop-kettle",
+      "word": "bollitore",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "bol",
+        "li",
+        "to",
+        "re"
+      ],
+      "source_outputs": {
+        "T": [
+          "bol",
+          "li",
+          "to",
+          "re"
+        ],
+        "R": [
+          "bol",
+          "li",
+          "to",
+          "re"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "it",
+      "key": "straw",
+      "word": "cannuccia",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "can",
+        "nuc",
+        "cia"
+      ],
+      "source_outputs": {
+        "T": [
+          "can",
+          "nuc",
+          "cia"
+        ],
+        "R": [
+          "can",
+          "nuc",
+          "cia"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -47035,6 +47697,34 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "it",
+      "key": "tube",
+      "word": "tubo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "tu",
+        "bo"
+      ],
+      "source_outputs": {
+        "T": [
+          "tubo"
+        ],
+        "R": [
+          "tu",
+          "bo"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -48774,6 +49464,35 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "es",
+      "key": "bridge",
+      "word": "puente",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "puen",
+        "te"
+      ],
+      "source_outputs": {
+        "T": [
+          "puen",
+          "te"
+        ],
+        "R": [
+          "puen",
+          "te"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -51250,6 +51969,38 @@
     },
     {
       "locale": "es",
+      "key": "fire-extinguisher",
+      "word": "extintor",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ex",
+        "tin",
+        "tor"
+      ],
+      "source_outputs": {
+        "T": [
+          "ex",
+          "tin",
+          "tor"
+        ],
+        "R": [
+          "ex",
+          "tin",
+          "tor"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "es",
       "key": "fire-truck",
       "word": "camión de bomberos",
       "verdict": "QUARANTINE",
@@ -51482,6 +52233,35 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "es",
+      "key": "fountain",
+      "word": "fuente",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "fuen",
+        "te"
+      ],
+      "source_outputs": {
+        "T": [
+          "fuen",
+          "te"
+        ],
+        "R": [
+          "fuen",
+          "te"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -53543,6 +54323,35 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "es",
+      "key": "louse",
+      "word": "piojo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pio",
+        "jo"
+      ],
+      "source_outputs": {
+        "T": [
+          "pio",
+          "jo"
+        ],
+        "R": [
+          "pio",
+          "jo"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -56846,6 +57655,38 @@
     },
     {
       "locale": "es",
+      "key": "shield",
+      "word": "escudo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "es",
+        "cu",
+        "do"
+      ],
+      "source_outputs": {
+        "T": [
+          "es",
+          "cu",
+          "do"
+        ],
+        "R": [
+          "es",
+          "cu",
+          "do"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "es",
       "key": "shopping-bag",
       "word": "bolsa de compras",
       "verdict": "QUARANTINE",
@@ -57888,6 +58729,70 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "es",
+      "key": "stovetop-kettle",
+      "word": "tetera",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "te",
+        "te",
+        "ra"
+      ],
+      "source_outputs": {
+        "T": [
+          "te",
+          "te",
+          "ra"
+        ],
+        "R": [
+          "te",
+          "te",
+          "ra"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "es",
+      "key": "straw",
+      "word": "popote",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "po",
+        "po",
+        "te"
+      ],
+      "source_outputs": {
+        "T": [
+          "po",
+          "po",
+          "te"
+        ],
+        "R": [
+          "po",
+          "po",
+          "te"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -59404,6 +60309,34 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "es",
+      "key": "tube",
+      "word": "tubo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "tu",
+        "bo"
+      ],
+      "source_outputs": {
+        "T": [
+          "tubo"
+        ],
+        "R": [
+          "tu",
+          "bo"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -61256,6 +62189,35 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "bridge",
+      "word": "ponte",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pon",
+        "te"
+      ],
+      "source_outputs": {
+        "T": [
+          "pon",
+          "te"
+        ],
+        "R": [
+          "pon",
+          "te"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -63459,6 +64421,36 @@
     },
     {
       "locale": "pt",
+      "key": "donut",
+      "word": "donut",
+      "verdict": "QUARANTINE",
+      "reason": "rule_vs_vocab_phonics_count_disagreement",
+      "top_split": [
+        "do",
+        "nut"
+      ],
+      "top_split_count": 2,
+      "vocab_phonics_syl": 3,
+      "tex_split": [
+        "do",
+        "nut"
+      ],
+      "source_outputs": {
+        "T": [
+          "do",
+          "nut"
+        ],
+        "R": [
+          "do",
+          "nut"
+        ],
+        "N": null,
+        "W": null,
+        "S": 3
+      }
+    },
+    {
+      "locale": "pt",
       "key": "double-decker-bus",
       "word": "ônibus de dois andares",
       "verdict": "QUARANTINE",
@@ -63543,6 +64535,36 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "doughnut",
+      "word": "donut",
+      "verdict": "QUARANTINE",
+      "reason": "rule_vs_vocab_phonics_count_disagreement",
+      "top_split": [
+        "do",
+        "nut"
+      ],
+      "top_split_count": 2,
+      "vocab_phonics_syl": 3,
+      "tex_split": [
+        "do",
+        "nut"
+      ],
+      "source_outputs": {
+        "T": [
+          "do",
+          "nut"
+        ],
+        "R": [
+          "do",
+          "nut"
+        ],
+        "N": null,
+        "W": null,
+        "S": 3
       }
     },
     {
@@ -64345,6 +65367,70 @@
     },
     {
       "locale": "pt",
+      "key": "female-singer",
+      "word": "cantora",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "can",
+        "to",
+        "ra"
+      ],
+      "source_outputs": {
+        "T": [
+          "can",
+          "to",
+          "ra"
+        ],
+        "R": [
+          "can",
+          "to",
+          "ra"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "fire-extinguisher",
+      "word": "extintor",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ex",
+        "tin",
+        "tor"
+      ],
+      "source_outputs": {
+        "T": [
+          "ex",
+          "tin",
+          "tor"
+        ],
+        "R": [
+          "ex",
+          "tin",
+          "tor"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "pt",
       "key": "fire-truck",
       "word": "caminhão de bombeiros",
       "verdict": "QUARANTINE",
@@ -64563,6 +65649,38 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "fountain",
+      "word": "chafariz",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "cha",
+        "fa",
+        "riz"
+      ],
+      "source_outputs": {
+        "T": [
+          "cha",
+          "fa",
+          "riz"
+        ],
+        "R": [
+          "cha",
+          "fa",
+          "riz"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -67374,6 +68492,36 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "louse",
+      "word": "piolho",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pio",
+        "lho"
+      ],
+      "source_outputs": {
+        "T": [
+          "pi",
+          "o",
+          "lho"
+        ],
+        "R": [
+          "pio",
+          "lho"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -71084,6 +72232,38 @@
     },
     {
       "locale": "pt",
+      "key": "shield",
+      "word": "escudo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "es",
+        "cu",
+        "do"
+      ],
+      "source_outputs": {
+        "T": [
+          "es",
+          "cu",
+          "do"
+        ],
+        "R": [
+          "es",
+          "cu",
+          "do"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "pt",
       "key": "shopping-bag",
       "word": "sacola de compras",
       "verdict": "QUARANTINE",
@@ -72217,6 +73397,70 @@
         "N": null,
         "W": null,
         "S": 1
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "stovetop-kettle",
+      "word": "chaleira",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "cha",
+        "lei",
+        "ra"
+      ],
+      "source_outputs": {
+        "T": [
+          "cha",
+          "lei",
+          "ra"
+        ],
+        "R": [
+          "cha",
+          "lei",
+          "ra"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "straw",
+      "word": "canudo",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ca",
+        "nu",
+        "do"
+      ],
+      "source_outputs": {
+        "T": [
+          "ca",
+          "nu",
+          "do"
+        ],
+        "R": [
+          "ca",
+          "nu",
+          "do"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -73417,6 +74661,34 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "pt",
+      "key": "tube",
+      "word": "cano",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "ca",
+        "no"
+      ],
+      "source_outputs": {
+        "T": [
+          "cano"
+        ],
+        "R": [
+          "ca",
+          "no"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -81640,6 +82912,69 @@
     },
     {
       "locale": "nl",
+      "key": "stovetop-kettle",
+      "word": "fluitketel",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "fluit",
+        "ke",
+        "tel"
+      ],
+      "source_outputs": {
+        "T": [
+          "fluit",
+          "ke",
+          "tel"
+        ],
+        "R": [
+          "fluit",
+          "ke",
+          "tel"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "nl",
+      "key": "straw",
+      "word": "rietje",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "riet",
+        "je"
+      ],
+      "source_outputs": {
+        "T": [
+          "riet",
+          "je"
+        ],
+        "R": [
+          "riet",
+          "je"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "nl",
       "key": "styracosaurus",
       "word": "styracosaurus",
       "verdict": "QUARANTINE",
@@ -86585,6 +87920,86 @@
     },
     {
       "locale": "sv",
+      "key": "female-singer",
+      "word": "sångerska",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "sång",
+        "ers",
+        "ka"
+      ],
+      "source_outputs": {
+        "T": [
+          "sång",
+          "ers",
+          "ka"
+        ],
+        "R": [
+          "sång",
+          "ers",
+          "ka"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "sv",
+      "key": "fire-extinguisher",
+      "word": "brandsläckare",
+      "verdict": "QUARANTINE",
+      "reason": "split_source_disagreement",
+      "top_split": [
+        "brand",
+        "släc",
+        "ka",
+        "re"
+      ],
+      "sources_agreed": [
+        "TeX"
+      ],
+      "disagreeing_sources": [
+        {
+          "label": "rule",
+          "split": [
+            "brands",
+            "läck",
+            "a",
+            "re"
+          ]
+        }
+      ],
+      "vocab_phonics_syl": null,
+      "wiktionary_syl": null,
+      "nst_syl_count": null,
+      "source_outputs": {
+        "T": [
+          "brand",
+          "släc",
+          "ka",
+          "re"
+        ],
+        "R": [
+          "brands",
+          "läck",
+          "a",
+          "re"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "sv",
       "key": "fishbowl",
       "word": "fiskakvarium",
       "verdict": "QUARANTINE",
@@ -86901,6 +88316,36 @@
         "S": 3
       },
       "nst_sampa": "fO$\"s`y:$tI$a"
+    },
+    {
+      "locale": "sv",
+      "key": "fountain",
+      "word": "fontän",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "fon",
+        "tän"
+      ],
+      "source_outputs": {
+        "T": [
+          "fon",
+          "tän"
+        ],
+        "R": [
+          "fon",
+          "tän"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "sv",
@@ -89092,6 +90537,33 @@
         "S": 2
       },
       "nst_sampa": "\"\"lA:$ma"
+    },
+    {
+      "locale": "sv",
+      "key": "louse",
+      "word": "lus",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "lus"
+      ],
+      "source_outputs": {
+        "T": [
+          "lus"
+        ],
+        "R": [
+          "lus"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "sv",
@@ -91977,12 +93449,12 @@
     {
       "locale": "sv",
       "key": "sledding",
-      "word": "åka släde",
+      "word": "åka pulka",
       "verdict": "QUARANTINE",
       "reason": "split_source_disagreement",
       "top_split": [
-        "åka slä",
-        "de"
+        "åka pul",
+        "ka"
       ],
       "sources_agreed": [
         "TeX"
@@ -91992,9 +93464,9 @@
           "label": "rule",
           "split": [
             "å",
-            "ka s",
-            "lä",
-            "de"
+            "ka",
+            "pul",
+            "ka"
           ]
         }
       ],
@@ -92003,14 +93475,14 @@
       "nst_syl_count": null,
       "source_outputs": {
         "T": [
-          "åka slä",
-          "de"
+          "åka pul",
+          "ka"
         ],
         "R": [
           "å",
-          "ka s",
-          "lä",
-          "de"
+          "ka",
+          "pul",
+          "ka"
         ],
         "N": null,
         "W": null,
@@ -92635,6 +94107,45 @@
         "S": 2
       },
       "nst_sampa": "\"\"stOp$%}:r"
+    },
+    {
+      "locale": "sv",
+      "key": "straw",
+      "word": "sugrör",
+      "verdict": "QUARANTINE",
+      "reason": "split_source_disagreement",
+      "top_split": [
+        "sug",
+        "rör"
+      ],
+      "sources_agreed": [
+        "TeX"
+      ],
+      "disagreeing_sources": [
+        {
+          "label": "rule",
+          "split": [
+            "su",
+            "grör"
+          ]
+        }
+      ],
+      "vocab_phonics_syl": null,
+      "wiktionary_syl": null,
+      "nst_syl_count": null,
+      "source_outputs": {
+        "T": [
+          "sug",
+          "rör"
+        ],
+        "R": [
+          "su",
+          "grör"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "sv",
@@ -93687,6 +95198,33 @@
         "S": 4
       },
       "nst_sampa": "\"\"last$bi:ls$x\\O$%f2:r"
+    },
+    {
+      "locale": "sv",
+      "key": "tube",
+      "word": "rör",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "rör"
+      ],
+      "source_outputs": {
+        "T": [
+          "rör"
+        ],
+        "R": [
+          "rör"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "sv",
@@ -96312,6 +97850,32 @@
         "W": null,
         "S": 4
       }
+    },
+    {
+      "locale": "da",
+      "key": "bridge",
+      "word": "bro",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "bro"
+      ],
+      "source_outputs": {
+        "T": [
+          "bro"
+        ],
+        "R": null,
+        "N": null,
+        "W": 1,
+        "S": null
+      },
+      "wiktionary_ipa": "/broː/"
     },
     {
       "locale": "da",
@@ -99832,6 +101396,34 @@
     },
     {
       "locale": "da",
+      "key": "fire-extinguisher",
+      "word": "brandslukker",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX"
+      ],
+      "min_required": 3,
+      "total_agreed": 1,
+      "top_split": [
+        "brand",
+        "sluk",
+        "ker"
+      ],
+      "source_outputs": {
+        "T": [
+          "brand",
+          "sluk",
+          "ker"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "da",
       "key": "firefly",
       "word": "ildflue",
       "verdict": "QUARANTINE",
@@ -100046,6 +101638,32 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "da",
+      "key": "fountain",
+      "word": "springvand",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX"
+      ],
+      "min_required": 3,
+      "total_agreed": 1,
+      "top_split": [
+        "spring",
+        "vand"
+      ],
+      "source_outputs": {
+        "T": [
+          "spring",
+          "vand"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -103271,6 +104889,30 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "da",
+      "key": "louse",
+      "word": "lus",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX"
+      ],
+      "min_required": 3,
+      "total_agreed": 1,
+      "top_split": [
+        "lus"
+      ],
+      "source_outputs": {
+        "T": [
+          "lus"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -107929,6 +109571,37 @@
     },
     {
       "locale": "da",
+      "key": "shield",
+      "word": "skjold",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "skjold"
+      ],
+      "source_outputs": {
+        "T": [
+          "skjold"
+        ],
+        "R": null,
+        "N": null,
+        "W": 1,
+        "S": null
+      },
+      "wiktionary_ipa": "/skjɔlˀ/",
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "final_stop_not_realized",
+        "ld_nd_rd_cluster_deletion"
+      ]
+    },
+    {
+      "locale": "da",
       "key": "shopping-bag",
       "word": "indkøbspose",
       "verdict": "QUARANTINE",
@@ -108124,6 +109797,31 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "da",
+      "key": "sled",
+      "word": "kælk",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "kælk"
+      ],
+      "source_outputs": {
+        "T": [
+          "kælk"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": 1
       }
     },
     {
@@ -109030,6 +110728,62 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "da",
+      "key": "stovetop-kettle",
+      "word": "kedel",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "ke",
+        "del"
+      ],
+      "source_outputs": {
+        "T": [
+          "ke",
+          "del"
+        ],
+        "R": null,
+        "N": null,
+        "W": 2,
+        "S": null
+      },
+      "wiktionary_ipa": "/kedəl/"
+    },
+    {
+      "locale": "da",
+      "key": "straw",
+      "word": "sugerør",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX"
+      ],
+      "min_required": 3,
+      "total_agreed": 1,
+      "top_split": [
+        "su",
+        "ge",
+        "rør"
+      ],
+      "source_outputs": {
+        "T": [
+          "su",
+          "ge",
+          "rør"
+        ],
+        "R": null,
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -110497,6 +112251,32 @@
         "W": null,
         "S": 2
       }
+    },
+    {
+      "locale": "da",
+      "key": "tube",
+      "word": "rør",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "rør"
+      ],
+      "source_outputs": {
+        "T": [
+          "rør"
+        ],
+        "R": null,
+        "N": null,
+        "W": 1,
+        "S": null
+      },
+      "wiktionary_ipa": "/røːr/"
     },
     {
       "locale": "da",
@@ -113406,6 +115186,33 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "no",
+      "key": "bridge",
+      "word": "bru",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "bru"
+      ],
+      "source_outputs": {
+        "T": [
+          "bru"
+        ],
+        "R": [
+          "bru"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -117566,6 +119373,47 @@
     },
     {
       "locale": "no",
+      "key": "fire-extinguisher",
+      "word": "brannslukker",
+      "verdict": "QUARANTINE",
+      "reason": "split_source_disagreement",
+      "top_split": [
+        "brannsluk",
+        "ker"
+      ],
+      "sources_agreed": [
+        "TeX"
+      ],
+      "disagreeing_sources": [
+        {
+          "label": "rule",
+          "split": [
+            "branns",
+            "luk",
+            "ker"
+          ]
+        }
+      ],
+      "vocab_phonics_syl": null,
+      "wiktionary_syl": null,
+      "nst_syl_count": null,
+      "source_outputs": {
+        "T": [
+          "brannsluk",
+          "ker"
+        ],
+        "R": [
+          "branns",
+          "luk",
+          "ker"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "no",
       "key": "firefly",
       "word": "ildflue",
       "verdict": "QUARANTINE",
@@ -117867,6 +119715,39 @@
         "S": 4
       },
       "nst_sampa": "fOr$\"glE$m{*I$%{*I"
+    },
+    {
+      "locale": "no",
+      "key": "fountain",
+      "word": "fontene",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "fon",
+        "te",
+        "ne"
+      ],
+      "source_outputs": {
+        "T": [
+          "fon",
+          "te",
+          "ne"
+        ],
+        "R": [
+          "fon",
+          "te",
+          "ne"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "no",
@@ -121156,6 +123037,33 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "no",
+      "key": "louse",
+      "word": "lus",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "lus"
+      ],
+      "source_outputs": {
+        "T": [
+          "lus"
+        ],
+        "R": [
+          "lus"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -124820,44 +126728,37 @@
     {
       "locale": "no",
       "key": "purse",
-      "word": "pengepung",
+      "word": "veske",
       "verdict": "QUARANTINE",
-      "reason": "split_source_disagreement",
+      "reason": "syl_count_mismatch",
       "top_split": [
-        "penge",
-        "pung"
+        "ves",
+        "ke"
       ],
-      "sources_agreed": [
-        "TeX"
-      ],
-      "disagreeing_sources": [
+      "top_split_count": 2,
+      "mismatches": [
         {
-          "label": "rule",
-          "split": [
-            "pen",
-            "ge",
-            "pung"
-          ]
+          "source": "vocab-phonics-syl",
+          "value": 3
         }
       ],
-      "vocab_phonics_syl": 3,
-      "wiktionary_syl": null,
-      "nst_syl_count": 3,
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
       "source_outputs": {
         "T": [
-          "penge",
-          "pung"
+          "ves",
+          "ke"
         ],
         "R": [
-          "pen",
-          "ge",
-          "pung"
+          "ves",
+          "ke"
         ],
-        "N": 3,
+        "N": null,
         "W": null,
         "S": 3
-      },
-      "nst_sampa": "\"\"pEN$@$%pUN"
+      }
     },
     {
       "locale": "no",
@@ -125676,13 +127577,13 @@
     {
       "locale": "no",
       "key": "santa",
-      "word": "julenissen",
+      "word": "julenisse",
       "verdict": "QUARANTINE",
       "reason": "split_source_disagreement",
       "top_split": [
         "jule",
         "nis",
-        "sen"
+        "se"
       ],
       "sources_agreed": [
         "TeX"
@@ -125694,41 +127595,40 @@
             "ju",
             "le",
             "nis",
-            "sen"
+            "se"
           ]
         }
       ],
       "vocab_phonics_syl": 4,
       "wiktionary_syl": null,
-      "nst_syl_count": 4,
+      "nst_syl_count": null,
       "source_outputs": {
         "T": [
           "jule",
           "nis",
-          "sen"
+          "se"
         ],
         "R": [
           "ju",
           "le",
           "nis",
-          "sen"
+          "se"
         ],
-        "N": 4,
+        "N": null,
         "W": null,
         "S": 4
-      },
-      "nst_sampa": "\"\"j}:$l@$%nI$sn="
+      }
     },
     {
       "locale": "no",
       "key": "santa-claus",
-      "word": "julenissen",
+      "word": "julenisse",
       "verdict": "QUARANTINE",
       "reason": "split_source_disagreement",
       "top_split": [
         "jule",
         "nis",
-        "sen"
+        "se"
       ],
       "sources_agreed": [
         "TeX"
@@ -125740,30 +127640,29 @@
             "ju",
             "le",
             "nis",
-            "sen"
+            "se"
           ]
         }
       ],
       "vocab_phonics_syl": 4,
       "wiktionary_syl": null,
-      "nst_syl_count": 4,
+      "nst_syl_count": null,
       "source_outputs": {
         "T": [
           "jule",
           "nis",
-          "sen"
+          "se"
         ],
         "R": [
           "ju",
           "le",
           "nis",
-          "sen"
+          "se"
         ],
-        "N": 4,
+        "N": null,
         "W": null,
         "S": 4
-      },
-      "nst_sampa": "\"\"j}:$l@$%nI$sn="
+      }
     },
     {
       "locale": "no",
@@ -127329,6 +129228,47 @@
     },
     {
       "locale": "no",
+      "key": "straw",
+      "word": "sugerør",
+      "verdict": "QUARANTINE",
+      "reason": "split_source_disagreement",
+      "top_split": [
+        "suge",
+        "rør"
+      ],
+      "sources_agreed": [
+        "TeX"
+      ],
+      "disagreeing_sources": [
+        {
+          "label": "rule",
+          "split": [
+            "su",
+            "ge",
+            "rør"
+          ]
+        }
+      ],
+      "vocab_phonics_syl": null,
+      "wiktionary_syl": null,
+      "nst_syl_count": null,
+      "source_outputs": {
+        "T": [
+          "suge",
+          "rør"
+        ],
+        "R": [
+          "su",
+          "ge",
+          "rør"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "no",
       "key": "stretcher",
       "word": "båre",
       "verdict": "QUARANTINE",
@@ -128596,6 +130536,33 @@
         "S": 5
       },
       "nst_sampa": "\"\"lA$st@$bi:l$SO$%f2:r"
+    },
+    {
+      "locale": "no",
+      "key": "tube",
+      "word": "rør",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "TeX",
+        "rule"
+      ],
+      "min_required": 3,
+      "total_agreed": 2,
+      "top_split": [
+        "rør"
+      ],
+      "source_outputs": {
+        "T": [
+          "rør"
+        ],
+        "R": [
+          "rør"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
     },
     {
       "locale": "no",
@@ -130507,6 +132474,35 @@
     },
     {
       "locale": "fi",
+      "key": "bridge",
+      "word": "silta",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "sil",
+        "ta"
+      ],
+      "source_outputs": {
+        "T": [
+          "sil",
+          "ta"
+        ],
+        "R": [
+          "sil",
+          "ta"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fi",
       "key": "brother",
       "word": "veli",
       "verdict": "QUARANTINE",
@@ -131500,6 +133496,38 @@
     },
     {
       "locale": "fi",
+      "key": "fire-extinguisher",
+      "word": "sammutin",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "sam",
+        "mu",
+        "tin"
+      ],
+      "source_outputs": {
+        "T": [
+          "sam",
+          "mu",
+          "tin"
+        ],
+        "R": [
+          "sam",
+          "mu",
+          "tin"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fi",
       "key": "fire-truck",
       "word": "paloauto",
       "verdict": "QUARANTINE",
@@ -131740,6 +133768,41 @@
         "N": null,
         "W": null,
         "S": 6
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "fountain",
+      "word": "suihkulähde",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "suih",
+        "ku",
+        "läh",
+        "de"
+      ],
+      "source_outputs": {
+        "T": [
+          "suih",
+          "ku",
+          "läh",
+          "de"
+        ],
+        "R": [
+          "suih",
+          "ku",
+          "läh",
+          "de"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -132709,6 +134772,32 @@
         "N": null,
         "W": null,
         "S": 4
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "louse",
+      "word": "täi",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "täi"
+      ],
+      "source_outputs": {
+        "T": [
+          "täi"
+        ],
+        "R": [
+          "täi"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -133983,38 +136072,6 @@
     },
     {
       "locale": "fi",
-      "key": "rock",
-      "word": "kallio",
-      "verdict": "QUARANTINE",
-      "reason": "rule_vs_vocab_phonics_count_disagreement",
-      "top_split": [
-        "kal",
-        "li",
-        "o"
-      ],
-      "top_split_count": 3,
-      "vocab_phonics_syl": 2,
-      "tex_split": [
-        "kal",
-        "lio"
-      ],
-      "source_outputs": {
-        "T": [
-          "kal",
-          "lio"
-        ],
-        "R": [
-          "kal",
-          "li",
-          "o"
-        ],
-        "N": null,
-        "W": null,
-        "S": 2
-      }
-    },
-    {
-      "locale": "fi",
       "key": "run",
       "word": "juosta",
       "verdict": "QUARANTINE",
@@ -134078,6 +136135,35 @@
         "N": null,
         "W": null,
         "S": 3
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "shield",
+      "word": "kilpi",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "kil",
+        "pi"
+      ],
+      "source_outputs": {
+        "T": [
+          "kil",
+          "pi"
+        ],
+        "R": [
+          "kil",
+          "pi"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {
@@ -134432,6 +136518,64 @@
         "R": [
           "seis",
           "tä"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "stovetop-kettle",
+      "word": "pannu",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pan",
+        "nu"
+      ],
+      "source_outputs": {
+        "T": [
+          "pan",
+          "nu"
+        ],
+        "R": [
+          "pan",
+          "nu"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "straw",
+      "word": "pilli",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "pil",
+        "li"
+      ],
+      "source_outputs": {
+        "T": [
+          "pil",
+          "li"
+        ],
+        "R": [
+          "pil",
+          "li"
         ],
         "N": null,
         "W": null,
@@ -134906,6 +137050,35 @@
         "N": null,
         "W": null,
         "S": 2
+      }
+    },
+    {
+      "locale": "fi",
+      "key": "tube",
+      "word": "putki",
+      "verdict": "QUARANTINE",
+      "reason": "insufficient_independent_sources",
+      "sources_agreed": [
+        "rule"
+      ],
+      "min_required": 2,
+      "total_agreed": 1,
+      "top_split": [
+        "put",
+        "ki"
+      ],
+      "source_outputs": {
+        "T": [
+          "put",
+          "ki"
+        ],
+        "R": [
+          "put",
+          "ki"
+        ],
+        "N": null,
+        "W": null,
+        "S": null
       }
     },
     {

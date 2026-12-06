@@ -1,14 +1,14 @@
 {
   "locale": "pt",
-  "generated_at": "2026-11-04T12:44:12.697Z",
+  "generated_at": "2026-12-06T17:38:53.302Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
     "rule-based-phonotactic-syllabifier",
     "vocabulary-phonics-syl-cross-check"
   ],
-  "count_approved": 893,
-  "count_quarantined": 372,
+  "count_approved": 891,
+  "count_quarantined": 383,
   "entries": [
     {
       "key": "acorn",
@@ -5942,28 +5942,6 @@
       "rule_authoritative": true
     },
     {
-      "key": "donut",
-      "word": "rosquinha",
-      "split": [
-        "ros",
-        "qui",
-        "nha"
-      ],
-      "count": 3,
-      "chunks": [
-        "ros",
-        "qui",
-        "nha"
-      ],
-      "sources_agreed": [
-        "TeX",
-        "rule",
-        "vocab-phonics-syl"
-      ],
-      "total_agreed": 3,
-      "rule_authoritative": true
-    },
-    {
       "key": "door",
       "word": "porta",
       "split": [
@@ -5974,28 +5952,6 @@
       "chunks": [
         "por",
         "ta"
-      ],
-      "sources_agreed": [
-        "TeX",
-        "rule",
-        "vocab-phonics-syl"
-      ],
-      "total_agreed": 3,
-      "rule_authoritative": true
-    },
-    {
-      "key": "doughnut",
-      "word": "rosquinha",
-      "split": [
-        "ros",
-        "qui",
-        "nha"
-      ],
-      "count": 3,
-      "chunks": [
-        "ros",
-        "qui",
-        "nha"
       ],
       "sources_agreed": [
         "TeX",
@@ -10780,28 +10736,23 @@
     },
     {
       "key": "log",
-      "word": "tora",
+      "word": "tronco",
       "split": [
-        "to",
-        "ra"
+        "tron",
+        "co"
       ],
       "count": 2,
       "chunks": [
-        "to",
-        "ra"
+        "tron",
+        "co"
       ],
       "sources_agreed": [
+        "TeX",
         "rule",
         "vocab-phonics-syl"
       ],
-      "total_agreed": 2,
-      "rule_authoritative": true,
-      "notes": {
-        "tex_disagreed_with_rule": true,
-        "tex_split": [
-          "tora"
-        ]
-      }
+      "total_agreed": 3,
+      "rule_authoritative": true
     },
     {
       "key": "lollipop",

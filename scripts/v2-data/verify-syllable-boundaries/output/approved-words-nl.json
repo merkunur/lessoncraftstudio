@@ -1,6 +1,6 @@
 {
   "locale": "nl",
-  "generated_at": "2026-11-04T12:44:12.767Z",
+  "generated_at": "2026-12-06T17:38:53.346Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -9,8 +9,8 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-nl"
   ],
-  "count_approved": 1063,
-  "count_quarantined": 202,
+  "count_approved": 1070,
+  "count_quarantined": 204,
   "entries": [
     {
       "key": "acorn",
@@ -3491,6 +3491,29 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/broːt/"
+    },
+    {
+      "key": "bridge",
+      "word": "brug",
+      "split": [
+        "brug"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "u",
+          "g"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/brʏx/"
     },
     {
       "key": "briefcase",
@@ -10592,6 +10615,39 @@
       "wiktionary_ipa": "/veːr/"
     },
     {
+      "key": "female-singer",
+      "word": "zangeres",
+      "split": [
+        "zan",
+        "ge",
+        "res"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "z",
+          "a",
+          "n"
+        ],
+        [
+          "g",
+          "e"
+        ],
+        [
+          "r",
+          "e",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/zɑŋəˈrɛs/"
+    },
+    {
       "key": "fence",
       "word": "hek",
       "split": [
@@ -10796,6 +10852,43 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/spɑr/"
+    },
+    {
+      "key": "fire-extinguisher",
+      "word": "brandblusser",
+      "split": [
+        "brand",
+        "blus",
+        "ser"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "a",
+          "n",
+          "d"
+        ],
+        [
+          "b",
+          "l",
+          "u",
+          "s"
+        ],
+        [
+          "s",
+          "e",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈbrɑntˌblʏ.sər/"
     },
     {
       "key": "fire-truck",
@@ -11438,6 +11531,34 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/ˈvɔrk.ɦɛfˌtrʏk/"
+    },
+    {
+      "key": "fountain",
+      "word": "fontein",
+      "split": [
+        "fon",
+        "tein"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "f",
+          "o",
+          "n"
+        ],
+        [
+          "t",
+          "ei",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/fɔnˈtɛi̯n/"
     },
     {
       "key": "fox",
@@ -16852,6 +16973,28 @@
       ],
       "total_agreed": 4,
       "wiktionary_ipa": "/ˈlɪx.bɛt/"
+    },
+    {
+      "key": "louse",
+      "word": "luis",
+      "split": [
+        "luis"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "l",
+          "ui",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/lœy̯s/"
     },
     {
       "key": "love-letter",
@@ -25008,6 +25151,29 @@
       "wiktionary_ipa": "/plɑŋk/"
     },
     {
+      "key": "shield",
+      "word": "schild",
+      "split": [
+        "schild"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "sch",
+          "i",
+          "l",
+          "d"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/sxɪlt/"
+    },
+    {
       "key": "ship",
       "word": "schip",
       "split": [
@@ -29778,6 +29944,28 @@
       "wiktionary_ipa": "/trɔmˈpɛt/"
     },
     {
+      "key": "tube",
+      "word": "buis",
+      "split": [
+        "buis"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "b",
+          "ui",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/bœy̯s/"
+    },
+    {
       "key": "tulip",
       "word": "tulp",
       "split": [
@@ -30302,16 +30490,20 @@
     },
     {
       "key": "vest",
-      "word": "vest",
+      "word": "gilet",
       "split": [
-        "vest"
+        "gi",
+        "let"
       ],
-      "count": 1,
+      "count": 2,
       "chunks": [
         [
-          "v",
+          "g",
+          "i"
+        ],
+        [
+          "l",
           "e",
-          "s",
           "t"
         ]
       ],
@@ -30322,7 +30514,7 @@
         "Wiktionary-syl-count"
       ],
       "total_agreed": 4,
-      "wiktionary_ipa": "/vɛst/"
+      "wiktionary_ipa": "/ʒiˈlɛt/"
     },
     {
       "key": "veterinarian",

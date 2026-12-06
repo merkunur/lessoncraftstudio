@@ -1,6 +1,6 @@
 {
   "locale": "sv",
-  "generated_at": "2026-11-04T12:44:12.844Z",
+  "generated_at": "2026-12-06T17:38:53.383Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -10,8 +10,8 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-sv"
   ],
-  "count_approved": 995,
-  "count_quarantined": 270,
+  "count_approved": 998,
+  "count_quarantined": 276,
   "entries": [
     {
       "key": "accordion",
@@ -1610,12 +1610,13 @@
     },
     {
       "key": "basketball",
-      "word": "basket",
+      "word": "basketboll",
       "split": [
         "bas",
-        "ket"
+        "ket",
+        "boll"
       ],
-      "count": 2,
+      "count": 3,
       "chunks": [
         [
           "b",
@@ -1626,18 +1627,20 @@
           "k",
           "e",
           "t"
+        ],
+        [
+          "b",
+          "o",
+          "l",
+          "l"
         ]
       ],
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl",
-        "Wiktionary-syl-count",
-        "NST-syl-count"
+        "vocab-phonics-syl"
       ],
-      "total_agreed": 5,
-      "nst_sampa": "\"bA:$sket",
-      "wiktionary_ipa": "/ˈbɑːskɛt/"
+      "total_agreed": 3
     },
     {
       "key": "bat",
@@ -3415,6 +3418,28 @@
       "total_agreed": 5,
       "nst_sampa": "\"br2:d",
       "wiktionary_ipa": "/brøː(d)/"
+    },
+    {
+      "key": "bridge",
+      "word": "bro",
+      "split": [
+        "bro"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "o"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/bruː/"
     },
     {
       "key": "briefcase",
@@ -24244,6 +24269,30 @@
       "wiktionary_ipa": "/hʏlːa/"
     },
     {
+      "key": "shield",
+      "word": "sköld",
+      "split": [
+        "sköld"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "s",
+          "k",
+          "ö",
+          "l",
+          "d"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ɧœld/"
+    },
+    {
       "key": "ship",
       "word": "skepp",
       "split": [
@@ -24889,31 +24938,29 @@
     },
     {
       "key": "sled",
-      "word": "släde",
+      "word": "kälke",
       "split": [
-        "slä",
-        "de"
+        "käl",
+        "ke"
       ],
       "count": 2,
       "chunks": [
         [
-          "s",
-          "l",
-          "ä"
+          "k",
+          "ä",
+          "l"
         ],
         [
-          "d",
+          "k",
           "e"
         ]
       ],
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl",
-        "NST-syl-count"
+        "vocab-phonics-syl"
       ],
-      "total_agreed": 4,
-      "nst_sampa": "\"\"slE:$de"
+      "total_agreed": 3
     },
     {
       "key": "sleeping-bag",
@@ -26403,6 +26450,34 @@
       "total_agreed": 5,
       "nst_sampa": "\"spi:s",
       "wiktionary_ipa": "/spiːs/"
+    },
+    {
+      "key": "stovetop-kettle",
+      "word": "kittel",
+      "split": [
+        "kit",
+        "tel"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "k",
+          "i",
+          "t"
+        ],
+        [
+          "t",
+          "e",
+          "l"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/ˈɕɪtːɛl/"
     },
     {
       "key": "strawberry",

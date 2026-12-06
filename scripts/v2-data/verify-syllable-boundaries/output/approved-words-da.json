@@ -1,6 +1,6 @@
 {
   "locale": "da",
-  "generated_at": "2026-11-04T12:44:13.304Z",
+  "generated_at": "2026-12-06T17:38:53.405Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -11,7 +11,7 @@
     "da-quarantine-regex"
   ],
   "count_approved": 791,
-  "count_quarantined": 474,
+  "count_quarantined": 483,
   "entries": [
     {
       "key": "alpaca",
@@ -6004,6 +6004,32 @@
       ],
       "nst_sampa": "\"fje6?",
       "wiktionary_ipa": "[fjeˀɐ̯]"
+    },
+    {
+      "key": "female-singer",
+      "word": "sanger",
+      "split": [
+        "san",
+        "ger"
+      ],
+      "count": 2,
+      "chunks": [
+        "san",
+        "ger"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 4,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "post_vocalic_r_vocalized"
+      ],
+      "nst_sampa": "\"sAN$6",
+      "wiktionary_ipa": "/sanɡər/"
     },
     {
       "key": "fence",
@@ -12645,25 +12671,31 @@
     },
     {
       "key": "purse",
-      "word": "pung",
+      "word": "håndtaske",
       "split": [
-        "pung"
+        "hånd",
+        "ta",
+        "ske"
       ],
-      "count": 1,
+      "count": 3,
       "chunks": [
-        "pung"
+        "hånd",
+        "ta",
+        "ske"
       ],
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
+        "Wiktionary-syl-count",
         "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
       "policy_managed": true,
       "policy_managed_reasons": [
-        "final_stop_not_realized"
+        "ld_nd_rd_cluster_deletion"
       ],
-      "nst_sampa": "\"pON?"
+      "nst_sampa": "\"h6n$%ta$sg@",
+      "wiktionary_ipa": "/hɔntaskə/"
     },
     {
       "key": "push-pin",
@@ -13693,59 +13725,57 @@
     },
     {
       "key": "santa",
-      "word": "julemanden",
+      "word": "julemand",
       "split": [
         "ju",
         "le",
-        "man",
-        "den"
+        "mand"
       ],
-      "count": 4,
+      "count": 3,
       "chunks": [
         "ju",
         "le",
-        "man",
-        "den"
+        "mand"
       ],
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
-        "NST-syl-count"
+        "Wiktionary-syl-count"
       ],
       "total_agreed": 3,
       "policy_managed": true,
       "policy_managed_reasons": [
+        "final_stop_not_realized",
         "ld_nd_rd_cluster_deletion"
       ],
-      "nst_sampa": "\"ju:$l@$%man?$@n"
+      "wiktionary_ipa": "[ˈjulemæˀ]"
     },
     {
       "key": "santa-claus",
-      "word": "julemanden",
+      "word": "julemand",
       "split": [
         "ju",
         "le",
-        "man",
-        "den"
+        "mand"
       ],
-      "count": 4,
+      "count": 3,
       "chunks": [
         "ju",
         "le",
-        "man",
-        "den"
+        "mand"
       ],
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
-        "NST-syl-count"
+        "Wiktionary-syl-count"
       ],
       "total_agreed": 3,
       "policy_managed": true,
       "policy_managed_reasons": [
+        "final_stop_not_realized",
         "ld_nd_rd_cluster_deletion"
       ],
-      "nst_sampa": "\"ju:$l@$%man?$@n"
+      "wiktionary_ipa": "[ˈjulemæˀ]"
     },
     {
       "key": "satellite",
@@ -14808,26 +14838,6 @@
       "total_agreed": 4,
       "nst_sampa": "\"he$m@l",
       "wiktionary_ipa": "/heməl/"
-    },
-    {
-      "key": "sled",
-      "word": "slæde",
-      "split": [
-        "slæ",
-        "de"
-      ],
-      "count": 2,
-      "chunks": [
-        "slæ",
-        "de"
-      ],
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl",
-        "NST-syl-count"
-      ],
-      "total_agreed": 3,
-      "nst_sampa": "\"slE:D$@"
     },
     {
       "key": "sledding",

@@ -1,6 +1,6 @@
 {
   "locale": "no",
-  "generated_at": "2026-11-04T12:44:13.387Z",
+  "generated_at": "2026-12-06T17:38:53.464Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -10,8 +10,8 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-no"
   ],
-  "count_approved": 828,
-  "count_quarantined": 437,
+  "count_approved": 831,
+  "count_quarantined": 443,
   "entries": [
     {
       "key": "accordion",
@@ -7953,6 +7953,35 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"fj{:r"
+    },
+    {
+      "key": "female-singer",
+      "word": "sanger",
+      "split": [
+        "san",
+        "ger"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "s",
+          "a",
+          "n"
+        ],
+        [
+          "g",
+          "e",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 4,
+      "nst_sampa": "\"\"sAN$@r"
     },
     {
       "key": "fence",
@@ -19336,6 +19365,29 @@
       "nst_sampa": "\"\"hY$l@"
     },
     {
+      "key": "shield",
+      "word": "skjold",
+      "split": [
+        "skjold"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "skj",
+          "o",
+          "l",
+          "d"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "[ʃɔlː]"
+    },
+    {
       "key": "ship",
       "word": "skip",
       "split": [
@@ -21287,6 +21339,32 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "kUm$\"fy:r"
+    },
+    {
+      "key": "stovetop-kettle",
+      "word": "kjele",
+      "split": [
+        "kje",
+        "le"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "kj",
+          "e"
+        ],
+        [
+          "l",
+          "e"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "Wiktionary-syl-count"
+      ],
+      "total_agreed": 3,
+      "wiktionary_ipa": "/çeː.le/"
     },
     {
       "key": "strawberry",

@@ -1,0 +1,127 @@
+{
+ "note": "The bw overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=bw --lock.",
+ "set": "bw",
+ "count": 20,
+ "files": {
+  "Christmas bw/angel": {
+   "kind": "new",
+   "vocabKey": "angel",
+   "row": "#176 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "dessert bw/apple": {
+   "kind": "new",
+   "vocabKey": "apple",
+   "row": "#224 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "dessert bw/candy": {
+   "kind": "redraw",
+   "vocabKey": "candy",
+   "row": "#216 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals bw/antelope": {
+   "kind": "redraw",
+   "vocabKey": "antelope",
+   "row": "#99 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "nature bw/rabbit": {
+   "kind": "new",
+   "vocabKey": "rabbit",
+   "row": "#192 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/bowling": {
+   "kind": "redraw",
+   "vocabKey": "bowling",
+   "row": "#263 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/boxing": {
+   "kind": "redraw",
+   "vocabKey": "boxing",
+   "row": "#264 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/cricket": {
+   "kind": "redraw",
+   "vocabKey": "cricket",
+   "row": "#189 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/dart": {
+   "kind": "redraw",
+   "vocabKey": "dart",
+   "row": "#285 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/rosette": {
+   "kind": "redraw",
+   "vocabKey": "rosette",
+   "row": "#286 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/soccer": {
+   "kind": "redraw",
+   "vocabKey": "soccer",
+   "row": "#265 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/tennis": {
+   "kind": "redraw",
+   "vocabKey": "tennis",
+   "row": "#262 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/towel": {
+   "kind": "new",
+   "vocabKey": "towel",
+   "row": "#173 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/volleyball": {
+   "kind": "redraw",
+   "vocabKey": "volleyball",
+   "row": "#221 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "sports bw/whistle": {
+   "kind": "redraw",
+   "vocabKey": "whistle",
+   "row": "#223 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "toys bw 2/skateboard": {
+   "kind": "new",
+   "vocabKey": "skateboard",
+   "row": "#90 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "travel and holiday bw/umbrella": {
+   "kind": "new",
+   "vocabKey": "umbrella",
+   "row": "#227 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "valentine bw 2/diamond": {
+   "kind": "redraw",
+   "vocabKey": "diamond",
+   "row": "#197 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "valentine bw/angel": {
+   "kind": "redraw",
+   "vocabKey": "angel",
+   "row": "#217 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "valentine bw/heart": {
+   "kind": "redraw",
+   "vocabKey": "heart",
+   "row": "#72 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  }
+ }
+}

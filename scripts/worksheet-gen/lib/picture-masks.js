@@ -25,13 +25,15 @@ function bits(hex) {
   return out;
 }
 function entry(theme, noun) {
-  const e = (file()[theme] || {})[noun];
+  // (round 10: an overlay drawing's masks were measured on its overlay render — lib/colour-art.js, tools/colour-art.js install)
+  const d = require('./colour-art.js').derived(theme, noun);
+  const e = (d && d.masks) || (file()[theme] || {})[noun];
   if (!e) throw new Error('picture-masks: no masks for ' + theme + '/' + noun + ' (node tools/build-picture-masks.js)');
   return e;
 }
 function maskA(theme, noun) { const k = 'a|' + theme + '|' + noun; if (!_cache.has(k)) _cache.set(k, bits(entry(theme, noun).a)); return _cache.get(k); }
 function maskI(theme, noun) { const k = 'i|' + theme + '|' + noun; if (!_cache.has(k)) _cache.set(k, bits(entry(theme, noun).i)); return _cache.get(k); }
-function has(theme, noun) { return !!(file()[theme] || {})[noun]; }
+function has(theme, noun) { const d = require('./colour-art.js').derived(theme, noun); return !!((d && d.masks) || (file()[theme] || {})[noun]); }
 
 function iou(a, b) {
   let inter = 0, union = 0;

@@ -15,13 +15,15 @@ const { wrap: wrapShould } = require('./should-fallback.js');
 const { wrap: wrapCard } = require('./card-context.js');
 // (REVIEW-10 ruling 6) a page fix round 8 republishes draws a replacement only from read drawings or its live page's (lib/converge.js)
 const { wrap: wrapConverge } = require('./converge.js');
+const { wrap: wrapColourArt } = require('./colour-art.js');
 // The chain is put on a spec ONCE: each wrapper only sees its own flag on the OUTERMOST function, so a spec wrapped a second time
 // (loadAllTypes re-wraps every spec it loads) stacked a second chain — measured 2026-12-01: 104 chains on K-318 after one long run, the
 // nested fallbacks retrying the page a hundred times, and a page's result depending on what was built before it in the process.
 const CHAINED = Symbol.for('lcs.load-types.chained');
 const wrapInPlace = (spec) => {
   if (!spec || spec[CHAINED]) return spec;
-  const s = wrapShould(wrapCard(wrapConverge(wrapInPlace0(spec))));
+  // (round 10: the outermost layer says which page builds — lib/colour-art.js lifts a passed redraw only in its language and role)
+  const s = wrapColourArt(wrapShould(wrapCard(wrapConverge(wrapInPlace0(spec)))));
   Object.defineProperty(s, CHAINED, { value: true });
   return s;
 };

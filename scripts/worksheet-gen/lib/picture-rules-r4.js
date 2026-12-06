@@ -97,22 +97,22 @@ const CARD_NAMED = {};
 const CARD_TYPES = new Set(['K-284', 'K-287', 'K-302', 'K-303', 'K-313', 'K-324', 'K-347', 'K-348', 'K-349', 'K-350', 'G1-242', 'G1-251', 'G1-252', 'G1-305', 'G1-308',
   'G1-324', 'G1-325', 'G1-326', 'G1-327', 'G1-328', 'G1-329', 'G1-338', 'G1-339', 'G1-340', 'G1-341', 'G1-409', 'G1-410', 'G1-411', 'G2-274', 'G2-278', 'G2-281', 'G2-282',
   'G2-299', 'G2-300', 'G2-307', 'G2-311']);
+// round 10 (2026-12-06, lib/colour-art.js): a REDRAWN drawing whose native read passed in loc (the page's role) is no longer
+// refused for a PICTURE fault (named otherwise, a look-alike, a bunch drawn, read as another noun); a refusal about the WORD
+// stays (CA.wordWhy; pt «clementina», ASK_KEYS, the round orange fruit). With no passed read nothing changes.
+const CA = () => require('./colour-art.js');
+const liftOf = (theme, noun, loc, role) => CA().on() && CA().redrawn(theme, noun, loc, role);
 /** true when the drawing theme/noun is named otherwise in loc (printing and asking types refuse it) */
-function namedPic(theme, noun, loc, vocabKey) {
+function namedPic(theme, noun, loc, vocabKey) { return named0(theme, noun, loc, vocabKey, liftOf(theme, noun, loc), false); }
+function namedPicWhy(theme, noun, loc, vocabKey) { return named0(theme, noun, loc, vocabKey, liftOf(theme, noun, loc), true); }
+/** (lift: a passed redraw — its picture reasons are lifted; why: the reason, else true / false) */
+function named0(theme, noun, loc, vocabKey, lift, why) {
   const k = (String(theme) + '/' + String(noun)).toLowerCase();
   const e = NAMED_PIC[k];
-  if (e && e.locales.includes(loc) && !(e.should && shouldOff())) return true;
-  { const c = _cardCtx > 0 && CARD_NAMED[k]; if (c && c.locales.includes(loc) && !(c.should && shouldOff())) return true; }   // (round 8: on a card page)
-  if (vocabKey && String(vocabKey).toLowerCase() === PT_CLEMENTINE.key && PT_CLEMENTINE.locales.includes(loc)) return true;
-  return false;
-}
-function namedPicWhy(theme, noun, loc, vocabKey) {
-  const k = (String(theme) + '/' + String(noun)).toLowerCase();
-  const e = NAMED_PIC[k];
-  if (e && e.locales.includes(loc) && !(e.should && shouldOff())) return e.why;
-  { const c = _cardCtx > 0 && CARD_NAMED[k]; if (c && c.locales.includes(loc) && !(c.should && shouldOff())) return c.why; }   // (round 8: on a card page)
-  if (vocabKey && String(vocabKey).toLowerCase() === PT_CLEMENTINE.key && PT_CLEMENTINE.locales.includes(loc)) return PT_CLEMENTINE.why;
-  return null;
+  if (e && e.locales.includes(loc) && !(e.should && shouldOff()) && !(lift && !CA().wordWhy(e.why))) return why ? e.why : true;
+  { const c = _cardCtx > 0 && CARD_NAMED[k]; if (c && c.locales.includes(loc) && !(c.should && shouldOff()) && !(lift && !CA().wordWhy(c.why))) return why ? c.why : true; }   // (round 8: on a card page)
+  if (vocabKey && String(vocabKey).toLowerCase() === PT_CLEMENTINE.key && PT_CLEMENTINE.locales.includes(loc)) return why ? PT_CLEMENTINE.why : true;
+  return why ? null : false;
 }
 
 const DINO = ['dinosaur', 'dragon', 'komodo-dragon', 't-rex', 'tyrannosaurus-rex', 'allosaurus', 'ankylosaurus', 'apatosaurus', 'argentinosaurus',
@@ -130,7 +130,8 @@ const groupsOf = (loc) => SHEET_GROUPS.filter((g) => (!g.locales || g.locales.in
 function sheetClash(keys, loc) {
   const ks = new Set([...keys].map((k) => String(k).toLowerCase()));
   for (const g of groupsOf(loc)) {
-    const hit = g.keys.filter((k) => ks.has(k));
+    // (round 10: a look-alike group forgets a key every drawing of which is a passed redraw in loc; a group about the WORD never)
+    const hit = g.keys.filter((k) => ks.has(k) && !(CA().on() && !CA().WORD_GROUPS.has(g.id) && CA().redrawnKey(k, loc)));
     if (g.pairWith ? (hit.includes(g.pairWith) && hit.length > 1) : hit.length > 1) return g.id;
   }
   return null;
@@ -138,7 +139,9 @@ function sheetClash(keys, loc) {
 /** the keys a redraw drops so no group can clash: every member but the first (the kite group: every dragon and dinosaur) */
 function clashDrops(loc) {
   const out = new Set();
-  for (const g of groupsOf(loc)) (g.drop || g.keys.slice(1)).forEach((k) => out.add(k));   // (round 8: a category group drops its word)
+  // (round 10: in a look-alike group, a key every drawing of which is a passed redraw is not dropped — sheetClash forgets it too)
+  const on = CA().on();
+  for (const g of groupsOf(loc)) (g.drop || g.keys.slice(1)).forEach((k) => { if (!(on && !CA().WORD_GROUPS.has(g.id) && CA().redrawnKey(k, loc))) out.add(k); });   // (round 8: a category group drops its word)
   return out;
 }
 
@@ -148,27 +151,51 @@ function clashDrops(loc) {
  * data/literacy/named-otherwise.json ({ at, from, why }), so the naming types merge it with their own lists.
  */
 const _ask = {};
+const _askLift = {};
+/** the reason theme/noun is refused on a naming page in loc, or null (lift: a passed round-10 redraw — its PICTURE reasons
+ *  go: named otherwise, ASK_PIC, the round-7 asks that are not about the word; the word reasons stay) */
+function askWhy(t, n, e, loc, keys, lift) {
+  const k = e.vocabKey ? String(e.vocabKey).toLowerCase() : null;
+  let why = null;
+  if (k && FRUIT_LOOKALIKE.includes(k)) why = 'a round orange fruit drawn alone: a child names it peach, apricot, nectarine or mandarin — the name, and so the answer, is a guess (BRIEF-4 item 16)';
+  else if (k && keys.has(k)) why = 'two regional names for one picture (anguria / cocomero; biscoito / bolacha; Brötchen / Semmel): two right answers (BRIEF-4 item 16)';
+  const np = named0(t, n, loc, k, lift, true);
+  if (np) why = np;
+  const ap = lift ? null : ASK_PIC[(t + '/' + n).toLowerCase()];   // round 6: refused only where the name is asked
+  if (!why && ap && ap.locales.includes(loc)) why = ap.why;
+  if (!why && askR7(t, n, loc)) { const a7 = R7D.ask[(t + '/' + n).toLowerCase()], w7 = R7D.why[a7[0]]; if (!(shouldOff() && a7[2] && a7[2].split(' ').includes(loc)) && !(lift && !CA().wordWhy(w7))) why = w7 + ' (round 7)'; }
+  return why;
+}
 function askPics(loc) {
   const _ck = loc + (shouldOff() ? '~should-lifted' : '');
-  if (_ask[_ck]) return _ask[_ck];
-  const M = require('../image-cache/resolve.js').manifest();
-  const out = {};
-  const keys = ASK_KEYS[loc] || new Set();
-  for (const t of Object.keys(M.themes)) {
-    for (const [n, e] of Object.entries(M.themes[t].nouns)) {
-      const k = e.vocabKey ? String(e.vocabKey).toLowerCase() : null;
-      let why = null;
-      if (k && FRUIT_LOOKALIKE.includes(k)) why = 'a round orange fruit drawn alone: a child names it peach, apricot, nectarine or mandarin — the name, and so the answer, is a guess (BRIEF-4 item 16)';
-      else if (k && keys.has(k)) why = 'two regional names for one picture (anguria / cocomero; biscoito / bolacha; Brötchen / Semmel): two right answers (BRIEF-4 item 16)';
-      const np = namedPicWhy(t, n, loc, k);
-      if (np) why = np;
-      const ap = ASK_PIC[(t + '/' + n).toLowerCase()];   // round 6: refused only where the name is asked
-      if (!why && ap && ap.locales.includes(loc)) why = ap.why;
-      if (!why && askR7(t, n, loc)) { const a7 = R7D.ask[(t + '/' + n).toLowerCase()], w7 = R7D.why[a7[0]]; if (!(shouldOff() && a7[2] && a7[2].split(' ').includes(loc))) why = w7 + ' (round 7)'; }
-      if (why) out[t + '/' + n] = { at: '2026-11-30', from: 'BRIEF-4', why };
+  let base = _ask[_ck];
+  if (!base) {
+    const M = require('../image-cache/resolve.js').manifest();
+    const out = {};
+    const keys = ASK_KEYS[loc] || new Set();
+    for (const t of Object.keys(M.themes)) {
+      for (const [n, e] of Object.entries(M.themes[t].nouns)) {
+        const why = askWhy(t, n, e, loc, keys, false);
+        if (why) out[t + '/' + n] = { at: '2026-11-30', from: 'BRIEF-4', why };
+      }
     }
+    base = _ask[_ck] = out;
   }
-  return (_ask[_ck] = out);
+  // round 10: the map without the picture reasons of the redraws whose native read passed (in this page's role); off: the base
+  if (!CA().on()) return base;
+  const lk = _ck + '|' + CA().ctxKey();
+  if (_askLift[lk]) return _askLift[lk];
+  const M = require('../image-cache/resolve.js').manifest(), keys = ASK_KEYS[loc] || new Set(), o = {};
+  let changed = false;
+  for (const [key, v] of Object.entries(base)) {
+    const j = key.indexOf('/'), t = key.slice(0, j), n = key.slice(j + 1);
+    if (!liftOf(t, n, loc)) { o[key] = v; continue; }
+    const e = (M.themes[t] && M.themes[t].nouns[n]) || {};
+    const why = askWhy(t, n, e, loc, keys, true);
+    changed = true;
+    if (why) o[key] = { ...v, why };
+  }
+  return (_askLift[lk] = changed ? o : base);
 }
 /** the vocab keys of the asking families that refuse by key (lib/picture-name-risk.js nameRisky): ASK_KEYS + the keys whose
  *  every drawing is named otherwise in loc (the dartboard, the award rosette, nl «straaljager», the pelican) */
@@ -187,15 +214,18 @@ function askKey(loc, key) {
  *  the hand-kept lines above (fruits/cranberry is not: thanksgivinng/cranberry stays; the finch is: all three drawings) */
 const _every = {};
 function everyDrawingRefused(loc, k) {
-  const c = _every[loc] || (_every[loc] = {});
+  const _ek = CA().on() ? loc + '|' + CA().ctxKey() : loc;   // (round 10: a passed redraw is not refused in its role)
+  const c = _every[_ek] || (_every[_ek] = {});
   if (k in c) return c[k];
   const M = require('../image-cache/resolve.js').manifest();
   let n = 0, refused = 0;
   for (const t of Object.keys(M.themes)) for (const [nn, e] of Object.entries(M.themes[t].nouns)) {
     if (String(e.vocabKey || '').toLowerCase() !== k) continue;
     n++;
-    const ap = ASK_PIC[(t + '/' + nn).toLowerCase()];
-    if (namedPic(t, nn, loc, k) || (ap && ap.locales.includes(loc)) || askR7(t, nn, loc)) refused++;
+    const lift = liftOf(t, nn, loc);
+    const ap = lift ? null : ASK_PIC[(t + '/' + nn).toLowerCase()];
+    const a7 = askR7(t, nn, loc) && !(lift && !CA().wordWhy(R7D.why[R7D.ask[(t + '/' + nn).toLowerCase()][0]]));
+    if (named0(t, nn, loc, k, lift, false) || (ap && ap.locales.includes(loc)) || a7) refused++;
   }
   return (c[k] = n > 0 && refused === n);
 }
@@ -301,9 +331,12 @@ const BUNCH = new Set(Object.keys(ARTICLE_PIC).filter((k) => ARTICLE_PIC[k].alwa
 function articlePic(theme, noun, loc, named, level) {
   // (level: the page's article level — 3 = the it il / lo / la / l' pages; a D entry is refused there only)
   // round 7: my per-language judgments — A (a pair, a bunch, a mass noun) on every article page, U where no word is printed
+  // (round 10: a redraw whose native read passed on article pages in loc keeps only the round-7 reasons about the WORD — a mass
+  //  noun, a pair noun, a word a child does not know; every ARTICLE_PIC reason is about the drawing)
+  const lift = liftOf(theme, noun, loc, 'article page');
   const a7 = (R7D.article[loc] || {})[(String(theme) + '/' + String(noun)).toLowerCase()];
-  if (a7 && !(a7[0] === 'S' && shouldOff()) && (a7[0] === 'A' || (!named && (a7[0] !== 'D' || level === 3)))) return true;
-  const e = ARTICLE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
+  if (a7 && !(a7[0] === 'S' && shouldOff()) && (a7[0] === 'A' || (!named && (a7[0] !== 'D' || level === 3))) && !(lift && !String(a7).split('|')[1].split(',').filter(Boolean).some((i) => CA().wordWhy(R7D.why[+i])))) return true;
+  const e = lift ? null : ARTICLE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
   if (!e) return false;
   if (e.always) return true;
   if (named && !e.named) return false;
@@ -314,7 +347,8 @@ function articlePic(theme, noun, loc, named, level) {
   return e.alt.some((a) => { const ga = V[a] && V[a][loc] && V[a][loc][2]; return !!ga && ga !== g; });
 }
 /** a drawing that shows several of its thing (never on a one-or-many card) */
-const bunchPic = (theme, noun) => { const k = (String(theme) + '/' + String(noun)).toLowerCase(); return BUNCH.has(k) || R7D.bunch.includes(k); };
+// (round 10: a redraw whose native read passed in the page's language and role shows one thing — lib/colour-art.js)
+const bunchPic = (theme, noun) => { const k = (String(theme) + '/' + String(noun)).toLowerCase(); return (BUNCH.has(k) || R7D.bunch.includes(k)) && !liftOf(theme, noun); };
 // look-alikes never two on one sheet: the goldfish drawn twice (pets/fish is the goldfish again), the yellow parrot drawn
 // twice (the macaw), the toucan and the hornbill, three motor boats (a ship, a boat, a yacht), the gerbil and the mouse
 SHEET_GROUPS.push(

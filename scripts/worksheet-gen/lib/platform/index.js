@@ -46,7 +46,12 @@ function localPictureFile(h) {
   const href = h.replace(/&amp;/g, '&');
   if (/^file:/.test(href)) return url.fileURLToPath(href);
   const m = href.match(/^(?:https?:\/\/[^/]+)?\/makers-assets\/themes-512\/(.+)$/);
-  if (m) return path.join(__dirname, '..', '..', 'cache', 'themes-512', ...m[1].split('/').map(decodeURIComponent));
+  if (m) {
+    // (round 10: the maker release copies cache/overlay/themes-512 on top of makers-assets/themes-512 — the same here)
+    const parts = m[1].split('/').map(decodeURIComponent);
+    const o = path.join(__dirname, '..', '..', 'cache', 'overlay', 'themes-512', ...parts);
+    return fs.existsSync(o) ? o : path.join(__dirname, '..', '..', 'cache', 'themes-512', ...parts);
+  }
   return null;
 }
 

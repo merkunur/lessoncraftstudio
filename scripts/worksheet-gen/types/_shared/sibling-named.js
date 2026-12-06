@@ -18,7 +18,11 @@ module.exports = function siblingNamed(type) {
   const out = {};
   for (const L of new Set([...Object.keys(NAMED), ...Object.keys(own)])) {
     if (L.startsWith('_')) continue;
-    out[L] = { ...(NAMED[L] || {}), ...(own[L] || {}) };
+    const merged = { ...(NAMED[L] || {}), ...(own[L] || {}) };
+    // (round 10, lib/colour-art.js: a redrawn drawing whose native read passed in L — the page's role — leaves the named-
+    //  otherwise lines; the family's own lines are about the WORD and stay. No passed read: the same object as before)
+    const keep = new Set(Object.keys(own[L] || {}));
+    Object.defineProperty(out, L, { enumerable: true, configurable: true, get: () => require('../../lib/colour-art.js').liftNamed(merged, L, keep) });
   }
   return out;
 };

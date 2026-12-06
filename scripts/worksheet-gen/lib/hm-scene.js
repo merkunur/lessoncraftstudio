@@ -20,19 +20,34 @@ const H = require('./hm-graph.js');
 const { corridorSvg, routePath } = require('./hm-corridor.js');
 
 let INK = null;
+// (round 10, lib/colour-art.js: a redrawn drawing is placed by the ink box measured on its overlay render, and in Node the
+//  page embeds the overlay render — in a maker the release serves it at the normal path)
+const CA = () => require('./colour-art.js');
+const overlayOf = (src, full) => {
+  if (platform.kind !== 'node') return null;
+  const [theme, noun] = src.split('/');
+  const e = CA().entry(theme, noun);
+  return e && e.kind === 'redraw' ? CA().overlayFile(theme, noun, full) : null;
+};
 function ink(src) {
   if (!INK) INK = platform.readJson(path.join(__dirname, '..', 'data', 'hm', 'ink-boxes.json'));
-  const b = INK[src];
+  const [theme, noun] = src.split('/');
+  const d = CA().entry(theme, noun) && CA().entry(theme, noun).kind === 'redraw' ? CA().derived(theme, noun) : null;
+  const b = (d && d.ink) || INK[src];
   if (!b) throw new Error('hm-scene: no ink box for "' + src + '" (run tools/hm-ink-boxes.js; is it a colour drawing?)');
   return b;
 }
 function fileOf(src) {
+  const o = overlayOf(src, true);
+  if (o) return o;
   const [theme, noun] = src.split('/');
   return path.join(__dirname, '..', 'cache', 'themes', theme, noun + '@3x.webp');
 }
 // the PAGE embeds the derived 512 px copy (image-cache/derive.js): a picture prints at <= 160 page px, so 512 device px
 // is ~300 dpi, and the 1536 px source made every maze PDF 5.7 MB (b7: 0.4 MB). Ink boxes stay measured on the source.
 function pageFileOf(src) {
+  const o = overlayOf(src, false);
+  if (o && platform.exists(o)) return o;
   const [theme, noun] = src.split('/');
   const d = path.join(__dirname, '..', 'cache', 'themes-512', theme, noun + '@3x.webp');
   return platform.exists(d) ? d : fileOf(src);

@@ -141,6 +141,16 @@ async function boot() {
   // a picture family's files (one per picture) are fetched when a page draws one (runtime.generate)
   if (mod.platform.setFetcher) mod.platform.setFetcher(async (f) => { const r = await fetch(`${BASE}/data/${dv}/${f.split('/').map(encodeURIComponent).join('/')}`); return r.ok ? r.text() : null; });
   picManifest = JSON.parse(files['scripts/worksheet-gen/cache/manifest.json'] || '{"themes":{}}');
+  // round 10 (scripts/worksheet-gen/lib/colour-art.js): a NEW drawing whose native read passed is a noun of its theme for the
+  // tiles and pickers (the page itself decides, per language and role, whether it may show it; an unread one never appears)
+  try {
+    const ca = JSON.parse(files['scripts/worksheet-gen/data/art/colour-art.json'] || 'null');
+    for (const [k, e] of Object.entries((ca && ca.entries) || {})) {
+      if ((e.kind !== 'new' && !e.restores) || !Object.values(e.review || {}).some((r) => Array.isArray(r) && r.length)) continue;
+      const j = k.indexOf('/'), t = picManifest.themes[k.slice(0, j)];
+      if (t && t.nouns && !t.nouns[k.slice(j + 1)]) t.nouns[k.slice(j + 1)] = { files: [e.file], vocabKey: e.vocabKey, px: [1536, 1536], alpha: true };
+    }
+  } catch (e) { /* a data version without colour art */ }
   const offered = tj.templates.filter((t) => t.locales.includes(LANG));
   offeredCount = offered.length;
   if (!offered.length) { $('mk-pages').replaceChildren(el('p', { class: 'mk-note', text: UI.notInLanguage })); return; }

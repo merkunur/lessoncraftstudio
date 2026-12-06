@@ -37,16 +37,37 @@ let _manifest = null;
 function manifest() {
   if (!_manifest) {
     _manifest = platform.readJson(MANIFEST);
+    const removed = {};
     for (const [theme, nouns] of Object.entries(WRONG_PICTURES)) {
       const t = _manifest.themes && _manifest.themes[theme];
-      if (t && t.nouns) for (const n of nouns) delete t.nouns[n];
+      if (t && t.nouns) for (const n of nouns) { if (t.nouns[n]) removed[theme + '/' + n] = t.nouns[n]; delete t.nouns[n]; }
     }
     for (const [theme, names] of Object.entries(RENAMED_PICTURES)) {
       const t = _manifest.themes && _manifest.themes[theme];
       if (t && t.nouns) for (const [n, key] of Object.entries(names)) if (t.nouns[n]) t.nouns[n] = Object.assign({}, t.nouns[n], { vocabKey: key });
     }
+    applyColourArt(_manifest, removed);
   }
   return _manifest;
+}
+
+/**
+ * Round 10 (2026-12-06, lib/colour-art.js): the redrawn and new drawings of data/art/colour-art.json. A REDRAW keeps its
+ * noun entry and its word, its file now the overlay render (cache/overlay/…, the same file name); a NEW drawing, or a
+ * redraw of a WRONG picture, enters only once its native read passed somewhere (and then reaches only the pages it passed
+ * for: labelSafeNouns + lib/b2-common.js picExcluded). The protected library is never touched.
+ */
+function applyColourArt(M, removed) {
+  const C = require('../lib/colour-art.js');
+  for (const [key, e] of Object.entries(C.entries())) {
+    const j = key.indexOf('/'), theme = key.slice(0, j), noun = key.slice(j + 1);
+    const t = M.themes && M.themes[theme];
+    if (!t || !t.nouns || !e.file) continue;
+    const cur = t.nouns[noun];
+    if (e.kind === 'redraw' && cur) t.nouns[noun] = Object.assign({}, cur, { files: [e.file], overlay: true });
+    else if (e.kind === 'redraw' && removed[key] && C.reviewed(theme, noun)) t.nouns[noun] = Object.assign({}, removed[key], { files: [e.file], overlay: true });
+    else if (e.kind === 'new' && !cur && C.reviewed(theme, noun)) t.nouns[noun] = { files: [e.file], vocabKey: e.vocabKey, px: [1536, 1536], alpha: true, overlay: true };
+  }
 }
 
 function themeEntry(theme) {
@@ -60,13 +81,23 @@ function themeEntry(theme) {
  * and a wine glass — wine has no place on a K-3 page, named or not. A retired drawing is never a noun of its theme.
  */
 const RETIRED_PICTURES = new Set(['activities/picnic']);
-const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/' + String(noun)).toLowerCase());
+// (round 10: a retired drawing that was REDRAWN comes back where its native read passed — lib/colour-art.js redrawn)
+const retiredPicture = (theme, noun) => RETIRED_PICTURES.has((String(theme) + '/' + String(noun)).toLowerCase()) && !require('../lib/colour-art.js').redrawn(theme, noun);
 /** All nouns of a theme that resolve to a vocab key (label-safe), retired drawings left out. */
 function labelSafeNouns(theme) {
   const t = themeEntry(theme);
+  const C = require('../lib/colour-art.js');
   return Object.entries(t.nouns)
-    .filter(([noun, v]) => v.vocabKey && !retiredPicture(theme, noun))
+    .filter(([noun, v]) => v.vocabKey && !retiredPicture(theme, noun) && !(v.overlay && C.unread(theme, noun)))
     .map(([noun, v]) => ({ noun, vocabKey: v.vocabKey, px: v.px }));
+}
+
+/** the @3x source file of a picture on this machine (Node: an overlay drawing's overlay render) — for the pixel readers */
+function sourceFile(theme, noun) {
+  const entry = themeEntry(theme).nouns[noun];
+  if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
+  if (entry.overlay && platform.kind === 'node') return path.join(CACHE, 'overlay', 'themes', theme, entry.files[0]);
+  return path.join(CACHE, 'themes', theme, entry.files[0]);
 }
 
 function fileUri(theme, noun, variantIndex, opts) {
@@ -74,6 +105,14 @@ function fileUri(theme, noun, variantIndex, opts) {
   const entry = t.nouns[noun];
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   const file = entry.files[variantIndex || 0];
+  // an overlay drawing (round 10, lib/colour-art.js) reads ONLY its overlay render in Node — never the old file. In a maker
+  // the release copies the overlay on top of makers-assets/themes-512 under the same name, so the normal path serves it.
+  if (entry.overlay && platform.kind === 'node') {
+    const d512 = path.join(CACHE, 'overlay', 'themes-512', theme, file), d3 = path.join(CACHE, 'overlay', 'themes', theme, file);
+    if ((!opts || !opts.full) && platform.exists(d512)) return platform.fileHref(d512);
+    if (platform.exists(d3)) return platform.fileHref(d3);
+    throw new Error('resolve: the overlay render of ' + theme + '/' + noun + ' is missing (node scripts/worksheet-gen/tools/colour-art.js install)');
+  }
   // Prefer the derived 512px copy (image-cache/derive.js) — icons render at
   // ≤~240px CSS so 512 device px is full retina sharpness at a fraction of the
   // embedded-PDF weight. opts.full opts back into the @3x source for call
@@ -108,4 +147,4 @@ function labelsForKey(vocabKey, locale) {
   return (v && v[locale]) || null;
 }
 
-module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, labels, labelsForKey, retiredPicture, RETIRED_PICTURES };
+module.exports = { manifest, themeEntry, labelSafeNouns, fileUri, sourceFile, labels, labelsForKey, retiredPicture, RETIRED_PICTURES, WRONG_PICTURES, RENAMED_PICTURES };

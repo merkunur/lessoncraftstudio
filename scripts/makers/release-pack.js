@@ -43,6 +43,19 @@ function copyTree(from, to, files, rel) {
   }
 }
 
+/** the served paths of the protected flagship renders (lower case), as `art-guard.js --list-renders` lists them; a server copy
+ *  of renders.protected.sha1 may be given with --protected=<file> */
+function flagshipRenders() {
+  let text;
+  if (args.protected) text = fs.readFileSync(path.resolve(args.protected), 'utf8');
+  else {
+    const r = require('child_process').spawnSync(process.execPath, [path.join(REPO, 'scripts', 'worksheet-gen', 'tools', 'art-guard.js'), '--list-renders'], { encoding: 'utf8' });
+    text = r.stdout || '';
+    if (!text.trim()) throw new Error('art-guard.js --list-renders listed no flagship renders: cannot check the overlay against them');
+  }
+  return new Set(text.split(/\r?\n/).map((l) => l.trim().split(/\s+/).slice(1).join(' ')).filter(Boolean).map((p) => p.toLowerCase()));
+}
+
 function main() {
   if (!fs.existsSync(path.join(SRC, 'versions.json'))) throw new Error('no build tree: ' + SRC);
   if (fs.existsSync(OUT)) fs.rmSync(OUT, { recursive: true, force: true });
@@ -88,6 +101,24 @@ function main() {
   for (const [rel, from] of [['makers-assets/themes-512', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'themes-512')], ['makers-assets/fonts', path.join(REPO, 'scripts', 'worksheet-gen', 'assets', 'fonts')], ['makers-assets/family-portraits', path.join(REPO, 'scripts', 'worksheet-gen', 'data', 'b5', 'family-portraits')]]) {
     if (!fs.existsSync(from)) throw new Error('assets missing: ' + from);
     copyTree(from, path.join(OUT, rel), files, rel);
+  }
+  // round 10 (lib/colour-art.js): the redrawn and new library drawings, copied ON TOP of makers-assets/themes-512 under the
+  // library's own file names, so the makers' browser code serves them unchanged. Never over a protected flagship render
+  // (server: flagship-art/renders.protected.sha1; on the PC: tools/art-guard.js --list-renders)
+  const overlay = path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay', 'themes-512');
+  if (fs.existsSync(overlay)) {
+    const protectedRenders = flagshipRenders();
+    const clash = [];
+    (function walk(d, rel) {
+      for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+        if (e.isDirectory()) walk(path.join(d, e.name), rel + '/' + e.name);
+        else if (protectedRenders.has((rel + '/' + e.name).toLowerCase())) clash.push(rel + '/' + e.name);
+      }
+    })(overlay, 'makers-assets/themes-512');
+    if (clash.length) throw new Error('an overlay drawing would replace a protected flagship render: ' + clash.slice(0, 5).join(', '));
+    const before = Object.keys(files).length;
+    copyTree(overlay, path.join(OUT, 'makers-assets', 'themes-512'), files, 'makers-assets/themes-512');
+    console.log(`release: overlay drawings copied on top of makers-assets/themes-512 (${Object.keys(files).length - before} new paths)`);
   }
   const bytes = Object.values(files).reduce((n, f) => n + f.size, 0);
   const manifest = { at: new Date().toISOString(), from: path.relative(REPO, SRC).replace(/\\/g, '/'), makers: Object.keys(ledger), versions: versions.sort(), pointers: pointers.sort(), files };

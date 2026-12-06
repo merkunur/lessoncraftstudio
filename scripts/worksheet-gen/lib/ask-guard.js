@@ -179,7 +179,7 @@ function guard(spec, ids, opts) {
   const VW = typeof o.view === 'function' ? o.view : (x) => x;
   const guarded = function (params, ctx) {
     const loc = String((params && params.locale) || 'en').slice(0, 2);
-    const extra = o.extra ? o.extra(loc) : null;
+    const extra = o.extra ? require('./colour-art.js').liftNamed(o.extra(loc), loc) : null;   // (round 10: a passed redraw's line goes)
     const needs = (x) => (askOn && unnamedAsk(VW(x, loc), loc).length > 0) || unnamedAnswer(x, loc, extra).length > 0 || (clashOn && !!clashOf(x, loc)) || (namedOn && namedShown(x, loc).length > 0);
     const seed = ctx && ctx.rng && typeof ctx.rng.seed === 'string' ? ctx.rng.seed : null;
     const plain = !(ctx && (ctx.answerKey || ctx.interactive || ctx.screen || ctx.keyFill));

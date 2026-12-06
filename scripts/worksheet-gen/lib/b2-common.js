@@ -42,7 +42,11 @@ const ALL_LOCALES = ['en', 'de', 'es', 'fr', 'it', 'pt', 'nl', 'sv', 'da', 'no',
 const B2_EXCLUDE = { crane: ['es', 'no', 'da', 'sv', 'fi', 'de', 'pt', 'nl'], tank: ['da'], loader: ['da'], lego: ['no'], plum: ALL_LOCALES,
   // 2026-11-04: the pictures show another animal / flower than the word (lib/picture-refusals.js says which)
   deinonychus: ALL_LOCALES, parasaurolophus: ALL_LOCALES, snowdrop: ALL_LOCALES };
-function excluded(vocabKey, loc) { const l = B2_EXCLUDE[String(vocabKey).toLowerCase()]; return !!(l && l.includes(loc)); }
+// (round 10, lib/colour-art.js: the PICTURE faults of the list — the plum drawn as an apple, the two dinosaurs, the snowdrop —
+//  are lifted where a redraw of the key passed the native read; picExcluded then refuses the key's OLD drawings. The word
+//  faults — crane, tank, loader, lego — never)
+const CA = () => require('./colour-art.js');
+function excluded(vocabKey, loc) { const k = String(vocabKey).toLowerCase(), l = B2_EXCLUDE[k]; return !!(l && l.includes(loc)) && !(CA().B2_PICTURE_FAULTS.has(k) && CA().anyRedrawnKey(k, loc)); }
 // 2026-11-30 (native review, BRIEF-3 item 7): the drawings filed as "scooter" in vehicles, toys, sports bw and vehicles bw
 // are a MOPED (a Vespa), and fr it pt nl sv da no fi name "scooter" with their word for a KICK scooter (trottinette,
 // monopattino, patinete, step, sparkcykel, løbehjul, sparkesykkel, potkulauta): a picture named otherwise — refused there,
@@ -72,7 +76,8 @@ function askOffOn(loc) { return _askOff === loc; }
 function askExtraHas(theme, noun) { return !!(_askExtra && _askExtra.has((String(theme) + '/' + String(noun)).toLowerCase())); }
 function askOffHas(theme, noun, loc) {
   // (round 8: one set per state of the SHOULD fallback switch — lib/should-fallback.js)
-  const ck = loc + (typeof R4.shouldOff === 'function' && R4.shouldOff() ? '~should-lifted' : '');
+  // (round 10: and, when a native read passed, per page context — askPics lifts the passed redraws in the page's role)
+  const ck = loc + (typeof R4.shouldOff === 'function' && R4.shouldOff() ? '~should-lifted' : '') + (CA().on() ? '|' + CA().ctxKey() : '');
   if (!_askSets[ck]) _askSets[ck] = new Set(Object.keys(R4.askPics(loc)).map((k) => k.toLowerCase()));
   return _askSets[ck].has((String(theme) + '/' + String(noun)).toLowerCase());
 }
@@ -81,8 +86,15 @@ function picExcluded(theme, noun, loc) {
   if (!require('./converge.js').allows(theme, noun)) return true;
   // (live fix round 10a) a listed page that drops a drawing (data/literacy/in-place-grid.json `drop`: a word fault its face kept)
   if (require('./in-place-grid.js').dropped(theme, noun)) return true;
+  // (round 10, lib/colour-art.js) a new drawing (or a redraw of a picture the library had taken off) only where its native
+  // read passed; a redraw that passed is no longer a picture named otherwise; the OLD drawings of a key whose B2 picture
+  // fault a redraw lifted (excluded above) stay refused
+  const ca = CA().on();
+  if (ca && CA().unread(theme, noun, loc)) return true;
+  const lift = ca && CA().redrawn(theme, noun, loc);
+  if (ca && !lift) { const k = String(keyOfPic(theme, noun) || '').toLowerCase(); if (CA().B2_PICTURE_FAULTS.has(k) && (B2_EXCLUDE[k] || []).includes(loc)) return true; }
   const l = B2_EXCLUDE_PIC[(String(theme) + '/' + String(noun)).toLowerCase()];
-  if (l && l.includes(loc)) return true;
+  if (l && l.includes(loc) && !lift) return true;
   if (_askOff && _askOff === loc && askOffHas(theme, noun, loc)) return true;
   if (_askOff && _askOff === loc && _askExtra && _askExtra.has((String(theme) + '/' + String(noun)).toLowerCase())) return true;
   if (_askOff && _askOff === loc && _askClash) { const k = keyOfPic(theme, noun); if (k && R4.clashDrops(loc).has(String(k).toLowerCase())) return true; }

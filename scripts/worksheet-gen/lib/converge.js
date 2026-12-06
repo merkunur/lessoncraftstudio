@@ -35,6 +35,9 @@ function wrap(spec) {
     const ids = [...page.p];
     for (const r of page.r) for (const i of read[D.roles[r]] || []) ids.push(i);
     _allowed = new Set(ids.map((i) => String(D.pics[i]).toLowerCase()));
+    // (round 10, lib/colour-art.js: a redrawn or new drawing whose native read passed in this role is read like any other tile)
+    const CA = require('./colour-art.js');
+    if (CA.on()) for (const r of page.r) for (const k of CA.readKeys(L, D.roles[r])) _allowed.add(k);
     try { return build0.call(this, params, ctx); } finally { _allowed = null; }
   };
   convergeBuild.__converge = true;

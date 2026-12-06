@@ -32,6 +32,17 @@
  *   --verify --dir=D --lock=F                                         check D against an installed copy F of the lock (deploy.sh)
  * Upload + server protection: scripts/ops/upload-flagship-art.sh (PC) → server-scripts/protect-flagship-art.sh;
  * a deliberate fix on the server: server-scripts/update-flagship-art.sh.
+ *
+ * --set=colour|bw (round 10, 2026-12-06: the redrawn and new library drawings, docs: r10/INTEGRATION.md §1). Without --set
+ * the tool is the flagship tool above, unchanged. With it every command works on one set of the colour-art overlay:
+ *   drawings   scripts/worksheet-gen/art-src/<set>/<theme>/<noun>.svg       (git-ignored; never in git)
+ *   accepted   docs/makers/art-accepted-<set>.json  { files: { "<theme>/<noun>": { kind, vocabKey, accepted, row } } }
+ *              (written by tools/colour-art.js source)
+ *   lock       docs/makers/art-lock-<set>.json      { files: { "<theme>/<noun>": sha1 }, meta: { … the accepted fields } }
+ *   PC mirror  C:/Users/rkgen/lcs-backups/images/colour-art/drawn/<set>/<theme>/<noun>.svg (ONE copy; earlier versions in
+ *              colour-art/versions/<set>/); LCS_COLOUR_ART_MIRROR overrides the colour-art folder
+ * A key is "<theme>/<noun>" (the library's theme name, case and spaces kept): --unlock=<theme>/<noun>. --list-renders is
+ * flagship-only (the overlay renders are not protected on the server: the masters are, server-scripts/protect-colour-art.sh).
  */
 'use strict';
 const fs = require('fs');
@@ -39,18 +50,25 @@ const path = require('path');
 const crypto = require('crypto');
 const os = require('os');
 
+const arg = (k) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : null; };
 const WG = path.join(__dirname, '..');
 const REPO = path.join(WG, '..', '..');
-const DRAWN = path.join(WG, 'art-src', 'drawn');
-const LOCK = path.join(REPO, 'docs', 'makers', 'art-lock.json');
-const ACCEPTED = path.join(REPO, 'docs', 'makers', 'art-accepted.json');
+const SET = arg('set') || 'flagship';
+if (!['flagship', 'colour', 'bw'].includes(SET)) { console.error(`art-guard: unknown --set=${SET} (colour | bw; none = the flagship drawings)`); process.exit(2); }
+const FLAG = SET === 'flagship';
+const LABEL = FLAG ? 'flagship' : SET + ' overlay';
+const DRAWN = FLAG ? path.join(WG, 'art-src', 'drawn') : path.join(WG, 'art-src', SET);
+const LOCK = path.join(REPO, 'docs', 'makers', FLAG ? 'art-lock.json' : `art-lock-${SET}.json`);
+const ACCEPTED = path.join(REPO, 'docs', 'makers', FLAG ? 'art-accepted.json' : `art-accepted-${SET}.json`);
 // the same folder backup-images.sh writes (one PC copy, never two); a changed drawing's earlier copy goes to ../versions
-const MIRROR = process.env.LCS_ART_MIRROR || 'C:/Users/rkgen/lcs-backups/images/flagship-art/drawn';
-const VERSIONS = path.join(MIRROR, '..', 'versions');
+const COLOUR_ART = process.env.LCS_COLOUR_ART_MIRROR || 'C:/Users/rkgen/lcs-backups/images/colour-art';
+const MIRROR = FLAG ? (process.env.LCS_ART_MIRROR || 'C:/Users/rkgen/lcs-backups/images/flagship-art/drawn') : path.join(COLOUR_ART, 'drawn', SET);
+const VERSIONS = FLAG ? path.join(MIRROR, '..', 'versions') : path.join(COLOUR_ART, 'versions', SET);
 const STAMP = new Date().toISOString().replace(/[-:]/g, '').replace('T', '_').slice(0, 15);
 const sha1 = (f) => crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex');
-const arg = (k) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : null; };
 const readLock = () => (fs.existsSync(LOCK) ? JSON.parse(fs.readFileSync(LOCK, 'utf8')) : { note: '', files: {} });
+// the accepted drawings: the flagship list is an array of nouns; a set's is { files: { key: { kind, vocabKey, … } } }
+const readAccepted = () => { const a = JSON.parse(fs.readFileSync(ACCEPTED, 'utf8')); return Array.isArray(a) ? { keys: a, meta: {} } : { keys: Object.keys(a.files || {}), meta: a.files || {} }; };
 
 /** the faults of the drawings in dir against the lock: [] when every locked drawing is present and unchanged */
 function verify(dir, lock) {
@@ -66,65 +84,82 @@ function verify(dir, lock) {
 
 function writeLock(lock) {
   const sorted = Object.fromEntries(Object.entries(lock.files).sort(([a], [b]) => a.localeCompare(b)));
-  fs.writeFileSync(LOCK, JSON.stringify({ note: 'The flagship drawings the owner accepted, locked like the image library (tools/art-guard.js). Never delete, move or overwrite one; a deliberate fix goes --unlock=<noun> → change → --lock.', count: Object.keys(sorted).length, files: sorted }, null, 1) + '\n');
+  if (FLAG) { fs.writeFileSync(LOCK, JSON.stringify({ note: 'The flagship drawings the owner accepted, locked like the image library (tools/art-guard.js). Never delete, move or overwrite one; a deliberate fix goes --unlock=<noun> → change → --lock.', count: Object.keys(sorted).length, files: sorted }, null, 1) + '\n'); return; }
+  const meta = Object.fromEntries(Object.keys(sorted).map((k) => [k, (lock.meta || {})[k] || {}]));
+  fs.writeFileSync(LOCK, JSON.stringify({ note: `The ${SET} overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=${SET}). Keys are "<theme>/<noun>" (art-src/${SET}/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=${SET} --unlock=<theme>/<noun> → change → --lock.`, set: SET, count: Object.keys(sorted).length, files: sorted, meta }, null, 1) + '\n');
 }
 
 function lock() {
-  const accepted = JSON.parse(fs.readFileSync(ACCEPTED, 'utf8'));
+  const accepted = readAccepted();
   const l = readLock();
+  if (!FLAG) l.meta = l.meta || {};
   let added = 0, mirrored = 0;
   const canMirror = (() => { try { fs.mkdirSync(MIRROR, { recursive: true }); return true; } catch (e) { return false; } })();
-  for (const noun of accepted) {
+  for (const noun of accepted.keys) {
     const f = path.join(DRAWN, noun + '.svg');
     if (!fs.existsSync(f)) { console.log(`not found, not locked: ${noun}`); continue; }
     if (l.files[noun] && l.files[noun] !== sha1(f)) { console.log(`CHANGED since it was locked, left as locked: ${noun} (unlock it first if the change is deliberate)`); continue; }
     if (!l.files[noun]) { l.files[noun] = sha1(f); added++; }
+    if (!FLAG) l.meta[noun] = accepted.meta[noun] || l.meta[noun] || {};
     try { fs.chmodSync(f, 0o444); } catch (e) { /* a file system without modes */ }
     if (canMirror) {
       const m = path.join(MIRROR, noun + '.svg');
       if (!fs.existsSync(m) || sha1(m) !== l.files[noun]) {
         if (fs.existsSync(m)) { // keep the earlier version, as backup-images.sh does; never overwrite a backup
-          fs.mkdirSync(VERSIONS, { recursive: true });
+          const v = path.join(VERSIONS, `${noun}.${STAMP}.svg`);
+          fs.mkdirSync(path.dirname(v), { recursive: true });
           try { fs.chmodSync(m, 0o644); } catch (e) { /* */ }
-          fs.renameSync(m, path.join(VERSIONS, `${noun}.${STAMP}.svg`));
+          fs.renameSync(m, v);
         }
+        fs.mkdirSync(path.dirname(m), { recursive: true });
         fs.copyFileSync(f, m); fs.chmodSync(m, 0o444); mirrored++;
       }
     }
   }
   writeLock(l);
-  console.log(`locked ${Object.keys(l.files).length} drawings (${added} new), mirrored ${mirrored} to ${canMirror ? MIRROR : '(no mirror folder)'}`);
+  console.log(`locked ${Object.keys(l.files).length} ${LABEL} drawings (${added} new), mirrored ${mirrored} to ${canMirror ? MIRROR : '(no mirror folder)'}`);
 }
 
 function unlock(noun) {
   const l = readLock();
   if (!l.files[noun]) { console.log(`${noun} is not locked`); return; }
   delete l.files[noun];
+  if (l.meta) delete l.meta[noun];
   writeLock(l);
   try { fs.chmodSync(path.join(DRAWN, noun + '.svg'), 0o644); } catch (e) { /* */ }
-  console.log(`unlocked ${noun}: change it on purpose, then run --lock (it is still in art-accepted.json)`);
+  console.log(`unlocked ${noun}: change it on purpose, then run --lock${FLAG ? '' : ' --set=' + SET} (it is still in ${path.basename(ACCEPTED)})`);
 }
 
 function poison() {
   const l = readLock();
   const names = Object.keys(l.files);
-  if (names.length < 2) { console.log('POISON NOT APPLIED: fewer than two locked drawings'); process.exit(1); }
+  if (names.length < 2) { console.log('POISON NOT APPLIED: fewer than two locked ' + (FLAG ? '' : LABEL + ' ') + 'drawings'); process.exit(1); }
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'art-guard-'));
-  for (const n of names) { const c = path.join(tmp, n + '.svg'); fs.copyFileSync(path.join(DRAWN, n + '.svg'), c); fs.chmodSync(c, 0o644); }
+  for (const n of names) { const c = path.join(tmp, n + '.svg'); fs.mkdirSync(path.dirname(c), { recursive: true }); fs.copyFileSync(path.join(DRAWN, n + '.svg'), c); fs.chmodSync(c, 0o644); }
   let bad = 0;
   if (verify(tmp, l).length) { console.log('FAIL: an untouched copy is refused'); bad++; } else console.log('ok   an untouched copy passes');
   fs.unlinkSync(path.join(tmp, names[0] + '.svg'));
   if (verify(tmp, l).some((x) => x.startsWith('MISSING'))) console.log('ok   a deleted drawing is caught'); else { console.log('FAIL: a deleted drawing passes'); bad++; }
   fs.appendFileSync(path.join(tmp, names[1] + '.svg'), '\n');
   if (verify(tmp, l).some((x) => x.startsWith('CHANGED'))) console.log('ok   a changed drawing is caught'); else { console.log('FAIL: a changed drawing passes'); bad++; }
+  if (!FLAG) {
+    // a set: a drawing staged in the WRONG set's folder (a colour picture where a black-and-white one belongs) is a
+    // missing drawing here — the lock keys carry the theme, so a key moved to another theme folder is caught too
+    const k = names[2] || names[0];
+    const moved = path.join(tmp, '_elsewhere', k + '.svg');
+    fs.mkdirSync(path.dirname(moved), { recursive: true });
+    if (fs.existsSync(path.join(tmp, k + '.svg'))) fs.renameSync(path.join(tmp, k + '.svg'), moved);
+    if (verify(tmp, l).some((x) => x.startsWith('MISSING ' + k))) console.log('ok   a drawing moved out of its theme folder is caught'); else { console.log('FAIL: a moved drawing passes'); bad++; }
+  }
   fs.rmSync(tmp, { recursive: true, force: true });
-  console.log(bad ? 'art-guard poison: FAILING' : 'art-guard poison: all caught');
+  console.log((bad ? 'art-guard poison' : 'art-guard poison') + (FLAG ? '' : ` (${LABEL})`) + (bad ? ': FAILING' : ': all caught'));
   process.exit(bad ? 1 : 0);
 }
 
 /** the served renders of the locked drawings, in sha1sum format relative to /var/www/lcs-media (the maker release copies
  *  cache/themes-512 byte for byte into makers-assets/themes-512, so the server can check them with `sha1sum -c`) */
 function listRenders() {
+  if (!FLAG) { console.error('art-guard: --list-renders is for the flagship drawings only (no --set)'); process.exit(2); }
   const l = readLock();
   const man = JSON.parse(fs.readFileSync(path.join(WG, 'cache', 'manifest.json'), 'utf8'));
   const out = [];
@@ -153,7 +188,7 @@ else {
   const dir = arg('dir') || DRAWN;
   if (arg('dir') && !fs.existsSync(dir)) { console.log(`art-guard: ${dir} does not exist yet (the drawings are not installed on this machine): nothing to check`); process.exit(0); }
   const f = verify(dir, l);
-  if (f.length) { console.log(`⛔ art-guard: ${f.length} locked flagship drawing(s) missing or changed:\n  ` + f.slice(0, 20).join('\n  ')); process.exit(1); }
-  console.log(`✅ art-guard: ${Object.keys(l.files).length} locked flagship drawings present and unchanged in ${dir}`);
+  if (f.length) { console.log(`⛔ art-guard: ${f.length} locked ${LABEL} drawing(s) missing or changed:\n  ` + f.slice(0, 20).join('\n  ')); process.exit(1); }
+  console.log(`✅ art-guard: ${Object.keys(l.files).length} locked ${LABEL} drawings present and unchanged in ${dir}`);
 }
 module.exports = { verify };

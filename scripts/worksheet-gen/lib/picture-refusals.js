@@ -309,5 +309,8 @@ function pluralOnly(theme, noun, loc) {
   const w = e && e.vocabKey && _V[e.vocabKey] && _V[e.vocabKey][loc];
   return !!(w && w[0] && w[0] === w[1]);
 }
-const refusedPicture = (theme, noun, loc) => PICTURE_REFUSALS.has(theme + '|' + noun) && !(loc && PAIR_PICS.has(theme + '|' + noun) && pluralOnly(theme, noun, loc));
+// (round 10, lib/colour-art.js: a REDRAWN drawing whose native read passed in loc — the page's role — is no longer refused for its
+//  picture; a pair picture keeps its rule: whether a pair may stand is about the word)
+const refusedPicture = (theme, noun, loc) => PICTURE_REFUSALS.has(theme + '|' + noun) && !(loc && PAIR_PICS.has(theme + '|' + noun) && pluralOnly(theme, noun, loc))
+  && !(loc && !PAIR_PICS.has(theme + '|' + noun) && require('./colour-art.js').on() && require('./colour-art.js').redrawn(theme, noun, loc));
 module.exports = { PICTURE_REFUSALS, PAIR_PICS, refusedPicture };

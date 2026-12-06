@@ -9,7 +9,7 @@
 'use strict';
 const path = require('path');
 const platform = require('../lib/platform/index.js');
-const { themeEntry } = require('./resolve.js');
+const { themeEntry, sourceFile } = require('./resolve.js');
 
 const CACHE = path.join(__dirname, '..', 'cache');
 const INK = { r: 0x3A, g: 0x35, b: 0x30 }; // tokens.color.ink
@@ -17,8 +17,9 @@ const INK = { r: 0x3A, g: 0x35, b: 0x30 }; // tokens.color.ink
 async function silhouetteUri(theme, noun) {
   const entry = themeEntry(theme).nouns[noun];
   if (!entry) throw new Error('silhouette: noun not cached: ' + theme + '/' + noun);
-  const src = path.join(CACHE, 'themes', theme, entry.files[0]);
-  const dest = path.join(CACHE, 'silhouettes', theme, noun + '.png');
+  // (round 10: an overlay drawing's silhouette is cut from its overlay render and cached beside it — never the old one)
+  const src = sourceFile(theme, noun);
+  const dest = path.join(CACHE, entry.overlay ? path.join('overlay', 'silhouettes') : 'silhouettes', theme, noun + '.png');
   return platform.picture.silhouette(src, dest, INK);
 }
 
@@ -32,8 +33,7 @@ const _maskCache = new Map();
 async function maskSignature(theme, noun) {
   const key = theme + '/' + noun;
   if (_maskCache.has(key)) return _maskCache.get(key);
-  const entry = themeEntry(theme).nouns[noun];
-  const src = path.join(CACHE, 'themes', theme, entry.files[0]);
+  const src = sourceFile(theme, noun);   // (round 10: an overlay drawing measures its overlay render)
   const buf = await platform.picture.alphaMask24(src);
   const mask = Array.from(buf, (v) => (v > 64 ? 1 : 0));
   _maskCache.set(key, mask);
@@ -84,8 +84,7 @@ const _extentCache = new Map();
 async function artExtent(theme, noun) {
   const key = theme + '//' + noun;
   if (_extentCache.has(key)) return _extentCache.get(key);
-  const entry = themeEntry(theme).nouns[noun];
-  const src = path.join(CACHE, 'themes', theme, entry.files[0]);
+  const src = sourceFile(theme, noun);   // (round 10: an overlay drawing measures its overlay render)
   const ext = await platform.picture.extent(src);
   _extentCache.set(key, ext);
   return ext;
@@ -97,7 +96,9 @@ async function artExtent(theme, noun) {
 let _extentFile = null;
 function artExtentSync(theme, noun) {
   if (!_extentFile) _extentFile = platform.readJson(path.join(__dirname, '..', 'data', 'art-extents.json'));
-  const e = _extentFile[theme + '//' + noun];
+  // (round 10: an overlay drawing's extent was measured on its overlay render — tools/colour-art.js install)
+  const d = require('../lib/colour-art.js').derived(theme, noun);
+  const e = (d && d.extent) || _extentFile[theme + '//' + noun];
   if (!e) throw new Error('artExtentSync: no extent for ' + theme + '/' + noun + ' (run tools/build-art-extents.js)');
   return { widthFrac: e[0], leftFrac: e[1], heightFrac: e[2], topFrac: e[3] };
 }

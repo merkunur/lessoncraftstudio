@@ -1,0 +1,1621 @@
+{
+ "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
+ "set": "colour",
+ "count": 269,
+ "files": {
+  "4th of July/balloon": {
+   "kind": "redraw",
+   "vocabKey": "balloon",
+   "row": "#305 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "4th of July/drum": {
+   "kind": "new",
+   "vocabKey": "drum",
+   "row": "#308 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "4th of July/lemonade": {
+   "kind": "redraw",
+   "vocabKey": "lemonade",
+   "row": "#306 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "4th of July/star": {
+   "kind": "new",
+   "vocabKey": "star",
+   "row": "#307 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/barrette": {
+   "kind": "redraw",
+   "vocabKey": "barrette",
+   "row": "#151 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/bracelet": {
+   "kind": "redraw",
+   "vocabKey": "bracelet",
+   "row": "#25 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/cape": {
+   "kind": "redraw",
+   "vocabKey": "cape",
+   "row": "#19 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/earmuffs": {
+   "kind": "redraw",
+   "vocabKey": "earmuffs",
+   "row": "#152 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/ribbon": {
+   "kind": "redraw",
+   "vocabKey": "ribbon",
+   "row": "#57 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/suspenders": {
+   "kind": "redraw",
+   "vocabKey": "suspenders",
+   "row": "#284 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "accessories/tights": {
+   "kind": "redraw",
+   "vocabKey": "tights",
+   "row": "#56 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/basketball": {
+   "kind": "redraw",
+   "vocabKey": "basketball",
+   "row": "#186 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/camping": {
+   "kind": "redraw",
+   "vocabKey": "camping",
+   "row": "#162 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/chess": {
+   "kind": "redraw",
+   "vocabKey": "chess",
+   "row": "#164 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/picnic": {
+   "kind": "redraw",
+   "vocabKey": "picnic",
+   "row": "#161 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/pottery": {
+   "kind": "redraw",
+   "vocabKey": "pottery",
+   "row": "#167 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/running": {
+   "kind": "redraw",
+   "vocabKey": "running",
+   "row": "#243 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/singing": {
+   "kind": "redraw",
+   "vocabKey": "singing",
+   "row": "#250 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/skating": {
+   "kind": "redraw",
+   "vocabKey": "skating",
+   "row": "#253 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/soccer": {
+   "kind": "redraw",
+   "vocabKey": "soccer",
+   "row": "#31 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/swimming": {
+   "kind": "redraw",
+   "vocabKey": "swimming",
+   "row": "#251 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/tennis": {
+   "kind": "redraw",
+   "vocabKey": "tennis",
+   "row": "#165 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "activities/writing": {
+   "kind": "redraw",
+   "vocabKey": "writing",
+   "row": "#163 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/antelope": {
+   "kind": "redraw",
+   "vocabKey": "antelope",
+   "row": "#335 drawings-needed-10b.json, #335 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/dog": {
+   "kind": "redraw",
+   "vocabKey": "dog",
+   "row": "#96 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/dolphin": {
+   "kind": "redraw",
+   "vocabKey": "dolphin",
+   "row": "#41 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/pig": {
+   "kind": "redraw",
+   "vocabKey": "pig",
+   "row": "#241 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/vulture": {
+   "kind": "redraw",
+   "vocabKey": "vulture",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "animals/wolf": {
+   "kind": "redraw",
+   "vocabKey": "wolf",
+   "row": "#43 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/curtains": {
+   "kind": "redraw",
+   "vocabKey": "curtains",
+   "row": "#127 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/fire_extinguisher": {
+   "kind": "new",
+   "vocabKey": "fire-extinguisher",
+   "row": "#321 drawings-needed-10b.json, #321 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/kettle": {
+   "kind": "redraw",
+   "vocabKey": "kettle",
+   "row": "#76 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/kitchen": {
+   "kind": "redraw",
+   "vocabKey": "kitchen",
+   "row": "#214 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/mop": {
+   "kind": "redraw",
+   "vocabKey": "mop",
+   "row": "#5 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/nightstand": {
+   "kind": "redraw",
+   "vocabKey": "nightstand",
+   "row": "#209 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/oven": {
+   "kind": "redraw",
+   "vocabKey": "oven",
+   "row": "#24 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/pan": {
+   "kind": "redraw",
+   "vocabKey": "pan",
+   "row": "#239 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "around the house/sink": {
+   "kind": "redraw",
+   "vocabKey": "sink",
+   "row": "#112 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/bagel": {
+   "kind": "redraw",
+   "vocabKey": "bagel",
+   "row": "#273 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/butter": {
+   "kind": "redraw",
+   "vocabKey": "butter",
+   "row": "#256 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/fish": {
+   "kind": "redraw",
+   "vocabKey": "fish",
+   "row": "#278 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/ham": {
+   "kind": "redraw",
+   "vocabKey": "ham",
+   "row": "#97 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/juice": {
+   "kind": "redraw",
+   "vocabKey": "juice",
+   "row": "#257 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "At the Supermarket/mushroom": {
+   "kind": "redraw",
+   "vocabKey": "mushroom",
+   "row": "#4 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/apron": {
+   "kind": "new",
+   "vocabKey": "apron",
+   "row": "#316 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/bagel": {
+   "kind": "redraw",
+   "vocabKey": "bagel",
+   "row": "#254 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/basket": {
+   "kind": "new",
+   "vocabKey": "basket",
+   "row": "#315 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/bread": {
+   "kind": "new",
+   "vocabKey": "bread",
+   "row": "#313 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/bun": {
+   "kind": "redraw",
+   "vocabKey": "bun",
+   "row": "#232 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/cheesecake": {
+   "kind": "redraw",
+   "vocabKey": "cheesecake",
+   "row": "#255 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/eclair": {
+   "kind": "redraw",
+   "vocabKey": "eclair",
+   "row": "#218 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/egg": {
+   "kind": "new",
+   "vocabKey": "egg",
+   "row": "#219 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/oven": {
+   "kind": "new",
+   "vocabKey": "oven",
+   "row": "#314 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "bakery/whisk": {
+   "kind": "new",
+   "vocabKey": "whisk",
+   "row": "#333 drawings-needed-10b.json, #333 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/boat": {
+   "kind": "redraw",
+   "vocabKey": "boat",
+   "row": "#106 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/fish": {
+   "kind": "redraw",
+   "vocabKey": "fish",
+   "row": "#338 drawings-needed-10b.json, #338 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/net": {
+   "kind": "redraw",
+   "vocabKey": "net",
+   "row": "#28 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/rock": {
+   "kind": "redraw",
+   "vocabKey": "rock",
+   "row": "#77 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/snorkel": {
+   "kind": "redraw",
+   "vocabKey": "snorkel",
+   "row": "#32 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "beach/wave": {
+   "kind": "redraw",
+   "vocabKey": "wave",
+   "row": "#78 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/canary": {
+   "kind": "redraw",
+   "vocabKey": "canary",
+   "row": "#190 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/falcon": {
+   "kind": "redraw",
+   "vocabKey": "falcon",
+   "row": "#137 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/finch": {
+   "kind": "redraw",
+   "vocabKey": "finch",
+   "row": "#136 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/goose": {
+   "kind": "redraw",
+   "vocabKey": "goose",
+   "row": "#85 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/hawk": {
+   "kind": "redraw",
+   "vocabKey": "hawk",
+   "row": "#205 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/hen": {
+   "kind": "redraw",
+   "vocabKey": "hen",
+   "row": "#212 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/magpie": {
+   "kind": "redraw",
+   "vocabKey": "magpie",
+   "row": "#84 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/pelican": {
+   "kind": "redraw",
+   "vocabKey": "pelican",
+   "row": "#182 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/sparrow": {
+   "kind": "redraw",
+   "vocabKey": "sparrow",
+   "row": "#22 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/swallow": {
+   "kind": "redraw",
+   "vocabKey": "swallow",
+   "row": "#135 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/turkey": {
+   "kind": "redraw",
+   "vocabKey": "turkey",
+   "row": "#183 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds 2/vulture": {
+   "kind": "redraw",
+   "vocabKey": "vulture",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "birds/hornbill": {
+   "kind": "redraw",
+   "vocabKey": "hornbill",
+   "row": "#266 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "birds/macaw": {
+   "kind": "redraw",
+   "vocabKey": "macaw",
+   "row": "#267 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/arm": {
+   "kind": "redraw",
+   "vocabKey": "arm",
+   "row": "#11 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/face": {
+   "kind": "redraw",
+   "vocabKey": "face",
+   "row": "#12 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/finger": {
+   "kind": "redraw",
+   "vocabKey": "finger",
+   "row": "#45 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/nail": {
+   "kind": "redraw",
+   "vocabKey": "nail",
+   "row": "#9 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/neck": {
+   "kind": "redraw",
+   "vocabKey": "neck",
+   "row": "#27 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/thumb": {
+   "kind": "redraw",
+   "vocabKey": "thumb",
+   "row": "#240 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "body parts/toe": {
+   "kind": "redraw",
+   "vocabKey": "toe",
+   "row": "#229 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "breakfast/blueberry": {
+   "kind": "redraw",
+   "vocabKey": "blueberry",
+   "row": "#198 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "breakfast/butter": {
+   "kind": "redraw",
+   "vocabKey": "butter",
+   "row": "#317 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "breakfast/honey": {
+   "kind": "redraw",
+   "vocabKey": "honey",
+   "row": "#318 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "breakfast/juice": {
+   "kind": "redraw",
+   "vocabKey": "juice",
+   "row": "#299 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/boots": {
+   "kind": "redraw",
+   "vocabKey": "boots",
+   "row": "#188 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/bottle": {
+   "kind": "new",
+   "vocabKey": "bottle",
+   "row": "#331 drawings-needed-10b.json, #331 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/cabin": {
+   "kind": "redraw",
+   "vocabKey": "cabin",
+   "row": "#20 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/deer": {
+   "kind": "redraw",
+   "vocabKey": "deer",
+   "row": "#126 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/fish": {
+   "kind": "redraw",
+   "vocabKey": "fish",
+   "row": "#89 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/forest": {
+   "kind": "redraw",
+   "vocabKey": "forest",
+   "row": "#29 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/kayak": {
+   "kind": "redraw",
+   "vocabKey": "kayak",
+   "row": "#88 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/lake": {
+   "kind": "redraw",
+   "vocabKey": "lake",
+   "row": "#66 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/mountain": {
+   "kind": "redraw",
+   "vocabKey": "mountain",
+   "row": "#236 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/nest": {
+   "kind": "new",
+   "vocabKey": "nest",
+   "row": "#330 drawings-needed-10b.json, #330 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/oar": {
+   "kind": "redraw",
+   "vocabKey": "oar",
+   "row": "#86 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/river": {
+   "kind": "redraw",
+   "vocabKey": "river",
+   "row": "#87 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/rock": {
+   "kind": "redraw",
+   "vocabKey": "rock",
+   "row": "#48 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/rope": {
+   "kind": "redraw",
+   "vocabKey": "rope",
+   "row": "#50 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/trail": {
+   "kind": "redraw",
+   "vocabKey": "trail",
+   "row": "#34 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "camping/vest": {
+   "kind": "redraw",
+   "vocabKey": "vest",
+   "row": "#125 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "christmas/reindeer": {
+   "kind": "redraw",
+   "vocabKey": "reindeer",
+   "row": "#247 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "christmas/ribbon": {
+   "kind": "redraw",
+   "vocabKey": "ribbon",
+   "row": "#111 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "christmas/rudolph": {
+   "kind": "redraw",
+   "vocabKey": "rudolph",
+   "row": "#119 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "christmas/sack": {
+   "kind": "redraw",
+   "vocabKey": "sack",
+   "row": "#245 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "christmas/tree": {
+   "kind": "redraw",
+   "vocabKey": "tree",
+   "row": "#248 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/binder": {
+   "kind": "redraw",
+   "vocabKey": "binder",
+   "row": "#196 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/eraser": {
+   "kind": "redraw",
+   "vocabKey": "eraser",
+   "row": "#121 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/paper": {
+   "kind": "redraw",
+   "vocabKey": "paper",
+   "row": "#191 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/scissors": {
+   "kind": "redraw",
+   "vocabKey": "scissors",
+   "row": "#204 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/shelf": {
+   "kind": "redraw",
+   "vocabKey": "shelf",
+   "row": "#180 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "classroom/student": {
+   "kind": "redraw",
+   "vocabKey": "student",
+   "row": "#234 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/blouse": {
+   "kind": "redraw",
+   "vocabKey": "blouse",
+   "row": "#74 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/cap": {
+   "kind": "redraw",
+   "vocabKey": "cap",
+   "row": "#235 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/cardigan": {
+   "kind": "redraw",
+   "vocabKey": "cardigan",
+   "row": "#118 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/coat": {
+   "kind": "redraw",
+   "vocabKey": "coat",
+   "row": "#73 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/flip-flops": {
+   "kind": "redraw",
+   "vocabKey": "flip-flops",
+   "row": "#279 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/jeans": {
+   "kind": "redraw",
+   "vocabKey": "jeans",
+   "row": "#210 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/jumpsuit": {
+   "kind": "redraw",
+   "vocabKey": "jumpsuit",
+   "row": "#207 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/leggings": {
+   "kind": "redraw",
+   "vocabKey": "leggings",
+   "row": "#280 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/pants": {
+   "kind": "redraw",
+   "vocabKey": "pants",
+   "row": "#35 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/slippers": {
+   "kind": "redraw",
+   "vocabKey": "slippers",
+   "row": "#193 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/sweatpants": {
+   "kind": "redraw",
+   "vocabKey": "sweatpants",
+   "row": "#213 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "clothing/sweatshirt": {
+   "kind": "redraw",
+   "vocabKey": "sweatshirt",
+   "row": "#184 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "colors/coral": {
+   "kind": "redraw",
+   "vocabKey": "coral",
+   "row": "#309 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "colors/lime": {
+   "kind": "redraw",
+   "vocabKey": "lime",
+   "row": "#310 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "colors/palette": {
+   "kind": "new",
+   "vocabKey": "palette",
+   "row": "#312 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "colors/violet": {
+   "kind": "redraw",
+   "vocabKey": "violet",
+   "row": "#311 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "desserts and sweets/pancake": {
+   "kind": "redraw",
+   "vocabKey": "pancake",
+   "row": "#226 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "dinosaurs/velociraptor": {
+   "kind": "redraw",
+   "vocabKey": "velociraptor",
+   "row": "#115 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/chick": {
+   "kind": "redraw",
+   "vocabKey": "chick",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/cross": {
+   "kind": "redraw",
+   "vocabKey": "cross",
+   "row": "#237 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/daffodil": {
+   "kind": "redraw",
+   "vocabKey": "daffodil",
+   "row": "#131 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/duckling": {
+   "kind": "redraw",
+   "vocabKey": "duckling",
+   "row": "#80 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/flower": {
+   "kind": "redraw",
+   "vocabKey": "flower",
+   "row": "#79 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/lamb": {
+   "kind": "redraw",
+   "vocabKey": "lamb",
+   "row": "#81 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "easter/ribbon": {
+   "kind": "redraw",
+   "vocabKey": "ribbon",
+   "row": "#83 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/bull": {
+   "kind": "redraw",
+   "vocabKey": "bull",
+   "row": "#108 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/calf": {
+   "kind": "redraw",
+   "vocabKey": "calf",
+   "row": "#195 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/chick": {
+   "kind": "redraw",
+   "vocabKey": "chick",
+   "row": "#201 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/donkey": {
+   "kind": "redraw",
+   "vocabKey": "donkey",
+   "row": "#337 drawings-needed-10b.json, #337 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/duck": {
+   "kind": "redraw",
+   "vocabKey": "duck",
+   "row": "#93 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/duckling": {
+   "kind": "redraw",
+   "vocabKey": "duckling",
+   "row": "#91 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/goose": {
+   "kind": "redraw",
+   "vocabKey": "goose",
+   "row": "#160 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/hen": {
+   "kind": "redraw",
+   "vocabKey": "hen",
+   "row": "#123 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/lamb": {
+   "kind": "redraw",
+   "vocabKey": "lamb",
+   "row": "#159 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/mouse": {
+   "kind": "new",
+   "vocabKey": "mouse",
+   "row": "#334 drawings-needed-10b.json, #334 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "farm animals/sheep": {
+   "kind": "redraw",
+   "vocabKey": "sheep",
+   "row": "#95 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "flowers/clover": {
+   "kind": "redraw",
+   "vocabKey": "clover",
+   "row": "#208 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "flowers/lilac": {
+   "kind": "redraw",
+   "vocabKey": "lilac",
+   "row": "#132 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "flowers/orchid": {
+   "kind": "redraw",
+   "vocabKey": "orchid",
+   "row": "#114 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "flowers/violet": {
+   "kind": "redraw",
+   "vocabKey": "violet",
+   "row": "#233 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "forest creatures/snail": {
+   "kind": "redraw",
+   "vocabKey": "snail",
+   "row": "#276 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/blueberry": {
+   "kind": "redraw",
+   "vocabKey": "blueberry",
+   "row": "#105 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/cherry": {
+   "kind": "redraw",
+   "vocabKey": "cherry",
+   "row": "#133 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/fig": {
+   "kind": "redraw",
+   "vocabKey": "fig",
+   "row": "#69 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/grapefruit": {
+   "kind": "redraw",
+   "vocabKey": "grapefruit",
+   "row": "#145 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/lime": {
+   "kind": "redraw",
+   "vocabKey": "lime",
+   "row": "#134 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/papaya": {
+   "kind": "redraw",
+   "vocabKey": "papaya",
+   "row": "#144 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "fruits/plum": {
+   "kind": "redraw",
+   "vocabKey": "plum",
+   "row": "#146 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "furniture/curtains": {
+   "kind": "redraw",
+   "vocabKey": "curtains",
+   "row": "#260 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "furniture/ottoman": {
+   "kind": "redraw",
+   "vocabKey": "ottoman",
+   "row": "#169 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "furniture/table": {
+   "kind": "redraw",
+   "vocabKey": "table",
+   "row": "#168 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "hospital/bandage": {
+   "kind": "redraw",
+   "vocabKey": "bandage",
+   "row": "#128 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "hospital/tissue": {
+   "kind": "redraw",
+   "vocabKey": "tissue",
+   "row": "#293 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "insects and bugs/louse": {
+   "kind": "new",
+   "vocabKey": "louse",
+   "row": "#329 drawings-needed-10b.json, #329 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "insects and bugs/wasp": {
+   "kind": "redraw",
+   "vocabKey": "wasp",
+   "row": "#150 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "insects and bugs/worm": {
+   "kind": "redraw",
+   "vocabKey": "worm",
+   "row": "#238 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/colander": {
+   "kind": "redraw",
+   "vocabKey": "colander",
+   "row": "#294 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/jar": {
+   "kind": "redraw",
+   "vocabKey": "jar",
+   "row": "#244 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/jug": {
+   "kind": "redraw",
+   "vocabKey": "jug",
+   "row": "#10 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/mixer": {
+   "kind": "redraw",
+   "vocabKey": "mixer",
+   "row": "#70 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/mug": {
+   "kind": "redraw",
+   "vocabKey": "mug",
+   "row": "#1 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/pan": {
+   "kind": "redraw",
+   "vocabKey": "pan",
+   "row": "#258 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/sponge": {
+   "kind": "redraw",
+   "vocabKey": "sponge",
+   "row": "#82 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "kitchen tools/teapot": {
+   "kind": "redraw",
+   "vocabKey": "teapot",
+   "row": "#287 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/bridge": {
+   "kind": "new",
+   "vocabKey": "bridge",
+   "row": "#322 drawings-needed-10b.json, #322 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/fountain": {
+   "kind": "new",
+   "vocabKey": "fountain",
+   "row": "#323 drawings-needed-10b.json, #323 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/orchard": {
+   "kind": "redraw",
+   "vocabKey": "orchard",
+   "row": "#98 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/shield": {
+   "kind": "new",
+   "vocabKey": "shield",
+   "row": "#328 drawings-needed-10b.json, #328 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/straw": {
+   "kind": "new",
+   "vocabKey": "straw",
+   "row": "#327 drawings-needed-10b.json, #327 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "miscellaneous/tube": {
+   "kind": "new",
+   "vocabKey": "tube",
+   "row": "#325 drawings-needed-10b.json, #325 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "music/cymbals": {
+   "kind": "redraw",
+   "vocabKey": "cymbals",
+   "row": "#140 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "music/flute": {
+   "kind": "redraw",
+   "vocabKey": "flute",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "music/stage": {
+   "kind": "redraw",
+   "vocabKey": "stage",
+   "row": "#199 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "music/trombone": {
+   "kind": "redraw",
+   "vocabKey": "trombone",
+   "row": "#138 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "occupations/chef": {
+   "kind": "redraw",
+   "vocabKey": "chef",
+   "row": "#149 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "ocean life/dolphin": {
+   "kind": "redraw",
+   "vocabKey": "dolphin",
+   "row": "#117 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "ocean life/narwhal": {
+   "kind": "redraw",
+   "vocabKey": "narwhal",
+   "row": "#33 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "ocean life/orca": {
+   "kind": "redraw",
+   "vocabKey": "orca",
+   "row": "#297 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "pets/ferret": {
+   "kind": "redraw",
+   "vocabKey": "ferret",
+   "row": "#156 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "pets/gecko": {
+   "kind": "redraw",
+   "vocabKey": "gecko",
+   "row": "#155 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/letter": {
+   "kind": "redraw",
+   "vocabKey": "letter",
+   "row": "#63 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/package": {
+   "kind": "redraw",
+   "vocabKey": "package",
+   "row": "#122 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/scissors": {
+   "kind": "new",
+   "vocabKey": "scissors",
+   "row": "#174 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/stamp": {
+   "kind": "redraw",
+   "vocabKey": "stamp",
+   "row": "#8 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/tape": {
+   "kind": "new",
+   "vocabKey": "tape",
+   "row": "#175 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "post office/truck": {
+   "kind": "redraw",
+   "vocabKey": "mail-truck",
+   "row": "#222 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "reptiles and Amphibians/cobra": {
+   "kind": "redraw",
+   "vocabKey": "cobra",
+   "row": "#75 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "shapes/diamond": {
+   "kind": "redraw",
+   "vocabKey": "diamond",
+   "row": "#120 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "space/telescope": {
+   "kind": "redraw",
+   "vocabKey": "telescope",
+   "row": "#113 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/bird": {
+   "kind": "redraw",
+   "vocabKey": "bird",
+   "row": "#141 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/chick": {
+   "kind": "redraw",
+   "vocabKey": "chick",
+   "row": "#94 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/duckling": {
+   "kind": "redraw",
+   "vocabKey": "duckling",
+   "row": "#143 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/ladybug": {
+   "kind": "new",
+   "vocabKey": "ladybug",
+   "row": "#220 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/lamb": {
+   "kind": "redraw",
+   "vocabKey": "lamb",
+   "row": "#142 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/puddle": {
+   "kind": "redraw",
+   "vocabKey": "puddle",
+   "row": "#102 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/rain": {
+   "kind": "redraw",
+   "vocabKey": "rain",
+   "row": "#15 drawings-needed-10b.json, #326 drawings-needed-10b.json, #326 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/snail": {
+   "kind": "redraw",
+   "vocabKey": "snail",
+   "row": "#52 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "spring/sun": {
+   "kind": "redraw",
+   "vocabKey": "sun",
+   "row": "#103 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "summer/flower": {
+   "kind": "redraw",
+   "vocabKey": "flower",
+   "row": "#302 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "summer/popsicle": {
+   "kind": "redraw",
+   "vocabKey": "popsicle",
+   "row": "#187 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "summer/shorts": {
+   "kind": "redraw",
+   "vocabKey": "shorts",
+   "row": "#303 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "summer/spade": {
+   "kind": "redraw",
+   "vocabKey": "spade",
+   "row": "#304 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "summer/swimming": {
+   "kind": "redraw",
+   "vocabKey": "swimming",
+   "row": "#7 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "thanksgivinng/apple": {
+   "kind": "redraw",
+   "vocabKey": "apple",
+   "row": "#281 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "thanksgivinng/cranberry": {
+   "kind": "redraw",
+   "vocabKey": "cranberry",
+   "row": "#282 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "thanksgivinng/harvest": {
+   "kind": "redraw",
+   "vocabKey": "harvest",
+   "row": "#154 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/bird": {
+   "kind": "redraw",
+   "vocabKey": "bird",
+   "row": "#14 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/goose": {
+   "kind": "redraw",
+   "vocabKey": "goose",
+   "row": "#23 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/hawk": {
+   "kind": "redraw",
+   "vocabKey": "hawk",
+   "row": "#109 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/jet": {
+   "kind": "redraw",
+   "vocabKey": "jet",
+   "row": "#225 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/owl": {
+   "kind": "redraw",
+   "vocabKey": "owl",
+   "row": "#211 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/parrot": {
+   "kind": "redraw",
+   "vocabKey": "parrot",
+   "row": "#336 drawings-needed-10b.json, #336 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/pegasus": {
+   "kind": "redraw",
+   "vocabKey": "pegasus",
+   "row": "#274 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/pelican": {
+   "kind": "redraw",
+   "vocabKey": "pelican",
+   "row": "#200 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/pigeon": {
+   "kind": "redraw",
+   "vocabKey": "pigeon",
+   "row": "#100 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/seagull": {
+   "kind": "redraw",
+   "vocabKey": "seagull",
+   "row": "#242 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "Things That Fly/wasp": {
+   "kind": "redraw",
+   "vocabKey": "wasp",
+   "row": "#58 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "toys/ball": {
+   "kind": "redraw",
+   "vocabKey": "ball",
+   "row": "#30 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "toys/domino": {
+   "kind": "redraw",
+   "vocabKey": "domino",
+   "row": "#124 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "toys/girl": {
+   "kind": "redraw",
+   "vocabKey": "girl",
+   "row": "#171 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vegetables/beetroot": {
+   "kind": "redraw",
+   "vocabKey": "beetroot",
+   "row": "#295 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vegetables/cabbage": {
+   "kind": "redraw",
+   "vocabKey": "cabbage",
+   "row": "#179 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vegetables/celery": {
+   "kind": "redraw",
+   "vocabKey": "celery",
+   "row": "#59 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vegetables/mushroom": {
+   "kind": "redraw",
+   "vocabKey": "mushroom",
+   "row": "#17 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/boat": {
+   "kind": "redraw",
+   "vocabKey": "boat",
+   "row": "#157 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/bulldozer": {
+   "kind": "redraw",
+   "vocabKey": "bulldozer",
+   "row": "#68 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/scooter": {
+   "kind": "redraw",
+   "vocabKey": "scooter",
+   "row": "#158 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/ship": {
+   "kind": "redraw",
+   "vocabKey": "ship",
+   "row": "#6 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/train": {
+   "kind": "redraw",
+   "vocabKey": "train",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "vehicles/van": {
+   "kind": "redraw",
+   "vocabKey": "van",
+   "row": "#55 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/boots": {
+   "kind": "new",
+   "vocabKey": "boots",
+   "row": "#290 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/coat": {
+   "kind": "new",
+   "vocabKey": "coat",
+   "row": "#292 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/hat": {
+   "kind": "new",
+   "vocabKey": "hat",
+   "row": "#291 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/jacket": {
+   "kind": "new",
+   "vocabKey": "jacket",
+   "row": "#289 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/lightning": {
+   "kind": "new",
+   "vocabKey": "lightning",
+   "row": "#177 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/moon": {
+   "kind": "new",
+   "vocabKey": "moon",
+   "row": "#185 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/pinwheel": {
+   "kind": "new",
+   "vocabKey": "pinwheel",
+   "row": "#172 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/puddle": {
+   "kind": "redraw",
+   "vocabKey": "puddle",
+   "row": "#46 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/sun": {
+   "kind": "redraw",
+   "vocabKey": "sun",
+   "row": "#53 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "weather/thunderstorm": {
+   "kind": "redraw",
+   "vocabKey": "thunderstorm",
+   "row": "#3 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/cabin": {
+   "kind": "redraw",
+   "vocabKey": "cabin",
+   "row": "#36 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/coat": {
+   "kind": "redraw",
+   "vocabKey": "coat",
+   "row": "#39 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/earmuffs": {
+   "kind": "redraw",
+   "vocabKey": "earmuffs",
+   "row": "#37 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/fox": {
+   "kind": "new",
+   "vocabKey": "fox",
+   "row": "#332 drawings-needed-10b.json, #332 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/hockey": {
+   "kind": "redraw",
+   "vocabKey": "hockey",
+   "row": "#116 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/scarf": {
+   "kind": "new",
+   "vocabKey": "scarf",
+   "row": "#148 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "winter/sledding": {
+   "kind": "redraw",
+   "vocabKey": "sledding",
+   "row": "#54 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/armadillo": {
+   "kind": "redraw",
+   "vocabKey": "armadillo",
+   "row": "#26 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/bison": {
+   "kind": "redraw",
+   "vocabKey": "bison",
+   "row": "#21 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/chimpanzee": {
+   "kind": "redraw",
+   "vocabKey": "chimpanzee",
+   "row": "#215 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/hyena": {
+   "kind": "redraw",
+   "vocabKey": "hyena",
+   "row": "#339 drawings-needed-10b.json, #339 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/jaguar": {
+   "kind": "redraw",
+   "vocabKey": "jaguar",
+   "row": "#47 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/lemur": {
+   "kind": "redraw",
+   "vocabKey": "lemur",
+   "row": "QUEUE-Y.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/moose": {
+   "kind": "redraw",
+   "vocabKey": "moose",
+   "row": "#340 drawings-needed-10b.json, #340 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/otter": {
+   "kind": "redraw",
+   "vocabKey": "otter",
+   "row": "#2 drawings-needed-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/reindeer": {
+   "kind": "redraw",
+   "vocabKey": "reindeer",
+   "row": "#341 drawings-needed-10b.json, #341 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  },
+  "zoo animals/snake": {
+   "kind": "new",
+   "vocabKey": "snake",
+   "row": "#324 drawings-needed-10b.json, #324 new-drawings-10b.json",
+   "accepted": "2026-12-06"
+  }
+ }
+}

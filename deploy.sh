@@ -112,6 +112,23 @@ fi
 echo ""
 
 # ============================================
+# ROUND-10 LIBRARY DRAWINGS (redrawn + new) - ISOLATED STORAGE (2026-12-06)
+# ============================================
+# The accepted redrawn and new library drawings (scripts/worksheet-gen/lib/colour-art.js) get the same protection as the
+# flagship drawings: masters in /var/www/lcs-media/colour-art/drawn/<set>/<theme>/<noun>.svg (never in git), lcs-media-owned,
+# chattr +i, checked here by SHA-1 and again after the deploy. Installed by scripts/ops/upload-colour-art.sh →
+# server-scripts/protect-colour-art.sh. Skips quietly until it is installed.
+CA_DIR=/var/www/lcs-media/colour-art
+CA_COUNT=0
+if [ -f "$CA_DIR/masters.sha1" ]; then
+    echo "🔒 Round-10 library drawings protection check..."
+    CA_COUNT=$(grep -c . "$CA_DIR/masters.sha1")
+    ( cd "$CA_DIR/drawn" && sha1sum -c --quiet ../masters.sha1 ) || { echo "⛔ CRITICAL: a protected round-10 library drawing is missing or changed in $CA_DIR/drawn"; exit 1; }
+    echo "✅ Round-10 library drawings protected: $CA_COUNT masters"
+fi
+echo ""
+
+# ============================================
 # WORKSHEET & CONTENT MANAGER PROTECTION - ISOLATED STORAGE
 # ============================================
 echo "🔒 Worksheet generator protection check..."
@@ -842,6 +859,15 @@ if [ -f "$FA_DIR/masters.sha1" ]; then
         echo ""
         echo "⚠️  WARNING: a protected flagship drawing or render is missing or changed after this deploy!"
         echo "    This should NOT happen - they are immutable in isolated storage. Investigate immediately."
+    fi
+fi
+
+# ROUND-10 LIBRARY DRAWINGS VERIFICATION (ISOLATED STORAGE) — the same SHA-1 check as before the deploy
+if [ -f "$CA_DIR/masters.sha1" ]; then
+    if ( cd "$CA_DIR/drawn" && sha1sum -c --quiet ../masters.sha1 ); then
+        echo "✅ Round-10 library drawings verified: $(grep -c . "$CA_DIR/masters.sha1") masters (was $CA_COUNT)"
+    else
+        echo "⚠️  WARNING: a protected round-10 library drawing is missing or changed after this deploy! Investigate immediately."
     fi
 fi
 

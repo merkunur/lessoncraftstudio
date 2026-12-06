@@ -16,6 +16,10 @@ const { buildPage } = require('../worksheet-gen/page/shell.js');
 const { resolveUnitTokens } = require('../worksheet-gen/lib/unit-axis.js');
 const { runLints } = require('../worksheet-gen/qa/lints.js');
 const { mountHtml } = require('../worksheet-gen/lib/platform/page-shim.js');
+// (round 10, lib/colour-art.js: a template builds in its page context — a redrawn drawing's native read is lifted only in its
+//  language and role; with no passed read this is type.build itself)
+const colourArt = require('../worksheet-gen/lib/colour-art.js');
+const buildIn = (type, locale, params, c) => colourArt.withPage(type.id, locale, () => type.build(params, c));
 
 /**
  * @param {object} o
@@ -82,7 +86,7 @@ function makePage(o) {
   const ctx = (extra) => ({ rng: makeRng(instanceSeed(seedArgs)), variant: typeVariant, makerCopy: o.variant || 1, maker: true, ...(o.seedVariant ? (/^\d+$/.test(String(o.seedVariant)) ? { seedVariant: o.seedVariant } : { retry: String(o.seedVariant) }) : {}), ...(o.buildExtra || {}), overrides: o.overrides || null, slotsOut: slots, ...(extra || {}) });
 
   let strings = resolveUnitTokens({ ...o.strings }, type, unit, locale);
-  const built = type.build({ theme, difficulty, locale, unit }, ctx());
+  const built = buildIn(type, locale, { theme, difficulty, locale, unit }, ctx());
   // a page asked for with no unit may draw one itself (a Color by Number copy picks a design of its level): its title
   // names that unit (makers 2026-11-02)
   if (built.unit && built.unit !== unit) strings = resolveUnitTokens({ ...o.strings }, type, built.unit, locale);
@@ -119,7 +123,7 @@ function makePage(o) {
 
   let keyHtml = null;
   if (o.answerKey) {
-    const keyBuilt = type.build({ theme, difficulty, locale, unit }, ctx({ answerKey: true }));
+    const keyBuilt = buildIn(type, locale, { theme, difficulty, locale, unit }, ctx({ answerKey: true }));
     if (JSON.stringify(keyBuilt.meta) !== JSON.stringify(built.meta)) throw new Error('maker: the answer key drew different content than the page (' + type.id + ')');
     // the key keeps the page's title and says "Answer Key" where the page has its name and date lines (page/shell.js
     // keyLabel): "Title — Answer Key" took one more title line on long titles and pushed the key past the footer — 52
@@ -131,7 +135,7 @@ function makePage(o) {
   // key's drawn samples — what scripts/makers/screen.js reads the tap targets and answers from; same content (meta)
   let screenHtml = null;
   if (o.screen) {
-    const scBuilt = type.build({ theme, difficulty, locale, unit }, ctx({ screen: true }));
+    const scBuilt = buildIn(type, locale, { theme, difficulty, locale, unit }, ctx({ screen: true }));
     if (JSON.stringify(scBuilt.meta) !== JSON.stringify(built.meta)) throw new Error('maker: the screen build drew different content than the page (' + type.id + ')');
     screenHtml = buildPage({ title: head, instruction: strings.instruction, bodyHtml: scBuilt.bodyHtml, locale, pageSize });
   }
@@ -144,7 +148,7 @@ function makePage(o) {
     if (!o.screenInstruction) throw new Error('maker: ' + type.id + ' has no screen instruction for ' + locale);
     // publishedScreen: the published face (level 2, copy 1) builds exactly as it shipped, so its families skip the screen
     // path there; the maker asks for that page's screen anyway (built FROM the published page — same content, asserted)
-    const dBuilt = type.build({ theme, difficulty, locale, unit }, ctx({ interactive: true, publishedScreen: true }));
+    const dBuilt = buildIn(type, locale, { theme, difficulty, locale, unit }, ctx({ interactive: true, publishedScreen: true }));
     if (JSON.stringify(dBuilt.meta) !== JSON.stringify(built.meta)) throw new Error('maker: the screen build drew different content than the page (' + type.id + ')');
     // a copy that brings its own words brings its own screen line too (a Level Set maze names its own goal)
     const scrIns = (built.strings && built.strings.screenInstruction) || o.screenInstruction;

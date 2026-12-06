@@ -30,6 +30,8 @@ const ROUTES = [
   ['/makers/play/recipe.js', path.join(__dirname, 'shell', 'recipe.js')],
   ['/makers/play/strings.json', path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'play-strings.json')],
   ['/makers/play/', path.join(__dirname, 'play')],
+  // (round 10: the redrawn and new drawings, as the release copies them on top — a picture the overlay lacks falls through)
+  ['/makers-assets/themes-512/', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay', 'themes-512'), { fallthrough: true }],
   ['/makers-assets/themes-512/', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'themes-512')],
   ['/makers-assets/fonts/', path.join(REPO, 'scripts', 'worksheet-gen', 'assets', 'fonts')],
   ['/makers-assets/family-portraits/', path.join(REPO, 'scripts', 'worksheet-gen', 'data', 'b5', 'family-portraits')],
@@ -186,12 +188,12 @@ function handler(req, res) {
   // the play tree's landings (makers → the indexable page per language; build-play.js writes the same file for the site)
   if (rawPath === '/makers/play/landings.json') { res.writeHead(200, { 'content-type': 'application/json', 'cache-control': 'no-store' }); return res.end(JSON.stringify(playAssets().landings)); }
   const url = decodeURIComponent(rawPath);
-  for (const [prefix, dir] of ROUTES) {
+  for (const [prefix, dir, opt] of ROUTES) {
     if (!url.startsWith(prefix)) continue;
     let f = path.join(dir, url.slice(prefix.length));
     if (!f.startsWith(dir)) break;
     if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
-    if (!fs.existsSync(f)) break;
+    if (!fs.existsSync(f)) { if (opt && opt.fallthrough) continue; break; }
     res.writeHead(200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream', 'cache-control': 'no-store' });
     return fs.createReadStream(f).pipe(res);
   }

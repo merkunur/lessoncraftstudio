@@ -68,12 +68,12 @@
         "inFrame": "växter"
       },
       "meat": {
-        "cell": "kött",
-        "inFrame": "kött"
+        "cell": "djur",
+        "inFrame": "andra djur"
       },
       "both": {
         "cell": "både och",
-        "inFrame": "växter och kött"
+        "inFrame": "växter och djur"
       }
     },
     "habitat": {

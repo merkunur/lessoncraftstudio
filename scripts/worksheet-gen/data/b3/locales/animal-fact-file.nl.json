@@ -68,12 +68,12 @@
         "inFrame": "planten"
       },
       "meat": {
-        "cell": "vlees",
-        "inFrame": "vlees"
+        "cell": "dieren",
+        "inFrame": "andere dieren"
       },
       "both": {
         "cell": "allebei",
-        "inFrame": "planten en vlees"
+        "inFrame": "planten en dieren"
       }
     },
     "habitat": {

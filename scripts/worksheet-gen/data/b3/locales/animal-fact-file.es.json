@@ -68,12 +68,12 @@
         "inFrame": "plantas"
       },
       "meat": {
-        "cell": "carne",
-        "inFrame": "carne"
+        "cell": "animales",
+        "inFrame": "otros animales"
       },
       "both": {
         "cell": "ambos",
-        "inFrame": "plantas y carne"
+        "inFrame": "plantas y animales"
       }
     },
     "habitat": {
@@ -561,7 +561,7 @@
   "mystery": {
     "class": "Soy {inFrame}.",
     "covering": "Tengo {inFrame}.",
-    "diet": "Como {inFrame}.",
+    "diet": "Yo como {inFrame}.",
     "habitat": "Vivo {inFrame}.",
     "fly": {
       "true": "Puedo volar.",

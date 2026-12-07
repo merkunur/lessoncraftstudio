@@ -118,6 +118,18 @@ function len(s) { return [...String(s)].length; }
    cow, a cat CAN swim; whether a panda or a fox does is trivia). A page needs a fact only where it PRINTS it, and an unknown
    fact rules nothing out. */
 const known = (a, f) => a[f] !== null && a[f] !== undefined;
+/* 2026-12-07 (a live G2-343 card, de): «Säugetier · Pflanzen · Fell · an Land · kann nicht fliegen» was printed for the
+   rabbit beside a bear — and «Ich fresse Pflanzen» is TRUE of a bear (it eats plants AND animals), so the card had two
+   answers. A clue rules an animal out only when the clue sentence is FALSE of it: «I eat plants» / «I eat other animals»
+   are true of an animal that eats both; «I eat plants and animals» is true only of one that does; an unknown fact rules
+   nothing out. `_rules` is the gate's seam (qa/verify-animal-facts-truth.js F6 swaps it back to plain inequality). */
+const RULES = {
+  rulesOut(field, value, other) {
+    if (other === null || other === undefined) return false;
+    if (field === 'diet' && (value === 'plants' || value === 'meat')) return !(other === value || other === 'both');
+    return other !== value;
+  },
+};
 function fullFor(table, key, fields) { const a = table.animals[key]; return !!a && fields.every((f) => known(a, f)); }
 /** two animals the clues can tell apart: a field known for both where they differ */
 function differ(table, a, b) { const A = table.animals[a], B = table.animals[b]; return table.fields.some((f) => known(A, f) && known(B, f) && A[f] !== B[f]); }
@@ -213,6 +225,7 @@ module.exports = {
 
   WAVE_THEME,
   FIELD_ORDER,
+  _rules: RULES,
 
   build({ theme, difficulty, locale, unit }, ctx) {
     const loc = (locale || 'en').slice(0, 2);
@@ -584,7 +597,7 @@ module.exports = {
         let fields = null;
         for (let u = 0; u < 60 && !fields; u++) {
           const sub = rng.sample(kf, nC);
-          if (others.every((o) => sub.some((f) => known(table.animals[o], f) && table.animals[o][f] !== table.animals[tk][f]))) fields = FIELD_ORDER.filter((f) => sub.includes(f));
+          if (others.every((o) => sub.some((f) => RULES.rulesOut(f, table.animals[tk][f], table.animals[o][f])))) fields = FIELD_ORDER.filter((f) => sub.includes(f));
         }
         if (!fields) break;
         cards.push({ answer: tk, fields });
@@ -1132,7 +1145,9 @@ function VERIFY_MYSTERY() {
     const cf = new Set();
     const parsed = clues.map((cl) => { const [f, v] = cl.dataset.lcsClue.split('='); if (cf.has(f)) fails.push(`card ${n}: field ${f} twice`); cf.add(f); if (f === 'habitat' && v === 'air') fails.push(`card ${n}: prints "I live in the air"`); if (!cl.textContent.trim() || !/[.?!]$/.test(cl.textContent.trim())) fails.push(`card ${n}: clue "${cl.textContent.trim()}" is not a sentence`); if (cl.scrollWidth > cl.clientWidth + 0.6) fails.push(`card ${n}: clue clipped`); return [f, v]; });
     // the filter: EXACTLY one bank profile survives every clue, and it is the stamped answer
-    const survivors = Object.keys(profiles).filter((k) => parsed.every(([f, v]) => profiles[k][f] === v || profiles[k][f] === 'null'));
+    // a clue fits an animal unless its sentence is FALSE of it («I eat plants» fits a plants-and-animals eater, 2026-12-07)
+    const fits = (f, v, o) => o === 'null' || o === v || (f === 'diet' && (v === 'plants' || v === 'meat') && o === 'both');
+    const survivors = Object.keys(profiles).filter((k) => parsed.every(([f, v]) => fits(f, v, profiles[k][f])));
     if (survivors.length !== 1 || survivors[0] !== ans) fails.push(`card ${n}: the clues leave [${survivors.join(',')}], stamped answer ${ans}`);
     const nm = c.querySelector('[data-lcs-lane="name"]');
     if (!nm || nm.querySelectorAll('svg[data-lcs-prim="writing-row"]').length !== 1 || nm.querySelector('text')) fails.push(`card ${n}: no empty name lane`);

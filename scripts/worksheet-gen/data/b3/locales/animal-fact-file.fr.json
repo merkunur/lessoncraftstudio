@@ -68,11 +68,11 @@
         "inFrame": "des plantes"
       },
       "meat": {
-        "cell": "viande",
-        "inFrame": "de la viande"
+        "cell": "animaux",
+        "inFrame": "d'autres animaux"
       },
       "both": {
-        "cell": "plantes, viande",
+        "cell": "plantes, animaux",
         "inFrame": "de tout"
       }
     },

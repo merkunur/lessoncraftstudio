@@ -24,20 +24,20 @@ const T = {
   rooster: ['bird', 'feathers', 'both', 'land', 2, null, null],
   goose: ['bird', 'feathers', 'plants', 'water', 2, true, true],
   // forest
-  fox: ['mammal', 'fur', 'meat', 'land', 4, false, null],
+  fox: ['mammal', 'fur', 'both', 'land', 4, false, null],
   hedgehog: ['mammal', 'spines', 'both', 'land', 4, false, null],
-  owl: ['bird', 'feathers', 'meat', 'air', 2, true, null],
+  owl: ['bird', 'feathers', 'meat', 'land', 2, true, null],
   squirrel: ['mammal', 'fur', 'plants', 'land', 4, false, null],
   deer: ['mammal', 'fur', 'plants', 'land', 4, false, null],
   bear: ['mammal', 'fur', 'both', 'land', 4, false, true],
   wolf: ['mammal', 'fur', 'meat', 'land', 4, false, null],
-  bat: ['mammal', 'fur', 'both', 'air', 2, true, null],
+  bat: ['mammal', 'fur', 'meat', 'land', 2, true, null],
   beaver: ['mammal', 'fur', 'plants', 'water', 4, false, true],
   moose: ['mammal', 'fur', 'plants', 'land', 4, false, true],
   raccoon: ['mammal', 'fur', 'both', 'land', 4, false, null],
-  butterfly: ['insect', 'skin', 'plants', 'air', 6, true, false],
-  bee: ['insect', 'skin', 'plants', 'air', 6, true, false],
-  ladybug: ['insect', 'shell', 'meat', 'air', 6, true, false],
+  butterfly: ['insect', 'skin', 'plants', 'land', 6, true, false],
+  bee: ['insect', 'skin', 'plants', 'land', 6, true, false],
+  ladybug: ['insect', 'shell', 'meat', 'land', 6, true, false],
   ant: ['insect', 'shell', 'both', 'land', 6, null, null],
   // zoo
   lion: ['mammal', 'fur', 'meat', 'land', 4, false, null],
@@ -53,9 +53,9 @@ const T = {
   koala: ['mammal', 'fur', 'plants', 'land', 4, false, null],
   // birds
   penguin: ['bird', 'feathers', 'meat', 'water', 2, false, true],
-  eagle: ['bird', 'feathers', 'meat', 'air', 2, true, null],
-  parrot: ['bird', 'feathers', 'plants', 'air', 2, true, null],
-  flamingo: ['bird', 'feathers', 'both', 'air', 2, true, null],     // habitat follows the land-water-air bank (birds = air)
+  eagle: ['bird', 'feathers', 'meat', 'land', 2, true, null],
+  parrot: ['bird', 'feathers', 'plants', 'land', 2, true, null],
+  flamingo: ['bird', 'feathers', 'both', 'water', 2, true, null],     // 2026-12-07: no animal lives in the air (shallow water, like the duck and the swan)
   ostrich: ['bird', 'feathers', 'both', 'land', 2, false, null],
   swan: ['bird', 'feathers', 'plants', 'water', 2, true, true],
   // reptiles / fish / small pets
@@ -73,7 +73,7 @@ const T = {
 const bankMap = { 'animal-classification': ['class', { mammals: 'mammal', birds: 'bird', reptiles: 'reptile', fish: 'fish', insects: 'insect' }],
   'animal-coverings': ['covering', { fur: 'fur', feathers: 'feathers', scales: 'scales', shell: 'shell', spines: 'spines', skin: 'skin' }],
   'what-animals-eat': ['diet', { plant: 'plants', meat: 'meat', both: 'both' }],
-  'land-water-air-animals': ['habitat', { land: 'land', water: 'water', air: 'air' }],
+  'land-water-air-animals': ['habitat', { land: 'land', water: 'water' }],   // the air bin is retired (2026-11-23: no animal lives in the air)
   'can-fly-vs-cannot': ['fly', { canfly: true, cannot: false }] };
 const FIELDS = ['class', 'covering', 'diet', 'habitat', 'legs', 'fly', 'swim'];
 const animals = {}; const problems = [];

@@ -68,12 +68,12 @@
         "inFrame": "Pflanzen"
       },
       "meat": {
-        "cell": "Fleisch",
-        "inFrame": "Fleisch"
+        "cell": "Tiere",
+        "inFrame": "andere Tiere"
       },
       "both": {
         "cell": "beides",
-        "inFrame": "Pflanzen und Fleisch"
+        "inFrame": "Pflanzen und Tiere"
       }
     },
     "habitat": {

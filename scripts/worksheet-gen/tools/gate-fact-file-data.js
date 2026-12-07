@@ -20,7 +20,9 @@ const FILE = path.join(__dirname, '..', 'data', 'b3', 'animal-facts.json');
 const BANKS = { 'animal-classification': ['class', { mammals: 'mammal', birds: 'bird', reptiles: 'reptile', fish: 'fish', insects: 'insect' }],
   'animal-coverings': ['covering', { fur: 'fur', feathers: 'feathers', scales: 'scales', shell: 'shell', spines: 'spines', skin: 'skin' }],
   'what-animals-eat': ['diet', { plant: 'plants', meat: 'meat', both: 'both' }],
-  'land-water-air-animals': ['habitat', { land: 'land', water: 'water', air: 'air' }],
+  // the bank's «air» bin is retired (2026-11-23: no animal LIVES in the air; G1-202 sorts Land / Water) — an air item
+  // is no habitat claim (2026-12-07: the table gives those birds and insects «land», the flamingo «water»)
+  'land-water-air-animals': ['habitat', { land: 'land', water: 'water' }],
   'can-fly-vs-cannot': ['fly', { canfly: true, cannot: false }] };
 const BW = /\b(BW|SW|BN|NB|ZW|SH|PB|MV|SV)$/i;
 

@@ -68,12 +68,12 @@
         "inFrame": "kasveja"
       },
       "meat": {
-        "cell": "lihaa",
-        "inFrame": "lihaa"
+        "cell": "eläimiä",
+        "inFrame": "muita eläimiä"
       },
       "both": {
         "cell": "molempia",
-        "inFrame": "kasveja ja lihaa"
+        "inFrame": "kasveja ja eläimiä"
       }
     },
     "habitat": {

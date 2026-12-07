@@ -56,7 +56,8 @@
  *     child is asked about is the visible one; es/pt/fr/it/nl/sv literals in
  *     the design carry the same qualifier);
  *   - the diet mystery frame takes {inFrame} so `both` reads "plants and
- *     meat", never "I eat both.";
+ *     animals", never "I eat both." (2026-12-07: the `meat` key prints as
+ *     "other animals" — "meat" is false for an insect-eater);
  *   - the base prints ONLY labels.* / drawLabel / factStarter (or sentence)
  *     / labels.special / animals[unit].name + strings['G2-318']; the rest is
  *     authored so the panels see the whole shape.
@@ -103,8 +104,8 @@ const FACT_FILE = {
       },
       diet: {
         plants: { cell: 'plants', inFrame: 'plants' },
-        meat: { cell: 'meat', inFrame: 'meat' },
-        both: { cell: 'both', inFrame: 'plants and meat' },
+        meat: { cell: 'animals', inFrame: 'other animals' },   // 2026-12-07: «meat» was false for a ladybug, a frog, a lizard
+        both: { cell: 'both', inFrame: 'plants and animals' },
       },
       habitat: {
         land: { cell: 'land', inFrame: 'on land' },

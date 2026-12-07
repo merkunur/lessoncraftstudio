@@ -652,7 +652,8 @@ function assertFace(face, name, r, bank, table, { key, theme = THEME, squeezed =
           ok(cl.text === clueOf(bank, f, val), `${name}: card ${c.n} clue "${cl.text}" ≠ bank "${clueOf(bank, f, val)}"`);
           if (cl.text === clueOf(bank, f, val)) checked++;
         }
-        const survivors = ks.filter((k) => c.clues.every((cl) => { const [f, v] = cl.stamp.split('='); return String(table.animals[k][f]) === v || !kn(k, f); }));
+        // a clue fits an animal unless its sentence is FALSE of it: «I eat plants» / «I eat other animals» fit a both-eater (2026-12-07)
+        const survivors = ks.filter((k) => c.clues.every((cl) => { const [f, v] = cl.stamp.split('='); const o = String(table.animals[k][f]); return o === v || !kn(k, f) || (f === 'diet' && (v === 'plants' || v === 'meat') && o === 'both'); }));
         ok(survivors.length === 1 && survivors[0] === c.answer, `${name}: card ${c.n} the table leaves [${survivors.join(',')}] for the clues, answer ${c.answer}`);
         ok(!!c.draw && c.draw.w >= 100 && c.draw.h >= 100, `${name}: card ${c.n} draw box`);
       }

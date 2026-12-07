@@ -1,0 +1,161 @@
+{
+ "units": [
+  {
+   "id": "nok-se-noye-og-tenk",
+   "slug": "se-noye-og-tenk-skolestart",
+   "title": "Se nøye og tenk",
+   "grade": "K",
+   "subject": "thinking",
+   "weeks": 2,
+   "metaTitle": "Logisk tenkning Skolestart: Se nøye og tenk | Emne",
+   "metaDescription": "Logisk tenkning Skolestart: {O} økter over {W} uker der elevene sammenligner bilder, finner feil og det som mangler, kobler til skygger og finner veien i en labyrint.",
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no1-sma-detektiver",
+   "slug": "sma-detektiver-1-trinn",
+   "title": "Små detektiver",
+   "grade": "1",
+   "subject": "thinking",
+   "weeks": 2,
+   "metaTitle": "Logisk tenkning 1. trinn: Små detektiver | Emne",
+   "metaDescription": "Logisk tenkning 1. trinn: {O} økter over {W} uker der elevene teller feil, sjekker speilbilder, finner veien gjennom labyrinter og løser floker med bildeledetråder.",
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-415"
+     ],
+     "id": "speilbilde"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-423",
+      "G1-425"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no2-ledetrader-og-grunner",
+   "slug": "ledetrader-og-grunner-2-trinn",
+   "title": "Ledetråder og grunner",
+   "grade": "2",
+   "subject": "thinking",
+   "weeks": 3,
+   "metaTitle": "Logisk tenkning 2. trinn: Ledetråder og grunner | Emne",
+   "metaDescription": "Logisk tenkning 2. trinn: {O} økter over {W} uker der elevene skriver hva som er annerledes, finner den korteste veien og løser logikkoppgaver med tre ledetråder.",
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-422"
+     ],
+     "id": "korteste-vei"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "id": "repetisjon"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "no3-logikkverksted",
+   "slug": "logikkverksted-3-trinn",
+   "title": "Logikkverksted",
+   "grade": "3",
+   "subject": "thinking",
+   "weeks": 2,
+   "metaTitle": "Logisk tenkning 3. trinn: Logikkverksted | Emne",
+   "metaDescription": "Logisk tenkning 3. trinn: {O} økter over {W} uker der elevene sorterer etter to kjennetegn, bruker enten-eller-ledetråder og løser logikkoppgaver med seks ledetråder.",
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344"
+     ],
+     "id": "enten-eller"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-379"
+     ],
+     "id": "to-kjennetegn"
+    }
+   ]
+  }
+ ],
+ "plans": {}
+}

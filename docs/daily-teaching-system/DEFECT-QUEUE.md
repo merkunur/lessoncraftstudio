@@ -26,3 +26,4 @@ its word) is fixed the same day, not queued.
 
 ## Added later
 (one line per defect: language · page slug or library picture · what is wrong · the source fix)
+- no · G2-344 logic-puzzles (data/b3/locales/logic-puzzles.no.json) · the instruction ends «sett ring om svaret»; «sett ring rundt svaret» is the natural bokmål · fix the string, regenerate the no G2-344 pages.

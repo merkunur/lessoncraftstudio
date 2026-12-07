@@ -8,8 +8,8 @@
    "subject": "math",
    "title": "Dénombrer jusqu'à 10",
    "metaTitle": "Maths GS : Dénombrer jusqu'à 10 | Séquence",
-   "metaDescription": "Maths grande section : 9 leçons, 18 séances sur 5 semaines, pour dénombrer, constituer une collection, voir sans compter, écrire les chiffres de 0 à 4.",
-   "weeks": 5,
+   "metaDescription": "Maths grande section : 9 leçons, 18 séances sur 4 semaines, pour dénombrer, constituer une collection, voir sans compter, écrire les chiffres de 0 à 4.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:one-to-one",
@@ -392,8 +392,8 @@
    "subject": "math",
    "title": "La suite des nombres : comptine, bande numérique et rang",
    "metaTitle": "Maths GS : Suite des nombres et rang | Séquence",
-   "metaDescription": "Maths grande section : 11 leçons, 22 séances sur 6 semaines, pour la comptine jusqu'à 30, la bande numérique, surcompter, compter à rebours, le rang.",
-   "weeks": 6,
+   "metaDescription": "Maths grande section : 11 leçons, 22 séances sur 5 semaines, pour la comptine jusqu'à 30, la bande numérique, surcompter, compter à rebours, le rang.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "K:count-forward-missing",
@@ -612,8 +612,8 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 10 : ajouter et retirer",
    "metaTitle": "Maths CP : Nombres jusqu'à 10, ajouter et retirer | Séquence",
-   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 5 semaines, pour ajouter, retirer, les signes +, − et =, les compléments à 10, la droite graduée.",
-   "weeks": 5,
+   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 4 semaines, pour ajouter, retirer, les signes +, − et =, les compléments à 10, la droite graduée.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:fluency-within-20",
@@ -848,8 +848,8 @@
    "subject": "math",
    "title": "Les tables d'addition et la soustraction",
    "metaTitle": "Maths CP : Tables d'addition et soustraction | Séquence",
-   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 5 semaines, pour les tables d'addition, familles d'opérations, nombre manquant, le signe =.",
-   "weeks": 5,
+   "metaDescription": "Maths CP : 7 leçons, 18 séances sur 4 semaines, pour les tables d'addition, familles d'opérations, nombre manquant, le signe =.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:fluency-within-20",
@@ -1067,8 +1067,8 @@
    "subject": "math",
    "title": "Calculer jusqu'à 100 : calcul en ligne et calcul posé",
    "metaTitle": "Maths CP : Calculer jusqu'à 100 | Séquence",
-   "metaDescription": "Maths CP : 8 leçons, 18 séances sur 5 semaines, pour calcul en ligne sur les dizaines et les unités, droite vide, addition posée.",
-   "weeks": 5,
+   "metaDescription": "Maths CP : 8 leçons, 18 séances sur 4 semaines, pour calcul en ligne sur les dizaines et les unités, droite vide, addition posée.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:mental-math-to-100",
@@ -1132,8 +1132,8 @@
    "subject": "math",
    "title": "Résoudre des problèmes",
    "metaTitle": "Maths CP : Résoudre des problèmes | Séquence",
-   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 4 semaines, pour parties-tout, schéma en barres, deux étapes, premiers problèmes multiplicatifs.",
-   "weeks": 4,
+   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 3 semaines, pour parties-tout, schéma en barres, deux étapes, premiers problèmes multiplicatifs.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:word-problems",
@@ -1186,8 +1186,8 @@
    "subject": "math",
    "title": "Solides, suites et données",
    "metaTitle": "Maths CP : Solides, suites et données | Séquence",
-   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 4 semaines, pour faces du cube et du pavé, tangram, suites, trier, lire un diagramme en barres.",
-   "weeks": 4,
+   "metaDescription": "Maths CP : 6 leçons, 14 séances sur 3 semaines, pour faces du cube et du pavé, tangram, suites, trier, lire un diagramme en barres.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:3d-faces-edges-vertices",
@@ -1282,8 +1282,8 @@
    "subject": "math",
    "title": "Les nombres jusqu'à 1 000",
    "metaTitle": "Maths CE1 : Nombres jusqu'à 1 000 | Séquence",
-   "metaDescription": "Maths CE1 : 9 leçons, 23 séances sur 6 semaines, pour centaines, dizaines, unités, valeur des chiffres, comparer, encadrer.",
-   "weeks": 6,
+   "metaDescription": "Maths CE1 : 9 leçons, 23 séances sur 5 semaines, pour centaines, dizaines, unités, valeur des chiffres, comparer, encadrer.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:bundle-ten-ones",
@@ -1564,8 +1564,8 @@
    "subject": "math",
    "title": "La multiplication : groupes, quadrillages, tables de 2, 5 et 10",
    "metaTitle": "Maths CE1 : Multiplication : tables de 2, 5 et 10 | Séquence",
-   "metaDescription": "Maths CE1 : 8 leçons, 22 séances sur 6 semaines, pour groupes égaux, quadrillages, le signe ×, commutativité, tables de 2, 5 et 10.",
-   "weeks": 6,
+   "metaDescription": "Maths CE1 : 8 leçons, 22 séances sur 5 semaines, pour groupes égaux, quadrillages, le signe ×, commutativité, tables de 2, 5 et 10.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:equal-groups-times",
@@ -1635,8 +1635,8 @@
    "subject": "math",
    "title": "Pair, impair, moitiés et fractions",
    "metaTitle": "Maths CE1 : Pair, impair et fractions | Séquence",
-   "metaDescription": "Maths CE1 : 10 leçons, 26 séances sur 7 semaines, pour la parité, la moitié d'un nombre, parts égales, nommer et comparer des fractions.",
-   "weeks": 7,
+   "metaDescription": "Maths CE1 : 10 leçons, 26 séances sur 6 semaines, pour la parité, la moitié d'un nombre, parts égales, nommer et comparer des fractions.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "K:odd-even-pairing",

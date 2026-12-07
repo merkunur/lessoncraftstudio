@@ -3038,3 +3038,25 @@ picture-story ?v=4. The 27 changed files were copied to the server before deploy
 
 **Next:** the maker release (with the overlay) and the phonics pipeline rerun (R10-6); the 483 held pages (reads, the
 missing drawings, rulings); then Stage F: DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.
+
+## 2026-12-07 — operator reset; French mathematics and thinking LIVE
+
+Operator rulings (recorded at the top of HANDOFF.md): one language at a time; every new language = the English year
+adapted by a native teacher; group 1 = en, de, sv, fr, no, nl (non-literacy first, then literacy per language), then the
+final defect batch, then group 2; no fix rounds on existing pages (DEFECT-QUEUE.md); pictures fixed at the source.
+
+- **Round 10d** live: 109 held pages republished (chain lf10d), HANDOFF §6 passed, IDENTITY PASS. The rest waits for the
+  final batch (DEFECT-QUEUE.md).
+- **French mathematics LIVE** (commit 85d8fe328, deploy): 42 units, 263 lessons, 4 year plans (GS, CP, CE1, CE2).
+  Recipe (≈ 6 Opus agent runs, about half a day): `scripts/units/year/dump-adapt.js` → one teacher agent (lists/fr-math.json,
+  YEAR-ADAPT.fr.math.md) → `draft-defs.js --repeat --write` → two note writers (author sheets) → one native +
+  pedagogical reviewer over `dump-units-review.js` (50 findings) → one fix agent → apply/assemble/gates → guides
+  (`build-guide.js`, `build-year-plan.js`, `upload-teacher-files.sh`) → deploy. Briefs: `year/*-BRIEF.fr.math.md`.
+- **French thinking LIVE** (e48747b84): 4 units, 17 lessons (only lessons with two real assets in French; the English
+  activities are English-only). One writer + one reviewer that applied its own 12 findings.
+- Code: `draft-defs.js --repeat` + a unit's own `weeks`; `build-guide.js` cover sets itself smaller once more, French
+  colon spacing; `assemble.js` holiday filter knows fr/no/nl theme words (a Thanksgiving page was in a GS lesson).
+- Open for French: `looks.fr.json` (build-looks.js after the files exist), unit checks, sub packs, 11.8 product pages.
+
+**Next:** Norwegian mathematics (year adapted: 38 units, 265 lessons; notes being written), then Norwegian thinking, then
+Dutch; then science/health/social for de, sv, fr, no, nl; then literacy per language.

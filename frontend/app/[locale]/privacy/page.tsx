@@ -21,8 +21,12 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   hreflangAlternates['x-default'] = `${baseUrl}/en/privacy`;
 
   // SEO: Use dedicated meta keys when available, fallback to content strings for non-EN locales
-  const pageTitle = t.has('metaTitle') ? t('metaTitle') : `${t('title')}`;
-  const pageDescription = t.has('metaDescription') ? t('metaDescription') : t('introduction.content');
+  // The merged messages fill a missing key from en.json, so t.has() is true in every locale and the legal
+  // pages showed the ENGLISH meta title (2026-12-07). Use metaTitle/metaDescription only where the locale's own file has them.
+  const ownMessages = (await import(`@/messages/${locale}.json`)).default as Record<string, any>;
+  const ownMeta = (k: string) => Boolean(ownMessages?.privacy?.[k]);
+  const pageTitle = ownMeta('metaTitle') ? t('metaTitle') : `${t('title')}`;
+  const pageDescription = ownMeta('metaDescription') ? t('metaDescription') : t('introduction.content');
 
   return {
     title: pageTitle,
@@ -54,8 +58,10 @@ export default async function PrivacyPage({
 
 
 
-  const pageTitle = t.has('metaTitle') ? t('metaTitle') : `${t('title')}`;
-  const pageDescription = t.has('metaDescription') ? t('metaDescription') : t('introduction.content');
+  const ownMessages = (await import(`@/messages/${locale}.json`)).default as Record<string, any>;
+  const ownMeta = (k: string) => Boolean(ownMessages?.privacy?.[k]);
+  const pageTitle = ownMeta('metaTitle') ? t('metaTitle') : `${t('title')}`;
+  const pageDescription = ownMeta('metaDescription') ? t('metaDescription') : t('introduction.content');
   const schemas = generateStaticPageSchemas({
     pagePath: '/privacy',
     pageName: pageTitle,

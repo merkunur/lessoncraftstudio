@@ -3084,3 +3084,9 @@ thinking for all six, then literacy" order. Per language, to the end, before the
 4. that language's DEFECT-QUEUE items;
 5. deployed and verified live.
 Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two languages in work at once.
+
+- **2026-12-07 — German Deutsch Klasse 2 to the whole year LIVE** (6f2223142): 43 lessons; 10 joined 3 live units, 33 in 6
+  new units; one native review + fix (13 must, 16 should); checks of the 3 changed units rebuilt; live-check de 753/753.
+  **False animal facts fixed at the source** (3bdc945aa): no printed «habitat: air», «meat» → «other animals» ×11,
+  riddle cards with one answer (gate qa/verify-animal-facts-truth.js); 37 live pages republished in place (chain afact).
+  NEXT for German: DE-3a (building), DE-3b, DE-3c, F-4 Klasse 3, then F-5, 11.8, science/health/social, defect queue.

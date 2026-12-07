@@ -2993,3 +2993,48 @@ picture-story ?v=4. The 27 changed files were copied to the server before deploy
 4. republish the rescued pages (lf10b);
 5. the maker release and the phonics pipeline rerun;
 6. then Stage F: DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.
+
+### 2026-12-06/07: Live fix round 10b: 526 held or defective pages republished in place (chains lf10b + lf10c); the colour-art masters store live (commits `e71ee6ef3`, `f323c6b14`)
+
+**What happened:**
+- The round-10 drawings were integrated through the overlay store (commit `6370f1be6`) and read in their roles
+  (rsheet-12 … rsheet-14); the open rulings were decided (RULINGS-10b: beach/chair → deck-chair on the pages that show
+  it, winter/hat → beanie, post office/truck → mail-truck, camping/kettle → stovetop-kettle, music/singer → female-singer,
+  es «lagartija», nl vest «gilet»).
+- Two native re-checks read every page the fixes changed (REVIEW-10E: 13 must, 20 should; REVIEW-10F: 6 must, 12 should).
+  Every must was fixed at its source: a letter is keyed only where the child hears it (American flapped t, x said k+s,
+  pt «es-» said [is], spade = shovel); the sound-box swap now acts on the draw itself (a blend card had printed the old
+  word's boxes under the new key); en x/qu, de St/Sp on counting pages, nl b/d closing a syllable, nl pauw and the bikini
+  «zwempak» leave the sound boxes, and a theme with no other word refuses; da «tilovers» → «til overs» everywhere; the
+  division screen finds a renamed picture by its key. Shoulds that rest on a doctrine were ruled and kept.
+- **Chain lf10b:** 520 pages republished in place (526 rebuilt; 6 identical to live by the compare). HANDOFF §6 in order:
+  injections restored; identity restored on 540 pages; repoint second pass 0 changes, 0 missing ×11; IDENTITY PASS.
+- **Chain lf10c (2026-12-07):** the 6 pages the compare dropped carried changes it cannot see (a dotted tracing word
+  «solstol» / «gilet», the deck chair in a page's answers, the alt text) and were republished with `--keep-all`. IDENTITY PASS (287 pages, 11 shards). The nl page now prints «gilet»; the sv/no/fi pages trace
+  the deck chair, while their indexed meta description (and the alt text drawn from it) keeps «Stol»/«Tuoli» by the
+  no-description-change rule — a deck chair is a chair, so the description is not false.
+- After the chains: no screen flag changed; the 6 unit guides and 5 en sub packs that print a republished page were
+  rebuilt and uploaded file by file (gate P4 against the refreshed page texts); the colour-art masters (291) are in
+  their immutable store; the round's activity files are live.
+- Still held: 483 pages (drawings 265, ruling 130, read 80, words 8) — `held-10b.jsonl`, each with its wait.
+
+**Lessons:**
+- **Never swap sources while a build reads them.** A gate check that swapped the old sources in for a before/after run
+  overlapped the lf10b regeneration; that whole regeneration was thrown away and run again.
+- **The compare cannot see a word drawn as strokes, an answer record, or an alt text.** A rename or a word fix on tracing,
+  size or pen-control pages must be republished with `--keep-all` (an unchanged republish is harmless).
+- **A new library noun can turn an old script word into a picture word** («bridge» in "the day the bridge opened"):
+  recompute `scripts/sub-plans/page-pictures.json` after vocabulary additions.
+- **A poison with a fixed value goes silent when the seed moves** (division: a planted «3» stopped matching the
+  remainder): plant the item's own value.
+- **A gate that copies a rule must copy the record's field names too.** The sound-box gate filtered its own pool
+  through the build's `mistaught()` on records named `key`/`flat`, which the rule reads as `vocabKey`/`chunks`: the filter
+  removed nothing and passed by luck until a page refused on it (fixed 2026-12-07, with the build's two-way and level-set
+  pool rules applied the same way).
+- **A maker option that never built is not live content.** Re-probing the makers dropped G1-313 (sound boxes in syllable
+  rows) in English: its pool is the 24 English words with agreed syllable boundaries, no theme fills a page at any level,
+  and the 4 December release had offered it from an older probe. Stopping the offer is a fix.
+- **A record's key is not the drawing's name** for a renamed picture: look the drawing up by key (division screen).
+
+**Next:** the maker release (with the overlay) and the phonics pipeline rerun (R10-6); the 483 held pages (reads, the
+missing drawings, rulings); then Stage F: DE-2b, SV-2 a/b, DE-3 a/b/c, SV-3 a/b, F-4 for the other grades, F-5.

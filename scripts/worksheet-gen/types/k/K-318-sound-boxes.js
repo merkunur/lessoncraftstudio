@@ -183,6 +183,7 @@ module.exports = {
   interactive: SBS.interactiveFor('base'),
   levelSetWords: (m) => m.words || [],
   mistaught,   // (2026-12-06) the gate measures the pool without the words whose boxes would mis-teach
+  twoWays, levelSetPool,   // (2026-12-07) the per-word rules of a fresh copy's pool, for the gate's own count
   themeAxis: { applicable: true, minNouns: 8, excludeBw: true },
   difficulty: {
     1: { cards: 4, cols: 2, rows: 2, pic: 160, box: 60, gap: 12, minG: 2, maxG: 4, maxWide: 0, minWideCards: 0, dots: 'every', band: 'K' },

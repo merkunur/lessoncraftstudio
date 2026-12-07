@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-12-02 after deploy 81 and chain lf10a (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-07 after chains lf10b + lf10c (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -13,7 +13,8 @@ fix rounds 7-10a are live (deploys 78-81; chains lf8, lf9, lf10a). The pictures 
 (283 drawings, owner-approved style) but NOT yet integrated or read. **Start with
 `C:\Users\rkgen\lcs-stage-d\stage-f\livefix-1130\r10\NEXT-SESSION.md`:** it holds the state, the owner's round-10 rulings
 and the exact order of work (integrate the art, read it, rule, republish lf10b, maker release, phonics rerun, then
-Stage F proper).
+Stage F proper). **2026-12-07:** round 10b is live (chains lf10b + lf10c); the next step is the maker release, then the
+483 still-held pages, then Stage F: see the top section of NEXT-SESSION.md.
 
 ## 1. What the programme is and where its truth lives
 
@@ -149,9 +150,12 @@ captured 2026-11-18T22:34:15Z** (three sampled titles gained their tail, nothing
        body parts and scenes; black-and-white themes get line art. 283 drawings are in
        `lcs-stage-d/stage-f/livefix-1130/r10/art/` (backup: `C:\Users\rkgen\lcs-backups\images\round10-art\`), with the
        style notes and production briefs beside them.
-     - **Still to do:** integration (r10/INTEGRATION.md, approved), the native read of the new drawings (rsheet-12), the
-       open rulings, then republish (lf10b).
-     - Held: `livefix-1130/held-10a.jsonl` (651 pages; 2 more after lf10a).
+     - **2026-12-06/07 (round 10b, PLAN.md entry of that day):** drawings integrated through the overlay store (6370f1be6),
+       read in their roles (rsheet-12), rulings decided (RULINGS-10b), two native re-checks fixed at the source (e71ee6ef3);
+       chain lf10b republished 520 pages and lf10c the 6 compare-invisible ones (--keep-all), both IDENTITY PASS; the
+       colour-art masters store is live; phonics rerun committed (e891fa39a).
+     - **Still to do:** the maker release with the overlay; then the 483 held pages (`livefix-1130/held-10b.jsonl`:
+       drawings 265, ruling 130, read 80, words 8).
      - Order of work: `r10/NEXT-SESSION.md`. Records: `livefix-1130/LIVE-CHANGES-{8,9}.md`, `r10/LIVE-CHANGES-10a.md`.
    - Each batch: builder, one native teacher reviewer, fix round to the same builder, re-check, publish noindex Level
      Set (prefixes yfa, yfb, …), then the grade's units (F-4). Then F-5 checks (also de 5 + sv 5 math units without a

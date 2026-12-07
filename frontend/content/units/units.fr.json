@@ -150,7 +150,7 @@
       "kind": "activity",
       "id": "choice-board.how-many-group.k-c-c-b-5",
       "slug": "combien-y-en-a-t-il",
-      "title": "Combien y en a-t-il ? — Numération à la maternelle"
+      "title": "Combien y en a-t-il ?"
      },
      "exit": {
       "slug": "boites-de-dix-fruits-k018",
@@ -205,7 +205,7 @@
       "kind": "activity",
       "id": "choice-board.how-many-group.k-c-c-b-5",
       "slug": "combien-y-en-a-t-il",
-      "title": "Combien y en a-t-il ? — Numération à la maternelle"
+      "title": "Combien y en a-t-il ?"
      },
      "maker": {
       "id": "ten-frames",
@@ -707,7 +707,7 @@
       "kind": "activity",
       "id": "choice-board.count-sides.k-g-b-4",
       "slug": "compte-les-cotes",
-      "title": "Compte les côtés — Géométrie à la maternelle"
+      "title": "Compte les côtés"
      },
      "exit": {
       "slug": "geometrie-k075-2",
@@ -1279,7 +1279,7 @@
       "kind": "activity",
       "id": "choice-board.compare-length.k-md-2",
       "slug": "comparer-les-longueurs-plus-grand-plus-court",
-      "title": "Comparer les longueurs — plus grand, plus court | Maternelle"
+      "title": "Comparer les longueurs — plus grand, plus court"
      },
      "exit": {
       "slug": "comparer-les-tailles-jouets-k032",
@@ -1334,7 +1334,7 @@
       "kind": "activity",
       "id": "choice-board.compare-length.k-md-2",
       "slug": "comparer-les-longueurs-plus-grand-plus-court",
-      "title": "Comparer les longueurs — plus grand, plus court | Maternelle"
+      "title": "Comparer les longueurs — plus grand, plus court"
      },
      "exit": {
       "slug": "comparer-les-tailles-jouets-k037",
@@ -1384,7 +1384,7 @@
       "kind": "activity",
       "id": "choice-board.compare-length.k-md-2",
       "slug": "comparer-les-longueurs-plus-grand-plus-court",
-      "title": "Comparer les longueurs — plus grand, plus court | Maternelle"
+      "title": "Comparer les longueurs — plus grand, plus court"
      },
      "maker": {
       "id": "measurement",
@@ -3179,7 +3179,7 @@
       "kind": "activity",
       "id": "ten-frame.show-the-operation.k-oa-a-1",
       "slug": "representer-addition-soustraction-cadre-de-dix",
-      "title": "Addition maternelle – cadre de dix, exercice en ligne"
+      "title": "Addition – cadre de dix, exercice en ligne"
      },
      "exit": {
       "slug": "compter-les-images-formes-k028",
@@ -3279,7 +3279,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-vetements-nb-k643-3",
@@ -3324,7 +3324,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-accessoires-k642-2",
@@ -3368,7 +3368,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "multiplication-en-reseaux-dinosaures-k639-2",
@@ -3425,7 +3425,7 @@
       "kind": "activity",
       "id": "choice-board.sort-count.k-md-b-3",
       "slug": "classer-et-compter",
-      "title": "Tri en maternelle – classer et compter, en ligne"
+      "title": "Tri – classer et compter, en ligne"
      },
      "exit": {
       "slug": "compter-les-images-fruits-k013",
@@ -3475,7 +3475,7 @@
       "kind": "activity",
       "id": "choice-board.sort-count.k-md-b-3",
       "slug": "classer-et-compter",
-      "title": "Tri en maternelle – classer et compter, en ligne"
+      "title": "Tri – classer et compter, en ligne"
      },
      "exit": {
       "slug": "compter-les-images-fruits-k060",
@@ -3576,7 +3576,7 @@
       "kind": "activity",
       "id": "wondering-jar.estimate-jar.k-cc-b-5",
       "slug": "deviner-puis-compter-les-bonbons-du-bocal-de-la-chouette-gs",
-      "title": "Deviner puis compter les bonbons du bocal de la chouette - GS"
+      "title": "Deviner puis compter les bonbons du bocal de la chouette"
      },
      "exit": {
       "slug": "compter-les-images-fruits-k029",
@@ -3941,7 +3941,7 @@
       "kind": "activity",
       "id": "track-repair.count-to-120.1-nbt-a-1",
       "slug": "compter-sur-la-ligne-numerique-jusqu-a-100-cp",
-      "title": "Compter sur la ligne numérique jusqu'à 100 - CP"
+      "title": "Compter sur la ligne numérique jusqu'à 100"
      },
      "exit": {
       "slug": "droite-numerique-g1274-2",
@@ -4003,7 +4003,7 @@
       "kind": "activity",
       "id": "ten-frame.show-the-operation.k-oa-a-1",
       "slug": "representer-addition-soustraction-cadre-de-dix",
-      "title": "Addition maternelle – cadre de dix, exercice en ligne"
+      "title": "Addition – cadre de dix, exercice en ligne"
      },
      "exit": {
       "slug": "calcul-illustre-vehicules-g1101",
@@ -4057,7 +4057,7 @@
       "kind": "activity",
       "id": "ten-frame.show-the-operation.k-oa-a-1",
       "slug": "representer-addition-soustraction-cadre-de-dix",
-      "title": "Addition maternelle – cadre de dix, exercice en ligne"
+      "title": "Addition – cadre de dix, exercice en ligne"
      },
      "exit": {
       "slug": "calcul-illustre-formes-g1103",
@@ -4221,7 +4221,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-cuisine-nb-g1238-2",
@@ -4896,7 +4896,7 @@
       "kind": "activity",
       "id": "track-repair.count-to-120.1-nbt-a-1",
       "slug": "compter-sur-la-ligne-numerique-jusqu-a-100-cp",
-      "title": "Compter sur la ligne numérique jusqu'à 100 - CP"
+      "title": "Compter sur la ligne numérique jusqu'à 100"
      },
      "exit": {
       "slug": "droite-numerique-g1275-2",
@@ -5217,7 +5217,7 @@
       "kind": "activity",
       "id": "hoppers-number-line.jump-sums.2-md-b-6",
       "slug": "additionner-soustraire-sur-la-droite-graduee-ce1",
-      "title": "Droite graduée CE1 – exercice en ligne"
+      "title": "Droite graduée – exercice en ligne"
      },
      "exit": {
       "slug": "droite-numerique-g1116-2",
@@ -5275,7 +5275,7 @@
       "kind": "activity",
       "id": "numberbond.find-the-total.1-oa-a-1",
       "slug": "trouve-le-total",
-      "title": "Additions en ligne CP – trouve le total"
+      "title": "Additions en ligne – trouve le total"
      },
      "exit": {
       "slug": "complements-a-10-k275-2",
@@ -5331,7 +5331,7 @@
       "kind": "activity",
       "id": "numberbond.add-three.1-oa-a-2",
       "slug": "additionne-trois-nombres-cp",
-      "title": "Additionner trois nombres jusqu'à 20 au CP – arbre des nombres"
+      "title": "Additionner trois nombres jusqu'à 20 – arbre des nombres"
      },
      "exit": {
       "slug": "calcul-illustre-fruits-g1112",
@@ -5467,7 +5467,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "trouve-la-partie-qui-manque-cp",
-      "title": "Trouve la partie manquante : soustraction et décomposition au CP"
+      "title": "Trouve la partie manquante : soustraction et décomposition"
      },
      "exit": {
       "slug": "familles-d-operations-g1219-2",
@@ -5524,7 +5524,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "trouve-la-partie-qui-manque-cp",
-      "title": "Trouve la partie manquante : soustraction et décomposition au CP"
+      "title": "Trouve la partie manquante : soustraction et décomposition"
      },
      "exit": {
       "slug": "familles-d-operations-g1566-2",
@@ -5927,7 +5927,7 @@
       "kind": "activity",
       "id": "tildy.measure-ruler.2-md-a-1",
       "slug": "mesurer-avec-la-regle-graduee-cm-ce1",
-      "title": "Mesurer des longueurs CE1 – exercice en ligne"
+      "title": "Mesurer des longueurs – exercice en ligne"
      },
      "exit": {
       "slug": "mesures-jouets-g2235",
@@ -6339,7 +6339,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "compter-de-5-en-5-10-et-100",
-      "title": "Suite de nombres CE1 – exercice en ligne"
+      "title": "Suite de nombres – exercice en ligne"
      },
      "exit": {
       "slug": "tableau-des-nombres-vehicules-g1123",
@@ -6578,7 +6578,7 @@
       "kind": "activity",
       "id": "coin-stall.money.2-md-c-8",
       "slug": "payer-et-rendre-la-monnaie-euros-centimes-ce1",
-      "title": "Exercices de monnaie CE1 – en ligne"
+      "title": "Exercices de monnaie – en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-g1228-2",
@@ -6644,7 +6644,7 @@
       "kind": "activity",
       "id": "coin-stall.money.2-md-c-8",
       "slug": "payer-et-rendre-la-monnaie-euros-centimes-ce1",
-      "title": "Exercices de monnaie CE1 – en ligne"
+      "title": "Exercices de monnaie – en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-g1229-2",
@@ -6700,7 +6700,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-g2472-2",
@@ -6758,7 +6758,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-au-supermarche-g2276-12",
@@ -7079,7 +7079,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "maker": {
       "id": "place-value",
@@ -7132,7 +7132,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "exit": {
       "slug": "dizaines-et-unites-g1573-2",
@@ -7251,7 +7251,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-jouets-nb-g1240-2",
@@ -7302,7 +7302,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-accessoires-g1567-2",
@@ -7347,7 +7347,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-salle-de-classe-n-b-g1568-3",
@@ -7443,7 +7443,7 @@
       "kind": "activity",
       "id": "numberbond.add-three.1-oa-a-2",
       "slug": "additionne-trois-nombres-cp",
-      "title": "Additionner trois nombres jusqu'à 20 au CP – arbre des nombres"
+      "title": "Additionner trois nombres jusqu'à 20 – arbre des nombres"
      },
      "exit": {
       "slug": "petits-problemes-salle-de-classe-n-b-g1570-3",
@@ -7759,7 +7759,7 @@
       "kind": "activity",
       "id": "choice-board.sort-count.k-md-b-3",
       "slug": "classer-et-compter",
-      "title": "Tri en maternelle – classer et compter, en ligne"
+      "title": "Tri – classer et compter, en ligne"
      },
      "exit": {
       "slug": "graphiques-et-donnees-fruits-g1146",
@@ -8076,7 +8076,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "trouve-la-partie-qui-manque-cp",
-      "title": "Trouve la partie manquante : soustraction et décomposition au CP"
+      "title": "Trouve la partie manquante : soustraction et décomposition"
      },
      "exit": {
       "slug": "familles-d-operations-g1220-2",
@@ -8418,7 +8418,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "compter-de-5-en-5-10-et-100",
-      "title": "Suite de nombres CE1 – exercice en ligne"
+      "title": "Suite de nombres – exercice en ligne"
      },
      "exit": {
       "slug": "points-a-relier-g2304-2",
@@ -8466,7 +8466,7 @@
       "kind": "activity",
       "id": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
       "slug": "compare-les-nombres-a-trois-chiffres",
-      "title": "Comparer les nombres CE1 – exercice en ligne"
+      "title": "Comparer les nombres – exercice en ligne"
      },
      "maker": {
       "id": "compare-numbers",
@@ -8528,7 +8528,7 @@
       "kind": "activity",
       "id": "track-repair.count-to-120.1-nbt-a-1",
       "slug": "compter-sur-la-ligne-numerique-jusqu-a-100-cp",
-      "title": "Compter sur la ligne numérique jusqu'à 100 - CP"
+      "title": "Compter sur la ligne numérique jusqu'à 100"
      },
      "exit": {
       "slug": "droite-numerique-g2305-2",
@@ -8586,7 +8586,7 @@
       "kind": "activity",
       "id": "halfway-harbors.nearest.3-nbt-a-1",
       "slug": "arrondir-a-la-dizaine-et-a-la-centaine-sur-la-droite-graduee-ce2",
-      "title": "Droite graduée CE2 : arrondir – exercice en ligne"
+      "title": "Droite graduée : arrondir – exercice en ligne"
      },
      "exit": {
       "slug": "arrondir-a-la-dizaine-g2346-2",
@@ -9002,7 +9002,7 @@
       "kind": "activity",
       "id": "gus-snack-cart.within-100.2-nbt-b-5",
       "slug": "additionner-et-soustraire-jusqu-a-100-ce1",
-      "title": "Additions CE1 jusqu'à 100 – exercice en ligne"
+      "title": "Additions jusqu'à 100 – exercice en ligne"
      },
      "exit": {
       "slug": "pyramides-de-nombres-g2313-2",
@@ -9152,7 +9152,7 @@
       "kind": "activity",
       "id": "vet-diagnosis.word-problems.1-oa-a-1",
       "slug": "resoudre-des-problemes-jusqu-a-20-ce1",
-      "title": "Problèmes de maths CE1 – exercice en ligne"
+      "title": "Problèmes de maths – exercice en ligne"
      },
      "exit": {
       "slug": "petits-problemes-legumes-g1511-2",
@@ -9295,7 +9295,7 @@
       "kind": "activity",
       "id": "comet-kangaroo.tens-hundreds.2-nbt-b-8",
       "slug": "ajouter-et-retrancher-10-et-100-jusqu-a-1000-ce1",
-      "title": "Calcul mental CE2 : 10 et 100 de plus – exercice en ligne"
+      "title": "Calcul mental : 10 et 100 de plus – exercice en ligne"
      },
      "exit": {
       "slug": "tableau-des-nombres-g2226-2",
@@ -9346,7 +9346,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "exit": {
       "slug": "operations-posees-g3361-2",
@@ -9517,7 +9517,7 @@
       "kind": "activity",
       "id": "sort-bins.sort-by-sides.2-g-a-1",
       "slug": "trier-formes-cotes",
-      "title": "Géométrie CE1 : trier les formes – exercice en ligne"
+      "title": "Géométrie : trier les formes – exercice en ligne"
      },
      "exit": {
       "slug": "geometrie-g2241-2",
@@ -10000,7 +10000,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "multiplication-en-reseaux-formes-g3302",
@@ -10106,7 +10106,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "compter-de-5-en-5-10-et-100",
-      "title": "Suite de nombres CE1 – exercice en ligne"
+      "title": "Suite de nombres – exercice en ligne"
      },
      "exit": {
       "slug": "tableau-des-nombres-vehicules-g2207",
@@ -10179,7 +10179,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3364-2",
@@ -10243,7 +10243,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "multiplication-en-reseaux-formes-g2216",
@@ -10305,7 +10305,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "pair-ou-impair",
-      "title": "Pair ou impair CE1 – exercice en ligne"
+      "title": "Pair ou impair – exercice en ligne"
      },
      "exit": {
       "slug": "compter-les-images-jouets-k016",
@@ -10364,7 +10364,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "pair-ou-impair",
-      "title": "Pair ou impair CE1 – exercice en ligne"
+      "title": "Pair ou impair – exercice en ligne"
      },
      "exit": {
       "slug": "nombres-pairs-et-impairs-petit-dejeuner-g1370-2",
@@ -10423,7 +10423,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "pair-ou-impair",
-      "title": "Pair ou impair CE1 – exercice en ligne"
+      "title": "Pair ou impair – exercice en ligne"
      },
      "exit": {
       "slug": "nombres-pairs-et-impairs-g2351-2",
@@ -10474,7 +10474,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "fractions-vehicules-g2233",
@@ -10524,7 +10524,7 @@
       "kind": "activity",
       "id": "fractions.partition-thirds.2-g-a-3",
       "slug": "partager-en-trois",
-      "title": "Partager une forme en 3 parts égales : les tiers | CP CE1"
+      "title": "Partager une forme en 3 parts égales : les tiers"
      },
      "exit": {
       "slug": "fractions-g2232-2",
@@ -10583,7 +10583,7 @@
       "kind": "activity",
       "id": "fractions.partition-thirds.2-g-a-3",
       "slug": "partager-en-trois",
-      "title": "Partager une forme en 3 parts égales : les tiers | CP CE1"
+      "title": "Partager une forme en 3 parts égales : les tiers"
      },
      "exit": {
       "slug": "fractions-g2228-2",
@@ -10633,7 +10633,7 @@
       "kind": "activity",
       "id": "choice-board.fraction-noncongruent.2-g-a-3",
       "slug": "parts-egales-formes-differentes",
-      "title": "Mêmes parts, formes différentes — reconnais les parts égales | Géométrie au CE1"
+      "title": "Mêmes parts, formes différentes — reconnais les parts égales"
      },
      "exit": {
       "slug": "fractions-g3343-2",
@@ -10908,7 +10908,7 @@
       "kind": "activity",
       "id": "span-length-gap.how-much-longer.2-md-a-4",
       "slug": "difference-de-longueur-combien-de-plus-ce1",
-      "title": "Combien de cm de plus ? Différence de longueur – CE1"
+      "title": "Combien de cm de plus ? Différence de longueur"
      },
      "exit": {
       "slug": "mesures-vehicules-g2236",
@@ -10965,7 +10965,7 @@
       "kind": "activity",
       "id": "span-length-gap.how-much-longer.2-md-a-4",
       "slug": "difference-de-longueur-combien-de-plus-ce1",
-      "title": "Combien de cm de plus ? Différence de longueur – CE1"
+      "title": "Combien de cm de plus ? Différence de longueur"
      },
      "exit": {
       "slug": "petits-problemes-g2518-2",
@@ -11010,7 +11010,7 @@
       "kind": "activity",
       "id": "pond-juice.pour-measure.3-md-a-2",
       "slug": "lire-les-contenances-en-litres-ce1",
-      "title": "Lire les contenances en litres au CE1 – le stand de Pippa"
+      "title": "Lire les contenances en litres – le stand de Pippa"
      },
      "exit": {
       "slug": "mesures-fruits-g2261-2",
@@ -11331,7 +11331,7 @@
       "kind": "activity",
       "id": "coin-stall.money.2-md-c-8",
       "slug": "payer-et-rendre-la-monnaie-euros-centimes-ce1",
-      "title": "Exercices de monnaie CE1 – en ligne"
+      "title": "Exercices de monnaie – en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-g1231-2",
@@ -11403,7 +11403,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-desserts-et-sucreries-g2291-2",
@@ -11475,7 +11475,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-petit-dejeuner-g2293-2",
@@ -11774,7 +11774,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3358-2",
@@ -11817,7 +11817,7 @@
       "kind": "activity",
       "id": "match-pairs.compare-three-digit-numbers.2-nbt-a-4",
       "slug": "compare-les-nombres-a-trois-chiffres",
-      "title": "Comparer les nombres CE1 – exercice en ligne"
+      "title": "Comparer les nombres – exercice en ligne"
      },
      "maker": {
       "id": "compare-numbers",
@@ -11876,7 +11876,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "compter-de-5-en-5-10-et-100",
-      "title": "Suite de nombres CE1 – exercice en ligne"
+      "title": "Suite de nombres – exercice en ligne"
      },
      "exit": {
       "slug": "tableau-des-nombres-vehicules-g3326",
@@ -11933,7 +11933,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "compter-de-5-en-5-10-et-100",
-      "title": "Suite de nombres CE1 – exercice en ligne"
+      "title": "Suite de nombres – exercice en ligne"
      },
      "exit": {
       "slug": "tableau-des-nombres-fruits-g3329",
@@ -11991,7 +11991,7 @@
       "kind": "activity",
       "id": "halfway-harbors.nearest.3-nbt-a-1",
       "slug": "arrondir-a-la-dizaine-et-a-la-centaine-sur-la-droite-graduee-ce2",
-      "title": "Droite graduée CE2 : arrondir – exercice en ligne"
+      "title": "Droite graduée : arrondir – exercice en ligne"
      },
      "exit": {
       "slug": "droite-numerique-g3323-2",
@@ -12051,7 +12051,7 @@
       "kind": "activity",
       "id": "halfway-harbors.nearest.3-nbt-a-1",
       "slug": "arrondir-a-la-dizaine-et-a-la-centaine-sur-la-droite-graduee-ce2",
-      "title": "Droite graduée CE2 : arrondir – exercice en ligne"
+      "title": "Droite graduée : arrondir – exercice en ligne"
      },
      "exit": {
       "slug": "arrondir-a-la-dizaine-g3391-2",
@@ -12133,7 +12133,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "exit": {
       "slug": "operations-posees-g3357-2",
@@ -12185,7 +12185,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "exit": {
       "slug": "operations-posees-g3362-2",
@@ -12237,7 +12237,7 @@
       "kind": "activity",
       "id": "place-value-regroup.add-compose-hundred.2-nbt-b-7",
       "slug": "addition-avec-retenue-grouper-une-centaine-ce2",
-      "title": "Additions CE2 avec retenue – exercice en ligne"
+      "title": "Additions avec retenue – exercice en ligne"
      },
      "exit": {
       "slug": "operations-posees-g3363-2",
@@ -12320,7 +12320,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "pair-ou-impair",
-      "title": "Pair ou impair CE1 – exercice en ligne"
+      "title": "Pair ou impair – exercice en ligne"
      },
      "exit": {
       "slug": "nombres-pairs-et-impairs-g3386-2",
@@ -12385,7 +12385,7 @@
       "kind": "activity",
       "id": "hoppers-number-line.jump-sums.2-md-b-6",
       "slug": "additionner-soustraire-sur-la-droite-graduee-ce1",
-      "title": "Droite graduée CE1 – exercice en ligne"
+      "title": "Droite graduée – exercice en ligne"
      },
      "exit": {
       "slug": "droite-numerique-g3308-2",
@@ -12451,7 +12451,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3367-2",
@@ -12524,7 +12524,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3402-2",
@@ -12590,7 +12590,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3404-2",
@@ -12692,7 +12692,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3407-2",
@@ -12749,7 +12749,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3491-2",
@@ -12800,7 +12800,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "tables-de-multiplication-g3483-2",
@@ -12858,7 +12858,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "multiplication-en-reseaux-vehicules-g3309",
@@ -12903,7 +12903,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "droite-numerique-g3310-2",
@@ -12969,7 +12969,7 @@
       "kind": "activity",
       "id": "echo-grove.match-the-rune.3-oa-a-1",
       "slug": "la-multiplication-en-groupes-egaux-ce1",
-      "title": "Multiplication CE1 – exercice en ligne"
+      "title": "Multiplication – exercice en ligne"
      },
      "exit": {
       "slug": "multiplication-en-reseaux-formes-g3312",
@@ -13168,7 +13168,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "petits-problemes-fruits-nb-g3371-2",
@@ -13229,7 +13229,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "petits-problemes-jouets-nb-2-g3374-2",
@@ -13359,7 +13359,7 @@
       "kind": "activity",
       "id": "maple-bakery.share.3-oa-a-2",
       "slug": "la-division-partage-et-groupement-ce1",
-      "title": "La division : partager et grouper – La boulangerie de Maple | CE1"
+      "title": "La division : partager et grouper – La boulangerie de Maple"
      },
      "exit": {
       "slug": "petits-problemes-legumes-nb-g3375-2",
@@ -13800,7 +13800,7 @@
       "kind": "activity",
       "id": "clock-elapsed.what-time.3-md-a-1",
       "slug": "calculer-une-duree-quelle-heure-sera-t-il-ce2",
-      "title": "Problèmes de durée CE2 – exercice en ligne"
+      "title": "Problèmes de durée – exercice en ligne"
      },
      "exit": {
       "slug": "lire-l-heure-g3344-2",
@@ -13845,7 +13845,7 @@
       "kind": "activity",
       "id": "clock-elapsed.add-subtract.3-md-a-1",
       "slug": "ajouter-et-retirer-des-minutes-sur-l-horloge-ce2",
-      "title": "L'horloge de Sprocket : ajouter et retirer des minutes — calculer une durée – CE2"
+      "title": "L'horloge de Sprocket : ajouter et retirer des minutes"
      },
      "exit": {
       "slug": "lire-l-heure-g3356-2",
@@ -13905,7 +13905,7 @@
       "kind": "activity",
       "id": "pond-juice.pour-measure.3-md-a-2",
       "slug": "lire-les-contenances-en-litres-ce1",
-      "title": "Lire les contenances en litres au CE1 – le stand de Pippa"
+      "title": "Lire les contenances en litres – le stand de Pippa"
      },
      "exit": {
       "slug": "mesures-g3345-2",
@@ -13965,7 +13965,7 @@
       "kind": "activity",
       "id": "pond-juice.pour-measure.3-md-a-2",
       "slug": "lire-les-contenances-en-litres-ce1",
-      "title": "Lire les contenances en litres au CE1 – le stand de Pippa"
+      "title": "Lire les contenances en litres – le stand de Pippa"
      },
      "exit": {
       "slug": "mesures-fruits-g2262-2",
@@ -14015,7 +14015,7 @@
       "kind": "activity",
       "id": "pond-juice.pour-measure.3-md-a-2",
       "slug": "lire-les-contenances-en-litres-ce1",
-      "title": "Lire les contenances en litres au CE1 – le stand de Pippa"
+      "title": "Lire les contenances en litres – le stand de Pippa"
      },
      "exit": {
       "slug": "mesures-g2503-2",
@@ -14081,7 +14081,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-legumes-g2292-2",
@@ -14145,7 +14145,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "rends-la-monnaie-ce1",
-      "title": "La monnaie CE1 : rendre la monnaie – exercice en ligne"
+      "title": "La monnaie : rendre la monnaie – exercice en ligne"
      },
      "exit": {
       "slug": "compter-la-monnaie-boulangerie-g2295-2",
@@ -14367,7 +14367,7 @@
       "kind": "activity",
       "id": "sort-bins.sort-by-sides.2-g-a-1",
       "slug": "trier-formes-cotes",
-      "title": "Géométrie CE1 : trier les formes – exercice en ligne"
+      "title": "Géométrie : trier les formes – exercice en ligne"
      },
      "exit": {
       "slug": "geometrie-g3340-2",
@@ -14792,7 +14792,7 @@
       "kind": "activity",
       "id": "line-plot.read.2-md-d-9",
       "slug": "lire-un-diagramme-de-donnees-ce1",
-      "title": "Lire un diagramme de données — CE1"
+      "title": "Lire un diagramme de données"
      },
      "exit": {
       "slug": "graphiques-et-donnees-formes-g3335",

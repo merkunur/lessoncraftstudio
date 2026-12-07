@@ -1,0 +1,157 @@
+{
+ "units": [
+  {
+   "id": "nlk-goed-kijken-en-denken",
+   "slug": "goed-kijken-en-denken-groep-2",
+   "title": "Goed kijken en denken",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Logisch denken groep 2: Goed kijken en denken",
+   "metaDescription": "{L} lessen in {W} weken: kleuters vergelijken plaatjes, zoeken verschillen en wat er ontbreekt, vinden de schaduw en zoeken de weg door een doolhof.",
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-kleine-speurneuzen",
+   "slug": "kleine-speurneuzen-groep-3",
+   "title": "Kleine speurneuzen",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Logisch denken groep 3: Kleine speurneuzen",
+   "metaDescription": "{L} lessen in {W} weken: de leerlingen tellen verschillen, controleren spiegelbeelden, volgen warrige lijnen en doolhoven en lossen logigrammen met plaatjes op.",
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-415"
+     ],
+     "id": "spiegelbeeld"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-423",
+      "G1-425"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-aanwijzingen-en-redenen",
+   "slug": "aanwijzingen-en-redenen-groep-4",
+   "title": "Aanwijzingen en redenen",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Logisch denken groep 4: Aanwijzingen en redenen",
+   "metaDescription": "{L} lessen in {W} weken: de leerlingen schrijven op wat er anders is, zoeken de kortste weg en lossen logigrammen met drie aanwijzingen op.",
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422"
+     ],
+     "id": "kortste-weg"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "id": "herhaling"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-logicawerkplaats",
+   "slug": "logicawerkplaats-groep-5",
+   "title": "Logicawerkplaats",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Logisch denken groep 5: Logicawerkplaats",
+   "metaDescription": "{L} lessen in {W} weken: de leerlingen sorteren op twee kenmerken, gebruiken ja-, nee- en of-aanwijzingen en lossen logigrammen met zes aanwijzingen op.",
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344"
+     ],
+     "id": "of-aanwijzingen"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-379"
+     ],
+     "id": "twee-kenmerken"
+    }
+   ]
+  }
+ ],
+ "plans": {}
+}

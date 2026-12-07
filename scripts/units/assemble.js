@@ -47,6 +47,21 @@ const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|hallowee
 const MIN_PLAN_UNITS = 3; // a year plan of one or two units is a thin page: those units are found on the hub
 
 /** The name of a Swedish activity without the school year its page title carries (see the call). */
+/** an activity's page title without its tag after " | " and without a trailing grade phrase (fr, no, nl) */
+const GRADE_TAIL = {
+  fr: '(?:maternelle|grande section|petite section|moyenne section|GS|MS|PS|CP|CE1|CE2|CM1|CM2|cycle [1-3])',
+  no: '(?:[1-7]\\. trinn|skolestart|barnehage(?:n)?|småtrinnet)',
+  nl: '(?:groep [1-8]|kleuters|onderbouw)',
+};
+function tailFreeActivityName(title, grade) {
+  let t = String(title).split(' | ')[0];
+  const em = t.split(' — ');
+  if (em.length === 2 && new RegExp(grade, 'i').test(em[1])) t = em[0];
+  t = t.replace(new RegExp('\\s*[–—,:]\\s*(?:en |pour |for |voor |in |i )?' + grade + '\\s*$', 'i'), '');
+  // a grade word inside the name ("Problèmes de maths CE1", "tiervenner for barnehage og 1. trinn")
+  t = t.replace(new RegExp('\\s+(?:(?:en|pour|for|voor|in|i|de|au|aux|à la|dès la|dès le)\\s+)?' + grade + '(?:\\s+(?:og|et|en)\\s+' + grade + ')?(?![\\p{L}0-9])', 'giu'), '');
+  return t.replace(/\s{2,}/g, ' ').replace(/\s*[–—,:-]\s*$/, '').replace(/\s+(?:au|aux|en|de|for|i|voor|in)\s*(?=\s[–—-]|$)/g, '').replace(/\s*[–—,:-]\s*$/, '').trim();
+}
 function svActivityName(title) {
   const YEAR = '(?:åk|årskurs) ?[1-3]|förskoleklass(?:en)?';
   let t = String(title).split(' | ')[0];                                             // "… | Åk 1", "… | övning", "… | Tilda"
@@ -315,6 +330,8 @@ function assemble(loc, opt = {}) {
           // Swedish units place a lesson by Swedish practice, often in another year than that title names. The year
           // is on the unit page already, so the lesson shows the activity's name without it.
           if (loc === 'sv') screen.title = svActivityName(screen.title);
+          // French, Norwegian, Dutch (2026-12-07): the same for "… | groep 3", "… | 1. trinn", "… | Maternelle"
+          if (GRADE_TAIL[loc]) screen.title = tailFreeActivityName(screen.title, GRADE_TAIL[loc]);
         }
         else if (L.activity) bad(lw + ': activity ' + actId + ' is not live in this language');
       }

@@ -1,0 +1,2767 @@
+{
+ "units": [
+  {
+   "id": "nlk-plaats-en-richting",
+   "slug": "plaats-en-richting-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Plaats en richting",
+   "metaTitle": "Rekenen groep 2: Plaats en richting | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: kleuters oefenen op, onder, naast, binnen en buiten, links en rechts, boven, midden en onder en zoeken vormen in een plaat.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064",
+      "K-067"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#plaats-en-richting",
+     "types": [
+      "K-065"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "id": "K:position-words#plaats-en-richting-2",
+     "types": [
+      "K-066"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-059",
+      "K-070"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-tellen-tot-10",
+   "slug": "tellen-tot-10-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Tellen tot 10",
+   "metaTitle": "Rekenen groep 2: Tellen tot 10 | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: synchroon en resultatief tellen, één voor elk, snel zien hoeveel, precies zoveel kleuren en het tienraam vullen en lezen.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002",
+      "K-007"
+     ]
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018",
+      "K-017"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#tellen-tot-10-2",
+     "types": [
+      "K-006",
+      "K-004"
+     ]
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011",
+      "K-005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-groot-en-klein",
+   "slug": "groot-en-klein-lang-en-kort-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Groot en klein, lang en kort",
+   "metaTitle": "Rekenen groep 2: Groot en klein, lang en kort | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: kleuters vergelijken op grootte, hoogte en lengte, ordenen van klein naar groot, kiezen wat zwaar is en meten hokje voor hokje.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-035",
+      "K-037"
+     ]
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033",
+      "K-034",
+      "K-036"
+     ]
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ]
+    },
+    {
+     "point": "1:measure-length-units",
+     "types": [
+      "G1-139"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-meer-minder-evenveel",
+   "slug": "meer-minder-en-evenveel-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Meer, minder en evenveel",
+   "metaTitle": "Rekenen groep 2: Meer, minder en evenveel | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: hoeveelheden vergelijken door paren te maken, meer, minder en evenveel, evenveel als ze anders liggen, en één erbij en één eraf.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641",
+      "K-010"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "id": "K:compare-groups#meer-minder-evenveel",
+     "types": [
+      "K-008",
+      "K-009"
+     ]
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ]
+    },
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-vormen",
+   "slug": "vormen-en-figuren-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Vormen en figuren",
+   "metaTitle": "Rekenen groep 2: Vormen en figuren | Lessenserie",
+   "metaDescription": "6 lessen in 3 weken: vlakke figuren herkennen en kleuren, vormen om je heen, zijden tellen, blokken om ons heen, tangram leggen en spiegelbeelden.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-265"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "id": "K:scene-search#vormen",
+     "types": [
+      "K-371"
+     ]
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ]
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "K-644"
+     ]
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ]
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-cijfers",
+   "slug": "cijfers-herkennen-en-schrijven-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Cijfers herkennen en schrijven",
+   "metaTitle": "Rekenen groep 2: Cijfers herkennen en schrijven",
+   "metaDescription": "4 lessen in 2 weken: kleuters trekken de cijfers 0 tot en met 9 en de getallen tot 10 na, koppelen hoeveelheid en cijfer en kleuren op nummer.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#cijfers",
+     "types": [
+      "K-249",
+      "K-251"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#cijfers-2",
+     "types": [
+      "K-250",
+      "K-237"
+     ]
+    },
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-467",
+      "K-252"
+     ]
+    },
+    {
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393",
+      "K-266"
+     ],
+     "titles": {
+      "K-393": "Een plaat kleuren op nummer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nlk-op-volgorde",
+   "slug": "op-volgorde-ervoor-erna-en-welke-plaats-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Op volgorde: ervoor, erna en welke plaats",
+   "metaTitle": "Rekenen groep 2: Ervoor, erna en welke plaats | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: van stip naar stip, ontbrekende getallen tot 10, ervoor, erna en ertussen, terugtellen vanaf 10 en eerste, tweede, derde.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294",
+      "K-285"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-021",
+      "K-022"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "id": "K:before-after-back#op-volgorde-2",
+     "types": [
+      "K-023",
+      "K-308"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-031"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-patronen",
+   "slug": "patronen-en-reeksen-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Patronen en reeksen",
+   "metaTitle": "Rekenen groep 2: Patronen en reeksen | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: kleuters zetten AB-, ABC- en AABB-reeksen voort, reeksen met groot-klein en omhoog-omlaag, en vullen ontbrekende stukken van een reeks in.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-049"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#patronen",
+     "types": [
+      "K-047",
+      "K-048"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "id": "K:patterns#patronen-2",
+     "types": [
+      "K-050",
+      "K-052"
+     ]
+    },
+    {
+     "point": "1:patterns-missing",
+     "types": [
+      "G1-155"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-sorteren-turven-tijd",
+   "slug": "sorteren-turven-en-de-tijd-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Sorteren, tellen en turven",
+   "metaTitle": "Rekenen groep 2: Sorteren, tellen en turven | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: elke soort tellen, sorteren in drie groepen, aantallen in een tabel en een plaatjesgrafiek zetten, en turfjes zetten en lezen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ]
+    },
+    {
+     "point": "1:sort-three-groups",
+     "types": [
+      "G1-160"
+     ]
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "types": [
+      "G1-146",
+      "G1-142"
+     ]
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-erbij-en-eraf",
+   "slug": "erbij-eraf-en-eerlijk-delen-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Erbij, eraf en eerlijk delen",
+   "metaTitle": "Rekenen groep 2: Erbij, eraf en eerlijk delen | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: kleuters voegen hoeveelheden samen, halen weg in het tienraam, luisteren naar rekenverhalen en tekenen ze, en delen eerlijk.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ]
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "types": [
+      "K-642",
+      "K-643"
+     ]
+    },
+    {
+     "point": "2:share-and-group",
+     "types": [
+      "K-639"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-tellen-tot-20",
+   "slug": "tellen-tot-20-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Tellen tot 20",
+   "metaTitle": "Rekenen groep 2: Tellen tot 20 | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: tien en nog wat, getallen tot 20 in twee tienramen, tien en hoeveel erbij, tellen en schrijven tot 20 en doortellen vanaf de doos.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:teen-numbers",
+     "types": [
+      "K-627",
+      "K-448"
+     ]
+    },
+    {
+     "point": "K:teen-numbers",
+     "id": "K:teen-numbers#tellen-tot-20",
+     "types": [
+      "K-637",
+      "K-634"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "id": "K:count-how-many#tellen-tot-20",
+     "types": [
+      "K-640"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#tellen-tot-20",
+     "types": [
+      "K-020"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-splitsen",
+   "slug": "splitsen-tot-10-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "math",
+   "title": "Splitsen tot 10",
+   "metaTitle": "Rekenen groep 2: Splitsen tot 10 | Lessenserie",
+   "metaDescription": "6 lessen in 3 weken: kleuters splitsen 5, 6, 7, 8, 9 en 10 met stippen en blokjes en zoeken hoeveel er verstopt zijn onder de beker.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "types": [
+      "K-273",
+      "K-454"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-2",
+     "types": [
+      "K-414",
+      "K-415"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-4",
+     "types": [
+      "K-416",
+      "K-417"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-6",
+     "types": [
+      "K-277",
+      "K-274"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-7",
+     "types": [
+      "K-635"
+     ]
+    },
+    {
+     "point": "1:make-10",
+     "types": [
+      "K-457"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-getallen-tot-20",
+   "slug": "getallen-tot-20-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Getallen tot 20",
+   "metaTitle": "Rekenen groep 3: Getallen tot 20 | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: getallen tot 20 schrijven, lezen en vergelijken, tien en nog wat, de getallenlijn tot 20, getallen in woorden en het getal van de dag.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:numeral-formation",
+     "id": "K:numeral-formation#getallen-tot-20",
+     "types": [
+      "K-253"
+     ]
+    },
+    {
+     "point": "1:tens-and-ones",
+     "types": [
+      "G1-564"
+     ]
+    },
+    {
+     "point": "1:number-line-placement",
+     "id": "1:number-line-placement#getallen-tot-20",
+     "types": [
+      "G1-275",
+      "G1-138"
+     ]
+    },
+    {
+     "point": "1:number-line-placement",
+     "id": "1:number-line-placement#getallen-tot-20-2",
+     "types": [
+      "G1-248"
+     ]
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "types": [
+      "G1-114"
+     ]
+    },
+    {
+     "point": "1:number-of-the-day",
+     "types": [
+      "G1-255"
+     ]
+    },
+    {
+     "point": "1:number-words",
+     "types": [
+      "G1-223"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-optellen-aftrekken-tot-10",
+   "slug": "optellen-en-aftrekken-tot-10-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Optellen en aftrekken tot 10",
+   "metaTitle": "Rekenen groep 3: Optellen en aftrekken tot 10 | Lessenserie",
+   "metaDescription": "8 lessen in 5 weken: plussommen en minsommen tot 10 met plaatjes, domino en dobbelsteen, doortellen en terugtellen en de start van hoofdrekenen.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:add-within-10-models",
+     "types": [
+      "G1-101",
+      "G1-110"
+     ]
+    },
+    {
+     "point": "1:add-within-10-models",
+     "id": "1:add-within-10-models#optellen-aftrekken-tot-10",
+     "types": [
+      "G1-102",
+      "G1-111"
+     ]
+    },
+    {
+     "point": "1:subtract-cross-out",
+     "types": [
+      "G1-103",
+      "G1-104"
+     ]
+    },
+    {
+     "point": "1:write-the-equation",
+     "types": [
+      "G1-444"
+     ]
+    },
+    {
+     "point": "1:count-on-back-hops",
+     "types": [
+      "G1-116",
+      "G1-117"
+     ]
+    },
+    {
+     "point": "1:missing-number-equations",
+     "types": [
+      "G1-218",
+      "G1-115"
+     ]
+    },
+    {
+     "point": "K:fact-fluency-colour-code",
+     "types": [
+      "K-268",
+      "K-267"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "types": [
+      "G1-214"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-splitsen-tot-10",
+   "slug": "splitsen-en-het-splitshuis-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Splitsen en het splitshuis",
+   "metaTitle": "Rekenen groep 3: Splitsen en het splitshuis | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: alle splitsingen tot 10 in het splitshuis, het geheel zoeken, verliefde harten, rekenhuisjes, verwisselsommen en waar of niet waar.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-tot-10",
+     "types": [
+      "K-243"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-tot-10-2",
+     "types": [
+      "K-456",
+      "K-638"
+     ]
+    },
+    {
+     "point": "K:number-bonds-k",
+     "id": "K:number-bonds-k#splitsen-tot-10-3",
+     "types": [
+      "K-276"
+     ]
+    },
+    {
+     "point": "1:make-10",
+     "id": "1:make-10#splitsen-tot-10",
+     "types": [
+      "G1-106",
+      "G1-427"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "types": [
+      "G1-219",
+      "G1-221"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#splitsen-tot-10",
+     "types": [
+      "G1-562"
+     ]
+    },
+    {
+     "point": "1:true-false-equations",
+     "types": [
+      "G1-443"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-verdubbelen-en-halveren",
+   "slug": "verdubbelen-halveren-en-rekenpiramides-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Verdubbelen, halveren en rekenpiramides",
+   "metaTitle": "Rekenen groep 3: Verdubbelen en halveren | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: dubbelsommen en halveren, bijna-dubbelsommen, even en oneven, drie getallen optellen en de rekenpiramide.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:doubles-halves",
+     "types": [
+      "G1-270"
+     ]
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#verdubbelen-en-halveren",
+     "types": [
+      "G1-287",
+      "G1-288"
+     ]
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#verdubbelen-en-halveren-2",
+     "types": [
+      "G1-296",
+      "G1-297"
+     ]
+    },
+    {
+     "point": "1:near-doubles",
+     "types": [
+      "G1-449"
+     ]
+    },
+    {
+     "point": "1:odd-even-pairs",
+     "types": [
+      "G1-370",
+      "G1-369"
+     ]
+    },
+    {
+     "point": "1:add-three-addends",
+     "types": [
+      "G1-112"
+     ]
+    },
+    {
+     "point": "1:number-walls",
+     "types": [
+      "G1-266",
+      "G1-268"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-tellen-tot-100",
+   "slug": "tellen-tot-100-en-het-honderdveld-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Tellen tot 100 en het honderdveld",
+   "metaTitle": "Rekenen groep 3: Tellen tot 100 en het honderdveld",
+   "metaDescription": "11 lessen in 6 weken: verder tellen tot 100, het honderdveld, één meer en één minder, sprongen van 10, 5 en 2, tientallen en eenheden en de getallenlijn tot 50.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "K:count-forward-missing",
+     "id": "K:count-forward-missing#tellen-tot-100",
+     "types": [
+      "K-632"
+     ]
+    },
+    {
+     "point": "1:hundreds-chart",
+     "types": [
+      "K-633"
+     ]
+    },
+    {
+     "point": "1:hundreds-chart",
+     "id": "1:hundreds-chart#tellen-tot-100",
+     "types": [
+      "G1-129"
+     ]
+    },
+    {
+     "point": "1:hundreds-chart",
+     "id": "1:hundreds-chart#tellen-tot-100-2",
+     "types": [
+      "G1-310",
+      "G1-347"
+     ]
+    },
+    {
+     "point": "1:hundreds-chart",
+     "id": "1:hundreds-chart#tellen-tot-100-3",
+     "types": [
+      "G1-130"
+     ]
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "types": [
+      "G1-131"
+     ]
+    },
+    {
+     "point": "1:skip-counting",
+     "types": [
+      "G1-123"
+     ]
+    },
+    {
+     "point": "1:skip-counting",
+     "id": "1:skip-counting#tellen-tot-100",
+     "types": [
+      "G1-124",
+      "G1-125"
+     ]
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#tellen-tot-100",
+     "types": [
+      "G1-563"
+     ]
+    },
+    {
+     "point": "1:tens-and-ones",
+     "id": "1:tens-and-ones#tellen-tot-100-2",
+     "types": [
+      "G1-120",
+      "G1-121"
+     ]
+    },
+    {
+     "point": "1:number-line-placement",
+     "id": "1:number-line-placement#tellen-tot-100",
+     "types": [
+      "G1-276",
+      "G1-277"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-rekenen-tot-20",
+   "slug": "rekenen-tot-20-over-het-tiental-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Rekenen tot 20: over het tiental",
+   "metaTitle": "Rekenen groep 3: Rekenen tot 20: over het tiental",
+   "metaDescription": "8 lessen in 5 weken: eerst naar het tiental, aftrekken over het tiental, splitsen tot 20, rekenhuisjes en stipsommen tot 20 en het rekendoolhof.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#rekenen-tot-20",
+     "types": [
+      "G1-439"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#rekenen-tot-20-2",
+     "types": [
+      "G1-556"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#rekenen-tot-20",
+     "types": [
+      "G1-566"
+     ]
+    },
+    {
+     "point": "K:number-bonds-20",
+     "types": [
+      "K-275"
+     ]
+    },
+    {
+     "point": "1:missing-number-equations",
+     "id": "1:missing-number-equations#rekenen-tot-20",
+     "types": [
+      "G1-215"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#rekenen-tot-20-2",
+     "types": [
+      "G1-220"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#rekenen-tot-20-3",
+     "types": [
+      "G1-216",
+      "G1-217"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#rekenen-tot-20-4",
+     "types": [
+      "G1-428"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-verhaaltjessommen-tot-20",
+   "slug": "verhaaltjessommen-en-het-strokenmodel-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Verhaaltjessommen en het strokenmodel",
+   "metaTitle": "Rekenen groep 3: Verhaaltjessommen tot 20 | Lessenserie",
+   "metaDescription": "8 lessen in 4 weken: verhaaltjessommen tot 20 met plaatjes en het strokenmodel: een deel zoeken, vergelijken, drie getallen en zelf de vraag bedenken.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20",
+     "types": [
+      "G1-240",
+      "G1-213"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20-2",
+     "types": [
+      "G1-567"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20-3",
+     "types": [
+      "G1-568"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20-4",
+     "types": [
+      "G1-569"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20-5",
+     "types": [
+      "G1-511"
+     ]
+    },
+    {
+     "point": "1:bar-model",
+     "types": [
+      "G1-448"
+     ],
+     "core": {
+      "G1-448": 1
+     },
+     "noHard": [
+      "G1-448"
+     ]
+    },
+    {
+     "point": "1:add-three-addends",
+     "id": "1:add-three-addends#verhaaltjessommen-tot-20",
+     "types": [
+      "G1-570",
+      "G1-445"
+     ]
+    },
+    {
+     "point": "1:word-problems",
+     "id": "1:word-problems#verhaaltjessommen-tot-20-6",
+     "types": [
+      "G1-571",
+      "G1-572"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-klok-kalender-geld",
+   "slug": "klokkijken-kalender-en-geld-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Klokkijken en de kalender",
+   "metaTitle": "Rekenen groep 3: Klokkijken en de kalender | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: klokkijken op het hele en halve uur, wijzers tekenen, de tijd in woorden, gisteren, vandaag en morgen, de maanden en rangtelwoorden.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:time-read",
+     "types": [
+      "G1-148",
+      "G1-149"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "types": [
+      "G1-233",
+      "G1-234"
+     ]
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#klok-kalender-geld",
+     "types": [
+      "G1-150"
+     ]
+    },
+    {
+     "point": "1:time-read",
+     "id": "1:time-read#klok-kalender-geld-2",
+     "types": [
+      "G1-477"
+     ],
+     "core": {
+      "G1-477": 1
+     },
+     "noHard": [
+      "G1-477"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "types": [
+      "G1-319"
+     ]
+    },
+    {
+     "point": "1:days-months-seasons",
+     "id": "1:days-months-seasons#klok-kalender-geld",
+     "types": [
+      "G1-320",
+      "G1-321"
+     ]
+    },
+    {
+     "point": "1:ordinal-numbers",
+     "types": [
+      "G1-315",
+      "G1-316"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-vormen-meten-grafieken",
+   "slug": "vormen-meten-en-grafieken-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "math",
+   "title": "Vormen, meten en grafieken",
+   "metaTitle": "Rekenen groep 3: Vormen, meten en grafieken | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: vlakke figuren en raadsels, tangram, lengte meten met blokjes zonder gaten, en een plaatjesgrafiek en staafgrafiek lezen en maken.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:shape-attributes",
+     "types": [
+      "G1-381",
+      "G1-382"
+     ]
+    },
+    {
+     "point": "1:shape-attributes",
+     "id": "1:shape-attributes#vormen-meten-grafieken",
+     "types": [
+      "G1-383"
+     ]
+    },
+    {
+     "point": "1:tangram-compose",
+     "id": "1:tangram-compose#vormen-meten-grafieken",
+     "types": [
+      "G1-355"
+     ]
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#vormen-meten-grafieken",
+     "types": [
+      "G1-140"
+     ]
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#vormen-meten-grafieken-2",
+     "types": [
+      "G1-574"
+     ]
+    },
+    {
+     "point": "1:picture-graphs-sort-count",
+     "id": "1:picture-graphs-sort-count#vormen-meten-grafieken",
+     "types": [
+      "G1-141"
+     ]
+    },
+    {
+     "point": "1:bar-graphs",
+     "types": [
+      "G1-143",
+      "G1-147"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-herhaling-tot-20",
+   "slug": "rekenen-tot-20-vlot-en-slim-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Rekenen tot 20: vlot en slim",
+   "metaTitle": "Rekenen groep 4: Rekenen tot 20: vlot en slim | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: herhaling van rekenen tot 20: hoofdrekenen als dagelijkse routine, kleine som en grote som, rekenhuisjes, verdubbelen en piramides.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#herhaling-tot-20",
+     "types": [
+      "G1-208"
+     ]
+    },
+    {
+     "point": "1:fluency-within-20",
+     "id": "1:fluency-within-20#herhaling-tot-20-2",
+     "types": [
+      "G1-561"
+     ]
+    },
+    {
+     "point": "1:fact-families",
+     "id": "1:fact-families#herhaling-tot-20",
+     "types": [
+      "G1-222",
+      "G1-209"
+     ]
+    },
+    {
+     "point": "1:doubles-halves",
+     "id": "1:doubles-halves#herhaling-tot-20",
+     "types": [
+      "G1-271",
+      "G1-451"
+     ]
+    },
+    {
+     "point": "1:number-walls",
+     "id": "1:number-walls#herhaling-tot-20",
+     "types": [
+      "G1-267",
+      "G1-289"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-getallen-tot-100",
+   "slug": "getallen-tot-100-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Getallen tot 100",
+   "metaTitle": "Rekenen groep 4: Getallen tot 100 | Lessenserie",
+   "metaDescription": "12 lessen in 7 weken: bundelen in tientallen, getallen tot 100 vergelijken en ordenen, 10 meer en 10 minder, het honderdveld en de getallenlijn.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "2:bundle-ten-ones",
+     "types": [
+      "G2-206",
+      "G1-560"
+     ]
+    },
+    {
+     "point": "1:number-words",
+     "id": "1:number-words#getallen-tot-100",
+     "types": [
+      "G1-224",
+      "G1-226"
+     ]
+    },
+    {
+     "point": "1:compare-order-two-digit",
+     "id": "1:compare-order-two-digit#getallen-tot-100",
+     "types": [
+      "G1-137",
+      "G1-135"
+     ]
+    },
+    {
+     "point": "1:one-ten-more-less",
+     "id": "1:one-ten-more-less#getallen-tot-100",
+     "types": [
+      "G1-132"
+     ]
+    },
+    {
+     "point": "1:hundreds-chart",
+     "id": "1:hundreds-chart#getallen-tot-100",
+     "types": [
+      "G1-348"
+     ]
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "types": [
+      "G2-321",
+      "G2-322"
+     ]
+    },
+    {
+     "point": "2:hundreds-chart-moves",
+     "id": "2:hundreds-chart-moves#getallen-tot-100",
+     "types": [
+      "G2-323"
+     ]
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "types": [
+      "G2-305",
+      "G2-310"
+     ]
+    },
+    {
+     "point": "2:number-line-not-from-zero",
+     "id": "2:number-line-not-from-zero#getallen-tot-100",
+     "types": [
+      "G2-395"
+     ]
+    },
+    {
+     "point": "1:number-of-the-day",
+     "id": "1:number-of-the-day#getallen-tot-100",
+     "types": [
+      "G1-257",
+      "G1-256"
+     ]
+    },
+    {
+     "point": "2:skip-count-5-10-100",
+     "types": [
+      "G2-304",
+      "G2-314"
+     ]
+    },
+    {
+     "point": "1:skip-counting",
+     "id": "1:skip-counting#getallen-tot-100",
+     "types": [
+      "G1-280",
+      "G1-279"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-rekenen-tot-100",
+   "slug": "rekenen-tot-100-tientallen-en-eenheden-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Rekenen tot 100: tientallen en eenheden",
+   "metaTitle": "Rekenen groep 4: Rekenen tot 100 | Lessenserie",
+   "metaDescription": "8 lessen in 4 weken: tientallen erbij en eraf, eenheden erbij en eraf, over het tiental, splitsen in tientallen en eenheden en inwisselen met MAB.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:mental-math-to-100",
+     "types": [
+      "G1-558"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#rekenen-tot-100",
+     "types": [
+      "G1-565"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#rekenen-tot-100-2",
+     "types": [
+      "G1-559"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#rekenen-tot-100-3",
+     "types": [
+      "G1-557"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#rekenen-tot-100-4",
+     "types": [
+      "G2-504"
+     ]
+    },
+    {
+     "point": "2:add-with-blocks",
+     "types": [
+      "G2-203"
+     ]
+    },
+    {
+     "point": "2:add-with-blocks",
+     "id": "2:add-with-blocks#rekenen-tot-100",
+     "types": [
+      "G1-573"
+     ]
+    },
+    {
+     "point": "2:subtract-with-blocks",
+     "types": [
+      "G2-513",
+      "G2-205"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-lege-getallenlijn",
+   "slug": "de-lege-getallenlijn-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "De lege getallenlijn",
+   "metaTitle": "Rekenen groep 4: De lege getallenlijn | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: optellen en aftrekken tot 100 met sprongen op de lege getallenlijn, hoofdrekenen tot 100, rekenpiramides en het rekendoolhof.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:open-number-line",
+     "types": [
+      "G1-438"
+     ]
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "1:open-number-line#lege-getallenlijn",
+     "types": [
+      "G2-500"
+     ]
+    },
+    {
+     "point": "1:open-number-line",
+     "id": "1:open-number-line#lege-getallenlijn-2",
+     "types": [
+      "G2-501"
+     ]
+    },
+    {
+     "point": "1:mental-math-to-100",
+     "id": "1:mental-math-to-100#lege-getallenlijn",
+     "types": [
+      "G1-446"
+     ]
+    },
+    {
+     "point": "2:add-sub-within-100-practice",
+     "types": [
+      "G2-313",
+      "G2-393"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-verhaaltjessommen-tot-100",
+   "slug": "verhaaltjessommen-tot-100-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Verhaaltjessommen tot 100",
+   "metaTitle": "Rekenen groep 4: Verhaaltjessommen tot 100 | Lessenserie",
+   "metaDescription": "4 lessen in 2 weken: verhaaltjessommen tot 100 met het strokenmodel: vraag, som en antwoord, hoeveel er eerst waren, vergelijken en twee stappen.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:two-step-word-problems",
+     "types": [
+      "G2-509",
+      "G2-506"
+     ]
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#verhaaltjessommen-tot-100",
+     "types": [
+      "G2-510"
+     ]
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#verhaaltjessommen-tot-100-2",
+     "types": [
+      "G2-512"
+     ]
+    },
+    {
+     "point": "2:two-step-word-problems",
+     "id": "2:two-step-word-problems#verhaaltjessommen-tot-100-3",
+     "types": [
+      "G2-511"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-figuren-en-symmetrie",
+   "slug": "figuren-blokken-en-symmetrie-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Figuren, blokken en symmetrie",
+   "metaTitle": "Rekenen groep 4: Figuren, blokken en symmetrie | Lessenserie",
+   "metaDescription": "6 lessen in 3 weken: vlakke figuren sorteren, ruimtefiguren om ons heen, vlakken, ribben en hoekpunten, spiegellijnen, spiegeltekeningen en tangram.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:2d-attributes",
+     "types": [
+      "G2-241"
+     ]
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "id": "2:solids-in-real-life#figuren-en-symmetrie",
+     "types": [
+      "G2-243"
+     ]
+    },
+    {
+     "point": "2:3d-faces-edges-vertices",
+     "types": [
+      "G2-242",
+      "G2-245",
+      "G2-246"
+     ]
+    },
+    {
+     "point": "2:symmetry-line",
+     "types": [
+      "G2-247",
+      "G2-248"
+     ]
+    },
+    {
+     "point": "2:symmetry-complete",
+     "types": [
+      "G1-432",
+      "G2-264"
+     ]
+    },
+    {
+     "point": "2:tangram-orientation",
+     "types": [
+      "G2-347"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-keersommen-en-tafels",
+   "slug": "keersommen-en-de-tafels-van-1-tot-en-met-5-en-10-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Keersommen en de tafels van 1 tot en met 5 en 10",
+   "metaTitle": "Rekenen groep 4: Keersommen en de eerste tafels",
+   "metaDescription": "11 lessen in 7 weken: herhaald optellen wordt keer, rijen en kolommen, sprongen van 3 en 4, verwisselen, en de tafels van 2, 3, 4, 5 en 10.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "2:equal-groups-times",
+     "types": [
+      "G2-209",
+      "G2-210"
+     ]
+    },
+    {
+     "point": "2:arrays",
+     "types": [
+      "G2-211",
+      "G2-212"
+     ]
+    },
+    {
+     "point": "2:arrays",
+     "id": "2:arrays#keersommen-en-tafels",
+     "types": [
+      "G2-515"
+     ]
+    },
+    {
+     "point": "2:skip-count-3-4",
+     "types": [
+      "G2-207",
+      "G2-208"
+     ]
+    },
+    {
+     "point": "3:mult-number-line",
+     "types": [
+      "G3-308"
+     ]
+    },
+    {
+     "point": "3:commutative",
+     "types": [
+      "G3-314"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "types": [
+      "G3-364"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#keersommen-en-tafels",
+     "types": [
+      "G3-366"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#keersommen-en-tafels-2",
+     "types": [
+      "G3-365"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#keersommen-en-tafels-3",
+     "types": [
+      "G3-367"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#keersommen-en-tafels-4",
+     "types": [
+      "G3-368"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-meten",
+   "slug": "meten-in-centimeter-en-meter-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Meten met de liniaal en lengtes vergelijken",
+   "metaTitle": "Rekenen groep 4: Meten met de liniaal | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: meten met de liniaal vanaf 0, dezelfde lengte in twee maten, hoeveel langer, verhaaltjessommen met lengtes en metingen in een grafiek zetten.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:measure-with-ruler",
+     "types": [
+      "G2-235"
+     ]
+    },
+    {
+     "point": "1:measure-length-units",
+     "id": "1:measure-length-units#meten",
+     "types": [
+      "G2-517"
+     ]
+    },
+    {
+     "point": "2:compare-lengths",
+     "types": [
+      "G2-236"
+     ]
+    },
+    {
+     "point": "2:compare-lengths",
+     "id": "2:compare-lengths#meten",
+     "types": [
+      "G2-518"
+     ]
+    },
+    {
+     "point": "2:line-plots",
+     "types": [
+      "G2-516"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-eerlijk-delen-en-breuken",
+   "slug": "eerlijk-verdelen-even-en-oneven-helften-en-kwarten-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Eerlijk verdelen, even en oneven, helften en kwarten",
+   "metaTitle": "Rekenen groep 4: Eerlijk verdelen, helften en kwarten",
+   "metaDescription": "6 lessen in 4 weken: even en oneven getallen tot 100, eerlijk verdelen, hoe vaak past het, helften, kwarten en derden en een deel van een hoeveelheid.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:odd-even",
+     "types": [
+      "G2-351",
+      "G2-352"
+     ]
+    },
+    {
+     "point": "2:share-and-group",
+     "id": "2:share-and-group#eerlijk-delen-en-breuken",
+     "types": [
+      "G2-216",
+      "G2-217"
+     ]
+    },
+    {
+     "point": "3:division-sharing",
+     "types": [
+      "G3-309"
+     ]
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "types": [
+      "G2-228",
+      "G2-232"
+     ]
+    },
+    {
+     "point": "2:equal-shares-shapes",
+     "id": "2:equal-shares-shapes#eerlijk-delen-en-breuken",
+     "types": [
+      "G2-229",
+      "G2-234"
+     ]
+    },
+    {
+     "point": "2:fraction-of-a-set",
+     "types": [
+      "G2-233"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-klok-kalender-geld",
+   "slug": "klok-kalender-en-geld-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Klok, kalender en geld",
+   "metaTitle": "Rekenen groep 4: Klok, kalender en geld | Lessenserie",
+   "metaDescription": "10 lessen in 7 weken: kwart over en kwart voor, de kalender lezen, munten tellen in centen, gepast betalen, boodschappen doen en wisselgeld tot 1 euro.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "2:time-5-min-quarter",
+     "types": [
+      "G2-250"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#klok-kalender-geld",
+     "types": [
+      "G1-235"
+     ]
+    },
+    {
+     "point": "2:calendar",
+     "types": [
+      "G2-296",
+      "G2-297"
+     ]
+    },
+    {
+     "point": "2:calendar",
+     "id": "2:calendar#klok-kalender-geld",
+     "types": [
+      "G2-312"
+     ]
+    },
+    {
+     "point": "1:coins",
+     "id": "1:coins#klok-kalender-geld-2",
+     "types": [
+      "G1-229",
+      "G1-231"
+     ],
+     "titles": {
+      "G1-229": "Munten van 5, 10, 20 en 50 cent tellen"
+     }
+    },
+    {
+     "point": "1:coins",
+     "id": "1:coins#klok-kalender-geld",
+     "types": [
+      "G1-232"
+     ]
+    },
+    {
+     "point": "2:shopping-money",
+     "types": [
+      "G2-472"
+     ]
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#klok-kalender-geld",
+     "types": [
+      "G2-291",
+      "G2-289"
+     ]
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#klok-kalender-geld-2",
+     "types": [
+      "G2-294",
+      "G2-295"
+     ]
+    },
+    {
+     "point": "2:shopping-money",
+     "id": "2:shopping-money#verhaaltjessommen-en-geld-2",
+     "types": [
+      "G2-293",
+      "G2-290"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-grafieken-en-roosters",
+   "slug": "grafieken-en-roosters-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "math",
+   "title": "Grafieken en roosters",
+   "metaTitle": "Rekenen groep 4: Grafieken en roosters | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: van turfjes naar een staafgrafiek, de grafiek van de klas, coördinaten in een rooster, een grafiek met kruisjes en een plaatje voor twee.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:bar-graphs",
+     "types": [
+      "G2-239",
+      "G2-237"
+     ]
+    },
+    {
+     "point": "2:bar-graphs",
+     "id": "2:bar-graphs#grafieken-en-roosters",
+     "types": [
+      "G1-481"
+     ]
+    },
+    {
+     "point": "2:grid-coordinates",
+     "types": [
+      "G2-279",
+      "G2-308"
+     ]
+    },
+    {
+     "point": "2:line-plots",
+     "id": "2:line-plots#grafieken-en-roosters",
+     "types": [
+      "G2-240"
+     ]
+    },
+    {
+     "point": "2:scaled-pictograph",
+     "types": [
+      "G2-238"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-getallen-tot-1000",
+   "slug": "getallen-tot-1000-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Getallen tot 1000",
+   "metaTitle": "Rekenen groep 5: Getallen tot 1000 | Lessenserie",
+   "metaDescription": "10 lessen in 5 weken: honderdtallen, tientallen en eenheden met MAB, getallen splitsen, vergelijken en ordenen tot 1000 en 10 000, 100 meer, patronen en even of oneven.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "2:bundle-ten-ones",
+     "id": "2:bundle-ten-ones#getallen-tot-1000",
+     "types": [
+      "G2-404"
+     ]
+    },
+    {
+     "point": "2:read-build-3-digit",
+     "types": [
+      "G2-222",
+      "G2-224"
+     ]
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "types": [
+      "G2-223",
+      "G2-225"
+     ]
+    },
+    {
+     "point": "2:expanded-form-digit-value",
+     "id": "2:expanded-form-digit-value#getallen-tot-1000",
+     "types": [
+      "G2-401"
+     ]
+    },
+    {
+     "point": "2:compare-order-3-digit",
+     "types": [
+      "G2-219",
+      "G2-220"
+     ]
+    },
+    {
+     "point": "2:hundred-more-less",
+     "types": [
+      "G2-226"
+     ]
+    },
+    {
+     "point": "3:compare-4-digit",
+     "types": [
+      "G3-325"
+     ]
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "types": [
+      "G3-326",
+      "G3-327"
+     ]
+    },
+    {
+     "point": "3:arithmetic-patterns",
+     "id": "3:arithmetic-patterns#getallen-tot-1000",
+     "types": [
+      "G3-329"
+     ]
+    },
+    {
+     "point": "3:parity-of-sums",
+     "types": [
+      "G3-386"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-afronden-en-schatten",
+   "slug": "afronden-en-schatten-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Afronden en schatten",
+   "metaTitle": "Rekenen groep 5: Afronden en schatten | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: afronden op tientallen en honderdtallen, naar boven of naar beneden, twee keer afronden en eerst afronden, dan de som schatten.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:round-to-ten",
+     "types": [
+      "G2-221",
+      "G2-346"
+     ]
+    },
+    {
+     "point": "3:rounding",
+     "types": [
+      "G3-323",
+      "G3-388"
+     ]
+    },
+    {
+     "point": "3:rounding",
+     "id": "3:rounding#afronden-en-schatten",
+     "types": [
+      "G3-387",
+      "G3-390"
+     ]
+    },
+    {
+     "point": "3:rounding",
+     "id": "3:rounding#afronden-en-schatten-2",
+     "types": [
+      "G3-391"
+     ]
+    },
+    {
+     "point": "3:estimate-by-rounding",
+     "types": [
+      "G3-389"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-cijferend-optellen-aftrekken",
+   "slug": "cijferend-optellen-en-aftrekken-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Cijferend optellen en aftrekken",
+   "metaTitle": "Rekenen groep 5: Cijferend optellen en aftrekken",
+   "metaDescription": "11 lessen in 7 weken: het isgelijkteken als evenwicht, onder elkaar optellen en aftrekken tot 100 en tot 1000, met onthouden en lenen, ook over de nul.",
+   "weeks": 7,
+   "lessons": [
+    {
+     "point": "3:balance-equations",
+     "types": [
+      "G3-350"
+     ]
+    },
+    {
+     "point": "2:column-method",
+     "types": [
+      "G2-255",
+      "G2-251"
+     ]
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#cijferend-optellen-aftrekken",
+     "types": [
+      "G2-256"
+     ]
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#cijferend-optellen-aftrekken-2",
+     "types": [
+      "G2-514"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "types": [
+      "G3-359"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#cijferend-optellen-aftrekken",
+     "types": [
+      "G3-361"
+     ]
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#cijferend-optellen-aftrekken-3",
+     "types": [
+      "G2-258",
+      "G2-257"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#cijferend-optellen-aftrekken-2",
+     "types": [
+      "G3-360"
+     ]
+    },
+    {
+     "point": "2:column-method",
+     "id": "2:column-method#cijferend-optellen-aftrekken-4",
+     "types": [
+      "G2-502"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#cijferend-optellen-aftrekken-3",
+     "types": [
+      "G3-362"
+     ]
+    },
+    {
+     "point": "3:column-regrouping",
+     "id": "3:column-regrouping#cijferend-optellen-aftrekken-4",
+     "types": [
+      "G3-357",
+      "G3-363"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-de-tafels",
+   "slug": "de-tafels-van-vermenigvuldiging-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "De tafels van vermenigvuldiging",
+   "metaTitle": "Rekenen groep 5: De tafels van vermenigvuldiging",
+   "metaDescription": "11 lessen in 6 weken: keersommen met roosters, de tafels van 6, 7, 8 en 9, slimme tafeltrucs, de tafelkaart, keer tientallen en getalmachines.",
+   "weeks": 6,
+   "lessons": [
+    {
+     "point": "3:mult-equal-groups",
+     "types": [
+      "G3-302",
+      "G3-301"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels",
+     "types": [
+      "G3-358"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-2",
+     "types": [
+      "G3-402"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-3",
+     "types": [
+      "G3-403"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-4",
+     "types": [
+      "G3-482"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-5",
+     "types": [
+      "G3-404"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-6",
+     "types": [
+      "G3-405"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-7",
+     "types": [
+      "G3-407"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-8",
+     "types": [
+      "G3-483"
+     ]
+    },
+    {
+     "point": "3:times-tables",
+     "id": "3:times-tables#de-tafels-9",
+     "types": [
+      "G3-491"
+     ]
+    },
+    {
+     "point": "3:input-output",
+     "types": [
+      "G3-328"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-delen",
+   "slug": "delen-en-delen-met-rest-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Delen en delen met rest",
+   "metaTitle": "Rekenen groep 5: Delen en delen met rest | Lessenserie",
+   "metaDescription": "6 lessen in 4 weken: delen als terugspringen, de ontbrekende factor, keer- en deelsommen in rekenhuisjes en delen met rest: wat blijft er over?",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:division-repeated-subtraction",
+     "types": [
+      "G3-310"
+     ]
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "types": [
+      "G3-312",
+      "G3-311"
+     ]
+    },
+    {
+     "point": "3:mult-div-relationship",
+     "id": "3:mult-div-relationship#delen",
+     "types": [
+      "G3-369"
+     ]
+    },
+    {
+     "point": "3:division-remainder",
+     "types": [
+      "G3-377",
+      "G3-380"
+     ]
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#delen",
+     "types": [
+      "G3-381",
+      "G3-382"
+     ]
+    },
+    {
+     "point": "3:division-remainder",
+     "id": "3:division-remainder#delen-2",
+     "types": [
+      "G3-384",
+      "G3-383"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-verhaaltjessommen-en-geld",
+   "slug": "verhaaltjessommen-en-rekenen-met-geld-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Verhaaltjessommen met keer en delen",
+   "metaTitle": "Rekenen groep 5: Verhaaltjessommen met keer en delen | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: verhaaltjessommen met keer en delen, eerlijk verdelen en groepjes maken, en verhaaltjessommen in twee stappen tot 1000.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:muldiv-word-problems",
+     "types": [
+      "G3-371",
+      "G3-373"
+     ]
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#verhaaltjessommen-en-geld",
+     "types": [
+      "G3-372",
+      "G3-374"
+     ]
+    },
+    {
+     "point": "3:muldiv-word-problems",
+     "id": "3:muldiv-word-problems#verhaaltjessommen-en-geld-2",
+     "types": [
+      "G3-375",
+      "G3-376"
+     ]
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "types": [
+      "G3-485"
+     ]
+    },
+    {
+     "point": "3:two-step-word-problems",
+     "id": "3:two-step-word-problems#verhaaltjessommen-en-geld",
+     "types": [
+      "G3-486"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-klok-en-tijd",
+   "slug": "klokkijken-op-de-minuut-en-tijdsduur-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Klokkijken op de minuut en tijdsduur",
+   "metaTitle": "Rekenen groep 5: Klokkijken op de minuut | Lessenserie",
+   "metaDescription": "6 lessen in 4 weken: klokkijken per vijf minuten en op de minuut, analoog en digitaal met de 24-uursklok, tijdsduur berekenen en tijd optellen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:time-5-min-quarter",
+     "id": "2:time-5-min-quarter#klok-en-tijd",
+     "types": [
+      "G2-249"
+     ]
+    },
+    {
+     "point": "1:time-set-hands",
+     "id": "1:time-set-hands#klok-en-tijd",
+     "types": [
+      "G1-236",
+      "G1-237"
+     ]
+    },
+    {
+     "point": "3:time-to-minute",
+     "types": [
+      "G3-354"
+     ]
+    },
+    {
+     "point": "3:time-12-24",
+     "types": [
+      "G3-355"
+     ]
+    },
+    {
+     "point": "3:elapsed-duration",
+     "types": [
+      "G3-344"
+     ]
+    },
+    {
+     "point": "3:add-subtract-time",
+     "types": [
+      "G3-356"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-gewicht-inhoud-temperatuur",
+   "slug": "gewicht-inhoud-en-temperatuur-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Gewicht, inhoud en temperatuur",
+   "metaTitle": "Rekenen groep 5: Gewicht, inhoud en temperatuur",
+   "metaDescription": "6 lessen in 4 weken: maatbekers aflezen in milliliter en liter, weegschalen aflezen in gram, de thermometer in graden en meten op een halve centimeter.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:read-jugs",
+     "types": [
+      "G2-260",
+      "G2-263"
+     ]
+    },
+    {
+     "point": "2:mass-grams",
+     "types": [
+      "G2-261",
+      "G2-252"
+     ]
+    },
+    {
+     "point": "2:mass-grams",
+     "id": "2:mass-grams#gewicht-inhoud-temperatuur",
+     "types": [
+      "G2-262"
+     ]
+    },
+    {
+     "point": "3:thermometer",
+     "types": [
+      "G3-345"
+     ]
+    },
+    {
+     "point": "3:line-plot-halves",
+     "types": [
+      "G3-493"
+     ]
+    },
+    {
+     "point": "3:line-plot-halves",
+     "id": "3:line-plot-halves#gewicht-inhoud-temperatuur",
+     "types": [
+      "G3-335"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-omtrek-en-oppervlakte",
+   "slug": "omtrek-en-oppervlakte-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Omtrek en oppervlakte",
+   "metaTitle": "Rekenen groep 5: Omtrek en oppervlakte | Lessenserie",
+   "metaDescription": "7 lessen in 4 weken: oppervlakte met vierkantjes en als lengte keer breedte, een L-vorm, omtrek langs de rand, zelfde omtrek of oppervlakte en blokkentorens.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:area-model",
+     "types": [
+      "G3-313"
+     ]
+    },
+    {
+     "point": "3:area-model",
+     "id": "3:area-model#omtrek-en-oppervlakte",
+     "types": [
+      "G3-488"
+     ]
+    },
+    {
+     "point": "3:same-area",
+     "types": [
+      "G3-338"
+     ]
+    },
+    {
+     "point": "3:area-model",
+     "id": "3:area-model#omtrek-en-oppervlakte-2",
+     "types": [
+      "G3-489"
+     ]
+    },
+    {
+     "point": "3:perimeter",
+     "types": [
+      "G3-337"
+     ]
+    },
+    {
+     "point": "3:same-perimeter",
+     "types": [
+      "G3-339"
+     ]
+    },
+    {
+     "point": "3:volume-cubes",
+     "types": [
+      "G3-346"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-breuken",
+   "slug": "breuken-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Breuken",
+   "metaTitle": "Rekenen groep 5: Breuken | Lessenserie",
+   "metaDescription": "5 lessen in 3 weken: gelijke stukken, breuken benoemen en kleuren, het geheel terugvinden, breuken vergelijken en een breuk van een hoeveelheid.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:partition-equal-areas",
+     "types": [
+      "G3-343"
+     ]
+    },
+    {
+     "point": "3:fraction-unit-build",
+     "types": [
+      "G3-315",
+      "G3-316"
+     ]
+    },
+    {
+     "point": "3:whole-from-unit",
+     "types": [
+      "G3-321"
+     ]
+    },
+    {
+     "point": "3:compare-fractions",
+     "types": [
+      "G3-319"
+     ]
+    },
+    {
+     "point": "3:fraction-of-set",
+     "types": [
+      "G3-320"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-hoeken-figuren-grafieken",
+   "slug": "hoeken-figuren-roosters-en-grafieken-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "math",
+   "title": "Hoeken, figuren, roosters en grafieken",
+   "metaTitle": "Rekenen groep 5: Hoeken, figuren en grafieken | Lessenserie",
+   "metaDescription": "6 lessen in 4 weken: rechte hoeken, vierhoeken, spiegellijnen tellen, coördinaten in grote roosters en staafgrafieken en beeldgrafieken met een schaal.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:right-angles",
+     "types": [
+      "G3-341"
+     ]
+    },
+    {
+     "point": "3:classify-quadrilaterals",
+     "types": [
+      "G3-340"
+     ]
+    },
+    {
+     "point": "3:symmetry",
+     "types": [
+      "G3-342"
+     ]
+    },
+    {
+     "point": "2:grid-coordinates",
+     "id": "2:grid-coordinates#hoeken-figuren-grafieken",
+     "types": [
+      "G2-302",
+      "G2-303"
+     ]
+    },
+    {
+     "point": "3:scaled-graphs",
+     "types": [
+      "G3-332",
+      "G3-333"
+     ]
+    },
+    {
+     "point": "3:scaled-graphs",
+     "id": "3:scaled-graphs#hoeken-figuren-grafieken",
+     "types": [
+      "G3-334"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nlk-goed-kijken-en-denken",
+   "slug": "goed-kijken-en-denken-groep-2",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Goed kijken en denken",
+   "metaTitle": "Logisch denken groep 2: Goed kijken en denken",
+   "metaDescription": "4 lessen in 2 weken: kleuters vergelijken plaatjes, zoeken verschillen en wat er ontbreekt, vinden de schaduw en zoeken de weg door een doolhof.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl1-kleine-speurneuzen",
+   "slug": "kleine-speurneuzen-groep-3",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Kleine speurneuzen",
+   "metaTitle": "Logisch denken groep 3: Kleine speurneuzen",
+   "metaDescription": "4 lessen in 2 weken: de leerlingen tellen verschillen, zoeken verschillen in spiegelbeelden, volgen warrige lijnen en doolhoven en lossen logigrammen met plaatjes op.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "id": "1:find-the-differences#spiegelbeeld",
+     "types": [
+      "G1-415"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-423",
+      "G1-425"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl2-aanwijzingen-en-redenen",
+   "slug": "aanwijzingen-en-redenen-groep-4",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Aanwijzingen en redenen",
+   "metaTitle": "Logisch denken groep 4: Aanwijzingen en redenen",
+   "metaDescription": "4 lessen in 2 weken: de leerlingen zoeken tien verschillen en schrijven op wat er anders is, tellen de kortste weg en lossen logigrammen met nee-aanwijzingen op.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "id": "1:mazes#kortste-weg",
+     "types": [
+      "G1-422"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "id": "1:logic-picture-clues#herhaling",
+     "types": [
+      "G1-349"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl3-logicawerkplaats",
+   "slug": "logicawerkplaats-groep-5",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Logicawerkplaats",
+   "metaTitle": "Logisch denken groep 5: Logicawerkplaats",
+   "metaDescription": "4 lessen in 2 weken: de leerlingen sorteren in twee cirkels, gebruiken ja-, nee- en of-aanwijzingen en lossen logigrammen van 4 bij 4 en met twee kenmerken op.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "id": "2:logic-grid#of-aanwijzingen",
+     "types": [
+      "G2-344"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "id": "3:logic-grids#twee-kenmerken",
+     "types": [
+      "G3-379"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "id": "plan-k-math",
+   "slug": "jaarplanning-rekenen-groep-2",
+   "grade": "K",
+   "subject": "math",
+   "title": "Rekenen groep 2: jaarplanning voor {weeks} weken",
+   "metaTitle": "Rekenen groep 2: jaarplanning in {units} blokken",
+   "metaDescription": "{units} rekenblokken voor groep 2 in de volgorde van het schooljaar, ongeveer {weeks} weken, met de lessen en werkbladen van elk blok.",
+   "units": [
+    "nlk-plaats-en-richting",
+    "nlk-tellen-tot-10",
+    "nlk-groot-en-klein",
+    "nlk-meer-minder-evenveel",
+    "nlk-vormen",
+    "nlk-cijfers",
+    "nlk-op-volgorde",
+    "nlk-patronen",
+    "nlk-sorteren-turven-tijd",
+    "nlk-erbij-en-eraf",
+    "nlk-tellen-tot-20",
+    "nlk-splitsen"
+   ]
+  },
+  {
+   "id": "plan-1-math",
+   "slug": "jaarplanning-rekenen-groep-3",
+   "grade": "1",
+   "subject": "math",
+   "title": "Rekenen groep 3: jaarplanning voor {weeks} weken",
+   "metaTitle": "Rekenen groep 3: jaarplanning in {units} blokken",
+   "metaDescription": "{units} rekenblokken voor groep 3 in de volgorde van het schooljaar, ongeveer {weeks} weken, met de lessen en werkbladen van elk blok.",
+   "units": [
+    "nl1-getallen-tot-20",
+    "nl1-optellen-aftrekken-tot-10",
+    "nl1-splitsen-tot-10",
+    "nl1-verdubbelen-en-halveren",
+    "nl1-tellen-tot-100",
+    "nl1-rekenen-tot-20",
+    "nl1-verhaaltjessommen-tot-20",
+    "nl1-klok-kalender-geld",
+    "nl1-vormen-meten-grafieken"
+   ]
+  },
+  {
+   "id": "plan-2-math",
+   "slug": "jaarplanning-rekenen-groep-4",
+   "grade": "2",
+   "subject": "math",
+   "title": "Rekenen groep 4: jaarplanning voor {weeks} weken",
+   "metaTitle": "Rekenen groep 4: jaarplanning in {units} blokken",
+   "metaDescription": "{units} rekenblokken voor groep 4 in de volgorde van het schooljaar, ongeveer {weeks} weken, met de lessen en werkbladen van elk blok.",
+   "units": [
+    "nl2-herhaling-tot-20",
+    "nl2-getallen-tot-100",
+    "nl2-rekenen-tot-100",
+    "nl2-lege-getallenlijn",
+    "nl2-verhaaltjessommen-tot-100",
+    "nl2-figuren-en-symmetrie",
+    "nl2-keersommen-en-tafels",
+    "nl2-meten",
+    "nl2-eerlijk-delen-en-breuken",
+    "nl2-klok-kalender-geld",
+    "nl2-grafieken-en-roosters"
+   ]
+  },
+  {
+   "id": "plan-3-math",
+   "slug": "jaarplanning-rekenen-groep-5",
+   "grade": "3",
+   "subject": "math",
+   "title": "Rekenen groep 5: jaarplanning voor {weeks} weken",
+   "metaTitle": "Rekenen groep 5: jaarplanning in {units} blokken",
+   "metaDescription": "{units} rekenblokken voor groep 5 in de volgorde van het schooljaar, ongeveer {weeks} weken, met de lessen en werkbladen van elk blok.",
+   "units": [
+    "nl3-getallen-tot-1000",
+    "nl3-afronden-en-schatten",
+    "nl3-cijferend-optellen-aftrekken",
+    "nl3-de-tafels",
+    "nl3-delen",
+    "nl3-verhaaltjessommen-en-geld",
+    "nl3-klok-en-tijd",
+    "nl3-gewicht-inhoud-temperatuur",
+    "nl3-omtrek-en-oppervlakte",
+    "nl3-breuken",
+    "nl3-hoeken-figuren-grafieken"
+   ]
+  }
+ ],
+ "$comment": "Rekenblokken voor Nederland (groep 2-5), aangepast van het Engelse schooljaar door een Nederlandse leerkracht volgens de kerndoelen (2026-12-07, docs/daily-teaching-system/year/YEAR-ADAPT.nl.math.md)."
+}

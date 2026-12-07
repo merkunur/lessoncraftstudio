@@ -36,7 +36,7 @@
       "kind": "activity",
       "id": "parking-tower.place-by-relation.k-g-a-1",
       "slug": "plasseringsord-over-under-ved-siden-av-mellom",
-      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus | 1. trinn"
+      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus"
      },
      "exit": {
       "slug": "plassering-ord-former-k064",
@@ -78,7 +78,7 @@
       "kind": "activity",
       "id": "parking-tower.place-by-relation.k-g-a-1",
       "slug": "plasseringsord-over-under-ved-siden-av-mellom",
-      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus | 1. trinn"
+      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus"
      },
      "exit": {
       "slug": "plassering-ord-frukter-k065",
@@ -126,7 +126,7 @@
       "kind": "activity",
       "id": "choice-board.compare-length.k-md-2",
       "slug": "sammenlign-lengder-hoyere-kortere-lengre",
-      "title": "Sammenlign lengder – høyere, kortere, lengre | Barnehage"
+      "title": "Sammenlign lengder – høyere, kortere, lengre"
      },
      "exit": {
       "slug": "sammenligne-storrelser-leker-k032",
@@ -175,7 +175,7 @@
       "kind": "activity",
       "id": "choice-board.compare-length.k-md-2",
       "slug": "sammenlign-lengder-hoyere-kortere-lengre",
-      "title": "Sammenlign lengder – høyere, kortere, lengre | Barnehage"
+      "title": "Sammenlign lengder – høyere, kortere, lengre"
      },
      "exit": {
       "slug": "sammenligne-storrelser-leker-k037",
@@ -360,7 +360,7 @@
       "kind": "activity",
       "id": "choice-board.sort-count.k-md-b-3",
       "slug": "sorter-og-tell",
-      "title": "Sortere og telle – legg i kategorier og tell gruppen | Barnehage"
+      "title": "Sortere og telle – legg i kategorier og tell gruppen"
      },
      "exit": {
       "slug": "telle-bilder-frukter-k013",
@@ -422,7 +422,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "exit": {
       "slug": "telle-bilder-former-k012",
@@ -528,7 +528,7 @@
       "kind": "activity",
       "id": "choice-board.how-many-group.k-c-c-b-5",
       "slug": "hvor-mange-er-det",
-      "title": "Hvor mange er det? — Telling i barnehagen"
+      "title": "Hvor mange er det?"
      },
      "exit": {
       "slug": "tierramme-frukter-k018",
@@ -746,7 +746,7 @@
       "kind": "activity",
       "id": "digby-number-trace.numeral-formation.k-cc-a-3",
       "slug": "skriv-tallene-0-til-9-pa-skrivelinjen",
-      "title": "Skriv tallene 0–9: spor og skriv selv – 1. trinn"
+      "title": "Skriv tallene 0–9: spor og skriv selv"
      },
      "maker": {
       "id": "number-tracing",
@@ -802,7 +802,7 @@
       "kind": "activity",
       "id": "digby-number-trace.numeral-formation.k-cc-a-3",
       "slug": "skriv-tallene-0-til-9-pa-skrivelinjen",
-      "title": "Skriv tallene 0–9: spor og skriv selv – 1. trinn"
+      "title": "Skriv tallene 0–9: spor og skriv selv"
      },
      "maker": {
       "id": "number-tracing",
@@ -857,7 +857,7 @@
       "kind": "activity",
       "id": "digby-number-trace.numeral-formation.k-cc-a-3",
       "slug": "skriv-tallene-0-til-9-pa-skrivelinjen",
-      "title": "Skriv tallene 0–9: spor og skriv selv – 1. trinn"
+      "title": "Skriv tallene 0–9: spor og skriv selv"
      },
      "maker": {
       "id": "number-tracing",
@@ -1012,7 +1012,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "exit": {
       "slug": "sammenligne-mengder-frokost-k641-2",
@@ -1060,7 +1060,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "exit": {
       "slug": "sammenligne-mengder-frukter-k008",
@@ -1109,7 +1109,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "exit": {
       "slug": "sammenligne-mengder-leker-k010",
@@ -1204,7 +1204,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "exit": {
       "slug": "sammenligne-tall-k606-2",
@@ -1344,7 +1344,7 @@
       "kind": "activity",
       "id": "choice-board.which-more.k-c-c-6",
       "slug": "hvilken-gruppe-har-flest",
-      "title": "Hvilken gruppe har flest? — Telling i barnehagen"
+      "title": "Hvilken gruppe har flest?"
      },
      "maker": {
       "id": "me-family-feelings",
@@ -1552,7 +1552,7 @@
       "kind": "activity",
       "id": "choice-board.count-sides.k-g-b-4",
       "slug": "tell-sidene",
-      "title": "Tell sidene — Geometri i barnehagen"
+      "title": "Tell sidene"
      },
      "exit": {
       "slug": "geometri-k075-2",
@@ -1689,7 +1689,7 @@
       "kind": "activity",
       "id": "choice-board.flat-solid.k-g-a-3",
       "slug": "flat-eller-solid",
-      "title": "Flat eller solid? — 2D- og 3D-former i barnehagen"
+      "title": "Flat eller solid?"
      },
      "exit": {
       "slug": "geometri-g2244-2",
@@ -1734,7 +1734,7 @@
       "kind": "activity",
       "id": "choice-board.flat-solid.k-g-a-3",
       "slug": "flat-eller-solid",
-      "title": "Flat eller solid? — 2D- og 3D-former i barnehagen"
+      "title": "Flat eller solid?"
      },
      "exit": {
       "slug": "geometri-k644-2",
@@ -2016,7 +2016,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "telle-bilder-leker-k016",
@@ -2127,7 +2127,7 @@
       "kind": "activity",
       "id": "digby-number-trace.numeral-formation.k-cc-a-3",
       "slug": "skriv-tallene-0-til-9-pa-skrivelinjen",
-      "title": "Skriv tallene 0–9: spor og skriv selv – 1. trinn"
+      "title": "Skriv tallene 0–9: spor og skriv selv"
      },
      "maker": {
       "id": "number-tracing",
@@ -2225,7 +2225,7 @@
       "kind": "activity",
       "id": "choice-board.next-number.k-cc-a-2",
       "slug": "hvilket-tall-kommer-etter",
-      "title": "Hvilket tall kommer etter? — Telling i barnehagen"
+      "title": "Hvilket tall kommer etter?"
      },
      "exit": {
       "slug": "hundrerute-kjoretoy-k019",
@@ -2279,7 +2279,7 @@
       "kind": "activity",
       "id": "star-stitcher.connect-sequence.k-cc-a-2",
       "slug": "tell-videre-fra-et-tall-vekk-stjernene",
-      "title": "Tell videre fra et tall: vekk stjernene – 1. trinn"
+      "title": "Tell videre fra et tall: vekk stjernene"
      },
      "exit": {
       "slug": "prikk-til-prikk-k294-2",
@@ -2326,7 +2326,7 @@
       "kind": "activity",
       "id": "star-stitcher.connect-sequence.k-cc-a-2",
       "slug": "tell-videre-fra-et-tall-vekk-stjernene",
-      "title": "Tell videre fra et tall: vekk stjernene – 1. trinn"
+      "title": "Tell videre fra et tall: vekk stjernene"
      },
      "exit": {
       "slug": "prikk-til-prikk-k285-2",
@@ -3113,7 +3113,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "maker": {
       "id": "number-bonds",
@@ -3176,7 +3176,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "note": {
       "mistake": "Elevene fargelegger annenhver rute eller begynner i begge ender, så de to delene ikke synes som to grupper. I tallvennene legger noen fortsatt sammen de to tallene de ser og skriver et tall større enn det hele.",
@@ -3226,7 +3226,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "exit": {
       "slug": "tiervenner-k416-2",
@@ -3284,7 +3284,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "exit": {
       "slug": "tiervenner-k456-2",
@@ -3342,7 +3342,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "exit": {
       "slug": "tiervenner-ting-som-flyr-k635-2",
@@ -3397,7 +3397,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "maker": {
       "id": "ten-frames",
@@ -3453,7 +3453,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "exit": {
       "slug": "tiervenner-k277-2",
@@ -3505,7 +3505,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "exit": {
       "slug": "tiervenner-k276-2",
@@ -3776,7 +3776,7 @@
       "kind": "activity",
       "id": "numberbond.make-ten.k-oa-a-4",
       "slug": "tiervenner-tallbinding",
-      "title": "Lag 10 – tiervenner for barnehage og 1. trinn"
+      "title": "Lag 10 – tiervenner"
      },
      "maker": {
       "id": "ten-frames",
@@ -3888,7 +3888,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "finn-den-manglende-delen-2-trinn",
-      "title": "Finn den manglende delen – subtraksjon og tallvenner, 2. trinn"
+      "title": "Finn den manglende delen – subtraksjon og tallvenner"
      },
      "exit": {
       "slug": "regnefamilier-g1219-2",
@@ -4326,7 +4326,7 @@
       "kind": "activity",
       "id": "numberbond.find-the-total.1-oa-a-1",
       "slug": "finn-summen-hvor-mange-til-sammen",
-      "title": "Finn summen – addisjon opp til 20 for 1. trinn"
+      "title": "Finn summen – addisjon opp til 20"
      },
      "exit": {
       "slug": "tiervenner-k275-2",
@@ -4582,7 +4582,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "finn-den-manglende-delen-2-trinn",
-      "title": "Finn den manglende delen – subtraksjon og tallvenner, 2. trinn"
+      "title": "Finn den manglende delen – subtraksjon og tallvenner"
      },
      "exit": {
       "slug": "regne-med-bilder-blomster-g1562-2",
@@ -4627,7 +4627,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "finn-den-manglende-delen-2-trinn",
-      "title": "Finn den manglende delen – subtraksjon og tallvenner, 2. trinn"
+      "title": "Finn den manglende delen – subtraksjon og tallvenner"
      },
      "exit": {
       "slug": "regnefamilier-g1566-2",
@@ -4681,7 +4681,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "finn-den-manglende-delen-2-trinn",
-      "title": "Finn den manglende delen – subtraksjon og tallvenner, 2. trinn"
+      "title": "Finn den manglende delen – subtraksjon og tallvenner"
      },
      "exit": {
       "slug": "regnefamilier-g1220-2",
@@ -4833,7 +4833,7 @@
       "kind": "activity",
       "id": "numberbond.add-three.1-oa-a-2",
       "slug": "legg-sammen-tre-tall-2-trinn",
-      "title": "Legge sammen tre tall opptil 20 – mattespill for 2. trinn"
+      "title": "Legge sammen tre tall opptil 20 – mattespill"
      },
      "exit": {
       "slug": "regne-med-bilder-frukter-g1112",
@@ -4945,7 +4945,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "partall-og-oddetall-havliv-g1370-2",
@@ -5074,7 +5074,7 @@
       "kind": "activity",
       "id": "clock.set-clock.1-md-b-3",
       "slug": "still-klokka-hele-og-halve-timer-1-trinn",
-      "title": "Still klokka – hele og halve timer for 1. trinn"
+      "title": "Still klokka – hele og halve timer"
      },
      "exit": {
       "slug": "klokka-g1233-2",
@@ -5680,7 +5680,7 @@
       "kind": "activity",
       "id": "numberbond.add-three.1-oa-a-2",
       "slug": "legg-sammen-tre-tall-2-trinn",
-      "title": "Legge sammen tre tall opptil 20 – mattespill for 2. trinn"
+      "title": "Legge sammen tre tall opptil 20 – mattespill"
      },
      "exit": {
       "slug": "regnefortellinger-kjokken-sh-g1570-3",
@@ -5887,7 +5887,7 @@
       "kind": "activity",
       "id": "choice-board.next-number.k-cc-a-2",
       "slug": "hvilket-tall-kommer-etter",
-      "title": "Hvilket tall kommer etter? — Telling i barnehagen"
+      "title": "Hvilket tall kommer etter?"
      },
      "exit": {
       "slug": "hundrerute-gardsdyr-k632-2",
@@ -5931,7 +5931,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "hoppers-vannliljehopp-tell-5-10-100-2-trinn",
-      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen, 2. trinn"
+      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen"
      },
      "exit": {
       "slug": "hundrerute-kjoretoy-g1123",
@@ -5989,7 +5989,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "hoppers-vannliljehopp-tell-5-10-100-2-trinn",
-      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen, 2. trinn"
+      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen"
      },
      "exit": {
       "slug": "hundrerute-leker-g1125",
@@ -6621,7 +6621,7 @@
       "kind": "activity",
       "id": "choice-board.sort-count.k-md-b-3",
       "slug": "sorter-og-tell",
-      "title": "Sortere og telle – legg i kategorier og tell gruppen | Barnehage"
+      "title": "Sortere og telle – legg i kategorier og tell gruppen"
      },
      "exit": {
       "slug": "diagram-og-data-frukter-g1146",
@@ -7006,7 +7006,7 @@
       "kind": "activity",
       "id": "numberbond.subtraction-unknown-addend.1-oa-b-4",
       "slug": "finn-den-manglende-delen-2-trinn",
-      "title": "Finn den manglende delen – subtraksjon og tallvenner, 2. trinn"
+      "title": "Finn den manglende delen – subtraksjon og tallvenner"
      },
      "exit": {
       "slug": "regnefamilier-g1566-2",
@@ -7917,7 +7917,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "hoppers-vannliljehopp-tell-5-10-100-2-trinn",
-      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen, 2. trinn"
+      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen"
      },
      "exit": {
       "slug": "prikk-til-prikk-g2304-2",
@@ -8354,7 +8354,7 @@
       "kind": "activity",
       "id": "gus-snack-cart.within-100.2-nbt-b-5",
       "slug": "gus-snackvogn-pluss-og-minus-til-100-2-trinn",
-      "title": "Gus’ snackvogn – pluss og minus til 100, 2. trinn"
+      "title": "Gus’ snackvogn – pluss og minus til 100"
      },
      "exit": {
       "slug": "tallpyramider-g2313-2",
@@ -8844,7 +8844,7 @@
       "kind": "activity",
       "id": "clock.set-clock.1-md-b-3",
       "slug": "still-klokka-hele-og-halve-timer-1-trinn",
-      "title": "Still klokka – hele og halve timer for 1. trinn"
+      "title": "Still klokka – hele og halve timer"
      },
      "exit": {
       "slug": "klokka-g1235-2",
@@ -9027,7 +9027,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "gi-tilbake-vekslepenger-2-trinn",
-      "title": "Gi tilbake vekslepenger – pengeregning for 2. trinn"
+      "title": "Gi tilbake vekslepenger – pengeregning"
      },
      "exit": {
       "slug": "regne-med-penger-bakeri-g2291-2",
@@ -9093,7 +9093,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "gi-tilbake-vekslepenger-2-trinn",
-      "title": "Gi tilbake vekslepenger – pengeregning for 2. trinn"
+      "title": "Gi tilbake vekslepenger – pengeregning"
      },
      "exit": {
       "slug": "regne-med-penger-gronnsaker-g2293-2",
@@ -9150,7 +9150,7 @@
       "kind": "activity",
       "id": "money.make-change.2-md-c-8",
       "slug": "gi-tilbake-vekslepenger-2-trinn",
-      "title": "Gi tilbake vekslepenger – pengeregning for 2. trinn"
+      "title": "Gi tilbake vekslepenger – pengeregning"
      },
      "exit": {
       "slug": "regne-med-penger-g2472-2",
@@ -9215,7 +9215,7 @@
       "kind": "activity",
       "id": "tildy.measure-ruler.2-md-a-1",
       "slug": "mal-med-linjal-i-cm-2-trinn",
-      "title": "Mål med linjal i cm – 2. trinn | Tilde"
+      "title": "Mål med linjal i cm"
      },
      "exit": {
       "slug": "maling-leker-g2235",
@@ -9265,7 +9265,7 @@
       "kind": "activity",
       "id": "span-length-gap.how-much-longer.2-md-a-4",
       "slug": "lengdeforskjell-hvor-mye-lengre-cm-2-trinn",
-      "title": "Hvor mye lengre? Finn lengdeforskjellen i cm – 2. trinn"
+      "title": "Hvor mye lengre? Finn lengdeforskjellen i cm"
      },
      "exit": {
       "slug": "maling-kjoretoy-g2236",
@@ -9316,7 +9316,7 @@
       "kind": "activity",
       "id": "span-length-gap.how-much-longer.2-md-a-4",
       "slug": "lengdeforskjell-hvor-mye-lengre-cm-2-trinn",
-      "title": "Hvor mye lengre? Finn lengdeforskjellen i cm – 2. trinn"
+      "title": "Hvor mye lengre? Finn lengdeforskjellen i cm"
      },
      "exit": {
       "slug": "regnefortellinger-g2518-2",
@@ -9529,7 +9529,7 @@
       "kind": "activity",
       "id": "choice-board.flat-solid.k-g-a-3",
       "slug": "flat-eller-solid",
-      "title": "Flat eller solid? — 2D- og 3D-former i barnehagen"
+      "title": "Flat eller solid?"
      },
      "exit": {
       "slug": "geometri-g2243-2",
@@ -9588,7 +9588,7 @@
       "kind": "activity",
       "id": "choice-board.flat-solid.k-g-a-3",
       "slug": "flat-eller-solid",
-      "title": "Flat eller solid? — 2D- og 3D-former i barnehagen"
+      "title": "Flat eller solid?"
      },
      "exit": {
       "slug": "geometri-g2242-2",
@@ -10020,7 +10020,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "partall-og-oddetall-g2351-2",
@@ -10072,7 +10072,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "hundrerute-g2218-2",
@@ -10124,7 +10124,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "partall-og-oddetall-g1351-2",
@@ -10237,7 +10237,7 @@
       "kind": "activity",
       "id": "gus-snack-cart.within-100.2-nbt-b-5",
       "slug": "gus-snackvogn-pluss-og-minus-til-100-2-trinn",
-      "title": "Gus’ snackvogn – pluss og minus til 100, 2. trinn"
+      "title": "Gus’ snackvogn – pluss og minus til 100"
      },
      "exit": {
       "slug": "labyrintoppgaver-g2393-4",
@@ -11095,7 +11095,7 @@
       "kind": "activity",
       "id": "gus-snack-cart.within-100.2-nbt-b-5",
       "slug": "gus-snackvogn-pluss-og-minus-til-100-2-trinn",
-      "title": "Gus’ snackvogn – pluss og minus til 100, 2. trinn"
+      "title": "Gus’ snackvogn – pluss og minus til 100"
      },
      "exit": {
       "slug": "avrunding-g3389-2",
@@ -11185,7 +11185,7 @@
       "kind": "activity",
       "id": "choice-board.even-odd.2-oa-c-3",
       "slug": "partall-eller-oddetall",
-      "title": "Partall eller oddetall? — Tallforståelse 2. trinn"
+      "title": "Partall eller oddetall?"
      },
      "exit": {
       "slug": "partall-og-oddetall-g3386-2",
@@ -11248,7 +11248,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "hoppers-vannliljehopp-tell-5-10-100-2-trinn",
-      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen, 2. trinn"
+      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen"
      },
      "exit": {
       "slug": "hundrerute-leker-g3326",
@@ -11360,7 +11360,7 @@
       "kind": "activity",
       "id": "array.equal-groups.2-oa-c-4",
       "slug": "lag-like-grupper-2-trinn",
-      "title": "Like grupper og gjentatt addisjon – mattespill for 2. trinn"
+      "title": "Like grupper og gjentatt addisjon – mattespill"
      },
      "exit": {
       "slug": "ganging-med-rader-former-g2209",
@@ -11417,7 +11417,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "ganging-med-rader-kjoretoy-g2211",
@@ -11468,7 +11468,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "ganging-med-rader-g2515-2",
@@ -11525,7 +11525,7 @@
       "kind": "activity",
       "id": "skipcount.fill.2-nbt-a-2",
       "slug": "hoppers-vannliljehopp-tell-5-10-100-2-trinn",
-      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen, 2. trinn"
+      "title": "Hoppers vannliljehopp – tell 5, 10 og 100 om gangen"
      },
      "exit": {
       "slug": "hundrerute-leker-g2207",
@@ -11582,7 +11582,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "ganging-med-rader-former-g3302",
@@ -11755,7 +11755,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "gangetabellen-g3364-2",
@@ -11813,7 +11813,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "gangetabellen-g3366-2",
@@ -11879,7 +11879,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "gangetabellen-g3367-2",
@@ -12040,7 +12040,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "gangetabellen-g3407-2",
@@ -12097,7 +12097,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "gangetabellen-g3483-2",
@@ -12168,7 +12168,7 @@
       "kind": "activity",
       "id": "winter-piles.draw-partition.2-oa-c-4",
       "slug": "ekornets-like-store-vinterhauger-2-trinn",
-      "title": "Ekornets like store vinterhauger – gjentatt addisjon og deling, 2. trinn"
+      "title": "Ekornets like store vinterhauger – gjentatt addisjon og deling"
      },
      "exit": {
       "slug": "ganging-med-rader-former-g2216",
@@ -12631,7 +12631,7 @@
       "kind": "activity",
       "id": "clock.set-clock.1-md-b-3",
       "slug": "still-klokka-hele-og-halve-timer-1-trinn",
-      "title": "Still klokka – hele og halve timer for 1. trinn"
+      "title": "Still klokka – hele og halve timer"
      },
      "exit": {
       "slug": "klokka-g1237-2",
@@ -12844,7 +12844,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "ganging-med-rader-g3313-2",
@@ -12895,7 +12895,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "geometri-g3488-2",
@@ -12984,7 +12984,7 @@
       "kind": "activity",
       "id": "array.build-array.2-oa-c-4",
       "slug": "bygg-rutenettet",
-      "title": "Bygg et rutenett og finn summen med gjentatt addisjon – 2. trinn"
+      "title": "Bygg et rutenett og finn summen med gjentatt addisjon"
      },
      "exit": {
       "slug": "geometri-g3489-2",
@@ -13711,7 +13711,7 @@
       "kind": "activity",
       "id": "parking-tower.place-by-relation.k-g-a-1",
       "slug": "plasseringsord-over-under-ved-siden-av-mellom",
-      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus | 1. trinn"
+      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus"
      },
      "exit": {
       "slug": "koordinater-i-rutenett-g2279-2",
@@ -13766,7 +13766,7 @@
       "kind": "activity",
       "id": "parking-tower.place-by-relation.k-g-a-1",
       "slug": "plasseringsord-over-under-ved-siden-av-mellom",
-      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus | 1. trinn"
+      "title": "Plasseringsord: over, under, ved siden av, mellom – Bjarnes parkeringshus"
      },
      "exit": {
       "slug": "koordinater-i-rutenett-g2302-2",

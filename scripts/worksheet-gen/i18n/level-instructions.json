@@ -12157,30 +12157,30 @@
   },
   "G3-671": {
     "1": {
-      "en": "Read your reading goal, then both paragraphs. Circle the words that answer your reading goal. For each paragraph, tick whether the answer is there. Write down words you do not know.",
-      "de": "Lies dein Leseziel und dann beide Absätze. Kreise die Wörter ein, die dein Leseziel beantworten. Kreuze bei jedem Absatz an, ob hier die Antwort steht. Schreibe Wörter auf, die du nicht kennst."
+      "en": "Read your reading goal, then both paragraphs. Circle the words that answer your reading goal. If the answer is not in a paragraph, tick no and circle nothing. Underline words you do not know and write them below.",
+      "de": "Lies dein Leseziel und dann beide Absätze. Kreise die Wörter ein, die dein Leseziel beantworten. Steht die Antwort nicht im Absatz, kreuze „nein“ an und kreise nichts ein. Unterstreiche Wörter, die du nicht kennst, und schreibe sie unten auf."
     },
     "2": {
-      "en": "Read your reading goal, then all four paragraphs, including those on page 2. Circle at most five key words in each paragraph. Underline words you do not know and explain them in the margin or put a question mark.",
-      "de": "Lies dein Leseziel und dann alle vier Absätze, auch die auf Seite 2. Kreise in jedem Absatz höchstens fünf Schlüsselwörter ein. Unterstreiche unbekannte Wörter und erkläre sie am Rand oder setze ein Fragezeichen."
+      "en": "Read your reading goal, then all four paragraphs, including those on page 2. Circle only words that answer your reading goal – at most five in a paragraph. Underline words you do not know and explain them in the margin or put a question mark.",
+      "de": "Lies dein Leseziel und dann alle vier Absätze, auch die auf Seite 2. Kreise nur Wörter ein, die dein Leseziel beantworten – höchstens fünf in einem Absatz. Unterstreiche unbekannte Wörter und erkläre sie am Rand oder setze ein Fragezeichen."
     },
     "3": {
-      "en": "Read your reading goal and all four paragraphs. Circle at most five key words in each paragraph. Explain unknown words in the margin. Next to each paragraph, write what it is about.",
-      "de": "Lies dein Leseziel und alle vier Absätze. Kreise in jedem Absatz höchstens fünf Schlüsselwörter ein. Erkläre unbekannte Wörter am Rand. Schreibe neben jeden Absatz, worum es geht."
+      "en": "Read your reading goal and all four paragraphs. Circle only words that answer your reading goal – at most five in a paragraph. Explain unknown words in the margin. Next to each paragraph, write what it is about.",
+      "de": "Lies dein Leseziel und alle vier Absätze. Kreise nur Wörter ein, die dein Leseziel beantworten – höchstens fünf in einem Absatz. Erkläre unbekannte Wörter am Rand. Schreibe neben jeden Absatz, worum es geht."
     }
   },
   "G3-672": {
     "1": {
-      "en": "Read the text about the squirrel. Which heading fits which paragraph? Write the letter in the box. Fill in the cheat sheet on page 2.",
-      "de": "Lies den Text über das Eichhörnchen. Welche Zwischenüberschrift passt zu welchem Absatz? Schreibe den Buchstaben in das Kästchen. Fülle auf Seite 2 den Spickzettel aus."
+      "en": "Read the text about the squirrel. Which heading fits which paragraph? Write the letter in the box. Fill in the keyword sheet on page 2.",
+      "de": "Lies den Text über das Eichhörnchen. Welche Zwischenüberschrift passt zu welchem Absatz? Schreibe den Buchstaben in das Kästchen. Fülle auf Seite 2 den Stichwortzettel aus."
     },
     "2": {
-      "en": "Read the text about the squirrel. Write your own heading above each paragraph. Underline the most important sentence in each paragraph. Fill in the cheat sheet on page 2.",
-      "de": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz den wichtigsten Satz. Fülle auf Seite 2 den Spickzettel aus."
+      "en": "Read the text about the squirrel. Write your own heading above each paragraph. In each paragraph, underline the words that say what matters most. Fill in the keyword sheet on page 2.",
+      "de": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz die Wörter, die das Wichtigste sagen. Fülle auf Seite 2 den Stichwortzettel aus."
     },
     "3": {
-      "en": "Write your own heading above each paragraph and underline the most important sentence. Fill in the cheat sheet on page 2 and sum up the text in three sentences.",
-      "de": "Schreibe über jeden Absatz eine eigene Zwischenüberschrift und unterstreiche den wichtigsten Satz. Fülle auf Seite 2 den Spickzettel aus und fasse den Text in drei Sätzen zusammen."
+      "en": "Write your own heading above each paragraph and, in each paragraph, underline the words that say what matters most. Fill in the keyword sheet on page 2 and sum up the text in three sentences.",
+      "de": "Schreibe über jeden Absatz eine eigene Zwischenüberschrift und unterstreiche in jedem Absatz die Wörter, die das Wichtigste sagen. Fülle auf Seite 2 den Stichwortzettel aus und fasse den Text in drei Sätzen zusammen."
     }
   },
   "G3-673": {
@@ -12189,12 +12189,12 @@
       "de": "Lies die drei Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche dann die Merkmale."
     },
     "2": {
-      "en": "Read the six texts. Does the text inform, instruct or set rules? Tick the matching symbol. In the instructions, underline the numbers and the command words; in the rules, underline must, may and allowed.",
-      "de": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln muss, darf und erlaubt."
+      "en": "Read the six texts. Does the text inform, instruct or set rules? Tick the matching symbol. In the instructions, underline the numbers and the command words; in the rules, underline every form of must and may, and allowed.",
+      "de": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln alle Formen von müssen und dürfen und „erlaubt“."
     },
     "3": {
-      "en": "Read the six texts and tick the matching symbol. Underline the features. On page 2, write your own rule for your class.",
-      "de": "Lies die sechs Texte und kreuze das passende Zeichen an. Unterstreiche die Merkmale. Schreibe auf Seite 2 eine eigene Regel für eure Klasse."
+      "en": "Read the six texts and tick the matching symbol. Underline the features. On page 2, write a short rules text with two or three rules for your class.",
+      "de": "Lies die sechs Texte und kreuze das passende Zeichen an. Unterstreiche die Merkmale. Schreibe auf Seite 2 einen kurzen Regeltext mit zwei oder drei Regeln für eure Klasse."
     }
   },
   "G3-674": {
@@ -12203,12 +12203,12 @@
       "de": "Schau dir die sechs Quellen an. Wo findest du die Antwort auf jede Frage? Schreibe ein oder zwei Buchstaben in die Kästchen. Begründe eine Wahl."
     },
     "2": {
-      "en": "Where do you find the answer to each of the eight questions? Write one or two letters in the boxes and explain one choice. Look up one question in a children’s encyclopedia and write down the title and page.",
-      "de": "Wo findest du die Antwort auf jede der acht Fragen? Schreibe ein oder zwei Buchstaben in die Kästchen und begründe eine Wahl. Schlage eine Frage im Kinderlexikon nach und schreibe Titel und Seite auf."
+      "en": "Where do you find the answer to each of the eight questions? Write one or two letters in the boxes and explain one choice. Look up one question that a children’s encyclopedia can answer and write down the title and page.",
+      "de": "Wo findest du die Antwort auf jede der acht Fragen? Schreibe ein oder zwei Buchstaben in die Kästchen und begründe eine Wahl. Schlage eine Frage, die das Kinderlexikon beantworten kann, im Kinderlexikon nach und schreibe Titel und Seite auf."
     },
     "3": {
-      "en": "Match sources to the eight questions and explain one choice. Look up one question in a children’s encyclopedia and cite the source. At the end, write your own question and where you will look.",
-      "de": "Ordne den acht Fragen Quellen zu und begründe eine Wahl. Schlage eine Frage im Kinderlexikon nach und gib die Quelle an. Schreibe zum Schluss eine eigene Frage und wo du suchst."
+      "en": "Match sources to the eight questions and explain one choice. Look up one question that a children’s encyclopedia can answer and cite the source. At the end, write your own question and where you will look.",
+      "de": "Ordne den acht Fragen Quellen zu und begründe eine Wahl. Schlage eine Frage, die das Kinderlexikon beantworten kann, im Kinderlexikon nach und gib die Quelle an. Schreibe zum Schluss eine eigene Frage und wo du suchst."
     }
   },
   "G3-675": {
@@ -12221,18 +12221,18 @@
       "de": "Schneide die acht Karten aus und klebe jede an den passenden Ast. Schreibe dann auf Seite 2 mit eigenen Worten: zu jedem Ast einen Absatz mit Zwischenüberschrift. Male ein Bild und schreibe eine Bildunterschrift."
     },
     "3": {
-      "en": "Sort the cards onto the branches. On page 2, write a paragraph in your own words for each branch. Find one more fact about the animal in a children’s encyclopedia and add it.",
-      "de": "Sortiere die Karten an die Äste. Schreibe auf Seite 2 mit eigenen Worten zu jedem Ast einen Absatz. Suche im Kinderlexikon eine weitere Tatsache über das Tier und schreibe sie dazu."
+      "en": "Cut out the cards and glue them to the matching branches. On page 2, write a paragraph in your own words for each branch. Find one more fact about the animal in a children’s encyclopedia and add it.",
+      "de": "Schneide die Karten aus und klebe sie an die passenden Äste. Schreibe auf Seite 2 mit eigenen Worten zu jedem Ast einen Absatz. Suche im Kinderlexikon eine weitere Tatsache über das Tier und schreibe sie dazu."
     }
   },
   "G3-676": {
     "1": {
-      "en": "Tick what you like to read. Read the four covers and the blurbs. Find the nonfiction book and choose a book for yourself.",
-      "de": "Kreuze an, was du gern liest. Lies die vier Cover und die Klappentexte. Finde das Sachbuch und wähle ein Buch für dich."
+      "en": "Tick what you like to read. Look at the four covers and read the blurbs. Find the nonfiction book and choose a book for yourself.",
+      "de": "Kreuze an, was du gern liest. Schau dir die vier Cover an und lies die Klappentexte. Finde das Sachbuch und wähle ein Buch für dich."
     },
     "2": {
-      "en": "Tick what you like to read. Read the four covers and the blurbs. Find the nonfiction book, choose a book for yourself and write why.",
-      "de": "Kreuze an, was du gern liest. Lies die vier Cover und die Klappentexte. Finde das Sachbuch, wähle ein Buch für dich und schreibe, warum."
+      "en": "Tick what you like to read. Look at the four covers and read the blurbs. Find the nonfiction book, choose a book for yourself and write why.",
+      "de": "Kreuze an, was du gern liest. Schau dir die vier Cover an und lies die Klappentexte. Finde das Sachbuch, wähle ein Buch für dich und schreibe, warum."
     },
     "3": {
       "en": "Choose a book on page 1 and explain your choice. Then check a real book from the library on page 2: its cover and blurb.",
@@ -12241,8 +12241,8 @@
   },
   "G3-677": {
     "1": {
-      "en": "Plan the presentation of your book. Write on each card; the sentence starters help you. Give the book stars and practice with the checklist.",
-      "de": "Plane die Vorstellung deines Buches. Schreibe auf jede Karte, die Satzanfänge helfen dir. Gib dem Buch Sterne und übe mit der Checkliste."
+      "en": "Plan the presentation of your book. Write something on each card. The sentence starters help you. Give the book stars and practice with the checklist.",
+      "de": "Plane die Vorstellung deines Buches. Schreibe auf jede Karte etwas. Die Satzanfänge helfen dir. Gib dem Buch Sterne und übe mit der Checkliste."
     },
     "2": {
       "en": "Plan the presentation of your book. Write only keywords on each card. Give the book stars and practice with the checklist.",
@@ -12283,8 +12283,8 @@
   },
   "G3-680": {
     "1": {
-      "en": "Listen carefully to the audiobook. Tick each symbol you heard. Draw your favorite scene.",
-      "de": "Hör dir das Hörbuch gut an. Kreuze bei jedem Zeichen an, was du gehört hast. Male deine Lieblingsszene."
+      "en": "Listen carefully to the audiobook. Tick each symbol you heard. Draw your favorite scene. Write down what is different about listening compared with reading.",
+      "de": "Hör dir das Hörbuch gut an. Kreuze bei jedem Zeichen an, was du gehört hast. Male deine Lieblingsszene. Schreibe auf, was beim Hören anders ist als beim Lesen."
     },
     "2": {
       "en": "Listen carefully to the audiobook. Write a keyword for each symbol and write down the noises. Draw your favorite scene.",
@@ -12333,8 +12333,8 @@
       "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Notiere die Antworten in Stichwörtern."
     },
     "3": {
-      "en": "Sort the questions and write eight questions of your own in the polite Sie form. Conduct the interview and write a report for the class newspaper on page 2.",
-      "de": "Sortiere die Fragen und schreibe acht eigene Fragen in der Sie-Form. Führe das Interview und schreibe auf Seite 2 einen Bericht für die Klassenzeitung."
+      "en": "For each question, tick: open question or yes-no question. Write eight questions of your own in the polite Sie form. Conduct the interview and write a report for the class newspaper on page 2.",
+      "de": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Führe das Interview und schreibe auf Seite 2 einen Bericht für die Klassenzeitung."
     }
   },
   "G3-684": {
@@ -12353,16 +12353,16 @@
   },
   "G3-685": {
     "1": {
-      "en": "Read both poems. Color the words that rhyme in the same color. Write down which word rhymes.",
-      "de": "Lies die beiden Gedichte. Male die Wörter, die sich reimen, in der gleichen Farbe an. Schreibe auf, welches Wort sich reimt."
+      "en": "Read both poems. Color the words that rhyme in the same color. Write down which word rhymes. In the alternating-rhyme poem, underline a line with the word wie (like).",
+      "de": "Lies die beiden Gedichte. Male die Wörter, die sich reimen, in der gleichen Farbe an. Schreibe auf, welches Wort sich reimt. Unterstreiche im Kreuzreim-Gedicht einen Satz mit „wie“."
     },
     "2": {
       "en": "Read both poems. Write the rhyme letter after each line and tick the rhyme pattern. Underline a simile and a repetition. Write three similes of your own.",
       "de": "Lies die beiden Gedichte. Schreibe hinter jeden Vers den Reimbuchstaben und kreuze die Reimform an. Unterstreiche einen Vergleich und eine Wiederholung. Schreibe drei eigene Vergleiche."
     },
     "3": {
-      "en": "Find the rhyme letters and the rhyme pattern. Underline a simile and a repetition and write three similes of your own. Continue the stanza in an alternating rhyme.",
-      "de": "Bestimme die Reimbuchstaben und die Reimform. Unterstreiche einen Vergleich und eine Wiederholung und schreibe drei eigene Vergleiche. Schreibe die Strophe im Kreuzreim weiter."
+      "en": "Find the rhyme letters and the rhyme pattern. Underline a simile and a repetition and write three similes of your own. On page 2, continue the stanza in an alternating rhyme.",
+      "de": "Bestimme die Reimbuchstaben und die Reimform. Unterstreiche einen Vergleich und eine Wiederholung und schreibe drei eigene Vergleiche. Schreibe auf Seite 2 die Strophe im Kreuzreim weiter."
     }
   },
   "G3-686": {
@@ -12375,32 +12375,32 @@
       "de": "Setze im Text alle Vorlesezeichen: Pausen, Betonungen, Pfeile, lauter und leiser. Übe dreimal mit einem Partnerkind."
     },
     "3": {
-      "en": "Mark all the reading signs and write down how the two characters sound. Practice three times with a partner.",
-      "de": "Setze alle Vorlesezeichen und schreibe auf, wie die beiden Figuren klingen. Übe dreimal mit einem Partnerkind."
+      "en": "Mark all the reading signs and write down below how the two characters named in the box sound. Practice three times with a partner.",
+      "de": "Setze alle Vorlesezeichen und schreibe unten auf, wie die zwei Figuren aus dem Kasten klingen. Übe dreimal mit einem Partnerkind."
     }
   },
   "G3-687": {
     "1": {
-      "en": "Choose a short poem. Fill in the plan and practice. Two listeners fill in the sheet on page 2 while you read.",
-      "de": "Such dir ein kurzes Gedicht aus. Fülle den Plan aus und übe. Zwei Zuhörer füllen beim Vorlesen den Bogen auf Seite 2 aus."
+      "en": "Choose your favorite poem (a short one). Fill in the plan and practice. Two listeners fill in the sheet on page 2 while you read.",
+      "de": "Such dir dein Lieblingsgedicht aus (ein kurzes). Fülle den Plan aus und übe. Zwei Zuhörer füllen beim Vorlesen den Bogen auf Seite 2 aus."
     },
     "2": {
       "en": "Choose a passage from your favorite book. Plan a short introduction, fill in the plan and practice. Two listeners fill in the sheet on page 2.",
       "de": "Such dir eine Stelle aus deinem Lieblingsbuch aus. Plane eine kurze Einleitung, fülle den Plan aus und übe. Zwei Zuhörer füllen den Bogen auf Seite 2 aus."
     },
     "3": {
-      "en": "Plan a read-aloud for a first-grade class: the text, an introduction and a question for the listeners. Practice with the plan. Two listeners fill in the sheet on page 2.",
-      "de": "Plane das Vorlesen in einer ersten Klasse: Text, Einleitung und eine Frage an die Zuhörer. Übe mit dem Plan. Zwei Zuhörer füllen den Bogen auf Seite 2 aus."
+      "en": "Plan a read-aloud for a first-grade class: the text, an introduction and a question for the listeners. Practice with the plan. Two children from your class listen while you practice and fill in the sheet on page 2.",
+      "de": "Plane das Vorlesen in einer ersten Klasse: Text, Einleitung und eine Frage an die Zuhörer. Übe mit dem Plan. Zwei Kinder aus deiner Klasse hören beim Üben zu und füllen den Bogen auf Seite 2 aus."
     }
   },
   "G3-688": {
     "1": {
       "en": "Read the scene. Plan your freeze frame with stick figures. Write down who plays whom. Think about how faces and body positions show the feeling.",
-      "de": "Lies die Szene. Plane euer Standbild mit Strichfiguren. Schreibt auf, wer wen spielt. Überlegt, wie Gesicht und Haltung das Gefühl zeigen."
+      "de": "Lest die Szene. Plant euer Standbild mit Strichfiguren. Schreibt auf, wer wen spielt. Überlegt, wie Gesicht und Haltung das Gefühl zeigen."
     },
     "2": {
       "en": "Read the three scenes. Plan a freeze frame with stick figures for each scene. Write down who plays whom and think about how faces and body positions show the feeling.",
-      "de": "Lies die drei Szenen. Plane zu jeder Szene ein Standbild mit Strichfiguren. Schreibt auf, wer wen spielt, und überlegt, wie Gesicht und Haltung das Gefühl zeigen."
+      "de": "Lest die drei Szenen. Plant zu jeder Szene ein Standbild mit Strichfiguren. Schreibt auf, wer wen spielt, und überlegt, wie Gesicht und Haltung das Gefühl zeigen."
     },
     "3": {
       "en": "Plan a freeze frame for each scene. On page 2, write a thought sentence for each character to say in the freeze frame.",
@@ -12417,8 +12417,8 @@
       "de": "Lies das Theaterheft. Zähle, wie oft jede Rolle spricht. Wähle eine große Rolle und markiere deine Sätze und die Wörter, die du betonst. Kreuze an, welche Dinge ihr braucht."
     },
     "3": {
-      "en": "Count each role’s lines, choose a big role and mark it. Tick the things you need. On page 4, write your own final scene.",
-      "de": "Zähle die Sätze jeder Rolle, wähle eine große Rolle und markiere sie. Kreuze an, welche Dinge ihr braucht. Schreibt auf Seite 4 eine eigene Schlussszene."
+      "en": "Count how often each role speaks, choose a big role and mark it. Tick the things you need. On page 4, write your own final scene.",
+      "de": "Zähle, wie oft jede Rolle spricht, wähle eine große Rolle und markiere sie. Kreuze an, welche Dinge ihr braucht. Schreibe auf Seite 4 eine eigene Schlussszene."
     }
   },
   "G3-690": {

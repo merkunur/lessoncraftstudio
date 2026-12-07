@@ -5491,19 +5491,19 @@
   },
   "G3-671": {
     "title": "Beim Lesen: Schlüsselwörter markieren",
-    "instruction": "Lies dein Leseziel und dann alle vier Absätze, auch die auf Seite 2. Kreise in jedem Absatz höchstens fünf Schlüsselwörter ein. Unterstreiche unbekannte Wörter und erkläre sie am Rand oder setze ein Fragezeichen."
+    "instruction": "Lies dein Leseziel und dann alle vier Absätze, auch die auf Seite 2. Kreise nur Wörter ein, die dein Leseziel beantworten – höchstens fünf in einem Absatz. Unterstreiche unbekannte Wörter und erkläre sie am Rand oder setze ein Fragezeichen."
   },
   "G3-672": {
     "title": "Nach dem Lesen: Das Wichtigste wiedergeben",
-    "instruction": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz den wichtigsten Satz. Fülle auf Seite 2 den Spickzettel aus."
+    "instruction": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz die Wörter, die das Wichtigste sagen. Fülle auf Seite 2 den Stichwortzettel aus."
   },
   "G3-673": {
     "title": "Texte informieren, leiten an oder regeln",
-    "instruction": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln muss, darf und erlaubt."
+    "instruction": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln alle Formen von müssen und dürfen und „erlaubt“."
   },
   "G3-674": {
     "title": "Wo finde ich Informationen? Quellen nutzen",
-    "instruction": "Wo findest du die Antwort auf jede der acht Fragen? Schreibe ein oder zwei Buchstaben in die Kästchen und begründe eine Wahl. Schlage eine Frage im Kinderlexikon nach und schreibe Titel und Seite auf."
+    "instruction": "Wo findest du die Antwort auf jede der acht Fragen? Schreibe ein oder zwei Buchstaben in die Kästchen und begründe eine Wahl. Schlage eine Frage, die das Kinderlexikon beantworten kann, im Kinderlexikon nach und schreibe Titel und Seite auf."
   },
   "G3-675": {
     "title": "Einen Sachtext schreiben: vom Cluster zum Text",
@@ -5511,7 +5511,7 @@
   },
   "G3-676": {
     "title": "Ein Buch auswählen: Cover und Klappentext",
-    "instruction": "Kreuze an, was du gern liest. Lies die vier Cover und die Klappentexte. Finde das Sachbuch, wähle ein Buch für dich und schreibe, warum."
+    "instruction": "Kreuze an, was du gern liest. Schau dir die vier Cover an und lies die Klappentexte. Finde das Sachbuch, wähle ein Buch für dich und schreibe, warum."
   },
   "G3-677": {
     "title": "Ein Buch vorstellen",
@@ -5559,7 +5559,7 @@
   },
   "G3-688": {
     "title": "Standbilder bauen",
-    "instruction": "Lies die drei Szenen. Plane zu jeder Szene ein Standbild mit Strichfiguren. Schreibt auf, wer wen spielt, und überlegt, wie Gesicht und Haltung das Gefühl zeigen."
+    "instruction": "Lest die drei Szenen. Plant zu jeder Szene ein Standbild mit Strichfiguren. Schreibt auf, wer wen spielt, und überlegt, wie Gesicht und Haltung das Gefühl zeigen."
   },
   "G3-689": {
     "title": "Ein kleines Theaterstück: Der Löwe und die Maus",

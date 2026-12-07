@@ -107,7 +107,8 @@
     },
     "picture-word-wall": {
       "points": [
-        "K:word-picture-match"
+        "K:word-picture-match",
+        "2:articles-definite-indefinite"
       ]
     },
     "hush-owl": {
@@ -244,7 +245,9 @@
       ]
     },
     "reading-easel": {
-      "points": [],
+      "points": [
+        "2:reading-in-phrases"
+      ],
       "note": "reading fluency (phrasing): no teaching point covers fluency yet"
     },
     "class-graph": {

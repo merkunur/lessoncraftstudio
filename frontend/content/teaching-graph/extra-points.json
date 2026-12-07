@@ -2705,6 +2705,97 @@
    "strand": "Reading: Foundational Skills",
    "code": "READINESS:partner-reading",
    "skill": "Read a short text again and again in a reading tandem (one reads, one coaches), count the words read in a minute and see the reading grow"
+  },
+  {
+   "tp": "2:ask-to-clarify",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:ask-to-clarify",
+   "skill": "Notice when one has not understood what someone said (too fast, too quiet, an unknown word, no place named) and ask back with the fitting question"
+  },
+  {
+   "tp": "2:listen-with-a-purpose",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:listen-with-a-purpose",
+   "skill": "Read a listening task before a text is read aloud, listen twice with it in mind, note what it asked for and tell what helped one listen"
+  },
+  {
+   "tp": "2:discussion-roles",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:discussion-roles",
+   "skill": "Take a role in a group talk (talk leader, timekeeper, rule keeper, listener) with a role card, and keep a tally of how the talk rules were kept"
+  },
+  {
+   "tp": "2:voice-and-effect",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:voice-and-effect",
+   "skill": "Say a sentence loud or soft, fast or slow, glad, sad or afraid as its situation needs, and hear how the voice changes what the listener understands"
+  },
+  {
+   "tp": "2:polite-requests",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:polite-requests",
+   "skill": "Tell an order from a polite request, say how each one makes the listener feel, and turn orders into requests with please, could you and thank you"
+  },
+  {
+   "tp": "2:animal-poster",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:animal-poster",
+   "skill": "Plan a poster about an animal with a big title, a labelled picture and short keywords that can be read from afar, and check it against a list"
+  },
+  {
+   "tp": "2:present-with-cue-cards",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:present-with-cue-cards",
+   "skill": "Present an animal freely from three keyword cards and a poster, loud and clear, looking at the listeners, while a partner ticks a talk checklist"
+  },
+  {
+   "tp": "2:library-visit",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:library-visit",
+   "skill": "Find one's way in a library by its plan and its shelf signs, find books by topic, copy a title and read the lending rules"
+  },
+  {
+   "tp": "2:book-profile",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:book-profile",
+   "skill": "Find the title, the author and the illustrator on a book cover and write a book profile with the main character, the setting and what the book is about"
+  },
+  {
+   "tp": "2:reading-journal",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:reading-journal",
+   "skill": "Keep a reading journal of one's own book: the date, the pages read, what happened, what one liked and what one wonders"
+  },
+  {
+   "tp": "2:fairy-tale-features",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:fairy-tale-features",
+   "skill": "Recognise a fairy tale by its features (the opening and closing formula, magic, good and bad characters, the numbers three and seven, talking animals, a good ending)"
+  },
+  {
+   "tp": "2:poem-parts",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:poem-parts",
+   "skill": "Name the parts of a poem, stanza, line and rhyme, count them, mark the rhyming words and add a stanza with rhyming words"
+  },
+  {
+   "tp": "2:write-an-invitation",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:write-an-invitation",
+   "skill": "Write an invitation that answers the five questions (who invites, what for, when, where, what to bring) with a greeting and a closing"
   }
  ]
 }

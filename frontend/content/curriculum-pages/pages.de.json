@@ -1720,12 +1720,12 @@
    "metaDescription": "Die Kompetenzbereiche der KMK-Bildungsstandards Deutsch für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 114,
-    "taught": 31,
-    "near": 3,
-    "open": 9,
-    "lessons": 77,
+    "taught": 48,
+    "near": 2,
+    "open": 5,
+    "lessons": 109,
     "parts": 26,
-    "partsTaught": 14
+    "partsTaught": 19
    },
    "groups": [
     {
@@ -1735,21 +1735,20 @@
        "code": "",
        "title": "Zu anderen sprechen",
        "key": "part-d-1-1",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 0
+        "taught": 1
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "saetze-und-geschichten-lesen-klasse-1",
-         "unitTitle": "Sätze und Geschichten lesen",
-         "unitGrade": "1",
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
          "lessons": [
           {
-           "n": 6,
-           "title": "Erzählen: zuerst, dann, zum Schluss"
+           "n": 4,
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
           }
          ]
         }
@@ -1762,7 +1761,7 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 1
+        "taught": 3
        },
        "units": [
         {
@@ -1786,6 +1785,21 @@
            "title": "Zu einer Geschichte malen: So stelle ich mir das vor"
           }
          ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
+          },
+          {
+           "n": 2,
+           "title": "Mit einem Hörauftrag zuhören"
+          }
+         ]
         }
        ]
       },
@@ -1796,7 +1810,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -1809,15 +1823,46 @@
            "title": "Gesprächsregeln für unsere Klasse"
           }
          ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Gesprächsrollen: Gesprächsleitung, Zeitwächter und Regelwächter"
+          }
+         ]
         }
        ]
-      }
-     ],
-     "openParts": [
+      },
       {
        "code": "",
        "title": "Vor anderen sprechen",
-       "key": "part-d-1-4"
+       "key": "part-d-1-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          },
+          {
+           "n": 11,
+           "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1857,6 +1902,25 @@
          ]
         },
         {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Schreibschrift: die kleinen Buchstaben"
+          },
+          {
+           "n": 2,
+           "title": "Schreibschrift: die großen Buchstaben"
+          },
+          {
+           "n": 4,
+           "title": "Sätze in Schreibschrift abschreiben"
+          }
+         ]
+        },
+        {
          "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
          "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
          "unitGrade": "2",
@@ -1876,7 +1940,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -1947,6 +2011,10 @@
           {
            "n": 1,
            "title": "Satzanfang, Nomen und Satzzeichen"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
           }
          ]
         },
@@ -1964,6 +2032,48 @@
            "title": "Wortstamm und Wortfamilie"
           }
          ]
+        },
+        {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Richtig abschreiben in fünf Schritten"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Verlängern: Hund oder Hunt?"
+          },
+          {
+           "n": 2,
+           "title": "Ableiten: Bäume kommt von Baum"
+          },
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
+          }
+         ]
         }
        ]
       },
@@ -1974,7 +2084,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -1996,6 +2106,17 @@
           {
            "n": 5,
            "title": "Ein Tier-Steckbrief"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Eine Einladung schreiben"
           }
          ]
         },
@@ -2030,6 +2151,17 @@
           {
            "n": 7,
            "title": "Einen Satz zu einem Bild schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Märchen nacherzählen"
           }
          ]
         },
@@ -2073,7 +2205,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -2202,6 +2334,32 @@
            "title": "Seltene Buchstaben: X x, Y y, Qu qu und C c"
           }
          ]
+        },
+        {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Eine zweite Schrift lesen: die Lateinische Ausgangsschrift"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Über das Zeilenende lesen: Sinnschritte und Satzgrenzen"
+          },
+          {
+           "n": 4,
+           "title": "Lesetandem: zu zweit flüssiger lesen"
+          }
+         ]
         }
        ]
       },
@@ -2253,6 +2411,14 @@
           {
            "n": 2,
            "title": "Die fehlenden Wörter einer Geschichte"
+          },
+          {
+           "n": 7,
+           "title": "Wer bin ich? Das Rätseltier"
+          },
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
           }
          ]
         },
@@ -2288,12 +2454,62 @@
      "items": [
       {
        "code": "",
+       "title": "Über Textwissen verfügen",
+       "key": "part-d-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren"
+          },
+          {
+           "n": 4,
+           "title": "Märchen erkennen: Es war einmal …"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Sich im Medienangebot orientieren",
+       "key": "part-d-4-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wir besuchen die Bücherei"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
        "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen",
        "key": "part-d-4-3",
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -2321,6 +2537,28 @@
            "title": "Bildergeschichten: Was passiert als Nächstes?"
           }
          ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mein Lesetagebuch"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
         }
        ]
       },
@@ -2344,21 +2582,22 @@
            "title": "Ein Gedicht auswendig sprechen"
           }
          ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
+          }
+         ]
         }
        ]
       }
      ],
      "openParts": [
-      {
-       "code": "",
-       "title": "Über Textwissen verfügen",
-       "key": "part-d-4-1"
-      },
-      {
-       "code": "",
-       "title": "Sich im Medienangebot orientieren",
-       "key": "part-d-4-2"
-      },
       {
        "code": "",
        "title": "Digitale Formate und Umgebungen",
@@ -2369,6 +2608,29 @@
     {
      "title": "Sprache und Sprachgebrauch untersuchen",
      "items": [
+      {
+       "code": "",
+       "title": "Sprachliche Verständigung und sprachliche Vielfalt untersuchen — Sprachliche Verständigung als Form des Handelns",
+       "key": "part-d-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
+          }
+         ]
+        }
+       ]
+      },
       {
        "code": "",
        "title": "Sprachliche Verständigung und sprachliche Vielfalt untersuchen — Ausprägungen und Bedingungen sprachlicher Variation und Vielfalt",
@@ -2478,6 +2740,10 @@
           {
            "n": 5,
            "title": "Fragesätze schreiben"
+          },
+          {
+           "n": 7,
+           "title": "Der Begleiter: der, die, das und ein, eine"
           }
          ]
         },
@@ -2598,7 +2864,7 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -2624,6 +2890,33 @@
           {
            "n": 2,
            "title": "Rechtschreibregeln: doppelte Mitlaute, ck und ie"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
+          },
+          {
+           "n": 8,
+           "title": "Das Rechtschreibgespräch: Wie schreibt man das?"
           }
          ]
         }
@@ -2678,11 +2971,6 @@
       }
      ],
      "openParts": [
-      {
-       "code": "",
-       "title": "Sprachliche Verständigung und sprachliche Vielfalt untersuchen — Sprachliche Verständigung als Form des Handelns",
-       "key": "part-d-5-1"
-      },
       {
        "code": "",
        "title": "Sprachliche Verständigung und sprachliche Vielfalt untersuchen — Mündliche und schriftliche Kommunikation",
@@ -4243,10 +4531,10 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Deutsch für die Jahrgangsstufen 1 und 2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 112,
-    "taught": 45,
+    "taught": 46,
     "near": 1,
     "open": 5,
-    "lessons": 64,
+    "lessons": 75,
     "parts": 20,
     "partsTaught": 14
    },
@@ -4332,6 +4620,17 @@
           {
            "n": 6,
            "title": "Deutlich sprechen: b oder p, d oder t, g oder k?"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
           }
          ]
         }
@@ -4544,6 +4843,10 @@
           {
            "n": 2,
            "title": "Die fehlenden Wörter einer Geschichte"
+          },
+          {
+           "n": 7,
+           "title": "Wer bin ich? Das Rätseltier"
           }
          ]
         }
@@ -4556,7 +4859,7 @@
        "state": "taught",
        "counts": {
         "objectives": 11,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -4586,6 +4889,14 @@
           {
            "n": 2,
            "title": "Die fehlenden Wörter einer Geschichte"
+          },
+          {
+           "n": 7,
+           "title": "Wer bin ich? Das Rätseltier"
+          },
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
           }
          ]
         }
@@ -4643,6 +4954,17 @@
           {
            "n": 6,
            "title": "Ein Gedicht auswendig sprechen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
           }
          ]
         }
@@ -4779,6 +5101,25 @@
          ]
         },
         {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Schreibschrift: die kleinen Buchstaben"
+          },
+          {
+           "n": 2,
+           "title": "Schreibschrift: die großen Buchstaben"
+          },
+          {
+           "n": 4,
+           "title": "Sätze in Schreibschrift abschreiben"
+          }
+         ]
+        },
+        {
          "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
          "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
          "unitGrade": "2",
@@ -4809,6 +5150,17 @@
           {
            "n": 7,
            "title": "Einen Satz zu einem Bild schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Märchen nacherzählen"
           }
          ]
         },
@@ -5189,6 +5541,29 @@
           {
            "n": 2,
            "title": "Rechtschreibregeln: doppelte Mitlaute, ck und ie"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
           }
          ]
         }
@@ -6798,10 +7173,10 @@
    "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Deutsch für die Primarstufe in NRW, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 117,
-    "taught": 31,
-    "near": 2,
-    "open": 2,
-    "lessons": 70,
+    "taught": 32,
+    "near": 3,
+    "open": 1,
+    "lessons": 79,
     "parts": 14,
     "partsTaught": 10
    },
@@ -6863,6 +7238,17 @@
            "title": "Ein Gedicht auswendig sprechen"
           }
          ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
+          }
+         ]
         }
        ]
       },
@@ -6916,7 +7302,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -7022,6 +7408,17 @@
            "title": "Seltene Buchstaben: X x, Y y, Qu qu und C c"
           }
          ]
+        },
+        {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Sätze in Schreibschrift abschreiben"
+          }
+         ]
         }
        ]
       },
@@ -7043,6 +7440,17 @@
           {
            "n": 7,
            "title": "Einen Satz zu einem Bild schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Märchen nacherzählen"
           }
          ]
         },
@@ -7230,6 +7638,29 @@
            "title": "Zusammengesetzte Nomen"
           }
          ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
+          }
+         ]
         }
        ]
       }
@@ -7297,6 +7728,10 @@
           {
            "n": 2,
            "title": "Die fehlenden Wörter einer Geschichte"
+          },
+          {
+           "n": 7,
+           "title": "Wer bin ich? Das Rätseltier"
           }
          ]
         },
@@ -7308,6 +7743,30 @@
           {
            "n": 5,
            "title": "Wer ist gemeint? Pronomen im Satz"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Lesestrategien nutzen",
+       "key": "part-d-3-2",
+       "state": "near",
+       "counts": {
+        "objectives": 5,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
           }
          ]
         }
@@ -7362,11 +7821,6 @@
       }
      ],
      "openParts": [
-      {
-       "code": "",
-       "title": "Lesestrategien nutzen",
-       "key": "part-d-3-2"
-      },
       {
        "code": "",
        "title": "Inhalte präsentieren",
@@ -8669,10 +9123,10 @@
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 97,
-    "taught": 42,
+    "taught": 43,
     "near": 0,
     "open": 0,
-    "lessons": 67,
+    "lessons": 79,
     "parts": 5,
     "partsTaught": 5
    },
@@ -8737,6 +9191,17 @@
            "title": "Zu einer Geschichte malen: So stelle ich mir das vor"
           }
          ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
+          }
+         ]
         }
        ]
       },
@@ -8747,7 +9212,7 @@
        "state": "taught",
        "counts": {
         "objectives": 32,
-        "taught": 11
+        "taught": 12
        },
        "units": [
         {
@@ -8954,6 +9419,63 @@
           {
            "n": 6,
            "title": "Vorsilben: un-, ein-, aus- und um-"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Märchen nacherzählen"
+          }
+         ]
+        },
+        {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Schreibschrift: die kleinen Buchstaben"
+          },
+          {
+           "n": 2,
+           "title": "Schreibschrift: die großen Buchstaben"
+          },
+          {
+           "n": 3,
+           "title": "Eine zweite Schrift lesen: die Lateinische Ausgangsschrift"
+          },
+          {
+           "n": 4,
+           "title": "Sätze in Schreibschrift abschreiben"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
           }
          ]
         },
@@ -9177,6 +9699,17 @@
          ]
         },
         {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Eine zweite Schrift lesen: die Lateinische Ausgangsschrift"
+          }
+         ]
+        },
+        {
          "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
          "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
          "unitGrade": "2",
@@ -9192,6 +9725,14 @@
           {
            "n": 5,
            "title": "Ein Tier-Steckbrief"
+          },
+          {
+           "n": 7,
+           "title": "Wer bin ich? Das Rätseltier"
+          },
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
           }
          ]
         }
@@ -9252,6 +9793,17 @@
           {
            "n": 1,
            "title": "Eine Geschichte lesen und Fragen beantworten"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Gedicht auswendig lernen"
           }
          ]
         }

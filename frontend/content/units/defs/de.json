@@ -2136,6 +2136,59 @@
    ]
   },
   {
+   "id": "de2-miteinander-sprechen",
+   "slug": "miteinander-sprechen-und-zuhoeren-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Miteinander sprechen und zuhören",
+   "metaTitle": "Deutsch Klasse 2: Miteinander sprechen und zuhören",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden zu Rückfragen, Zuhören mit Hörauftrag, Gesprächsrollen, Stimme und Wirkung und höflichen Bitten, jede mit Lehrerhinweis.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:ask-to-clarify",
+     "types": [
+      "G2-655"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:listen-with-a-purpose",
+     "types": [
+      "G2-656"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-657"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:voice-and-effect",
+     "types": [
+      "G2-658"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:polite-requests",
+     "types": [
+      "G2-659"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "g2-sentences-and-grammar",
    "slug": "saetze-und-grammatik-klasse-2",
    "status": "live",
@@ -2143,7 +2196,7 @@
    "subject": "literacy",
    "title": "Sätze und Grammatik",
    "metaTitle": "Deutsch Klasse 2: Sätze und Grammatik | Unterrichtseinheit",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden zu Satzanfang und Satzzeichen, Wortarten, Einzahl und Mehrzahl, Personalformen der Verben und Fragesätzen.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 7 Stunden zu Satzanfang und Satzzeichen, Wortarten, Einzahl und Mehrzahl, Personalformen der Verben und Fragesätzen.",
    "weeks": 3,
    "lessons": [
     {
@@ -2183,6 +2236,22 @@
       "G2-356",
       "G2-357"
      ],
+     "activity": null
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-638"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-639"
+     ],
+     "tool": "picture-word-wall",
      "activity": null
     }
    ]
@@ -2243,6 +2312,210 @@
    ]
   },
   {
+   "id": "de2-buecher-und-maerchen",
+   "slug": "buecher-buecherei-und-maerchen-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Bücher, Bücherei und Märchen",
+   "metaTitle": "Deutsch Klasse 2: Bücher, Bücherei und Märchen",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zum Büchereibesuch, zum Buch-Steckbrief, zum Lesetagebuch, zu Märchenmerkmalen, zum Nacherzählen und zur eigenen Meinung.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:library-visit",
+     "types": [
+      "G2-663"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-664"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:reading-journal",
+     "types": [
+      "G2-665"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:fairy-tale-features",
+     "types": [
+      "G2-666"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:retell-with-starters",
+     "id": "2:retell-with-starters#maerchen-nacherzaehlen",
+     "types": [
+      "G2-667"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "1:opinion-and-reason",
+     "types": [
+      "G2-668"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de2-schreibschrift",
+   "slug": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+   "metaTitle": "Deutsch Klasse 2: Schreibschrift – Buchstaben, Wörter und Sätze",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden Schreibschrift: kleine und große Buchstaben, eine zweite Schrift lesen, Sätze abschreiben und Abschreiben in fünf Schritten.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#kleine-buchstaben",
+     "types": [
+      "G2-640"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:cursive-writing",
+     "id": "2:cursive-writing#grosse-buchstaben",
+     "types": [
+      "G2-641"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:read-cursive",
+     "types": [
+      "G2-387"
+     ],
+     "titles": {
+      "G2-387": "Schreibschrift lesen: Wörter in Lateinischer Ausgangsschrift"
+     },
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:cursive-sentences",
+     "types": [
+      "G3-401"
+     ],
+     "titles": {
+      "G3-401": "Sätze in Vereinfachter Ausgangsschrift abschreiben"
+     },
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:copy-correctly",
+     "types": [
+      "G2-642"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de2-rechtschreibstrategien",
+   "slug": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Rechtschreibstrategien: nachdenken und merken",
+   "metaTitle": "Deutsch Klasse 2: Rechtschreibstrategien – nachdenken und merken",
+   "metaDescription": "Vier Wochen Deutsch Klasse 2: 8 Stunden zu Verlängern und Ableiten, doppelten Mitlauten, ck und tz, ie, Dehnungs-h, ß und dem Rechtschreibgespräch.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:lengthen-to-spell",
+     "types": [
+      "G2-643"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:derive-to-spell",
+     "types": [
+      "G2-644"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#doppelte-mitlaute",
+     "types": [
+      "G2-645"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#ck-und-tz",
+     "types": [
+      "G2-646"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#langes-ie",
+     "types": [
+      "G2-647"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:tricky-words-could-would-should",
+     "types": [
+      "G2-648"
+     ],
+     "tool": "heart-words",
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#eszett",
+     "types": [
+      "G2-649"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-talk",
+     "types": [
+      "G2-650"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "de2-wortschatz",
    "slug": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
    "status": "live",
@@ -2250,8 +2523,8 @@
    "subject": "literacy",
    "title": "Wortschatz: gleiche Bedeutung und Wortfelder",
    "metaTitle": "Deutsch Klasse 2: Wortschatz – gleiche Bedeutung und Wortfelder",
-   "metaDescription": "Zwei Wochen Deutsch Klasse 2: 4 Stunden zu Wörtern mit gleicher Bedeutung, zu Abstufungen von schwach bis stark und zum Wortfeld „sagen“, jede mit Lehrerhinweis.",
-   "weeks": 2,
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 7 Stunden zu Wörtern mit gleicher Bedeutung, zu Abstufungen von schwach bis stark und zum Wortfeld „sagen“, jede mit Lehrerhinweis.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:synonyms",
@@ -2278,6 +2551,33 @@
      "types": [
       "G2-374"
      ]
+    },
+    {
+     "point": "1:words-by-category",
+     "types": [
+      "G2-651"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:two-meanings",
+     "types": [
+      "G2-652"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "K:bilingual-cards",
+     "types": [
+      "K-350"
+     ],
+     "titles": {
+      "K-350": "Zweisprachige Bildkarten: Deutsch und Englisch"
+     },
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2289,8 +2589,8 @@
    "subject": "literacy",
    "title": "Geschichten, Steckbriefe und Schreibschrift",
    "metaTitle": "Deutsch Klasse 2: Geschichten, Steckbriefe und Schreibschrift",
-   "metaDescription": "Drei Wochen Deutsch Klasse 2: 6 Stunden zum Lesen mit Fragen, zu Lückengeschichten, zum Schreiben zu Bildern, zum Tier-Steckbrief und zur Schreibschrift.",
-   "weeks": 3,
+   "metaDescription": "Fünf Wochen Deutsch Klasse 2: 11 Stunden zum Lesen mit Fragen, zu Lückengeschichten, zum Schreiben zu Bildern, zum Tier-Steckbrief und zur Schreibschrift.",
+   "weeks": 5,
    "lessons": [
     {
      "point": "2:read-and-answer",
@@ -2345,6 +2645,146 @@
       "G2-377": "Schreibschrift üben: i, u und t",
       "G2-385": "Buchstabenverbindungen in Schreibschrift"
      }
+    },
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-660"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:animal-poster",
+     "types": [
+      "G2-661"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-662"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de2-erzaehlen-und-briefe",
+   "slug": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Erzählen, einladen und Briefe schreiben",
+   "metaTitle": "Deutsch Klasse 2: Erzählen, einladen und Briefe schreiben",
+   "metaDescription": "Drei Wochen Deutsch Klasse 2: 5 Stunden zum Erzählen eines Erlebnisses, zum Überarbeiten, zur Rückmeldung in der Schreibkonferenz, zur Einladung und zum Brief.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:true-story-plan-draft",
+     "types": [
+      "G2-669"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-670"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:revise-edit-story",
+     "id": "2:revise-edit-story#rueckmeldung-geben",
+     "types": [
+      "G2-671"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:write-an-invitation",
+     "types": [
+      "G2-672"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:friendly-letter",
+     "types": [
+      "G2-673"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de2-gedichte-und-fluessig-lesen",
+   "slug": "gedichte-und-fluessig-lesen-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Gedichte und flüssig lesen",
+   "metaTitle": "Deutsch Klasse 2: Gedichte und flüssig lesen",
+   "metaDescription": "Zwei Wochen Deutsch Klasse 2: 4 Stunden zu Strophe, Vers und Reim, zum Auswendiglernen eines Gedichts, zum Lesen in Sinnschritten und zum Lesetandem.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "2:poem-parts",
+     "types": [
+      "G2-674"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "1:recite-poem",
+     "id": "1:recite-poem#gedicht-auswendig-lernen",
+     "types": [
+      "G2-675"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-653"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "2:partner-reading",
+     "types": [
+      "G2-654"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2483,10 +2923,16 @@
    "metaTitle": "Deutsch Klasse 2: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
    "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 2 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
    "units": [
+    "de2-miteinander-sprechen",
     "g2-sentences-and-grammar",
     "g2-spelling-and-word-building",
     "de2-wortschatz",
-    "g2-stories-facts-and-writing"
+    "g2-stories-facts-and-writing",
+    "de2-buecher-und-maerchen",
+    "de2-schreibschrift",
+    "de2-rechtschreibstrategien",
+    "de2-erzaehlen-und-briefe",
+    "de2-gedichte-und-fluessig-lesen"
    ]
   }
  ]

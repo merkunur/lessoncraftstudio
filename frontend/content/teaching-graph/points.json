@@ -7370,7 +7370,8 @@
    "skill": "Learn a short poem by heart, line by line with picture cues, and say it aloud",
    "code": "READINESS:recite",
    "types": [
-    "G1-692"
+    "G1-692",
+    "G2-675"
    ],
    "families": [
     "rhyming-words"
@@ -7666,7 +7667,8 @@
    "code": "W.1.1",
    "types": [
     "G1-618",
-    "G1-619"
+    "G1-619",
+    "G2-668"
    ],
    "families": [
     "reading-comprehension",
@@ -9030,7 +9032,8 @@
    "skill": "Retell a picture story in order with time-order starters (First, Next, Then, At the end)",
    "code": "W.2.3",
    "types": [
-    "G2-378"
+    "G2-378",
+    "G2-667"
    ],
    "families": [
     "story-sequencing"
@@ -9059,9 +9062,11 @@
    "types": [
     "G2-571",
     "G2-572",
-    "G2-573"
+    "G2-573",
+    "G2-669"
    ],
    "families": [
+    "picture-writing",
     "reading-comprehension",
     "sentence-building"
    ],
@@ -9081,10 +9086,13 @@
    "code": "W.2.5",
    "types": [
     "G2-574",
-    "G2-575"
+    "G2-575",
+    "G2-670",
+    "G2-671"
    ],
    "families": [
     "capitals-punctuation",
+    "picture-writing",
     "sentence-building"
    ],
    "activities": [],
@@ -9148,7 +9156,8 @@
    "code": "RI.2.5",
    "types": [
     "G2-520",
-    "G2-523"
+    "G2-523",
+    "G2-660"
    ],
    "families": [
     "reading-comprehension"
@@ -9256,6 +9265,46 @@
    ]
   },
   {
+   "id": "2:animal-poster",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Plan a poster about an animal with a big title, a labelled picture and short keywords that can be read from afar, and check it against a list",
+   "code": "READINESS:animal-poster",
+   "types": [
+    "G2-661"
+   ],
+   "families": [
+    "animal-fact-file"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 179,
+   "prerequisites": []
+  },
+  {
+   "id": "2:present-with-cue-cards",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Present an animal freely from three keyword cards and a poster, loud and clear, looking at the listeners, while a partner ticks a talk checklist",
+   "code": "READINESS:present-with-cue-cards",
+   "types": [
+    "G2-662"
+   ],
+   "families": [
+    "animal-fact-file"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 180,
+   "prerequisites": []
+  },
+  {
    "id": "2:plan-informative-piece",
    "grade": "2",
    "subject": "literacy",
@@ -9274,7 +9323,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 181,
    "prerequisites": []
   },
   {
@@ -9296,7 +9345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 180,
+   "order": 182,
    "prerequisites": []
   },
   {
@@ -9318,7 +9367,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -9340,7 +9389,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -9361,7 +9410,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -9383,7 +9432,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 186,
+   "prerequisites": []
+  },
+  {
+   "id": "2:library-visit",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Find one's way in a library by its plan and its shelf signs, find books by topic, copy a title and read the lending rules",
+   "code": "READINESS:library-visit",
+   "types": [
+    "G2-663"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 187,
+   "prerequisites": []
+  },
+  {
+   "id": "2:book-profile",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Find the title, the author and the illustrator on a book cover and write a book profile with the main character, the setting and what the book is about",
+   "code": "READINESS:book-profile",
+   "types": [
+    "G2-664"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 188,
+   "prerequisites": []
+  },
+  {
+   "id": "2:reading-journal",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Keep a reading journal of one's own book: the date, the pages read, what happened, what one liked and what one wonders",
+   "code": "READINESS:reading-journal",
+   "types": [
+    "G2-665"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 189,
+   "prerequisites": []
+  },
+  {
+   "id": "2:fairy-tale-features",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Recognise a fairy tale by its features (the opening and closing formula, magic, good and bad characters, the numbers three and seven, talking animals, a good ending)",
+   "code": "READINESS:fairy-tale-features",
+   "types": [
+    "G2-666"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 190,
+   "prerequisites": []
+  },
+  {
+   "id": "2:poem-parts",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Name the parts of a poem, stanza, line and rhyme, count them, mark the rhyming words and add a stanza with rhyming words",
+   "code": "READINESS:poem-parts",
+   "types": [
+    "G2-674"
+   ],
+   "families": [
+    "rhyming-words"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -9405,7 +9554,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 192,
+   "prerequisites": []
+  },
+  {
+   "id": "2:ask-to-clarify",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Notice when one has not understood what someone said (too fast, too quiet, an unknown word, no place named) and ask back with the fitting question",
+   "code": "READINESS:ask-to-clarify",
+   "types": [
+    "G2-655"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 193,
+   "prerequisites": []
+  },
+  {
+   "id": "2:listen-with-a-purpose",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Read a listening task before a text is read aloud, listen twice with it in mind, note what it asked for and tell what helped one listen",
+   "code": "READINESS:listen-with-a-purpose",
+   "types": [
+    "G2-656"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 194,
+   "prerequisites": []
+  },
+  {
+   "id": "2:discussion-roles",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Take a role in a group talk (talk leader, timekeeper, rule keeper, listener) with a role card, and keep a tally of how the talk rules were kept",
+   "code": "READINESS:discussion-roles",
+   "types": [
+    "G2-657"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 195,
+   "prerequisites": []
+  },
+  {
+   "id": "2:voice-and-effect",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Say a sentence loud or soft, fast or slow, glad, sad or afraid as its situation needs, and hear how the voice changes what the listener understands",
+   "code": "READINESS:voice-and-effect",
+   "types": [
+    "G2-658"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 196,
+   "prerequisites": []
+  },
+  {
+   "id": "2:polite-requests",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Tell an order from a polite request, say how each one makes the listener feel, and turn orders into requests with please, could you and thank you",
+   "code": "READINESS:polite-requests",
+   "types": [
+    "G2-659"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -9426,7 +9675,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -9447,7 +9696,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -9459,17 +9708,39 @@
    "code": "L.2.2.b",
    "types": [
     "G2-561",
-    "G2-562"
+    "G2-562",
+    "G2-673"
    ],
    "families": [
     "capitals-punctuation",
-    "sentence-building"
+    "sentence-building",
+    "write-the-word"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 200,
+   "prerequisites": []
+  },
+  {
+   "id": "2:write-an-invitation",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write an invitation that answers the five questions (who invites, what for, when, where, what to bring) with a greeting and a closing",
+   "code": "READINESS:write-an-invitation",
+   "types": [
+    "G2-672"
+   ],
+   "families": [
+    "write-the-word"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 201,
    "prerequisites": []
   },
   {
@@ -9490,7 +9761,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -9512,7 +9783,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 203,
    "prerequisites": []
   },
   {
@@ -9535,7 +9806,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 204,
    "prerequisites": []
   },
   {
@@ -9557,7 +9828,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 205,
    "prerequisites": []
   },
   {
@@ -9580,7 +9851,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 193,
+   "order": 206,
    "prerequisites": []
   },
   {
@@ -9602,7 +9873,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 194,
+   "order": 207,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -9629,7 +9900,7 @@
     311
    ],
    "verdict": "partial",
-   "order": 195,
+   "order": 208,
    "prerequisites": [
     "2:synonyms",
     "1:shades-of-meaning"
@@ -9656,7 +9927,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 196,
+   "order": 209,
    "prerequisites": [
     "2:root-words"
    ]
@@ -9681,7 +9952,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 197,
+   "order": 210,
    "prerequisites": [
     "3:person-words",
     "2:verb-forms"
@@ -9705,7 +9976,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 211,
    "prerequisites": []
   },
   {
@@ -9727,7 +9998,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 199,
+   "order": 212,
    "prerequisites": []
   },
   {
@@ -9748,7 +10019,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -9769,7 +10040,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 201,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -9790,7 +10061,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 215,
    "prerequisites": []
   },
   {
@@ -9811,7 +10082,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 203,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -9832,7 +10103,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 217,
    "prerequisites": []
   },
   {
@@ -9853,7 +10124,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 205,
+   "order": 218,
    "prerequisites": []
   },
   {
@@ -9874,7 +10145,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 219,
    "prerequisites": []
   },
   {
@@ -9895,7 +10166,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 220,
    "prerequisites": []
   },
   {
@@ -9916,7 +10187,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 221,
    "prerequisites": []
   },
   {
@@ -9938,7 +10209,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -9959,7 +10230,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 223,
    "prerequisites": []
   },
   {
@@ -9981,7 +10252,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 224,
    "prerequisites": []
   },
   {
@@ -10003,7 +10274,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 225,
    "prerequisites": []
   },
   {
@@ -10024,7 +10295,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 226,
    "prerequisites": []
   },
   {
@@ -10045,7 +10316,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 227,
    "prerequisites": []
   },
   {
@@ -10066,7 +10337,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 215,
+   "order": 228,
    "prerequisites": []
   },
   {
@@ -10087,7 +10358,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 216,
+   "order": 229,
    "prerequisites": []
   },
   {
@@ -10109,7 +10380,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 217,
+   "order": 230,
    "prerequisites": []
   },
   {
@@ -10131,7 +10402,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 231,
    "prerequisites": []
   },
   {
@@ -10153,7 +10424,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 232,
    "prerequisites": []
   },
   {
@@ -10175,7 +10446,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 220,
+   "order": 233,
    "prerequisites": []
   },
   {
@@ -10196,7 +10467,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 221,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -10217,7 +10488,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 222,
+   "order": 235,
    "prerequisites": []
   },
   {
@@ -10238,7 +10509,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -10259,7 +10530,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 224,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -10280,7 +10551,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 238,
    "prerequisites": []
   },
   {
@@ -10302,7 +10573,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 239,
    "prerequisites": []
   },
   {
@@ -10324,7 +10595,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -10345,7 +10616,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 241,
    "prerequisites": []
   },
   {
@@ -10366,7 +10637,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 242,
    "prerequisites": []
   },
   {
@@ -10387,7 +10658,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 230,
+   "order": 243,
    "prerequisites": []
   },
   {
@@ -10408,7 +10679,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 231,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -10430,7 +10701,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -10451,7 +10722,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 233,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -10472,7 +10743,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 234,
+   "order": 247,
    "prerequisites": []
   },
   {

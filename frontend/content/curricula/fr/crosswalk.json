@@ -3828,6 +3828,14 @@
    ],
    "by": "authored"
   },
+  "2:animal-poster": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:present-with-cue-cards": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:plan-informative-piece": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3852,7 +3860,47 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:library-visit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:book-profile": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:reading-journal": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:fairy-tale-features": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:poem-parts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:build-on-others-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:ask-to-clarify": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:listen-with-a-purpose": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:discussion-roles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:voice-and-effect": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:polite-requests": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3865,6 +3913,10 @@
    "by": "authored"
   },
   "2:friendly-letter": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:write-an-invitation": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4903,10 +4955,6 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "K:our-flag": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
   "K:transport-flying": {
    "rows": [
     {
@@ -4936,6 +4984,10 @@
    "by": "authored"
   },
   "K:goods-and-services": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:our-flag": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

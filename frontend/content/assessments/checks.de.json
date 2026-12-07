@@ -3221,6 +3221,196 @@
    }
   },
   {
+   "unit": "g3-time-temperature-mass-volume",
+   "slug": "zeit-temperatur-gewicht-und-hohlmasse-klasse-3",
+   "status": "pilot",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vormittag und Nachmittag: 3 Uhr und 15 Uhr",
+     "type": "G3-355",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Wie viel Zeit ist vergangen?",
+     "type": "G3-344",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Zeit dazurechnen und abziehen",
+     "type": "G3-356",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Das Thermometer ablesen",
+     "type": "G3-345",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Messbecher ablesen: Milliliter",
+     "type": "G2-260",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    1,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "dac52d1f79931966"
+      ],
+      [
+       "c587db73cbbabfd8"
+      ],
+      [
+       "dd28967f7c55005a"
+      ],
+      [
+       "e2f0b0491b982931"
+      ],
+      [
+       "4d7a714a1feaae92"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w:w w:w w:w"
+      ],
+      [
+       "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
+      ],
+      [
+       "write 1"
+      ],
+      [
+       "°w w w w w w w w w w ? °w"
+      ],
+      [
+       "w w w w w w ? w"
+      ]
+     ],
+     "sizes": [
+      [
+       17
+      ],
+      [
+       12
+      ],
+      [
+       0
+      ],
+      [
+       40
+      ],
+      [
+       1000
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "671c83c6c6c3f46b"
+      ],
+      [
+       "5d0e416bb28d2941"
+      ],
+      [
+       "dfa3c763e84db730"
+      ],
+      [
+       "7470e0f9c4b72854"
+      ],
+      [
+       "beadee24ce739d31"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w w w w:w w:w w:w"
+      ],
+      [
+       "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
+      ],
+      [
+       "write 1"
+      ],
+      [
+       "°w w w w w w w w w w ? °w"
+      ],
+      [
+       "w w w w w w ? w"
+      ]
+     ],
+     "sizes": [
+      [
+       18
+      ],
+      [
+       12
+      ],
+      [
+       0
+      ],
+      [
+       40
+      ],
+      [
+       1000
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "g3-area-perimeter-volume",
    "slug": "flaecheninhalt-umfang-und-wuerfelgebaeude-klasse-3",
    "status": "live",
@@ -4244,20 +4434,22 @@
     }
    ],
    "notCovered": [
-    5
+    5,
+    6,
+    7
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "4785e9c528940ab8"
+       "514e386de682bc8a"
       ],
       [
-       "7482348e4566480c"
+       "6c16613d26e4adb6"
       ],
       [
-       "88f48070535c383c"
+       "ee8c593480fa4547"
       ],
       [
        "e4248bc6409a6773",
@@ -4314,13 +4506,13 @@
      "pages": 2,
      "cards": [
       [
-       "7364066b4d41ec22"
+       "42413a37e0ada624"
       ],
       [
-       "91a839c1452c4cf2"
+       "db314c8c08d78804"
       ],
       [
-       "8a0f78e8beb46f1d"
+       "de3519ecd35407a3"
       ],
       [
        "0d59f99914187998",
@@ -4576,7 +4768,11 @@
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
    "forms": {
     "A": {
      "pages": 2,
@@ -4758,7 +4954,12 @@
    ],
    "notCovered": [
     3,
-    4
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
    ],
    "forms": {
     "A": {
@@ -4771,7 +4972,7 @@
        "cd195fdbd37e3c85"
       ],
       [
-       "895cd1a688d25603"
+       "5a558dd5ff02a32c"
       ],
       [
        "cdbef5fec277ea70",
@@ -4786,7 +4987,7 @@
        null
       ],
       [
-       0
+       1
       ],
       [
        null,
@@ -4834,7 +5035,7 @@
        "d83969d258a8ecdb"
       ],
       [
-       "97b7d294df226b31"
+       "7410637905b8f6c4"
       ],
       [
        "ef0b3f7bf0d1bf2a",
@@ -4849,7 +5050,7 @@
        null
       ],
       [
-       2
+       0
       ],
       [
        null,

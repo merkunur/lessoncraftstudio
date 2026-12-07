@@ -158,6 +158,10 @@ table { border-collapse: collapse; width: 100%; }
 /* a sheet still over its foot without that box (its teacher note would run into the footer's rule): the note is set a
    little smaller, never cut (2026-11-24) */
 .lesson.squeeze .note { margin-top: 4mm; padding: 3mm 4mm; font-size: 10.5pt; line-height: 1.38; }
+/* still over (a long German note, 2026-12-07): the note and the hand-out list a step smaller again, never cut */
+.lesson.squeeze2 .note { margin-top: 3mm; padding: 2.5mm 3.5mm; font-size: 10pt; line-height: 1.32; }
+.lesson.squeeze2 .need li { padding-top: 0.8mm; padding-bottom: 0.8mm; }
+.lesson.squeeze2 .cols { margin-top: 3mm; }
 .lesson.squeeze .note dt { margin-top: 1.6mm; }
 .lesson .no { font-size: 11pt; font-weight: 700; color: #146b5e; letter-spacing: 0.04em; text-transform: uppercase; }
 .lesson h2 { font-size: 24pt; margin-top: 1mm; }
@@ -247,7 +251,7 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
     let over = await runsOver();
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tight')); over = await runsOver(); }
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tighter')); over = await runsOver(); }
-    for (const cls of ['tight', 'nomine', 'squeeze']) {
+    for (const cls of ['tight', 'nomine', 'squeeze', 'squeeze2']) {
       const sheets = over.filter((o) => o.sheet > 1).map((o) => o.sheet);
       if (!sheets.length) break;
       await page.evaluate((list, c) => { const all = [...document.querySelectorAll('section.page')]; for (const n of list) if (all[n - 1].classList.contains('lesson')) all[n - 1].classList.add(c); }, sheets, cls);

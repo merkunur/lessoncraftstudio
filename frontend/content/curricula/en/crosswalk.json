@@ -3913,6 +3913,14 @@
    ],
    "by": "review"
   },
+  "2:animal-poster": {
+   "none": "the point names no standard of these documents (\"READINESS:animal-poster\")",
+   "by": "code"
+  },
+  "2:present-with-cue-cards": {
+   "none": "the point names no standard of these documents (\"READINESS:present-with-cue-cards\")",
+   "by": "code"
+  },
   "2:plan-informative-piece": {
    "rows": [
     {
@@ -3973,6 +3981,26 @@
    ],
    "by": "code"
   },
+  "2:library-visit": {
+   "none": "the point names no standard of these documents (\"READINESS:library-visit\")",
+   "by": "code"
+  },
+  "2:book-profile": {
+   "none": "the point names no standard of these documents (\"READINESS:book-profile\")",
+   "by": "code"
+  },
+  "2:reading-journal": {
+   "none": "the point names no standard of these documents (\"READINESS:reading-journal\")",
+   "by": "code"
+  },
+  "2:fairy-tale-features": {
+   "none": "the point names no standard of these documents (\"READINESS:fairy-tale-features\")",
+   "by": "code"
+  },
+  "2:poem-parts": {
+   "none": "the point names no standard of these documents (\"READINESS:poem-parts\")",
+   "by": "code"
+  },
   "2:build-on-others-talk": {
    "rows": [
     {
@@ -3981,6 +4009,26 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:ask-to-clarify": {
+   "none": "the point names no standard of these documents (\"READINESS:ask-to-clarify\")",
+   "by": "code"
+  },
+  "2:listen-with-a-purpose": {
+   "none": "the point names no standard of these documents (\"READINESS:listen-with-a-purpose\")",
+   "by": "code"
+  },
+  "2:discussion-roles": {
+   "none": "the point names no standard of these documents (\"READINESS:discussion-roles\")",
+   "by": "code"
+  },
+  "2:voice-and-effect": {
+   "none": "the point names no standard of these documents (\"READINESS:voice-and-effect\")",
+   "by": "code"
+  },
+  "2:polite-requests": {
+   "none": "the point names no standard of these documents (\"READINESS:polite-requests\")",
    "by": "code"
   },
   "2:plan-an-opinion": {
@@ -4011,6 +4059,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:write-an-invitation": {
+   "none": "the point names no standard of these documents (\"READINESS:write-an-invitation\")",
    "by": "code"
   },
   "2:capitals-special-names": {
@@ -5870,16 +5922,6 @@
    ],
    "by": "review"
   },
-  "K:our-flag": {
-   "rows": [
-    {
-     "id": "D2.Civ.5.K-2",
-     "rel": "prepares",
-     "grade": "K-2"
-    }
-   ],
-   "by": "review"
-  },
   "K:transport-flying": {
    "rows": [
     {
@@ -5929,6 +5971,16 @@
    "rows": [
     {
      "id": "D2.Eco.3.K-2",
+     "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:our-flag": {
+   "rows": [
+    {
+     "id": "D2.Civ.5.K-2",
      "rel": "prepares",
      "grade": "K-2"
     }

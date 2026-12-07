@@ -5415,5 +5415,158 @@
   "G2-675": {
     "title": "Ein Gedicht auswendig lernen",
     "instruction": "Lerne das Gedicht Stufe für Stufe: lesen, mit Bildern sprechen, mit Anfangswörtern sprechen, ganz frei sprechen. Kreuze jede Stufe auf der Lern-Treppe an."
+  },
+  "G3-653": {
+    "title": "Nomen mit -ung, -heit und -keit",
+    "instruction": "Welche Nachsilbe passt: -ung oder -heit? Kreise sie ein und schreibe das Nomen mit „die“ auf. Bilde dann in jedem Satz das Nomen aus dem Wort am Anfang der Zeile.",
+    "printTitle": "Nomen mit -⁠ung, -⁠heit und -⁠keit"
+  },
+  "G3-654": {
+    "title": "Präsens und Präteritum: Was ist jetzt, was war?",
+    "instruction": "Schreibe zu jedem Verb die Form von gestern und die Form von heute. Achte auf die Person vor dem Schreibfeld. Setze dann in jeden Satz das Verb in der richtigen Zeitform ein."
+  },
+  "G3-655": {
+    "title": "Unregelmäßige Verben im Präteritum: ging, sah, kam",
+    "instruction": "Schneide die Memory-Karten aus und spiele mit einem Partnerkind. Setze dann die Verben im Präteritum in die Geschichte ein."
+  },
+  "G3-656": {
+    "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen",
+    "instruction": "Unterstreiche in den Sprechblasen die Form von haben oder sein blau und das Partizip rot. Kreise in der Tabelle „habe“ oder „bin“ ein und schreibe das Partizip auf."
+  },
+  "G3-657": {
+    "title": "Adjektive steigern: groß, größer, am größten",
+    "instruction": "Schreibe unter jede Treppe die Vergleichsstufe und die Höchststufe. Achte auf den Umlaut. Fülle die Tabelle aus und setze „als“ oder „wie“ ein."
+  },
+  "G3-658": {
+    "title": "Nomen für Gefühle: Wörter, die man nicht anfassen kann",
+    "instruction": "Schreibe zu jedem Gesicht das passende Nomen aus dem Wortspeicher mit Begleiter auf. Schreibe dann die Sätze richtig ab: Mach die Begleiterprobe und schreibe die Nomen groß."
+  },
+  "G3-659": {
+    "title": "Die Umstellprobe: Satzglieder finden",
+    "instruction": "Schneide die Wörter aus und lege daraus Sätze. Schreibe zwei verschiedene Sätze auf. Rahme die Satzglieder ein: Wörter, die zusammenbleiben, gehören in einen Rahmen."
+  },
+  "G3-660": {
+    "title": "Das Prädikat: das Verb im Satz",
+    "instruction": "Male in jedem Satz das Prädikat rot an. Hat es zwei Teile, malst du beide an. Schreibe die Grundform auf und ergänze die Regel."
+  },
+  "G3-661": {
+    "title": "Das Subjekt: Wer oder was?",
+    "instruction": "Frage bei jedem Satz: Wer oder was? Das Subjekt steht nicht immer vorn. Male das Subjekt blau und das Prädikat rot an. Schreibe das Subjekt auf."
+  },
+  "G3-662": {
+    "title": "Das Komma bei Aufzählungen",
+    "instruction": "Schau, was in jedem Behälter ist. Schreibe einen Satz mit Kommas, der alles aufzählt. Setze dann in den Sätzen die Kommas in die Kästchen. In jedem Satz bleibt ein Kästchen leer."
+  },
+  "G3-663": {
+    "title": "Wörtliche Rede: Redezeichen setzen",
+    "instruction": "Male in jedem Satz das Gesagte gelb an. Setze die Redezeichen in die Kästchen. Das Satzzeichen findest du in der Sprechblase."
+  },
+  "G3-664": {
+    "title": "Wörtliche Rede: Begleitsatz vorn und hinten",
+    "instruction": "Steht der Begleitsatz vorn (A) oder hinten (B)? Schreibe A oder B. Stelle zwei Begleitsätze nach hinten. Setze dann die Wörter aus dem Wortfeld „sagen“ ein."
+  },
+  "G3-665": {
+    "title": "Das Wörterbuch: nach dem Abc suchen",
+    "instruction": "Lies die Wörterbuchseite und beantworte die Suchaufträge. Nummeriere die Wörter nach dem Abc: Achte auf den zweiten Buchstaben. Suche sie in deinem Wörterbuch und schreibe die Seite auf."
+  },
+  "G3-666": {
+    "title": "Wörter in der Grundform nachschlagen",
+    "instruction": "Lies den Text. Schreibe zu jedem markierten Wort die Grundform auf: bei Nomen die Einzahl, bei Verben die Grundform (sie endet auf -en oder -n). Schlage sie nach, schreibe die Seite auf und mache ein Häkchen."
+  },
+  "G3-667": {
+    "title": "Fremdwörter richtig schreiben",
+    "instruction": "Lies die Merkwortkarten und kreise die besondere Stelle ein. Schneide die Karten aus. Decke sie zu und setze die besondere Stelle ein."
+  },
+  "G3-668": {
+    "title": "Der Fehlerdetektiv: meinen Text prüfen",
+    "instruction": "Prüfe den Text mit der Checkliste. Im Text stecken zehn Fehler. Schreibe das richtige Wort darüber und die Nummer des Schritts daneben."
+  },
+  "G3-669": {
+    "title": "Wörter mit ver- und vor-",
+    "instruction": "Baue die Wörter aus ver- oder vor- und dem Verb und schreibe sie auf. Setze dann „ver“ oder „vor“ in die Sätze ein."
+  },
+  "G3-670": {
+    "title": "Vor dem Lesen: Was weiß ich schon über Fledermäuse?",
+    "instruction": "Lies nur die Überschrift und schau die Bilder an. Schreibe dein Leseziel auf und fülle die Spalten K und W in Stichwörtern aus. Lies dann den Text auf Seite 2 und fülle die Spalte L aus."
+  },
+  "G3-671": {
+    "title": "Beim Lesen: Schlüsselwörter markieren",
+    "instruction": "Lies dein Leseziel und dann alle vier Absätze, auch die auf Seite 2. Kreise in jedem Absatz höchstens fünf Schlüsselwörter ein. Unterstreiche unbekannte Wörter und erkläre sie am Rand oder setze ein Fragezeichen."
+  },
+  "G3-672": {
+    "title": "Nach dem Lesen: Das Wichtigste wiedergeben",
+    "instruction": "Lies den Text über das Eichhörnchen. Schreibe über jeden Absatz eine eigene Zwischenüberschrift. Unterstreiche in jedem Absatz den wichtigsten Satz. Fülle auf Seite 2 den Spickzettel aus."
+  },
+  "G3-673": {
+    "title": "Texte informieren, leiten an oder regeln",
+    "instruction": "Lies die sechs Texte. Informiert der Text, leitet er an oder regelt er etwas? Kreuze das passende Zeichen an. Unterstreiche in den Anleitungen die Nummern und die Befehlswörter und in den Regeln muss, darf und erlaubt."
+  },
+  "G3-674": {
+    "title": "Wo finde ich Informationen? Quellen nutzen",
+    "instruction": "Wo findest du die Antwort auf jede der acht Fragen? Schreibe ein oder zwei Buchstaben in die Kästchen und begründe eine Wahl. Schlage eine Frage im Kinderlexikon nach und schreibe Titel und Seite auf."
+  },
+  "G3-675": {
+    "title": "Einen Sachtext schreiben: vom Cluster zum Text",
+    "instruction": "Schneide die acht Karten aus und klebe jede an den passenden Ast. Schreibe dann auf Seite 2 mit eigenen Worten: zu jedem Ast einen Absatz mit Zwischenüberschrift. Male ein Bild und schreibe eine Bildunterschrift."
+  },
+  "G3-676": {
+    "title": "Ein Buch auswählen: Cover und Klappentext",
+    "instruction": "Kreuze an, was du gern liest. Lies die vier Cover und die Klappentexte. Finde das Sachbuch, wähle ein Buch für dich und schreibe, warum."
+  },
+  "G3-677": {
+    "title": "Ein Buch vorstellen",
+    "instruction": "Plane die Vorstellung deines Buches. Schreibe auf jede Karte nur Stichwörter. Gib dem Buch Sterne und übe mit der Checkliste."
+  },
+  "G3-678": {
+    "title": "Ein literarisches Gespräch führen",
+    "instruction": "Lies die Geschichte auf Seite 2. Wähle zwei Gesprächskarten und schreibe vor dem Gespräch auf, was du denkst. Schreibe nach dem Gespräch auf, was ein anderes Kind gesagt hat."
+  },
+  "G3-679": {
+    "title": "Wie fühlt sich Lotta? Mich in eine Figur hineinversetzen",
+    "instruction": "Lies die Geschichte auf Seite 2. Schreibe auf, was Lotta denkt und wie sie sich fühlt, als sie neben der Bühne sitzt. Schreibe auf, woran du das im Text merkst."
+  },
+  "G3-680": {
+    "title": "Ein Hörbuch hören: mein Hörprotokoll",
+    "instruction": "Hör dir das Hörbuch gut an. Schreibe zu jedem Zeichen ein Stichwort und schreibe die Geräusche auf. Male deine Lieblingsszene."
+  },
+  "G3-681": {
+    "title": "Ein Kurzreferat vorbereiten",
+    "instruction": "Wähle ein eigenes Thema und schreibe drei Fragen dazu auf. Sammle Informationen, schreibe Stichwörter auf deine vier Karten und übe dein Referat dreimal."
+  },
+  "G3-682": {
+    "title": "Rückmeldung zu einem Vortrag geben",
+    "instruction": "Hör dem Vortrag gut zu. Kreise bei jedem Satz ein Gesicht ein. Schreibe auf, was besonders gut war, und gib einen Tipp für das nächste Mal."
+  },
+  "G3-683": {
+    "title": "Ein Interview führen",
+    "instruction": "Kreuze bei jeder Frage an: offene Frage oder Ja-Nein-Frage. Schreibe acht eigene Fragen in der Sie-Form. Notiere die Antworten in Stichwörtern."
+  },
+  "G3-684": {
+    "title": "Geschichte, Gedicht oder Theaterszene?",
+    "instruction": "Lies die drei Texte auf Seite 2. Kreuze in der Tabelle an, was jeder Text hat. Kreuze an, welche Textart es ist, und begründe mit einem Merkmal."
+  },
+  "G3-685": {
+    "title": "Gedichte untersuchen: Reim, Vergleich und Wiederholung",
+    "instruction": "Lies die beiden Gedichte. Schreibe hinter jeden Vers den Reimbuchstaben und kreuze die Reimform an. Unterstreiche einen Vergleich und eine Wiederholung. Schreibe drei eigene Vergleiche."
+  },
+  "G3-686": {
+    "title": "Einen Text zum Vorlesen vorbereiten",
+    "instruction": "Setze im Text alle Vorlesezeichen: Pausen, Betonungen, Pfeile, lauter und leiser. Übe dreimal mit einem Partnerkind."
+  },
+  "G3-687": {
+    "title": "Meinen Lieblingstext vorlesen",
+    "instruction": "Such dir eine Stelle aus deinem Lieblingsbuch aus. Plane eine kurze Einleitung, fülle den Plan aus und übe. Zwei Zuhörer füllen den Bogen auf Seite 2 aus."
+  },
+  "G3-688": {
+    "title": "Standbilder bauen",
+    "instruction": "Lies die drei Szenen. Plane zu jeder Szene ein Standbild mit Strichfiguren. Schreibt auf, wer wen spielt, und überlegt, wie Gesicht und Haltung das Gefühl zeigen."
+  },
+  "G3-689": {
+    "title": "Ein kleines Theaterstück: Der Löwe und die Maus",
+    "instruction": "Lies das Theaterheft. Zähle, wie oft jede Rolle spricht. Wähle eine große Rolle und markiere deine Sätze und die Wörter, die du betonst. Kreuze an, welche Dinge ihr braucht."
+  },
+  "G3-690": {
+    "title": "Meine Lernlandkarte: Was ich in Klasse 3 gelernt habe",
+    "instruction": "Male jede Insel in der Farbe an, die zu dir passt. Schreibe dann zu den Satzanfängen."
   }
 }

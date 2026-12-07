@@ -7373,5 +7373,157 @@
   "G2-675": {
     "title": "Learning a Poem by Heart (German)",
     "instruction": "Learn the poem step by step: read, say it with pictures, say it with first words, say it by heart. Tick each step on the learning stairs."
+  },
+  "G3-653": {
+    "title": "Nouns with -ung, -heit and -keit (German)",
+    "instruction": "Which suffix fits: -ung or -heit? Circle it and write the noun with \"die\". Then, in each sentence, make the noun from the word at the start of the line."
+  },
+  "G3-654": {
+    "title": "Present and Simple Past: Now and Then (German)",
+    "instruction": "For each verb, write the form for yesterday and the form for today. Look at the person in front of the writing line. Then put the verb into each sentence in the right tense."
+  },
+  "G3-655": {
+    "title": "Irregular Verbs in the Simple Past (German)",
+    "instruction": "Cut out the memory cards and play with a partner. Then put the verbs into the story in the simple past."
+  },
+  "G3-656": {
+    "title": "The Present Perfect with haben or sein (German)",
+    "instruction": "In the speech bubbles, underline the form of haben or sein in blue and the participle in red. In the table, circle \"habe\" or \"bin\" and write the participle."
+  },
+  "G3-657": {
+    "title": "Comparing Adjectives: Big, Bigger, Biggest (German)",
+    "instruction": "Under each staircase, write the comparative and the superlative. Watch for the umlaut. Fill in the table and put in \"als\" or \"wie\"."
+  },
+  "G3-658": {
+    "title": "Nouns for Feelings (German)",
+    "instruction": "For each face, write the matching noun from the word bank with its article. Then copy the sentences correctly: do the article test and capitalize the nouns."
+  },
+  "G3-659": {
+    "title": "Moving Sentence Parts Around (German)",
+    "instruction": "Cut out the words and make sentences. Write two different sentences. Frame the sentence parts: words that stay together go in one frame."
+  },
+  "G3-660": {
+    "title": "The Predicate: The Verb in the Sentence (German)",
+    "instruction": "In each sentence, color the predicate red. If it has two parts, color both. Write the base form and complete the rule."
+  },
+  "G3-661": {
+    "title": "The Subject: Who or What? (German)",
+    "instruction": "Ask for each sentence: who or what? The subject is not always first. Color the subject blue and the predicate red. Write the subject."
+  },
+  "G3-662": {
+    "title": "Commas in Lists (German)",
+    "instruction": "Look at what is in each container. Write a sentence with commas that lists everything. Then put the commas into the boxes in the sentences. In each sentence, one box stays empty."
+  },
+  "G3-663": {
+    "title": "Direct Speech: Quotation Marks (German)",
+    "instruction": "In each sentence, color what is said yellow. Put the speech marks into the boxes. You find the end mark in the speech bubble."
+  },
+  "G3-664": {
+    "title": "Direct Speech: The Speaker Tag First or Last (German)",
+    "instruction": "Is the speaker tag first (A) or last (B)? Write A or B. Move two speaker tags to the end. Then put in the words from the word field \"sagen\"."
+  },
+  "G3-665": {
+    "title": "Using a Dictionary: Alphabetical Order (German)",
+    "instruction": "Read the dictionary page and answer the search tasks. Number the words in alphabetical order: watch the second letter. Look them up in your dictionary and write the page."
+  },
+  "G3-666": {
+    "title": "Looking Up Words in Their Base Form (German)",
+    "instruction": "Read the text. For each marked word, write the base form: the singular for nouns, the infinitive for verbs. Look it up, write the page and make a tick."
+  },
+  "G3-667": {
+    "title": "Spelling Loanwords (German)",
+    "instruction": "Read the word cards and circle the special spot. Cut out the cards. Cover them and fill in the special spot."
+  },
+  "G3-668": {
+    "title": "The Error Detective: Checking My Text (German)",
+    "instruction": "Check the text with the checklist. The text has ten mistakes. Write the right word above each one and the number of the step next to it."
+  },
+  "G3-669": {
+    "title": "Words with ver- and vor- (German)",
+    "instruction": "Build the words from ver- or vor- and the verb and write them. Then put \"ver\" or \"vor\" into the sentences."
+  },
+  "G3-670": {
+    "title": "Before Reading: What Do I Already Know About Bats? (German)",
+    "instruction": "Read only the title and look at the pictures. Write your reading goal and fill in columns K and W with keywords. Then read the text on page 2 and fill in column L."
+  },
+  "G3-671": {
+    "title": "While Reading: Marking Key Words About Beavers (German)",
+    "instruction": "Read your reading goal, then all four paragraphs, including those on page 2. Circle at most five key words in each paragraph. Underline words you do not know and explain them in the margin or put a question mark."
+  },
+  "G3-672": {
+    "title": "After Reading: Retelling the Main Points (German)",
+    "instruction": "Read the text about the squirrel. Write your own heading above each paragraph. Underline the most important sentence in each paragraph. Fill in the cheat sheet on page 2."
+  },
+  "G3-673": {
+    "title": "Texts That Inform, Instruct or Set Rules (German)",
+    "instruction": "Read the six texts. Does the text inform, instruct or set rules? Tick the matching symbol. In the instructions, underline the numbers and the command words; in the rules, underline must, may and allowed."
+  },
+  "G3-674": {
+    "title": "Where Do I Find Information? Using Sources (German)",
+    "instruction": "Where do you find the answer to each of the eight questions? Write one or two letters in the boxes and explain one choice. Look up one question in a children’s encyclopedia and write down the title and page."
+  },
+  "G3-675": {
+    "title": "Writing a Fact Text: From Cluster to Text (German)",
+    "instruction": "Cut out the eight cards and glue each one to the matching branch. Then write in your own words on page 2: one paragraph with a heading for each branch. Draw a picture and write a caption."
+  },
+  "G3-676": {
+    "title": "Choosing a Book: Cover and Blurb (German)",
+    "instruction": "Tick what you like to read. Read the four covers and the blurbs. Find the nonfiction book, choose a book for yourself and write why."
+  },
+  "G3-677": {
+    "title": "Presenting a Book (German)",
+    "instruction": "Plan the presentation of your book. Write only keywords on each card. Give the book stars and practice with the checklist."
+  },
+  "G3-678": {
+    "title": "A Book Talk About a Story (German)",
+    "instruction": "Read the story on page 2. Choose two talk cards and write down what you think before the talk. After the talk, write down what another child said."
+  },
+  "G3-679": {
+    "title": "How Does Lotta Feel? Stepping Into a Character’s Shoes (German)",
+    "instruction": "Read the story on page 2. Write down what Lotta thinks and how she feels while she sits beside the stage. Write down how you can tell from the text."
+  },
+  "G3-680": {
+    "title": "Listening to an Audiobook: My Listening Log (German)",
+    "instruction": "Listen carefully to the audiobook. Write a keyword for each symbol and write down the noises. Draw your favorite scene."
+  },
+  "G3-681": {
+    "title": "Preparing a Short Talk (German)",
+    "instruction": "Choose your own topic and write down three questions about it. Collect information, write keywords on your four cards and practice your talk three times."
+  },
+  "G3-682": {
+    "title": "Giving Feedback on a Talk (German)",
+    "instruction": "Listen carefully to the talk. Circle a face for each sentence. Write down what was especially good and give a tip for next time."
+  },
+  "G3-683": {
+    "title": "Conducting an Interview (German)",
+    "instruction": "For each question, tick: open question or yes-no question. Write eight questions of your own in the polite Sie form. Note the answers as keywords."
+  },
+  "G3-684": {
+    "title": "Story, Poem or Play Scene? (German)",
+    "instruction": "Read the three texts on page 2. In the table, tick what each text has. Tick what kind of text it is and give one feature as the reason."
+  },
+  "G3-685": {
+    "title": "Exploring Poems: Rhyme, Simile and Repetition (German)",
+    "instruction": "Read both poems. Write the rhyme letter after each line and tick the rhyme pattern. Underline a simile and a repetition. Write three similes of your own."
+  },
+  "G3-686": {
+    "title": "Preparing a Text for Reading Aloud (German)",
+    "instruction": "Mark all the reading signs in the text: pauses, stress, arrows, louder and softer. Practice three times with a partner."
+  },
+  "G3-687": {
+    "title": "Reading My Favorite Text Aloud (German)",
+    "instruction": "Choose a passage from your favorite book. Plan a short introduction, fill in the plan and practice. Two listeners fill in the sheet on page 2."
+  },
+  "G3-688": {
+    "title": "Making Freeze Frames (German)",
+    "instruction": "Read the three scenes. Plan a freeze frame with stick figures for each scene. Write down who plays whom and think about how faces and body positions show the feeling."
+  },
+  "G3-689": {
+    "title": "A Little Play: The Lion and the Mouse (German)",
+    "instruction": "Read the script. Count how often each role speaks. Choose a big role and mark your lines and the words you will stress. Tick the things you need."
+  },
+  "G3-690": {
+    "title": "My Learning Map: What I Learned in Grade 3 (German)",
+    "instruction": "Color each island in the color that fits you. Then finish the sentence starters."
   }
 }

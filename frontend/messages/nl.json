@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Gratis werkbladen en oefeningen voor kleuters en groep 3-5 in 11 talen",
+      "title": "Gratis werkbladen, werkbladmaker en lesplannen, groep 1-5",
       "description": "Gratis afdrukbare werkbladen en interactieve oefeningen voor groep 1 t/m 5 — rekenen, taal en lezen. Aansluiting op SLO Kerndoelen.",
-      "ogTitle": "LessonCraftStudio — Gratis afdrukbare werkbladen en interactieve oefeningen voor kleuters en groep 3 t/m 5, in 11 talen.",
+      "ogTitle": "LessonCraftStudio — Werkbladen, werkbladmakers en lesplannen voor groep 1 t/m 5, in 11 talen",
       "ogDescription": "Fonologisch bewustzijn, rekenen, woordenschat. Afdrukbare werkbladen en interactieve oefeningen. Voor tweetalige en internationale klassen.",
       "ogAlt": "LessonCraftStudio — afdrukbare werkbladen en interactieve oefeningen voor kleuters en groep 3 t/m 5 in 11 talen"
     },
@@ -2983,7 +2983,7 @@
       "description": "Interne voorbeeldweergave van het leslijn-ontwerp voor de homepage."
     },
     "hero": {
-      "h1": "Elke les hangt samen.",
+      "h1": "Werkbladen, werkbladmakers en lesplannen",
       "fanLabel": "Voorbeeldwerkbladen uit de bibliotheek, in jouw taal",
       "ctaWorksheets": "Bekijk de werkbladen",
       "ctaMakers": "Probeer een werkblad-maker",

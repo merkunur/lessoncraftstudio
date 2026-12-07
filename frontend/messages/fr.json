@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Fiches gratuites à imprimer et activités interactives, en 11 langues",
+      "title": "Fiches gratuites, générateur de fiches et séquences",
       "description": "Fiches gratuites à imprimer et activités interactives pour la maternelle, CP, CE1, CE2, en 11 langues. Conformes aux programmes officiels.",
-      "ogTitle": "LessonCraftStudio — Fiches gratuites à imprimer et activités interactives, de la maternelle au CE2, en 11 langues.",
+      "ogTitle": "LessonCraftStudio — Fiches, générateurs de fiches et séquences, de la maternelle au CE2",
       "ogDescription": "Phonologie, mathématiques, vocabulaire. Fiches gratuites à imprimer et activités interactives. Pour classes bilingues et écoles internationales.",
       "ogAlt": "LessonCraftStudio — fiches gratuites à imprimer et activités interactives, de la maternelle au CE2, en 11 langues"
     },
@@ -3003,7 +3003,7 @@
       "description": "Aperçu de la refonte de la page d'accueil « Le fil de la leçon »."
     },
     "hero": {
-      "h1": "Chaque leçon, suspendue au même fil.",
+      "h1": "Fiches, générateurs de fiches et séquences",
       "fanLabel": "Quelques fiches de la bibliothèque, en exemple et dans votre langue",
       "ctaWorksheets": "Parcourir les fiches",
       "ctaMakers": "Essayer un générateur de fiches",

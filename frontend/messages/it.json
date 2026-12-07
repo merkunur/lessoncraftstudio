@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Schede didattiche da stampare e attività interattive gratis",
+      "title": "Schede didattiche gratis e generatore di schede, primaria",
       "description": "Schede didattiche da stampare e attività interattive gratis per scuola dell’infanzia e primaria, in 11 lingue. In linea con le Indicazioni nazionali.",
-      "ogTitle": "LessonCraftStudio — Schede didattiche da stampare e attività interattive per infanzia e primaria, in 11 lingue.",
+      "ogTitle": "LessonCraftStudio — Schede didattiche e generatori di schede per infanzia e primaria",
       "ogDescription": "Fonetica, matematica, vocabolario. Schede didattiche da stampare e attività interattive gratis. Per classi bilingui, duali e scuole internazionali.",
       "ogAlt": "LessonCraftStudio — schede didattiche da stampare e attività interattive per infanzia e primaria, in 11 lingue"
     },
@@ -4504,7 +4504,7 @@
       "description": "Anteprima del nuovo design della home page «La linea della lezione»."
     },
     "hero": {
-      "h1": "Ogni lezione, in perfetto equilibrio.",
+      "h1": "Schede e generatori per l'infanzia e la primaria",
       "fanLabel": "Schede d'esempio dal catalogo, nella tua lingua",
       "ctaWorksheets": "Sfoglia le schede",
       "ctaMakers": "Prova un generatore di schede",

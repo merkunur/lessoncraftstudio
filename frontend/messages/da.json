@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Gratis arbejdsark og opgaver til print, børnehave til 3. klasse — på 11 sprog",
+      "title": "Gratis arbejdsark og generator, børnehave til 3. klasse",
       "description": "Gratis arbejdsark til print og interaktive opgaver for børnehave og 1.-3. klasse — matematik, læsning, ordforråd. Tilpasset Fælles Mål.",
-      "ogTitle": "LessonCraftStudio — Gratis arbejdsark til print og interaktive opgaver for børnehave til 3. klasse — på 11 sprog.",
+      "ogTitle": "LessonCraftStudio — Arbejdsark og arbejdsark-generatorer for børnehave til 3. klasse",
       "ogDescription": "Fonologisk opmærksomhed, matematik, ordforråd. Gratis arbejdsark til print og interaktive opgaver. Til tosprogede og internationale klasseværelser.",
       "ogAlt": "LessonCraftStudio — arbejdsark til print og interaktive opgaver for børnehave til 3. klasse — på 11 sprog"
     },
@@ -2980,7 +2980,7 @@
       "description": "Forhåndsvisning af forsidens nye design, The Lesson Line."
     },
     "hero": {
-      "h1": "Undervisning, der hænger sammen.",
+      "h1": "Arbejdsark og generatorer, børnehave til 3. klasse",
       "fanLabel": "Et udvalg af arbejdsark fra biblioteket, på dit sprog",
       "ctaWorksheets": "Se arbejdsarkene",
       "ctaMakers": "Prøv en arbejdsark-generator",

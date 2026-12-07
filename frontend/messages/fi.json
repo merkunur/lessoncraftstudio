@@ -45,9 +45,9 @@
   },
   "homepage": {
     "meta": {
-      "title": "Ilmaisia tulostettavia tehtäviä esiopetuksesta 3. luokkaan, 11 kielellä",
+      "title": "Ilmaisia tulostettavia tehtäviä ja tehtävägeneraattori",
       "description": "Tulostettavia tehtäviä ja interaktiivisia harjoituksia esiopetuksesta 3. luokkaan. OPS 2014 -yhteensopiva. Ilmaiseksi, 11 kielellä.",
-      "ogTitle": "LessonCraftStudio — Ilmaisia tulostettavia tehtäviä ja interaktiivisia harjoituksia esiopetuksesta 3. luokkaan, 11 kielellä.",
+      "ogTitle": "LessonCraftStudio — Tehtäviä ja tehtävägeneraattori esiopetuksesta 3. luokkaan, 11 kielellä",
       "ogDescription": "Fonologinen tietoisuus, matematiikka, sanasto. Tulostettavia tehtäviä ja interaktiivisia harjoituksia. Kaksikielisiin ja kansainvälisiin luokkiin.",
       "ogAlt": "LessonCraftStudio — tulostettavia tehtäviä ja interaktiivisia harjoituksia esiopetuksesta 3. luokkaan, 11 kielellä"
     },
@@ -2972,7 +2972,7 @@
       "description": "Uudistetun etusivun (Oppitunnin lukusuora) sisäinen esikatselu."
     },
     "hero": {
-      "h1": "Jokainen oppitunti, tasapainossa.",
+      "h1": "Tehtävät ja generaattorit esiopetuksesta 3. luokkaan",
       "fanLabel": "Näytteitä kirjaston tehtäväarkeista, omalla kielelläsi",
       "ctaWorksheets": "Selaa tehtäväarkkeja",
       "ctaMakers": "Kokeile tehtävägeneraattoria",

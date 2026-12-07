@@ -5331,5 +5331,89 @@
   "G2-654": {
     "title": "Lesetandem: zu zweit flüssiger lesen",
     "instruction": "Lest den Text im Lesetandem nach den vier Regeln. Tragt nach jedem Durchgang ein, wie viele Wörter das Lesekind in einer Minute geschafft hat, und kreist ein Gesicht ein."
+  },
+  "G2-655": {
+    "title": "Nachfragen, wenn ich etwas nicht verstehe",
+    "instruction": "Schau dir jede Szene an. Was versteht das zweite Kind nicht? Schreibe die Nummer der passenden Fragekarte in das Kästchen. Eine Karte kann mehrmals passen."
+  },
+  "G2-656": {
+    "title": "Mit einem Hörauftrag zuhören",
+    "instruction": "Lies zuerst den Hörauftrag. Hör gut zu und kreise beim ersten Hören die richtigen Bilder ein. Beim zweiten Hören schreibst du ein Stichwort auf."
+  },
+  "G2-657": {
+    "title": "Gesprächsrollen: Gesprächsleitung, Zeitwächter und Regelwächter",
+    "instruction": "Schneide die vier Rollenkarten aus. In der Gesprächsrunde haben vier Kinder eine Rolle und sagen die Sätze von ihrer Karte. Wer Regelwächter ist, macht auf dem Bogen einen Strich, wenn ein Kind eine Regel einhält."
+  },
+  "G2-658": {
+    "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
+    "instruction": "Lies jeden Satz. Wie sprichst du ihn? Kreise bei jedem Satz die passenden Zeichen ein. Sprich den Satz dann so vor."
+  },
+  "G2-659": {
+    "title": "Höflich bitten: Wie wirkt mein Satz?",
+    "instruction": "Lies beide Sätze zu jedem Bild. Male neben die höfliche Bitte ein freundliches Gesicht und neben den Befehl ein ärgerliches Gesicht. Schreibe unten eine Bitte ab."
+  },
+  "G2-660": {
+    "title": "Ein Sachtext: Überschriften und Bilder helfen",
+    "instruction": "Lies jede Frage. Unter welcher Zwischenüberschrift steht die Antwort? Schreibe die Nummer des Teils in das Kästchen und unterstreiche die Antwort im Text."
+  },
+  "G2-661": {
+    "title": "Ein Tierplakat gestalten",
+    "instruction": "Plane ein Plakat zu deinem Tier: Überschrift, Bild mit Beschriftung und in jedes Feld zwei Stichwörter. Prüfe dein Plakat zum Schluss mit der Checkliste."
+  },
+  "G2-662": {
+    "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten",
+    "instruction": "Schreibe auf jede Karte drei Stichwörter zu deinem Tier, keine ganzen Sätze. Schneide die Karten aus und stell dein Tier frei vor. Dein Partnerkind kreuzt die Checkliste an."
+  },
+  "G2-663": {
+    "title": "Wir besuchen die Bücherei",
+    "instruction": "Lies jede Aufgabe, suche auf dem Plan das passende Regal und schreibe seine Nummer in das Kästchen. Die Aufgaben unten löst du in der Bücherei."
+  },
+  "G2-664": {
+    "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren",
+    "instruction": "Nimm ein Buch aus der Klassenbücherei und fülle den Steckbrief aus: Titel, Autorin oder Autor, Illustratorin oder Illustrator, Hauptfigur und wo die Geschichte spielt. Male dein Lieblingsbild aus dem Buch."
+  },
+  "G2-665": {
+    "title": "Mein Lesetagebuch",
+    "instruction": "Schreibe das Datum, den Buchtitel und die Seiten auf. Male den passenden Daumen an. Schreibe auf, was passiert ist, und male ein Bild dazu."
+  },
+  "G2-666": {
+    "title": "Märchen erkennen: Es war einmal …",
+    "instruction": "Lies die zwei Märchen auf den nächsten Seiten. Was kommt in jedem Märchen vor? Kreuze in der Tabelle an. Schreibe den Märchenanfang und das Märchenende ab."
+  },
+  "G2-667": {
+    "title": "Ein Märchen nacherzählen",
+    "instruction": "Schneide die sechs Bilder aus, lege sie in die Reihenfolge des Märchens Rotkäppchen und klebe sie ein. Schreibe unter jedes Bild ein Stichwort. Erzähle das Märchen mit den Wörtern aus dem Kasten nach."
+  },
+  "G2-668": {
+    "title": "Wie hat dir die Geschichte gefallen? Meine Meinung",
+    "instruction": "Male Sterne an und schreibe den Titel auf. Kreuze einen Satzanfang an und schreibe deine Meinung mit «weil». Male deine Lieblingsstelle."
+  },
+  "G2-669": {
+    "title": "Ein Erlebnis erzählen und aufschreiben",
+    "instruction": "Denk an ein Erlebnis. Schreibe in den Schreibplan Stichwörter zu Anfang, Mitte und Schluss. Schreibe dann deinen Text auf die zweite Seite und finde eine Überschrift."
+  },
+  "G2-670": {
+    "title": "Meinen Text laut vorlesen und verbessern",
+    "instruction": "Lies Mias Text laut und prüfe ihn mit der Checkliste. Verbessere dann, was die Checkliste gefunden hat: ein fehlendes Wort, neue Satzanfänge, die Reihenfolge oder einen Schluss."
+  },
+  "G2-671": {
+    "title": "Was mir an deinem Text gefällt: Rückmeldung geben",
+    "instruction": "Hör gut zu, wenn ein anderes Kind seinen Text vorliest. Schreibe zwei Sterne auf: Was gefällt dir besonders? Welches Wort ist schön? Schreibe dann einen Wunsch auf."
+  },
+  "G2-672": {
+    "title": "Eine Einladung schreiben",
+    "instruction": "Lies die Muster-Einladung. Plane dann deine eigene Einladung: Schreibe die Anrede, die fünf Angaben und den Gruß auf."
+  },
+  "G2-673": {
+    "title": "Einen Brief schreiben",
+    "instruction": "Lies den Musterbrief. Schreibe auf der zweiten Seite einen eigenen Brief: Die Satzanfänge helfen dir. Schreibe die Adresse auf den Umschlag."
+  },
+  "G2-674": {
+    "title": "Ein Gedicht: Strophe, Vers und Reim",
+    "instruction": "Lies das Gedicht. Schreibe vor jeden Vers seine Nummer. Male die Reimwörter in der gleichen Farbe an. Beantworte die Fragen."
+  },
+  "G2-675": {
+    "title": "Ein Gedicht auswendig lernen",
+    "instruction": "Lerne das Gedicht Stufe für Stufe: lesen, mit Bildern sprechen, mit Anfangswörtern sprechen, ganz frei sprechen. Kreuze jede Stufe auf der Lern-Treppe an."
   }
 }

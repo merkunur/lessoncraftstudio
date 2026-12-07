@@ -7289,5 +7289,89 @@
   "G1-749": {
     "title": "Read a Picture Instruction (Swedish)",
     "instruction": "Read the instruction. The pictures are in the wrong order. Write the step’s number under each picture and draw a line from the picture to the right step."
+  },
+  "G2-655": {
+    "title": "Asking When I Do Not Understand (German)",
+    "instruction": "Look at each scene. What does the second child not understand? Write the number of the matching question card in the box. A card can fit more than once."
+  },
+  "G2-656": {
+    "title": "Listening with a Listening Task (German)",
+    "instruction": "First read the listening task. Listen carefully and circle the right pictures the first time. The second time you write down a keyword."
+  },
+  "G2-657": {
+    "title": "Talk Roles: Leader, Timekeeper and Rule Keeper (German)",
+    "instruction": "Cut out the four role cards. In the talk circle, four children have a role and say the sentences on their card. The rule keeper makes a mark on the sheet when a child keeps a rule."
+  },
+  "G2-658": {
+    "title": "How My Voice Sounds: Loud, Quiet, Fast, Slow (German)",
+    "instruction": "Read each sentence. How do you say it? Circle the right signs for each sentence. Then say the sentence that way."
+  },
+  "G2-659": {
+    "title": "Asking Politely: How Does My Sentence Sound? (German)",
+    "instruction": "Read both sentences for each picture. Draw a friendly face next to the polite request and an angry face next to the order. Copy one request at the bottom."
+  },
+  "G2-660": {
+    "title": "A Non-Fiction Text: Headings and Pictures Help (German)",
+    "instruction": "Read each question. Under which heading is the answer? Write the number of the part in the box and underline the answer in the text."
+  },
+  "G2-661": {
+    "title": "Designing an Animal Poster (German)",
+    "instruction": "Plan a poster about your animal: heading, picture with label and two keywords in every field. Check your poster with the checklist at the end."
+  },
+  "G2-662": {
+    "title": "Presenting My Animal with Keyword Cards (German)",
+    "instruction": "Write three keywords about your animal on each card, not whole sentences. Cut out the cards and present your animal freely. Your partner ticks the checklist."
+  },
+  "G2-663": {
+    "title": "We Visit the Library (German)",
+    "instruction": "Read each task, find the right shelf on the plan and write its number in the box. You do the tasks at the bottom in the library."
+  },
+  "G2-664": {
+    "title": "Books from the Class Library: Title, Author and Characters (German)",
+    "instruction": "Take a book from the class library and fill in the profile: title, author, illustrator, main character and where the story takes place. Draw your favorite picture from the book."
+  },
+  "G2-665": {
+    "title": "My Reading Diary (German)",
+    "instruction": "Write the date, the book title and the pages. Color in the thumb that fits. Write what happened and draw a picture."
+  },
+  "G2-666": {
+    "title": "Recognizing Fairy Tales: Once Upon a Time … (German)",
+    "instruction": "Read the two fairy tales on the next pages. What happens in each one? Tick in the table. Copy the fairy-tale beginning and ending."
+  },
+  "G2-667": {
+    "title": "Retelling a Fairy Tale: Little Red Riding Hood (German)",
+    "instruction": "Cut out the six pictures, put them in the order of Little Red Riding Hood and glue them in. Write a keyword under each picture. Retell the fairy tale with the words from the box."
+  },
+  "G2-668": {
+    "title": "How Did You Like the Story? My Opinion (German)",
+    "instruction": "Color in stars and write the title. Tick a sentence start and write your opinion with \"because\". Draw your favorite part."
+  },
+  "G2-669": {
+    "title": "Telling and Writing About an Experience (German)",
+    "instruction": "Think of an experience. Write keywords for the beginning, middle and end in the writing plan. Then write your text on the second page and find a heading."
+  },
+  "G2-670": {
+    "title": "Reading My Text Aloud and Improving It (German)",
+    "instruction": "Read Mia's text aloud and check it with the checklist. Then fix what the checklist found: a missing word, new sentence starts, the order or an ending."
+  },
+  "G2-671": {
+    "title": "What I Like About Your Text: Giving Feedback (German)",
+    "instruction": "Listen carefully when another child reads their text aloud. Write two stars: what do you like best? Which word is beautiful? Then write a wish."
+  },
+  "G2-672": {
+    "title": "Writing an Invitation (German)",
+    "instruction": "Read the sample invitation. Then plan your own invitation: write the greeting, the five facts and the closing."
+  },
+  "G2-673": {
+    "title": "Writing a Letter (German)",
+    "instruction": "Read the sample letter. On the second page, write your own letter: the sentence starts help you. Write the address on the envelope."
+  },
+  "G2-674": {
+    "title": "A Poem: Stanza, Line and Rhyme (German)",
+    "instruction": "Read the poem. Write its number in front of each line. Color the rhyming words in the same color. Answer the questions."
+  },
+  "G2-675": {
+    "title": "Learning a Poem by Heart (German)",
+    "instruction": "Learn the poem step by step: read, say it with pictures, say it with first words, say it by heart. Tick each step on the learning stairs."
   }
 }

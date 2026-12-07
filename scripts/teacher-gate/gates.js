@@ -50,7 +50,9 @@ const PRICE = /\d+[.,]\d\d|\$|€|(?<!\{)\b69\b/;
 const NO_ACCOUNT = /no[ -]?(login|log-in|sign[ -]?up|sign[ -]?in|account)|before you (ever )?sign in|without (an account|signing|logging|a login)/i;
 const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const FREE = { en: /\bfree\b/i, de: /(?<!\p{L})(kostenlos\p{L}*|gratis|umsonst)(?!\p{L})/iu, sv: /(?<!\p{L})(gratis|kostnadsfri\p{L}*)(?!\p{L})/iu };
+const FREE = { en: /\bfree\b/i, de: /(?<!\p{L})(kostenlos\p{L}*|gratis|umsonst)(?!\p{L})/iu, sv: /(?<!\p{L})(gratis|kostnadsfri\p{L}*)(?!\p{L})/iu,
+  fr: /(?<!\p{L})(gratuit\p{L}*|gratis)(?!\p{L})/iu, no: /(?<!\p{L})(gratis|kostnadsfri\p{L}*)(?!\p{L})/iu,
+  nl: /(?<!\p{L})(gratis|kosteloos|kosteloze|vrij te downloaden)(?!\p{L})/iu };
 const OPTIONAL = new Set(['pricingHero']);
 const slots = (s) => (String(s).match(/\{\w+\}/g) || []).sort().join(' ');
 
@@ -206,10 +208,10 @@ const POISONS = [
   ['a German free claim', 'P3', (d) => { d.de.ui.pricingLead += ' Kostenlos testen.'; }],
   ['a Swedish free claim', 'P3', (d) => { d.sv.ui.gives_downloads += ' Gratis.'; }],
   ['a price written into a string', 'P4', (d) => { d.en.ui.planPrice = '$69 a year, or $8.99 a month.'; }],
-  ['strings for a language without units', 'P5', (d) => { d.fr = { ui: JSON.parse(JSON.stringify(d.en.ui)), liveUnits: 0 }; }],
+  ['strings for a language without units', 'P5', (d) => { d.it = { ui: JSON.parse(JSON.stringify(d.en.ui)), liveUnits: 0 }; }],
   ['a first-page string that is missing', 'P6', (d) => { delete d.$my.de.startHere; }],
   ['a first-page placeholder that is lost', 'P6', (d) => { d.$my.sv.accountBody = d.$my.sv.accountBody.replace('{n}', '3'); }],
-  ['a first page for a language without the panel', 'P6', (d) => { d.$my.fr = JSON.parse(JSON.stringify(d.$my.en)); }],
+  ['a first page for a language without the panel', 'P6', (d) => { d.$my.it = JSON.parse(JSON.stringify(d.$my.en)); }],
   ['a language without the sign-up panel', 'P7', (d) => { delete d.$wall.fi; }],
   ['an empty panel string', 'P7', (d) => { d.$wall.it.signIn = ' '; }],
   ['a panel that names another number of plays', 'P7', (d) => { d.$wall.de.body = d.$wall.de.body.replace(/\d+/, '100'); }],

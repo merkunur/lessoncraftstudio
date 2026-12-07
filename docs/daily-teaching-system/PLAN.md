@@ -3060,3 +3060,27 @@ final defect batch, then group 2; no fix rounds on existing pages (DEFECT-QUEUE.
 
 **Next:** Norwegian mathematics (year adapted: 38 units, 265 lessons; notes being written), then Norwegian thinking, then
 Dutch; then science/health/social for de, sv, fr, no, nl; then literacy per language.
+
+## 2026-12-07 (later) — Norwegian and Dutch mathematics + thinking LIVE; literacy next (operator)
+
+- **Norwegian LIVE** (ca534027b): 38 math units (259 lessons) + 4 thinking units (16 lessons), 4 year plans; the year
+  adapted to LK20; one review-and-fix pass per subject. Descriptions count økter (lessons) and weeks as the page shows.
+- **Dutch LIVE** (87d5f0020): 43 math units (280 lessons) + 4 thinking units (16 lessons), 4 year plans; adapted to the
+  kerndoelen; the review cut groep 2 from 96 thin lessons to 55. assemble.js drops an activity's grade tag in fr/no/nl.
+- Math + thinking are now live in all six group-1 languages (en, de, sv, fr, no, nl).
+- **Operator ruling (2026-12-07): LITERACY NEXT**, not science/health/social: those need 183 English-only worksheet types
+  made in five languages (≈ 5,500 pages, weeks). Order: finish German and Swedish literacy, then French, Norwegian,
+  Dutch literacy; science/health/social after literacy.
+- Queued for the final batch (DEFECT-QUEUE.md): fr/nl year plans longer than the school year; Norwegian activity titles
+  in Title Case; one Norwegian page wording item.
+
+## 2026-12-07 night — OPERATOR: finish everything for one language, then the next
+
+"Finish everything for one language first then continue with the next language." Supersedes the earlier "math and
+thinking for all six, then literacy" order. Per language, to the end, before the next is touched:
+1. literacy, all grades (de: DE-2b building, then DE-3 a/b/c), units and teacher notes (F-4);
+2. unit checks, sub days, Part 11.8 product pages (F-5);
+3. science, health, social — making the English-only types in that language, then their units;
+4. that language's DEFECT-QUEUE items;
+5. deployed and verified live.
+Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two languages in work at once.

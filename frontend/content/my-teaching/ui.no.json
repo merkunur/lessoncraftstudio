@@ -1,0 +1,22 @@
+{
+ "title": "Min undervisning",
+ "lead": "Velg trinnet du underviser på. Da får du emnene for trinnet i den rekkefølgen du underviser dem, økt for økt.",
+ "gradeLabel": "Jeg underviser på",
+ "backTitle": "Fortsett der du var",
+ "backLink": "Tilbake til siden du var på",
+ "unitsTitle": "{subject}: emnene i rekkefølge",
+ "planLink": "Årsplanen for {weeks} uker",
+ "startHere": "Start her",
+ "unitFacts": "{lessons} økter, omtrent {weeks} uker",
+ "unitFactsOneWeek": "{lessons} økter, omtrent 1 uke",
+ "noUnits": "Det finnes ingen emner for dette trinnet ennå.",
+ "alsoTitle": "Mer for dette trinnet",
+ "alsoSubPlans": "{n} vikaropplegg",
+ "alsoChecks": "{n} emnekontroller",
+ "alsoStandards": "Oversikt over kompetansemålene",
+ "alsoWorksheets": "Alle arbeidsark for dette trinnet",
+ "accountTitle": "Dette får du med kontoen din",
+ "accountBody": "Du kan lese alle undervisningsoppleggene og laste ned arbeidsark: {n} i måneden.",
+ "planLead": "Med {plan}abonnementet forsvinner grensen, og du får filene du underviser med:",
+ "collectionsNote": "Samlingene dine og de lagrede arbeidsarkene vises her når du har {plan}abonnementet."
+}

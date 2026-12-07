@@ -1,0 +1,22 @@
+{
+ "title": "Mijn groep",
+ "lead": "Kies de groep waar je voor staat. Je krijgt de blokken van die groep in de volgorde waarin je ze geeft, les voor les.",
+ "gradeLabel": "Ik sta voor",
+ "backTitle": "Ga verder waar je was",
+ "backLink": "Terug naar de pagina waar je was",
+ "unitsTitle": "{subject}: de blokken op volgorde",
+ "planLink": "De jaarplanning voor {weeks} weken",
+ "startHere": "Begin hier",
+ "unitFacts": "{lessons} lessen, ongeveer {weeks} weken",
+ "unitFactsOneWeek": "{lessons} lessen, ongeveer 1 week",
+ "noUnits": "Er zijn nog geen blokken voor deze groep.",
+ "alsoTitle": "Ook voor deze groep",
+ "alsoSubPlans": "{n} invalmappen",
+ "alsoChecks": "{n} bloktoetsen",
+ "alsoStandards": "Overzicht van de kerndoelen",
+ "alsoWorksheets": "Alle werkbladen voor deze groep",
+ "accountTitle": "Dit krijg je met je account",
+ "accountBody": "Je kunt alle lessen lezen en werkbladen downloaden: {n} per maand.",
+ "planLead": "Met het {plan}-abonnement valt die grens weg en krijg je de bestanden waarmee je lesgeeft:",
+ "collectionsNote": "Je collecties en bewaarde werkbladen verschijnen hier zodra je het {plan}-abonnement hebt."
+}

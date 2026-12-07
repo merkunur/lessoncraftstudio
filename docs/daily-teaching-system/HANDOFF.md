@@ -31,8 +31,8 @@ Stage F proper). **2026-12-07:** round 10b is live (chains lf10b + lf10c); the n
 5. **Pictures are fixed AT THE SOURCE**: replace the library picture (backup first) or fix the vocabulary word, regenerate the
    pages. No page-local swaps, no overlay layer, no extra review round.
 6. Before any job over ~2 hours: one line on cost, what it moves in the plan, and whether a simpler way exists.
-**State 2026-12-07:** round 10d is live (109 pages republished, HANDOFF §6 passed, IDENTITY PASS). French math is being built
-(42 units, 265 lessons, 4 year plans; review applied in one round). Next: French math live, then French thinking, then no, nl.
+**State 2026-12-07 (night):** math + thinking units LIVE in all six group-1 languages (fr, no, nl added today). OPERATOR
+RULING: literacy next (finish de, sv; then fr, no, nl); science/health/social after literacy (183 English-only types).
 
 ## 1. What the programme is and where its truth lives
 
@@ -418,3 +418,7 @@ Keep `C:\Users\rkgen\lcs-skip-types.txt` (used as `WSG_SKIP_TYPES`).
 `C:\Users\rkgen\lcs-handoff-1118\` holds the release scripts, gate logs, the republish tools (`unresolved*.js`,
 `repoint-types.json`), the identity journals and lists (`server\`), and `skip-types.txt`. Nothing in the repository
 depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete the rest when it is no longer wanted.
+
+- 2026-12-07 night: ONE language at a time, strictly (operator, again): German literacy (DE-2b, then DE-3) is the only language in work; the SV-2a brief (`lcs-stage-d/stage-f/batch-sv-2a/`) waits until German is live.
+
+- 2026-12-07 night, OPERATOR: finish EVERYTHING for one language (literacy, checks/sub days/11.8, science-health-social, its defect items), live, before the next. Order de → sv → fr → no → nl → group 2. See PLAN.md.

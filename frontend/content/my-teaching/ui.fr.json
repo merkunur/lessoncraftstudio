@@ -1,0 +1,22 @@
+{
+ "title": "Ma classe",
+ "lead": "Choisissez le niveau dans lequel vous enseignez. Vous y trouverez ses séquences, leçon par leçon, dans l'ordre où on les enseigne.",
+ "gradeLabel": "J'enseigne en",
+ "backTitle": "Reprendre là où vous en étiez",
+ "backLink": "Revenir à la page où vous étiez",
+ "unitsTitle": "{subject} : les séquences dans l'ordre",
+ "planLink": "La progression sur {weeks} semaines",
+ "startHere": "Commencer ici",
+ "unitFacts": "{lessons} leçons, environ {weeks} semaines",
+ "unitFactsOneWeek": "{lessons} leçons, environ 1 semaine",
+ "noUnits": "Il n'y a pas encore de séquences pour ce niveau.",
+ "alsoTitle": "Aussi pour ce niveau",
+ "alsoSubPlans": "{n} journées de remplacement",
+ "alsoChecks": "{n} évaluations de séquence",
+ "alsoStandards": "Les attendus du programme",
+ "alsoWorksheets": "Toutes les fiches de ce niveau",
+ "accountTitle": "Ce que vous offre votre compte",
+ "accountBody": "Vous pouvez lire chaque séquence et chaque leçon, et télécharger des fiches : {n} par mois.",
+ "planLead": "L'abonnement {plan} lève cette limite et vous donne les fichiers avec lesquels vous faites classe :",
+ "collectionsNote": "Vos collections et vos fiches enregistrées apparaîtront ici dès que vous aurez l'abonnement {plan}."
+}

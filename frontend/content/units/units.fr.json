@@ -821,7 +821,7 @@
       {
        "type": "K-641",
        "title": "Forme des paires : plus, moins ou autant",
-       "core": "comparer-les-quantites-noel-n-b-2-k641",
+       "core": "comparer-les-quantites-outils-k641-2",
        "easy": "comparer-les-quantites-facile-vehicules-k641",
        "hard": "comparer-les-quantites-difficile-fruits-k641"
       }
@@ -838,7 +838,7 @@
       "title": "Comparer des collections – quel groupe en a plus ?"
      },
      "exit": {
-      "slug": "comparer-les-quantites-outils-k641-2",
+      "slug": "comparer-les-quantites-plage-nb-k641-3",
       "title": "Forme des paires : plus, moins ou autant"
      },
      "note": {
@@ -986,7 +986,7 @@
       {
        "type": "K-443",
        "title": "Un de plus, un de moins",
-       "core": "compter-les-images-noel-n-b-2-k443",
+       "core": "compter-les-images-outils-k443-2",
        "easy": "compter-les-images-facile-vehicules-k443",
        "hard": "compter-les-images-difficile-fruits-k443"
       }
@@ -997,7 +997,7 @@
       "name": "Cadre de dix"
      },
      "exit": {
-      "slug": "compter-les-images-outils-k443-2",
+      "slug": "compter-les-images-plage-nb-k443-3",
       "title": "Un de plus, un de moins"
      },
      "maker": {
@@ -3033,8 +3033,8 @@
        "type": "K-320",
        "title": "Les nombres ordinaux : 1er, 2e, 3e… trouve le rang",
        "core": "nombres-ordinaux-animaux-k320",
-       "easy": "nombres-ordinaux-facile-4-juillet-k320",
-       "hard": "nombres-ordinaux-difficile-4-juillet-k320-100",
+       "easy": "nombres-ordinaux-facile-au-supermarche-k320-2",
+       "hard": "nombres-ordinaux-difficile-au-supermarche-k320-101",
        "landing": "les-nombres-ordinaux-1er-2e-3e-trouve-le-rang"
       },
       {
@@ -3054,11 +3054,11 @@
      },
      "screen": {
       "kind": "page",
-      "slug": "nombres-ordinaux-au-supermarche-k320-52",
+      "slug": "nombres-ordinaux-choses-qui-volent-k320-53",
       "title": "Les nombres ordinaux : 1er, 2e, 3e… trouve le rang"
      },
      "exit": {
-      "slug": "nombres-ordinaux-4-juillet-k320-51",
+      "slug": "nombres-ordinaux-au-supermarche-k320-52",
       "title": "Les nombres ordinaux : 1er, 2e, 3e… trouve le rang"
      },
      "maker": {
@@ -3265,7 +3265,7 @@
       {
        "type": "K-643",
        "title": "Deux couleurs : combien en tout ?",
-       "core": "petits-problemes-noel-n-b-k643",
+       "core": "petits-problemes-cuisine-nb-k643-2",
        "easy": "petits-problemes-facile-dessert-n-b-k643",
        "hard": "petits-problemes-difficile-cuisine-nb-k643"
       }
@@ -3282,7 +3282,7 @@
       "title": "Problèmes de maths CE1 – exercice en ligne"
      },
      "exit": {
-      "slug": "petits-problemes-cuisine-nb-k643-2",
+      "slug": "petits-problemes-vetements-nb-k643-3",
       "title": "Deux couleurs : combien en tout ?"
      },
      "note": {
@@ -4206,7 +4206,7 @@
        "type": "G1-239",
        "title": "Problèmes de soustraction en images",
        "core": "petits-problemes-fruits-g1239",
-       "easy": "petits-problemes-facile-paques-g1239",
+       "easy": "petits-problemes-facile-salle-de-classe-n-b-g1239-2",
        "hard": "petits-problemes-difficile-boulangerie-g1239",
        "landing": "problemes-de-soustraction-en-images"
       }
@@ -5000,7 +5000,7 @@
        "title": "Les mots ordinaux : relie chaque mot à l'image",
        "core": "nombres-ordinaux-animaux-de-la-ferme-g1316",
        "easy": "nombres-ordinaux-facile-fleurs-g1316",
-       "hard": "nombres-ordinaux-difficile-4-juillet-g1316",
+       "hard": "nombres-ordinaux-difficile-divers-g1316-2",
        "landing": "les-mots-ordinaux-relie-chaque-mot-a-l-image"
       },
       {
@@ -6197,7 +6197,7 @@
       {
        "type": "K-633",
        "title": "La grille des nombres jusqu’à 50",
-       "core": "tableau-des-nombres-noel-n-b-2-k633",
+       "core": "tableau-des-nombres-outils-k633-2",
        "easy": "tableau-des-nombres-facile-vehicules-k633",
        "hard": "tableau-des-nombres-difficile-fruits-k633"
       }
@@ -6208,7 +6208,7 @@
       "name": "L’hôtel des cent chambres"
      },
      "exit": {
-      "slug": "tableau-des-nombres-outils-k633-2",
+      "slug": "tableau-des-nombres-plage-nb-k633-3",
       "title": "La grille des nombres jusqu’à 50"
      },
      "note": {
@@ -6262,7 +6262,7 @@
      },
      "screen": {
       "kind": "page",
-      "slug": "tableau-des-nombres-paques-nb-g1129-2",
+      "slug": "tableau-des-nombres-espace-g1129-3",
       "title": "La grille des nombres"
      },
      "exit": {
@@ -6313,7 +6313,7 @@
        "title": "Compter par dizaines",
        "core": "tableau-des-nombres-fruits-g1123",
        "easy": "tableau-des-nombres-facile-salle-de-classe-g1123",
-       "hard": "tableau-des-nombres-difficile-action-de-grace-g1123"
+       "hard": "tableau-des-nombres-difficile-education-nb-g1123-2"
       },
       {
        "type": "G1-124",
@@ -7228,7 +7228,7 @@
        "type": "G1-240",
        "title": "Petits problèmes jusqu'à 10",
        "core": "petits-problemes-fruits-g1240",
-       "easy": "petits-problemes-facile-noel-g1240",
+       "easy": "petits-problemes-facile-salle-de-classe-n-b-g1240-2",
        "hard": "petits-problemes-difficile-jouets-g1240",
        "landing": "petits-problemes-jusqu-a-10"
       },
@@ -7332,7 +7332,7 @@
       {
        "type": "G1-568",
        "title": "Problèmes : que s'est-il passé au milieu ?",
-       "core": "petits-problemes-paques-nb-g1568",
+       "core": "petits-problemes-jouets-g1568-2",
        "easy": "petits-problemes-facile-accessoires-g1568",
        "hard": "petits-problemes-difficile-fruits-g1568"
       }
@@ -7350,7 +7350,7 @@
       "title": "Problèmes de maths CE1 – exercice en ligne"
      },
      "exit": {
-      "slug": "petits-problemes-jouets-g1568-2",
+      "slug": "petits-problemes-salle-de-classe-n-b-g1568-3",
       "title": "Problèmes : que s'est-il passé au milieu ?"
      },
      "note": {
@@ -7433,7 +7433,7 @@
       {
        "type": "G1-570",
        "title": "Problèmes à trois nombres",
-       "core": "petits-problemes-paques-nb-g1570",
+       "core": "petits-problemes-jouets-g1570-2",
        "easy": "petits-problemes-facile-accessoires-g1570",
        "hard": "petits-problemes-difficile-fruits-g1570"
       }
@@ -7446,7 +7446,7 @@
       "title": "Additionner trois nombres jusqu'à 20 au CP – arbre des nombres"
      },
      "exit": {
-      "slug": "petits-problemes-jouets-g1570-2",
+      "slug": "petits-problemes-salle-de-classe-n-b-g1570-3",
       "title": "Problèmes à trois nombres"
      },
      "note": {
@@ -7480,7 +7480,7 @@
        "type": "G2-213",
        "title": "Groupes faciles",
        "core": "multiplication-en-reseaux-formes-g2213",
-       "easy": "multiplication-en-reseaux-facile-action-de-grace-g2213",
+       "easy": "multiplication-en-reseaux-facile-dessert-n-b-g2213-2",
        "hard": "multiplication-en-reseaux-difficile-couleurs-g2213"
       }
      ],
@@ -9109,7 +9109,7 @@
       "name": "Deux planches, un même départ"
      },
      "exit": {
-      "slug": "petits-problemes-noel-g2510-2",
+      "slug": "petits-problemes-nourriture-nb-2-g2510-3",
       "title": "Combien au début ? Problèmes jusqu'à 100"
      },
      "note": {
@@ -9188,7 +9188,7 @@
       {
        "type": "G2-512",
        "title": "Problèmes de comparaison jusqu'à 100 : deux barres",
-       "core": "petits-problemes-paques-nb-g2512",
+       "core": "petits-problemes-jouets-g2512-2",
        "easy": "petits-problemes-facile-accessoires-g2512",
        "hard": "petits-problemes-difficile-fruits-g2512"
       }
@@ -9200,7 +9200,7 @@
       "name": "Deux planches, un même départ"
      },
      "exit": {
-      "slug": "petits-problemes-jouets-g2512-2",
+      "slug": "petits-problemes-salle-de-classe-n-b-g2512-3",
       "title": "Problèmes de comparaison jusqu'à 100 : deux barres"
      },
      "note": {
@@ -9815,7 +9815,7 @@
        "title": "De l'addition au produit",
        "core": "multiplication-en-reseaux-animaux-g2210",
        "easy": "multiplication-en-reseaux-facile-couleurs-g2210",
-       "hard": "multiplication-en-reseaux-difficile-action-de-grace-g2210"
+       "hard": "multiplication-en-reseaux-difficile-education-nb-g2210-2"
       }
      ],
      "id": "2:equal-groups-times#multiplication",
@@ -9866,8 +9866,8 @@
        "type": "G2-211",
        "title": "Lignes et colonnes",
        "core": "multiplication-en-reseaux-fruits-g2211",
-       "easy": "multiplication-en-reseaux-facile-4-juillet-g2211",
-       "hard": "multiplication-en-reseaux-difficile-4-juillet-g2211-103"
+       "easy": "multiplication-en-reseaux-facile-au-supermarche-g2211-2",
+       "hard": "multiplication-en-reseaux-difficile-au-supermarche-g2211-104"
       },
       {
        "type": "G2-212",
@@ -10093,7 +10093,7 @@
        "type": "G2-208",
        "title": "Compter par quatre",
        "core": "tableau-des-nombres-formes-g2208",
-       "easy": "tableau-des-nombres-facile-action-de-grace-g2208",
+       "easy": "tableau-des-nombres-facile-oiseaux-n-b-2-g2208-2",
        "hard": "tableau-des-nombres-difficile-desserts-et-sucreries-g2208"
       }
      ],
@@ -13006,8 +13006,8 @@
        "type": "G3-377",
        "title": "Division avec reste : entoure les groupes",
        "core": "division-avec-reste-animaux-g3377",
-       "easy": "division-avec-reste-facile-4-juillet-g3377",
-       "hard": "division-avec-reste-difficile-4-juillet-g3377-89",
+       "easy": "division-avec-reste-facile-au-supermarche-g3377-2",
+       "hard": "division-avec-reste-difficile-au-supermarche-g3377-90",
        "landing": "division-avec-reste-entoure-les-groupes"
       },
       {
@@ -13026,11 +13026,11 @@
      },
      "screen": {
       "kind": "page",
-      "slug": "division-avec-reste-au-supermarche-g3377-47",
+      "slug": "division-avec-reste-choses-qui-volent-g3377-48",
       "title": "Division avec reste : entoure les groupes"
      },
      "exit": {
-      "slug": "division-avec-reste-4-juillet-g3377-46",
+      "slug": "division-avec-reste-au-supermarche-g3377-47",
       "title": "Division avec reste : entoure les groupes"
      },
      "maker": {
@@ -13151,7 +13151,7 @@
        "type": "G3-372",
        "title": "Problèmes de division : partager",
        "core": "petits-problemes-fruits-g3372",
-       "easy": "petits-problemes-facile-paques-g3372",
+       "easy": "petits-problemes-facile-salle-de-classe-n-b-g3372-2",
        "hard": "petits-problemes-difficile-boulangerie-g3372",
        "landing": "problemes-de-division-partage"
       },
@@ -13159,7 +13159,7 @@
        "type": "G3-373",
        "title": "Problèmes de division : grouper",
        "core": "petits-problemes-jouets-g3373",
-       "easy": "petits-problemes-facile-noel-g3373",
+       "easy": "petits-problemes-facile-salle-de-classe-n-b-g3373-2",
        "hard": "petits-problemes-difficile-legumes-g3373",
        "landing": "problemes-de-division-groupement"
       }
@@ -13212,7 +13212,7 @@
        "title": "Problèmes de division : partager ou grouper",
        "core": "petits-problemes-fruits-g3374",
        "easy": "petits-problemes-facile-legumes-g3374",
-       "hard": "petits-problemes-difficile-paques-g3374",
+       "hard": "petits-problemes-difficile-salle-de-classe-n-b-g3374-2",
        "landing": "problemes-de-division-partage-ou-groupement"
       },
       {
@@ -13303,7 +13303,7 @@
       {
        "type": "G3-486",
        "title": "Problèmes en deux étapes : multiplier et diviser",
-       "core": "petits-problemes-noel-g3486",
+       "core": "petits-problemes-legumes-g3486-2",
        "easy": "petits-problemes-facile-accessoires-g3486",
        "hard": "petits-problemes-difficile-fruits-g3486"
       }
@@ -13315,7 +13315,7 @@
       "name": "La machine à échanger"
      },
      "exit": {
-      "slug": "petits-problemes-legumes-g3486-2",
+      "slug": "petits-problemes-fruits-g3486-3",
       "title": "Problèmes en deux étapes : multiplier et diviser"
      },
      "note": {
@@ -13350,7 +13350,7 @@
        "title": "Problèmes : multiplier puis grouper",
        "core": "petits-problemes-animaux-g3375",
        "easy": "petits-problemes-facile-fruits-g3375",
-       "hard": "petits-problemes-difficile-noel-g3375",
+       "hard": "petits-problemes-difficile-nourriture-nb-2-g3375-2",
        "landing": "problemes-multiplier-puis-grouper"
       }
      ],
@@ -13442,7 +13442,7 @@
        "title": "Chaque image vaut 5",
        "core": "graphiques-et-donnees-jouets-g3333",
        "easy": "graphiques-et-donnees-facile-animaux-du-zoo-g3333",
-       "hard": "graphiques-et-donnees-difficile-noel-g3333"
+       "hard": "graphiques-et-donnees-difficile-animaux-de-compagnie-g3333-2"
       }
      ],
      "id": "3:scaled-graphs#problemes-donnees",
@@ -14915,6 +14915,849 @@
       "mistake": "Les élèves entourent autant d'images que le dénominateur : 3 images pour un tiers. Quand le numérateur dépasse 1 (deux tiers), ils trouvent un groupe et s'arrêtent.",
       "words": "Dites : « Le dénominateur, le nombre du bas, dit combien de groupes égaux faire. Des tiers : je fais 3 groupes égaux. Un tiers, c'est UN des groupes. » Reliez à la division : « 12 en 3 groupes égaux : 4 par groupe. Le tiers de 12, c'est 4. » Pour deux tiers : « Le numérateur dit combien de groupes je prends : deux groupes, 4 et 4, 8. »",
       "watch": "Vérifiez que les groupes entourés sont égaux avant de regarder le nombre. L'élève qui sait que 12 : 3 = 4 et entoure quand même 3 images n'a pas relié la fraction à la division : faites-lui d'abord distribuer 12 jetons en 3 groupes égaux."
+     },
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "frk-observer-et-reflechir",
+   "slug": "observer-et-reflechir-grande-section",
+   "status": "live",
+   "grade": "K",
+   "subject": "thinking",
+   "title": "Observer et réfléchir",
+   "metaTitle": "Logique GS : observer et réfléchir | Séquence",
+   "metaDescription": "Grande section : 4 leçons, 8 séances sur 2 semaines pour observer, comparer, trouver les différences, reconnaître les ombres et sortir du labyrinthe.",
+   "days": 11,
+   "weeks": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "K:same-different-visual",
+     "title": "Pareil ou différent ? L'intrus et les paires",
+     "objective": "Les élèves observent toutes les images d'une rangée pour entourer celle qui est différente, puis relient chaque image à sa jumelle (6 paires de formes ou de jouets).",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-039",
+       "title": "Pareil et différent",
+       "core": "discrimination-visuelle-animaux-k039",
+       "easy": "discrimination-visuelle-facile-choses-qui-volent-k039",
+       "hard": "discrimination-visuelle-difficile-insectes-et-bestioles-k039"
+      },
+      {
+       "type": "K-058",
+       "title": "Trouver les paires",
+       "core": "associations-visuelles-formes-k058"
+      }
+     ],
+     "exit": {
+      "slug": "discrimination-visuelle-fruits-k039",
+      "title": "Pareil et différent"
+     },
+     "maker": {
+      "id": "same-different",
+      "name": "Pareil et différent",
+      "slug": "creer-des-fiches-pareil-ou-different",
+      "template": "K-039"
+     },
+     "note": {
+      "mistake": "Les élèves entourent la première image qui leur paraît un peu bizarre sans regarder toute la rangée, ou en entourent deux. Sur la fiche difficile, toutes les images d'une rangée sont des insectes : l'élève qui se contente de dire « c'est un insecte » ne trouve rien, car l'intrus est un autre insecte, qui se reconnaît à sa forme, à sa couleur ou à un détail.",
+      "words": "Faites balayer la rangée du doigt, de gauche à droite, avant d'entourer : « Regarde toutes les images. Laquelle n'est pas comme les autres ? » Demandez ensuite : « Qu'est-ce qui n'est pas pareil : ce que c'est, la forme, la couleur, un détail ? » Pour les paires : « Prends une image, cherche sa jumelle, puis relie-les avec un trait. » La fiche « Pareil et différent » a 4 rangées de 4 images au niveau 1, 4 de 5 au niveau 2 et 5 de 6 au niveau 3.",
+      "watch": "Réussi : un seul rond par rangée, sur l'intrus, et chaque image reliée une seule fois à sa jumelle. L'élève qui entoure deux images devine : demandez « Pourquoi celle-ci ? » et attendez un mot de différence (pas la même couleur, il a des ailes, ce n'est pas le même animal). Celui qui relie deux formes de couleurs différentes n'a pas encore regardé assez finement ; celui qui justifie sans hésiter peut passer aux rangées de 6."
+     },
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "K:spot-the-difference",
+     "title": "Les différences entre deux images",
+     "objective": "Les élèves comparent l'image du haut et celle du bas partie par partie, entourent les 3 grandes différences, puis les 3 endroits vides où quelque chose manque, et cochent une case pour chacune.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-397",
+       "title": "Cherche les 3 grandes différences",
+       "core": "jeu-des-differences-k397",
+       "easy": "jeu-des-differences-facile-k397-2",
+       "hard": "jeu-des-differences-difficile-k397-20",
+       "screen": 1,
+       "landing": "cherche-les-3-grandes-differences-seau-et-pelle"
+      },
+      {
+       "type": "K-399",
+       "title": "Qu'est-ce qui manque dans l'image du bas ?",
+       "core": "jeu-des-differences-k399",
+       "easy": "jeu-des-differences-facile-k399-2",
+       "hard": "jeu-des-differences-difficile-k399-17",
+       "screen": 1,
+       "landing": "qu-est-ce-qui-manque-entoure-l-endroit-vide"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "jeu-des-differences-k397-12",
+      "title": "Cherche les 3 grandes différences"
+     },
+     "exit": {
+      "slug": "jeu-des-differences-k397-11",
+      "title": "Cherche les 3 grandes différences"
+     },
+     "maker": {
+      "id": "find-the-differences",
+      "name": "Jeu des différences",
+      "slug": "generateur-de-jeux-des-differences",
+      "template": "K-397"
+     },
+     "note": {
+      "mistake": "Les élèves parcourent l'image du bas au hasard, entourent deux fois la même différence ou une chose identique dans les deux images. Sur la fiche « Qu'est-ce qui manque dans l'image du bas ? », ils entourent un objet encore présent au lieu de l'endroit resté vide.",
+      "words": "« Pose un doigt sur une partie de l'image du haut, l'autre doigt au même endroit en bas. Pareil ou pas pareil ? » « Tu entoures, puis tu coches une case : trois cases, trois différences. » Expliquez qu'une différence peut être une chose disparue, une chose en plus, une chose remplacée par une autre, ou une chose devenue plus grande ou plus petite ; au niveau 3, une chose peut aussi être retournée. Pour les manques : « Cherche la place vide. Qu'est-ce qui était là, en haut ? »",
+      "watch": "Réussi : 3 ronds dans l'image du bas et 3 cases cochées ; sur la fiche des manques, chaque rond posé sur une place vide. L'élève qui en a trouvé deux et s'arrête cache du doigt ce qu'il a déjà trouvé et regarde les parties qui restent. Le corrigé numérote les différences : faites nommer chacune à voix haute (« Le soleil a disparu »)."
+     },
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "K:shadow-closure",
+     "title": "Ombres et images cachées",
+     "objective": "Les élèves relient chaque image à son ombre en comparant les contours (4 à 6 paires), puis retrouvent parmi trois images l'image entière dont on ne voit que le haut.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-057",
+       "title": "Relier à l'ombre",
+       "core": "associations-visuelles-jouets-k057",
+       "easy": "associations-visuelles-facile-hopital-k057",
+       "hard": "associations-visuelles-difficile-activites-k057"
+      },
+      {
+       "type": "K-069",
+       "title": "Qu'est-ce que c'est ?",
+       "core": "discrimination-visuelle-animaux-k069",
+       "easy": "discrimination-visuelle-facile-dinosaures-k069",
+       "hard": "discrimination-visuelle-difficile-fleurs-k069-2"
+      }
+     ],
+     "exit": {
+      "slug": "associations-visuelles-vehicules-k057",
+      "title": "Relier à l'ombre"
+     },
+     "maker": {
+      "id": "same-different",
+      "name": "Pareil et différent",
+      "slug": "creer-des-fiches-pareil-ou-different",
+      "template": "K-057"
+     },
+     "note": {
+      "mistake": "Les élèves relient une image à l'ombre placée en face d'elle ou de même taille, sans comparer la forme : deux ombres longues et fines s'échangent. Sur « Qu'est-ce que c'est ? », ils entourent l'image de la même couleur que le morceau montré, et non celle qui a ce haut-là.",
+      "words": "« Suis le bord de l'ombre avec ton doigt. Quelle image a le même bord ? » « C'est pointu ? arrondi ? Il y a des pattes, une anse, des feuilles ? » Pour le morceau : « Ce bout-là, c'est le haut de quoi ? Laquelle a ce haut ? » La fiche des ombres a 4 paires au niveau 1, 5 au niveau 2 et 6 au niveau 3 ; sur l'autre, on voit un peu plus de la moitié de l'image au niveau 1, puis de moins en moins.",
+      "watch": "Réussi : chaque image reliée à une seule ombre et chaque ombre utilisée une fois ; sur l'autre fiche, un rond par rangée, sur l'image entière qui correspond. L'élève qui relie une image à deux ombres recompte ses traits : un trait par image. Pour celui qui hésite, découpez une silhouette dans du papier noir et faites-la poser sur l'image : la superposition convainc mieux qu'une explication."
+     },
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "K:mazes",
+     "title": "Le labyrinthe : suivre le chemin jusqu'au but",
+     "objective": "Les élèves observent un labyrinthe illustré avant de commencer, tracent une seule ligne sur le chemin, du rond vert jusqu'à l'arrivée, et reviennent en arrière quand ils tombent dans une impasse.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "K-405",
+       "title": "Jeu de labyrinthe : le hérisson et le pommier",
+       "core": "jeux-de-labyrinthe-k405",
+       "easy": "jeux-de-labyrinthe-facile-k405-2",
+       "hard": "jeux-de-labyrinthe-difficile-k405-24",
+       "screen": 1,
+       "landing": "jeu-de-labyrinthe-herisson-pommier"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "jeux-de-labyrinthe-k405-14",
+      "title": "Jeu de labyrinthe : le hérisson et le pommier"
+     },
+     "exit": {
+      "slug": "jeux-de-labyrinthe-k405-13",
+      "title": "Jeu de labyrinthe : le hérisson et le pommier"
+     },
+     "maker": {
+      "id": "mazes",
+      "name": "Labyrinthes",
+      "slug": "generateur-de-labyrinthes-a-imprimer",
+      "template": "K-405"
+     },
+     "note": {
+      "mistake": "Les élèves filent tout droit vers le but en traversant l'herbe entre les chemins, ou insistent dans une impasse au lieu de revenir. Certains lèvent le crayon et repartent d'un endroit qui leur semble plus près ; d'autres partent de l'arrivée.",
+      "words": "« Montre-moi le départ : le rond vert. Montre-moi l'arrivée, là où l'animal veut aller. » « D'abord le doigt, ensuite le crayon. Si le chemin s'arrête, reviens au dernier croisement et essaie l'autre côté. » « Ton crayon reste sur le chemin. » L'animal et son but changent d'une fiche à l'autre (le hérisson et le pommier, l'agneau et la meule de foin) ; chaque niveau ajoute des chemins et des impasses.",
+      "watch": "Réussi : une ligne continue, sans lever le crayon, du rond vert à l'arrivée, jamais sur l'herbe. L'élève qui coupe à travers devine : refaites le trajet au doigt en lui faisant dire chaque virage (« je monte, je tourne »). Sur la version à l'écran, l'élève suit le chemin du doigt et fait vérifier son tracé ; le corrigé montre le bon trajet."
+     },
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fr1-enquetes-logiques",
+   "slug": "enquetes-logiques-cp",
+   "status": "live",
+   "grade": "1",
+   "subject": "thinking",
+   "title": "Petites enquêtes logiques",
+   "metaTitle": "Logique CP : petites enquêtes logiques | Séquence",
+   "metaDescription": "CP : 5 leçons, 10 séances sur 3 semaines pour compter les différences, vérifier une image en miroir, sortir d'un labyrinthe, démêler des fils et résoudre un logigramme.",
+   "days": 13,
+   "weeks": 3,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "1:find-the-differences",
+     "title": "Combien de différences ? Entourer et compter",
+     "objective": "Les élèves entourent toutes les différences entre deux images, y compris ce qui a disparu, puis comptent leurs ronds et écrivent dans la case le nombre trouvé (de 3 à 6 différences).",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G1-413",
+       "title": "Combien de différences ? Compte-les",
+       "core": "jeu-des-differences-g1413",
+       "easy": "jeu-des-differences-facile-g1413-2",
+       "hard": "jeu-des-differences-difficile-g1413-19",
+       "screen": 1,
+       "landing": "combien-de-differences-compte-les"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "jeu-des-differences-g1413-11",
+      "title": "Combien de différences ? Compte-les"
+     },
+     "exit": {
+      "slug": "jeu-des-differences-g1413-10",
+      "title": "Combien de différences ? Compte-les"
+     },
+     "maker": {
+      "id": "find-the-differences",
+      "name": "Jeu des différences",
+      "slug": "generateur-de-jeux-des-differences",
+      "template": "G1-413"
+     },
+     "note": {
+      "mistake": "Les élèves s'arrêtent après deux ou trois différences, comptent deux fois la même ou oublient les choses qui ont disparu, parce qu'on ne « voit » pas un vide. D'autres écrivent dans la case un nombre deviné, sans recompter leurs ronds.",
+      "words": "« On avance partie par partie : le ciel, le sol, le côté gauche, le côté droit. » « Une chose qui manque, c'est aussi une différence : cherche les places vides. » « D'abord tu entoures, ensuite tu comptes tes ronds, enfin tu écris le nombre. » La fiche cache 3 ou 4 différences au niveau 1, de 3 à 6 au niveau 2 et de 4 à 6 au niveau 3 ; dès le niveau 2, une chose peut aussi être retournée ou déplacée.",
+      "watch": "Réussi : un rond sur chaque différence et, dans la case, le nombre de ronds. Quand le nombre écrit et les ronds ne s'accordent pas, faites recompter en pointant chaque rond une seule fois : c'est aussi un exercice de dénombrement. L'élève qui trouve tout vite explique à un camarade où chercher, sans lui montrer la réponse."
+     },
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "1:find-the-differences",
+     "title": "Images en miroir : plier pour vérifier",
+     "objective": "Les élèves comparent deux paires d'images dont la seconde est le reflet en miroir de la première, entourent les 4 différences (choses ou places vides), cochent une case pour chacune, puis plient la feuille sur la ligne pour contrôler.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G1-415",
+       "title": "Images en miroir : plie et vérifie",
+       "core": "jeu-des-differences-g1415",
+       "easy": "jeu-des-differences-facile-g1415-2",
+       "hard": "jeu-des-differences-difficile-g1415-20",
+       "screen": 1,
+       "landing": "images-en-miroir-plie-et-verifie"
+      }
+     ],
+     "id": "1:find-the-differences#miroir",
+     "screen": {
+      "kind": "page",
+      "slug": "jeu-des-differences-g1415-12",
+      "title": "Images en miroir : plie et vérifie"
+     },
+     "exit": {
+      "slug": "jeu-des-differences-g1415-11",
+      "title": "Images en miroir : plie et vérifie"
+     },
+     "maker": {
+      "id": "find-the-differences",
+      "name": "Jeu des différences",
+      "slug": "generateur-de-jeux-des-differences",
+      "template": "G1-415"
+     },
+     "note": {
+      "mistake": "Les élèves entourent le retournement lui-même (« le renard regarde de l'autre côté ») alors que toute l'image 2 est retournée : ce n'est pas une différence. D'autres comparent la gauche de l'image 1 avec la gauche de l'image 2 et cherchent donc au mauvais endroit.",
+      "words": "« L'image 2, c'est l'image 1 vue dans un miroir : tout est retourné, et ça, ce n'est pas une différence. » « Ce qui est à gauche ici se retrouve à droite là. » « Quand tu as tes 4 ronds et tes 4 cases cochées, plie sur la ligne et regarde contre la fenêtre. » Un miroir de poche posé sur la ligne aide l'élève qui doute.",
+      "watch": "Réussi : 4 ronds, 2 dans chaque paire d'images, et 4 cases cochées. Le pliage fait se superposer les deux images : ce qui ne coïncide pas est une différence, et l'élève peut se corriger seul. Celui qui a entouré le reflet lui-même plie, constate que tout se superpose à cet endroit, et efface."
+     },
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "1:mazes",
+     "title": "Grands labyrinthes : regarder avant de tracer",
+     "objective": "Les élèves observent tout le labyrinthe avant de tracer, planifient le chemin de l'orang-outan jusqu'au bananier, puis trouvent pour l'ours polaire un trajet vers l'igloo qui évite les morses et les trous dans la glace.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G1-420",
+       "title": "Grand labyrinthe CP : la jungle",
+       "core": "jeux-de-labyrinthe-g1420",
+       "easy": "jeux-de-labyrinthe-facile-g1420-2",
+       "hard": "jeux-de-labyrinthe-difficile-g1420-10",
+       "screen": 1,
+       "landing": "grand-labyrinthe-cp-jungle-orang-outan"
+      },
+      {
+       "type": "G1-425",
+       "title": "Labyrinthe : évite les morses",
+       "core": "jeux-de-labyrinthe-g1425",
+       "easy": "jeux-de-labyrinthe-facile-g1425-2",
+       "hard": "jeux-de-labyrinthe-difficile-g1425-10",
+       "screen": 1,
+       "landing": "labyrinthe-evite-les-morses-ours-polaire"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "jeux-de-labyrinthe-g1420-7",
+      "title": "Grand labyrinthe CP : la jungle"
+     },
+     "exit": {
+      "slug": "jeux-de-labyrinthe-g1420-6",
+      "title": "Grand labyrinthe CP : la jungle"
+     },
+     "maker": {
+      "id": "mazes",
+      "name": "Labyrinthes",
+      "slug": "generateur-de-labyrinthes-a-imprimer",
+      "template": "G1-420"
+     },
+     "note": {
+      "mistake": "Les élèves tracent avant de regarder et tombent dans une impasse, puis gomment et recommencent au hasard. Sur la fiche « évite… » (l'ours polaire, les morses et les trous sur la fiche principale), ils prennent le chemin le plus direct sans vérifier qu'aucune des choses à éviter ne s'y trouve.",
+      "words": "« Les yeux d'abord, le crayon ensuite. » « Pars du bananier et remonte jusqu'à l'orang-outan avec ton doigt : parfois, c'est plus facile à l'envers. » Pour l'ours : « Sur ce chemin, y a-t-il un morse ? un trou ? Alors il est interdit : cherches-en un autre. » Sur les fiches facile et difficile, l'animal et les choses à éviter changent : lisez la consigne avec la classe et faites-les nommer avant de commencer. Faites annoncer le trajet à voix haute avant de prendre le crayon.",
+      "watch": "Réussi : une seule ligne, à l'intérieur des chemins, du départ à l'arrivée ; sur la fiche « évite… », aucune chose interdite sur le trajet tracé. L'élève qui gomme beaucoup n'a pas encore pris l'habitude d'explorer au doigt : demandez-lui de vous montrer le chemin avant de tracer. Le labyrinthe de la jungle est grand : laissez du temps et autorisez une pause."
+     },
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "1:mazes",
+     "title": "Fils emmêlés : à qui est le cerf-volant ?",
+     "objective": "Les élèves suivent le fil de chaque animal numéroté jusqu'à son cerf-volant ou son ballon et écrivent le numéro de l'animal dans la case au-dessus (3 à 5 fils).",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G1-423",
+       "title": "Fils emmêlés : à qui est le cerf-volant ?",
+       "core": "jeux-de-labyrinthe-g1423",
+       "easy": "jeux-de-labyrinthe-facile-g1423-2",
+       "hard": "jeux-de-labyrinthe-difficile-g1423-8",
+       "screen": 1,
+       "landing": "fils-emmeles-a-qui-est-le-cerf-volant"
+      }
+     ],
+     "id": "1:mazes#fils-emmeles",
+     "screen": {
+      "kind": "page",
+      "slug": "jeux-de-labyrinthe-g1423-6",
+      "title": "Fils emmêlés : à qui est le cerf-volant ?"
+     },
+     "exit": {
+      "slug": "jeux-de-labyrinthe-g1423-5",
+      "title": "Fils emmêlés : à qui est le cerf-volant ?"
+     },
+     "maker": {
+      "id": "mazes",
+      "name": "Labyrinthes",
+      "slug": "generateur-de-labyrinthes-a-imprimer",
+      "template": "G1-423"
+     },
+     "note": {
+      "mistake": "Aux croisements, les élèves sautent d'un fil sur l'autre, surtout quand deux fils passent tout près ; deux cerfs-volants reçoivent alors le même numéro et un autre n'en a pas. Certains suivent la direction générale (« il est à gauche, son cerf-volant aussi ») au lieu du fil.",
+      "words": "« Pose ton doigt sur UN fil et ne le lâche pas. À un croisement, tu restes sur ton fil : il repart de l'autre côté. » « Arrivé en haut, écris le numéro de l'animal dans la case. » Proposez de repasser chaque fil avec un crayon de couleur différent. La fiche a 3 fils au niveau 1, 4 au niveau 2 et 5 au niveau 3.",
+      "watch": "Réussi : chaque numéro écrit une seule fois, au-dessus d'un cerf-volant ou d'un ballon. Un numéro écrit deux fois montre un changement de fil : refaites ce fil-là au doigt, lentement, avec une pause à chaque croisement. Celui qui réussit sans crayon de couleur est prêt pour le niveau 3."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "1:logic-picture-clues",
+     "title": "Logigrammes en images : barrer et entourer",
+     "objective": "Les élèves lisent les indices en images placés à côté de chaque prénom (image entourée : l'enfant l'a ; image barrée : il ne l'a pas), marquent la grille et entourent l'image de chacun des trois enfants.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-349",
+       "title": "Logigrammes en images : barre et trouve",
+       "core": "logigrammes-vehicules-g1349",
+       "easy": "logigrammes-facile-animaux-de-la-ferme-g1349",
+       "hard": "logigrammes-difficile-animaux-du-zoo-g1349",
+       "landing": "logigrammes-en-images-barre-et-trouve-vehicules-cp"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "logigrammes-animaux-du-zoo-g1349-3",
+      "title": "Logigrammes en images : barre et trouve"
+     },
+     "exit": {
+      "slug": "logigrammes-animaux-de-la-ferme-g1349-2",
+      "title": "Logigrammes en images : barre et trouve"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G1-349"
+     },
+     "note": {
+      "mistake": "Les élèves prennent une image barrée pour l'image de l'enfant, puisqu'elle est dessinée à côté de son prénom. D'autres entourent une réponse à partir d'un seul indice sans barrer le reste de la ligne et de la colonne, et oublient qu'une image entourée pour un enfant ne peut appartenir à personne d'autre.",
+      "words": "« Entourée, ça veut dire oui : il l'a. Barrée, ça veut dire non : il ne l'a pas. » « Quand un enfant a son image, on barre le reste de sa ligne, et cette image pour tous les autres. » « Deux cases barrées dans une ligne ? La dernière est la réponse. » Le niveau 1 ne donne que des images entourées, le niveau 2 les deux sortes, le niveau 3 seulement des images barrées ; chaque fiche a deux énigmes de trois enfants et trois images.",
+      "watch": "Réussi : une image entourée par enfant dans la bande des réponses, et aucune image donnée à deux enfants. Pour une réponse de chaque énigme, demandez : « Quel indice te l'a dit ? » Avant le niveau 3, où il faut éliminer deux images pour trouver la troisième, jouez une énigme en grand au tableau avec trois élèves et trois objets."
+     },
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fr2-indices-et-raisons",
+   "slug": "indices-et-raisons-ce1",
+   "status": "live",
+   "grade": "2",
+   "subject": "thinking",
+   "title": "Indices et raisonnements",
+   "metaTitle": "Logique CE1 : indices et raisonnements | Séquence",
+   "metaDescription": "CE1 : 4 leçons, 8 séances sur 2 semaines pour décrire des différences par écrit, trouver le plus court chemin et résoudre des logigrammes à trois indices.",
+   "days": 11,
+   "weeks": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "2:find-differences",
+     "title": "Trouver 10 différences et les décrire",
+     "objective": "Les élèves entourent 10 différences dans deux paires d'images (5 par paire), puis, sur une seconde fiche, entourent 3 différences et écrivent sur chacune une phrase qui commence par « Sur l'image 2, » et prend le mot juste dans les deux bandes.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Écriture › Produire des écrits › Dès les premières semaines"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Écriture › Produire des écrits › Dès la période 1"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-388",
+       "title": "Trouve les 10 erreurs au jardin : niveau difficile",
+       "core": "jeu-des-differences-g2388",
+       "easy": "jeu-des-differences-facile-g2388-2",
+       "hard": "jeu-des-differences-difficile-g2388-7",
+       "screen": 1,
+       "landing": "trouve-les-10-erreurs-au-jardin-niveau-difficile"
+      },
+      {
+       "type": "G2-389",
+       "title": "Trouve et décris les différences",
+       "core": "jeu-des-differences-g2389",
+       "easy": "jeu-des-differences-facile-g2389-2",
+       "hard": "jeu-des-differences-difficile-g2389-15",
+       "screen": 1,
+       "landing": "trouve-et-decris-les-differences-une-phrase"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "jeu-des-differences-g2388-5",
+      "title": "Trouve les 10 erreurs au jardin : niveau difficile"
+     },
+     "exit": {
+      "slug": "jeu-des-differences-g2388-4",
+      "title": "Trouve les 10 erreurs au jardin : niveau difficile"
+     },
+     "maker": {
+      "id": "find-the-differences",
+      "name": "Jeu des différences",
+      "slug": "generateur-de-jeux-des-differences",
+      "template": "G2-388"
+     },
+     "note": {
+      "mistake": "Les élèves trouvent les grosses différences et s'arrêtent à 7 ou 8, ou cochent deux cases pour un même changement. Dans les phrases, ils nomment seulement l'objet (« le soleil ») sans dire ce qui lui est arrivé, ou écrivent « a changé » pour tout.",
+      "words": "« Cinq dans cette paire, cinq dans l'autre : une case cochée sous la paire pour chaque différence. » Pour l'écriture : « Dis ce que c'est et ce qui lui est arrivé : Sur l'image 2, l'arbre a rétréci. » « Prends dans la bande le mot qui dit exactement ce qui s'est passé : manque, est en plus, a grandi, a rétréci, a bougé, est à l'envers ; garde « a changé » pour une chose devenue une autre. » Les mots des bandes changent d'une fiche à l'autre.",
+      "watch": "Réussi : 10 cases cochées, 5 sous chaque paire, et trois phrases qui nomment chacune une chose et ce qui lui est arrivé, terminées par un point. Toute phrase vraie sur une différence entourée est acceptée, même avec les mots de l'élève. Relisez une phrase avec lui en montrant l'image : « Est-ce que ta phrase dit ce que je vois ? »"
+     },
+     "days": 2
+    },
+    {
+     "n": 2,
+     "point": "1:mazes",
+     "title": "Le plus court chemin dans la ville",
+     "objective": "Les élèves comparent plusieurs trajets possibles dans une ville, tracent le plus court (celui de la dépanneuse jusqu'à la voiture verte sur la fiche principale) et écrivent combien de morceaux de rue il compte.",
+     "standards": [],
+     "paper": [
+      {
+       "type": "G1-422",
+       "title": "Labyrinthe de la ville : le plus court chemin",
+       "core": "jeux-de-labyrinthe-g1422",
+       "easy": "jeux-de-labyrinthe-facile-g1422-2",
+       "hard": "jeux-de-labyrinthe-difficile-g1422-8",
+       "screen": 1,
+       "landing": "labyrinthe-de-la-ville-plus-court-chemin"
+      }
+     ],
+     "id": "1:mazes#indices-et-raisons",
+     "screen": {
+      "kind": "page",
+      "slug": "jeux-de-labyrinthe-g1422-6",
+      "title": "Labyrinthe de la ville : le plus court chemin"
+     },
+     "exit": {
+      "slug": "jeux-de-labyrinthe-g1422-5",
+      "title": "Labyrinthe de la ville : le plus court chemin"
+     },
+     "maker": {
+      "id": "mazes",
+      "name": "Labyrinthes",
+      "slug": "generateur-de-labyrinthes-a-imprimer",
+      "template": "G1-422"
+     },
+     "note": {
+      "mistake": "Les élèves tracent le premier chemin qui arrive à la voiture, sans le comparer aux autres. Beaucoup croient qu'un trajet qui tourne moins est plus court ; or sur cette fiche le trajet le plus direct est coupé, et le plus court tourne plusieurs fois. D'autres comptent les virages ou les carrefours au lieu des morceaux de rue.",
+      "words": "« Un morceau de rue, c'est la rue entre deux carrefours. » (Les fiches facile et difficile disent « bout de rue » : c'est la même chose.) « Trace un chemin au crayon de bois, compte ses morceaux, puis cherche s'il en existe un plus court. » « Ce n'est pas le nombre de virages qui compte, c'est le nombre de morceaux. » Faites comparer deux trajets côte à côte : « Lequel a le moins de morceaux ? Comment le sais-tu ? »",
+      "watch": "Réussi : un seul trajet tracé, le plus court (il n'y en a qu'un sur chaque fiche), et dans la case le nombre de ses morceaux de rue. Un nombre qui dépasse de 2 la bonne réponse signale le deuxième meilleur trajet : faites chercher où l'on peut économiser deux morceaux. L'élève qui trouve vite explique à la classe pourquoi le trajet qui tourne le moins n'est pas le plus court."
+     },
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "1:logic-picture-clues",
+     "title": "Reprise des logigrammes en images avant les indices écrits",
+     "objective": "Les élèves de CE1 reprennent les énigmes en images à trois enfants, de la fiche aux indices mêlés jusqu'à la fiche difficile aux seuls indices barrés, et justifient chaque réponse avant de passer aux logigrammes à indices écrits.",
+     "standards": [
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-349",
+       "title": "Logigrammes en images : barre et trouve",
+       "core": "logigrammes-vehicules-g1349",
+       "easy": "logigrammes-facile-animaux-de-la-ferme-g1349",
+       "hard": "logigrammes-difficile-animaux-du-zoo-g1349",
+       "landing": "logigrammes-en-images-barre-et-trouve-vehicules-cp"
+      }
+     ],
+     "id": "1:logic-picture-clues#indices-et-raisons",
+     "screen": {
+      "kind": "page",
+      "slug": "logigrammes-animaux-du-zoo-g1349-3",
+      "title": "Logigrammes en images : barre et trouve"
+     },
+     "exit": {
+      "slug": "logigrammes-animaux-de-la-ferme-g1349-2",
+      "title": "Logigrammes en images : barre et trouve"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G1-349"
+     },
+     "note": {
+      "mistake": "En CE1, l'erreur n'est plus de confondre barré et entouré : c'est de trouver les réponses de tête sans rien marquer. Cela marche pour une énigme facile, puis l'élève se trompe dès qu'il faut éliminer deux images pour en déduire une troisième, et ne peut plus retrouver où il s'est trompé.",
+      "words": "Exigez la trace écrite : « Chaque fois que tu sais quelque chose, ta grille doit le montrer. » Faites justifier par une phrase complète, par exemple : « Je sais que Léa a le chat, parce que le chien et le poisson sont barrés pour elle. » Annoncez la suite : « Bientôt les indices seront écrits en phrases, mais on raisonnera de la même façon. »",
+      "watch": "Réussi : chaque case de la grille porte une marque, et chaque enfant a une seule image entourée. Écoutez les justifications : « parce que les deux autres sont barrées » montre le raisonnement par élimination attendu en CE1. L'élève qui résout le niveau 3 seul et le justifie passe aux logigrammes à trois indices ; les autres refont une énigme à deux, l'un lit les indices, l'autre marque."
+     },
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "2:logic-grid",
+     "title": "Logigrammes : trois indices, une réponse",
+     "objective": "Les élèves lisent trois indices écrits, barrent sur la grille ce qui est impossible et en déduisent ce qui est sûr jusqu'à l'image de chaque enfant, puis lisent une grille déjà résolue pour dire si des phrases sont vraies ou fausses.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-319",
+       "title": "Logigrammes : trois indices, une réponse",
+       "core": "logigrammes-animaux-de-compagnie-g2319",
+       "easy": "logigrammes-facile-animaux-de-la-ferme-g2319",
+       "hard": "logigrammes-difficile-animaux-de-la-ferme-g2319-12",
+       "landing": "logigrammes-trois-indices-une-reponse-animaux-de-compagnie-ce1"
+      },
+      {
+       "type": "G2-345",
+       "title": "Lire un logigramme : vrai ou faux",
+       "core": "logigrammes-animaux-du-zoo-g2345",
+       "easy": "logigrammes-facile-vehicules-g2345",
+       "hard": "logigrammes-difficile-fruits-g2345",
+       "landing": "lire-un-logigramme-vrai-ou-faux-animaux-du-zoo-ce1"
+      }
+     ],
+     "screen": {
+      "kind": "activity",
+      "id": "ziggy-odd-one-out.category.l-1-5-a",
+      "slug": "trouver-l-intrus-categories-cp",
+      "title": "Ziggy et l’intrus : trouve ce qui ne va pas avec les autres"
+     },
+     "exit": {
+      "slug": "logigrammes-animaux-de-la-ferme-g2319-7",
+      "title": "Logigrammes : trois indices, une réponse"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G2-319"
+     },
+     "note": {
+      "mistake": "Les élèves cochent la case d'un indice négatif : « Hugo n'a pas le canard » devient une coche. Or, sur la fiche principale, tous les indices disent non : aucune coche n'est donnée, elle se déduit quand deux cases d'une ligne sont barrées. Sur la fiche difficile, ils lisent « L'enfant qui a le canard n'est pas Hugo » comme « Hugo a le canard ». Sur la fiche vrai ou faux, ils entourent la marque qu'ils voient dans la case au lieu de juger la phrase : une phrase négative vraie reçoit alors une croix.",
+      "words": "Pour chaque indice : « Il dit oui ou il dit non ? Oui, je coche. Non, je barre. » « Deux croix dans une ligne : la dernière case reçoit la coche, et je barre cette image pour les autres enfants. » Quand tous les indices sont marqués et que la grille n'est pas finie : « Cherche une ligne ou une colonne où il ne reste qu'une case vide. » Pour la fiche vrai ou faux : « Trouve la case dont parle la phrase. Dit-elle la même chose que la phrase ? »",
+      "watch": "Réussi : une coche dans chaque ligne et chaque colonne, le reste barré, les réponses entourées ; sur la fiche de lecture, la coche entourée pour les phrases vraies et la croix pour les fausses. Devant une phrase négative, faites reformuler à voix haute (« Donc Hugo a… ? ») avant de juger. L'élève qui réussit les deux fiches peut inventer un indice pour une énigme de la classe."
+     },
+     "days": 2
+    }
+   ]
+  },
+  {
+   "id": "fr3-atelier-logique",
+   "slug": "atelier-logique-ce2",
+   "status": "live",
+   "grade": "3",
+   "subject": "thinking",
+   "title": "Atelier de logique",
+   "metaTitle": "Logique CE2 : atelier de logique | Séquence",
+   "metaDescription": "CE2 : 4 leçons, 9 séances sur 2 semaines pour trier selon deux critères, lire des indices oui, non et ou, et résoudre des logigrammes à six indices.",
+   "days": 12,
+   "weeks": 2,
+   "lessons": [
+    {
+     "n": 1,
+     "point": "3:two-attribute-sort",
+     "title": "Trier selon deux critères dans deux cercles",
+     "objective": "Les élèves classent 8 à 12 images numérotées selon deux critères à la fois, ce qui est dessiné (la chose montrée au-dessus du cercle de gauche) et la taille du dessin : au milieu ce qui répond aux deux, dans le cadre hors des cercles ce qui ne répond à aucun.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-353",
+       "title": "Trier dans deux cercles",
+       "core": "logique-visuelle-animaux-g3353",
+       "easy": "logique-visuelle-facile-fruits-g3353",
+       "hard": "logique-visuelle-difficile-jouets-g3353"
+      }
+     ],
+     "tool": {
+      "key": "sorting-hoops",
+      "slug": "cerceaux-de-tri",
+      "name": "Cerceaux de tri"
+     },
+     "screen": {
+      "kind": "activity",
+      "id": "mims-baskets.category-sort.l-k-5-a",
+      "slug": "les-paniers-a-souvenirs-de-mim-trier-par-categorie-gs",
+      "title": "Les paniers à souvenirs de Mim — Trier par catégorie"
+     },
+     "exit": {
+      "slug": "logique-visuelle-formes-g3353",
+      "title": "Trier dans deux cercles"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G3-353"
+     },
+     "note": {
+      "mistake": "Les élèves placent une grande image de la bonne sorte dans un seul cercle au lieu de l'intersection, ou oublient les images qui ne vont dans aucun cercle. Certains trient seulement selon la taille, parce que c'est ce qui se voit le plus vite, ou jugent la taille de la chose dans la vie (« un éléphant, c'est grand ») au lieu de la taille du dessin : sur la fiche, les choses sont dessinées tantôt en grand, tantôt en petit.",
+      "words": "« Pour chaque image, pose deux questions : est-ce la chose montrée au-dessus du cercle de gauche ? est-elle dessinée en grand ? » « Oui et oui : au milieu. Oui et non : dans le cercle de gauche seulement. Non et oui : dans le cercle de droite seulement. Non et non : dans le cadre, hors des cercles. » Le cercle de gauche montre sa chose par une image et un mot ; celui de droite reçoit les grandes images. Avant la fiche, faites le tri en grand avec deux cerceaux au sol et des objets de la classe.",
+      "watch": "Réussi : chaque numéro écrit une seule fois, à la place que lui donnent ses deux réponses. Montrez un numéro placé au milieu et demandez « Pourquoi est-il là ? » : l'élève doit citer les deux critères. La fiche trie 8 images au niveau 1, 10 au niveau 2 et 12 au niveau 3 ; le corrigé indique la place de chaque numéro."
+     },
+     "days": 3
+    },
+    {
+     "n": 2,
+     "point": "2:logic-grid",
+     "title": "Reprise : indices oui, non et « ou »",
+     "objective": "Les élèves de CE2 reprennent les logigrammes à trois enfants en traduisant chaque sorte d'indice sur la grille (oui : une coche ; non : une croix ; « ou » : la troisième image barrée), avant les grilles de 4 × 4.",
+     "standards": [
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G2-344",
+       "title": "Logigrammes avec des indices oui, non et ou",
+       "core": "logigrammes-fruits-g2344",
+       "easy": "logigrammes-facile-jouets-g2344",
+       "hard": "logigrammes-difficile-animaux-de-la-ferme-g2344",
+       "landing": "logigrammes-indices-oui-non-et-ou-fruits-ce1"
+      }
+     ],
+     "id": "2:logic-grid#atelier-logique",
+     "screen": {
+      "kind": "activity",
+      "id": "ziggy-odd-one-out.category.l-1-5-a",
+      "slug": "trouver-l-intrus-categories-cp",
+      "title": "Ziggy et l’intrus : trouve ce qui ne va pas avec les autres"
+     },
+     "exit": {
+      "slug": "logigrammes-jouets-g2344-2",
+      "title": "Logigrammes avec des indices oui, non et ou"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G2-344"
+     },
+     "note": {
+      "mistake": "Les élèves traitent bien les indices oui et non, mais lisent l'indice en « ou » comme s'il donnait la réponse : ils cochent la première des deux images citées. D'autres marquent chaque indice puis s'arrêtent, sans tirer les conséquences d'une coche sur sa colonne.",
+      "words": "Faites classer les indices avant de remplir : « Celui-ci, c'est un oui, un non ou un « ou » ? » Pour l'indice en « ou », prenez un exemple : « Lina a la poire ou la banane : on ne sait pas encore laquelle, mais on sait qu'elle n'a pas la pomme. Je barre seulement la pomme. » Après chaque coche : « Qui d'autre peut encore avoir cette image ? Personne : je barre la colonne. »",
+      "watch": "Réussi : chaque indice traduit par la bonne marque, une coche par ligne et par colonne, les réponses entourées. Si la grille est juste mais que l'élève ne sait pas montrer quelle case vient de l'indice en « ou », reprenez cet indice seul avec lui. Cette reprise est courte : l'élève qui la réussit sans aide passe le jour même aux logigrammes de 4 × 4."
+     },
+     "days": 2
+    },
+    {
+     "n": 3,
+     "point": "3:logic-grids",
+     "title": "Logigrammes 4 × 4 : six indices",
+     "objective": "Les élèves utilisent six indices pour barrer l'impossible et cocher le sûr dans une grille de quatre enfants et quatre images, jusqu'à une seule réponse par ligne et par colonne.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-378",
+       "title": "Logigrammes 4 × 4 : six indices",
+       "core": "logigrammes-jouets-g3378",
+       "hard": "logigrammes-difficile-animaux-de-la-ferme-g3378",
+       "landing": "logigrammes-4-x-4-six-indices-jouets-ce2"
+      }
+     ],
+     "screen": {
+      "kind": "page",
+      "slug": "logigrammes-animaux-de-la-ferme-g3378-3",
+      "title": "Logigrammes 4 × 4 : six indices"
+     },
+     "exit": {
+      "slug": "logigrammes-fruits-g3378-2",
+      "title": "Logigrammes 4 × 4 : six indices"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G3-378"
+     },
+     "note": {
+      "mistake": "Les élèves marquent la croix de chaque indice puis s'arrêtent, sans voir que trois croix dans une ligne ou une colonne donnent une coche, qui barre à son tour toute sa colonne. Ils reprennent aussi la règle des grilles de trois : sur une grille de quatre, un indice en « ou » ne barre plus « la troisième image », mais les deux autres images de cet enfant. Au niveau 3, ils lisent mal les indices tournés à l'envers (« L'enfant qui a le lion n'est pas… ») et cochent au lieu de barrer.",
+      "words": "« Après chaque coche, barre le reste de sa ligne et de sa colonne. » « Trois croix dans une ligne ? La quatrième case reçoit la coche. » « Mia a le ballon ou la poupée : sur une grille de quatre, je barre les deux autres images pour Mia. » « Tu as lu les six indices et la grille n'est pas finie ? Relis-les : un indice sert parfois deux fois. » Chaque fiche porte deux énigmes de six indices.",
+      "watch": "Réussi : une coche par ligne et par colonne, toutes les autres cases barrées, et chaque réponse en accord avec chaque indice. Faites relire les six indices un par un face à la grille finie : si l'un est contredit, l'erreur est trouvée. L'élève qui numérote ses coches dans l'ordre de ses déductions est prêt pour les logigrammes à deux critères."
+     },
+     "days": 2
+    },
+    {
+     "n": 4,
+     "point": "3:logic-grids",
+     "title": "Logigrammes à deux critères : trois grilles",
+     "objective": "Les élèves résolvent des énigmes où chaque enfant a une image de chacune de deux séries, en reportant sur les trois grilles les indices qui relient les enfants et les images entre elles.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      },
+      {
+       "rel": "reviews",
+       "framework": "Programmes",
+       "code": null,
+       "title": "Organisation et gestion de données"
+      }
+     ],
+     "paper": [
+      {
+       "type": "G3-379",
+       "title": "Logigrammes à deux critères",
+       "core": "logigrammes-animaux-de-compagnie-g3379",
+       "easy": "logigrammes-facile-animaux-de-la-ferme-g3379",
+       "hard": "logigrammes-difficile-jouets-g3379",
+       "landing": "logigrammes-a-deux-criteres-animaux-de-compagnie-ce2"
+      }
+     ],
+     "id": "3:logic-grids#deux-criteres",
+     "screen": {
+      "kind": "page",
+      "slug": "logigrammes-jouets-g3379-3",
+      "title": "Logigrammes à deux critères"
+     },
+     "exit": {
+      "slug": "logigrammes-animaux-de-la-ferme-g3379-2",
+      "title": "Logigrammes à deux critères"
+     },
+     "maker": {
+      "id": "logic-puzzles",
+      "name": "Énigmes logiques",
+      "slug": "creer-des-fiches-de-jeux-de-logique",
+      "template": "G3-379"
+     },
+     "note": {
+      "mistake": "Les élèves remplissent une seule grille, celle des enfants, et oublient qu'un indice de liaison (« Qui a la pomme a aussi la tortue. ») se marque aussi dans la grille qui croise les deux séries d'images. Leurs réponses finissent par se contredire d'une grille à l'autre.",
+      "words": "« Cet indice parle de qui : d'un enfant, ou de deux images ? » Pour un indice de liaison : « Trouve la pomme et la tortue dans la grille du bas et coche cette case. » « Une coche dans une grille, c'est une information pour les deux autres : reporte-la. » À la fin, faites écrire une phrase par enfant (« Inès a la pomme et la tortue ») pour vérifier que les grilles s'accordent.",
+      "watch": "Réussi : une coche par ligne et par colonne dans chacune des trois grilles, et des réponses qui s'accordent (l'enfant qui a la pomme dans une grille a la tortue dans l'autre). L'élève perdu revient à une seule question : « Qu'est-ce que je sais à coup sûr ? », et le marque partout où cela compte. Ces énigmes demandent du temps : une par séance suffit, à deux si besoin."
      },
      "days": 2
     }

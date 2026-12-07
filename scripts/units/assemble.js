@@ -42,8 +42,8 @@ const THEME_STRANDS = ['literacy', 'math', 'science', 'motor'];
 /** the months of a US school year, in order: a theme plan runs through them (the plan page groups its weeks by month) */
 const SCHOOL_MONTHS = ['August', 'September', 'October', 'November', 'December', 'January', 'February', 'March', 'April', 'May', 'June'];
 const MIN_LESSONS = 4;
-/** the picture themes of a holiday, as the pages' addresses name them in en, de and sv */
-const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag)(?:-|$)/;
+/** the picture themes of a holiday, as the pages' addresses name them in en, de, sv, fr, no and nl (fr/no/nl added 2026-12-07) */
+const HOLIDAY_COPY = /(?:^|-)(?:christmas|easter|thanksgiving|valentine|halloween|4th-of-july|weihnachten|ostern|erntedankfest|valentinstag|4-juli|jul|pask|alla-hjartans-dag|noel|paques|action-de-grace|saint-valentin|4-juillet|paske|valentinsdag|kerstmis|pasen)(?:-|$)/;
 const MIN_PLAN_UNITS = 3; // a year plan of one or two units is a thin page: those units are found on the hub
 
 /** The name of a Swedish activity without the school year its page title carries (see the call). */

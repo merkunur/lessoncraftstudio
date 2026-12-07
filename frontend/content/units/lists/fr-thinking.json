@@ -1,0 +1,171 @@
+{
+ "units": [
+  {
+   "id": "frk-observer-et-reflechir",
+   "slug": "observer-et-reflechir-grande-section",
+   "title": "Observer et réfléchir",
+   "grade": "K",
+   "subject": "thinking",
+   "weeks": 4,
+   "metaTitle": "Logique GS : observer et réfléchir | Séquence",
+   "metaDescription": "Grande section : 6 leçons, 15 séances sur 4 semaines pour observer, comparer, trouver les différences, les ombres, le chemin du labyrinthe et ce qui manque.",
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-502"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr1-enquetes-logiques",
+   "slug": "enquetes-logiques-cp",
+   "title": "Petites enquêtes logiques",
+   "grade": "1",
+   "subject": "thinking",
+   "weeks": 4,
+   "metaTitle": "Logique CP : petites enquêtes logiques | Séquence",
+   "metaDescription": "CP : 6 leçons, 15 séances sur 4 semaines pour compter les différences, tracer un chemin, reproduire sur quadrillage, résoudre un sudoku et un logigramme.",
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-415"
+     ],
+     "id": "miroir"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-425"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-423"
+     ],
+     "id": "fils-emmeles"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr2-indices-et-raisons",
+   "slug": "indices-et-raisons-ce1",
+   "title": "Indices et raisonnements",
+   "grade": "2",
+   "subject": "thinking",
+   "weeks": 3,
+   "metaTitle": "Logique CE1 : indices et raisonnements | Séquence",
+   "metaDescription": "CE1 : 4 leçons, 11 séances sur 3 semaines pour décrire des différences par écrit, trouver le plus court chemin et résoudre des logigrammes à trois indices.",
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422"
+     ]
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr3-atelier-logique",
+   "slug": "atelier-logique-ce2",
+   "title": "Atelier de logique",
+   "grade": "3",
+   "subject": "thinking",
+   "weeks": 3,
+   "metaTitle": "Logique CE2 : atelier de logique | Séquence",
+   "metaDescription": "CE2 : 4 leçons, 12 séances sur 3 semaines pour trier selon deux critères, compléter une grille, résoudre un grand sudoku et des logigrammes à six indices.",
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-379"
+     ],
+     "id": "deux-criteres"
+    }
+   ]
+  }
+ ],
+ "plans": {}
+}

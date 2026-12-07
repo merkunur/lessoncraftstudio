@@ -1,4 +1,4 @@
-# Daily Teaching System: handoff, last updated 2026-12-07 after chains lf10b + lf10c (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-07 after the operator reset (first written 2026-11-18)
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file
@@ -15,6 +15,24 @@ fix rounds 7-10a are live (deploys 78-81; chains lf8, lf9, lf10a). The pictures 
 and the exact order of work (integrate the art, read it, rule, republish lf10b, maker release, phonics rerun, then
 Stage F proper). **2026-12-07:** round 10b is live (chains lf10b + lf10c); the next step is the maker release, then the
 483 still-held pages, then Stage F: see the top section of NEXT-SESSION.md.
+
+**⭐ 2026-12-07 OPERATOR RESET — THIS OVERRIDES EVERYTHING BELOW ABOUT ORDER AND FIX ROUNDS.**
+1. **One language at a time**, finished and live before the next; never pair languages.
+2. **Every new language = the ENGLISH year adapted by a native teacher** to that country's curriculum
+   (`scripts/units/year/dump-adapt.js --loc=<l> --subject=<s>` → one teacher agent → `frontend/content/units/lists/<l>-<s>.json`
+   → `scripts/units/draft-defs.js --loc=<l> --list=… --repeat --write` → two note writers from `author-sheet.js` → ONE native
+   reviewer over `dump-units-review.js` → ONE fix round → `notes/apply.js`, `assemble.js`, `gates.js` → live).
+   Briefs to copy: `docs/daily-teaching-system/year/{ADAPT,NOTES,REVIEW,FIX}-BRIEF.fr.math.md`.
+3. **Order: group 1 = en, de, sv, fr, no, nl.** Complete everything in these six — math and thinking first (types exist in all
+   11), then science/health/social, then literacy per language — then the FINAL DEFECT BATCH for the six, then group 2 =
+   fi, da, it, es-MX, pt-BR the same way.
+4. **No fix rounds on existing pages.** Defects go to `docs/daily-teaching-system/DEFECT-QUEUE.md` and are fixed in one batch
+   per group; only content that teaches something FALSE is fixed the same day.
+5. **Pictures are fixed AT THE SOURCE**: replace the library picture (backup first) or fix the vocabulary word, regenerate the
+   pages. No page-local swaps, no overlay layer, no extra review round.
+6. Before any job over ~2 hours: one line on cost, what it moves in the plan, and whether a simpler way exists.
+**State 2026-12-07:** round 10d is live (109 pages republished, HANDOFF §6 passed, IDENTITY PASS). French math is being built
+(42 units, 265 lessons, 4 year plans; review applied in one round). Next: French math live, then French thinking, then no, nl.
 
 ## 1. What the programme is and where its truth lives
 

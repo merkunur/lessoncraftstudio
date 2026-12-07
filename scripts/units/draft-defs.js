@@ -41,6 +41,8 @@ const slugify = (s) => s.toLowerCase().replace(/([0-9]),([0-9])/g, '$1$2').repla
 const score = (t) => { const a = assets.types[t]; const n = a.p.reduce((x, y) => x + y, 0); return (a.set && a.p.every((x) => x > 0) ? 4000 : a.set ? 2000 : 0) + (a.s.some((x) => x > 0) ? 500 : 0) + Math.min(n, 400); };
 
 let problems = 0;
+const REPEAT = process.argv.includes('--repeat');
+const usedIds = new Set();
 const out = [];
 const gaps = [];
 for (const u of list) {
@@ -54,8 +56,17 @@ for (const u of list) {
     const p = points.get(pid);
     if (!p) { problems++; console.log('ERROR  ' + u.id + ': no teaching point ' + pid); continue; }
     if (p.grade !== String(u.grade)) console.log('note   ' + u.id + ': ' + pid + ' is a grade ' + p.grade + ' point in a grade ' + u.grade + ' unit');
-    if (usedPoints.has(pid)) { problems++; console.log('ERROR  ' + u.id + ': ' + pid + ' is already a lesson of ' + usedPoints.get(pid)); continue; }
-    usedPoints.set(pid, u.id);
+    // (2026-12-07) --repeat: a point may carry several lessons (an adapted year repeats points, as the hand-kept en/de/sv files do);
+    // a further lesson on a point gets the id "<point>#<kebab>" (assemble.js), named by the list (`id`) or from its unit
+    let lessonId = null;
+    if (usedPoints.has(pid)) {
+      if (!REPEAT) { problems++; console.log('ERROR  ' + u.id + ': ' + pid + ' is already a lesson of ' + usedPoints.get(pid)); continue; }
+      let base = (typeof entry === 'object' && entry.id) || u.id.replace(/^[a-z]{2}[k0-9]-/, ''), k = base, i = 2;
+      while (usedIds.has(pid + '#' + k)) k = base + '-' + i++;
+      lessonId = pid + '#' + k;
+    }
+    if (!usedPoints.has(pid)) usedPoints.set(pid, u.id);
+    if (lessonId) usedIds.add(lessonId);
     const published = p.types.filter((t) => assets.types[t] && assets.types[t].p.some((n) => n > 0));
     if (chosen) for (const t of chosen) if (!published.includes(t)) { problems++; console.log('ERROR  ' + u.id + ': ' + t + ' is not a published type of ' + pid); }
     const types = chosen ? chosen.filter((t) => published.includes(t)) : published.sort((a, b) => score(b) - score(a) || (a < b ? -1 : 1)).slice(0, 2);
@@ -67,11 +78,11 @@ for (const u of list) {
     // practice on screen also counts when a type has a second core page with a Check button (the assembler's rule)
     const screenCopy = types.some((t) => assets.types[t].s[1] > 0 && assets.types[t].p[1] > 1);
     if (types.length + (hasTool ? 1 : 0) + (hasAct || screenCopy ? 1 : 0) < 2) { gaps.push(u.id + ': ' + pid + ' has one worksheet type and no tool or activity in ' + loc + ' (' + types.join(' ') + ')'); usedPoints.delete(pid); continue; }
-    lessons.push({ point: pid, types });
+    lessons.push(lessonId ? { point: pid, id: lessonId, types } : { point: pid, types });
   }
   const three = lessons.filter((l) => l.types.some((t) => assets.types[t].p.every((n) => n > 0))).length;
   const screen = lessons.filter((l) => l.types.some((t) => assets.types[t].s.some((n) => n > 0)) || (points.get(l.point).activities || []).some((a) => assets.activities[a])).length;
-  const weeks = Math.max(1, Math.round(lessons.length / 4));
+  const weeks = u.weeks || Math.max(1, Math.round(lessons.length / 4));
   const def = {
     id: u.id, slug: u.slug || slugify(u.title) + '-' + slugify(GRADE_WORD[u.grade]) + '-unit', status: 'pilot', grade: String(u.grade), subject: u.subject || 'math', title: u.title,
     metaTitle: u.metaTitle || u.title + ': ' + GRADE_WORD[u.grade] + ' Unit Plan',

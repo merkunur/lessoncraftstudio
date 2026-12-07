@@ -20,6 +20,8 @@ const puppeteer = require('puppeteer');
 const REPO = path.join(__dirname, '..', '..');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const loc = arg('loc', 'en');
+// French typography puts a (narrow no-break) space before a colon (2026-12-07)
+const COLON = loc === 'fr' ? ' :' : ':';
 const only = arg('unit', '');
 const U = path.join(REPO, 'frontend', 'content', 'units');
 const units = JSON.parse(fs.readFileSync(path.join(U, 'units.' + loc + '.json'), 'utf8')).units.filter((u) => !only || u.id === only);
@@ -80,12 +82,12 @@ function html(unit) {
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + unit.slug) + '</p></section>';
   const lessons = unit.lessons.map((l) => {
     const need = [];
-    if (l.tool) need.push('<li><b>' + esc(ui.slotTool) + ':</b> ' + esc(fill(ui.slotToolText, { name: l.tool.name })) + '</li>');
-    if (l.routine) need.push('<li><b>' + esc(ui.slotRoutine) + ':</b> ' + esc(l.routine) + '</li>');
-    for (const p of l.paper) need.push('<li><b>' + esc(ui.slotPaper) + ':</b> ' + esc(p.title) + (l.week ? '' : ' <span class="lv">(' + esc([ui.levelCore, p.easy ? ui.levelEasy : null, p.hard ? ui.levelHard : null].filter(Boolean).join(', ')) + ')</span>') + '</li>');
-    if (l.screen) need.push('<li><b>' + esc(ui.slotScreen) + ':</b> ' + esc(l.screen.kind === 'activity' ? l.screen.title : fill(l.screen.book && ui.slotScreenBook ? ui.slotScreenBook : ui.slotScreenPage, { title: l.screen.title })) + '</li>');
-    if (l.exit) need.push('<li><b>' + esc(ui.slotExit) + ':</b> ' + esc(fill(ui.slotExitText, { title: l.exit.title })) + '</li>');
-    if (l.maker) need.push('<li><b>' + esc(ui.slotMaker) + ':</b> ' + esc(fill(ui.slotMakerText, { name: l.maker.name })) + '</li>');
+    if (l.tool) need.push('<li><b>' + esc(ui.slotTool) + COLON + '</b> ' + esc(fill(ui.slotToolText, { name: l.tool.name })) + '</li>');
+    if (l.routine) need.push('<li><b>' + esc(ui.slotRoutine) + COLON + '</b> ' + esc(l.routine) + '</li>');
+    for (const p of l.paper) need.push('<li><b>' + esc(ui.slotPaper) + COLON + '</b> ' + esc(p.title) + (l.week ? '' : ' <span class="lv">(' + esc([ui.levelCore, p.easy ? ui.levelEasy : null, p.hard ? ui.levelHard : null].filter(Boolean).join(', ')) + ')</span>') + '</li>');
+    if (l.screen) need.push('<li><b>' + esc(ui.slotScreen) + COLON + '</b> ' + esc(l.screen.kind === 'activity' ? l.screen.title : fill(l.screen.book && ui.slotScreenBook ? ui.slotScreenBook : ui.slotScreenPage, { title: l.screen.title })) + '</li>');
+    if (l.exit) need.push('<li><b>' + esc(ui.slotExit) + COLON + '</b> ' + esc(fill(ui.slotExitText, { title: l.exit.title })) + '</li>');
+    if (l.maker) need.push('<li><b>' + esc(ui.slotMaker) + COLON + '</b> ' + esc(fill(ui.slotMakerText, { name: l.maker.name })) + '</li>');
     const pics = l.paper.map((p) => '<figure><img src="' + thumb(p.core) + '" alt=""><figcaption>' + esc(p.title) + '</figcaption></figure>').join('');
     const rel = { teaches: ui.standardTeaches, reviews: ui.standardReviews, ahead: ui.standardAhead, prepares: ui.standardPrepares, extends: ui.standardExtends };
     const stds = l.standards.map((s) => '<span class="std"><i>' + esc(rel[s.rel]) + '</i> <b>' + esc([s.framework, s.code].filter(Boolean).join(' ')) + '</b>' + (s.title ? ' ' + esc(s.title) : '') + '</span>').join('');
@@ -136,6 +138,13 @@ table { border-collapse: collapse; width: 100%; }
 .cover.tight .glance { font-size: 9.5pt; }
 .cover.tight .glance td { padding: 1.3mm 3mm 1.3mm 0; }
 .cover.tight .glance td.s { font-size: 8.5pt; }
+/* still over: a long-titled French or Nordic glance (2026-12-07) is set smaller again, never cut */
+.cover.tighter .eyebrow { margin-top: 4mm; }
+.cover.tighter h1 { font-size: 24pt; }
+.cover.tighter h2 { margin-top: 5mm; }
+.cover.tighter .glance { font-size: 8.5pt; }
+.cover.tighter .glance td { padding: 0.8mm 2.5mm 0.8mm 0; line-height: 1.25; }
+.cover.tighter .glance td.s { font-size: 7.5pt; }
 .cover .where { position: absolute; bottom: 0; left: 0; font-size: 9pt; color: #46625b; }
 /* a lesson sheet that would run past its foot: tighter first, then without the box for own notes */
 .lesson.tight .obj { margin-top: 1.5mm; font-size: 11.5pt; }
@@ -237,6 +246,7 @@ footer { position: absolute; bottom: 0; left: 0; right: 0; font-size: 8.5pt; col
     }).filter(Boolean));
     let over = await runsOver();
     if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tight')); over = await runsOver(); }
+    if (over.some((o) => o.sheet === 1)) { await page.evaluate(() => document.querySelector('section.cover').classList.add('tighter')); over = await runsOver(); }
     for (const cls of ['tight', 'nomine', 'squeeze']) {
       const sheets = over.filter((o) => o.sheet > 1).map((o) => o.sheet);
       if (!sheets.length) break;

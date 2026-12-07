@@ -25,8 +25,13 @@ const THEMES_FULL = '/' + path.join(REPO, 'scripts', 'worksheet-gen', 'cache', '
  * platform maps it (lib/platform/browser.js fileHref): left as file:// it read as a broken image, and zoom-checks
  * skipped every such page as "fails at 1" (270 measurement pages, round 12)
  */
+// (2026-12-07) a round-10 drawing: Node's overlay render, served at the maker's overlay path (scripts/makers/serve.js strips
+// the 12-hex content hash, so a fixed one stands in here)
+const OVERLAY = '/' + path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay').replace(/\\/g, '/').replace(/^\//, '') + '/';
 function served(html, base) {
   return String(html)
+    .split('file://' + OVERLAY + 'themes-512/').join(base + '/makers-assets/overlay-512/000000000000/')
+    .split('file://' + OVERLAY + 'themes/').join(base + '/makers-assets/overlay-512/000000000000/')
     .split('file://' + FONTS).join(base + '/makers-assets/fonts/')
     .split('file://' + THEMES).join(base + '/makers-assets/themes-512/')
     .split('file://' + THEMES_FULL).join(base + '/makers-assets/themes-512/');

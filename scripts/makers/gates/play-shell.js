@@ -76,6 +76,9 @@ function checkSnippet(snippet, { studentUrl, landingUrl, homeUrl }) {
 const checkLanding = (e) => (e && /^\/[a-z]{2}\/tools(\/[a-z0-9-]+)?$/.test(e.url) && e.name ? [] : ['landing is not an indexable tools page: ' + JSON.stringify(e)]);
 /** the one thing that may differ between a Node page and a browser page: the asset addresses (parity.js normalises the same way) */
 const norm = (h) => String(h)
+  // (2026-12-07) a round-10 drawing's own path (image-cache/resolve.js overlayPath)
+  .replace(/file:\/\/\/[^'")\s]*?\/cache\/overlay\/themes(?:-512)?\/([^'")\s]+)/g, (m, p) => 'ASSET:overlay/' + decodeURIComponent(p))
+  .replace(/\/makers-assets\/overlay-512\/[0-9a-f]{12}\/([^'")\s]+)/g, (m, p) => 'ASSET:overlay/' + decodeURIComponent(p))
   .replace(/file:\/\/\/[^'")\s]*?\/cache\/themes(?:-512)?\/([^'")\s]+)/g, (m, p) => 'ASSET:themes/' + decodeURIComponent(p))
   .replace(/\/makers-assets\/themes-512\/([^'")\s]+)/g, (m, p) => 'ASSET:themes/' + decodeURIComponent(p))
   .replace(/file:\/\/\/[^'")\s]*?\/assets\/fonts\/([^'")\s]+)/g, 'ASSET:fonts/$1')

@@ -41,6 +41,10 @@ function readText(p) {
 function fileHref(p) {
   const k = key(p);
   if (/^(https?:|data:|blob:)/.test(String(p)) || String(p).startsWith('/makers-assets/')) return String(p);   // already a URL
+  // (round 10, 2026-12-07) a redrawn / new drawing: its own content-addressed path, never over the library's file
+  // (image-cache/resolve.js overlayPath: cache/overlay/themes-512/<render sha1 12>/<theme>/<file>; release-pack.js ships it)
+  const ov = k.match(/^scripts\/worksheet-gen\/cache\/overlay\/themes-512\/([0-9a-f]{12})\/(.+)$/);
+  if (ov) return ASSET_BASE + '/overlay-512/' + ov[1] + '/' + ov[2].split('/').map(encodeURIComponent).join('/');
   const m = k.match(/^scripts\/worksheet-gen\/cache\/(themes-512|themes)\/(.+)$/);
   if (m) return ASSET_BASE + '/themes-512/' + m[2].split('/').map(encodeURIComponent).join('/');
   const fp = k.match(/^scripts\/worksheet-gen\/data\/b5\/family-portraits\/([a-z0-9-]+\.png)$/);

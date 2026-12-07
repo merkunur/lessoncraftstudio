@@ -120,8 +120,9 @@ function inkBox(data, W, H) {
 const median = (a) => { const s = [...a].sort((x, y) => x - y); return s.length ? s[Math.floor(s.length / 2)] : null; };
 /** the library's frame for a theme: the median longer ink side (fraction of the square) of up to 20 library drawings */
 const _frame = new Map();
-async function frameOf(theme, raw, overlayKeys) {
-  if (_frame.has(theme)) return _frame.get(theme);
+async function frameOf(theme, raw, overlayKeys, tag) {
+  const ck = theme + '|' + (tag || '');
+  if (_frame.has(ck)) return _frame.get(ck);
   const pick = (t) => Object.keys(raw[t].nouns).sort().filter((n) => !overlayKeys.has(t + '/' + n) && !raw[t].nouns[n].fl).map((n) => [t, n]);
   let sample = pick(theme).slice(0, 20);
   let scope = 'theme';
@@ -142,7 +143,7 @@ async function frameOf(theme, raw, overlayKeys) {
   }
   if (longs.length < 5) throw new Error(`frame: too few library drawings measured for ${theme} (${longs.length})`);
   const fr = { long: median(longs), cx: median(cxs), cy: median(cys), n: longs.length, scope };
-  _frame.set(theme, fr);
+  _frame.set(ck, fr);
   return fr;
 }
 const svgAt = (svg, px) => sharp()(svg, { density: 72 * px / 600 }).resize(px, px, { fit: 'contain', background: CLEAR });
@@ -199,6 +200,7 @@ async function install() {
   }
   if (!all.length) throw new Error('no locked drawings: tools/colour-art.js source, then tools/art-guard.js --set=colour|bw --lock');
   const overlayKeys = new Set(all.map((x) => x.key));
+  const oldKeys = new Set(Object.keys(old.entries || {}));
   const retired = R.RETIRED_PICTURES, wrong = R.WRONG_PICTURES;
   let done = 0; const faults = [];
   for (const { set, key, want, meta } of all) {
@@ -216,12 +218,38 @@ async function install() {
     const file = lib ? lib.files[0] : noun + '@3x.webp';
     let vocabKey = meta.vocabKey || (lib && lib.vocabKey) || null;
     if (lib && R.RENAMED_PICTURES[theme] && R.RENAMED_PICTURES[theme][noun]) vocabKey = R.RENAMED_PICTURES[theme][noun];
-    const fr = await frameOf(theme, raw, overlayKeys);
-    const png = await render3x(svg, fr);
+    // (2026-12-07) an installed drawing whose SVG is unchanged keeps its frame: a published picture never changes. The frame's
+    // sample leaves redrawn library drawings out, so a later batch that redraws more of a theme would otherwise move it.
+    // An entry that stores its whole frame reuses it; an older one (long only) is framed as when it was installed (the
+    // sample without the drawings of THAT install, oldKeys)
+    const prev0 = entries[key];
+    const keep = !!(prev0 && prev0.svgSha1 === want && prev0.render && prev0.render['512']);
     const f3 = path.join(OVERLAY, 'themes', theme, file), f5 = path.join(OVERLAY, 'themes-512', theme, file);
     fs.mkdirSync(path.dirname(f3), { recursive: true }); fs.mkdirSync(path.dirname(f5), { recursive: true });
-    await sharp()(png).webp({ quality: 92, alphaQuality: 100 }).toFile(f3);   // tools/fl-art.js installDrawn
-    await sharp()(f3).resize(512, 512, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 88, alphaQuality: 95 }).toFile(f5);   // image-cache/derive.js
+    const writeRender = async (fr0) => {
+      const png = await render3x(svg, fr0);
+      // (buffers, then one write each: sharp's toFile on a path it just read fails on Windows when a file is rewritten)
+      const w3 = await sharp()(png).webp({ quality: 92, alphaQuality: 100 }).toBuffer();   // tools/fl-art.js installDrawn
+      fs.writeFileSync(f3, w3);
+      fs.writeFileSync(f5, await sharp()(w3).resize(512, 512, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 88, alphaQuality: 95 }).toBuffer());   // image-cache/derive.js
+    };
+    let fr;
+    if (keep && prev0.frame && prev0.frame.cx != null) { fr = prev0.frame; await writeRender(fr); }
+    else if (keep) {
+      // an older entry (long only): the sample it was framed on left out the redrawn keys of the theme installed THEN — every
+      // key of the theme now, or that set less one or two keys installed later (batches Y, R12). The candidate whose render
+      // is byte-for-byte the recorded one is the frame; none → a fault, the published picture is never changed silently
+      const themeOld = [...oldKeys].filter((k) => k.startsWith(theme + '/')).sort();
+      const cands = [[]]; for (let a = 0; a < themeOld.length; a++) { cands.push([themeOld[a]]); for (let b = a + 1; b < themeOld.length; b++) cands.push([themeOld[a], themeOld[b]]); }
+      for (const drop of cands) {
+        const excl = new Set([...oldKeys].filter((k) => !drop.includes(k)));
+        const c = await frameOf(theme, raw, excl, 'installed-' + drop.join('+'));
+        if (prev0.frame && prev0.frame.long != null && Math.abs(c.long - prev0.frame.long) > 0.00006) continue;
+        await writeRender(c);
+        if (sha1f(f5) === prev0.render['512']) { fr = c; break; }
+      }
+      if (!fr) { faults.push(key + ': no frame reproduces its published render (left unchanged in colour-art.json)'); continue; }
+    } else { fr = await frameOf(theme, raw, overlayKeys, 'now'); await writeRender(fr); }
     const m = await measure(f3, set === 'bw');
     if (!m.corner) faults.push(key + ': the render has an opaque corner (a background in the drawing?)');
     const stale = path.join(OVERLAY, 'silhouettes', theme, noun + '.png');
@@ -231,7 +259,7 @@ async function install() {
     entries[key] = {
       kind, vocabKey, set, file, ...(restores ? { restores } : {}), svgSha1: want,
       render: { '3x': sha1f(f3), 512: sha1f(f5) },
-      frame: { long: +fr.long.toFixed(4), n: fr.n, scope: fr.scope },
+      frame: { long: fr.long, cx: fr.cx, cy: fr.cy, n: fr.n, scope: fr.scope },
       derived: { extent: m.extent, masks: m.masks, ink: m.ink },
       review: prev.review || {},
       since: prev.since || today(),

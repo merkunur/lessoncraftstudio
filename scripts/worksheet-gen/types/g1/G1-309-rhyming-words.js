@@ -453,7 +453,7 @@ module.exports = {
     };
     let rows = null;
     let classIds = set;
-    for (let tries = 0; tries < 40 && !rows; tries++) {
+    for (let tries = 0; tries < 400 && !rows; tries++) {   // (2026-12-07: 400, was 40 — es L3 «-esa» refused at copies 29, 50, 301; the first 40 draws are unchanged)
       if (tries > 0) classIds = [...fixed, ...rng.sample(extraPool, d.rows - fixed.length)];
       rows = attempt(classIds);
     }

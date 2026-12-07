@@ -30,8 +30,9 @@ const ROUTES = [
   ['/makers/play/recipe.js', path.join(__dirname, 'shell', 'recipe.js')],
   ['/makers/play/strings.json', path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'play-strings.json')],
   ['/makers/play/', path.join(__dirname, 'play')],
-  // (round 10: the redrawn and new drawings, as the release copies them on top — a picture the overlay lacks falls through)
-  ['/makers-assets/themes-512/', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay', 'themes-512'), { fallthrough: true }],
+  // (round 10: the redrawn and new drawings at their OWN path, makers-assets/overlay-512/<render sha1 12>/<theme>/<file>, as
+  // release-pack.js ships them — the library path keeps the library picture; 2026-12-07)
+  ['/makers-assets/overlay-512/', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay', 'themes-512'), { stripHash: true }],
   ['/makers-assets/themes-512/', path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'themes-512')],
   ['/makers-assets/fonts/', path.join(REPO, 'scripts', 'worksheet-gen', 'assets', 'fonts')],
   ['/makers-assets/family-portraits/', path.join(REPO, 'scripts', 'worksheet-gen', 'data', 'b5', 'family-portraits')],
@@ -190,7 +191,7 @@ function handler(req, res) {
   const url = decodeURIComponent(rawPath);
   for (const [prefix, dir, opt] of ROUTES) {
     if (!url.startsWith(prefix)) continue;
-    let f = path.join(dir, url.slice(prefix.length));
+    let f = path.join(dir, opt && opt.stripHash ? url.slice(prefix.length).replace(/^[0-9a-f]{12}\//, '') : url.slice(prefix.length));
     if (!f.startsWith(dir)) break;
     if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
     if (!fs.existsSync(f)) { if (opt && opt.fallthrough) continue; break; }

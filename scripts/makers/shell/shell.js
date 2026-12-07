@@ -146,9 +146,12 @@ async function boot() {
   try {
     const ca = JSON.parse(files['scripts/worksheet-gen/data/art/colour-art.json'] || 'null');
     for (const [k, e] of Object.entries((ca && ca.entries) || {})) {
+      // (2026-12-07) every overlay drawing is served at its own path, makers-assets/overlay-512/<render sha1 12>/… (picUrl)
+      const ov = e.render && e.render['512'] ? String(e.render['512']).slice(0, 12) : null;
+      const j = k.indexOf('/'), t = picManifest.themes[k.slice(0, j)], noun = k.slice(j + 1);
+      if (e.kind === 'redraw' && ov && t && t.nouns && t.nouns[noun]) { t.nouns[noun] = Object.assign({}, t.nouns[noun], { files: [e.file], ov }); continue; }
       if ((e.kind !== 'new' && !e.restores) || !Object.values(e.review || {}).some((r) => Array.isArray(r) && r.length)) continue;
-      const j = k.indexOf('/'), t = picManifest.themes[k.slice(0, j)];
-      if (t && t.nouns && !t.nouns[k.slice(j + 1)]) t.nouns[k.slice(j + 1)] = { files: [e.file], vocabKey: e.vocabKey, px: [1536, 1536], alpha: true };
+      if (t && t.nouns && !t.nouns[noun]) t.nouns[noun] = { files: [e.file], vocabKey: e.vocabKey, px: [1536, 1536], alpha: true, ov };
     }
   } catch (e) { /* a data version without colour art */ }
   const offered = tj.templates.filter((t) => t.locales.includes(LANG));
@@ -291,7 +294,12 @@ function themePicture(theme) {
   const t = picManifest.themes[theme];
   if (!t) return '';
   const n = Object.values(t.nouns).find((x) => x.vocabKey) || Object.values(t.nouns)[0];
-  return n ? `/makers-assets/themes-512/${encodeURIComponent(theme)}/${encodeURIComponent(n.files[0])}` : '';
+  return n ? picUrl(theme, n) : '';
+}
+/** a picture's URL: the library's, or a round-10 drawing's own overlay path (scripts/makers/release-pack.js) */
+function picUrl(theme, n) {
+  return n.ov ? `/makers-assets/overlay-512/${n.ov}/${encodeURIComponent(theme)}/${encodeURIComponent(n.files[0])}`
+    : `/makers-assets/themes-512/${encodeURIComponent(theme)}/${encodeURIComponent(n.files[0])}`;
 }
 
 const tplOf = (i) => tj.templates.find((x) => x.id === state.tpls[i]);
@@ -759,7 +767,7 @@ async function openPicker(i, role, idx) {
   const isPic = !!slotInfo.theme || multi;
   const picTheme = slotInfo.theme || state.theme;
   const split = (key) => { const k = String(key), j = k.indexOf('/'); return multi ? [k.slice(0, j), k.slice(j + 1)] : [picTheme, k]; };
-  const imgOf = (key) => { const [th, noun] = split(key); const n = ((picManifest.themes[th] || {}).nouns || {})[noun]; return n ? `/makers-assets/themes-512/${encodeURIComponent(th)}/${encodeURIComponent(n.files[0])}` : null; };
+  const imgOf = (key) => { const [th, noun] = split(key); const n = ((picManifest.themes[th] || {}).nouns || {})[noun]; return n ? picUrl(th, n) : null; };
   // a picture already on the page — in this slot or in another card's (a page with a slot per card: row0, pan1 …) —
   // is greyed: the page never shows one picture twice
   const onPage = new Set(Object.values(r.slots).filter((x) => !!x.multi === multi && (x.theme || null) === (slotInfo.theme || null)).flatMap((x) => x.values));
@@ -900,7 +908,8 @@ function artControl(t, info) {
   const pick = (g) => { const e = { ...(state.edits[a] || {}) }; delete e.art; if (g) e.artTheme = g; else delete e.artTheme; state.edits[a] = e; state.ink[a] = undefined; if (drawingPage === a) drawingPage = null; buildControls(t); render(); };
   const firstOf = new Map();
   for (const k of info.pool) { const g = artGroupOf(k.slice(0, k.indexOf('/'))); if (!firstOf.has(g)) firstOf.set(g, k); }
-  const urlOf = (k) => { const j = k.indexOf('/'), th = k.slice(0, j), n = ((picManifest.themes[th] || {}).nouns || {})[k.slice(j + 1)]; return n ? `/makers-assets/themes-512/${encodeURIComponent(th)}/${encodeURIComponent(n.files[0])}` : ''; };
+  // (a flagship engine draws the LIBRARY drawing from its own store, never a round-10 overlay one: the tile shows that one)
+  const urlOf = (k) => { const j = k.indexOf('/'), th = k.slice(0, j), n = ((picManifest.themes[th] || {}).nouns || {})[k.slice(j + 1)]; return n ? picUrl(th, { files: n.files }) : ''; };   // (a redraw keeps the library's file name)
   const tile = (g, name, key) => el('button', { type: 'button', class: 'mk-theme', 'aria-pressed': String((g || null) === want), title: name, on: { click: () => { if ((g || null) !== want) pick(g); } } },
     [el('span', { class: 'mk-theme-pic', style: key ? `background-image:url("${urlOf(key)}")` : '' }), el('span', { class: 'mk-theme-name', text: name })]);
   row.append(tile(null, UI.allThemes, info.pool[0]));

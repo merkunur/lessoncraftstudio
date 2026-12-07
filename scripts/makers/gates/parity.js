@@ -28,6 +28,9 @@ const makers = String(args.makers || Object.keys(JSON.parse(require('fs').readFi
 const crypto = require('crypto');
 const b64Token = (b) => 'ASSET:b64:' + crypto.createHash('sha1').update(b).digest('hex');
 const fileToken = (p) => { const f = path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'themes-512', decodeURIComponent(p)); return fs.existsSync(f) ? b64Token(fs.readFileSync(f).toString('base64')) : 'ASSET:missing:' + p; };
+// (2026-12-07) a round-10 drawing has its OWN path (image-cache/resolve.js overlayPath): Node file:///…/cache/overlay/themes[-512]/
+// <theme>/<file>, the browser /makers-assets/overlay-512/<render sha1 12>/<theme>/<file>; never the library's path
+const ovToken = (p) => { const f = path.join(REPO, 'scripts', 'worksheet-gen', 'cache', 'overlay', 'themes-512', decodeURIComponent(p)); return fs.existsSync(f) ? b64Token(fs.readFileSync(f).toString('base64')) : 'ASSET:missing-overlay:' + p; };
 // the family portraits (2026-11-03): Node embeds the PNG, the browser points at /makers-assets/family-portraits/ — the
 // same file's bytes either way
 const portraitToken = (f) => { const p = path.join(REPO, 'scripts', 'worksheet-gen', 'data', 'b5', 'family-portraits', decodeURIComponent(f)); return fs.existsSync(p) ? b64Token(fs.readFileSync(p).toString('base64')) : 'ASSET:missing:' + f; };
@@ -35,6 +38,10 @@ const norm = (h) => h
   .replace(/data:image\/png;base64,([A-Za-z0-9+/=]+)/g, (m, b) => b64Token(b))
   .replace(/\/makers-assets\/family-portraits\/([a-z0-9-]+\.png)/g, (m, f) => portraitToken(f))
   .replace(/data:image\/webp;base64,([A-Za-z0-9+/=]+)/g, (m, b) => b64Token(b))
+  .replace(/(<image\b[^>]*?\bhref=")\/makers-assets\/overlay-512\/[0-9a-f]{12}\/([^"]+)"/g, (m, pre, p) => pre + ovToken(p) + '"')
+  .replace(/(<image\b[^>]*?\bhref=")file:\/\/\/[^"]*?\/cache\/overlay\/themes(?:-512)?\/([^"]+)"/g, (m, pre, p) => pre + ovToken(p) + '"')
+  .replace(/file:\/\/\/[^'")\s]*?\/cache\/overlay\/themes(?:-512)?\/([^'")\s]+)/g, (m, p) => 'ASSET:overlay/' + decodeURIComponent(p))
+  .replace(/\/makers-assets\/overlay-512\/[0-9a-f]{12}\/([^'")\s]+)/g, (m, p) => 'ASSET:overlay/' + decodeURIComponent(p))
   .replace(/(<image\b[^>]*?\bhref=")\/makers-assets\/themes-512\/([^"]+)"/g, (m, pre, p) => pre + fileToken(p) + '"')
   // ... and an <image> Node did NOT inline (a library picture by its file path: K-481, K-475) is the same file's bytes
   .replace(/(<image\b[^>]*?\bhref=")file:\/\/\/[^"]*?\/cache\/themes(?:-512)?\/([^"]+)"/g, (m, pre, p) => pre + fileToken(p) + '"')

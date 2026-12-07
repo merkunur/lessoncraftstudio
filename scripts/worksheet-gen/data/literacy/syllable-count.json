@@ -3173,6 +3173,13 @@
     "answer": "4"
    },
    {
+    "theme": "forest creatures",
+    "noun": "lizard",
+    "key": "lizard",
+    "word": "lagartija",
+    "answer": "4"
+   },
+   {
     "theme": "around the house",
     "noun": "blender",
     "key": "blender",
@@ -3184,13 +3191,6 @@
     "noun": "popcorn",
     "key": "popcorn",
     "word": "palomitas",
-    "answer": "4"
-   },
-   {
-    "theme": "shapes",
-    "noun": "pentagon",
-    "key": "pentagon",
-    "word": "pentágono",
     "answer": "4"
    }
   ],
@@ -5132,6 +5132,13 @@
     "answer": "2"
    },
    {
+    "theme": "accessories",
+    "noun": "vest",
+    "key": "vest",
+    "word": "gilet",
+    "answer": "2"
+   },
+   {
     "theme": "camping",
     "noun": "kayak",
     "key": "kayak",
@@ -5353,13 +5360,6 @@
     "noun": "face",
     "key": "face",
     "word": "gezicht",
-    "answer": "2"
-   },
-   {
-    "theme": "camping",
-    "noun": "hammock",
-    "key": "hammock",
-    "word": "hangmat",
     "answer": "2"
    },
    {
@@ -7257,6 +7257,13 @@
     "answer": "3"
    },
    {
+    "theme": "christmas",
+    "noun": "santa",
+    "key": "santa",
+    "word": "julemand",
+    "answer": "3"
+   },
+   {
     "theme": "At the Supermarket",
     "noun": "cherry",
     "key": "cherry",
@@ -7317,13 +7324,6 @@
     "noun": "whisk",
     "key": "whisk",
     "word": "piskeris",
-    "answer": "3"
-   },
-   {
-    "theme": "beach",
-    "noun": "sandals",
-    "key": "sandals",
-    "word": "sandaler",
     "answer": "3"
    }
   ],
@@ -8248,6 +8248,13 @@
     "answer": "2"
    },
    {
+    "theme": "beach",
+    "noun": "rock",
+    "key": "rock",
+    "word": "kivi",
+    "answer": "2"
+   },
+   {
     "theme": "At the Supermarket",
     "noun": "basket",
     "key": "basket",
@@ -8441,13 +8448,6 @@
     "noun": "moose",
     "key": "moose",
     "word": "hirvi",
-    "answer": "2"
-   },
-   {
-    "theme": "music",
-    "noun": "flute",
-    "key": "flute",
-    "word": "huilu",
     "answer": "2"
    },
    {

@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 271,
+ "count": 288,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -11,15 +11,20 @@
   "accessories/bracelet": "bbfd830ed08cba4c5a61f3ec3e5fccdbd1fc0607",
   "accessories/cape": "08113d706477a4f5098c6f7b0fe399c09d670b26",
   "accessories/earmuffs": "c7fa71cc7fcae05e018356d7e2038cc0866d203d",
+  "accessories/goggles": "28644814f02241db0f2e27e78b3179d2ccd59ec1",
+  "accessories/purse": "fb8ca3b78ca11455b6285c3aebfe83084c24498f",
   "accessories/ribbon": "7717b1c6d0a0936f44153981e25fac7473636e3e",
   "accessories/suspenders": "531ec3e0db8efa3515dcb600aa96f426dc41e0fc",
   "accessories/tights": "fc89b19ef32c0e10ddc4cd3ee42fbe3957d6f0c6",
   "activities/basketball": "945fe7659baef039a2c74422e85699186d9a4a75",
   "activities/camping": "29f2156d8bcfde36331ef8da4e0aafb397fe63ed",
   "activities/chess": "cf8370cc1d75b7e763827cfcb0a01d4dd4997dc0",
+  "activities/jumping": "0efeb883ad7c5ded47a617bd3b0deb30c8103559",
   "activities/picnic": "706427bfa2bf19a64c0efc0706fb225ca99acfc5",
   "activities/pottery": "6c161d7872b9f6fcac934e575d9cd322b8a825e1",
   "activities/running": "3f14c76edcb1854bb0f8f62af36d442ff4b1f8bd",
+  "activities/science": "317cf7efee194301bcc4d38d1d8cafdb5dff9949",
+  "activities/sewing": "800fd54595f9f46984e5c04fa2e73bf9d65172f7",
   "activities/singing": "cf6057d8dd8d905068c734a585edc935f5c33712",
   "activities/skating": "b15a6af196e0869dc82cc343344cef23f3168298",
   "activities/soccer": "96957c5b4058571e45729e76a20c4ea48c48db03",
@@ -32,6 +37,7 @@
   "animals/pig": "2e428538be8bfe2d8195662181c3de5d95b2f82a",
   "animals/vulture": "2fb42be8b583d5dbbf03ac44a8b71b13be246c2b",
   "animals/wolf": "64bed52a6e63f959faf591ad74d8d7fe73506ab7",
+  "around the house/cabinet": "f5c0ea1336bf3a752eb1ae6373a3600ebd3b59b1",
   "around the house/curtains": "5623f137de4961adb26fac7bf6d6f59a0bb98345",
   "around the house/fire_extinguisher": "50bf927d2d4238ad666e97377472fb92ba86e7ca",
   "around the house/kettle": "cb1510788bedd9665fb6ec9bdb3e73a5a7b37197",
@@ -84,10 +90,14 @@
   "body parts/neck": "d6754917895759b5cc07ce1834830037f5491216",
   "body parts/thumb": "449def925f17665865ace869da898522ffc40640",
   "body parts/toe": "de64c52a3f7b963095ab677d1e7117516ebd728e",
+  "breakfast/biscuit": "9dd4997afefe83e8208aeff39b32f720e260f149",
   "breakfast/blueberry": "6a38e4fff7674a5f6f0b17d36694f97c2d9ba7ff",
   "breakfast/butter": "695e96ed69bf66f1067893f5005f8d771c31371a",
   "breakfast/honey": "4696c8176a0096404e5cc7b7d0df5c5833518eba",
+  "breakfast/jam": "1c3f4664cf1b15bc82f993b5e0a3c9e2a815514f",
   "breakfast/juice": "886dee03faafa4493f5a158644b852ba03a215ae",
+  "breakfast/oatmeal": "90a0675c8b1f46fa607c34531e98082f351931f2",
+  "breakfast/porridge": "1bb12d1e6cf134d87efd99540132b61844da4e56",
   "camping/boots": "2c00a2846a0ffbd4019839415df8eaeaed7e943b",
   "camping/bottle": "96f3c9f3dd716fd41fdbc95933316be8f5340967",
   "camping/cabin": "3492348a32a114e1afd3ad0906ce8a8ddff3ab9e",
@@ -108,6 +118,7 @@
   "christmas/ribbon": "014145ebe6a38b906e3e65592ddeab9ed82848b3",
   "christmas/rudolph": "7a1a6f5d37a2000a7a4b7af9d828b639ba7b2341",
   "christmas/sack": "68a9a6d6f0b16f3c595ea9b956748b82fa799f51",
+  "christmas/sleigh": "4715cc0d7f79c820724f78abd86072ec7756ba70",
   "christmas/tree": "6866bcb3a33e1b5024d37a03bd0f28b7fe184685",
   "classroom/binder": "a844b92a6dcbd96f2be8c27d9e00e9d015fa8678",
   "classroom/eraser": "3639e881b86ce71db07d7b08fa09e62d997f69da",
@@ -131,6 +142,7 @@
   "colors/lime": "ddc421c01ae9ae5ad3e13f006176a12deb8ad18a",
   "colors/palette": "634629f3006608464922babbaf28c4318507fbe4",
   "colors/violet": "e66f14465ab214c68fa4c69e144272daaa0f53b8",
+  "desserts and sweets/milkshake": "050889f535ed1236521ea967d80f34fad96855af",
   "desserts and sweets/pancake": "d1a12529ba4dcfe9f4f731f6dc4af84d393f30be",
   "dinosaurs/velociraptor": "1d53abb2d501edfb2847cbecb7ed295253d8023d",
   "easter/chick": "3cef4f4a3343a0acffae55688964583f16e61c91",
@@ -165,6 +177,7 @@
   "fruits/plum": "cc2aa2a5abf197ce4f25c0212bf0feceb8810e44",
   "furniture/curtains": "e6f587c19295f4d79a34f8ef40618462da4cce5f",
   "furniture/ottoman": "f330b30d75b0718969f022e1cf5dd0cd4deff188",
+  "furniture/rug": "c768fa1caefe09b9a90f358872a6c4bfe5abef53",
   "furniture/table": "bfa3b4f18836a343c67f4c8add94263b67d93cf0",
   "hospital/bandage": "8f27cbcce010a0c9f91cea82aa795abf5c8f5df2",
   "hospital/tissue": "5ae4c3ac94354c79e5fb1cb46aa9465c12237b3c",
@@ -177,6 +190,7 @@
   "kitchen tools/mixer": "0a7d6589f9b95b04f83e7fa043b1ad73ce32fdb5",
   "kitchen tools/mug": "95593960ea85a38ac5bb538efb7d4e8e9ecba7ae",
   "kitchen tools/pan": "e4be496d9bf276b4d9b02cf2a816c207762fd440",
+  "kitchen tools/pitcher": "c9c4e540d7676c3df3fb7398c74df1774b88e1f0",
   "kitchen tools/sponge": "cc54fe09f7231b5d94a8ee5e1c7f3773c15fe636",
   "kitchen tools/teapot": "f7242874b69a17d7353a3834c1a9065abc078b6a",
   "miscellaneous/bridge": "f03d92f5c199f3fd01c28fb93154ffe7a0fe4556",
@@ -187,6 +201,7 @@
   "miscellaneous/tube": "0ca629320fd6b9ba934094e7eb6e9a2b5b052b05",
   "music/cymbals": "89526b8e4bbe6cc03f116f362db87206c50035b8",
   "music/flute": "b385cbfb6522ef286219e353bd497c4167bc9587",
+  "music/keyboard": "c17a954c7aff7ebc5b4bdf738ad28eb6827bcee9",
   "music/stage": "5c463ab3ebeaa2615a16bc3726b83adb826b7679",
   "music/trombone": "110f1c3cdf2d2d9e3800c15867b0ad16a6d72d57",
   "occupations/chef": "f0595e75729304c260729ce13e378c830350a12f",
@@ -254,11 +269,13 @@
   "weather/moon": "7e504b1fac266f4b2825c9f2d99f6f22dd573860",
   "weather/pinwheel": "f902e716a0a01c3ae11a2056e1f0cdbf55e1d290",
   "weather/puddle": "108ca3f515fe65ec53528eb756196f5cf9df12f1",
+  "weather/raindrop": "ef27169e5ad23f030e1aebf5fd0fd52c323df5b9",
   "weather/sun": "0a197fce810a39dd2049cb527e04632f2b5bc705",
   "weather/thunderstorm": "854150dfd3462546ddd2b7c73c212a1d2f0ad632",
   "winter/cabin": "be269ef7f3f72fbae069f533c7e7aec952e1fbc4",
   "winter/coat": "9a079c390b50038de06429b1e216a55b8f2f029c",
   "winter/earmuffs": "836eea089e557f2266eaf520ed2e603182f51c30",
+  "winter/evergreen": "07c888d6415478642ee6a1fa46c3dde4aaa5ed67",
   "winter/fox": "c0832a36b0392b3b6d994e100b07ce92b1798046",
   "winter/hockey": "7d95eddbd05c4d931f8ade18ddcbb0189d03c9f5",
   "winter/scarf": "2909157f5c1d50ffa3417976bac34869828695ce",
@@ -324,10 +341,22 @@
    "row": "#152 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "accessories/goggles": {
+   "kind": "redraw",
+   "vocabKey": "goggles",
+   "row": "#298 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
+  "accessories/purse": {
+   "kind": "redraw",
+   "vocabKey": "purse",
+   "row": "#283 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "accessories/ribbon": {
    "kind": "redraw",
    "vocabKey": "ribbon",
-   "row": "#57 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#57 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "accessories/suspenders": {
@@ -360,6 +389,12 @@
    "row": "#164 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "activities/jumping": {
+   "kind": "redraw",
+   "vocabKey": "jumping",
+   "row": "#166 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "activities/picnic": {
    "kind": "redraw",
    "vocabKey": "picnic",
@@ -377,6 +412,18 @@
    "vocabKey": "running",
    "row": "#243 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "activities/science": {
+   "kind": "redraw",
+   "vocabKey": "science",
+   "row": "#104 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
+  "activities/sewing": {
+   "kind": "redraw",
+   "vocabKey": "sewing",
+   "row": "#249 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "activities/singing": {
    "kind": "redraw",
@@ -449,6 +496,12 @@
    "vocabKey": "wolf",
    "row": "#43 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "around the house/cabinet": {
+   "kind": "redraw",
+   "vocabKey": "cabinet",
+   "row": "#206 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "around the house/curtains": {
    "kind": "redraw",
@@ -525,7 +578,7 @@
   "At the Supermarket/ham": {
    "kind": "redraw",
    "vocabKey": "ham",
-   "row": "#97 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#97 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "At the Supermarket/juice": {
@@ -567,7 +620,7 @@
   "bakery/bun": {
    "kind": "redraw",
    "vocabKey": "bun",
-   "row": "#232 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#232 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "bakery/cheesecake": {
@@ -579,7 +632,7 @@
   "bakery/eclair": {
    "kind": "redraw",
    "vocabKey": "eclair",
-   "row": "#218 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#218 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "bakery/egg": {
@@ -615,7 +668,7 @@
   "beach/net": {
    "kind": "redraw",
    "vocabKey": "net",
-   "row": "#28 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#28 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "beach/rock": {
@@ -627,7 +680,7 @@
   "beach/snorkel": {
    "kind": "redraw",
    "vocabKey": "snorkel",
-   "row": "#32 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#32 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "beach/wave": {
@@ -669,7 +722,7 @@
   "birds 2/hen": {
    "kind": "redraw",
    "vocabKey": "hen",
-   "row": "#212 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#212 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "birds 2/magpie": {
@@ -729,7 +782,7 @@
   "body parts/face": {
    "kind": "redraw",
    "vocabKey": "face",
-   "row": "#12 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#12 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "body parts/finger": {
@@ -741,7 +794,7 @@
   "body parts/nail": {
    "kind": "redraw",
    "vocabKey": "nail",
-   "row": "#9 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#9 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "body parts/neck": {
@@ -753,14 +806,20 @@
   "body parts/thumb": {
    "kind": "redraw",
    "vocabKey": "thumb",
-   "row": "#240 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#240 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "body parts/toe": {
    "kind": "redraw",
    "vocabKey": "toe",
-   "row": "#229 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#229 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "breakfast/biscuit": {
+   "kind": "redraw",
+   "vocabKey": "biscuit",
+   "row": "#268 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "breakfast/blueberry": {
    "kind": "redraw",
@@ -780,11 +839,29 @@
    "row": "#318 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "breakfast/jam": {
+   "kind": "redraw",
+   "vocabKey": "jam",
+   "row": "#319 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "breakfast/juice": {
    "kind": "redraw",
    "vocabKey": "juice",
    "row": "#299 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "breakfast/oatmeal": {
+   "kind": "redraw",
+   "vocabKey": "oatmeal",
+   "row": "#230 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
+  "breakfast/porridge": {
+   "kind": "redraw",
+   "vocabKey": "porridge",
+   "row": "#320 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "camping/boots": {
    "kind": "redraw",
@@ -849,7 +926,7 @@
   "camping/oar": {
    "kind": "redraw",
    "vocabKey": "oar",
-   "row": "#86 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#86 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "camping/river": {
@@ -891,7 +968,7 @@
   "christmas/ribbon": {
    "kind": "redraw",
    "vocabKey": "ribbon",
-   "row": "#111 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#111 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "christmas/rudolph": {
@@ -905,6 +982,12 @@
    "vocabKey": "sack",
    "row": "#245 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "christmas/sleigh": {
+   "kind": "redraw",
+   "vocabKey": "sleigh",
+   "row": "#246 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "christmas/tree": {
    "kind": "redraw",
@@ -951,7 +1034,7 @@
   "clothing/blouse": {
    "kind": "redraw",
    "vocabKey": "blouse",
-   "row": "#74 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#74 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "clothing/cap": {
@@ -1044,6 +1127,12 @@
    "row": "#311 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "desserts and sweets/milkshake": {
+   "kind": "redraw",
+   "vocabKey": "milkshake",
+   "row": "#170 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "desserts and sweets/pancake": {
    "kind": "redraw",
    "vocabKey": "pancake",
@@ -1095,7 +1184,7 @@
   "easter/ribbon": {
    "kind": "redraw",
    "vocabKey": "ribbon",
-   "row": "#83 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#83 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "farm animals/bull": {
@@ -1197,7 +1286,7 @@
   "fruits/blueberry": {
    "kind": "redraw",
    "vocabKey": "blueberry",
-   "row": "#105 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#105 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "fruits/cherry": {
@@ -1248,6 +1337,12 @@
    "row": "#169 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "furniture/rug": {
+   "kind": "redraw",
+   "vocabKey": "rug",
+   "row": "#261 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "furniture/table": {
    "kind": "redraw",
    "vocabKey": "table",
@@ -1257,7 +1352,7 @@
   "hospital/bandage": {
    "kind": "redraw",
    "vocabKey": "bandage",
-   "row": "#128 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#128 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "hospital/tissue": {
@@ -1269,7 +1364,7 @@
   "insects and bugs/louse": {
    "kind": "new",
    "vocabKey": "louse",
-   "row": "#329 drawings-needed-10b.json, #329 new-drawings-10b.json,  QUEUE-R12.json",
+   "row": "#329 drawings-needed-10b.json, #329 new-drawings-10b.json",
    "accepted": "2026-12-06"
   },
   "insects and bugs/wasp": {
@@ -1319,6 +1414,12 @@
    "vocabKey": "pan",
    "row": "#258 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "kitchen tools/pitcher": {
+   "kind": "redraw",
+   "vocabKey": "pitcher",
+   "row": "#259 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "kitchen tools/sponge": {
    "kind": "redraw",
@@ -1380,6 +1481,12 @@
    "row": "QUEUE-Y.json",
    "accepted": "2026-12-06"
   },
+  "music/keyboard": {
+   "kind": "redraw",
+   "vocabKey": "keyboard",
+   "row": "#139 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "music/stage": {
    "kind": "redraw",
    "vocabKey": "stage",
@@ -1431,7 +1538,7 @@
   "post office/letter": {
    "kind": "redraw",
    "vocabKey": "letter",
-   "row": "#63 drawings-needed-10b.json,  QUEUE-R12.json",
+   "row": "#63 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
   "post office/package": {
@@ -1782,6 +1889,12 @@
    "row": "#46 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "weather/raindrop": {
+   "kind": "redraw",
+   "vocabKey": "raindrop",
+   "row": "#228 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
+  },
   "weather/sun": {
    "kind": "redraw",
    "vocabKey": "sun",
@@ -1811,6 +1924,12 @@
    "vocabKey": "earmuffs",
    "row": "#37 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "winter/evergreen": {
+   "kind": "redraw",
+   "vocabKey": "evergreen",
+   "row": "#147 drawings-needed-10b.json",
+   "accepted": "2026-12-07"
   },
   "winter/fox": {
    "kind": "new",

@@ -113,7 +113,21 @@ function sourceFile(theme, noun) {
   const entry = themeEntry(theme).nouns[noun];
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   if (entry.overlay && platform.kind === 'node') return path.join(CACHE, 'overlay', 'themes', theme, entry.files[0]);
+  if (entry.overlay) return overlayPath(theme, noun, entry.files[0]);
   return path.join(CACHE, 'themes', theme, entry.files[0]);
+}
+/**
+ * (2026-12-07) where a maker (the browser) finds an overlay drawing: its own content-addressed path
+ * cache/overlay/themes-512/<sha1 of the 512 render, 12>/<theme>/<file> → makers-assets/overlay-512/… (lib/platform/browser.js;
+ * scripts/makers/release-pack.js ships it there). Never the library's path: the release installer never overwrites an asset,
+ * the asset cache is 30 days, and the flagship engines that show a library picture beside data measured on it (Picture
+ * Tracing's model) must keep getting the library picture.
+ */
+function overlayPath(theme, noun, file) {
+  const e = require('../lib/colour-art.js').entry(theme, noun);
+  const sha = e && e.render && e.render['512'];
+  if (!sha) throw new Error('resolve: no 512 render sha1 for the overlay drawing ' + theme + '/' + noun + ' (data/art/colour-art.json)');
+  return path.join(CACHE, 'overlay', 'themes-512', String(sha).slice(0, 12), theme, file);
 }
 
 function fileUri(theme, noun, variantIndex, opts) {
@@ -122,7 +136,8 @@ function fileUri(theme, noun, variantIndex, opts) {
   if (!entry) throw new Error('resolve: noun not cached: ' + theme + '/' + noun);
   const file = entry.files[variantIndex || 0];
   // an overlay drawing (round 10, lib/colour-art.js) reads ONLY its overlay render in Node — never the old file. In a maker
-  // the release copies the overlay on top of makers-assets/themes-512 under the same name, so the normal path serves it.
+  // it is served from its own path (overlayPath above).
+  if (entry.overlay && platform.kind !== 'node') return platform.fileHref(overlayPath(theme, noun, file));
   if (entry.overlay && platform.kind === 'node') {
     const d512 = path.join(CACHE, 'overlay', 'themes-512', theme, file), d3 = path.join(CACHE, 'overlay', 'themes', theme, file);
     if ((!opts || !opts.full) && platform.exists(d512)) return platform.fileHref(d512);

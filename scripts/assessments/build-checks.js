@@ -163,14 +163,18 @@ const writingHtml = (s, n, key) => {
     + '[data-tc-writing] td.lv span{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border:1.5px solid #8A8276;border-radius:13px;font-family:\'Baloo 2\',cursive;font-weight:800;font-size:15px}'
     + '[data-tc-writing] .tc-wnote{margin:6px 0 0;font-family:\'Nunito\',sans-serif;font-weight:700;font-size:13px;color:#C9552E}</style>';
   // (a task that brings its facts or notes: "Foxes. Facts: …": its topic stands as a title over them)
-  const pm = /^(.+?)\. (Facts|Notes): (.*)$/.exec(t.prompt);
+  const pm = /^(.+?)\. (Facts|Notes|Stichwörter|Notizen|Text): (.*)$/.exec(t.prompt);
   const words = pm ? `<b style="font-family:'Baloo 2',cursive;font-size:1.15em;color:#146B5E">${esc(pm[1])}</b><br><b>${esc(pm[2])}:</b> ${esc(pm[3])}` : esc(t.prompt);
   const task = `<div class="tc-wtask" data-tc-task="${esc(t.id)}">${picture}<span>${words}</span></div>`;
   const lv = (k, v) => `<th class="lv">${esc(ui[k])} ${v}</th>`;
+  // (Stage F-5, 2026-12-08) an OBSERVATION part (the rubric's observe: the child speaks, the teacher scores while listening):
+  // the child's form prints the task and the rubric's line for the child, no writing lines; the key the same table
+  const kindOf = (p) => p.label || ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent'];
   const body = key
-    ? `<p class="tc-wkeyhead">${esc(ui.wrScoreTitle)}</p><table><thead><tr><th>${esc(ui.wrColPoint)}</th>${lv('wrNotYet', 0)}${lv('wrNearly', 1)}${lv('wrSecure', 2)}</tr></thead><tbody>`
-      + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent'])}</small></td><td class="lv"><span>0</span></td><td class="lv"><span>1</span></td><td class="lv"><span>2</span></td></tr>`).join('')
+    ? `<p class="tc-wkeyhead">${esc((R.observe && ((R.ui || {}).obsScoreTitle || ui.obsScoreTitle)) || ui.wrScoreTitle)}</p><table><thead><tr><th>${esc(ui.wrColPoint)}</th>${lv('wrNotYet', 0)}${lv('wrNearly', 1)}${lv('wrSecure', 2)}</tr></thead><tbody>`
+      + R.points.map((p) => `<tr data-tc-point="${esc(p.id)}"><td>${esc(p.name)} <small>${esc(kindOf(p))}</small></td><td class="lv"><span>0</span></td><td class="lv"><span>1</span></td><td class="lv"><span>2</span></td></tr>`).join('')
       + `</tbody></table><p class="tc-wnote">${esc(ui.wrFullGuide)}</p>`
+    : R.observe ? `<p class="tc-wnote" style="color:#46625b;font-size:15px">${esc(R.childNote || '')}</p>`
     : (g === 'K' ? '<div class="tc-wdraw"></div>' : '') + Array.from({ length: R.lines }, rowOf).join('');
   return `<section class="tc-section" data-tc-part="${n}" data-tc-writing="1"><p class="tc-instr"><span class="tc-part">${n}</span><span>${esc(s.instruction)}</span></p>${css}${task}${body}</section>`;
 };
@@ -994,7 +998,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     // (Wave 4) the writing part in the list: its place, its task in each form, its points (2 each); the totals count them
     if (writing) {
       const R = writing.A.rubric, nPts = R.points.length;
-      entry.writing = { part: sections.A.length + 1, type: R.type, level: R.level, taskA: R.taskA, taskB: R.taskB, promptA: writing.A.task.prompt, promptB: writing.B.task.prompt, lines: R.lines, points: R.points.map((p) => ({ id: p.id, name: p.name, kind: p.kind, max: 2 })), max: 2 * nPts };
+      entry.writing = { part: sections.A.length + 1, type: R.type, level: R.level, taskA: R.taskA, taskB: R.taskB, promptA: writing.A.task.prompt, promptB: writing.B.task.prompt, lines: R.lines, points: R.points.map((p) => ({ id: p.id, name: p.name, kind: p.kind, max: 2, ...(p.label ? { label: p.label } : {}) })), max: 2 * nPts, ...(R.observe ? { observe: true } : {}), ...(R.observe && R.ui ? { ui: R.ui } : {}) };
       entry.total = { A: entry.forms.A.cards + 2 * nPts, B: entry.forms.B.cards + 2 * nPts };
     }
     built.push(entry);

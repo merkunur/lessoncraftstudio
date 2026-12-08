@@ -820,6 +820,8 @@ function makeFibelType({ id, slug, stage, i18n, exerciseType = 'letter-of-the-we
     onlyLocales: ['de'],
     difficulty: { 1: {}, 2: {}, 3: {} },
     i18n,
+    // (Stage F-5, 2026-12-08) the unit check's cards and writing tasks (de-checks.js); the page build is untouched
+    ...require('./de-checks.js').hooks('fibel:' + stage),
     fibelStage: stage,
     build({ difficulty: lv, locale }, ctx) {
       const L = String(locale || 'en').slice(0, 2);

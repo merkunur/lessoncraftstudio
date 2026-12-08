@@ -454,6 +454,8 @@ function makeLitDe1Type({ id, slug, mode, exerciseType, i18n }) {
     onlyLocales: ['de'],
     difficulty: { 1: {}, 2: {}, 3: {} },
     i18n,
+    // (Stage F-5, 2026-12-08) the unit check's cards and writing tasks (de-checks.js); the page build is untouched
+    ...require('./de-checks.js').hooks(id),
     ldMode: mode,
     ldStage: STAGE[mode],
     build({ difficulty: lv, locale }, ctx) {

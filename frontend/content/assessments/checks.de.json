@@ -1738,6 +1738,196 @@
    }
   },
   {
+   "unit": "de2-plus-minus-bis-100",
+   "slug": "plus-und-minus-bis-100-mit-zehneruebergang-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Zehnerzahlen dazu und weg: 34 + 20 und 76 − 30",
+     "type": "G1-558",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Einer dazu und weg ohne Zehnerübergang: 43 + 5 und 68 − 4",
+     "type": "G1-559",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Plus mit Zehnerübergang: 47 + 8",
+     "type": "G1-557",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Minus mit Zehnerübergang: 53 − 6",
+     "type": "G1-556",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "298c38c1486435fe",
+       "8038b1a2b1985f80"
+      ],
+      [
+       "6a60fc505f57bdbe",
+       "356f0aa2e54d924d"
+      ],
+      [
+       "dd4237f8f2888369",
+       "6697d149d59dc440"
+      ],
+      [
+       "19ae4e81c930d4a8",
+       "ab6f6ebc80901cf2"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w − w = ?",
+       "w − w = ?"
+      ],
+      [
+       "w − w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w",
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w − w = w − ? − ? = ? w w w w w",
+       "w − w = w − ? − ? = ? w w w w w"
+      ]
+     ],
+     "sizes": [
+      [
+       81,
+       55
+      ],
+      [
+       68,
+       39
+      ],
+      [
+       90,
+       60
+      ],
+      [
+       90,
+       60
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "df24ab583af02a99",
+       "4c05b722b66b908e"
+      ],
+      [
+       "84a06e377ebf2c2d",
+       "3e19b0930037f1cd"
+      ],
+      [
+       "d51d4e07ffbf7dd1",
+       "e6c66a5e00dc827c"
+      ],
+      [
+       "b87233388c7c16bc",
+       "8a9b6ca5e7671861"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w − w = ?",
+       "w − w = ?"
+      ],
+      [
+       "w − w = ?",
+       "w + w = ?"
+      ],
+      [
+       "w + w = w + ? + ? = ? w w w w w",
+       "w + w = w + ? + ? = ? w w w w w"
+      ],
+      [
+       "w − w = w − ? − ? = ? w w w w w",
+       "w − w = w − ? − ? = ? w w w w w"
+      ]
+     ],
+     "sizes": [
+      [
+       82,
+       64
+      ],
+      [
+       67,
+       38
+      ],
+      [
+       90,
+       60
+      ],
+      [
+       90,
+       60
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "de2-plus-minus-zweistellig",
    "slug": "plus-und-minus-bis-100-zweistellige-zahlen-klasse-2",
    "status": "live",
@@ -3020,6 +3210,396 @@
    }
   },
   {
+   "unit": "de3-halbschriftlich-plus-minus",
+   "slug": "halbschriftlich-addieren-und-subtrahieren-bis-1000-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Rechnen mit Hunderter- und Zehnerzahlen",
+     "type": "G3-633",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Halbschriftlich addieren: den Rechenweg aufschreiben und erklären",
+     "type": "G3-630",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Halbschriftlich subtrahieren: abziehen oder ergänzen?",
+     "type": "G3-634",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "88df87808f813a68",
+       "878481928357ef88",
+       "7362a35217a7bed0"
+      ],
+      [
+       "e14320d0a74acec8",
+       "8605b5738a9a82b8"
+      ],
+      [
+       "67b7b866a862bcea",
+       "3db95a1287030ec3"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ?",
+       "w + w = ?",
+       "w − w = ?"
+      ],
+      [
+       "w + w w + w = ? ? + w = ? ? + w = ?",
+       "w + w w + w = ? ? + w = ? ? + w = ?"
+      ],
+      [
+       "w − w w − w = ? ? − w = ? ? − w = ?",
+       "w − w w − w = ? ? − w = ? ? − w = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       610,
+       920,
+       280
+      ],
+      [
+       768,
+       598
+      ],
+      [
+       783,
+       627
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "a767a2627802b927",
+       "b1c5304b8b7716f7",
+       "33207939249340de"
+      ],
+      [
+       "b563f3f8dcdb8ab4",
+       "f8c13c49a3ef0389"
+      ],
+      [
+       "9257ad42a6be956b",
+       "95124bebd635df63"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w + w = ?",
+       "w + w = ?",
+       "w − w = ?"
+      ],
+      [
+       "w + w w + w = ? ? + w = ? ? + w = ?",
+       "w + w w + w = ? ? + w = ? ? + w = ?"
+      ],
+      [
+       "w − w w − w = ? ? − w = ? ? − w = ?",
+       "w − w w − w = ? ? − w = ? ? − w = ?"
+      ]
+     ],
+     "sizes": [
+      [
+       540,
+       840,
+       300
+      ],
+      [
+       829,
+       628
+      ],
+      [
+       831,
+       595
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de3-runden-schriftlich",
+   "slug": "runden-und-schriftlich-rechnen-bis-1000-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Auf Zehner runden",
+     "type": "G2-346",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Mit Platten, Stangen und Würfeln addieren",
+     "type": "G2-203",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Mit Platten, Stangen und Würfeln subtrahieren",
+     "type": "G2-205",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Schriftlich addieren und subtrahieren ohne Übertrag",
+     "type": "G2-255",
+     "tasks": 3
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Schriftlich addieren und subtrahieren mit Übertrag",
+     "type": "G3-359",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a10d5e65cfc80f79",
+       "31d2194b6fc7ecfc"
+      ],
+      [
+       "093a1edffc0bd320"
+      ],
+      [
+       "e88c6512ac56b012"
+      ],
+      [
+       "75d7ee6b86478dd9",
+       "252aa58128594397",
+       "f66d3453bb10061b"
+      ],
+      [
+       "5b8704a3e5f45e93",
+       "064653248feefb08",
+       "13700dc9dedb64ec"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? w ? w ?",
+       "w ? w ? w ?"
+      ],
+      [
+       "+ = ?"
+      ],
+      [
+       "− = ?"
+      ],
+      [
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ?",
+       "w w w − w w w ? ? ?"
+      ],
+      [
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?",
+       "w w w + w w w ? ? ?"
+      ]
+     ],
+     "sizes": [
+      [
+       894,
+       754
+      ],
+      [
+       286
+      ],
+      [
+       216
+      ],
+      [
+       7,
+       9,
+       6
+      ],
+      [
+       8,
+       9,
+       6
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "487dcc459176a7e3",
+       "e23c1439e9eb5312"
+      ],
+      [
+       "ae222e0dbc1323b5"
+      ],
+      [
+       "963cb90fe06cc72c"
+      ],
+      [
+       "4d7c12a18b931c9c",
+       "71989dec654d9f1a",
+       "5f13afc8cc1724b3"
+      ],
+      [
+       "6e3504cdf02d4722",
+       "8d4bac29f2035062",
+       "4754821718cb2744"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "w ? w ? w ?",
+       "w ? w ? w ?"
+      ],
+      [
+       "+ = ?"
+      ],
+      [
+       "− = ?"
+      ],
+      [
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ?",
+       "w w w − w w w ? ? ?"
+      ],
+      [
+       "w w w − w w w ? ? ?",
+       "w w w − w w w ? ? ?",
+       "w w w + w w w ? ? ?"
+      ]
+     ],
+     "sizes": [
+      [
+       940,
+       691
+      ],
+      [
+       264
+      ],
+      [
+       250
+      ],
+      [
+       7,
+       9,
+       6
+      ],
+      [
+       8,
+       9,
+       7
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "de3-mal-geteilt-gleichungen",
    "slug": "malnehmen-und-teilen-gleichungen-und-zahlenfolgen-klasse-3",
    "status": "live",
@@ -3215,6 +3795,159 @@
       [
        99,
        76
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de3-laengen-und-geld",
+   "slug": "laengen-und-geld-millimeter-kilometer-kommaschreibweise-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Millimeter: genau messen und zeichnen",
+     "type": "G3-638",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Meter und Kilometer: Wie weit ist ein Kilometer?",
+     "type": "G3-639",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mit Komma schreiben: Euro und Cent, Meter und Zentimeter",
+     "type": "G3-640",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "7989fd4be2881fc5",
+       "b69434cc1b1d5263"
+      ],
+      [
+       "d3b7e94ad3d7e752",
+       "875682a834d4bbe5"
+      ],
+      [
+       "8f560307fde86532",
+       "d1f5774c3905d34f"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "? w ? w = ? w",
+       "? w ? w = ? w"
+      ],
+      [
+       "w w = w w + ? w",
+       "w w = w w + ? w"
+      ],
+      [
+       "w,w € = ? w",
+       "w,w € = ? w"
+      ]
+     ],
+     "sizes": [
+      [
+       81,
+       57
+      ],
+      [
+       860,
+       690
+      ],
+      [
+       761,
+       456
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "5b9a573e389bbf2b",
+       "bd38522f7924fb4d"
+      ],
+      [
+       "f7d9a284e20fb3b1",
+       "1cbdfc32d7a92e3f"
+      ],
+      [
+       "33d4de4bd97ff5c0",
+       "797f0723fd3939ed"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "? w ? w = ? w",
+       "? w ? w = ? w"
+      ],
+      [
+       "w w = w w + ? w",
+       "w w = w w + ? w"
+      ],
+      [
+       "w,w € = ? w",
+       "w,w € = ? w"
+      ]
+     ],
+     "sizes": [
+      [
+       82,
+       56
+      ],
+      [
+       910,
+       730
+      ],
+      [
+       801,
+       506
       ]
      ]
     }
@@ -3852,6 +4585,801 @@
    }
   },
   {
+   "unit": "de1-ankommen",
+   "slug": "ankommen-zuhoeren-erzaehlen-und-laute-hoeren-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 6,
+     "title": "Silben klatschen und zählen",
+     "type": "K-233",
+     "tasks": 3
+    },
+    {
+     "part": 2,
+     "lesson": 7,
+     "title": "Anlaute hören: die Anlauttabelle",
+     "type": "K-221",
+     "tasks": 3
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1680606433545b11",
+       "dfe719ccfbd34239",
+       "f33eeab2332fc0c2"
+      ],
+      [
+       "28a417ec904dcbfb",
+       "ec72cb7b97a2c275",
+       "fc635152d9e4803c"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "293956663e30ed6d",
+       "4af74907b4ed8796",
+       "000905170333120b"
+      ],
+      [
+       "5be96d7da4470e6f",
+       "e409b93723613485",
+       "de5a422ff5575c5d"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       3,
+       1,
+       2
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G1-679",
+    "level": 2,
+    "taskA": "kreis:wochenende",
+    "taskB": "kreis:spiel",
+    "points": [
+     {
+      "id": "erzaehlen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "zuhoeren",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprechweise",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "de1-erste-buchstaben",
+   "slug": "die-ersten-buchstaben-m-a-l-i-o-s-e-r-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Buchstaben M m und A a",
+     "type": "G1-681",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Die Buchstaben L l und I i",
+     "type": "G1-682",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Die Buchstaben O o und S s",
+     "type": "G1-684",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Die Buchstaben E e und R r",
+     "type": "G1-686",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Die ersten Merkwörter: ist, und, der, die, das",
+     "type": "K-389",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0098a14815005a4e",
+       "82e1d97d67887cd8"
+      ],
+      [
+       "921dcc7b56b8d5f2",
+       "9efae0bc195e68bb"
+      ],
+      [
+       "216be3a93d8306db"
+      ],
+      [
+       "755d5cd11fca05a5",
+       "05fddbdc776f973f"
+      ],
+      [
+       "8e99ed76b147861a",
+       "52d4cb19f1744574"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0e0462d8848083c9",
+       "917d1b876057903c"
+      ],
+      [
+       "918e8169f7a9cd9c",
+       "dee8fd89570fca8c"
+      ],
+      [
+       "3f4a49f6d0ac30ac"
+      ],
+      [
+       "2b9fb05d3566816c",
+       "3d1e1d7a289c3fe5"
+      ],
+      [
+       "f76a21aaf275de34",
+       "08544a7b10ed5bfc"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de1-buchstaben-bis-weihnachten",
+   "slug": "neue-buchstaben-bis-weihnachten-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Buchstaben U u und N n",
+     "type": "G1-688",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lauttreue Wörter bauen",
+     "type": "G1-689",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Die Buchstaben T t und Ei ei",
+     "type": "G1-690",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Die Buchstaben F f und H h",
+     "type": "G1-691",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 8,
+     "title": "Druckschrift: Buchstaben auf der Lineatur",
+     "type": "K-238",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "c9aab022030ae1b9",
+       "206146e6a40f57d7"
+      ],
+      [
+       "25fa7564e8937b84",
+       "14706060b145ce19"
+      ],
+      [
+       "146cfccb2cb1875e",
+       "2546db91b30269e9"
+      ],
+      [
+       "a74ccae64b0f5807",
+       "3f8489871b6bb1b4"
+      ],
+      [
+       "69b4e70c4dab7021",
+       "a08c71c020138576"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "12195da46eb4ab10",
+       "c74498c5839f2ac2"
+      ],
+      [
+       "dca736259d31df85",
+       "88984cbd037ede83"
+      ],
+      [
+       "b9a0b492f75ec8d5",
+       "c1ee635eeb2c536b"
+      ],
+      [
+       "a8556d1ee5536f0c",
+       "2fff76768e701e68"
+      ],
+      [
+       "3b495a7a6a5ea826",
+       "72c2aedeed8ba633"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de1-neue-laute-nach-weihnachten",
+   "slug": "neue-laute-nach-weihnachten-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Buchstaben Au au und P p",
+     "type": "G1-694",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Die Buchstaben K k und B b",
+     "type": "G1-695",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Die Buchstaben Sch sch und G g",
+     "type": "G1-697",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Die Buchstabengruppe ch und der Buchstabe Z z",
+     "type": "G1-698",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    3,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9be20abe425b4776",
+       "fe458bc21faaed43"
+      ],
+      [
+       "0df6f7ca514c8e14",
+       "aef91c2858e052a0"
+      ],
+      [
+       "c7283d124c729129",
+       "6825b8adca8ce14d"
+      ],
+      [
+       "9d519365f555af2e"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ac5fb55ff62b1f43",
+       "b3247cae64cf7e20"
+      ],
+      [
+       "7ae3be11e045926c",
+       "6339a9a0c6c3aa63"
+      ],
+      [
+       "8de3eede6895b6f5",
+       "6eaf4344cbb35f78"
+      ],
+      [
+       "014921173babb3a3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "unit": "g1-sounds-spelling-syllables",
    "slug": "laute-silben-und-erste-woerter-schreiben-klasse-1",
    "status": "live",
@@ -4030,6 +5558,297 @@
       [
        2,
        3
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de1-umlaute-und-seltene-buchstaben",
+   "slug": "umlaute-buchstabengruppen-und-seltene-buchstaben-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Umlaute Ä ä, Ö ö und Ü ü",
+     "type": "G1-701",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Eu eu, äu und J j",
+     "type": "G1-702",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "ie und V v",
+     "type": "G1-703",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "St st und Sp sp am Wortanfang",
+     "type": "G1-704",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Pf pf und ck",
+     "type": "G1-705",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "ß, ng und nk",
+     "type": "G1-706",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 8,
+     "title": "Das Abc: alle Buchstaben der Reihe nach",
+     "type": "K-223",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2d032a82504a44d9",
+       "f9a58a39965c39bc"
+      ],
+      [
+       "1721f23630e40961"
+      ],
+      [
+       "5cfdcb901fa9fd59"
+      ],
+      [
+       "9655a09033b7e804",
+       "3203850279d0fe15"
+      ],
+      [
+       "a952f3ba7e09cf9b",
+       "98544f84df812352"
+      ],
+      [
+       "d116e92a2a5c5f98",
+       "e094f4616315ea9f"
+      ],
+      [
+       "687d5c24649ea67b",
+       "b8007505dfec1953"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "1bea48f185d0dbfb",
+       "184428f81f2a0816"
+      ],
+      [
+       "ac8c88c87844d5b0"
+      ],
+      [
+       "4bcf655ff4f9dd4b"
+      ],
+      [
+       "50da351cbc5a81a1",
+       "0018ee2c900bddee"
+      ],
+      [
+       "a6ad02d2e0e05048",
+       "64ee70f9d552e6fc"
+      ],
+      [
+       "297d81fe3034cdf0",
+       "c081ee93a709a6a9"
+      ],
+      [
+       "0d91efdab8ed0080",
+       "a4b65785bada1055"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       null,
+       null
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -4400,6 +6219,175 @@
    }
   },
   {
+   "unit": "de2-miteinander-sprechen",
+   "slug": "miteinander-sprechen-und-zuhoeren-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Nachfragen, wenn ich etwas nicht verstehe",
+     "type": "G2-655",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "So klingt meine Stimme: laut, leise, schnell, langsam",
+     "type": "G2-658",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Höflich bitten: Wie wirkt mein Satz?",
+     "type": "G2-659",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "3b312ddf957d5ff3"
+      ],
+      [
+       "85a0e75a617649f1",
+       "06fe4d01a502da58"
+      ],
+      [
+       "cf9cdba14e6975bb",
+       "629609e35eb9f036"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ea2f1a2289799ef9"
+      ],
+      [
+       "5c57315ddf0fe567",
+       "c2b25fc954e2448f"
+      ],
+      [
+       "1f84a27a315d1901",
+       "ff6669a73b592029"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G2-657",
+    "level": 2,
+    "taskA": "gespraech:0",
+    "taskB": "gespraech:1",
+    "points": [
+     {
+      "id": "beitrag",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "eingehen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stimme",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
    "unit": "g2-sentences-and-grammar",
    "slug": "saetze-und-grammatik-klasse-2",
    "status": "live",
@@ -4724,6 +6712,566 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de2-buecher-und-maerchen",
+   "slug": "buecher-buecherei-und-maerchen-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Wir besuchen die Bücherei",
+     "type": "G2-663",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren",
+     "type": "G2-664",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Ein Märchen nacherzählen",
+     "type": "G2-667",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "03580b6f197f8a83",
+       "88476042571981af"
+      ],
+      [
+       "ac7324fb040d0044",
+       "4db8b24a943c2fd2"
+      ],
+      [
+       "5f7a87419e9c0e4e",
+       "7c60f21d51d9f8cc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "476665f74af62802",
+       "9be784dc979fb07d"
+      ],
+      [
+       "0fc881736640c4a2",
+       "65d45e5e50465b80"
+      ],
+      [
+       "5ba757fd84810b4a",
+       "a11255e9237aa691"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de2-schreibschrift",
+   "slug": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Schreibschrift: die kleinen Buchstaben",
+     "type": "G2-640",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Schreibschrift: die großen Buchstaben",
+     "type": "G2-641",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "53adce80804867a9",
+       "e4e09f6e8c9a606d"
+      ],
+      [
+       "888be6b29df4dae4",
+       "1575485fc970f934"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "16f0c918eae6f9e6",
+       "71a5e48a9cf6bc9c"
+      ],
+      [
+       "c22a9b8d4601de16",
+       "d8fbfc0f5fa5090f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-642",
+    "level": 2,
+    "taskA": "abschr:0:0",
+    "taskB": "abschr:2:6",
+    "points": [
+     {
+      "id": "vollstaendig",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "richtig",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "schrift",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "de2-rechtschreibstrategien",
+   "slug": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Verlängern: Hund oder Hunt?",
+     "type": "G2-643",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ableiten: Bäume kommt von Baum",
+     "type": "G2-644",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Doppelte Mitlaute nach kurzem Selbstlaut",
+     "type": "G2-645",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Langes i: Wörter mit ie",
+     "type": "G2-647",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 7,
+     "title": "Wörter mit ß",
+     "type": "G2-649",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 8,
+     "title": "Das Rechtschreibgespräch: Wie schreibt man das?",
+     "type": "G2-650",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "cfa7b114dfb2e060",
+       "a57a22d86c17508f"
+      ],
+      [
+       "524c7e9aa83bff67",
+       "deb9a28878cdd1e3"
+      ],
+      [
+       "5a000a7729c6d34c",
+       "68834271d16c2432"
+      ],
+      [
+       "6cee6f2924886b2d",
+       "1d638076bdc3b7df"
+      ],
+      [
+       "98c16c11bbd1e5e3",
+       "8b6c7444cb952271"
+      ],
+      [
+       "e89a03315316799e",
+       "a8b290e55941a742"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "41586fa8a414b490",
+       "891260b31b6259b4"
+      ],
+      [
+       "edf536a802712a99",
+       "dba33a6996dee9ca"
+      ],
+      [
+       "8b84640eaee07338",
+       "e16ecaf6a0432e23"
+      ],
+      [
+       "d2a114134113eb1f",
+       "a1038d03c3394b88"
+      ],
+      [
+       "69b0975ab649e1d5",
+       "d2ca347ccced5bf5"
+      ],
+      [
+       "91f1f89e992c2ec3",
+       "6dd8fc7e63a6dec9"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [
@@ -5091,6 +7639,485 @@
    }
   },
   {
+   "unit": "de2-erzaehlen-und-briefe",
+   "slug": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 4,
+     "title": "Eine Einladung schreiben",
+     "type": "G2-672",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Einen Brief schreiben",
+     "type": "G2-673",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c605d2ff8a927f7a"
+      ],
+      [
+       "659443a851479fbc",
+       "eef5b8f221531712"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       12
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "fad6f9139032a333"
+      ],
+      [
+       "6aa9931f056db34d",
+       "4e7c236ab296e4e7"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       10
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-669",
+    "level": 2,
+    "taskA": "erlebnis:0",
+    "taskB": "erlebnis:1",
+    "points": [
+     {
+      "id": "ablauf",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "genau",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "saetze",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "de2-gedichte-und-fluessig-lesen",
+   "slug": "gedichte-und-fluessig-lesen-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ein Gedicht: Strophe, Vers und Reim",
+     "type": "G2-674",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ein Gedicht auswendig lernen",
+     "type": "G2-675",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "847c7e5c6d58dd86",
+       "09baa4bed54e56f5"
+      ],
+      [
+       "5c9b80fee0f73104",
+       "504b4ae26bb134be"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "75afb6766b27599b",
+       "4a529fa2c24288b0"
+      ],
+      [
+       "00cba06d4a1f73c2",
+       "75b357d35e9c1774"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G2-654",
+    "level": 2,
+    "taskA": "tandem:0",
+    "taskB": "tandem:2",
+    "points": [
+     {
+      "id": "genau",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "fluss",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vortrag",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Teil {part}: Lesen (Vorlesen), beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)"
+    }
+   }
+  },
+  {
+   "unit": "de3-gespraeche-fuehren",
+   "slug": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Der Klassenrat: ein Anliegen vorbereiten",
+     "type": "G3-691",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Auf andere eingehen: Ich-Botschaften",
+     "type": "G3-692",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Nachfragen und zusammenfassen",
+     "type": "G3-695",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "„Du“ oder „Sie“? So spreche ich mit wem",
+     "type": "G3-696",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "0ad174fde5953d15",
+       "324e50b2e913b9eb"
+      ],
+      [
+       "f2a27e7765f45bf4",
+       "99355bdf7c640a43"
+      ],
+      [
+       "0e42f2452d46deb3"
+      ],
+      [
+       "0c57dabd00ed3dcf",
+       "c13344207bb732ac"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "dabd444977e300cd",
+       "d5401c8e64459094"
+      ],
+      [
+       "9edba984e714b351",
+       "cdcf0a529d5bcba2"
+      ],
+      [
+       "bff87495faa9f5d9"
+      ],
+      [
+       "b7dd470ca49491f8",
+       "2aa5c9c6e2dc9490"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-694",
+    "level": 2,
+    "taskA": "meinung:freitag",
+    "taskB": "meinung:klassentier",
+    "points": [
+     {
+      "id": "meinung",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "eingehen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "regeln",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
    "unit": "g3-words-and-their-meanings",
    "slug": "wortfelder-wortfamilien-und-pronomen-klasse-3",
    "status": "live",
@@ -5284,6 +8311,1299 @@
        0
       ]
      ]
+    }
+   }
+  },
+  {
+   "unit": "de3-wortarten-genauer",
+   "slug": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Präsens und Präteritum: Was ist jetzt, was war?",
+     "type": "G3-654",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Unregelmäßige Verben: ging, sah, kam",
+     "type": "G3-655",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen",
+     "type": "G3-656",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Adjektive steigern: groß, größer, am größten",
+     "type": "G3-657",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Nomen, die man nicht anfassen kann",
+     "type": "G3-658",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "538cc5db2b4ae472",
+       "8b2f28cbe969948c"
+      ],
+      [
+       "d24055374378fab0",
+       "e0dd18868c8a380c",
+       "9fcf9800d0385f09"
+      ],
+      [
+       "52c1e81eb80bc117",
+       "be5a85359473b5f1"
+      ],
+      [
+       "45e48f01f10ad5c3",
+       "5569d5af70dcbfd5"
+      ],
+      [
+       "64b0c7b17aac4cc7",
+       "8468384d823605fa"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b5961236695880d2",
+       "6fb49d60d11e13a2"
+      ],
+      [
+       "eea472fcb23fb61d",
+       "3c2258d44bb9df04",
+       "f398d9bc0ad78218"
+      ],
+      [
+       "5fece54e118da81b",
+       "85d478989e5f037e"
+      ],
+      [
+       "8d5f6089530aa5dd",
+       "d7e36442eed7c748"
+      ],
+      [
+       "36f0cd2cfb20305d",
+       "3570e3f26688f7cc"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ],
+      [
+       "write 2",
+       "write 2"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de3-saetze-untersuchen",
+   "slug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Umstellprobe: Satzglieder finden",
+     "type": "G3-659",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Das Subjekt: Wer oder was?",
+     "type": "G3-661",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Das Komma bei Aufzählungen",
+     "type": "G3-662",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Wörtliche Rede: Redezeichen setzen",
+     "type": "G3-663",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "fab9a9bdd1a88b60",
+       "4226318806fb4e05"
+      ],
+      [
+       "a384912b4cd7e89e",
+       "dd584e2a0f84730c"
+      ],
+      [
+       "8813f5dbc2633194",
+       "a366be811f2e02bd"
+      ],
+      [
+       "f52788bad08c1316",
+       "9000958b6997da47"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "383ea6d3493b7e91",
+       "58b485cf88cae1b6"
+      ],
+      [
+       "a771f0dfd62afe34",
+       "61625225142711d0"
+      ],
+      [
+       "0ea54fff1f930bf5",
+       "34fa1d80b0de699e"
+      ],
+      [
+       "d2fa39e413d1be1f",
+       "8d5df2e3c3cf1b1a"
+      ]
+     ],
+     "pos": [
+      [
+       null,
+       null
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de3-woerterbuch-und-rechtschreibung",
+   "slug": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Das Wörterbuch kennenlernen: nach dem Abc suchen",
+     "type": "G3-665",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wörter in der Grundform nachschlagen",
+     "type": "G3-666",
+     "tasks": 3
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Wörter mit ver- und vor-",
+     "type": "G3-669",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "61b28e7a39ee17b6",
+       "084c188e1a47351d"
+      ],
+      [
+       "b2e7ef94621056f1",
+       "7cb8304ec9888dd2",
+       "a75652b32a18809d"
+      ],
+      [
+       "67882e96a4746cd6",
+       "e2103ec93ad3accd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "e8b8e7afbba7ef8b",
+       "912d084a881f5b40"
+      ],
+      [
+       "ecf2eadeed32fc55",
+       "8672c431cc759262",
+       "06640f4597dc28c1"
+      ],
+      [
+       "a6ac53137f88a850",
+       "79e4a067fdfc9707"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       null,
+       null,
+       null
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "write 1",
+       "write 1",
+       "write 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "de3-erzaehlung-schreiben",
+   "slug": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss",
+     "type": "G3-697",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 5,
+     "title": "Die Schreibkonferenz",
+     "type": "G3-701",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "1ef544b73af438de"
+      ],
+      [
+       "08241765d112247b",
+       "f2e2f23e2fcfbd24"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "eda5a284b45f80d5"
+      ],
+      [
+       "417f02e14afc3680",
+       "19d6b02c3519b5cb"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-698",
+    "level": 2,
+    "taskA": "reizwort:Gewitter",
+    "taskB": "reizwort:Zauberstein",
+    "points": [
+     {
+      "id": "aufbau",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "spannung",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sprache",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "richtig",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "de3-berichten-und-beschreiben",
+   "slug": "berichten-und-beschreiben-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?",
+     "type": "G3-703",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Eine Vorgangsbeschreibung: Schritt für Schritt",
+     "type": "G3-706",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "03a39ce329d56043"
+      ],
+      [
+       "f9fb410d14f48ebd",
+       "1e68105b6cd75f34"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8d25da175356d989"
+      ],
+      [
+       "f1509dd43638fe92",
+       "c3b137a95f55aa23"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-703",
+    "level": 2,
+    "taskA": "bericht:zoo",
+    "taskB": "bericht:bauernhof",
+    "points": [
+     {
+      "id": "wfragen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "reihenfolge",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sachlich",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "richtig",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "de3-sachtexte-und-lesestrategien",
+   "slug": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Beim Lesen: Wichtiges markieren, unbekannte Wörter klären",
+     "type": "G3-671",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Texte, die informieren, anleiten oder regeln",
+     "type": "G3-673",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Wo finde ich Informationen?",
+     "type": "G3-674",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    3,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a93728033fe5fce8"
+      ],
+      [
+       "b963fd92ffc5b14d"
+      ],
+      [
+       "e9e584a9ede4d0bf",
+       "f35c8d260103721e"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "cc2e2e3f650d1042"
+      ],
+      [
+       "8feb1ce4b4609d81"
+      ],
+      [
+       "51495e26e18f238f",
+       "37630d08858f921e"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-675",
+    "level": 2,
+    "taskA": "sachtext:Eichhörnchen",
+    "taskB": "sachtext:Maulwurf",
+    "points": [
+     {
+      "id": "ordnen",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "saetze",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "sachlich",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "richtig",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "de3-buecher-vorstellen",
+   "slug": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ein Buch auswählen: Cover und Klappentext",
+     "type": "G3-676",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 8,
+     "title": "Ein Interview führen",
+     "type": "G3-683",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "aedfba2d44880c93"
+      ],
+      [
+       "0bcab73d7bb5553a",
+       "9c71a83ad217fe6c"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ba4b82f281e17c12"
+      ],
+      [
+       "5928af4f28f32ca8",
+       "8fdcb6d6081cd2fb"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-677",
+    "level": 2,
+    "taskA": "buch:lieblingsbuch",
+    "taskB": "buch:klassenbuecherei",
+    "points": [
+     {
+      "id": "inhalt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "meinung",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vortrag",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true
+   }
+  },
+  {
+   "unit": "de3-gedichte-vorlesen-theater",
+   "slug": "gedichte-vorlesen-und-theater-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Geschichte, Gedicht oder Theaterszene?",
+     "type": "G3-684",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gedichte untersuchen: Reim, Wiederholung und Vergleich",
+     "type": "G3-685",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d826ed9d507f14f4"
+      ],
+      [
+       "1b6fa8b6526e8160",
+       "68afdb92a4bcb216"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "470264df9340ea98"
+      ],
+      [
+       "9d6da002c6d1d948",
+       "1225472936760984"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 3,
+    "type": "G3-687",
+    "level": 2,
+    "taskA": "vorlesen:gewitter",
+    "taskB": "vorlesen:katze",
+    "points": [
+     {
+      "id": "fluss",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "gestaltung",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "vortrag",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Teil {part}: Lesen (Vorlesen), beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)"
     }
    }
   }

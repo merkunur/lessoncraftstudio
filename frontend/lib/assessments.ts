@@ -15,7 +15,7 @@ export interface UnitCheck {
   notCovered: number[];
   forms: { A: { pages: number }; B: { pages: number } };
   /** (Wave 4) the writing part of a writing unit, scored with the guide on the teacher pages: 0–2 per point */
-  writing?: { part: number; points: { id: string; kind: string; max: number }[] };
+  writing?: { part: number; points: { id: string; kind: string; max: number }[]; observe?: boolean; ui?: { observeLine?: string } };
 }
 export type AssessmentUi = Record<string, string>;
 
@@ -103,7 +103,7 @@ export interface PlacementCheck {
   grades: string[];
   status: 'pilot' | 'live';
   steps: PlacementStep[];
-  writing?: { part: number; points: { id: string; kind: string; max: number }[] };
+  writing?: { part: number; points: { id: string; kind: string; max: number }[]; observe?: boolean; ui?: { observeLine?: string } };
   forms: { A: { pages: number }; B: { pages: number } };
 }
 

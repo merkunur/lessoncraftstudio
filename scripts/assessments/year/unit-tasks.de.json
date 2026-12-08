@@ -349,6 +349,45 @@
     ]
    ]
   },
+  "de2-plus-minus-bis-100": {
+   "of": "3dd1ed2a498f58db",
+   "A": [
+    [
+     "8417de2a1442cc99",
+     "1a27769897cee6eb"
+    ],
+    [
+     "69289bab9577bbb0",
+     "9f4220af8a1134be"
+    ],
+    [
+     "ae13d124f60b1c8e",
+     "cb725aad42dd2d1a"
+    ],
+    [
+     "eea416fe7b5d768c",
+     "7ce2ed6356a02ba4"
+    ]
+   ],
+   "B": [
+    [
+     "67bb46ef49237aa8",
+     "c087bc4d913c9438"
+    ],
+    [
+     "de1d4303f19fa378",
+     "cac74c7ddb10af39"
+    ],
+    [
+     "d70c8d00d2bc1142",
+     "7869bf9071deb500"
+    ],
+    [
+     "5ee0bb8f5ca96adb",
+     "80d1b19be672eed9"
+    ]
+   ]
+  },
   "de2-plus-minus-zweistellig": {
    "of": "802cbcf7427ce370",
    "A": [
@@ -604,6 +643,86 @@
     ]
    ]
   },
+  "de3-halbschriftlich-plus-minus": {
+   "of": "4ec0037475cf743b",
+   "A": [
+    [
+     "4871941947251d5e",
+     "87797fd1613a55b6",
+     "2740c980afbfdd97"
+    ],
+    [
+     "d9185a6ed587d787",
+     "d03694ca4bcb4122"
+    ],
+    [
+     "875cbe67138dd5b2",
+     "d2fb61e110407907"
+    ]
+   ],
+   "B": [
+    [
+     "4facfc94bbb6a879",
+     "4b8447d227c89898",
+     "08058e1a9a4003cf"
+    ],
+    [
+     "b857d83a6e22ad54",
+     "8969d788a1c711c3"
+    ],
+    [
+     "5b299c93a9e90817",
+     "d50ed77389a14ccb"
+    ]
+   ]
+  },
+  "de3-runden-schriftlich": {
+   "of": "8653de731f70b9df",
+   "A": [
+    [
+     "99505f2b2ded4155",
+     "c08308f43a6ae1c0"
+    ],
+    [
+     "ff291b97204d2593"
+    ],
+    [
+     "8cf47d457772b63e"
+    ],
+    [
+     "6eb13248c8d13354",
+     "bc511a10e6b7e536",
+     "90c44aa35b21142e"
+    ],
+    [
+     "da60ede9bcda267d",
+     "3908362ecc09350c",
+     "b708c90e015f2d86"
+    ]
+   ],
+   "B": [
+    [
+     "b752aa873de7b47d",
+     "e7e1c893faf57376"
+    ],
+    [
+     "995d5b8e308e470d"
+    ],
+    [
+     "723fc3541be5fc41"
+    ],
+    [
+     "999fc926990dbf85",
+     "b447cf44f1ac87c7",
+     "aea8aaf1e8e0f9b2"
+    ],
+    [
+     "a27566b0405fae2a",
+     "aa93e1c086d28392",
+     "d10b953519f6a78c"
+    ]
+   ]
+  },
   "de3-mal-geteilt-gleichungen": {
    "of": "0fd9d41f1642d0ff",
    "A": [
@@ -640,6 +759,37 @@
     [
      "7205d4863caf97ab",
      "96ad75e834ff4cd5"
+    ]
+   ]
+  },
+  "de3-laengen-und-geld": {
+   "of": "2506b9dfce9ea378",
+   "A": [
+    [
+     "4a8b26f38d25095c",
+     "81c719b79a41b236"
+    ],
+    [
+     "a4b08753a0cf430e",
+     "8471a6ecf83bfdc9"
+    ],
+    [
+     "5dd512e1105283e5",
+     "5c05e972a2715b70"
+    ]
+   ],
+   "B": [
+    [
+     "579b1b62f7618508",
+     "2f2ec8ddd3ca6bec"
+    ],
+    [
+     "49e0b412657a1c24",
+     "8de2374b733403b0"
+    ],
+    [
+     "9e16a5c5737e87cb",
+     "c36610fcc9278f34"
     ]
    ]
   },
@@ -768,6 +918,162 @@
     ]
    ]
   },
+  "de1-ankommen": {
+   "of": "2e7693962afc6eeb",
+   "A": [
+    [
+     "30ff8af1ba43c63a",
+     "d9db10d89b738489",
+     "ba1700a9158502d5"
+    ],
+    [
+     "c785c03f1fd254ce",
+     "dddf352fe5451bb8",
+     "3ea51198cb1a7998"
+    ]
+   ],
+   "B": [
+    [
+     "586677f9a02a82b2",
+     "f00fa477633d7046",
+     "2866c63174681ffa"
+    ],
+    [
+     "fa13d35b57b9db69",
+     "d8bd78c155b35017",
+     "bfc2e55d17074ce1"
+    ]
+   ]
+  },
+  "de1-erste-buchstaben": {
+   "of": "1a305d59ea29ac63",
+   "A": [
+    [
+     "2351aad4dd985f7c",
+     "707b8fae1184ae41"
+    ],
+    [
+     "e92d9cfa04a2e3f5",
+     "e23e0540aeeb4776"
+    ],
+    [
+     "44b95f47d5ffc047"
+    ],
+    [
+     "abba7c2ada15a40b",
+     "63f493c1f1942d27"
+    ],
+    [
+     "98da8f04123dd551",
+     "f4cc7bbdc4b5736f"
+    ]
+   ],
+   "B": [
+    [
+     "0729b55b65db653c",
+     "3d9d5910974b70e5"
+    ],
+    [
+     "34eff08f1b22456c",
+     "92daa8ab7adc81bf"
+    ],
+    [
+     "ae493bebb834fc80"
+    ],
+    [
+     "a92e47bee8f6799f",
+     "6dce56023513d19c"
+    ],
+    [
+     "5f5ff124bb84c94d",
+     "5ebe5162d6382018"
+    ]
+   ]
+  },
+  "de1-buchstaben-bis-weihnachten": {
+   "of": "ece54cf2209e640d",
+   "A": [
+    [
+     "4816151bd8f78a4a",
+     "7787dc886522e54a"
+    ],
+    [
+     "d0e943c2451f02fb",
+     "671dc37c9bcfa7a5"
+    ],
+    [
+     "7a117a01b1b004ee",
+     "0b46342a3efea284"
+    ],
+    [
+     "4d9d9c19f17600c6",
+     "fdb1af84f97531a1"
+    ],
+    [
+     "b67146c57c945539",
+     "c6f204aa7b5f28b5"
+    ]
+   ],
+   "B": [
+    [
+     "6c595aa136d25fc8",
+     "2f5978d4977defa9"
+    ],
+    [
+     "170abd33baf21445",
+     "7deb6f10e043966a"
+    ],
+    [
+     "3d779b022daf368b",
+     "85966bf203369492"
+    ],
+    [
+     "e48f94371a8b93f7",
+     "be44657c0119720d"
+    ],
+    [
+     "5d85fd8131421972",
+     "9e9f9f7612af49da"
+    ]
+   ]
+  },
+  "de1-neue-laute-nach-weihnachten": {
+   "of": "a15a4ff866462a7d",
+   "A": [
+    [
+     "5d4e24945bb10f96",
+     "eae1e26e00131579"
+    ],
+    [
+     "1573c0a961f6d928",
+     "562fc34f17eeaf30"
+    ],
+    [
+     "70fcb66bd08625c9",
+     "2a05fa590ff1a6c1"
+    ],
+    [
+     "5bd3f4039bc667a8"
+    ]
+   ],
+   "B": [
+    [
+     "4ccbc9fab50f5c0c",
+     "515620fdec982e1a"
+    ],
+    [
+     "8bf499d268403585",
+     "1c8d07e69d3efd7e"
+    ],
+    [
+     "78918f75f1aaf971",
+     "5b2c5cb5390d7318"
+    ],
+    [
+     "98ae1353f090f4b3"
+    ]
+   ]
+  },
   "g1-sounds-spelling-syllables": {
    "of": "5f8fbbeb04c3d22f",
    "A": [
@@ -804,6 +1110,65 @@
     [
      "147a478642b61491",
      "58bb3a283029dc79"
+    ]
+   ]
+  },
+  "de1-umlaute-und-seltene-buchstaben": {
+   "of": "e449d57651db9116",
+   "A": [
+    [
+     "2330787800ebc2e6",
+     "1a1f5a259277ec7f"
+    ],
+    [
+     "6406c1377b655c37"
+    ],
+    [
+     "d1fc670646ea285c"
+    ],
+    [
+     "81cb53501543938b",
+     "70fcb66bd08625c9"
+    ],
+    [
+     "3505bb84e848b7e0",
+     "74060436d41496cc"
+    ],
+    [
+     "a0bf853038f535fb",
+     "e74401d90c77c631"
+    ],
+    [
+     "5c268ef0cefb4c04",
+     "3cd30a5e83be19dd"
+    ]
+   ],
+   "B": [
+    [
+     "41569f985ed05127",
+     "15111ff7233b1e3d"
+    ],
+    [
+     "7d7ff73ad63fc275"
+    ],
+    [
+     "aaf8f4aa9dbc3b97"
+    ],
+    [
+     "a5f98f4a03578bf4",
+     "5983215e28442eb7"
+    ],
+    [
+     "4e059f3d843d6894",
+     "c6849d946fef6c3e"
+    ],
+    [
+     "ae1a90ce33e2d8f8",
+     "343da1a04a9ab355"
+    ],
+    [
+     "58c2e0499421df39",
+     "1ac98e2721b4521c"
     ]
    ]
   },
@@ -877,6 +1242,35 @@
     ]
    ]
   },
+  "de2-miteinander-sprechen": {
+   "of": "d5b50a3ab15c9f35",
+   "A": [
+    [
+     "c0238f4f318afaf9"
+    ],
+    [
+     "04e23e4ec6e213b5",
+     "7492d2355fbc8190"
+    ],
+    [
+     "6f8ba1ccdcc8a7d2",
+     "5c696c3a75481d7e"
+    ]
+   ],
+   "B": [
+    [
+     "f57b660f8057c1aa"
+    ],
+    [
+     "3596715d4e0334e6",
+     "1e18071608386346"
+    ],
+    [
+     "53ea7a9003c0f4b9",
+     "cb69aedc0f159621"
+    ]
+   ]
+  },
   "g2-sentences-and-grammar": {
    "of": "50817308e882d507",
    "A": [
@@ -940,6 +1334,115 @@
     [
      "7c6bb7b991565948",
      "22b5273211fb370d"
+    ]
+   ]
+  },
+  "de2-buecher-und-maerchen": {
+   "of": "93dbb09489d28a01",
+   "A": [
+    [
+     "8dc779fff41d00b8",
+     "b0f7ad9ddec725be"
+    ],
+    [
+     "16d2ad4e15701e78",
+     "d69d648d3279507e"
+    ],
+    [
+     "b552a40bcf9a2595",
+     "19a38daccc272068"
+    ]
+   ],
+   "B": [
+    [
+     "8958f9c660101f9a",
+     "df27e9885c0ec651"
+    ],
+    [
+     "9b70dbaf0534bfef",
+     "b58224094dcd5f1b"
+    ],
+    [
+     "fb6c27a285b86a16",
+     "b98d99ac34bac981"
+    ]
+   ]
+  },
+  "de2-schreibschrift": {
+   "of": "cbca0c363259640d",
+   "A": [
+    [
+     "b4916947ad6c2871",
+     "fc924370b526a1ac"
+    ],
+    [
+     "18a9ffdd5fc31a39",
+     "989f114e46032d12"
+    ]
+   ],
+   "B": [
+    [
+     "8a07109a7fc4b56e",
+     "264c09b0f1bf2fb4"
+    ],
+    [
+     "c80d13bf6d504a2f",
+     "a62e583688f1e663"
+    ]
+   ]
+  },
+  "de2-rechtschreibstrategien": {
+   "of": "16a1aa394a835529",
+   "A": [
+    [
+     "03cda39594b2c854",
+     "b9674113bcb565ef"
+    ],
+    [
+     "e033ddc2831f6145",
+     "68fb8b92d2e2b9c5"
+    ],
+    [
+     "1319050ecd7b3349",
+     "e3a02801c8ba2329"
+    ],
+    [
+     "9c72033875555742",
+     "0c9e2957bacadfe3"
+    ],
+    [
+     "87ad2b2793ab7ddf",
+     "75477af8f36c4795"
+    ],
+    [
+     "7559a7a7e3d36403",
+     "dc3738d78335a586"
+    ]
+   ],
+   "B": [
+    [
+     "c90cc1e3d30226a7",
+     "f7ffcf5bb7bf542e"
+    ],
+    [
+     "f18e3b1a0cfc76fe",
+     "79ffb80a18bc44df"
+    ],
+    [
+     "1703ca20d2c570bd",
+     "08613a2846f58df4"
+    ],
+    [
+     "579ef2d0d89d969d",
+     "b401721649da5ac6"
+    ],
+    [
+     "8f7b56c2b1c846ed",
+     "5cc48d65e0d3aa49"
+    ],
+    [
+     "dd13ba8f70c98964",
+     "aea37e27d8e80c9f"
     ]
    ]
   },
@@ -1013,6 +1516,87 @@
     ]
    ]
   },
+  "de2-erzaehlen-und-briefe": {
+   "of": "40229b3d78a7116a",
+   "A": [
+    [
+     "019aa4e0dc0ede7c"
+    ],
+    [
+     "3a9b75bf329daae7",
+     "59bafc61f2079509"
+    ]
+   ],
+   "B": [
+    [
+     "657d2cf4eeb8d1bc"
+    ],
+    [
+     "0ff09d1859aa4a76",
+     "bc04e4de40df8c1a"
+    ]
+   ]
+  },
+  "de2-gedichte-und-fluessig-lesen": {
+   "of": "19b51a9a30adc882",
+   "A": [
+    [
+     "7446b4f921d0bec7",
+     "2849c8d764eaa922"
+    ],
+    [
+     "e5bc22e2a7dbf6b9",
+     "27f993b189ed9f63"
+    ]
+   ],
+   "B": [
+    [
+     "4322dbdfe9f1b300",
+     "8d00587d81c3112f"
+    ],
+    [
+     "7187c2e3e33573d9",
+     "7c8ad3addc45c22b"
+    ]
+   ]
+  },
+  "de3-gespraeche-fuehren": {
+   "of": "76de3f87216cbbdd",
+   "A": [
+    [
+     "ebe344695ed95e2b",
+     "eb52ed59af426b97"
+    ],
+    [
+     "0c6b2f0533b504cf",
+     "3b27c6f416092a2d"
+    ],
+    [
+     "2a0440c9c328157d"
+    ],
+    [
+     "0ee5c5047ccfe364",
+     "9baa79e687c47726"
+    ]
+   ],
+   "B": [
+    [
+     "784e20381c87b4bd",
+     "fb94f88ffbef3a96"
+    ],
+    [
+     "c6c4e0ce2f5cc43b",
+     "415ff1a106da7ae7"
+    ],
+    [
+     "38e6054e8b195318"
+    ],
+    [
+     "800c8f18b4e93247",
+     "5cbbc03b5c8fd0d0"
+    ]
+   ]
+  },
   "g3-words-and-their-meanings": {
    "of": "541949c75fa82b84",
    "A": [
@@ -1049,6 +1633,238 @@
     ],
     [
      "0fce3c08913b1e8e"
+    ]
+   ]
+  },
+  "de3-wortarten-genauer": {
+   "of": "a80b7fa326763c25",
+   "A": [
+    [
+     "49ac84c7d7188caa",
+     "fb6fae923b6939b9"
+    ],
+    [
+     "4c36f069909adf21",
+     "8f4cd7f083aa9370",
+     "b1403a959bc5f436"
+    ],
+    [
+     "a7c8be212283844d",
+     "9a5fb8632283c11d"
+    ],
+    [
+     "321ea21198ebf23f",
+     "eb387e0932ca2403"
+    ],
+    [
+     "d6e0109dc717f859",
+     "3c93478bf890545c"
+    ]
+   ],
+   "B": [
+    [
+     "04f5a1090c619ab7",
+     "17fa235b1cfa9b71"
+    ],
+    [
+     "a6e5c40db0fef4b3",
+     "46a0e1fb02b091dc",
+     "20d1b790c63d55cf"
+    ],
+    [
+     "70a7114af32a81b1",
+     "28d6e3c12553c186"
+    ],
+    [
+     "5d56e325200f5770",
+     "0282a8969875bc6c"
+    ],
+    [
+     "e2cb073fc9f8e2c4",
+     "16e411de41c8890a"
+    ]
+   ]
+  },
+  "de3-saetze-untersuchen": {
+   "of": "32ad8aaaae0b49ce",
+   "A": [
+    [
+     "0d2c956efbbcccd3",
+     "ce82a3ae0170e939"
+    ],
+    [
+     "769aa200b75ac24b",
+     "0a301ce34b48a328"
+    ],
+    [
+     "25d41dba3d5e25bd",
+     "d2754cf1c680bd77"
+    ],
+    [
+     "9b111969fa531241",
+     "f76bd1397c0ec1ad"
+    ]
+   ],
+   "B": [
+    [
+     "65e7bd23d7589eff",
+     "7594cab17bfeee51"
+    ],
+    [
+     "d6d7594e56ad07ca",
+     "86728e81ad5e206f"
+    ],
+    [
+     "cf4a660afbdc37cb",
+     "32252e7cfcc6afca"
+    ],
+    [
+     "6b0fdaa9fd2c37a4",
+     "986ebee8e0d826e4"
+    ]
+   ]
+  },
+  "de3-woerterbuch-und-rechtschreibung": {
+   "of": "a49789299700ea8a",
+   "A": [
+    [
+     "d87911e33472bec1",
+     "5b3afda53cb4b45d"
+    ],
+    [
+     "7bb6c3eb65fffcb1",
+     "8d531e5b710ecc8e",
+     "9f7b5fd65e0e313e"
+    ],
+    [
+     "702f608ee57abfd0",
+     "0ae048ebd4fcb478"
+    ]
+   ],
+   "B": [
+    [
+     "9847dd80324c1805",
+     "2d3cf237317d1019"
+    ],
+    [
+     "4aa896d0d5e04918",
+     "eedd55c1de461159",
+     "209047f05ab18ce3"
+    ],
+    [
+     "2e1845744eaa573b",
+     "a3c98e2e66772de8"
+    ]
+   ]
+  },
+  "de3-erzaehlung-schreiben": {
+   "of": "1e629932cca7ffbf",
+   "A": [
+    [
+     "6beb3418672df12a"
+    ],
+    [
+     "92de87165035c35f",
+     "96abcdf1b55eb103"
+    ]
+   ],
+   "B": [
+    [
+     "3a0daeb1cd9fc664"
+    ],
+    [
+     "8a9f308be6526c07",
+     "f030bad3220f496b"
+    ]
+   ]
+  },
+  "de3-berichten-und-beschreiben": {
+   "of": "60346b01759e963c",
+   "A": [
+    [
+     "9b9590d1991adb64"
+    ],
+    [
+     "d0b17c709f3ef725",
+     "eb064da0fda0f1ec"
+    ]
+   ],
+   "B": [
+    [
+     "9b9fe9c0bbdfe264"
+    ],
+    [
+     "d48c37e7453fa412",
+     "38576d86d0a8b19e"
+    ]
+   ]
+  },
+  "de3-sachtexte-und-lesestrategien": {
+   "of": "9885d0f9a3fddcf8",
+   "A": [
+    [
+     "0ab0a1bcd474ae15"
+    ],
+    [
+     "1d039ead8e2b617b"
+    ],
+    [
+     "239736143f7cd215",
+     "93df74bb7331b15f"
+    ]
+   ],
+   "B": [
+    [
+     "b414c1fea999aa90"
+    ],
+    [
+     "33a46b10da76b54d"
+    ],
+    [
+     "042720340d5316d7",
+     "4fb9af2152d71eaf"
+    ]
+   ]
+  },
+  "de3-buecher-vorstellen": {
+   "of": "95aba75f02a40a21",
+   "A": [
+    [
+     "ee4a210fd023deed"
+    ],
+    [
+     "72f94b2b007b9dec",
+     "5055b306f7481cc1"
+    ]
+   ],
+   "B": [
+    [
+     "c39faf1c4ef04e5f"
+    ],
+    [
+     "b41939c9dfd4555b",
+     "7f1b949240988ca9"
+    ]
+   ]
+  },
+  "de3-gedichte-vorlesen-theater": {
+   "of": "3bb87db2e1fb8136",
+   "A": [
+    [
+     "089493ed2815414d"
+    ],
+    [
+     "59151e7494a03f43",
+     "e4512c35b1298906"
+    ]
+   ],
+   "B": [
+    [
+     "fa43adbf9cbda287"
+    ],
+    [
+     "551cf4f448fd68d8",
+     "cb024ac254249daa"
     ]
    ]
   }

@@ -38,7 +38,7 @@
   "G2-351": "Kreise immer zwei Punkte ein. Zerlege die Zahl in zwei gleiche Teile, so groß wie möglich. Schreibe in das kleine Kästchen, wie viele Punkte übrig bleiben.",
   "G2-203": "Hier sind zwei Zahlen mit Platten, Stangen und Würfeln gelegt. Addiere sie und schreibe das Ergebnis auf.",
   "G2-205": "Hier sind zwei Zahlen mit Platten, Stangen und Würfeln gelegt. Ziehe die zweite Zahl von der ersten ab und schreibe das Ergebnis auf.",
-  "G3-359": "Rechne die Aufgabe schriftlich, Stelle für Stelle. Beginne bei den Einern und schreibe den Übertrag dazu.",
+  "G3-359": "Rechne die Aufgaben schriftlich, Stelle für Stelle. Beginne bei den Einern und schreibe den Übertrag dazu.",
   "G3-377": "Kreise immer so viele Bilder ein, wie die zweite Zahl angibt. Schreibe auf, wie viele Gruppen es sind und wie viele Bilder übrig bleiben.",
   "G3-312": "Schau dir das Feld an. Schreibe den fehlenden Faktor auf.",
   "G3-337": "Zähle die Kästchenseiten einmal rund um jedes Rechteck. Schreibe den Umfang auf.",
@@ -83,11 +83,82 @@
   "G3-399": "Welches Wort von den vier Karten passt in den Satz? Schreibe es in die Lücke.",
   "G1-139": "Wie lang ist das Bild? Zähle die Kästchen darunter und schreibe die Länge auf.",
   "G1-155": "Zwei Bilder fehlen. Welche sind es? Verbinde jedes leere Kästchen mit dem passenden Bild.",
-  "G1-160": "Zu welcher Kiste gehört das Bild? Verbinde es mit der richtigen Kiste."
+  "G1-160": "Zu welcher Kiste gehört das Bild? Verbinde es mit der richtigen Kiste.",
+  "G1-681": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-682": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-684": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-686": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-688": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-690": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-691": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-693": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-694": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-695": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-697": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-698": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-701": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-702": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-703": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-704": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-705": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-706": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G1-707": "Sprich das Wort zum Bild. Kreise den Buchstaben ein, den du in dem Wort hörst.",
+  "G2-640": "Lies den Buchstaben in Schreibschrift. Kreise denselben Buchstaben in Druckschrift ein.",
+  "G2-641": "Lies den Buchstaben in Schreibschrift. Kreise denselben Buchstaben in Druckschrift ein.",
+  "G2-643": "Verlängere das Wort: Sprich es in der Mehrzahl. Dann hörst du den Buchstaben am Ende. Kreise ein, was in die Lücke gehört.",
+  "G2-644": "Suche ein verwandtes Wort (Hände kommt von Hand). Kreise ein, was in die Lücke gehört.",
+  "G2-645": "Sprich das Wort deutlich. Hörst du einen kurzen Selbstlaut? Kreise ein, was in die Lücke gehört.",
+  "G2-647": "Lies den Satz. Kreise ein, was in die Lücke gehört: ie oder i?",
+  "G2-649": "Lies den Satz. Kreise ein, was in die Lücke gehört: ß oder ss?",
+  "G2-650": "Wie findest du heraus, wie man den roten Teil des Wortes schreibt? Kreise die Rechtschreibstrategie ein.",
+  "G2-655": "Lies, was ein Kind gesagt hat. Kreise die Frage ein, mit der du nachfragst.",
+  "G2-658": "Wie sprichst du diesen Satz? Kreise ein.",
+  "G2-659": "Kreise die höfliche Bitte ein.",
+  "G2-663": "Du suchst ein Buch in der Bücherei. Kreise das Schild ein, unter dem du suchst.",
+  "G2-664": "Lies das Buchcover und die Frage. Kreise die richtige Antwort ein.",
+  "G2-667": "Denk an das Märchen Rotkäppchen. Was passiert zuerst? Kreise es ein.",
+  "G2-672": "Lies die Einladung. Eine Angabe fehlt. Kreise die Frage ein, auf die die Einladung keine Antwort gibt.",
+  "G2-673": "Welcher Teil eines Briefes ist das? Kreise ein.",
+  "G2-674": "Kreise das Wort ein, das sich reimt.",
+  "G2-675": "Lies die zwei Verse. Kreise das Reimwort ein, das in die Lücke gehört.",
+  "G3-654": "Was war gestern? Schreibe das Verb im Präteritum in die Lücke.",
+  "G3-655": "Schreibe auf, wie das Verb im Präteritum heißt.",
+  "G3-656": "Schreibe den Satz im Perfekt: Setze die zwei fehlenden Wörter ein.",
+  "G3-657": "Steigere das Adjektiv. Schreibe die zwei Formen auf.",
+  "G3-658": "Welches Gefühl passt zu der Geschichte? Kreise das passende Nomen ein.",
+  "G3-659": "Stelle den Satz um. Schreibe den Rest des Satzes auf.",
+  "G3-660": "Kreise das Prädikat ein.",
+  "G3-661": "Kreise das Subjekt ein.",
+  "G3-662": "In welchem Satz stehen die Kommas richtig? Kreise ihn ein.",
+  "G3-663": "In welchem Satz stehen die Satzzeichen der wörtlichen Rede richtig? Kreise ihn ein.",
+  "G3-665": "Welches Wort steht im Wörterbuch zuerst? Kreise es ein.",
+  "G3-666": "Unter welchem Wort findest du dieses Wort im Wörterbuch? Schreibe die Grundform auf.",
+  "G3-669": "ver oder vor? Kreise ein, was in die Lücke gehört.",
+  "G3-671": "Lies den Absatz über den Biber. Welche Überschrift passt zu ihm? Kreise sie ein.",
+  "G3-673": "Lies den Text. Was macht er? Kreise ein.",
+  "G3-674": "Wo findest du die Antwort auf die Frage? Kreise ein.",
+  "G3-676": "Lies den Klappentext. Was für ein Buch ist das? Kreise ein.",
+  "G3-683": "Ist das eine offene Frage oder eine Ja-Nein-Frage? Kreise ein.",
+  "G3-684": "Ist das eine Geschichte, ein Gedicht oder eine Theaterszene? Kreise ein.",
+  "G3-685": "Reimen sich die Verse als Paarreim oder als Kreuzreim? Kreise ein.",
+  "G3-691": "Ist das ein Lob, ein Problem oder ein Vorschlag für den Klassenrat? Kreise ein.",
+  "G3-692": "Ist das eine Ich-Botschaft oder eine Du-Botschaft? Kreise ein.",
+  "G3-695": "Ein Kind hat etwas erzählt. Welche Zusammenfassung stimmt? Kreise sie ein.",
+  "G3-696": "Sagst du zu dieser Person du oder Sie? Kreise ein.",
+  "G3-697": "Aus welchem Teil der Geschichte ist dieser Abschnitt? Kreise ein.",
+  "G3-701": "Welche Rückmeldung hilft beim Überarbeiten der Geschichte? Kreise sie ein.",
+  "G3-703": "Auf welche Frage antwortet dieser Teil eines Unfallberichts? Kreise sie ein.",
+  "G3-706": "Du säst Kresse. Was machst du zuerst? Kreise es ein.",
+  "G3-707": "Welches Wort sagt man so nur beim Sprechen, nicht in einem geschriebenen Text? Kreise es ein.",
+  "G3-633": "Rechne.",
+  "G3-630": "Rechne in Schritten: erst die Hunderter, dann die Zehner, dann die Einer. Schreibe jedes Ergebnis auf.",
+  "G3-634": "Ziehe in Schritten ab: erst die Hunderter, dann die Zehner, dann die Einer. Schreibe jedes Ergebnis auf.",
+  "G3-638": "Miss die Linie mit dem Lineal. Schreibe ihre Länge in cm und mm und in mm auf.",
+  "G3-639": "Wie viele Meter fehlen bis zu einem Kilometer? Schreibe sie auf.",
+  "G3-640": "Schreibe den Geldbetrag oder die Länge in der anderen Einheit auf.",
+  "G2-255": "Rechne die Aufgaben schriftlich, Stelle für Stelle. Beginne bei den Einern."
  },
- "noCheck": {
-  "de3-runden-schriftlich": "[de.review-1] The rounding lessons (three of seven, and the first word of the title) have no part, every sum stays two-digit at the level of Klasse 2, and the carry boxes of the written sums are empty in the key."
- },
+ "noCheck": {},
  "avoid": {
   "K-016": [
    10
@@ -274,5 +345,76 @@
  ],
  "askAgain": [
   "K-064"
- ]
+ ],
+ "units": {
+  "de3-runden-schriftlich": {
+   "$comment": "[F-5, review de-1 of the old noCheck] Klasse 3 rounds and adds three-digit numbers: the rounding and the block lessons take their level-3 page (hundreds); G2-255 and G3-359 build three-digit column problems for the German check (their checkPage).",
+   "level": {
+    "G2-346": 3,
+    "G2-203": 3,
+    "G2-205": 3
+   }
+  },
+  "de2-plus-minus-bis-100": {
+   "$comment": "[F-5] the one-column cards of lessons 4 and 5: two a form, so that both forms are filled. sharesOk: every task of these two lessons stops at the next ten (47 + 3 = 50, 53 − 3 = 50), and form B's tasks must be about as big as form A's, so a box of form B cannot help printing a ten that a box of form A prints; a task is still never asked twice.",
+   "take": {
+    "G1-557": 2,
+    "G1-556": 2
+   },
+   "sharesOk": [
+    "G1-557",
+    "G1-556"
+   ]
+  },
+  "de3-laengen-und-geld": {
+   "$comment": "[F-5] keyAttr G3-638: every card of the millimetre part prints the same words (cm, mm) and only its line differs, so its length (data-lcs-len) tells the cards apart.",
+   "keyAttr": {
+    "G3-638": "len"
+   }
+  },
+  "de3-halbschriftlich-plus-minus": {
+   "$comment": "[F-5] sharesOk: a written-out way of adding or subtracting takes the second number apart into hundreds, tens and ones (261 = 200 + 60 + 1), so the step with 100, 200 or 300 stands in nearly every task, and form B's tasks must be about as big as form A's; a task is still never asked twice.",
+   "sharesOk": [
+    "G3-630",
+    "G3-634"
+   ]
+  },
+  "de1-ankommen": {
+   "$comment": "[F-5 review] At Ankommen the children know few letters yet: the direction sends them to the class's Anlauttabelle, as the lesson does.",
+   "instruction": {
+    "K-221": "Sprich das Wort zum Bild. Suche den Anfangslaut in der Anlauttabelle und schreibe den Buchstaben auf."
+   }
+  },
+  "de1-erste-buchstaben": {
+   "$comment": "[F-5 review] avoidAns K-389: the lesson's Merkwörter are ist, und, der, die, das; the other sight words of the type's list (kann, aber, alle, eine …) are not taught yet in this unit, so the part asks only these five.",
+   "avoidAns": {
+    "K-389": "^(?!(?:[Ii]st|[Uu]nd|[Dd]er|[Dd]ie|[Dd]as)$)"
+   }
+  },
+  "de1-buchstaben-bis-weihnachten": {
+   "$comment": "[F-5 review] avoidAns K-238: the tracing part takes only this unit's letters (U, N, T, F, H, W, D); Ö is not taught yet and S, O belong to the unit before.",
+   "avoidAns": {
+    "K-238": "^(?![UuNnTtFfHhWwDd]$)"
+   }
+  },
+  "de1-umlaute-und-seltene-buchstaben": {
+   "$comment": "[F-5 review] avoidHtml K-223: the Abc is the order of the 26 letters (as the Wörterbuch of Klasse 3 sorts it); a row with ä, ö, ü or ß after z is not taken.",
+   "avoidHtml": {
+    "K-223": "[äöüßÄÖÜ]"
+   }
+  },
+  "de2-miteinander-sprechen": {
+   "$comment": "[F-5 review] avoidHtml G2-658: „Komm schnell her!“ may as well be whispered (laut is not the one answer).",
+   "avoidHtml": {
+    "G2-658": "Komm schnell her"
+   }
+  },
+  "de2-schreibschrift": {
+   "$comment": "[F-5 review] avoidAns: o, ö, c and O, C look almost the same in Schreibschrift and in Druckschrift, so they ask nothing about reading Schreibschrift.",
+   "avoidAns": {
+    "G2-640": "^[oöc]$",
+    "G2-641": "^[OC]$"
+   }
+  }
+ }
 }

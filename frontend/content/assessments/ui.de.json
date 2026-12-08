@@ -88,5 +88,11 @@
  "tpWrExample": "Beispiel",
  "tpWrNext": "Wie es weitergeht",
  "tpWrPointRef": "S{n}",
- "tpWrGridKey": "Schreibkriterien, je 0 bis 2 Punkte: {list}."
+ "tpWrGridKey": "Schreibkriterien, je 0 bis 2 Punkte: {list}.",
+ "tpObsGridKey": "Beobachtungskriterien, je 0 bis 2 Punkte: {list}.",
+ "observeLine": "Teil {part}: Sprechen und Zuhören, beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)",
+ "obsScoreTitle": "So bewertest du den Sprechteil",
+ "tpObsPart": "Sprechen und Zuhören",
+ "tpObsLead": "Dieser Teil wird nicht geschrieben: Das Kind spricht, und du hörst zu. Gib für jedes Kriterium 0, 1 oder 2 Punkte: die Stufe, deren Beschreibung zu dem passt, was du hörst. Die Beispiele zeigen, wie Kinder dieser Klassenstufe sprechen. Bewerte Lernkontrolle A und B auf dieselbe Weise.",
+ "tpHow3Observe": "Den Sprechteil bewertest du, während das Kind spricht, mit der Anleitung auf diesen Seiten: 0, 1 oder 2 Punkte je Kriterium."
 }

@@ -1,0 +1,620 @@
+{
+ "$comment": "The rubrics of the German unit checks with a writing part or an OBSERVATION part (Stage F-5, 2026-12-08), on the shape of rubrics/en.json: per unit the worksheet type whose checkWrite gives the two tasks (taskA, taskB), the writing lines of the child's form, the direction, a note for the teacher, and the points, each with three levels (Noch nicht 0, Fast 1, Sicher 2: what the work shows and an example as a child of the grade writes or says it) and what to do next. observe: true marks a part that the child speaks while the teacher listens and scores (no writing lines; childNote is the line printed for the child; a point's label names its kind on the pages: Sprechweise, Vortrag, Zuhören …; ui: the part's own heads in place of ui.<loc>.json's observation heads — the two reading-aloud parts are „Lesen“, the KMK area of sinngestaltendes Vorlesen, not „Sprechen und Zuhören“). The tasks come from scripts/worksheet-gen/types/_shared/de-checks.js.",
+ "de1-ankommen": {
+  "type": "G1-679",
+  "level": 2,
+  "taskA": "kreis:wochenende",
+  "taskB": "kreis:spiel",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Erzähle im Sitzkreis. Deine Lehrerin oder dein Lehrer hört zu.",
+  "childNote": "Du erzählst im Sitzkreis. Deine Lehrerin oder dein Lehrer hört dir zu.",
+  "teacherNote": "Beobachte jedes Kind einmal im Sitzkreis, an einem Tag oder an zwei Tagen; Lernkontrolle A und B haben je ein eigenes Thema. Kinder, die Deutsch gerade erst lernen, dürfen mit Gesten, Bildern und einzelnen Wörtern erzählen: Bewerte, was sie verständlich machen.",
+  "points": [
+   {
+    "id": "erzaehlen",
+    "name": "Etwas Verständliches erzählen",
+    "kind": "content",
+    "notYet": { "shows": "Das Kind sagt nichts zum Thema oder nur ein einzelnes Wort, auch auf Nachfrage.", "example": "„Weiß nicht.“" },
+    "nearly": { "shows": "Ein oder zwei Sätze zum Thema; die Zuhörer müssen nachfragen, um zu verstehen, was passiert ist.", "example": "„Ich war bei Oma.“" },
+    "secure": { "shows": "Mehrere zusammenhängende Sätze zum Thema, die alle im Kreis ohne Nachfrage verstehen.", "example": "„Am Samstag war ich bei Oma. Wir haben Kuchen gebacken. Dann haben wir Karten gespielt.“" },
+    "next": {
+     "notYet": "Stunde 2 „Das bin ich: sich vorstellen“: mit den Satzanfängen „Ich heiße …“ und „Ich mag …“ zuerst einem Partnerkind etwas erzählen.",
+     "nearly": "Stunde 1 „Gesprächsregeln für unsere Klasse“: im Sitzkreis mit dem Erzählstein erzählen und dabei „Zuerst …“ und „Dann …“ benutzen.",
+     "secure": "Im Sitzkreis den Erzählstein weitergeben und ein stilles Kind zum Erzählen einladen."
+    }
+   },
+   {
+    "id": "zuhoeren",
+    "name": "Zuhören und warten, bis man dran ist",
+    "kind": "content",
+    "label": "Gesprächsverhalten",
+    "notYet": { "shows": "Das Kind redet dazwischen oder wendet sich ab, während andere erzählen.", "example": "Ruft mitten in eine Erzählung: „Ich auch, ich auch!“" },
+    "nearly": { "shows": "Meistens hört das Kind zu und wartet, ruft aber einmal dazwischen oder braucht eine Erinnerung an die Regel.", "example": "Wartet auf den Erzählstein, ruft aber einmal: „Da war ich auch!“" },
+    "secure": { "shows": "Das Kind schaut die Sprecherin oder den Sprecher an, hört bis zum Ende zu und spricht erst, wenn es an der Reihe ist.", "example": "Wartet, bis es den Erzählstein bekommt, und sagt dann: „Ich will auch etwas dazu erzählen.“" },
+    "next": {
+     "notYet": "Stunde 1: die Regelkarten „Ich höre zu“ und „Ich warte, bis ich dran bin“ mit ihren Bildern wiederholen; nur wer den Erzählstein hat, spricht.",
+     "nearly": "Stunde 1: das Kind ist eine Woche lang Regelwächter und hält die Regelkarte hoch, wenn jemand dazwischenruft.",
+     "secure": "Das Kind fasst in einem Satz zusammen, was ein anderes Kind erzählt hat."
+    }
+   },
+   {
+    "id": "sprechweise",
+    "name": "Laut und deutlich sprechen",
+    "kind": "conventions",
+    "label": "Sprechweise",
+    "notYet": { "shows": "So leise oder undeutlich, dass die Kinder im Kreis das Kind nicht verstehen.", "example": "Flüstert zur Lehrerin hin; die Kinder gegenüber fragen: „Was?“" },
+    "nearly": { "shows": "Für die Nachbarn verständlich, aber zu leise für den ganzen Kreis oder nur in halben Sätzen.", "example": "„Wochenende … Oma … Kuchen.“" },
+    "secure": { "shows": "Laut genug für den ganzen Kreis, deutlich und in ganzen Sätzen.", "example": "„Wir haben einen Kuchen gebacken.“ (alle im Kreis verstehen es)" },
+    "next": {
+     "notYet": "Stunde 2: zuerst einem Partnerkind etwas erzählen, dann einer kleinen Gruppe, dann dem Kreis.",
+     "nearly": "Stunde 5 „Reime hören und finden“: Reimwörter laut in den Kreis rufen; kurze ganze Sätze mit Satzanfängen nachsprechen.",
+     "secure": "Das Kind sagt morgens im Kreis den Tag und das Datum an, mit der Tafel als Hilfe."
+    }
+   }
+  ]
+ },
+ "de2-miteinander-sprechen": {
+  "type": "G2-657",
+  "level": 2,
+  "taskA": "gespraech:0",
+  "taskB": "gespraech:1",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Sprecht in der Gruppe über die Frage. Deine Lehrerin oder dein Lehrer hört zu.",
+  "childNote": "Darüber sprecht ihr in der Gruppe. Deine Lehrerin oder dein Lehrer hört zu.",
+  "teacherNote": "Gruppen von vier Kindern, etwa fünf Minuten; beobachte zwei oder drei Kinder je Gespräch. Ein Kind mit einer Gesprächsrolle (Gesprächsleitung, Zeitwächter, Regelwächter) wird genauso bewertet wie die anderen.",
+  "points": [
+   {
+    "id": "beitrag",
+    "name": "Zum Thema sprechen",
+    "kind": "content",
+    "notYet": { "shows": "Das Kind sagt nichts oder etwas, das nicht zur Frage passt.", "example": "„Ich hab neue Schuhe.“" },
+    "nearly": { "shows": "Das Kind sagt eine Idee zur Frage, aber ohne Grund.", "example": "„Ein Hase.“" },
+    "secure": { "shows": "Das Kind sagt eine Idee zur Frage und begründet sie.", "example": "„Ich finde, ein Hase ist gut, weil man ihn streicheln kann.“" },
+    "next": {
+     "notYet": "Stunde 3 „Gesprächsrollen“: vor dem Gespräch eine Idee auf eine Karte malen und sie dann in die Runde sagen.",
+     "nearly": "Stunde 3: den Satzanfang „Ich finde …, weil …“ üben.",
+     "secure": "In der nächsten Runde die Gesprächsleitung übernehmen."
+    }
+   },
+   {
+    "id": "eingehen",
+    "name": "Auf andere eingehen",
+    "kind": "content",
+    "label": "Zuhören",
+    "notYet": { "shows": "Das Kind hört nicht zu und wiederholt nur die eigene Idee.", "example": "„Ein Hase! Ein Hase!“" },
+    "nearly": { "shows": "Das Kind hört zu, knüpft aber nicht an und fragt nicht nach.", "example": "Wartet, bis es dran ist, und sagt dann seine eigene Idee." },
+    "secure": { "shows": "Das Kind greift auf, was ein anderes Kind gesagt hat, oder fragt nach.", "example": "„Ben hat Fische gesagt. Aber wer füttert die in den Ferien?“" },
+    "next": {
+     "notYet": "Stunde 2 „Mit einem Hörauftrag zuhören“: eine Sache wiedergeben, die ein anderes Kind gesagt hat.",
+     "nearly": "Stunde 1 „Nachfragen“: die Nachfragekarten benutzen („Was meinst du mit …?“, „Kannst du das noch einmal sagen?“).",
+     "secure": "Am Ende des Gesprächs zusammenfassen, was die Gruppe entschieden hat."
+    }
+   },
+   {
+    "id": "stimme",
+    "name": "Gut hörbar und höflich sprechen",
+    "kind": "conventions",
+    "label": "Sprechweise",
+    "notYet": { "shows": "Zu leise, zu laut oder unhöflich: Die Gruppe versteht das Kind nicht oder fühlt sich angegriffen.", "example": "„Das ist voll blöd!“" },
+    "nearly": { "shows": "Meistens verständlich, aber einmal zu leise oder ein unhöflicher Satz.", "example": "„Nee, Hasen sind doof.“" },
+    "secure": { "shows": "Gut hörbar, deutlich und höflich, auch wenn das Kind anderer Meinung ist.", "example": "„Ich sehe das anders. Ein Hase braucht viel Platz.“" },
+    "next": {
+     "notYet": "Stunde 4 „So klingt meine Stimme“: denselben Satz laut, leise, schnell und langsam sprechen.",
+     "nearly": "Stunde 5 „Höflich bitten“: unhöfliche Sätze in höfliche verwandeln.",
+     "secure": "Ein Gespräch der Klasse als Regelwächter begleiten."
+    }
+   }
+  ]
+ },
+ "de2-schreibschrift": {
+  "type": "G2-642",
+  "level": 2,
+  "taskA": "abschr:0:0",
+  "taskB": "abschr:2:6",
+  "lines": 4,
+  "instruction": "Schreibe die zwei Sätze in Schreibschrift ab.",
+  "teacherNote": "Das Kind schreibt in der Schreibschrift, die es in der Klasse lernt. Es darf die Vorlage so oft ansehen, wie es will; die Zeit spielt keine Rolle.",
+  "points": [
+   {
+    "id": "vollstaendig",
+    "name": "Alles abgeschrieben",
+    "kind": "content",
+    "notYet": { "shows": "Ein ganzer Satz oder mehrere Wörter fehlen.", "example": "Der Igel schläft am Tag." },
+    "nearly": { "shows": "Beide Sätze stehen da, aber ein Wort fehlt oder steht doppelt.", "example": "Der Igel schläft am Tag. In der Nacht sucht er Futter." },
+    "secure": { "shows": "Beide Sätze vollständig, Wort für Wort wie in der Vorlage.", "example": "Der Igel schläft am Tag. In der Nacht sucht er sein Futter." },
+    "next": {
+     "notYet": "Stunde 5 „Richtig abschreiben in fünf Schritten“: lesen, merken, abdecken, aufschreiben, vergleichen, mit einem kurzen Satz.",
+     "nearly": "Stunde 5: nach dem Schreiben jedes Wort der Vorlage mit dem Finger abhaken.",
+     "secure": "Einen Text von drei oder vier Sätzen in Schreibschrift abschreiben."
+    }
+   },
+   {
+    "id": "richtig",
+    "name": "Richtig abgeschrieben",
+    "kind": "conventions",
+    "notYet": { "shows": "Drei oder mehr Wörter sind anders geschrieben als in der Vorlage.", "example": "Der igl schleft am tag." },
+    "nearly": { "shows": "Ein oder zwei Wörter sind anders geschrieben, oder ein Punkt fehlt.", "example": "Der Igel schläft am Tag In der Nacht sucht er sein Futer." },
+    "secure": { "shows": "Jedes Wort wie in der Vorlage, mit großen Anfangsbuchstaben und beiden Punkten.", "example": "In der Nacht sucht er sein Futter." },
+    "next": {
+     "notYet": "Stunde 5: einzelne Wörter mit dem Abschreibfenster abschreiben und Buchstabe für Buchstabe vergleichen.",
+     "nearly": "Stunde 5: Schritt 5 (vergleichen) mit einem Partnerkind machen.",
+     "secure": "Einen eigenen Satz in Schreibschrift aufschreiben und selbst prüfen."
+    }
+   },
+   {
+    "id": "schrift",
+    "name": "Verbundene, lesbare Schreibschrift",
+    "kind": "conventions",
+    "label": "Schrift",
+    "notYet": { "shows": "Druckschrift oder einzelne Buchstaben ohne Verbindung.", "example": "Das Kind schreibt „Igel“ in Druckbuchstaben." },
+    "nearly": { "shows": "Schreibschrift, aber einige Buchstaben sind nicht verbunden oder schwer zu lesen.", "example": "In „schläft“ stehen s, c und h einzeln, das l ist kaum zu erkennen." },
+    "secure": { "shows": "Lesbare Schreibschrift; die Buchstaben eines Wortes sind verbunden, die Wörter haben Abstand.", "example": "„schläft“ und „sucht“ sind jeweils in einem Zug geschrieben." },
+    "next": {
+     "notYet": "Stunde 1 „Schreibschrift: die kleinen Buchstaben“: die Buchstabenfamilien i, u, t und n, m, r nachspuren und verbinden.",
+     "nearly": "Stunde 4 „Sätze in Schreibschrift abschreiben“: die Verbindungen der schwierigen Buchstaben üben.",
+     "secure": "Stunde 3 „Eine zweite Schrift lesen“: Wörter in Lateinischer Ausgangsschrift lesen."
+    }
+   }
+  ]
+ },
+ "de2-erzaehlen-und-briefe": {
+  "type": "G2-669",
+  "level": 2,
+  "taskA": "erlebnis:0",
+  "taskB": "erlebnis:1",
+  "lines": 10,
+  "instruction": "Schreibe auf, was du erlebt hast. Erzähle der Reihe nach: Anfang, Mitte und Schluss.",
+  "teacherNote": "Wörter, die das Kind lautgetreu schreibt (Schwimbad), zählen bei S1 und S2 nicht. Die Rechtschreibung bewertest du bei S3 nur bei Satzzeichen, Satzanfängen und Nomen.",
+  "points": [
+   {
+    "id": "ablauf",
+    "name": "Der Reihe nach erzählen",
+    "kind": "content",
+    "notYet": { "shows": "Nur ein Satz, oder Sätze ohne Reihenfolge.", "example": "Im Schwimbad ist es schön." },
+    "nearly": { "shows": "Anfang und Mitte, aber kein Schluss, oder die Reihenfolge springt.", "example": "Ich war im Schwimbad. Ich bin gerutscht. Ich bin gesprungen." },
+    "secure": { "shows": "Anfang, Mitte und Schluss in der richtigen Reihenfolge.", "example": "Am Samstag war ich mit Papa im Schwimbad. Zuerst bin ich gerutscht. Dann bin ich vom Brett gesprungen. Am Ende war ich ganz müde." },
+    "next": {
+     "notYet": "Stunde 1 „Ein Erlebnis erzählen und aufschreiben“: das Erlebnis zuerst in drei Bildern malen: Anfang, Mitte, Schluss.",
+     "nearly": "Stunde 1: die Satzanfänge „Zuerst …“, „Dann …“, „Am Ende …“ zu den drei Bildern schreiben.",
+     "secure": "Stunde 2 „Meinen Text laut vorlesen und verbessern“: den Text vorlesen und einen spannenden Satz ergänzen."
+    }
+   },
+   {
+    "id": "genau",
+    "name": "Genau erzählen: wer, wann, was",
+    "kind": "content",
+    "notYet": { "shows": "Man erfährt nicht, wer dabei war oder was passiert ist.", "example": "Es war toll." },
+    "nearly": { "shows": "Wer und was stehen im Text, aber es fehlt, wann es war, oder es fehlt eine Einzelheit oder ein Gefühl.", "example": "Ich und Mia waren auf dem Spielplatz. Wir haben geschaukelt." },
+    "secure": { "shows": "Wer, wann und was stehen im Text, dazu eine Einzelheit oder ein Gefühl.", "example": "Gestern nach der Schule war ich mit Mia auf dem Spielplatz. Wir sind so hoch geschaukelt, dass es im Bauch gekribbelt hat." },
+    "next": {
+     "notYet": "Stunde 3 „Rückmeldung geben“: den eigenen Text mit den Fragekarten Wer? Wann? Wo? Was? prüfen.",
+     "nearly": "Stunde 2: einen Satz ergänzen, der sagt, wie es war (Ich hatte Angst. Es hat gekribbelt.).",
+     "secure": "Stunde 3: einem anderen Kind sagen, was an seinem Text gut ist und welche Frage offen bleibt."
+    }
+   },
+   {
+    "id": "saetze",
+    "name": "Satzzeichen und Großschreibung",
+    "kind": "conventions",
+    "notYet": { "shows": "Keine Satzgrenzen: kein Punkt, alle Satzanfänge klein.", "example": "ich war im schwimbad ich bin gerutscht" },
+    "nearly": { "shows": "Die meisten Sätze enden mit einem Punkt, aber manche Satzanfänge oder Nomen sind klein.", "example": "Ich war im schwimbad. dann bin ich gerutscht." },
+    "secure": { "shows": "Jeder Satz endet mit einem Satzzeichen und beginnt groß; die Nomen sind großgeschrieben.", "example": "Ich war im Schwimbad. Dann bin ich gerutscht." },
+    "next": {
+     "notYet": "Stunde 2: den Text laut vorlesen und bei jeder Sprechpause einen Punkt setzen.",
+     "nearly": "Stunde 2: alle Satzanfänge rot nachspuren und die Nomen mit der Artikelprobe finden (das Schwimmbad).",
+     "secure": "Stunde 5 „Einen Brief schreiben“: Anrede, Gruß und Unterschrift an die richtige Stelle setzen."
+    }
+   }
+  ]
+ },
+ "de2-gedichte-und-fluessig-lesen": {
+  "type": "G2-654",
+  "level": 2,
+  "taskA": "tandem:0",
+  "ui": { "tpObsPart": "Lesen", "obsScoreTitle": "So bewertest du das Vorlesen", "tpObsLead": "Dieser Teil wird nicht geschrieben: Das Kind liest vor, und du hörst zu. Gib für jedes Kriterium 0, 1 oder 2 Punkte: die Stufe, deren Beschreibung zu dem passt, was du hörst. Die Beispiele zeigen, wie Kinder dieser Klassenstufe vorlesen. Bewerte Lernkontrolle A und B auf dieselbe Weise.", "tpHow3Observe": "Das Vorlesen bewertest du, während das Kind liest, mit der Anleitung auf diesen Seiten: 0, 1 oder 2 Punkte je Kriterium.", "observeLine": "Teil {part}: Lesen (Vorlesen), beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)" },
+  "taskB": "tandem:2",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lies den Text laut vor.",
+  "childNote": "Lies den Text deiner Lehrerin oder deinem Lehrer laut vor.",
+  "teacherNote": "Jedes Kind liest einzeln etwa eine Minute; es muss nicht bis zum Ende kommen. Sag Lesefehler nicht vor; ein Wort, das das Kind selbst verbessert, zählt nicht als Fehler.",
+  "points": [
+   {
+    "id": "genau",
+    "name": "Genau lesen",
+    "kind": "content",
+    "label": "Lesegenauigkeit",
+    "notYet": { "shows": "Viele Wörter werden falsch gelesen oder geraten; der Sinn geht verloren.", "example": "„Im Wald liebt ein Fisch.“" },
+    "nearly": { "shows": "Einzelne Wörter falsch gelesen, der Sinn bleibt erhalten.", "example": "„Er hat ein rotes Fell und einen buschen Schwanz.“" },
+    "secure": { "shows": "Fast jedes Wort richtig; einen Fehler verbessert das Kind selbst.", "example": "„Er fängt Mäuse und frisst … frisst auch Beeren und Früchte.“" },
+    "next": {
+     "notYet": "Stunde 4 „Lesetandem“: einen kurzen Text mit Silbenbögen zusammen mit dem Lesepartner lesen.",
+     "nearly": "Stunde 4: den Text im Tandem dreimal lesen; der Partner zeigt mit dem Finger mit.",
+     "secure": "Stunde 2 „Ein Gedicht auswendig lernen“: ein Gedicht vortragen."
+    }
+   },
+   {
+    "id": "fluss",
+    "name": "Flüssig und in Sinnschritten lesen",
+    "kind": "content",
+    "label": "Leseflüssigkeit",
+    "notYet": { "shows": "Wort für Wort oder Silbe für Silbe, mit langen Pausen.", "example": "„Im – Wald – lebt – ein – Fuchs.“" },
+    "nearly": { "shows": "Meist in Wortgruppen, aber mit einer Pause am Zeilenende mitten im Satz.", "example": "„Wenn es dunkel wird, geht der Fuchs auf … die Jagd.“" },
+    "secure": { "shows": "In Sinnschritten, über das Zeilenende hinweg, mit Pausen an den Satzgrenzen.", "example": "„Wenn es dunkel wird, | geht der Fuchs auf die Jagd.“" },
+    "next": {
+     "notYet": "Stunde 4: mit dem Lesepartner gleichzeitig laut lesen, Wort für Wort mitzeigen.",
+     "nearly": "Stunde 3 „Über das Zeilenende lesen“: Bögen über das Zeilenende einzeichnen und dann lesen.",
+     "secure": "Einen neuen Text zu Hause vorbereiten und der Klasse vorlesen."
+    }
+   },
+   {
+    "id": "vortrag",
+    "name": "Gut hörbar und betont lesen",
+    "kind": "conventions",
+    "label": "Vortrag",
+    "notYet": { "shows": "So leise oder undeutlich, dass man das Kind kaum versteht.", "example": "Murmelt in das Blatt; man muss nachfragen, was es gelesen hat." },
+    "nearly": { "shows": "Gut hörbar und deutlich, aber gleichförmig, ohne Betonung.", "example": "Liest alles gleich: Ausrufe klingen wie Aussagen." },
+    "secure": { "shows": "Gut hörbar, deutlich und mit passender Betonung.", "example": "„Die Füchsin passt gut auf ihre Jungen auf.“ (betont „gut“, senkt am Satzende die Stimme)" },
+    "next": {
+     "notYet": "Stunde 2: einen Vers laut und deutlich sprechen, so dass ihn auch die letzte Reihe versteht.",
+     "nearly": "Stunde 2 „Ein Gedicht auswendig lernen“: das Gedicht betont vortragen.",
+     "secure": "Stunde 4: im Lesetandem die Rolle des Trainers übernehmen."
+    }
+   }
+  ]
+ },
+ "de3-gespraeche-fuehren": {
+  "type": "G3-694",
+  "level": 2,
+  "taskA": "meinung:freitag",
+  "taskB": "meinung:klassentier",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Sag in der Gesprächsrunde deine Meinung zu der Frage und begründe sie.",
+  "childNote": "Darüber sprecht ihr in der Gesprächsrunde. Deine Lehrerin oder dein Lehrer hört zu.",
+  "teacherNote": "Gesprächsrunden von vier bis sechs Kindern, etwa acht Minuten; beobachte jedes Kind einmal. Ob das Kind dafür oder dagegen ist, spielt für die Punkte keine Rolle.",
+  "points": [
+   {
+    "id": "meinung",
+    "name": "Meinung sagen und begründen",
+    "kind": "content",
+    "notYet": { "shows": "Das Kind sagt keine Meinung oder nur „ja“ oder „nein“.", "example": "„Ja.“" },
+    "nearly": { "shows": "Eine Meinung mit einem Grund, ohne Beispiel.", "example": "„Ich bin dafür, weil Hausaufgaben nerven.“" },
+    "secure": { "shows": "Eine Meinung mit einem Grund und einem Beispiel oder einem zweiten Grund.", "example": "„Ich bin dafür, weil wir am Wochenende Zeit für die Familie brauchen. Wir fahren zum Beispiel oft zu meiner Oma.“" },
+    "next": {
+     "notYet": "Stunde 4 „Meinung sagen und begründen“: den Satzanfang „Ich bin dafür, weil …“ oder „Ich bin dagegen, weil …“ auf die Burgerkarte schreiben.",
+     "nearly": "Stunde 4: im Argumente-Burger ein Beispiel unter den Grund legen.",
+     "secure": "Stunde 3 „Diskutieren“: in der nächsten Runde die Gesprächsleitung übernehmen."
+    }
+   },
+   {
+    "id": "eingehen",
+    "name": "Auf andere eingehen",
+    "kind": "content",
+    "label": "Zuhören",
+    "notYet": { "shows": "Das Kind wiederholt seine Meinung und geht auf andere nicht ein.", "example": "„Ich bin trotzdem dafür.“" },
+    "nearly": { "shows": "Das Kind reagiert auf einen Beitrag (stimmt zu oder widerspricht), sagt aber nicht, welchen es meint, und fragt nicht nach.", "example": "„Das stimmt nicht.“" },
+    "secure": { "shows": "Das Kind nennt den Beitrag eines anderen, fragt nach oder fasst ihn zusammen und antwortet darauf.", "example": "„Lea sagt, dass wir dann mehr vergessen. Aber am Montag wiederholen wir doch.“" },
+    "next": {
+     "notYet": "Stunde 5 „Nachfragen und zusammenfassen“: vor der eigenen Antwort sagen, was das Kind davor gesagt hat.",
+     "nearly": "Stunde 2 „Ich-Botschaften“: widersprechen mit „Ich sehe das anders, weil …“.",
+     "secure": "Stunde 1 „Der Klassenrat“: ein Anliegen vorbereiten und im Klassenrat vortragen."
+    }
+   },
+   {
+    "id": "regeln",
+    "name": "Beim Thema bleiben und Gesprächsregeln einhalten",
+    "kind": "conventions",
+    "label": "Gesprächsverhalten",
+    "notYet": { "shows": "Das Kind redet dazwischen oder spricht über etwas anderes.", "example": "„Am Freitag habe ich Fußball.“ (mitten in den Beitrag eines anderen Kindes)" },
+    "nearly": { "shows": "Meist beim Thema, aber einmal dazwischengeredet oder abgeschweift.", "example": "Wartet meistens, ruft aber einmal: „Stimmt gar nicht!“" },
+    "secure": { "shows": "Bleibt beim Thema, wartet, bis es das Wort hat, und spricht gut hörbar zur ganzen Runde.", "example": "Meldet sich, wartet auf das Wort und schaut beim Sprechen in die Runde." },
+    "next": {
+     "notYet": "Stunde 3 „Diskutieren: beim Thema bleiben“: mit der Themenkarte in der Mitte prüfen, ob ein Beitrag zur Frage passt.",
+     "nearly": "Stunde 3: als Regelwächter die Gesprächsrunde beobachten.",
+     "secure": "Stunde 6 „Du oder Sie?“: ein Gespräch mit einer erwachsenen Person der Schule vorbereiten und führen."
+    }
+   }
+  ]
+ },
+ "de3-erzaehlung-schreiben": {
+  "type": "G3-698",
+  "level": 2,
+  "taskA": "reizwort:Gewitter",
+  "taskB": "reizwort:Zauberstein",
+  "lines": 14,
+  "instruction": "Schreibe eine spannende Geschichte zu dem Reizwort. Achte auf Einleitung, Hauptteil mit Höhepunkt und Schluss.",
+  "teacherNote": "Bewerte die Rechtschreibung nur bei Wörtern, die in Klasse 3 geübt wurden. Eine Überschrift ist erwünscht, zählt aber nicht.",
+  "points": [
+   {
+    "id": "aufbau",
+    "name": "Einleitung, Höhepunkt und Schluss",
+    "kind": "content",
+    "notYet": { "shows": "Nur ein oder zwei Sätze, oder es passiert nichts: keine Einleitung, kein Höhepunkt.", "example": "Es war ein Gewitter. Ich hatte Angst." },
+    "nearly": { "shows": "Einleitung und Hauptteil, aber der Höhepunkt fehlt oder die Geschichte hört plötzlich auf.", "example": "Am Abend war ich bei Oma. Dann kam ein Gewitter. Dann war es vorbei." },
+    "secure": { "shows": "Eine Einleitung (wer, wo, wann), ein Hauptteil mit Höhepunkt und ein Schluss, der die Geschichte abrundet.", "example": "Letzten Sommer zeltete ich mit Papa am See. In der Nacht krachte plötzlich ein Donner … Am Morgen schien die Sonne und wir lachten über unsere Angst." },
+    "next": {
+     "notYet": "Stunde 1 „Der Aufbau einer Erzählung“: die Spannungskurve zu einer bekannten Geschichte legen.",
+     "nearly": "Stunde 2 „Gemeinsam eine Geschichte planen“: den Höhepunkt zuerst planen und auf die Spannungskurve schreiben.",
+     "secure": "Stunde 6 „Die Reinschrift“: die Geschichte in Absätzen schreiben."
+    }
+   },
+   {
+    "id": "spannung",
+    "name": "Spannend erzählen",
+    "kind": "content",
+    "notYet": { "shows": "Die Ereignisse werden nur aufgezählt, ohne Gefühle und ohne wörtliche Rede.", "example": "Dann blitzte es. Dann donnerte es. Dann sind wir rein." },
+    "nearly": { "shows": "An einer Stelle wird es spannend (ein Gefühl, ein Geräusch), aber der Höhepunkt ist nur ein Satz.", "example": "Plötzlich krachte es laut. Wir sind schnell rein gerannt." },
+    "secure": { "shows": "Der Höhepunkt wird ausführlich erzählt: Gefühle, Geräusche oder wörtliche Rede machen ihn spannend.", "example": "Plötzlich krachte es so laut, dass mein Herz klopfte. „Schnell ins Auto!“, rief Papa. Ich zitterte am ganzen Körper." },
+    "next": {
+     "notYet": "Stunde 3 „Spannend erzählen“: Spannungswörter sammeln (plötzlich, auf einmal, mit einem Mal).",
+     "nearly": "Stunde 3: den Höhepunkt um ein Gefühl und ein Geräusch verlängern.",
+     "secure": "Stunde 5 „Die Schreibkonferenz“: anderen Kindern Tipps für spannende Stellen geben."
+    }
+   },
+   {
+    "id": "sprache",
+    "name": "Treffende Wörter und verschiedene Satzanfänge",
+    "kind": "content",
+    "notYet": { "shows": "Fast alle Sätze beginnen gleich, meist mit „dann“ oder „und dann“.", "example": "Dann bin ich los. Dann habe ich ihn gefunden. Dann bin ich heim." },
+    "nearly": { "shows": "Einige verschiedene Satzanfänge, aber oft dieselben allgemeinen Verben (machen, gehen, sagen).", "example": "Am Morgen bin ich in den Garten gegangen. Plötzlich habe ich einen Stein gefunden. Dann hat er was gemacht." },
+    "secure": { "shows": "Abwechslungsreiche Satzanfänge, treffende Verben und Adjektive.", "example": "Neugierig hob ich den glitzernden Stein auf. Sofort begann er leise zu summen." },
+    "next": {
+     "notYet": "Stunde 3: die Satzanfänge des eigenen Textes unterstreichen und zwei davon ersetzen.",
+     "nearly": "Stunde 3: in der Wortfeldliste zu „gehen“ und „sagen“ treffende Verben suchen und einsetzen.",
+     "secure": "Stunde 4 „Die Checkliste für die Erzählung“: die eigene Geschichte mit der Checkliste überarbeiten."
+    }
+   },
+   {
+    "id": "richtig",
+    "name": "Rechtschreibung und Zeichensetzung",
+    "kind": "conventions",
+    "notYet": { "shows": "Viele Fehler bei geübten Wörtern, kaum Satzzeichen, Nomen oft klein.", "example": "plözlich hat es geblizt und wir sind ins zelt gerant" },
+    "nearly": { "shows": "Die Satzgrenzen meist richtig; einige Fehler bei geübten Wörtern oder bei der Großschreibung; wörtliche Rede ohne Redezeichen.", "example": "Plötzlich hat es geblitzt. Papa rief schnell ins Auto." },
+    "secure": { "shows": "Satzzeichen und Großschreibung richtig, auch die Redezeichen; geübte Wörter richtig geschrieben.", "example": "„Schnell ins Auto!“, rief Papa." },
+    "next": {
+     "notYet": "Stunde 4 „Die Checkliste“: den Text Satz für Satz auf Punkt und Großschreibung prüfen.",
+     "nearly": "Einheit „Sätze untersuchen“, Stunde „Wörtliche Rede: Redezeichen setzen“: die Redezeichen üben.",
+     "secure": "Stunde 5 „Die Schreibkonferenz“: als Rechtschreibexperte den Text eines anderen Kindes prüfen."
+    }
+   }
+  ]
+ },
+ "de3-berichten-und-beschreiben": {
+  "type": "G3-703",
+  "level": 2,
+  "taskA": "bericht:zoo",
+  "taskB": "bericht:bauernhof",
+  "lines": 14,
+  "instruction": "Schreibe für die Schülerzeitung einen Bericht über den Ausflug. Nutze die Stichwörter, beantworte die W-Fragen und schreibe in der Vergangenheit.",
+  "teacherNote": "Präteritum und Perfekt sind in Klasse 3 beide richtig. Die Wörter aus den Stichwörtern stehen dem Kind vor Augen: Fehler darin zählen bei S4.",
+  "points": [
+   {
+    "id": "wfragen",
+    "name": "Die W-Fragen beantwortet",
+    "kind": "content",
+    "notYet": { "shows": "Wer, wann und wo fehlen; die Leser wissen nicht, worum es geht.", "example": "Es war schön. Wir haben Tiere gesehen." },
+    "nearly": { "shows": "Einige W-Fragen beantwortet, aber wer, wann oder wo fehlt.", "example": "Wir sind in den Zoo gefahren und haben Elefanten gesehen." },
+    "secure": { "shows": "Der Bericht beantwortet wer, wann, wo und was; die Leser erfahren alles Wichtige.", "example": "Am Dienstag fuhr die Klasse 3 mit dem Bus in den Zoo. Dort sahen wir Elefanten, Giraffen, Pinguine und Erdmännchen." },
+    "next": {
+     "notYet": "Stunde 1 „Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?“: im Musterbericht zu jeder W-Frage die Antwort markieren.",
+     "nearly": "Stunde 1: die W-Fragen als Checkliste neben den eigenen Text legen und abhaken.",
+     "secure": "Stunde 2 „Für wen schreibe ich?“: denselben Ausflug für andere Leser (die Eltern) beschreiben."
+    }
+   },
+   {
+    "id": "reihenfolge",
+    "name": "In der richtigen Reihenfolge",
+    "kind": "content",
+    "notYet": { "shows": "Die Ereignisse stehen durcheinander.", "example": "Nachmittags hat es geregnet. Wir sind mit dem Bus gefahren." },
+    "nearly": { "shows": "Meist der Reihe nach, aber ein Ereignis steht an der falschen Stelle.", "example": "Mittags machten wir ein Picknick. Dann fuhren wir los. Nachmittags regnete es." },
+    "secure": { "shows": "Alle Ereignisse in der zeitlichen Reihenfolge, mit Zeitangaben verbunden.", "example": "Um 8 Uhr fuhr der Bus ab. Mittags machten wir ein Picknick. Am Nachmittag regnete es." },
+    "next": {
+     "notYet": "Stunde 4 „Eine Vorgangsbeschreibung“: Schritte mit Nummern in die richtige Reihenfolge bringen.",
+     "nearly": "Stunde 1: die Stichwörter vor dem Schreiben nummerieren.",
+     "secure": "Einen Bericht über ein Ereignis der Klasse (Sportfest, Lesenacht) selbst planen und schreiben."
+    }
+   },
+   {
+    "id": "sachlich",
+    "name": "Sachlich und in der Vergangenheit",
+    "kind": "content",
+    "notYet": { "shows": "Der Text erzählt ausgeschmückt, mit vielen Gefühlen, und wechselt die Zeitform.", "example": "Es war voll spannend!!! Der Elefant ist riesig und ich hab mich so gefreut." },
+    "nearly": { "shows": "Meist sachlich, aber ein Gefühlssatz oder ein Satz im Präsens.", "example": "Wir sahen die Pinguine. Die sind total süß." },
+    "secure": { "shows": "Sachlich, ohne Ausschmückung, durchgehend in der Vergangenheit.", "example": "Mittags machten wir am Spielplatz ein Picknick." },
+    "next": {
+     "notYet": "Stunde 5 „Gesprochen und geschrieben“: Wörter, die man nur beim Sprechen sagt, durch geschriebene ersetzen.",
+     "nearly": "Stunde 1: im eigenen Bericht die Verben unterstreichen und prüfen, ob sie in der Vergangenheit stehen.",
+     "secure": "Einheit „Wortarten genauer“: das Präteritum unregelmäßiger Verben üben (fahren – fuhr, sehen – sah)."
+    }
+   },
+   {
+    "id": "richtig",
+    "name": "Rechtschreibung und Zeichensetzung",
+    "kind": "conventions",
+    "notYet": { "shows": "Viele Fehler, kaum Satzzeichen, Nomen oft klein.", "example": "am dinstag sind wir in den zo gefaren" },
+    "nearly": { "shows": "Satzgrenzen richtig; einige Fehler bei geübten Wörtern oder bei der Großschreibung.", "example": "Am Dinstag fuhren wir mit dem bus in den Zoo." },
+    "secure": { "shows": "Satzgrenzen, Großschreibung und geübte Wörter richtig; die Wörter aus den Stichwörtern richtig übernommen.", "example": "Zum Glück hatten wir Regenjacken dabei." },
+    "next": {
+     "notYet": "Den Bericht Satz für Satz auf Punkt und Großschreibung prüfen.",
+     "nearly": "Die Wörter aus den Stichwörtern mit der Vorlage vergleichen.",
+     "secure": "Den Bericht eines anderen Kindes für die Schülerzeitung korrigieren."
+    }
+   }
+  ]
+ },
+ "de3-sachtexte-und-lesestrategien": {
+  "type": "G3-675",
+  "level": 2,
+  "taskA": "sachtext:Eichhörnchen",
+  "taskB": "sachtext:Maulwurf",
+  "lines": 14,
+  "instruction": "Schreibe mit den Stichwörtern einen Sachtext über das Tier. Schreibe zu jedem Oberbegriff ganze Sätze.",
+  "teacherNote": "Die Stichwörter stehen dem Kind vor Augen: Fehler in diesen Wörtern zählen bei S4. Ein Einleitungssatz ist erwünscht; er macht bei S1 den Unterschied zu „Sicher“.",
+  "points": [
+   {
+    "id": "ordnen",
+    "name": "Nach Oberbegriffen geordnet",
+    "kind": "content",
+    "notYet": { "shows": "Die Sätze stehen durcheinander; Aussehen, Nahrung und Lebensraum sind gemischt.", "example": "Der Maulwurf frisst Regenwürmer. Er hat ein schwarzes Fell. Er frisst Schnecken." },
+    "nearly": { "shows": "Meist geordnet, aber ein Oberbegriff fehlt oder ist auf zwei Stellen verteilt.", "example": "Der Maulwurf hat ein schwarzes Fell. Er frisst Regenwürmer. Er lebt unter der Erde. Er hat breite Pfoten." },
+    "secure": { "shows": "Zu jedem Oberbegriff stehen die Sätze zusammen, in sinnvoller Reihenfolge und mit einem Einleitungssatz.", "example": "Der Maulwurf ist ein kleines Tier, das unter der Erde lebt. Er hat ein schwarzes, samtweiches Fell und Pfoten wie Schaufeln. Am liebsten frisst er Regenwürmer." },
+    "next": {
+     "notYet": "Stunde 6 „Einen Sachtext schreiben“: die Stichwörter mit Farben den Oberbegriffen zuordnen.",
+     "nearly": "Stunde 6: zu jedem Ast des Clusters einen eigenen Absatz schreiben.",
+     "secure": "Stunde 3 „Nach dem Lesen“: einen Sachtext lesen und das Wichtigste in eigenen Worten wiedergeben."
+    }
+   },
+   {
+    "id": "saetze",
+    "name": "Aus Stichwörtern Sätze machen",
+    "kind": "content",
+    "notYet": { "shows": "Die Stichwörter werden abgeschrieben, ohne Sätze daraus zu machen.", "example": "Aussehen schwarzes Fell Schaufeln." },
+    "nearly": { "shows": "Ganze Sätze, aber nur zu einem oder zwei Oberbegriffen.", "example": "Der Maulwurf hat ein schwarzes Fell. Er frisst Regenwürmer." },
+    "secure": { "shows": "Zu allen Oberbegriffen ganze Sätze in eigenen Worten; Fachwörter aus den Stichwörtern (Kobel, Käferlarven) richtig benutzt.", "example": "Sein Nest im Baum heißt Kobel. Das Eichhörnchen kann sogar kopfüber den Stamm hinunterlaufen." },
+    "next": {
+     "notYet": "Stunde 2 „Beim Lesen: Wichtiges markieren“: aus einem markierten Stichwort einen Satz bilden.",
+     "nearly": "Stunde 6: zu jedem Oberbegriff mindestens zwei Sätze schreiben.",
+     "secure": "Stunde 5 „Wo finde ich Informationen?“: in einer Quelle einen weiteren Fakt finden und ergänzen."
+    }
+   },
+   {
+    "id": "sachlich",
+    "name": "Sachlich schreiben",
+    "kind": "content",
+    "notYet": { "shows": "Der Text erzählt eine Geschichte oder eine Meinung statt Fakten.", "example": "Ich finde Maulwürfe süß. Einmal habe ich einen im Garten gesehen." },
+    "nearly": { "shows": "Fakten, aber eine Meinung oder ein Erlebnis steht dazwischen.", "example": "Der Maulwurf frisst Regenwürmer. Das finde ich eklig." },
+    "secure": { "shows": "Nur Fakten, im Präsens und sachlich formuliert.", "example": "Der Maulwurf hält keinen Winterschlaf." },
+    "next": {
+     "notYet": "Stunde 4 „Texte, die informieren, anleiten oder regeln“: einen Sachtext und eine Geschichte vergleichen.",
+     "nearly": "Stunde 4: im eigenen Text die Sätze mit einer Meinung durchstreichen.",
+     "secure": "Einen Sachtext über ein selbst gewähltes Tier für die Klassenwand schreiben."
+    }
+   },
+   {
+    "id": "richtig",
+    "name": "Rechtschreibung und Zeichensetzung",
+    "kind": "conventions",
+    "notYet": { "shows": "Viele Fehler, auch bei Wörtern aus den Stichwörtern; Satzgrenzen fehlen.", "example": "der maulwurf frist regenwürmer er lebt unter der erde" },
+    "nearly": { "shows": "Satzgrenzen richtig; einige Fehler bei den Fachwörtern oder bei der Großschreibung.", "example": "Der Maulwurf frisst Käferlarfen. er lebt in wiesen." },
+    "secure": { "shows": "Satzgrenzen, Großschreibung und die Wörter aus den Stichwörtern richtig.", "example": "Er frisst auch Käferlarven und Schnecken." },
+    "next": {
+     "notYet": "Stunde 6: die Wörter aus dem Cluster Buchstabe für Buchstabe abschreiben und vergleichen.",
+     "nearly": "Den Text Satz für Satz prüfen: Satzanfang groß, Nomen groß, Punkt am Ende.",
+     "secure": "Als Rechtschreibexperte den Sachtext eines anderen Kindes prüfen."
+    }
+   }
+  ]
+ },
+ "de3-buecher-vorstellen": {
+  "type": "G3-677",
+  "level": 2,
+  "taskA": "buch:lieblingsbuch",
+  "taskB": "buch:klassenbuecherei",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Stelle der Klasse ein Buch vor.",
+  "childNote": "Bereite deine Buchvorstellung vor und bring das Buch mit. Deine Lehrerin oder dein Lehrer hört zu.",
+  "teacherNote": "Jedes Kind stellt sein Buch etwa drei Minuten vor; gib ihm mindestens einen Tag zum Vorbereiten. Bewertet wird die Vorstellung, nicht das gewählte Buch.",
+  "points": [
+   {
+    "id": "inhalt",
+    "name": "Das Buch vorstellen",
+    "kind": "content",
+    "notYet": { "shows": "Nur der Titel oder ein einziger Satz zum Buch.", "example": "„Mein Buch heißt Die kleine Hexe.“" },
+    "nearly": { "shows": "Titel, Autorin oder Autor und worum es geht, aber durcheinander oder mit zu vielen Einzelheiten.", "example": "„Die kleine Hexe ist 127 Jahre alt und dann … und dann … und dann …“" },
+    "secure": { "shows": "Titel, Autorin oder Autor, die Hauptfigur und worum es geht, ohne das Ende zu verraten.", "example": "„Ich stelle euch ‚Die kleine Hexe‘ von Otfried Preußler vor. Die kleine Hexe ist erst 127 Jahre alt und will unbedingt eine gute Hexe werden.“" },
+    "next": {
+     "notYet": "Stunde 2 „Eine Buchvorstellung“: die Stichwortkarte ausfüllen (Titel, Autor, Figuren, Inhalt).",
+     "nearly": "Stunde 2: den Inhalt in drei Sätzen auf eine Karte schreiben.",
+     "secure": "Stunde 6 „Ein Kurzreferat planen und halten“."
+    }
+   },
+   {
+    "id": "meinung",
+    "name": "Meinung und Empfehlung",
+    "kind": "content",
+    "notYet": { "shows": "Keine Meinung zum Buch.", "example": "Sagt nicht, ob ihm das Buch gefallen hat." },
+    "nearly": { "shows": "Eine Meinung ohne Begründung.", "example": "„Das Buch ist toll.“" },
+    "secure": { "shows": "Eine Meinung mit Begründung und eine Empfehlung, für wen das Buch passt.", "example": "„Mir gefällt das Buch, weil die Hexe so lustige Zaubersprüche hat. Es passt für alle, die gern lachen.“" },
+    "next": {
+     "notYet": "Stunde 3 „Das literarische Gespräch“: sagen, welche Stelle gefallen hat.",
+     "nearly": "Stunde 2: den Satzanfang „Mir gefällt das Buch, weil …“ benutzen.",
+     "secure": "Stunde 7 „Rückmeldung zum Vortrag geben“: anderen Kindern eine Rückmeldung zu ihrer Buchvorstellung geben."
+    }
+   },
+   {
+    "id": "vortrag",
+    "name": "Frei, laut und deutlich sprechen",
+    "kind": "conventions",
+    "label": "Vortrag",
+    "notYet": { "shows": "Liest alles ab oder spricht so leise, dass die Klasse es nicht versteht.", "example": "Liest vom Blatt, ohne aufzuschauen." },
+    "nearly": { "shows": "Gut hörbar, schaut aber selten in die Klasse oder liest Teile ab.", "example": "Spricht laut, schaut aber meist auf die Karte." },
+    "secure": { "shows": "Frei mit der Stichwortkarte, laut, deutlich und mit Blick zur Klasse; zeigt das Buch oder liest eine kurze Stelle vor.", "example": "Hält das Buch hoch und liest eine halbe Seite betont vor." },
+    "next": {
+     "notYet": "Stunde 6: den Vortrag zu Hause vor dem Spiegel oder vor der Familie üben.",
+     "nearly": "Stunde 6: nur mit Stichwörtern üben, nicht mit ganzen Sätzen.",
+     "secure": "Eine Buchvorstellung für eine jüngere Klasse halten."
+    }
+   }
+  ]
+ },
+ "de3-gedichte-vorlesen-theater": {
+  "type": "G3-687",
+  "level": 2,
+  "taskA": "vorlesen:gewitter",
+  "ui": { "tpObsPart": "Lesen", "obsScoreTitle": "So bewertest du das Vorlesen", "tpObsLead": "Dieser Teil wird nicht geschrieben: Das Kind liest vor, und du hörst zu. Gib für jedes Kriterium 0, 1 oder 2 Punkte: die Stufe, deren Beschreibung zu dem passt, was du hörst. Die Beispiele zeigen, wie Kinder dieser Klassenstufe vorlesen. Bewerte Lernkontrolle A und B auf dieselbe Weise.", "tpHow3Observe": "Das Vorlesen bewertest du, während das Kind liest, mit der Anleitung auf diesen Seiten: 0, 1 oder 2 Punkte je Kriterium.", "observeLine": "Teil {part}: Lesen (Vorlesen), beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)" },
+  "taskB": "vorlesen:katze",
+  "lines": 0,
+  "observe": true,
+  "instruction": "Lies den Text zuerst still. Dann lies ihn vor, so dass man die Geschichte gern hört.",
+  "childNote": "Lies den Text zuerst still. Dann liest du ihn deiner Lehrerin oder deinem Lehrer vor.",
+  "teacherNote": "Gib dem Kind zwei Minuten, um den Text still vorzubereiten. Ein Wort, das das Kind selbst verbessert, zählt nicht als Fehler.",
+  "points": [
+   {
+    "id": "fluss",
+    "name": "Genau und flüssig lesen",
+    "kind": "content",
+    "label": "Leseflüssigkeit",
+    "notYet": { "shows": "Stockend, Wort für Wort, mit vielen Lesefehlern.", "example": "„Paul … und … seine … Schwes… Schwester …“" },
+    "nearly": { "shows": "Meist flüssig, aber an schwierigen Wörtern stockend oder mit einzelnen Fehlern.", "example": "„Die ersten Tropfen trommeln … trommeln auf das Zelt.“" },
+    "secure": { "shows": "Flüssig in Sinnschritten, fast ohne Fehler.", "example": "„Die ersten Tropfen trommeln auf das Zelt, erst leise, dann immer lauter.“" },
+    "next": {
+     "notYet": "Stunde 3 „Einen Text zum Vorlesen vorbereiten“: schwierige Wörter vorher in Silben lesen.",
+     "nearly": "Stunde 3: Pausenstriche einzeichnen und den Text dreimal üben.",
+     "secure": "Stunde 4 „Meinen Lieblingstext vorlesen“: einen selbst gewählten Text der Klasse vorlesen."
+    }
+   },
+   {
+    "id": "gestaltung",
+    "name": "Betont und mit verteilten Stimmen",
+    "kind": "content",
+    "label": "Gestaltung",
+    "notYet": { "shows": "Gleichförmig: die wörtliche Rede klingt wie der Erzähltext.", "example": "Liest „Ich will rein!“ ohne Ausruf." },
+    "nearly": { "shows": "Die wörtliche Rede wird manchmal betont; Tempo und Lautstärke bleiben immer gleich.", "example": "Ruft „Ich will rein!“, liest aber das Gewitter ohne Spannung." },
+    "secure": { "shows": "Die Figuren klingen verschieden; Tempo und Lautstärke passen zur Stimmung.", "example": "Flüstert „Hast du das gehört?“ und liest den Donner laut." },
+    "next": {
+     "notYet": "Stunde 3: Betonungszeichen über die wörtliche Rede schreiben.",
+     "nearly": "Stunde 6 „Ein kleines Theaterstück“: eine Rolle mit eigener Stimme sprechen.",
+     "secure": "Stunde 6: im Theaterstück eine Hauptrolle übernehmen."
+    }
+   },
+   {
+    "id": "vortrag",
+    "name": "Laut, deutlich und mit Blick zu den Zuhörern",
+    "kind": "conventions",
+    "label": "Vortrag",
+    "notYet": { "shows": "Zu leise oder undeutlich, die Zuhörer verstehen wenig.", "example": "Murmelt in das Blatt." },
+    "nearly": { "shows": "Gut hörbar, aber ohne Pausen an den Satzgrenzen oder ohne Blick zu den Zuhörern.", "example": "Liest laut, aber in einem Zug bis zum Ende." },
+    "secure": { "shows": "Gut hörbar und deutlich, mit Pausen an den Satzgrenzen und ab und zu einem Blick zu den Zuhörern.", "example": "Hält an jedem Punkt kurz an und schaut auf." },
+    "next": {
+     "notYet": "Stunde 3: zuerst in einer kleinen Gruppe vorlesen, dann vor der Klasse.",
+     "nearly": "Stunde 3: Pausenstriche an den Satzgrenzen einzeichnen.",
+     "secure": "Bei einer Lesung für eine andere Klasse vorlesen."
+    }
+   }
+  ]
+ }
+}

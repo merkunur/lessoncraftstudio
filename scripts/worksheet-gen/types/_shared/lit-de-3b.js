@@ -28,6 +28,8 @@ function makeLitDe3bType({ id, slug, mode, exerciseType, i18n, printTitle }) {
     onlyLocales: ['de'],
     difficulty: { 1: {}, 2: {}, 3: {} },
     i18n,
+    // (Stage F-5, 2026-12-08) the unit check's cards and writing tasks (de-checks.js); the page build is untouched
+    ...require('./de-checks.js').hooks(id),
     ...(printTitle ? { printTitle } : {}),
     d3Mode: mode,
     build({ difficulty: lv, locale }, ctx) {

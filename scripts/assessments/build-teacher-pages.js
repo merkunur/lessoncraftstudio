@@ -62,21 +62,29 @@ function readAloud(c) {
  *  Secure with what the work shows, the example (printed as the child wrote it, spelling and all) and what to do next.
  *  A check without a writing part prints exactly as before. */
 const RUBRICS = (() => { const f = path.join(__dirname, 'rubrics', loc + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; })();
-const shortTask = (p) => String(p).split(/\. (?:Facts|Notes): /)[0];
+const shortTask = (p) => String(p).split(/\. (?:Facts|Notes|Stichwörter|Notizen|Text): /)[0];
+// (Stage F-5, 2026-12-08) a point may name its own kind (an observation part: "Sprechweise"); an observation part (the
+// rubric's observe) has its own heads in ui.<loc>.json: obsScoreTitle, tpObsPart, tpObsLead, tpHow3Observe
+const kindOf = (p) => p.label || ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent'];
+const OBS = { wrScoreTitle: 'obsScoreTitle', tpWrPart: 'tpObsPart', tpWrLead: 'tpObsLead', tpHow3Writing: 'tpHow3Observe', tpWrGridKey: 'tpObsGridKey' };
+// a task quoted inside German quotation marks: its own „…“ become ‚…‘ (the English “…” strings are not touched)
+const inQ = (t) => (ui.tpWrTasks.includes('„{a}') ? String(t).replace(/„([^„“]*)“/g, '‚$1‘') : t);
+// (F-5 review) an observation part may name its own heads (rubric ui: a reading-aloud part is "Lesen", not "Sprechen und Zuhören")
+const wui = (W, k) => (W && W.observe && ((W.ui || {})[OBS[k]] || ui[OBS[k]])) || ui[k];
 const pointRef = (i) => fill(ui.tpWrPointRef, { n: i + 1 });
 function writingRows(W) {
-  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(ui.tpWrPart) + '</b></td><td>' + esc(fill(ui.tpWrTasks, { a: shortTask(W.promptA), b: shortTask(W.promptB) })) + '</td><td class="n">' + W.max + '</td></tr>'
-    + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent']) + '</td><td class="n">' + p.max + '</td></tr>').join('');
+  return '<tr class="wr"><td class="p">' + W.part + '</td><td><b>' + esc(wui(W, 'tpWrPart')) + '</b></td><td>' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</td><td class="n">' + W.max + '</td></tr>'
+    + W.points.map((p, i) => '<tr class="wp"><td></td><td><b>' + esc(pointRef(i)) + '</b> ' + esc(p.name) + '</td><td>' + esc(kindOf(p)) + '</td><td class="n">' + p.max + '</td></tr>').join('');
 }
 function rubricSection(W, R) {
   const LV = [['notYet', 'wrNotYet', 0], ['nearly', 'wrNearly', 1], ['secure', 'wrSecure', 2]];
-  const point = (p, i) => '<div class="wpoint"><h3><span class="ref">' + esc(pointRef(i)) + '</span> ' + esc(p.name) + ' <small>' + esc(ui[p.kind === 'conventions' ? 'wrConventions' : 'wrContent']) + ' · /2</small></h3>'
+  const point = (p, i) => '<div class="wpoint"><h3><span class="ref">' + esc(pointRef(i)) + '</span> ' + esc(p.name) + ' <small>' + esc(kindOf(p)) + ' · /2</small></h3>'
     + '<table class="rub"><thead><tr><th></th>' + LV.map(([, k, v]) => '<th>' + esc(ui[k]) + ' · ' + v + '</th>').join('') + '</tr></thead><tbody>'
     + '<tr><th>' + esc(ui.tpWrShows) + '</th>' + LV.map(([l]) => '<td>' + esc(p[l].shows) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrExample) + '</th>' + LV.map(([l]) => '<td class="ex">' + esc(p[l].example) + '</td>').join('') + '</tr>'
     + '<tr><th>' + esc(ui.tpWrNext) + '</th>' + LV.map(([l]) => '<td>' + esc(p.next[l]) + '</td>').join('') + '</tr>'
     + '</tbody></table></div>';
-  return '<section class="newpage"><h2>' + esc(ui.wrScoreTitle) + '</h2><p class="lead">' + esc(ui.tpWrLead) + '</p>' + (R.teacherNote ? '<p class="lead">' + esc(R.teacherNote) + '</p>' : '') + '<p class="lead tasks">' + esc(fill(ui.tpWrTasks, { a: shortTask(W.promptA), b: shortTask(W.promptB) })) + '</p>'
+  return '<section class="newpage"><h2>' + esc(wui(W, 'wrScoreTitle')) + '</h2><p class="lead">' + esc(wui(W, 'tpWrLead')) + '</p>' + (R.teacherNote ? '<p class="lead">' + esc(R.teacherNote) + '</p>' : '') + '<p class="lead tasks">' + esc(fill(ui.tpWrTasks, { a: inQ(shortTask(W.promptA)), b: inQ(shortTask(W.promptB)) })) + '</p>'
     + R.points.map(point).join('') + '</section>';
 }
 
@@ -85,6 +93,7 @@ function html(c) {
   const lessonOf = (n) => u.lessons.find((l) => l.n === n);
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
   if (W && !R) throw new Error(c.unit + ': the check has a writing part and rubrics/' + loc + '.json has no entry for it');
+  if (W && W.observe && R.ui && !W.ui) W.ui = R.ui;   // (F-5 review) the part's own heads, from its rubric
   const total = c.sections.reduce((k, s) => k + s.cards, 0) + (W ? W.max : 0);
   const score = c.sections.map((s) => '<tr><td class="p">' + s.part + '</td><td><b>' + esc(fill(ui.lessonRef, { n: s.lesson })) + '</b> ' + esc(s.lessonTitle) + '</td><td>' + esc(s.typeTitle) + '</td><td class="n">' + s.cards + '</td></tr>').join('')
     + (W ? writingRows(W) : '') + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
@@ -107,13 +116,13 @@ function html(c) {
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc(ui.tpEyebrow) + '</p><h1>' + esc(fill(ui.tpTitle, { unit: c.title })) + '</h1></header>'
-    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + (W ? [ui.tpHow1, ui.tpHow2, ui.tpHow3Plain, ui.tpHow3Writing] : [ui.tpHow1, ui.tpHow2, ui.tpHow3]).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpHonest) + '</p></section>'
+    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><ul class="how"><li>' + (W ? [ui.tpHow1, ui.tpHow2, ui.tpHow3Plain, wui(W, 'tpHow3Writing')] : [ui.tpHow1, ui.tpHow2, ui.tpHow3]).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpHonest) + '</p></section>'
     + '<section><h2>' + esc(ui.tpScoreTitle) + '</h2><table class="score"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpColLesson) + '</th><th>' + esc(ui.tpColFrom) + '</th><th class="n">' + esc(ui.tpColPoints) + '</th></tr></thead><tbody>' + score + '</tbody></table>' + left + '</section>'
     + readAloud(c)
     + (W ? rubricSection(W, R) : '')
     + '<section class="newpage"><h2>' + esc(ui.tpNextTitle) + '</h2><p class="lead">' + esc(ui.tpNextLead) + '</p><table class="next"><thead><tr><th>' + esc(ui.tpColPart) + '</th><th>' + esc(ui.tpColLesson) + '</th><th>' + esc(ui.tpColStill) + '</th><th>' + esc(ui.tpColEasy) + '</th><th>' + esc(ui.tpColScreen) + '</th></tr></thead><tbody>' + next + '</tbody></table>'
     + '<p class="where">' + esc(HOST + '/' + loc + '/units/' + c.slug) + '</p></section>'
-    + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpGridLead) + '</p>' + (W ? '<p class="lead">' + esc(fill(ui.tpWrGridKey, { list: W.points.map((p, i) => pointRef(i) + ' ' + p.name).join('; ') })) + '</p>' : '') + '<table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
+    + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpGridLead) + '</p>' + (W ? '<p class="lead">' + esc(fill(wui(W, 'tpWrGridKey'), { list: W.points.map((p, i) => pointRef(i) + ' ' + p.name).join('; ') })) + '</p>' : '') + '<table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
     + '</body></html>';
 }
 

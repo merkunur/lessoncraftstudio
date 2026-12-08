@@ -75,6 +75,55 @@ for (const loc of ORDER) {
   for (const [k, v, ok] of s.rows) out.push(`| ${k} | ${v} | ${ok ? '✅' : '❌'} |`);
   out.push('', `Prepared work in lcs-stage-d/stage-f: ${s.prepared.join(', ') || 'none'}`, '');
 }
+// ---- Every planning document of the programme (the master plan was written in detail by a Fable model, 2026-11-11).
+// READ_WHEN says when a file must be read; a planning file missing from it is flagged so it can never be overlooked.
+const READ_WHEN = {
+  'docs/daily-teaching-system/PLAN.md': 'ALWAYS: the master plan (Fable, 2026-11-11): §4 architecture, §5 SEO rules, Parts 0-13, §7 tier truth, §8 quality, §11 operator rulings, §13 coverage = what "complete" means per language; the progress log at the end',
+  'docs/daily-teaching-system/HANDOFF.md': 'ALWAYS: START HERE section; §6 republish traps',
+  'docs/daily-teaching-system/STATUS.md': 'ALWAYS: this file (generated)',
+  'docs/daily-teaching-system/DEFECT-QUEUE.md': 'step 4 of every language: its defect items',
+  'docs/daily-teaching-system/PART-3-DESIGN.md': 'shared delivery (teacher files, PDFs, the format pilots)',
+  'docs/daily-teaching-system/PART-4-DESIGN.md': 'units and year plans at scale (any unit work)',
+  'docs/daily-teaching-system/PART-5-DESIGN.md': 'sub packs / Vertretungsstunden (any sub-plan work)',
+  'docs/daily-teaching-system/PART-6-DESIGN.md': 'curriculum/checklist pages and the school page (any checklist work)',
+  'docs/daily-teaching-system/PART-7-DESIGN.md': 'assessments: unit checks, checks of the year, placement (any check work)',
+  'docs/daily-teaching-system/PART-8-DESIGN.md': 'readers: the book engine, scope, lexicon, decodability gate, pilot (any readers work)',
+  'docs/daily-teaching-system/PART-9-DESIGN.md': 'class links and results: BUILT and OFF; never switch on',
+  'docs/daily-teaching-system/graph/README.md': 'the content graph (teaching points, tools) behind units, checks and coverage',
+  'docs/daily-teaching-system/graph/COVERAGE.md': 'graph coverage', 'docs/daily-teaching-system/graph/FINDINGS.md': 'graph findings',
+  'docs/daily-teaching-system/graph/REVIEW-NOTES.md': 'graph review notes',
+  'docs/daily-teaching-system/curricula/README.md': 'the 15 national/state curriculum registries (checklists, crosswalks)',
+  'docs/daily-teaching-system/curricula/STATUS.md': 'registry status per framework and subject (which checklist pages a language owes)',
+  'docs/daily-teaching-system/legal/README.md': 'Part 9 legal (class data); read only for Part 9',
+  'docs/SEO/daily-system-demand/FINDINGS.md': 'Part 0.3 demand harvest in 11 markets (the native words and page titles each market searches) — read before naming any page type in a language',
+  'docs/SEO/daily-system-baseline/BASELINE.md': 'the SEO identity baseline (deploy compares against it)',
+};
+const planDocs = [];
+const walk = (d) => { for (const n of fs.existsSync(d) ? fs.readdirSync(d) : []) { const p = path.join(d, n); if (fs.statSync(p).isDirectory()) walk(p); else if (/\.md$/i.test(n)) planDocs.push(path.relative(ROOT, p).replace(/\\/g, '/')); } };
+walk(path.join(ROOT, 'docs', 'daily-teaching-system'));
+for (const f of ['docs/SEO/daily-system-demand/FINDINGS.md', 'docs/SEO/daily-system-baseline/BASELINE.md']) if (exists(path.join(ROOT, f))) planDocs.push(f);
+const groupOf = (f) => (/\/year\/YEAR-DESIGN\./.test(f) ? 'Year designs (per language and subject: read before building that language/subject)'
+  : /\/year\/(ADAPT|NOTES|REVIEW|FIX|REVIEW-FIX)-BRIEF/.test(f) ? 'Copyable briefs for a new language (adapt → notes → review → fix)'
+  : /\/year\//.test(f) ? 'Year maps, adaptations and type work lists (what content each subject still needs)'
+  : /\/units\//.test(f) ? 'Unit coverage and gaps per language'
+  : /curricula\/REVIEW-NOTES/.test(f) ? 'Curriculum registry review notes per country/state'
+  : /\/legal\//.test(f) ? 'Part 9 legal (read only for Part 9)' : null);
+out.push('## Planning documents (read the ALWAYS ones every session; the others before touching their area)', '');
+const groups = {};
+const unindexed = [];
+for (const f of planDocs.sort()) {
+  if (f.endsWith('STATUS.md') && f.startsWith('docs/daily-teaching-system/STATUS')) { out.push(`- \`${f}\` — ${READ_WHEN[f]}`); continue; }
+  if (READ_WHEN[f]) { out.push(`- \`${f}\` — ${READ_WHEN[f]}`); continue; }
+  const g = groupOf(f);
+  if (g) (groups[g] = groups[g] || []).push(f); else unindexed.push(f);
+}
+for (const [g, fs_] of Object.entries(groups)) out.push('', `**${g}:** ` + fs_.map((f) => '`' + path.basename(f) + '`').join(', '));
+const PLANS = 'C:/Users/rkgen/.claude/plans';
+if (exists(PLANS)) {
+  const approved = fs.readdirSync(PLANS).filter((n) => /\.md$/.test(n) && !/-agent-/.test(n)).filter((n) => /daily teaching system|daily-teaching-system|stage [ef]\b/i.test(fs.readFileSync(path.join(PLANS, n), 'utf8').slice(0, 3000)));
+  out.push('', '**Approved session plans** (`C:\\Users\\rkgen\\.claude\\plans\\`; their recipes still apply where PLAN.md points to them): ' + approved.map((n) => '`' + n + '` (' + (fs.readFileSync(path.join(PLANS, n), 'utf8').split('\n')[0].replace(/^#\s*/, '').slice(0, 80)) + ')').join('; '));
+}
+out.push('', unindexed.length ? `⚠ **Planning files not yet in the index — read them and add them to READ_WHEN in scripts/daily/status.js:** ${unindexed.map((f) => '`' + f + '`').join(', ')}` : 'Every planning file is indexed.', '');
 const text = out.join('\n') + '\n';
 process.stdout.write(text);
 if (!only) fs.writeFileSync(path.join(ROOT, 'docs', 'daily-teaching-system', 'STATUS.md'), text);

@@ -169,3 +169,42 @@ Prepared work in lcs-stage-d/stage-f: none
 
 Prepared work in lcs-stage-d/stage-f: none
 
+## Planning documents (read the ALWAYS ones every session; the others before touching their area)
+
+- `docs/SEO/daily-system-baseline/BASELINE.md` — the SEO identity baseline (deploy compares against it)
+- `docs/SEO/daily-system-demand/FINDINGS.md` — Part 0.3 demand harvest in 11 markets (the native words and page titles each market searches) — read before naming any page type in a language
+- `docs/daily-teaching-system/DEFECT-QUEUE.md` — step 4 of every language: its defect items
+- `docs/daily-teaching-system/HANDOFF.md` — ALWAYS: START HERE section; §6 republish traps
+- `docs/daily-teaching-system/PART-3-DESIGN.md` — shared delivery (teacher files, PDFs, the format pilots)
+- `docs/daily-teaching-system/PART-4-DESIGN.md` — units and year plans at scale (any unit work)
+- `docs/daily-teaching-system/PART-5-DESIGN.md` — sub packs / Vertretungsstunden (any sub-plan work)
+- `docs/daily-teaching-system/PART-6-DESIGN.md` — curriculum/checklist pages and the school page (any checklist work)
+- `docs/daily-teaching-system/PART-7-DESIGN.md` — assessments: unit checks, checks of the year, placement (any check work)
+- `docs/daily-teaching-system/PART-8-DESIGN.md` — readers: the book engine, scope, lexicon, decodability gate, pilot (any readers work)
+- `docs/daily-teaching-system/PART-9-DESIGN.md` — class links and results: BUILT and OFF; never switch on
+- `docs/daily-teaching-system/PLAN.md` — ALWAYS: the master plan (Fable, 2026-11-11): §4 architecture, §5 SEO rules, Parts 0-13, §7 tier truth, §8 quality, §11 operator rulings, §13 coverage = what "complete" means per language; the progress log at the end
+- `docs/daily-teaching-system/STATUS.md` — ALWAYS: this file (generated)
+- `docs/daily-teaching-system/curricula/README.md` — the 15 national/state curriculum registries (checklists, crosswalks)
+- `docs/daily-teaching-system/curricula/STATUS.md` — registry status per framework and subject (which checklist pages a language owes)
+- `docs/daily-teaching-system/graph/COVERAGE.md` — graph coverage
+- `docs/daily-teaching-system/graph/FINDINGS.md` — graph findings
+- `docs/daily-teaching-system/graph/README.md` — the content graph (teaching points, tools) behind units, checks and coverage
+- `docs/daily-teaching-system/graph/REVIEW-NOTES.md` — graph review notes
+- `docs/daily-teaching-system/legal/README.md` — Part 9 legal (class data); read only for Part 9
+
+**Curriculum registry review notes per country/state:** `REVIEW-NOTES.da.md`, `REVIEW-NOTES.de-by.md`, `REVIEW-NOTES.de-nw.md`, `REVIEW-NOTES.de-sn.md`, `REVIEW-NOTES.de.md`, `REVIEW-NOTES.en-tx.md`, `REVIEW-NOTES.en.md`, `REVIEW-NOTES.es.md`, `REVIEW-NOTES.fi.md`, `REVIEW-NOTES.fr.md`, `REVIEW-NOTES.it.md`, `REVIEW-NOTES.nl.md`, `REVIEW-NOTES.no.md`, `REVIEW-NOTES.pt.md`, `REVIEW-NOTES.sv.md`
+
+**Part 9 legal (read only for Part 9):** `DECISION-2026-11-14.md`, `FACTS.md`, `parent-note.en.md`, `privacy-policy-section.en.md`, `school-data-processing-agreement.en.md`
+
+**Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
+
+**Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
+
+**Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.no.math.md`, `YEAR-MAP.en.md`
+
+**Year designs (per language and subject: read before building that language/subject):** `YEAR-DESIGN.de.literacy.md`, `YEAR-DESIGN.de.math.md`, `YEAR-DESIGN.de.sachunterricht.md`, `YEAR-DESIGN.en.health.md`, `YEAR-DESIGN.en.literacy.md`, `YEAR-DESIGN.en.math.md`, `YEAR-DESIGN.en.science.md`, `YEAR-DESIGN.en.social.md`, `YEAR-DESIGN.sv.literacy.md`, `YEAR-DESIGN.sv.math.md`
+
+**Approved session plans** (`C:\Users\rkgen\.claude\plans\`; their recipes still apply where PLAN.md points to them): `keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md` (Stage F: German and Swedish LITERACY to the whole year (Daily Teaching System, i); `lexical-singing-kahan.md` (Daily Teaching System, Stage E: German and Swedish mathematics to the whole year); `linked-soaring-wigderson-of-16efbd06-85f8-4ddf-a377-11917362fb9e.md` (Resume the daily teaching system: finish live fix round 10, then Stage F onward); `logical-strolling-papert.md` (Daily Teaching System: recover from the power cut, finish the interrupted fix ro)
+
+Every planning file is indexed.
+

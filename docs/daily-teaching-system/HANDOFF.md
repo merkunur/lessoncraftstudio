@@ -4,7 +4,10 @@
 
 1. **Measure first:** `node scripts/daily/status.js` → `docs/daily-teaching-system/STATUS.md`: every content type the
    plan asks for (PLAN.md §13 + the per-language Parts), measured per language from the real data files, plus the
-   prepared work that already exists per language. Trust it over any prose, including this file.
+   prepared work that already exists per language. Trust it over any prose, including this file. Its last section lists EVERY planning document
+   (the Fable master plan, Part designs, year designs, curricula, demand harvest, approved plans) with when to read
+   it; a planning file not yet indexed is flagged there. Read the ALWAYS ones in full, and the Part/year design of
+   whatever you build before you brief or build it.
 2. **The plan is PLAN.md** (written in detail by a Fable model; the operator paid heavily for it). A language is
    complete only when EVERY row of STATUS.md is done AND its science/health/social subject is built AND its
    DEFECT-QUEUE items are done. Never work from a shorter list. Read §13 and the Part sections of anything you touch.

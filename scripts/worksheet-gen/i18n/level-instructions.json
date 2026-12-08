@@ -8803,12 +8803,14 @@
   },
   "G2-595": {
     "3": {
-      "en": "Color the ice that is left every 10 minutes. Circle the fastest and slowest. Then finish the sentence."
+      "en": "Color the ice that is left every 10 minutes. Circle the fastest and slowest. Then finish the sentence.",
+      "de": "Male alle 10 Minuten das Eis an, das noch übrig ist. Kreise den schnellsten und den langsamsten Ort ein. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-596": {
     "3": {
-      "en": "Draw each one before, warmed, and cooled. Circle if it changed back. Then finish the sentence."
+      "en": "Draw each one before, warmed, and cooled. Circle if it changed back. Then finish the sentence.",
+      "de": "Male jedes Ding vorher, erwärmt und abgekühlt. Kreise ein, ob es wieder fest wurde. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-597": {
@@ -8849,10 +8851,12 @@
   },
   "G2-602": {
     "1": {
-      "en": "Draw each kind of living thing you find in each square. Then circle which square had more kinds."
+      "en": "Draw each kind of living thing you find in each square. Then circle which square had more kinds.",
+      "de": "Male jede Art von Lebewesen, die du in jedem Feld findest. Kreise dann ein, in welchem Feld es mehr Arten gab."
     },
     "3": {
-      "en": "Tally the animals, check the plants, count the kinds, and color the graph. Then finish the sentence."
+      "en": "Tally the animals, check the plants, count the kinds, and color the graph. Then finish the sentence.",
+      "de": "Mach Striche für die Tiere, kreuze die Pflanzen an, zähle die Arten und male das Diagramm aus. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-603": {
@@ -9125,10 +9129,12 @@
   },
   "G3-604": {
     "1": {
-      "en": "Color the half hours you sleep and the half hours you play actively."
+      "en": "Color the half hours you sleep and the half hours you play actively.",
+      "de": "Male die halben Stunden an, in denen du schläfst, und die, in denen du dich viel bewegst."
     },
     "3": {
-      "en": "Color your day and count your sleep and play. Then write one change you will try."
+      "en": "Color your day and count your sleep and play. Then write one change you will try.",
+      "de": "Male deinen Tag an und zähle Schlaf und Bewegung. Schreibe dann auf, was du ändern willst."
     }
   },
   "G3-605": {
@@ -9159,10 +9165,12 @@
   },
   "G3-609": {
     "1": {
-      "en": "For each card, circle a feeling, color how big it is and circle a calm-down tool."
+      "en": "For each card, circle a feeling, color how big it is and circle a calm-down tool.",
+      "de": "Kreise bei jeder Karte ein Gefühl ein, male an, wie stark es ist, und kreise ein, wie du dich beruhigen kannst."
     },
     "3": {
-      "en": "Write I-messages for two cards. Then help a partner write one."
+      "en": "Write I-messages for two cards. Then help a partner write one.",
+      "de": "Schreibe Ich-Botschaften zu zwei Karten. Hilf dann einem Partnerkind, eine zu schreiben."
     }
   },
   "G3-610": {
@@ -9661,10 +9669,12 @@
   },
   "G3-629": {
     "1": {
-      "en": "Use this page while the class decides. Write our question, our three choices and a reason for each. Then write the choice the class reached."
+      "en": "Use this page while the class decides. Write our question, our three choices and a reason for each. Then write the choice the class reached.",
+      "de": "Nutze dieses Blatt, während die Klasse entscheidet. Schreibe unsere Frage, unsere drei Möglichkeiten und einen Grund für jede auf. Schreibe dann auf, worauf sich die Klasse geeinigt hat."
     },
     "3": {
-      "en": "Write our question and choices with reasons for and against. Write the question you asked, the choice the class reached and why you can accept it. Then write whether your mind changed, and why."
+      "en": "Write our question and choices with reasons for and against. Write the question you asked, the choice the class reached and why you can accept it. Then write whether your mind changed, and why.",
+      "de": "Schreibe unsere Frage und die Möglichkeiten mit Gründen dafür und dagegen auf. Schreibe deine Frage, die Einigung der Klasse und warum du damit leben kannst. Schreibe dann, ob sich deine Meinung geändert hat und warum."
     }
   },
   "K-728": {
@@ -13335,6 +13345,412 @@
     "3": {
       "en": "Write 1 to 4: which step comes first? Check what each building is made of, and draw your own model in the grid.",
       "de": "Schreibe 1 bis 4: Welcher Schritt kommt zuerst? Kreuze an, woraus das Bauwerk ist, und zeichne dein eigenes Modell in das Raster."
+    }
+  },
+  "G3-708": {
+    "1": {
+      "en": "Which children's right fits the example? Draw a line. Then check: is it a right or a wish? Write at the end.",
+      "de": "Welches Kinderrecht passt zu dem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht oder ein Wunsch? Schreibe zum Schluss."
+    },
+    "2": {
+      "en": "Which children's right fits the example? Draw a line. Then check: is it a right for all children or a wish?",
+      "de": "Welches Kinderrecht passt zu dem Beispiel? Verbinde. Kreuze dann an: Ist das ein Recht für alle Kinder oder ein Wunsch?"
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then match each example to its children's right, and write where you get a say.",
+      "de": "Stimmt der Satz? Kreuze an. Verbinde dann jedes Beispiel mit seinem Kinderrecht und schreibe, wo du mitbestimmen darfst."
+    }
+  },
+  "G3-709": {
+    "1": {
+      "en": "Put the steps of the class representative vote in order. Then count the votes and check who is elected.",
+      "de": "Ordne die Schritte der Klassensprecherwahl. Zähle dann die Stimmen und kreuze an, wer gewählt ist."
+    },
+    "2": {
+      "en": "Put the steps of the vote in order. Count the votes, check who is elected, and work out how many votes ahead the winner is.",
+      "de": "Ordne die Schritte der Wahl. Zähle die Stimmen, kreuze an, wer gewählt ist, und rechne den Abstand aus."
+    },
+    "3": {
+      "en": "Is each sentence about voting and the town true? Check. Then check the right answer and write down a compromise.",
+      "de": "Stimmt der Satz über Wahlen und die Gemeinde? Kreuze an. Kreuze dann die richtige Antwort an und schreibe einen Kompromiss auf."
+    }
+  },
+  "G3-710": {
+    "1": {
+      "en": "Which festival does each custom belong to? Draw a line. Then write and draw how your family celebrates a festival.",
+      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Schreibe und male dann, wie deine Familie ein Fest feiert."
+    },
+    "2": {
+      "en": "Which festival does each custom belong to? Draw a line. Then check which religion each festival belongs to.",
+      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Kreuze dann an, zu welcher Religion das Fest gehört."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check the religion of each festival, and write down an interview with another child.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann die Religion jedes Festes an und schreibe ein Interview mit einem anderen Kind auf."
+    }
+  },
+  "G3-711": {
+    "1": {
+      "en": "Check the right medium. Then check: may you share it on the internet?",
+      "de": "Kreuze das passende Medium an. Kreuze dann an: Darfst du das im Internet verraten?"
+    },
+    "2": {
+      "en": "May you share it on the internet? Check. Then check whether each sentence is true.",
+      "de": "Darfst du das im Internet verraten? Kreuze an. Kreuze dann an, ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Is each sentence about media true? Check. Then check what stays secret, and write a rule for your screen time.",
+      "de": "Stimmt der Satz über Medien? Kreuze an. Kreuze dann an, was geheim bleibt, und schreibe eine Regel für deine Bildschirmzeit auf."
+    }
+  },
+  "G3-712": {
+    "1": {
+      "en": "Write the letter of each forest layer from the picture. Then match each animal to the sentence that shows how it is adapted.",
+      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Verbinde dann jedes Tier mit dem Satz, der zeigt, wie es angepasst ist."
+    },
+    "2": {
+      "en": "Write the letter of each forest layer from the picture. Then write in which layer each thing is found.",
+      "de": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind."
+    },
+    "3": {
+      "en": "Write the letter of the forest layer from the picture. Then check whether each sentence is true, and write why moss matters.",
+      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Kreuze dann an, ob der Satz stimmt, und schreibe, warum das Moos wichtig ist."
+    }
+  },
+  "G3-713": {
+    "1": {
+      "en": "Put the food chain in order. Then check the right answer, and check whether each thing protects or harms the forest.",
+      "de": "Ordne die Nahrungskette. Kreuze dann die richtige Antwort an und kreuze an, ob das den Wald schützt oder ihm schadet."
+    },
+    "2": {
+      "en": "Put the food chain in order. Check what happens. Then check whether each thing protects or harms the forest.",
+      "de": "Ordne die Nahrungskette. Kreuze an, was passiert. Kreuze dann an, ob das den Wald schützt oder ihm schadet."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check the right answer and draw a food web with arrows.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann die richtige Antwort an und zeichne ein Nahrungsnetz mit Pfeilen."
+    }
+  },
+  "G3-714": {
+    "1": {
+      "en": "Read the three thermometers and write the temperature. Then check where the thermometer shows the given temperature.",
+      "de": "Lies die drei Thermometer ab und schreibe die Temperatur. Kreuze dann an, wo das Thermometer die genannte Temperatur zeigt."
+    },
+    "2": {
+      "en": "Read the three thermometers and write the temperature. Then work out the differences.",
+      "de": "Lies die drei Thermometer ab und schreibe die Temperatur. Rechne dann die Unterschiede aus."
+    },
+    "3": {
+      "en": "Read the thermometers and work it out. Then check whether each sentence is true, and draw an animal from the bug viewer.",
+      "de": "Lies die Thermometer ab und rechne. Kreuze dann an, ob der Satz stimmt, und zeichne ein Tier aus der Becherlupe."
+    }
+  },
+  "G3-715": {
+    "1": {
+      "en": "Which cereal grain is it? Draw a line. Then write the number for each part of the cereal plant.",
+      "de": "Welche Getreideart ist das? Verbinde. Schreibe dann die Nummer zu den Teilen der Getreidepflanze."
+    },
+    "2": {
+      "en": "Label the cereal plant with the numbers. Then match each ear of grain to its name.",
+      "de": "Beschrifte die Getreidepflanze mit den Nummern. Verbinde dann jede Ähre mit ihrem Namen."
+    },
+    "3": {
+      "en": "Which cereal grain is it? Draw a line. Then check whether each sentence is true and which grain has a panicle.",
+      "de": "Welche Getreideart ist das? Verbinde. Kreuze dann an, ob der Satz stimmt, und welches Getreide eine Rispe hat."
+    }
+  },
+  "G3-716": {
+    "1": {
+      "en": "Number from 1 to 4: from grain to bread. Then check whether the bread is made at the bakery or at the bread factory.",
+      "de": "Schreibe 1 bis 4: Vom Korn zum Brot. Kreuze dann an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird."
+    },
+    "2": {
+      "en": "Number from 1 to 6: from grain to bread. Then check whether the bread is made at the bakery or at the bread factory.",
+      "de": "Schreibe 1 bis 6: Vom Korn zum Brot. Kreuze dann an, ob das Brot in der Bäckerei oder in der Brotfabrik gemacht wird."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check where the bread is made that way, and write down one difference.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, wo das Brot so gemacht wird, und schreibe einen Unterschied auf."
+    }
+  },
+  "G3-717": {
+    "1": {
+      "en": "Write the number for each part of the potato plant. Then check whether you can eat it.",
+      "de": "Schreibe die Nummer zu den Teilen der Kartoffelpflanze. Kreuze dann an, ob man das essen kann."
+    },
+    "2": {
+      "en": "Label the whole potato plant with the numbers. Then check whether you can eat it.",
+      "de": "Beschrifte die ganze Kartoffelpflanze mit den Nummern. Kreuze dann an, ob man das essen kann."
+    },
+    "3": {
+      "en": "Number from 1 to 5: how are potatoes grown? Then check what is made from potatoes.",
+      "de": "Schreibe 1 bis 5: Wie werden Kartoffeln angebaut? Kreuze dann an, was aus Kartoffeln gemacht wird."
+    }
+  },
+  "G3-718": {
+    "1": {
+      "en": "Read the harvest calendar and check yes or no. Then check whether each food grows here or comes from far away.",
+      "de": "Lies den Erntekalender und kreuze ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt."
+    },
+    "2": {
+      "en": "Read the harvest calendar, which shows only names, and check yes or no for each month. Then check whether each food grows here or comes from far away.",
+      "de": "Lies den Erntekalender ohne Bilder und kreuze bei jeder Frage ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt."
+    },
+    "3": {
+      "en": "Read the harvest calendar and check. Then check whether each sentence is true, and put together a fall shopping basket.",
+      "de": "Lies den Erntekalender und kreuze an. Kreuze dann an, ob der Satz stimmt, und stelle einen Einkaufskorb für den Herbst zusammen."
+    }
+  },
+  "G3-719": {
+    "1": {
+      "en": "Match each science word to what happens to the water. Then check which science word fits.",
+      "de": "Verbinde jedes Fachwort mit dem, was dabei mit dem Wasser passiert. Kreuze dann an, welches Fachwort passt."
+    },
+    "2": {
+      "en": "Which science word fits what happens? Check. Then check whether each sentence is true.",
+      "de": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Fill in the experiment record: write your guess, and check the observation and the science word. Then check whether each sentence is true.",
+      "de": "Fülle das Versuchsprotokoll aus: Schreibe deine Vermutung und kreuze die Beobachtung und das Fachwort an. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G3-720": {
+    "1": {
+      "en": "Read the weather forecast for three days. Check and write the temperature. Then match the water cycle words.",
+      "de": "Lies die Wettervorhersage für drei Tage. Kreuze an und schreibe die Temperatur. Verbinde dann die Fachwörter des Wasserkreislaufs."
+    },
+    "2": {
+      "en": "Read the five-day weather forecast. Check, write the temperature, and work it out. Then match the water cycle words.",
+      "de": "Lies die Wettervorhersage für fünf Tage. Kreuze an, schreibe die Temperatur und rechne. Verbinde dann die Fachwörter des Wasserkreislaufs."
+    },
+    "3": {
+      "en": "Match the water cycle words to their meaning. Then check whether each sentence is true, and read the weather forecast.",
+      "de": "Verbinde die Fachwörter des Wasserkreislaufs mit ihrer Bedeutung. Kreuze dann an, ob der Satz stimmt, und lies die Wettervorhersage."
+    }
+  },
+  "G3-721": {
+    "1": {
+      "en": "Check: does it save water, or waste water? Then work it out and draw how you save water.",
+      "de": "Kreuze an: Spart das Wasser, oder verschwendet es Wasser? Rechne dann und male, wie du Wasser sparst."
+    },
+    "2": {
+      "en": "Check: does it save water, or waste water? Then work it out in liters.",
+      "de": "Kreuze an: Spart das Wasser, oder verschwendet es Wasser? Rechne dann mit Litern."
+    },
+    "3": {
+      "en": "Check: does it pollute the water, or protect it? Check whether each sentence is true, and write three ways to save water.",
+      "de": "Kreuze an: Verschmutzt das Wasser, oder schützt es das Wasser? Kreuze an, ob der Satz stimmt, und schreibe drei Sparideen auf."
+    }
+  },
+  "G3-722": {
+    "1": {
+      "en": "Check: do the magnets attract or repel? Check whether the sentence is true, and draw a magnet.",
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und male einen Magneten."
+    },
+    "2": {
+      "en": "Check: do the magnets attract or repel? Then read the measurements and check the strongest magnet.",
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Lies dann die Messung und kreuze den stärksten Magneten an."
+    },
+    "3": {
+      "en": "Check: do the magnets attract or repel? Check whether each sentence is true, and read the measurements.",
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und lies die Messung."
+    }
+  },
+  "G3-723": {
+    "1": {
+      "en": "Match each circuit symbol to its name. Then check whether the bulb lights up.",
+      "de": "Verbinde jedes Schaltzeichen mit seinem Namen. Kreuze dann an, ob das Lämpchen leuchtet."
+    },
+    "2": {
+      "en": "Check whether the bulb lights up. Then match each circuit symbol to its name.",
+      "de": "Kreuze an, ob das Lämpchen leuchtet. Verbinde dann jedes Schaltzeichen mit seinem Namen."
+    },
+    "3": {
+      "en": "Check: does it conduct electricity? Then check whether each sentence is true.",
+      "de": "Kreuze an: Leitet das den Strom? Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G3-724": {
+    "1": {
+      "en": "Find the four dangers in the picture and circle them. Then match each danger to the rule that fits.",
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde dann jede Gefahr mit der passenden Regel."
+    },
+    "2": {
+      "en": "Find the four dangers in the picture and circle them. Match each danger to its rule, and check whether the sentence is true.",
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Verbinde jede Gefahr mit ihrer Regel und kreuze an, ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Find the four dangers in the picture and circle them. Check whether each sentence is true, and write an answer.",
+      "de": "Suche die vier Gefahren im Bild und kreise sie ein. Kreuze an, ob der Satz stimmt, und schreibe eine Antwort."
+    }
+  },
+  "G3-725": {
+    "1": {
+      "en": "Check: is it renewable, or will it run out one day? Then check whether it saves energy.",
+      "de": "Kreuze an: Ist das erneuerbar, oder geht es einmal zu Ende? Kreuze dann an, ob das Energie spart."
+    },
+    "2": {
+      "en": "Check each one: is it renewable, or will it run out one day? Answer the question and check whether it saves energy or wastes it.",
+      "de": "Kreuze bei jedem an: Ist das erneuerbar, oder geht es einmal zu Ende? Beantworte die Frage und kreuze an, ob das Energie spart oder verschwendet."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check whether it saves energy, and write one energy-saving idea for school.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, ob das Energie spart, und schreibe eine Sparidee für die Schule auf."
+    }
+  },
+  "G3-726": {
+    "1": {
+      "en": "Write the number for each part of the eye. Then check the matching eye, and check whether the sentence is true.",
+      "de": "Schreibe die Nummer zu den Teilen des Auges. Kreuze dann das passende Auge an und kreuze an, ob der Satz stimmt."
+    },
+    "2": {
+      "en": "Label the whole eye with the numbers. Then check the matching eye and answer the question.",
+      "de": "Beschrifte das ganze Auge mit den Nummern. Kreuze dann das passende Auge an und beantworte die Frage."
+    },
+    "3": {
+      "en": "Is each sentence about the eye true? Check. Then check the matching eye and answer the question about the pupil.",
+      "de": "Stimmt der Satz über das Auge? Kreuze an. Kreuze dann das passende Auge an und beantworte die Frage zur Pupille."
+    }
+  },
+  "G3-727": {
+    "1": {
+      "en": "Match each kind of protection to what it protects. Check whether each thing protects or harms you, and what the sign means.",
+      "de": "Verbinde jeden Schutz mit dem, was er schützt. Kreuze an, ob dich das schützt oder dir schadet, und was das Schild bedeutet."
+    },
+    "2": {
+      "en": "Check whether each thing protects or harms you. Check whether the sentence is true and what the sign means.",
+      "de": "Kreuze an, ob dich das schützt oder dir schadet. Kreuze an, ob der Satz stimmt, und was das Schild bedeutet."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Check what the sign means, and write what you say if someone offers you a cigarette.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze an, was das Schild bedeutet, und schreibe, was du sagst, wenn dir jemand eine Zigarette anbietet."
+    }
+  },
+  "G3-728": {
+    "1": {
+      "en": "Check: is it a good secret or a bad secret? Then copy the helpline number and write two people you trust.",
+      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Schreibe dann die Nummer gegen Kummer ab und zwei Vertrauenspersonen auf."
+    },
+    "2": {
+      "en": "Check: is it a good secret or a bad secret? Check whether the sentence is true, and copy the helpline number.",
+      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Kreuze an, ob der Satz stimmt, und schreibe die Nummer gegen Kummer ab."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then copy the helpline number, and write what you say when something feels wrong.",
+      "de": "Stimmt der Satz? Kreuze an. Schreibe dann die Nummer gegen Kummer ab und schreibe, was du bei einem Nein-Gefühl sagst."
+    }
+  },
+  "G3-729": {
+    "1": {
+      "en": "Match each map symbol to its meaning. Then look at the map and write the distances.",
+      "de": "Verbinde jedes Kartenzeichen mit seiner Bedeutung. Schau dir dann die Karte an und schreibe die Entfernungen auf."
+    },
+    "2": {
+      "en": "Look at the map. Measure with the scale, write the distances, and check the compass direction.",
+      "de": "Schau dir die Karte an. Miss mit dem Maßstab, schreibe die Entfernungen auf und kreuze die Himmelsrichtung an."
+    },
+    "3": {
+      "en": "Look at the map. Write the distance, check the compass direction, and describe a route.",
+      "de": "Schau dir die Karte an. Schreibe die Entfernung, kreuze die Himmelsrichtung an und beschreibe einen Weg."
+    }
+  },
+  "G3-730": {
+    "1": {
+      "en": "Write the number of the area for each word. Then check the right answer.",
+      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann die richtige Antwort an."
+    },
+    "2": {
+      "en": "Write the number of the area for each word. Then check: German state, neighboring country or continent?",
+      "de": "Schreibe die Nummer des Feldes zu jedem Wort. Kreuze dann an: Bundesland, Nachbarland oder Kontinent?"
+    },
+    "3": {
+      "en": "Put them in order from smallest to biggest. Check whether each sentence is true, and check: German state, neighboring country or continent?",
+      "de": "Ordne vom Kleinsten zum Größten. Kreuze an, ob der Satz stimmt, und kreuze an: Bundesland, Nachbarland oder Kontinent?"
+    }
+  },
+  "G3-731": {
+    "1": {
+      "en": "Write the number for each part of the bicycle. Then match each traffic sign to its meaning.",
+      "de": "Schreibe die Nummer zu den Teilen des Fahrrads. Verbinde dann jedes Verkehrszeichen mit seiner Bedeutung."
+    },
+    "2": {
+      "en": "Label the whole bicycle with the numbers. Answer the question, and check whether the sentence is true.",
+      "de": "Beschrifte das ganze Fahrrad mit den Nummern. Beantworte die Frage und kreuze an, ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Check the bicycle: check what is missing. Match the traffic signs, and check whether each sentence is true.",
+      "de": "Prüfe das Fahrrad: Kreuze an, was fehlt. Verbinde die Verkehrszeichen und kreuze an, ob der Satz stimmt."
+    }
+  },
+  "G3-732": {
+    "1": {
+      "en": "Check the child the truck driver cannot see. Then match each situation to what might happen next.",
+      "de": "Kreuze das Kind an, das der Lkw-Fahrer nicht sieht. Verbinde dann jede Situation mit dem, was gleich passieren könnte."
+    },
+    "2": {
+      "en": "Check the child in the blind spot and where you wait. Then match each situation to what might happen next.",
+      "de": "Kreuze das Kind im toten Winkel an und wo du wartest. Verbinde dann jede Situation mit dem, was gleich passieren könnte."
+    },
+    "3": {
+      "en": "Check the child in the blind spot. Check whether each sentence is true, and write how you get to school safely.",
+      "de": "Kreuze das Kind im toten Winkel an. Kreuze an, ob der Satz stimmt, und schreibe, wie du sicher zur Schule kommst."
+    }
+  },
+  "G3-733": {
+    "1": {
+      "en": "Write the letter of the decade from the timeline. Check whether the sentence is true, and write the year you were born.",
+      "de": "Schreibe den Buchstaben des Jahrzehnts aus der Zeitleiste. Kreuze an, ob der Satz stimmt, und schreibe dein Geburtsjahr auf."
+    },
+    "2": {
+      "en": "Write the letter of the decade from the timeline. Then work it out with years and decades.",
+      "de": "Schreibe den Buchstaben des Jahrzehnts aus der Zeitleiste. Rechne dann mit Jahren und Jahrzehnten."
+    },
+    "3": {
+      "en": "Write the letter of the decade. Work it out with years and decades, and check whether the sentence is true.",
+      "de": "Schreibe den Buchstaben des Jahrzehnts. Rechne mit Jahren und Jahrzehnten und kreuze an, ob der Satz stimmt."
+    }
+  },
+  "G3-734": {
+    "1": {
+      "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3.",
+      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Schreibe dann 1 bis 3."
+    },
+    "2": {
+      "en": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?",
+      "de": "Kreuze an: War das in der Steinzeit, oder ist das heute so? Schreibe dann 1 bis 3: Wie wurden die Menschen sesshaft?"
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then number from 1 to 3, and write a question for a Stone Age child.",
+      "de": "Stimmt der Satz? Kreuze an. Schreibe dann 1 bis 3 und schreibe eine Frage an ein Kind aus der Steinzeit auf."
+    }
+  },
+  "G3-735": {
+    "1": {
+      "en": "Check: is it made up in a legend, or does a source show it? Then write about and draw something old where you live.",
+      "de": "Kreuze an: Ist das in einer Sage erfunden, oder zeigt es eine Quelle? Schreibe und male dann etwas Altes aus deinem Ort."
+    },
+    "2": {
+      "en": "Check what kind of source it is. Then check whether it is made up in a legend or a source shows it.",
+      "de": "Kreuze an, was für eine Quelle das ist. Kreuze dann an, ob das in einer Sage erfunden ist oder eine Quelle zeigt."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check what kind of source it is, and fill in the source card.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, was für eine Quelle das ist, und fülle die Quellenkarte aus."
+    }
+  },
+  "G3-736": {
+    "1": {
+      "en": "Number from 1 to 4: from the first bicycle to today. Then check what people used to wash clothes with, and write.",
+      "de": "Schreibe 1 bis 4: vom ersten Fahrrad bis heute. Kreuze dann an, womit man früher die Wäsche wusch, und schreibe."
+    },
+    "2": {
+      "en": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer.",
+      "de": "Schreibe 1 bis 4: vom ersten Fahrrad bis heute. Verbinde dann, was die Arbeit erleichtert, und kreuze die Antwort an."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then number from 1 to 4, and write what the e-bike has made easier.",
+      "de": "Stimmt der Satz? Kreuze an. Schreibe dann 1 bis 4 und schreibe, was mit dem Elektrofahrrad leichter geworden ist."
     }
   }
 }

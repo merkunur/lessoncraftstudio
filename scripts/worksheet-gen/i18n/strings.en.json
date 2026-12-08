@@ -7773,5 +7773,121 @@
   "G2-702": {
     "title": "Building from a Plan: Model Drawings and Buildings (German)",
     "instruction": "Put the steps of the building instructions in the right order: 1 to 4. Then check what each building is made of."
+  },
+  "G3-708": {
+    "title": "Children Have Rights (German)",
+    "instruction": "Which children's right fits the example? Draw a line. Then check: is it a right for all children or a wish?"
+  },
+  "G3-709": {
+    "title": "Voting and Having a Say: Class and Town (German)",
+    "instruction": "Put the steps of the vote in order. Count the votes, check who is elected, and work out how many votes ahead the winner is."
+  },
+  "G3-710": {
+    "title": "Festivals and Customs of Different Cultures (German)",
+    "instruction": "Which festival does each custom belong to? Draw a line. Then check which religion each festival belongs to."
+  },
+  "G3-711": {
+    "title": "Using Media Wisely (German)",
+    "instruction": "May you share it on the internet? Check. Then check whether each sentence is true."
+  },
+  "G3-712": {
+    "title": "The Layers of the Forest (German)",
+    "instruction": "Write the letter of each forest layer from the picture. Then write in which layer each thing is found."
+  },
+  "G3-713": {
+    "title": "Food Web in the Forest and People (German)",
+    "instruction": "Put the food chain in order. Check what happens. Then check whether each thing protects or harms the forest."
+  },
+  "G3-714": {
+    "title": "Comparing Habitats: Forest, Meadow and Pond (German)",
+    "instruction": "Read the three thermometers and write the temperature. Then work out the differences."
+  },
+  "G3-715": {
+    "title": "Recognizing Cereal Grains (German)",
+    "instruction": "Label the cereal plant with the numbers. Then match each ear of grain to its name."
+  },
+  "G3-716": {
+    "title": "From Grain to Bread (German)",
+    "instruction": "Number from 1 to 6: from grain to bread. Then check whether the bread is made at the bakery or at the bread factory."
+  },
+  "G3-717": {
+    "title": "The Potato: Growing and Using It (German)",
+    "instruction": "Label the whole potato plant with the numbers. Then check whether you can eat it."
+  },
+  "G3-718": {
+    "title": "Where Our Food Comes From (German)",
+    "instruction": "Read the harvest calendar, which shows only names, and check yes or no for each month. Then check whether each food grows here or comes from far away."
+  },
+  "G3-719": {
+    "title": "Ice, Water and Water Vapor (German)",
+    "instruction": "Which science word fits what happens? Check. Then check whether each sentence is true."
+  },
+  "G3-720": {
+    "title": "The Water Cycle and the Weather (German)",
+    "instruction": "Read the five-day weather forecast. Check, write the temperature, and work it out. Then match the water cycle words."
+  },
+  "G3-721": {
+    "title": "Water Is Precious: Protect It and Save It (German)",
+    "instruction": "Check: does it save water, or waste water? Then work it out in liters."
+  },
+  "G3-722": {
+    "title": "Magnets: Poles and Force (German)",
+    "instruction": "Check: do the magnets attract or repel? Then read the measurements and check the strongest magnet."
+  },
+  "G3-723": {
+    "title": "An Electric Circuit: Conductors and Insulators (German)",
+    "instruction": "Check whether the bulb lights up. Then match each circuit symbol to its name."
+  },
+  "G3-724": {
+    "title": "Staying Safe with Electricity (German)",
+    "instruction": "Find the four dangers in the picture and circle them. Match each danger to its rule, and check whether the sentence is true."
+  },
+  "G3-725": {
+    "title": "Making Electricity and Saving Energy (German)",
+    "instruction": "Check each one: is it renewable, or will it run out one day? Answer the question and check whether it saves energy or wastes it."
+  },
+  "G3-726": {
+    "title": "The Eye (German)",
+    "instruction": "Label the whole eye with the numbers. Then check the matching eye and answer the question."
+  },
+  "G3-727": {
+    "title": "Protecting the Body: Noise, Sun, Drugs (German)",
+    "instruction": "Check whether each thing protects or harms you. Check whether the sentence is true and what the sign means."
+  },
+  "G3-728": {
+    "title": "My Body Belongs to Me: Feelings and Boundaries (German)",
+    "instruction": "Check: is it a good secret or a bad secret? Check whether the sentence is true, and copy the helpline number."
+  },
+  "G3-729": {
+    "title": "From Model to Map: Legend and Scale (German)",
+    "instruction": "Look at the map. Measure with the scale, write the distances, and check the compass direction."
+  },
+  "G3-730": {
+    "title": "Our Town in the County, State and Europe (German)",
+    "instruction": "Write the number of the area for each word. Then check: German state, neighboring country or continent?"
+  },
+  "G3-731": {
+    "title": "The Roadworthy Bicycle (German)",
+    "instruction": "Label the whole bicycle with the numbers. Answer the question, and check whether the sentence is true."
+  },
+  "G3-732": {
+    "title": "Thinking Ahead About Traffic Dangers (German)",
+    "instruction": "Check the child in the blind spot and where you wait. Then match each situation to what might happen next."
+  },
+  "G3-733": {
+    "title": "Timeline: Year, Decade, Century (German)",
+    "instruction": "Write the letter of the decade from the timeline. Then work it out with years and decades."
+  },
+  "G3-734": {
+    "title": "Life in the Stone Age (German)",
+    "instruction": "Check: was it in the Stone Age, or is it like that today? Then number from 1 to 3: how did people settle down?"
+  },
+  "G3-735": {
+    "title": "Traces of the Past Where We Live (German)",
+    "instruction": "Check what kind of source it is. Then check whether it is made up in a legend or a source shows it."
+  },
+  "G3-736": {
+    "title": "Inventions Change Everyday Life (German)",
+    "instruction": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer."
   }
 }

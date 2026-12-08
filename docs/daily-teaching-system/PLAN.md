@@ -3126,3 +3126,7 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   the live site pass. Buchstaben und Laute placement stays pilot (its ladder skips a unit); Einmaleins placement cannot
   be built under the no-repeat rule. `coverage-known.de.json` frozen at those 2 gaps, gate in deploy.sh after en.
   Open (should, recorded): a gate for "same question, another answer chosen" across checks.
+- **2026-12-08 — German Sachunterricht SU-2 LIVE** (bd7f45baf, Level Set yfj, 201 noindex pages): 20 new Klasse 2 types
+  (G2-676..701 without the drawing ones) + 8 made German; one native review + fix (4 must). G2-677, 679, 681, 691, 693,
+  696, 702 wait for drawings (G2-702: church and town wall in red brick, the castle in grey Naturstein). Lesson 011
+  reuses G3-345 (thermometer reading fits Klasse 2; no sub-zero, the class diagram is the teacher's). NEXT: SU-3.

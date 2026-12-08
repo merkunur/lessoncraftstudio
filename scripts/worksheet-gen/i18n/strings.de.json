@@ -5636,5 +5636,121 @@
   "G3-707": {
     "title": "Gesprochen und geschrieben: Was ist anders?",
     "instruction": "Lies die Sprechblasen und den geschriebenen Anfang. Schreibe die drei Sätze so, wie man sie in einem Bericht schreibt."
+  },
+  "G1-751": {
+    "title": "Was uns die Tiere geben",
+    "instruction": "Von welchem Tier kommt es? Kreuze in jeder Reihe ein Tier an. Kreuze dann an, welches Tier uns Wolle gibt."
+  },
+  "G1-752": {
+    "title": "Zähneputzen nach KAI",
+    "instruction": "Welche Zahnflächen werden geputzt? Kreuze an und schreibe 1, 2, 3. Kreuze dann an, was gut für die Zähne ist."
+  },
+  "G1-753": {
+    "title": "Tiere im Winter",
+    "instruction": "Wie verbringt das Tier den Winter? Kreuze an. Kreuze dann die Antwort auf die Frage an."
+  },
+  "G1-754": {
+    "title": "Der Baum: Teile, Laubbaum und Nadelbaum",
+    "instruction": "Schreibe die Wörter zu den Zahlen. Kreuze dann an: Laubbaum oder Nadelbaum?"
+  },
+  "G1-755": {
+    "title": "Mein Tag: morgens, mittags, abends",
+    "instruction": "Was machst du zuerst? Schreibe 1 bis 5 in die Kästchen. Kreuze dann an: morgens oder abends?"
+  },
+  "G1-756": {
+    "title": "Meine Zeitleiste: vom Baby bis heute",
+    "instruction": "Was kommt zuerst? Schreibe 1 bis 5 in die Kästchen. Kreuze das Bild an, das zu dir heute passt."
+  },
+  "G1-757": {
+    "title": "Wahr oder erfunden?",
+    "instruction": "Lies jeden Satz. Gibt es das wirklich oder ist es erfunden? Kreuze an. Male dann eine Burg."
+  },
+  "G1-758": {
+    "title": "Sichtbar im Dunkeln",
+    "instruction": "Stimmt das? Kreuze an. Kreuze dann an, was hilft, damit man dich im Dunkeln sieht."
+  },
+  "G1-759": {
+    "title": "Mein Schulweg: Karte und Zeichen",
+    "instruction": "Was zeigt das Zeichen? Verbinde. Schau dir die Karte an. Kreuze an, wo du über die Straße gehst."
+  },
+  "G1-760": {
+    "title": "Versuch: Was braucht die Kresse zum Wachsen?",
+    "instruction": "Bekommt die Kresse Licht und Wasser? Kreuze an. Verbinde nach einer Woche jeden Topf mit dem, was du siehst."
+  },
+  "G1-761": {
+    "title": "Pflegeplan für ein Haustier",
+    "instruction": "Wie oft muss man das machen? Kreuze an. Hake im Wochenplan ab, was du erledigt hast."
+  },
+  "G1-762": {
+    "title": "Der Ernährungskreis",
+    "instruction": "In welches Feld des Ernährungskreises gehört es? Schreibe die Zahl in das Kästchen."
+  },
+  "G1-763": {
+    "title": "Erntekalender: Wann wird es geerntet?",
+    "instruction": "In welcher Jahreszeit wird es bei uns geerntet? Kreuze an. Male dann dein Lieblingsobst."
+  },
+  "G1-764": {
+    "title": "Welcher Baum ist das? Blätter und Früchte",
+    "instruction": "Welche Frucht gehört zu welchem Blatt? Verbinde. Male dann ein Blatt, das du gefunden hast."
+  },
+  "G1-765": {
+    "title": "Frühblüher erkennen",
+    "instruction": "Wie heißt die Blume? Verbinde. Schreibe dann zu jedem Wort die passende Zahl."
+  },
+  "G1-766": {
+    "title": "Feste im Jahreslauf",
+    "instruction": "Welches Fest kommt im Schuljahr zuerst? Schreibe 1 bis 5 in die Kästchen. Male dann ein Fest deiner Familie."
+  },
+  "G1-767": {
+    "title": "Sichere und gefährliche Stellen an der Straße",
+    "instruction": "Ist die Stelle sicher oder gefährlich? Kreuze in jeder Reihe an."
+  },
+  "G1-768": {
+    "title": "Körpersprache von Hund und Katze",
+    "instruction": "Was zeigt das Tier? Kreuze in jeder Reihe an."
+  },
+  "K-726": {
+    "title": "Unsere Klassenabstimmung",
+    "instruction": "Stimme für ein Buch: Kreise es ein. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an. Hat dein Buch gewonnen?"
+  },
+  "K-713": {
+    "title": "Abwechseln, teilen, helfen",
+    "instruction": "Schau dir jedes Bild an. Kreise die Kinder ein, die sich abwechseln, teilen oder helfen. Streiche die Bilder durch, auf denen ein Kind nicht freundlich ist."
+  },
+  "K-706": {
+    "title": "Schlafen und Bewegen helfen mir beim Wachsen",
+    "instruction": "Schneide die Bilder für das Schlafengehen aus und klebe sie der Reihe nach auf. Kreise die Spiele ein, bei denen sich dein ganzer Körper bewegt. Male das Herz unter deinem Lieblingsspiel an."
+  },
+  "G1-657": {
+    "title": "Frag einen älteren Menschen",
+    "instruction": "Frag einen älteren Menschen, den du kennst: jemanden aus deiner Familie, aus der Nachbarschaft oder aus der Schule. Schreibe die Antworten auf."
+  },
+  "K-702": {
+    "title": "Mein Bohnen-Tagebuch",
+    "instruction": "Schau dir unsere Bohne alle paar Tage an. Schreibe den Tag auf, male, was du im Becher siehst, und kreise ein: größer oder gleich."
+  },
+  "K-712": {
+    "title": "Unsere Klassenregeln",
+    "instruction": "Schau dir die zwei Bilder in jeder Reihe an. Kreise das Bild ein, auf dem das Kind eine Klassenregel einhält. Streiche das andere Bild durch."
+  },
+  "K-710": {
+    "title": "Meine Wohlfühlblase: Erst fragen",
+    "instruction": "Kreise ein, wie das andere Kind begrüßt werden möchte. Das Kind sagt: „Stopp, bitte.“ Kreise ein, was du dann machst."
+  },
+  "K-707": {
+    "title": "Meine Vertrauenspersonen",
+    "instruction": "Kreise jeden Erwachsenen ein, der dir helfen kann, wenn du Hilfe brauchst. Lies den Satz unten mit der Klasse. Male dann deine eigene Vertrauensperson."
+  },
+  "G1-651": {
+    "title": "Nein sagen, weggehen, Hilfe holen",
+    "instruction": "Schreibe 1, 2, 3 unter die Schritte. Schreibe dann auf, wem du es in der Schule, in der Pause und zu Hause erzählen kannst."
+  },
+  "K-716": {
+    "title": "Früher und heute",
+    "instruction": "Verbinde jedes Ding von früher mit dem Ding, das wir heute für dieselbe Arbeit benutzen."
+  },
+  "G1-658": {
+    "title": "Schule und Spielen früher und heute",
+    "instruction": "Kreise bei jedem Bild und bei jedem Satz ein: früher oder heute?"
   }
 }

@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 315,
+ "count": 366,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1294,6 +1294,34 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/alufolie": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/alufolie-knaeuel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/amsel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/brotdose": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/buchecker": {
    "kind": "new",
    "vocabKey": null,
@@ -1306,6 +1334,41 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/buecherei": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/bueroklammer": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/burg": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/dorf": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/eibe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/eichenblatt": {
@@ -1329,6 +1392,27 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/feuerzeug": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/fingerhut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/gaensebluemchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/geburtstagstorte": {
    "kind": "new",
    "vocabKey": null,
@@ -1336,11 +1420,81 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gewitter-baum": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/gewitter-drinnen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/glaette": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/gruenkohl": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/hahnenfuss": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/haltestelle-draengeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/haltestelle-richtig": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/handzeichen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/herbstzeitlose": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/hoerspiel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/holzbruecke": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/hund-freut-sich": {
@@ -1362,6 +1516,20 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/im-bus-festhalten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/kakaopulver": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/kastanie": {
@@ -1399,11 +1567,39 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kerze-am-vorhang": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/kirche": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/klette": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/krokus": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/kuehlakku": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/kurve": {
@@ -1434,11 +1630,25 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/loewenzahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/martinslaterne": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/meise": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/nikolaus": {
@@ -1448,11 +1658,60 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/pflaster": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/plastikbeutel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/pusteblume": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/rathaus": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/salz": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/schafgarbe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/schneegloeckchen": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/schulterblick": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/spargel": {
@@ -1462,11 +1721,109 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/spitzwegerich": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/stadt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/stadtmauer": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/strasse-mit-abgasen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/streichhoelzer": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/trinkflasche": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/wald": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/walnuesse": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/werbung-riegel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/werbung-saft": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/werbung-schuhe": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/werbung-spielzeug": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/wiesenschaumkraut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/ziegel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/zucker": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/zwischen-parkenden-autos": {

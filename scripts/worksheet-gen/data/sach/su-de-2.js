@@ -2,8 +2,9 @@
  * data/sach/su-de-2.js — every word, sentence and fact of Batch SU-2 (German Sachunterricht Klasse 2, Daily Teaching
  * System, 2026-12-08): the banks of G2-676 … G2-702 (types/_shared/su-de-2*.js). A picture is { pic: 'theme/noun' } (a
  * COLOUR library picture, opened at print size: lcs-stage-d/stage-f/sach-de/su2-work/p5-p9.png), { svg: '<name>' } (drawn
- * in code, su-de-2-art.js) or { slot: '<name>' } (a drawing that does not exist yet: the page shows a named empty frame and
- * the type is not published before the drawing is made). Every fact is one a German teacher can confirm; where a second
+ * in code, su-de-2-art.js), { art: '<noun>' } (a page drawing of art batch B, 2026-12-08: the accepted, locked drawing
+ * sachunterricht/<noun> of the colour-art overlay, data/art/colour-art.json) or { slot: '<name>' } (a drawing that does not
+ * exist yet: the page shows a named empty frame and the type is not published before the drawing is made; none is left). Every fact is one a German teacher can confirm; where a second
  * answer could be defended, the item is left out and the reason is written next to the bank.
  * Pictures left out after opening them: pliers (a Seitenschneider, not a Zange to hold with), police_officer /
  * bus_driver_2 / firefighter (US uniforms and a US school bus), stove (shows no flame), kettle (a stovetop kettle),
@@ -14,8 +15,11 @@
  */
 'use strict';
 const P = (pic, de) => ({ pic, de });
-/** a drawing still to come: slot name, the short German name shown in the empty frame, the brief for the artist */
-const S = (slot, de, brief) => ({ slot, de, brief });
+/** a drawing still to come: slot name, the short German name shown in the empty frame, the brief for the artist (no bank
+ *  names a slot since art batch B) */
+const S = (slot, de, brief) => ({ slot, de, brief });   // eslint-disable-line no-unused-vars
+/** a page drawing (art batch B, 2026-12-08): the installed drawing sachunterricht/<noun>, the short German name */
+const D = (art, de) => ({ art, de });
 const V = (svg, de) => ({ svg, de });
 
 /* ---------------------------------------------------------------- G2-676 Einkaufen mit Taschengeld (#003) */
@@ -38,14 +42,14 @@ const GELD_SAETZE = [
   ['Ein 20-Cent-Stück ist mehr wert als ein 1-Euro-Stück.', false], ['Fünf 1-Euro-Stücke sind so viel wert wie ein 5-Euro-Schein.', true], ['Ein 10-Euro-Schein ist weniger wert als ein 5-Euro-Schein.', false],
 ];
 
-/* ---------------------------------------------------------------- G2-677 Werbung und Medien (#004, waits) */
-const MEDIEN = { buch: P('classroom/book', 'Buch'), tablet: P('classroom/tablet', 'Tablet'), fernsehen: P('around the house/television', 'Fernsehen'), hoerspiel: S('hoerspiel', 'Hörspiel', 'Hörspiel (CD-Player mit Kopfhörer)') };
-/** three ads (drawings to come: the slot name says what each shows); each a promise and whether it CAN be true */
+/* ---------------------------------------------------------------- G2-677 Werbung und Medien (#004, drawn: art batch B) */
+const MEDIEN = { buch: P('classroom/book', 'Buch'), tablet: P('classroom/tablet', 'Tablet'), fernsehen: P('around the house/television', 'Fernsehen'), hoerspiel: D('hoerspiel', 'Hörspiel') };
+/** four ads (page drawings of art batch B: the noun says what each shows, no brand, no text); each a promise and whether it CAN be true */
 const WERBUNG = [
-  { f: S('werbung-schuhe', 'Werbung für Turnschuhe', 'Werbung: Turnschuhe, ein Kind rennt schneller als ein Auto'), versprechen: 'Mit diesen Schuhen rennst du schneller als ein Auto.', kann: false },
-  { f: S('werbung-riegel', 'Werbung für einen Schokoriegel', 'Werbung: Schokoriegel, ein Kind hebt ein Haus hoch'), versprechen: 'Dieser Riegel macht dich so stark, dass du ein Haus hochheben kannst.', kann: false },
-  { f: S('werbung-saft', 'Werbung für Orangensaft', 'Werbung: Orangensaft mit Orangen'), versprechen: 'Dieser Saft ist aus Orangen gemacht.', kann: true },
-  { f: S('werbung-spielzeug', 'Werbung für ein Spielzeugauto', 'Werbung: ein Spielzeugauto, es fährt über den Teppich'), versprechen: 'Dieses Spielzeugauto fährt mit Batterien.', kann: true },
+  { f: D('werbung-schuhe', 'Werbung für Turnschuhe'), versprechen: 'Mit diesen Schuhen rennst du schneller als ein Auto.', kann: false },
+  { f: D('werbung-riegel', 'Werbung für einen Schokoriegel'), versprechen: 'Dieser Riegel macht dich so stark, dass du ein Haus hochheben kannst.', kann: false },
+  { f: D('werbung-saft', 'Werbung für Orangensaft'), versprechen: 'Dieser Saft ist aus Orangen gemacht.', kann: true },
+  { f: D('werbung-spielzeug', 'Werbung für ein Spielzeugauto'), versprechen: 'Dieses Spielzeugauto fährt mit Batterien.', kann: true },
 ];
 const WERBE_SAETZE = [
   ['Werbung will, dass wir etwas kaufen.', true], ['In der Werbung ist immer alles wahr.', false], ['Werbung zeigt Dinge oft schöner, als sie sind.', true],
@@ -55,8 +59,8 @@ const WERBE_SAETZE = [
 /* ---------------------------------------------------------------- G2-678 Von oben gesehen (#005) */
 const PLAN_WORTE = { tisch: 'Tisch', stuhl: 'Stuhl', tafel: 'Tafel', schrank: 'Schrank', tuer: 'Tür', fenster: 'Fenster', pult: 'Pult' };
 
-/* ---------------------------------------------------------------- G2-679 Stadt oder Land (#006, waits) */
-const ORT_BILDER = { dorf: S('dorf', 'ein Dorf', 'ein Dorf: wenige Häuser, Felder, ein Bauernhof'), stadt: S('stadt', 'eine Stadt', 'eine Stadt: viele hohe Häuser, Geschäfte, eine Straßenbahn') };
+/* ---------------------------------------------------------------- G2-679 Stadt oder Land (#006, drawn: art batch B) */
+const ORT_BILDER = { dorf: D('dorf', 'ein Dorf'), stadt: D('stadt', 'eine Stadt') };
 /** what is typical: only things a Klasse-2 book puts on one side (a school, a church, a bakery are in both: left out) */
 const ORT_MERKMALE = [
   { f: P('vehicles/tractor', 'Traktor'), text: 'Traktoren fahren auf die Felder.', ort: 'dorf' }, { f: P('farm animals/cow', 'Kühe'), text: 'Kühe stehen auf der Weide.', ort: 'dorf' },
@@ -66,8 +70,8 @@ const ORT_MERKMALE = [
 ];
 /** places of a Ort and what happens there (one place, one purpose) */
 const ORTE = [
-  { f: S('rathaus', 'Rathaus', 'Rathaus: ein großes, altes Haus mit Turmuhr und Fahne am Marktplatz'), de: 'Rathaus', zweck: 'Hier arbeitet die Bürgermeisterin oder der Bürgermeister.' },
-  { f: S('buecherei', 'Bücherei', 'Bücherei mit Bücherregalen'), de: 'Bücherei', zweck: 'Hier kannst du dir etwas zum Lesen ausleihen.' },
+  { f: D('rathaus', 'Rathaus'), de: 'Rathaus', zweck: 'Hier arbeitet die Bürgermeisterin oder der Bürgermeister.' },
+  { f: D('buecherei', 'Bücherei'), de: 'Bücherei', zweck: 'Hier kannst du dir etwas zum Lesen ausleihen.' },
   { f: V('schule', 'Schule'), de: 'Schule', zweck: 'Hier lernen Kinder lesen und schreiben.' },
   { f: P('vehicles/fire_truck', 'Feuerwehr'), de: 'Feuerwehr', zweck: 'Von hier fahren Helferinnen und Helfer los, wenn es brennt.' },
   { f: P('activities/playground', 'Spielplatz'), de: 'Spielplatz', zweck: 'Hier klettern und schaukeln Kinder.' },
@@ -90,13 +94,13 @@ const BUS_SAETZE = [
 const BUS_FRAGE = ['Wann gehst du über die Straße, wenn du aus dem Bus gestiegen bist?', ['wenn der Bus weggefahren ist und ich alles sehen kann', 'gleich vorne am Bus vorbei, dann bin ich schneller', 'hinter dem Bus, solange er noch an der Haltestelle steht'], 0];
 const BUS_ZEICHEN = [{ f: V('s2-haltestelle', 'Haltestelle'), de: 'Haltestelle' }, { f: V('z350', 'Fußgängerüberweg'), de: 'Zebrastreifen' }, { f: V('z239', 'Gehweg'), de: 'Gehweg' }];
 
-/* ---------------------------------------------------------------- G2-681 Roller-Parcours (#008, waits) */
+/* ---------------------------------------------------------------- G2-681 Roller-Parcours (#008, drawn: art batch B) */
 const PARCOURS = [
   { f: V('s2-slalom', 'Slalom'), de: 'Slalom', tun: 'Ich fahre in Schlangenlinien um die Hütchen.' },
   { f: V('s2-bremsen', 'Bremsen an der Linie'), de: 'Bremsen', tun: 'Ich halte genau an der Linie an.' },
   { f: V('s2-engstelle', 'Engstelle'), de: 'Engstelle', tun: 'Ich fahre langsam durch die enge Gasse.' },
-  { f: S('schulterblick', 'Schulterblick', 'Kind auf dem Roller schaut über die Schulter nach hinten'), de: 'Schulterblick', tun: 'Ich schaue über die Schulter nach hinten.' },
-  { f: S('handzeichen', 'Handzeichen', 'Kind auf dem Roller zeigt mit dem Arm zur Seite'), de: 'Handzeichen', tun: 'Ich zeige mit dem Arm, wohin ich fahre.' },
+  { f: D('schulterblick', 'Schulterblick'), de: 'Schulterblick', tun: 'Ich schaue über die Schulter nach hinten.' },
+  { f: D('handzeichen', 'Handzeichen'), de: 'Handzeichen', tun: 'Ich zeige mit dem Arm, wohin ich fahre.' },
 ];
 const ROLLER_SAETZE = [
   ['Mit dem Roller fahre ich auf dem Gehweg.', true], ['Ein Helm schützt meinen Kopf.', true], ['Ich bremse mit dem Fuß auf der Bremse über dem Hinterrad.', true],
@@ -239,10 +243,10 @@ const WASSER_SAETZE = [
   ['Man kann Wasser in der Hand festhalten wie einen Stein.', false], ['Wasser kann man umfüllen.', true], ['Ein Schwamm saugt Wasser auf.', true],
 ];
 
-/* ---------------------------------------------------------------- G2-691 Was löst sich in Wasser? (#022, waits) */
+/* ---------------------------------------------------------------- G2-691 Was löst sich in Wasser? (#022, drawn: art batch B) */
 /** löst sich / löst sich nicht (Kakao left out: cocoa powder only partly dissolves; Mehl: it clouds and settles) */
 const LOESEN = [
-  { f: P('kitchen tools/salt_shaker', 'Salz'), loest: true }, { f: S('zucker', 'Zucker', 'Zucker (Würfelzucker und Zuckerdose)'), loest: true },
+  { f: P('kitchen tools/salt_shaker', 'Salz'), loest: true }, { f: D('zucker', 'Zucker'), loest: true },
   { f: P('summer/sand', 'Sand'), loest: false }, { f: P('At the Supermarket/oil', 'Öl'), loest: false },
   { f: P('At the Supermarket/rice', 'Reis'), loest: false }, { f: P('camping/rock', 'Steine'), loest: false },
 ];
@@ -269,10 +273,10 @@ const GEFAHR_SAETZE = [
   ['Putzmittel stehen am besten hoch oben oder in einem verschlossenen Schrank.', true], ['Was wie Saft aussieht, kann ich immer trinken.', false],
 ];
 
-/* ---------------------------------------------------------------- G2-693 Müll vermeiden (#026, waits) */
+/* ---------------------------------------------------------------- G2-693 Müll vermeiden (#026, drawn: art batch B) */
 const PAUSE = [
-  { f: S('brotdose', 'Brotdose', 'Brotdose aus Kunststoff mit Klickdeckel, darin ein Butterbrot und Apfelschnitze'), vermeidet: true }, { f: S('trinkflasche', 'Trinkflasche', 'Trinkflasche aus Edelstahl'), vermeidet: true },
-  { f: S('alufolie', 'Alufolie', 'Pausenbrot in Alufolie'), vermeidet: false }, { f: S('plastikbeutel', 'Plastikbeutel', 'Pausenbrot im Plastikbeutel'), vermeidet: false },
+  { f: D('brotdose', 'Brotdose'), vermeidet: true }, { f: D('trinkflasche', 'Trinkflasche'), vermeidet: true },
+  { f: D('alufolie', 'Alufolie'), vermeidet: false }, { f: D('plastikbeutel', 'Plastikbeutel'), vermeidet: false },
   { f: P('At the Supermarket/juice', 'Saftpäckchen'), vermeidet: false }, { f: P('beach/juice_box', 'Saftkarton'), vermeidet: false },
 ];
 const MUELL_SAETZE = [
@@ -307,16 +311,16 @@ const HOF_SAETZE = [
   ['Wir gießen die Blumen im Beet.', true], ['Am Baum reiße ich Äste ab.', false],
 ];
 
-/* ---------------------------------------------------------------- G2-696 Pflanzen der Wiese (#029, waits) */
+/* ---------------------------------------------------------------- G2-696 Pflanzen der Wiese (#029, drawn: art batch B) */
 const WIESE = [
-  { f: S('loewenzahn', 'Löwenzahn', 'Löwenzahn mit gelber Blüte und gezackten Blättern'), de: 'Löwenzahn' },
-  { f: S('gaensebluemchen', 'Gänseblümchen', 'Gänseblümchen: weiße Blütenblätter, gelbe Mitte'), de: 'Gänseblümchen' },
+  { f: D('loewenzahn', 'Löwenzahn'), de: 'Löwenzahn' },
+  { f: D('gaensebluemchen', 'Gänseblümchen'), de: 'Gänseblümchen' },
   { f: P('flowers/clover', 'Klee'), de: 'Klee' },
-  { f: S('schafgarbe', 'Schafgarbe', 'Schafgarbe: viele kleine weiße Blüten in einer flachen Dolde, fein gefiederte Blätter'), de: 'Schafgarbe' },
-  { f: S('wiesenschaumkraut', 'Wiesenschaumkraut', 'Wiesenschaumkraut: zartlila Blüten'), de: 'Wiesenschaumkraut' },
-  { f: S('spitzwegerich', 'Spitzwegerich', 'Spitzwegerich: lange, schmale Blätter, brauner Blütenkopf'), de: 'Spitzwegerich' },
+  { f: D('schafgarbe', 'Schafgarbe'), de: 'Schafgarbe' },
+  { f: D('wiesenschaumkraut', 'Wiesenschaumkraut'), de: 'Wiesenschaumkraut' },
+  { f: D('spitzwegerich', 'Spitzwegerich'), de: 'Spitzwegerich' },
 ];
-const GIFTIG = [{ f: S('hahnenfuss', 'Hahnenfuß', 'Scharfer Hahnenfuß: fünf glänzend gelbe Blütenblätter auf einem langen Stiel'), de: 'Hahnenfuß' }, { f: S('herbstzeitlose', 'Herbstzeitlose', 'Herbstzeitlose: blasslila Blüte ohne Blätter, auf einer Herbstwiese'), de: 'Herbstzeitlose' }];
+const GIFTIG = [{ f: D('hahnenfuss', 'Hahnenfuß'), de: 'Hahnenfuß' }, { f: D('herbstzeitlose', 'Herbstzeitlose'), de: 'Herbstzeitlose' }];
 const GIFT_FRAGE = ['Was machst du, wenn du eine giftige Pflanze siehst?', ['nicht anfassen und nicht essen', 'eine Blüte probieren, um zu sehen, wie sie schmeckt', 'pflücken und mitnehmen'], 0];
 const WIESE_SAETZE = [
   ['Der Löwenzahn wird zur Pusteblume.', true], ['Den Hahnenfuß darf man essen.', false], ['Klee hat meist drei Blätter an einem Stiel.', true],
@@ -389,16 +393,17 @@ const FAHR_SAETZE = [
 /** a fair test: two people, one changes two things (no), one changes one thing (yes); a page shows one of them */
 const FAHR_FRAGEN = [['Lena ändert die Rampe und die Räder zugleich. Weiß sie dann, welche Änderung geholfen hat?', ['ja', 'nein'], 1], ['Tom ändert nur die Rampe. Weiß er dann, ob die Rampe geholfen hat?', ['ja', 'nein'], 0]];
 
-/* ---------------------------------------------------------------- G2-702 Nach Plan bauen (#036, waits) */
-/** buildings and what they are built from (the slot name says what the drawing must show) */
+/* ---------------------------------------------------------------- G2-702 Nach Plan bauen (#036, drawn: art batch B) */
+/** buildings and what they are built from (the page drawing shows the material: Burg in grey natural stone, Kirche and Stadtmauer in red brick, the bridge in wood) */
 const BAUWERKE = [
-  { f: S('burg', 'Burg', 'Burg aus grauen Natursteinen'), de: 'Burg', stoff: 'stein' },
-  { f: S('kirche', 'Kirche', 'Backsteinkirche: rote Ziegelsteine, ein spitzer Kirchturm'), de: 'Kirche', stoff: 'ziegel' },
+  { f: D('burg', 'Burg'), de: 'Burg', stoff: 'stein' },
+  { f: D('kirche', 'Kirche'), de: 'Kirche', stoff: 'ziegel' },
   { f: P('camping/cabin', 'Blockhütte'), de: 'Blockhütte', stoff: 'holz' },
-  { f: S('holzbruecke', 'Holzbrücke', 'Holzbrücke über einen Bach'), de: 'Holzbrücke', stoff: 'holz' },
-  { f: S('stadtmauer', 'Stadtmauer', 'Stadtmauer aus roten Backsteinen'), de: 'Stadtmauer', stoff: 'ziegel' },
+  // (native read 2026-12-08: «Holzbrücke» named its own answer «Holz»; the word is «Brücke», the drawing shows the wood)
+  { f: D('holzbruecke', 'Brücke'), de: 'Brücke', stoff: 'holz' },
+  { f: D('stadtmauer', 'Stadtmauer'), de: 'Stadtmauer', stoff: 'ziegel' },
 ];
-const BAUSTOFF = { holz: P('camping/log', 'Holz'), stein: P('camping/rock', 'Naturstein'), ziegel: S('ziegel', 'Ziegelsteine', 'Ziegelsteine (rote Backsteine)') };
+const BAUSTOFF = { holz: P('camping/log', 'Holz'), stein: P('camping/rock', 'Naturstein'), ziegel: D('ziegel', 'Ziegelsteine') };
 BAUSTOFF.holz.de = 'Holz'; BAUSTOFF.stein.de = 'Naturstein'; BAUSTOFF.ziegel.de = 'Ziegel';
 
 module.exports = {

@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 335,
+ "count": 386,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -10097,6 +10097,166 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/alufolie": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "alufolie@3x.webp",
+   "page": true,
+   "svgSha1": "eeba7f630ddabd8ea195941d3c1b13ca55827886",
+   "render": {
+    "512": "c05a27c1c41ecdf4cd6973a51de4ad9258eaff93",
+    "3x": "9cf497a0bf681856f5fc811191fad4c478b69c49"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024739583333333332,
+     0.6953125,
+     0.15559895833333334
+    ],
+    "masks": {
+     "a": "000000000000000000000000007ffe02fffe0fffff1fffff3fffff7fffff7fffff7fffff7ffffffffffefffffcfffff8fffff87fff807f00001e0000000000000000000000000000",
+     "i": "003fff007fff00ffff0fffff1fffff3fffff7fffff7ffffffffffffffffffffffffffffffffffffffffffffffefffffefffffcfffffcfffff8fffff0ff00007e00001e0000060000"
+    },
+    "ink": {
+     "l": 0.025,
+     "t": 0.156,
+     "w": 0.951,
+     "h": 0.695,
+     "foot": 0.265
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/alufolie-knaeuel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "alufolie-knaeuel@3x.webp",
+   "page": true,
+   "svgSha1": "5e0eabb7755cb648dc121cd7cce26e05807b543b",
+   "render": {
+    "512": "50d9c9b8b02a9e379853db6b939a9d6f169a73b1",
+    "3x": "3217ae3d38484535271b9ba8698964b540cc16e4"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.890625,
+     0.057942708333333336
+    ],
+    "masks": {
+     "a": "000000000400001f0000ff8003fff007fff00ffff81ffff83ffffc7ffffe7fffff7fffff7fffff7fffffffffffffffff7ffffe1ffffc0ffff80ffff007fff000ff00000e00000000",
+     "i": "000600003f0001ff8003fff007fff80ffff81ffff83ffffc7ffffeffffffffffffffffffffffffffffffffffffffffffffffff3ffffe1ffffc1ffff80ffff807fff000ff80000e00"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.058,
+     "w": 0.952,
+     "h": 0.891,
+     "foot": 0.56
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/amsel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "amsel@3x.webp",
+   "page": true,
+   "svgSha1": "377102e12dd36fda151e91a555fab560f5ecb831",
+   "render": {
+    "512": "75a9db7b9dc432d0956cd9db49c33dc64078541a",
+    "3x": "70bd29cd2be16bb982a7d8e2a168a97cf9ec3909"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.6790364583333334,
+     0.1640625
+    ],
+    "masks": {
+     "a": "0000000000000000000000000f80000fc0003ff8007ffe000fff000fff800fffc00fffe007ffe007ffe007ffe003fff800fdfe00483f004006007800000000000000000000000000",
+     "i": "0f00000f80001fc0001ff000fffc007ffe001fff000fff800fff800fffc00fffe00fffe00ffff00ffff007ffc007ffe003fff803fffc00fcff00787f00481f00400200580000f000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.164,
+     "w": 0.952,
+     "h": 0.678,
+     "foot": 0.445
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/brotdose": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "brotdose@3x.webp",
+   "page": true,
+   "svgSha1": "f5b14e1d6d6c280a1642b2a33a22517f119c0a5a",
+   "render": {
+    "512": "8425ac4679bf29d05ec6168201529b094edd5386",
+    "3x": "00e45a61a6a9651e9826646a2801eeb291d023a8"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.947265625,
+     0.026041666666666668,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "001800003c001ffff83ffffc7ffffe7ffffe7ffffe3ffffc3ffffc7ffffe7ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe3ffffc",
+     "i": "003c001ffff83ffffc3ffffc7ffffe7ffffe7ffffe3ffffc3ffffc7ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.026,
+     "t": 0.027,
+     "w": 0.947,
+     "h": 0.952,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/buchecker": {
    "kind": "new",
    "vocabKey": null,
@@ -10172,6 +10332,206 @@
      "w": 0.582,
      "h": 0.951,
      "foot": 0.329
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/buecherei": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "buecherei@3x.webp",
+   "page": true,
+   "svgSha1": "3557f640125cb181122cd63fa8708b6726880abd",
+   "render": {
+    "512": "7dbe12e42f4803f3940def6881ba9689b029c179",
+    "3x": "081743e7fda54578a26c7339da9f16e404802478"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.7688802083333334,
+     0.119140625
+    ],
+    "masks": {
+     "a": "0000000000000000007ffffe3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc7ffffe7ffffe000000000000",
+     "i": "7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffeffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.119,
+     "w": 0.951,
+     "h": 0.769,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/bueroklammer": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "bueroklammer@3x.webp",
+   "page": true,
+   "svgSha1": "80eaff45e8fe4e28085d8dca84b58521da1aaa40",
+   "render": {
+    "512": "959ad55f74483a26d9df5c2ad0920e6692e46a6a",
+    "3x": "a8d28523efb932502ff9c78be486a2d3f479db33"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.6315104166666666,
+     0.18424479166666666,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00800003e0000620000630000610000718000f8c000f8c0005c60006c60002e30003730001f18001b98000f8c000d840007860006820003030001030001830000c60000fc0000380",
+     "i": "1f80003de000706000603000783800fc1c00de0e00cf06006f830077c3803bc1c01de0e00cf06006f830037c3803bc1c01dc0e00cc06006003003003003803001c07000ffe0003f8"
+    },
+    "ink": {
+     "l": 0.184,
+     "t": 0.028,
+     "w": 0.632,
+     "h": 0.952,
+     "foot": 0.641
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/burg": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "burg@3x.webp",
+   "page": true,
+   "svgSha1": "4706ca35bad401e067f351050fe1fbb82329058d",
+   "render": {
+    "512": "ba26349a011941d20c58add5cf4e71391d46882e",
+    "3x": "e2459a9769ec4a4bf1c9c14e07324b3639c24873"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9329427083333334,
+     0.033203125,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000000c00000000001800003c00007e0000ff003e7e7c3e7e7c3e7e7c3e7e7c3e7f7c3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc7ffffe7ffffe",
+     "i": "000c00000c00001800003c00007e0000ff0054ff2a7eff7e7eff7e7eff7e7eff7e7eff7e7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffeffffffffffff"
+    },
+    "ink": {
+     "l": 0.033,
+     "t": 0.027,
+     "w": 0.933,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/dorf": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "dorf@3x.webp",
+   "page": true,
+   "svgSha1": "f6c65a1e0d5cbc4894bf9a5d9c17bfc98d4c0257",
+   "render": {
+    "512": "36ee6f38a4bb7e3d191146f15ec0b307f9b79762",
+    "3x": "9cf5ce8ccccc090e6cf0ba61e8d68e8638f32eb9"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/eibe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "eibe@3x.webp",
+   "page": true,
+   "svgSha1": "9477a68da5fe8aaffa0ab9dda85517b00178d606",
+   "render": {
+    "512": "31dceb69f5d64e4c6353efe9c6ec8d0cffc4222c",
+    "3x": "5391032d328acf094810d148e3a224696439cf98"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.751953125,
+     0.12760416666666666
+    ],
+    "masks": {
+     "a": "000000000000000000002000003e00007c10003c78007dfc007dfc007ff800ffe000fff801fffe01fffe07fefe1ffe7e3ff034ffe000ff60007f0000360000000000000000000000",
+     "i": "002000003600003e18007c18003e78007cfc007dfe007ffc007ff800ffe000fff000fff801ffff01ffff03ffff0ffe7e1ffe7e3ff43efff030ffe000ff6000ff0000fe0000740000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.128,
+     "w": 0.952,
+     "h": 0.752,
+     "foot": 0.179
     }
    },
    "review": {},
@@ -10297,6 +10657,126 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/feuerzeug": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "feuerzeug@3x.webp",
+   "page": true,
+   "svgSha1": "5f76c434a9774749b695f87416277140bb2fab44",
+   "render": {
+    "512": "a8c8a9f9f5026dbb988967e6dce4233fe94c11c0",
+    "3x": "601202f6de6817dcddf8d57785d741839e94e83b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.498046875,
+     0.2506510416666667,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "001000003f00003f00003f00003f00003f00003f00007f00007f80007fc0007fc0007fc0007fc0007fc0007fc000ffc000ffc001ffc001ff8001ff0003fe0003fe0003fe0001e000",
+     "i": "007fe0007ff0007ff000fff000fff001fff001fff001fff001fffe03ffff03ffff03ffff03ffff03ffff07ffff07ffff0fffff1fffff1ffffe1ffff0ffffe0ffffc0ffffc07fffc0"
+    },
+    "ink": {
+     "l": 0.251,
+     "t": 0.028,
+     "w": 0.498,
+     "h": 0.951,
+     "foot": 0.45
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/fingerhut": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "fingerhut@3x.webp",
+   "page": true,
+   "svgSha1": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
+   "render": {
+    "512": "5e2e4c46908e13ed49ac0e8a5f8b717888e8ac7d",
+    "3x": "6febf4f673a1d1ab6ffea820b3b277c3675da852"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.5716145833333334,
+     0.21419270833333334,
+     0.9518229166666666,
+     0.02734375
+    ],
+    "masks": {
+     "a": "000000000000000000001000001000001800001000001c00001e00001c00003e00006e00001f00007f00006f00001f00003f0000ef0001cf8001ff8007ffe003ffc001ff8000e600",
+     "i": "001800001800001800001800001800001800001800001f00001f00003f8000ff8001df80003be001ffc003dfc0009bf000ffe003dfe01b9ff81fbff07ffffeffffff3ffffc0ffff0"
+    },
+    "ink": {
+     "l": 0.214,
+     "t": 0.027,
+     "w": 0.572,
+     "h": 0.952,
+     "foot": 0.498
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/gaensebluemchen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "gaensebluemchen@3x.webp",
+   "page": true,
+   "svgSha1": "8532f10dbae6eff08882342e77c7bb1b26300f5c",
+   "render": {
+    "512": "496fa8b231c0f175d4b49c26714554d59ccb1cc2",
+    "3x": "9e735ca5be076e62d3bb42e4cfbd14f72df4b938"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7076822916666666,
+     0.146484375,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000003f00007f8000ffc001ffe001ffe001ffe001ffe001ffe000ffe003ffc007ff000ffc600fc8700f887000c87000c8e001fdc001fdc007fff0079ef807fff003fff0010060",
+     "i": "003f8001ffc001fff003fff807fffc0ffffc07fffc07fff807fff803fff81ffff07fffc0fffe0cffcc1eff0c1e318c1e018c7c03def807fef81fedfe3f7d9f3f9f7f1ffffe0f003e"
+    },
+    "ink": {
+     "l": 0.146,
+     "t": 0.028,
+     "w": 0.708,
+     "h": 0.951,
+     "foot": 0.537
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/geburtstagstorte": {
    "kind": "new",
    "vocabKey": null,
@@ -10337,6 +10817,126 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/gewitter-baum": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "gewitter-baum@3x.webp",
+   "page": true,
+   "svgSha1": "5d9971e94a49bcb67959acbbb306a8863fc3ab3f",
+   "render": {
+    "512": "892da4a8c1edbc701e290d8552c54afbd1db3527",
+    "3x": "ebbec66d952ce7e14b2efb476f1ec19e3b341182"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/gewitter-drinnen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "gewitter-drinnen@3x.webp",
+   "page": true,
+   "svgSha1": "000fbcd17ad628484f532d676e0bc27b020b5e68",
+   "render": {
+    "512": "528da6d62e2bd8978475d1c4267a68cb9be1afff",
+    "3x": "ce903f722f364392a7240f16fd9f54891d4acd56"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/glaette": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "glaette@3x.webp",
+   "page": true,
+   "svgSha1": "bc397ad536cbfaf0d710099b9a57acc766e3b585",
+   "render": {
+    "512": "884d2592a92f9b90748f4026a275e0c5a7428aa6",
+    "3x": "33ef861e13961b509fc8f6c933b5a2050decaba2"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/gruenkohl": {
    "kind": "new",
    "vocabKey": null,
@@ -10371,6 +10971,286 @@
      "t": 0.044,
      "w": 0.952,
      "h": 0.918,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/hahnenfuss": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "hahnenfuss@3x.webp",
+   "page": true,
+   "svgSha1": "d520e96bc1dc32c3c196be7eeb724f94142ba981",
+   "render": {
+    "512": "2e231df16e09786264a08a6677dcff3fc0390889",
+    "3x": "e389b6135554f7e0196e460fa8f23160aff98f88"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7415364583333334,
+     0.12955729166666666,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000001980011f8003ff801ffff01ffff01ffbf80feaf81fcd000fee0005dc00003c00003e00001c00003e0000080006c88007e8f007fbf00febf00789f8034970031e60000820",
+     "i": "000060001fe00f7fe07ffff8fffffefff9ffffe93f7fea5cffcf807fee0017be00007f00007f00003e00003e00000c001b8c001fec661ffdfe3feffc7f0dff0e8c5f1e6d1c081c0c"
+    },
+    "ink": {
+     "l": 0.13,
+     "t": 0.028,
+     "w": 0.742,
+     "h": 0.951,
+     "foot": 0.526
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/haltestelle-draengeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "haltestelle-draengeln@3x.webp",
+   "page": true,
+   "svgSha1": "72f56ceda9fe0c5426a0aeaf185abd9bd0c9d340",
+   "render": {
+    "512": "96ad74be30e7b16f554c39cebc1e679719510704",
+    "3x": "ab163c0bb93f66680c51199e0ffb5b5ed2f711f8"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/haltestelle-richtig": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "haltestelle-richtig@3x.webp",
+   "page": true,
+   "svgSha1": "708f8cb2ea54fdfea21a59bfd5ebaf32c48989ea",
+   "render": {
+    "512": "7fb8b0a9ea12cfa1f8fe4ef7c200061191768a35",
+    "3x": "23d035375d4b2c8d9b51332b47b1a42be8fe6af5"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/handzeichen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "handzeichen@3x.webp",
+   "page": true,
+   "svgSha1": "598fca4922f41e5767ebe891e7373c69e16756e5",
+   "render": {
+    "512": "07a1da2bd1695c37eb0d9387e204a53e7190b6cb",
+    "3x": "eb6818cd7878abf6fdaccadff14d5b08d9345042"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7727864583333334,
+     0.11393229166666667,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00c00001f00003f00003f80003f00003f00001e00001fc1003fff807f0001fff001fff0003f00001f00001f00001f00001e00001e00001e00001e00000c00000c0000ffc0007f800",
+     "i": "07e0000ff0000ff8000ff8000ff00007f00003e00007ffff0fffff1ff000ffff80efff800ff00007f00007f00007e00003e00003e00003c00007e00003e00001800005d0003ffe00"
+    },
+    "ink": {
+     "l": 0.114,
+     "t": 0.028,
+     "w": 0.773,
+     "h": 0.951,
+     "foot": 0.381
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/herbstzeitlose": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "herbstzeitlose@3x.webp",
+   "page": true,
+   "svgSha1": "29a75029087c67099ca37e8cb6ea736cfbd7a4a9",
+   "render": {
+    "512": "47a3c6f74661a66d182be5d2a934d77b41a4ca1b",
+    "3x": "209bd61eb8ac375c9a53405d169677aefb107603"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9498697916666666,
+     0.026041666666666668,
+     0.7786458333333334,
+     0.11393229166666667
+    ],
+    "masks": {
+     "a": "000000000000000000007c00007c0003ff001fff801ffff00ffff00f11e00711e00210c0021080021080011080011100011108017b183ffffe7ffffc7ffff8000060000000000000",
+     "i": "007c0000fc0000fc0003ff001fff801ffff01ffff01ffdf00f11f00f11e00211e00210c002108002108002108003108003118003118401511c277fdc7ffffe7ffffe7ffffc7ffff8"
+    },
+    "ink": {
+     "l": 0.025,
+     "t": 0.114,
+     "w": 0.951,
+     "h": 0.779,
+     "foot": 0.47
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/hoerspiel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "hoerspiel@3x.webp",
+   "page": true,
+   "svgSha1": "a7204f53106929cd7f80f97dc4a72a143ce9f65b",
+   "render": {
+    "512": "404e49e43c4e61789aa535378babef78ccc9645f",
+    "3x": "fc2fd6176325ad6f7890b47e46bfdb75709f987b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.7259114583333334,
+     0.140625
+    ],
+    "masks": {
+     "a": "0000000000000000000001e00003f8000608000c0c001c0e001c0f001c0f001c0e1fff003ffd807fff00fffe00fffe00fffe007ffe007ffe003ff8000fe000000000000000000000",
+     "i": "0001f00003f800060c00040c000c06001c0f001c0f003c0f001c0f001c0f07fc061fff807ffd807fff00ffff00ffff00ffff00ffff00ffff00fffe00fffe007ffc003ff8000fe000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.141,
+     "w": 0.951,
+     "h": 0.726,
+     "foot": 0.329
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/holzbruecke": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "holzbruecke@3x.webp",
+   "page": true,
+   "svgSha1": "87dc676f507e0fcaa057dac0bd9a9f60ee4fc497",
+   "render": {
+    "512": "13b03b0f3b7722331fce8954e51aee6a361d1e09",
+    "3x": "54179da8f46bdef34a2bccf51af53fa0abfa61bb"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.521484375,
+     0.24283854166666666
+    ],
+    "masks": {
+     "a": "00000000000000000000000000000000000001ff800ffff03ffffc3ffffc3ffffc3f00fc3f00fc7f81fe7ffffeffffffffffffffffff000000000000000000000000000000000000",
+     "i": "00ff0003ffc007ffe00ffff03ffffc7ffffe7ffffe7ffffe7ffffe7f81fe7f00fe7e007e3f00fc7f81fe7f81feff81ffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.243,
+     "w": 0.951,
+     "h": 0.521,
      "foot": 0.499
     }
    },
@@ -10492,6 +11372,86 @@
      "w": 0.952,
      "h": 0.888,
      "foot": 0.624
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/im-bus-festhalten": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "im-bus-festhalten@3x.webp",
+   "page": true,
+   "svgSha1": "40947966eed5d98c71f4f3acbc9306d5e77f0f1f",
+   "render": {
+    "512": "3dae4fe4d5c33b789144e6648f877c07d97aa7ce",
+    "3x": "8cf1c2786b4ec8dcc8b4a876a9350f5be0776642"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/kakaopulver": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "kakaopulver@3x.webp",
+   "page": true,
+   "svgSha1": "7261d7647cb169153d070ea9724fe8e4a9432612",
+   "render": {
+    "512": "5c1f883eb2a58b914a1f791a489c0bc1bb5dbf48",
+    "3x": "9c0dd6af83a09003a7afd89e137727b83dd46341"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8854166666666666,
+     0.060546875
+    ],
+    "masks": {
+     "a": "0000000003c0000ff0001ff8001ff8003ffc01fffc0ffffc0ffff80ffff80ffff00fffc03fffc06fffc00fffc00fffc00fffc00fffc00fffc00fffc00fffc00ffff801fe38000000",
+     "i": "0007e0000ff0001ff8001ffc003ffc01fffc0ffffc1ffffc1ffffc1ffff81ffff01fffe03fffc0ffffc09fffc01fffc01fffc01fffc01fffc01fffc01fffc01fffc00fffd803ff3c"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.061,
+     "w": 0.952,
+     "h": 0.885,
+     "foot": 0.611
     }
    },
    "review": {},
@@ -10697,6 +11657,126 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/kerze-am-vorhang": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "kerze-am-vorhang@3x.webp",
+   "page": true,
+   "svgSha1": "8f6de474a1edb4acc7db85d44a1fb042eaaa87e2",
+   "render": {
+    "512": "91b2ff8443e5eb445705afd617ec34062d7c46b0",
+    "3x": "71fc386caafb8fce775c2bb3c4df4e49e416461a"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/kirche": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "kirche@3x.webp",
+   "page": true,
+   "svgSha1": "a78e631752b36475645d03ea65f97e8a97021469",
+   "render": {
+    "512": "e50a17922b8e971a9aa336c9fa9d47339a3b68e4",
+    "3x": "12a60aefabf967e52a5a6657a950746701506df8"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.873046875,
+     0.06315104166666667,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "0000000600000400000400000600000600000e00000f00000f00001ffff81ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc1ffffc7ffffe3ffffc",
+     "i": "0c00000c00000c00000c00000c00000c00001e00001e00003e00003f7ffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffe3ffffeffffffffffff"
+    },
+    "ink": {
+     "l": 0.063,
+     "t": 0.028,
+     "w": 0.873,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/klette": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "klette@3x.webp",
+   "page": true,
+   "svgSha1": "5175a2edc9ffaa2f3191c4cc6a7554a05908834e",
+   "render": {
+    "512": "5fcf3433702350f7c7e35a21ad2882bf8f227b23",
+    "3x": "8716046ea2f391999cf6925cd7185c41e6bf81bd"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.8723958333333334,
+     0.06380208333333333,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "0001fc0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0001fe0003fc0007fc07fffc1ffff83ffff87ffff07fffe03fffc00ffe00",
+     "i": "0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0001ff0003ff0007ff03fffe7ffffefffffcfffffcfffff8fffff07fffc0"
+    },
+    "ink": {
+     "l": 0.064,
+     "t": 0.028,
+     "w": 0.872,
+     "h": 0.952,
+     "foot": 0.409
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/krokus": {
    "kind": "new",
    "vocabKey": null,
@@ -10732,6 +11812,46 @@
      "w": 0.952,
      "h": 0.738,
      "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/kuehlakku": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "kuehlakku@3x.webp",
+   "page": true,
+   "svgSha1": "7e676464872f85df75f21186f3aedf74fb17e4b9",
+   "render": {
+    "512": "165f90047f85bbaa931bf19a44def393df086098",
+    "3x": "99594b17533620dc39c43921efbe52673242a8c2"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.8756510416666666,
+     0.06575520833333333
+    ],
+    "masks": {
+     "a": "000000003c0000ff0001ff8003ff8003ffe003fff003fffc07fffc07ffde01ff8e01ff0f00ff0f003c1e007c1e07fffc1ffffc1ffff83ffffc7ffffefffffe7ffffe1ffff0000000",
+     "i": "00fe0001ff8003ff8003ffc003fff003fff803fffc07fffe07fffe07ffcf01ff8f01ff8f00ff0f007c0f003c1f07fffe0ffffe1ffffc3ffffc7ffffefffffeffffffffffff7ffffe"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.066,
+     "w": 0.952,
+     "h": 0.876,
+     "foot": 0.495
     }
    },
    "review": {},
@@ -10897,6 +12017,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/loewenzahn": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "loewenzahn@3x.webp",
+   "page": true,
+   "svgSha1": "3f9b91edb3fa932fa456932d3ad8bc047453b426",
+   "render": {
+    "512": "1aba6829480e5dfa83bf936fef03df832b20244f",
+    "3x": "7cce9a66a8f44ba8fe7e95cbd67189a65ca25be7"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.943359375,
+     0.031901041666666664
+    ],
+    "masks": {
+     "a": "000000007e0000ff0000ff0001ff8001ff8001ff8001ff8000ff00007e000019000011800013800013800013900c12380e1cf0031cc023dfc67dfffe7ffff01ffff803e7c0000000",
+     "i": "003c0000ff0000ff8001ff8001ff8001ff8001ff8001ff8000ff00007e00001900001180001380001b80001b801c1a381c1a78071ce003dfe6eddfbffffffe3ffff83ffffc01a000"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.032,
+     "w": 0.952,
+     "h": 0.944,
+     "foot": 0.502
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/martinslaterne": {
    "kind": "new",
    "vocabKey": null,
@@ -10932,6 +12092,46 @@
      "w": 0.895,
      "h": 0.952,
      "foot": 0.079
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/meise": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "meise@3x.webp",
+   "page": true,
+   "svgSha1": "8dca9fd908293857f438f04de9f29d3494c5f8a9",
+   "render": {
+    "512": "0596e8e13aa45cda22e3026651e4206131acfae6",
+    "3x": "c5107f381925e3cee9279b97e38cab95906062d0"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.095703125
+    ],
+    "masks": {
+     "a": "0000000000001e00003f80003f80007ff8007ffe003fff003fff801fffc01fffe01ffff01ffff81ffff00fffe00ffff807fffe01fcff00401e00500000500001b000000000000000",
+     "i": "1e00003f00007f80007ff000fffe00ffff007fff803fff803fffc03fffe03ffff03ffff03ffff81ffff81fffe00ffff00ffffe07ffff01fcff00583f00580000500000d80001b000"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.096,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.429
     }
    },
    "review": {},
@@ -10977,6 +12177,246 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/pflaster": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pflaster@3x.webp",
+   "page": true,
+   "svgSha1": "15c66c9212425db21e23cee8fd602862f25d7268",
+   "render": {
+    "512": "0f8499b160d9f4d3f40186bc9694b8668ddf468e",
+    "3x": "c79ec2d0739720628120736215e6a4eb91052b16"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.6907552083333334,
+     0.154296875,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "0ffff00ffff00ffff00ffff00ffff00ffff00ffff007e7e007e7e007e7e007e7e007e7f007eff007e7e007e7e007e7e007e3e007c3e003c3e003c3c003c3c003c3c007c3e003c3c0",
+     "i": "ffffffffffffffffffffffff7fffff7ffffe7fe7fe3fc3fc3fc3fc3fc3fc3fc3fe3fc7fe3fc7fe3fc3fc3fc3fc3fc3fc3fc3fc1fc1fc1f81f81f81f80f00f01f81f83fc3fc3fc3fc"
+    },
+    "ink": {
+     "l": 0.154,
+     "t": 0.028,
+     "w": 0.691,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/plastikbeutel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "plastikbeutel@3x.webp",
+   "page": true,
+   "svgSha1": "18bcd6935a4686e30cf3972efba682044721849d",
+   "render": {
+    "512": "e42e043682d4f838d1c37a5d24b1b324f3a993e8",
+    "3x": "903cf415adccbce4559f2f2cb23efbefa148972f"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.947265625,
+     0.026041666666666668,
+     0.9524739583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7ffffe7fffffffffffffffffffffffffffffffffffffffff7fffff7ffffe7ffffe7ffffe7ffffe",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.026,
+     "t": 0.027,
+     "w": 0.947,
+     "h": 0.952,
+     "foot": 0.501
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/pusteblume": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "pusteblume@3x.webp",
+   "page": true,
+   "svgSha1": "6e24d281bcfa5e0427bd33fcf46ad72edc0a221c",
+   "render": {
+    "512": "3599f3c3b0aeabe959554156cf8dc794539e02a2",
+    "3x": "4f99a86220f7fc44e6b48c31a317c9327c1ea100"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.783203125,
+     0.10807291666666667,
+     0.951171875,
+     0.02734375
+    ],
+    "masks": {
+     "a": "00000000010000001000f00003fc4007fc000ffe081ffe001ffe001ffe001fff000ffe000ffe0007fc0003f8000060000040000040001041801c47000f5e001fff000ffc00000000",
+     "i": "0000c000000201a00003fc301ffe003ffe017fff017fff007fff007fff807fff007fff003fff003ffe000ff80000e000008000008000008080e087c07c9f001ffe007fff80072000"
+    },
+    "ink": {
+     "l": 0.108,
+     "t": 0.027,
+     "w": 0.783,
+     "h": 0.952,
+     "foot": 0.395
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/rathaus": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "rathaus@3x.webp",
+   "page": true,
+   "svgSha1": "3adc12e4d29ac6e632da637bc38d509236b32fe9",
+   "render": {
+    "512": "e33d84fbc9b24395eaf0a95c32e35f87c02a804d",
+    "3x": "2a54c3c1336f9bd6cc18b4112d4834a475443730"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.919921875,
+     0.044270833333333336
+    ],
+    "masks": {
+     "a": "000000000e00000e00001800007e00007e0007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc7ffffeffffff000000",
+     "i": "000e00000e00001800003c00007e00007e000ffff01ffff81ffff83ffffc7ffffe3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc3ffffc7ffffeffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.044,
+     "w": 0.951,
+     "h": 0.92,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/salz": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "salz@3x.webp",
+   "page": true,
+   "svgSha1": "8430ff5c40782b33183b2c820c582c6e6edd9652",
+   "render": {
+    "512": "4d5d953fb0d5c63f18e513bfe642cdba9cae9226",
+    "3x": "63259e4c74bd301340770a3d2bd1c0f33f488f10"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.0234375,
+     0.9368489583333334,
+     0.03515625
+    ],
+    "masks": {
+     "a": "0000007f80007fc0007fc0007fc000ffc000ffc0007fc0007fc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc0807fc1e07fc3f07fc7f87fcffc7fdffe000000",
+     "i": "7f8000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc000ffc1e0ffc3f0ffc7f8ffcffcffdffe7fdfff"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.035,
+     "w": 0.952,
+     "h": 0.937,
+     "foot": 0.507
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/schafgarbe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "schafgarbe@3x.webp",
+   "page": true,
+   "svgSha1": "6f5c9e9d5d1fd132e7d247daf904bbfde9a5895c",
+   "render": {
+    "512": "48ccade03fca0cd674cbcfdf366f3904f2fd4f23",
+    "3x": "45d2233fb5637ef4375fbc2055709cd07c84855b"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.7415364583333334,
+     0.12955729166666666,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "00100003ffc007fff01ffff81ffff80ffff800d9a000fe0000f8000019c0000bc0000f80070e0007c80003e80000f8700009f00f0bf007cfc003e80001f800003800000800000000",
+     "i": "03ffc01ffff87ffffeffffff7fffff1f9c7c03d98003fe0001f8000018f0001bf0001fe01e1f001f98000fd80003f81e0018ff7e09fc3f9ff81fdfc00ff80001f800001800001800"
+    },
+    "ink": {
+     "l": 0.13,
+     "t": 0.028,
+     "w": 0.742,
+     "h": 0.951,
+     "foot": 0.505
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/schneegloeckchen": {
    "kind": "new",
    "vocabKey": null,
@@ -11012,6 +12452,46 @@
      "w": 0.88,
      "h": 0.952,
      "foot": 0.491
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/schulterblick": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "schulterblick@3x.webp",
+   "page": true,
+   "svgSha1": "f314bb6c1f614a8a3934c12a6c28543ae0556112",
+   "render": {
+    "512": "880af8e52f244fd7ea73fe53fd619127334d6e04",
+    "3x": "9d15855db54c728b23f1428bfd97013d6a507d36"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.6041666666666666,
+     0.19791666666666666,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000800003e00007e00007f00007f00007f00003e00003c00007e0000fe0001fe00013e00013c00013c00013c0001bc00019c0001b60001b60000b38001ff800301c007ffe003ffc0",
+     "i": "007f0000ff8001ffc001ffc001ffe000ffc000ff8000ff0000ff000fff000fff000cff000cff000c7f000c7e000c7e00043f000437000473800471e006faf83ffff83c0078ffffff"
+    },
+    "ink": {
+     "l": 0.198,
+     "t": 0.028,
+     "w": 0.604,
+     "h": 0.951,
+     "foot": 0.5
     }
    },
    "review": {},
@@ -11057,6 +12537,286 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/spitzwegerich": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "spitzwegerich@3x.webp",
+   "page": true,
+   "svgSha1": "15d48ef9148f258de5afedbdba702748dd2052e1",
+   "render": {
+    "512": "491ee607454c288696f93bc56d1c1d9dbbc73ff4",
+    "3x": "4c497a9adf1b7a5a3e8d970432d6fac47a113a68"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.8430989583333334,
+     0.078125,
+     0.951171875,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000001800001800007c0000180000000000c00000c100004100004900004900004a00004a00000a00002a00012c8001ad800cef3007ffe003ffc01ffff80ffff00ffff001e780",
+     "i": "001800001800007e00007e0000180000800001c88000c98000c980008980004900004900004900004a00004a00022a40032cc031af8c1fffb80ffff007ffe07ffffe1ffff80ffff0"
+    },
+    "ink": {
+     "l": 0.078,
+     "t": 0.028,
+     "w": 0.843,
+     "h": 0.951,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/stadt": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "stadt@3x.webp",
+   "page": true,
+   "svgSha1": "5fa15b25e0a88bbf9d24ea7df834e219c7e5f80c",
+   "render": {
+    "512": "a0a8880fd48d40a655d52b48e0bc635b50a297ea",
+    "3x": "a48ce790a89acc67f6f5d830c451be6769ee028e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/stadtmauer": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "stadtmauer@3x.webp",
+   "page": true,
+   "svgSha1": "04f30739e179f9350cba4a13f6cceca287c27ab3",
+   "render": {
+    "512": "f2bd1f63ffabb7d3d5e69dfc4b1ed030c99a9033",
+    "3x": "271ad5cc2c054111cbb2a60946afad138d1c9251"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.8385416666666666,
+     0.08463541666666667
+    ],
+    "masks": {
+     "a": "000000000000001000003800003c00007e0000ff0000ff0000ff0000ff0000ff0000ff006affaafffffffffffefffffefffffefffffefffffefffffefffffe7ffffe000000000000",
+     "i": "001800003800003c00007e0000fe0000ff0000ff0000ff0000ff0000ff0000ff0000ff00abff6bffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.084,
+     "w": 0.952,
+     "h": 0.839,
+     "foot": 0.491
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/strasse-mit-abgasen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "strasse-mit-abgasen@3x.webp",
+   "page": true,
+   "svgSha1": "bb0dca937dc1dd47cdd6f58b757645963e360208",
+   "render": {
+    "512": "33cb1a357a0bd254cafb1442b5ff04dcd6cc8eb1",
+    "3x": "adfc5048747aca824c19bc17b50c5227084735fc"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/streichhoelzer": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "streichhoelzer@3x.webp",
+   "page": true,
+   "svgSha1": "ddbc6dc35df92158cf076af238c7f1b198f80f4a",
+   "render": {
+    "512": "ad1e8a11aa7ad0c09046ced3ba30c1382a8111e1",
+    "3x": "b77bb50e27bb46771b337771715b5db82073c183"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.4837239583333333,
+     0.26171875
+    ],
+    "masks": {
+     "a": "0000000000000000000000000000000000000fff801fffff3ffffffffffffffffefffffcfffff001f0007f000000000007fe001ff800000000000000000000000000000000000000",
+     "i": "0fff801fffff3fffff3fffff7ffffffffffffffffffffffffffffefffffefffffcfffff8fffff8fffff000300003f0007f80007800000000000000000ff00001ff001ffe003ff800"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.262,
+     "w": 0.952,
+     "h": 0.484,
+     "foot": 0.335
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/trinkflasche": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "trinkflasche@3x.webp",
+   "page": true,
+   "svgSha1": "6aed6101e2a1dda548a7f6dffd9c3c257ab5be08",
+   "render": {
+    "512": "f41193fc6aec0e8856a25334b83adb0dbf9b3a63",
+    "3x": "0e55779bfae42483ec30cfbb0eef95196488ebc2"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.4186197916666667,
+     0.2903645833333333,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "001800007e00005a0000ff0000ff0000ff0000ff0000ff0001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8001ff8000ff00",
+     "i": "01ff8007bde00ffff01ffff81ffff81ffff80ffff03ffffcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe"
+    },
+    "ink": {
+     "l": 0.29,
+     "t": 0.028,
+     "w": 0.419,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/wald": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "wald@3x.webp",
+   "page": true,
+   "svgSha1": "7d89a0f4d6f73854c42cdc78f17c925a21d97345",
+   "render": {
+    "512": "03954d1a9f4fdbbeec9b66d0351d0843bdc9099f",
+    "3x": "6fe088c540be51efa90f377b468fe962c3bfdf71"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.951171875,
+     0.024088541666666668,
+     0.828125,
+     0.08919270833333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.089,
+     "w": 0.951,
+     "h": 0.828,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/walnuesse": {
    "kind": "new",
    "vocabKey": null,
@@ -11092,6 +12852,286 @@
      "w": 0.952,
      "h": 0.912,
      "foot": 0.7
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/werbung-riegel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "werbung-riegel@3x.webp",
+   "page": true,
+   "svgSha1": "02a45b9b105dbbedcc0f122042931acccbba4584",
+   "render": {
+    "512": "5c0057334fdcde44f384febb429addf0f840b1e4",
+    "3x": "07480282a5c44f08d64f1610b4eef25730d69d0a"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9166666666666666,
+     0.044921875
+    ],
+    "masks": {
+     "a": "0000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.045,
+     "w": 0.952,
+     "h": 0.917,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/werbung-saft": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "werbung-saft@3x.webp",
+   "page": true,
+   "svgSha1": "c0213169802c54f84fa7b52781da1b3218094201",
+   "render": {
+    "512": "6202b29dd74afe75c52a9e40e84ed0447c9355d6",
+    "3x": "88ec6453c807cab7d6c669940ded96828af5e91c"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9166666666666666,
+     0.044921875
+    ],
+    "masks": {
+     "a": "0000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.045,
+     "w": 0.952,
+     "h": 0.917,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/werbung-schuhe": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "werbung-schuhe@3x.webp",
+   "page": true,
+   "svgSha1": "b87ff8e8b6d2bcf7f21e24712b50da4d6e53fd98",
+   "render": {
+    "512": "cf09fad35710dd6fa962f2b85c74dadaf7f57a6e",
+    "3x": "ad44cf1cba0c26048bd3c09d2a333ca7f04492d4"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9166666666666666,
+     0.044921875
+    ],
+    "masks": {
+     "a": "0000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.045,
+     "w": 0.952,
+     "h": 0.917,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/werbung-spielzeug": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "werbung-spielzeug@3x.webp",
+   "page": true,
+   "svgSha1": "b459d98b26973e01957f9cf1bb574fde87c0de81",
+   "render": {
+    "512": "211032c5a4b640aed46b20012cb12e843566038e",
+    "3x": "e27cd4201945ec2ce900809d30eccb40e6bcc44f"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.9166666666666666,
+     0.044921875
+    ],
+    "masks": {
+     "a": "0000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.045,
+     "w": 0.952,
+     "h": 0.917,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/wiesenschaumkraut": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "wiesenschaumkraut@3x.webp",
+   "page": true,
+   "svgSha1": "74ef211e62e23d45e0421600d8c9ed0ea5a9e192",
+   "render": {
+    "512": "7400bcaef92282501a39a7305839f3811521e0b4",
+    "3x": "1197360752b484120befdec187f23b96b9877d03"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.599609375,
+     0.19986979166666666,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000003c00007e0002ffe007ffe007ffe003ffc003ffc003ffc000f800007800000a00000f00000e0000080000d00000f00000700000100000910000d30003ffc001ff80000000",
+     "i": "007e00007f8003ffe8f3ffffffffdf7dfffc1ffff87fbdfe37ffcc03f80000f8000008a0000be0001f80001a0007180007980001f0000010000418200718e03fdbfc1ffff8027e00"
+    },
+    "ink": {
+     "l": 0.2,
+     "t": 0.028,
+     "w": 0.6,
+     "h": 0.952,
+     "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/ziegel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "ziegel@3x.webp",
+   "page": true,
+   "svgSha1": "aa1a97a3188ee96c34bfa699108892bb0442eaa8",
+   "render": {
+    "512": "1d3245e054b4eaa3a0ff4afb314b5ccecdf4c2f9",
+    "3x": "20357a18a25e1475f21868c71de7bd9929397527"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9524739583333334,
+     0.0234375,
+     0.4290364583333333,
+     0.2890625
+    ],
+    "masks": {
+     "a": "000000000000000000000000000000000000000000007f8000ff8003fff007fff01ffffe3fffff7ffffffffffefffffc7ffffc000000000000000000000000000000000000000000",
+     "i": "007f80007f8000ff8000ff8001ff8003fff007fff807fff807fff80ffff80ffff83fffff3fffff7fffff7ffffffffffffffffffffffffffffefffffefffffcfffffe7ffffe1ffff0"
+    },
+    "ink": {
+     "l": 0.023,
+     "t": 0.289,
+     "w": 0.952,
+     "h": 0.429,
+     "foot": 0.489
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/zucker": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "zucker@3x.webp",
+   "page": true,
+   "svgSha1": "2f4b0f7170ecc7292a108a827f2d535d8b2e8197",
+   "render": {
+    "512": "c42948acfefc35ca1d48aab0bb7eca79e3719f5f",
+    "3x": "8e7ba371dd5d9f6494c2b452b1bf3d09895e3084"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.8352864583333334,
+     0.08203125,
+     0.9518229166666666,
+     0.027994791666666668
+    ],
+    "masks": {
+     "a": "000000000300000200000200000600003c0000ff0003ffc00fffe03ffff83ffffc3ffff83ffff807ffe007ffc01fff803fff003fff003fffbc3ffffc3ffffc3ffffc3ffffc3def78",
+     "i": "00018000010000030000020000060000fe0003ff800fffe03ffffcfffffefffffefffffe7ffffe1ffff00fffe07fffc0ffff80ffff80ffff80fffffffffffffffffffffffffffffe"
+    },
+    "ink": {
+     "l": 0.082,
+     "t": 0.028,
+     "w": 0.835,
+     "h": 0.952,
+     "foot": 0.482
     }
    },
    "review": {},

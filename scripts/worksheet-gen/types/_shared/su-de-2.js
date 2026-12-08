@@ -2,7 +2,8 @@
  * su-de-2.js — the factory of Batch SU-2 (German Sachunterricht Klasse 2, Daily Teaching System, 2026-12-08): 27 German
  * pages G2-676 … G2-702 for the Klasse-2 lessons of scripts/units/year/design.de.sachunterricht.json that no
  * German-published type teaches. One mode each: su-de-2-modes.js + su-de-2-modes-3.js (pictures all exist) and
- * su-de-2-modes-2.js (wait for drawings: a named slot stands where a drawing is missing; WAITS lists them). The kit is
+ * su-de-2-modes-2.js (they waited for drawings; since art batch B, 2026-12-08, they draw the page drawings of the
+ * colour-art overlay, and WAITS is empty). The kit is
  * su-de-2-kit.js (SU-1's kit, imported unchanged, plus the SU-2 drawings in code su-de-2-art.js); every word and fact is
  * in data/sach/su-de-2.js. German only; themeless; PDF; three levels; a teacher's page with the key and the facts
  * follows. Gate: qa/verify-su-de-2.js.
@@ -15,8 +16,9 @@ const M2 = require('./su-de-2-modes-2.js');
 const M3 = require('./su-de-2-modes-3.js');
 
 const MODES = Object.assign({}, M1.MODES, M3.MODES, M2.MODES);
-/** the modes whose pages carry drawing slots (never published before the drawings exist) */
-const WAITS = new Set(['medien', 'ort', 'parcours', 'loesen', 'muell', 'wiese', 'bauen']);
+/** the modes whose pages carry drawing slots (never published before the drawings exist). Empty since art batch B
+ *  (2026-12-08): medien, ort, parcours, loesen, muell, wiese and bauen draw their page drawings (su-de-1-kit.js fig { art }) */
+const WAITS = new Set([]);
 
 function makeSuDe2Type({ id, slug, mode, exerciseType, i18n, printTitle }) {
   if (!MODES[mode]) throw new Error('su-de-2: unknown mode ' + mode);
@@ -41,7 +43,7 @@ function makeSuDe2Type({ id, slug, mode, exerciseType, i18n, printTitle }) {
         ...(out.extraPages ? { extraPages: out.extraPages } : {}),
       };
     },
-    levelSetWords(meta) { return Object.entries(meta).filter(([k]) => !['mode', 'level', 'slots'].includes(k)).flatMap(([k, v]) => [].concat(v).map((x) => k + ':' + x)); },
+    levelSetWords(meta) { return Object.entries(meta).filter(([k]) => !['mode', 'level', 'slots', 'art'].includes(k)).flatMap(([k, v]) => [].concat(v).map((x) => k + ':' + x)); },
     async verify(page) {
       return [].concat(await page.evaluate(DK.dkVerifyInPage), await page.evaluate(S.K.c3VerifyInPage), await page.evaluate(S.s1VerifyInPage));
     },

@@ -95,7 +95,7 @@ for (const grade of ['K', '1', '2', '3'].filter((g) => DAYS[g])) {
   for (const [position, P] of Object.entries(POSITIONS)) {
     DAYS[grade][position].forEach((day, i) => {
       const id = G.id + '-' + position + '-' + (i + 1);
-      const metaDescription = 'No-prep emergency sub plans for ' + P.lower + ' in ' + G.word.toLowerCase() + ': ' + day.length + ' review blocks in ' + G.blocks + ', with a script for the guest teacher.';
+      const metaDescription = 'Day ' + (i + 1) + ' of no-prep ' + G.word.toLowerCase() + ' sub plans for ' + P.lower + ': ' + day.length + ' review blocks in ' + G.blocks + ', with a script for the sub.';
       packs.push({
         id, slug: G.slug + '-sub-plans-' + P.slug + '-day-' + (i + 1), status: (before.find((x) => x.id === id) || {}).status || 'pilot', grade, position,
         title: G.word + ' Sub Plans: ' + P.word + ', Day ' + (i + 1),

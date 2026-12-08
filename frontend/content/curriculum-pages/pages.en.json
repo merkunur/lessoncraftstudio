@@ -16,8 +16,8 @@
    "grade": "K",
    "subject": "math",
    "title": "Common Core Kindergarten Math Standards: Checklist with Lessons",
-   "metaTitle": "Common Core Kindergarten Math Standards: Checklist with Lessons",
-   "metaDescription": "Kindergarten math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet.",
+   "metaTitle": "Common Core Kindergarten Math Standards Checklist",
+   "metaDescription": "Kindergarten math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 24,
     "taught": 23,
@@ -640,7 +640,7 @@
    "subject": "math",
    "title": "Common Core First Grade Math Standards: Checklist with Lessons",
    "metaTitle": "Common Core 1st Grade Math Standards: Checklist with Lessons",
-   "metaDescription": "First grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet.",
+   "metaDescription": "First grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 24,
     "taught": 21,
@@ -1188,7 +1188,7 @@
    "subject": "math",
    "title": "Common Core Second Grade Math Standards: Checklist with Lessons",
    "metaTitle": "Common Core 2nd Grade Math Standards: Checklist with Lessons",
-   "metaDescription": "Second grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet.",
+   "metaDescription": "Second grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 28,
     "taught": 25,
@@ -1792,7 +1792,7 @@
    "subject": "math",
    "title": "Common Core Third Grade Math Standards: Checklist with Lessons",
    "metaTitle": "Common Core 3rd Grade Math Standards: Checklist with Lessons",
-   "metaDescription": "Third grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet.",
+   "metaDescription": "Third grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 34,
     "taught": 28,
@@ -2419,8 +2419,8 @@
    "grade": "K",
    "subject": "ela",
    "title": "Common Core Kindergarten ELA Standards: Checklist with Lessons",
-   "metaTitle": "Common Core Kindergarten ELA Standards: Checklist with Lessons",
-   "metaDescription": "Kindergarten ELA standards checklist: the Common Core reading, writing, and language codes, the lessons and worksheets that teach them, and the codes we do not cover yet.",
+   "metaTitle": "Common Core Kindergarten ELA Standards Checklist",
+   "metaDescription": "Kindergarten ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
     "objectives": 65,
     "taught": 44,
@@ -3269,7 +3269,7 @@
    "subject": "ela",
    "title": "Common Core First Grade ELA Standards: Checklist with Lessons",
    "metaTitle": "Common Core 1st Grade ELA Standards: Checklist with Lessons",
-   "metaDescription": "First grade ELA standards checklist: the Common Core reading, writing, and language codes, the lessons and worksheets that teach them, and the codes we do not cover yet.",
+   "metaDescription": "First grade ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
     "objectives": 73,
     "taught": 43,
@@ -4112,7 +4112,7 @@
    "grade": "K",
    "subject": "math",
    "title": "Kindergarten Math TEKS: Checklist with Lessons",
-   "metaTitle": "Kindergarten Math TEKS: Checklist with Lessons and Worksheets",
+   "metaTitle": "Kindergarten Math TEKS Checklist with Lessons and Worksheets",
    "metaDescription": "Kindergarten math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 34,
@@ -6899,7 +6899,7 @@
    "subject": "ela",
    "title": "First Grade ELAR TEKS: Checklist with Lessons",
    "metaTitle": "1st Grade ELAR TEKS: Checklist with Lessons and Worksheets",
-   "metaDescription": "First grade ELAR TEKS checklist for Texas: the reading and language arts expectations, the lessons and worksheets that teach them, and the ones we do not cover yet.",
+   "metaDescription": "First grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 84,
     "taught": 43,
@@ -7880,7 +7880,7 @@
    "subject": "ela",
    "title": "Second Grade ELAR TEKS: Checklist with Lessons",
    "metaTitle": "2nd Grade ELAR TEKS: Checklist with Lessons and Worksheets",
-   "metaDescription": "Second grade ELAR TEKS checklist for Texas: the reading and language arts expectations, the lessons and worksheets that teach them, and the ones we do not cover yet.",
+   "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 88,
     "taught": 47,

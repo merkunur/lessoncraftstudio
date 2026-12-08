@@ -1,6 +1,6 @@
 {
  "ui": {
-  "hubMetaDescription": "Standards checklists for kindergarten through third grade: Common Core math and ELA and the Texas TEKS, each code with the lessons and worksheets we have for it.",
+  "hubMetaDescription": "Standards checklists for kindergarten through third grade: Common Core math and ELA and the Texas TEKS, each code with our lessons and worksheets for it.",
   "hubTitle": "Standards Checklists for Kindergarten Through Grade 3",
   "hubLead": "Each checklist covers one grade and one subject and lists the standards by their official codes. After each code you see what children do in our lessons, the lessons that teach it, and the worksheets that go with them. Codes we have nothing for are listed too, so you can see what is covered and what is not.",
   "hubMissing": "There is no checklist yet for third grade ELA or for science: our lessons cover too few of those standards for a checklist to be useful.",
@@ -11,28 +11,31 @@
  },
  "pages": {
   "ccss-math-k": {
-   "metaDescription": "Kindergarten math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet."
+   "metaDescription": "Kindergarten math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
+   "metaTitle": "Common Core Kindergarten Math Standards Checklist"
   },
   "ccss-math-g1": {
-   "metaDescription": "First grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet."
+   "metaDescription": "First grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered."
   },
   "ccss-math-g2": {
-   "metaDescription": "Second grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet."
+   "metaDescription": "Second grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered."
   },
   "ccss-math-g3": {
-   "metaDescription": "Third grade math standards checklist: each Common Core code for the grade, the lessons, worksheets, and activities that teach it, and the codes we do not cover yet."
+   "metaDescription": "Third grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered."
   },
   "ccss-ela-k": {
-   "metaDescription": "Kindergarten ELA standards checklist: the Common Core reading, writing, and language codes, the lessons and worksheets that teach them, and the codes we do not cover yet."
+   "metaDescription": "Kindergarten ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
+   "metaTitle": "Common Core Kindergarten ELA Standards Checklist"
   },
   "ccss-ela-g1": {
-   "metaDescription": "First grade ELA standards checklist: the Common Core reading, writing, and language codes, the lessons and worksheets that teach them, and the codes we do not cover yet."
+   "metaDescription": "First grade ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered."
   },
   "ccss-ela-g2": {
    "metaDescription": "Second grade ELA standards checklist: the Common Core reading, writing, and language codes, the lessons and worksheets that teach them, and the codes we do not cover yet."
   },
   "teks-math-k": {
-   "metaDescription": "Kindergarten math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet."
+   "metaDescription": "Kindergarten math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
+   "metaTitle": "Kindergarten Math TEKS Checklist with Lessons and Worksheets"
   },
   "teks-math-g1": {
    "metaDescription": "First grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet."
@@ -47,10 +50,10 @@
    "metaDescription": "Kindergarten ELAR TEKS checklist for Texas: the reading and language arts expectations, the lessons and worksheets that teach them, and the ones we do not cover yet."
   },
   "teks-elar-g1": {
-   "metaDescription": "First grade ELAR TEKS checklist for Texas: the reading and language arts expectations, the lessons and worksheets that teach them, and the ones we do not cover yet."
+   "metaDescription": "First grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered."
   },
   "teks-elar-g2": {
-   "metaDescription": "Second grade ELAR TEKS checklist for Texas: the reading and language arts expectations, the lessons and worksheets that teach them, and the ones we do not cover yet."
+   "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered."
   }
  },
  "lines": [

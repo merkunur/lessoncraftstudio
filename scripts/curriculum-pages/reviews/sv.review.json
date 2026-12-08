@@ -2,7 +2,12 @@
  "ui": {
   "pilotBanner": "Förhandsvisning av formatet. Inga andra sidor länkar hit, och sökmotorer ombeds att inte ta med sidan."
  },
- "pages": {},
+ "pages": {
+  "lgr22-matematik-13": {
+   "metaTitle": "Centralt innehåll matematik åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i matematik för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker."
+  }
+ },
  "lines": [
   {
    "id": "lgr22-matematik-13 / part-ma-1-3-1 / L147 / 8",

@@ -14,7 +14,7 @@ import { canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { fill, pageHref } from '@/lib/units';
+import { fill, paperHref } from '@/lib/units';
 import { CurriculumPageData, CurriculumUi, codeAnchor, CurriculumItem, groupAnchor } from '@/lib/curriculum-pages';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
@@ -40,7 +40,7 @@ function PartItem({ it, locale, ui, s, gradeLabel }: { it: CurriculumItem; local
         ))}
         {it.papers && it.papers.length ? (
           <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}:</span>{' '}
-            {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={pageHref(locale, p.core)}>{p.title}</a></span>)}
+            {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={paperHref(locale, p.core)}>{p.title}</a></span>)}
           </p>
         ) : null}
       </div>
@@ -168,7 +168,7 @@ export default async function CurriculumPage({ locale, page, ui, others, hubCode
                           ) : null}
                           {it.papers && it.papers.length ? (
                             <p className="cu-papers"><span className="cu-papers-label">{ui.papersLabel}:</span>{' '}
-                              {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={pageHref(locale, p.core)}>{p.title}</a></span>)}
+                              {it.papers.map((p, i) => <span key={p.core}>{i ? ' · ' : ''}<a href={paperHref(locale, p.core)}>{p.title}</a></span>)}
                             </p>
                           ) : null}
                           {hub ? <p className="cu-hub"><a href={`/${locale}/standards/${hub}`}>{fill(ui.hubLink, { code: hub })}</a></p> : null}

@@ -70,6 +70,22 @@ function pickSpread(list, n) {
   return out.sort((a, b) => LEVEL_ORDER[levelOf(a.slug)] - LEVEL_ORDER[levelOf(b.slug)] || isBw(a) - isBw(b) || a.slug.localeCompare(b.slug));
 }
 
+/** A capped topic hub (more than 24 decks) took each face's decks easy-first, so a face with many
+ *  easy and core sets never reached its hard level, while the copy describes all three
+ *  (review 2026-12-08: nein-sagen G3-728, woher-kommen G3-718). Each face's queue now runs
+ *  easy, core, hard, easy, core, hard … before the round-robin, so every face shows every level. */
+function pickTopic(list, n) {
+  if (list.length <= n) return list;
+  const byFace = new Map();
+  for (const d of list) { const k = faceOfSlug(d.slug); if (!byFace.has(k)) byFace.set(k, []); byFace.get(k).push(d); }
+  const woven = [];
+  for (const q of byFace.values()) {
+    const lv = ['easy', 'core', 'hard'].map((r) => q.filter((d) => levelOf(d.slug) === r));
+    while (lv.some((l) => l.length)) for (const l of lv) if (l.length) woven.push(l.shift());
+  }
+  return pick(woven, n);
+}
+
 /** every suggestion of the harvest with its best weight (10 for the first answer … 1 for the tenth), per topic key */
 function harvestIndex() {
   const H = JSON.parse(fs.readFileSync(HARVEST, 'utf8'));
@@ -103,7 +119,7 @@ function build(decksFile) {
     for (const d of match) if (d.indexable) problems.push(`${s.key}: deck ${d.slug} is indexable (a hub lists noindex decks only)`);
     for (const f of s.faces) if (!match.some((d) => faceOfSlug(d.slug) === faceCode(f))) notes.push(`${s.key}: face ${f} has no published deck`);
     match.sort((a, b) => LEVEL_ORDER[levelOf(a.slug)] - LEVEL_ORDER[levelOf(b.slug)] || a.slug.localeCompare(b.slug));
-    const chosen = s.kind === 'grade' ? pickSpread(match, MAX_DECKS) : pick(match, MAX_DECKS);
+    const chosen = s.kind === 'grade' ? pickSpread(match, MAX_DECKS) : pickTopic(match, MAX_DECKS);
     for (const p of s.phrases) if (!all.has(p)) problems.push(`${s.key}: phrase "${p}" is not an autocomplete answer in the harvest`);
     const rx = s.match ? new RegExp(s.match) : null;
     const seen = new Map();

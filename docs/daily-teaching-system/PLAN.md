@@ -3090,3 +3090,14 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   **False animal facts fixed at the source** (3bdc945aa): no printed «habitat: air», «meat» → «other animals» ×11,
   riddle cards with one answer (gate qa/verify-animal-facts-truth.js); 37 live pages republished in place (chain afact).
   NEXT for German: DE-3a (building), DE-3b, DE-3c, F-4 Klasse 3, then F-5, 11.8, science/health/social, defect queue.
+- **2026-12-08 — German Deutsch Klasse 3 to the whole year LIVE.** Batches DE-3a (aa081252c, Level Set yff, 217 pages),
+  DE-3b (8a8ae1214, yfg, 119) and DE-3c (aa62f491b, yfh, 141): 55 German page types, each with one native review and
+  one fix round; new gate rules against answer tells on a page (same position, longest option, shared key order).
+  F-4 (e2da3fcc4): 60 lessons in 10 units (9 new, 1 lesson appended to the live unit), plan over 31 weeks; notes by a
+  native writer, one native review + fix (21 must, 32 should: no demo uses a sheet's own content); live-check de
+  863/863; all 10 units 200, indexable, in sitemap 3. German literacy now spans Klasse 1-3.
+  Also live: homepage titles name the worksheet makers and lesson plans ×11 (free word kept first), headings shortened
+  to fit their box (699320f49, scripts/audit-hero-h1-fit.js 0/66 fail); legal pages carry their own language's title;
+  nginx micro-cache on the SSR hubs (topic hubs 4-5 s → 0.05 s).
+  NEXT for German: F-5 (unit checks of the new literacy units + the 5 math units without one, sub packs, coverage gate),
+  then Part 11.8, science/health/social, the German DEFECT-QUEUE items.

@@ -48,6 +48,9 @@ const FREE = { en: /\bfree\b/i, de: /\b(kostenlos|gratis|umsonst)\b/i, fr: /\b(g
 // (slotScreenBook: the readers, whose books exist in English only, 2026-11-22)
 // (the preschool theme units, Stage D-4, 2026-11-25: English only so far; German and Swedish get them with their themes)
 const ENGLISH_FIRST = new Set(['slotScreenBook', 'subject_theme', 'strand_literacy', 'strand_math', 'strand_science', 'strand_motor', 'weekdays', 'themeWeekTitle', 'themeWeekDay', 'pageOpen', 'noteCheck', 'themeUnitEnd', 'checklistBtn', 'guideChecklist', 'guideChecklistLead', 'themePlanLead', 'themePlanHonest', 'insidePagesTheme', 'themeTeacherLead']);
+// the label of a subject that exists in one language only (2026-12-08: German Sachunterricht, one subject that holds
+// science, social studies and health): that language's units/ui file has the key, the others never need it
+const ONE_LANGUAGE_SUBJECT = { subject_sachunterricht: 'de' };
 // the sub-plan strings of the week days and the sub binder pages (Part 5.4), which exist in English only so far
 const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_social$)/;
 // words by which a plan would claim to fill the school year (a plan of ours fills some weeks of it)
@@ -112,7 +115,7 @@ function run(d) {
       // P9: the days and the weeks are the counted ones
       for (const x of u.lessons) if (x.writeDays != null && (x.writeDays !== 3 || x.paper.length < 2 || String(u.grade) === 'K' || String(u.grade) === 'P')) fail('P9', w + ' lesson ' + x.n + ': claims three days for its writing without two page types from Grade 1 on');
       // an investigation's third session (2026-11-24): only in a content area, from Grade 1 on, for a lesson with a hands-on routine
-      for (const x of u.lessons) if (x.investigateDays != null && (x.investigateDays !== 3 || !['science', 'social', 'health'].includes(u.subject) || !x.routine || x.led || String(u.grade) === 'K' || String(u.grade) === 'P')) fail('P9', w + ' lesson ' + x.n + ': claims a third session for an investigation outside a content area, without a hands-on routine or below Grade 1');
+      for (const x of u.lessons) if (x.investigateDays != null && (x.investigateDays !== 3 || !['science', 'social', 'health', 'sachunterricht'].includes(u.subject) || !x.routine || x.led || String(u.grade) === 'K' || String(u.grade) === 'P')) fail('P9', w + ' lesson ' + x.n + ': claims a third session for an investigation outside a content area, without a hands-on routine or below Grade 1');
       if (u.subject === PACE.THEME_SUBJECT) {
         // a PRESCHOOL THEME (Stage D-4): one or two weeks of five days, every block runs every day and says what it does
         // on each of them, and every block has its line on the observation checklist (the theme's measure: no check)
@@ -179,7 +182,7 @@ function run(d) {
       let week = 0;
       // social studies (two sessions a week) shares the half week where one unit ends and the next begins: its rows are
       // counted from the sessions (scripts/units/assemble.js, 2026-11-24); every other plan counts whole-unit weeks
-      const shared = p.subject === 'social';
+      const shared = p.subject === 'social' || p.subject === 'sachunterricht';   // German Sachunterricht: three sessions a week (assemble.js)
       const spw = PACE.sessionsAWeek(p.grade, { loc: l, subject: p.subject });
       let sessions = 0;
       for (const r of p.units) {
@@ -262,7 +265,7 @@ function run(d) {
     for (const [name, ui, base] of [['units/ui', L.uiU, d.loc.en && d.loc.en.uiU], ['sub-plans/ui', L.uiS, d.loc.en && d.loc.en.uiS]]) {
       if (!ui) { if ((name === 'units/ui' ? L.units : L.packs).length) fail('P6', l + ': no ' + name + ' file'); continue; }
       for (const [k, v] of Object.entries(ui)) { if (typeof v !== 'string' || !v.trim()) fail('P6', l + ' ' + name + ': "' + k + '" is empty'); else if (FREE[l].test(v)) fail('P5', l + ' ' + name + ': "' + k + '" says free'); }
-      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
+      if (base && l !== 'en') { const keys = (o) => Object.keys(o).filter((k) => !ENGLISH_FIRST.has(k) && !(name === 'units/ui' && ONE_LANGUAGE_SUBJECT[k] === l) && !(name === 'sub-plans/ui' && SUB_ENGLISH_FIRST.test(k))).sort().join('|'); const a = keys(base), b = keys(ui); if (a !== b) fail('P6', l + ' ' + name + ': its keys are not the keys of the English file'); }
     }
   }
   return fails;

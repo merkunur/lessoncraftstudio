@@ -3194,6 +3194,1036 @@
     "watch": "Auf dem leichteren Blatt kreisen die Kinder die gesprochenen Wörter ein, „voll schnell“ oder „voll weit“ als Ganzes, und schreiben einen Satz um. Auf dem Blatt für alle schreiben sie drei Sätze um, auf dem schwereren füllen sie dazu auf Seite 2 eine Tabelle aus: Füllwörter, Satzanfänge, Zeitform, ganze Sätze. Die Erzählungen wechseln von Kopie zu Kopie (Jonas beim Staffellauf oder Sophie beim Weitsprung). Achte darauf, dass vor Namen im Bericht kein Artikel steht (zum Beispiel „Malte“, nicht „der Malte“)."
    },
    "routine": "Tag 1: Du liest die Sprechblasen genau so vor, wie das Kind erzählt, mit allen Pausen und Füllwörtern, und danach den geschriebenen Anfang. Die Klasse sagt, was ihr auffällt. Dann erzählt ein Kind frei von seiner Pause, und die anderen zählen leise die „und dann“. Tag 2: Die Kinder arbeiten auf ihrem Blatt und lesen danach einem Partner einen umgeschriebenen Satz vor."
+  },
+  "K:human-body": {
+   "title": "Ich bin ich: Das macht mich besonders",
+   "objective": "Die Kinder stellen sich mit Namen, Lieblingssachen und Stärken vor, beschriften ein Gesicht und malen ihr eigenes Gesicht in ihren Steckbrief.",
+   "note": {
+    "mistake": "Kinder malen ein „schönes“ Gesicht von einer Vorlage statt ihr eigenes, oder sie sagen nur, was sie haben („ein Fahrrad“), nicht, was sie können oder mögen. Beim Beschriften verwechseln manche Ohr und Haare, weil die Linie nahe am Kopfrand endet.",
+    "words": "Sag: „Schau in den Spiegel: Welche Farbe haben deine Augen? Hast du lange oder kurze Haare?“ Frage: „Was kannst du gut? Das darf auch etwas Kleines sein, zum Beispiel trösten oder schnell rennen.“ Zum Abschluss: „Jeder von uns ist anders, und jeder gehört zu unserer Klasse.“",
+    "watch": "Das leichtere Blatt hat drei Wörter, das Blatt für alle fünf, das schwerere sechs. Achte darauf, dass kein Kind wegen seines Aussehens ausgelacht wird; manche Kinder mögen nicht über ihre Familie oder ihr Zuhause sprechen, das muss niemand."
+   },
+   "routine": "Tag 1: Ihr sitzt im Kreis, ein Kuscheltier wandert herum. Wer es hält, sagt: „Ich heiße … Ich spiele gern … Ich kann gut …“. Du hängst einen leeren Spiegel aus Papier an die Tafel und sammelst dabei, was Kinder gleich und was verschieden macht. Tag 2: Die Kinder beschriften auf ihrem Blatt die Teile des Gesichts, malen ihr eigenes Gesicht dazu und stellen ihr Bild einem Partnerkind vor."
+  },
+  "K:feelings": {
+   "title": "Gefühle erkennen und zeigen",
+   "objective": "Die Kinder benennen Gefühle an Gesichtern (glücklich, traurig, wütend, müde, ängstlich, überrascht), sagen, wie sie sich in einer Lage fühlen würden, und zeigen am Gefühlswetter, wie es ihnen heute geht.",
+   "note": {
+    "mistake": "Kinder halten nur „glücklich“ für ein gutes Gefühl und schämen sich für Wut oder Angst. Bei den Bildern suchen sie die eine richtige Antwort, obwohl zwei Kinder vor einem Gewitter ganz verschieden fühlen dürfen. „Überrascht“ und „ängstlich“ verwechseln sie, weil beide Gesichter große Augen haben.",
+    "words": "Sag: „Alle Gefühle sind erlaubt. Wichtig ist, was wir dann tun.“ Frage: „Woran siehst du, dass das Kind wütend ist? Schau auf die Augenbrauen und den Mund.“ Bei verschiedenen Antworten: „Du würdest dich freuen, Lea hätte Angst. Beides kann stimmen.“",
+    "watch": "Auf dem schwereren Blatt mit Gesicht und Wort bleiben zwei Wörter übrig: Die Kinder dürfen nicht jedes Wort verbrauchen. Beim Gefühlswetter muss kein Kind erklären, warum es traurig ist; die Vorschläge der Tafel (Wasser trinken, Ruhe-Ecke, dreimal atmen, einem Erwachsenen Bescheid sagen) sind ein Angebot. Ein Kind, das mehrere Tage traurig oder wütend tippt, sprichst du allein an."
+   },
+   "routine": "Tag 1: Ihr startet mit dem Gefühlswetter am Whiteboard: Jedes Kind tippt das Gesicht an, das heute passt, und hört den freundlichen Satz der Figur. Danach spielt ein Kind ein Gefühl nur mit dem Gesicht vor, die anderen raten. Tag 2: Die Kinder verbinden Gesichter und Gefühlswörter und kreisen bei Bildern (zum Beispiel Gewitter, Spritze, Geschenk) ein, wie sie sich fühlen würden. Besprecht zwei verschiedene Antworten auf dasselbe Bild."
+  },
+  "K:class-rules": {
+   "title": "Unsere Klassenregeln",
+   "objective": "Die Kinder unterscheiden auf Bildern, wo ein Kind eine Klassenregel einhält und wo nicht, sagen, wozu die Regel gut ist, und vereinbaren gemeinsam die Regeln ihrer Klasse.",
+   "note": {
+    "mistake": "Regeln werden als lange Verbotsliste gesammelt („Nicht rennen, nicht schreien, nicht …“), die sich niemand merkt. Kinder streichen auf dem Blatt das Bild durch, das ihnen nicht gefällt, statt auf das Verhalten zu achten. Manche halten eine Regel für eine Strafe statt für eine Hilfe für alle.",
+    "words": "Sag: „Eine Regel sagt, was wir tun, nicht nur, was wir lassen.“ Frage: „Wem hilft diese Regel? Was wäre ohne sie?“ Beim Blatt: „Schau, was das Kind macht. Hält es sich an unsere Regel?“",
+    "watch": "Auf dem schwereren Blatt malen die Kinder zusätzlich ein eigenes Beispiel in den leeren Kasten: Daran siehst du, ob sie die Regel verstanden haben. Achte darauf, dass die Regeln der Klasse sichtbar hängen bleiben und dass ihr später gemeinsam prüft, ob sie helfen."
+   },
+   "routine": "Tag 1: Ihr sammelt im Sitzkreis, was in der Klasse stört und was hilft. Aus den Vorschlägen formuliert ihr höchstens fünf Regeln als Ich-Sätze („Ich höre zu, wenn jemand spricht.“), jedes Kind malt zu einer Regel ein Bild, und alle unterschreiben das Regelplakat. Tag 2: Auf dem Blatt kreisen die Kinder in jeder Reihe das Bild ein, auf dem die Regel eingehalten wird, und streichen das andere durch; danach spielen zwei Kinder eine Regel vor."
+  },
+  "K:class-vote": {
+   "title": "Abstimmen und Streit fair lösen",
+   "objective": "Die Kinder stimmen einmal geheim oder offen ab, zählen die Stimmen gemeinsam, erkennen die Mehrheit und vereinbaren, wie sie bei Gleichstand oder Streit fair weitermachen.",
+   "note": {
+    "mistake": "Kinder stimmen zweimal ab oder ändern ihre Stimme, wenn sie sehen, wo die meisten liegen. Wer verloren hat, ist beleidigt und hält die Abstimmung für ungerecht. Beim Ausmalen färben manche mehr Kästchen, als Stimmen gezählt wurden.",
+    "words": "Sag: „Jedes Kind hat genau eine Stimme.“ Nach der Auszählung: „Die meisten wollten dieses Buch. Das andere lesen wir ein anderes Mal.“ Bei Gleichstand: „Gleich viele Stimmen? Dann stimmen wir neu ab.“ Im Streit: „Was ist eine Lösung, mit der beide leben können?“",
+    "watch": "Das Blatt für alle fragt zusätzlich, ob das eigene Buch gewonnen hat; auf dem schwereren schreiben die Kinder die Zahl der Stimmen auf und malen zwei Vorschläge für eine neue Abstimmung. Prüfe, ob die gemalten Kästchen zur Strichliste an der Tafel passen."
+   },
+   "routine": "Tag 1: Du legst die Bücher vom Blatt aus, jedes Kind legt einen Muggelstein oder eine Wäscheklammer zu seinem Buch. Gemeinsam zählt ihr die Stimmen und malt für jede Stimme ein Kästchen an die Tafel. Das Buch mit den meisten Stimmen wird vorgelesen. Tag 2: Die Kinder tragen dieselbe Abstimmung auf ihrem Blatt ein. Danach spielt ihr einen Streit um ein Spielzeug vor und sucht Wege: abwechseln, teilen, abstimmen."
+  },
+  "K:road-safety": {
+   "title": "Die Fußgängerampel: Rot heißt stehen",
+   "objective": "Die Kinder lesen die Fußgängerampel (rotes Männchen: stehen, grünes Männchen: gehen) und die Autoampel, und sie wissen, dass sie auch bei Grün erst schauen, ob alle Autos halten.",
+   "note": {
+    "mistake": "Kinder rennen los, sobald es Grün wird, ohne zu schauen, ob ein abbiegendes Auto kommt. Manche gehen bei Rot, „wenn kein Auto kommt“. Auf dem Blatt verwechseln sie die Autoampel (halten, fahren) mit der Fußgängerampel (stehen, gehen).",
+    "words": "Sag: „Bei Rot bleibe ich stehen, auch wenn kein Auto kommt. Bei Grün schaue ich zuerst, dann gehe ich.“ Frage: „Ist das die Ampel für Autos oder für Fußgänger? Hat sie drei Lampen oder zwei?“",
+    "watch": "Auf dem Blatt für alle stehen bei der Autoampel „halten“ und „fahren“, bei der Fußgängerampel „stehen“ und „gehen“: Lass die Kinder zuerst die Zahl der Lampen zählen. Auf dem Ausmalblatt ist nur die Lampe mit den Strahlen anzumalen. Erinnere daran, dass Erwachsene ein Vorbild sind und Kinder nicht mit über Rot gehen."
+   },
+   "routine": "Tag 1: Ihr baut im Flur oder auf dem Schulhof eine Straße mit Kreppband und einer Pappampel. Ein Kind ist die Ampel und hält Rot oder Grün hoch, die anderen sind Fußgänger und Autos. Bei Grün schauen die Fußgänger trotzdem nach links und rechts, bevor sie gehen. Tag 2: Auf dem Blatt kreisen die Kinder ein, was man bei der leuchtenden Lampe tun muss, und malen die leuchtenden Lampen in ihrer Farbe an."
+  },
+  "K:road-safety#zebrastreifen-und-luecken": {
+   "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+   "objective": "Die Kinder unterscheiden sichere und gefährliche Stellen zum Überqueren (Zebrastreifen, Ampel bei Grün; zwischen parkenden Autos, an Einfahrten, in Kurven) und gehen in den Schritten Bordstein, links, rechts, noch einmal links, zügig hinüber.",
+   "note": {
+    "mistake": "Kinder glauben, am Zebrastreifen dürften sie sofort losgehen, weil Fußgänger Vorrang haben, auch wenn das Auto noch fährt. Zwischen parkenden Autos sehen sie selbst die Straße nicht, halten die Stelle aber für sicher, weil sie nahe ist. Beim Schauen drehen sie nur den Kopf einmal hin und her.",
+    "words": "Sag: „Am Bordstein ist Stopp. Links, rechts, noch einmal links.“ Am Zebrastreifen: „Ich gehe erst, wenn das Auto steht und der Fahrer mich sieht.“ Frage: „Siehst du hier die ganze Straße? Sieht der Autofahrer dich?“",
+    "watch": "Das schwerere Blatt verlangt die fünf Schritte in der Reihenfolge (am Bordstein stehen bleiben, links, rechts, noch einmal links, zügig hinübergehen); das Blatt mit vier Schritten zum Ordnen ist dazu die Vorübung. Prüfe beim Üben, ob die Kinder vor dem Losgehen wirklich still stehen und nicht im Gehen schauen."
+   },
+   "routine": "Tag 1: Ihr übt am echten Bordstein vor der Schule oder an einer Kreppband-Straße: am Bordstein stehen bleiben, nach links schauen, nach rechts schauen, noch einmal nach links, dann zügig und ohne zu rennen geradeaus hinübergehen. Am Zebrastreifen warten die Kinder, bis das Auto wirklich steht und der Fahrer sie anschaut. Tag 2: Die Kinder kreuzen auf dem Blatt sichere und gefährliche Stellen an und ordnen die Schritte."
+  },
+  "1:be-seen-in-the-dark": {
+   "title": "Sehen und gesehen werden",
+   "objective": "Die Kinder erklären, warum ein Autofahrer ein Kind in heller Kleidung mit Reflektoren und Licht im Dunkeln früher sieht, und wählen aus, was ihnen auf dem Schulweg im Herbst und Winter hilft.",
+   "note": {
+    "mistake": "Kinder denken: „Wenn ich das Auto sehe, sieht der Fahrer mich auch.“ Das Auto hat helle Scheinwerfer, das Kind aber nicht. Manche glauben, ein Reflektor leuchte von selbst; er leuchtet nur, wenn Licht auf ihn fällt.",
+    "words": "Sag: „Im Dunkeln sieht der Fahrer helle Sachen viel früher als dunkle. Reflektoren leuchten zurück, wenn das Licht des Autos sie trifft.“ Frage: „Welches Kind siehst du zuerst, wenn ich leuchte?“",
+    "watch": "Das Blatt für alle hat die Sätze zum Ankreuzen, darunter genau diesen Irrtum. Auf dem schwereren malen die Kinder ein Kind so an, dass man es gut sieht, und kreuzen an, ob ihre eigene Jacke hell ist. Sprich mit den Eltern, wenn ein Kind im Winter ohne Reflektoren kommt, nicht vor der Klasse."
+   },
+   "routine": "Tag 1: Ihr verdunkelt den Raum. Du legst ein dunkles Tuch, ein helles Tuch und einen Reflektor auf einen Stuhl und leuchtest mit einer Taschenlampe von der Tür aus wie ein Autoscheinwerfer. Die Kinder sagen, was sie zuerst sehen. Dann probieren sie Leuchtbänder und den eigenen Ranzen aus. Tag 2: Die Kinder kreuzen auf dem Blatt an, was hilft, und prüfen, ob die Sätze stimmen."
+  },
+  "1:road-signs": {
+   "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
+   "objective": "Die Kinder erkennen die Zeichen ihres Schulwegs (Fußgängerüberweg, Gehweg, Achtung Kinder, Ampel), verbinden sie mit ihrer Bedeutung und zeichnen auf ihrem eigenen Schulweg die Stellen ein, an denen sie aufpassen müssen.",
+   "note": {
+    "mistake": "Kinder halten das Zeichen „Achtung Kinder“ für eine Erlaubnis, dort über die Straße zu gehen. Auf dem Plan wählen sie den kürzesten Weg statt des sicheren. Den blauen Gehweg-Kreis verwechseln sie mit dem Radweg, weil beide blau und rund sind.",
+    "words": "Sag: „Das Dreieck warnt die Autofahrer: Hier sind oft Kinder. Es ist kein Zebrastreifen.“ Frage: „Wo gehst du über die Straße? Ist das der kürzeste oder der sicherste Weg?“ Beim runden blauen Zeichen: „Schau genau: Ist ein Mensch oder ein Fahrrad darauf?“",
+    "watch": "Das leichtere Blatt hat drei Zeichen, das Blatt für alle und das schwerere vier mit dem Warnzeichen. Das Verkehrszeichen-Blatt der Stunde ordnet zusätzlich das STOP-Schild und den Radweg zu. Beim eigenen Schulweg schreiben manche Kinder viele Stellen auf: Wichtig ist, dass sie die Stelle zum Überqueren und eine gefährliche Stelle zeigen. Gib die Wege an die Eltern weiter, damit sie den Weg mit dem Kind üben."
+   },
+   "routine": "Tag 1: Ihr geht zusammen ein Stück des Schulwegs ab und sucht Verkehrszeichen. Jedes Kind sagt bei einem Zeichen, was es bedeutet; du fotografierst die Zeichen und die Stelle, an der die Klasse über die Straße geht. Tag 2: Mit den Fotos an der Tafel bearbeiten die Kinder ihr Blatt: Zeichen und Sätze verbinden, auf dem Plan den sicheren Weg über den Zebrastreifen finden und ihren eigenen Weg zeichnen."
+  },
+  "1:tree-parts": {
+   "title": "Der Baum: Wurzel, Stamm und Krone",
+   "objective": "Die Kinder benennen die Teile eines Baumes (Wurzel, Stamm, Ast, Zweig, Blatt, Krone) und unterscheiden Laubbäume mit breiten Blättern von Nadelbäumen mit Nadeln und Zapfen.",
+   "note": {
+    "mistake": "Kinder nennen den ganzen oberen Teil „Blätter“ und kennen das Wort Krone nicht. Die Wurzel halten sie für unwichtig, weil man sie nicht sieht. Einen Tannenzapfen ordnen sie dem Laubbaum zu, weil er im Herbst herunterfällt wie die Blätter.",
+    "words": "Sag: „Die Krone ist alles oben: Äste, Zweige und Blätter zusammen.“ Frage: „Was hält den Baum fest im Boden? Was trägt die Krone?“ Beim Zapfen: „Hat dieser Baum Nadeln oder breite Blätter?“",
+    "watch": "Auf dem leichteren Blatt ordnen die Kinder vier Wörter Zahlen zu, auf dem Blatt für alle schreiben sie sechs Wörter zu den Zahlen und kreuzen bei Sätzen und Bildern an. Das schwerere Blatt fragt zusätzlich, welche Blätter im Herbst bunt werden. Die Lärche ist ein Nadelbaum, der im Herbst seine Nadeln verliert: Wenn ein Kind sie kennt, lobe die genaue Beobachtung."
+   },
+   "routine": "Tag 1: Ihr geht zu einem Baum auf dem Schulhof. Die Kinder umarmen den Stamm, fühlen die Rinde, suchen die Stelle, an der sich der Stamm in Äste teilt, und zeigen, wo die Wurzeln unter der Erde sein müssen. Ihr sammelt Blätter und, wenn es geht, einen Zapfen. Tag 2: Im Klassenzimmer beschriften die Kinder den Baum auf dem Blatt mit den Zahlen oder Wörtern und kreuzen an: Laubbaum oder Nadelbaum."
+  },
+  "1:tree-leaves-fruits": {
+   "title": "Laubbäume an ihren Blättern erkennen",
+   "objective": "Die Kinder sammeln Blätter und Früchte, bestimmen Eiche, Kastanie, Ahorn, Buche und Linde an Blatt und Frucht und legen ein Blätterbuch der Klasse an.",
+   "note": {
+    "mistake": "Kinder halten die Kastanie für die Frucht der Eiche oder nennen jede braune Frucht „Kastanie“. Ahorn- und Platanenblätter sehen sich ähnlich; ohne Frucht ist das schwer. Manche stecken Früchte in den Mund.",
+    "words": "Sag: „Schau auf den Rand: Ist er gezackt, gebuchtet oder glatt?“ Zur Eiche: „Das Eichenblatt hat runde Buchten, die Frucht ist die Eichel mit Hütchen.“ Zur Kastanie: „Fünf bis sieben große Blätter an einem Stiel, wie eine Hand.“",
+    "watch": "Das leichtere Blatt verbindet drei Blätter mit ihrem Baum und lässt ein gesammeltes Blatt einkleben; auf dem Blatt für alle verbinden die Kinder Frucht und Baum, auf dem schwereren schreiben sie zu fünf Bäumen den Namen. Rosskastanien und Eicheln sind nicht zum Essen; Kinder sollen gesammelte Früchte nicht in den Mund nehmen. Nach dem Sammeln Hände waschen."
+   },
+   "routine": "Tag 1: Ihr sammelt auf dem Schulhof oder im Park Blätter und Früchte (Eicheln, Kastanien, Bucheckern, Ahornnasen). Jedes Kind sammelt mindestens drei verschiedene Blätter. Tag 2: Im Klassenzimmer sortiert ihr die Funde auf Tischen nach Bäumen, vergleicht Blattrand und Form und legt die Blätter zum Pressen zwischen Zeitungspapier unter Bücher. Tag 3: Die Kinder bearbeiten ihr Blatt, kleben gepresste Blätter in das Blätterbuch der Klasse und schreiben den Baumnamen dazu."
+  },
+  "K:fruit-vegetable": {
+   "title": "Obst und Gemüse: Was im Herbst reif ist",
+   "objective": "Die Kinder ordnen Obst und Gemüse und sagen, in welcher Jahreszeit es bei uns geerntet wird (Erdbeere und Kirsche im Sommer, Apfel, Birne und Kürbis im Herbst, Grünkohl im Winter, Spargel im Frühling).",
+   "note": {
+    "mistake": "Kinder meinen, alles Obst werde im Sommer geerntet, weil es im Supermarkt das ganze Jahr Erdbeeren gibt. Beim Sortieren legen sie die Wassermelone zum Gemüse, weil sie groß ist und auf dem Feld wächst, und die Zwiebel zum Obst, weil sie rund ist wie ein Apfel.",
+    "words": "Sag: „Im Supermarkt gibt es vieles das ganze Jahr. Auf dem Feld bei uns wächst es nur zu seiner Zeit.“ Frage: „Wann pflücken wir bei uns Erdbeeren vom Feld?“ Zum Sortieren: „Ist es süß und wächst meist an einem Baum oder Strauch? Dann ist es meist Obst.“",
+    "watch": "Das leichtere Erntekalender-Blatt fragt nur Sommer oder Herbst, das Blatt für alle alle vier Jahreszeiten mit Grünkohl und Spargel, das schwerere hat dazu eine Frage zu frischen Erdbeeren. Das Obst-und-Gemüse-Blatt hat auf dem leichteren vier, auf dem Blatt für alle sechs und auf dem schwereren acht Bilder. Achte bei Allergien darauf, dass niemand vom mitgebrachten Obst probieren muss."
+   },
+   "routine": "Tag 1: Du bringst einen Korb mit Äpfeln, Birnen, einem Kürbis, Karotten und Kartoffeln mit. Die Kinder fühlen, riechen und sortieren: Obst oder Gemüse? Ihr schneidet einen Apfel quer auf und findet den Stern mit den Kernen. Tag 2: Auf dem Blatt kreuzen die Kinder an, wann bei uns geerntet wird, und verbinden Obst und Gemüse mit seiner Gruppe; zum Schluss malt jedes Kind seinen Erntekorb."
+  },
+  "K:seasons": {
+   "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
+   "objective": "Die Kinder beschreiben, wie ein Baum durch die vier Jahreszeiten aussieht, und ordnen Tieren zu, wie sie den Winter verbringen (Zugvögel ziehen in den Süden, Igel und Fledermaus halten Winterschlaf, Eichhörnchen und Dachs Winterruhe, andere bleiben wach).",
+   "note": {
+    "mistake": "Kinder sagen, alle Vögel flögen im Winter weg; Elster und Meise bleiben da. Winterschlaf und Winterruhe halten sie für dasselbe: Der Igel schläft tief bis zum Frühling, das Eichhörnchen wacht auf und holt sich Nüsse aus seinem Versteck. Den Grund des Wegziehens erklären sie mit der Kälte statt mit dem fehlenden Futter.",
+    "words": "Sag: „Störche ziehen weg, weil sie im Winter hier kein Futter finden.“ Frage: „Wacht das Tier im Winter manchmal auf und frisst?“ Zum Baum: „Was passiert mit den Blättern im Herbst? Wann kommen sie wieder?“",
+    "watch": "Das leichtere Blatt fragt nur „fliegt weg“ oder „bleibt hier“, das Blatt für alle unterscheidet Zug in den Süden, Winterschlaf und Winterruhe, das schwerere hat zusätzlich „bleibt wach“ für Tiere, die den Winter wach verbringen. Findet ein Kind im Herbst einen Igel, gilt: nicht mitnehmen; Hilfe holen nur bei einem verletzten oder sehr kleinen Tier."
+   },
+   "routine": "Tag 1: Ihr spielt „Wer bleibt da?“: Du zeigst Bildkarten von Igel, Schwalbe, Storch, Eichhörnchen, Fuchs und Elster. Bei Zugvögeln fliegen die Kinder mit ausgebreiteten Armen zur Tür, beim Winterschlaf rollen sie sich zusammen, wer wach bleibt, läuft auf der Stelle. Tag 2: Die Kinder kreuzen auf dem Blatt an, wie jedes Tier den Winter verbringt, und zeichnen den Baum in den vier Jahreszeiten."
+  },
+  "1:body-parts": {
+   "title": "Mein Körper: Teile benennen",
+   "objective": "Die Kinder benennen die Teile des Körpers an einer Figur und an sich selbst und schreiben die Namen der Körperteile Buchstabe für Buchstabe auf.",
+   "note": {
+    "mistake": "Kinder verwechseln Ellenbogen und Knie oder Schulter und Hals, wenn die Linie nahe an einer Gelenkstelle endet. Beim Schreiben lassen sie Buchstaben weg, weil sie das Wort nur sprechen („Elbogen“).",
+    "words": "Sag: „Zeig an dir selbst: Wo ist dein Ellenbogen? Wo knickt dein Bein?“ Beim Schreiben: „Sprich das Wort langsam und zähle die Kästchen: Für jeden Buchstaben gibt es eins.“",
+    "watch": "Das Blatt hat für jeden Buchstaben ein Kästchen: Passt die Zahl der Buchstaben nicht, hat das Kind meist ein anderes Wort im Kopf. Manche Kinder möchten nicht auf das Papier gelegt werden; dann nimmt ihr eine Puppe oder dich als Modell."
+   },
+   "routine": "Tag 1: Ein Kind legt sich auf ein großes Packpapier, ein anderes fährt seinen Umriss nach. Gemeinsam schreibt ihr Wortkarten (Kopf, Hals, Schulter, Arm, Ellenbogen, Hand, Bauch, Knie, Bein, Fuß) und klebt sie an die richtige Stelle. Dazu spielt ihr „Kopf, Schulter, Knie und Fuß“. Tag 2: Die Kinder suchen auf dem Blatt jeden nummerierten Körperteil an der Figur und schreiben seinen Namen in die Kästchen."
+  },
+  "1:five-senses": {
+   "title": "Unsere fünf Sinne",
+   "objective": "Die Kinder nennen die fünf Sinne (sehen, hören, riechen, schmecken, fühlen) mit ihren Sinnesorganen und ordnen Dinge dem Sinn zu, mit dem sie sie vor allem wahrnehmen.",
+   "note": {
+    "mistake": "Kinder sagen, man schmecke mit dem Mund und rieche mit dem Mund, und sie kennen die Zunge nicht als Sinnesorgan. Beim Bild eines Kekses wählen sie „sehen“, weil sie ihn ja sehen: Gefragt ist der Sinn, für den das Ding vor allem da ist.",
+    "words": "Sag: „Wir haben fünf Sinne: Mit den Augen sehen wir, mit den Ohren hören wir, mit der Nase riechen wir, mit der Zunge schmecken wir und mit der Haut fühlen wir.“ Frage: „Wofür ist das Ding vor allem da? Zum Anschauen, zum Hören, zum Essen?“",
+    "watch": "Auf beiden Blättern gibt es Bilder, die zu zwei Sinnen passen könnten (zum Beispiel Sand: sehen oder fühlen). Lass das Kind seine Wahl begründen und nimm eine gut begründete Antwort an. Achte an der Schmeckstation auf Allergien und Hygiene: jedes Kind ein eigenes Stück, vorher Hände waschen."
+   },
+   "routine": "Tag 1: Ihr stellt fünf Stationen auf: ein Bilderbuch zum Sehen, eine Rassel hinter einem Tuch zum Hören, eine Zitrone zum Riechen, Apfelstücke zum Schmecken und einen Fühlbeutel. An jeder Station zeigen die Kinder auf das Sinnesorgan, das sie gerade brauchen. Tag 2: Auf den Blättern ziehen die Kinder Linien vom Bild zum Sinn und kreisen bei jedem Bild das passende Sinnesorgan ein."
+  },
+  "1:five-senses#sinne-erforschen": {
+   "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
+   "objective": "Die Kinder erforschen an Stationen mit verbundenen Augen, was sie nur durch Tasten, Riechen, Hören und Schmecken erkennen, halten ihre Beobachtungen in Sätzen fest („Ich höre …“) und merken, dass ein Sinn den anderen hilft.",
+   "note": {
+    "mistake": "Kinder raten, statt genau zu prüfen, und linsen unter der Augenbinde. Beim Riechen halten sie die Nase direkt an die Dose; beim Schreiben bleiben sie bei „Ich sehe etwas“ stehen, ohne zu sagen, was.",
+    "words": "Sag: „Riechen geht so: Mit der Hand die Luft zur Nase fächeln, nicht hineinstecken.“ Frage: „Woran hast du es erkannt? War es hart oder weich, rau oder glatt?“ Beim Schreiben: „Sag mir genau, was du hörst: das Rascheln von Reis? die Uhr?“",
+    "watch": "Jede Augenbinde gehört einem Kind; ein Kind, das die Augen nicht verbinden mag, schließt sie nur. An der Schmeckstation nur Lebensmittel, die alle essen dürfen, und keine Nüsse; frage vorher nach Allergien. Das Blatt hat fünf Satzanfänge: Wer schnell fertig ist, schreibt zu einem Sinn zwei Sachen."
+   },
+   "routine": "Tag 1: Ihr richtet vier Stationen ein: ein Fühlkasten (Schwamm, Löffel, Tannenzapfen), Riechdosen (Zimt, Zitrone, Kaffee), Hördosen mit Reis, Sand und Murmeln und eine Schmeckstation mit Apfel, Brot und Gurke. Die Kinder arbeiten in Paaren, eines hat die Augen verbunden. Tag 2: Die Paare tauschen die Rollen und vergleichen: Was war leicht, was schwer? Tag 3: Die Kinder schreiben auf ihr Blatt, was sie gehört, gesehen, gerochen, geschmeckt und gefühlt haben, und stellen einen Satz vor."
+  },
+  "1:say-no-go-tell": {
+   "title": "Mein Körper gehört mir: Nein sagen",
+   "objective": "Die Kinder wissen, dass ihr Körper ihnen gehört, sagen laut und deutlich Nein, wenn sich eine Berührung oder eine Lage falsch anfühlt, gehen weg und holen sich Hilfe bei einer Person, der sie vertrauen.",
+   "note": {
+    "mistake": "Kinder glauben, sie dürften Erwachsenen oder Verwandten nicht Nein sagen. Manche finden, Hilfe holen sei Petzen. Beim Spielen werden die Szenen schnell albern, und das Nein klingt wie ein Witz.",
+    "words": "Sag: „Dein Körper gehört dir. Wenn sich etwas komisch anfühlt, darfst du Nein sagen, auch zu Erwachsenen.“ Frage: „Wem erzählst du es, wenn du Hilfe brauchst?“ Zum Petzen: „Hilfe holen ist kein Petzen. Petzen will jemandem schaden, Hilfe holen schützt dich.“",
+    "watch": "Das leichtere Blatt lässt die drei Schritte nachspuren, die anderen fragen nach Vertrauenspersonen an drei Orten, das schwerere hat zusätzlich einen Satz zum Beenden: Wenn der erste Erwachsene nicht hilft, erzählt das Kind es einem anderen. Spiele keine Szenen mit Berührungen an echten Körperstellen. Wenn ein Kind etwas Belastendes erzählt, höre ruhig zu, versprich kein Geheimnis und wende dich an die Schulleitung."
+   },
+   "routine": "Tag 1: Ihr übt im Kreis ein lautes „Nein!“ mit fester Stimme und ausgestreckter Hand, erst leise, dann laut. In kleinen Spielszenen (jemand will das Pausenbrot wegnehmen, jemand kitzelt weiter, obwohl das Kind Stopp gesagt hat) üben die Kinder die drei Schritte: Nein sagen, weggehen, Hilfe holen. Tag 2: Auf dem Blatt ordnen die Kinder die drei Schritte und schreiben auf, wem sie in der Schule, in der Pause und zu Hause davon erzählen können."
+  },
+  "K:healthy-food": {
+   "title": "Ein gesundes Frühstück und Pausenbrot",
+   "objective": "Die Kinder unterscheiden Lebensmittel, die sie oft essen sollen, von solchen, die es nur manchmal gibt, und stellen sich ein gesundes Frühstück und eine Brotdose zusammen.",
+   "note": {
+    "mistake": "Kinder sagen „ungesund“ und meinen „verboten“; manche schämen sich dann für ihr Pausenbrot. Saft und Milch halten sie für Durstlöscher wie Wasser. Ein Kind, das Süßes mitbringt, wird von anderen ausgelacht.",
+    "words": "Sag: „Kuchen und Bonbons sind nicht verboten. Wir essen sie nur manchmal, Obst, Gemüse und Brot jeden Tag.“ Frage: „Was macht dich bis zur Pause satt?“ Zum Trinken: „Am meisten trinken wir Wasser.“",
+    "watch": "Die Bilder des Blattes wechseln je Kopie (zum Beispiel Cupcake, Brokkoli, Limonade): Das Blatt kennt nur die zwei Kästen „gesund“ und „ungesund“; besprecht danach, dass es auf die Menge ankommt. Bewerte nie die Brotdose eines einzelnen Kindes vor der Klasse und denke an Allergien und Essensregeln von Familien."
+   },
+   "routine": "Tag 1: Ihr schaut euch die eigenen Brotdosen an, ohne zu bewerten, und sammelt: Was macht lange satt, was ist süß? Gemeinsam bereitet ihr ein Klassenfrühstück mit Vollkornbrot, Käse, Gurke, Apfel und Wasser vor. Tag 2: Auf dem Blatt verbinden die Kinder jedes Lebensmittel mit „gesund“ oder „ungesund“ und malen danach ihre Wunschbrotdose."
+  },
+  "1:nutrition-circle": {
+   "title": "Der Ernährungskreis",
+   "objective": "Die Kinder ordnen Lebensmittel den sieben Feldern des Ernährungskreises zu (Getränke, Gemüse und Obst, Hülsenfrüchte und Nüsse, Getreide und Kartoffeln, Öle und Fette, Milch und Milchprodukte, Fleisch, Fisch und Eier) und sagen, wovon wir viel und wovon wir wenig essen sollen.",
+   "note": {
+    "mistake": "Kinder legen Käse und Joghurt zu Fleisch und Eiern, weil sie aus dem Kühlschrank kommen, und Nüsse zum Obst. Die Kartoffel ordnen sie dem Gemüse zu; im Ernährungskreis steht sie bei Getreide. Dass ein großes Feld bedeutet „viel davon essen“, verstehen manche nicht.",
+    "words": "Sag: „Je größer das Feld, desto mehr davon essen wir. Am meisten trinken wir Wasser.“ Frage: „Woraus wird Käse gemacht? In welches Feld gehört Milch?“ Zur Kartoffel: „Sie macht satt wie Brot und Nudeln. Darum steht sie im Feld von Getreide und Kartoffeln.“",
+    "watch": "Alle Stufen zeigen den Kreis mit sieben nummerierten Feldern: Das leichtere Blatt hat sechs Lebensmittel, das Blatt für alle acht mit Eiern, Öl und Walnüssen, das schwerere fragt zusätzlich, was man am meisten trinkt und wovon man viel oder wenig braucht. Erwähne vegetarische und religiöse Essensregeln wertfrei: Das Feld mit Fleisch kann man auch mit Eiern und Fisch oder Hülsenfrüchten füllen."
+   },
+   "routine": "Tag 1: Du legst auf den Boden einen großen Kreis mit sieben Feldern aus Tüchern oder Papier, nummeriert wie auf dem Blatt. Die Kinder legen Verpackungen und Bildkarten ins passende Feld und vergleichen: Welches Feld ist groß, welches klein? Tag 2: Auf dem Blatt schreiben die Kinder zu jedem Lebensmittel die Zahl seines Feldes; danach legt jedes Kind seine Lieblingsmahlzeit in den Kreis."
+  },
+  "1:healthy-habits": {
+   "title": "Zähne putzen mit KAI",
+   "objective": "Die Kinder putzen ihre Zähne nach der KAI-Reihenfolge (Kauflächen, Außenflächen, Innenflächen), morgens und abends etwa zwei Minuten, und unterscheiden Essen und Trinken, das gut oder schlecht für die Zähne ist.",
+   "note": {
+    "mistake": "Kinder schrubben nur die vorderen Zähne, die sie im Spiegel sehen, und vergessen die Innenflächen. Sie halten die Reihenfolge für egal oder sprechen „KAI“, ohne zu wissen, wofür die Buchstaben stehen. Cola halten manche für harmlos, weil sie flüssig ist und nicht klebt.",
+    "words": "Sag: „K wie Kauflächen, A wie Außenflächen, I wie Innenflächen. Erst kauen, dann außen, dann innen.“ Frage: „Welche Zähne siehst du im Spiegel nicht? Die putzen wir auch.“ Zum Essen: „Was klebt lange an den Zähnen?“",
+    "watch": "Das leichtere Blatt hat die drei Flächen mit Namen zum Ordnen, das Blatt für alle lässt die Fläche ankreuzen und ordnen, das schwerere verlangt Buchstabe und Zahl und Sätze wie „Man putzt etwa zwei Minuten lang“ (richtig). Putzen in der Schule nur mit eigener Zahnbürste und nach Absprache mit den Eltern."
+   },
+   "routine": "Tag 1: Du zeigst an einem großen Gebissmodell oder einem Bild die drei Flächen und putzt mit einer großen Zahnbürste vor: K wie Kauflächen hin und her, A wie Außenflächen in kleinen Kreisen, I wie Innenflächen von Rot nach Weiß. Die Kinder putzen mit dem Finger in der Luft mit und singen dabei. Tag 2: Auf dem Blatt ordnen die Kinder KAI und kreuzen an, was gut für die Zähne ist; danach ordnen sie, was vor, beim und nach dem Putzen kommt."
+  },
+  "K:sleep-play": {
+   "title": "Bewegung, Schlaf und Freizeit",
+   "objective": "Die Kinder ordnen ihr Zubettgehen, unterscheiden Spiele, bei denen sich der ganze Körper bewegt, von ruhigen Beschäftigungen und erklären, warum Schlaf und Bewegung beim Wachsen helfen.",
+   "note": {
+    "mistake": "Kinder zählen Videospiele zur Bewegung, weil die Spielfigur rennt. Beim Zubettgehen ordnen sie nach ihrem eigenen Abend, der anders sein darf, und meinen dann, ihre Reihenfolge sei falsch.",
+    "words": "Sag: „Bewegt sich bei diesem Spiel dein ganzer Körper oder nur deine Finger?“ Zum Schlafen: „Im Schlaf wächst dein Körper und ruht sich aus.“ Bei der Reihenfolge: „Erst baden, dann Schlafanzug, dann ins Bett: So ist es auf dem Blatt. Bei dir kann es anders sein.“",
+    "watch": "Die Bilder wechseln je Stufe (zum Beispiel Puzzle, Lesen, Radfahren, Turnen); auf dem schwereren Blatt malen die Kinder sich zusätzlich schlafend. Frage nicht nach Bettzeiten einzelner Kinder vor der Klasse: Familien leben verschieden."
+   },
+   "routine": "Tag 1: Ihr macht eine Bewegungspause mit Hüpfen, Balancieren und Tanzen und fühlt danach den Herzschlag. Dann legt ihr euch eine Minute ganz ruhig hin und vergleicht. Im Kreis erzählen die Kinder, was sie abends vor dem Schlafen machen. Tag 2: Die Kinder schneiden die Bilder für das Zubettgehen aus, kleben sie in ihrer Reihenfolge auf und kreisen die Spiele ein, bei denen sich der ganze Körper bewegt."
+  },
+  "1:my-day": {
+   "title": "Mein Tag: morgens, mittags, abends",
+   "objective": "Die Kinder ordnen die Teile ihres Tages (aufstehen, frühstücken, Schule, nachmittags spielen, schlafen gehen) und sagen, was morgens, mittags, nachmittags und abends geschieht.",
+   "note": {
+    "mistake": "Kinder ordnen nach ihrem Lieblingsteil des Tages statt nach der Zeit. „Mittags“ und „nachmittags“ verwechseln sie, und das Abendbrot setzen sie vor die Schule, weil es ein Essen ist wie das Frühstück.",
+    "words": "Sag: „Was machst du, gleich nachdem du aufgestanden bist? Und was ganz zum Schluss?“ Frage: „Ist es da hell oder dunkel draußen?“ Zum Streifen: „Die Sonne zeigt, was gerade dran ist.“",
+    "watch": "Das leichtere Blatt hat vier Bilder zum Ordnen, das Blatt für alle fünf und Sätze zu morgens und abends, das schwerere lässt die Kinder ihren eigenen Schultag zu vier Tageszeiten malen und beschreiben. Unser Tag zeigt den Tag der Klasse; die Sonne geht nur weiter, wenn ein Mensch sie antippt, nie nach der Uhr."
+   },
+   "routine": "Tag 1: Ihr baut am Whiteboard mit Unser Tag den Tagesstreifen der Klasse aus Bildkarten (Ankommen, Morgenkreis, Pause und so weiter); die Sonne wandert im Lauf des Tages weiter, ein Kind tippt sie an. Dann legt ihr mit großen Bildkarten den Tag eines Kindes von morgens bis abends in eine Reihe auf den Boden. Tag 2: Die Kinder schreiben auf ihrem Blatt die Reihenfolge und kreuzen bei Sätzen an: morgens oder abends?"
+  },
+  "K:seasons#jahreskreis": {
+   "title": "Woche, Monat, Jahr: der Jahreskreis",
+   "objective": "Die Kinder legen die vier Jahreszeiten in ihrer Reihenfolge im Kreis, ordnen ihnen typische Bilder zu und wissen, dass auf jede Jahreszeit die nächste folgt und das Jahr wieder von vorn beginnt.",
+   "note": {
+    "mistake": "Kinder halten das Jahr für eine Linie mit Anfang und Ende und wissen nicht, was nach dem Winter kommt. Auf der Jahreszeitenuhr zeichnen sie die Zeichen gegen die Richtung ein. Manche ordnen den Herbst dem Winter zu, weil es kalt wird.",
+    "words": "Sag: „Nach dem Winter kommt wieder der Frühling. Das Jahr ist wie ein Kreis.“ Frage: „Welche Jahreszeit kommt nach dem Sommer? Was siehst du dann draußen?“ An der Uhr: „Folge dem Pfeil: Was kommt als Nächstes?“",
+    "watch": "Auf der Jahreszeitenuhr steht eine Jahreszeit schon da: Die Kinder müssen von ihr aus in Pfeilrichtung weiterzeichnen. Das Zuordnungsblatt hat auf dem leichteren vier, auf dem Blatt für alle acht und auf dem schwereren zwölf Bilder. Hänge den Jahreskreis der Klasse auf und lass die Kinder jeden Monat den Zeiger weiterstellen."
+   },
+   "routine": "Tag 1: Ihr legt mit Seilen einen großen Kreis auf den Boden und teilt ihn in vier Teile. Die Kinder legen die zwölf Monatskarten der Reihe nach hinein, legen Bilder zu jeder Jahreszeit dazu (Schlitten, Blüte, Badehose, Kürbis) und stellen sich bei ihrem Geburtstagsmonat auf. Gemeinsam lauft ihr einmal im Kreis durch das Jahr. Tag 2: Die Kinder verbinden auf dem Blatt jedes Bild mit seiner Jahreszeit und zeichnen auf der Jahreszeitenuhr die fehlenden Zeichen ein."
+  },
+  "1:festivals-of-the-year": {
+   "title": "Feste im Jahreslauf",
+   "objective": "Die Kinder erkennen Feste des Schuljahres (Erntedank, Sankt Martin, Nikolaus, Weihnachten, Fasching, Ostern), ordnen sie in ihre Reihenfolge ab den Sommerferien und erzählen von einem Fest ihrer Familie.",
+   "note": {
+    "mistake": "Kinder ordnen Weihnachten an den Anfang, weil das Kalenderjahr im Januar beginnt, das Schuljahr aber nach den Sommerferien. Nikolaus und Weihnachten halten sie für denselben Tag. Ein Kind, dessen Familie andere Feste feiert, fühlt sich ausgeschlossen.",
+    "words": "Sag: „Unser Schuljahr beginnt nach den Sommerferien. Welches Fest kommt dann zuerst?“ Frage: „Was feiert deine Familie, und wann im Jahr ist das?“ Zum Nikolaus: „Der Nikolaustag ist am 6. Dezember, Weihnachten kommt danach.“",
+    "watch": "Das leichtere Blatt verbindet vier Feste mit Bildern, das Blatt für alle ordnet fünf, das schwerere sechs und fragt nach dem Geburtstagsmonat. Die Reihenfolge auf dem Blatt beginnt mit Erntedank. Das Familienfest darf jedes Fest sein, auch ein Geburtstag; kein Kind muss über Religion sprechen."
+   },
+   "routine": "Tag 1: Ihr hängt eine Wäscheleine quer durch die Klasse, das Schuljahr beginnt links mit den Sommerferien. Die Kinder hängen Bilder der Feste in der richtigen Reihenfolge auf und erzählen, was sie an diesem Fest machen. Fragt dabei auch nach Festen anderer Religionen und Kulturen, die Kinder der Klasse feiern, und hängt sie an ihre Stelle. Tag 2: Die Kinder ordnen auf dem Blatt die Feste und malen ein Fest ihrer Familie."
+  },
+  "1:my-timeline": {
+   "title": "Meine Zeitleiste: von der Geburt bis heute",
+   "objective": "Die Kinder ordnen die Abschnitte eines Lebens (Baby, Kindergartenkind, Schulkind, Erwachsener, alter Mensch) auf einer Zeitleiste und zeigen ihr eigenes Leben vom Baby bis heute.",
+   "note": {
+    "mistake": "Kinder ordnen nach Körpergröße statt nach Alter oder setzen den Erwachsenen ans Ende, ohne den alten Menschen zu kennen. Manche denken, die Zeitleiste müsse für alle gleich lang sein.",
+    "words": "Sag: „Auf der Zeitleiste steht links, was früher war, rechts, was später kommt.“ Frage: „Was konntest du als Baby noch nicht? Was kannst du heute?“",
+    "watch": "Das leichtere Blatt hat vier Lebensabschnitte, das Blatt für alle fünf mit dem alten Menschen und fragt, welches Bild heute passt; auf dem schwereren malt das Kind sich viermal und schreibt sein Alter dazu. Nicht jede Familie hat Babyfotos, manche Kinder sind in einer Pflegefamilie oder adoptiert: Fotos sind freiwillig, ein gemaltes Bild ist genauso gut."
+   },
+   "routine": "Tag 1: Die Kinder bringen, wenn die Familie mag, ein Babyfoto oder einen kleinen Gegenstand aus der Babyzeit mit (Söckchen, Schnuller). Ihr ratet, welches Foto zu wem gehört, und spannt ein Seil als Zeitleiste quer durch die Klasse: links die Geburt, rechts heute. Jedes Kind hängt eine Karte mit seinem Alter beim Laufenlernen, im Kindergarten und heute auf. Tag 2: Die Kinder ordnen auf dem Blatt die Lebensabschnitte und malen sich als Baby und heute."
+  },
+  "1:school-play-long-ago": {
+   "title": "Spielzeug früher und heute",
+   "objective": "Die Kinder vergleichen Spielzeug und Schule früher und heute (Reifen und Stock, Feder und Tinte, eine Schule mit einem Klassenzimmer, Computer und Tablet) und befragen ältere Menschen, womit sie als Kinder gespielt haben.",
+   "note": {
+    "mistake": "Kinder halten „früher“ für die Zeit der Ritter und Dinosaurier und werfen alles Alte zusammen. Manche meinen, früher hätten Kinder gar nicht gespielt. Spielzeug, das es heute noch gibt (Murmeln, Seilspringen), ordnen sie nur „früher“ zu.",
+    "words": "Sag: „Früher heißt hier: als eure Großeltern Kinder waren.“ Frage: „Gibt es das heute noch? Was war damals anders?“ Zur Befragung: „Frag deine Oma oder deinen Opa: Womit hast du gespielt, als du so alt warst wie ich?“",
+    "watch": "Das leichtere Blatt hat nur Bilder mit früher oder heute, das Blatt für alle Bilder und Sätze, das schwerere lässt die Kinder zusätzlich schreiben, in welche Schule sie gehen möchten und warum. Manche Kinder haben keine Großeltern in der Nähe: Ein älterer Mensch aus der Schule oder ein Bilderbuch geht auch."
+   },
+   "routine": "Tag 1: Ihr bittet Großeltern oder ältere Nachbarn um ein altes Spielzeug oder ein Foto aus ihrer Kindheit. Ihr stellt eine kleine Ausstellung auf: Kreisel, Murmeln, Springseil, Holzpuppe neben heutigem Spielzeug. Die Kinder probieren die alten Spiele aus, zum Beispiel Reifen treiben oder Himmel und Hölle. Tag 2: Auf dem Blatt kreisen die Kinder bei jedem Bild und Satz ein: früher oder heute?"
+  },
+  "1:fact-or-fiction": {
+   "title": "Wahr oder erfunden? Sachbuch und Märchen",
+   "objective": "Die Kinder unterscheiden Sätze über Dinge, die es wirklich gibt oder gab, von erfundenen Sätzen, wie sie im Märchen stehen, und wissen, dass ein Sachbuch über echte Dinge informiert.",
+   "note": {
+    "mistake": "Kinder halten alles, was alt ist, für erfunden („Ritter gibt es nicht“). Umgekehrt glauben sie, ein Drache sei echt, weil sie ihn in einem Buch gesehen haben. Sätze in der Vergangenheit verwirren sie, obwohl es Ritter wirklich gab.",
+    "words": "Sag: „Ritter gab es wirklich, vor langer Zeit. Einen Drachen gab es nie.“ Frage: „Kann das in echt passieren? Hast du das schon einmal gesehen, oder kann es nur im Märchen sein?“",
+    "watch": "Das leichtere Blatt hat Sätze über Tiere, das Blatt für alle Sätze über Burgen, Ritter, Könige und Märchen, das schwerere mischt beides; auf dem schwereren schreiben die Kinder selbst einen erfundenen und einen wahren Satz. Höre bei den eigenen Sätzen genau hin: Ein Satz wie „Mein Hund kann sprechen“ ist erfunden, auch wenn das Kind es gern hätte."
+   },
+   "routine": "Tag 1: Du legst ein Sachbuch über Burgen oder Tiere und ein Märchenbuch nebeneinander. Du liest aus beiden je zwei Sätze vor, die Kinder halten eine grüne Karte für „gibt es wirklich“ oder eine rote für „ist erfunden“ hoch. Gemeinsam sammelt ihr, woran man ein Sachbuch erkennt (Fotos, Erklärungen, Inhaltsverzeichnis). Tag 2: Die Kinder kreuzen auf dem Blatt jeden Satz an und malen ein Märchentier oder eine Burg."
+  },
+  "1:spring-flowers": {
+   "title": "Frühblüher erkennen",
+   "objective": "Die Kinder erkennen Schneeglöckchen, Krokus, Osterglocke und Tulpe, benennen die Teile einer Zwiebelpflanze und erklären, dass die Zwiebel Nahrung speichert und die Blume darum so früh blühen kann.",
+   "note": {
+    "mistake": "Kinder verwechseln Krokus und Tulpe oder nennen jede gelbe Blume Osterglocke. Die Zwiebel halten sie für eine Frucht oder für die Wurzel; die Wurzeln sind aber die feinen Fäden unten an der Zwiebel.",
+    "words": "Sag: „In der Zwiebel ist Nahrung für die Pflanze gespeichert. Darum kann sie blühen, wenn es draußen noch kalt ist.“ Frage: „Wo sind die Wurzeln? Was ist die Zwiebel?“ Zum Erkennen: „Das Schneeglöckchen ist weiß und hängt wie eine Glocke.“",
+    "watch": "Das leichtere Blatt verbindet vier Blumen mit ihren Namen, das Blatt für alle beschriftet zusätzlich die Zwiebelpflanze, das schwerere lässt die Namen schreiben und fragt, warum diese Blumen so früh blühen. Zwiebeln von Tulpen und Osterglocken sind giftig: Die Kinder fassen sie nur mit Handschuhen an oder waschen danach die Hände, und niemand nimmt sie in den Mund. Schneeglöckchen am Standort stehen lassen."
+   },
+   "routine": "Tag 1: Ihr sucht auf dem Schulhof oder in einem Park Frühblüher, ohne sie zu pflücken. Danach schneidest du vor den Augen der Klasse eine Küchenzwiebel und eine Tulpenzwiebel aus dem Gartenmarkt der Länge nach auf: Die Kinder sehen die Schichten und darin die kleine Pflanze. Ihr setzt Zwiebeln in einen Topf und stellt ihn ans Fenster. Tag 2: Die Kinder verbinden auf dem Blatt Blume und Namen und beschriften die Zwiebelpflanze."
+  },
+  "1:plant-parts": {
+   "title": "Die Teile einer Pflanze",
+   "objective": "Die Kinder benennen Wurzel, Stängel, Blatt und Blüte, dazu Frucht und Samen, und sagen, wozu jeder Teil der Pflanze da ist.",
+   "note": {
+    "mistake": "Kinder nennen den Stängel „Stamm“ und denken, die Pflanze trinke durch die Blätter. Frucht und Samen verwechseln sie oder halten den Samen für eine kleine Blüte.",
+    "words": "Sag: „Die Wurzel holt Wasser aus der Erde und hält die Pflanze fest. Der Stängel bringt das Wasser nach oben.“ Frage: „Wo steckt der Samen, aus dem eine neue Pflanze wird?“ Am gefärbten Stängel: „Wie ist die Farbe in die Blüte gekommen?“",
+    "watch": "Das leichtere Blatt hat vier Wörter im Kasten, das Blatt für alle sechs mit Frucht und Samen, auf dem schwereren schreiben die Kinder die Namen ohne Wörterkasten. Achte darauf, dass die Kinder der Linie von der Zahl bis zur Pflanze folgen und nicht nach der Lage raten."
+   },
+   "routine": "Tag 1: Jedes Paar bekommt eine ganze Pflanze mit Wurzeln (zum Beispiel ein Gänseblümchen mit Erde oder eine Topfkräuterpflanze, die ihr danach wieder einpflanzt). Mit der Lupe suchen die Kinder Wurzel, Stängel, Blätter und Blüte; du stellst einen weißen Blumenstängel in gefärbtes Wasser, damit die Klasse am nächsten Tag sieht, wie das Wasser nach oben steigt. Tag 2: Ihr schaut euch die gefärbte Blüte an, dann beschriften die Kinder die Pflanze auf dem Blatt."
+  },
+  "K:seed-journal": {
+   "title": "Bohnen keimen lassen und beobachten",
+   "objective": "Die Kinder lassen Bohnen keimen, beobachten über zwei Wochen, wie Wurzel, Spross und Blätter wachsen, und halten in einem Bohnen-Tagebuch fest, was sich ändert.",
+   "note": {
+    "mistake": "Kinder gießen zu viel, bis die Bohne schimmelt, oder vergessen das Papier, bis es trocken ist. Beim Malen zeichnen sie eine fertige Pflanze, die sie erwarten, statt der, die sie sehen. Manche sind traurig, wenn ihre Bohne nicht keimt, und halten das für ihren Fehler.",
+    "words": "Sag: „Male genau das, was du heute siehst, auch wenn es nur eine kleine Wurzel ist.“ Frage: „Was ist zuerst gewachsen: die Wurzel oder der grüne Spross? Ist es größer als beim letzten Mal?“ Wenn eine Bohne nicht keimt: „Nicht jeder Samen keimt. Das gehört zum Versuch.“",
+    "watch": "Das leichtere Tagebuch lässt nur Tag und Bild eintragen, das Blatt für alle zusätzlich „größer oder gleich“, das schwerere am Ende die Zahl der Blätter. Rohe Bohnen sind giftig: Kinder dürfen sie nicht essen, nach dem Hantieren Hände waschen. Halte ein paar Ersatzbohnen bereit, damit jedes Kind etwas beobachten kann."
+   },
+   "routine": "Tag 1: Jedes Kind legt eine Feuerbohne an den Rand eines Glases mit feuchtem Küchenpapier, sodass es die Bohne von außen sieht; die Gläser stehen hell, aber nicht in der prallen Sonne. Ihr klebt einen Namen und das Datum auf. Tag 2 (nach einigen Tagen): Die Kinder messen und malen die erste Wurzel und tragen sie ins Tagebuch ein. Tag 3 (nach etwa zwei Wochen): Ihr vergleicht die Pflanzen, zählt die Blätter und sprecht darüber, warum manche Bohnen nicht gekeimt sind."
+  },
+  "K:plant-needs": {
+   "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen",
+   "objective": "Die Kinder säen Kresse in drei Töpfe, verändern nur eine Bedingung (kein Licht, kein Wasser, beides) und erkennen nach einer Woche, dass Pflanzen Licht und Wasser zum Wachsen brauchen.",
+   "note": {
+    "mistake": "Kinder ändern mehr als eine Sache, zum Beispiel stellen sie Topf A dunkel und gießen ihn nicht. Die Kresse aus dem Schrank halten sie für „gut gewachsen“, weil sie lang ist; sie ist aber gelb und dünn, weil ihr das Licht fehlt. Manche Vermutungen werden nachträglich „verbessert“.",
+    "words": "Sag: „Wir ändern immer nur eine Sache. Sonst wissen wir nicht, was gefehlt hat.“ Frage: „Ist lang und gelb gesund? Welche Kresse würdest du essen?“ Zur Vermutung: „Deine Vermutung darf falsch sein. Forscher prüfen ihre Vermutung.“",
+    "watch": "Das leichtere Blatt fragt nach der Vermutung und dem Ergebnis, das Blatt für alle lässt bei jedem Topf Licht und Wasser ankreuzen, das schwerere ist ein Versuchsprotokoll mit Tag 1, Tag 4 und Tag 7. Das Bildblatt „Was Pflanzen zum Wachsen brauchen“ übt dasselbe an Bildern. Die gesunde Kresse darf die Klasse am Ende auf Brot essen."
+   },
+   "routine": "Tag 1: Ihr sät Kresse auf feuchte Watte in drei Schalen: Topf A kommt in einen dunklen Schrank und wird gegossen, Topf B steht am Fenster und wird nicht gegossen, Topf C steht am Fenster und wird gegossen. Jedes Kind kreuzt seine Vermutung an. Tag 2 (nach einer Woche): Ihr holt Topf A aus dem Schrank und vergleicht alle drei: gelb, lang und dünn, welk und vertrocknet, grün und kräftig. Die Kinder verbinden auf dem Blatt jeden Topf mit dem Ergebnis."
+  },
+  "1:pet-care": {
+   "title": "Haustiere richtig pflegen",
+   "objective": "Die Kinder sagen, was Hund, Katze, Kaninchen und Goldfisch zum Leben brauchen, wie oft etwas erledigt werden muss (jeden Tag oder einmal in der Woche), und führen eine Woche lang einen Pflegeplan.",
+   "note": {
+    "mistake": "Kinder denken, ein Kaninchen lebe gern allein in einem kleinen Käfig und fresse vor allem Karotten. Einen Goldfisch halten sie für ein Spielzeug im Glas. Die Pflege sehen sie als Aufgabe der Eltern.",
+    "words": "Sag: „Ein Tier ist kein Spielzeug. Es braucht jeden Tag frisches Wasser, Futter und jemanden, der nachsieht, ob es ihm gut geht.“ Frage: „Was muss man jeden Tag machen, was einmal in der Woche?“ Zum Kaninchen: „Kaninchen leben nicht gern allein. Sie fressen vor allem Heu.“",
+    "watch": "Das leichtere Blatt verbindet vier Tiere mit ihrem Bedarf, das Blatt für alle hat einen Wochenplan für ein Tier, auf dem schwereren schreibt das Kind seinen eigenen Pflegeplan. Kinder ohne Haustier wählen ein Tier, das sie gern hätten. Ein Tierbesuch nur nach Absprache mit Schulleitung und Eltern und mit Blick auf Allergien und Angst vor Tieren."
+   },
+   "routine": "Tag 1: Ihr bekommt Besuch von einem ruhigen Haustier einer Familie oder schaut einen Kaninchenstall mit Heu, Wassernapf und Unterschlupf an, den du aufbaust. Die Kinder sammeln: Was braucht das Tier jeden Tag, was einmal in der Woche? Tag 2: Auf dem Blatt kreuzen die Kinder an, wie oft eine Aufgabe nötig ist, und legen einen Pflegeplan an, den sie eine Woche lang für ein Tier zu Hause oder ein gedachtes Tier abhaken."
+  },
+  "1:dog-cat-body-language": {
+   "title": "Hund und Katze verstehen",
+   "objective": "Die Kinder lesen an der Körpersprache von Hund und Katze, ob das Tier sich freut, warnt oder Angst hat, und wissen, wie sie sich einem fremden Tier gegenüber sicher verhalten.",
+   "note": {
+    "mistake": "Kinder halten ein Knurren oder das Fauchen einer Katze für ein Spiel. Sie laufen auf fremde Hunde zu, umarmen sie oder stören sie beim Fressen. Wenn ein Hund auf sie zurennt, laufen sie schreiend weg.",
+    "words": "Sag: „Ich frage immer zuerst den Besitzer, bevor ich einen fremden Hund streichle.“ Frage: „Was zeigt die Katze, wenn sie faucht? Was zeigt der Hund, wenn er knurrt?“ Bei Gefahr: „Bleib still stehen wie ein Baum, schau den Hund nicht an und warte.“",
+    "watch": "Das leichtere Blatt hat drei Hunde-Sätze und Verhaltenssätze, das Blatt für alle sechs Sätze zu Hund und Katze, das schwerere fragt zusätzlich, was das Kind tut, wenn ein fremder Hund auf es zurennt. Kinder mit Angst vor Hunden nicht drängen; sie lernen hier gerade, wie sie sich sicher fühlen können."
+   },
+   "routine": "Tag 1: Ihr spielt Körpersprache: Ein Kind ist ein Hund oder eine Katze und zeigt mit Händen als Ohren und einem Arm als Schwanz ein Gefühl (wedeln, Schwanz einziehen, Ohren anlegen); die anderen raten. Dann übt ihr: Fremden Hund nur nach Fragen streicheln, ruhig stehen bleiben wie ein Baum, wenn ein Hund herläuft, nicht wegrennen. Tag 2: Die Kinder kreuzen auf dem Blatt an, was das Tier zeigt, und prüfen die Sätze zum richtigen Verhalten."
+  },
+  "K:animal-babies": {
+   "title": "Tiere auf dem Bauernhof und ihre Kinder",
+   "objective": "Die Kinder ordnen Bauernhoftieren ihre Tierkinder zu (Kuh und Kalb, Pferd und Fohlen, Schaf und Lamm, Huhn und Küken) und beschreiben, worin Tierkinder ihren Eltern gleichen und worin nicht.",
+   "note": {
+    "mistake": "Kinder nennen alle Tierkinder „Baby“ oder sagen „Kuh-Baby“. Die Raupe ordnen sie nicht dem Schmetterling zu, weil sie ihm nicht ähnlich sieht. Fohlen und Kalb verwechseln sie.",
+    "words": "Sag: „Das Kind der Kuh heißt Kalb, das Kind des Pferdes Fohlen.“ Frage: „Was hat das Fohlen schon wie seine Mutter, und was ist anders?“ Zur Raupe: „Aus der Raupe wird ein Schmetterling. Sie sieht ganz anders aus als ihre Eltern.“",
+    "watch": "Das leichtere Blatt hat vier Paare, das Blatt für alle fünf mit Huhn und Küken. Die Raupe ist ein Sonderfall: Sie sieht dem Schmetterling nicht ähnlich und gehört trotzdem dazu. Beim Hofbesuch Hände waschen und die Hofregeln beachten."
+   },
+   "routine": "Tag 1: Ihr besucht einen Bauernhof oder Kinderbauernhof, oder du zeigst Fotos und kurze Filme. Die Kinder sammeln die Namen der Tierkinder auf Wortkarten und spielen Tiermemory: Ein Kind ahmt die Mutter nach, ein anderes das passende Kind. Tag 2: Auf dem Blatt verbinden die Kinder jedes erwachsene Tier mit seinem Tierkind und sagen bei einem Paar, was gleich und was anders ist."
+  },
+  "1:animal-products": {
+   "title": "Was uns die Tiere geben",
+   "objective": "Die Kinder ordnen zu, was uns die Tiere geben (Milch, Butter und Joghurt von der Kuh, Eier vom Huhn, Wolle vom Schaf, Honig von der Biene, Schinken vom Schwein), und legen eine Kette vom Tier auf den Teller.",
+   "note": {
+    "mistake": "Kinder meinen, Milch komme aus dem Supermarkt oder Eier von jedem Vogel im Garten. Butter und Käse kennen sie nicht als Milchprodukte. Manche denken, Wolle wachse an Pflanzen wie Baumwolle.",
+    "words": "Sag: „Butter, Käse und Joghurt werden aus Milch gemacht. Die Milch kommt von der Kuh.“ Frage: „Was frisst die Kuh, damit sie Milch geben kann?“ Bei der Kette: „Was kommt zuerst: die Blume, die Biene oder der Honig?“",
+    "watch": "Das leichtere Blatt verbindet vier Tiere mit ihren Gaben, das Blatt für alle hat sechs Lebensmittel und die Frage nach der Wolle, auf dem schwereren ordnen die Kinder zwei Ketten vom Futter des Tieres bis zum Lebensmittel. Denke an vegane, vegetarische und religiöse Essensregeln: Die Butter ist ein Angebot, niemand muss probieren; bei Milchallergie gibt es Brot ohne Butter."
+   },
+   "routine": "Tag 1: Du bringst Milch, Butter, Käse, ein Ei, Honig und ein Wollknäuel mit. Die Kinder raten, von welchem Tier es kommt, und legen die Dinge zu Tierbildern. Ihr schüttelt Sahne in einem gut verschlossenen Glas, bis Butter entsteht, und probiert sie auf Brot. Tag 2: Auf dem Blatt kreuzen die Kinder an, von welchem Tier es kommt, und ordnen, wie aus Gras über Kuh und Milch der Käse wird."
+  },
+  "1:family-generations": {
+   "title": "Familien sind verschieden",
+   "objective": "Die Kinder lesen einen Stammbaum über drei Generationen, tragen Namen nach Hinweisen ein und zeichnen die Menschen, die ihnen wichtig sind.",
+   "note": {
+    "mistake": "Kinder lesen einen Hinweis wie „Paul ist Annas Papa“ und schreiben Paul in Annas Feld, statt eine Reihe höher. Tante und Oma verwechseln sie, weil beide Frauen in der älteren Reihe sein könnten. Manche fühlen sich ausgeschlossen, wenn ihre Familie anders aussieht als die auf dem Blatt.",
+    "words": "Sag: „Oben im Stammbaum stehen die Ältesten, unten die Jüngsten.“ Frage: „Um welches Kind geht es? Wo steht es? Sein Papa steht eine Reihe darüber.“ Zur Vorlage: „Male, wer dir wichtig ist, auch eine Nachbarin oder einen Freund.“",
+    "watch": "Das leichtere Blatt hat zwei Hinweise, das Blatt für alle vier, das schwerere fünf. Die Vorlage für den eigenen Stammbaum ist offen: Kein Kind muss Mutter und Vater eintragen, jedes Kind zeichnet, wen es möchte, und niemand fragt vor der Klasse nach Familien."
+   },
+   "routine": "Tag 1: Du zeichnest an der Tafel den Stammbaum einer Bilderbuchfamilie über drei Generationen. Die Kinder sagen, wer zu wem gehört, und ihr sammelt Wörter: Oma, Opa, Tante, Onkel, Cousin, Geschwister. Dann sprecht ihr darüber, wie verschieden Familien sind. Tag 2: Die Kinder tragen auf dem Blatt die Namen nach den Hinweisen ein und zeichnen auf der Vorlage die Menschen, die ihnen wichtig sind."
+  },
+  "K:wants-needs": {
+   "title": "Was wir brauchen und was wir uns wünschen",
+   "objective": "Die Kinder unterscheiden Bedürfnisse, ohne die man nicht gut leben kann (Essen, Wasser, Kleidung, ein Zuhause), von Wünschen, die schön, aber nicht nötig sind (Spielzeug, Fernseher, Süßigkeiten).",
+   "note": {
+    "mistake": "Kinder ordnen alles, was sie sehr gern haben, den Bedürfnissen zu („Ich brauche meinen Fernseher“). Kleidung halten sie für einen Wunsch, weil sie an neue Lieblingskleidung denken. Manche schämen sich, weil sie zu Hause wenig Spielzeug haben.",
+    "words": "Sag: „Ein Bedürfnis brauchst du, um gesund zu leben. Einen Wunsch hättest du gern.“ Frage: „Kannst du ohne das leben und gesund bleiben?“ Zur Kleidung: „Etwas zum Anziehen brauchen wir. Die Jacke mit dem Lieblingsbild wünschen wir uns.“",
+    "watch": "Die Bilder wechseln je Stufe; das schwerere Blatt hat acht Bilder, darunter Fahrrad und Bonbons. Achte darauf, dass die Rede über Wünsche nicht zum Vergleich wird, wer zu Hause was hat."
+   },
+   "routine": "Tag 1: Ihr spielt „Die Insel“: Die Klasse strandet auf einer Insel und darf nur sechs Dinge mitnehmen. Aus Bildkarten wählt jede Gruppe sechs aus und begründet die Wahl. Gemeinsam sortiert ihr an der Tafel in zwei Spalten: brauchen wir zum Leben, wünschen wir uns. Tag 2: Die Kinder verbinden auf dem Blatt jedes Bild mit „Bedürfnisse“ oder „Wünsche“ und sprechen über ein Bild, bei dem sie unsicher waren."
+  },
+  "2:pocket-money": {
+   "title": "Einkaufen mit Taschengeld",
+   "objective": "Die Kinder bestimmen Geldbeträge aus Scheinen und Münzen, entscheiden, ob 5 € für einen Einkauf reichen, rechnen aus, was übrig bleibt, und überlegen vor dem Kaufen, ob sie etwas brauchen oder sich wünschen.",
+   "note": {
+    "mistake": "Kinder zählen die Münzen statt ihres Wertes („Das sind drei Münzen, also 3 €“). Beim Rest-Rechnen ziehen sie vom Preis ab statt vom Geld, das sie haben. Manche denken, eine große Münze sei mehr wert als eine kleine: Das 50-Cent-Stück ist größer als das 1-Euro-Stück und trotzdem weniger wert.",
+    "words": "Sag: „Lies auf jeder Münze die Zahl. Fang beim Schein oder bei der größten Münze an und zähle weiter.“ Frage: „Du hast 5 €. Reicht das für beides? Wie viel bleibt dir übrig?“ Vor dem Kauf: „Brauchst du das, oder wünschst du es dir?“",
+    "watch": "Das leichtere Blatt zählt Beträge bis 8 € und fragt „brauche ich“ oder „wünsche ich mir“, das Blatt für alle prüft, ob 5 € reichen, und rechnet den Rest, das schwerere rechnet Einkäufe zusammen und fragt Sätze wie „100 Cent sind 1 Euro“. Die Geldmatte zeigt alle Euro-Münzen und kleine Preise bis 1 Euro; Scheine gibt es dort nicht, die kommen aus dem Spielgeld."
+   },
+   "routine": "Tag 1: Am Whiteboard legt ein Kind mit der Geldmatte einen Preis passend mit Euro-Münzen auf die Matte; die Geldmatte zählt den Betrag mit, und danach fragt sie, ob es auch anders geht. Dann baut ihr mit Spielgeld einen Kaufladen mit Preisschildern auf: Jedes Kind hat 5 € und überlegt vor dem Kaufen, ob das Geld reicht. Tag 2: Die Kinder bearbeiten ihr Blatt und erzählen, wofür sie ihr Geld ausgeben würden und warum."
+  },
+  "2:ad-detective": {
+   "title": "Werbung und Medien in meinem Alltag",
+   "objective": "Die Kinder benennen Medien (Buch, Tablet, Fernsehen, Hörspiel), führen eine Woche lang ein Medientagebuch und prüfen als Werbedetektive, ob ein Werbeversprechen stimmen kann und was Werbung von ihnen will.",
+   "note": {
+    "mistake": "Kinder glauben, was im Fernsehen gezeigt wird, stimme immer, und halten Werbung für eine Information. Ein Versprechen, das möglich klingt („Dieser Saft ist aus Orangen gemacht“), lehnen sie ab, weil es Werbung ist; nicht jede Werbeaussage ist falsch, aber jede will verkaufen.",
+    "words": "Sag: „Werbung will, dass du etwas kaufst. Darum zeigt sie die Dinge oft schöner, als sie sind.“ Frage: „Kann das wirklich passieren? Woher weißt du das?“ Zum Saft: „Das kann stimmen. Trotzdem will die Werbung, dass du ihn kaufst.“",
+    "watch": "Das leichtere Blatt hat die vier Medien und das Medientagebuch, das Blatt für alle zwei Werbeversprechen und Sätze über Werbung, das schwerere drei Versprechen und einen eigenen Satz, was Werbung will. Das Tagebuch bewertet nicht: Wer viel fernsieht, wird nicht getadelt."
+   },
+   "routine": "Tag 1: Du zeigst zwei Werbeanzeigen aus Kinderzeitschriften oder Prospekten. Die Kinder suchen das Versprechen („macht dich stark“, „die schnellsten Schuhe“) und entscheiden mit Daumen hoch oder runter: Kann das stimmen? Ihr sammelt, woran man Werbung erkennt. Tag 2: Die Kinder bearbeiten ihr Blatt; das Medientagebuch nehmen sie mit nach Hause und füllen es eine Woche lang aus."
+  },
+  "K:birds-eye-view": {
+   "title": "Von oben gesehen: Pläne lesen und zeichnen",
+   "objective": "Die Kinder erkennen Dinge von oben, lesen den Plan eines Klassenzimmers mit einer Legende (Tisch, Stuhl, Fenster, Pult), finden Dinge auf dem Plan wieder und zeichnen einen Tisch mit zwei Stühlen von oben.",
+   "note": {
+    "mistake": "Kinder zeichnen Tische und Stühle von der Seite, mit Beinen, auch wenn sie den Plan von oben zeichnen sollen. Links und rechts auf dem Plan vertauschen sie, wenn sie im Raum anders herum sitzen. Die Legende überspringen sie und raten.",
+    "words": "Sag: „Von oben siehst du nur die Platte des Tisches, keine Beine.“ Frage: „Wo ist die Tafel auf dem Plan? Dann ist dort vorn im Raum.“ Zur Legende: „Schau zuerst in die Legende: Welches Zeichen ist der Stuhl?“",
+    "watch": "Das leichtere Blatt verbindet vier Zeichen und zählt Tische und Stühle, das Blatt für alle fragt, wo Dinge im Raum liegen, das schwerere prüft Sätze am Plan und lässt einen Tisch mit zwei Stühlen von oben zeichnen. Die Pläne sind von Blatt zu Blatt anders eingerichtet: Lass die Kinder jeden Satz am Plan nachprüfen, statt sich an ein anderes Blatt zu erinnern."
+   },
+   "routine": "Tag 1: Die Kinder stellen sich auf einen Stuhl und schauen von oben auf einen Tisch mit Becher, Buch und Schere: Was sehen sie jetzt? Dann legt ihr auf dem Boden mit Bauklötzen und Papier euer Klassenzimmer nach und vergleicht mit dem echten Raum. Die Tafel liegt auf dem Plan oben. Tag 2: Die Kinder verbinden auf dem Blatt die Zeichen mit ihrer Bedeutung, zählen Tische und Stühle und ordnen Dinge von der Seite und von oben zu."
+  },
+  "1:city-suburb-town": {
+   "title": "Unser Wohnort: Stadt oder Land?",
+   "objective": "Die Kinder vergleichen Dorf und Stadt (Felder, Kühe und wenige Menschen; hohe Häuser, Straßenbahn und viele Autos), ordnen Orte wie Rathaus, Bücherei und Feuerwehr ihren Aufgaben zu und beschreiben ihren eigenen Wohnort.",
+   "note": {
+    "mistake": "Kinder halten „im Dorf“ für schlechter oder langweiliger als „in der Stadt“ und umgekehrt. Sie meinen, im Dorf gebe es gar keine Autos oder in der Stadt gar keine Wiesen. Das Rathaus kennen viele nicht.",
+    "words": "Sag: „Auf dem Blatt steht ‚eher‘: Es gibt das öfter dort, aber nicht nur dort.“ Frage: „Was gibt es bei uns? Wohnen wir eher in einem Dorf oder in einer Stadt?“ Zum Rathaus: „Dort arbeiten die Bürgermeisterin oder der Bürgermeister und viele, die sich um unseren Ort kümmern.“",
+    "watch": "Das leichtere Blatt hat vier Sätze und lässt den eigenen Ort malen, das Blatt für alle sechs Sätze und vier Orte, das schwerere fünf Orte und die Frage, wo das Kind wohnt. Kinder, die zwischen zwei Wohnorten pendeln, wählen einen."
+   },
+   "routine": "Tag 1: Du zeigst je ein Foto von einem Dorf und einer Stadt, die Kinder sammeln Unterschiede an der Tafel. Danach macht ihr einen kurzen Gang um die Schule und notiert, was es in eurem Ort gibt (Bäckerei, Spielplatz, Bushaltestelle, Kirche, Rathaus). Tag 2: Die Kinder kreuzen auf dem Blatt an, was eher im Dorf und eher in der Stadt zu finden ist, und verbinden die Orte mit dem, was dort passiert."
+  },
+  "2:safe-by-bus": {
+   "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+   "objective": "Die Kinder kennen das Haltestellenschild, warten mit Abstand zum Bordstein, steigen erst ein, wenn die Tür offen ist, halten sich im Bus fest und gehen nach dem Aussteigen erst über die Straße, wenn der Bus weggefahren ist und sie alles sehen können.",
+   "note": {
+    "mistake": "Kinder gehen direkt vor oder hinter dem haltenden Bus über die Straße, weil sie es eilig haben; dort sieht sie der Autofahrer nicht. Sie rennen dem Bus nach, wenn er schon losfährt. Im Bus bleiben sie stehen, ohne sich festzuhalten.",
+    "words": "Sag: „Erst wenn der Bus weggefahren ist, kann ich die Straße sehen, und die Autofahrer sehen mich.“ Frage: „Wo wartest du an der Haltestelle? Wie weit weg vom Bordstein?“ Zum Nachrennen: „Der nächste Bus kommt. Hinterherrennen ist gefährlich.“",
+    "watch": "Das leichtere Blatt fragt nach dem Haltestellenschild und vier Sätzen, das Blatt für alle ordnet vier Schritte und fragt, wann man nach dem Aussteigen über die Straße geht, das schwerere ordnet fünf Schritte mit „hinsetzen oder festhalten“. Kinder, die nie Bus fahren, lernen hier für Ausflüge; sprich auch über die Straßenbahn, wenn es sie bei euch gibt."
+   },
+   "routine": "Tag 1: Ihr baut mit Stühlen einen Bus und mit Kreppband eine Bordsteinkante. Die Kinder spielen die Fahrt: an der Haltestelle mit Abstand warten, nicht drängeln, Ranzen abnehmen, hinsetzen oder festhalten, aussteigen, warten, bis der Bus weg ist. Wer an der Straße wohnt, an der ein Schulbus hält, kann die Haltestelle beschreiben. Tag 2: Die Kinder ordnen auf dem Blatt die Schritte und prüfen die Sätze."
+  },
+  "2:scooter-course": {
+   "title": "Mit dem Roller durch den Parcours",
+   "objective": "Die Kinder fahren einen Roller-Parcours mit fünf Stationen (Slalom, Bremsen an einer Linie, Engstelle, Schulterblick, Handzeichen), wissen, wie sie mit dem Fuß auf der Bremse über dem Hinterrad bremsen, und halten ihre geschafften Stationen auf einer Laufkarte fest.",
+   "note": {
+    "mistake": "Kinder bremsen mit dem Schuh auf dem Boden statt mit der Fußbremse und rutschen über die Linie. Durch die Engstelle fahren sie schnell, um sie hinter sich zu haben. Beim Schulterblick lenken sie mit und fahren eine Kurve.",
+    "words": "Sag: „Bremsen geht mit dem Fuß auf der Bremse über dem Hinterrad.“ An der Engstelle: „Langsam ist hier sicher.“ Zum Schulterblick: „Halte den Lenker gerade und schau nur mit dem Kopf nach hinten.“",
+    "watch": "Das leichtere Blatt verbindet drei Stationen mit ihrem Namen, das Blatt für alle fünf mit dem, was man dort tut, und hat zwei Sätze, das schwerere sechs Sätze zu den Regeln mit dem Roller. Ein Helm ist beim Rollerfahren nicht Pflicht, schützt aber den Kopf: Im Parcours fahren alle mit Helm. Frage vorher, ob die Familien Roller und Helm mitgeben können."
+   },
+   "routine": "Tag 1: Auf dem Schulhof baut ihr mit Hütchen, Kreide und Seilen die fünf Stationen auf. Jedes Kind fährt mit einem Roller und Helm durch den Parcours; du zeigst an jeder Station vor, was zu tun ist. Kinder ohne Roller wechseln sich mit Schulrollern ab. Tag 2: Ihr übt die Stationen ein zweites Mal, dann malen die Kinder auf ihrer Laufkarte aus, was sie geschafft haben, und schreiben, welche Station schwer war."
+  },
+  "2:air-takes-space": {
+   "title": "Luft ist nicht nichts",
+   "objective": "Die Kinder zeigen in Versuchen, dass Luft Platz braucht (das Taschentuch im umgedrehten Glas bleibt trocken, der Ballon in der Flasche wird kaum größer) und dass Luftblasen im Wasser nach oben steigen; sie notieren zuerst ihre Vermutung, dann ihre Beobachtung.",
+   "note": {
+    "mistake": "Kinder kippen das Glas schräg, dann entweicht Luft, Wasser dringt ein, und das Taschentuch wird nass: Sie schließen daraus, Luft sei doch nichts. Beim Ballon pusten sie so fest, dass sie die Erklärung übersehen. Manche „verbessern“ ihre Vermutung nachträglich.",
+    "words": "Sag: „Das Glas ist nicht leer. Es ist voller Luft, und die Luft braucht Platz.“ Frage: „Warum wird der Ballon in der Flasche nicht größer? Was ist schon in der Flasche?“ Zur Vermutung: „Deine Vermutung bleibt stehen, auch wenn es anders kommt. Genau das wollen wir herausfinden.“",
+    "watch": "Das leichtere Blatt hat einen Versuch (das Taschentuch im Glas), das Blatt für alle zwei der drei Versuche, das schwerere alle drei; mach mit der Klasse alle drei. Prüfe vor dem Versuch, dass das Taschentuch fest im Glas sitzt und nicht herausfällt. Wasser verschüttet: Handtücher bereithalten. Ein Ballon aus Latex nur, wenn kein Kind eine Latexallergie hat."
+   },
+   "routine": "Tag 1: Jede Gruppe hat eine durchsichtige Schüssel mit Wasser, ein Glas, ein Taschentuch und eine leere Flasche. Die Kinder knüllen das Taschentuch fest in den Boden des Glases, vermuten, drücken das Glas mit der Öffnung nach unten gerade ins Wasser und ziehen es gerade wieder heraus. Danach kippen sie die Flasche unter Wasser. Tag 2: Du steckst einen Luftballon in eine Flasche und stülpst die Öffnung über den Flaschenhals; einzelne Kinder versuchen, ihn aufzublasen. Die Kinder halten Vermutung und Beobachtung auf dem Blatt fest."
+  },
+  "K:wind-watch": {
+   "title": "Wind ist bewegte Luft",
+   "objective": "Die Kinder beobachten eine Woche lang mit einem Windfähnchen den Wind, unterscheiden windstill, leichten und starken Wind und finden am Ende der Woche den windigsten und den ruhigsten Tag.",
+   "note": {
+    "mistake": "Kinder schauen zu verschiedenen Zeiten und vergleichen dann nicht dasselbe. Leichten und starken Wind unterscheiden sie nach dem Gefühl im Gesicht statt nach dem Fähnchen. An einem Tag ohne Beobachtung tragen sie etwas „Passendes“ ein.",
+    "words": "Sag: „Wir schauen jeden Tag zur gleichen Zeit auf unser Fähnchen.“ Frage: „Hängt das Fähnchen herunter, flattert es ein bisschen oder steht es fast waagrecht?“ Zum fehlenden Tag: „Wenn wir nicht geschaut haben, bleibt das Feld leer.“",
+    "watch": "Das leichtere Blatt hat drei Tage, das Blatt für alle fünf und eine gemalte Fahne, das schwerere dazu den windigsten und den ruhigsten Tag; haben zwei Tage gleich viel Wind, kreisen die Kinder beide ein. Bei Sturm oder Gewitter beobachtet ihr nur durch das Fenster."
+   },
+   "routine": "Tag 1: Jedes Kind bastelt ein Windfähnchen aus einem Stab und einem Streifen Krepppapier, oder ihr befestigt ein Fähnchen der Klasse draußen am Fenster. Ihr spürt Wind mit einem Fächer und pustet Wattebäusche über den Tisch: Wind ist bewegte Luft. Danach schaut ihr jeden Tag zur gleichen Zeit auf das Fähnchen. Tag 2 (am Ende der Woche): Die Kinder kreisen auf ihrem Blatt jeden Tag ein und finden den windigsten und den ruhigsten Tag."
+  },
+  "K:weather-temperature": {
+   "title": "Das Thermometer: Temperatur messen",
+   "objective": "Die Kinder lesen an einem Thermometer mit Legende ab, ob es kalt, warm oder heiß ist, ordnen passende Kleidung zu und zeichnen eine Woche lang das Wetter mit Wettersymbolen auf.",
+   "note": {
+    "mistake": "Kinder lesen am oberen Ende des Thermometers ab statt dort, wo die Säule endet. Sie denken, das Thermometer mache warm oder kalt. Das Thermometer in der Sonne zeigt viel mehr an als das im Schatten, und das halten sie für die Lufttemperatur.",
+    "words": "Sag: „Schau, wo die Säule aufhört. Dort liest du ab.“ Frage: „Was ziehst du an, wenn die Säule so hoch steht?“ Zum Messen: „Wir hängen das Thermometer in den Schatten, sonst misst es die Sonne mit.“",
+    "watch": "Das Thermometer-Blatt und das Wetterprotokoll gibt es je als ein Blatt für alle. Das Protokoll hat Wettersymbole für Sonne, Wolken, Regen, Gewitter, Schnee und Regenbogen; die Kinder zeichnen jeden Tag selbst das passende ein. Glasthermometer nur von dir anfassen lassen."
+   },
+   "routine": "Tag 1: Ihr hängt ein Thermometer draußen in den Schatten und eines ins Klassenzimmer. Die Kinder sehen, wie die rote oder blaue Säule steigt, wenn du das Thermometer kurz in eine Schüssel mit warmem Wasser hältst, und fällt, wenn du es in kaltes Wasser hältst. Gemeinsam lest ihr ab, ob es draußen kalt, warm oder heiß ist, und sucht passende Kleidung aus. Tag 2: Die Kinder kreisen auf dem Blatt zu jedem Thermometer das passende Bild ein und beginnen das Wetterprotokoll für die Woche."
+  },
+  "K:weather-ready": {
+   "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+   "objective": "Die Kinder wissen, was sie bei Gewitter tun (in ein Haus oder ein Auto gehen, nicht unter einen einzelnen Baum, nicht schwimmen), bei Hitze (viel Wasser trinken, mittags in den Schatten, Sonnencreme) und bei Glätte (langsam mit kleinen Schritten, am Geländer festhalten).",
+   "note": {
+    "mistake": "Kinder stellen sich bei Gewitter unter einen großen Baum, weil er vor Regen schützt. Bei Hitze trinken sie erst, wenn sie großen Durst haben. Bei Glätte rennen sie, um schnell wieder im Warmen zu sein.",
+    "words": "Sag: „Bei Gewitter gehe ich in ein Haus oder in ein Auto. Unter einem einzelnen Baum ist es gefährlich, weil der Blitz oft in hohe Dinge einschlägt.“ Zur Hitze: „Trink, bevor du Durst hast.“ Zur Glätte: „Kleine Schritte, langsam, und am Geländer festhalten.“",
+    "watch": "Das leichtere Blatt verbindet drei Regeln mit dem Wetter, das Blatt für alle ordnet sechs Regeln zu, das schwerere prüft sechs Sätze und lässt eine eigene Regel für Glätte schreiben. Bei Gewitter gilt auch: nicht im See oder Freibad baden. Wer im Freien vom Gewitter überrascht wird und kein Haus erreicht, hockt sich mit geschlossenen Füßen hin, weg von Bäumen und Masten."
+   },
+   "routine": "Tag 1: Ihr sammelt Erlebnisse mit Gewitter, Hitze und Glatteis. Zu jedem Wetter hängst du ein Bild an die Tafel, die Kinder legen Regelkarten dazu und spielen sie vor: auf dem Glatteis mit kleinen Schritten gehen, sich bei Hitze in den Schatten setzen. Bei Gewitter zeigst du an einem Bild, warum ein einzelner hoher Baum gefährlich ist. Tag 2: Die Kinder ordnen auf dem Blatt die Regeln dem Wetter zu und kreuzen an, wo man bei Gewitter am sichersten ist."
+  },
+  "2:fire-useful-dangerous": {
+   "title": "Feuer: nützlich und gefährlich",
+   "objective": "Die Kinder unterscheiden, wo Feuer uns hilft (Licht, Wärme, Kochen) und wann es gefährlich ist (eine Kerze ohne Aufsicht, Streichhölzer oder Feuerzeug in Kinderhand), kennen die Kerzenregeln und sehen, dass eine Flamme unter einem Glas ausgeht, weil ihr die Luft fehlt.",
+   "note": {
+    "mistake": "Kinder glauben, wenn es brennt, könnten sie sich unter dem Bett oder im Schrank verstecken. Sie denken, mit Streichhölzern könne man spielen, wenn man vorsichtig ist. Beim Glas über der Kerze sagen sie, das Glas habe die Flamme „erdrückt“.",
+    "words": "Sag: „Wenn es brennt, verstecke ich mich nie. Ich gehe raus, mache die Tür zu und hole Hilfe. Die Feuerwehr ruft man mit der 112.“ Frage: „Was braucht die Flamme, damit sie brennt? Was passiert, wenn das Glas die Luft wegnimmt?“",
+    "watch": "Das leichtere Blatt hat vier Sätze und die Kerze, das Lagerfeuer und den Kamin als Beispiele, das Blatt für alle sechs Sätze und drei Regeln, das schwerere fünf Regeln und die Frage nach der Kerze unter dem Glas. Den Versuch mit dem Glas machst nur du, mit einer Kerze in einer Schale mit Sand, einem Eimer Wasser in der Nähe und weit weg von Papier; kein Kind zündet selbst an."
+   },
+   "routine": "Tag 1: Ihr sitzt im Kreis um eine Kerze, die in einer Schale mit Sand steht; du zündest sie an. Die Kinder beschreiben die Flamme und sammeln, wozu Menschen Feuer brauchen. Du stülpst ein Glas über die Kerze: Die Flamme geht aus. Ihr vereinbart die Kerzenregeln: nur mit Erwachsenen anzünden, nie allein lassen, lange Haare zusammenbinden, weite Ärmel weg von der Flamme. Tag 2: Die Kinder kreuzen auf dem Blatt an, ob Feuer hilft oder gefährlich ist, und prüfen die Regeln."
+  },
+  "2:fire-protection-school": {
+   "title": "Brandschutz in unserer Schule",
+   "objective": "Die Kinder finden in ihrer Schule Rauchmelder, Feuerlöscher, die grünen Notausgang-Schilder und die Sammelstelle, kennen den Ablauf beim Probealarm (alles liegen lassen, ruhig in einer Reihe, dem grünen Schild nach draußen, an der Sammelstelle warten, bis alle gezählt sind) und nehmen nichts mit.",
+   "note": {
+    "mistake": "Kinder packen beim Alarm schnell ihren Ranzen oder laufen zurück, um die Jacke zu holen. Sie rennen und schubsen auf der Treppe. Das Schild mit dem Feuerlöscher halten sie für den Weg nach draußen.",
+    "words": "Sag: „Beim Alarm lässt du alles liegen. Du nimmst nichts mit.“ Frage: „Welche Farbe hat das Schild, das den Weg nach draußen zeigt? Wo treffen wir uns?“ An der Sammelstelle: „Wir bleiben zusammen, bis alle gezählt sind.“",
+    "watch": "Das leichtere Blatt verbindet vier Zeichen mit ihrem Namen und fragt, was man mitnimmt, das Blatt für alle verbindet die Zeichen mit ihrer Aufgabe und ordnet den Probealarm, das schwerere ordnet den Ablauf und prüft fünf Sätze. Kläre vorher mit der Schulleitung den Weg und die Sammelstelle eurer Schule. Kinder, die vor dem lauten Alarm Angst haben, bereite auf den nächsten Probealarm vor."
+   },
+   "routine": "Tag 1: Ihr macht einen Rundgang durch die Schule und sucht Rauchmelder, Feuerlöscher, Notausgänge und den Weg zur Sammelstelle. Jedes Kind darf ein grünes Fluchtweg-Schild zeigen. Auf dem Schulhof stellt ihr euch an der Sammelstelle auf, und du zählst alle. Tag 2: Ihr übt den Weg aus der Klasse nach draußen in Ruhe, danach bearbeiten die Kinder ihr Blatt und zeichnen ihren Fluchtweg."
+  },
+  "2:emergency-call": {
+   "title": "Notruf 112 und erste Hilfe",
+   "objective": "Die Kinder wählen bei Feuer und bei einer schweren Verletzung die 112 und für die Polizei die 110, beantworten die fünf W-Fragen (Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen) und wissen, was bei einer Schürfwunde, einer Beule und Nasenbluten hilft.",
+   "note": {
+    "mistake": "Kinder legen nach dem ersten Satz auf, statt auf Rückfragen zu warten. Sie wissen ihre eigene Adresse nicht. Bei Nasenbluten legen sie den Kopf in den Nacken, dann läuft das Blut in den Rachen. Manche wählen zum Ausprobieren die 112.",
+    "words": "Sag: „Die 112 holt die Feuerwehr und den Rettungsdienst, die 110 die Polizei.“ Frage: „Wo ist es passiert? Was ist passiert?“ Zum Auflegen: „Du legst erst auf, wenn man es dir sagt.“ Zum Nasenbluten: „Kopf nach vorn, Nase zusammendrücken, ein kaltes Tuch in den Nacken.“",
+    "watch": "Das leichtere Blatt fragt die Nummer bei Feuer, verbindet drei kleine Verletzungen mit der Hilfe und lässt die 112 auf ein Telefon malen; das Blatt für alle verbindet die fünf W-Fragen und fragt 112 und 110; das schwerere prüft Sätze und übt den Notruf schriftlich. Mach klar: Die 112 ist kein Spiel, ein Anruf aus Spaß hält Hilfe von anderen ab. Die 112 erreicht man auch von einem Handy ohne Guthaben. Das Üben findet nie an einem eingeschalteten Telefon statt."
+   },
+   "routine": "Tag 1: Mit einem ausgeschalteten Telefon oder einem Papptelefon üben die Kinder in Paaren den Notruf: Ein Kind ist die Leitstelle und fragt, das andere meldet einen Unfall auf dem Schulhof. Die Adresse der Schule steht groß an der Tafel. Du zeigst, wie man bei Nasenbluten den Kopf nach vorn beugt und die Nase zusammendrückt. Tag 2: Die Kinder bearbeiten ihr Blatt und schreiben ihre eigene Adresse auf eine Notfallkarte."
+  },
+  "K:community-helpers": {
+   "title": "Berufe in unserem Ort",
+   "objective": "Die Kinder sagen, was Menschen in Berufen ihres Ortes tun und was sie dafür brauchen, und ordnen Berufe den Bereichen Handwerk, Landwirtschaft, Dienstleistung und Industrie zu.",
+   "note": {
+    "mistake": "Kinder halten nur Berufe für Arbeit, bei denen man etwas baut, und meinen, Pflegerin oder Verkäuferin stellten „nichts“ her und seien darum keine richtigen Berufe. Den Mechaniker ordnen sie der Industrie zu, weil er an Autos arbeitet. Manche denken, ein Beruf gehöre nur zu Männern oder nur zu Frauen.",
+    "words": "Sag: „Bei einer Dienstleistung hilft man anderen, stellt aber nichts her. Das ist genauso wichtig.“ Frage: „Macht die Person etwas mit den Händen in einer Werkstatt, auf dem Feld, in einer Fabrik oder hilft sie Menschen?“ Zu Berufen: „Jeden Beruf können Frauen und Männer lernen.“",
+    "watch": "Das leichtere Blatt verbindet vier Berufe mit ihrer Arbeit, das Blatt für alle ordnet fünf Berufe drei Bereichen zu und fragt, was eine Dienstleistung ist, das schwerere hat sieben Sätze mit dem vierten Bereich Industrie. Das Werkzeug-Blatt der Stunde ordnet Berufen ihr Werkzeug zu. Kinder, deren Eltern keine Arbeit haben, sollen nicht vor der Klasse über den Beruf der Eltern sprechen müssen."
+   },
+   "routine": "Tag 1: Du lädst eine Mutter, einen Vater oder jemanden aus dem Ort ein, der von seinem Beruf erzählt und ein Werkzeug mitbringt, oder ihr besucht die Bäckerei oder die Feuerwehr in der Nähe. Die Kinder stellen vorbereitete Fragen: Was machst du? Was brauchst du dafür? Was stellst du her? Tag 2: Die Kinder verbinden auf dem Blatt Berufe mit ihrer Arbeit und ordnen sie den Bereichen zu."
+  },
+  "2:day-and-night": {
+   "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+   "objective": "Die Kinder unterscheiden Lichtquellen (Sonne, Kerze, Lagerfeuer, Taschenlampe) von Dingen, die nur Licht zurückwerfen (Mond, Spiegel), und erklären Tag und Nacht damit, dass sich die Erde in einem Tag einmal um sich selbst dreht.",
+   "note": {
+    "mistake": "Kinder sagen, der Mond leuchte selbst und die Sonne gehe abends schlafen oder drehe sich um die Erde. Den Spiegel halten sie für eine Lichtquelle, weil er hell glänzt. Bei der Drehung bewegen sie die Lampe statt der Erde.",
+    "words": "Sag: „Eine Lichtquelle leuchtet selbst. Der Mond und der Spiegel werfen nur Licht zurück.“ Frage: „Bewegt sich hier die Sonne oder die Erde?“ Zur Nacht: „Unser Ort zeigt von der Sonne weg. Dann ist bei uns Nacht, auf der anderen Seite der Erde Tag.“",
+    "watch": "Das leichtere Blatt hat sechs Dinge zum Ankreuzen, das Blatt für alle sieben und fragt, warum es Nacht wird, das schwerere prüft Sätze, fragt, wie lange eine Drehung dauert (einen Tag), und lässt die Tagseite gelb malen. Das Tag-und-Nacht-Blatt lässt für Punkte auf der Erde Tag oder Nacht einkreisen. Sprich dabei die Regel an: Nie direkt in die Sonne schauen, auch nicht mit Sonnenbrille."
+   },
+   "routine": "Tag 1: Ihr verdunkelt den Raum. Eine Lampe ist die Sonne, ein Globus oder ein Ball mit einem Klebepunkt für euren Ort ist die Erde. Ein Kind dreht die Erde langsam: Zeigt der Punkt zur Lampe, ist bei uns Tag, zeigt er weg, ist Nacht. Dann vergleicht ihr Dinge, die selbst leuchten, mit Dingen, die nur angeleuchtet glänzen. Tag 2: Die Kinder kreuzen auf dem Blatt an, was eine Lichtquelle ist, und tragen auf dem Erde-Blatt Tag und Nacht ein."
+  },
+  "1:light-through-materials": {
+   "title": "Licht geht durch – oder nicht",
+   "objective": "Die Kinder prüfen mit der Taschenlampe, ob Licht durch ein Material geht, und ordnen Frischhaltefolie und Trinkglas als durchsichtig, Butterbrotpapier als durchscheinend und Pappe, Alufolie und dicken Stoff als undurchsichtig ein.",
+   "note": {
+    "mistake": "Kinder halten Butterbrotpapier für undurchsichtig, weil man durch es nicht hindurchschauen kann, obwohl Licht durchkommt. Alufolie halten sie für durchsichtig, weil sie glänzt. Sie leuchten zu nah oder zu weit und sehen dann keinen Unterschied.",
+    "words": "Sag: „Durchsichtig: Du siehst hindurch. Durchscheinend: Licht kommt durch, aber du siehst nicht klar hindurch. Undurchsichtig: Kein Licht kommt durch.“ Frage: „Wie hell ist die Wand hinter dem Material?“",
+    "watch": "Das leichtere Blatt hat vier Materialien und drei Kästchen zum Anmalen, das Blatt für alle sechs, auf dem schwereren schreiben die Kinder die Fachwörter und testen ein eigenes Ding. Lass die Kinder nicht in die Taschenlampe schauen."
+   },
+   "routine": "Tag 1: Jede Gruppe hat eine Taschenlampe und eine Kiste mit Frischhaltefolie, Butterbrotpapier, Trinkglas, Pappe, Alufolie und dickem Stoff. Die Kinder halten jedes Material vor die Lampe und schauen auf die Wand oder ein weißes Blatt: Kommt alles Licht durch, etwas oder keins? Ihr sortiert die Dinge in drei Kisten. Tag 2: Die Kinder malen auf dem Blatt an, was das Licht macht, und testen ein eigenes Material."
+  },
+  "1:shadows-near-far": {
+   "title": "Wie ein Schatten entsteht",
+   "objective": "Die Kinder erklären, dass ein Schatten entsteht, wo ein Ding das Licht abhält, dass er auf der Seite liegt, die von der Lampe weg zeigt, dass er größer wird, je näher das Ding an der Lampe ist, und dass ihr eigener Schatten morgens lang und mittags kurz ist.",
+   "note": {
+    "mistake": "Kinder zeichnen den Schatten auf die Seite der Lampe oder zwischen Lampe und Ding. Sie denken, ein Ding weiter weg von der Lampe mache einen größeren Schatten, weil es „mehr Platz“ hat. Mittags erwarten sie den längsten Schatten, weil die Sonne dann am stärksten scheint.",
+    "words": "Sag: „Der Schatten liegt immer auf der Seite, die von der Lampe weg zeigt.“ Frage: „Was passiert mit dem Schatten, wenn du näher zur Lampe gehst?“ Draußen: „Steht die Sonne hoch oder tief? Wie lang ist dann dein Schatten?“",
+    "watch": "Das leichtere Blatt fragt zweimal, wo der Schatten richtig liegt, das Blatt für alle dazu, wo der Schatten an der Wand größer ist, und drei Sätze, das schwerere fünf Sätze und den eigenen Schatten morgens und mittags. Beim Schatten-Umfahren draußen gilt: nie in die Sonne schauen."
+   },
+   "routine": "Tag 1: Im verdunkelten Raum leuchtest du mit einer Lampe auf eine Wand. Die Kinder halten eine Figur oder ihre Hand dazwischen, gehen näher zur Lampe und weiter weg und beobachten den Schatten. Dann stellst du einen Becher auf den Tisch und leuchtest von links und von rechts: Wo liegt der Schatten? Tag 2: Draußen umfahren sich die Kinder morgens gegenseitig den Schatten mit Kreide und wiederholen das mittags an derselben Stelle; danach bearbeiten sie das Blatt."
+  },
+  "3:what-magnets-pull": {
+   "title": "Was zieht der Magnet an?",
+   "objective": "Die Kinder vermuten, ob ein Magnet ein Ding anzieht, testen es und finden heraus, dass Magnete Dinge aus Eisen und Stahl anziehen, aber nicht Aluminium, Kunststoff, Holz oder das 20-Cent-Stück.",
+   "note": {
+    "mistake": "Kinder vermuten, ein Magnet ziehe alles aus Metall an, und sind überrascht bei Alufolie und dem 20-Cent-Stück. Das 1-Cent-Stück wird angezogen, das 20-Cent-Stück nicht: Das verwirrt sie, weil beide Geld sind. Sie ändern ihre Vermutung nach dem Test.",
+    "words": "Sag: „Der Magnet zieht Dinge aus Eisen und Stahl an, nicht jedes Metall.“ Frage: „Was haben alle Dinge in der Kiste ‚zieht an‘ gemeinsam?“ Zu den Münzen: „Das 1-Cent-Stück hat innen Stahl. Das 20-Cent-Stück ist aus einem Metall, das der Magnet nicht anzieht.“",
+    "watch": "Das Blatt warnt: Magnete weg von Computern, Tablets und Handys, und nie einen Magneten in den Mund. Kleine starke Magnete sind gefährlich, wenn ein Kind mehrere verschluckt; zähle die Magnete nach der Stunde. Das leichtere Blatt hat wenige Dinge zum Testen, das Blatt für alle lässt am Ende sortieren, das schwerere stellt eine Frage, die das Kind mit seinem Ergebnis beantwortet."
+   },
+   "routine": "Tag 1: Jede Gruppe hat einen Magneten und eine Kiste: Büroklammer, Nagel, Schraube, Alufolie, Holzklotz, Knopf aus Kunststoff, Radiergummi, 1-Cent-Stück, 20-Cent-Stück. Die Kinder kreisen zuerst ihre Vermutung ein und testen dann jedes Ding. Tag 2: Ihr sortiert die Dinge gemeinsam in „zieht an“ und „zieht nicht an“ und sucht nach dem, was die angezogenen Dinge gemeinsam haben. Die Kinder tragen Vermutung und Ergebnis auf dem Blatt ein."
+  },
+  "2:water-is-liquid": {
+   "title": "Wasser ist flüssig",
+   "objective": "Die Kinder zeigen, dass Wasser fließt, sich umfüllen lässt und die Form seines Gefäßes annimmt, ohne mehr oder weniger zu werden, und prüfen, welche Dinge Wasser aufsaugen und welche nicht.",
+   "note": {
+    "mistake": "Kinder sagen, in der breiten Schüssel sei mehr Wasser, weil es mehr Platz einnimmt, oder im hohen Glas, weil es höher steht. Den Regenschirm halten sie für saugfähig, weil er nass wird. Den Tropfen auf Butterbrotpapier erwarten sie im Papier verschwunden.",
+    "words": "Sag: „Es ist das gleiche Wasser. Wir haben nichts dazu- und nichts weggegossen.“ Frage: „Wenn wir es zurück in den Becher gießen, steht es wieder an der gleichen Stelle?“ Zum Saugen: „Ist das Wasser im Ding verschwunden, oder liegt es noch obendrauf?“",
+    "watch": "Das leichtere Blatt fragt nach dem Umfüllen und vier Dingen, das Blatt für alle nach sechs Dingen, dem Tropfen und zwei Sätzen, das schwerere prüft fünf Sätze über Wasser. Halte Lappen bereit und lass verschüttetes Wasser sofort aufwischen, damit niemand ausrutscht."
+   },
+   "routine": "Tag 1: Du füllst vor der Klasse genau einen Messbecher Wasser nacheinander in ein hohes Glas, eine breite Schüssel und eine Flasche und zurück in den Messbecher. Die Kinder sagen vorher, wo mehr Wasser drin ist, und prüfen es am Messbecher. Tag 2: In Gruppen tropfen die Kinder Wasser auf Taschentuch, Schwamm, Teller, Regenjacke und Butterbrotpapier und sortieren: saugt auf oder saugt nicht auf. Danach bearbeiten sie das Blatt."
+  },
+  "2:dissolving": {
+   "title": "Was löst sich in Wasser?",
+   "objective": "Die Kinder rühren Salz, Zucker, Sand, Reis, Steine und Öl in Wasser, unterscheiden, was sich löst und was nicht, sehen, dass Öl oben schwimmt, und bekommen das Salz zurück, indem sie das Wasser verdunsten lassen.",
+   "note": {
+    "mistake": "Kinder sagen, das Salz sei „weg“ oder „kaputt“, wenn es sich löst. Manche probieren das Wasser, um es zu prüfen. Öl halten sie für gelöst, weil es durchsichtig ist. Das Salz wollen sie mit einem Sieb zurückholen.",
+    "words": "Sag: „Das Salz ist noch da, nur so fein verteilt, dass du es nicht mehr siehst.“ Frage: „Wie bekommst du es zurück? Was passiert, wenn das Wasser verdunstet?“ Zum Öl: „Siehst du eine Schicht oben? Dann hat es sich nicht gelöst.“",
+    "watch": "Das leichtere Blatt hat vier Stoffe und die Frage nach dem Öl, das Blatt für alle sechs, das schwerere fragt dazu, wie man das Salz zurückbekommt. Im Sachunterricht wird nichts probiert, was im Versuch war, auch nicht das Zuckerwasser: So lernen die Kinder die Regel für alle Versuche."
+   },
+   "routine": "Tag 1: Jede Gruppe hat sechs durchsichtige Becher mit Wasser, einen Löffel und je einen Teelöffel Salz, Zucker, Sand, Reis, Steinchen und Öl. Die Kinder vermuten, rühren gleich lange um und warten eine Minute. Ein Becher Salzwasser kommt in eine flache Schale auf die Fensterbank. Tag 2 (nach einigen Tagen): Ihr schaut in die Schale, wo nach dem Verdunsten Salzkristalle liegen. Die Kinder tragen ihre Ergebnisse auf dem Blatt ein."
+  },
+  "1:materials-recycling": {
+   "title": "Stoffe mit allen Sinnen untersuchen",
+   "objective": "Die Kinder untersuchen Gegenstände aus Plastik, Metall, Glas, Pappe und Papier mit Händen, Augen und Ohren (hart, biegsam, durchsichtig, klingt hell) und schreiben auf, woraus jedes Ding gemacht ist.",
+   "note": {
+    "mistake": "Kinder halten Pappe und Papier für dasselbe oder ordnen eine Dose dem Plastik zu, weil sie bunt bedruckt ist. Bei Dingen aus zwei Stoffen (Honigglas mit Metalldeckel) suchen sie den einen richtigen und streiten.",
+    "words": "Sag: „Pappe ist dick und fest, Papier ist dünn.“ Frage: „Wie klingt es, wenn du mit dem Löffel klopfst? Kannst du es biegen? Kannst du hindurchschauen?“ Bei zwei Stoffen: „Das Glas ist aus Glas, der Deckel aus Metall. Auf dem Blatt geht es um das Glas.“",
+    "watch": "Das Blatt hat einen Kasten mit fünf Stoffwörtern; die Kinder schreiben das Wort ab. Beim Klopfen auf Glas sanft bleiben, zerbrochenes Glas räumst nur du weg."
+   },
+   "routine": "Tag 1: Ihr baut einen Materialtisch mit einem Marmeladenglas, einem Topf, einem Paket aus Pappe, einer Zahnbürste, einem Briefumschlag und einer Schraube auf. Die Kinder fühlen, klopfen vorsichtig mit einem Löffel, biegen und sagen, woraus jedes Ding ist. Ein Ding aus zwei Stoffen (Glas mit Deckel aus Metall) besprecht ihr gemeinsam. Tag 2: Die Kinder schreiben auf dem Blatt zu jedem Bild den Stoff aus dem Kasten."
+  },
+  "1:ask-a-grown-up": {
+   "title": "Vorsicht: gefährliche Flüssigkeiten",
+   "objective": "Die Kinder unterscheiden Getränke von gefährlichen Flüssigkeiten (Reiniger, Spiritus, Gift für Ungeziefer), kennen die Gefahrenzeichen Totenkopf, Flamme und Ausrufezeichen und wissen: Finger weg, Erwachsene fragen, und sofort Bescheid sagen, wenn man etwas geschluckt hat.",
+   "note": {
+    "mistake": "Kinder halten eine Flüssigkeit für trinkbar, wenn sie bunt ist oder nach Zitrone riecht. Sie riechen an jeder Flasche, um herauszufinden, was drin ist. Wenn sie etwas geschluckt haben, schweigen sie aus Angst vor Ärger.",
+    "words": "Sag: „Was wie Saft aussieht, ist nicht immer Saft. Bei einer fremden Flasche heißt es: Finger weg, Erwachsene fragen.“ Frage: „Was sagt der Totenkopf? Was sagt die Flamme?“ Zum Verschlucken: „Sag es sofort einem Erwachsenen. Du bekommst keinen Ärger.“",
+    "watch": "Das leichtere Blatt hat sechs Flaschen zum Ankreuzen, das Blatt für alle vier und die drei Gefahrenzeichen, das schwerere die Zeichen und fünf Sätze über gefährliche Flüssigkeiten. Bring keine vollen Putzmittel in die Klasse. Hat ein Kind etwas Giftiges geschluckt, ruft ein Erwachsener den Giftnotruf des Bundeslandes oder die 112."
+   },
+   "routine": "Tag 1: Du zeigst leere, gründlich ausgespülte Flaschen von Spülmittel, Reiniger und Spiritus neben einer Saftflasche und suchst mit den Kindern die Gefahrenzeichen. Ihr übt das Sprüchlein „Finger weg, Erwachsene fragen“. Du erzählst, dass Reiniger in eine Saftflasche umgefüllt genau wie Saft aussehen kann. Tag 2: Die Kinder kreuzen auf dem Blatt an, was sie trinken dürfen, und verbinden die Zeichen mit ihrer Bedeutung."
+  },
+  "K:recycling": {
+   "title": "Müll trennen: Welche Tonne?",
+   "objective": "Die Kinder sortieren leere oder aufgebrauchte Dinge in Papier, Verpackung, Biomüll, Glas und Restmüll und wissen, dass Mülltrennung hilft, Stoffe wiederzuverwenden.",
+   "note": {
+    "mistake": "Kinder werfen jedes Plastik in die Verpackung, auch eine kaputte Zahnbürste oder einen Eimer, die keine Verpackung sind. Ein leeres Honigglas kommt bei ihnen in den Restmüll, weil es klebt. Den Saftkarton legen sie zum Papier, weil er aus Pappe aussieht.",
+    "words": "Sag: „In die Verpackungstonne kommen nur Verpackungen: Becher, Dosen, Folien, Saftkartons.“ Frage: „War das eine Verpackung, oder hat man es benutzt, bis es kaputt war?“ Zum Glas: „Das leere Glas kommt in den Glascontainer, auch wenn es noch ein bisschen klebt.“",
+    "watch": "Die Tonnen heißen auf dem Blatt Papier, Verpackung, Biomüll, Glas und Restmüll. Die Farben der Tonnen und manche Regeln sind nicht in jeder Gemeinde gleich: Zeig die Tonnen eures Ortes. Das Linien-Blatt hat auf dem leichteren sechs, auf dem Blatt für alle acht Dinge; das Einkreis-Blatt gibt es als ein Blatt für alle. Sortiert nur sauberen Müll, und waschen danach die Hände."
+   },
+   "routine": "Tag 1: Du stellst fünf beschriftete Kisten oder Körbe in den Farben eurer Gemeinde auf. Die Kinder sortieren sauberen Müll: Zeitung, Joghurtbecher, Bananenschale, leeres Marmeladenglas, kaputte Zahnbürste. Bei Glas besprecht ihr, dass es nach Farben in den Container kommt. Tag 2: Die Kinder ziehen auf dem Blatt Linien zur richtigen Tonne und kreisen auf dem zweiten Blatt die Tonne ein."
+  },
+  "2:avoid-waste": {
+   "title": "Müll vermeiden und wiederverwenden",
+   "objective": "Die Kinder unterscheiden ein Pausenbrot, das Müll macht (Saftpäckchen, Plastikbeutel, Alufolie), von einem ohne Müll (Brotdose, Trinkflasche), wissen, dass der leere Saftkarton in die Gelbe Tonne kommt, und sammeln Ideen für weniger Müll in der Klasse.",
+   "note": {
+    "mistake": "Kinder denken, Müll trennen und Müll vermeiden sei dasselbe. Den Saftkarton legen sie in die Papiertonne. Kinder mit Saftpäckchen fühlen sich angeklagt.",
+    "words": "Sag: „Der beste Müll ist der, der gar nicht entsteht.“ Frage: „Was kannst du jeden Tag wieder benutzen?“ Zum Saftkarton: „Er ist innen mit Folie beschichtet. Darum kommt er in die Gelbe Tonne.“",
+    "watch": "Das leichtere Blatt hat vier Dinge, das Blatt für alle sechs mit Alufolie und die Frage nach der Tonne für den Saftkarton, das schwerere drei Sätze und drei eigene Ideen. Die Ideen richten sich an die Klasse, nicht an einzelne Familien: Was in die Brotdose kommt, entscheiden die Eltern."
+   },
+   "routine": "Tag 1: Ihr sammelt eine Woche lang den Pausenmüll der Klasse in einer durchsichtigen Tüte und wiegt oder betrachtet ihn am Freitag gemeinsam. Die Kinder überlegen, welcher Müll sich vermeiden ließe. Tag 2: Die Kinder kreuzen auf dem Blatt an, was Müll vermeidet, und schreiben Ideen für weniger Müll auf ein Klassenplakat."
+  },
+  "2:save-water-energy": {
+   "title": "Wasser und Strom sparen",
+   "objective": "Die Kinder ordnen Geräten zu, ob sie Strom oder Wasser brauchen, finden Wege, beides zu sparen (Licht aus, Wasserhahn beim Zähneputzen zu, Gerät ganz ausschalten statt Stand-by, duschen statt baden), und kennen die Regel: In die Steckdose kommt nur ein Stecker.",
+   "note": {
+    "mistake": "Kinder denken, ein Gerät im Stand-by sei aus. Den Kühlschrank ordnen sie dem Wasser zu, weil er kalte Getränke enthält. Sie glauben, ein einziger tropfender Hahn mache nichts aus.",
+    "words": "Sag: „Leuchtet ein kleines Lämpchen, braucht das Gerät noch Strom.“ Frage: „Was passiert, wenn du den Stecker ziehst oder den Schalter ganz ausmachst?“ Zur Steckdose: „In die Steckdose kommt nie etwas anderes als ein Stecker.“",
+    "watch": "Das leichtere Blatt hat sechs Geräte, das Blatt für alle sechs andere und die Frage, wie man Strom spart, das schwerere fünf Sätze und das Sparversprechen. Lass die Kinder Stecker nicht selbst aus der Steckdose ziehen; das macht ein Erwachsener am Stecker, nie am Kabel."
+   },
+   "routine": "Tag 1: Ihr geht als Energiedetektive durch die Schule und schreibt auf, wo Licht brennt, obwohl niemand im Raum ist, wo ein Wasserhahn tropft und welche Geräte im Stand-by stehen. Mit einem Messbecher fangt ihr eine Minute lang einen laufenden Wasserhahn auf und seht, wie viel Wasser beim Zähneputzen wegläuft. Tag 2: Die Kinder bearbeiten das Blatt und schreiben ein Sparversprechen für eine Woche."
+  },
+  "1:caring-for-places": {
+   "title": "Unser Schulhof: nutzen und schützen",
+   "objective": "Die Kinder lesen den Plan eines Schulhofs, finden dort Baum, Beet, Sandkasten, Klettergerüst und Bänke, unterscheiden, was einen Ort schützt und was ihm schadet, und schreiben einen Vorschlag für den Klassenrat.",
+   "note": {
+    "mistake": "Kinder finden einen Ort auf dem Plan nicht, weil sie das Bild von der Seite erwarten. Beim Vorschlag schreiben sie nur Verbote („Keiner darf …“) oder Wünsche, die die Schule nicht erfüllen kann („ein Schwimmbad“).",
+    "words": "Sag: „Der Plan zeigt den Schulhof von oben. Jede Zahl steht für einen Ort.“ Frage: „Was können wir selbst tun, damit unser Schulhof schön bleibt?“ Zum Vorschlag: „Schreib, was wir tun wollen, nicht nur, was verboten ist.“",
+    "watch": "Das leichtere Blatt hat drei Fragen zum Plan, das Blatt für alle fünf, das schwerere lässt Bänke und Bäume zählen, prüft drei Sätze und fragt nach einem Vorschlag für den Klassenrat. Das Park-Blatt lässt Veränderungen auf zwei oder drei Bildern einkreisen. Beim Müllsammeln nur mit Handschuhen und Zangen; Scherben, Spritzen und Zigarettenreste fasst kein Kind an, die zeigt es dir."
+   },
+   "routine": "Tag 1: Ihr geht mit einem Klemmbrett über euren Schulhof und haltet fest, was euch gefällt und was kaputt, schmutzig oder zertrampelt ist. Ihr sammelt Müll mit Handschuhen und Greifzangen auf. Tag 2: Mit dem Plan auf dem Blatt üben die Kinder, Orte zu finden; danach vergleichen sie zwei Bilder eines Parks am Morgen und am Abend und schreiben einen Vorschlag für euren Schulhof."
+  },
+  "2:meadow-plants": {
+   "title": "Pflanzen der Wiese bestimmen",
+   "objective": "Die Kinder bestimmen Löwenzahn, Gänseblümchen, Schafgarbe, Spitzwegerich, Klee und Wiesenschaumkraut an Blüte und Blatt und kennen Hahnenfuß und Herbstzeitlose als giftige Pflanzen, die sie nicht anfassen und nicht essen.",
+   "note": {
+    "mistake": "Kinder halten jede gelbe Blume für Löwenzahn, auch den Hahnenfuß. Sie pflücken alles und nehmen es mit. Manche glauben, eine schöne Blume könne nicht giftig sein, und probieren Blüten.",
+    "words": "Sag: „Bei Pflanzen, die du nicht kennst, gilt: nicht anfassen und nicht essen.“ Frage: „Hat die gelbe Blume einen hohlen Stängel mit weißem Saft und viele schmale Blütenblätter? Dann ist es Löwenzahn.“ Zum Spitzwegerich: „Er hat lange, schmale Blätter.“",
+    "watch": "Das leichtere Blatt hat vier Pflanzen und die Frage, was man bei giftigen Pflanzen tut, das Blatt für alle sechs, das schwerere prüft Sätze über Wiesenpflanzen und Giftpflanzen. Die Herbstzeitlose ist sehr giftig, auch der Hahnenfuß ist giftig: Keine der beiden kommt in die Klasse. Nach dem Wiesengang Hände waschen; Kinder mit Allergie gegen Gräser oder Pollen gehen nur nach Absprache mit."
+   },
+   "routine": "Tag 1: Ihr geht auf eine Wiese in der Nähe. Jedes Paar bekommt Bildkarten der sechs Pflanzen und sucht sie, ohne sie auszureißen; nur von Pflanzen, die es dort reichlich gibt, darf ein Paar ein Blatt mitnehmen. Ihr zeigt euch gegenseitig, was ihr gefunden habt. Den Hahnenfuß zeigst du nur von weitem. Tag 2: Die Kinder verbinden auf dem Blatt die Pflanzen mit ihren Namen und schauen sich das Warnfeld an."
+  },
+  "1:habitats-needs": {
+   "title": "Tiere in Wiese und Hecke",
+   "objective": "Die Kinder erkennen Tiere der Wiese und der Hecke an ihren Merkmalen (Igel, Marienkäfer, Schnecke, Spinne, Heuschrecke, Biene, Regenwurm, Rotkehlchen), wissen, dass ein Insekt sechs Beine hat und eine Spinne acht, und ordnen Tiere ihrem Lebensraum zu.",
+   "note": {
+    "mistake": "Kinder zählen die Spinne zu den Insekten, weil sie klein ist und krabbelt. Die Schnecke halten sie für ein Insekt. Beim Fangen drücken sie die Tiere zu fest oder lassen sie zu lange in der Becherlupe.",
+    "words": "Sag: „Ein Insekt hat sechs Beine. Die Spinne hat acht, darum ist sie kein Insekt.“ Frage: „Wie viele Beine zählst du? Hat das Tier Flügel?“ Zum Zurücksetzen: „Wir sind nur zu Besuch. Das Tier kommt genau dorthin zurück, wo es war.“",
+    "watch": "Das leichtere Blatt hat vier Rätsel, das Blatt für alle sechs und die Frage nach den Beinen eines Insekts, das schwerere sortiert acht Tiere in Insekt und kein Insekt. Das Lebensraum-Blatt ordnet Tiere Wald, Wiese, Teich und Meer zu. Bienen und Wespen nicht fangen; ein Kind mit Insektengiftallergie bleibt mit Abstand dabei, und sein Notfallset ist dabei."
+   },
+   "routine": "Tag 1: Ihr sucht auf der Wiese und an der Hecke mit Becherlupen Tiere. Jedes Kind beobachtet ein Tier eine Minute lang und setzt es danach genau dorthin zurück, wo es war. Ihr zählt die Beine von Käfer und Spinne. Tag 2: Die Kinder lösen auf dem Blatt die Rätsel „Wer bin ich?“ und ordnen Tiere ihren Lebensräumen zu."
+  },
+  "2:food-chains": {
+   "title": "Wer frisst wen? Nahrungsketten",
+   "objective": "Die Kinder legen Nahrungsketten, die mit einer Pflanze beginnen (Salat, Schnecke, Igel; Gras, Heuschrecke, Rotkehlchen; Eichel, Maus, Eule), und lesen den Pfeil als „wird gefressen von“.",
+   "note": {
+    "mistake": "Kinder zeichnen den Pfeil vom Fresser zum Futter („die Schnecke frisst den Salat“, also Pfeil zum Salat). Sie beginnen die Kette mit dem größten Tier. Manche vertauschen Fresser und Futter beim Sprechen („Das Gras frisst die Heuschrecke“).",
+    "words": "Sag: „Am Anfang jeder Kette steht eine Pflanze. Der Pfeil zeigt zu dem, der frisst.“ Frage: „Wer wird hier gefressen? Wohin zeigt dann der Pfeil?“ Zum Lesen: „Lies den Pfeil als ‚wird gefressen von‘.“",
+    "watch": "Das leichtere Blatt hat zwei Ketten und die Frage nach dem Pfeil, das Blatt für alle drei Ketten, das schwerere eine Kette mit vier Gliedern und Sätze zum Prüfen. Achte auf die Pfeilrichtung: Sie ist der häufigste Fehler und wird später bei Nahrungsnetzen wichtig."
+   },
+   "routine": "Tag 1: Jedes Kind bekommt eine Karte mit einer Pflanze oder einem Tier. Die Kinder suchen sich zu Ketten zusammen und halten sich an den Händen: Die Pflanze steht vorn. Ihr legt die Ketten mit Pfeilen auf den Boden und lest sie laut: „Das Gras wird gefressen von der Heuschrecke.“ Tag 2: Die Kinder ordnen auf dem Blatt die Ketten und prüfen Sätze zum Pfeil."
+  },
+  "2:seeds-on-the-move": {
+   "title": "Wie Pflanzen sich ausbreiten",
+   "objective": "Die Kinder testen an einem Fell-Modell, welche Samen hängen bleiben (Klette, Klebkraut) und welche abfallen, und erklären, dass Samen durch Tiere, den Wind (Ahorn, Löwenzahn) oder durch Fressen und Ausscheiden (Kirschen) an neue Orte kommen.",
+   "note": {
+    "mistake": "Kinder denken, alle Samen fielen einfach unter die Mutterpflanze. Den Ahornsamen halten sie für ein Blatt. Bei Kirschen verstehen sie nicht, wie der Kern weit weg kommt.",
+    "words": "Sag: „Samen reisen. Manche fliegen mit dem Wind, manche halten sich am Fell fest, manche werden gefressen.“ Frage: „Was hat dieser Samen, damit er reisen kann: Haken, Flügel oder einen Schirm?“ Zur Kirsche: „Ein Vogel frisst die Kirsche und scheidet den Kern woanders aus.“",
+    "watch": "Das leichtere Blatt testet drei Samen, das Blatt für alle lässt die Samen ausschneiden und sortieren, das schwerere hat den Löwenzahnsamen und einen Satz zum Beenden. Kletten und Klebkraut nicht in die Haare drücken; nach dem Sammeln Hände waschen."
+   },
+   "routine": "Tag 1: Ihr baut ein Fell-Modell aus einem Stück Kunstfell oder einer Wollsocke über der Hand. Die Kinder drücken gesammelte Samen dagegen und schütteln: Was bleibt hängen? Dann lasst ihr Ahornsamen und Löwenzahnsamen vom Stuhl fallen und pustet sie an. Tag 2: Die Kinder tragen auf dem Blatt ein, was hängen bleibt und was abfällt, und sortieren die Samen nach ihrem Weg."
+  },
+  "2:tool-safety": {
+   "title": "Werkzeuge sicher benutzen",
+   "objective": "Die Kinder benennen Werkzeuge und ihren Zweck (Säge, Hammer, Schraubendreher, Schere, Maßband, Wasserwaage), tragen eine Schere geschlossen mit der Spitze nach unten, spannen ein Brett vor dem Sägen fest ein und legen Werkzeug nach der Arbeit an seinen Platz zurück.",
+   "note": {
+    "mistake": "Kinder tragen die Schere offen oder geben eine Säge mit den Zähnen zum anderen Kind weiter. Beim Hämmern schauen sie auf den Hammer statt auf den Nagel. Den Schraubendreher benutzen sie als Hammer oder Hebel.",
+    "words": "Sag: „Die Schere trägst du geschlossen, mit der Spitze nach unten.“ Frage: „Wohin zeigen die Zähne der Säge, wenn du sie weitergibst?“ Beim Sägen: „Erst einspannen, dann sägen, und nur, wenn ein Erwachsener dabei ist.“",
+    "watch": "Das leichtere Blatt verbindet vier Werkzeuge mit ihrer Aufgabe, das Blatt für alle sechs und fragt, was man vor dem Sägen tut, das schwerere prüft fünf Sätze. Echte Sägen nur mit Kindersäge, eingespanntem Holz und Schutzbrille; jedes Kind arbeitet mit Abstand zu den anderen."
+   },
+   "routine": "Tag 1: Du stellst einen Werkzeugtisch auf. Die Kinder probieren in kleinen Gruppen unter deiner Aufsicht: mit dem Maßband messen, mit der Wasserwaage prüfen, ob der Tisch gerade ist, eine Schraube in ein vorgebohrtes Loch drehen, einen Nagel in ein Brett schlagen. Ihr übt, wie man eine Schere trägt und weitergibt. Tag 2: Die Kinder bearbeiten das Blatt und vereinbart eine Werkzeugregel für die Klasse."
+  },
+  "2:stable-tower": {
+   "title": "Ein Turm, der stehen bleibt",
+   "objective": "Die Kinder bauen Türme und prüfen mit einem Wackeltest, was sie stabil macht (eine breite Grundfläche, versetzte Steine, schwere Steine unten), und halten zwei Versuche in einem Protokoll fest, beim zweiten mit einer Verbesserung.",
+   "note": {
+    "mistake": "Kinder bauen nur hoch und schmal, weil der höchste Turm gewinnen soll. Beim zweiten Versuch ändern sie alles auf einmal und wissen dann nicht, was geholfen hat. Den Wackeltest machen sie verschieden stark.",
+    "words": "Sag: „Unten breit, oben schmal. Die schweren Steine kommen nach unten.“ Frage: „Was hast du beim zweiten Mal verändert? Nur eine Sache?“ Zum Test: „Wir wackeln bei jedem Turm gleich stark.“",
+    "watch": "Das leichtere Blatt vergleicht zwei Turmpaare und lässt einen Turm zeichnen, das Blatt für alle fragt, was geholfen hat, und hat ein Protokoll, das schwerere prüft fünf Sätze und fragt nach der Verbesserung. Höhe zählen die Kinder in Steinen, nicht in Zentimetern."
+   },
+   "routine": "Tag 1: Jede Gruppe baut mit Bauklötzen, Joghurtbechern oder Kartons einen Turm auf einem Tablett. Für den Wackeltest schiebt ein Kind das Tablett dreimal gleich stark hin und her. Ihr vergleicht: Welche Türme stehen noch? Tag 2: Die Gruppen verbessern eine Sache und testen wieder, dann füllen die Kinder ihr Protokoll aus."
+  },
+  "2:rolling-vehicles": {
+   "title": "Fahrzeuge bauen, die rollen",
+   "objective": "Die Kinder bauen ein Fahrzeug mit runden Rädern, lassen es von einer Rampe rollen, messen die Rollweite von derselben Stelle aus und ändern bei jedem Versuch nur eine Sache, damit der Test fair ist.",
+   "note": {
+    "mistake": "Kinder ändern Rampe und Räder zugleich und sagen dann, „es“ habe geholfen. Sie messen mal ab dem Ende der Rampe, mal ab dem Startpunkt. Manche schubsen das Auto an, statt es loszulassen.",
+    "words": "Sag: „Bei einem fairen Test ändern wir nur eine Sache.“ Frage: „Was hast du diesmal geändert? Alles andere bleibt gleich?“ Zum Messen: „Wir messen immer ab der Kreppbandlinie.“",
+    "watch": "Das leichtere Blatt vergleicht runde und eckige Räder und zwei Rampen und hat zwei Versuche, das Blatt für alle drei Versuche und die Frage nach einem Kind, das zwei Dinge zugleich ändert, das schwerere dazu fünf Sätze. Holzspieße haben Spitzen: Knipse sie vorher ab oder stecke Korken darauf."
+   },
+   "routine": "Tag 1: Jede Gruppe baut aus einer Saftpackung, zwei Holzspießen als Achsen und Flaschendeckeln als Rädern ein Auto. Ihr legt ein Brett auf einen Bücherstapel als Rampe und markiert mit Kreppband den Startpunkt und die Stelle, ab der gemessen wird. Tag 2: Die Gruppen lassen ihr Auto von einer flachen und einer hohen Rampe rollen, ändern danach eine Sache (größere Räder, mehr Gewicht) und tragen jede Rollweite ein."
+  },
+  "2:build-to-plan": {
+   "title": "Nach Plan bauen: Modellzeichnung und Bauwerke",
+   "objective": "Die Kinder ordnen die Schritte einer Bauanleitung, bauen ein Modell danach, zeichnen es von vorn oder in ein Raster und erkennen, woraus Bauwerke gebaut sind (eine Kirche aus Ziegel, eine Brücke aus Holz, eine Burg aus Naturstein).",
+   "note": {
+    "mistake": "Kinder bauen nach dem fertigen Bild statt Schritt für Schritt und vergessen dabei verdeckte Steine. Beim Zeichnen von vorn malen sie die Seiten mit. Holz und Naturstein unterscheiden sie auf Fotos schlecht, wenn die Wand verputzt ist.",
+    "words": "Sag: „Eine Bauanleitung liest man Schritt für Schritt. Was liegt ganz unten?“ Frage: „Was siehst du, wenn du nur von vorn schaust?“ Zu Bauwerken: „Sind die Steine alle gleich groß und rot? Dann sind es Ziegel.“",
+    "watch": "Alle Stufen ordnen dieselben vier Schritte; das leichtere Blatt hat drei Bauwerke, das Blatt für alle fünf, auf dem schwereren zeichnen die Kinder ihr Modell in ein Raster. Wenn ein Bauwerk eures Ortes nicht zum Blatt passt (eine Brücke aus Stein), ist das kein Fehler des Kindes: Das Blatt fragt nach dem gezeichneten Bauwerk."
+   },
+   "routine": "Tag 1: Du legst Bauklötze und eine Bauanleitung mit vier Schritten bereit. Die Kinder bauen das Modell in Paaren nach, dann tauschen sie: Ein Kind baut ein eigenes Modell, das andere zeichnet es von vorn. Ihr schaut Fotos von Bauwerken eures Ortes an und sucht, woraus sie gebaut sind. Tag 2: Die Kinder ordnen auf dem Blatt die Schritte, kreuzen die Baustoffe an und zeichnen ihr eigenes Modell."
+  },
+  "3:childrens-rights": {
+   "title": "Kinder haben Rechte",
+   "objective": "Die Kinder kennen Kinderrechte aus der UN-Kinderrechtskonvention (Gleichbehandlung, Bildung, Gesundheit, Spiel und Freizeit, Privatsphäre, Mitbestimmung, Schutz vor Gewalt), ordnen ihnen Beispiele zu und unterscheiden ein Recht für alle Kinder von einem Wunsch.",
+   "note": {
+    "mistake": "Kinder halten alles, was sie gern hätten, für ein Recht („Ich habe ein Recht auf ein Handy“). Sie verstehen das Recht auf Privatsphäre als Recht, Regeln zu brechen, wenn niemand hinschaut. Manche denken, Kinderrechte gälten nur in anderen Ländern.",
+    "words": "Sag: „Ein Kinderrecht gilt für alle Kinder auf der Welt. Ein Wunsch ist etwas, das du gern hättest.“ Frage: „Brauchen alle Kinder das, um gut aufzuwachsen?“ Zur Gewalt: „Niemand darf ein Kind schlagen, auch kein Erwachsener. Das steht in den Kinderrechten und in unseren Gesetzen.“",
+    "watch": "Das leichtere Blatt hat drei Rechte und vier Beispiele für Recht oder Wunsch, das Blatt für alle vier Rechte und sechs Beispiele, das schwerere prüft Sätze über die Kinderrechte und hat vier weitere Rechte, darunter den Schutz vor Gewalt. Erzählt ein Kind dabei von Gewalt zu Hause, höre ruhig zu, versprich kein Geheimnis und wende dich an die Schulleitung."
+   },
+   "routine": "Tag 1: Ihr lest gemeinsam eine kindgerechte Fassung einiger Kinderrechte (zum Beispiel von UNICEF oder dem Bundesfamilienministerium). In Gruppen bekommt jede ein Recht und spielt eine kurze Szene dazu; die anderen raten, welches Recht gemeint ist. Ihr sammelt an der Tafel, wo eure Schule ein Recht umsetzt (Klassenrat, Pausen, Schulsanitäter). Tag 2: Die Kinder verbinden auf dem Blatt Beispiele mit ihren Rechten, kreuzen an, was ein Recht und was ein Wunsch ist, und schreiben, wo sie in der Schule mitbestimmen."
+  },
+  "3:ways-to-decide": {
+   "title": "Wählen und mitbestimmen: Klasse und Gemeinde",
+   "objective": "Die Kinder führen eine geheime Klassensprecherwahl durch (vorstellen, Stimmzettel, geheim ankreuzen, Wahlurne, öffentlich auszählen), zählen Stimmen mit Strichlisten, wissen, dass in der Gemeinde der Gemeinderat entscheidet und die Bürgermeisterin oder der Bürgermeister sie leitet, und finden in Streitfällen einen Kompromiss.",
+   "note": {
+    "mistake": "Kinder schauen beim Ankreuzen zum Nachbarn oder sagen laut, wen sie wählen; dann ist die Wahl nicht geheim. Beim Zählen der Strichlisten verzählen sie sich bei den Fünferbündeln. Wer verliert, fühlt sich abgelehnt, und manche finden, wer am lautesten ruft, solle gewählt sein.",
+    "words": "Sag: „Bei einer geheimen Wahl sieht niemand, wen du ankreuzt.“ Frage: „Wie viele Striche sind ein Bündel? Wie viele Stimmen hat das Kind auf dem ersten Platz mehr als das auf dem zweiten?“ Zum Kompromiss: „Ein Kompromiss heißt: Jeder gibt ein bisschen nach, und beide können damit leben.“",
+    "watch": "Das leichtere Blatt ordnet vier Schritte und zählt drei Strichlisten, das Blatt für alle ordnet fünf Schritte und rechnet den Abstand zwischen dem ersten und dem zweiten Platz, das schwerere prüft Sätze über Wahlen und die Gemeinde und lässt einen Kompromiss schreiben. Achte bei der echten Wahl darauf, dass Kinder ohne Stimmen nicht bloßgestellt werden: Nenne nur das Ergebnis, nicht jede einzelne Zahl, wenn ein Kind sehr wenige Stimmen hat."
+   },
+   "routine": "Tag 1: Ihr wählt eure Klassensprecherin oder euren Klassensprecher, falls noch nicht geschehen, oder ihr wählt das Ziel eines Ausflugs. Wer sich bewirbt, stellt sich vor; jedes Kind kreuzt in einer Wahlkabine aus einem aufgestellten Karton geheim an und wirft den Zettel in die Urne; zwei Kinder zählen mit Strichliste an der Tafel aus. Tag 2: Die Kinder ordnen auf dem Blatt die Schritte der Wahl, zählen Stimmen und vergleichen die Wahl in der Klasse mit den Aufgaben des Gemeinderats."
+  },
+  "3:festivals-religions": {
+   "title": "Feste und Bräuche verschiedener Kulturen",
+   "objective": "Die Kinder ordnen Bräuche ihren Festen zu (Weihnachten, Ostern, Sankt Martin, Zuckerfest, Pessach, Chanukka, Diwali, Holi, Silvester) und die Feste den Religionen Christentum, Islam, Judentum und Hinduismus, und sie befragen ein anderes Kind nach seinem Lieblingsfest.",
+   "note": {
+    "mistake": "Kinder meinen, nur Christen feierten Feste, oder halten Silvester für ein religiöses Fest. Sie ordnen das Zuckerfest dem Judentum zu, weil sie die Namen nicht kennen. Manche bewerten fremde Bräuche als „komisch“.",
+    "words": "Sag: „In jeder Religion gibt es Feste, und viele feiern ähnlich: mit Familie, Essen und Licht.“ Frage: „Was macht deine Familie an diesem Fest? Was ist bei uns gleich?“ Zum Zuckerfest: „Muslime feiern es am Ende des Fastenmonats Ramadan.“",
+    "watch": "Das leichtere Blatt hat drei Feste und lässt das eigene Fest beschreiben, das Blatt für alle vier Bräuche und fünf Feste zu Religionen, das schwerere prüft Sätze über Feste, ordnet die Religionen zu und hat das Interview. Kein Kind muss über seinen Glauben sprechen; Kinder ohne Religion feiern Geburtstag oder Silvester. Lass Kinder nur über ihre eigene Familie berichten, nicht über die Familie eines anderen."
+   },
+   "routine": "Tag 1: Ihr legt einen Jahreskreis mit Festen auf den Boden. Kinder, die mögen, erzählen von einem Fest ihrer Familie und zeigen etwas dazu (ein Foto, ein Rezept, ein Lied). Du ergänzt Feste, die in der Klasse niemand feiert, mit Bildern. Ihr sucht Gemeinsamkeiten: gemeinsam essen, Familie besuchen, Licht, Geschenke. Tag 2: Die Kinder verbinden auf dem Blatt Bräuche und Feste, ordnen die Religionen zu und führen ein kurzes Interview mit einem anderen Kind."
+  },
+  "3:media-safety": {
+   "title": "Medien klug nutzen",
+   "objective": "Die Kinder wissen, welche Angaben im Internet geheim bleiben (Adresse, Telefonnummer, Name der Schule, Passwort, Fotos von sich), was sie bei einer Beleidigung im Netz tun (blockieren, Bildschirmfoto als Beweis, einem Erwachsenen zeigen), dass nicht alles im Internet wahr ist und dass man eine Nachricht in einer zweiten Quelle prüfen kann.",
+   "note": {
+    "mistake": "Kinder halten den Namen der Schule für harmlos, weil er „jeder weiß“; mit ihm kann ein Fremder sie finden. Ein Foto von sich halten sie für unbedenklich, wenn es lustig ist. Bei einer Beleidigung antworten sie zurück oder behalten sie aus Scham für sich.",
+    "words": "Sag: „Was zeigt, wo du wohnst, zur Schule gehst oder wie du aussiehst, bleibt geheim.“ Frage: „Könnte ein Fremder dich damit finden?“ Bei Beleidigungen: „Nicht zurückschreiben. Blockieren, ein Bildschirmfoto machen und einem Erwachsenen zeigen.“",
+    "watch": "Das leichtere Blatt fragt nach zwei Medien und vier Angaben, das Blatt für alle sechs Angaben und vier Sätze zu Beleidigungen im Netz, das schwerere Sätze über Medien und eine eigene Regel für die Bildschirmzeit. Die Regel ist persönlich: Bewerte nicht, wie viel Zeit ein Kind zu Hause am Bildschirm verbringt. Bei Hinweisen auf Mobbing im Klassenchat sprich mit den Eltern und der Schulleitung."
+   },
+   "routine": "Tag 1: Jedes Kind bekommt Kärtchen mit Angaben über ein ausgedachtes Kind (Lieblingsfarbe, Adresse, Lieblingstier, Passwort, Name der Schule). Die Kinder legen sie auf zwei Stapel: „darf ich sagen“ und „bleibt geheim“, und begründen. Dann sprecht ihr über eine gemeine Nachricht: Was hilft, was nicht? Tag 2: Die Kinder bearbeiten das Blatt und schreiben eine Regel für ihre Bildschirmzeit."
+  },
+  "2:habitats-adaptations": {
+   "title": "Die Stockwerke des Waldes",
+   "objective": "Die Kinder benennen die Stockwerke des Waldes von unten nach oben (Wurzelschicht, Moosschicht, Krautschicht, Strauchschicht, Baumschicht), ordnen Pflanzen und Pilze ihnen zu und erklären, wie Tiere an ihren Lebensraum angepasst sind (der Specht mit dem Schnabel, das Eichhörnchen mit dem buschigen Schwanz).",
+   "note": {
+    "mistake": "Kinder halten die Baumschicht für die unterste, weil die Bäume am Boden anfangen. Den Haselstrauch ordnen sie der Baumschicht zu, weil er hoch ist. Pilze kennen sie nicht als Teil der Moosschicht oder Bodenschicht.",
+    "words": "Sag: „Wir zählen die Stockwerke wie in einem Haus von unten nach oben.“ Frage: „Wie hoch wird es? Bis zu deinem Knie, bis über deinen Kopf oder bis weit über das Dach?“ Zum Moos: „Es hält Wasser fest wie ein Schwamm.“",
+    "watch": "Die Buchstaben im Waldbild sind auf jeder Stufe anders verteilt: Lass die Kinder immer im Bild nachsehen, nicht aus dem Gedächtnis eintragen. Das leichtere Blatt hat drei Stockwerke und drei Tiere, das Blatt für alle fünf Stockwerke und vier Pflanzen oder Pilze, das schwerere prüft Sätze und fragt, warum das Moos wichtig ist. Im Wald werden keine Pilze angefasst oder gegessen, und es wird nichts von lebenden Pflanzen abgerissen."
+   },
+   "routine": "Tag 1: Ihr geht in einen Wald in der Nähe oder an einen Waldrand. In Gruppen sucht jede ein Stockwerk: Moos befühlen, Farn und Kräuter suchen, Sträucher messen, an Bäumen hochschauen, an einer umgefallenen Wurzel die Wurzelschicht sehen. Jede Gruppe sammelt etwas Erlaubtes vom Boden (ein Blatt, ein Stück Moos, einen Zapfen). Tag 2: Ihr baut mit den Funden ein Stockwerk-Plakat, dann tragen die Kinder auf dem Blatt die Buchstaben der Stockwerke ein."
+  },
+  "3:forest-food-web": {
+   "title": "Nahrungsnetz im Wald und der Mensch",
+   "objective": "Die Kinder legen Nahrungsketten im Wald (Eichel, Maus, Fuchs oder Eule), verbinden sie zu einem Nahrungsnetz mit Pfeilen vom Gefressenen zum Fresser, sagen voraus, was passiert, wenn ein Glied fehlt, und unterscheiden, was den Wald schützt und was ihm schadet.",
+   "note": {
+    "mistake": "Kinder zeichnen die Pfeile vom Fresser zum Futter. Sie glauben, ohne Mäuse gäbe es mehr Eulen, weil die Eulen dann „Platz haben“. Manche meinen, die Eule fresse Eicheln.",
+    "words": "Sag: „Der Pfeil zeigt vom Gefressenen zum Fresser. Lies ihn als ‚wird gefressen von‘.“ Frage: „Wenn die Mäuse fehlen, was fressen dann die Eulen?“ Zum Schutz: „Was tun wir, damit der Wald gesund bleibt?“",
+    "watch": "Das leichtere Blatt hat eine Kette und vier Taten zum Ankreuzen, das Blatt für alle eine Kette, die Frage, was passiert, wenn ein Tier fehlt, und sechs Taten, das schwerere prüft drei Sätze und lässt ein Netz aus fünf Gliedern zeichnen. Im Wald gilt: kein Feuer, Müll wieder mitnehmen, auf den Wegen bleiben."
+   },
+   "routine": "Tag 1: Jedes Kind hängt sich eine Karte um (Eiche, Maus, Eichhörnchen, Eule, Fuchs). Mit einem Wollknäuel verbindet ihr, wer wen frisst, bis ein Netz entsteht. Dann lässt das Mäusekind seinen Faden los: Welche Fäden werden locker? Ihr sammelt, was Menschen im Wald tun, das schützt oder schadet. Tag 2: Die Kinder ordnen auf dem Blatt die Ketten, kreuzen an, was passiert, und zeichnen ein eigenes Nahrungsnetz."
+  },
+  "3:compare-habitats": {
+   "title": "Lebensräume vergleichen: Wald, Wiese und Teich",
+   "objective": "Die Kinder messen an drei Lebensräumen die Temperatur, lesen Thermometer in °C ab, rechnen Unterschiede aus, beobachten kleine Tiere mit der Becherlupe und setzen sie wieder zurück.",
+   "note": {
+    "mistake": "Kinder lesen das Thermometer am oberen Ende ab statt dort, wo die Flüssigkeit endet. Sie halten das Thermometer in die Sonne, wenn sie den Schatten messen sollen, oder lesen sofort ab, ohne zu warten. Beim Unterschied rechnen sie die beiden Temperaturen zusammen.",
+    "words": "Sag: „Warte eine Minute, bis die Säule stillsteht. Dann liest du ab, wo sie endet.“ Frage: „Um wie viel Grad ist es auf der Wiese wärmer als im Wald? Rechne: größere Zahl minus kleinere.“ Zu den Tieren: „Wir schauen sie an und bringen sie zurück.“",
+    "watch": "Das leichtere Blatt liest drei Thermometer ab, das Blatt für alle rechnet zwei Unterschiede, das schwerere rechnet einen Unterschied, prüft Sätze über Thermometer, Becherlupe und Tiere und lässt ein Tier zeichnen. Am Wasser gehen die Kinder nur mit Erwachsenen und mit Abstand zum Ufer; nach dem Ausflug Hände waschen."
+   },
+   "routine": "Tag 1: Ihr messt mit drei Thermometern zur gleichen Zeit im Schatten der Bäume, auf der offenen Wiese und am Ufer eines Teichs oder Bachs (mit Abstand zum Wasser) und schreibt die Werte auf. Mit Becherlupen beobachten die Kinder ein kleines Tier und setzen es genau dort zurück. Tag 2: Ihr vergleicht die Messungen an der Tafel und überlegt, warum es im Wald kühler ist. Die Kinder bearbeiten das Blatt und zeichnen ihr Tier."
+  },
+  "3:life-cycles-compare": {
+   "title": "Vom Laich zum Frosch",
+   "objective": "Die Kinder beschreiben die Entwicklung des Frosches vom Laich über die Kaulquappe ohne Beine bis zum Frosch, vergleichen sie mit der Entwicklung des Schmetterlings (Ei, Raupe, Puppe, Schmetterling) und entscheiden bei Sätzen, ob sie für den Frosch, den Schmetterling oder beide stimmen.",
+   "note": {
+    "mistake": "Kinder kreuzen bei Sätzen wie „Es schlüpft aus einem Ei“ nur ein Tier an, obwohl der Satz für beide stimmt. Sie denken, die Kaulquappe sei ein Fisch, weil sie im Wasser lebt und keine Beine hat. Die Puppe ordnen sie dem Frosch zu.",
+    "words": "Sag: „Lies jeden Satz zweimal: einmal für den Frosch, einmal für den Schmetterling.“ Frage: „Stimmt der Satz für beide? Dann kreuzt du beide an.“ Zur Kaulquappe: „Sie atmet zuerst mit Kiemen wie ein Fisch und bekommt später Beine und Lungen.“",
+    "watch": "Das Blatt gibt es als ein Blatt für alle mit Sätzen zu Ei, Puppe, Beinen, Wasser und Futter. Laich und Kaulquappen dürfen in Deutschland nicht aus der Natur geholt werden: Alle heimischen Amphibien stehen unter Schutz. Beobachtet sie am Teich oder auf Fotos."
+   },
+   "routine": "Tag 1: Du zeigst Fotos oder einen kurzen Film von Froschlaich, Kaulquappen mit und ohne Beine und jungen Fröschen. Die Kinder legen Bildkarten in die Reihenfolge und daneben die Karten vom Schmetterling. Ihr sucht gemeinsam: Was ist gleich, was ist anders? Tag 2: Die Kinder kreuzen auf dem Blatt bei jedem Satz Frosch, Schmetterling oder beide an."
+  },
+  "3:grain-types": {
+   "title": "Getreidearten erkennen",
+   "objective": "Die Kinder erkennen Weizen, Roggen, Gerste, Hafer und Mais an ihren Ähren oder Rispen, benennen die Teile der Getreidepflanze (Wurzel, Halm mit Knoten, Blatt, Ähre, Korn) und wissen, dass Getreide ein Gras ist.",
+   "note": {
+    "mistake": "Kinder verwechseln Gerste und Roggen, weil beide lange Grannen haben: Die Gerste hat die längsten, sehr dicht stehenden Grannen. Den Hafer erkennen sie nicht, weil er keine Ähre, sondern eine Rispe hat. Getreide halten sie für ein Gemüse.",
+    "words": "Sag: „Getreide ist ein Gras. Seine Körner essen wir als Mehl, Flocken oder Brot.“ Frage: „Sitzen die Körner eng an einer Ähre, oder hängen sie einzeln an feinen Ästchen wie beim Hafer?“ Zum Halm: „Fühl die Knoten. Sie machen den Halm stabil.“",
+    "watch": "Das leichtere Blatt hat drei Getreidearten und vier Teile der Pflanze, das Blatt für alle sechs Teile und drei Getreidearten, das schwerere vier Getreidearten, Sätze über Getreide und die Frage, welches Getreide eine Rispe hat. Grannen können pieken: nicht in die Nähe der Augen. Kinder mit Zöliakie oder Getreideallergie fassen Körner nur nach Absprache an und essen nichts."
+   },
+   "routine": "Tag 1: Du bringst Ähren von Weizen, Roggen und Gerste und eine Haferrispe mit (vom Feldrand nach Rücksprache mit dem Landwirt, aus dem Bastelladen oder als Bild) und dazu die Körner in Schälchen. Die Kinder befühlen die Grannen, zählen Knoten am Halm, reiben Körner aus und vergleichen. Ihr legt die Körner auf ein Plakat zu den Ähren. Tag 2: Die Kinder verbinden auf dem Blatt die Ähren mit ihren Namen und beschriften die Getreidepflanze."
+  },
+  "3:grain-to-bread": {
+   "title": "Vom Korn zum Brot",
+   "objective": "Die Kinder ordnen den Weg vom Korn zum Brot (säen, wachsen und reifen, Mähdrescher, Mühle, Teig kneten, backen), vergleichen die Bäckerei mit der Brotfabrik und backen oder mahlen selbst ein Stück dieses Weges.",
+   "note": {
+    "mistake": "Kinder setzen die Mühle vor den Mähdrescher oder lassen das Wachsen weg. Sie denken, in der Bäckerei werde alles mit Maschinen gemacht und in der Fabrik alles mit der Hand. Manche meinen, der Mähdrescher backe das Brot.",
+    "words": "Sag: „Zuerst wächst das Korn auf dem Feld, dann wird es geerntet, gemahlen, zu Teig geknetet und gebacken.“ Frage: „Was passiert in der Mühle? Was macht der Mähdrescher?“ Zur Fabrik: „Woran erkennst du die Fabrik: an vielen gleichen Broten und an Maschinen.“",
+    "watch": "Das leichtere Blatt ordnet vier Schritte, das Blatt für alle sechs, das schwerere prüft drei Sätze und lässt einen Unterschied zwischen Bäckerei und Brotfabrik aufschreiben. Beim Backen: heißer Ofen nur durch dich, Kinder mit Allergien oder Zöliakie essen nichts, Hände vorher waschen."
+   },
+   "routine": "Tag 1: Ihr mahlt Weizenkörner mit einer Handmühle oder zerreibt sie zwischen zwei Steinen und vergleicht das grobe Mehl mit Mehl aus der Tüte. Wenn eine Küche da ist, knetet ihr aus Mehl, Wasser, Salz und Hefe einen Teig und backt kleine Brötchen; sonst besucht ihr eine Bäckerei. Tag 2: Die Kinder ordnen auf dem Blatt die Schritte und kreuzen an, was in der Bäckerei und was in der Brotfabrik geschieht."
+  },
+  "2:plant-parts": {
+   "title": "Die Kartoffel: Anbau und Verwendung",
+   "objective": "Die Kinder benennen die Teile der Kartoffelpflanze (Knolle, Stängel, Blatt, Blüte, Frucht, Wurzel), wissen, dass nur die gekochte Knolle essbar ist und die grünen Früchte, die Blätter und grüne Stellen der Knolle giftig sind, ordnen den Anbau vom Frühling bis zur Ernte und ordnen auch bei anderen Lebensmitteln zu, welchen Teil der Pflanze wir essen.",
+   "note": {
+    "mistake": "Kinder halten die Kartoffel für die Wurzel oder für die Frucht der Pflanze; die Knolle ist ein verdickter unterirdischer Spross, und die Früchte sind die kleinen grünen Beeren nach der Blüte. Sie glauben, Pommes frites und Popcorn seien beide aus Kartoffeln.",
+    "words": "Sag: „Die Kartoffel, die wir essen, ist die Knolle. Sie wächst unter der Erde.“ Frage: „Was ist an der Pflanze nach der Blüte gewachsen? Darf man das essen?“ Zu den grünen Stellen: „Grüne Stellen an der Kartoffel schneidet man großzügig weg.“",
+    "watch": "Das leichtere Blatt hat vier Teile der Pflanze und drei Fragen zum Essen, das Blatt für alle sechs Teile und vier Fragen, das schwerere ordnet den Anbau in fünf Schritten und fragt, was aus Kartoffeln gemacht wird. Rohe Kartoffeln nicht essen; die grünen Beeren der Pflanze nicht anfassen, sie sind giftig. Das Blatt „Welche Teile der Pflanze essen wir?“ übt dasselbe an anderen Lebensmitteln."
+   },
+   "routine": "Tag 1: Ihr legt im Frühling eine Saatkartoffel in einen großen Eimer mit Erde oder ins Schulbeet, oder du bringst eine ganze Kartoffelpflanze mit Knollen mit. Die Kinder suchen die Augen an einer Kartoffel, sehen Triebe an einer alten Kartoffel und beschriften eine gezeichnete Pflanze. Tag 2: Die Kinder bearbeiten das Blatt und sortieren mitgebrachte Lebensmittel danach, ob wir Wurzel, Stängel, Blatt, Blüte, Frucht oder Samen essen."
+  },
+  "2:where-it-comes-from": {
+   "title": "Woher unsere Lebensmittel kommen",
+   "objective": "Die Kinder lesen einen Erntekalender, sagen, was bei uns wächst und was von weit her kommt (Ananas, Orange, Banane), und begründen, warum regionales Obst und Gemüse der Jahreszeit einen kurzen Weg hat und besser für die Umwelt ist.",
+   "note": {
+    "mistake": "Kinder denken, alles im Supermarkt wachse auch bei uns, weil es dort das ganze Jahr liegt. Beim Erntekalender lesen sie die falsche Zeile oder den falschen Monat ab. Äpfel im Januar halten sie für importiert; sie kommen oft aus dem Lager der Region.",
+    "words": "Sag: „Grün im Kalender heißt: Jetzt wird bei uns geerntet.“ Frage: „Wie weit war der Weg bis zu uns? Mit welchem Fahrzeug kam es?“ Zum Lager: „Äpfel werden im Herbst geerntet und kühl gelagert. So gibt es sie den ganzen Winter aus der Region.“",
+    "watch": "Das leichtere Blatt hat den Kalender mit Bildern und drei Fragen, das Blatt für alle den Kalender ohne Bilder und vier Fragen, das schwerere zwei Fragen, Sätze und den Einkaufskorb. Sprich wertfrei: Bananen und Orangen sind nicht verboten, sie wachsen nur nicht bei uns."
+   },
+   "routine": "Tag 1: Du bringst Obst und Gemüse mit Herkunftsschildern mit oder ihr schaut im Supermarkt-Prospekt nach, woher Äpfel, Bananen und Erdbeeren kommen. Auf einer großen Karte stecken die Kinder Fähnchen in die Herkunftsländer und verbinden sie mit eurem Ort. Tag 2: Die Kinder lesen auf dem Blatt den Erntekalender, kreuzen an, was bei uns wächst, und stellen einen Einkaufskorb für den Herbst zusammen."
+  },
+  "3:changes-of-state": {
+   "title": "Eis, Wasser, Wasserdampf",
+   "objective": "Die Kinder beobachten in einem Versuch, wie Eis schmilzt, Wasser verdunstet und Wasserdampf an einer kalten Fläche kondensiert, benennen die drei Zustände (fest, flüssig, gasförmig) und die vier Fachwörter (schmelzen, gefrieren, verdunsten, kondensieren) und wissen, dass Wasser bei 0 °C gefriert und bei 100 °C kocht.",
+   "note": {
+    "mistake": "Kinder glauben, Wasser verdunste nur, wenn es kocht. Wasserdampf halten sie für den weißen Nebel über dem Topf; der ist aber schon wieder kondensiertes Wasser, der echte Wasserdampf ist unsichtbar. Die Tropfen am kalten Deckel halten sie für Wasser, das durch den Deckel gekommen ist.",
+    "words": "Sag: „Wasser verdunstet auch ohne zu kochen, nur langsamer. Die Pfütze verschwindet in der Sonne.“ Frage: „Woher kommen die Tropfen am kalten Deckel?“ Zu den Fachwörtern: „Schmelzen: fest wird flüssig. Gefrieren: flüssig wird fest.“",
+    "watch": "Das leichtere Blatt verbindet die vier Fachwörter und hat drei Beispiele, das Blatt für alle sechs Beispiele und vier Sätze, das schwerere ist ein Versuchsprotokoll mit Vermutung, Beobachtung und Fachwort und hat vier Sätze. Heißes Wasser und den Deckel über dem Dampf hältst nur du; Wasserdampf verbrüht."
+   },
+   "routine": "Tag 1: Jede Gruppe legt einen Eiswürfel auf einen Teller und schreibt ihre Vermutung auf. Nach einer Stunde schaut ihr nach. Du hältst über eine Schüssel mit heißem Wasser einen kalten Topfdeckel: Tropfen bilden sich. Tag 2: Ihr stellt eine flache Schale mit Wasser auf die Fensterbank und markiert den Wasserstand mit einem Stift; ein Glas Wasser kommt ins Gefrierfach. Tag 3: Ihr vergleicht den Wasserstand in der Schale und holt das Eis heraus. Die Kinder füllen das Versuchsprotokoll aus und ordnen die Fachwörter zu."
+  },
+  "3:water-cycle": {
+   "title": "Der Wasserkreislauf und das Wetter",
+   "objective": "Die Kinder beschreiben den Wasserkreislauf mit den Fachwörtern verdunsten, kondensieren, Niederschlag und versickern, beschriften ein Bild des Kreislaufs und lesen eine Wettervorhersage mit Symbolen und Höchsttemperaturen.",
+   "note": {
+    "mistake": "Kinder denken, Wolken seien aus Rauch oder Watte oder bestünden aus Wasserdampf; sie bestehen aus winzigen Wassertröpfchen. Grundwasser halten sie für Wasser in der Luft. Bei der Vorhersage lesen sie die Temperatur eines anderen Tages ab.",
+    "words": "Sag: „Das Wasser geht nicht verloren. Es verdunstet, bildet Wolken, fällt als Niederschlag und versickert oder fließt ins Meer.“ Frage: „Woraus bestehen Wolken?“ Zur Vorhersage: „Fahr mit dem Finger in der Spalte des Tages nach unten.“",
+    "watch": "Das leichtere Blatt hat drei Tage Vorhersage und drei Fachwörter, das Blatt für alle fünf Tage, eine Rechnung und vier Fachwörter, das schwerere die Fachwörter, drei Sätze und drei Tage. Das Beschriftungsblatt hat einen Wörterkasten mit Verdunstung, Kondensation, Niederschlag und Sammlung. Heißes Wasser für das Glas nur so warm, dass man es anfassen kann."
+   },
+   "routine": "Tag 1: Ihr baut einen Wasserkreislauf im Glas: etwas warmes Wasser in ein großes Glas, Frischhaltefolie darüber, obendrauf Eiswürfel. Nach einigen Minuten bilden sich unter der Folie Tropfen, die zurückfallen. Ihr zeichnet den Weg des Wassers an der Tafel. Tag 2: Die Kinder lesen auf dem Blatt eine Wettervorhersage, verbinden die Fachwörter mit ihrer Bedeutung und beschriften das Bild des Wasserkreislaufs."
+  },
+  "3:investigation": {
+   "title": "Schwimmen und Sinken: einen Versuch planen",
+   "objective": "Die Kinder planen einen eigenen Versuch zum Schwimmen und Sinken: Sie wählen eine Frage (Schwimmt eine Orange mit und ohne Schale? Wie viele Würfel trägt ein Knetboot?), schreiben eine Vermutung, führen den Versuch durch, halten fest, was passiert ist, und schreiben auf, was sie herausgefunden haben.",
+   "note": {
+    "mistake": "Kinder schreiben die Vermutung erst nach dem Versuch oder passen sie an. Beim Knetboot ändern sie die Form zwischen den Versuchen und vergleichen dann nicht dasselbe. Sie denken, schwere Dinge gingen immer unter.",
+    "words": "Sag: „Erst vermuten, dann prüfen. Deine Vermutung darf falsch sein.“ Frage: „Was hast du beobachtet? Was hast du daraus herausgefunden?“ Zur Orange: „Die Schale hat viele kleine Luftbläschen. Was passiert ohne sie?“",
+    "watch": "Das Protokoll gibt es als ein Blatt für alle: Frage, Vermutung, Bild und Ergebnis. Achte darauf, dass die Kinder ihr Ergebnis aus dem Versuch begründen, nicht aus dem, was sie schon wussten. Verschüttetes Wasser sofort aufwischen."
+   },
+   "routine": "Tag 1: Jede Gruppe hat eine Wanne mit Wasser, eine Orange, Knete und kleine Würfel. Die Gruppen wählen eine der Fragen und schreiben ihre Vermutung auf. Dann führen sie den Versuch durch: die Orange erst mit Schale, dann geschält ins Wasser legen, oder aus Knete ein Boot formen und Würfel hineinlegen, bis es sinkt. Tag 2: Die Gruppen stellen ihr Ergebnis vor und erklären, was sie herausgefunden haben."
+  },
+  "3:save-water": {
+   "title": "Wasser ist kostbar: schützen und sparen",
+   "objective": "Die Kinder unterscheiden, was Wasser spart oder verschwendet, rechnen mit Litern (Vollbad etwa 150 Liter, kurze Dusche etwa 40 bis 50 Liter), wissen, dass nur ein kleiner Teil des Wassers der Erde Süßwasser ist, und kennen Wege, Wasser nicht zu verschmutzen (Altöl und alte Medikamente nie in Toilette oder Gully).",
+   "note": {
+    "mistake": "Kinder meinen, bei uns gebe es Wasser ohne Ende, weil es immer aus dem Hahn kommt. Beim Rechnen vergessen sie, die Anzahl der Spülungen oder Duschen zu multiplizieren. Medikamente in die Toilette zu werfen, halten sie für ordentliches Entsorgen.",
+    "words": "Sag: „Das meiste Wasser der Erde ist Salzwasser im Meer. Nur ein kleiner Teil ist Süßwasser.“ Frage: „Wie viele Liter sparst du bei einer Spülung? Und bei drei?“ Zum Verschmutzen: „Was in die Toilette oder den Gully kommt, landet im Abwasser.“",
+    "watch": "Das leichtere Blatt hat vier Taten und eine Rechnung mit Bad und Dusche, das Blatt für alle fünf Taten und zwei Rechnungen mit Litern, das schwerere fragt, was Wasser verschmutzt oder schützt, prüft Sätze und lässt drei Sparideen schreiben. Bewerte nicht, wie oft eine Familie badet."
+   },
+   "routine": "Tag 1: Ihr füllt eimerweise Wasser ab, bis ihr euch vorstellen könnt, wie viel 50 Liter sind (fünf Zehn-Liter-Eimer), und vergleicht mit einem Vollbad. Du zeigst mit einer großen Flasche Wasser und einem Teelöffel, wie wenig davon Süßwasser ist, das wir trinken können. Tag 2: Die Kinder kreuzen auf dem Blatt an, was Wasser spart, rechnen und schreiben drei Sparideen für zu Hause."
+  },
+  "3:magnet-poles": {
+   "title": "Magnete: Pole und Kraft",
+   "objective": "Die Kinder zeigen, dass gleiche Pole sich abstoßen und verschiedene sich anziehen, dass die Kraft eines Magneten durch Papier wirkt und mit der Entfernung schwächer wird, dass ein Magnet nicht alle Metalle anzieht, und lesen eine Messung ab, welcher Magnet am stärksten zieht.",
+   "note": {
+    "mistake": "Kinder denken, ein größerer Magnet sei immer stärker. Sie glauben, ein Magnet ziehe aus der Ferne stärker, weil die Büroklammer dann schneller „fliegt“. Dass ein Magnet alle Metalle anzieht, halten sie für sicher.",
+    "words": "Sag: „Gleiche Pole stoßen sich ab, verschiedene Pole ziehen sich an.“ Frage: „Was passiert, wenn du den Magneten umdrehst?“ Zur Messung: „Welcher Magnet zieht die Büroklammer schon aus der größten Entfernung an? Der ist am stärksten, auch wenn er klein ist.“",
+    "watch": "Das leichtere Blatt hat drei Magnetpaare und zwei Sätze, das Blatt für alle vier Paare und eine Messtabelle, das schwerere zwei Paare, zwei Sätze und eine zweite Messtabelle. Die Werte der Tabelle wechseln von Blatt zu Blatt: Lass die Kinder immer die Zentimeter vergleichen, nicht die Größe der Magnete. Magnete weg von Tablets, Handys und Bankkarten; kleine starke Magnete nicht in Reichweite jüngerer Geschwister, zähle sie nach der Stunde."
+   },
+   "routine": "Tag 1: Jedes Paar hat zwei Stabmagnete mit rot markiertem Nordpol und grün markiertem Südpol. Die Kinder schieben Nord an Nord, Süd an Süd und Nord an Süd und spüren, was passiert. Dann ziehen sie eine Büroklammer durch ein Blatt Papier und durch das Tischbrett. Tag 2: Jede Gruppe misst mit einem Lineal, aus welcher Entfernung ihr Magnet eine Büroklammer anzieht, und trägt die Werte in eine Tabelle; danach bearbeiten die Kinder das Blatt."
+  },
+  "3:electric-circuit": {
+   "title": "Ein Stromkreis: Leiter und Nichtleiter",
+   "objective": "Die Kinder bauen mit Batterie, Lämpchen, Kabeln und Schalter einen geschlossenen Stromkreis, erkennen, dass das Lämpchen nur bei geschlossenem Kreis leuchtet, testen, welche Stoffe den Strom leiten, und kennen die Schaltzeichen für Lampe, Batterie, offenen und geschlossenen Schalter.",
+   "note": {
+    "mistake": "Kinder schließen nur ein Kabel an und erwarten, dass Strom aus der Batterie „in die Lampe läuft“. Den offenen Schalter halten sie für „an“, weil er offen steht wie eine Tür. Manche denken, Strom fließe auch durch Holz, weil Bäume Wasser enthalten.",
+    "words": "Sag: „Strom fließt nur in einem geschlossenen Kreis: von der Batterie durch die Lampe und zurück.“ Frage: „Wo ist die Lücke im Kreis?“ Zum Schalter: „Ist der Schalter offen, ist der Kreis unterbrochen, und das Lämpchen geht aus.“",
+    "watch": "Das leichtere Blatt hat drei Schaltzeichen und zwei Stromkreise, das Blatt für alle vier Stromkreise und das Zeichen der Batterie, das schwerere fragt bei fünf Stoffen, ob sie leiten, und prüft vier Sätze über den Stromkreis und die Sicherheit. Experimentiert nur mit Batterien bis 4,5 Volt. Eine Batterie nie mit einem Kabel direkt von Pol zu Pol verbinden: Sie wird heiß."
+   },
+   "routine": "Tag 1: Jede Gruppe hat eine 4,5-Volt-Flachbatterie, ein Lämpchen in einer Fassung und zwei Kabel mit Krokodilklemmen. Die Kinder probieren, bis das Lämpchen leuchtet, und zeichnen ihren Stromkreis. Tag 2: Ihr baut einen Schalter aus einer Büroklammer und zwei Musterklammern auf Pappe ein und zeichnet den Kreis mit Schaltzeichen. Tag 3: Die Gruppen bauen eine Prüfstrecke mit einer Lücke und testen Wollfaden, Plastiklineal, Holz, Glas, Büroklammer, Alufolie und Bleistiftmine. Die Kinder tragen die Ergebnisse auf dem Blatt ein."
+  },
+  "3:electricity-safety": {
+   "title": "Sicher mit Strom umgehen",
+   "objective": "Die Kinder finden Gefahren durch Strom im Alltag (ein Föhn neben der vollen Badewanne, ein Drachen nahe an einer Stromleitung, ein Kind auf einem Strommast oder Bahnwaggon), kennen die Regeln dazu, ziehen einen Stecker am Stecker heraus und unterscheiden die ungefährliche Spielzeugbatterie von der lebensgefährlichen Steckdose.",
+   "note": {
+    "mistake": "Kinder glauben, auf einen abgestellten Bahnwaggon zu klettern sei sicher, weil kein Zug fährt; die Oberleitung steht trotzdem unter Strom. Sie halten die Batterie im Spielzeug für so gefährlich wie die Steckdose oder umgekehrt die Steckdose für so harmlos wie die Batterie. Ein kaputtes Gerät wollen sie selbst aufschrauben.",
+    "words": "Sag: „Die Steckdose und Stromleitungen sind lebensgefährlich. Mit einer kleinen Batterie darfst du Versuche machen.“ Frage: „Warum ist ein Föhn neben der vollen Badewanne gefährlich?“ Zur Bahn: „Auf Waggons und Masten klettere ich nie, auch wenn kein Zug fährt.“",
+    "watch": "Alle Stufen beginnen mit dem Suchbild der vier Gefahren; das leichtere Blatt verbindet drei Gefahren mit ihren Regeln, das Blatt für alle dazu zwei Sätze, das schwerere vier Sätze und eine schriftliche Begründung. Hängt ein Drachen in einer Stromleitung, holt ihn niemand selbst herunter; Erwachsene rufen den Netzbetreiber, bei Gefahr die 112."
+   },
+   "routine": "Tag 1: Du zeigst ein großes Wimmelbild oder Fotos mit Gefahren durch Strom. Die Kinder suchen sie in Paaren und begründen. Ihr sprecht über die Bahn: Die Oberleitung hat 15.000 Volt, und der Strom kann schon ohne Berührung überspringen. Du zeigst, wie man einen Stecker richtig herauszieht. Tag 2: Die Kinder suchen auf dem Blatt die vier Gefahren, verbinden sie mit den Regeln und schreiben, warum ein Drachen nicht nahe an eine Stromleitung gehört."
+  },
+  "3:energy-sources": {
+   "title": "Strom erzeugen und Energie sparen",
+   "objective": "Die Kinder unterscheiden erneuerbare Energiequellen (Sonne, Wind, Wasser) von solchen, die einmal zu Ende gehen (Kohle, Erdöl, Erdgas), erklären, wie ein Windrad Strom macht, und finden Wege, Energie zu sparen (Licht aus, kurz und kräftig lüften, Fahrrad statt Auto).",
+   "note": {
+    "mistake": "Kinder denken, der Wind puste Strom direkt in die Steckdose, oder eine Solaranlage mache nachts Strom. Kohle und Erdöl halten sie für unerschöpflich, weil es sie schon immer gibt. Kippfenster halten sie für sparsames Lüften.",
+    "words": "Sag: „Der Wind dreht die Flügel, und ein Generator im Windrad macht daraus Strom.“ Frage: „Kann das eines Tages zu Ende gehen?“ Zum Lüften: „Lieber kurz und kräftig mit ganz offenem Fenster als den ganzen Tag gekippt.“",
+    "watch": "Das leichtere Blatt hat vier Energiequellen und vier Taten, das Blatt für alle fünf Quellen, die Frage nach dem Windrad und drei Taten, das schwerere prüft drei Sätze über Energiequellen, hat vier Taten und fragt nach einer Sparidee für die Schule. Solarmodul und Motor nur mit Kleinspannung."
+   },
+   "routine": "Tag 1: Ihr pustet ein Papierwindrad an und verbindet, wenn vorhanden, ein kleines Solarmodul mit einem Motor oder einem Lämpchen: Es läuft nur, wenn Licht darauf fällt. Ihr sammelt, woraus in Deutschland Strom gemacht wird, und sortiert die Karten in „erneuerbar“ und „geht einmal zu Ende“. Tag 2: Die Kinder bearbeiten das Blatt und schreiben eine Sparidee für die Schule auf ein Klassenplakat."
+  },
+  "3:the-eye": {
+   "title": "Das Auge",
+   "objective": "Die Kinder benennen die Teile des Auges (Augenbraue, Wimpern, Lid, Iris, Pupille), beobachten, dass die Pupille im Dunkeln groß und im Hellen klein wird, wissen, dass die Pupille Licht ins Auge lässt, und kennen Regeln zum Schutz der Augen.",
+   "note": {
+    "mistake": "Kinder halten die Pupille für einen schwarzen Fleck auf dem Auge statt für eine Öffnung. Die Iris nennen sie „das Bunte“ und verwechseln sie mit der Pupille. Wenn etwas ins Auge fliegt, reiben sie kräftig.",
+    "words": "Sag: „Die Pupille ist ein Loch, durch das Licht ins Auge fällt. Im Dunkeln wird sie groß, damit mehr Licht hineinkommt.“ Frage: „Welcher Teil hat die Farbe deiner Augen?“ Zum Fremdkörper: „Nicht reiben. Blinzeln und einem Erwachsenen Bescheid sagen.“",
+    "watch": "Das leichtere Blatt hat drei Teile des Auges und zwei Sätze, das Blatt für alle fünf Teile und die Frage, was die Pupille macht, das schwerere drei Sätze über das Auge und dieselbe Frage zur Pupille. Mit Taschenlampen nicht in Augen leuchten, mit Laserpointern nie: Ein Laserpointer kann das Auge dauerhaft schädigen."
+   },
+   "routine": "Tag 1: Die Kinder schauen sich in Paaren gegenseitig in die Augen, während eines die Augen eine halbe Minute mit den Händen bedeckt und dann öffnet: Die Pupille ist erst groß und wird dann schnell kleiner. Mit einem Handspiegel benennen sie die Teile ihres eigenen Auges. Tag 2: Die Kinder beschriften das Auge auf dem Blatt und kreuzen an, welches Auge gerade im Dunkeln ist."
+  },
+  "2:healthy-habits-why": {
+   "title": "Den Körper schützen: Lärm, Sonne, Drogen",
+   "objective": "Die Kinder begründen, warum gesunde Gewohnheiten helfen (Händewaschen, Zähneputzen, Schlaf, Bewegung, Sonnenschutz), schützen Ohren, Haut und Augen vor Lärm und Sonne und wissen, dass Rauchen und Alkohol für Kinder besonders schädlich sind und Kinder in Deutschland keine Zigaretten kaufen dürfen.",
+   "note": {
+    "mistake": "Kinder halten laute Musik im Kopfhörer für harmlos, weil niemand anderes sie hört. Einen leichten Sonnenbrand finden sie gesund, „weil man dann braun wird“. Beim Thema Rauchen erzählen manche von Eltern, die rauchen, und schämen sich.",
+    "words": "Sag: „Lärm kann die Ohren für immer schädigen. Stell die Musik leise.“ Frage: „Was schützt die Haut, was die Augen, was den Kopf?“ Zum Anbieten: „Du kannst einfach Nein sagen: ‚Nein danke, ich rauche nicht.‘“",
+    "watch": "Das leichtere Blatt verbindet Sonnenschutz und Körperteil und hat vier Taten und das Rauchverbotsschild, das Blatt für alle sechs Taten und zwei Sätze, das schwerere drei Sätze zu Alkohol und Sonnenbrand und den eigenen Satz. Sprich über Rauchen ohne die Eltern einzelner Kinder zu bewerten: Erwachsene treffen ihre eigenen Entscheidungen, die Gefahr ist für Kinder aber besonders groß."
+   },
+   "routine": "Tag 1: Du spielst über einen Lautsprecher leise Musik und drehst langsam lauter; die Kinder zeigen mit der Hand, ab wann es unangenehm wird. Ihr sammelt, was die Ohren, die Haut und die Augen schützt. Danach sprecht ihr darüber, was ihr sagen könnt, wenn euch jemand eine Zigarette anbietet, und übt einen Satz. Tag 2: Die Kinder bearbeiten das Blatt und verbinden Gewohnheiten mit ihrem Grund."
+  },
+  "2:emergency-call#erste-hilfe": {
+   "title": "Erste Hilfe bei kleinen Verletzungen",
+   "objective": "Die Kinder helfen bei kleinen Verletzungen richtig (Schürfwunde: Pflaster auf die saubere Wunde; Beule: mit einem kalten, nassen Tuch kühlen; Nasenbluten: Kopf nach vorn, Nase zusammendrücken), holen bei größeren Verletzungen einen Erwachsenen und wählen im Notfall die 112.",
+   "note": {
+    "mistake": "Bei Nasenbluten legen Kinder den Kopf in den Nacken, dann läuft das Blut in den Rachen. Sie kleben ein Pflaster auf eine schmutzige Wunde. Bei einer Beule nehmen sie Eis direkt auf die Haut.",
+    "words": "Sag: „Bei Nasenbluten: Kopf nach vorn, Nase zusammendrücken, ein kaltes Tuch in den Nacken.“ Frage: „Was tust du zuerst, bevor du ein Pflaster klebst?“ Zum Holen: „Wenn es stark blutet oder jemand nicht antwortet, holst du sofort einen Erwachsenen oder wählst die 112.“",
+    "watch": "Diese Stunde hat ein Blatt für alle: drei kleine Verletzungen, die Nummer bei Feuer und das Telefon mit der 112. Kinder dürfen kleine Wunden versorgen, aber bei Blut tragen sie Einmalhandschuhe oder holen einen Erwachsenen. Kühlpacks nur in ein Tuch gewickelt auflegen."
+   },
+   "routine": "Tag 1: Ihr lasst euch von der Schulsanitätsgruppe, der Sekretärin mit dem Erste-Hilfe-Kasten oder einer Mutter oder einem Vater aus einem Gesundheitsberuf den Verbandskasten zeigen. In Paaren üben die Kinder an Kuscheltieren: Pflaster kleben, kühlen, das Nasenbluten-Kind richtig hinsetzen. Ihr wiederholt die fünf W-Fragen des Notrufs. Tag 2: Die Kinder verbinden auf dem Blatt jede Verletzung mit der Hilfe und malen das Telefon mit der 112."
+  },
+  "3:good-and-bad-secrets": {
+   "title": "Mein Körper gehört mir: Gefühle und Grenzen",
+   "objective": "Die Kinder unterscheiden gute Geheimnisse, die Freude machen, von schlechten Geheimnissen, die Angst machen oder bedrücken, wissen, dass sie ein schlechtes Geheimnis weitererzählen dürfen, ohne zu petzen, nennen Vertrauenspersonen und kennen die Nummer gegen Kummer 116 111.",
+   "note": {
+    "mistake": "Kinder halten jedes Geheimnis für etwas, das man nie verraten darf, auch wenn es ihnen Angst macht. Sie glauben, wer Hilfe holt, sei eine Petze. Manche denken, sie müssten jede Umarmung von Verwandten erlauben.",
+    "words": "Sag: „Ein gutes Geheimnis macht Freude und wird irgendwann gelüftet. Ein schlechtes Geheimnis macht Angst. Das darfst du immer erzählen.“ Frage: „Wie fühlt sich dieses Geheimnis an?“ Zur Umarmung: „Du darfst Nein sagen, auch zu Verwandten. Du kannst stattdessen winken oder die Hand geben.“",
+    "watch": "Alle Stufen haben die Nummer gegen Kummer für Kinder, 116 111, montags bis samstags von 14 bis 20 Uhr, der Anruf kostet nichts und man muss seinen Namen nicht sagen. Das leichtere Blatt hat vier Geheimnisse und zwei Vertrauenspersonen, das Blatt für alle sechs Geheimnisse und zwei Sätze, das schwerere drei Sätze und einen eigenen Satz zum Nein-Gefühl. Erzählt ein Kind etwas Belastendes, höre ruhig zu, versprich nicht, es für dich zu behalten, und wende dich an die Schulleitung und die Kinderschutzfachkraft."
+   },
+   "routine": "Tag 1: Ihr sammelt Geheimnisse auf Karten, die du vorbereitet hast (eine Überraschung für Oma, ein Versteck mit der Freundin, jemand droht: „Sag es keinem“). Die Kinder legen sie zu einem lachenden oder einem traurigen Gesicht und begründen, wie sie sich dabei fühlen. Ihr übt ein klares Nein mit fester Stimme. Tag 2: Die Kinder bearbeiten das Blatt, schreiben die Nummer gegen Kummer ab und notieren zwei Vertrauenspersonen."
+  },
+  "2:cardinal-directions": {
+   "title": "Himmelsrichtungen und Kompass",
+   "objective": "Die Kinder ergänzen die Windrose mit Norden, Osten, Süden und Westen, bestimmen mit einem Kompass die Himmelsrichtungen auf dem Schulhof und finden auf einer Karte, was in einer Himmelsrichtung von einem Ort aus liegt.",
+   "note": {
+    "mistake": "Kinder vertauschen Osten und Westen, weil sie Westen „links“ und Osten „rechts“ merken, und das gilt nur, wenn Norden oben ist. Sie halten den Kompass schräg oder neben Metall, dann zeigt er falsch.",
+    "words": "Sag: „Norden, Osten, Süden, Westen: im Uhrzeigersinn. Nie ohne Seife waschen.“ Frage: „Wo ist Norden? Dann ist Osten rechts davon, wenn du nach Norden schaust.“ Zum Kompass: „Halte ihn flach und weit weg von Metall.“",
+    "watch": "Auf der Windrose zeigt die orange Spitze immer nach Norden, auch wenn sie nicht nach oben zeigt: Lass die Kinder zuerst Norden suchen. Das Karten-Blatt hat auf dem leichteren zwei, auf den anderen drei Bilder zur Auswahl. Die Sonne steht mittags bei uns im Süden: Das ist eine gute Kontrolle ohne Kompass."
+   },
+   "routine": "Tag 1: Auf dem Schulhof zeigt ein Kompass Norden. Die Kinder legen mit Kreide eine große Windrose auf den Boden und stellen sich auf N, O, S und W. Ihr lernt einen Merksatz für die Reihenfolge im Uhrzeigersinn (zum Beispiel „Nie ohne Seife waschen“). Jedes Kind sagt, was in seiner Richtung liegt. Tag 2: Die Kinder ergänzen auf dem Blatt die Windrosen und finden auf der Karte, was in einer Richtung liegt."
+  },
+  "3:map-scale": {
+   "title": "Vom Modell zur Karte: Legende und Maßstab",
+   "objective": "Die Kinder lesen Kartenzeichen mit Hilfe der Legende, messen auf einer Karte mit Maßstab (ein Kästchen sind 100 Meter) Entfernungen in Luftlinie, bestimmen Himmelsrichtungen zwischen Orten und beschreiben einen Weg mit Himmelsrichtungen.",
+   "note": {
+    "mistake": "Kinder zählen beim Messen die Kästchen, auf denen die Orte stehen, mit, oder zählen Kästchen schräg. Den Maßstab halten sie für das Alter der Karte oder die Größe des Papiers. Luftlinie verwechseln sie mit dem Weg auf der Straße.",
+    "words": "Sag: „Luftlinie heißt: der gerade Weg, wie ein Vogel fliegt.“ Frage: „Wie viele Kästchen liegen zwischen den beiden Zeichen? Wie viele Meter sind das?“ Zum Maßstab: „Er sagt, wie groß die Wirklichkeit im Vergleich zur Karte ist.“",
+    "watch": "Das leichtere Blatt hat drei Kartenzeichen und zwei Entfernungen, das Blatt für alle zwei Entfernungen und zwei Himmelsrichtungen, das schwerere eine Entfernung, eine Himmelsrichtung, zwei Sätze zur Karte und einen Weg zum Beschreiben."
+   },
+   "routine": "Tag 1: Ihr baut euren Schulhof oder eine Straße mit Bauklötzen als Modell auf einem großen Papier. Von oben zeichnet ihr die Umrisse nach, entfernt die Klötze und erfindet Zeichen für eine Legende. Mit einem Raster auf Folie messt ihr Entfernungen in Kästchen. Tag 2: Die Kinder bearbeiten auf dem Blatt die Karte eines Ortes: Zeichen lesen, Entfernungen bestimmen, Himmelsrichtungen ankreuzen."
+  },
+  "3:continents-oceans": {
+   "title": "Unser Ort im Landkreis, Land und in Europa",
+   "objective": "Die Kinder ordnen ihren Ort vom Kleinsten zum Größten ein (Ort, Landkreis, Bundesland, Deutschland, Europa), wissen, dass Deutschland 16 Bundesländer und neun Nachbarländer hat und Berlin die Hauptstadt ist, unterscheiden Bundesland, Nachbarland und Kontinent und finden die Kontinente und Ozeane auf einer Weltkarte.",
+   "note": {
+    "mistake": "Kinder halten den Landkreis für größer als das Bundesland oder Europa für ein Land. Österreich und die Schweiz ordnen sie als Bundesländer ein, weil dort Deutsch gesprochen wird. Auf der Weltkarte suchen sie Deutschland, ohne Europa zu finden.",
+    "words": "Sag: „Unser Ort liegt im Landkreis, der Landkreis im Bundesland, das Bundesland in Deutschland, Deutschland in Europa.“ Frage: „Ist das ein Teil von Deutschland, ein Land neben Deutschland oder ein ganzer Erdteil?“ Zu Österreich: „Dort spricht man Deutsch, aber es ist ein eigenes Land.“",
+    "watch": "Das leichtere Blatt hat drei Stufen und fragt nach Hauptstadt und Zahl der Bundesländer, das Blatt für alle fünf Stufen und fünf Namen, das schwerere ordnet die fünf Stufen vom Kleinsten zum Größten, prüft Sätze und hat vier Namen. In kreisfreien Städten gibt es keinen Landkreis: Erkläre das, wenn eure Schule in einer solchen Stadt liegt. Das Weltkarten-Blatt hat sieben Kontinente und fünf Ozeane."
+   },
+   "routine": "Tag 1: Ihr legt ineinander geschachtelte Kreise aus Seilen auf den Boden: innen euer Ort, dann der Landkreis, euer Bundesland, Deutschland, Europa. Die Kinder stellen sich mit Namenskarten in den richtigen Kreis. Auf einer Deutschlandkarte sucht ihr euer Bundesland und die neun Nachbarländer, auf dem Globus Europa und die anderen Kontinente. Tag 2: Die Kinder ordnen auf dem Blatt die Stufen und kreuzen bei Namen an: Bundesland, Nachbarland oder Kontinent."
+  },
+  "3:safe-bicycle": {
+   "title": "Das verkehrssichere Fahrrad",
+   "objective": "Die Kinder benennen die Teile eines verkehrssicheren Fahrrads nach der StVZO (zwei voneinander unabhängige Bremsen, Klingel, weißes Vorderlicht, rotes Rücklicht, roter Rückstrahler hinten, weißer Rückstrahler vorn, gelbe Pedal- und Speichenrückstrahler), prüfen ein Fahrrad auf Mängel und kennen Zeichen für Radfahrer.",
+   "note": {
+    "mistake": "Kinder halten den Helm für ein vorgeschriebenes Teil des Fahrrads; er ist nicht Pflicht, schützt aber den Kopf. Sie glauben, eine Bremse reiche. Pedal- und Speichenrückstrahler verwechseln sie oder halten sie für Lichter.",
+    "words": "Sag: „Ein verkehrssicheres Fahrrad hat zwei Bremsen, eine Klingel, vorn ein weißes und hinten ein rotes Licht und viele Rückstrahler.“ Frage: „Leuchtet der Rückstrahler selbst, oder wirft er Licht zurück?“ Zum Helm: „Er gehört nicht zum Fahrrad, aber auf deinen Kopf.“",
+    "watch": "Das leichtere Blatt hat drei Teile und drei Zeichen, das Blatt für alle fünf Teile, die Frage nach den Bremsen und zwei Sätze, das schwerere ein Fahrrad, dem ein Teil fehlt, dazu die Zeichen und zwei Sätze. Kinder bis acht Jahre müssen mit dem Fahrrad auf dem Gehweg fahren, Kinder bis zehn dürfen es; die Radfahrprüfung kommt meist in Klasse 4. Auf dem Schulhof fahren die Kinder nur nach Absprache."
+   },
+   "routine": "Tag 1: Ein Kind oder du bringt ein Fahrrad in die Klasse oder auf den Schulhof. Mit einer Prüfliste geht ihr Teil für Teil durch: Klingel betätigen, beide Bremsen ziehen, Licht einschalten, Rückstrahler mit der Taschenlampe anleuchten. Auf ein Fahrrad mit einem Mangel klebt ihr einen Zettel. Tag 2: Die Kinder beschriften das Fahrrad auf dem Blatt, verbinden die Zeichen und prüfen Sätze."
+  },
+  "3:anticipate-traffic-dangers": {
+   "title": "Gefahren im Verkehr vorausdenken",
+   "objective": "Die Kinder erkennen den toten Winkel eines rechts abbiegenden Lkw, wissen, dass sie dann mit Abstand hinter dem Lkw warten, und sagen voraus, was gleich passieren kann (ein Ball rollt auf die Straße, ein Auto mit weißen Rückfahrlichtern fährt rückwärts, ein Kind auf Inlinern wackelt).",
+   "note": {
+    "mistake": "Kinder glauben, ein Lkw-Fahrer sehe sie, weil sie ihn sehen. Neben dem Fahrerhaus fühlen sie sich sicher, weil sie nah dran sind. Bei Grün gehen sie los, ohne nach abbiegenden Fahrzeugen zu schauen.",
+    "words": "Sag: „Siehst du den Fahrer im Spiegel nicht, sieht er dich auch nicht.“ Frage: „Wo wartest du, wenn der Lkw rechts abbiegen will?“ Zum Vorausdenken: „Was könnte gleich passieren? Was machst du dann?“",
+    "watch": "Das Bild des abbiegenden Lkw ist auf jeder Stufe anders besetzt: Das Kind im toten Winkel steht nicht immer an derselben Stelle. Das leichtere Blatt hat drei Situationen, das Blatt für alle fragt, wo man wartet, das schwerere prüft Sätze und fragt nach einem Schulweg ohne Abgase. Übt den toten Winkel nur an stehenden Fahrzeugen mit abgeschaltetem Motor."
+   },
+   "routine": "Tag 1: Auf dem Schulhof stellt ihr mit Kreide einen Lkw in Lebensgröße dar; ein Kind sitzt auf einem Stuhl als Fahrer und hält zwei Handspiegel als Außenspiegel. Die anderen stellen sich rechts neben das Fahrerhaus, davor und dahinter: Wen sieht der Fahrer, wen nicht? Wo es geht, lasst euch von der Polizei oder einem Lkw-Fahrer den toten Winkel an einem echten Fahrzeug zeigen. Tag 2: Die Kinder kreuzen auf dem Blatt an, welches Kind der Fahrer nicht sieht, und verbinden Situationen mit dem, was gleich passieren könnte."
+  },
+  "3:timeline-decades": {
+   "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
+   "objective": "Die Kinder ordnen Ereignisse aus ihrer Familie und der Geschichte (der Fall der Berliner Mauer 1989) Jahrzehnten auf einer Zeitleiste zu, rechnen mit Jahren und Jahrzehnten und wissen, dass ein Jahrzehnt 10 und ein Jahrhundert 100 Jahre hat.",
+   "note": {
+    "mistake": "Kinder halten ein Jahrhundert für kürzer als ein Jahrzehnt, weil das Wort „hundert“ an viele kleine Dinge erinnert. Bei 1986 schauen sie auf die letzte Ziffer statt auf die vorletzte und landen in den Sechzigern. Beim Alter rechnen sie 2029 minus 2017 falsch, weil sie die Tausender mitrechnen.",
+    "words": "Sag: „Ein Jahrzehnt sind 10 Jahre, ein Jahrhundert 100 Jahre.“ Frage: „Welche Zahl sagt das Jahrzehnt? Schau auf die vorletzte Ziffer: 1986 gehört zu den Achtzigern.“ Zum Rechnen: „Wie alt wird das Kind? Zähle vom Geburtsjahr bis zum gefragten Jahr weiter.“",
+    "watch": "Das leichtere Blatt hat drei Ereignisse und zwei Sätze, das Blatt für alle vier Ereignisse und zwei Rechnungen, das schwerere zwei Ereignisse, drei Rechnungen und zwei Sätze. Familien sind verschieden: Ein Kind muss keine Geburtsjahre aus der Familie nennen, es kann Personen aus einem Buch nehmen."
+   },
+   "routine": "Tag 1: Ihr spannt ein langes Seil durch die Klasse und hängt Karten für die Jahrzehnte von 1930 bis 2030 auf. Die Kinder fragen vorher zu Hause nach Geburtsjahren von Eltern und Großeltern und hängen Zettel an die passende Stelle. Ihr hängt dazu ein Ereignis wie den Fall der Mauer 1989. Tag 2: Die Kinder tragen auf dem Blatt die Buchstaben der Jahrzehnte ein und rechnen mit Jahren."
+  },
+  "3:stone-age": {
+   "title": "Leben in der Steinzeit",
+   "objective": "Die Kinder vergleichen das Leben in der Steinzeit mit heute (Feuer mit Feuerstein, Kleidung aus Fellen, Werkzeuge aus Stein, Knochen und Holz) und beschreiben, wie die Menschen in der Jungsteinzeit sesshaft wurden: vom Jäger und Sammler über Ackerbau und Viehzucht zu festen Häusern.",
+   "note": {
+    "mistake": "Kinder glauben, Menschen der Steinzeit hätten mit Dinosauriern gelebt. Sie denken, die Menschen hätten schon lesen und schreiben können oder in Höhlen gewohnt, weil das in Filmen so ist; die meisten lebten in Zelten und später in Häusern aus Holz und Lehm. Die Reihenfolge Jagen, Ackerbau, feste Häuser vertauschen sie.",
+    "words": "Sag: „Erst zogen die Menschen umher, dann bauten sie Getreide an und blieben an einem Ort.“ Frage: „Warum blieben sie an einem Ort, als sie Felder hatten?“ Zu den Dinosauriern: „Die waren schon viele Millionen Jahre ausgestorben.“",
+    "watch": "Das leichtere Blatt hat vier Sätze, das Blatt für alle sechs, das schwerere drei Sätze, die Reihenfolge und eine Frage an ein Kind aus der Steinzeit. Scharfe Steine nur mit abgeklebten Kanten in Kinderhand; Feuer schlägst nur du vor, im Freien."
+   },
+   "routine": "Tag 1: Du bringst Feuerstein, Knochen, Fell- oder Lederstücke und Holz mit, oder ihr besucht ein Museum oder einen Steinzeitpfad. Die Kinder probieren, mit einem scharfen Stein (Kanten abgeklebt) ein Stück Leder zu schneiden, und vergleichen mit einer Schere. Ihr legt Bildkarten vom umherziehenden Jäger bis zum festen Haus in eine Reihe. Tag 2: Die Kinder kreuzen auf dem Blatt an, was in der Steinzeit war und was heute so ist, und ordnen den Weg zur Sesshaftigkeit."
+  },
+  "3:primary-secondary": {
+   "title": "Spuren der Vergangenheit in unserem Ort",
+   "objective": "Die Kinder unterscheiden Sagen, die erfunden sind, von Quellen, die etwas über früher belegen, ordnen Quellen den Arten Schriftquelle, Bildquelle, Sachquelle und mündliche Quelle zu und suchen in ihrem Ort Spuren der Vergangenheit.",
+   "note": {
+    "mistake": "Kinder halten eine Sage für wahr, weil sie alt ist und an einem echten Ort spielt. Sie denken, Quellen müssten aus Papier sein oder nur Bücher erzählten etwas über früher. Ein Gemälde halten sie für eine Schriftquelle, weil es im Museum hängt.",
+    "words": "Sag: „Eine Quelle zeigt, dass etwas wirklich so war. Eine Sage ist eine alte Geschichte, die man sich erzählt hat.“ Frage: „Ist es geschrieben, ein Bild, ein Gegenstand, oder erzählt es jemand?“ Zur Zeitzeugin: „Oma und Opa sind auch eine Quelle.“",
+    "watch": "Das leichtere Blatt unterscheidet vier Beispiele in Sage oder Quelle, das Blatt für alle ordnet fünf Quellen ihrer Art zu, das schwerere prüft Sätze und hat eine Quellenkarte. Wertvolle Familienstücke bleiben zu Hause: Ein Foto davon genügt."
+   },
+   "routine": "Tag 1: Ihr geht durch euren Ort und sucht alte Spuren: eine Jahreszahl über einer Tür, ein Denkmal, ein altes Haus, einen Straßennamen. Du erzählst eine Sage aus eurer Gegend. Tag 2: Ihr legt mitgebrachte Dinge (ein altes Foto, eine Postkarte, eine alte Münze) auf einen Tisch und ordnet sie den Arten von Quellen zu. Ein Großelternteil erzählt als Zeitzeugin oder Zeitzeuge. Die Kinder bearbeiten das Blatt."
+  },
+  "3:inventions": {
+   "title": "Erfindungen verändern den Alltag",
+   "objective": "Die Kinder ordnen die Entwicklung des Fahrrads (Laufmaschine von Karl Drais 1817, Hochrad, Niederrad mit Kette, Elektrofahrrad), vergleichen das Wäschewaschen mit Waschbrett und Waschmaschine und erkennen einfache Hilfen, die Arbeit erleichtern (Rad, Hebel, Motor).",
+   "note": {
+    "mistake": "Kinder glauben, die ersten Fahrräder hätten schon Pedale und Kette gehabt. Die Laufmaschine halten sie für ein Kinderspielzeug. Dass die Waschmaschine Zeit und Kraft spart, nennen sie nicht; sie sagen nur „sie wäscht“.",
+    "words": "Sag: „Die erste Laufmaschine hatte keine Pedale. Man stieß sich mit den Füßen ab.“ Frage: „Was war früher schwer und ist heute leichter? Was hat die Erfindung gespart: Zeit, Kraft oder beides?“",
+    "watch": "Alle Stufen ordnen die vier Fahrräder; das leichtere Blatt vergleicht dazu Waschbrett und Waschmaschine, das Blatt für alle verbindet Rad, Hebel und Motor mit ihrer Hilfe, das schwerere prüft vier Sätze über die Erfindungen. Beim Hebelversuch nur leichte Lasten und Abstand zu den Füßen."
+   },
+   "routine": "Tag 1: Ihr legt Bilder der Fahrräder in eine Reihe und probiert aus, was das Rad leichter macht: einen schweren Karton tragen, dann auf einem Rollbrett schieben, dann mit einer langen Stange als Hebel anheben. Wenn möglich, waschen die Kinder ein Tuch auf einem Waschbrett in einer Schüssel. Tag 2: Die Kinder ordnen auf dem Blatt die Fahrräder und schreiben, was mit der Waschmaschine oder dem Elektrofahrrad leichter geworden ist."
   }
  }
 }

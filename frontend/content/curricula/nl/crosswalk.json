@@ -3643,6 +3643,21 @@
    ],
    "by": "authored"
   },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "KD41",
+     "rel": "teaches",
+     "grade": "1-8"
+    },
+    {
+     "id": "KD40",
+     "rel": "teaches",
+     "grade": "1-8"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -3673,15 +3688,15 @@
    ],
    "by": "authored"
   },
+  "K:weather-ready": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:rain-gauge": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
-  "K:weather-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3726,21 +3741,6 @@
     {
      "id": "KD40",
      "rel": "prepares",
-     "grade": "1-8"
-    }
-   ],
-   "by": "authored"
-  },
-  "K:fruit-vegetable": {
-   "rows": [
-    {
-     "id": "KD41",
-     "rel": "teaches",
-     "grade": "1-8"
-    },
-    {
-     "id": "KD40",
-     "rel": "teaches",
      "grade": "1-8"
     }
    ],
@@ -3899,6 +3899,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:tree-parts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:tree-leaves-fruits": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:spring-flowers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:animal-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3974,7 +3986,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:pet-care": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:dog-cat-body-language": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:design-like-an-animal": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:animal-products": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4057,6 +4081,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:meadow-plants": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:life-cycles": {
    "rows": [
     {
@@ -4122,6 +4150,38 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:air-takes-space": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:water-is-liquid": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:dissolving": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:save-water-energy": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:rolling-vehicles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:stable-tower": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:food-chains": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:build-to-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:sink-float": {
    "rows": [
     {
@@ -4145,6 +4205,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:avoid-waste": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:moon-phases": {
@@ -4188,6 +4252,14 @@
    "by": "authored"
   },
   "2:best-solution": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:compare-habitats": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:the-eye": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4236,6 +4308,10 @@
    ],
    "by": "authored"
   },
+  "3:grain-types": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:life-cycles-compare": {
    "rows": [
     {
@@ -4274,6 +4350,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:forest-food-web": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:balanced-forces": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4303,6 +4383,26 @@
    "by": "authored"
   },
   "3:compare-magnet-solutions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:save-water": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:electric-circuit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:energy-sources": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:changes-of-state": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:magnet-poles": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4419,10 +4519,6 @@
    ],
    "by": "authored"
   },
-  "K:hot-cold-places": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
   "K:community-helpers": {
    "rows": [
     {
@@ -4431,6 +4527,10 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "K:hot-cold-places": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -4468,7 +4568,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:caring-for-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:fact-or-fiction": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4496,6 +4604,14 @@
    "by": "authored"
   },
   "1:school-play-long-ago": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-day": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:festivals-of-the-year": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4543,7 +4659,7 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "1:caring-for-places": {
+  "1:my-timeline": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4627,6 +4743,10 @@
    "by": "authored"
   },
   "2:class-market": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pocket-money": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4732,6 +4852,30 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:stone-age": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:childrens-rights": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:festivals-religions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:grain-to-bread": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:timeline-decades": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:inventions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:road-safety": {
    "rows": [
     {
@@ -4800,6 +4944,10 @@
    ],
    "by": "authored"
   },
+  "1:be-seen-in-the-dark": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:healthy-habits": {
    "rows": [
     {
@@ -4838,6 +4986,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:nutrition-circle": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4864,6 +5016,30 @@
      "grade": "1-8"
     }
    ],
+   "by": "authored"
+  },
+  "2:safe-by-bus": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:scooter-course": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:fire-useful-dangerous": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:fire-protection-school": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:emergency-call": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tool-safety": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:healthy-habits-why": {
@@ -4909,6 +5085,26 @@
    "by": "authored"
   },
   "2:health-poster": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:safe-bicycle": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:anticipate-traffic-dangers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:good-and-bad-secrets": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:media-safety": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:electricity-safety": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

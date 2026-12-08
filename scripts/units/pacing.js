@@ -38,7 +38,8 @@ const unitDays = (grade, lessons) => lessons.reduce((n, l) => n + lessonDays(gra
 // The content areas (Stage D, 2026-11-23) have fewer sessions a week than the daily blocks: science 3, social studies 2,
 // health 1, in every grade (the year designs' `pacing.daysPerWeek`, scripts/units/year/design.en.<subject>.json,
 // read by one US teacher-reviewer per subject). A lesson is still two sessions, and a unit still ends with three.
-const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1 };
+// German Sachunterricht (2026-12-08): three sessions a week in Klasse 1 to 3 (design.de.sachunterricht.json pacing).
+const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
   return ctx && ctx.loc === 'sv' && ctx.subject === 'math' && String(grade) === 'K' ? 3 : 5;

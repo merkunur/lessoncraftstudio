@@ -6454,6 +6454,550 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+  },
+  "1:be-seen-in-the-dark": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Sehen und gesehen werden\" on HSU1/2.5.3.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:tree-parts": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Der Baum: Wurzel, Stamm und Krone\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:tree-leaves-fruits": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Laubbäume an ihren Blättern erkennen\" on HSU1/2.3.1.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:my-day": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Tag: morgens, mittags, abends\" on HSU1/2.4.1.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:festivals-of-the-year": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste im Jahreslauf\" on HSU1/2.4.1.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Meine Zeitleiste: von der Geburt bis heute\" on HSU1/2.4.2.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:fact-or-fiction": {
+   "rows": [
+    {
+     "id": "HSU1/2.4.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wahr oder erfunden? Sachbuch und Märchen\" on HSU1/2.4.3.1 and HSU1/2.4.3.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:spring-flowers": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Frühblüher erkennen\" on HSU1/2.3.1.1 and HSU1/2.3.1.5.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:pet-care": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Haustiere richtig pflegen\" on HSU1/2.3.1.8.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:dog-cat-body-language": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Hund und Katze verstehen\" on HSU1/2.3.1.8.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:animal-products": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was uns die Tiere geben\" on HSU1/2.3.1.7.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:nutrition-circle": {
+   "rows": [
+    {
+     "id": "HSU1/2.2.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Der Ernährungskreis\" on HSU1/2.2.1.5.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:pocket-money": {
+   "rows": [
+    {
+     "id": "HSU1/2.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Einkaufen mit Taschengeld\" on HSU1/2.1.2.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:safe-by-bus": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Unterwegs zu Fuß, mit Bus und Bahn\" on HSU1/2.5.3.1 and HSU1/2.5.3.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:scooter-course": {
+   "rows": [
+    {
+     "id": "HSU1/2.5.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mit dem Roller durch den Parcours\" on HSU1/2.5.3.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:air-takes-space": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Luft ist nicht nichts\" on HSU1/2.3.3.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:fire-useful-dangerous": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feuer: nützlich und gefährlich\" on HSU1/2.3.2.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:fire-protection-school": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Brandschutz in unserer Schule\" on HSU1/2.3.2.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:emergency-call": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Notruf 112 und erste Hilfe\" on HSU1/2.3.2.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:water-is-liquid": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wasser ist flüssig\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:dissolving": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Was löst sich in Wasser?\" on HSU1/2.3.2.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:avoid-waste": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.5.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Müll vermeiden und wiederverwenden\" on HSU1/2.3.2.2 and HSU1/2.5.2.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:save-water-energy": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wasser und Strom sparen\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:meadow-plants": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Pflanzen der Wiese bestimmen\" on HSU1/2.3.1.1 and HSU1/2.3.1.9.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:food-chains": {
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wer frisst wen? Nahrungsketten\" on HSU1/2.3.1.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:tool-safety": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Werkzeuge sicher benutzen\" on HSU1/2.6.1.1 and HSU1/2.6.1.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:stable-tower": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Turm, der stehen bleibt\" on HSU1/2.6.2.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:rolling-vehicles": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Fahrzeuge bauen, die rollen\" on HSU1/2.6.2.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:build-to-plan": {
+   "rows": [
+    {
+     "id": "HSU1/2.6.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.6.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nach Plan bauen: Modellzeichnung und Bauwerke\" on HSU1/2.6.2.3 and HSU1/2.6.2.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Kinder haben Rechte\" on HSU3/4.1.1.6 and HSU3/4.1.1.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Feste und Bräuche verschiedener Kulturen\" on HSU3/4.1.1.8.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:media-safety": {
+   "rows": [
+    {
+     "id": "HSU3/4.1.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Medien klug nutzen\" on HSU3/4.1.2.1 and HSU3/4.1.2.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:forest-food-web": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nahrungsnetz im Wald und der Mensch\" on HSU3/4.3.1.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:compare-habitats": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Lebensräume vergleichen: Wald, Wiese und Teich\" on HSU3/4.3.1.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:grain-types": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Getreidearten erkennen\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:grain-to-bread": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Vom Korn zum Brot\" on HSU3/4.3.1.7 and HSU3/4.6.1.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:changes-of-state": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Eis, Wasser, Wasserdampf\" on HSU3/4.3.3.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:save-water": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Wasser ist kostbar: schützen und sparen\" on HSU3/4.3.3.3 and HSU3/4.3.3.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:magnet-poles": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Magnete: Pole und Kraft\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:electric-circuit": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" on HSU3/4.3.2.1 and HSU3/4.3.2.2 and HSU3/4.3.2.3.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:electricity-safety": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Sicher mit Strom umgehen\" on HSU3/4.3.2.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:energy-sources": {
+   "rows": [
+    {
+     "id": "HSU3/4.3.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Strom erzeugen und Energie sparen\" on HSU3/4.3.2.5 and HSU3/4.3.2.6.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:the-eye": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das Auge\" on HSU3/4.2.1.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:good-and-bad-secrets": {
+   "rows": [
+    {
+     "id": "HSU3/4.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" on HSU3/4.2.1.1 and HSU3/4.2.2.1 and HSU3/4.2.2.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:safe-bicycle": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Das verkehrssichere Fahrrad\" on HSU3/4.5.3.4.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:anticipate-traffic-dangers": {
+   "rows": [
+    {
+     "id": "HSU3/4.5.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Gefahren im Verkehr vorausdenken\" on HSU3/4.5.3.3 and HSU3/4.5.3.5 and HSU3/4.5.3.6.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:timeline-decades": {
+   "rows": [
+    {
+     "id": "HSU3/4.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Zeitleiste: Jahr, Jahrzehnt, Jahrhundert\" on HSU3/4.4.1.1.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:stone-age": {
+   "none": "the year design names no line of this Land for the lesson",
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Leben in der Steinzeit\" and cites the curricula of the other Länder for it; read this Land's Lehrplan again with the unit.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:inventions": {
+   "rows": [
+    {
+     "id": "HSU3/4.6.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.6.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.5.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Erfindungen verändern den Alltag\" on HSU3/4.6.1.1 and HSU3/4.4.2.4 and HSU3/4.6.1.2 and HSU3/4.5.3.2.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   }
  }
 }

@@ -3395,6 +3395,2132 @@
      "activity": null
     }
    ]
+  },
+  {
+   "id": "su1-wir-sind-eine-klasse",
+   "slug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Wir sind eine Klasse",
+   "metaTitle": "Sachunterricht Klasse 1: Wir sind eine Klasse",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zum Steckbrief „Das bin ich“, zu Gefühlen, zu unseren Klassenregeln und zum fairen Abstimmen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:human-body",
+     "types": [
+      "K-344"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.1"
+      ],
+      "sn": [
+       "SU.1-2.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:feelings",
+     "types": [
+      "K-319",
+      "K-331"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.1.s1"
+      ],
+      "by": [
+       "HSU1/2.2.2.1",
+       "HSU1/2.2.2.2"
+      ]
+     }
+    },
+    {
+     "point": "K:class-rules",
+     "types": [
+      "K-712"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.1.s2"
+      ],
+      "by": [
+       "HSU1/2.1.1.3"
+      ],
+      "sn": [
+       "SU.1-2.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:class-vote",
+     "types": [
+      "K-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.1.s3"
+      ],
+      "by": [
+       "HSU1/2.1.1.1",
+       "HSU1/2.1.1.2",
+       "HSU1/2.1.1.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-sicher-auf-dem-schulweg",
+   "slug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Sicher auf dem Schulweg",
+   "metaTitle": "Sachunterricht Klasse 1: Sicher auf dem Schulweg",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zur Fußgängerampel, zum sicheren Überqueren, zu heller Kleidung im Dunkeln und zum eigenen Schulweg.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:road-safety",
+     "types": [
+      "K-369",
+      "K-373"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.3.s2"
+      ],
+      "by": [
+       "HSU1/2.5.3.3"
+      ],
+      "sn": [
+       "SU.1-2.5.3"
+      ]
+     }
+    },
+    {
+     "point": "K:road-safety",
+     "id": "K:road-safety#zebrastreifen-und-luecken",
+     "types": [
+      "G1-767",
+      "K-374"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.5.3.2"
+      ],
+      "sn": [
+       "SU.1-2.5.3"
+      ]
+     }
+    },
+    {
+     "point": "1:be-seen-in-the-dark",
+     "types": [
+      "G1-758"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.3.s2"
+      ],
+      "by": [
+       "HSU1/2.5.3.3"
+      ],
+      "sn": [
+       "SU.1-2.2.5"
+      ]
+     }
+    },
+    {
+     "point": "1:road-signs",
+     "types": [
+      "G1-759",
+      "G1-384"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.s1",
+       "SU.4.3.s2"
+      ],
+      "by": [
+       "HSU1/2.5.1.3"
+      ],
+      "sn": [
+       "SU.1-2.5.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-herbst-baeume-blaetter-fruechte",
+   "slug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Herbst: Bäume, Blätter und Früchte",
+   "metaTitle": "Sachunterricht Klasse 1: Herbst – Bäume, Blätter und Früchte",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu den Teilen des Baumes, zu Laubbäumen und ihren Früchten, zum Erntekalender und zu Tieren im Winter.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:tree-parts",
+     "types": [
+      "G1-754"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "sn": [
+       "SU.1-2.3.2"
+      ]
+     }
+    },
+    {
+     "point": "1:tree-leaves-fruits",
+     "types": [
+      "G1-764"
+     ],
+     "tool": null,
+     "activity": null,
+     "days": 3,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.1"
+      ],
+      "sn": [
+       "SU.1-2.3.2"
+      ]
+     }
+    },
+    {
+     "point": "K:fruit-vegetable",
+     "types": [
+      "G1-763",
+      "K-202"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.6",
+       "HSU1/2.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "K:seasons",
+     "types": [
+      "G1-753",
+      "K-341"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s3"
+      ],
+      "by": [
+       "HSU1/2.3.1.5"
+      ],
+      "sn": [
+       "SU.1-2.3.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-koerper-und-sinne",
+   "slug": "mein-koerper-und-meine-sinne-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Mein Körper und meine Sinne",
+   "metaTitle": "Sachunterricht Klasse 1: Mein Körper und meine Sinne",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu den Körperteilen, zu den fünf Sinnen, zu Sinnesversuchen und zum Neinsagen, wenn sich etwas falsch anfühlt.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:body-parts",
+     "types": [
+      "G1-356"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.2.s2"
+      ],
+      "sn": [
+       "SU.1-2.2.3"
+      ]
+     }
+    },
+    {
+     "point": "1:five-senses",
+     "types": [
+      "G1-357",
+      "G1-358"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.2.s3"
+      ],
+      "by": [
+       "HSU1/2.2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:five-senses",
+     "id": "1:five-senses#sinne-erforschen",
+     "types": [
+      "G1-361"
+     ],
+     "tool": null,
+     "activity": null,
+     "days": 3,
+     "cites": {
+      "nw": [
+       "SU.2.2.s3"
+      ],
+      "by": [
+       "HSU1/2.2.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:say-no-go-tell",
+     "types": [
+      "G1-651"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.2.s1"
+      ],
+      "by": [
+       "HSU1/2.2.1.3"
+      ],
+      "sn": [
+       "SU.1-2.2.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-gesund-essen-zaehne-fit",
+   "slug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Gesund essen, Zähne putzen, fit bleiben",
+   "metaTitle": "Sachunterricht Klasse 1: Gesund essen, Zähne putzen, fit bleiben",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zum gesunden Frühstück, zum Ernährungskreis, zum Zähneputzen nach KAI und zu Bewegung und Schlaf.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:healthy-food",
+     "types": [
+      "K-203"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.1.s1"
+      ],
+      "by": [
+       "HSU1/2.2.1.4"
+      ],
+      "sn": [
+       "SU.1-2.2.2"
+      ]
+     }
+    },
+    {
+     "point": "1:nutrition-circle",
+     "types": [
+      "G1-762"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.2.1.5"
+      ],
+      "sn": [
+       "SU.1-2.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:healthy-habits",
+     "types": [
+      "G1-752",
+      "G1-403"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.1.s1"
+      ],
+      "by": [
+       "HSU1/2.2.1.3"
+      ],
+      "sn": [
+       "SU.1-2.2.1"
+      ]
+     }
+    },
+    {
+     "point": "K:sleep-play",
+     "types": [
+      "K-706"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.2.1.s2"
+      ],
+      "by": [
+       "HSU1/2.2.2.3",
+       "HSU1/2.2.2.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-zeit-tag-jahr-frueher-heute",
+   "slug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Zeit: Tag, Jahr, früher und heute",
+   "metaTitle": "Sachunterricht Klasse 1: Zeit – Tag, Jahr, früher und heute",
+   "metaDescription": "Fünf Wochen Sachunterricht Klasse 1: 6 Stunden zum Tagesablauf, zum Jahreskreis, zu Festen, zur eigenen Zeitleiste, zu Spielzeug früher und zu Sachbuch und Märchen.",
+   "weeks": 5,
+   "lessons": [
+    {
+     "point": "1:my-day",
+     "types": [
+      "G1-755"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.1"
+      ],
+      "sn": [
+       "SU.1-2.1.1"
+      ]
+     }
+    },
+    {
+     "point": "K:seasons",
+     "id": "K:seasons#jahreskreis",
+     "types": [
+      "K-322",
+      "K-339"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.1.s1"
+      ],
+      "by": [
+       "HSU1/2.4.1.2"
+      ]
+     }
+    },
+    {
+     "point": "1:festivals-of-the-year",
+     "types": [
+      "G1-766"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.4.1.3"
+      ]
+     }
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-756"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.1.s2"
+      ],
+      "by": [
+       "HSU1/2.4.2.1"
+      ],
+      "sn": [
+       "SU.1-2.6.1"
+      ]
+     }
+    },
+    {
+     "point": "1:school-play-long-ago",
+     "types": [
+      "G1-658"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.2.s1"
+      ],
+      "by": [
+       "HSU1/2.4.2.2",
+       "HSU1/2.4.2.3"
+      ]
+     }
+    },
+    {
+     "point": "1:fact-or-fiction",
+     "types": [
+      "G1-757"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.3.s1"
+      ],
+      "by": [
+       "HSU1/2.4.3.1",
+       "HSU1/2.4.3.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-fruehling-fruehblueher-samen",
+   "slug": "fruehling-fruehblueher-und-samen-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Frühling: Frühblüher und Samen",
+   "metaTitle": "Sachunterricht Klasse 1: Frühling – Frühblüher und Samen",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zu Frühblühern, zu den Teilen der Pflanze, zum Bohnen-Tagebuch und zum Kresseversuch mit Licht und Wasser.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:spring-flowers",
+     "types": [
+      "G1-765"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.1-2.3.3"
+      ],
+      "by": [
+       "HSU1/2.3.1.1",
+       "HSU1/2.3.1.5"
+      ]
+     }
+    },
+    {
+     "point": "1:plant-parts",
+     "types": [
+      "G1-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "sn": [
+       "SU.1-2.3.3"
+      ]
+     }
+    },
+    {
+     "point": "K:seed-journal",
+     "types": [
+      "K-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "days": 3,
+     "cites": {
+      "sn": [
+       "SU.1-2.3.3",
+       "SU.1-2.3.4"
+      ]
+     }
+    },
+    {
+     "point": "K:plant-needs",
+     "types": [
+      "G1-760",
+      "K-376"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s3"
+      ],
+      "sn": [
+       "SU.1-2.3.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su1-tiere-haustiere-bauernhof",
+   "slug": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+   "status": "live",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Tiere um uns: Haustiere und Bauernhof",
+   "metaTitle": "Sachunterricht Klasse 1: Haustiere und Bauernhof",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 1: 4 Stunden zur Pflege von Haustieren, zur Körpersprache von Hund und Katze, zu Tierkindern und zu dem, was Tiere uns geben.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:pet-care",
+     "types": [
+      "G1-761"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.8"
+      ],
+      "sn": [
+       "SU.1-2.3.5"
+      ]
+     }
+    },
+    {
+     "point": "1:dog-cat-body-language",
+     "types": [
+      "G1-768"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.8"
+      ],
+      "sn": [
+       "SU.1-2.3.5"
+      ]
+     }
+    },
+    {
+     "point": "K:animal-babies",
+     "types": [
+      "K-205"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ],
+      "by": [
+       "HSU1/2.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "1:animal-products",
+     "types": [
+      "G1-751"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.7"
+      ],
+      "sn": [
+       "SU.1-2.3.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-familie-wuensche-werbung",
+   "slug": "familie-wuensche-und-werbung-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Familie, Wünsche und Werbung",
+   "metaTitle": "Sachunterricht Klasse 2: Familie, Wünsche und Werbung",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zum Stammbaum, zu Wünschen und Bedürfnissen, zum Einkaufen mit Taschengeld und zu Werbung und Medien.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "1:family-generations",
+     "types": [
+      "G1-386",
+      "G1-387"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.3.s1"
+      ],
+      "by": [
+       "HSU1/2.1.1.5"
+      ]
+     }
+    },
+    {
+     "point": "K:wants-needs",
+     "types": [
+      "K-212"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.2.s1"
+      ],
+      "by": [
+       "HSU1/2.1.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:pocket-money",
+     "types": [
+      "G2-676"
+     ],
+     "tool": "money-mat",
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.2.s3"
+      ],
+      "by": [
+       "HSU1/2.1.2.3"
+      ]
+     }
+    },
+    {
+     "point": "2:ad-detective",
+     "types": [
+      "G2-677"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.2.s2"
+      ],
+      "by": [
+       "HSU1/2.1.2.1"
+      ],
+      "sn": [
+       "SU.1-2.1.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-unser-ort-plaene-wege",
+   "slug": "unser-ort-plaene-und-wege-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Unser Ort: Pläne und Wege",
+   "metaTitle": "Sachunterricht Klasse 2: Unser Ort – Pläne und Wege",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Plänen von oben, zu Dorf und Stadt, zum sicheren Busfahren und zum Rollerparcours auf dem Schulhof.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:birds-eye-view",
+     "types": [
+      "G2-678",
+      "K-377"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.s2"
+      ],
+      "by": [
+       "HSU1/2.5.1.4",
+       "HSU1/2.5.1.5"
+      ],
+      "sn": [
+       "SU.1-2.5.1"
+      ]
+     }
+    },
+    {
+     "point": "1:city-suburb-town",
+     "types": [
+      "G2-679"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.s3",
+       "SU.4.2.s1"
+      ],
+      "by": [
+       "HSU1/2.5.1.1",
+       "HSU1/2.5.1.2"
+      ],
+      "sn": [
+       "SU.1-2.5.1",
+       "SU.1-2.5.2"
+      ]
+     }
+    },
+    {
+     "point": "2:safe-by-bus",
+     "types": [
+      "G2-680"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.3.s1"
+      ],
+      "by": [
+       "HSU1/2.5.3.1",
+       "HSU1/2.5.3.2"
+      ],
+      "sn": [
+       "SU.1-2.5.3"
+      ]
+     }
+    },
+    {
+     "point": "2:scooter-course",
+     "types": [
+      "G2-681"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.3.s3"
+      ],
+      "by": [
+       "HSU1/2.5.3.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-luft-wind-wetter",
+   "slug": "luft-wind-und-wetter-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Luft, Wind und Wetter",
+   "metaTitle": "Sachunterricht Klasse 2: Luft, Wind und Wetter",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Luftversuchen, zur Windbeobachtung, zum Thermometer und zum richtigen Verhalten bei Gewitter, Hitze und Glätte.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:air-takes-space",
+     "types": [
+      "G2-682"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "by": [
+       "HSU1/2.3.3.1"
+      ],
+      "sn": [
+       "SU.1-2.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:wind-watch",
+     "types": [
+      "K-688"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.2"
+      ],
+      "sn": [
+       "SU.1-2.4.2"
+      ]
+     }
+    },
+    {
+     "point": "K:weather-temperature",
+     "types": [
+      "K-365",
+      "K-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.3"
+      ],
+      "sn": [
+       "SU.1-2.4.3"
+      ]
+     }
+    },
+    {
+     "point": "K:weather-ready",
+     "types": [
+      "G2-683"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.3.4"
+      ],
+      "sn": [
+       "SU.1-2.4.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-feuer-notruf-berufe",
+   "slug": "feuer-notruf-112-und-berufe-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Feuer, Notruf 112 und Berufe",
+   "metaTitle": "Sachunterricht Klasse 2: Feuer, Notruf 112 und Berufe",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Nutzen und Gefahr des Feuers, zum Brandschutz in der Schule, zum Notruf 112 und zu Berufen in unserem Ort.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:fire-useful-dangerous",
+     "types": [
+      "G2-684"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.2.3"
+      ],
+      "sn": [
+       "SU.1-2.2.5"
+      ]
+     }
+    },
+    {
+     "point": "2:fire-protection-school",
+     "types": [
+      "G2-685"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.2.3"
+      ]
+     }
+    },
+    {
+     "point": "2:emergency-call",
+     "types": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.1-2.2.4",
+       "SU.1-2.2.5"
+      ],
+      "by": [
+       "HSU1/2.3.2.3"
+      ]
+     }
+    },
+    {
+     "point": "K:community-helpers",
+     "types": [
+      "G2-687",
+      "K-213"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.5.3.s1",
+       "SU.5.3.s2"
+      ],
+      "by": [
+       "HSU1/2.6.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-licht-schatten-magnete",
+   "slug": "licht-schatten-und-magnete-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Licht, Schatten und Magnete",
+   "metaTitle": "Sachunterricht Klasse 2: Licht, Schatten und Magnete",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zur Sonne und zu Tag und Nacht, zu Licht und Material, zur Entstehung von Schatten und zu Magneten.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:day-and-night",
+     "types": [
+      "G2-688",
+      "G2-368"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s3"
+      ],
+      "sn": [
+       "SU.1-2.4.1"
+      ]
+     }
+    },
+    {
+     "point": "1:light-through-materials",
+     "types": [
+      "G1-630"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "sn": [
+       "SU.1-2.4.1"
+      ]
+     }
+    },
+    {
+     "point": "1:shadows-near-far",
+     "types": [
+      "G2-689"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s3"
+      ],
+      "sn": [
+       "SU.1-2.4.1"
+      ]
+     }
+    },
+    {
+     "point": "3:what-magnets-pull",
+     "types": [
+      "G3-585"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s3"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-wasser-und-stoffe",
+   "slug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Wasser und andere Stoffe untersuchen",
+   "metaTitle": "Sachunterricht Klasse 2: Wasser und andere Stoffe untersuchen",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Versuchen mit Wasser, zum Lösen von Stoffen, zum Untersuchen von Materialien und zu gefährlichen Flüssigkeiten.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:water-is-liquid",
+     "types": [
+      "G2-690"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "sn": [
+       "SU.1-2.4.5"
+      ]
+     }
+    },
+    {
+     "point": "2:dissolving",
+     "types": [
+      "G2-691"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s2"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ],
+      "sn": [
+       "SU.1-2.4.5"
+      ]
+     }
+    },
+    {
+     "point": "1:materials-recycling",
+     "types": [
+      "G1-364"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.s1"
+      ],
+      "by": [
+       "HSU1/2.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "1:ask-a-grown-up",
+     "types": [
+      "G2-692"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.1-2.4.6",
+       "SU.1-2.2.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-umwelt-muell-wasser-energie",
+   "slug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+   "metaTitle": "Sachunterricht Klasse 2: Müll, Wasser und Energie",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zum Mülltrennen, zum Vermeiden von Müll, zum Wasser- und Stromsparen und zum Schutz unseres Schulhofs.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "K:recycling",
+     "types": [
+      "K-357",
+      "K-366"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.2.s3"
+      ],
+      "by": [
+       "HSU1/2.3.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:avoid-waste",
+     "types": [
+      "G2-693"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.2.2",
+       "HSU1/2.5.2.2"
+      ],
+      "nw": [
+       "SU.4.2.s3"
+      ]
+     }
+    },
+    {
+     "point": "2:save-water-energy",
+     "types": [
+      "G2-694"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.3.s1"
+      ],
+      "sn": [
+       "SU.1-2.4.7"
+      ]
+     }
+    },
+    {
+     "point": "1:caring-for-places",
+     "types": [
+      "G2-695",
+      "G1-661"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.2.s2"
+      ],
+      "by": [
+       "HSU1/2.5.2.1",
+       "HSU1/2.5.2.2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-wiese-und-hecke",
+   "slug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Wiese und Hecke: Pflanzen und Tiere",
+   "metaTitle": "Sachunterricht Klasse 2: Wiese und Hecke – Pflanzen und Tiere",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zu Wiesenpflanzen und Giftpflanzen, zu Tieren in Wiese und Hecke, zu Nahrungsketten und zur Ausbreitung von Samen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:meadow-plants",
+     "types": [
+      "G2-696"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s2"
+      ],
+      "by": [
+       "HSU1/2.3.1.1",
+       "HSU1/2.3.1.9"
+      ]
+     }
+    },
+    {
+     "point": "1:habitats-needs",
+     "types": [
+      "G2-697",
+      "G1-398"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s1"
+      ],
+      "by": [
+       "HSU1/2.3.1.3"
+      ],
+      "sn": [
+       "SU.1-2.3.5"
+      ]
+     }
+    },
+    {
+     "point": "2:food-chains",
+     "types": [
+      "G2-698"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.s3"
+      ],
+      "by": [
+       "HSU1/2.3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "2:seeds-on-the-move",
+     "types": [
+      "G2-600"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU1/2.3.1.2"
+      ],
+      "sn": [
+       "SU.1-2.3.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su2-werkzeuge-tuerme-fahrzeuge",
+   "slug": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Werkzeuge, Türme und Fahrzeuge",
+   "metaTitle": "Sachunterricht Klasse 2: Werkzeuge, Türme und Fahrzeuge",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 2: 4 Stunden zum sicheren Umgang mit Werkzeug, zu stabilen Türmen, zu Fahrzeugen, die rollen, und zum Bauen nach Plan.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:tool-safety",
+     "types": [
+      "G2-699"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.5.2.s1",
+       "SU.5.2.s2"
+      ],
+      "by": [
+       "HSU1/2.6.1.1",
+       "HSU1/2.6.1.2"
+      ]
+     }
+    },
+    {
+     "point": "2:stable-tower",
+     "types": [
+      "G2-700"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.5.1.s2"
+      ],
+      "by": [
+       "HSU1/2.6.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:rolling-vehicles",
+     "types": [
+      "G2-701"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.5.1.s1"
+      ],
+      "by": [
+       "HSU1/2.6.2.2"
+      ]
+     }
+    },
+    {
+     "point": "2:build-to-plan",
+     "types": [
+      "G2-702"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.5.1.s3"
+      ],
+      "by": [
+       "HSU1/2.6.2.3",
+       "HSU1/2.6.2.4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-kinderrechte-mitbestimmung-medien",
+   "slug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Kinderrechte, Mitbestimmung und Medien",
+   "metaTitle": "Sachunterricht Klasse 3: Kinderrechte, Mitbestimmung, Medien",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Kinderrechten, zu Wahlen in Klasse und Gemeinde, zu Festen verschiedener Religionen und zu sicheren Medien.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:childrens-rights",
+     "types": [
+      "G3-708"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.1.k4"
+      ],
+      "by": [
+       "HSU3/4.1.1.6",
+       "HSU3/4.1.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:ways-to-decide",
+     "types": [
+      "G3-709"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.1.k1",
+       "SU.1.1.k2",
+       "SU.1.1.k3"
+      ],
+      "by": [
+       "HSU3/4.1.1.1",
+       "HSU3/4.1.1.3",
+       "HSU3/4.1.1.4",
+       "HSU3/4.1.1.5"
+      ]
+     }
+    },
+    {
+     "point": "3:festivals-religions",
+     "types": [
+      "G3-710"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.3.k1",
+       "SU.1.3.k2"
+      ],
+      "by": [
+       "HSU3/4.1.1.8"
+      ],
+      "sn": [
+       "SU.3.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-711"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.1.2.k1",
+       "SU.1.2.k3",
+       "SU.1.1.k5",
+       "SU.1.1.k6"
+      ],
+      "by": [
+       "HSU3/4.1.2.1",
+       "HSU3/4.1.2.2"
+      ],
+      "sn": [
+       "SU.3.1.3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-der-wald",
+   "slug": "der-wald-sachunterricht-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Der Wald",
+   "metaTitle": "Sachunterricht Klasse 3: Der Wald",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu den Stockwerken des Waldes, zum Nahrungsnetz, zum Vergleich von Wald, Wiese und Teich und zur Entwicklung des Frosches.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:habitats-adaptations",
+     "types": [
+      "G3-712",
+      "G2-380"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.k1"
+      ],
+      "by": [
+       "HSU3/4.3.1.1",
+       "HSU3/4.3.1.2"
+      ]
+     }
+    },
+    {
+     "point": "3:forest-food-web",
+     "types": [
+      "G3-713"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.1.k2",
+       "SU.3.1.k3"
+      ],
+      "by": [
+       "HSU3/4.3.1.4"
+      ]
+     }
+    },
+    {
+     "point": "3:compare-habitats",
+     "types": [
+      "G3-714"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.3"
+      ],
+      "sn": [
+       "SU.3.3.3"
+      ]
+     }
+    },
+    {
+     "point": "3:life-cycles-compare",
+     "types": [
+      "G3-393"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.3.1.5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-vom-korn-zum-brot",
+   "slug": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Vom Korn zum Brot: Getreide und Kartoffel",
+   "metaTitle": "Sachunterricht Klasse 3: Vom Korn zum Brot",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu den Getreidearten, zum Weg vom Korn zum Brot, zur Kartoffelpflanze und zur Herkunft unserer Lebensmittel.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:grain-types",
+     "types": [
+      "G3-715"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.3.1"
+      ]
+     }
+    },
+    {
+     "point": "3:grain-to-bread",
+     "types": [
+      "G3-716"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.3.1"
+      ],
+      "by": [
+       "HSU3/4.3.1.7",
+       "HSU3/4.6.1.3"
+      ],
+      "nw": [
+       "SU.5.3.k1"
+      ]
+     }
+    },
+    {
+     "point": "2:plant-parts",
+     "types": [
+      "G3-717",
+      "G2-363"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.3.1"
+      ],
+      "by": [
+       "HSU3/4.3.1.7"
+      ]
+     }
+    },
+    {
+     "point": "2:where-it-comes-from",
+     "types": [
+      "G3-718"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.3.2"
+      ],
+      "by": [
+       "HSU3/4.3.1.8",
+       "HSU3/4.3.1.9",
+       "HSU3/4.1.2.4",
+       "HSU3/4.1.2.5"
+      ],
+      "nw": [
+       "SU.1.2.k2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-wasser-fest-fluessig-gasfoermig",
+   "slug": "wasser-fest-fluessig-gasfoermig-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Wasser: fest, flüssig, gasförmig",
+   "metaTitle": "Sachunterricht Klasse 3: Wasser – fest, flüssig, gasförmig",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Eis, Wasser und Wasserdampf, zum Wasserkreislauf, zu einem eigenen Schwimm-und-Sinken-Versuch und zum Wassersparen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:changes-of-state",
+     "types": [
+      "G3-719"
+     ],
+     "tool": null,
+     "activity": null,
+     "days": 3,
+     "cites": {
+      "sn": [
+       "SU.3.4.2"
+      ],
+      "by": [
+       "HSU3/4.3.3.1"
+      ],
+      "nw": [
+       "SU.3.2.k1"
+      ]
+     }
+    },
+    {
+     "point": "3:water-cycle",
+     "types": [
+      "G3-720",
+      "G3-385"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.4.3",
+       "SU.3.4.1"
+      ],
+      "by": [
+       "HSU3/4.3.3.2"
+      ]
+     }
+    },
+    {
+     "point": "3:investigation",
+     "types": [
+      "G3-400"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.4.4",
+       "SU.3.6.1"
+      ],
+      "nw": [
+       "SU.3.2.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:save-water",
+     "types": [
+      "G3-721"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.3.3.3",
+       "HSU3/4.3.3.4"
+      ],
+      "nw": [
+       "SU.2.1.k1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-magnete-und-strom",
+   "slug": "magnete-und-elektrischer-strom-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Magnete und elektrischer Strom",
+   "metaTitle": "Sachunterricht Klasse 3: Magnete und elektrischer Strom",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zu Polen und Kraft von Magneten, zum einfachen Stromkreis, zum sicheren Umgang mit Strom und zum Energiesparen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:magnet-poles",
+     "types": [
+      "G3-722"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.2.k5"
+      ]
+     }
+    },
+    {
+     "point": "3:electric-circuit",
+     "types": [
+      "G3-723"
+     ],
+     "tool": null,
+     "activity": null,
+     "days": 3,
+     "cites": {
+      "nw": [
+       "SU.3.3.k1"
+      ],
+      "by": [
+       "HSU3/4.3.2.1",
+       "HSU3/4.3.2.2",
+       "HSU3/4.3.2.3"
+      ]
+     }
+    },
+    {
+     "point": "3:electricity-safety",
+     "types": [
+      "G3-724"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.3.k2"
+      ],
+      "by": [
+       "HSU3/4.3.2.4"
+      ]
+     }
+    },
+    {
+     "point": "3:energy-sources",
+     "types": [
+      "G3-725"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.3.3.k3",
+       "SU.3.3.k4"
+      ],
+      "by": [
+       "HSU3/4.3.2.5",
+       "HSU3/4.3.2.6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-gesund-bleiben",
+   "slug": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+   "metaTitle": "Sachunterricht Klasse 3: Sinne, Erste Hilfe und Grenzen",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zum Auge, zum Schutz vor Lärm, Sonne und Drogen, zur ersten Hilfe und zu guten und schlechten Geheimnissen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:the-eye",
+     "types": [
+      "G3-726"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.2"
+      ],
+      "sn": [
+       "SU.3.2.1"
+      ]
+     }
+    },
+    {
+     "point": "2:healthy-habits-why",
+     "types": [
+      "G3-727",
+      "G2-379"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.2.2"
+      ],
+      "nw": [
+       "SU.2.1.k1",
+       "SU.2.1.k2"
+      ]
+     }
+    },
+    {
+     "point": "2:emergency-call",
+     "id": "2:emergency-call#erste-hilfe",
+     "types": [
+      "G2-686"
+     ],
+     "core": {
+      "G2-686": 1
+     },
+     "noHard": [
+      "G2-686"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.5"
+      ]
+     }
+    },
+    {
+     "point": "3:good-and-bad-secrets",
+     "types": [
+      "G3-728"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.2.1.1",
+       "HSU3/4.2.2.1",
+       "HSU3/4.2.2.2"
+      ],
+      "nw": [
+       "SU.2.2.k5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-orientierung",
+   "slug": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+   "metaTitle": "Sachunterricht Klasse 3: Himmelsrichtungen, Karten, Verkehr",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 5 Stunden zu Kompass und Himmelsrichtungen, zu Legende und Maßstab, zu Ort, Land und Europa, zum Fahrrad und zu Gefahren im Verkehr.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "2:cardinal-directions",
+     "types": [
+      "G2-369",
+      "G2-371"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.k1"
+      ],
+      "by": [
+       "HSU3/4.5.1.1"
+      ],
+      "sn": [
+       "SU.3.5.1"
+      ]
+     }
+    },
+    {
+     "point": "3:map-scale",
+     "types": [
+      "G3-729"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.k2"
+      ],
+      "by": [
+       "HSU3/4.5.1.2",
+       "HSU3/4.5.1.3"
+      ],
+      "sn": [
+       "SU.3.5.2"
+      ]
+     }
+    },
+    {
+     "point": "3:continents-oceans",
+     "types": [
+      "G3-730",
+      "G3-396"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.4.1.k3"
+      ],
+      "by": [
+       "HSU3/4.5.1.4"
+      ],
+      "sn": [
+       "SU.3.5.3"
+      ]
+     }
+    },
+    {
+     "point": "3:safe-bicycle",
+     "types": [
+      "G3-731"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "sn": [
+       "SU.3.5.4"
+      ],
+      "by": [
+       "HSU3/4.5.3.4"
+      ],
+      "nw": [
+       "SU.4.3.k3"
+      ]
+     }
+    },
+    {
+     "point": "3:anticipate-traffic-dangers",
+     "types": [
+      "G3-732"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.5.3.3",
+       "HSU3/4.5.3.5",
+       "HSU3/4.5.3.6"
+      ],
+      "nw": [
+       "SU.4.3.k2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "su3-frueher-und-heute",
+   "slug": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Früher und heute: Zeit und Geschichte",
+   "metaTitle": "Sachunterricht Klasse 3: Früher und heute",
+   "metaDescription": "Vier Wochen Sachunterricht Klasse 3: 4 Stunden zur Zeitleiste mit Jahrzehnten, zum Leben in der Steinzeit, zu Spuren der Vergangenheit und zu Erfindungen.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:timeline-decades",
+     "types": [
+      "G3-733"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.1.k1",
+       "SU.6.1.k3"
+      ],
+      "by": [
+       "HSU3/4.4.1.1"
+      ]
+     }
+    },
+    {
+     "point": "3:stone-age",
+     "types": [
+      "G3-734"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "nw": [
+       "SU.6.2.k1",
+       "SU.6.1.k4",
+       "SU.6.2.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:primary-secondary",
+     "types": [
+      "G3-735"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.4.1.2",
+       "HSU3/4.4.2.1",
+       "HSU3/4.4.2.2",
+       "HSU3/4.4.2.3",
+       "HSU3/4.4.3.1",
+       "HSU3/4.4.3.2"
+      ],
+      "sn": [
+       "SU.3.1.2"
+      ],
+      "nw": [
+       "SU.6.3.k1",
+       "SU.6.3.k2"
+      ]
+     }
+    },
+    {
+     "point": "3:inventions",
+     "types": [
+      "G3-736"
+     ],
+     "tool": null,
+     "activity": null,
+     "cites": {
+      "by": [
+       "HSU3/4.6.1.1",
+       "HSU3/4.4.2.4",
+       "HSU3/4.6.1.2",
+       "HSU3/4.5.3.2"
+      ],
+      "nw": [
+       "SU.5.2.k2"
+      ]
+     }
+    }
+   ]
   }
  ],
  "plans": [
@@ -3514,6 +5640,64 @@
     "de3-sachtexte-und-lesestrategien",
     "de3-buecher-vorstellen",
     "de3-gedichte-vorlesen-theater"
+   ]
+  },
+  {
+   "id": "plan-1-sachunterricht",
+   "slug": "stoffverteilung-sachunterricht-klasse-1",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 1: Stoffverteilung für {weeks} Wochen",
+   "metaTitle": "Sachunterricht Klasse 1: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 1 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "units": [
+    "su1-wir-sind-eine-klasse",
+    "su1-sicher-auf-dem-schulweg",
+    "su1-herbst-baeume-blaetter-fruechte",
+    "su1-koerper-und-sinne",
+    "su1-gesund-essen-zaehne-fit",
+    "su1-zeit-tag-jahr-frueher-heute",
+    "su1-fruehling-fruehblueher-samen",
+    "su1-tiere-haustiere-bauernhof"
+   ]
+  },
+  {
+   "id": "plan-2-sachunterricht",
+   "slug": "stoffverteilung-sachunterricht-klasse-2",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 2: Stoffverteilung für {weeks} Wochen",
+   "metaTitle": "Sachunterricht Klasse 2: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 2 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "units": [
+    "su2-familie-wuensche-werbung",
+    "su2-unser-ort-plaene-wege",
+    "su2-luft-wind-wetter",
+    "su2-feuer-notruf-berufe",
+    "su2-licht-schatten-magnete",
+    "su2-wasser-und-stoffe",
+    "su2-umwelt-muell-wasser-energie",
+    "su2-wiese-und-hecke",
+    "su2-werkzeuge-tuerme-fahrzeuge"
+   ]
+  },
+  {
+   "id": "plan-3-sachunterricht",
+   "slug": "stoffverteilung-sachunterricht-klasse-3",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "title": "Sachunterricht Klasse 3: Stoffverteilung für {weeks} Wochen",
+   "metaTitle": "Sachunterricht Klasse 3: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Sachunterricht Klasse 3 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "units": [
+    "su3-kinderrechte-mitbestimmung-medien",
+    "su3-der-wald",
+    "su3-vom-korn-zum-brot",
+    "su3-wasser-fest-fluessig-gasfoermig",
+    "su3-magnete-und-strom",
+    "su3-gesund-bleiben",
+    "su3-orientierung",
+    "su3-frueher-und-heute"
    ]
   }
  ]

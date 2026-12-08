@@ -44,7 +44,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Steckbrief „Das bin ich“: Feld für ein Selbstbild, Name und Alter zum Nachspuren, Bildleiste zum Ankreuzen (das spiele ich gern, das kann ich gut, das esse ich gern). Stufe 1: nur ankreuzen und malen; Stufe 2: + Name und Alter schreiben; Stufe 3: + ein Satz „Ich kann …“."
+            "page": "Steckbrief „Das bin ich“: Feld für ein Selbstbild, Name und Alter zum Nachspuren, Bildleiste zum Ankreuzen (das spiele ich gern, das kann ich gut, das esse ich gern). Stufe 1: nur ankreuzen und malen; Stufe 2: + Name und Alter schreiben; Stufe 3: + ein Satz „Ich kann …“.",
+            "placed": "K:human-body"
           },
           {
             "new": true,
@@ -62,7 +63,8 @@
             },
             "days": 2,
             "tool": "Gefühlswetter",
-            "source": "point:K:feelings"
+            "source": "point:K:feelings",
+            "placed": "K:feelings"
           },
           {
             "new": true,
@@ -83,7 +85,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Regelplakat zum Ausmalen und Unterschreiben: sechs Bildregeln (leise sein, melden, aufräumen, einander helfen, Hände bei sich, zuhören), ein leeres Feld für die eigene Regel und eine Ampel „Das schaffe ich“ zum Ausmalen nach einer Woche."
+            "page": "Regelplakat zum Ausmalen und Unterschreiben: sechs Bildregeln (leise sein, melden, aufräumen, einander helfen, Hände bei sich, zuhören), ein leeres Feld für die eigene Regel und eine Ampel „Das schaffe ich“ zum Ausmalen nach einer Woche.",
+            "placed": "K:class-rules"
           },
           {
             "new": true,
@@ -103,7 +106,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Abstimmungszettel mit drei Bildvorschlägen (z. B. Spiel für die Pause) und Strichliste zum Auszählen; darunter die Streitbrücke mit drei Bildfeldern: Was ist passiert? Wie fühlt sich das andere Kind? Was schlagen wir vor?"
+            "page": "Abstimmungszettel mit drei Bildvorschlägen (z. B. Spiel für die Pause) und Strichliste zum Auszählen; darunter die Streitbrücke mit drei Bildfeldern: Was ist passiert? Wie fühlt sich das andere Kind? Was schlagen wir vor?",
+            "placed": "K:class-vote"
           }
         ]
       },
@@ -130,7 +134,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:road-safety"
+            "source": "point:K:road-safety",
+            "placed": "K:road-safety"
           },
           {
             "new": true,
@@ -148,7 +153,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten von Straßenstellen (Zebrastreifen, Ampel, parkende Autos, Kurve, Einfahrt): grün einkreisen, wo man sicher hinübergeht, rot, wo nicht; die Schritte „Halt – Schauen – Gehen“ in die richtige Reihenfolge nummerieren. Stufe 3: begründen mit einem Wort."
+            "page": "Bildkarten von Straßenstellen (Zebrastreifen, Ampel, parkende Autos, Kurve, Einfahrt): grün einkreisen, wo man sicher hinübergeht, rot, wo nicht; die Schritte „Halt – Schauen – Gehen“ in die richtige Reihenfolge nummerieren. Stufe 3: begründen mit einem Wort.",
+            "placed": "K:road-safety#zebrastreifen-und-luecken"
           },
           {
             "new": true,
@@ -169,7 +175,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Zwei Kinder auf dem dunklen Schulweg: beim einen Reflektoren, helle Jacke und Licht am Ranzen einzeichnen und ausmalen; dann ankreuzen, welches Kind ein Autofahrer früher sieht. Unten eine Checkliste für den eigenen Ranzen."
+            "page": "Zwei Kinder auf dem dunklen Schulweg: beim einen Reflektoren, helle Jacke und Licht am Ranzen einzeichnen und ausmalen; dann ankreuzen, welches Kind ein Autofahrer früher sieht. Unten eine Checkliste für den eigenen Ranzen.",
+            "placed": "1:be-seen-in-the-dark"
           },
           {
             "new": true,
@@ -190,7 +197,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:road-signs"
+            "source": "point:1:road-signs",
+            "placed": "1:road-signs"
           }
         ]
       },
@@ -215,7 +223,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Baum zum Beschriften mit Wortkarten zum Aufkleben (Wurzel, Stamm, Ast, Zweig, Krone, Laubblatt); daneben ein Laubbaum und ein Nadelbaum zum Vergleichen: Unterschiede ankreuzen. Stufe 1: Wortkarten mit Bildhilfe; Stufe 3: Wörter selbst schreiben."
+            "page": "Baum zum Beschriften mit Wortkarten zum Aufkleben (Wurzel, Stamm, Ast, Zweig, Krone, Laubblatt); daneben ein Laubbaum und ein Nadelbaum zum Vergleichen: Unterschiede ankreuzen. Stufe 1: Wortkarten mit Bildhilfe; Stufe 3: Wörter selbst schreiben.",
+            "placed": "1:tree-parts"
           },
           {
             "new": true,
@@ -233,7 +242,8 @@
             "days": 3,
             "tool": null,
             "source": "teacher-led",
-            "page": "Herbstspaziergang mit Sammelauftrag; zurück in der Klasse werden die gepressten Blätter mit einer Bildbestimmungskarte (Eiche, Buche, Ahorn, Kastanie, Linde, mit Blatt und Frucht) zugeordnet und mit Namen ins Herbstbuch geklebt."
+            "page": "Herbstspaziergang mit Sammelauftrag; zurück in der Klasse werden die gepressten Blätter mit einer Bildbestimmungskarte (Eiche, Buche, Ahorn, Kastanie, Linde, mit Blatt und Frucht) zugeordnet und mit Namen ins Herbstbuch geklebt.",
+            "placed": "1:tree-leaves-fruits"
           },
           {
             "new": true,
@@ -248,7 +258,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:fruit-vegetable"
+            "source": "point:K:fruit-vegetable",
+            "placed": "K:fruit-vegetable"
           },
           {
             "new": true,
@@ -268,7 +279,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:seasons"
+            "source": "point:K:seasons",
+            "placed": "K:seasons"
           }
         ]
       },
@@ -292,7 +304,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:body-parts"
+            "source": "point:1:body-parts",
+            "placed": "1:body-parts"
           },
           {
             "new": true,
@@ -309,7 +322,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:five-senses"
+            "source": "point:1:five-senses",
+            "placed": "1:five-senses"
           },
           {
             "new": true,
@@ -327,7 +341,8 @@
             "days": 3,
             "tool": null,
             "source": "teacher-led",
-            "page": "Sinnesstationen (Fühlkiste, Geruchsdosen, Geräuschmemory, Schmeckprobe mit verbundenen Augen) mit einem Laufzettel: an jeder Station das Sinnesorgan ankreuzen und malen, was ich herausgefunden habe."
+            "page": "Sinnesstationen (Fühlkiste, Geruchsdosen, Geräuschmemory, Schmeckprobe mit verbundenen Augen) mit einem Laufzettel: an jeder Station das Sinnesorgan ankreuzen und malen, was ich herausgefunden habe.",
+            "placed": "1:five-senses#sinne-erforschen"
           },
           {
             "new": true,
@@ -348,7 +363,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildsituationen (Umarmung von Oma, Kitzeln, das nicht aufhört, ein Geheimnis, Händeschütteln) in „Ja-Gefühl“ und „Nein-Gefühl“ einordnen; drei Schritte zum Ausmalen: Nein sagen, weggehen, einem Erwachsenen erzählen; Feld für meine Vertrauensperson."
+            "page": "Bildsituationen (Umarmung von Oma, Kitzeln, das nicht aufhört, ein Geheimnis, Händeschütteln) in „Ja-Gefühl“ und „Nein-Gefühl“ einordnen; drei Schritte zum Ausmalen: Nein sagen, weggehen, einem Erwachsenen erzählen; Feld für meine Vertrauensperson.",
+            "placed": "1:say-no-go-tell"
           }
         ]
       },
@@ -375,7 +391,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:healthy-food"
+            "source": "point:K:healthy-food",
+            "placed": "K:healthy-food"
           },
           {
             "new": true,
@@ -393,7 +410,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ernährungskreis zum Ausmalen mit sieben Feldern und Getränken in der Mitte; Lebensmittelbilder ausschneiden und zuordnen; dann ankreuzen: davon viel, davon wenig. Stufe 3: den eigenen Tagesteller einzeichnen."
+            "page": "Ernährungskreis zum Ausmalen mit sieben Feldern und Getränken in der Mitte; Lebensmittelbilder ausschneiden und zuordnen; dann ankreuzen: davon viel, davon wenig. Stufe 3: den eigenen Tagesteller einzeichnen.",
+            "placed": "1:nutrition-circle"
           },
           {
             "new": true,
@@ -413,7 +431,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:healthy-habits"
+            "source": "point:1:healthy-habits",
+            "placed": "1:healthy-habits"
           },
           {
             "new": true,
@@ -432,7 +451,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Wochenplan „fit und ausgeruht“: jeden Tag ankreuzen, ob ich draußen gespielt, mich bewegt und genug geschlafen habe; darunter Bildkarten für aktive und ruhige Freizeit zum Sortieren."
+            "page": "Wochenplan „fit und ausgeruht“: jeden Tag ankreuzen, ob ich draußen gespielt, mich bewegt und genug geschlafen habe; darunter Bildkarten für aktive und ruhige Freizeit zum Sortieren.",
+            "placed": "K:sleep-play"
           }
         ]
       },
@@ -456,7 +476,8 @@
             },
             "days": 2,
             "tool": "Unser Tag",
-            "source": "point:K:day-night"
+            "source": "point:K:day-night",
+            "placed": "1:my-day"
           },
           {
             "new": true,
@@ -474,7 +495,8 @@
             "days": 2,
             "tool": "Kalendertafel",
             "source": "new",
-            "page": "Jahreskreis zum Ausmalen und Beschriften: vier Jahreszeiten, zwölf Monate in Reihenfolge, die Geburtstage der Klasse eintragen; dazu die Wochentage als Lückenreihe zum Ergänzen."
+            "page": "Jahreskreis zum Ausmalen und Beschriften: vier Jahreszeiten, zwölf Monate in Reihenfolge, die Geburtstage der Klasse eintragen; dazu die Wochentage als Lückenreihe zum Ergänzen.",
+            "placed": "K:seasons#jahreskreis"
           },
           {
             "new": true,
@@ -489,7 +511,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Festekalender: Bildkarten von Festen (Erntedank, Sankt Martin, Nikolaus, Weihnachten, Fasching, Ostern, Zuckerfest, Geburtstag) dem Monat im Jahreskreis zuordnen, Feste ohne festen Termin (Ostern, Zuckerfest) mit einem Wanderpfeil in ihre Jahreszeit legen; ein Feld, in das das Kind ein Fest seiner Familie malt."
+            "page": "Festekalender: Bildkarten von Festen (Erntedank, Sankt Martin, Nikolaus, Weihnachten, Fasching, Ostern, Zuckerfest, Geburtstag) dem Monat im Jahreskreis zuordnen, Feste ohne festen Termin (Ostern, Zuckerfest) mit einem Wanderpfeil in ihre Jahreszeit legen; ein Feld, in das das Kind ein Fest seiner Familie malt.",
+            "placed": "1:festivals-of-the-year"
           },
           {
             "new": true,
@@ -510,7 +533,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Zeitleiste zum Ausschneiden und Kleben mit vier Feldern (Baby, Kindergarten, Einschulung, heute), je ein Foto oder Bild und ein Wort; Fragen an die Familie als Hausaufgabe; am Ende des Schuljahres wird die Leiste um Klasse 1 ergänzt."
+            "page": "Zeitleiste zum Ausschneiden und Kleben mit vier Feldern (Baby, Kindergarten, Einschulung, heute), je ein Foto oder Bild und ein Wort; Fragen an die Familie als Hausaufgabe; am Ende des Schuljahres wird die Leiste um Klasse 1 ergänzt.",
+            "placed": "1:my-timeline"
           },
           {
             "new": true,
@@ -529,7 +553,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten von Spielzeug, Fahrzeugen und Haushaltsdingen von früher und heute sortieren und Paare bilden; ein Interviewbogen „Womit hast du als Kind gespielt?“ mit Bildantworten für Oma, Opa oder Nachbarn."
+            "page": "Bildkarten von Spielzeug, Fahrzeugen und Haushaltsdingen von früher und heute sortieren und Paare bilden; ein Interviewbogen „Womit hast du als Kind gespielt?“ mit Bildantworten für Oma, Opa oder Nachbarn.",
+            "placed": "1:school-play-long-ago"
           },
           {
             "new": true,
@@ -548,7 +573,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Satz- und Bildkarten aus einem Sachbuch und einem Märchen zum Thema Burg (Ritter trugen Rüstungen, ein Drache bewacht den Schatz …) in „Das war wirklich so“ und „Das ist erfunden“ sortieren; Stufe 3 begründet eine Karte mit einem Satz."
+            "page": "Satz- und Bildkarten aus einem Sachbuch und einem Märchen zum Thema Burg (Ritter trugen Rüstungen, ein Drache bewacht den Schatz …) in „Das war wirklich so“ und „Das ist erfunden“ sortieren; Stufe 3 begründet eine Karte mit einem Satz.",
+            "placed": "1:fact-or-fiction"
           }
         ]
       },
@@ -574,7 +600,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bestimmungskarte für vier Frühblüher: Bild und Name verbinden, die Zwiebel unter der Erde einzeichnen; Suchliste fürs Schulgelände zum Abhaken mit Datum."
+            "page": "Bestimmungskarte für vier Frühblüher: Bild und Name verbinden, die Zwiebel unter der Erde einzeichnen; Suchliste fürs Schulgelände zum Abhaken mit Datum.",
+            "placed": "1:spring-flowers"
           },
           {
             "new": true,
@@ -591,7 +618,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:plant-parts"
+            "source": "point:1:plant-parts",
+            "placed": "1:plant-parts"
           },
           {
             "new": true,
@@ -606,7 +634,8 @@
             },
             "days": 3,
             "tool": null,
-            "source": "point:1:life-cycles"
+            "source": "point:1:life-cycles",
+            "placed": "K:seed-journal"
           },
           {
             "new": true,
@@ -623,7 +652,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:plant-needs"
+            "source": "point:K:plant-needs",
+            "placed": "K:plant-needs"
           }
         ]
       },
@@ -647,7 +677,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:animal-groups-homes"
+            "source": "point:K:animal-groups-homes",
+            "placed": "1:pet-care"
           },
           {
             "new": true,
@@ -665,7 +696,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten zur Körpersprache (Hund wedelt, knurrt, zieht den Schwanz ein; Katze schnurrt, faucht, macht einen Buckel) dem Gefühl zuordnen; Regeln für fremde Hunde ankreuzen (erst fragen, nicht wegrennen, nicht anstarren)."
+            "page": "Bildkarten zur Körpersprache (Hund wedelt, knurrt, zieht den Schwanz ein; Katze schnurrt, faucht, macht einen Buckel) dem Gefühl zuordnen; Regeln für fremde Hunde ankreuzen (erst fragen, nicht wegrennen, nicht anstarren).",
+            "placed": "1:dog-cat-body-language"
           },
           {
             "new": true,
@@ -682,7 +714,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:animal-babies"
+            "source": "point:K:animal-babies",
+            "placed": "K:animal-babies"
           },
           {
             "new": true,
@@ -700,7 +733,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Verbinden: Kuh – Milch, Käse, Butter; Huhn – Ei; Schaf – Wolle; Biene – Honig; Schwein – Wurst; dazu eine Bildfolge „Von der Kuh zum Joghurt“ zum Ordnen."
+            "page": "Verbinden: Kuh – Milch, Käse, Butter; Huhn – Ei; Schaf – Wolle; Biene – Honig; Schwein – Wurst; dazu eine Bildfolge „Von der Kuh zum Joghurt“ zum Ordnen.",
+            "placed": "1:animal-products"
           }
         ]
       }
@@ -752,7 +786,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:family-generations"
+            "source": "point:1:family-generations",
+            "placed": "1:family-generations"
           },
           {
             "new": true,
@@ -769,7 +804,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:wants-needs"
+            "source": "point:K:wants-needs",
+            "placed": "K:wants-needs"
           },
           {
             "new": true,
@@ -787,7 +823,8 @@
             "days": 2,
             "tool": "Die Geldmatte",
             "source": "new",
-            "page": "Kaufladen-Blatt mit Preisschildern in Euro: mit 5 € einkaufen, Einkäufe ankreuzen und den Rest ausrechnen; daneben für jeden Einkauf „brauche ich“ oder „wünsche ich mir“ ankreuzen. Stufe 3: mit 10 € für eine Woche planen."
+            "page": "Kaufladen-Blatt mit Preisschildern in Euro: mit 5 € einkaufen, Einkäufe ankreuzen und den Rest ausrechnen; daneben für jeden Einkauf „brauche ich“ oder „wünsche ich mir“ ankreuzen. Stufe 3: mit 10 € für eine Woche planen.",
+            "placed": "2:pocket-money"
           },
           {
             "new": true,
@@ -808,7 +845,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Werbedetektiv: drei Werbebilder untersuchen (Was wird versprochen? Was stimmt wirklich?) und ankreuzen; dazu ein Medientagebuch für eine Woche mit Bildzeichen für Buch, Hörspiel, Fernsehen und Tablet."
+            "page": "Werbedetektiv: drei Werbebilder untersuchen (Was wird versprochen? Was stimmt wirklich?) und ankreuzen; dazu ein Medientagebuch für eine Woche mit Bildzeichen für Buch, Hörspiel, Fernsehen und Tablet.",
+            "placed": "2:ad-detective"
           }
         ]
       },
@@ -836,7 +874,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:birds-eye-view"
+            "source": "point:K:birds-eye-view",
+            "placed": "K:birds-eye-view"
           },
           {
             "new": true,
@@ -860,7 +899,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Zwei Bilder (Dorf und Stadt) vergleichen und Merkmale ankreuzen; auf einem einfachen Ortsplan einkreisen, was es bei uns gibt, und ein Lieblingsort malen."
+            "page": "Zwei Bilder (Dorf und Stadt) vergleichen und Merkmale ankreuzen; auf einem einfachen Ortsplan einkreisen, was es bei uns gibt, und ein Lieblingsort malen.",
+            "placed": "1:city-suburb-town"
           },
           {
             "new": true,
@@ -881,7 +921,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:transport-flying"
+            "source": "point:K:transport-flying",
+            "placed": "2:safe-by-bus"
           },
           {
             "new": true,
@@ -899,7 +940,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Rollerparcours mit Stationen (Slalom, Bremsen an der Linie, Schulterblick, Engstelle, Handzeichen); jedes Kind hat eine Laufkarte und malt jede geschaffte Station aus."
+            "page": "Rollerparcours mit Stationen (Slalom, Bremsen an der Linie, Schulterblick, Engstelle, Handzeichen); jedes Kind hat eine Laufkarte und malt jede geschaffte Station aus.",
+            "placed": "2:scooter-course"
           }
         ]
       },
@@ -927,7 +969,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Versuchsblatt „Ich vermute – ich beobachte“: ein Glas mit Taschentuch kopfüber ins Wasser tauchen, einen Luftballon in der Flasche aufblasen; Vermutung ankreuzen, Ergebnis malen."
+            "page": "Versuchsblatt „Ich vermute – ich beobachte“: ein Glas mit Taschentuch kopfüber ins Wasser tauchen, einen Luftballon in der Flasche aufblasen; Vermutung ankreuzen, Ergebnis malen.",
+            "placed": "2:air-takes-space"
           },
           {
             "new": true,
@@ -945,7 +988,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Windbeobachtung: an fünf Tagen ankreuzen, ob sich das Fähnchen nicht, wenig oder stark bewegt; Bilder, was Wind bewegen kann; unten zwei Bilder (Straße mit Abgasen, Wald) vergleichen: Wo ist die Luft sauber?"
+            "page": "Windbeobachtung: an fünf Tagen ankreuzen, ob sich das Fähnchen nicht, wenig oder stark bewegt; Bilder, was Wind bewegen kann; unten zwei Bilder (Straße mit Abgasen, Wald) vergleichen: Wo ist die Luft sauber?",
+            "placed": "K:wind-watch"
           },
           {
             "new": true,
@@ -962,7 +1006,8 @@
             },
             "days": 2,
             "tool": "Klassendiagramm",
-            "source": "point:K:weather-temperature"
+            "source": "point:K:weather-temperature",
+            "placed": "K:weather-temperature"
           },
           {
             "new": true,
@@ -979,7 +1024,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:weather"
+            "source": "point:1:weather",
+            "placed": "K:weather-ready"
           }
         ]
       },
@@ -1004,7 +1050,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten sortieren: Wo hilft uns Feuer (Kerze, Herd, Lagerfeuer), wo ist es gefährlich (Kerze am Vorhang, Feuerzeug in Kinderhand)? Die Regeln zum Ausmalen: nur mit Erwachsenen, nie unbeaufsichtigt, Haare und Ärmel weg."
+            "page": "Bildkarten sortieren: Wo hilft uns Feuer (Kerze, Herd, Lagerfeuer), wo ist es gefährlich (Kerze am Vorhang, Feuerzeug in Kinderhand)? Die Regeln zum Ausmalen: nur mit Erwachsenen, nie unbeaufsichtigt, Haare und Ärmel weg.",
+            "placed": "2:fire-useful-dangerous"
           },
           {
             "new": true,
@@ -1019,7 +1066,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Schulhaus-Rundgang mit Suchkarte: Rauchmelder, Feuerlöscher, Fluchtwegschild und Sammelplatz im Schulplan ankreuzen; der Probealarm wird nach dem Alarmplan geübt (ruhig, Fenster zu, nichts mitnehmen, zum Sammelplatz)."
+            "page": "Schulhaus-Rundgang mit Suchkarte: Rauchmelder, Feuerlöscher, Fluchtwegschild und Sammelplatz im Schulplan ankreuzen; der Probealarm wird nach dem Alarmplan geübt (ruhig, Fenster zu, nichts mitnehmen, zum Sammelplatz).",
+            "placed": "2:fire-protection-school"
           },
           {
             "new": true,
@@ -1038,7 +1086,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Notruf-Telefon zum Ausschneiden mit 112 und den fünf W-Fragen als Bildkarten (Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen); unten zwei kleine Verletzungen mit der passenden Hilfe verbinden."
+            "page": "Notruf-Telefon zum Ausschneiden mit 112 und den fünf W-Fragen als Bildkarten (Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen); unten zwei kleine Verletzungen mit der passenden Hilfe verbinden.",
+            "placed": "2:emergency-call"
           },
           {
             "new": true,
@@ -1056,7 +1105,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:community-helpers"
+            "source": "point:K:community-helpers",
+            "placed": "K:community-helpers"
           }
         ]
       },
@@ -1080,7 +1130,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:day-and-night"
+            "source": "point:2:day-and-night",
+            "placed": "2:day-and-night"
           },
           {
             "new": true,
@@ -1098,7 +1149,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Taschenlampen-Versuch: Folie, Butterbrotpapier, Pappe, Stoff und Spiegel vor das Licht halten; Vermutung und Ergebnis in die Tabelle durchsichtig, durchscheinend, undurchsichtig, spiegelt eintragen."
+            "page": "Taschenlampen-Versuch: Folie, Butterbrotpapier, Pappe, Stoff und Spiegel vor das Licht halten; Vermutung und Ergebnis in die Tabelle durchsichtig, durchscheinend, undurchsichtig, spiegelt eintragen.",
+            "placed": "1:light-through-materials"
           },
           {
             "new": true,
@@ -1116,7 +1168,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Schattenbilder: Lampe, Gegenstand und Schatten verbinden und einzeichnen, wohin der Schatten fällt; ankreuzen, wann er größer wird; draußen den eigenen Schatten morgens und mittags umfahren und vergleichen."
+            "page": "Schattenbilder: Lampe, Gegenstand und Schatten verbinden und einzeichnen, wohin der Schatten fällt; ankreuzen, wann er größer wird; draußen den eigenen Schatten morgens und mittags umfahren und vergleichen.",
+            "placed": "1:shadows-near-far"
           },
           {
             "new": true,
@@ -1134,7 +1187,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Magnetversuch: Vermutung ankreuzen, dann testen (Büroklammer, Holz, Münze, Schlüssel, Alufolie, Nagel, Radiergummi) und in die Tabelle „zieht an / zieht nicht an“ eintragen; Stufe 3: Was haben die angezogenen Dinge gemeinsam?"
+            "page": "Magnetversuch: Vermutung ankreuzen, dann testen (Büroklammer, Holz, Münze, Schlüssel, Alufolie, Nagel, Radiergummi) und in die Tabelle „zieht an / zieht nicht an“ eintragen; Stufe 3: Was haben die angezogenen Dinge gemeinsam?",
+            "placed": "3:what-magnets-pull"
           }
         ]
       },
@@ -1159,7 +1213,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Wasserstationen: umfüllen in verschieden geformte Gefäße, Tropfen auf Wachspapier, Wasser auf Stoff, Holz und Folie; Versuchsblatt mit Vermutung, Beobachtung und Bild."
+            "page": "Wasserstationen: umfüllen in verschieden geformte Gefäße, Tropfen auf Wachspapier, Wasser auf Stoff, Holz und Folie; Versuchsblatt mit Vermutung, Beobachtung und Bild.",
+            "placed": "2:water-is-liquid"
           },
           {
             "new": true,
@@ -1180,7 +1235,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Löseversuch: fünf Stoffe mit Bild, zuerst vermuten (löst sich / löst sich nicht), dann rühren und Ergebnis eintragen; Stufe 3: Wie bekommt man das Salz zurück?"
+            "page": "Löseversuch: fünf Stoffe mit Bild, zuerst vermuten (löst sich / löst sich nicht), dann rühren und Ergebnis eintragen; Stufe 3: Wie bekommt man das Salz zurück?",
+            "placed": "2:dissolving"
           },
           {
             "new": true,
@@ -1197,7 +1253,8 @@
             },
             "days": 2,
             "tool": "Sortierreifen",
-            "source": "point:1:materials-recycling"
+            "source": "point:1:materials-recycling",
+            "placed": "1:materials-recycling"
           },
           {
             "new": true,
@@ -1213,7 +1270,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bilder von Getränken und Haushaltsmitteln sortieren: „darf ich trinken“ oder „Finger weg, Erwachsene fragen“; die Gefahrensymbole (Ausrufezeichen, Totenkopf, Flamme) ausmalen und benennen."
+            "page": "Bilder von Getränken und Haushaltsmitteln sortieren: „darf ich trinken“ oder „Finger weg, Erwachsene fragen“; die Gefahrensymbole (Ausrufezeichen, Totenkopf, Flamme) ausmalen und benennen.",
+            "placed": "1:ask-a-grown-up"
           }
         ]
       },
@@ -1237,7 +1295,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:K:recycling"
+            "source": "point:K:recycling",
+            "placed": "K:recycling"
           },
           {
             "new": true,
@@ -1256,7 +1315,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Pausenbrot ohne Müll: Brotdose, Trinkflasche, Alufolie, Saftpackung, Plastikbeutel sortieren in „vermeidet Müll“ und „macht Müll“; drei eigene Ideen für weniger Müll in der Klasse."
+            "page": "Pausenbrot ohne Müll: Brotdose, Trinkflasche, Alufolie, Saftpackung, Plastikbeutel sortieren in „vermeidet Müll“ und „macht Müll“; drei eigene Ideen für weniger Müll in der Klasse.",
+            "placed": "2:avoid-waste"
           },
           {
             "new": true,
@@ -1274,7 +1334,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Energiedetektive: Bildkarten von Geräten und Wasserstellen; ankreuzen, was Strom braucht, und einkreisen, wo man sparen kann (Licht aus, Wasserhahn zu, Gerät ganz aus); ein Sparversprechen für eine Woche."
+            "page": "Energiedetektive: Bildkarten von Geräten und Wasserstellen; ankreuzen, was Strom braucht, und einkreisen, wo man sparen kann (Licht aus, Wasserhahn zu, Gerät ganz aus); ein Sparversprechen für eine Woche.",
+            "placed": "2:save-water-energy"
           },
           {
             "new": true,
@@ -1293,7 +1354,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Schulhof-Erkundung mit Plan: einzeichnen, wo gespielt, gesessen und gegärtnert wird; ankreuzen, was gefällt und was stört; einen Vorschlag für den Klassenrat formulieren."
+            "page": "Schulhof-Erkundung mit Plan: einzeichnen, wo gespielt, gesessen und gegärtnert wird; ankreuzen, was gefällt und was stört; einen Vorschlag für den Klassenrat formulieren.",
+            "placed": "1:caring-for-places"
           }
         ]
       },
@@ -1319,7 +1381,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildbestimmungskarte für Löwenzahn, Gänseblümchen, Klee, Hahnenfuß, Wiesenschaumkraut und Spitzwegerich mit Ankreuzliste; Warnfeld: giftige Pflanzen (z. B. Fingerhut, Eibe) nicht anfassen oder essen."
+            "page": "Bildbestimmungskarte für Löwenzahn, Gänseblümchen, Klee, Hahnenfuß, Wiesenschaumkraut und Spitzwegerich mit Ankreuzliste; Warnfeld: giftige Pflanzen (z. B. Fingerhut, Eibe) nicht anfassen oder essen.",
+            "placed": "2:meadow-plants"
           },
           {
             "new": true,
@@ -1339,7 +1402,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:1:habitats-needs"
+            "source": "point:1:habitats-needs",
+            "placed": "1:habitats-needs"
           },
           {
             "new": true,
@@ -1357,7 +1421,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Nahrungskette zum Ausschneiden: Pflanze – Schnecke – Amsel – Katze in die richtige Reihenfolge kleben und Pfeile einzeichnen; zwei weitere Ketten aus Bildkarten legen."
+            "page": "Nahrungskette zum Ausschneiden: Pflanze – Schnecke – Amsel – Katze in die richtige Reihenfolge kleben und Pfeile einzeichnen; zwei weitere Ketten aus Bildkarten legen.",
+            "placed": "2:food-chains"
           },
           {
             "new": true,
@@ -1375,7 +1440,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Samen sammeln und vergleichen; Flugversuch vom Stuhl; Tabelle: Wie reist der Samen (fliegt, klettet, wird gefressen, rollt)? mit Bild und Pfeil."
+            "page": "Samen sammeln und vergleichen; Flugversuch vom Stuhl; Tabelle: Wie reist der Samen (fliegt, klettet, wird gefressen, rollt)? mit Bild und Pfeil.",
+            "placed": "2:seeds-on-the-move"
           }
         ]
       },
@@ -1402,7 +1468,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Werkzeugkarten mit ihrer Arbeit verbinden (sägen, schneiden, nageln, greifen, schrauben) und für jedes Werkzeug die Sicherheitsregel ankreuzen; Stufe 3: ein Gerät von früher und heute vergleichen."
+            "page": "Werkzeugkarten mit ihrer Arbeit verbinden (sägen, schneiden, nageln, greifen, schrauben) und für jedes Werkzeug die Sicherheitsregel ankreuzen; Stufe 3: ein Gerät von früher und heute vergleichen.",
+            "placed": "2:tool-safety"
           },
           {
             "new": true,
@@ -1420,7 +1487,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Bauauftrag mit Protokoll: Skizze des Turms, Höhe, hält oder fällt beim Wackeltest, was hat geholfen (breite Grundfläche, Steine versetzt); zweiter Versuch mit Verbesserung."
+            "page": "Bauauftrag mit Protokoll: Skizze des Turms, Höhe, hält oder fällt beim Wackeltest, was hat geholfen (breite Grundfläche, Steine versetzt); zweiter Versuch mit Verbesserung.",
+            "placed": "2:stable-tower"
           },
           {
             "new": true,
@@ -1438,7 +1506,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Testblatt: Rollweite in Schritten oder Zentimetern eintragen, dann eine Sache ändern (Rad, Achse oder Rampe) und erneut messen; Ergebnis vergleichen."
+            "page": "Testblatt: Rollweite in Schritten oder Zentimetern eintragen, dann eine Sache ändern (Rad, Achse oder Rampe) und erneut messen; Ergebnis vergleichen.",
+            "placed": "2:rolling-vehicles"
           },
           {
             "new": true,
@@ -1457,7 +1526,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bauanleitung in vier Bildschritten nachbauen und eine eigene Modellzeichnung in ein Raster zeichnen; Bildkarten von Bauwerken (Burg, Kirchturm, Brücke, Stadtmauer) ihrem Baustoff zuordnen."
+            "page": "Bauanleitung in vier Bildschritten nachbauen und eine eigene Modellzeichnung in ein Raster zeichnen; Bildkarten von Bauwerken (Burg, Kirchturm, Brücke, Stadtmauer) ihrem Baustoff zuordnen.",
+            "placed": "2:build-to-plan"
           }
         ]
       }
@@ -1519,7 +1589,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten von zehn Kinderrechten (Bildung, Spiel, Schutz, Mitbestimmung, Gesundheit …) mit Beispielen aus dem Schulalltag verbinden; für zwei Rechte aufschreiben, wie unsere Schule sie umsetzt."
+            "page": "Bildkarten von zehn Kinderrechten (Bildung, Spiel, Schutz, Mitbestimmung, Gesundheit …) mit Beispielen aus dem Schulalltag verbinden; für zwei Rechte aufschreiben, wie unsere Schule sie umsetzt.",
+            "placed": "3:childrens-rights"
           },
           {
             "new": true,
@@ -1542,7 +1613,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Wahlzettel und Auszählliste für die Klassensprecherwahl; Schaubild „Wer entscheidet in unserer Gemeinde?“ (Bürgermeisterin, Gemeinderat, Bürgerinnen und Bürger wählen) zum Beschriften; ein Streitfall aus der Klasse mit drei Lösungen zum Abwägen."
+            "page": "Wahlzettel und Auszählliste für die Klassensprecherwahl; Schaubild „Wer entscheidet in unserer Gemeinde?“ (Bürgermeisterin, Gemeinderat, Bürgerinnen und Bürger wählen) zum Beschriften; ein Streitfall aus der Klasse mit drei Lösungen zum Abwägen.",
+            "placed": "3:ways-to-decide"
           },
           {
             "new": true,
@@ -1564,7 +1636,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Interviewbogen „Wie feiert ihr?“ und Festekalender: Weihnachten, Zuckerfest, Pessach, Neujahr, Holi in den Kalender des laufenden Jahres eintragen; Tabelle mit Essen, Kleidung, Musik zum Vergleichen und Gemeinsamkeiten ankreuzen."
+            "page": "Interviewbogen „Wie feiert ihr?“ und Festekalender: Weihnachten, Zuckerfest, Pessach, Neujahr, Holi in den Kalender des laufenden Jahres eintragen; Tabelle mit Essen, Kleidung, Musik zum Vergleichen und Gemeinsamkeiten ankreuzen.",
+            "placed": "3:festivals-religions"
           },
           {
             "new": true,
@@ -1589,7 +1662,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Medientagebuch einer Woche auswerten (Unterhaltung, Information, Kontakt); Prüffragen an drei Beispielen: Ist das echt? Wer hat das gemacht? Was will es von mir? Regelkarte für Bildschirmzeit."
+            "page": "Medientagebuch einer Woche auswerten (Unterhaltung, Information, Kontakt); Prüffragen an drei Beispielen: Ist das echt? Wer hat das gemacht? Was will es von mir? Regelkarte für Bildschirmzeit.",
+            "placed": "3:media-safety"
           }
         ]
       },
@@ -1614,7 +1688,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:habitats-adaptations"
+            "source": "point:2:habitats-adaptations",
+            "placed": "2:habitats-adaptations"
           },
           {
             "new": true,
@@ -1633,7 +1708,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Nahrungsnetz legen: Buche, Eichel, Maus, Eichhörnchen, Fuchs, Eule mit Pfeilen verbinden; ankreuzen, was passiert, wenn die Mäuse fehlen; Bilder sortieren: schützt den Wald / schadet dem Wald."
+            "page": "Nahrungsnetz legen: Buche, Eichel, Maus, Eichhörnchen, Fuchs, Eule mit Pfeilen verbinden; ankreuzen, was passiert, wenn die Mäuse fehlen; Bilder sortieren: schützt den Wald / schadet dem Wald.",
+            "placed": "3:forest-food-web"
           },
           {
             "new": true,
@@ -1651,7 +1727,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Unterrichtsgang mit Messkarte: Temperatur, Licht (hell, halbschattig, dunkel) und Boden (feucht, trocken) an drei Orten eintragen; Kleintiere mit Becherlupe beobachten und zeichnen."
+            "page": "Unterrichtsgang mit Messkarte: Temperatur, Licht (hell, halbschattig, dunkel) und Boden (feucht, trocken) an drei Orten eintragen; Kleintiere mit Becherlupe beobachten und zeichnen.",
+            "placed": "3:compare-habitats"
           },
           {
             "new": true,
@@ -1665,7 +1742,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:3:life-cycles-compare"
+            "source": "point:3:life-cycles-compare",
+            "placed": "3:life-cycles-compare"
           }
         ]
       },
@@ -1687,7 +1765,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten von fünf Getreidearten mit Namen verbinden; Ähre, Rispe und Kolben unterscheiden; eine Getreidepflanze beschriften (Wurzel, Halm, Blatt, Ähre, Korn)."
+            "page": "Bildkarten von fünf Getreidearten mit Namen verbinden; Ähre, Rispe und Kolben unterscheiden; eine Getreidepflanze beschriften (Wurzel, Halm, Blatt, Ähre, Korn).",
+            "placed": "3:grain-types"
           },
           {
             "new": true,
@@ -1709,7 +1788,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildfolge säen, wachsen, ernten, dreschen, mahlen, backen ordnen und beschriften; Tabelle Bäckerei und Brotfabrik vergleichen (wer, wie viel, wie schnell)."
+            "page": "Bildfolge säen, wachsen, ernten, dreschen, mahlen, backen ordnen und beschriften; Tabelle Bäckerei und Brotfabrik vergleichen (wer, wie viel, wie schnell).",
+            "placed": "3:grain-to-bread"
           },
           {
             "new": true,
@@ -1726,7 +1806,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:plant-parts"
+            "source": "point:2:plant-parts",
+            "placed": "2:plant-parts"
           },
           {
             "new": true,
@@ -1750,7 +1831,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Saisonkalender für Obst und Gemüse aus der Region lesen; Einkaufszettel prüfen (aus der Region, im Winter von weit her, mit Flugzeug oder Lastwagen); den eigenen Korb klimafreundlich zusammenstellen."
+            "page": "Saisonkalender für Obst und Gemüse aus der Region lesen; Einkaufszettel prüfen (aus der Region, im Winter von weit her, mit Flugzeug oder Lastwagen); den eigenen Korb klimafreundlich zusammenstellen.",
+            "placed": "2:where-it-comes-from"
           }
         ]
       },
@@ -1778,7 +1860,8 @@
             "days": 3,
             "tool": null,
             "source": "teacher-led",
-            "page": "Versuchsreihe mit Protokoll: Eiswürfel schmelzen lassen, Wasser auf einem Teller verdunsten lassen, Dampf am kalten Deckel kondensieren; Vermutung, Beobachtung und Fachwort (schmelzen, gefrieren, verdunsten, kondensieren) eintragen."
+            "page": "Versuchsreihe mit Protokoll: Eiswürfel schmelzen lassen, Wasser auf einem Teller verdunsten lassen, Dampf am kalten Deckel kondensieren; Vermutung, Beobachtung und Fachwort (schmelzen, gefrieren, verdunsten, kondensieren) eintragen.",
+            "placed": "3:changes-of-state"
           },
           {
             "new": true,
@@ -1796,7 +1879,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:3:water-cycle"
+            "source": "point:3:water-cycle",
+            "placed": "3:water-cycle"
           },
           {
             "new": true,
@@ -1814,7 +1898,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:3:investigation"
+            "source": "point:3:investigation",
+            "placed": "3:investigation"
           },
           {
             "new": true,
@@ -1833,7 +1918,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Wasserverbrauch einer Woche mit Strichliste schätzen (duschen, spülen, trinken, kochen); Bilder sortieren: Was verschmutzt Wasser, was schützt es? Drei Sparideen aufschreiben."
+            "page": "Wasserverbrauch einer Woche mit Strichliste schätzen (duschen, spülen, trinken, kochen); Bilder sortieren: Was verschmutzt Wasser, was schützt es? Drei Sparideen aufschreiben.",
+            "placed": "3:save-water"
           }
         ]
       },
@@ -1855,7 +1941,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Magnetstationen mit Tabelle: Pole finden (ziehen sich an / stoßen sich ab), Kraft durch Papier, Holz und Wasser testen, Reichweite mit Büroklammern messen und eintragen."
+            "page": "Magnetstationen mit Tabelle: Pole finden (ziehen sich an / stoßen sich ab), Kraft durch Papier, Holz und Wasser testen, Reichweite mit Büroklammern messen und eintragen.",
+            "placed": "3:magnet-poles"
           },
           {
             "new": true,
@@ -1875,7 +1962,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Stromkreis-Blatt: die Schaltzeichen für Batterie, Lämpchen, Kabel und Schalter lernen, einen Stromkreis abzeichnen, Fehler finden (Warum leuchtet es nicht?); Prüfstrecke mit Nagel, Radiergummi, Alufolie, Bleistiftmine, Holz: leitet / leitet nicht."
+            "page": "Stromkreis-Blatt: die Schaltzeichen für Batterie, Lämpchen, Kabel und Schalter lernen, einen Stromkreis abzeichnen, Fehler finden (Warum leuchtet es nicht?); Prüfstrecke mit Nagel, Radiergummi, Alufolie, Bleistiftmine, Holz: leitet / leitet nicht.",
+            "placed": "3:electric-circuit"
           },
           {
             "new": true,
@@ -1893,7 +1981,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Suchbild Haushalt und Spielplatz: Gefahren (Steckdose, nasse Hände am Föhn, beschädigtes Kabel, Drachen an der Stromleitung) rot einkreisen und die passende Regel zuordnen."
+            "page": "Suchbild Haushalt und Spielplatz: Gefahren (Steckdose, nasse Hände am Föhn, beschädigtes Kabel, Drachen an der Stromleitung) rot einkreisen und die passende Regel zuordnen.",
+            "placed": "3:electricity-safety"
           },
           {
             "new": true,
@@ -1913,7 +2002,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Kraftwerksbilder sortieren in unbegrenzt (Wind, Sonne, Wasser) und endlich (Kohle, Erdgas, Erdöl); Energiespar-Check für Klassenzimmer und Zuhause mit Ankreuzliste."
+            "page": "Kraftwerksbilder sortieren in unbegrenzt (Wind, Sonne, Wasser) und endlich (Kohle, Erdgas, Erdöl); Energiespar-Check für Klassenzimmer und Zuhause mit Ankreuzliste.",
+            "placed": "3:energy-sources"
           }
         ]
       },
@@ -1938,7 +2028,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Auge beschriften (Lid, Wimpern, Iris, Pupille, Linse, Sehnerv); Partnerversuch: Pupille im Hellen und Dunkeln zeichnen; Regeln zum Schutz der Augen ankreuzen (Sonnenbrille, Abstand zum Bildschirm, nicht reiben)."
+            "page": "Auge beschriften (Lid, Wimpern, Iris, Pupille, Linse, Sehnerv); Partnerversuch: Pupille im Hellen und Dunkeln zeichnen; Regeln zum Schutz der Augen ankreuzen (Sonnenbrille, Abstand zum Bildschirm, nicht reiben).",
+            "placed": "3:the-eye"
           },
           {
             "new": true,
@@ -1956,7 +2047,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:healthy-habits-why"
+            "source": "point:2:healthy-habits-why",
+            "placed": "2:healthy-habits-why"
           },
           {
             "new": true,
@@ -1971,7 +2063,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Erste-Hilfe-Stationen: Pflaster kleben, Wunde kühlen, Nasenbluten, Notruf 112 üben; Ablaufkarte „Ruhe bewahren – helfen – Hilfe holen“ mit Bildern ausfüllen."
+            "page": "Erste-Hilfe-Stationen: Pflaster kleben, Wunde kühlen, Nasenbluten, Notruf 112 üben; Ablaufkarte „Ruhe bewahren – helfen – Hilfe holen“ mit Bildern ausfüllen.",
+            "placed": "2:emergency-call#erste-hilfe"
           },
           {
             "new": true,
@@ -1991,7 +2084,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Situationskarten zu Geheimnissen und Berührungen bewerten (Ja-Gefühl / Nein-Gefühl), eine Liste von Vertrauenspersonen und Telefonnummern (Nummer gegen Kummer 116 111) anlegen, Sätze zum Neinsagen üben."
+            "page": "Situationskarten zu Geheimnissen und Berührungen bewerten (Ja-Gefühl / Nein-Gefühl), eine Liste von Vertrauenspersonen und Telefonnummern (Nummer gegen Kummer 116 111) anlegen, Sätze zum Neinsagen üben.",
+            "placed": "3:good-and-bad-secrets"
           }
         ]
       },
@@ -2018,7 +2112,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:cardinal-directions"
+            "source": "point:2:cardinal-directions",
+            "placed": "2:cardinal-directions"
           },
           {
             "new": true,
@@ -2040,7 +2135,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ausschnitt einer Ortskarte mit Legende: Kartenzeichen suchen und zählen, Wege beschreiben, mit dem Maßstabsbalken Entfernungen schätzen; dazu der Vergleich Modell – Foto von oben – Karte."
+            "page": "Ausschnitt einer Ortskarte mit Legende: Kartenzeichen suchen und zählen, Wege beschreiben, mit dem Maßstabsbalken Entfernungen schätzen; dazu der Vergleich Modell – Foto von oben – Karte.",
+            "placed": "3:map-scale"
           },
           {
             "new": true,
@@ -2060,7 +2156,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:3:continents-oceans"
+            "source": "point:3:continents-oceans",
+            "placed": "3:continents-oceans"
           },
           {
             "new": true,
@@ -2080,7 +2177,8 @@
             },
             "days": 2,
             "tool": null,
-            "source": "point:2:road-signs"
+            "source": "point:2:road-signs",
+            "placed": "3:safe-bicycle"
           },
           {
             "new": true,
@@ -2100,7 +2198,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Verkehrssituationen als Bild (toter Winkel beim Lkw, Ausfahrt, Bus an der Haltestelle, Radweg endet) untersuchen: Was könnte passieren? Was tun die anderen gleich? Die sichere Lösung einzeichnen."
+            "page": "Verkehrssituationen als Bild (toter Winkel beim Lkw, Ausfahrt, Bus an der Haltestelle, Radweg endet) untersuchen: Was könnte passieren? Was tun die anderen gleich? Die sichere Lösung einzeichnen.",
+            "placed": "3:anticipate-traffic-dangers"
           }
         ]
       },
@@ -2126,7 +2225,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Zeitleiste über 100 Jahre zum Kleben: Geburtsjahre in der Familie, Einschulung von Oma, erstes Telefon; Begriffe Jahrzehnt und Jahrhundert zuordnen und Abstände abzählen."
+            "page": "Zeitleiste über 100 Jahre zum Kleben: Geburtsjahre in der Familie, Einschulung von Oma, erstes Telefon; Begriffe Jahrzehnt und Jahrhundert zuordnen und Abstände abzählen.",
+            "placed": "3:timeline-decades"
           },
           {
             "new": true,
@@ -2143,7 +2243,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildkarten aus der Steinzeit (Höhle, Faustkeil, Feuer, Jagd, erstes Dorf) mit heute vergleichen und in eine Tabelle Wohnen, Essen, Werkzeug, Kleidung eintragen; Fragen an die Geschichte sammeln."
+            "page": "Bildkarten aus der Steinzeit (Höhle, Faustkeil, Feuer, Jagd, erstes Dorf) mit heute vergleichen und in eine Tabelle Wohnen, Essen, Werkzeug, Kleidung eintragen; Fragen an die Geschichte sammeln.",
+            "placed": "3:stone-age"
           },
           {
             "new": true,
@@ -2170,7 +2271,8 @@
             "days": 2,
             "tool": null,
             "source": "teacher-led",
-            "page": "Unterrichtsgang oder Museumsbesuch mit Quellenkarte: Was sehe ich? Wie alt ist es? Was erzählt es über früher? Dazu eine Sage aus der Region und ein Sachtext zum selben Ort vergleichen: belegt oder erfunden."
+            "page": "Unterrichtsgang oder Museumsbesuch mit Quellenkarte: Was sehe ich? Wie alt ist es? Was erzählt es über früher? Dazu eine Sage aus der Region und ein Sachtext zum selben Ort vergleichen: belegt oder erfunden.",
+            "placed": "3:primary-secondary"
           },
           {
             "new": true,
@@ -2191,7 +2293,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bildfolge vom Laufrad zum E-Bike (oder vom Waschbrett zur Waschmaschine) ordnen und für jede Stufe aufschreiben, was leichter wurde und was sich für die Menschen änderte."
+            "page": "Bildfolge vom Laufrad zum E-Bike (oder vom Waschbrett zur Waschmaschine) ordnen und für jede Stufe aufschreiben, was leichter wurde und was sich für die Menschen änderte.",
+            "placed": "3:inventions"
           }
         ]
       }

@@ -4292,6 +4292,21 @@
    ],
    "by": "authored"
   },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "prepares",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.2.1.s1",
+     "rel": "prepares",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -4312,15 +4327,15 @@
    ],
    "by": "authored"
   },
+  "K:weather-ready": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:rain-gauge": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
-  "K:weather-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4376,21 +4391,6 @@
      "id": "SU.3.1",
      "rel": "prepares",
      "grade": "1-4"
-    }
-   ],
-   "by": "authored"
-  },
-  "K:fruit-vegetable": {
-   "rows": [
-    {
-     "id": "SU.3.1.s2",
-     "rel": "prepares",
-     "grade": "1-2"
-    },
-    {
-     "id": "SU.2.1.s1",
-     "rel": "prepares",
-     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -4568,6 +4568,24 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:tree-parts": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:tree-leaves-fruits": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:spring-flowers": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
   "1:animal-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4648,8 +4666,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:pet-care": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:dog-cat-body-language": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
   "1:design-like-an-animal": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:animal-products": {
+   "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
   "1:design-a-raft": {
@@ -4731,6 +4761,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:meadow-plants": {
+   "rows": [
+    {
+     "id": "SU.3.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:life-cycles": {
    "rows": [
     {
@@ -4801,6 +4841,86 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:air-takes-space": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:water-is-liquid": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dissolving": {
+   "rows": [
+    {
+     "id": "SU.3.2.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:save-water-energy": {
+   "rows": [
+    {
+     "id": "SU.3.3.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:rolling-vehicles": {
+   "rows": [
+    {
+     "id": "SU.5.1.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:stable-tower": {
+   "rows": [
+    {
+     "id": "SU.5.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:food-chains": {
+   "rows": [
+    {
+     "id": "SU.3.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:build-to-plan": {
+   "rows": [
+    {
+     "id": "SU.5.1.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:sink-float": {
    "rows": [
     {
@@ -4827,6 +4947,16 @@
      "id": "SU.3.1.k3",
      "rel": "prepares",
      "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:avoid-waste": {
+   "rows": [
+    {
+     "id": "SU.4.2.s3",
+     "rel": "teaches",
+     "grade": "1-2"
     }
    ],
    "by": "authored"
@@ -4880,6 +5010,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:compare-habitats": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "3:the-eye": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
   "3:water-cycle": {
    "rows": [
     {
@@ -4920,6 +5058,10 @@
    ],
    "by": "authored"
   },
+  "3:grain-types": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
   "3:life-cycles-compare": {
    "rows": [
     {
@@ -4958,6 +5100,21 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:forest-food-web": {
+   "rows": [
+    {
+     "id": "SU.3.1.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.3.1.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "3:balanced-forces": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4988,6 +5145,61 @@
   },
   "3:compare-magnet-solutions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:save-water": {
+   "rows": [
+    {
+     "id": "SU.2.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:electric-circuit": {
+   "rows": [
+    {
+     "id": "SU.3.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:energy-sources": {
+   "rows": [
+    {
+     "id": "SU.3.3.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.3.3.k4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:changes-of-state": {
+   "rows": [
+    {
+     "id": "SU.3.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:magnet-poles": {
+   "rows": [
+    {
+     "id": "SU.3.2.k5",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:investigation": {
@@ -5097,10 +5309,6 @@
    ],
    "by": "authored"
   },
-  "K:hot-cold-places": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
   "K:community-helpers": {
    "rows": [
     {
@@ -5114,6 +5322,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:hot-cold-places": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -5151,8 +5363,22 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:caring-for-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:fact-or-fiction": {
+   "rows": [
+    {
+     "id": "SU.6.3.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "1:family-generations": {
@@ -5180,6 +5406,14 @@
   },
   "1:school-play-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-day": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:festivals-of-the-year": {
+   "none": "the year design names no line of this Land for the lesson",
    "by": "authored"
   },
   "1:rules-in-places": {
@@ -5226,8 +5460,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "1:caring-for-places": {
-   "none": "not yet read against this curriculum",
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "SU.6.1.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:cardinal-directions": {
@@ -5306,6 +5546,16 @@
   },
   "2:class-market": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pocket-money": {
+   "rows": [
+    {
+     "id": "SU.1.2.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
    "by": "authored"
   },
   "2:levels-of-government": {
@@ -5410,6 +5660,86 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:stone-age": {
+   "rows": [
+    {
+     "id": "SU.6.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k4",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.2.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:childrens-rights": {
+   "rows": [
+    {
+     "id": "SU.1.1.k4",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:festivals-religions": {
+   "rows": [
+    {
+     "id": "SU.1.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.3.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:grain-to-bread": {
+   "rows": [
+    {
+     "id": "SU.5.3.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:timeline-decades": {
+   "rows": [
+    {
+     "id": "SU.6.1.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.6.1.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:inventions": {
+   "rows": [
+    {
+     "id": "SU.5.2.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
   "K:road-safety": {
    "rows": [
     {
@@ -5478,6 +5808,16 @@
    ],
    "by": "authored"
   },
+  "1:be-seen-in-the-dark": {
+   "rows": [
+    {
+     "id": "SU.4.3.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
   "1:healthy-habits": {
    "rows": [
     {
@@ -5521,6 +5861,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:nutrition-circle": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5543,6 +5887,53 @@
    "rows": [
     {
      "id": "SU.4.3.s2",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:safe-by-bus": {
+   "rows": [
+    {
+     "id": "SU.4.3.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:scooter-course": {
+   "rows": [
+    {
+     "id": "SU.4.3.s3",
+     "rel": "teaches",
+     "grade": "1-2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:fire-useful-dangerous": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:fire-protection-school": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:emergency-call": {
+   "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "2:tool-safety": {
+   "rows": [
+    {
+     "id": "SU.5.2.s1",
+     "rel": "teaches",
+     "grade": "1-2"
+    },
+    {
+     "id": "SU.5.2.s2",
      "rel": "teaches",
      "grade": "1-2"
     }
@@ -5598,6 +5989,71 @@
   },
   "2:health-poster": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:safe-bicycle": {
+   "rows": [
+    {
+     "id": "SU.4.3.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:anticipate-traffic-dangers": {
+   "rows": [
+    {
+     "id": "SU.4.3.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:good-and-bad-secrets": {
+   "rows": [
+    {
+     "id": "SU.2.2.k5",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:media-safety": {
+   "rows": [
+    {
+     "id": "SU.1.2.k1",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.2.k3",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.1.k5",
+     "rel": "teaches",
+     "grade": "3-4"
+    },
+    {
+     "id": "SU.1.1.k6",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:electricity-safety": {
+   "rows": [
+    {
+     "id": "SU.3.3.k2",
+     "rel": "teaches",
+     "grade": "3-4"
+    }
+   ],
    "by": "authored"
   },
   "3:how-germs-spread": {

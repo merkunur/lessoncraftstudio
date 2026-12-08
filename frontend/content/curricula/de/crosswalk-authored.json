@@ -6041,6 +6041,251 @@
    ],
    "why": "The German year design of literacy teaches this point with a lesson on D.1.3.7.",
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+  },
+  "1:be-seen-in-the-dark": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Sehen und gesehen werden\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:tree-parts": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Der Baum: Wurzel, Stamm und Krone\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:tree-leaves-fruits": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Laubbäume an ihren Blättern erkennen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:my-day": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Mein Tag: morgens, mittags, abends\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:festivals-of-the-year": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Feste im Jahreslauf\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:my-timeline": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Meine Zeitleiste: von der Geburt bis heute\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:fact-or-fiction": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Wahr oder erfunden? Sachbuch und Märchen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:spring-flowers": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Frühblüher erkennen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:pet-care": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Haustiere richtig pflegen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:dog-cat-body-language": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Hund und Katze verstehen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:animal-products": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Was uns die Tiere geben\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "1:nutrition-circle": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Der Ernährungskreis\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:pocket-money": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Einkaufen mit Taschengeld\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:safe-by-bus": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Unterwegs zu Fuß, mit Bus und Bahn\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:scooter-course": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Mit dem Roller durch den Parcours\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:air-takes-space": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Luft ist nicht nichts\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:fire-useful-dangerous": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Feuer: nützlich und gefährlich\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:fire-protection-school": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Brandschutz in unserer Schule\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:emergency-call": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Notruf 112 und erste Hilfe\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:water-is-liquid": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Wasser ist flüssig\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:dissolving": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Was löst sich in Wasser?\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:avoid-waste": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Müll vermeiden und wiederverwenden\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:save-water-energy": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Wasser und Strom sparen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:meadow-plants": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Pflanzen der Wiese bestimmen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:food-chains": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Wer frisst wen? Nahrungsketten\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:tool-safety": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Werkzeuge sicher benutzen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:stable-tower": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Ein Turm, der stehen bleibt\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:rolling-vehicles": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Fahrzeuge bauen, die rollen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:build-to-plan": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Nach Plan bauen: Modellzeichnung und Bauwerke\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:childrens-rights": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Kinder haben Rechte\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:festivals-religions": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Feste und Bräuche verschiedener Kulturen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:media-safety": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Medien klug nutzen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:forest-food-web": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Nahrungsnetz im Wald und der Mensch\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:compare-habitats": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Lebensräume vergleichen: Wald, Wiese und Teich\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:grain-types": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Getreidearten erkennen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:grain-to-bread": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Vom Korn zum Brot\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:changes-of-state": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Eis, Wasser, Wasserdampf\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:save-water": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Wasser ist kostbar: schützen und sparen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:magnet-poles": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Magnete: Pole und Kraft\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:electric-circuit": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:electricity-safety": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Sicher mit Strom umgehen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:energy-sources": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Strom erzeugen und Energie sparen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:the-eye": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Das Auge\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:good-and-bad-secrets": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:safe-bicycle": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Das verkehrssichere Fahrrad\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:anticipate-traffic-dangers": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Gefahren im Verkehr vorausdenken\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:timeline-decades": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Zeitleiste: Jahr, Jahrzehnt, Jahrhundert\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:stone-age": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Leben in der Steinzeit\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "3:inventions": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "why": "The point is Sachunterricht content (the lesson \"Erfindungen verändern den Alltag\" of the German year design).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
   }
  }
 }

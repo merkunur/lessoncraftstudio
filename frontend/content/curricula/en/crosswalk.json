@@ -4720,6 +4720,21 @@
    ],
    "by": "review"
   },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "L.K.5.a",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "1-LS1-1",
+     "rel": "prepares",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "K:seasons": {
    "rows": [
     {
@@ -4750,6 +4765,16 @@
    ],
    "by": "code"
   },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "K-ESS3-2",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "code"
+  },
   "K:wind-watch": {
    "rows": [
     {
@@ -4764,16 +4789,6 @@
    "rows": [
     {
      "id": "K-ESS2-1",
-     "rel": "teaches",
-     "grade": "K"
-    }
-   ],
-   "by": "code"
-  },
-  "K:weather-ready": {
-   "rows": [
-    {
-     "id": "K-ESS3-2",
      "rel": "teaches",
      "grade": "K"
     }
@@ -4851,21 +4866,6 @@
      "id": "K-LS1-1",
      "rel": "prepares",
      "grade": "K"
-    }
-   ],
-   "by": "review"
-  },
-  "K:fruit-vegetable": {
-   "rows": [
-    {
-     "id": "L.K.5.a",
-     "rel": "teaches",
-     "grade": "K"
-    },
-    {
-     "id": "1-LS1-1",
-     "rel": "prepares",
-     "grade": "1"
     }
    ],
    "by": "review"
@@ -5110,6 +5110,18 @@
    ],
    "by": "code"
   },
+  "1:tree-parts": {
+   "none": "the point names no standard of these documents (\"READINESS:tree-parts\")",
+   "by": "code"
+  },
+  "1:tree-leaves-fruits": {
+   "none": "the point names no standard of these documents (\"READINESS:tree-leaves-fruits\")",
+   "by": "code"
+  },
+  "1:spring-flowers": {
+   "none": "the point names no standard of these documents (\"READINESS:spring-flowers\")",
+   "by": "code"
+  },
   "1:animal-parents": {
    "rows": [
     {
@@ -5255,6 +5267,14 @@
    ],
    "by": "code"
   },
+  "1:pet-care": {
+   "none": "the point names no standard of these documents (\"READINESS:pet-care\")",
+   "by": "code"
+  },
+  "1:dog-cat-body-language": {
+   "none": "the point names no standard of these documents (\"READINESS:dog-cat-body-language\")",
+   "by": "code"
+  },
   "1:design-like-an-animal": {
    "rows": [
     {
@@ -5263,6 +5283,10 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "1:animal-products": {
+   "none": "the point names no standard of these documents (\"READINESS:animal-products\")",
    "by": "code"
   },
   "1:design-a-raft": {
@@ -5415,6 +5439,10 @@
    ],
    "by": "code"
   },
+  "2:meadow-plants": {
+   "none": "the point names no standard of these documents (\"READINESS:meadow-plants\")",
+   "by": "code"
+  },
   "2:life-cycles": {
    "rows": [
     {
@@ -5545,6 +5573,38 @@
    ],
    "by": "code"
   },
+  "2:air-takes-space": {
+   "none": "the point names no standard of these documents (\"READINESS:air-takes-space\")",
+   "by": "code"
+  },
+  "2:water-is-liquid": {
+   "none": "the point names no standard of these documents (\"READINESS:water-is-liquid\")",
+   "by": "code"
+  },
+  "2:dissolving": {
+   "none": "the point names no standard of these documents (\"READINESS:dissolving\")",
+   "by": "code"
+  },
+  "2:save-water-energy": {
+   "none": "the point names no standard of these documents (\"READINESS:save-water-energy\")",
+   "by": "code"
+  },
+  "2:rolling-vehicles": {
+   "none": "the point names no standard of these documents (\"READINESS:rolling-vehicles\")",
+   "by": "code"
+  },
+  "2:stable-tower": {
+   "none": "the point names no standard of these documents (\"READINESS:stable-tower\")",
+   "by": "code"
+  },
+  "2:food-chains": {
+   "none": "the point names no standard of these documents (\"READINESS:food-chains\")",
+   "by": "code"
+  },
+  "2:build-to-plan": {
+   "none": "the point names no standard of these documents (\"READINESS:build-to-plan\")",
+   "by": "code"
+  },
   "2:sink-float": {
    "rows": [
     {
@@ -5579,6 +5639,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:avoid-waste": {
+   "none": "the point names no standard of these documents (\"READINESS:avoid-waste\")",
+   "by": "code"
   },
   "2:moon-phases": {
    "rows": [
@@ -5665,6 +5729,14 @@
    ],
    "by": "code"
   },
+  "3:compare-habitats": {
+   "none": "the point names no standard of these documents (\"READINESS:compare-habitats\")",
+   "by": "code"
+  },
+  "3:the-eye": {
+   "none": "the point names no standard of these documents (\"READINESS:the-eye\")",
+   "by": "code"
+  },
   "3:water-cycle": {
    "rows": [
     {
@@ -5738,6 +5810,10 @@
      "grade": "4"
     }
    ],
+   "by": "code"
+  },
+  "3:grain-types": {
+   "none": "the point names no standard of these documents (\"READINESS:grain-types\")",
    "by": "code"
   },
   "3:life-cycles-compare": {
@@ -5820,6 +5896,10 @@
    ],
    "by": "code"
   },
+  "3:forest-food-web": {
+   "none": "the point names no standard of these documents (\"READINESS:forest-food-web\")",
+   "by": "code"
+  },
   "3:balanced-forces": {
    "rows": [
     {
@@ -5898,6 +5978,26 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:save-water": {
+   "none": "the point names no standard of these documents (\"READINESS:save-water\")",
+   "by": "code"
+  },
+  "3:electric-circuit": {
+   "none": "the point names no standard of these documents (\"READINESS:electric-circuit\")",
+   "by": "code"
+  },
+  "3:energy-sources": {
+   "none": "the point names no standard of these documents (\"READINESS:energy-sources\")",
+   "by": "code"
+  },
+  "3:changes-of-state": {
+   "none": "the point names no standard of these documents (\"READINESS:changes-of-state\")",
+   "by": "code"
+  },
+  "3:magnet-poles": {
+   "none": "the point names no standard of these documents (\"READINESS:magnet-poles\")",
    "by": "code"
   },
   "3:investigation": {
@@ -6103,21 +6203,21 @@
    ],
    "by": "review"
   },
-  "K:hot-cold-places": {
-   "rows": [
-    {
-     "id": "D2.Geo.4.K-2",
-     "rel": "teaches",
-     "grade": "K-2"
-    }
-   ],
-   "by": "review"
-  },
   "K:community-helpers": {
    "rows": [
     {
      "id": "D2.Civ.2.K-2",
      "rel": "prepares",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.K-2",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -6193,6 +6293,16 @@
    ],
    "by": "review"
   },
+  "1:caring-for-places": {
+   "rows": [
+    {
+     "id": "D2.Geo.5.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:fourth-of-july": {
    "rows": [
     {
@@ -6202,6 +6312,10 @@
     }
    ],
    "by": "review"
+  },
+  "1:fact-or-fiction": {
+   "none": "the point names no standard of these documents (\"READINESS:fact-or-fiction\")",
+   "by": "code"
   },
   "1:family-generations": {
    "rows": [
@@ -6247,6 +6361,14 @@
     }
    ],
    "by": "review"
+  },
+  "1:my-day": {
+   "none": "the point names no standard of these documents (\"READINESS:my-day\")",
+   "by": "code"
+  },
+  "1:festivals-of-the-year": {
+   "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
+   "by": "code"
   },
   "1:rules-in-places": {
    "rows": [
@@ -6358,15 +6480,9 @@
    ],
    "by": "review"
   },
-  "1:caring-for-places": {
-   "rows": [
-    {
-     "id": "D2.Geo.5.K-2",
-     "rel": "teaches",
-     "grade": "K-2"
-    }
-   ],
-   "by": "review"
+  "1:my-timeline": {
+   "none": "the point names no standard of these documents (\"READINESS:my-timeline\")",
+   "by": "code"
   },
   "2:cardinal-directions": {
    "rows": [
@@ -6511,6 +6627,10 @@
     }
    ],
    "by": "review"
+  },
+  "2:pocket-money": {
+   "none": "the point names no standard of these documents (\"READINESS:pocket-money\")",
+   "by": "code"
   },
   "2:levels-of-government": {
    "rows": [
@@ -6752,6 +6872,30 @@
    ],
    "by": "review"
   },
+  "3:stone-age": {
+   "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
+   "by": "code"
+  },
+  "3:childrens-rights": {
+   "none": "the point names no standard of these documents (\"READINESS:childrens-rights\")",
+   "by": "code"
+  },
+  "3:festivals-religions": {
+   "none": "the point names no standard of these documents (\"READINESS:festivals-religions\")",
+   "by": "code"
+  },
+  "3:grain-to-bread": {
+   "none": "the point names no standard of these documents (\"READINESS:grain-to-bread\")",
+   "by": "code"
+  },
+  "3:timeline-decades": {
+   "none": "the point names no standard of these documents (\"READINESS:timeline-decades\")",
+   "by": "code"
+  },
+  "3:inventions": {
+   "none": "the point names no standard of these documents (\"READINESS:inventions\")",
+   "by": "code"
+  },
   "K:road-safety": {
    "rows": [
     {
@@ -6902,6 +7046,10 @@
    ],
    "by": "review"
   },
+  "1:be-seen-in-the-dark": {
+   "none": "the point names no standard of these documents (\"READINESS:be-seen-in-the-dark\")",
+   "by": "code"
+  },
   "1:healthy-habits": {
    "rows": [
     {
@@ -6992,6 +7140,10 @@
    ],
    "by": "review"
   },
+  "1:nutrition-circle": {
+   "none": "the point names no standard of these documents (\"READINESS:nutrition-circle\")",
+   "by": "code"
+  },
   "1:whole-body-listening": {
    "rows": [
     {
@@ -7041,6 +7193,30 @@
     }
    ],
    "by": "review"
+  },
+  "2:safe-by-bus": {
+   "none": "the point names no standard of these documents (\"READINESS:safe-by-bus\")",
+   "by": "code"
+  },
+  "2:scooter-course": {
+   "none": "the point names no standard of these documents (\"READINESS:scooter-course\")",
+   "by": "code"
+  },
+  "2:fire-useful-dangerous": {
+   "none": "the point names no standard of these documents (\"READINESS:fire-useful-dangerous\")",
+   "by": "code"
+  },
+  "2:fire-protection-school": {
+   "none": "the point names no standard of these documents (\"READINESS:fire-protection-school\")",
+   "by": "code"
+  },
+  "2:emergency-call": {
+   "none": "the point names no standard of these documents (\"READINESS:emergency-call\")",
+   "by": "code"
+  },
+  "2:tool-safety": {
+   "none": "the point names no standard of these documents (\"READINESS:tool-safety\")",
+   "by": "code"
   },
   "2:healthy-habits-why": {
    "rows": [
@@ -7146,6 +7322,26 @@
     }
    ],
    "by": "review"
+  },
+  "3:safe-bicycle": {
+   "none": "the point names no standard of these documents (\"READINESS:safe-bicycle\")",
+   "by": "code"
+  },
+  "3:anticipate-traffic-dangers": {
+   "none": "the point names no standard of these documents (\"READINESS:anticipate-traffic-dangers\")",
+   "by": "code"
+  },
+  "3:good-and-bad-secrets": {
+   "none": "the point names no standard of these documents (\"READINESS:good-and-bad-secrets\")",
+   "by": "code"
+  },
+  "3:media-safety": {
+   "none": "the point names no standard of these documents (\"READINESS:media-safety\")",
+   "by": "code"
+  },
+  "3:electricity-safety": {
+   "none": "the point names no standard of these documents (\"READINESS:electricity-safety\")",
+   "by": "code"
   },
   "3:how-germs-spread": {
    "rows": [

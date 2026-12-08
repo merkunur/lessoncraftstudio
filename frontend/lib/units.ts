@@ -122,7 +122,7 @@ export async function listedUnits(locale: string): Promise<{ live: boolean; unit
 
 /** grades in school order, for every list of units */
 export const GRADE_ORDER = ['P', 'K', '1', '2', '3', '4', '5'];
-export const SUBJECT_ORDER = ['math', 'literacy', 'science', 'social', 'health', 'arts', 'thinking', 'sel', 'theme'];
+export const SUBJECT_ORDER = ['math', 'literacy', 'sachunterricht', 'science', 'social', 'health', 'arts', 'thinking', 'sel', 'theme'];
 
 export interface UnitRef { slug: string; title: string; lesson: number; lessonTitle: string }
 /**

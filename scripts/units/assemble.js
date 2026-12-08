@@ -22,8 +22,13 @@
  * fails the build, as does a unit with fewer than four lessons (PLAN.md Part 4, the filler gate).
  */
 'use strict';
-// the content areas, whose investigation lessons may carry a third session (pacing.js)
-const CONTENT_AREAS = new Set(['science', 'social', 'health']);
+// the content areas, whose investigation lessons may carry a third session (pacing.js); German Sachunterricht is one
+// subject that holds all three (2026-12-08, docs/daily-teaching-system/year/YEAR-DESIGN.de.sachunterricht.md)
+const CONTENT_AREAS = new Set(['science', 'social', 'health', 'sachunterricht']);
+// German Sachunterricht has no national standards (the KMK registry holds Deutsch and Mathematik only): a lesson shows
+// the lines of the Länder curricula its row of the year design cites (`cites` in the unit definition), one per Land,
+// in this order: Nordrhein-Westfalen, Bayern, Sachsen (option (a) of the year design's record)
+const LAENDER_OF = { sachunterricht: [['nw', 'de-nw'], ['by', 'de-by'], ['sn', 'de-sn']] };
 /** the reader books with a page-turn screen (types/_shared/reader-book.js): on screen they are read, not checked */
 const READER_BOOK_TYPES = new Set(['K-628', 'K-629']);
 const fs = require('fs');
@@ -119,7 +124,33 @@ function assemble(loc, opt = {}) {
   // earlier year is one the unit REVIEWS, an objective of a later year is one the lesson reaches AHEAD to (a
   // Kindergarten code in a Grade 1 unit is not that unit's alignment). Order: the unit's own year, then reviewed,
   // then ahead, then the rows that only prepare or extend.
+  // the Länder registries a subject cites (LAENDER_OF), read when a unit of that subject is assembled
+  const laender = new Map();
+  const laenderRegistry = (reg) => {
+    if (!laender.has(reg)) {
+      const f = readJson(path.join(C, reg, 'framework.json'));
+      laender.set(reg, { registry: { framework: f, display: readJson(path.join(C, 'display.json')).registries[reg] }, nodes: new Map(f.nodes.map((n) => [n.id, n])) });
+    }
+    return laender.get(reg);
+  };
+  function citedStandards(d, L, lw) {
+    if (!L.cites || typeof L.cites !== 'object') { bad(lw + ': a ' + d.subject + ' lesson names the Länder lines of its design row (`cites`)'); return []; }
+    const rows = [];
+    for (const [land, reg] of LAENDER_OF[d.subject]) {
+      const ids = L.cites[land] || [];
+      if (!Array.isArray(ids)) { bad(lw + ': cites.' + land + ' is not a list'); continue; }
+      const R = laenderRegistry(reg);
+      for (const id of ids) if (!R.nodes.has(id)) bad(lw + ': ' + id + ' is not a line of ' + reg);
+      const id = ids.find((x) => R.nodes.has(x));
+      if (!id) continue;
+      const s = shown(R.registry, R.nodes.get(id));
+      rows.push({ rel: 'teaches', framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null });
+    }
+    if (!rows.length) bad(lw + ': no Länder line to show');
+    return rows;
+  }
   function lessonStandards(d, L, lw) {
+    if (LAENDER_OF[d.subject]) return citedStandards(d, L, lw);
     const e = cw[L.point] || {};
     const YEARS = ['P', 'K', '1', '2', '3', '4', '5', '6'];
     // 2026-11-30: Lgr22's förskoleklass rows carry the grade "F" — the K year. Unknown, it read as "teaches" in every
@@ -410,7 +441,9 @@ function assemble(loc, opt = {}) {
     // its SESSIONS fill (2026-11-24, the Kindergarten social studies plan: 55 sessions are 28 weeks, not the 30 that five
     // rounded units would claim inside the year design's 28 teaching weeks). A unit still says "about N weeks" (its own
     // rounding). The other subjects keep whole-unit weeks: their live plans state their weeks in indexed titles.
-    const sharedWeeks = p.subject === 'social';
+    // German Sachunterricht (three sessions a week) counts its weeks the same way: its year design counts sessions
+    // (Klasse 2: 99 sessions in 33 teaching weeks), while whole-unit weeks would make 36
+    const sharedWeeks = p.subject === 'social' || p.subject === 'sachunterricht';
     let sessions = 0;
     const spw = sessionsAWeek(p.grade, { loc, subject: p.subject });
     const rows = [];

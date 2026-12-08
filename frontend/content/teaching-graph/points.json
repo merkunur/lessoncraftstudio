@@ -11598,6 +11598,32 @@
    "prerequisites": []
   },
   {
+   "id": "K:fruit-vegetable",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science / Health",
+   "skill": "Fruits and vegetables (which part of the plant we eat)",
+   "code": "NGSS:K-LS1 (readiness: plants)",
+   "types": [
+    "G1-763",
+    "K-202"
+   ],
+   "families": [
+    "science-sort",
+    "seasons"
+   ],
+   "activities": [
+    "mims-baskets.category-sort.l-k-5-a"
+   ],
+   "planned": [
+    231
+   ],
+   "verdict": "partial",
+   "order": 3,
+   "prerequisites": []
+  },
+  {
    "id": "K:seasons",
    "grade": "K",
    "subject": "science",
@@ -11606,6 +11632,7 @@
    "skill": "The four seasons: sort pictures and clothes by season, the seasons in order (the cycle), what does not belong, a tree through the year",
    "code": "NGSS:K-ESS2-1",
    "types": [
+    "G1-753",
     "K-207",
     "K-322",
     "K-338",
@@ -11622,7 +11649,7 @@
     238
    ],
    "verdict": "gap",
-   "order": 3,
+   "order": 4,
    "prerequisites": []
   },
   {
@@ -11648,7 +11675,28 @@
     239
    ],
    "verdict": "gap",
-   "order": 4,
+   "order": 5,
+   "prerequisites": []
+  },
+  {
+   "id": "K:weather-ready",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Choose what to wear or bring, and the safe thing to do, for each kind of weather, storms included",
+   "code": "NGSS:K-ESS3-2",
+   "types": [
+    "G2-683",
+    "K-690"
+   ],
+   "families": [
+    "weather-symbols"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 6,
    "prerequisites": []
   },
   {
@@ -11668,7 +11716,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 5,
+   "order": 7,
    "prerequisites": []
   },
   {
@@ -11688,27 +11736,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 6,
-   "prerequisites": []
-  },
-  {
-   "id": "K:weather-ready",
-   "grade": "K",
-   "subject": "science",
-   "strand": "Science",
-   "skill": "Choose what to wear or bring, and the safe thing to do, for each kind of weather, storms included",
-   "code": "NGSS:K-ESS3-2",
-   "types": [
-    "K-690"
-   ],
-   "families": [
-    "weather-symbols"
-   ],
-   "activities": [],
-   "planned": [],
-   "verdict": "gap",
-   "extra": true,
-   "order": 7,
+   "order": 8,
    "prerequisites": []
   },
   {
@@ -11720,6 +11748,7 @@
    "skill": "What plants need to grow (water and light)",
    "code": "NGSS:K-LS1-1",
    "types": [
+    "G1-760",
     "K-376"
    ],
    "families": [
@@ -11730,7 +11759,7 @@
     243
    ],
    "verdict": "gap",
-   "order": 8,
+   "order": 9,
    "prerequisites": []
   },
   {
@@ -11750,7 +11779,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 9,
+   "order": 10,
    "prerequisites": []
   },
   {
@@ -11775,7 +11804,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 10,
+   "order": 11,
    "prerequisites": []
   },
   {
@@ -11795,7 +11824,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 11,
+   "order": 12,
    "prerequisites": []
   },
   {
@@ -11815,7 +11844,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 12,
+   "order": 13,
    "prerequisites": []
   },
   {
@@ -11835,7 +11864,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 13,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -11857,30 +11886,6 @@
     242
    ],
    "verdict": "gap",
-   "order": 14,
-   "prerequisites": []
-  },
-  {
-   "id": "K:fruit-vegetable",
-   "grade": "K",
-   "subject": "science",
-   "strand": "Science",
-   "sourceStrand": "Science / Health",
-   "skill": "Fruits and vegetables (which part of the plant we eat)",
-   "code": "NGSS:K-LS1 (readiness: plants)",
-   "types": [
-    "K-202"
-   ],
-   "families": [
-    "science-sort"
-   ],
-   "activities": [
-    "mims-baskets.category-sort.l-k-5-a"
-   ],
-   "planned": [
-    231
-   ],
-   "verdict": "partial",
    "order": 15,
    "prerequisites": []
   },
@@ -12358,6 +12363,69 @@
    "prerequisites": []
   },
   {
+   "id": "1:tree-parts",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Plants",
+   "skill": "Name the parts of a tree (root, trunk, branch, twig, crown, leaf) and tell a broadleaf tree from a conifer",
+   "code": "READINESS:tree-parts",
+   "types": [
+    "G1-754"
+   ],
+   "families": [
+    "plants"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 38,
+   "prerequisites": []
+  },
+  {
+   "id": "1:tree-leaves-fruits",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Plants",
+   "skill": "Identify common broadleaf trees (oak, chestnut, maple, beech, lime) by their leaves and fruits, after collecting leaves outside",
+   "code": "READINESS:tree-leaves-fruits",
+   "types": [
+    "G1-764"
+   ],
+   "families": [
+    "plants"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 39,
+   "prerequisites": []
+  },
+  {
+   "id": "1:spring-flowers",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Plants",
+   "skill": "Name early spring flowers (snowdrop, crocus, daffodil, tulip …) and tell that they grow from a bulb or tuber",
+   "code": "READINESS:spring-flowers",
+   "types": [
+    "G1-765"
+   ],
+   "families": [
+    "plants"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 40,
+   "prerequisites": []
+  },
+  {
    "id": "1:animal-parents",
    "grade": "1",
    "subject": "science",
@@ -12374,7 +12442,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 38,
+   "order": 41,
    "prerequisites": []
   },
   {
@@ -12394,7 +12462,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 39,
+   "order": 42,
    "prerequisites": []
   },
   {
@@ -12410,7 +12478,8 @@
     "G1-206",
     "G1-398",
     "G1-406",
-    "G1-407"
+    "G1-407",
+    "G2-697"
    ],
    "families": [
     "habitats",
@@ -12421,7 +12490,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 40,
+   "order": 43,
    "prerequisites": []
   },
   {
@@ -12444,7 +12513,7 @@
     263
    ],
    "verdict": "gap",
-   "order": 41,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -12469,7 +12538,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 42,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -12489,7 +12558,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -12509,7 +12578,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -12529,7 +12598,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -12549,7 +12618,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -12569,7 +12638,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -12589,7 +12658,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -12600,16 +12669,18 @@
    "skill": "Make shadows by blocking light and find how they change near and far from the light",
    "code": "NGSS:1-PS4-3",
    "types": [
-    "G1-632"
+    "G1-632",
+    "G2-689"
    ],
    "families": [
+    "science-match",
     "science-sort"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -12629,7 +12700,49 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 50,
+   "order": 53,
+   "prerequisites": []
+  },
+  {
+   "id": "1:pet-care",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Animals",
+   "skill": "Tell what a pet needs and how often (feeding, water, cleaning, exercise) and keep a care plan for a week",
+   "code": "READINESS:pet-care",
+   "types": [
+    "G1-761"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 54,
+   "prerequisites": []
+  },
+  {
+   "id": "1:dog-cat-body-language",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Animals",
+   "skill": "Read what a dog or a cat shows with its body (friendly, afraid, angry) and how to behave safely with it",
+   "code": "READINESS:dog-cat-body-language",
+   "types": [
+    "G1-768"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -12649,7 +12762,28 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 56,
+   "prerequisites": []
+  },
+  {
+   "id": "1:animal-products",
+   "grade": "1",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Animals",
+   "skill": "Tell which farm animal gives us milk, eggs, wool, honey and other products",
+   "code": "READINESS:animal-products",
+   "types": [
+    "G1-751"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -12669,7 +12803,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -12689,7 +12823,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 59,
    "prerequisites": []
   },
   {
@@ -12712,7 +12846,7 @@
     265
    ],
    "verdict": "gap",
-   "order": 54,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -12735,7 +12869,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 55,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -12755,7 +12889,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -12775,7 +12909,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -12795,7 +12929,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -12815,7 +12949,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -12835,7 +12969,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -12855,7 +12989,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -12867,7 +13001,8 @@
    "code": "NGSS:1-LS1-1",
    "types": [
     "G2-363",
-    "G2-364"
+    "G2-364",
+    "G3-717"
    ],
    "families": [
     "plants"
@@ -12877,7 +13012,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 62,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -12897,7 +13032,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -12917,7 +13052,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -12937,7 +13072,28 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 71,
+   "prerequisites": []
+  },
+  {
+   "id": "2:meadow-plants",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Plants",
+   "skill": "Name common meadow plants (dandelion, daisy, clover …) and know the poisonous plants one must not touch or eat",
+   "code": "READINESS:meadow-plants",
+   "types": [
+    "G2-696"
+   ],
+   "families": [
+    "plants"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -12959,7 +13115,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 66,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -12971,7 +13127,8 @@
    "code": "NGSS:2-LS4-1 / 3-LS4-3",
    "types": [
     "G2-380",
-    "G2-381"
+    "G2-381",
+    "G3-712"
    ],
    "families": [
     "habitats"
@@ -12983,7 +13140,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 67,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -13003,7 +13160,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -13023,7 +13180,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -13043,7 +13200,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -13063,7 +13220,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -13083,7 +13240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -13103,7 +13260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 80,
    "prerequisites": []
   },
   {
@@ -13123,7 +13280,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -13143,7 +13300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -13163,7 +13320,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -13183,7 +13340,174 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 84,
+   "prerequisites": []
+  },
+  {
+   "id": "2:air-takes-space",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Show in experiments that air takes up space and can push (a glass under water, a balloon in a bottle)",
+   "code": "READINESS:air-takes-space",
+   "types": [
+    "G2-682"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 85,
+   "prerequisites": []
+  },
+  {
+   "id": "2:water-is-liquid",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Explore water: it flows, takes the shape of its vessel, forms drops, and some materials soak it up",
+   "code": "READINESS:water-is-liquid",
+   "types": [
+    "G2-690"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 86,
+   "prerequisites": []
+  },
+  {
+   "id": "2:dissolving",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Test which materials dissolve in water (salt, sugar) and which do not (sand, oil)",
+   "code": "READINESS:dissolving",
+   "types": [
+    "G2-691"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 87,
+   "prerequisites": []
+  },
+  {
+   "id": "2:save-water-energy",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell which things in the home need electricity or water and how to save both",
+   "code": "READINESS:save-water-energy",
+   "types": [
+    "G2-694"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 88,
+   "prerequisites": []
+  },
+  {
+   "id": "2:rolling-vehicles",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Build a vehicle that rolls, test it on a ramp and change only one thing at a time",
+   "code": "READINESS:rolling-vehicles",
+   "types": [
+    "G2-701"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 89,
+   "prerequisites": []
+  },
+  {
+   "id": "2:stable-tower",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Build a tower that stays standing and find what helps (a wide base, heavy parts below), testing it with a wobble test",
+   "code": "READINESS:stable-tower",
+   "types": [
+    "G2-700"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 90,
+   "prerequisites": []
+  },
+  {
+   "id": "2:food-chains",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Animals & Habitats",
+   "skill": "Put food chains of the meadow and the hedge in order, starting with the plant",
+   "code": "READINESS:food-chains",
+   "types": [
+    "G2-698"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 91,
+   "prerequisites": []
+  },
+  {
+   "id": "2:build-to-plan",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Follow and draw a building plan step by step, and tell what buildings and bridges are built from",
+   "code": "READINESS:build-to-plan",
+   "types": [
+    "G2-702"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -13205,7 +13529,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 78,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -13228,7 +13552,28 @@
     265
    ],
    "verdict": "gap",
-   "order": 79,
+   "order": 94,
+   "prerequisites": []
+  },
+  {
+   "id": "2:avoid-waste",
+   "grade": "2",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Materials & Recycling",
+   "skill": "Choose what avoids waste (lunch box, refill bottle, reuse) and put the rest in the right bin",
+   "code": "READINESS:avoid-waste",
+   "types": [
+    "G2-693"
+   ],
+   "families": [
+    "recycling"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -13249,7 +13594,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 80,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -13260,7 +13605,8 @@
    "skill": "Day and night come from the Earth turning toward or away from the Sun",
    "code": "NGSS:1-ESS1-1",
    "types": [
-    "G2-368"
+    "G2-368",
+    "G2-688"
    ],
    "families": [
     "earth-and-space"
@@ -13270,7 +13616,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 81,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -13290,7 +13636,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 82,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -13310,7 +13656,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -13330,7 +13676,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -13350,7 +13696,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -13370,7 +13716,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -13390,7 +13736,49 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 103,
+   "prerequisites": []
+  },
+  {
+   "id": "3:compare-habitats",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Life Science",
+   "skill": "Compare habitats (forest, meadow, pond) by measured temperature, light and wetness, and the plants and animals that live there",
+   "code": "READINESS:compare-habitats",
+   "types": [
+    "G3-714"
+   ],
+   "families": [
+    "measurement"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 104,
+   "prerequisites": []
+  },
+  {
+   "id": "3:the-eye",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Human Body",
+   "skill": "Name the parts of the eye, how the pupil changes in light and dark, and how to protect the eyes",
+   "code": "READINESS:the-eye",
+   "types": [
+    "G3-726"
+   ],
+   "families": [
+    "human-body"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -13401,7 +13789,8 @@
    "skill": "Name the stages of the water cycle: evaporation, condensation, precipitation, collection",
    "code": "NGSS:2-ESS2 / 5-ESS2-1",
    "types": [
-    "G3-385"
+    "G3-385",
+    "G3-720"
    ],
    "families": [
     "weather-symbols"
@@ -13411,7 +13800,7 @@
     315
    ],
    "verdict": "gap",
-   "order": 88,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -13431,7 +13820,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -13451,7 +13840,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -13471,7 +13860,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -13491,7 +13880,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -13511,7 +13900,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -13532,7 +13921,28 @@
     231
    ],
    "verdict": "gap",
-   "order": 94,
+   "order": 112,
+   "prerequisites": []
+  },
+  {
+   "id": "3:grain-types",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Plants",
+   "skill": "Name the parts of a cereal plant and tell the cereals (wheat, rye, barley, oats) by their ears",
+   "code": "READINESS:grain-types",
+   "types": [
+    "G3-715"
+   ],
+   "families": [
+    "plants"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 113,
    "prerequisites": []
   },
   {
@@ -13553,7 +13963,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 95,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -13573,7 +13983,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -13593,7 +14003,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -13613,7 +14023,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -13633,7 +14043,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -13653,7 +14063,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -13673,7 +14083,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -13693,7 +14103,28 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 121,
+   "prerequisites": []
+  },
+  {
+   "id": "3:forest-food-web",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Science — Animals & Habitats",
+   "skill": "Put a forest food chain in order, tell what happens when one link is missing, and judge what protects or harms the forest",
+   "code": "READINESS:forest-food-web",
+   "types": [
+    "G3-713"
+   ],
+   "families": [
+    "habitats"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -13713,7 +14144,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -13733,7 +14164,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -13753,7 +14184,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -13773,7 +14204,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -13793,7 +14224,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -13813,7 +14244,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -13833,7 +14264,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -13853,7 +14284,111 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 130,
+   "prerequisites": []
+  },
+  {
+   "id": "3:save-water",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Tell what saves and what wastes water, calculate with litres, and why clean water is precious",
+   "code": "READINESS:save-water",
+   "types": [
+    "G3-721"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 131,
+   "prerequisites": []
+  },
+  {
+   "id": "3:electric-circuit",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Build a simple circuit with a battery, a bulb and wires, test conductors and insulators, and know the circuit symbols",
+   "code": "READINESS:electric-circuit",
+   "types": [
+    "G3-723"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 132,
+   "prerequisites": []
+  },
+  {
+   "id": "3:energy-sources",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Tell renewable energy sources from those that run out, and how to save energy",
+   "code": "READINESS:energy-sources",
+   "types": [
+    "G3-725"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 133,
+   "prerequisites": []
+  },
+  {
+   "id": "3:changes-of-state",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Observe water freeze, melt, evaporate and condense, and use these words in an experiment record",
+   "code": "READINESS:changes-of-state",
+   "types": [
+    "G3-719"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 134,
+   "prerequisites": []
+  },
+  {
+   "id": "3:magnet-poles",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "sourceStrand": "Physical Science",
+   "skill": "Find that like poles push apart and unlike poles pull together, and compare the strength of magnets by a measurement",
+   "code": "READINESS:magnet-poles",
+   "types": [
+    "G3-722"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -13874,7 +14409,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 111,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -13896,7 +14431,7 @@
     314
    ],
    "verdict": "gap",
-   "order": 112,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -13916,7 +14451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -13928,6 +14463,7 @@
    "skill": "Match a side view to the view from above (the first map skill)",
    "code": "SS:maps",
    "types": [
+    "G2-678",
     "K-377",
     "K-563"
    ],
@@ -14230,6 +14766,29 @@
    "prerequisites": []
   },
   {
+   "id": "K:community-helpers",
+   "grade": "K",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Community helpers and the tools they use",
+   "code": "SS:community",
+   "types": [
+    "G2-687",
+    "K-213"
+   ],
+   "families": [
+    "science-match",
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [
+    236
+   ],
+   "verdict": "gap",
+   "order": 16,
+   "prerequisites": []
+  },
+  {
    "id": "K:hot-cold-places",
    "grade": "K",
    "subject": "social",
@@ -14246,27 +14805,6 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 16,
-   "prerequisites": []
-  },
-  {
-   "id": "K:community-helpers",
-   "grade": "K",
-   "subject": "social",
-   "strand": "Social Studies",
-   "skill": "Community helpers and the tools they use",
-   "code": "SS:community",
-   "types": [
-    "K-213"
-   ],
-   "families": [
-    "science-match"
-   ],
-   "activities": [],
-   "planned": [
-    236
-   ],
-   "verdict": "gap",
    "order": 17,
    "prerequisites": []
   },
@@ -14363,7 +14901,8 @@
    "skill": "Tell a city, a suburb and a small town apart and how people live in each",
    "code": "D2.Geo.8.K-2",
    "types": [
-    "G1-659"
+    "G1-659",
+    "G2-679"
    ],
    "families": [
     "maps"
@@ -14396,6 +14935,28 @@
    "prerequisites": []
   },
   {
+   "id": "1:caring-for-places",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find what people changed in a park, and how people can care for the places we share",
+   "code": "D2.Geo.5.K-2",
+   "types": [
+    "G1-661",
+    "G2-695"
+   ],
+   "families": [
+    "maps",
+    "recycling"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 24,
+   "prerequisites": []
+  },
+  {
    "id": "1:fourth-of-july",
    "grade": "1",
    "subject": "social",
@@ -14412,7 +14973,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 24,
+   "order": 25,
+   "prerequisites": []
+  },
+  {
+   "id": "1:fact-or-fiction",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell a sentence about something real from one that is made up, as in a non-fiction book and a fairy tale",
+   "code": "READINESS:fact-or-fiction",
+   "types": [
+    "G1-757"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 26,
    "prerequisites": []
   },
   {
@@ -14435,7 +15016,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 25,
+   "order": 27,
    "prerequisites": []
   },
   {
@@ -14455,7 +15036,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 28,
    "prerequisites": []
   },
   {
@@ -14475,7 +15056,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 27,
+   "order": 29,
    "prerequisites": []
   },
   {
@@ -14495,7 +15076,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 30,
+   "prerequisites": []
+  },
+  {
+   "id": "1:my-day",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the parts of one's own day in order and tell what belongs to the morning, the midday and the evening",
+   "code": "READINESS:my-day",
+   "types": [
+    "G1-755"
+   ],
+   "families": [
+    "calendar"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 31,
+   "prerequisites": []
+  },
+  {
+   "id": "1:festivals-of-the-year",
+   "grade": "1",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the festivals of the school year in their order through the year and tell how a family celebrates one",
+   "code": "READINESS:festivals-of-the-year",
+   "types": [
+    "G1-766"
+   ],
+   "families": [
+    "calendar"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -14515,7 +15136,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 29,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -14535,7 +15156,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -14555,7 +15176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 31,
+   "order": 35,
    "prerequisites": []
   },
   {
@@ -14575,7 +15196,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -14595,7 +15216,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 33,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -14615,7 +15236,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 34,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -14635,7 +15256,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 35,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -14655,7 +15276,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 36,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -14675,7 +15296,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 37,
+   "order": 41,
    "prerequisites": []
   },
   {
@@ -14695,7 +15316,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 38,
+   "order": 42,
    "prerequisites": []
   },
   {
@@ -14715,27 +15336,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 39,
+   "order": 43,
    "prerequisites": []
   },
   {
-   "id": "1:caring-for-places",
+   "id": "1:my-timeline",
    "grade": "1",
    "subject": "social",
    "strand": "Social Studies",
-   "skill": "Find what people changed in a park, and how people can care for the places we share",
-   "code": "D2.Geo.5.K-2",
+   "skill": "Put pictures of one's own life from baby to school child in order on a timeline",
+   "code": "READINESS:my-timeline",
    "types": [
-    "G1-661"
+    "G1-756"
    ],
    "families": [
-    "recycling"
+    "science-sequence"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 40,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -14759,7 +15380,7 @@
     286
    ],
    "verdict": "gap",
-   "order": 41,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -14780,7 +15401,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 42,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -14800,7 +15421,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -14820,7 +15441,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -14831,16 +15452,18 @@
    "skill": "Read where everyday things were grown or made, find each country on a world map, and connect it to our community",
    "code": "D2.Geo.11.K-2",
    "types": [
-    "G2-621"
+    "G2-621",
+    "G3-718"
    ],
    "families": [
-    "maps"
+    "maps",
+    "science-sort"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -14860,7 +15483,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -14880,7 +15503,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -14900,7 +15523,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -14920,7 +15543,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -14942,7 +15565,7 @@
     237
    ],
    "verdict": "gap",
-   "order": 50,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -14962,7 +15585,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -14982,7 +15605,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -15002,7 +15625,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -15022,7 +15645,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -15042,7 +15665,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 59,
+   "prerequisites": []
+  },
+  {
+   "id": "2:pocket-money",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Plan a purchase with pocket money: is the money enough, how much is left, and what one saves for",
+   "code": "READINESS:pocket-money",
+   "types": [
+    "G2-676"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -15062,7 +15705,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -15082,7 +15725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -15102,7 +15745,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -15122,7 +15765,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -15142,7 +15785,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -15153,7 +15796,8 @@
    "skill": "Locate the seven continents and five oceans on a world map",
    "code": "SS:geography",
    "types": [
-    "G3-396"
+    "G3-396",
+    "G3-730"
    ],
    "families": [
     "maps"
@@ -15163,7 +15807,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 61,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -15174,7 +15818,8 @@
    "skill": "Measure distances on a map with a ruler and its scale, and compare a town map with a state map",
    "code": "D2.Geo.3.3-5",
    "types": [
-    "G3-615"
+    "G3-615",
+    "G3-729"
    ],
    "families": [
     "maps"
@@ -15183,7 +15828,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -15203,7 +15848,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -15223,7 +15868,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -15243,7 +15888,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -15263,7 +15908,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 66,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -15283,7 +15928,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -15294,16 +15939,18 @@
    "skill": "Compare a class vote, a town council meeting and an election: who decides, how, and how people have a say",
    "code": "D2.Civ.11.3-5",
    "types": [
-    "G3-622"
+    "G3-622",
+    "G3-709"
    ],
    "families": [
-    "reading-comprehension"
+    "reading-comprehension",
+    "science-sequence"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -15323,7 +15970,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -15343,7 +15990,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -15363,7 +16010,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -15383,7 +16030,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -15403,7 +16050,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -15423,7 +16070,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 74,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -15443,7 +16090,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 80,
    "prerequisites": []
   },
   {
@@ -15463,7 +16110,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -15483,7 +16130,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -15494,7 +16141,8 @@
    "skill": "Sort sources into primary and secondary and tell what each can tell about the past",
    "code": "D2.His.9.3-5",
    "types": [
-    "G3-624"
+    "G3-624",
+    "G3-735"
    ],
    "families": [
     "science-sort"
@@ -15503,7 +16151,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -15523,7 +16171,127 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 79,
+   "order": 84,
+   "prerequisites": []
+  },
+  {
+   "id": "3:stone-age",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare life in the Stone Age with life today and tell how people became settled",
+   "code": "READINESS:stone-age",
+   "types": [
+    "G3-734"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 85,
+   "prerequisites": []
+  },
+  {
+   "id": "3:childrens-rights",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Match examples to the children's rights of the UN convention and tell a right from a wish",
+   "code": "READINESS:childrens-rights",
+   "types": [
+    "G3-708"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 86,
+   "prerequisites": []
+  },
+  {
+   "id": "3:festivals-religions",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Match customs to the festivals of different religions and cultures (Christmas, Easter, Ramadan and Eid, Hanukkah, Diwali …)",
+   "code": "READINESS:festivals-religions",
+   "types": [
+    "G3-710"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 87,
+   "prerequisites": []
+  },
+  {
+   "id": "3:grain-to-bread",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the steps from grain to bread in order and compare baking in a bakery and in a bread factory",
+   "code": "READINESS:grain-to-bread",
+   "types": [
+    "G3-716"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 88,
+   "prerequisites": []
+  },
+  {
+   "id": "3:timeline-decades",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Read a timeline in years, decades and centuries and calculate with them",
+   "code": "READINESS:timeline-decades",
+   "types": [
+    "G3-733"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 89,
+   "prerequisites": []
+  },
+  {
+   "id": "3:inventions",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Put the development of an invention in order (the bicycle) and tell how inventions made work easier",
+   "code": "READINESS:inventions",
+   "types": [
+    "G3-736"
+   ],
+   "families": [
+    "science-sequence"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -15535,6 +16303,7 @@
    "skill": "Read the traffic light / pedestrian signal and cross the road in the right steps (stop, look, listen, cross)",
    "code": "SS:road-safety",
    "types": [
+    "G1-767",
     "K-369",
     "K-373",
     "K-374"
@@ -15743,7 +16512,8 @@
    "skill": "Road safety: traffic signs and what they mean",
    "code": "SS:road-safety",
    "types": [
-    "G1-384"
+    "G1-384",
+    "G1-759"
    ],
    "families": [
     "road-safety"
@@ -15757,6 +16527,27 @@
    "prerequisites": []
   },
   {
+   "id": "1:be-seen-in-the-dark",
+   "grade": "1",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Road Safety",
+   "skill": "Tell why a driver sees a child in light clothes, with reflectors and a light sooner in the dark, and choose what helps one to be seen",
+   "code": "READINESS:be-seen-in-the-dark",
+   "types": [
+    "G1-758"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 12,
+   "prerequisites": []
+  },
+  {
    "id": "1:healthy-habits",
    "grade": "1",
    "subject": "health",
@@ -15766,7 +16557,8 @@
    "types": [
     "G1-403",
     "G1-404",
-    "G1-405"
+    "G1-405",
+    "G1-752"
    ],
    "families": [
     "healthy-habits"
@@ -15776,7 +16568,7 @@
     220
    ],
    "verdict": "gap",
-   "order": 12,
+   "order": 13,
    "prerequisites": []
   },
   {
@@ -15787,16 +16579,18 @@
    "skill": "Tell the things only a trusted grown-up gives or uses (medicine, a shot, an iron, a knife) and ask first",
    "code": "NHES.5.2.2",
    "types": [
-    "G1-644"
+    "G1-644",
+    "G2-692"
    ],
    "families": [
-    "healthy-habits"
+    "healthy-habits",
+    "science-sort"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 13,
+   "order": 14,
    "prerequisites": []
   },
   {
@@ -15816,7 +16610,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 14,
+   "order": 15,
    "prerequisites": []
   },
   {
@@ -15836,7 +16630,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 15,
+   "order": 16,
    "prerequisites": []
   },
   {
@@ -15856,7 +16650,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 16,
+   "order": 17,
    "prerequisites": []
   },
   {
@@ -15876,7 +16670,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 17,
+   "order": 18,
    "prerequisites": []
   },
   {
@@ -15896,7 +16690,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 18,
+   "order": 19,
    "prerequisites": []
   },
   {
@@ -15916,7 +16710,28 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 19,
+   "order": 20,
+   "prerequisites": []
+  },
+  {
+   "id": "1:nutrition-circle",
+   "grade": "1",
+   "subject": "health",
+   "strand": "Health",
+   "sourceStrand": "Health — Nutrition",
+   "skill": "Place foods in the fields of the German food circle and tell which fields we should eat a lot of and which only a little",
+   "code": "READINESS:nutrition-circle",
+   "types": [
+    "G1-762"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 21,
    "prerequisites": []
   },
   {
@@ -15936,7 +16751,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 20,
+   "order": 22,
    "prerequisites": []
   },
   {
@@ -15957,7 +16772,7 @@
     221
    ],
    "verdict": "gap",
-   "order": 21,
+   "order": 23,
    "prerequisites": []
   },
   {
@@ -15977,7 +16792,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 22,
+   "order": 24,
    "prerequisites": []
   },
   {
@@ -16000,7 +16815,133 @@
     223
    ],
    "verdict": "gap",
-   "order": 23,
+   "order": 25,
+   "prerequisites": []
+  },
+  {
+   "id": "2:safe-by-bus",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Road Safety",
+   "skill": "Take the bus safely: wait at the stop, get on and off in the right order, and cross the road only after the bus has gone",
+   "code": "READINESS:safe-by-bus",
+   "types": [
+    "G2-680"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 26,
+   "prerequisites": []
+  },
+  {
+   "id": "2:scooter-course",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Road Safety",
+   "skill": "Ride a scooter safely through a course (braking, curves, looking back) with a helmet",
+   "code": "READINESS:scooter-course",
+   "types": [
+    "G2-681"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 27,
+   "prerequisites": []
+  },
+  {
+   "id": "2:fire-useful-dangerous",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Tell where fire helps us and where it is dangerous, and the rules for matches, candles and a fire",
+   "code": "READINESS:fire-useful-dangerous",
+   "types": [
+    "G2-684"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 28,
+   "prerequisites": []
+  },
+  {
+   "id": "2:fire-protection-school",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Find the fire protection of the school (fire extinguisher, escape route sign, alarm, assembly point) and the steps of a fire drill",
+   "code": "READINESS:fire-protection-school",
+   "types": [
+    "G2-685"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 29,
+   "prerequisites": []
+  },
+  {
+   "id": "2:emergency-call",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Make an emergency call to 112 with the W-questions and help an injured person until help comes",
+   "code": "READINESS:emergency-call",
+   "types": [
+    "G2-686"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 30,
+   "prerequisites": []
+  },
+  {
+   "id": "2:tool-safety",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Tell what a tool is for (hammer, saw, screwdriver, pliers, drill) and the rules for using it safely",
+   "code": "READINESS:tool-safety",
+   "types": [
+    "G2-699"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 31,
    "prerequisites": []
   },
   {
@@ -16011,17 +16952,19 @@
    "skill": "Why we do healthy habits (what each habit protects)",
    "code": "HEALTH",
    "types": [
-    "G2-379"
+    "G2-379",
+    "G3-727"
    ],
    "families": [
-    "healthy-habits"
+    "healthy-habits",
+    "human-body"
    ],
    "activities": [],
    "planned": [
     220
    ],
    "verdict": "gap",
-   "order": 24,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -16041,7 +16984,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 25,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -16061,7 +17004,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -16072,16 +17015,18 @@
    "skill": "Find what an ad wants me to do and how it tries to make me want it",
    "code": "NHES.2.2.2",
    "types": [
-    "G2-607"
+    "G2-607",
+    "G2-677"
    ],
    "families": [
-    "healthy-habits"
+    "healthy-habits",
+    "science-sort"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 27,
+   "order": 35,
    "prerequisites": []
   },
   {
@@ -16101,7 +17046,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -16121,7 +17066,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 29,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -16141,7 +17086,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -16161,7 +17106,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 31,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -16181,7 +17126,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -16201,7 +17146,112 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 33,
+   "order": 41,
+   "prerequisites": []
+  },
+  {
+   "id": "3:safe-bicycle",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Road Safety",
+   "skill": "Name the parts that make a bicycle roadworthy (brakes, lights, reflectors, bell) and wear a helmet",
+   "code": "READINESS:safe-bicycle",
+   "types": [
+    "G3-731"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 42,
+   "prerequisites": []
+  },
+  {
+   "id": "3:anticipate-traffic-dangers",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Road Safety",
+   "skill": "Think ahead in traffic: the blind spot of a lorry, where to wait, and what could happen next in a situation",
+   "code": "READINESS:anticipate-traffic-dangers",
+   "types": [
+    "G3-732"
+   ],
+   "families": [
+    "road-safety"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 43,
+   "prerequisites": []
+  },
+  {
+   "id": "3:good-and-bad-secrets",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Tell a good secret from a bad one, know that one may tell a bad secret, and where children get help (a trusted person, the Nummer gegen Kummer)",
+   "code": "READINESS:good-and-bad-secrets",
+   "types": [
+    "G3-728"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 44,
+   "prerequisites": []
+  },
+  {
+   "id": "3:media-safety",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Use media wisely: what one may not give away on the internet, and what to do when something online feels wrong",
+   "code": "READINESS:media-safety",
+   "types": [
+    "G3-711"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 45,
+   "prerequisites": []
+  },
+  {
+   "id": "3:electricity-safety",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health & Safety",
+   "sourceStrand": "Social Studies / Safety",
+   "skill": "Find the dangers of electricity at home and the rule against each one",
+   "code": "READINESS:electricity-safety",
+   "types": [
+    "G3-724"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -16221,7 +17271,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 34,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -16241,7 +17291,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 35,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -16261,7 +17311,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 36,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -16281,7 +17331,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 37,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -16301,7 +17351,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 38,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -16321,7 +17371,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 39,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -16341,7 +17391,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 40,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -16361,7 +17411,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 41,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -16381,7 +17431,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 42,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -16401,7 +17451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 56,
    "prerequisites": []
   },
   {

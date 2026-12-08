@@ -4530,6 +4530,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "K:fruit-vegetable": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "K:seasons": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -4544,15 +4548,15 @@
    ],
    "by": "authored"
   },
+  "K:weather-ready": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:wind-watch": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:rain-gauge": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
-  "K:weather-ready": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4581,10 +4585,6 @@
    "by": "authored"
   },
   "K:living-nonliving": {
-   "none": "the KMK has no Bildungsstandards for Sachunterricht",
-   "by": "authored"
-  },
-  "K:fruit-vegetable": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
@@ -4687,6 +4687,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:tree-parts": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:tree-leaves-fruits": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:spring-flowers": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "1:animal-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4745,8 +4757,20 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:pet-care": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:dog-cat-body-language": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "1:design-like-an-animal": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:animal-products": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "1:design-a-raft": {
@@ -4805,6 +4829,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:meadow-plants": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "2:life-cycles": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -4853,6 +4881,38 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:air-takes-space": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:water-is-liquid": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:dissolving": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:save-water-energy": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:rolling-vehicles": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:stable-tower": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:food-chains": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:build-to-plan": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "2:sink-float": {
    "rows": [
     {
@@ -4864,6 +4924,10 @@
    "by": "authored"
   },
   "2:materials": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:avoid-waste": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
@@ -4899,6 +4963,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:compare-habitats": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:the-eye": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "3:water-cycle": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -4924,6 +4996,10 @@
    "by": "authored"
   },
   "3:flower-parts": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:grain-types": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
@@ -4959,6 +5035,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:forest-food-web": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "3:balanced-forces": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4989,6 +5069,26 @@
   },
   "3:compare-magnet-solutions": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:save-water": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:electric-circuit": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:energy-sources": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:changes-of-state": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:magnet-poles": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "3:investigation": {
@@ -5075,12 +5175,12 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
-  "K:hot-cold-places": {
-   "none": "not yet read against this curriculum",
-   "by": "authored"
-  },
   "K:community-helpers": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "K:hot-cold-places": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:goods-and-services": {
@@ -5118,8 +5218,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:caring-for-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:fourth-of-july": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:fact-or-fiction": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "1:family-generations": {
@@ -5142,6 +5250,14 @@
   },
   "1:school-play-long-ago": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-day": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "1:festivals-of-the-year": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "1:rules-in-places": {
@@ -5188,8 +5304,8 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "1:caring-for-places": {
-   "none": "not yet read against this curriculum",
+  "1:my-timeline": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "2:cardinal-directions": {
@@ -5272,6 +5388,10 @@
   },
   "2:class-market": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pocket-money": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "2:levels-of-government": {
@@ -5370,6 +5490,30 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:stone-age": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:childrens-rights": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:festivals-religions": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:grain-to-bread": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:timeline-decades": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:inventions": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "K:road-safety": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -5414,6 +5558,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:be-seen-in-the-dark": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "1:healthy-habits": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -5446,6 +5594,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:nutrition-circle": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "1:whole-body-listening": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5459,6 +5611,30 @@
    "by": "authored"
   },
   "2:road-signs": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:safe-by-bus": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:scooter-course": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:fire-useful-dangerous": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:fire-protection-school": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:emergency-call": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:tool-safety": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
@@ -5500,6 +5676,26 @@
   },
   "2:health-poster": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:safe-bicycle": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:anticipate-traffic-dangers": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:good-and-bad-secrets": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:media-safety": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:electricity-safety": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "3:how-germs-spread": {

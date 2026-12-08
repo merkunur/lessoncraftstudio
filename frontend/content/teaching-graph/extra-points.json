@@ -3069,6 +3069,349 @@
    "strand": "Speaking and Listening",
    "code": "READINESS:reflect-on-learning",
    "skill": "Look back on a school year with a learning map: mark what one can do well, what one is proud of and what one still practises, and tell others about it"
+  },
+  {
+   "tp": "1:be-seen-in-the-dark",
+   "grade": "1",
+   "strand": "Road Safety",
+   "code": "READINESS:be-seen-in-the-dark",
+   "skill": "Tell why a driver sees a child in light clothes, with reflectors and a light sooner in the dark, and choose what helps one to be seen"
+  },
+  {
+   "tp": "1:tree-parts",
+   "grade": "1",
+   "strand": "Science — Plants",
+   "code": "READINESS:tree-parts",
+   "skill": "Name the parts of a tree (root, trunk, branch, twig, crown, leaf) and tell a broadleaf tree from a conifer"
+  },
+  {
+   "tp": "1:tree-leaves-fruits",
+   "grade": "1",
+   "strand": "Science — Plants",
+   "code": "READINESS:tree-leaves-fruits",
+   "skill": "Identify common broadleaf trees (oak, chestnut, maple, beech, lime) by their leaves and fruits, after collecting leaves outside"
+  },
+  {
+   "tp": "1:my-day",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:my-day",
+   "skill": "Put the parts of one's own day in order and tell what belongs to the morning, the midday and the evening"
+  },
+  {
+   "tp": "1:festivals-of-the-year",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:festivals-of-the-year",
+   "skill": "Put the festivals of the school year in their order through the year and tell how a family celebrates one"
+  },
+  {
+   "tp": "1:my-timeline",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:my-timeline",
+   "skill": "Put pictures of one's own life from baby to school child in order on a timeline"
+  },
+  {
+   "tp": "1:fact-or-fiction",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:fact-or-fiction",
+   "skill": "Tell a sentence about something real from one that is made up, as in a non-fiction book and a fairy tale"
+  },
+  {
+   "tp": "1:spring-flowers",
+   "grade": "1",
+   "strand": "Science — Plants",
+   "code": "READINESS:spring-flowers",
+   "skill": "Name early spring flowers (snowdrop, crocus, daffodil, tulip …) and tell that they grow from a bulb or tuber"
+  },
+  {
+   "tp": "1:pet-care",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "READINESS:pet-care",
+   "skill": "Tell what a pet needs and how often (feeding, water, cleaning, exercise) and keep a care plan for a week"
+  },
+  {
+   "tp": "1:dog-cat-body-language",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "READINESS:dog-cat-body-language",
+   "skill": "Read what a dog or a cat shows with its body (friendly, afraid, angry) and how to behave safely with it"
+  },
+  {
+   "tp": "1:animal-products",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "READINESS:animal-products",
+   "skill": "Tell which farm animal gives us milk, eggs, wool, honey and other products"
+  },
+  {
+   "tp": "1:nutrition-circle",
+   "grade": "1",
+   "strand": "Health — Nutrition",
+   "code": "READINESS:nutrition-circle",
+   "skill": "Place foods in the fields of the German food circle and tell which fields we should eat a lot of and which only a little"
+  },
+  {
+   "tp": "2:pocket-money",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:pocket-money",
+   "skill": "Plan a purchase with pocket money: is the money enough, how much is left, and what one saves for"
+  },
+  {
+   "tp": "2:safe-by-bus",
+   "grade": "2",
+   "strand": "Road Safety",
+   "code": "READINESS:safe-by-bus",
+   "skill": "Take the bus safely: wait at the stop, get on and off in the right order, and cross the road only after the bus has gone"
+  },
+  {
+   "tp": "2:scooter-course",
+   "grade": "2",
+   "strand": "Road Safety",
+   "code": "READINESS:scooter-course",
+   "skill": "Ride a scooter safely through a course (braking, curves, looking back) with a helmet"
+  },
+  {
+   "tp": "2:air-takes-space",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:air-takes-space",
+   "skill": "Show in experiments that air takes up space and can push (a glass under water, a balloon in a bottle)"
+  },
+  {
+   "tp": "2:fire-useful-dangerous",
+   "grade": "2",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:fire-useful-dangerous",
+   "skill": "Tell where fire helps us and where it is dangerous, and the rules for matches, candles and a fire"
+  },
+  {
+   "tp": "2:fire-protection-school",
+   "grade": "2",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:fire-protection-school",
+   "skill": "Find the fire protection of the school (fire extinguisher, escape route sign, alarm, assembly point) and the steps of a fire drill"
+  },
+  {
+   "tp": "2:emergency-call",
+   "grade": "2",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:emergency-call",
+   "skill": "Make an emergency call to 112 with the W-questions and help an injured person until help comes"
+  },
+  {
+   "tp": "2:water-is-liquid",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:water-is-liquid",
+   "skill": "Explore water: it flows, takes the shape of its vessel, forms drops, and some materials soak it up"
+  },
+  {
+   "tp": "2:dissolving",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:dissolving",
+   "skill": "Test which materials dissolve in water (salt, sugar) and which do not (sand, oil)"
+  },
+  {
+   "tp": "2:avoid-waste",
+   "grade": "2",
+   "strand": "Science — Materials & Recycling",
+   "code": "READINESS:avoid-waste",
+   "skill": "Choose what avoids waste (lunch box, refill bottle, reuse) and put the rest in the right bin"
+  },
+  {
+   "tp": "2:save-water-energy",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:save-water-energy",
+   "skill": "Tell which things in the home need electricity or water and how to save both"
+  },
+  {
+   "tp": "2:meadow-plants",
+   "grade": "2",
+   "strand": "Science — Plants",
+   "code": "READINESS:meadow-plants",
+   "skill": "Name common meadow plants (dandelion, daisy, clover …) and know the poisonous plants one must not touch or eat"
+  },
+  {
+   "tp": "2:food-chains",
+   "grade": "2",
+   "strand": "Science — Animals & Habitats",
+   "code": "READINESS:food-chains",
+   "skill": "Put food chains of the meadow and the hedge in order, starting with the plant"
+  },
+  {
+   "tp": "2:tool-safety",
+   "grade": "2",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:tool-safety",
+   "skill": "Tell what a tool is for (hammer, saw, screwdriver, pliers, drill) and the rules for using it safely"
+  },
+  {
+   "tp": "2:stable-tower",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:stable-tower",
+   "skill": "Build a tower that stays standing and find what helps (a wide base, heavy parts below), testing it with a wobble test"
+  },
+  {
+   "tp": "2:rolling-vehicles",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:rolling-vehicles",
+   "skill": "Build a vehicle that rolls, test it on a ramp and change only one thing at a time"
+  },
+  {
+   "tp": "2:build-to-plan",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:build-to-plan",
+   "skill": "Follow and draw a building plan step by step, and tell what buildings and bridges are built from"
+  },
+  {
+   "tp": "3:childrens-rights",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:childrens-rights",
+   "skill": "Match examples to the children's rights of the UN convention and tell a right from a wish"
+  },
+  {
+   "tp": "3:festivals-religions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:festivals-religions",
+   "skill": "Match customs to the festivals of different religions and cultures (Christmas, Easter, Ramadan and Eid, Hanukkah, Diwali …)"
+  },
+  {
+   "tp": "3:media-safety",
+   "grade": "3",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:media-safety",
+   "skill": "Use media wisely: what one may not give away on the internet, and what to do when something online feels wrong"
+  },
+  {
+   "tp": "3:forest-food-web",
+   "grade": "3",
+   "strand": "Science — Animals & Habitats",
+   "code": "READINESS:forest-food-web",
+   "skill": "Put a forest food chain in order, tell what happens when one link is missing, and judge what protects or harms the forest"
+  },
+  {
+   "tp": "3:compare-habitats",
+   "grade": "3",
+   "strand": "Life Science",
+   "code": "READINESS:compare-habitats",
+   "skill": "Compare habitats (forest, meadow, pond) by measured temperature, light and wetness, and the plants and animals that live there"
+  },
+  {
+   "tp": "3:grain-types",
+   "grade": "3",
+   "strand": "Science — Plants",
+   "code": "READINESS:grain-types",
+   "skill": "Name the parts of a cereal plant and tell the cereals (wheat, rye, barley, oats) by their ears"
+  },
+  {
+   "tp": "3:grain-to-bread",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:grain-to-bread",
+   "skill": "Put the steps from grain to bread in order and compare baking in a bakery and in a bread factory"
+  },
+  {
+   "tp": "3:changes-of-state",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:changes-of-state",
+   "skill": "Observe water freeze, melt, evaporate and condense, and use these words in an experiment record"
+  },
+  {
+   "tp": "3:save-water",
+   "grade": "3",
+   "strand": "Science",
+   "code": "READINESS:save-water",
+   "skill": "Tell what saves and what wastes water, calculate with litres, and why clean water is precious"
+  },
+  {
+   "tp": "3:magnet-poles",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:magnet-poles",
+   "skill": "Find that like poles push apart and unlike poles pull together, and compare the strength of magnets by a measurement"
+  },
+  {
+   "tp": "3:electric-circuit",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:electric-circuit",
+   "skill": "Build a simple circuit with a battery, a bulb and wires, test conductors and insulators, and know the circuit symbols"
+  },
+  {
+   "tp": "3:electricity-safety",
+   "grade": "3",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:electricity-safety",
+   "skill": "Find the dangers of electricity at home and the rule against each one"
+  },
+  {
+   "tp": "3:energy-sources",
+   "grade": "3",
+   "strand": "Physical Science",
+   "code": "READINESS:energy-sources",
+   "skill": "Tell renewable energy sources from those that run out, and how to save energy"
+  },
+  {
+   "tp": "3:the-eye",
+   "grade": "3",
+   "strand": "Science — Human Body",
+   "code": "READINESS:the-eye",
+   "skill": "Name the parts of the eye, how the pupil changes in light and dark, and how to protect the eyes"
+  },
+  {
+   "tp": "3:good-and-bad-secrets",
+   "grade": "3",
+   "strand": "Social Studies / Safety",
+   "code": "READINESS:good-and-bad-secrets",
+   "skill": "Tell a good secret from a bad one, know that one may tell a bad secret, and where children get help (a trusted person, the Nummer gegen Kummer)"
+  },
+  {
+   "tp": "3:safe-bicycle",
+   "grade": "3",
+   "strand": "Road Safety",
+   "code": "READINESS:safe-bicycle",
+   "skill": "Name the parts that make a bicycle roadworthy (brakes, lights, reflectors, bell) and wear a helmet"
+  },
+  {
+   "tp": "3:anticipate-traffic-dangers",
+   "grade": "3",
+   "strand": "Road Safety",
+   "code": "READINESS:anticipate-traffic-dangers",
+   "skill": "Think ahead in traffic: the blind spot of a lorry, where to wait, and what could happen next in a situation"
+  },
+  {
+   "tp": "3:timeline-decades",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:timeline-decades",
+   "skill": "Read a timeline in years, decades and centuries and calculate with them"
+  },
+  {
+   "tp": "3:stone-age",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:stone-age",
+   "skill": "Compare life in the Stone Age with life today and tell how people became settled"
+  },
+  {
+   "tp": "3:inventions",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "READINESS:inventions",
+   "skill": "Put the development of an invention in order (the bicycle) and tell how inventions made work easier"
   }
  ]
 }

@@ -25,7 +25,7 @@
     "taught": 50,
     "near": 0,
     "open": 0,
-    "lessons": 155,
+    "lessons": 158,
     "parts": 19,
     "partsTaught": 19
    },
@@ -1447,6 +1447,28 @@
            "title": "Würfelgebäude: Wie viele Würfel sind es?"
           }
          ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Von oben gesehen: Pläne lesen und zeichnen"
+          }
+         ]
+        },
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelsrichtungen und Kompass"
+          }
+         ]
         }
        ]
       },
@@ -1659,6 +1681,17 @@
            "title": "Alle Möglichkeiten finden: Tabelle und Baumdiagramm"
           }
          ]
+        },
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Schwimmen und Sinken: einen Versuch planen"
+          }
+         ]
         }
        ]
       },
@@ -1720,10 +1753,10 @@
    "metaDescription": "Die Kompetenzbereiche der KMK-Bildungsstandards Deutsch für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 114,
-    "taught": 76,
+    "taught": 77,
     "near": 1,
     "open": 2,
-    "lessons": 148,
+    "lessons": 150,
     "parts": 26,
     "partsTaught": 23
    },
@@ -2641,6 +2674,17 @@
            "title": "Wer ist gemeint? Pronomen im Satz"
           }
          ]
+        },
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Familien sind verschieden"
+          }
+         ]
         }
        ]
       },
@@ -2784,7 +2828,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -2832,6 +2876,17 @@
           {
            "n": 1,
            "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
+        },
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelsrichtungen und Kompass"
           }
          ]
         }
@@ -7526,7 +7581,7 @@
     "taught": 32,
     "near": 3,
     "open": 1,
-    "lessons": 79,
+    "lessons": 80,
     "parts": 14,
     "partsTaught": 10
    },
@@ -8204,6 +8259,17 @@
           {
            "n": 4,
            "title": "Wortfeld „sagen“: genauere Wörter"
+          }
+         ]
+        },
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gefühle erkennen und zeigen"
           }
          ]
         }
@@ -9476,7 +9542,7 @@
     "taught": 43,
     "near": 0,
     "open": 0,
-    "lessons": 79,
+    "lessons": 80,
     "parts": 5,
     "partsTaught": 5
    },
@@ -10083,6 +10149,17 @@
           {
            "n": 8,
            "title": "Zwei Tiere vergleichen"
+          }
+         ]
+        },
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Familien sind verschieden"
           }
          ]
         }

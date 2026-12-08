@@ -3141,3 +3141,15 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   batch-C drawings for rows whose pages draw text or library pictures today (a wiring pass). Rows not drawn yet: 001
   Kinderrechte scenes, 002 Gemeinderat, 024 Situationskarten, 029 traffic scenes, 031 Jagd. NEXT: the Sachunterricht
   units (place-ready, notes, site), checks and sub days.
+- **2026-12-08 — German Sachunterricht Klasse 1-3 LIVE + SEO pass (deploy 2026-12-08, IDENTITY baseline re-captured
+  7f43cd094 after the intended title changes).** yfn (G3-715, G3-724: batch-C drawings) published; all SU types live.
+  Units (867f66ce1): 25 units, 103 lessons, notes, 3 Stoffverteilungen; subject `sachunterricht` on the site (lesson
+  standards from the NRW/BY/SN cites). Sub days (087a8cd01): 96 Sachunterricht Vertretungsstunden. Checks (4a76e565b):
+  25 unit checks + 9 Lernstand checks, all live; de coverage back to the 2 frozen gaps. 37 indexable Sachunterricht
+  hubs over the noindex worksheets (cd14bcff6, native review 1a12917cf). SEO (operator rulings: best SEO always, indexed
+  pages included; no tests for self-evident things; the click-rate test ENDED): SU unit/plan titles (dbd030827), units
+  and sub-plans hub titles, en/sv teaching pages within 60/120-160 (092897f61), 115 under-clicked pages (22d6327e3), 14
+  /tools/ pages + curriculum links (0821f10a3), Italian topic headings (e1778bb09), worksheet landings <-> lessons
+  two-way links computed at render (251462596; standing rule). NEXT: wire the 49 installed-but-unused Sachunterricht
+  drawings and draw the 5 missing rows; 11.8 native audit of the German product-page strings; the German DEFECT-QUEUE
+  items; then Swedish (SV-2a brief ready).

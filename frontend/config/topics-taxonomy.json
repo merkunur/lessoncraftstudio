@@ -4885,10 +4885,12 @@
       },
       "readers": {
         "slug": {
-          "en": "readers"
+          "en": "readers",
+          "de": "lesehefte"
         },
         "name": {
-          "en": "Readers"
+          "en": "Readers",
+          "de": "Lesehefte"
         }
       }
     },

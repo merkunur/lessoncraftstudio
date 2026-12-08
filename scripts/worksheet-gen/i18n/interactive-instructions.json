@@ -3500,10 +3500,12 @@
   },
   "readers": {
     "readFirst": {
-      "en": "Read each page out loud. Then tap Next."
+      "en": "Read each page out loud. Then tap Next.",
+      "de": "Lies jede Seite laut vor. Tippe dann auf Weiter."
     },
     "readTheme": {
-      "en": "Look at the picture. Then point to each word as you read it. Tap Next."
+      "en": "Look at the picture. Then point to each word as you read it. Tap Next.",
+      "de": "Benennt zuerst zusammen das Bild. Zeige beim Lesen auf jedes Wort. Tippe dann auf Weiter."
     }
   }
 }

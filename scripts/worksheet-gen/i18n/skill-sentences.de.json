@@ -460,5 +460,10 @@
   "picture-tracing": {
     "full": "Ganze Bilder nachspuren übt eine ruhige Stiftführung, lange Linien ohne Absetzen und genaues Hinschauen – wichtige Grundlagen für das spätere Schreiben.",
     "short": "Feinmotorik und Stiftführung an ganzen Bildern"
+  },
+  "readers": {
+    "full": "Ein erstes Leseheft, das ein Kind allein lesen kann, macht Lust aufs Lesen: Jedes Wort lässt sich mit den schon gelernten Buchstaben lesen, oder es ist ein Merkwort oder ein Bildwort, das vorher gemeinsam benannt wird.",
+    "short": "Ein kleines Leseheft zum Falten, Selbstlesen und Mitnehmen.",
+    "levelSetShort": "Ein kleines Leseheft zum Falten, Selbstlesen und Mitnehmen."
   }
 }

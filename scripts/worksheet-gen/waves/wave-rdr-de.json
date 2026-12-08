@@ -1,0 +1,174 @@
+{
+ "id": "wave-rdr-de",
+ "_note": "Lesehefte (Daily Teaching System, Part 8.4): the German series, a pilot of 12 (2026-12-09): Erstlesebücher, Bilderlesebücher, their versions to colour, and the Read and Talk page of every book. Lesson pages: not for search engines. The Erstlesebücher and Bilderlesebücher carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "esel-und-lama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ich-male",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-eis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-ist-der-hut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "opa-baut",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "im-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ich-esse-obst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mein-spielzeug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-dem-bauernhof",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-kann-das",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-frisst-was",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "heute-regnet-es",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "im-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ich-esse-obst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-frisst-was",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "esel-und-lama",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ich-male",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ein-eis",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wo-ist-der-hut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "opa-baut",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "im-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ich-esse-obst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mein-spielzeug",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "auf-dem-bauernhof",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-kann-das",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wer-frisst-was",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "heute-regnet-es",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

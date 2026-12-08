@@ -28,14 +28,16 @@ const { manifest } = require('../../image-cache/resolve.js');
 
 const READERS = path.join(__dirname, '..', '..', '..', 'readers');
 const booksOf = (loc) => { const f = path.join(READERS, 'books.' + loc + '.js'); return fs.existsSync(f) ? require(f) : []; };
-const gateOf = () => require(path.join(READERS, 'gate.js'));
+// the gate of the book's language: gate.<loc>.js where a language reads by its own rules (German: by rule from its scope), else gate.js (English)
+const gateOf = (loc) => { const f = path.join(READERS, 'gate.' + loc + '.js'); return require(fs.existsSync(f) ? f : path.join(READERS, 'gate.js')); };
 const lexOf = (loc) => JSON.parse(fs.readFileSync(path.join(READERS, 'lexicon.' + loc + '.json'), 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const INK = tokens.color.ink, TEAL = tokens.color.teal, SOFT = tokens.color.inkSoft, CORAL = tokens.color.coral, GRID = tokens.color.grid;
 const DISPLAY = `'Baloo 2',cursive`, BODY = `'Nunito',sans-serif`;
 const MAX_LINE = 22;   // letters and spaces a printed line of a page may hold at 22 px or more in a 300 px column
 const linesOf = (text) => text.split('|').map((x) => x.trim());
-const twin = (p) => { const th = manifest().themes; return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
+// a book may name the line-art drawing itself (`bw`: a theme), where the twin of the colour picture is not the clearer one
+const twin = (p) => { const th = manifest().themes; if (p.bw) return th[p.bw] && th[p.bw].nouns[p.noun] ? p.bw : undefined; return Object.keys(th).find((t) => t.toLowerCase() === (p.theme + ' bw').toLowerCase() && th[t].nouns[p.noun]); };
 
 /** the picture a page prints: the colour drawing, or its line-art twin (theme "<name> bw") for the version to colour */
 function pictureOf(p, bw, id) {
@@ -58,6 +60,12 @@ const SCREEN_UI = {
     done: 'You read the whole book!', again: 'Read it again', print: 'Print this book',
     // a decodable book only: the screen's stand-in for the paper's "draw what it says" (reviewer 2026-11-22)
     retell: 'Now tell someone what happened in the book.',
+  },
+  // German (Part 8.4, 2026-12-09)
+  de: {
+    back: 'Zurück', next: 'Weiter', end: 'Ende', page: 'Seite {n} von {total}', cover: 'Titelseite',
+    done: 'Du hast das ganze Heft gelesen!', again: 'Noch einmal lesen', print: 'Dieses Heft drucken',
+    retell: 'Erzähle jetzt jemandem, was im Heft passiert ist.',
   },
 };
 const screenUi = (loc) => {
@@ -95,7 +103,7 @@ function makeReaderBook(cfg) {
       if (!books.length) throw new Error(`${cfg.id}: no ${cfg.mode === 'talk' ? '' : cfg.mode + ' '}reader in "${loc}" — refused (every language gets its own books)`);
       const b = unit ? books.find((x) => x.id === unit) : books[0];
       if (!b) throw new Error(`${cfg.id}: no book "${unit}" in "${loc}"`);
-      const gate = gateOf(); const lex = lexOf(loc);
+      const gate = gateOf(loc); const lex = lexOf(loc);
       const problems = gate.checkBook(b, lex);
       if (problems.length) throw new Error(`${cfg.id}: the book ${b.id} does not pass the gate — ${problems.join('; ')}`);
       for (const [i, t] of b.pages.entries()) for (const ln of linesOf(t)) if ([...ln].length > MAX_LINE) throw new Error(`${cfg.id}: ${b.id} page ${i + 2}: the line "${ln}" holds ${[...ln].length} characters (${MAX_LINE} at most: break it with " | ")`);
@@ -116,7 +124,7 @@ function makeReaderBook(cfg) {
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
-            `<div>${head(S('wNewSounds'))}<div style="font:800 28px ${BODY};color:${CORAL};letter-spacing:0.1em" data-lcs-new-sounds>${esc(gate.stageName(b.stage))}</div></div>` +
+            `<div>${head(S('wNewSounds'))}<div style="font:800 28px ${BODY};color:${CORAL};letter-spacing:0.1em" data-lcs-new-sounds>${gate.stageLines ? gate.stageLines(b.stage).map(esc).join("<br>") : esc(gate.stageName(b.stage))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
         const present = kinds.filter(([k]) => w[k].length);
         const body = `<div style="flex:1;display:flex;flex-direction:column;gap:${long ? 7 : 10}px;width:660px;margin:0 auto" data-ws-content data-lcs-reader-talk="${esc(b.id)}">` +

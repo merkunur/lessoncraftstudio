@@ -5,5 +5,5 @@
 const { makeReaderBook } = require('../_shared/reader-book.js');
 module.exports = makeReaderBook({
   id: 'K-629', slug: 'theme-reader', mode: 'theme', gradeBand: 'K',
-  i18n: { en: { title: '{U}', instruction: 'Fold the top half back, then fold the left half back to make a little book. Name the pictures. Then point under each word as you read.', seoName: '{T}: A Picture Mini-Book', stage: 'Decodable · Set {N}: {L}', level: 'Level {N}' } },
+  i18n: { de: {title: '{U}', instruction: 'Falte die obere Hälfte nach hinten, dann die linke Hälfte nach hinten: So entsteht ein kleines Heft. Benennt zuerst zusammen die Bilder. Lies dann und zeige mit dem Finger unter jedes Wort.', seoName: '{T}: Bilderleseheft für Klasse 1', stage: 'Leseheft · Stufe {N}: {L}', level: 'Lesestufe {N}'}, en: { title: '{U}', instruction: 'Fold the top half back, then fold the left half back to make a little book. Name the pictures. Then point under each word as you read.', seoName: '{T}: A Picture Mini-Book', stage: 'Decodable · Set {N}: {L}', level: 'Level {N}' } },
 });

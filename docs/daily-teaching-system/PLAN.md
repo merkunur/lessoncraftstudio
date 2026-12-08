@@ -3130,3 +3130,7 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   (G2-676..701 without the drawing ones) + 8 made German; one native review + fix (4 must). G2-677, 679, 681, 691, 693,
   696, 702 wait for drawings (G2-702: church and town wall in red brick, the castle in grey Naturstein). Lesson 011
   reuses G3-345 (thermometer reading fits Klasse 2; no sub-zero, the class diagram is the teacher's). NEXT: SU-3.
+- **2026-12-08 — Sachunterricht Klasse 1 COMPLETE** (3da78dcd8, Level Set yfk, 37 noindex pages): art batch A (27
+  drawings; the dogs, cats and road scenes redrawn once to the library's level) installed in the round-10 overlay as theme
+  `sachunterricht` (page drawings, no word, never offered to makers; locked, server store 335 masters); G1-762..768 draw
+  them, gate fails any placeholder. All 18 SU-1 types now live. NEXT: art batch B (Klasse 2, running), SU-3 (running).

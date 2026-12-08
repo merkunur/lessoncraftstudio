@@ -4442,7 +4442,7 @@
     "free": {
       "title": "Siempre hay un plan gratis",
       "blurb": "Para empezar basta con una cuenta gratis: 10 usos al día en pantalla y 1 descarga en PDF al mes. Nunca pedimos tarjeta.",
-      "item1": "Más de 45,000 hojas de trabajo para imprimir con respuestas",
+      "item1": "Más de 45,000 hojas de trabajo para imprimir, muchas con respuestas",
       "item2": "Hojas de trabajo interactivas, actividades y herramientas en pantalla: 10 usos al día",
       "item3": "Más de 200 actividades alineadas al plan de estudios",
       "item4": "Los {count} generadores de hojas de trabajo — 1 descarga de PDF gratis al mes con una cuenta gratis",
@@ -4564,7 +4564,7 @@
       "point2": "Tu idioma, tus dibujos",
       "point2Body": "La hoja se reescribe en tu idioma, con dibujos de una biblioteca muy grande.",
       "point3": "Papel o pantalla",
-      "point3Body": "Imprime un PDF limpio con sus respuestas o manda a los niños la versión en pantalla.",
+      "point3Body": "Imprime un PDF limpio, con clave de respuestas cuando la página tiene respuestas, o manda a los niños la versión en pantalla.",
       "point4": "Guardado y compartido en un clic",
       "point4Body": "Guarda lo que creas y compártelo con tu grupo por enlace o código QR."
     },
@@ -4615,7 +4615,7 @@
       "teacher4": "Comparte enlaces y códigos QR con tu grupo",
       "teacherCta": "Conoce el plan Docente",
       "reassure": "Sin tarjeta para empezar · un solo plan · cancela cuando quieras",
-      "honest": "Con las descargas mensuales de una cuenta gratis llegas a unas pocas páginas de un conjunto. Con el plan, al conjunto entero y a todos los que siguen."
+      "honest": "Con la descarga mensual de una cuenta gratis llegas a una página de un conjunto. Con el plan, al conjunto entero y a todos los que siguen."
     },
     "close": {
       "line1": "La clase de mañana",
@@ -4633,7 +4633,7 @@
     "planTag": "Plan Docente",
     "set": {
       "roomHeading": "Hojas de trabajo por niveles",
-      "roomBody": "Un conjunto por nivel es una destreza en tres niveles: una página más fácil, la página del grado y una más difícil, con varias páginas en cada nivel. Imprime el PDF con su clave de respuestas o ábrelo en pantalla, donde muchas páginas se corrigen solas.",
+      "roomBody": "Un conjunto por nivel es una destreza en tres niveles: una página más fácil, la página del grado y una más difícil, con varias páginas en cada nivel. Imprime el PDF, en muchos conjuntos con su clave de respuestas, o ábrelo en pantalla, donde muchas páginas se corrigen solas.",
       "eyebrow": "Un conjunto por nivel, colgado completo",
       "caption": "Tres niveles de una destreza, y el registro del grupo que te dice qué página le toca a cada niño.",
       "sheetLabel": "Registro del grupo",

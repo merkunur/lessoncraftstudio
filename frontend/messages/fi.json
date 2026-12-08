@@ -2912,7 +2912,7 @@
     "free": {
       "title": "Aina ilmainen taso",
       "blurb": "Alkuun riittää ilmainen tili: 10 käyttökertaa päivässä näytöllä ja 1 PDF-lataus kuukaudessa. Maksukorttia ei tarvita koskaan.",
-      "item1": "Yli 45 000 tulostettavaa tehtävää vastauksineen",
+      "item1": "Yli 45 000 tulostettavaa tehtävää, monissa vastaukset mukana",
       "item2": "Interaktiiviset työarkit, tehtävät ja työkalut näytöllä: 10 käyttökertaa päivässä",
       "item3": "200+ opetussuunnitelman mukaista aktiviteettia esiopetuksesta alkuopetukseen",
       "item4": "Kaikki {count} tehtävägeneraattoria — 1 ilmainen PDF-lataus kuukaudessa ilmaisella tilillä",
@@ -3034,7 +3034,7 @@
       "point2": "Sinun kielesi, sinun kuvasi",
       "point2Body": "Sivu kirjoittaa itsensä uudelleen sinun kielelläsi, ja kuvat tulevat erittäin suuresta kuvapankista.",
       "point3": "Paperilla tai näytöllä",
-      "point3Body": "Tulosta selkeä PDF vastauksineen tai lähetä näyttöversio lapsille.",
+      "point3Body": "Tulosta selkeä PDF, jossa on vastaukset, kun sivulla on vastattavaa, tai lähetä näyttöversio lapsille.",
       "point4": "Tallennettu ja jaettu yhdellä klikkauksella",
       "point4Body": "Säilytä tekemäsi ja jaa ne luokalle linkillä tai QR-koodilla."
     },
@@ -3085,7 +3085,7 @@
       "teacher4": "Jakolinkit ja luokan QR-koodit",
       "teacherCta": "Tutustu Opettajatilaukseen",
       "reassure": "Ei korttia aloittamiseen · yksi kiinteä tilaus · peru milloin tahansa",
-      "honest": "Ilmaisen tilin kuukausilataukset riittävät muutamaan sivuun yhdestä sarjasta. Tilaus riittää koko sarjaan – ja jokaiseen sen jälkeen."
+      "honest": "Ilmaisen tilin kuukausittainen lataus riittää yhteen sivuun yhdestä sarjasta. Tilaus riittää koko sarjaan – ja jokaiseen sen jälkeen."
     },
     "close": {
       "line1": "Huominen oppitunti",
@@ -3103,7 +3103,7 @@
     "planTag": "Opettajatilaus",
     "set": {
       "roomHeading": "Tehtäväarkit kolmella tasolla",
-      "roomBody": "Tasosarja on yksi taito kolmella tasolla: helpompi sivu, luokka-asteen sivu ja vaikeampi sivu, ja jokaisella tasolla useita sivuja. Tulosta PDF vastauksineen tai avaa se ruudulla – monet sivut tarkistavat itsensä.",
+      "roomBody": "Tasosarja on yksi taito kolmella tasolla: helpompi sivu, luokka-asteen sivu ja vaikeampi sivu, ja jokaisella tasolla useita sivuja. Tulosta PDF, monissa sarjoissa vastauksineen, tai avaa se ruudulla – monet sivut tarkistavat itsensä.",
       "eyebrow": "Yksi tasosarja, kokonaan esillä",
       "caption": "Yhden taidon kolme tasoa – ja luokan seurantalomake, joka kertoo, mikä sivu kuuluu kenellekin lapselle.",
       "sheetLabel": "Luokan seurantalomake",

@@ -4444,7 +4444,7 @@
     "free": {
       "title": "C'è sempre un piano gratuito",
       "blurb": "Per iniziare basta un account gratuito: 10 utilizzi al giorno sullo schermo e 1 download in PDF al mese. Non chiediamo mai la carta di credito.",
-      "item1": "Oltre 45.000 schede stampabili con soluzioni",
+      "item1": "Oltre 45.000 schede stampabili, molte con soluzioni",
       "item2": "Schede interattive, attività e strumenti sullo schermo: 10 utilizzi al giorno",
       "item3": "Oltre 200 attività allineate ai programmi scolastici",
       "item4": "Tutti i {count} generatori di schede — 1 download PDF gratuito al mese con un account gratuito",
@@ -4566,7 +4566,7 @@
       "point2": "La tua lingua, le tue immagini",
       "point2Body": "La pagina si riscrive nella tua lingua, con immagini da una raccolta molto grande.",
       "point3": "Carta o schermo",
-      "point3Body": "Stampa un PDF pulito con le soluzioni o manda ai bambini la versione per lo schermo.",
+      "point3Body": "Stampa un PDF pulito, con le soluzioni quando la pagina ha risposte, o manda ai bambini la versione per lo schermo.",
       "point4": "Salvato e condiviso con un clic",
       "point4Body": "Conserva ciò che crei e condividilo con la classe con un link o un codice QR."
     },
@@ -4617,7 +4617,7 @@
       "teacher4": "Link di condivisione e codici QR per la classe",
       "teacherCta": "Scopri il piano Insegnante",
       "reassure": "Nessuna carta per iniziare · un unico piano · annulla quando vuoi",
-      "honest": "I download mensili di un account gratuito bastano per qualche pagina di un set. Il piano copre il set intero, e tutti quelli dopo."
+      "honest": "Il download mensile di un account gratuito basta per una pagina di un set. Il piano copre il set intero, e tutti quelli dopo."
     },
     "close": {
       "line1": "La lezione di domani",
@@ -4635,7 +4635,7 @@
     "planTag": "Piano Insegnante",
     "set": {
       "roomHeading": "Schede che esistono a più livelli",
-      "roomBody": "Un set a livelli è un'abilità su tre livelli: una pagina più facile, la pagina del livello della classe e una più difficile, con più pagine per ogni livello. Stampa il PDF con le soluzioni o aprilo sullo schermo: molte pagine si correggono da sole.",
+      "roomBody": "Un set a livelli è un'abilità su tre livelli: una pagina più facile, la pagina del livello della classe e una più difficile, con più pagine per ogni livello. Stampa il PDF, in molti set con le soluzioni, o aprilo sullo schermo: molte pagine si correggono da sole.",
       "eyebrow": "Un set a livelli, appeso per intero",
       "caption": "Tre livelli di un'abilità, e la griglia della classe che ti dice quale pagina dare a quale bambino.",
       "sheetLabel": "Griglia della classe",

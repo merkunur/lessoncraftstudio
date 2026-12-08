@@ -2920,7 +2920,7 @@
     "free": {
       "title": "Altid et gratis niveau",
       "blurb": "En gratis konto er nok til at komme i gang: arbejd på skærmen 10 gange om dagen, og download 1 PDF om måneden. Helt uden betalingskort.",
-      "item1": "45.000+ printklare opgaveark med facitlister",
+      "item1": "45.000+ printklare opgaveark, mange med facitliste",
       "item2": "Interaktive arbejdsark, aktiviteter og værktøjer på skærmen: 10 gange om dagen",
       "item3": "200+ læringsaktiviteter, der følger målene fra børnehaveklassen og frem",
       "item4": "Alle {count} opgaveark-generatorer — 1 gratis PDF-download om måneden med en gratis konto",
@@ -3042,7 +3042,7 @@
       "point2": "Dit sprog, dine billeder",
       "point2Body": "Siden skriver sig selv om på dit sprog, med billeder fra et meget stort bibliotek.",
       "point3": "Papir eller skærm",
-      "point3Body": "Print en tydelig pdf med facit, eller send skærmversionen til børnene.",
+      "point3Body": "Print en tydelig pdf, med facit når siden har svar, eller send skærmversionen til børnene.",
       "point4": "Gemt og delt med ét klik",
       "point4Body": "Gem det, du laver, og del det med klassen via link eller QR-kode."
     },
@@ -3093,7 +3093,7 @@
       "teacher4": "Del links og QR-koder til klassen",
       "teacherCta": "Se Lærerabonnementet",
       "reassure": "Intet kort for at starte · én fast pris · opsig når som helst",
-      "honest": "En gratis kontos månedlige downloads rækker til nogle få sider af ét sæt. Abonnementet rækker til hele sættet – og hvert sæt efter det."
+      "honest": "En gratis kontos månedlige download rækker til én side af ét sæt. Abonnementet rækker til hele sættet – og hvert sæt efter det."
     },
     "close": {
       "line1": "Morgendagens time",
@@ -3111,7 +3111,7 @@
     "planTag": "Lærerabonnementet",
     "set": {
       "roomHeading": "Arbejdsark, der findes i niveauer",
-      "roomBody": "Et niveausæt er én færdighed på tre niveauer: en lettere side, siden på klassetrinnets niveau og en sværere side, med flere sider på hvert niveau. Print PDF'en med facit, eller åbn den på skærmen – mange sider retter sig selv.",
+      "roomBody": "Et niveausæt er én færdighed på tre niveauer: en lettere side, siden på klassetrinnets niveau og en sværere side, med flere sider på hvert niveau. Print PDF'en, i mange sæt med facit, eller åbn den på skærmen – mange sider retter sig selv.",
       "eyebrow": "Ét niveausæt, hængt helt op",
       "caption": "Tre niveauer af én færdighed, og klasseoversigten, der viser, hvilket barn der får hvilken side.",
       "sheetLabel": "Klasseoversigt",

@@ -4429,7 +4429,7 @@
     "free": {
       "title": "Sempre há um plano grátis",
       "blurb": "Para começar, basta uma conta grátis: 10 usos por dia na tela e 1 download em PDF por mês. Nunca pedimos cartão.",
-      "item1": "Mais de 45.000 atividades para imprimir com gabarito",
+      "item1": "Mais de 45.000 atividades para imprimir, muitas com gabarito",
       "item2": "Fichas interativas, atividades e ferramentas na tela: 10 usos por dia",
       "item3": "Mais de 200 atividades de aprendizagem alinhadas ao currículo",
       "item4": "Todos os {count} geradores de atividades — 1 download de PDF grátis por mês com uma conta grátis",
@@ -4551,7 +4551,7 @@
       "point2": "Seu idioma, suas figuras",
       "point2Body": "A folha se reescreve no seu idioma, com figuras de um banco muito grande.",
       "point3": "Papel ou tela",
-      "point3Body": "Imprima um PDF limpo com gabarito ou envie às crianças a versão de tela.",
+      "point3Body": "Imprima um PDF limpo, com gabarito quando a página tem respostas, ou envie às crianças a versão de tela.",
       "point4": "Salvo e compartilhado em um clique",
       "point4Body": "Guarde o que criar e compartilhe com a turma por link ou QR code."
     },
@@ -4602,7 +4602,7 @@
       "teacher4": "Links de compartilhamento e QR codes da turma",
       "teacherCta": "Conheça o plano Professor",
       "reassure": "Sem cartão para começar · um plano único · cancele quando quiser",
-      "honest": "Os downloads mensais de uma conta grátis chegam a poucas páginas de um conjunto. O plano chega ao conjunto inteiro, e a todos os seguintes."
+      "honest": "O download mensal de uma conta grátis chega a uma página de um conjunto. O plano chega ao conjunto inteiro, e a todos os seguintes."
     },
     "close": {
       "line1": "A aula de amanhã",
@@ -4620,7 +4620,7 @@
     "planTag": "Plano Professor",
     "set": {
       "roomHeading": "Fichas que vêm em níveis",
-      "roomBody": "Um conjunto por nível é uma habilidade em três níveis: uma página mais fácil, a página do nível da turma e uma mais difícil, com várias páginas em cada nível. Imprima o PDF com o gabarito ou abra na tela, onde muitas páginas se corrigem sozinhas.",
+      "roomBody": "Um conjunto por nível é uma habilidade em três níveis: uma página mais fácil, a página do nível da turma e uma mais difícil, com várias páginas em cada nível. Imprima o PDF, em muitos conjuntos com gabarito, ou abra na tela, onde muitas páginas se corrigem sozinhas.",
       "eyebrow": "Um conjunto por nível, pendurado inteiro",
       "caption": "Três níveis de uma habilidade, e o registro da turma que diz qual página vai para qual criança.",
       "sheetLabel": "Registro da turma",

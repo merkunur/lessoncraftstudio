@@ -2943,7 +2943,7 @@
     "free": {
       "title": "Toujours une offre gratuite",
       "blurb": "Un compte gratuit suffit pour commencer : 10 utilisations par jour à l'écran et 1 téléchargement PDF par mois. Jamais de carte bancaire.",
-      "item1": "Plus de 45 000 fiches à imprimer avec corrigés",
+      "item1": "Plus de 45 000 fiches à imprimer, beaucoup avec corrigé",
       "item2": "Fiches interactives, activités et outils à l'écran : 10 utilisations par jour",
       "item3": "Plus de 200 activités alignées sur les programmes",
       "item4": "Les {count} ateliers de création de fiches — 1 téléchargement PDF gratuit par mois avec un compte gratuit",
@@ -3065,7 +3065,7 @@
       "point2": "Votre langue, vos images",
       "point2Body": "La page se réécrit dans votre langue, avec les images d'une très grande banque.",
       "point3": "Papier ou écran",
-      "point3Body": "Imprimez un PDF net avec son corrigé, ou envoyez la version écran aux enfants.",
+      "point3Body": "Imprimez un PDF net, avec un corrigé quand la page a des réponses, ou envoyez la version écran aux enfants.",
       "point4": "Gardé et partagé en un clic",
       "point4Body": "Conservez ce que vous créez et partagez-le avec votre classe par lien ou QR code."
     },
@@ -3116,7 +3116,7 @@
       "teacher4": "Liens de partage et QR codes de classe",
       "teacherCta": "Voir l'abonnement Enseignant",
       "reassure": "Sans carte pour commencer · un seul tarif · résiliable à tout moment",
-      "honest": "Les téléchargements mensuels d'un compte gratuit couvrent quelques pages d'une série. L'abonnement couvre la série entière, et toutes celles qui suivent."
+      "honest": "Le téléchargement mensuel d'un compte gratuit couvre une page d'une série. L'abonnement couvre la série entière, et toutes celles qui suivent."
     },
     "close": {
       "line1": "La leçon de demain",
@@ -3134,7 +3134,7 @@
     "planTag": "Abonnement Enseignant",
     "set": {
       "roomHeading": "Des fiches qui existent à plusieurs niveaux",
-      "roomBody": "Une série par niveau, c'est une compétence à trois niveaux : une page plus facile, la page du niveau de la classe et une page plus difficile, avec plusieurs pages à chaque niveau. Imprimez le PDF avec son corrigé, ou ouvrez-le à l'écran : beaucoup de pages s'autocorrigent.",
+      "roomBody": "Une série par niveau, c'est une compétence à trois niveaux : une page plus facile, la page du niveau de la classe et une page plus difficile, avec plusieurs pages à chaque niveau. Imprimez le PDF, avec son corrigé dans beaucoup de séries, ou ouvrez-le à l'écran : beaucoup de pages s'autocorrigent.",
       "eyebrow": "Une série par niveau, exposée en entier",
       "caption": "Trois niveaux d'une même compétence, et la fiche de suivi qui vous dit quelle page donner à quel enfant.",
       "sheetLabel": "Fiche de suivi",

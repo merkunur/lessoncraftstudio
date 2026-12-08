@@ -2923,7 +2923,7 @@
     "free": {
       "title": "Er is altijd een gratis niveau",
       "blurb": "Een gratis account is genoeg om te beginnen: 10 keer per dag op het scherm werken en 1 pdf per maand downloaden. Nooit een creditcard nodig.",
-      "item1": "45.000+ printbare werkbladen met antwoordbladen",
+      "item1": "45.000+ printbare werkbladen, veel met antwoordblad",
       "item2": "Interactieve werkbladen, activiteiten en hulpmiddelen op het scherm: 10 keer per dag",
       "item3": "200+ leeractiviteiten, afgestemd op de kerndoelen",
       "item4": "Alle {count} werkbladmakers — 1 gratis pdf-download per maand met een gratis account",
@@ -3045,7 +3045,7 @@
       "point2": "Jouw taal, jouw plaatjes",
       "point2Body": "Het blad herschrijft zich in jouw taal, met plaatjes uit een heel grote beeldbank.",
       "point3": "Papier of scherm",
-      "point3Body": "Print een strakke pdf met antwoorden of stuur kinderen de schermversie.",
+      "point3Body": "Print een strakke pdf, met antwoorden als de pagina antwoorden heeft, of stuur kinderen de schermversie.",
       "point4": "Bewaard en gedeeld met één klik",
       "point4Body": "Bewaar wat je maakt en deel het met je klas via een link of QR-code."
     },
@@ -3096,7 +3096,7 @@
       "teacher4": "Deellinks en QR-codes voor je klas",
       "teacherCta": "Bekijk het Leerkracht-abonnement",
       "reassure": "Geen kaart nodig om te starten · één vast abonnement · altijd opzegbaar",
-      "honest": "Met de maandelijkse downloads van een gratis account kom je tot een paar pagina's van één set. Met het abonnement tot de hele set — en elke set daarna."
+      "honest": "Met de maandelijkse download van een gratis account kom je tot één pagina van één set. Met het abonnement tot de hele set — en elke set daarna."
     },
     "close": {
       "line1": "De les van morgen",
@@ -3114,7 +3114,7 @@
     "planTag": "Leerkracht-abonnement",
     "set": {
       "roomHeading": "Werkbladen in drie niveaus",
-      "roomBody": "Een niveauset is één vaardigheid op drie niveaus: een makkelijkere pagina, de pagina op groepsniveau en een moeilijkere, met meerdere pagina's per niveau. Print de pdf met antwoordblad, of open hem op het scherm — veel pagina's kijken zichzelf na.",
+      "roomBody": "Een niveauset is één vaardigheid op drie niveaus: een makkelijkere pagina, de pagina op groepsniveau en een moeilijkere, met meerdere pagina's per niveau. Print de pdf, bij veel sets met antwoordblad, of open hem op het scherm — veel pagina's kijken zichzelf na.",
       "eyebrow": "Eén niveauset, helemaal opgehangen",
       "caption": "Drie niveaus van één vaardigheid, en het klassenoverzicht dat je vertelt welk kind welke pagina krijgt.",
       "sheetLabel": "Klassenoverzicht",

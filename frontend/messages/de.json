@@ -3574,43 +3574,43 @@
   },
   "workspace": {
     "billing": {
-      "line": "Lehrer-Abo — aktiv",
+      "line": "Lehrkraft-Abo — aktiv",
       "renewsOn": "verlängert sich am",
       "manage": "Abrechnung verwalten"
     },
     "metadata": {
-      "title": "Ihr Arbeitsbereich",
-      "description": "Ihr Arbeitsbereich: Sammlungen, letzte Aktivitäten und alle Werkzeuge, mit denen Sie den Überblick über Ihren Unterricht behalten — alles an einem Ort."
+      "title": "Dein Arbeitsbereich",
+      "description": "Dein Arbeitsbereich: Sammlungen, letzte Aktivitäten und alle Werkzeuge, mit denen du den Überblick über deinen Unterricht behältst — alles an einem Ort."
     },
     "header": {
       "title": "Arbeitsbereich",
-      "welcomeLine": "Ihre Sammlungen und letzten Aktivitäten — alles an einem Ort."
+      "welcomeLine": "Deine Sammlungen und letzten Aktivitäten — alles an einem Ort."
     },
     "gate": {
       "subscriberTitle": "Dieser Bereich gehört zum LessonCraftStudio-Abo",
       "subscriberBody": "Sammlungen und Arbeitsbereich-Werkzeuge gehören zum Lehrkraft-Abo. Mit deinem kostenlosen Konto kannst du Arbeitsblätter, Aktivitäten und Druckvorlagen weiterhin nutzen und herunterladen, im Rahmen der dafür geltenden Limits.",
       "subscriberCta": "Tarife ansehen",
       "signInPromptTitle": "Anmeldung erforderlich",
-      "signInPromptBody": "Eine kostenlose Registrierung ist erforderlich. Dauert einen Moment.",
+      "signInPromptBody": "Dafür brauchst du ein kostenloses Konto. Die Registrierung dauert nur einen Moment.",
       "signInCta": "Kostenlos registrieren"
     },
     "loading": "Wird geladen…",
-    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "errorGeneric": "Etwas ist schiefgelaufen. Bitte versuche es noch einmal.",
     "collections": {
-      "heading": "Ihre Sammlungen",
+      "heading": "Deine Sammlungen",
       "viewAll": "Alle anzeigen ({count})",
-      "cardDeckCount": "{count, plural, =0 {Keine Decks} =1 {1 Deck} other {# Decks}}",
+      "cardDeckCount": "{count, plural, =0 {Keine Arbeitsblätter} =1 {1 Arbeitsblatt} other {# Arbeitsblätter}}",
       "empty": {
         "title": "Noch keine Sammlungen",
-        "body": "Decks in Sammlungen ablegen und organisieren — nach Klasse, nach Einheit, nach Woche."
+        "body": "Lege Arbeitsblätter in Sammlungen ab und ordne sie — nach Klasse, nach Einheit, nach Woche."
       },
-      "cardEmptyCta": "Decks hinzufügen"
+      "cardEmptyCta": "Arbeitsblätter hinzufügen"
     },
     "recentActivity": {
       "heading": "Letzte Aktivitäten",
       "empty": {
         "title": "Hier ist noch nichts",
-        "body": "Aktivitäten erscheinen hier, sobald Sie Decks sammeln, organisieren und teilen."
+        "body": "Hier erscheinen deine Aktivitäten, sobald du Arbeitsblätter sammelst, ordnest und teilst."
       },
       "activityType": {
         "collected": "{deckTitle} zu {collectionName} hinzugefügt",
@@ -3641,7 +3641,7 @@
       "linkLabel": "Arbeitsblatt-Link",
       "openWorksheet": "Arbeitsblatt öffnen",
       "downloadQr": "QR herunterladen",
-      "shareNote": "Schüler scannen den QR-Code oder öffnen den Link — ohne Konto oder App. Der Link funktioniert auf jedem Gerät.",
+      "shareNote": "Die Kinder scannen den QR-Code oder öffnen den Link — ohne Konto und ohne App. Der Link funktioniert auf jedem Gerät.",
       "close": "Schließen"
     },
     "sharedActivities": {
@@ -3671,7 +3671,7 @@
       "ariaLabel": "Bereiche des Arbeitsbereichs"
     },
     "list": {
-      "showing": "Zeige {from}–{to} von {total}",
+      "showing": "{from}–{to} von {total}",
       "searchLabel": "Suchen",
       "searchPlaceholder": "Nach Namen suchen…",
       "clearSearch": "Suche zurücksetzen",
@@ -4235,7 +4235,7 @@
   "pricingPage": {
     "meta": {
       "title": "Preise & Abo — LessonCraftStudio",
-      "description": "Ein einfaches Abo für Lehrkräfte: Speichere die interaktiven Arbeitsblätter, die du erstellst, als dauerhafte Links für deine Klasse, organisiere deine Sammlung und lade Themenpakete herunter. Alles andere auf LessonCraftStudio bleibt offen — mit einem großzügigen Gratis-Angebot."
+      "description": "Lehrkraft-Abo für die Grundschule: unbegrenzt herunterladen, dazu Unterrichtseinheiten, Vertretungsstunden, Lernkontrollen und Links für deine Klasse."
     },
     "hero": {
       "title": "Einfache Preise, gemacht für Lehrkräfte",
@@ -4244,7 +4244,7 @@
     "free": {
       "title": "Immer ein Gratis-Angebot",
       "blurb": "Ein kostenloses Konto genügt für den Anfang: 10 Nutzungen pro Tag am Bildschirm und 1 PDF-Download pro Monat. Ganz ohne Kreditkarte.",
-      "item1": "45.000+ druckbare Arbeitsblätter mit Lösungsblättern",
+      "item1": "45.000+ Arbeitsblätter zum Ausdrucken, viele mit Lösungsblatt",
       "item2": "Interaktive Arbeitsblätter, Aufgaben und Tools am Bildschirm: 10-mal am Tag",
       "item3": "200+ Lernaktivitäten, ausgerichtet am Lehrplan",
       "item4": "Alle {count} Arbeitsblatt-Generatoren — 1 kostenloser PDF-Download pro Monat mit einem kostenlosen Konto",
@@ -4291,7 +4291,7 @@
   },
   "quotaWall": {
     "exceededTitle": "Deine kostenlosen Runden für heute sind aufgebraucht",
-    "exceededBody": "Komm morgen für mehr wieder – oder schalte mit dem Lehrkraft-Abo unbegrenztes Spielen und Herunterladen frei.",
+    "exceededBody": "Morgen kannst du wieder spielen – oder du schaltest mit dem Lehrkraft-Abo unbegrenztes Spielen und Herunterladen frei.",
     "signupTitle": "Erstelle ein kostenloses Konto zum Herunterladen",
     "signupBody": "Kostenlose Konten erhalten 1 Download pro Monat. In Sekunden erstellt – ohne Karte.",
     "subscribeCta": "Zum Lehrkraft-Abo",
@@ -4351,9 +4351,9 @@
       "penShelf": "Aktivitäten und Arbeitsblätter, ein Regal"
     },
     "make": {
-      "heading": "Was Sie morgen unterrichten, erstellen Sie heute",
-      "body": "Arbeitsblatt-Generatoren von der Vorschule bis Klasse 3, vom Zählen bis zur Schreibschrift. Wählen Sie ein Arbeitsblatt, ändern Sie es mit wenigen Klicks, und es ist vor dem Klingeln fertig.",
-      "caption": "Ihre Sprache, Ihre Bilder",
+      "heading": "Was du morgen unterrichtest, erstellst du heute",
+      "body": "Arbeitsblatt-Generatoren von der Vorschule bis Klasse 3, vom Zählen bis zur Schreibschrift. Wähle ein Arbeitsblatt, ändere es mit wenigen Klicks, und es ist vor dem Klingeln fertig.",
+      "caption": "Deine Sprache, deine Bilder",
       "forkLabel": "Einmal erstellen, zwei Ergebnisse",
       "forkPlay": "Läuft im Browser",
       "forkPrint": "Druckt mit Lösungsblatt",
@@ -4363,12 +4363,12 @@
       "penTraveler": "hier geboren — schau, wie dieses Blatt auf die Reise geht",
       "point1": "Mathe, Lesen und Schreiben",
       "point1Body": "Zahlen, Lesen, Schreiben, Rätsel und mehr, vom Zählen bis zur Schreibschrift.",
-      "point2": "Ihre Sprache, Ihre Bilder",
-      "point2Body": "Das Blatt schreibt sich in Ihrer Sprache neu, mit Bildern aus einer sehr großen Sammlung.",
+      "point2": "Deine Sprache, deine Bilder",
+      "point2Body": "Das Blatt schreibt sich in deiner Sprache neu, mit Bildern aus einer sehr großen Sammlung.",
       "point3": "Papier oder Bildschirm",
-      "point3Body": "Drucken Sie ein sauberes PDF mit Lösungen oder schicken Sie den Kindern die Bildschirmversion.",
+      "point3Body": "Druck ein sauberes PDF, mit Lösungsblatt, wo das Blatt Lösungen hat, oder schick den Kindern die Bildschirmversion.",
       "point4": "Mit einem Klick gespeichert und geteilt",
-      "point4Body": "Behalten Sie, was Sie erstellen, und teilen Sie es per Link oder QR-Code mit Ihrer Klasse."
+      "point4Body": "Behalte, was du erstellst, und teile es per Link oder QR-Code mit deiner Klasse."
     },
     "paper": {
       "heading": "Jedes Arbeitsblatt: Bildschirm und Papier",
@@ -4417,7 +4417,7 @@
       "teacher4": "Links und Klassen-QR-Codes teilen",
       "teacherCta": "Zum Lehrkraft-Abo",
       "reassure": "Ohne Karte starten · ein fester Preis · jederzeit kündbar",
-      "honest": "Die monatlichen Downloads eines kostenlosen Kontos reichen für ein paar Seiten eines Sets. Das Abo reicht für das ganze Set – und für jedes weitere."
+      "honest": "Der monatliche Download eines kostenlosen Kontos reicht für eine Seite eines Sets. Das Abo reicht für das ganze Set – und für jedes weitere."
     },
     "close": {
       "line1": "Die Stunde von morgen",
@@ -4435,7 +4435,7 @@
     "planTag": "Lehrkraft-Abo",
     "set": {
       "roomHeading": "Arbeitsblätter in Stufen",
-      "roomBody": "Ein Niveau-Set ist eine Fertigkeit auf drei Stufen: eine leichtere Seite, die Seite auf Klassenstufenniveau und eine schwerere – mit mehreren Seiten je Stufe. Druck das PDF mit Lösungsblatt aus oder öffne es am Bildschirm – viele Seiten kontrollieren sich selbst.",
+      "roomBody": "Ein Niveau-Set ist eine Fertigkeit auf drei Stufen: eine leichtere Seite, die Seite auf Klassenstufenniveau und eine schwerere – mit mehreren Seiten je Stufe. Druck das PDF aus, bei vielen Sets mit Lösungsblatt, oder öffne es am Bildschirm – viele Seiten kontrollieren sich selbst.",
       "eyebrow": "Ein Niveau-Set, komplett aufgehängt",
       "caption": "Drei Stufen einer Fertigkeit – und die Klassenübersicht, die dir sagt, welches Kind welche Seite bekommt.",
       "sheetLabel": "Klassenübersicht",

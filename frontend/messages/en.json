@@ -4443,7 +4443,7 @@
     "free": {
       "title": "Always a free tier",
       "blurb": "A free account is all you need to start: 10 plays a day on screen and 1 PDF download a month. No credit card, ever.",
-      "item1": "45,000+ printable worksheets with answer keys",
+      "item1": "45,000+ printable worksheets, many with answer keys",
       "item2": "Interactive worksheets, activities, and tools on screen: 10 plays a day",
       "item3": "200+ curriculum-aligned learning activities",
       "item4": "All {count} worksheet makers — 1 free PDF download a month with a free account",
@@ -4565,7 +4565,7 @@
       "point2": "Your language, your pictures",
       "point2Body": "The page rewrites itself in your language, with pictures from a very large library.",
       "point3": "Paper or screen",
-      "point3Body": "Print a clean PDF with its answer key, or send children the screen version.",
+      "point3Body": "Print a clean PDF, with an answer key where the page has answers, or send children the screen version.",
       "point4": "Saved and shared in a click",
       "point4Body": "Keep what you make and share it with your class by link or QR code."
     },
@@ -4616,7 +4616,7 @@
       "teacher4": "Share links and class QR codes",
       "teacherCta": "See the Teacher plan",
       "reassure": "No card to start · one flat plan · cancel anytime",
-      "honest": "A free account’s monthly downloads cover a few pages of one set. The plan covers the whole set — and every set after it."
+      "honest": "A free account’s monthly download covers one page of one set. The plan covers the whole set — and every set after it."
     },
     "close": {
       "line1": "Tomorrow's lesson",
@@ -4634,7 +4634,7 @@
     "planTag": "Teacher plan",
     "set": {
       "roomHeading": "Worksheets that come in levels",
-      "roomBody": "A Level Set is one skill at three levels: an easier page, the grade-level page and a harder one, with several pages at each level. Print the PDF with its answer key, or open it on screen, where many pages check themselves.",
+      "roomBody": "A Level Set is one skill at three levels: an easier page, the grade-level page and a harder one, with several pages at each level. Print the PDF, with its answer key in many sets, or open it on screen, where many pages check themselves.",
       "eyebrow": "One Level Set, hung in full",
       "caption": "Three levels of one skill, and the class sheet that tells you which child gets which page.",
       "sheetLabel": "Class sheet",

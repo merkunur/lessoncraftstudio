@@ -3112,3 +3112,11 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   Coverage de: 28 gaps left (18 checks of the year, 9 placement, the Stage E pilot g3-time-temperature) → F-5b building.
   NEXT German: F-5b, then Sachunterricht (one German subject, design first; 141 of 191 English content types have no
   German), then 11.8 (one native audit of every German product-page string), then the German DEFECT-QUEUE items.
+- **2026-12-08 — German Sachunterricht begun.** Year design (3e4c39ccd): ONE German subject, not three US ones; 25 units,
+  103 lessons, Klasse 1-3, 3 sessions a week; cites NRW/Bayern/Sachsen (every 1/2 line taught). Picture inventory:
+  have 232, code-drawn 69, to draw 134 (74 rows). **SU-1 LIVE** (146c802cb, Level Set yfi, 195 noindex pages): 11 new
+  Klasse 1 types + 11 types made German (germanize(); every non-German page byte-identical); one native review + fix
+  (5 must: Ast/Zweig, the second look left, pet items with two answers, the hamster cleaning rule, milk in two fields).
+  7 more Klasse 1 types (G1-762..768) are built and wait for drawings. Art batch A (27 Klasse 1 drawings) waits for
+  the operator's judgement (plants/objects fit; the six dogs/cats and three road scenes look below the library).
+  NEXT: SU-2 (Klasse 2), SU-3 (Klasse 3), the art, then the units, notes, checks and sub days of Sachunterricht.

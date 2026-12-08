@@ -1,0 +1,2434 @@
+{
+  "1": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-2",
+        "what": "Einschulung, Ankommen im Schulalltag und Beobachtung der Lernausgangslage"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "35",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:wir-sind-eine-klasse",
+        "title": "Wir sind eine Klasse",
+        "why": "Der Schulanfang braucht zuerst die Gemeinschaft: sich kennen, Gefühle zeigen, Regeln vereinbaren und gemeinsam entscheiden.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Ich bin ich: Das macht mich besonders",
+            "objective": "Die Kinder stellen sich mit Namen, Lieblingssachen und Stärken vor und entdecken, was jedes Kind der Klasse einzigartig macht.",
+            "standard": "HSU1/2.2.1.1",
+            "cites": {
+              "by": [
+                "HSU1/2.2.1.1"
+              ],
+              "sn": [
+                "SU.1-2.1.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Steckbrief „Das bin ich“: Feld für ein Selbstbild, Name und Alter zum Nachspuren, Bildleiste zum Ankreuzen (das spiele ich gern, das kann ich gut, das esse ich gern). Stufe 1: nur ankreuzen und malen; Stufe 2: + Name und Alter schreiben; Stufe 3: + ein Satz „Ich kann …“."
+          },
+          {
+            "new": true,
+            "title": "Gefühle erkennen und zeigen",
+            "objective": "Die Kinder benennen Gefühle an Gesichtern und in Situationen, sagen, wie sie sich selbst fühlen, und probieren Wege aus, mit Wut und Ärger umzugehen.",
+            "standard": "SU.1.1.s1",
+            "cites": {
+              "nw": [
+                "SU.1.1.s1"
+              ],
+              "by": [
+                "HSU1/2.2.2.1",
+                "HSU1/2.2.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": "Gefühlswetter",
+            "source": "point:K:feelings"
+          },
+          {
+            "new": true,
+            "title": "Unsere Klassenregeln",
+            "objective": "Die Kinder vereinbaren gemeinsam Regeln für das Zusammenleben in der Klasse, begründen, wozu jede Regel gut ist, und prüfen nach einer Woche, ob sie sie einhalten.",
+            "standard": "SU.1.1.s2",
+            "cites": {
+              "nw": [
+                "SU.1.1.s2"
+              ],
+              "by": [
+                "HSU1/2.1.1.3"
+              ],
+              "sn": [
+                "SU.1-2.1.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Regelplakat zum Ausmalen und Unterschreiben: sechs Bildregeln (leise sein, melden, aufräumen, einander helfen, Hände bei sich, zuhören), ein leeres Feld für die eigene Regel und eine Ampel „Das schaffe ich“ zum Ausmalen nach einer Woche."
+          },
+          {
+            "new": true,
+            "title": "Abstimmen und Streit fair lösen",
+            "objective": "Die Kinder stimmen über einen Vorschlag der Klasse ab, setzen die Mehrheitsentscheidung um und lösen einen Streit, indem sie sich in das andere Kind hineinversetzen und einen Kompromiss suchen.",
+            "standard": "SU.1.1.s3",
+            "cites": {
+              "nw": [
+                "SU.1.1.s3"
+              ],
+              "by": [
+                "HSU1/2.1.1.1",
+                "HSU1/2.1.1.2",
+                "HSU1/2.1.1.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Abstimmungszettel mit drei Bildvorschlägen (z. B. Spiel für die Pause) und Strichliste zum Auszählen; darunter die Streitbrücke mit drei Bildfeldern: Was ist passiert? Wie fühlt sich das andere Kind? Was schlagen wir vor?"
+          }
+        ]
+      },
+      {
+        "id": "new:sicher-auf-dem-schulweg",
+        "title": "Sicher auf dem Schulweg",
+        "why": "Verkehrserziehung gleich zu Schulbeginn: Die Kinder gehen ihren Schulweg im Herbst, wenn es früh dunkel wird.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Die Fußgängerampel: Rot heißt stehen",
+            "objective": "Die Kinder lesen die Fußgängerampel richtig, warten bei Rot am Bordstein und gehen bei Grün erst nach dem Blick nach links, rechts und wieder links.",
+            "standard": "SU.4.3.s2",
+            "cites": {
+              "nw": [
+                "SU.4.3.s2"
+              ],
+              "by": [
+                "HSU1/2.5.3.3"
+              ],
+              "sn": [
+                "SU.1-2.5.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:road-safety"
+          },
+          {
+            "new": true,
+            "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+            "objective": "Die Kinder überqueren die Straße am Zebrastreifen und an Stellen ohne Ampel sicher, erkennen Sichthindernisse wie parkende Autos und üben die Schritte Halt, Schauen, Gehen.",
+            "standard": "HSU1/2.5.3.2",
+            "cites": {
+              "by": [
+                "HSU1/2.5.3.2"
+              ],
+              "sn": [
+                "SU.1-2.5.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten von Straßenstellen (Zebrastreifen, Ampel, parkende Autos, Kurve, Einfahrt): grün einkreisen, wo man sicher hinübergeht, rot, wo nicht; die Schritte „Halt – Schauen – Gehen“ in die richtige Reihenfolge nummerieren. Stufe 3: begründen mit einem Wort."
+          },
+          {
+            "new": true,
+            "title": "Sehen und gesehen werden",
+            "objective": "Die Kinder erklären, warum helle Kleidung, Reflektoren und Licht im Dunkeln schützen, und prüfen ihre eigene Jacke und ihren Ranzen auf Sichtbarkeit.",
+            "standard": "SU.4.3.s2",
+            "cites": {
+              "nw": [
+                "SU.4.3.s2"
+              ],
+              "by": [
+                "HSU1/2.5.3.3"
+              ],
+              "sn": [
+                "SU.1-2.2.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Zwei Kinder auf dem dunklen Schulweg: beim einen Reflektoren, helle Jacke und Licht am Ranzen einzeichnen und ausmalen; dann ankreuzen, welches Kind ein Autofahrer früher sieht. Unten eine Checkliste für den eigenen Ranzen."
+          },
+          {
+            "new": true,
+            "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
+            "objective": "Die Kinder zeichnen ihren Schulweg als eigene Karte, tragen die Verkehrszeichen ein, die sie unterwegs sehen, und markieren sichere und gefährliche Stellen.",
+            "standard": "SU.4.1.s1",
+            "cites": {
+              "nw": [
+                "SU.4.1.s1",
+                "SU.4.3.s2"
+              ],
+              "by": [
+                "HSU1/2.5.1.3"
+              ],
+              "sn": [
+                "SU.1-2.5.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:road-signs"
+          }
+        ]
+      },
+      {
+        "id": "new:herbst-baeume-fruechte",
+        "title": "Herbst: Bäume, Blätter und Früchte",
+        "why": "Der Herbst liefert die Anschauung vor der Tür: Blätter, Früchte und Tiere, die sich auf den Winter vorbereiten.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Der Baum: Wurzel, Stamm und Krone",
+            "objective": "Die Kinder benennen Wurzel, Stamm, Ast, Zweig, Krone und Laubblatt an einem Baum und unterscheiden einen Laubbaum von einem Nadelbaum.",
+            "standard": "SU.3.1.s2",
+            "cites": {
+              "nw": [
+                "SU.3.1.s2"
+              ],
+              "sn": [
+                "SU.1-2.3.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Baum zum Beschriften mit Wortkarten zum Aufkleben (Wurzel, Stamm, Ast, Zweig, Krone, Laubblatt); daneben ein Laubbaum und ein Nadelbaum zum Vergleichen: Unterschiede ankreuzen. Stufe 1: Wortkarten mit Bildhilfe; Stufe 3: Wörter selbst schreiben."
+          },
+          {
+            "new": true,
+            "title": "Laubbäume an ihren Blättern erkennen",
+            "objective": "Die Kinder sammeln auf einem Herbstspaziergang Blätter und Früchte und bestimmen fünf heimische Laubbäume mit einer Bildbestimmungskarte.",
+            "standard": "HSU1/2.3.1.1",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.1"
+              ],
+              "sn": [
+                "SU.1-2.3.2"
+              ]
+            },
+            "days": 3,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Herbstspaziergang mit Sammelauftrag; zurück in der Klasse werden die gepressten Blätter mit einer Bildbestimmungskarte (Eiche, Buche, Ahorn, Kastanie, Linde, mit Blatt und Frucht) zugeordnet und mit Namen ins Herbstbuch geklebt."
+          },
+          {
+            "new": true,
+            "title": "Obst und Gemüse: Was im Herbst reif ist",
+            "objective": "Die Kinder unterscheiden heimisches Obst und Gemüse, ordnen es der Jahreszeit seiner Ernte zu und sagen, welchen Teil der Pflanze wir essen.",
+            "standard": "HSU1/2.3.1.6",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.6",
+                "HSU1/2.3.1.7"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:fruit-vegetable"
+          },
+          {
+            "new": true,
+            "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
+            "objective": "Die Kinder beobachten, wie Laubbäume ihre Blätter verlieren, und beschreiben, wie Zugvögel, Eichhörnchen und Igel sich auf den Winter vorbereiten.",
+            "standard": "SU.3.1.s3",
+            "cites": {
+              "nw": [
+                "SU.3.1.s3"
+              ],
+              "by": [
+                "HSU1/2.3.1.5"
+              ],
+              "sn": [
+                "SU.1-2.3.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:seasons"
+          }
+        ]
+      },
+      {
+        "id": "new:mein-koerper-meine-sinne",
+        "title": "Mein Körper und meine Sinne",
+        "why": "Der eigene Körper ist das nächste Sachthema: Teile benennen, die Sinne erforschen und lernen, dass der Körper dem Kind gehört.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Mein Körper: Teile benennen",
+            "objective": "Die Kinder benennen die Teile ihres Körpers vom Kopf bis zum Fuß mit den richtigen Wörtern, auch die Geschlechtsteile, und beschriften eine Körperfigur.",
+            "standard": "SU.2.2.s2",
+            "cites": {
+              "nw": [
+                "SU.2.2.s2"
+              ],
+              "sn": [
+                "SU.1-2.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:body-parts"
+          },
+          {
+            "new": true,
+            "title": "Unsere fünf Sinne",
+            "objective": "Die Kinder ordnen Dinge dem Sinn zu, mit dem sie sie wahrnehmen, benennen das Sinnesorgan und sagen, wie Menschen leben, denen ein Sinn fehlt.",
+            "standard": "SU.2.2.s3",
+            "cites": {
+              "nw": [
+                "SU.2.2.s3"
+              ],
+              "by": [
+                "HSU1/2.2.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:five-senses"
+          },
+          {
+            "new": true,
+            "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
+            "objective": "Die Kinder untersuchen an Sinnesstationen, was ihre Sinne leisten, und halten fest, welcher Sinn ihnen geholfen hat.",
+            "standard": "SU.2.2.s3",
+            "cites": {
+              "nw": [
+                "SU.2.2.s3"
+              ],
+              "by": [
+                "HSU1/2.2.1.2"
+              ]
+            },
+            "days": 3,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Sinnesstationen (Fühlkiste, Geruchsdosen, Geräuschmemory, Schmeckprobe mit verbundenen Augen) mit einem Laufzettel: an jeder Station das Sinnesorgan ankreuzen und malen, was ich herausgefunden habe."
+          },
+          {
+            "new": true,
+            "title": "Mein Körper gehört mir: Nein sagen",
+            "objective": "Die Kinder unterscheiden angenehme und unangenehme Berührungen, sagen deutlich Nein, achten die Grenzen anderer und wissen, welchem Erwachsenen sie sich anvertrauen.",
+            "standard": "SU.2.2.s1",
+            "cites": {
+              "nw": [
+                "SU.2.2.s1"
+              ],
+              "by": [
+                "HSU1/2.2.1.3"
+              ],
+              "sn": [
+                "SU.1-2.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildsituationen (Umarmung von Oma, Kitzeln, das nicht aufhört, ein Geheimnis, Händeschütteln) in „Ja-Gefühl“ und „Nein-Gefühl“ einordnen; drei Schritte zum Ausmalen: Nein sagen, weggehen, einem Erwachsenen erzählen; Feld für meine Vertrauensperson."
+          }
+        ]
+      },
+      {
+        "id": "new:gesund-und-fit",
+        "title": "Gesund essen, Zähne putzen, fit bleiben",
+        "why": "Gesundheitserziehung mit dem Pausenbrot vor Augen, rechtzeitig vor der Erkältungszeit und den Feiertagen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Ein gesundes Frühstück und Pausenbrot",
+            "objective": "Die Kinder unterscheiden Lebensmittel für jeden Tag von solchen für selten und stellen ein gesundes Frühstück und Pausenbrot mit Getränk zusammen.",
+            "standard": "SU.2.1.s1",
+            "cites": {
+              "nw": [
+                "SU.2.1.s1"
+              ],
+              "by": [
+                "HSU1/2.2.1.4"
+              ],
+              "sn": [
+                "SU.1-2.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:healthy-food"
+          },
+          {
+            "new": true,
+            "title": "Der Ernährungskreis",
+            "objective": "Die Kinder ordnen Lebensmittel den Gruppen des Ernährungskreises zu, wissen, dass Wasser das wichtigste Getränk ist, und sagen, wovon man viel und wovon man wenig essen soll.",
+            "standard": "HSU1/2.2.1.5",
+            "cites": {
+              "by": [
+                "HSU1/2.2.1.5"
+              ],
+              "sn": [
+                "SU.1-2.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Ernährungskreis zum Ausmalen mit sieben Feldern und Getränken in der Mitte; Lebensmittelbilder ausschneiden und zuordnen; dann ankreuzen: davon viel, davon wenig. Stufe 3: den eigenen Tagesteller einzeichnen."
+          },
+          {
+            "new": true,
+            "title": "Zähne putzen mit KAI",
+            "objective": "Die Kinder putzen ihre Zähne in der KAI-Reihenfolge (Kauflächen, Außenflächen, Innenflächen), wissen, warum Zucker den Zähnen schadet, und waschen sich richtig die Hände.",
+            "standard": "SU.2.1.s1",
+            "cites": {
+              "nw": [
+                "SU.2.1.s1"
+              ],
+              "by": [
+                "HSU1/2.2.1.3"
+              ],
+              "sn": [
+                "SU.1-2.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:healthy-habits"
+          },
+          {
+            "new": true,
+            "title": "Bewegung, Schlaf und Freizeit",
+            "objective": "Die Kinder beschreiben, wie Bewegung, Schlaf und Ruhe ihre Gesundheit beeinflussen, und planen eine Woche mit aktiver und ruhiger Freizeit.",
+            "standard": "SU.2.1.s2",
+            "cites": {
+              "nw": [
+                "SU.2.1.s2"
+              ],
+              "by": [
+                "HSU1/2.2.2.3",
+                "HSU1/2.2.2.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Wochenplan „fit und ausgeruht“: jeden Tag ankreuzen, ob ich draußen gespielt, mich bewegt und genug geschlafen habe; darunter Bildkarten für aktive und ruhige Freizeit zum Sortieren."
+          }
+        ]
+      },
+      {
+        "id": "new:zeit-tag-jahr-frueher",
+        "title": "Zeit: Tag, Jahr, früher und heute",
+        "why": "Im Winter rückt die Zeit in den Blick: Tagesablauf, Kalender, Feste, die eigene Lebensgeschichte und das Leben früher.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Mein Tag: morgens, mittags, abends",
+            "objective": "Die Kinder ordnen Tätigkeiten ihrem Tagesablauf zu, unterscheiden Tag und Nacht und benutzen die Wörter morgens, mittags, abends, gestern, heute und morgen.",
+            "standard": "HSU1/2.4.1.1",
+            "cites": {
+              "by": [
+                "HSU1/2.4.1.1"
+              ],
+              "sn": [
+                "SU.1-2.1.1"
+              ]
+            },
+            "days": 2,
+            "tool": "Unser Tag",
+            "source": "point:K:day-night"
+          },
+          {
+            "new": true,
+            "title": "Woche, Monat, Jahr: der Jahreskreis",
+            "objective": "Die Kinder nennen Wochentage und Monate in der richtigen Reihenfolge, ordnen die Monate den Jahreszeiten zu und tragen die Geburtstage der Klasse in einen Jahreskreis ein.",
+            "standard": "SU.6.1.s1",
+            "cites": {
+              "nw": [
+                "SU.6.1.s1"
+              ],
+              "by": [
+                "HSU1/2.4.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": "Kalendertafel",
+            "source": "new",
+            "page": "Jahreskreis zum Ausmalen und Beschriften: vier Jahreszeiten, zwölf Monate in Reihenfolge, die Geburtstage der Klasse eintragen; dazu die Wochentage als Lückenreihe zum Ergänzen."
+          },
+          {
+            "new": true,
+            "title": "Feste im Jahreslauf",
+            "objective": "Die Kinder ordnen Feste wie Erntedank, Sankt Martin, Weihnachten, Fasching, Ostern und Zuckerfest ihrer Zeit im Jahr zu und erzählen von einem Fest ihrer Familie.",
+            "standard": "HSU1/2.4.1.3",
+            "cites": {
+              "by": [
+                "HSU1/2.4.1.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Festekalender: Bildkarten von Festen (Erntedank, Sankt Martin, Nikolaus, Weihnachten, Fasching, Ostern, Zuckerfest, Geburtstag) dem Monat im Jahreskreis zuordnen, Feste ohne festen Termin (Ostern, Zuckerfest) mit einem Wanderpfeil in ihre Jahreszeit legen; ein Feld, in das das Kind ein Fest seiner Familie malt."
+          },
+          {
+            "new": true,
+            "title": "Meine Zeitleiste: von der Geburt bis heute",
+            "objective": "Die Kinder legen mit Fotos und Bildern eine Zeitleiste ihres Lebens an, ordnen Ereignisse vom Baby bis zur Einschulung und erzählen sie mit früher, dann und heute.",
+            "standard": "SU.6.1.s2",
+            "cites": {
+              "nw": [
+                "SU.6.1.s2"
+              ],
+              "by": [
+                "HSU1/2.4.2.1"
+              ],
+              "sn": [
+                "SU.1-2.6.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Zeitleiste zum Ausschneiden und Kleben mit vier Feldern (Baby, Kindergarten, Einschulung, heute), je ein Foto oder Bild und ein Wort; Fragen an die Familie als Hausaufgabe; am Ende des Schuljahres wird die Leiste um Klasse 1 ergänzt."
+          },
+          {
+            "new": true,
+            "title": "Spielzeug früher und heute",
+            "objective": "Die Kinder vergleichen Spielzeug und Alltagsdinge von früher und heute, befragen ältere Menschen und erklären, woran sie das Alter eines Gegenstands erkennen.",
+            "standard": "SU.6.2.s1",
+            "cites": {
+              "nw": [
+                "SU.6.2.s1"
+              ],
+              "by": [
+                "HSU1/2.4.2.2",
+                "HSU1/2.4.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten von Spielzeug, Fahrzeugen und Haushaltsdingen von früher und heute sortieren und Paare bilden; ein Interviewbogen „Womit hast du als Kind gespielt?“ mit Bildantworten für Oma, Opa oder Nachbarn."
+          },
+          {
+            "new": true,
+            "title": "Wahr oder erfunden? Sachbuch und Märchen",
+            "objective": "Die Kinder unterscheiden, was in einem Sachbuch über Ritter und Burgen wirklich so war und was in einem Märchen erfunden ist, und begründen ihre Zuordnung.",
+            "standard": "SU.6.3.s1",
+            "cites": {
+              "nw": [
+                "SU.6.3.s1"
+              ],
+              "by": [
+                "HSU1/2.4.3.1",
+                "HSU1/2.4.3.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Satz- und Bildkarten aus einem Sachbuch und einem Märchen zum Thema Burg (Ritter trugen Rüstungen, ein Drache bewacht den Schatz …) in „Das war wirklich so“ und „Das ist erfunden“ sortieren; Stufe 3 begründet eine Karte mit einem Satz."
+          }
+        ]
+      },
+      {
+        "id": "new:fruehling-pflanzen",
+        "title": "Frühling: Frühblüher und Samen",
+        "why": "Im Frühjahr wachsen die Pflanzen sichtbar: Frühblüher bestimmen, Samen keimen lassen, ein Beet anlegen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Frühblüher erkennen",
+            "objective": "Die Kinder erkennen Schneeglöckchen, Krokus, Tulpe und Narzisse an Blüte und Blatt, wissen, dass sie aus einer Zwiebel wachsen, und suchen sie im Schulgelände.",
+            "standard": "HSU1/2.3.1.1",
+            "cites": {
+              "sn": [
+                "SU.1-2.3.3"
+              ],
+              "by": [
+                "HSU1/2.3.1.1",
+                "HSU1/2.3.1.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bestimmungskarte für vier Frühblüher: Bild und Name verbinden, die Zwiebel unter der Erde einzeichnen; Suchliste fürs Schulgelände zum Abhaken mit Datum."
+          },
+          {
+            "new": true,
+            "title": "Die Teile einer Pflanze",
+            "objective": "Die Kinder benennen Wurzel, Stängel, Blatt, Blüte und Samen an einer echten Pflanze und sagen, wozu jeder Teil der Pflanze gut ist.",
+            "standard": "SU.3.1.s2",
+            "cites": {
+              "nw": [
+                "SU.3.1.s2"
+              ],
+              "sn": [
+                "SU.1-2.3.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:plant-parts"
+          },
+          {
+            "new": true,
+            "title": "Bohnen keimen lassen und beobachten",
+            "objective": "Die Kinder legen Bohnen in ein Glas, beobachten über mehrere Tage, wie Wurzel und Keimblätter wachsen, und halten ihre Beobachtungen in einem Bohnentagebuch fest.",
+            "standard": "SU.1-2.3.3",
+            "cites": {
+              "sn": [
+                "SU.1-2.3.3",
+                "SU.1-2.3.4"
+              ]
+            },
+            "days": 3,
+            "tool": null,
+            "source": "point:1:life-cycles"
+          },
+          {
+            "new": true,
+            "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen",
+            "objective": "Die Kinder säen Kresse oder Sonnenblumen, prüfen in einem Versuch, was Pflanzen zum Wachsen brauchen (Wasser, Licht, Wärme), und pflegen ihr Beet mit geeignetem Werkzeug.",
+            "standard": "SU.3.1.s3",
+            "cites": {
+              "nw": [
+                "SU.3.1.s3"
+              ],
+              "sn": [
+                "SU.1-2.3.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:plant-needs"
+          }
+        ]
+      },
+      {
+        "id": "new:tiere-um-uns",
+        "title": "Tiere um uns: Haustiere und Bauernhof",
+        "why": "Zum Schuljahresende draußen: Haustiere verstehen, den Bauernhof kennenlernen und sehen, was Tiere uns geben.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Haustiere richtig pflegen",
+            "objective": "Die Kinder unterscheiden Haustiere, Nutztiere und Wildtiere und beschreiben, was ein Haustier jeden Tag zum Leben braucht.",
+            "standard": "HSU1/2.3.1.8",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.8"
+              ],
+              "sn": [
+                "SU.1-2.3.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:animal-groups-homes"
+          },
+          {
+            "new": true,
+            "title": "Hund und Katze verstehen",
+            "objective": "Die Kinder lesen die Körpersprache von Hund und Katze und kennen Regeln für den sicheren Umgang mit eigenen und fremden Tieren.",
+            "standard": "HSU1/2.3.1.8",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.8"
+              ],
+              "sn": [
+                "SU.1-2.3.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten zur Körpersprache (Hund wedelt, knurrt, zieht den Schwanz ein; Katze schnurrt, faucht, macht einen Buckel) dem Gefühl zuordnen; Regeln für fremde Hunde ankreuzen (erst fragen, nicht wegrennen, nicht anstarren)."
+          },
+          {
+            "new": true,
+            "title": "Tiere auf dem Bauernhof und ihre Kinder",
+            "objective": "Die Kinder benennen Tiere auf dem Bauernhof mit ihren Jungen (Kuh und Kalb, Schwein und Ferkel, Huhn und Küken) und beschreiben, wie Körperbau und Futter zusammenpassen.",
+            "standard": "SU.3.1.s1",
+            "cites": {
+              "nw": [
+                "SU.3.1.s1"
+              ],
+              "by": [
+                "HSU1/2.3.1.7"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:animal-babies"
+          },
+          {
+            "new": true,
+            "title": "Was uns die Tiere geben",
+            "objective": "Die Kinder ordnen Erzeugnisse wie Milch, Käse, Eier, Wolle und Honig dem Tier zu und erklären, warum Menschen Nutztiere halten.",
+            "standard": "HSU1/2.3.1.7",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.7"
+              ],
+              "sn": [
+                "SU.1-2.3.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Verbinden: Kuh – Milch, Käse, Butter; Huhn – Ei; Schaf – Wolle; Biene – Honig; Schwein – Wurst; dazu eine Bildfolge „Von der Kuh zum Joghurt“ zum Ordnen."
+          }
+        ]
+      }
+    ],
+    "totalDays": 95,
+    "notCovered": []
+  },
+  "2": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 1 und Lernstand"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "35",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Sportfest, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:familie-wuensche-werbung",
+        "title": "Familie, Wünsche und Werbung",
+        "why": "Das Zusammenleben weitet sich von der Klasse auf Familie und Alltag: Familien sind verschieden, Wünsche kosten Geld, Werbung will etwas von uns.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Familien sind verschieden",
+            "objective": "Die Kinder beschreiben, wer zu ihrer Familie gehört, lernen verschiedene Familienformen kennen und zeichnen einen Familienstammbaum über drei Generationen.",
+            "standard": "SU.1.3.s1",
+            "cites": {
+              "nw": [
+                "SU.1.3.s1"
+              ],
+              "by": [
+                "HSU1/2.1.1.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:family-generations"
+          },
+          {
+            "new": true,
+            "title": "Was wir brauchen und was wir uns wünschen",
+            "objective": "Die Kinder unterscheiden Grundbedürfnisse wie Essen, Kleidung und Geborgenheit von Wünschen und erklären, welche Dinge und Dienstleistungen sie zum Leben brauchen.",
+            "standard": "SU.1.2.s1",
+            "cites": {
+              "nw": [
+                "SU.1.2.s1"
+              ],
+              "by": [
+                "HSU1/2.1.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:wants-needs"
+          },
+          {
+            "new": true,
+            "title": "Einkaufen mit Taschengeld",
+            "objective": "Die Kinder lesen Preise im Kaufladen, entscheiden mit einem festen Betrag, was sie sich leisten können, und begründen, ob sie etwas brauchen oder es sich wünschen.",
+            "standard": "SU.1.2.s3",
+            "cites": {
+              "nw": [
+                "SU.1.2.s3"
+              ],
+              "by": [
+                "HSU1/2.1.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": "Die Geldmatte",
+            "source": "new",
+            "page": "Kaufladen-Blatt mit Preisschildern in Euro: mit 5 € einkaufen, Einkäufe ankreuzen und den Rest ausrechnen; daneben für jeden Einkauf „brauche ich“ oder „wünsche ich mir“ ankreuzen. Stufe 3: mit 10 € für eine Woche planen."
+          },
+          {
+            "new": true,
+            "title": "Werbung und Medien in meinem Alltag",
+            "objective": "Die Kinder unterscheiden Medien in ihrem Alltag, führen ein Medientagebuch und untersuchen, wie Werbung Wünsche weckt.",
+            "standard": "SU.1.2.s2",
+            "cites": {
+              "nw": [
+                "SU.1.2.s2"
+              ],
+              "by": [
+                "HSU1/2.1.2.1"
+              ],
+              "sn": [
+                "SU.1-2.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Werbedetektiv: drei Werbebilder untersuchen (Was wird versprochen? Was stimmt wirklich?) und ankreuzen; dazu ein Medientagebuch für eine Woche mit Bildzeichen für Buch, Hörspiel, Fernsehen und Tablet."
+          }
+        ]
+      },
+      {
+        "id": "new:unser-ort-plaene-wege",
+        "title": "Unser Ort: Pläne und Wege",
+        "why": "Die räumliche Orientierung wächst vom Klassenzimmer zum Wohnort; dazu sicheres Unterwegssein mit Bus und Roller.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Von oben gesehen: Pläne lesen und zeichnen",
+            "objective": "Die Kinder erkennen Dinge von oben, lesen einen einfachen Plan des Klassenzimmers und zeichnen ihren Tisch und den Raum als Grundriss.",
+            "standard": "SU.4.1.s2",
+            "cites": {
+              "nw": [
+                "SU.4.1.s2"
+              ],
+              "by": [
+                "HSU1/2.5.1.4",
+                "HSU1/2.5.1.5"
+              ],
+              "sn": [
+                "SU.1-2.5.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:birds-eye-view"
+          },
+          {
+            "new": true,
+            "title": "Unser Wohnort: Stadt oder Land?",
+            "objective": "Die Kinder vergleichen ein Dorf und eine Stadt, beschreiben, was es in ihrem Wohnort gibt (Schule, Bücherei, Spielplatz, Rathaus), und sagen, was ihnen dort wichtig ist.",
+            "standard": "SU.4.1.s3",
+            "cites": {
+              "nw": [
+                "SU.4.1.s3",
+                "SU.4.2.s1"
+              ],
+              "by": [
+                "HSU1/2.5.1.1",
+                "HSU1/2.5.1.2"
+              ],
+              "sn": [
+                "SU.1-2.5.1",
+                "SU.1-2.5.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Zwei Bilder (Dorf und Stadt) vergleichen und Merkmale ankreuzen; auf einem einfachen Ortsplan einkreisen, was es bei uns gibt, und ein Lieblingsort malen."
+          },
+          {
+            "new": true,
+            "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+            "objective": "Die Kinder beschreiben, wie Menschen und Waren in ihrem Ort unterwegs sind, und üben das sichere Verhalten an der Haltestelle und im Bus.",
+            "standard": "SU.4.3.s1",
+            "cites": {
+              "nw": [
+                "SU.4.3.s1"
+              ],
+              "by": [
+                "HSU1/2.5.3.1",
+                "HSU1/2.5.3.2"
+              ],
+              "sn": [
+                "SU.1-2.5.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:transport-flying"
+          },
+          {
+            "new": true,
+            "title": "Mit dem Roller durch den Parcours",
+            "objective": "Die Kinder fahren mit Roller oder Fahrrad einen Parcours auf dem Schulhof, achten auf ihre Umgebung und reagieren rasch auf unerwartete Hindernisse.",
+            "standard": "SU.4.3.s3",
+            "cites": {
+              "nw": [
+                "SU.4.3.s3"
+              ],
+              "by": [
+                "HSU1/2.5.3.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Rollerparcours mit Stationen (Slalom, Bremsen an der Linie, Schulterblick, Engstelle, Handzeichen); jedes Kind hat eine Laufkarte und malt jede geschaffte Station aus."
+          }
+        ]
+      },
+      {
+        "id": "new:luft-wind-wetter",
+        "title": "Luft, Wind und Wetter",
+        "why": "Im Herbst lassen sich Luft und Wind spüren und das Wetter mit dem Thermometer messen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Luft ist nicht nichts",
+            "objective": "Die Kinder zeigen mit einfachen Versuchen, dass Luft Raum einnimmt und Wasser verdrängt, und halten Vermutung und Beobachtung fest.",
+            "standard": "SU.3.2.s2",
+            "cites": {
+              "nw": [
+                "SU.3.2.s2"
+              ],
+              "by": [
+                "HSU1/2.3.3.1"
+              ],
+              "sn": [
+                "SU.1-2.4.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Versuchsblatt „Ich vermute – ich beobachte“: ein Glas mit Taschentuch kopfüber ins Wasser tauchen, einen Luftballon in der Flasche aufblasen; Vermutung ankreuzen, Ergebnis malen."
+          },
+          {
+            "new": true,
+            "title": "Wind ist bewegte Luft",
+            "objective": "Die Kinder bauen ein Windrad oder eine Windfahne, beobachten den Wind eine Woche lang und erklären, warum saubere Luft für Menschen, Tiere und Pflanzen lebenswichtig ist.",
+            "standard": "HSU1/2.3.3.2",
+            "cites": {
+              "by": [
+                "HSU1/2.3.3.2"
+              ],
+              "sn": [
+                "SU.1-2.4.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Windbeobachtung: an fünf Tagen ankreuzen, ob sich das Fähnchen nicht, wenig oder stark bewegt; Bilder, was Wind bewegen kann; unten zwei Bilder (Straße mit Abgasen, Wald) vergleichen: Wo ist die Luft sauber?"
+          },
+          {
+            "new": true,
+            "title": "Das Thermometer: Temperatur messen",
+            "objective": "Die Kinder lesen ein Thermometer in Grad Celsius ab, messen drinnen und draußen und tragen Temperatur und Wetterzeichen eine Woche lang in einen Wetterkalender ein.",
+            "standard": "HSU1/2.3.3.3",
+            "cites": {
+              "by": [
+                "HSU1/2.3.3.3"
+              ],
+              "sn": [
+                "SU.1-2.4.3"
+              ]
+            },
+            "days": 2,
+            "tool": "Klassendiagramm",
+            "source": "point:K:weather-temperature"
+          },
+          {
+            "new": true,
+            "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+            "objective": "Die Kinder lesen eine Wettervorhersage mit Wetterzeichen und entscheiden, wie sie sich bei Gewitter, großer Hitze und Glätte richtig verhalten und kleiden.",
+            "standard": "HSU1/2.3.3.4",
+            "cites": {
+              "by": [
+                "HSU1/2.3.3.4"
+              ],
+              "sn": [
+                "SU.1-2.4.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:weather"
+          }
+        ]
+      },
+      {
+        "id": "new:feuer-notruf-berufe",
+        "title": "Feuer, Notruf 112 und Berufe",
+        "why": "Feuer und Notruf vor der Advents- und Kerzenzeit; dazu die Menschen, die bei uns helfen und arbeiten.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Feuer: nützlich und gefährlich",
+            "objective": "Die Kinder unterscheiden, wo Feuer uns nützt und wo es gefährlich wird, und üben die Regeln für den Umgang mit Kerzen, Streichhölzern und Feuerzeugen.",
+            "standard": "HSU1/2.3.2.3",
+            "cites": {
+              "by": [
+                "HSU1/2.3.2.3"
+              ],
+              "sn": [
+                "SU.1-2.2.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten sortieren: Wo hilft uns Feuer (Kerze, Herd, Lagerfeuer), wo ist es gefährlich (Kerze am Vorhang, Feuerzeug in Kinderhand)? Die Regeln zum Ausmalen: nur mit Erwachsenen, nie unbeaufsichtigt, Haare und Ärmel weg."
+          },
+          {
+            "new": true,
+            "title": "Brandschutz in unserer Schule",
+            "objective": "Die Kinder finden Rauchmelder, Feuerlöscher, Fluchtwegschilder und Sammelplatz im Schulhaus und üben den Ablauf eines Probealarms.",
+            "standard": "HSU1/2.3.2.3",
+            "cites": {
+              "by": [
+                "HSU1/2.3.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Schulhaus-Rundgang mit Suchkarte: Rauchmelder, Feuerlöscher, Fluchtwegschild und Sammelplatz im Schulplan ankreuzen; der Probealarm wird nach dem Alarmplan geübt (ruhig, Fenster zu, nichts mitnehmen, zum Sammelplatz)."
+          },
+          {
+            "new": true,
+            "title": "Notruf 112 und erste Hilfe",
+            "objective": "Die Kinder wählen im Rollenspiel den Notruf 112, beantworten die W-Fragen und helfen bei kleinen Verletzungen mit Pflaster und Kühlen.",
+            "standard": "HSU1/2.3.2.3",
+            "cites": {
+              "sn": [
+                "SU.1-2.2.4",
+                "SU.1-2.2.5"
+              ],
+              "by": [
+                "HSU1/2.3.2.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Notruf-Telefon zum Ausschneiden mit 112 und den fünf W-Fragen als Bildkarten (Wo? Was? Wie viele? Welche Verletzungen? Warten auf Rückfragen); unten zwei kleine Verletzungen mit der passenden Hilfe verbinden."
+          },
+          {
+            "new": true,
+            "title": "Berufe in unserem Ort",
+            "objective": "Die Kinder erkunden Berufe aus ihrem Alltag, befragen einen Menschen über seine Arbeit und ordnen Berufe Arbeitsfeldern wie Handwerk, Landwirtschaft, Industrie und Dienstleistung zu.",
+            "standard": "SU.5.3.s1",
+            "cites": {
+              "nw": [
+                "SU.5.3.s1",
+                "SU.5.3.s2"
+              ],
+              "by": [
+                "HSU1/2.6.1.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:community-helpers"
+          }
+        ]
+      },
+      {
+        "id": "new:licht-schatten-magnete",
+        "title": "Licht, Schatten und Magnete",
+        "why": "In der dunklen Jahreszeit werden Licht und Schatten erfahrbar; Magnete führen zu den Naturphänomenen weiter.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+            "objective": "Die Kinder unterscheiden natürliche und künstliche Lichtquellen, beschreiben, wie die Sonne Licht und Wärme gibt, und erklären, warum es Tag und Nacht wird.",
+            "standard": "SU.3.2.s3",
+            "cites": {
+              "nw": [
+                "SU.3.2.s3"
+              ],
+              "sn": [
+                "SU.1-2.4.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:day-and-night"
+          },
+          {
+            "new": true,
+            "title": "Licht geht durch – oder nicht",
+            "objective": "Die Kinder prüfen mit der Taschenlampe, welche Stoffe Licht durchlassen, welche es aufhalten und welche es spiegeln, und tragen ihre Ergebnisse in eine Tabelle ein.",
+            "standard": "SU.3.2.s2",
+            "cites": {
+              "nw": [
+                "SU.3.2.s2"
+              ],
+              "sn": [
+                "SU.1-2.4.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Taschenlampen-Versuch: Folie, Butterbrotpapier, Pappe, Stoff und Spiegel vor das Licht halten; Vermutung und Ergebnis in die Tabelle durchsichtig, durchscheinend, undurchsichtig, spiegelt eintragen."
+          },
+          {
+            "new": true,
+            "title": "Wie ein Schatten entsteht",
+            "objective": "Die Kinder erzeugen Schatten mit einer Lampe, erklären, wann der Schatten groß und wann er klein wird, und umfahren draußen ihren eigenen Schatten.",
+            "standard": "SU.3.2.s3",
+            "cites": {
+              "nw": [
+                "SU.3.2.s3"
+              ],
+              "sn": [
+                "SU.1-2.4.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Schattenbilder: Lampe, Gegenstand und Schatten verbinden und einzeichnen, wohin der Schatten fällt; ankreuzen, wann er größer wird; draußen den eigenen Schatten morgens und mittags umfahren und vergleichen."
+          },
+          {
+            "new": true,
+            "title": "Was zieht der Magnet an?",
+            "objective": "Die Kinder vermuten und testen, welche Gegenstände ein Magnet anzieht, und ordnen sie in zieht an und zieht nicht an.",
+            "standard": "SU.3.2.s3",
+            "cites": {
+              "nw": [
+                "SU.3.2.s3"
+              ],
+              "by": [
+                "HSU1/2.3.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Magnetversuch: Vermutung ankreuzen, dann testen (Büroklammer, Holz, Münze, Schlüssel, Alufolie, Nagel, Radiergummi) und in die Tabelle „zieht an / zieht nicht an“ eintragen; Stufe 3: Was haben die angezogenen Dinge gemeinsam?"
+          }
+        ]
+      },
+      {
+        "id": "new:wasser-und-stoffe",
+        "title": "Wasser und andere Stoffe untersuchen",
+        "why": "Forschen mit Alltagsstoffen: Wasser, Salz, Zucker, Holz und Metall werden mit Versuchen untersucht.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Wasser ist flüssig",
+            "objective": "Die Kinder untersuchen in Versuchen, dass Wasser fließt, Tropfen bildet und die Form des Gefäßes annimmt, und halten Vermutung und Beobachtung fest.",
+            "standard": "SU.3.2.s2",
+            "cites": {
+              "nw": [
+                "SU.3.2.s2"
+              ],
+              "sn": [
+                "SU.1-2.4.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Wasserstationen: umfüllen in verschieden geformte Gefäße, Tropfen auf Wachspapier, Wasser auf Stoff, Holz und Folie; Versuchsblatt mit Vermutung, Beobachtung und Bild."
+          },
+          {
+            "new": true,
+            "title": "Was löst sich in Wasser?",
+            "objective": "Die Kinder vermuten und prüfen, ob sich Salz, Zucker, Sand, Kakao und Öl in Wasser lösen, und tragen ihre Ergebnisse in eine Tabelle ein.",
+            "standard": "SU.3.2.s2",
+            "cites": {
+              "nw": [
+                "SU.3.2.s2"
+              ],
+              "by": [
+                "HSU1/2.3.2.1"
+              ],
+              "sn": [
+                "SU.1-2.4.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Löseversuch: fünf Stoffe mit Bild, zuerst vermuten (löst sich / löst sich nicht), dann rühren und Ergebnis eintragen; Stufe 3: Wie bekommt man das Salz zurück?"
+          },
+          {
+            "new": true,
+            "title": "Stoffe mit allen Sinnen untersuchen",
+            "objective": "Die Kinder untersuchen Holz, Metall, Glas, Papier, Kunststoff und Wolle mit allen Sinnen und ordnen Gegenstände nach dem Stoff, aus dem sie gemacht sind.",
+            "standard": "SU.3.2.s1",
+            "cites": {
+              "nw": [
+                "SU.3.2.s1"
+              ],
+              "by": [
+                "HSU1/2.3.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": "Sortierreifen",
+            "source": "point:1:materials-recycling"
+          },
+          {
+            "new": true,
+            "title": "Vorsicht: gefährliche Flüssigkeiten",
+            "objective": "Die Kinder erkennen Warnzeichen auf Flaschen, unterscheiden Getränke von Putzmitteln und wissen, dass sie unbekannte Flüssigkeiten nie probieren.",
+            "standard": "SU.1-2.4.6",
+            "cites": {
+              "sn": [
+                "SU.1-2.4.6",
+                "SU.1-2.2.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bilder von Getränken und Haushaltsmitteln sortieren: „darf ich trinken“ oder „Finger weg, Erwachsene fragen“; die Gefahrensymbole (Ausrufezeichen, Totenkopf, Flamme) ausmalen und benennen."
+          }
+        ]
+      },
+      {
+        "id": "new:achtsam-mit-der-umwelt",
+        "title": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+        "why": "Umweltschutz im Alltag der Kinder: Müll trennen und vermeiden, Wasser und Strom sparen, den Schulhof pflegen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Müll trennen: Welche Tonne?",
+            "objective": "Die Kinder sortieren Abfall in Papier, Verpackung, Glas, Bio- und Restmüll und erklären, warum Müll getrennt wird.",
+            "standard": "SU.4.2.s3",
+            "cites": {
+              "nw": [
+                "SU.4.2.s3"
+              ],
+              "by": [
+                "HSU1/2.3.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:K:recycling"
+          },
+          {
+            "new": true,
+            "title": "Müll vermeiden und wiederverwenden",
+            "objective": "Die Kinder vergleichen Pausenbrote mit und ohne Müll und sammeln Ideen, wie die Klasse Müll vermeiden und Dinge wiederverwenden kann.",
+            "standard": "SU.4.2.s3",
+            "cites": {
+              "by": [
+                "HSU1/2.3.2.2",
+                "HSU1/2.5.2.2"
+              ],
+              "nw": [
+                "SU.4.2.s3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Pausenbrot ohne Müll: Brotdose, Trinkflasche, Alufolie, Saftpackung, Plastikbeutel sortieren in „vermeidet Müll“ und „macht Müll“; drei eigene Ideen für weniger Müll in der Klasse."
+          },
+          {
+            "new": true,
+            "title": "Wasser und Strom sparen",
+            "objective": "Die Kinder suchen in Klasse und Zuhause Geräte, die Strom brauchen, und Stellen, wo Wasser fließt, und schlagen vor, wie man Wasser und Energie sparen kann.",
+            "standard": "SU.3.3.s1",
+            "cites": {
+              "nw": [
+                "SU.3.3.s1"
+              ],
+              "sn": [
+                "SU.1-2.4.7"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Energiedetektive: Bildkarten von Geräten und Wasserstellen; ankreuzen, was Strom braucht, und einkreisen, wo man sparen kann (Licht aus, Wasserhahn zu, Gerät ganz aus); ein Sparversprechen für eine Woche."
+          },
+          {
+            "new": true,
+            "title": "Unser Schulhof: nutzen und schützen",
+            "objective": "Die Kinder erkunden, wie ihr Schulhof genutzt und gestaltet ist, und machen Vorschläge, wie sie ihn verbessern und pfleglich behandeln.",
+            "standard": "SU.4.2.s2",
+            "cites": {
+              "nw": [
+                "SU.4.2.s2"
+              ],
+              "by": [
+                "HSU1/2.5.2.1",
+                "HSU1/2.5.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Schulhof-Erkundung mit Plan: einzeichnen, wo gespielt, gesessen und gegärtnert wird; ankreuzen, was gefällt und was stört; einen Vorschlag für den Klassenrat formulieren."
+          }
+        ]
+      },
+      {
+        "id": "new:wiese-und-hecke",
+        "title": "Wiese und Hecke: Pflanzen und Tiere",
+        "why": "Im Frühsommer blüht die Wiese: Pflanzen bestimmen, Tiere beobachten, Nahrungsbeziehungen entdecken.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Pflanzen der Wiese bestimmen",
+            "objective": "Die Kinder bestimmen sechs Wiesenpflanzen mit einer Bildbestimmungskarte und wissen, dass sie unbekannte und giftige Pflanzen nicht essen.",
+            "standard": "SU.3.1.s2",
+            "cites": {
+              "nw": [
+                "SU.3.1.s2"
+              ],
+              "by": [
+                "HSU1/2.3.1.1",
+                "HSU1/2.3.1.9"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildbestimmungskarte für Löwenzahn, Gänseblümchen, Klee, Hahnenfuß, Wiesenschaumkraut und Spitzwegerich mit Ankreuzliste; Warnfeld: giftige Pflanzen (z. B. Fingerhut, Eibe) nicht anfassen oder essen."
+          },
+          {
+            "new": true,
+            "title": "Tiere in Wiese und Hecke",
+            "objective": "Die Kinder lernen Igel, Amsel, Schnecke, Biene und Regenwurm kennen und beschreiben, wie Körperbau und Nahrung zu ihrem Lebensraum passen.",
+            "standard": "SU.3.1.s1",
+            "cites": {
+              "nw": [
+                "SU.3.1.s1"
+              ],
+              "by": [
+                "HSU1/2.3.1.3"
+              ],
+              "sn": [
+                "SU.1-2.3.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:1:habitats-needs"
+          },
+          {
+            "new": true,
+            "title": "Wer frisst wen? Nahrungsketten",
+            "objective": "Die Kinder legen einfache Nahrungsketten wie Pflanze, Schnecke, Amsel und erklären, wie Tiere von Pflanzen und anderen Tieren abhängen.",
+            "standard": "SU.3.1.s3",
+            "cites": {
+              "nw": [
+                "SU.3.1.s3"
+              ],
+              "by": [
+                "HSU1/2.3.1.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Nahrungskette zum Ausschneiden: Pflanze – Schnecke – Amsel – Katze in die richtige Reihenfolge kleben und Pfeile einzeichnen; zwei weitere Ketten aus Bildkarten legen."
+          },
+          {
+            "new": true,
+            "title": "Wie Pflanzen sich ausbreiten",
+            "objective": "Die Kinder vergleichen Samen von Löwenzahn, Ahorn und Klette, erproben, wie sie fliegen oder haften, und erklären, wie die Form zur Verbreitung passt.",
+            "standard": "HSU1/2.3.1.2",
+            "cites": {
+              "by": [
+                "HSU1/2.3.1.2"
+              ],
+              "sn": [
+                "SU.1-2.3.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Samen sammeln und vergleichen; Flugversuch vom Stuhl; Tabelle: Wie reist der Samen (fliegt, klettet, wird gefressen, rollt)? mit Bild und Pfeil."
+          }
+        ]
+      },
+      {
+        "id": "new:werkzeuge-tuerme-fahrzeuge",
+        "title": "Werkzeuge, Türme und Fahrzeuge",
+        "why": "Technisches Lernen zum Schuljahresende: Werkzeuge sicher nutzen, bauen, testen und nach Plan konstruieren.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Werkzeuge sicher benutzen",
+            "objective": "Die Kinder benennen Schere, Säge, Hammer, Zange und Schraubendreher, erklären, welche Arbeit jedes Werkzeug erleichtert, und halten die Sicherheitsregeln ein.",
+            "standard": "SU.5.2.s1",
+            "cites": {
+              "nw": [
+                "SU.5.2.s1",
+                "SU.5.2.s2"
+              ],
+              "by": [
+                "HSU1/2.6.1.1",
+                "HSU1/2.6.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Werkzeugkarten mit ihrer Arbeit verbinden (sägen, schneiden, nageln, greifen, schrauben) und für jedes Werkzeug die Sicherheitsregel ankreuzen; Stufe 3: ein Gerät von früher und heute vergleichen."
+          },
+          {
+            "new": true,
+            "title": "Ein Turm, der stehen bleibt",
+            "objective": "Die Kinder bauen einen möglichst hohen Turm, prüfen ihn mit dem Wackeltest und begründen, warum eine breite Grundfläche und ein Verbund ihn standfest machen.",
+            "standard": "SU.5.1.s2",
+            "cites": {
+              "nw": [
+                "SU.5.1.s2"
+              ],
+              "by": [
+                "HSU1/2.6.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Bauauftrag mit Protokoll: Skizze des Turms, Höhe, hält oder fällt beim Wackeltest, was hat geholfen (breite Grundfläche, Steine versetzt); zweiter Versuch mit Verbesserung."
+          },
+          {
+            "new": true,
+            "title": "Fahrzeuge bauen, die rollen",
+            "objective": "Die Kinder bauen ein Fahrzeug aus Pappe, Korken und Holzstäben, testen es auf einer Rampe und prüfen, wie Räder, Achsen und Neigung das Rollen verändern.",
+            "standard": "SU.5.1.s1",
+            "cites": {
+              "nw": [
+                "SU.5.1.s1"
+              ],
+              "by": [
+                "HSU1/2.6.2.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Testblatt: Rollweite in Schritten oder Zentimetern eintragen, dann eine Sache ändern (Rad, Achse oder Rampe) und erneut messen; Ergebnis vergleichen."
+          },
+          {
+            "new": true,
+            "title": "Nach Plan bauen: Modellzeichnung und Bauwerke",
+            "objective": "Die Kinder bauen nach einer einfachen Anleitung, zeichnen eine eigene Modellzeichnung und beschreiben, wie bekannte Bauwerke ihrer Region gebaut sind.",
+            "standard": "SU.5.1.s3",
+            "cites": {
+              "nw": [
+                "SU.5.1.s3"
+              ],
+              "by": [
+                "HSU1/2.6.2.3",
+                "HSU1/2.6.2.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bauanleitung in vier Bildschritten nachbauen und eine eigene Modellzeichnung in ein Raster zeichnen; Bildkarten von Bauwerken (Burg, Kirchturm, Brücke, Stadtmauer) ihrem Baustoff zuordnen."
+          }
+        ]
+      }
+    ],
+    "totalDays": 99,
+    "notCovered": []
+  },
+  "3": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Erste Schulwoche: Ankommen, Klassenregeln, Wiederholung aus Klasse 2 (Einmaleins, Rechnen bis 100) und Lernstand"
+      },
+      {
+        "weeks": "16",
+        "what": "Adventswoche vor den Weihnachtsferien (Feier, Basteln, Aufführung)"
+      },
+      {
+        "weeks": "30",
+        "what": "Projektwoche und Schulfest"
+      },
+      {
+        "weeks": "32",
+        "what": "VERA 3: Vergleichsarbeiten in Mathematik und Deutsch mit Vorbereitung und Besprechung"
+      },
+      {
+        "weeks": "34",
+        "what": "Klassenfahrt"
+      },
+      {
+        "weeks": "36",
+        "what": "Einzelne Tage, zusammen etwa eine Woche: Wandertag, Bundesjugendspiele, Fasching, Zeugnisgespräche, beweglicher Ferientag"
+      },
+      {
+        "weeks": "38",
+        "what": "Letzte Schulwoche vor den Sommerferien (Zeugnisse, Aufräumen, Abschluss)"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:kinderrechte-mitbestimmung",
+        "title": "Kinderrechte, Mitbestimmung und Medien",
+        "why": "Klasse 3 beginnt mit den eigenen Rechten: wählen, mitbestimmen, verschiedene Kulturen achten und Medien klug nutzen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Kinder haben Rechte",
+            "objective": "Die Kinder lernen die wichtigsten Kinderrechte kennen, finden Beispiele aus ihrer Schule und sagen, wo Kinder ihr Recht auf Mitbestimmung nutzen können.",
+            "standard": "SU.1.1.k4",
+            "cites": {
+              "nw": [
+                "SU.1.1.k4"
+              ],
+              "by": [
+                "HSU3/4.1.1.6",
+                "HSU3/4.1.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten von zehn Kinderrechten (Bildung, Spiel, Schutz, Mitbestimmung, Gesundheit …) mit Beispielen aus dem Schulalltag verbinden; für zwei Rechte aufschreiben, wie unsere Schule sie umsetzt."
+          },
+          {
+            "new": true,
+            "title": "Wählen und mitbestimmen: Klasse und Gemeinde",
+            "objective": "Die Kinder wählen eine Klassensprecherin oder einen Klassensprecher nach demokratischen Regeln, handeln Kompromisse aus und beschreiben, wer in der Gemeinde entscheidet.",
+            "standard": "SU.1.1.k1",
+            "cites": {
+              "nw": [
+                "SU.1.1.k1",
+                "SU.1.1.k2",
+                "SU.1.1.k3"
+              ],
+              "by": [
+                "HSU3/4.1.1.1",
+                "HSU3/4.1.1.3",
+                "HSU3/4.1.1.4",
+                "HSU3/4.1.1.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Wahlzettel und Auszählliste für die Klassensprecherwahl; Schaubild „Wer entscheidet in unserer Gemeinde?“ (Bürgermeisterin, Gemeinderat, Bürgerinnen und Bürger wählen) zum Beschriften; ein Streitfall aus der Klasse mit drei Lösungen zum Abwägen."
+          },
+          {
+            "new": true,
+            "title": "Feste und Bräuche verschiedener Kulturen",
+            "objective": "Die Kinder befragen Mitschüler und Familien zu Festen und Bräuchen, vergleichen sie mit eigenen Festen und finden Gemeinsamkeiten und Unterschiede.",
+            "standard": "SU.1.3.k1",
+            "cites": {
+              "nw": [
+                "SU.1.3.k1",
+                "SU.1.3.k2"
+              ],
+              "by": [
+                "HSU3/4.1.1.8"
+              ],
+              "sn": [
+                "SU.3.1.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Interviewbogen „Wie feiert ihr?“ und Festekalender: Weihnachten, Zuckerfest, Pessach, Neujahr, Holi in den Kalender des laufenden Jahres eintragen; Tabelle mit Essen, Kleidung, Musik zum Vergleichen und Gemeinsamkeiten ankreuzen."
+          },
+          {
+            "new": true,
+            "title": "Medien klug nutzen",
+            "objective": "Die Kinder unterscheiden Medien nach ihrer Funktion, prüfen, ob eine Darstellung echt ist, und vereinbaren Regeln für Bildschirmzeit, den Schutz ihrer Daten und was sie bei Beleidigungen im Netz tun.",
+            "standard": "SU.1.2.k1",
+            "cites": {
+              "nw": [
+                "SU.1.2.k1",
+                "SU.1.2.k3",
+                "SU.1.1.k5",
+                "SU.1.1.k6"
+              ],
+              "by": [
+                "HSU3/4.1.2.1",
+                "HSU3/4.1.2.2"
+              ],
+              "sn": [
+                "SU.3.1.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Medientagebuch einer Woche auswerten (Unterhaltung, Information, Kontakt); Prüffragen an drei Beispielen: Ist das echt? Wer hat das gemacht? Was will es von mir? Regelkarte für Bildschirmzeit."
+          }
+        ]
+      },
+      {
+        "id": "new:der-wald",
+        "title": "Der Wald",
+        "why": "Der Lebensraum Wald im Herbst: Stockwerke, Bäume und Tiere, Nahrungsnetz und der Schutz des Waldes; dazu Wiese und Teich im Vergleich.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Die Stockwerke des Waldes",
+            "objective": "Die Kinder beschreiben die Stockwerke des Waldes, bestimmen Bäume und Tiere und erklären, wie Specht, Eichhörnchen und Fuchs an das Leben im Wald angepasst sind.",
+            "standard": "SU.3.1.k1",
+            "cites": {
+              "nw": [
+                "SU.3.1.k1"
+              ],
+              "by": [
+                "HSU3/4.3.1.1",
+                "HSU3/4.3.1.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:habitats-adaptations"
+          },
+          {
+            "new": true,
+            "title": "Nahrungsnetz im Wald und der Mensch",
+            "objective": "Die Kinder legen ein Nahrungsnetz des Waldes, erklären, was passiert, wenn eine Art fehlt, und bewerten, wie Menschen den Wald schützen oder schädigen.",
+            "standard": "SU.3.1.k2",
+            "cites": {
+              "nw": [
+                "SU.3.1.k2",
+                "SU.3.1.k3"
+              ],
+              "by": [
+                "HSU3/4.3.1.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Nahrungsnetz legen: Buche, Eichel, Maus, Eichhörnchen, Fuchs, Eule mit Pfeilen verbinden; ankreuzen, was passiert, wenn die Mäuse fehlen; Bilder sortieren: schützt den Wald / schadet dem Wald."
+          },
+          {
+            "new": true,
+            "title": "Lebensräume vergleichen: Wald, Wiese und Teich",
+            "objective": "Die Kinder messen Temperatur, Licht und Boden in Wald, Wiese und am Teich, beobachten Kleintiere mit der Becherlupe und erklären die Unterschiede.",
+            "standard": "HSU3/4.3.1.3",
+            "cites": {
+              "by": [
+                "HSU3/4.3.1.3"
+              ],
+              "sn": [
+                "SU.3.3.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Unterrichtsgang mit Messkarte: Temperatur, Licht (hell, halbschattig, dunkel) und Boden (feucht, trocken) an drei Orten eintragen; Kleintiere mit Becherlupe beobachten und zeichnen."
+          },
+          {
+            "new": true,
+            "title": "Vom Laich zum Frosch",
+            "objective": "Die Kinder beschreiben die Entwicklung des Frosches vom Laich über die Kaulquappe bis zum Frosch und vergleichen sie mit der des Schmetterlings.",
+            "standard": "HSU3/4.3.1.5",
+            "cites": {
+              "by": [
+                "HSU3/4.3.1.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:3:life-cycles-compare"
+          }
+        ]
+      },
+      {
+        "id": "new:vom-korn-zum-brot",
+        "title": "Vom Korn zum Brot: Getreide und Kartoffel",
+        "why": "Zur Erntezeit: Getreide und Kartoffel als Grundnahrungsmittel, vom Feld bis auf den Teller.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Getreidearten erkennen",
+            "objective": "Die Kinder unterscheiden Weizen, Roggen, Gerste, Hafer und Mais an Ähre, Rispe und Kolben und benennen die Teile der Getreidepflanze.",
+            "standard": "SU.3.3.1",
+            "cites": {
+              "sn": [
+                "SU.3.3.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten von fünf Getreidearten mit Namen verbinden; Ähre, Rispe und Kolben unterscheiden; eine Getreidepflanze beschriften (Wurzel, Halm, Blatt, Ähre, Korn)."
+          },
+          {
+            "new": true,
+            "title": "Vom Korn zum Brot",
+            "objective": "Die Kinder ordnen die Schritte vom Säen bis zum Brot und vergleichen, wie Brot beim Bäcker von Hand und in der Brotfabrik hergestellt wird.",
+            "standard": "SU.5.3.k1",
+            "cites": {
+              "sn": [
+                "SU.3.3.1"
+              ],
+              "by": [
+                "HSU3/4.3.1.7",
+                "HSU3/4.6.1.3"
+              ],
+              "nw": [
+                "SU.5.3.k1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildfolge säen, wachsen, ernten, dreschen, mahlen, backen ordnen und beschriften; Tabelle Bäckerei und Brotfabrik vergleichen (wer, wie viel, wie schnell)."
+          },
+          {
+            "new": true,
+            "title": "Die Kartoffel: Anbau und Verwendung",
+            "objective": "Die Kinder beschriften eine Kartoffelpflanze, beschreiben, wie Kartoffeln angebaut werden, und unterscheiden Pflanzenteile, die wir essen, von giftigen.",
+            "standard": "HSU3/4.3.1.7",
+            "cites": {
+              "sn": [
+                "SU.3.3.1"
+              ],
+              "by": [
+                "HSU3/4.3.1.7"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:plant-parts"
+          },
+          {
+            "new": true,
+            "title": "Woher unsere Lebensmittel kommen",
+            "objective": "Die Kinder lesen einen Saisonkalender, unterscheiden regionale und weit gereiste Lebensmittel und stellen einen umweltfreundlichen Einkaufskorb zusammen.",
+            "standard": "SU.1.2.k2",
+            "cites": {
+              "sn": [
+                "SU.3.3.2"
+              ],
+              "by": [
+                "HSU3/4.3.1.8",
+                "HSU3/4.3.1.9",
+                "HSU3/4.1.2.4",
+                "HSU3/4.1.2.5"
+              ],
+              "nw": [
+                "SU.1.2.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Saisonkalender für Obst und Gemüse aus der Region lesen; Einkaufszettel prüfen (aus der Region, im Winter von weit her, mit Flugzeug oder Lastwagen); den eigenen Korb klimafreundlich zusammenstellen."
+          }
+        ]
+      },
+      {
+        "id": "new:wasser-zustaende",
+        "title": "Wasser: fest, flüssig, gasförmig",
+        "why": "Experimentieren lernen am Wasser: Zustandsformen, Wasserkreislauf und ein selbst geplanter Versuch.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Eis, Wasser, Wasserdampf",
+            "objective": "Die Kinder beobachten in Versuchen, wie Wasser gefriert, schmilzt, verdunstet und kondensiert, und benutzen die Fachwörter in ihrem Versuchsprotokoll.",
+            "standard": "SU.3.2.k1",
+            "cites": {
+              "sn": [
+                "SU.3.4.2"
+              ],
+              "by": [
+                "HSU3/4.3.3.1"
+              ],
+              "nw": [
+                "SU.3.2.k1"
+              ]
+            },
+            "days": 3,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Versuchsreihe mit Protokoll: Eiswürfel schmelzen lassen, Wasser auf einem Teller verdunsten lassen, Dampf am kalten Deckel kondensieren; Vermutung, Beobachtung und Fachwort (schmelzen, gefrieren, verdunsten, kondensieren) eintragen."
+          },
+          {
+            "new": true,
+            "title": "Der Wasserkreislauf und das Wetter",
+            "objective": "Die Kinder beschreiben den Kreislauf des Wassers mit den Fachwörtern verdunsten, kondensieren, Niederschlag und versickern und lesen eine Wettervorhersage aus Zeitung oder Internet.",
+            "standard": "HSU3/4.3.3.2",
+            "cites": {
+              "sn": [
+                "SU.3.4.3",
+                "SU.3.4.1"
+              ],
+              "by": [
+                "HSU3/4.3.3.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:3:water-cycle"
+          },
+          {
+            "new": true,
+            "title": "Schwimmen und Sinken: einen Versuch planen",
+            "objective": "Die Kinder planen einen fairen Versuch zum Schwimmen und Sinken, verändern nur eine Sache (Stoff oder Form), schreiben ein Versuchsprotokoll und ziehen eine Schlussfolgerung.",
+            "standard": "SU.3.2.k5",
+            "cites": {
+              "sn": [
+                "SU.3.4.4",
+                "SU.3.6.1"
+              ],
+              "nw": [
+                "SU.3.2.k5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:3:investigation"
+          },
+          {
+            "new": true,
+            "title": "Wasser ist kostbar: schützen und sparen",
+            "objective": "Die Kinder erklären, warum Wasser Lebensgrundlage ist, schätzen ihren Wasserverbrauch und beschreiben, was Wasser verschmutzt und wie man es schützt.",
+            "standard": "SU.2.1.k1",
+            "cites": {
+              "by": [
+                "HSU3/4.3.3.3",
+                "HSU3/4.3.3.4"
+              ],
+              "nw": [
+                "SU.2.1.k1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Wasserverbrauch einer Woche mit Strichliste schätzen (duschen, spülen, trinken, kochen); Bilder sortieren: Was verschmutzt Wasser, was schützt es? Drei Sparideen aufschreiben."
+          }
+        ]
+      },
+      {
+        "id": "new:magnete-und-strom",
+        "title": "Magnete und elektrischer Strom",
+        "why": "Physikalische Phänomene im Winter: Magnetkraft, Stromkreise, Sicherheit und Energie.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Magnete: Pole und Kraft",
+            "objective": "Die Kinder finden Nord- und Südpol eines Magneten, prüfen, ob die Magnetkraft durch Papier, Holz und Wasser wirkt, und messen ihre Reichweite.",
+            "standard": "SU.3.2.k5",
+            "cites": {
+              "nw": [
+                "SU.3.2.k5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Magnetstationen mit Tabelle: Pole finden (ziehen sich an / stoßen sich ab), Kraft durch Papier, Holz und Wasser testen, Reichweite mit Büroklammern messen und eintragen."
+          },
+          {
+            "new": true,
+            "title": "Ein Stromkreis: Leiter und Nichtleiter",
+            "objective": "Die Kinder bauen mit Batterie, Kabeln und Lämpchen einen geschlossenen Stromkreis, zeichnen ihn mit Schaltzeichen und prüfen, welche Stoffe den Strom leiten.",
+            "standard": "SU.3.3.k1",
+            "cites": {
+              "nw": [
+                "SU.3.3.k1"
+              ],
+              "by": [
+                "HSU3/4.3.2.1",
+                "HSU3/4.3.2.2",
+                "HSU3/4.3.2.3"
+              ]
+            },
+            "days": 3,
+            "tool": null,
+            "source": "new",
+            "page": "Stromkreis-Blatt: die Schaltzeichen für Batterie, Lämpchen, Kabel und Schalter lernen, einen Stromkreis abzeichnen, Fehler finden (Warum leuchtet es nicht?); Prüfstrecke mit Nagel, Radiergummi, Alufolie, Bleistiftmine, Holz: leitet / leitet nicht."
+          },
+          {
+            "new": true,
+            "title": "Sicher mit Strom umgehen",
+            "objective": "Die Kinder erkennen Gefahren im Umgang mit Strom im Haushalt und draußen und begründen die passenden Sicherheitsregeln.",
+            "standard": "SU.3.3.k2",
+            "cites": {
+              "nw": [
+                "SU.3.3.k2"
+              ],
+              "by": [
+                "HSU3/4.3.2.4"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Suchbild Haushalt und Spielplatz: Gefahren (Steckdose, nasse Hände am Föhn, beschädigtes Kabel, Drachen an der Stromleitung) rot einkreisen und die passende Regel zuordnen."
+          },
+          {
+            "new": true,
+            "title": "Strom erzeugen und Energie sparen",
+            "objective": "Die Kinder unterscheiden Wind, Sonne und Wasser von Kohle, Erdgas und Erdöl als Energieträger und entwickeln Ideen, wie sie selbst Energie sparen.",
+            "standard": "SU.3.3.k3",
+            "cites": {
+              "nw": [
+                "SU.3.3.k3",
+                "SU.3.3.k4"
+              ],
+              "by": [
+                "HSU3/4.3.2.5",
+                "HSU3/4.3.2.6"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Kraftwerksbilder sortieren in unbegrenzt (Wind, Sonne, Wasser) und endlich (Kohle, Erdgas, Erdöl); Energiespar-Check für Klassenzimmer und Zuhause mit Ankreuzliste."
+          }
+        ]
+      },
+      {
+        "id": "new:gesund-bleiben",
+        "title": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+        "why": "Gesundheitserziehung in Klasse 3: das Auge, den Körper schützen, erste Hilfe leisten, Grenzen setzen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Das Auge",
+            "objective": "Die Kinder beschriften das Auge, beobachten die Pupille im Hellen und Dunkeln und erklären, wie sie ihre Augen schützen.",
+            "standard": "HSU3/4.2.1.2",
+            "cites": {
+              "by": [
+                "HSU3/4.2.1.2"
+              ],
+              "sn": [
+                "SU.3.2.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Auge beschriften (Lid, Wimpern, Iris, Pupille, Linse, Sehnerv); Partnerversuch: Pupille im Hellen und Dunkeln zeichnen; Regeln zum Schutz der Augen ankreuzen (Sonnenbrille, Abstand zum Bildschirm, nicht reiben)."
+          },
+          {
+            "new": true,
+            "title": "Den Körper schützen: Lärm, Sonne, Drogen",
+            "objective": "Die Kinder beschreiben, wie Ohren, Augen und Haut vor Lärm und Sonne geschützt werden, und erklären, warum Rauchen, Alkohol und andere Drogen dem Körper schaden.",
+            "standard": "SU.2.1.k1",
+            "cites": {
+              "sn": [
+                "SU.3.2.2"
+              ],
+              "nw": [
+                "SU.2.1.k1",
+                "SU.2.1.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:healthy-habits-why"
+          },
+          {
+            "new": true,
+            "title": "Erste Hilfe bei kleinen Verletzungen",
+            "objective": "Die Kinder versorgen kleine Wunden, kühlen Prellungen, helfen bei Nasenbluten und setzen einen Notruf mit den W-Fragen ab.",
+            "standard": "HSU3/4.2.1.5",
+            "cites": {
+              "by": [
+                "HSU3/4.2.1.5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Erste-Hilfe-Stationen: Pflaster kleben, Wunde kühlen, Nasenbluten, Notruf 112 üben; Ablaufkarte „Ruhe bewahren – helfen – Hilfe holen“ mit Bildern ausfüllen."
+          },
+          {
+            "new": true,
+            "title": "Mein Körper gehört mir: Gefühle und Grenzen",
+            "objective": "Die Kinder achten ihre Gefühle, unterscheiden gute und schlechte Geheimnisse und Berührungen, setzen Grenzen und wissen, wo sie Hilfe finden.",
+            "standard": "SU.2.2.k5",
+            "cites": {
+              "by": [
+                "HSU3/4.2.1.1",
+                "HSU3/4.2.2.1",
+                "HSU3/4.2.2.2"
+              ],
+              "nw": [
+                "SU.2.2.k5"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Situationskarten zu Geheimnissen und Berührungen bewerten (Ja-Gefühl / Nein-Gefühl), eine Liste von Vertrauenspersonen und Telefonnummern (Nummer gegen Kummer 116 111) anlegen, Sätze zum Neinsagen üben."
+          }
+        ]
+      },
+      {
+        "id": "new:orientierung-heimatort",
+        "title": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+        "why": "Der Heimatort wird kartiert: Himmelsrichtungen, Karten, der Landkreis und das sichere Fahrrad vor der Radfahrausbildung.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Himmelsrichtungen und Kompass",
+            "objective": "Die Kinder bestimmen die Himmelsrichtungen mit Sonnenstand und Kompass und beschreiben Wege im Schulgelände mit Norden, Osten, Süden und Westen.",
+            "standard": "SU.4.1.k1",
+            "cites": {
+              "nw": [
+                "SU.4.1.k1"
+              ],
+              "by": [
+                "HSU3/4.5.1.1"
+              ],
+              "sn": [
+                "SU.3.5.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:cardinal-directions"
+          },
+          {
+            "new": true,
+            "title": "Vom Modell zur Karte: Legende und Maßstab",
+            "objective": "Die Kinder bauen ein Modell des Klassenzimmers, zeichnen daraus eine Karte mit Legende und lesen eine Ortskarte mit Kartenzeichen und Maßstab.",
+            "standard": "SU.4.1.k2",
+            "cites": {
+              "nw": [
+                "SU.4.1.k2"
+              ],
+              "by": [
+                "HSU3/4.5.1.2",
+                "HSU3/4.5.1.3"
+              ],
+              "sn": [
+                "SU.3.5.2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Ausschnitt einer Ortskarte mit Legende: Kartenzeichen suchen und zählen, Wege beschreiben, mit dem Maßstabsbalken Entfernungen schätzen; dazu der Vergleich Modell – Foto von oben – Karte."
+          },
+          {
+            "new": true,
+            "title": "Unser Ort im Landkreis, Land und in Europa",
+            "objective": "Die Kinder zeigen ihren Wohnort auf Karten des Landkreises, des Bundeslandes und Deutschlands und ordnen Deutschland in Europa und die Welt ein.",
+            "standard": "SU.4.1.k3",
+            "cites": {
+              "nw": [
+                "SU.4.1.k3"
+              ],
+              "by": [
+                "HSU3/4.5.1.4"
+              ],
+              "sn": [
+                "SU.3.5.3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:3:continents-oceans"
+          },
+          {
+            "new": true,
+            "title": "Das verkehrssichere Fahrrad",
+            "objective": "Die Kinder prüfen ein Fahrrad auf Verkehrssicherheit (Bremsen, Licht, Klingel, Reflektoren), kennen die Verkehrszeichen für Radfahrer und üben im Schonraum.",
+            "standard": "SU.4.3.k3",
+            "cites": {
+              "sn": [
+                "SU.3.5.4"
+              ],
+              "by": [
+                "HSU3/4.5.3.4"
+              ],
+              "nw": [
+                "SU.4.3.k3"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "point:2:road-signs"
+          },
+          {
+            "new": true,
+            "title": "Gefahren im Verkehr vorausdenken",
+            "objective": "Die Kinder erkennen gefährliche Verkehrssituationen wie den toten Winkel, denken das Verhalten anderer voraus und vergleichen Verkehrsmittel nach Sicherheit und Umwelt.",
+            "standard": "SU.4.3.k2",
+            "cites": {
+              "by": [
+                "HSU3/4.5.3.3",
+                "HSU3/4.5.3.5",
+                "HSU3/4.5.3.6"
+              ],
+              "nw": [
+                "SU.4.3.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Verkehrssituationen als Bild (toter Winkel beim Lkw, Ausfahrt, Bus an der Haltestelle, Radweg endet) untersuchen: Was könnte passieren? Was tun die anderen gleich? Die sichere Lösung einzeichnen."
+          }
+        ]
+      },
+      {
+        "id": "new:frueher-und-heute",
+        "title": "Früher und heute: Zeit und Geschichte",
+        "why": "Geschichte wird greifbar: Zeiträume, die Steinzeit, Spuren der Vergangenheit im eigenen Ort und Erfindungen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
+            "objective": "Die Kinder legen eine Zeitleiste über hundert Jahre an, tragen Ereignisse aus ihrer Familie ein und benutzen die Begriffe Jahrzehnt und Jahrhundert.",
+            "standard": "SU.6.1.k1",
+            "cites": {
+              "nw": [
+                "SU.6.1.k1",
+                "SU.6.1.k3"
+              ],
+              "by": [
+                "HSU3/4.4.1.1"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Zeitleiste über 100 Jahre zum Kleben: Geburtsjahre in der Familie, Einschulung von Oma, erstes Telefon; Begriffe Jahrzehnt und Jahrhundert zuordnen und Abstände abzählen."
+          },
+          {
+            "new": true,
+            "title": "Leben in der Steinzeit",
+            "objective": "Die Kinder vergleichen Wohnen, Essen, Werkzeug und Kleidung in der Steinzeit mit heute und erklären, wie die Menschen sesshaft wurden.",
+            "standard": "SU.6.2.k1",
+            "cites": {
+              "nw": [
+                "SU.6.2.k1",
+                "SU.6.1.k4",
+                "SU.6.2.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildkarten aus der Steinzeit (Höhle, Faustkeil, Feuer, Jagd, erstes Dorf) mit heute vergleichen und in eine Tabelle Wohnen, Essen, Werkzeug, Kleidung eintragen; Fragen an die Geschichte sammeln."
+          },
+          {
+            "new": true,
+            "title": "Spuren der Vergangenheit in unserem Ort",
+            "objective": "Die Kinder untersuchen alte Gebäude, Fotos und Gegenstände als Quellen, besuchen ein Museum und unterscheiden, was eine Sage erfindet und was Quellen belegen.",
+            "standard": "SU.6.3.k1",
+            "cites": {
+              "by": [
+                "HSU3/4.4.1.2",
+                "HSU3/4.4.2.1",
+                "HSU3/4.4.2.2",
+                "HSU3/4.4.2.3",
+                "HSU3/4.4.3.1",
+                "HSU3/4.4.3.2"
+              ],
+              "sn": [
+                "SU.3.1.2"
+              ],
+              "nw": [
+                "SU.6.3.k1",
+                "SU.6.3.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "teacher-led",
+            "page": "Unterrichtsgang oder Museumsbesuch mit Quellenkarte: Was sehe ich? Wie alt ist es? Was erzählt es über früher? Dazu eine Sage aus der Region und ein Sachtext zum selben Ort vergleichen: belegt oder erfunden."
+          },
+          {
+            "new": true,
+            "title": "Erfindungen verändern den Alltag",
+            "objective": "Die Kinder ordnen die Entwicklung eines Alltagsgegenstands wie Fahrrad oder Waschmaschine und erklären, welches Prinzip die Arbeit erleichtert und wie Werkzeuge und Maschinen das Leben verändert haben.",
+            "standard": "SU.5.2.k2",
+            "cites": {
+              "by": [
+                "HSU3/4.6.1.1",
+                "HSU3/4.4.2.4",
+                "HSU3/4.6.1.2",
+                "HSU3/4.5.3.2"
+              ],
+              "nw": [
+                "SU.5.2.k2"
+              ]
+            },
+            "days": 2,
+            "tool": null,
+            "source": "new",
+            "page": "Bildfolge vom Laufrad zum E-Bike (oder vom Waschbrett zur Waschmaschine) ordnen und für jede Stufe aufschreiben, was leichter wurde und was sich für die Menschen änderte."
+          }
+        ]
+      }
+    ],
+    "totalDays": 92,
+    "notCovered": [
+      {
+        "land": "nw",
+        "code": "SU.1.3.k4",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "nw",
+        "code": "SU.2.2.k2",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "nw",
+        "code": "SU.2.2.k3",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "nw",
+        "code": "SU.2.2.k4",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.2.1.3",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.2.1.4",
+        "why": "Klasse 4: Sexualerziehung (Pubertät, Zeugung und Geburt, Verhütung, Vielfalt) wird in der Regel in Klasse 4 mit Elternabend unterrichtet; Klasse 3 behandelt Körpergrenzen und Schutz."
+      },
+      {
+        "land": "nw",
+        "code": "SU.2.2.k1",
+        "why": "Klasse 4: Bau und Funktionen des Körpers (Blutkreislauf, Verdauung, Atmung als Stoffkreislauf) bauen auf der Sinneslehre von Klasse 3 auf."
+      },
+      {
+        "land": "nw",
+        "code": "SU.3.2.k2",
+        "why": "Klasse 4: Bau und Funktionen des Körpers (Blutkreislauf, Verdauung, Atmung als Stoffkreislauf) bauen auf der Sinneslehre von Klasse 3 auf."
+      },
+      {
+        "land": "nw",
+        "code": "SU.3.2.k4",
+        "why": "Klasse 4: Verbrennung und Löschmethoden im Versuch setzen die Stoffkunde voraus; Klasse 2 behandelt Brandschutz und Notruf."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.3.2.7",
+        "why": "Klasse 4: Verbrennung und Löschmethoden im Versuch setzen die Stoffkunde voraus; Klasse 2 behandelt Brandschutz und Notruf."
+      },
+      {
+        "land": "nw",
+        "code": "SU.3.2.k3",
+        "why": "Klasse 4: Nutzen und Gefahren von Stoffeigenschaften (Lösen fester Stoffe, Verbrennung) folgen auf die Wasserversuche von Klasse 3."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.1.k1",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.1.k2",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.1",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.2",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.3",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.4",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.5",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.2.6",
+        "why": "Klasse 4: Brückenbau, Stabilität und Balancegeräte sind das Bauprojekt der Jahrgangsstufe 4; Klasse 2 baut Türme und Fahrzeuge."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.1.k3",
+        "why": "Klasse 4: EVA-Prinzip, Programmieren und die Bewertung digitaler Entwicklungen gehören zur Medienkompetenz am Ende der Grundschule."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.1.k4",
+        "why": "Klasse 4: EVA-Prinzip, Programmieren und die Bewertung digitaler Entwicklungen gehören zur Medienkompetenz am Ende der Grundschule."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.2.k3",
+        "why": "Klasse 4: EVA-Prinzip, Programmieren und die Bewertung digitaler Entwicklungen gehören zur Medienkompetenz am Ende der Grundschule."
+      },
+      {
+        "land": "nw",
+        "code": "SU.4.2.k1",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "nw",
+        "code": "SU.4.2.k2",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "nw",
+        "code": "SU.4.2.k3",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.2.1",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.2.2",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.2.3",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.2.4",
+        "why": "Klasse 4: Lebensweisen in anderen Räumen, Interessen an der Raumgestaltung und Raumschutz folgen auf die Karten des Heimatorts in Klasse 3."
+      },
+      {
+        "land": "nw",
+        "code": "SU.4.3.k1",
+        "why": "Klasse 4: Gründe der Mobilität, Verkehr und Umwelt in der Region und das digitale Orientieren im ÖPNV gehören zur Radfahrausbildung und zum Raum Region."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.3.1",
+        "why": "Klasse 4: Gründe der Mobilität, Verkehr und Umwelt in der Region und das digitale Orientieren im ÖPNV gehören zur Radfahrausbildung und zum Raum Region."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.5.3.7",
+        "why": "Klasse 4: Gründe der Mobilität, Verkehr und Umwelt in der Region und das digitale Orientieren im ÖPNV gehören zur Radfahrausbildung und zum Raum Region."
+      },
+      {
+        "land": "nw",
+        "code": "SU.1.3.k3",
+        "why": "Klasse 4: Vorurteile, Stereotype und Rollenklischees werden mit der Pubertät und der Berufswelt im vierten Schuljahr bearbeitet."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.1.1.7",
+        "why": "Klasse 4: Vorurteile, Stereotype und Rollenklischees werden mit der Pubertät und der Berufswelt im vierten Schuljahr bearbeitet."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.1.2.3",
+        "why": "Klasse 4: Werbung, Standort der Ware und Massenproduktion vertiefen die Konsumbildung aus Klasse 2 und 3 (Taschengeld, regionale Lebensmittel)."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.6.1.4",
+        "why": "Klasse 4: Werbung, Standort der Ware und Massenproduktion vertiefen die Konsumbildung aus Klasse 2 und 3 (Taschengeld, regionale Lebensmittel)."
+      },
+      {
+        "land": "nw",
+        "code": "SU.6.1.k2",
+        "why": "Klasse 4: Historische Ereignisse im Kontext (Mittelalter, Herrschaftsformen) und Zukunftsentwürfe im Rollenspiel folgen auf Steinzeit und Ortsgeschichte."
+      },
+      {
+        "land": "nw",
+        "code": "SU.6.2.k3",
+        "why": "Klasse 4: Historische Ereignisse im Kontext (Mittelalter, Herrschaftsformen) und Zukunftsentwürfe im Rollenspiel folgen auf Steinzeit und Ortsgeschichte."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.2.2.3",
+        "why": "Klasse 4: Schönheitsideale, Körperbilder und Freizeitangebote der erweiterten Umgebung gehören zu Pubertät und Selbstbild im vierten Schuljahr."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.2.2.4",
+        "why": "Klasse 4: Schönheitsideale, Körperbilder und Freizeitangebote der erweiterten Umgebung gehören zu Pubertät und Selbstbild im vierten Schuljahr."
+      },
+      {
+        "land": "by",
+        "code": "HSU3/4.3.1.6",
+        "why": "Klasse 4: Der Vergleich Wolf und Hund folgt auf die Haustierpflege von Klasse 1 und den Wald von Klasse 3."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.3.k2",
+        "why": "Klasse 4: Berufe mit Blick auf Gender und Arbeitsorganisation folgen auf die Berufe im Ort von Klasse 2."
+      },
+      {
+        "land": "nw",
+        "code": "SU.5.2.k1",
+        "why": "Klasse 4: Aufbau und Funktion technischer Geräte werden mit dem Stromkreis-Wissen aus Klasse 3 in Klasse 4 untersucht."
+      }
+    ]
+  },
+  "pacing": {
+    "yearWeeks": 38,
+    "yearWeeksNote": "Planned like a Stoffverteilungsplan with 38 Schulwochen of 5 days for all Länder (about 190 Unterrichtstage a year; holidays and public holidays are already taken off).",
+    "teachingWeeks": {
+      "1": 32,
+      "2": 33,
+      "3": 31
+    },
+    "daysPerWeek": {
+      "1": 3,
+      "2": 3,
+      "3": 3
+    },
+    "why": "Every grade loses the Adventswoche, a Projektwoche, the last school week and about one week of single days (Wandertag, Sportfest, Fasching, Zeugnisgespräche); Klasse 1 also loses two weeks of Einschulung und Ankommen, Klasse 2 and 3 one first week of Ankommen und Wiederholung. Klasse 3 additionally gives one week to VERA 3 and one to the Klassenfahrt, so Sachunterricht has 32, 33 and 31 teaching weeks.",
+    "rule": "Three Sachunterricht lessons a week in Klasse 1, 2 and 3 (96, 99 and 93 lessons a year). The Stundentafeln differ by Land: Sachsen 3, 3, 2 (Klasse 4: 3); NRW 5 hours for the two years of the Schuleingangsphase together (2.5 a year) and 2 to 3 in Klasse 3; Bayern teaches HSU in Jahrgangsstufe 1/2 inside the Grundlegender Unterricht (about 3) and 3 hours in Jahrgangsstufe 3. Three is the common upper value; a school with 2 hours drops the third session of a week (the experiment lessons of 3 days are marked so a teacher can shorten them)."
+  }
+}

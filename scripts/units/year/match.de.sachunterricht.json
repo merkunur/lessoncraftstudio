@@ -1,0 +1,1822 @@
+{
+  "$comment": "German Sachunterricht (Klasse 1-3): per designed lesson the existing worksheet types that fit, each with its German status (de = published in German; de-strings = German strings exist, not published; en-only = English only, needs German strings/bank; unfit = published or written but teaches US content), and the new type the lesson needs. Written with the year design (2026-12-08).",
+  "matches": [
+    {
+      "key": "de-su-1-001",
+      "grade": "1",
+      "unit": "Wir sind eine Klasse",
+      "title": "Ich bin ich: Das macht mich besonders",
+      "source": "new",
+      "fit": "none",
+      "types": [
+        "K-344"
+      ],
+      "typeStatus": {
+        "K-344": "de"
+      },
+      "newType": "Steckbrief „Das bin ich“",
+      "differs": "K-344 labels a face only; a Steckbrief with Stärken and Vorlieben is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-002",
+      "grade": "1",
+      "unit": "Wir sind eine Klasse",
+      "title": "Gefühle erkennen und zeigen",
+      "source": "point:K:feelings",
+      "fit": "exact",
+      "types": [
+        "K-319",
+        "K-331",
+        "K-333",
+        "K-335",
+        "K-565"
+      ],
+      "typeStatus": {
+        "K-319": "de",
+        "K-331": "de",
+        "K-333": "de",
+        "K-335": "de",
+        "K-565": "de-strings"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-003",
+      "grade": "1",
+      "unit": "Wir sind eine Klasse",
+      "title": "Unsere Klassenregeln",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-712"
+      ],
+      "typeStatus": {
+        "K-712": "en-only"
+      },
+      "newType": "Klassenregeln (Bildregeln + Ampel)",
+      "differs": "K-712 Our Class Rules is English only and uses US classroom pictures; rebuild with German rule wording.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-004",
+      "grade": "1",
+      "unit": "Wir sind eine Klasse",
+      "title": "Abstimmen und Streit fair lösen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-726",
+        "K-713"
+      ],
+      "typeStatus": {
+        "K-726": "en-only",
+        "K-713": "en-only"
+      },
+      "newType": "Abstimmen und Streitbrücke",
+      "differs": "K-726 Our Class Vote and K-713 Taking Turns are English only; the vote fits after German strings, the Streitbrücke is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-005",
+      "grade": "1",
+      "unit": "Sicher auf dem Schulweg",
+      "title": "Die Fußgängerampel: Rot heißt stehen",
+      "source": "point:K:road-safety",
+      "fit": "exact",
+      "types": [
+        "K-369",
+        "K-373",
+        "K-374"
+      ],
+      "typeStatus": {
+        "K-369": "de",
+        "K-373": "de",
+        "K-374": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-006",
+      "grade": "1",
+      "unit": "Sicher auf dem Schulweg",
+      "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-374"
+      ],
+      "typeStatus": {
+        "K-374": "de"
+      },
+      "newType": "Sichere und gefährliche Stellen an der Straße",
+      "differs": "K-374 orders the crossing steps; the safe-place judgement (Zebrastreifen, Sichthindernis) is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-007",
+      "grade": "1",
+      "unit": "Sicher auf dem Schulweg",
+      "title": "Sehen und gesehen werden",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Sichtbar im Dunkeln",
+      "differs": "No existing type fits; Sichtbar im Dunkeln is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-008",
+      "grade": "1",
+      "unit": "Sicher auf dem Schulweg",
+      "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
+      "source": "point:1:road-signs",
+      "fit": "close",
+      "types": [
+        "G1-384",
+        "G1-530"
+      ],
+      "typeStatus": {
+        "G1-384": "de",
+        "G1-530": "de-strings"
+      },
+      "newType": "Meine Schulwegkarte",
+      "differs": "G1-384 (German) teaches the signs; G1-530 Draw Your Own Map is English only; the Schulwegkarte with sichere/gefährliche Stellen is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-009",
+      "grade": "1",
+      "unit": "Herbst: Bäume, Blätter und Früchte",
+      "title": "Der Baum: Wurzel, Stamm und Krone",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-376"
+      ],
+      "typeStatus": {
+        "G1-376": "de"
+      },
+      "newType": "Baum beschriften, Laub- oder Nadelbaum",
+      "differs": "G1-376 labels a flowering plant, not a tree; a tree page (and Laub/Nadel) is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-010",
+      "grade": "1",
+      "unit": "Herbst: Bäume, Blätter und Früchte",
+      "title": "Laubbäume an ihren Blättern erkennen",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Bildbestimmungskarte (Bäume, Frühblüher, Wiesenpflanzen)",
+      "differs": "No type has a picture key (Bestimmungshilfe); needs drawn leaves and fruits of German trees.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-011",
+      "grade": "1",
+      "unit": "Herbst: Bäume, Blätter und Früchte",
+      "title": "Obst und Gemüse: Was im Herbst reif ist",
+      "source": "point:K:fruit-vegetable",
+      "fit": "close",
+      "types": [
+        "K-202",
+        "G2-363"
+      ],
+      "typeStatus": {
+        "K-202": "de",
+        "G2-363": "de"
+      },
+      "newType": "Erntekalender Obst und Gemüse",
+      "differs": "K-202 sorts fruit and vegetables; the harvest season (Erntekalender) is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-012",
+      "grade": "1",
+      "unit": "Herbst: Bäume, Blätter und Früchte",
+      "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
+      "source": "point:K:seasons",
+      "fit": "close",
+      "types": [
+        "K-341",
+        "K-338",
+        "K-339"
+      ],
+      "typeStatus": {
+        "K-341": "de",
+        "K-338": "de",
+        "K-339": "de"
+      },
+      "newType": "Tiere im Winter (Zugvogel, Winterruhe, Vorrat)",
+      "differs": "The seasons pages fit the tree; Zugvögel, Standvögel and Winterruhe are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-013",
+      "grade": "1",
+      "unit": "Mein Körper und meine Sinne",
+      "title": "Mein Körper: Teile benennen",
+      "source": "point:1:body-parts",
+      "fit": "exact",
+      "types": [
+        "G1-356",
+        "K-354",
+        "K-344"
+      ],
+      "typeStatus": {
+        "G1-356": "de",
+        "K-354": "de",
+        "K-344": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-014",
+      "grade": "1",
+      "unit": "Mein Körper und meine Sinne",
+      "title": "Unsere fünf Sinne",
+      "source": "point:1:five-senses",
+      "fit": "exact",
+      "types": [
+        "G1-357",
+        "G1-358",
+        "G1-360",
+        "K-355"
+      ],
+      "typeStatus": {
+        "G1-357": "de",
+        "G1-358": "de",
+        "G1-360": "de",
+        "K-355": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-015",
+      "grade": "1",
+      "unit": "Mein Körper und meine Sinne",
+      "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-361"
+      ],
+      "typeStatus": {
+        "G1-361": "de"
+      },
+      "newType": "Laufzettel für Stationen und Parcours",
+      "differs": "G1-361 practises I can hear; a Laufzettel for stations is new and reusable for every Stationenlernen.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-016",
+      "grade": "1",
+      "unit": "Mein Körper und meine Sinne",
+      "title": "Mein Körper gehört mir: Nein sagen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-710",
+        "K-707",
+        "G1-651"
+      ],
+      "typeStatus": {
+        "K-710": "en-only",
+        "K-707": "en-only",
+        "G1-651": "en-only"
+      },
+      "newType": "Ja-Gefühl, Nein-Gefühl: Grenzen und Vertrauenspersonen",
+      "differs": "All three are English only (space bubble, trusted grown-ups, Say No Go Tell); rebuild in German with German prevention wording (Ja-/Nein-Gefühl).",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-017",
+      "grade": "1",
+      "unit": "Gesund essen, Zähne putzen, fit bleiben",
+      "title": "Ein gesundes Frühstück und Pausenbrot",
+      "source": "point:K:healthy-food",
+      "fit": "close",
+      "types": [
+        "K-203"
+      ],
+      "typeStatus": {
+        "K-203": "de"
+      },
+      "newType": "Pausenbrot und Brotdose packen",
+      "differs": "K-203 sorts healthy/not healthy; packing a Brotdose and choosing a drink is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-018",
+      "grade": "1",
+      "unit": "Gesund essen, Zähne putzen, fit bleiben",
+      "title": "Der Ernährungskreis",
+      "source": "new",
+      "fit": "none",
+      "types": [
+        "G1-207"
+      ],
+      "typeStatus": {
+        "G1-207": "unfit"
+      },
+      "newType": "Der Ernährungskreis",
+      "differs": "G1-207 is published in German but teaches the US four food groups; German schools teach the DGE Ernährungskreis, so the type does not fit as it is.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-019",
+      "grade": "1",
+      "unit": "Gesund essen, Zähne putzen, fit bleiben",
+      "title": "Zähne putzen mit KAI",
+      "source": "point:1:healthy-habits",
+      "fit": "close",
+      "types": [
+        "G1-403",
+        "G1-404",
+        "K-382"
+      ],
+      "typeStatus": {
+        "G1-403": "de",
+        "G1-404": "de",
+        "K-382": "de"
+      },
+      "newType": "Zähneputzen nach KAI",
+      "differs": "G1-403 orders before/during/after; the German KAI order and Zahngesundheit are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-020",
+      "grade": "1",
+      "unit": "Gesund essen, Zähne putzen, fit bleiben",
+      "title": "Bewegung, Schlaf und Freizeit",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-405",
+        "K-706"
+      ],
+      "typeStatus": {
+        "G1-405": "de",
+        "K-706": "en-only"
+      },
+      "newType": "Wochenplan fit und ausgeruht",
+      "differs": "G1-405 is a German habit chart; K-706 Sleep and Play is English only.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-021",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Mein Tag: morgens, mittags, abends",
+      "source": "point:K:day-night",
+      "fit": "close",
+      "types": [
+        "K-208"
+      ],
+      "typeStatus": {
+        "K-208": "de"
+      },
+      "newType": "Mein Tagesablauf (Leiste)",
+      "differs": "K-208 sorts day and night; a Tagesablauf strip is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-022",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Woche, Monat, Jahr: der Jahreskreis",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-339",
+        "K-322"
+      ],
+      "typeStatus": {
+        "K-339": "de",
+        "K-322": "de"
+      },
+      "newType": "Jahreskreis: Monate, Wochentage, Geburtstage",
+      "differs": "K-339 orders the seasons; months, birthdays and weekdays are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-023",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Feste im Jahreslauf",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-715"
+      ],
+      "typeStatus": {
+        "K-715": "en-only"
+      },
+      "newType": "Festekalender im Jahreslauf",
+      "differs": "K-715 Family Traditions is English only and US-themed; German festivals need new pictures.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-024",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Meine Zeitleiste: von der Geburt bis heute",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Zeitleiste (eigenes Leben, 100 Jahre)",
+      "differs": "No existing type fits; Zeitleiste (eigenes Leben, 100 Jahre) is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-025",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Spielzeug früher und heute",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-716",
+        "G1-657",
+        "G1-658"
+      ],
+      "typeStatus": {
+        "K-716": "en-only",
+        "G1-657": "en-only",
+        "G1-658": "en-only"
+      },
+      "newType": "Früher und heute: Bildpaare und Interviewbogen",
+      "differs": "Long Ago and Today, Ask Someone Older and School and Play Long Ago are English only; the pictures need a German childhood (Kreisel, Puppenstube, Tafel) and German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-026",
+      "grade": "1",
+      "unit": "Zeit: Tag, Jahr, früher und heute",
+      "title": "Wahr oder erfunden? Sachbuch und Märchen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Wahr oder erfunden?",
+      "differs": "No existing type fits; Wahr oder erfunden? is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-027",
+      "grade": "1",
+      "unit": "Frühling: Frühblüher und Samen",
+      "title": "Frühblüher erkennen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Bildbestimmungskarte (Bäume, Frühblüher, Wiesenpflanzen)",
+      "differs": "Same picture-key type as the Laubbäume lesson, with spring flowers.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-028",
+      "grade": "1",
+      "unit": "Frühling: Frühblüher und Samen",
+      "title": "Die Teile einer Pflanze",
+      "source": "point:1:plant-parts",
+      "fit": "exact",
+      "types": [
+        "G1-376",
+        "G2-364"
+      ],
+      "typeStatus": {
+        "G1-376": "de",
+        "G2-364": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-029",
+      "grade": "1",
+      "unit": "Frühling: Frühblüher und Samen",
+      "title": "Bohnen keimen lassen und beobachten",
+      "source": "point:1:life-cycles",
+      "fit": "close",
+      "types": [
+        "G1-388",
+        "K-702"
+      ],
+      "typeStatus": {
+        "G1-388": "de",
+        "K-702": "en-only"
+      },
+      "newType": "Beobachtungstagebuch (Keimung)",
+      "differs": "G1-388 orders seed to plant (German); K-702 My Bean Seed Journal is English only and fits after German strings.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-030",
+      "grade": "1",
+      "unit": "Frühling: Frühblüher und Samen",
+      "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen",
+      "source": "point:K:plant-needs",
+      "fit": "close",
+      "types": [
+        "K-376",
+        "G2-599"
+      ],
+      "typeStatus": {
+        "K-376": "de",
+        "G2-599": "en-only"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "K-376 names what plants need; the comparison test (with and without light) is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-031",
+      "grade": "1",
+      "unit": "Tiere um uns: Haustiere und Bauernhof",
+      "title": "Haustiere richtig pflegen",
+      "source": "point:K:animal-groups-homes",
+      "fit": "close",
+      "types": [
+        "K-204",
+        "K-209",
+        "K-383"
+      ],
+      "typeStatus": {
+        "K-204": "de",
+        "K-209": "de",
+        "K-383": "de"
+      },
+      "newType": "Pflegeplan für ein Haustier",
+      "differs": "The animal sorts fit; a daily care plan for a pet is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-032",
+      "grade": "1",
+      "unit": "Tiere um uns: Haustiere und Bauernhof",
+      "title": "Hund und Katze verstehen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Körpersprache von Hund und Katze",
+      "differs": "No existing type fits; Körpersprache von Hund und Katze is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-1-033",
+      "grade": "1",
+      "unit": "Tiere um uns: Haustiere und Bauernhof",
+      "title": "Tiere auf dem Bauernhof und ihre Kinder",
+      "source": "point:K:animal-babies",
+      "fit": "exact",
+      "types": [
+        "K-205",
+        "K-209"
+      ],
+      "typeStatus": {
+        "K-205": "de",
+        "K-209": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-1-034",
+      "grade": "1",
+      "unit": "Tiere um uns: Haustiere und Bauernhof",
+      "title": "Was uns die Tiere geben",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Was uns die Tiere geben",
+      "differs": "No existing type fits; Was uns die Tiere geben is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-001",
+      "grade": "2",
+      "unit": "Familie, Wünsche und Werbung",
+      "title": "Familien sind verschieden",
+      "source": "point:1:family-generations",
+      "fit": "exact",
+      "types": [
+        "G1-385",
+        "G1-386",
+        "G1-387",
+        "G2-362",
+        "K-714"
+      ],
+      "typeStatus": {
+        "G1-385": "de",
+        "G1-386": "de",
+        "G1-387": "de",
+        "G2-362": "de",
+        "K-714": "en-only"
+      },
+      "newType": null,
+      "differs": "K-714 Many Kinds of Families is English only and would add the Familienformen.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-002",
+      "grade": "2",
+      "unit": "Familie, Wünsche und Werbung",
+      "title": "Was wir brauchen und was wir uns wünschen",
+      "source": "point:K:wants-needs",
+      "fit": "exact",
+      "types": [
+        "K-212"
+      ],
+      "typeStatus": {
+        "K-212": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-003",
+      "grade": "2",
+      "unit": "Familie, Wünsche und Werbung",
+      "title": "Einkaufen mit Taschengeld",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-667",
+        "G1-668"
+      ],
+      "typeStatus": {
+        "G1-667": "en-only",
+        "G1-668": "en-only"
+      },
+      "newType": "Einkaufen mit Taschengeld (Euro)",
+      "differs": "Jobs and Earning Money and Saving for a Goal are English only and use US dollars; they need euros and German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-004",
+      "grade": "2",
+      "unit": "Familie, Wünsche und Werbung",
+      "title": "Werbung und Medien in meinem Alltag",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-607"
+      ],
+      "typeStatus": {
+        "G2-607": "en-only"
+      },
+      "newType": "Werbedetektiv und Medientagebuch",
+      "differs": "G2-607 Ad Detective is English only; the US ads must be rebuilt.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-005",
+      "grade": "2",
+      "unit": "Unser Ort: Pläne und Wege",
+      "title": "Von oben gesehen: Pläne lesen und zeichnen",
+      "source": "point:K:birds-eye-view",
+      "fit": "close",
+      "types": [
+        "K-377",
+        "K-563",
+        "G1-528",
+        "G1-529"
+      ],
+      "typeStatus": {
+        "K-377": "de",
+        "K-563": "de-strings",
+        "G1-528": "de",
+        "G1-529": "de"
+      },
+      "newType": "Grundriss zeichnen",
+      "differs": "K-377 (German) shows side vs top view; K-563 The Room from Above is English only; drawing one’s own Grundriss is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-006",
+      "grade": "2",
+      "unit": "Unser Ort: Pläne und Wege",
+      "title": "Unser Wohnort: Stadt oder Land?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-659"
+      ],
+      "typeStatus": {
+        "G1-659": "en-only"
+      },
+      "newType": "Stadt oder Dorf: unser Wohnort",
+      "differs": "G1-659 City, Suburb and Small Town is English only and US-shaped (suburb); German uses Stadt und Dorf.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-007",
+      "grade": "2",
+      "unit": "Unser Ort: Pläne und Wege",
+      "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+      "source": "point:K:transport-flying",
+      "fit": "close",
+      "types": [
+        "K-210",
+        "K-206"
+      ],
+      "typeStatus": {
+        "K-210": "de",
+        "K-206": "de"
+      },
+      "newType": "An der Haltestelle und im Bus",
+      "differs": "K-210 sorts land, water and air transport; behaviour at the Haltestelle is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-008",
+      "grade": "2",
+      "unit": "Unser Ort: Pläne und Wege",
+      "title": "Mit dem Roller durch den Parcours",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Laufzettel für Stationen und Parcours",
+      "differs": "",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-009",
+      "grade": "2",
+      "unit": "Luft, Wind und Wetter",
+      "title": "Luft ist nicht nichts",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-399"
+      ],
+      "typeStatus": {
+        "G1-399": "de"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "G1-399 (German) has the predict-and-test layout for sink or float; a general Versuchsprotokoll is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-010",
+      "grade": "2",
+      "unit": "Luft, Wind und Wetter",
+      "title": "Wind ist bewegte Luft",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-688"
+      ],
+      "typeStatus": {
+        "K-688": "en-only"
+      },
+      "newType": "Windbeobachtung",
+      "differs": "K-688 Wind Watch is English only and fits after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-011",
+      "grade": "2",
+      "unit": "Luft, Wind und Wetter",
+      "title": "Das Thermometer: Temperatur messen",
+      "source": "point:K:weather-temperature",
+      "fit": "exact",
+      "types": [
+        "K-365",
+        "K-364",
+        "K-356"
+      ],
+      "typeStatus": {
+        "K-365": "de",
+        "K-364": "de",
+        "K-356": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-012",
+      "grade": "2",
+      "unit": "Luft, Wind und Wetter",
+      "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+      "source": "point:1:weather",
+      "fit": "close",
+      "types": [
+        "G1-362",
+        "G1-363",
+        "K-690"
+      ],
+      "typeStatus": {
+        "G1-362": "de",
+        "G1-363": "de",
+        "K-690": "en-only"
+      },
+      "newType": "Richtig handeln bei Gewitter, Hitze, Glätte",
+      "differs": "G1-363 reads a forecast (German); K-690 Ready for the Weather is English only; Gewitterregeln are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-013",
+      "grade": "2",
+      "unit": "Feuer, Notruf 112 und Berufe",
+      "title": "Feuer: nützlich und gefährlich",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-650"
+      ],
+      "typeStatus": {
+        "G1-650": "unfit"
+      },
+      "newType": "Feuer: nützlich und gefährlich",
+      "differs": "G1-650 Fire Safety and Calling 911 is English only and teaches 911: unfit as it is.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-014",
+      "grade": "2",
+      "unit": "Feuer, Notruf 112 und Berufe",
+      "title": "Brandschutz in unserer Schule",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-607"
+      ],
+      "typeStatus": {
+        "G3-607": "en-only"
+      },
+      "newType": "Brandschutz-Suchkarte und Alarmplan",
+      "differs": "G3-607 Our Home Fire Escape Plan is English only; German fire safety signs (grünes Fluchtwegschild) are new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-015",
+      "grade": "2",
+      "unit": "Feuer, Notruf 112 und Berufe",
+      "title": "Notruf 112 und erste Hilfe",
+      "source": "new",
+      "fit": "none",
+      "types": [
+        "G1-650"
+      ],
+      "typeStatus": {
+        "G1-650": "unfit"
+      },
+      "newType": "Notruf 112 mit den W-Fragen",
+      "differs": "G1-650 teaches 911 and US wording: unfit; a German 112 page is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-016",
+      "grade": "2",
+      "unit": "Feuer, Notruf 112 und Berufe",
+      "title": "Berufe in unserem Ort",
+      "source": "point:K:community-helpers",
+      "fit": "close",
+      "types": [
+        "K-213"
+      ],
+      "typeStatus": {
+        "K-213": "de"
+      },
+      "newType": "Berufe und Arbeitsfelder, Interviewbogen",
+      "differs": "K-213 matches helpers and tools (German); sorting into Arbeitsfelder and an interview sheet are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-017",
+      "grade": "2",
+      "unit": "Licht, Schatten und Magnete",
+      "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+      "source": "point:2:day-and-night",
+      "fit": "close",
+      "types": [
+        "G2-368",
+        "G1-378"
+      ],
+      "typeStatus": {
+        "G2-368": "de",
+        "G1-378": "de"
+      },
+      "newType": "Lichtquellen sortieren",
+      "differs": "G2-368 explains day and night (German); sorting light sources is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-018",
+      "grade": "2",
+      "unit": "Licht, Schatten und Magnete",
+      "title": "Licht geht durch – oder nicht",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-630",
+        "G1-631"
+      ],
+      "typeStatus": {
+        "G1-630": "en-only",
+        "G1-631": "en-only"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "Does Light Go Through? and Mirrors Bounce Light are English only and fit after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-019",
+      "grade": "2",
+      "unit": "Licht, Schatten und Magnete",
+      "title": "Wie ein Schatten entsteht",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-632",
+        "G1-634",
+        "K-057"
+      ],
+      "typeStatus": {
+        "G1-632": "en-only",
+        "G1-634": "en-only",
+        "K-057": "de"
+      },
+      "newType": "Schatten: Lampe, Ding, Schatten",
+      "differs": "Shadows Near and Far and My Shadow Through the Day are English only; K-057 (German) only matches shapes.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-020",
+      "grade": "2",
+      "unit": "Licht, Schatten und Magnete",
+      "title": "Was zieht der Magnet an?",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-585"
+      ],
+      "typeStatus": {
+        "G3-585": "en-only"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "G3-585 What Do Magnets Pull? is English only and fits after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-021",
+      "grade": "2",
+      "unit": "Wasser und andere Stoffe untersuchen",
+      "title": "Wasser ist flüssig",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "No existing type fits; Versuchsprotokoll: vermuten, beobachten, Ergebnis is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-022",
+      "grade": "2",
+      "unit": "Wasser und andere Stoffe untersuchen",
+      "title": "Was löst sich in Wasser?",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Löseversuch",
+      "differs": "No existing type fits; Löseversuch is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-023",
+      "grade": "2",
+      "unit": "Wasser und andere Stoffe untersuchen",
+      "title": "Stoffe mit allen Sinnen untersuchen",
+      "source": "point:1:materials-recycling",
+      "fit": "exact",
+      "types": [
+        "G1-364",
+        "G2-348",
+        "K-214"
+      ],
+      "typeStatus": {
+        "G1-364": "de",
+        "G2-348": "de",
+        "K-214": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-024",
+      "grade": "2",
+      "unit": "Wasser und andere Stoffe untersuchen",
+      "title": "Vorsicht: gefährliche Flüssigkeiten",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-644"
+      ],
+      "typeStatus": {
+        "G1-644": "en-only"
+      },
+      "newType": "Gefahrensymbole und gefährliche Flüssigkeiten",
+      "differs": "G1-644 Ask a Grown-Up First is English only; German GHS symbols and products are new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-025",
+      "grade": "2",
+      "unit": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+      "title": "Müll trennen: Welche Tonne?",
+      "source": "point:K:recycling",
+      "fit": "exact",
+      "types": [
+        "K-357",
+        "K-366",
+        "K-367"
+      ],
+      "typeStatus": {
+        "K-357": "de",
+        "K-366": "de",
+        "K-367": "de"
+      },
+      "newType": null,
+      "differs": "Check that the bins are the German ones (gelbe Tonne, Papier, Glas, Bio, Rest).",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-026",
+      "grade": "2",
+      "unit": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+      "title": "Müll vermeiden und wiederverwenden",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-348",
+        "G1-365"
+      ],
+      "typeStatus": {
+        "G2-348": "de",
+        "G1-365": "de"
+      },
+      "newType": "Müll vermeiden (Pausenbrot ohne Müll)",
+      "differs": "The recycling sorts are German; avoiding waste is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-027",
+      "grade": "2",
+      "unit": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+      "title": "Wasser und Strom sparen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Energiedetektive: Strom und Wasser sparen",
+      "differs": "No existing type fits; Energiedetektive: Strom und Wasser sparen is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-028",
+      "grade": "2",
+      "unit": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+      "title": "Unser Schulhof: nutzen und schützen",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-661"
+      ],
+      "typeStatus": {
+        "G1-661": "en-only"
+      },
+      "newType": "Schulhof erkunden: nutzen und schützen",
+      "differs": "G1-661 Caring for Our Park is English only and fits a German Schulhof after new strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-029",
+      "grade": "2",
+      "unit": "Wiese und Hecke: Pflanzen und Tiere",
+      "title": "Pflanzen der Wiese bestimmen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Bildbestimmungskarte (Bäume, Frühblüher, Wiesenpflanzen)",
+      "differs": "No existing type fits; Bildbestimmungskarte (Bäume, Frühblüher, Wiesenpflanzen) is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-030",
+      "grade": "2",
+      "unit": "Wiese und Hecke: Pflanzen und Tiere",
+      "title": "Tiere in Wiese und Hecke",
+      "source": "point:1:habitats-needs",
+      "fit": "close",
+      "types": [
+        "G1-398",
+        "G1-406",
+        "G1-407",
+        "G1-202"
+      ],
+      "typeStatus": {
+        "G1-398": "de",
+        "G1-406": "de",
+        "G1-407": "de",
+        "G1-202": "de"
+      },
+      "newType": "Tiere heimischer Lebensräume (Wiese, Hecke, Wald, Teich)",
+      "differs": "The habitat types are German but draw on world habitats; the Wiese and Hecke animals need a German bank.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-031",
+      "grade": "2",
+      "unit": "Wiese und Hecke: Pflanzen und Tiere",
+      "title": "Wer frisst wen? Nahrungsketten",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-206"
+      ],
+      "typeStatus": {
+        "G1-206": "de"
+      },
+      "newType": "Nahrungskette und Nahrungsnetz",
+      "differs": "G1-206 What Animals Eat (German) matches one food; chains with arrows are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-032",
+      "grade": "2",
+      "unit": "Wiese und Hecke: Pflanzen und Tiere",
+      "title": "Wie Pflanzen sich ausbreiten",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-600"
+      ],
+      "typeStatus": {
+        "G2-600": "en-only"
+      },
+      "newType": "Wie Samen reisen",
+      "differs": "G2-600 Seeds on the Move is English only and fits after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-033",
+      "grade": "2",
+      "unit": "Werkzeuge, Türme und Fahrzeuge",
+      "title": "Werkzeuge sicher benutzen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-213",
+        "G2-627"
+      ],
+      "typeStatus": {
+        "K-213": "de",
+        "G2-627": "en-only"
+      },
+      "newType": "Werkzeuge und ihre Sicherheitsregeln",
+      "differs": "K-213 is German (helpers and tools); G2-627 Tools and Skills is English only.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-2-034",
+      "grade": "2",
+      "unit": "Werkzeuge, Türme und Fahrzeuge",
+      "title": "Ein Turm, der stehen bleibt",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Bau- und Testprotokoll (Turm, Fahrzeug)",
+      "differs": "No existing type fits; Bau- und Testprotokoll (Turm, Fahrzeug) is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-035",
+      "grade": "2",
+      "unit": "Werkzeuge, Türme und Fahrzeuge",
+      "title": "Fahrzeuge bauen, die rollen",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-695",
+        "K-697"
+      ],
+      "typeStatus": {
+        "K-695": "en-only",
+        "K-697": "en-only"
+      },
+      "newType": "Bau- und Testprotokoll (Turm, Fahrzeug)",
+      "differs": "A Harder Push and Make the Ball Hit the Cup are English only.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-2-036",
+      "grade": "2",
+      "unit": "Werkzeuge, Türme und Fahrzeuge",
+      "title": "Nach Plan bauen: Modellzeichnung und Bauwerke",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Bauanleitung und Modellzeichnung",
+      "differs": "No existing type fits; Bauanleitung und Modellzeichnung is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-001",
+      "grade": "3",
+      "unit": "Kinderrechte, Mitbestimmung und Medien",
+      "title": "Kinder haben Rechte",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Kinderrechte",
+      "differs": "No existing type fits; Kinderrechte is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-002",
+      "grade": "3",
+      "unit": "Kinderrechte, Mitbestimmung und Medien",
+      "title": "Wählen und mitbestimmen: Klasse und Gemeinde",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-726",
+        "G3-622",
+        "G3-629"
+      ],
+      "typeStatus": {
+        "K-726": "en-only",
+        "G3-622": "en-only",
+        "G3-629": "en-only"
+      },
+      "newType": "Wahl in der Klasse, Entscheiden in der Gemeinde",
+      "differs": "The vote and decide types are English only; the US government types (G3-619, G3-620) are unfit.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-003",
+      "grade": "3",
+      "unit": "Kinderrechte, Mitbestimmung und Medien",
+      "title": "Feste und Bräuche verschiedener Kulturen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-715",
+        "G2-620"
+      ],
+      "typeStatus": {
+        "K-715": "en-only",
+        "G2-620": "en-only"
+      },
+      "newType": "Festekalender im Jahreslauf",
+      "differs": "Both are English only and US-themed; German school calendar and pictures needed.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-004",
+      "grade": "3",
+      "unit": "Kinderrechte, Mitbestimmung und Medien",
+      "title": "Medien klug nutzen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-604",
+        "G2-607"
+      ],
+      "typeStatus": {
+        "G3-604": "en-only",
+        "G2-607": "en-only"
+      },
+      "newType": "Medien-Check und Bildschirmregeln",
+      "differs": "Sleep, Screens and Play and Ad Detective are English only.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-005",
+      "grade": "3",
+      "unit": "Der Wald",
+      "title": "Die Stockwerke des Waldes",
+      "source": "point:2:habitats-adaptations",
+      "fit": "close",
+      "types": [
+        "G2-380",
+        "G2-381"
+      ],
+      "typeStatus": {
+        "G2-380": "de",
+        "G2-381": "de"
+      },
+      "newType": "Die Stockwerke des Waldes",
+      "differs": "G2-380 How Animals Adapt is German but not about the forest; the Stockwerke page is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-006",
+      "grade": "3",
+      "unit": "Der Wald",
+      "title": "Nahrungsnetz im Wald und der Mensch",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Nahrungskette und Nahrungsnetz",
+      "differs": "No existing type fits; Nahrungskette und Nahrungsnetz is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-007",
+      "grade": "3",
+      "unit": "Der Wald",
+      "title": "Lebensräume vergleichen: Wald, Wiese und Teich",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-602"
+      ],
+      "typeStatus": {
+        "G2-602": "en-only"
+      },
+      "newType": "Messkarte für Lebensräume",
+      "differs": "G2-602 Schoolyard Survey is English only and fits after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-008",
+      "grade": "3",
+      "unit": "Der Wald",
+      "title": "Vom Laich zum Frosch",
+      "source": "point:3:life-cycles-compare",
+      "fit": "exact",
+      "types": [
+        "G3-393",
+        "G1-389"
+      ],
+      "typeStatus": {
+        "G3-393": "de",
+        "G1-389": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-009",
+      "grade": "3",
+      "unit": "Vom Korn zum Brot: Getreide und Kartoffel",
+      "title": "Getreidearten erkennen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Getreidearten und Getreidepflanze",
+      "differs": "No existing type fits; Getreidearten und Getreidepflanze is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-010",
+      "grade": "3",
+      "unit": "Vom Korn zum Brot: Getreide und Kartoffel",
+      "title": "Vom Korn zum Brot",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-627"
+      ],
+      "typeStatus": {
+        "G3-627": "en-only"
+      },
+      "newType": "Vom Korn zum Brot",
+      "differs": "G3-627 Resources at the Bakery is English only and US-shaped.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-011",
+      "grade": "3",
+      "unit": "Vom Korn zum Brot: Getreide und Kartoffel",
+      "title": "Die Kartoffel: Anbau und Verwendung",
+      "source": "point:2:plant-parts",
+      "fit": "close",
+      "types": [
+        "G2-363",
+        "G2-364"
+      ],
+      "typeStatus": {
+        "G2-363": "de",
+        "G2-364": "de"
+      },
+      "newType": "Die Kartoffelpflanze",
+      "differs": "G2-363 Parts of a Plant We Eat (German) fits; the potato plant is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-012",
+      "grade": "3",
+      "unit": "Vom Korn zum Brot: Getreide und Kartoffel",
+      "title": "Woher unsere Lebensmittel kommen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-621"
+      ],
+      "typeStatus": {
+        "G2-621": "en-only"
+      },
+      "newType": "Saisonkalender und regionaler Einkauf",
+      "differs": "G2-621 Where Does It Come From? is English only.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-013",
+      "grade": "3",
+      "unit": "Wasser: fest, flüssig, gasförmig",
+      "title": "Eis, Wasser, Wasserdampf",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-596",
+        "G2-595"
+      ],
+      "typeStatus": {
+        "G2-596": "en-only",
+        "G2-595": "en-only"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "Melt It, Freeze It Back and Where Does Ice Melt Fastest are English only.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-014",
+      "grade": "3",
+      "unit": "Wasser: fest, flüssig, gasförmig",
+      "title": "Der Wasserkreislauf und das Wetter",
+      "source": "point:3:water-cycle",
+      "fit": "close",
+      "types": [
+        "G3-385"
+      ],
+      "typeStatus": {
+        "G3-385": "de"
+      },
+      "newType": "Eine Wettervorhersage lesen",
+      "differs": "G3-385 (German) labels the water cycle; reading a forecast is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-015",
+      "grade": "3",
+      "unit": "Wasser: fest, flüssig, gasförmig",
+      "title": "Schwimmen und Sinken: einen Versuch planen",
+      "source": "point:3:investigation",
+      "fit": "exact",
+      "types": [
+        "G3-400",
+        "G2-382",
+        "G2-383",
+        "G1-408"
+      ],
+      "typeStatus": {
+        "G3-400": "de",
+        "G2-382": "de",
+        "G2-383": "de",
+        "G1-408": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-016",
+      "grade": "3",
+      "unit": "Wasser: fest, flüssig, gasförmig",
+      "title": "Wasser ist kostbar: schützen und sparen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-589"
+      ],
+      "typeStatus": {
+        "G2-589": "en-only"
+      },
+      "newType": "Wasser schützen und sparen",
+      "differs": "G2-589 Where Is Water on Earth? is English only and covers only part.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-017",
+      "grade": "3",
+      "unit": "Magnete und elektrischer Strom",
+      "title": "Magnete: Pole und Kraft",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-586",
+        "G3-585"
+      ],
+      "typeStatus": {
+        "G3-586": "en-only",
+        "G3-585": "en-only"
+      },
+      "newType": "Versuchsprotokoll: vermuten, beobachten, Ergebnis",
+      "differs": "Magnet Force from a Distance is English only and fits after German strings.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-018",
+      "grade": "3",
+      "unit": "Magnete und elektrischer Strom",
+      "title": "Ein Stromkreis: Leiter und Nichtleiter",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Stromkreis mit Schaltzeichen, Leiter und Nichtleiter",
+      "differs": "No existing type fits; Stromkreis mit Schaltzeichen, Leiter und Nichtleiter is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-019",
+      "grade": "3",
+      "unit": "Magnete und elektrischer Strom",
+      "title": "Sicher mit Strom umgehen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Suchbild: Gefahren mit Strom",
+      "differs": "No existing type fits; Suchbild: Gefahren mit Strom is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-020",
+      "grade": "3",
+      "unit": "Magnete und elektrischer Strom",
+      "title": "Strom erzeugen und Energie sparen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Energieträger: endlich oder unbegrenzt",
+      "differs": "No existing type fits; Energieträger: endlich oder unbegrenzt is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-021",
+      "grade": "3",
+      "unit": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+      "title": "Das Auge",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-360"
+      ],
+      "typeStatus": {
+        "G1-360": "de"
+      },
+      "newType": "Sinnesorgan beschriften (Auge)",
+      "differs": "G1-360 (German) names the sense organs; the inner eye is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-022",
+      "grade": "3",
+      "unit": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+      "title": "Den Körper schützen: Lärm, Sonne, Drogen",
+      "source": "point:2:healthy-habits-why",
+      "fit": "close",
+      "types": [
+        "G2-379"
+      ],
+      "typeStatus": {
+        "G2-379": "de"
+      },
+      "newType": "Den Körper schützen: Lärm, Sonne, Drogen",
+      "differs": "G2-379 (German) explains why habits protect us; noise, sun and drugs are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-023",
+      "grade": "3",
+      "unit": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+      "title": "Erste Hilfe bei kleinen Verletzungen",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [
+        "G1-650"
+      ],
+      "typeStatus": {
+        "G1-650": "unfit"
+      },
+      "newType": "Notruf 112 mit den W-Fragen",
+      "differs": "G1-650 teaches 911: unfit; the German 112 page of Klasse 2 is reused here.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-024",
+      "grade": "3",
+      "unit": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+      "title": "Mein Körper gehört mir: Gefühle und Grenzen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-611",
+        "G3-609"
+      ],
+      "typeStatus": {
+        "G3-611": "en-only",
+        "G3-609": "en-only"
+      },
+      "newType": "Ja-Gefühl, Nein-Gefühl: Grenzen und Vertrauenspersonen",
+      "differs": "Saying No and Big Feelings are English only; German helplines and wording are new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-025",
+      "grade": "3",
+      "unit": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+      "title": "Himmelsrichtungen und Kompass",
+      "source": "point:2:cardinal-directions",
+      "fit": "exact",
+      "types": [
+        "G2-369",
+        "G2-371"
+      ],
+      "typeStatus": {
+        "G2-369": "de",
+        "G2-371": "de"
+      },
+      "newType": null,
+      "differs": "",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-026",
+      "grade": "3",
+      "unit": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+      "title": "Vom Modell zur Karte: Legende und Maßstab",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-379",
+        "G3-615",
+        "G3-616"
+      ],
+      "typeStatus": {
+        "G1-379": "de",
+        "G3-615": "en-only",
+        "G3-616": "en-only"
+      },
+      "newType": "Ortskarte: Legende und Maßstab",
+      "differs": "G1-379 (German) is already taught in Mathe; Using a Map Scale and Grid Map are English only.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-027",
+      "grade": "3",
+      "unit": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+      "title": "Unser Ort im Landkreis, Land und in Europa",
+      "source": "point:3:continents-oceans",
+      "fit": "close",
+      "types": [
+        "G3-396",
+        "G2-370"
+      ],
+      "typeStatus": {
+        "G3-396": "de",
+        "G2-370": "de"
+      },
+      "newType": "Stufenkarte: Ort, Landkreis, Land, Deutschland, Europa",
+      "differs": "G3-396 (German) covers the world; the steps Ort – Landkreis – Land – Deutschland are new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-028",
+      "grade": "3",
+      "unit": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+      "title": "Das verkehrssichere Fahrrad",
+      "source": "point:2:road-signs",
+      "fit": "close",
+      "types": [
+        "G2-360",
+        "G2-361"
+      ],
+      "typeStatus": {
+        "G2-360": "de",
+        "G2-361": "de"
+      },
+      "newType": "Das verkehrssichere Fahrrad",
+      "differs": "The sign types are German; the verkehrssichere Fahrrad (StVZO parts) is new.",
+      "published": "de yes"
+    },
+    {
+      "key": "de-su-3-029",
+      "grade": "3",
+      "unit": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+      "title": "Gefahren im Verkehr vorausdenken",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Gefahren im Verkehr vorausdenken",
+      "differs": "No existing type fits; Gefahren im Verkehr vorausdenken is new.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-030",
+      "grade": "3",
+      "unit": "Früher und heute: Zeit und Geschichte",
+      "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-625"
+      ],
+      "typeStatus": {
+        "G3-625": "en-only"
+      },
+      "newType": "Zeitleiste (eigenes Leben, 100 Jahre)",
+      "differs": "G3-625 A Double Timeline is English only.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-031",
+      "grade": "3",
+      "unit": "Früher und heute: Zeit und Geschichte",
+      "title": "Leben in der Steinzeit",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-626"
+      ],
+      "typeStatus": {
+        "G3-626": "en-only"
+      },
+      "newType": "Steinzeit und heute",
+      "differs": "G3-626 Life Then and Now is English only and US-shaped.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-032",
+      "grade": "3",
+      "unit": "Früher und heute: Zeit und Geschichte",
+      "title": "Spuren der Vergangenheit in unserem Ort",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-625",
+        "G1-656",
+        "G3-624"
+      ],
+      "typeStatus": {
+        "G2-625": "en-only",
+        "G1-656": "en-only",
+        "G3-624": "en-only"
+      },
+      "newType": "Quellenkarte (Ortsgeschichte, Sage oder Quelle)",
+      "differs": "Old photograph, old postcard and primary/secondary sources are English only and US-shaped.",
+      "published": "de no"
+    },
+    {
+      "key": "de-su-3-033",
+      "grade": "3",
+      "unit": "Früher und heute: Zeit und Geschichte",
+      "title": "Erfindungen verändern den Alltag",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Erfindungen: Bildfolge eines Alltagsgegenstands",
+      "differs": "No existing type fits; Erfindungen: Bildfolge eines Alltagsgegenstands is new.",
+      "published": "de no"
+    }
+  ]
+}

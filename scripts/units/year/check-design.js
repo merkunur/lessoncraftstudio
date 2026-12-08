@@ -22,6 +22,9 @@
  *   D9  (a band curriculum for literacy: German KMK Deutsch, Swedish Lgr22 svenska and förskoleklass F.1) every line
  *       no live lesson teaches is the standard of a lesson of some grade, or stands in a grade's notCovered with a reason
  *       (KMK lines of Klasse 4: "Klasse 4"); notCovered names only such lines
+ *   D10 (German Sachunterricht: no national standards, three Länder curricula) a new lesson cites lines of NRW, Bayern
+ *       and Sachsen in a band its Klasse may teach; every line of 1-2 is cited in Klasse 1 or 2, every line of 3-4 (3 in
+ *       Sachsen) in Klasse 3, or stands in notCovered ({ land, code, why }) with a reason
  *
  *   node scripts/units/year/check-design.js --loc=en [--subject=math] [--file=<path>] [--poison]
  */
@@ -41,6 +44,15 @@ const MATH_FRAMEWORKS = { de: ['kmk-mathematik'], sv: ['lgr22-matematik', 'lgr22
 // svenska (åk 1-3) and the language area of förskoleklass (F.1 Språk och kommunikation)
 const LITERACY_FRAMEWORKS = { de: ['kmk-deutsch'], sv: ['lgr22-svenska', 'lgr22-forskoleklass'] };
 const FRAMEWORKS_OF = (s) => (s === 'literacy' ? LITERACY_FRAMEWORKS : MATH_FRAMEWORKS);
+// (2026-12-08) German Sachunterricht has no national standards (the KMK set none, and the GDSU Perspektivrahmen is a
+// framework without an official text we can cite), so a design cites the lines of the three Länder curricula in the
+// registry: NRW (de-nw), Bayern LehrplanPLUS HSU (de-by) and Sachsen (de-sn). A new lesson names them in `cites`
+// ({ nw: [...], by: [...], sn: [...] }) and its `standard` is one of them. D10 is the coverage gate (see run()).
+const SU_LANDER = { nw: ['de-nw', 'lp-nrw-sachunterricht'], by: ['de-by', 'lpplus-hsu'], sn: ['de-sn', 'lp-sn-sachunterricht'] };
+const isSU = () => loc === 'de' && subject === 'sachunterricht';
+// the band a Klasse may cite: Klasse 1 and 2 the lines of 1-2; Klasse 3 those of 1-2 (review), 3-4 (NRW, Bayern) or 3
+// (Sachsen); a line of Klasse 4 alone is never cited
+const SU_FITS = { 1: ['1-2'], 2: ['1-2'], 3: ['1-2', '3-4', '3'] };
 // a line of förskoleklass counts for literacy only under F.1, for mathematics only under F.3 (the other areas are
 // science, art and play)
 const F_AREA = { literacy: 'F.1', math: 'F.3' };
@@ -53,7 +65,14 @@ function load() {
   // the standards of the framework by their own codes (a node's id); a domain or a cluster ("1.OA", "1.OA.A") is no
   // standard a lesson can teach. A curriculum without codes (German, Swedish): the id of a line of the curriculum, or
   // the heading of the area a live lesson already stands under.
-  const codes = loc === 'en'
+  // (Sachunterricht) the standard lines of the three Länder, below Klasse 4
+  const suLines = {};
+  if (isSU()) for (const [land, [reg, f]] of Object.entries(SU_LANDER)) {
+    const lf = readJson(path.join(C, 'curricula', reg, 'framework.json'));
+    suLines[land] = new Map(lf.nodes.filter((n) => n.f === f && n.kind === 'standard' && !/^4/.test(String(n.grade))).map((n) => [String(n.id), String(n.grade)]));
+    if (suLines[land].size < 20) throw new Error('the Sachunterricht curriculum of ' + reg + ' gave only ' + suLines[land].size + ' lines: D10 would measure nothing');
+  }
+  const codes = isSU() ? new Set(Object.values(suLines).flatMap((m) => [...m.keys()])) : loc === 'en'
     ? new Set(fw.nodes.map((n) => String(n.id)).filter((id) => /^(K|\d)\.[A-Z]+\.[A-Z]\.\d+(\.[a-z])?$/.test(id) || /^(RL|RI|RF|W|SL|L)\.(K|\d)\.\d+(\.[a-z])?$/.test(id) || /^(K|\d)-(PS|LS|ESS)\d-\d+$/.test(id) || /^(K-2|3-5)-ETS1-\d+$/.test(id) || /^D2\.(Civ|Eco|Geo|His)\.\d+\.(K-2|3-5)$/.test(id) || /^NHES\.\d+\.(2|5)\.\d+$/.test(id)))   // (2026-11-15: the English language arts codes name the strand first: RF.1.3.c; 2026-11-23: NGSS performance expectations, K-PS2-1, K-2-ETS1-1)
     : new Set([...fw.nodes.filter((n) => (FRAMEWORKS_OF(subject)[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content')).map((n) => String(n.id)), ...unitsFile.units.flatMap((u) => u.lessons.flatMap((l) => l.standards.map((x) => x.title).filter(Boolean)))]);
   if (codes.size < 50) throw new Error('the framework of ' + loc + ' gave only ' + codes.size + ' standard codes: the design cannot be checked against it');
@@ -91,7 +110,7 @@ function load() {
     if (allBand.length < 10) throw new Error('the band curriculum of ' + loc + ' literacy gave only ' + allBand.length + ' lines: D9 would measure nothing');
     bandLines = allBand.filter((id) => !taughtLine.has(id));
   }
-  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, yearWeeks: pacing.yearWeeks || 36 };
+  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, suLines, yearWeeks: pacing.yearWeeks || 36 };
 }
 
 function run(d) {
@@ -142,6 +161,17 @@ function run(d) {
         if (!(CHILDREN[loc] || CHILDREN.en).test(l.objective || '') || (l.objective || '').length < 40) fail('D3', lw + ' "' + l.title + '": the objective does not start with the children (' + (CHILDREN[loc] || CHILDREN.en).source + ') or is too short to say what they do');
         if (!d.codes.has(l.standard)) fail('D3', lw + ' "' + l.title + '": ' + l.standard + ' is no code of the framework');
         else if (loc === 'en') { const banded = /^NHES\./.test(l.standard) || /^D2\./.test(l.standard); const cg = banded ? null : (/^(K|\d)\./.exec(l.standard) || /^[A-Z]+\.(K|\d)\./.exec(l.standard) || /^(K|\d)-/.exec(l.standard)); const order = ['K', '1', '2', '3', '4', '5']; if (cg && order.indexOf(cg[1]) > order.indexOf(grade)) fail('D3', lw + ' "' + l.title + '": ' + l.standard + ' is a standard of a later grade'); if ((/\.3-5$/.test(l.standard) || /^NHES\.\d+\.5\./.test(l.standard)) && ['K', '1', '2'].includes(grade)) fail('D3', lw + ' "' + l.title + '": ' + l.standard + ' is an indicator of the grades 3-5 band'); }
+        // (Sachunterricht) every cited line is a line of that Land in a band the Klasse may teach, and the standard is
+        // one of the cited lines
+        if (isSU()) {
+          const cites = l.cites || {}; let n = 0;
+          for (const [land, ids] of Object.entries(cites)) {
+            if (!d.suLines[land]) { fail('D3', lw + ' "' + l.title + '": cites "' + land + '", which is no Land of the design (nw, by, sn)'); continue; }
+            for (const id of ids || []) { n++; const band = d.suLines[land].get(id); if (!band) fail('D3', lw + ' "' + l.title + '": ' + id + ' is no line of the ' + land + ' Sachunterricht curriculum below Klasse 4'); else if (!(SU_FITS[grade] || []).includes(band)) fail('D3', lw + ' "' + l.title + '": ' + id + ' is a line of ' + band + ', not for Klasse ' + grade); }
+          }
+          if (!n) fail('D3', lw + ' "' + l.title + '": cites no line of a Land curriculum');
+          if (!Object.values(cites).some((ids) => (ids || []).includes(l.standard))) fail('D3', lw + ' "' + l.title + '": its standard ' + l.standard + ' is none of the lines it cites');
+        }
         if (![2, 3].includes(l.days) || (grade === 'K' && l.days !== 2)) fail('D3', lw + ' "' + l.title + '": ' + l.days + ' days');
         days += [2, 3].includes(l.days) ? l.days : 2;
         if (l.tool != null && !d.tools.has(l.tool)) fail('D4', lw + ' "' + l.title + '": the site has no tool named "' + l.tool + '"');
@@ -195,6 +225,20 @@ function run(d) {
     const known = new Set(d.bandLines);
     for (const g of all) for (const x of (g.notCovered || [])) if (!known.has(x.code)) fail('D9', 'notCovered names ' + x.code + ', which is no untaught line of the band curriculum');
   }
+  // D10 (Sachunterricht): per Land, every line of 1-2 is cited by a lesson of Klasse 1 or 2, every line of 3-4 (NRW,
+  // Bayern) or 3 (Sachsen) by a lesson of Klasse 3, or the line stands in the notCovered of such a Klasse with a reason;
+  // notCovered names only lines of a Land in a band of its Klasse
+  if (isSU()) {
+    const lessonsOf = (gs) => gs.map((k) => d.design[k]).filter(Boolean).flatMap((g) => (g.units || []).flatMap((u) => u.lessons || []));
+    const named = (gs) => new Set(gs.map((k) => d.design[k]).filter(Boolean).flatMap((g) => (g.notCovered || []).filter((x) => String(x.why || '').trim().length >= 10).map((x) => x.land + ':' + x.code)));
+    const groups = [[['1', '2'], ['1-2']], [['3'], ['3-4', '3']]];
+    for (const [gs, bands] of groups) {
+      const cited = new Set(lessonsOf(gs).flatMap((l) => Object.entries(l.cites || {}).flatMap(([land, ids]) => (ids || []).map((id) => land + ':' + id))));
+      const nc = named(gs);
+      for (const [land, lines] of Object.entries(d.suLines)) for (const [id, band] of lines) if (bands.includes(band) && !cited.has(land + ':' + id) && !nc.has(land + ':' + id)) fail('D10', 'Klasse ' + gs.join('/') + ': ' + land + ' ' + id + ' (' + band + ') is cited by no lesson and is not in notCovered with a reason');
+    }
+    for (const k of ['1', '2', '3']) for (const x of ((d.design[k] || {}).notCovered || [])) { const band = d.suLines[x.land] && d.suLines[x.land].get(x.code); if (!band || !(SU_FITS[k] || []).includes(band) || (k === '3' && band === '1-2')) fail('D10', 'Klasse ' + k + ': notCovered names ' + x.land + ' ' + x.code + ', which is no line of that Land for this Klasse'); }
+  }
   return fails;
 }
 
@@ -236,7 +280,15 @@ if (process.argv.includes('--poison')) {
     ['a band line taught by no lesson and named nowhere', 'D9', (d) => { const all = gradesOf(d.design); const stds = new Set(all.flatMap((g) => g.units.flatMap((u) => u.lessons.map((l) => l.standard)))); const id = d.bandLines.find((x) => stds.has(x)); if (!id) throw new Error('no band line is a lesson standard'); for (const g of all) { for (const u of g.units) for (const l of u.lessons) if (l.standard === id) l.standard = [...d.codes].find((c) => !d.bandLines.includes(c)); g.notCovered = (g.notCovered || []).filter((x) => x.code !== id); } }],
     ['a notCovered that names no line of the band', 'D9', (d) => { const g = gradesOf(d.design)[0]; g.notCovered = (g.notCovered || []).concat([{ code: 'D.9.9.9', why: 'a line that does not exist in the band' }]); }],
   ];
-  const poisons = !AREA[subject] ? POISONS.concat(d0BandLines() ? LIT_BAND_POISONS : []) : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
+  // (Sachunterricht) no live lesson yet: the poisons of new lessons, and D10 and the Länder citations in both directions
+  const SU_POISONS = [
+    ['a Länder line cited by no lesson and named nowhere', 'D10', (d) => { for (const k of ['1', '2']) for (const u of d.design[k].units) for (const l of u.lessons) for (const [land, ids] of Object.entries(l.cites || {})) for (const id of ids) { for (const kk of ['1', '2']) { for (const u2 of d.design[kk].units) for (const l2 of u2.lessons) if (l2.cites && l2.cites[land]) l2.cites[land] = l2.cites[land].filter((x) => x !== id); d.design[kk].notCovered = (d.design[kk].notCovered || []).filter((x) => !(x.land === land && x.code === id)); } return; } throw new Error('no cited line to spoil'); }],
+    ['a notCovered that names no line of a Land', 'D10', (d) => { d.design['3'].notCovered = (d.design['3'].notCovered || []).concat([{ land: 'nw', code: 'SU.9.9.k9', why: 'a line that does not exist in the curriculum' }]); }],
+    ['a Klasse 1 lesson that cites a line of Klasse 3-4', 'D3', (d) => { const k3 = [...d.suLines.nw].find(([, b]) => b === '3-4')[0]; const l = d.design['1'].units[0].lessons[0]; l.cites = Object.assign({}, l.cites, { nw: (l.cites.nw || []).concat([k3]) }); }],
+    ['a cited line that is in no Land curriculum', 'D3', (d) => { const l = d.design['2'].units[0].lessons[0]; l.cites = Object.assign({}, l.cites, { by: (l.cites.by || []).concat(['HSU9/9.9.9.9']) }); }],
+    ['a standard that the lesson does not cite', 'D3', (d) => { const l = d.design['1'].units[0].lessons[0]; const other = [...d.suLines.sn.keys()].find((id) => !Object.values(l.cites).some((ids) => ids.includes(id)) && d.suLines.sn.get(id) === '1-2'); l.standard = other; }],
+  ];
+  const poisons = isSU() ? POISONS.slice(2).concat(SU_POISONS) : !AREA[subject] ? POISONS.concat(d0BandLines() ? LIT_BAND_POISONS : []) : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
   for (const [name, gate, spoil] of poisons) { const d = load(); spoil(d); if (!run(d).some((f) => f.startsWith(gate))) { bad++; console.log('FAIL  poison not caught by ' + gate + ': ' + name); } }
   console.log(bad ? bad + ' poison problem(s)' : 'all ' + poisons.length + ' poisons caught, the real design passes');
   process.exit(bad ? 1 : 0);

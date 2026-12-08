@@ -13,8 +13,9 @@ const M1 = require('./su-de-1-modes.js');
 const M2 = require('./su-de-1-modes-2.js');
 
 const MODES = Object.assign({}, M1.MODES, M2.MODES);
-/** the modes whose pages carry drawing slots (never published before the drawings exist) */
-const WAITS = new Set(['kreis', 'ernte', 'laub', 'frueh', 'feste', 'stellen', 'koerper']);
+/** the modes whose pages carry drawing slots (never published before the drawings exist). Empty since art batch A
+ *  (2026-12-08): kreis, ernte, laub, frueh, feste, stellen and koerper draw their page drawings (su-de-1-kit.js fig { art }) */
+const WAITS = new Set([]);
 /** the levels whose page is the same kind of page of the child's own (no closed item) */
 const TEMPLATE_LEVELS = { tag: [3], leben: [3], pflege: [3] };
 
@@ -41,7 +42,7 @@ function makeSuDe1Type({ id, slug, mode, exerciseType, i18n, printTitle }) {
         ...(out.extraPages ? { extraPages: out.extraPages } : {}),
       };
     },
-    levelSetWords(meta) { return Object.entries(meta).filter(([k]) => !['mode', 'level', 'slots'].includes(k)).flatMap(([k, v]) => [].concat(v).map((x) => k + ':' + x)); },
+    levelSetWords(meta) { return Object.entries(meta).filter(([k]) => !['mode', 'level', 'slots', 'art'].includes(k)).flatMap(([k, v]) => [].concat(v).map((x) => k + ':' + x)); },
     async verify(page) {
       return [].concat(await page.evaluate(DK.dkVerifyInPage), await page.evaluate(S.K.c3VerifyInPage), await page.evaluate(S.s1VerifyInPage));
     },

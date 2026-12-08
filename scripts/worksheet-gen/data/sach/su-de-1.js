@@ -2,13 +2,15 @@
  * data/sach/su-de-1.js — every word, sentence and fact of Batch SU-1 (German Sachunterricht Klasse 1, Daily Teaching
  * System, 2026-12-08): the banks of G1-751 … G1-768 (types/_shared/su-de-1*.js). A picture is { pic: 'theme/noun' }
  * (a COLOUR library picture opened at print size, see lcs-stage-d/stage-f/sach-de/PICTURES.md), { svg: '<name>' } (drawn
- * in code, su-de-1-art.js) or { slot: '<name>' } (a drawing that does not exist yet: the page shows a named empty frame
- * and the type is not published before the drawing is made). Every fact is one a German teacher can confirm; where a
+ * in code, su-de-1-art.js), { art: '<noun>' } (a page drawing of art batch A, 2026-12-08: the accepted, locked drawing
+ * sachunterricht/<noun> of the colour-art overlay, data/art/colour-art.json) or { slot: '<name>' } (a drawing that does not
+ * exist yet: the page shows a named empty frame and the type is not published before the drawing is made; none is left). Every fact is one a German teacher can confirm; where a
  * second answer could be defended, the item is left out and the reason is written next to the bank.
  */
 'use strict';
 const P = (pic, de) => ({ pic, de });
-const S = (slot, de) => ({ slot, de });
+const S = (slot, de) => ({ slot, de });   // (no bank names a slot since art batch A)
+const D = (art, de) => ({ art, de });
 const V = (svg, de) => ({ svg, de });
 
 /* ---------------------------------------------------------------- G1-751 Was uns die Tiere geben (de-su-1-034) */
@@ -142,7 +144,7 @@ const PFLEGE_L2 = {
 const KREIS_ESSEN = [
   [P('At the Supermarket/water', 'Wasser'), 1],
   [P('At the Supermarket/apple', 'Apfel'), 2], [P('fruits/pear', 'Birne'), 2], [P('vegetables/carrot', 'Karotte'), 2], [P('vegetables/broccoli', 'Brokkoli'), 2], [P('fruits/strawberry', 'Erdbeere'), 2],
-  [S('walnuss', 'Walnüsse'), 3], [S('linsen', 'Linsen'), 3],
+  [D('walnuesse', 'Walnüsse'), 3], [D('linsen', 'Linsen'), 3],
   [P('At the Supermarket/bread', 'Brot'), 4], [P('At the Supermarket/potato', 'Kartoffel'), 4], [P('At the Supermarket/pasta', 'Nudeln'), 4], [P('bakery/bun', 'Brötchen'), 4],
   [P('At the Supermarket/oil', 'Öl'), 5],
   // review 2026-12-08: milk is out: the DGE puts it in field 6, but a child who drinks it writes 1 (Getränke) and is right
@@ -159,23 +161,23 @@ const KREIS_FRAGEN = [
 /** the main German harvest season (Bundeszentrum für Ernährung, Saisonkalender). Left out: Himbeere (Herbsthimbeeren),
  *  Pflaume (August-September), Kartoffel (Frühkartoffeln from June), Gurke, Tomate, Mais (summer to autumn). */
 const ERNTE = {
-  fruehling: [S('spargel', 'Spargel')],
+  fruehling: [D('spargel', 'Spargel')],
   sommer: [P('fruits/strawberry', 'Erdbeere'), P('fruits/cherry', 'Kirsche')],
   herbst: [P('fruits/apple', 'Apfel'), P('fruits/pear', 'Birne'), P('vegetables/pumpkin', 'Kürbis')],
-  winter: [S('gruenkohl', 'Grünkohl')],
+  winter: [D('gruenkohl', 'Grünkohl')],
 };
 
 /* ---------------------------------------------------------------- G1-764 Laubbäume bestimmen (de-su-1-010) */
 const BAEUME = [
-  { name: 'Ahorn', blatt: P('miscellaneous/leaf', 'Ahornblatt'), frucht: S('ahornfrucht', 'Ahornfrucht') },
-  { name: 'Eiche', blatt: S('eichenblatt', 'Eichenblatt'), frucht: P('miscellaneous/acorn', 'Eichel') },
-  { name: 'Buche', blatt: S('buchenblatt', 'Buchenblatt'), frucht: S('buchecker', 'Buchecker') },
-  { name: 'Kastanie', blatt: S('kastanienblatt', 'Kastanienblatt'), frucht: S('kastanie', 'Kastanie') },
-  { name: 'Linde', blatt: S('lindenblatt', 'Lindenblatt'), frucht: S('lindenfrucht', 'Lindenfrucht') },
+  { name: 'Ahorn', blatt: P('miscellaneous/leaf', 'Ahornblatt'), frucht: D('ahornfrucht', 'Ahornfrucht') },
+  { name: 'Eiche', blatt: D('eichenblatt', 'Eichenblatt'), frucht: P('miscellaneous/acorn', 'Eichel') },
+  { name: 'Buche', blatt: D('buchenblatt', 'Buchenblatt'), frucht: D('buchecker', 'Buchecker') },
+  { name: 'Kastanie', blatt: D('kastanienblatt', 'Kastanienblatt'), frucht: D('kastanie', 'Kastanie') },
+  { name: 'Linde', blatt: D('lindenblatt', 'Lindenblatt'), frucht: D('lindenfrucht', 'Lindenfrucht') },
 ];
 
 /* ---------------------------------------------------------------- G1-765 Frühblüher bestimmen (de-su-1-027) */
-const FRUEH = [P('flowers/tulip', 'Tulpe'), P('flowers/daffodil', 'Osterglocke'), S('schneegloeckchen', 'Schneeglöckchen'), S('krokus', 'Krokus')];
+const FRUEH = [P('flowers/tulip', 'Tulpe'), P('flowers/daffodil', 'Osterglocke'), D('schneegloeckchen', 'Schneeglöckchen'), D('krokus', 'Krokus')];
 const ZWIEBEL_TEILE = ['Blüte', 'Blatt', 'Zwiebel', 'Wurzeln'];
 const FRUEH_WARUM = ['In der Zwiebel ist Nahrung für die Pflanze.', 'Die Pflanze mag Schnee.', 'Die Pflanze braucht kein Licht.'];
 
@@ -185,20 +187,22 @@ const FRUEH_WARUM = ['In der Zwiebel ist Nahrung für die Pflanze.', 'Die Pflanz
  *  Easter), Ostern (March or April). The Zuckerfest moves through the year (lunar calendar): never ordered. */
 const FESTE = [
   { id: 'erntedank', de: 'Erntedank', fig: P('thanksgivinng/harvest', 'Erntedank') },
-  { id: 'martin', de: 'Sankt Martin', fig: S('martinslaterne', 'Laterne') },
-  { id: 'nikolaus', de: 'Nikolaus', fig: S('nikolaus', 'Nikolaus') },
+  { id: 'martin', de: 'Sankt Martin', fig: D('martinslaterne', 'Laterne') },
+  { id: 'nikolaus', de: 'Nikolaus', fig: D('nikolaus', 'Nikolaus') },
   { id: 'weihnachten', de: 'Weihnachten', fig: P('tree/fir', 'Weihnachtsbaum') },
-  { id: 'fasching', de: 'Fasching', fig: S('faschingsmaske', 'Maske') },
+  { id: 'fasching', de: 'Fasching', fig: D('faschingsmaske', 'Maske') },
   { id: 'ostern', de: 'Ostern', fig: P('easter/egg', 'Osterei') },
 ];
+/** level 3: «Mein Geburtstag ist im Monat:» (the child's own festival, written, never ordered) shows the birthday cake */
+const GEBURTSTAG = D('geburtstagstorte', 'Geburtstagstorte');
 
 /* ---------------------------------------------------------------- G1-767 Sichere und gefährliche Stellen (de-su-1-006) */
 const STELLEN = [
   { id: 'zebra', de: 'am Zebrastreifen', fig: V('schritt-walk-across', 'Zebrastreifen'), sicher: true },
   { id: 'ampel', de: 'an der Ampel bei Grün', fig: V('ampel', 'Ampel'), sicher: true },
-  { id: 'autos', de: 'zwischen parkenden Autos', fig: S('parkende-autos', 'parkende Autos'), sicher: false },
-  { id: 'kurve', de: 'in einer Kurve', fig: S('kurve', 'Kurve'), sicher: false },
-  { id: 'einfahrt', de: 'an einer Einfahrt', fig: S('einfahrt', 'Einfahrt'), sicher: false },
+  { id: 'autos', de: 'zwischen parkenden Autos', fig: D('zwischen-parkenden-autos', 'parkende Autos'), sicher: false },
+  { id: 'kurve', de: 'in einer Kurve', fig: D('kurve', 'Kurve'), sicher: false },
+  { id: 'einfahrt', de: 'an einer Einfahrt', fig: D('einfahrt', 'Einfahrt'), sicher: false },
 ];
 const SCHRITTE = [
   { id: 'stop-kerb', de: 'am Bordstein stehen bleiben' }, { id: 'look-left', de: 'nach links schauen' },
@@ -210,17 +214,17 @@ const SCHRITTE = [
 // «warnt» rather than «ist wütend»: a hissing cat or a growling dog may be angry OR afraid; both are warning, so «warnt» is the one right answer
 const GEFUEHLE = ['freut sich', 'warnt', 'hat Angst'];
 const KOERPER = [
-  { tier: 'Hund', slot: 'hund-wedelt', de: 'Der Hund wedelt mit dem Schwanz und will spielen.', g: 0 },
-  { tier: 'Hund', slot: 'hund-knurrt', de: 'Der Hund knurrt und zeigt die Zähne.', g: 1 },
-  { tier: 'Hund', slot: 'hund-angst', de: 'Der Hund zieht den Schwanz ein.', g: 2 },
-  { tier: 'Katze', slot: 'katze-schnurrt', de: 'Die Katze schnurrt.', g: 0 },
-  { tier: 'Katze', slot: 'katze-faucht', de: 'Die Katze faucht.', g: 1 },
+  { tier: 'Hund', art: 'hund-freut-sich', de: 'Der Hund wedelt mit dem Schwanz und will spielen.', g: 0 },
+  { tier: 'Hund', art: 'hund-knurrt', de: 'Der Hund knurrt und zeigt die Zähne.', g: 1 },
+  { tier: 'Hund', art: 'hund-hat-angst', de: 'Der Hund zieht den Schwanz ein.', g: 2 },
+  { tier: 'Katze', art: 'katze-schnurrt', de: 'Die Katze schnurrt.', g: 0 },
+  { tier: 'Katze', art: 'katze-faucht', de: 'Die Katze faucht.', g: 1 },
   // not «macht einen Buckel»: that is fear AND threat at once (two right answers)
-  { tier: 'Katze', slot: 'katze-duckt', de: 'Die Katze duckt sich und legt die Ohren an.', g: 2 },
+  { tier: 'Katze', art: 'katze-hat-angst', de: 'Die Katze duckt sich und legt die Ohren an.', g: 2 },
 ];
 const TIER_REGELN = [
   ['Ein Hund knurrt. Ich gehe langsam weg.', true], ['Eine Katze faucht. Ich streichle sie.', false],
   ['Ich frage, bevor ich einen fremden Hund streichle.', true], ['Ein Hund frisst. Ich nehme ihm das Futter weg.', false],
 ];
 
-module.exports = { TIERE, GABEN, GIBT_L1, GIBT_L2, KETTEN, KAI, ZAHN_GUT, ZAHN_SCHLECHT, ZAHN_SAETZE, WINTER, BAUMTEILE, LAUB_NADEL, TAG, LEBEN, WAHR_L1, WAHR_L2, SICHTBAR, SICHT_SAETZE, ZEICHEN, KRESSE, KRESSE_ERGEBNIS, PFLEGE_L1, PFLEGE_L2, KREIS_ESSEN, KREIS_FRAGEN, ERNTE, BAEUME, FRUEH, ZWIEBEL_TEILE, FRUEH_WARUM, FESTE, STELLEN, SCHRITTE, GEFUEHLE, KOERPER, TIER_REGELN };
+module.exports = { TIERE, GABEN, GIBT_L1, GIBT_L2, KETTEN, KAI, ZAHN_GUT, ZAHN_SCHLECHT, ZAHN_SAETZE, WINTER, BAUMTEILE, LAUB_NADEL, TAG, LEBEN, WAHR_L1, WAHR_L2, SICHTBAR, SICHT_SAETZE, ZEICHEN, KRESSE, KRESSE_ERGEBNIS, PFLEGE_L1, PFLEGE_L2, KREIS_ESSEN, KREIS_FRAGEN, ERNTE, BAEUME, FRUEH, ZWIEBEL_TEILE, FRUEH_WARUM, FESTE, GEBURTSTAG, STELLEN, SCHRITTE, GEFUEHLE, KOERPER, TIER_REGELN };

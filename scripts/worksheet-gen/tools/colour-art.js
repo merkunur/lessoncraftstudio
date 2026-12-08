@@ -24,6 +24,14 @@
  *        box) and writes data/art/colour-art.json; `review` and `since` of an entry already there are kept (the native read
  *        fills `review`; never written here). A stale overlay silhouette is removed (image-cache/silhouette.js cuts it again
  *        from the overlay render).
+ *   node scripts/worksheet-gen/tools/colour-art.js source --page=<dir> --theme=<name> --row="<what the drawings are for>"
+ *        (2026-12-08) PAGE DRAWINGS: drawings a page type draws by name (the German Sachunterricht pages, art batch A), never a
+ *        library picture. Copies every <dir>/<theme>__<noun>.svg to art-src/colour/<theme>/<noun>.svg and lists it as accepted
+ *        { kind: "new", vocabKey: null, page: true, row, accepted }. <theme> must NOT be a library theme (so no word-based
+ *        maker, no picture rule and no theme listing can ever offer the drawing: image-cache/resolve.js only ever adds
+ *        overlay nouns to themes the library has). install renders them like the others (framed on the colour themes'
+ *        median) with `page: true` in their colour-art.json entry; a page reaches one only through lib/colour-art.js
+ *        pageArtUri(theme, noun).
  *   node scripts/worksheet-gen/tools/colour-art.js status
  */
 'use strict';
@@ -50,6 +58,7 @@ const rawManifest = () => JSON.parse(fs.readFileSync(path.join(CACHE, 'manifest.
 
 // ── source ───────────────────────────────────────────────────────────────────────────────────────────────────────────────
 function source() {
+  if (arg('page')) return sourcePage();
   const from = arg('from') || 'C:/Users/rkgen/lcs-stage-d/stage-f/livefix-1130/r10';
   const R = require('../image-cache/resolve.js');
   const raw = rawManifest().themes;
@@ -108,6 +117,38 @@ function source() {
   if (tally.bad.length) { console.log('  REFUSED:\n    ' + tally.bad.join('\n    ')); process.exitCode = 1; }
 }
 
+/** source --page=<dir> --theme=<name> --row=<note>: page drawings (never library pictures; see the head of this file) */
+function sourcePage() {
+  const dir = arg('page'), theme = arg('theme'), row = arg('row');
+  if (!theme || !row) throw new Error('source --page needs --theme=<name> and --row="<what the drawings are for>"');
+  if (!/^[a-z0-9-]+$/.test(theme)) throw new Error('a page-drawing theme is lower case letters, digits and hyphens: ' + theme);
+  const raw = rawManifest().themes;
+  if (Object.keys(raw).some((t) => t.toLowerCase() === theme)) throw new Error(theme + ' is a library theme: page drawings never join one');
+  if (isBw(theme)) throw new Error('page drawings are colour drawings');
+  const files = fs.readdirSync(dir).filter((f) => f.startsWith(theme + '__') && f.endsWith('.svg')).sort();
+  if (!files.length) throw new Error('no ' + theme + '__<noun>.svg in ' + dir);
+  const acc = readJson(ACCEPTED('colour'), { files: {} }), lock = readJson(LOCK('colour'), { files: {} });
+  const t = { copied: 0, same: 0, locked: [], bad: [] };
+  for (const f of files) {
+    const noun = f.slice(theme.length + 2, -4), key = theme + '/' + noun;
+    if (!/^[a-z0-9-]+$/.test(noun)) { t.bad.push(key + ': a noun is lower case letters, digits and hyphens'); continue; }
+    const prev = acc.files[key];
+    if (prev && !prev.page) { t.bad.push(key + ': accepted already as a library drawing'); continue; }
+    const dst = path.join(SRC('colour'), theme, noun + '.svg'), buf = fs.readFileSync(path.join(dir, f));
+    if (fs.existsSync(dst)) {
+      if (sha1f(dst) === sha1(buf)) t.same++;
+      else if (lock.files[key]) { t.locked.push(key); continue; }
+      else { fs.chmodSync(dst, 0o644); fs.writeFileSync(dst, buf); t.copied++; }
+    } else { fs.mkdirSync(path.dirname(dst), { recursive: true }); fs.writeFileSync(dst, buf); t.copied++; }
+    acc.files[key] = { kind: 'new', vocabKey: null, page: true, row, accepted: (prev && prev.accepted) || today() };
+  }
+  const sorted = Object.fromEntries(Object.entries(acc.files).sort(([a], [b]) => a.localeCompare(b)));
+  fs.writeFileSync(ACCEPTED('colour'), JSON.stringify(Object.assign({}, acc, { count: Object.keys(sorted).length, files: sorted }), null, 1) + '\n');
+  console.log(`source --page: ${t.copied} copied, ${t.same} already there; ${theme}: ${files.length} page drawings accepted; colour accepted ${Object.keys(sorted).length}`);
+  if (t.locked.length) console.log('  CHANGED but locked (left as locked): ' + t.locked.join(', '));
+  if (t.bad.length) { console.log('  REFUSED:\n    ' + t.bad.join('\n    ')); process.exitCode = 1; }
+}
+
 // ── install ──────────────────────────────────────────────────────────────────────────────────────────────────────────────
 const sharp = () => require('sharp');
 const CLEAR = { r: 0, g: 0, b: 0, alpha: 0 };
@@ -124,7 +165,7 @@ async function frameOf(theme, raw, overlayKeys, tag) {
   const ck = theme + '|' + (tag || '');
   if (_frame.has(ck)) return _frame.get(ck);
   const pick = (t) => Object.keys(raw[t].nouns).sort().filter((n) => !overlayKeys.has(t + '/' + n) && !raw[t].nouns[n].fl).map((n) => [t, n]);
-  let sample = pick(theme).slice(0, 20);
+  let sample = raw[theme] ? pick(theme).slice(0, 20) : [];   // (a page drawing's theme is no library theme: the colour themes' median)
   let scope = 'theme';
   if (sample.length < 12) {
     scope = isBw(theme) ? 'black-and-white themes' : 'colour themes';
@@ -210,9 +251,12 @@ async function install() {
     if (!fs.existsSync(svgF)) { faults.push(key + ': the locked drawing is missing'); continue; }
     const svg = fs.readFileSync(svgF);
     if (sha1(svg) !== want) { faults.push(key + ': the drawing differs from its lock (art-guard --set=' + set + ')'); continue; }
-    if (!raw[theme]) { faults.push(key + ': no library theme'); continue; }
+    // (2026-12-08) a page drawing (source --page): never a library theme, never a word; framed on the colour themes
+    const page = !!meta.page;
+    if (page && (raw[theme] || set !== 'colour' || meta.kind !== 'new' || meta.vocabKey != null)) { faults.push(key + ': a page drawing must be a new colour drawing without a word, in a theme the library lacks'); continue; }
+    if (!page && !raw[theme]) { faults.push(key + ': no library theme'); continue; }
     if (isBw(theme) !== (set === 'bw')) { faults.push(key + ': a ' + set + ' drawing in a ' + (isBw(theme) ? 'black-and-white' : 'colour') + ' theme'); continue; }
-    const lib = raw[theme].nouns[noun];
+    const lib = page ? null : raw[theme].nouns[noun];
     const kind = meta.kind || (lib ? 'redraw' : 'new');
     if ((kind === 'redraw') !== !!lib) { faults.push(key + ': ' + kind + ' but the library ' + (lib ? 'has' : 'lacks') + ' the noun'); continue; }
     const file = lib ? lib.files[0] : noun + '@3x.webp';
@@ -257,7 +301,7 @@ async function install() {
     const prev = entries[key] || {};
     const restores = retired.has(key.toLowerCase()) ? 'retired' : (wrong[theme] || []).includes(noun) ? 'wrong' : undefined;
     entries[key] = {
-      kind, vocabKey, set, file, ...(restores ? { restores } : {}), svgSha1: want,
+      kind, vocabKey, set, file, ...(page ? { page: true } : {}), ...(restores ? { restores } : {}), svgSha1: want,
       render: { '3x': sha1f(f3), 512: sha1f(f5) },
       frame: { long: fr.long, cx: fr.cx, cy: fr.cy, n: fr.n, scope: fr.scope },
       derived: { extent: m.extent, masks: m.masks, ink: m.ink },
@@ -296,7 +340,7 @@ if (require.main === module) {
     if (cmd === 'source') source();
     else if (cmd === 'install') await install();
     else if (cmd === 'status') status();
-    else { console.log('usage: colour-art.js source [--from=D] [--queue=Y] | install [--only=k1,k2] | status'); process.exitCode = 2; }
+    else { console.log('usage: colour-art.js source [--from=D] [--queue=Y] | source --page=D --theme=T --row=R | install [--only=k1,k2] | status'); process.exitCode = 2; }
   })().catch((e) => { console.error('colour-art: ' + (e.stack || e.message)); process.exit(1); });
 }
 module.exports = { isBw, inkBox, frameOf, render3x, measure };

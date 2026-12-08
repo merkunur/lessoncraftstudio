@@ -190,6 +190,21 @@ function overlayFile(theme, noun, full) {
   if (!e) return null;
   return path.join(OVERLAY, full ? 'themes' : 'themes-512', theme, e.file);
 }
+/**
+ * (2026-12-08, art batch A) the file href of a PAGE drawing's 512 overlay render (full: the 1536 px one): a drawing a page
+ * type draws by name (tools/colour-art.js source --page; entry page: true, kind new, no word, a theme the library lacks).
+ * A page shows it as it shows a library picture (image-cache/resolve.js fileUri). Never a noun of a library theme, so no
+ * maker, picture rule or theme listing reaches it. Node only (the makers do not build these pages).
+ */
+function pageArtUri(theme, noun, full) {
+  const e = entry(theme, noun);
+  if (!e || !e.page || !e.file) throw new Error(`colour-art: ${theme}/${noun} is not an installed page drawing (tools/colour-art.js source --page, art-guard.js --set=colour --lock, colour-art.js install)`);
+  if (platform.kind !== 'node') throw new Error('colour-art: page drawings are drawn in Node only (' + theme + '/' + noun + ')');
+  const f = path.join(OVERLAY, full ? 'themes' : 'themes-512', theme, e.file);
+  if (!platform.exists(f)) throw new Error(`colour-art: the overlay render of ${theme}/${noun} is missing (tools/colour-art.js install --only=${theme}/${noun})`);
+  return platform.fileHref(f);
+}
+
 /** the measured extent / masks / ink box of an overlay drawing (what tools/build-art-extents, build-picture-masks and
  *  hm-ink-boxes would measure on the overlay render), or null */
 const derived = (theme, noun) => { const e = entry(theme, noun); return (e && e.derived) || null; };
@@ -211,5 +226,5 @@ function reset() { _data = undefined; _lc = null; _anyReview = false; _byVk = nu
 module.exports = {
   FILE, OVERLAY, PRINTED, rolesOfType, wordWhy, WORD_GROUPS, B2_PICTURE_FAULTS,
   data, entries, entry, on, reviewed, overlayKeys, withPage, wrap, ctxNow, ctxKey,
-  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, derived, readKeys, reset,
+  redrawn, keysOfVk, anyRedrawnKey, redrawnKey, gated, unread, liftNamed, overlayFile, pageArtUri, derived, readKeys, reset,
 };

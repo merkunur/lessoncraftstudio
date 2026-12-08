@@ -7,11 +7,16 @@
  *
  * Klasse 1: words 18 px, sentences 17 px, tick boxes 26 px, pictures 52 px or more; a drawing that does not exist yet is a
  * red dashed frame "Zeichnung folgt: <Wort>" stamped data-s1-slot (the gate lists every slot; a page with a slot is never
- * published).
+ * published). A PAGE DRAWING ({ art: '<noun>' }, art batch A 2026-12-08) is an accepted, locked drawing of the overlay
+ * (data/art/colour-art.json "sachunterricht/<noun>", page: true; tools/colour-art.js source --page / install): the page
+ * shows its 512 overlay render as a library picture is shown (lib/colour-art.js pageArtUri), stamped data-s1-art.
  */
 'use strict';
 const K = require('./lit-de-3c-kit.js');
 const A = require('./su-de-1-art.js');
+const CA = require('../../lib/colour-art.js');
+/** the overlay theme of the page drawings of this batch (art batch A) */
+const ART_THEME = 'sachunterricht';
 
 const { T, W, esc } = K;
 const CSS = K.CSS + `
@@ -32,14 +37,18 @@ const SVG = {
   'schritt-look-left-again': (s) => A.step('look-left-again', s),
   ampel: (s) => A.ampel(Math.round(s * 0.3)),
 };
-/** a figure of a bank: a library picture, a drawing in code or a slot for a drawing that does not exist yet */
+/** a page drawing: the installed overlay render, shown like a library picture (K.pic) */
+const artImg = (noun, size) => `<div data-dk-box style="line-height:0;flex-shrink:0"><img class="ws-icon" src="${CA.pageArtUri(ART_THEME, noun)}" alt="" data-s1-art="${esc(noun)}" style="width:${size}px;height:${size}px;display:block;object-fit:contain;flex-shrink:0"></div>`;
+/** a figure of a bank: a library picture, a page drawing, a drawing in code or a slot for a drawing that does not exist yet */
 function fig(f, size, attrs = '') {
   if (f.pic) return K.picBox(f.pic, size);
+  if (f.art) return artImg(f.art, size);
   if (f.slot) return `<div class="s1-slot" data-dk-box data-s1-slot="${esc(f.slot)}"${attrs ? ' ' + attrs : ''} lang="de" style="width:${size}px;height:${size}px;font-size:${size < 80 ? 9 : size < 110 ? 10 : 11}px;line-height:1.15;overflow-wrap:anywhere;hyphens:auto">Zeichnung folgt: ${esc(f.de)}</div>`;
   if (f.svg) return `<div data-dk-box style="line-height:0;flex-shrink:0;width:${size}px;height:${size}px;display:flex;align-items:center;justify-content:center">${SVG[f.svg](size)}</div>`;
   throw new Error('su-de-1: a figure without pic, slot or svg');
 }
 const slotsOf = (list) => list.filter((f) => f && f.slot).map((f) => f.slot);
+const artsOf = (list) => list.filter((f) => f && f.art).map((f) => f.art);
 const word = (s, style = '') => `<span class="s1-word" data-dk-box${style ? ` style="${style}"` : ''}>${esc(s)}</span>`;
 const sent = (s, w, attrs = '') => K.wrap(esc(s), w, 17, 22, attrs);
 /** a bare tick box that is one option of a closed item */
@@ -134,6 +143,9 @@ function s1VerifyInPage() {
   R.querySelectorAll('.s1-word, .s1-sent, .c3-optw').forEach((e) => { if (parseFloat(getComputedStyle(e).fontSize) < 14) f.push('a word below 14 px'); });
   R.querySelectorAll('.c3-opt svg').forEach((s) => { if (rect(s).width < 22) f.push('a tick box below 22 px'); });
   R.querySelectorAll('[data-s1-num]').forEach((s) => { if (rect(s).width < 30) f.push('a number box below 30 px'); });
+  // a page drawing: loaded and Klasse-1 size (the 48 px floor above holds for it too); a slot left on a page is a drawing missing
+  R.querySelectorAll('img[data-s1-art]').forEach((im) => { if (!im.complete || !im.naturalWidth) f.push(`a drawing did not load (${im.dataset.s1Art})`); });
+  R.querySelectorAll('[data-s1-slot]').forEach((s) => f.push(`a drawing slot is still a placeholder (${s.dataset.s1Slot || '?'})`));
   R.querySelectorAll('[data-s1-slot]').forEach((s) => { if (!s.dataset.s1Slot || !/Zeichnung folgt/.test(s.textContent)) f.push('a drawing slot without its name'); if (s.scrollHeight > s.clientHeight + 1 || s.scrollWidth > s.clientWidth + 1) f.push(`a slot text does not fit (${s.dataset.s1Slot})`); });
   R.querySelectorAll('svg[data-s1-icon]').forEach((s) => { let b; try { b = s.getBBox(); } catch (e) { return; } const vb = (s.getAttribute('viewBox') || '').split(/\s+/).map(Number); const [x0, y0, w, h] = vb.length === 4 ? vb : [0, 0, +s.getAttribute('width'), +s.getAttribute('height')]; if (b.width && (b.x < x0 - 2 || b.y < y0 - 2 || b.x + b.width > x0 + w + 2 || b.y + b.height > y0 + h + 2)) f.push(`a drawing runs out of its frame (${s.getAttribute('data-s1-icon')})`); });
   // every row of a sort table has exactly one tick box per column
@@ -141,7 +153,7 @@ function s1VerifyInPage() {
   return f;
 }
 
-module.exports = { startPage, validPerms, K, A, CSS, SVG, fig, slotsOf, word, sent, tickOpt, numBox, sortTable, matchBoard, orderCards, tfRows, part, mix, s1VerifyInPage, W, T, esc };
+module.exports = { startPage, validPerms, K, A, CSS, SVG, ART_THEME, fig, slotsOf, artsOf, word, sent, tickOpt, numBox, sortTable, matchBoard, orderCards, tfRows, part, mix, s1VerifyInPage, W, T, esc };
 SVG.z350 = (s) => A.sign('z350', Math.round(s * 0.7));
 SVG.z136 = (s) => A.sign('z136', Math.round(s * 0.7));
 SVG.z239 = (s) => A.sign('z239', Math.round(s * 0.7));

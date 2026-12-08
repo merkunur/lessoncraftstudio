@@ -84,6 +84,7 @@ export const INTERACTIVE_LEVEL_SET_TYPES: ReadonlySet<string> = new Set<string>(
 // Stage F-3 batch DE-3c: German Klasse 3 Deutsch pages (yfh), print only
 // German Sachunterricht SU-1 (Klasse 1), PDF only
 // German Sachunterricht SU-2 (Klasse 2), PDF only
+// German Sachunterricht SU-1 (Klasse 1), PDF only
 export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly string[]>> = {
   feelings: ['k331', 'k332', 'k708', 'k709', 'k710', 'g1649', 'g3609', 'g3610', 'k712', 'k713', 'k720', 'k721', 'g1653', 'g1654', 'g1665', 'g1669', 'g3612', 'g3613', 'g3629', 'g1679', 'g1732', 'k735', 'k740', 'g2655', 'g2657', 'g2658', 'g2659', 'g3679', 'g3688', 'g3692'],   // k331 how YOU would feel (an opinion: no face is the one right answer, 2026-11-30), g3612 civic virtues, g3613 our class constitution, g3629 deciding together (Grade 3 social studies, batch S3, 2026-11-25); k712, k713, k720, k721: Kindergarten social studies pages, g1653, g1654, g1665, g1669: Grade 1 (batch S1), print only (Stage D-5, 2026-11-24); k708-k710: Kindergarten health pages, print only (Stage D-5 batch K2, 2026-11-23); g3609-g3610: Grade 3 health pages, print only (batch 3, 2026-11-24)
   opposites: ['g1336'],   // Pair Up: sorting words into written pairs (Level Set 2026-09-28)
@@ -130,5 +131,5 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   rounding: ['g3648'],   // Stage E-2 SV (2026-11-26): k727, g1676, g1677, g2637, g3647-g3652 (Swedish Year pages; PDF only)
   'sound-boxes': ['g1723', 'k729', 'k732'],   // Stage F-3 SV-A (yfb, 2026-11-29): Swedish F and åk 1 svenska Level Set, print only
   articles: ['g2639'],   // Stage F-3 DE-2a (yfd, 2026-11-30): German Klasse 2 Deutsch Level Set, print only
-  calendar: ['g1755'],   // German Sachunterricht SU-1 (Klasse 1), PDF only
+  calendar: ['g1755', 'g1766'],   // German Sachunterricht SU-1 (Klasse 1), PDF only
 };

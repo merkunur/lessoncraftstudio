@@ -8,12 +8,15 @@
  * Sections:
  *   1  registry  18 types, German only, title <= 70, an en + de instruction per level, three different levels,
  *                American spelling in English, levelSetWords, the copies of a level differ
- *   2  bank      every library picture exists, is colour and not refused; a drawing slot only in the modes that wait
- *                for drawings; every fact of the bank against the GATE'S OWN fact table (DGE circle, winter groups,
+ *   2  bank      every library picture exists, is colour and not refused; no drawing slot is left (art batch A,
+ *                2026-12-08: every page drawing { art } is an installed, locked drawing sachunterricht/<noun> of the
+ *                colour-art overlay whose render on disk is the one installed, and shows what the GATE'S OWN table says
+ *                it shows: its word, the body language of its sentence, a safe or dangerous place); every fact of the bank against the GATE'S OWN fact table (DGE circle, winter groups,
  *                harvest seasons, body language, KAI, sichtbar …), written here and not read from the bank
  *   3  pages     SEEDS pages a level: every item has a key; an item with options has ONE right option and it is the
  *                key; every key against what the gate reads off the page (the word, the picture, the drawing, the
  *                tree's pointers, the pot's setup) and its own fact table; an order is a permutation; slots listed;
+ *                a page drawing shows the installed overlay render; no slot; meta.art is the page's drawings;
  *                no placeholder, no French quotation marks, no space before punctuation, a teacher's page
  *   4  tells     over all SEEDS pages of a level: the right option's place, a column ticked "always", the first
  *                row's key, a match line or an order card that sits straight across; threshold
@@ -53,7 +56,28 @@ const MODE = {
   'G1-758': 'sichtbar', 'G1-759': 'schulweg', 'G1-760': 'kresse', 'G1-761': 'pflege', 'G1-762': 'kreis', 'G1-763': 'ernte',
   'G1-764': 'laub', 'G1-765': 'frueh', 'G1-766': 'feste', 'G1-767': 'stellen', 'G1-768': 'koerper',
 };
-const WAITS = new Set(['kreis', 'ernte', 'laub', 'frueh', 'feste', 'stellen', 'koerper']);
+// (art batch A, 2026-12-08: no mode waits for drawings any more; a slot on any page is a drawing missing)
+const WAITS = new Set([]);
+/** the modes that draw page drawings (art batch A) */
+const ART_MODES = new Set(['kreis', 'ernte', 'laub', 'frueh', 'feste', 'stellen', 'koerper']);
+const CA = require(path.join(WG, 'lib', 'colour-art.js'));
+const ART_THEME = 'sachunterricht';
+const sha1f = (f) => crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex');
+const ART_LOCK = JSON.parse(fs.readFileSync(path.join(WG, '..', '..', 'docs', 'makers', 'art-lock-colour.json'), 'utf8'));
+/** the faults of one page drawing token: installed as a page drawing, locked, its 512 render on disk the one installed */
+const _artOk = new Map();
+function artFaults(noun) {
+  if (_artOk.has(noun)) return _artOk.get(noun);
+  const f = [], key = ART_THEME + '/' + noun, e = CA.entry(ART_THEME, noun);
+  if (!e || !e.page || e.kind !== 'new' || e.vocabKey != null) f.push(`the drawing ${key} is not an installed page drawing`);
+  else {
+    if (ART_LOCK.files[key] !== e.svgSha1) f.push(`the drawing ${key} is not the locked one`);
+    const r = path.join(CA.OVERLAY, 'themes-512', ART_THEME, e.file);
+    if (!fs.existsSync(r) || sha1f(r) !== e.render['512']) f.push(`the render of ${key} is not the one installed`);
+  }
+  _artOk.set(noun, f);
+  return f;
+}
 const IDS = Object.keys(MODE).filter((id) => !ONLY.length || ONLY.includes(id));
 /** pages of the child's own (no closed item): one page is the whole level */
 const TEMPLATE = { 'tag 3': 1, 'leben 3': 1, 'pflege 3': 1, 'kresse 3': 6 };
@@ -129,6 +153,11 @@ const F = {
   // links, rechts, noch einmal links (German Verkehrserziehung; review 2026-12-08)
   step: { 'am Bordstein stehen bleiben': 1, 'nach links schauen': 2, 'nach rechts schauen': 3, 'noch einmal nach links schauen': 4, 'zügig hinübergehen': 5 },
   stepIcon: { 'schritt-stop-kerb': 'am Bordstein stehen bleiben', 'schritt-look-left': 'nach links schauen', 'schritt-look-right': 'nach rechts schauen', 'schritt-look-left-again': 'noch einmal nach links schauen', 'schritt-walk-across': 'zügig hinübergehen' },
+  // what each page drawing shows (opened one by one 2026-12-08; never read from the bank)
+  art: { walnuesse: 'Walnüsse', linsen: 'Linsen', spargel: 'Spargel', gruenkohl: 'Grünkohl', ahornfrucht: 'Ahornfrucht', eichenblatt: 'Eichenblatt', buchenblatt: 'Buchenblatt', buchecker: 'Buchecker', kastanienblatt: 'Kastanienblatt', kastanie: 'Kastanie', lindenblatt: 'Lindenblatt', lindenfrucht: 'Lindenfrucht', schneegloeckchen: 'Schneeglöckchen', krokus: 'Krokus', martinslaterne: 'Laterne', nikolaus: 'Nikolaus', faschingsmaske: 'Maske', geburtstagstorte: 'Geburtstagstorte', 'zwischen-parkenden-autos': 'parkende Autos', kurve: 'Kurve', einfahrt: 'Einfahrt' },
+  bodyArt: { 'hund-freut-sich': 'freut sich', 'katze-schnurrt': 'freut sich', 'hund-knurrt': 'warnt', 'katze-faucht': 'warnt', 'hund-hat-angst': 'hat Angst', 'katze-hat-angst': 'hat Angst' },
+  bodyTier: { 'hund-freut-sich': 'Hund', 'hund-knurrt': 'Hund', 'hund-hat-angst': 'Hund', 'katze-schnurrt': 'Katze', 'katze-faucht': 'Katze', 'katze-hat-angst': 'Katze' },
+  placeArt: { 'zwischen-parkenden-autos': 'gefährlich', kurve: 'gefährlich', einfahrt: 'gefährlich', 'schritt-walk-across': 'sicher', ampel: 'sicher' },
   body: [[/wedelt.*spielen/, 'freut sich'], [/schnurrt/, 'freut sich'], [/knurrt/, 'warnt'], [/faucht/, 'warnt'], [/zieht den Schwanz ein/, 'hat Angst'], [/duckt sich/, 'hat Angst']],
   bodyRule: [[/knurrt\. Ich gehe langsam weg/, 'richtig'], [/faucht\. Ich streichle sie/, 'falsch'], [/frage, bevor ich/, 'richtig'], [/nehme ihm das Futter weg/, 'falsch']],
 };
@@ -146,12 +175,13 @@ const REFUSAL_OK = {
 };
 function bankFaults(B) {
   const f = [];
-  const pics = [], slots = [];
+  const pics = [], slots = [], arts = [];
   const walk = (x, where) => {
     if (!x || typeof x !== 'object') return;
     if (Array.isArray(x)) { x.forEach((y) => walk(y, where)); return; }
     if (typeof x.pic === 'string') pics.push([x.pic, where]);
     if (typeof x.slot === 'string') slots.push([x.slot, where]);
+    if (typeof x.art === 'string') arts.push([x.art, where, x.de]);
     for (const v of Object.values(x)) walk(v, where);
   };
   for (const [k, v] of Object.entries(B)) walk(v, k);
@@ -161,8 +191,20 @@ function bankFaults(B) {
     if (/ (bw|sw)( \d+)?$/i.test(theme)) f.push(`${where}: ${p} is a black-and-white picture`);
     if (PICTURE_REFUSALS.has(theme + '|' + noun) && !REFUSAL_OK[p]) f.push(`${where}: ${p} is a refused picture`);
   }
-  const SLOT_BANKS = new Set(['KREIS_ESSEN', 'ERNTE', 'BAEUME', 'FRUEH', 'FESTE', 'STELLEN', 'KOERPER']);
-  for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is in a bank of a page that does not wait for drawings`);
+  const SLOT_BANKS = new Set([...WAITS]);
+  for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is still a placeholder (a page that does not wait for drawings)`);
+  const ART_BANKS = new Set(['KREIS_ESSEN', 'ERNTE', 'BAEUME', 'FRUEH', 'FESTE', 'GEBURTSTAG', 'STELLEN', 'KOERPER']);
+  for (const [a, where, de] of arts) {
+    if (!ART_BANKS.has(where)) f.push(`${where}: the page drawing ${a} is in a bank of a page that draws none`);
+    artFaults(a).forEach((x) => f.push(`${where}: ${x}`));
+    if (where === 'KOERPER') continue;   // the rows below: the sentence and the feeling
+    if (F.art[a] !== de) f.push(`${where}: the drawing ${a} is named «${de}», the gate reads «${F.art[a]}»`);
+  }
+  for (const k of B.KOERPER) {
+    if (F.bodyArt[k.art] !== byRule(F.body, k.de)) f.push(`KOERPER: the drawing ${k.art} shows «${F.bodyArt[k.art]}», its sentence «${k.de}» says «${byRule(F.body, k.de)}»`);
+    if (F.bodyTier[k.art] !== k.tier) f.push(`KOERPER: the drawing ${k.art} is not a ${k.tier}`);
+  }
+  for (const x of B.STELLEN) { const tk = x.fig.art || x.fig.svg; if (F.placeArt[tk] !== (x.sicher ? 'sicher' : 'gefährlich')) f.push(`STELLEN: the drawing ${tk} shows a ${F.placeArt[tk]} place, keyed ${x.sicher ? 'sicher' : 'gefährlich'}`); }
   // facts
   for (const [t, g] of B.GIBT_L1) if (F.gives[B.TIERE[t].pic] !== B.GABEN[g].de) f.push(`GIBT_L1: ${B.TIERE[t].de} gives ${B.GABEN[g].de}, the gate reads ${F.gives[B.TIERE[t].pic]}`);
   for (const g of B.GIBT_L2.dairy) if (F.from[B.GABEN[g].de] !== 'Kuh') f.push(`GIBT_L2: ${B.GABEN[g].de} is not from the cow`);
@@ -195,9 +237,9 @@ function bankFaults(B) {
   for (const [q, o, r] of B.KREIS_FRAGEN) if (byRule(F.dgeQ, q) !== o[r]) f.push(`KREIS_FRAGEN: «${q}» is keyed ${o[r]}, the gate reads ${byRule(F.dgeQ, q)}`);
   const seasonOf = { fruehling: 'Frühling', sommer: 'Sommer', herbst: 'Herbst', winter: 'Winter' };
   for (const [s, arr] of Object.entries(B.ERNTE)) for (const p of arr) if (F.harvest[p.de] !== seasonOf[s]) f.push(`ERNTE: ${p.de} is keyed ${seasonOf[s]}, the gate reads ${F.harvest[p.de]}`);
-  for (const t of B.BAEUME) { const tok = t.blatt.pic || t.blatt.slot; if (F.leaf[tok] !== t.name) f.push(`BAEUME: the leaf ${tok} is keyed ${t.name}, the gate reads ${F.leaf[tok]}`); if (F.fruitOf[t.name] !== t.frucht.de) f.push(`BAEUME: ${t.name} bears ${t.frucht.de}, the gate reads ${F.fruitOf[t.name]}`); if (F.fruitTok[t.frucht.de] !== (t.frucht.pic || t.frucht.slot)) f.push(`BAEUME: the fruit ${t.frucht.de} is drawn as ${t.frucht.pic || t.frucht.slot}`); }
-  for (const fl of B.FRUEH) if (F.flower[fl.pic || fl.slot] !== fl.de) f.push(`FRUEH: ${fl.pic || fl.slot} is named ${fl.de}, the gate reads ${F.flower[fl.pic || fl.slot]}`);
-  B.FESTE.forEach((x, i) => { if (F.fest[x.fig.pic || x.fig.slot] !== x.de) f.push(`FESTE: ${x.fig.pic || x.fig.slot} is named ${x.de}, the gate reads ${F.fest[x.fig.pic || x.fig.slot]}`); if (F.festRank[x.de] !== i + 1) f.push(`FESTE: ${x.de} is place ${i + 1} in the school year, the gate reads ${F.festRank[x.de]}`); });
+  for (const t of B.BAEUME) { const tok = t.blatt.pic || t.blatt.art; if (F.leaf[tok] !== t.name) f.push(`BAEUME: the leaf ${tok} is keyed ${t.name}, the gate reads ${F.leaf[tok]}`); if (F.fruitOf[t.name] !== t.frucht.de) f.push(`BAEUME: ${t.name} bears ${t.frucht.de}, the gate reads ${F.fruitOf[t.name]}`); if (F.fruitTok[t.frucht.de] !== (t.frucht.pic || t.frucht.art)) f.push(`BAEUME: the fruit ${t.frucht.de} is drawn as ${t.frucht.pic || t.frucht.art}`); }
+  for (const fl of B.FRUEH) if (F.flower[fl.pic || fl.art] !== fl.de) f.push(`FRUEH: ${fl.pic || fl.art} is named ${fl.de}, the gate reads ${F.flower[fl.pic || fl.art]}`);
+  B.FESTE.forEach((x, i) => { if (F.fest[x.fig.pic || x.fig.art] !== x.de) f.push(`FESTE: ${x.fig.pic || x.fig.art} is named ${x.de}, the gate reads ${F.fest[x.fig.pic || x.fig.art]}`); if (F.festRank[x.de] !== i + 1) f.push(`FESTE: ${x.de} is place ${i + 1} in the school year, the gate reads ${F.festRank[x.de]}`); });
   for (const s of B.STELLEN) if (byRule(F.place, s.de) !== (s.sicher ? 'sicher' : 'gefährlich')) f.push(`STELLEN: «${s.de}» is keyed ${s.sicher ? 'sicher' : 'gefährlich'}, the gate reads ${byRule(F.place, s.de)}`);
   B.SCHRITTE.forEach((s, i) => { if (F.step[s.de] !== i + 1) f.push(`SCHRITTE: «${s.de}» is step ${i + 1}, the gate reads ${F.step[s.de]}`); if (F.stepIcon['schritt-' + s.id] !== s.de) f.push(`SCHRITTE: the drawing ${s.id} is named «${s.de}»`); });
   for (const k of B.KOERPER) if (byRule(F.body, k.de) !== B.GEFUEHLE[k.g]) f.push(`KOERPER: «${k.de}» is keyed ${B.GEFUEHLE[k.g]}, the gate reads ${byRule(F.body, k.de)}`);
@@ -218,7 +260,7 @@ function buildPage(t, lv, seed) {
   return { html: b.bodyHtml, meta: b.meta, extra: b.extraPages || [] };
 }
 /** what the gate reads in the context of an item: its words (without the options' labels and the slot captions), its
- *  library pictures, its code drawings, its drawing slots */
+ *  library pictures, its code drawings, its page drawings, its drawing slots */
 function context($, e) {
   const el = $(e);
   let c = el.hasClass('l2-card') ? el : el.find('.l2-card').length ? el : el.closest('.l2-card');
@@ -231,9 +273,10 @@ function context($, e) {
     pics: all.filter('[data-c3-pic]').map((i, x) => $(x).attr('data-c3-pic')).get(),
     icons: all.filter('[data-s1-icon]').map((i, x) => $(x).attr('data-s1-icon')).get(),
     slots: all.filter('[data-s1-slot]').map((i, x) => $(x).attr('data-s1-slot')).get(),
+    arts: all.filter('[data-s1-art]').map((i, x) => $(x).attr('data-s1-art')).get(),
   };
 }
-const tok = (cx) => cx.pics.concat(cx.icons, cx.slots);
+const tok = (cx) => cx.pics.concat(cx.icons, cx.arts, cx.slots);
 const one = (arr) => { const u = [...new Set(arr.filter((x) => x != null))]; return u.length === 1 ? u[0] : null; };
 /** the label number -> pointer end of a labelled drawing (lines from the pin to the label circle, the number inside) */
 function pointers($, svgSel) {
@@ -322,10 +365,11 @@ function expect(mode, lv, id, cx, $, P) {
       if (p === 'v') return one(tok(cx).map((x) => F.fest[x]));
       return null;
     case 'stellen':
-      if (p === 'r') return byRule(F.place, T);
+      // the sentence and the drawing (a page drawing or a code drawing) must say the same
+      if (p === 'r') { const a = byRule(F.place, T), b = one(tok(cx).map((x) => F.placeArt[x])); return a && a === b ? a : null; }
       return null;
     case 'koerper':
-      if (p === 'r') return byRule(F.body, T);
+      if (p === 'r') { const a = byRule(F.body, T), b = one(cx.arts.map((x) => F.bodyArt[x])); return a && a === b ? a : null; }
       if (p === 's') return byRule(F.bodyRule, T);
       return null;
   }
@@ -358,7 +402,17 @@ function pageFaults(id, lv, built, T) {
   else if (!/Lösung|Hinweis/.test(X.root().text())) f.push(`${PN}: the teacher's page has no key and no note`);
   // slots
   const slots = [...new Set($('[data-s1-slot]').map((i, e) => $(e).attr('data-s1-slot')).get())].sort();
-  if (slots.length && !WAITS.has(mode)) f.push(`${PN}: a drawing slot on a page that does not wait for drawings (${slots.join(', ')})`);
+  if (slots.length && !WAITS.has(mode)) f.push(`${PN}: a drawing slot is still a placeholder: a page that does not wait for drawings (${slots.join(', ')})`);
+  // page drawings: each the installed overlay render; meta.art the page's drawings
+  const arts = [...new Set($('[data-s1-art]').map((i, e) => $(e).attr('data-s1-art')).get())].sort();
+  if (arts.length && !ART_MODES.has(mode)) f.push(`${PN}: a page drawing on a page that draws none (${arts.join(', ')})`);
+  if (JSON.stringify(arts) !== JSON.stringify([...new Set(built.meta.art || [])].sort())) f.push(`${PN}: meta.art ${JSON.stringify(built.meta.art)} is not the page's drawings ${JSON.stringify(arts)}`);
+  $('img[data-s1-art]').each((i, e) => {
+    const a = $(e).attr('data-s1-art'), en = CA.entry(ART_THEME, a);
+    artFaults(a).forEach((x) => f.push(`${PN}: ${x}`));
+    let src = ''; try { src = decodeURIComponent($(e).attr('src') || '').replace(/\\/g, '/'); } catch (x) { /* */ }
+    if (!en || !src.endsWith('/cache/overlay/themes-512/' + ART_THEME + '/' + en.file)) f.push(`${PN}: the drawing ${a} does not show the installed render (${src.slice(-70)})`);
+  });
   if (WAITS.has(mode) && JSON.stringify(slots) !== JSON.stringify([...new Set(built.meta.slots || [])].sort())) f.push(`${PN}: meta.slots ${JSON.stringify(built.meta.slots)} is not the page's slots ${JSON.stringify(slots)}`);
   // what the page shows that items refer to
   const P = { tree: pointers($, 'svg[data-s1-icon="baum"]'), bulb: pointers($, 'svg[data-s1-icon="zwiebel"]'), pots: {}, treeOfNumber: {} };
@@ -413,7 +467,7 @@ function pageFaults(id, lv, built, T) {
     const row = $(e).parent(); if (!row.children().length || $(e).find('.s1-dot').length !== 1 || !$(e).find('.l2-card').length) return;
     const board = row.parent(); const rights = board.children().map((j, r) => $(r).children().eq(1)).get();
     const key = $(e).attr('data-c3-key');
-    const idx = rights.findIndex((r) => { const t = norm(r.text()); const tk = r.find('[data-c3-pic],[data-s1-slot]').map((j, x) => $(x).attr('data-c3-pic') || $(x).attr('data-s1-slot')).get(); return t.includes(key) || tk.includes(F.fruitTok[key]); });
+    const idx = rights.findIndex((r) => { const t = norm(r.text()); const tk = r.find('[data-c3-pic],[data-s1-art],[data-s1-slot]').map((j, x) => $(x).attr('data-c3-pic') || $(x).attr('data-s1-art') || $(x).attr('data-s1-slot')).get(); return t.includes(key) || tk.includes(F.fruitTok[key]); });
     if (idx < 0) { f.push(`${PN}: the key «${key}» of ${$(e).attr('data-c3-item')} names no card on the right`); return; }
     if (T) { const k = `match|${rights.length}`; (T.straight[k] = T.straight[k] || []).push(idx === row.index() ? 1 : 0); }
   });
@@ -514,6 +568,16 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {} }
     BP('BP3 a picture not in the library', (b) => { b.ZAHN_GUT[0].pic = 'At the Supermarket/no_such_apple'; }, /not in the library/);
     BP('BP4 a black-and-white picture', (b) => { b.TIERE.kuh.pic = 'farm animals bw/cow'; }, /black-and-white|not in the library/);
     BP('BP5 a drawing slot in a page that does not wait', (b) => { b.ZAHN_GUT.push({ slot: 'apfelschnitz', de: 'Apfelschnitz' }); }, /does not wait for drawings/);
+    BP('BP5b a drawing slot back where a drawing is', (b) => { b.ERNTE.winter[0] = { slot: 'gruenkohl', de: 'Grünkohl' }; }, /ERNTE: the drawing slot gruenkohl is still a placeholder/);
+    BP('BP23 a page drawing not installed', (b) => { b.FRUEH[3] = { art: 'krokus-lila', de: 'Krokus' }; }, /krokus-lila is not an installed page drawing/);
+    BP('BP24 a drawing under another word', (b) => { b.ERNTE.winter[0] = { art: 'spargel', de: 'Grünkohl' }; }, /the drawing spargel is named «Grünkohl», the gate reads «Spargel»/);
+    BP('BP25 a frightened dog beside the growl sentence', (b) => { b.KOERPER.find((k) => /knurrt/.test(k.de)).art = 'hund-hat-angst'; }, /the drawing hund-hat-angst shows «hat Angst», its sentence «Der Hund knurrt/);
+    BP('BP26 a cat drawing in a dog row', (b) => { b.KOERPER.find((k) => /Hund knurrt/.test(k.de)).art = 'katze-faucht'; }, /katze-faucht is not a Hund/);
+    BP('BP27 a dangerous place drawn as the zebra crossing', (b) => { b.STELLEN.find((x) => x.id === 'kurve').fig = { svg: 'schritt-walk-across', de: 'Kurve' }; }, /schritt-walk-across shows a sicher place, keyed gefährlich/);
+    { const real = CA.entry(ART_THEME, 'kurve'), save = real.render['512']; _artOk.clear(); real.render['512'] = '0'.repeat(40);
+      judge('BP28 a render that is not the one installed', bankFaults(fresh()), /the render of sachunterricht\/kurve is not the one installed/); real.render['512'] = save; _artOk.clear(); }
+    { const save = ART_LOCK.files['sachunterricht/nikolaus']; _artOk.clear(); ART_LOCK.files['sachunterricht/nikolaus'] = '0'.repeat(40);
+      judge('BP29 a drawing that is not the locked one', bankFaults(fresh()), /sachunterricht\/nikolaus is not the locked one/); ART_LOCK.files['sachunterricht/nikolaus'] = save; _artOk.clear(); }
     BP('BP6 a harvest season changed', (b) => { b.ERNTE.sommer.push(b.ERNTE.winter[0]); }, /Grünkohl is keyed Sommer, the gate reads Winter/);
     BP('BP7 a hissing cat keyed afraid', (b) => { b.KOERPER.find((k) => /faucht/.test(k.de)).g = 2; }, /faucht.* is keyed hat Angst, the gate reads warnt/);
     BP('BP8 a dark jacket keyed helpful', (b) => { b.SICHTBAR.find((x) => /dunkle Jacke/.test(x[0]))[1] = true; }, /dunkle Jacke.* is keyed true, the gate reads hilft nicht/);
@@ -548,7 +612,11 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {} }
     PP('PP11 a crossing step keyed out of order', 'G1-767', 3, (b) => { const k = /data-c3-item="n1" data-c3-key="(\d)"/.exec(b.html)[1]; return rekey('n1', k === '1' ? '4' : '1')(b); }, /the card n1 is keyed [14], the gate reads/);
     PP('PP12 the wrong child keyed bright', 'G1-758', 1, (b) => ({ ...b, html: b.html.replace(/(data-c3-opt="das dunkle Kind" data-c3-right=")0/, '$11').replace(/(data-c3-opt="das helle Kind" data-c3-right=")1/, '$10').replace('data-c3-key="das helle Kind"', 'data-c3-key="das dunkle Kind"') }), /is keyed «das dunkle Kind», the gate reads/);
     PP('PP13 a cress pot setup swapped', 'G1-760', 2, (b) => ({ ...b, html: b.html.replace('around the house/window', 'around the house/cabinet') }), /the gate reads «(gelb, lang und dünn|nein)»/);
-    PP('PP14 meta.slots not the page\'s', 'G1-763', 2, (b) => ({ ...b, meta: { ...b.meta, slots: [] } }), /meta\.slots/);
+    PP('PP14 meta.art not the page\'s', 'G1-763', 2, (b) => ({ ...b, meta: { ...b.meta, art: [] } }), /meta\.art/);
+    PP('PP17 a drawing slot left where a drawing belongs', 'G1-763', 2, (b) => ({ ...b, html: b.html.replace(/<img class="ws-icon" src="[^"]*" alt="" data-s1-art="gruenkohl"[^>]*>/, '<div class="s1-slot" data-s1-slot="gruenkohl">Zeichnung folgt: Grünkohl</div>') }), /a drawing slot is still a placeholder/);
+    PP('PP18 a drawing showing another file', 'G1-765', 1, (b) => ({ ...b, html: b.html.replace(/(data-s1-art="krokus"[^>]*>)/, '$1').replace(/src="([^"]*)" alt="" data-s1-art="krokus"/, (m, u) => m.replace(u, u.replace('krokus@3x', 'schneegloeckchen@3x'))) }), /the drawing krokus does not show the installed render/);
+    PP('PP19 the growling dog drawn as the happy dog', 'G1-768', 1, (b) => ({ ...b, html: b.html.replace(/data-s1-art="hund-knurrt"/, 'data-s1-art="hund-freut-sich"') }), /the gate cannot read the item r\d \(«Der Hund knurrt[^»]*» hund-freut-sich\)/);
+    PP('PP20 a page drawing on a page that draws none', 'G1-753', 2, (b) => ({ ...b, html: b.html.replace('<img ', '<img data-s1-art="krokus" ') }), /a page drawing on a page that draws none/);
     PP('PP15 a sign keyed wrong', 'G1-759', 2, (b) => ({ ...b, html: b.html.replace(/data-c3-item="v1" data-c3-key="[^"]*"/, 'data-c3-item="v1" data-c3-key="Hier gehe ich bei Grün."') }), /is keyed «Hier gehe ich bei Grün\.», the gate reads|names no card/);
     PP('PP16 a bulb pointer swapped', 'G1-765', 3, (b) => ({ ...b, html: b.html.replace(/data-c3-item="z1" data-c3-key="(\d)"/, (m, d) => `data-c3-item="z1" data-c3-key="${d === '1' ? '2' : '1'}"`) }), /\(z1\) is keyed «[12]», the gate reads/);
     // tells
@@ -663,8 +731,11 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {} }
         clean('PR0 the clean G1-763 L2 page', await t.verify(pg));
         const PR = async (name, fn, re) => { await reset(); await pg.evaluate(fn); judge(name, await t.verify(pg), re); };
         await PR('PR1 a picture 30 px wide', () => { const i = document.querySelector('img.ws-icon'); i.style.width = '30px'; i.style.height = '30px'; }, /a picture 30 px wide/);
-        await PR('PR2 a slot without its name', () => { document.querySelector('[data-s1-slot]').textContent = ''; }, /a drawing slot without its name/);
-        await PR('PR3 a slot text that does not fit', () => { const s = document.querySelector('[data-s1-slot]'); s.textContent = 'Zeichnung folgt: Donaudampfschifffahrtsgesellschaftskapitän'; s.style.overflowWrap = 'normal'; s.style.hyphens = 'none'; }, /a slot text does not fit/);
+        // (art batch A: the page has no slot any more; the slot checks are spoiled on a slot put back in a drawing's place)
+        await PR('PR2 a slot without its name', () => { const im = document.querySelector('img[data-s1-art]'); const s = document.createElement('div'); s.className = 's1-slot'; s.setAttribute('data-s1-slot', im.dataset.s1Art); s.style.cssText = 'width:60px;height:60px'; s.textContent = ''; im.replaceWith(s); }, /a drawing slot without its name/);
+        await PR('PR3 a slot text that does not fit', () => { const im = document.querySelector('img[data-s1-art]'); const s = document.createElement('div'); s.className = 's1-slot'; s.setAttribute('data-s1-slot', 'x'); s.style.cssText = 'width:60px;height:60px;overflow:hidden'; s.textContent = 'Zeichnung folgt: Donaudampfschifffahrtsgesellschaftskapitän'; s.style.overflowWrap = 'normal'; s.style.hyphens = 'none'; im.replaceWith(s); }, /a slot text does not fit/);
+        await PR('PR6 a placeholder slot left on the page', () => { const im = document.querySelector('img[data-s1-art]'); const s = document.createElement('div'); s.className = 's1-slot'; s.setAttribute('data-s1-slot', im.dataset.s1Art); s.style.cssText = 'width:60px;height:60px'; s.textContent = 'Zeichnung folgt: ' + im.dataset.s1Art; im.replaceWith(s); }, /a drawing slot is still a placeholder/);
+        await PR('PR7 a drawing that did not load', () => new Promise((res) => { const im = document.querySelector('img[data-s1-art]'); im.onerror = () => res(); im.src = im.src.replace(/[^/]+$/, 'no-such-drawing@3x.webp'); setTimeout(res, 3000); }), /a drawing did not load/);
         await PR('PR4 the page stack too tall', () => { const r = document.querySelector('[data-dk]'); const d = document.createElement('div'); d.setAttribute('data-dk-box', ''); d.style.cssText = 'height:220px;width:100px;flex:none;background:#ccc'; r.appendChild(d); }, /stack|below|footer/);
         await PR('PR5 a table row without one box per column', () => { const it = document.querySelector('[data-s1-cols] [data-c3-item]'); it.querySelector('[data-c3-opt]').remove(); }, /not one box per column/);
         for (const fl of fs.readdirSync(OUTD)) if (fl.startsWith('poison')) fs.unlinkSync(path.join(OUTD, fl));

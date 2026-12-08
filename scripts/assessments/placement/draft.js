@@ -34,7 +34,7 @@ const keyOf = (l) => l.id || l.point;
 const GRADES = ['K', '1', '2', '3'];
 
 // path id → [unit, lesson number] in the order of the spec (sorted into teaching order below)
-const STEPS = {
+const STEPS_EN = {
   // (fix round 2026-11-23) counting ends with skip counting by tens, fives and twos (no lesson that asks skip counting by
   // hundreds has a part in its unit check); comparing three-digit numbers is a step of place value
   'counting-number-sense': [['k-counting-to-10', 4], ['k-counting-in-order-to-20', 2], ['k-counting-in-order-to-20', 3], ['k-counting-to-10', 12], ['g1-hundreds-chart-skip-counting', 2], ['g1-tens-and-ones', 5], ['g1-hundreds-chart-skip-counting', 4]],
@@ -48,7 +48,7 @@ const STEPS = {
   'sentence-writing': [['k-words-and-sentences', 3], ['k-words-and-sentences', 4], ['g1-reading-sentences-and-stories', 3], ['g2-sentences-and-grammar', 1], ['g3-sentences-and-conventions', 2]],
 };
 const SUBJECT = { 'counting-number-sense': 'math', 'addition-subtraction-facts': 'math', 'place-value': 'math', 'multiplication-facts': 'math' };
-const SLUG = {
+const SLUG_EN = {
   'counting-number-sense': 'math-placement-test-counting-and-number-sense',
   'addition-subtraction-facts': 'math-placement-test-addition-and-subtraction-facts',
   'place-value': 'math-placement-test-place-value',
@@ -59,6 +59,42 @@ const SLUG = {
   'spelling-patterns': 'spelling-placement-test-spelling-patterns',
   'sentence-writing': 'writing-placement-test-sentence-writing',
 };
+// (Stage F-5b, 2026-12-08) GERMAN: the same nine paths, their ladders made of the German units (Klasse 1-3). The paths in
+// German school words: Zahlen und Zählen, Plus und Minus, Stellenwert, Einmaleins, Buchstaben und Laute, Lesen (Silben,
+// Laute, Wörter), Merkwörter, Rechtschreibung, Sätze schreiben. Each step is a lesson whose part the unit check cuts.
+//   - Merkwörter: the German units teach them in Klasse 1 only with a part a check can cut (ist, und, der, die, das; the
+//     Fragewörter wer, was, wo; reading those words in a sentence). The Klasse 2 lesson "Merkwörter mit Dehnungs-h" and the
+//     Klasse 3 Fremdwörter have no part (their pages stand beside a word bank), so the ladder ends in Klasse 1.
+//   - Sätze schreiben has no writing part scored with a rubric: no German type of Klasse 1-2 holds a sentence-writing task
+//     for a check (a checkWrite) without turning its unit into a writing unit whose live check would need one too. Its steps
+//     are the sentence lessons: Schüttelsätze, Satzanfang und Satzzeichen, die Umstellprobe, das Komma, die wörtliche Rede.
+const STEPS_DE = {
+  'counting-number-sense': [['de1-zahlen-bis-10', 3], ['de1-zahlen-bis-10', 4], ['de1-zahlen-bis-10', 5], ['de1-zahlen-bis-20', 4], ['de2-zahlen-bis-100', 5], ['de2-zahlen-bis-100', 6], ['de2-zahlen-bis-100', 8]],
+  'addition-subtraction-facts': [['g1-add-subtract-within-10', 1], ['g1-add-subtract-within-10', 3], ['g1-add-subtract-within-10', 5], ['de1-aufgabenfamilien-rechengeschichten', 2], ['g1-doubles-three-addends-number-walls', 2], ['de1-zehneruebergang', 1], ['de1-zehneruebergang', 3]],
+  'place-value': [['de1-zahlen-bis-20', 1], ['de1-zahlen-bis-20', 5], ['de2-zahlen-bis-100', 2], ['de2-zahlen-bis-100', 4], ['de3-zahlen-bis-1000', 1], ['de3-zahlen-bis-1000', 2], ['de3-zahlen-bis-1000', 3], ['de3-runden-schriftlich', 1]],
+  'multiplication-facts': [['de2-malnehmen', 1], ['de2-malnehmen', 5], ['de2-einmaleins-reihen', 3], ['de2-einmaleins-reihen', 4], ['de2-einmaleins-reihen', 5], ['de2-teilen', 4], ['de3-mal-geteilt-gleichungen', 1]],
+  'letters-sounds': [['de1-ankommen', 7], ['de1-erste-buchstaben', 1], ['de1-buchstaben-bis-weihnachten', 3], ['de1-neue-laute-nach-weihnachten', 4], ['de1-umlaute-und-seltene-buchstaben', 1], ['de1-umlaute-und-seltene-buchstaben', 6]],
+  'blending-decoding': [['de1-ankommen', 6], ['de1-buchstaben-bis-weihnachten', 2], ['g1-sounds-spelling-syllables', 3], ['g1-sounds-spelling-syllables', 4], ['g2-stories-facts-and-writing', 1]],
+  'sight-words': [['de1-erste-buchstaben', 7], ['g1-reading-sentences-and-stories', 2], ['g1-reading-sentences-and-stories', 4]],
+  'spelling-patterns': [['g1-sounds-spelling-syllables', 6], ['de2-rechtschreibstrategien', 1], ['de2-rechtschreibstrategien', 2], ['de2-rechtschreibstrategien', 5], ['de2-rechtschreibstrategien', 7], ['de3-woerterbuch-und-rechtschreibung', 5]],
+  'sentence-writing': [['g1-reading-sentences-and-stories', 3], ['g2-sentences-and-grammar', 1], ['de3-saetze-untersuchen', 1], ['de3-saetze-untersuchen', 4], ['de3-saetze-untersuchen', 5]],
+};
+const SLUG_DE = {
+  'counting-number-sense': 'einstufungstest-mathe-zahlen-und-zaehlen',
+  'addition-subtraction-facts': 'einstufungstest-mathe-plus-und-minus',
+  'place-value': 'einstufungstest-mathe-stellenwert',
+  'multiplication-facts': 'einstufungstest-einmaleins',
+  'letters-sounds': 'einstufungstest-buchstaben-und-laute',
+  'blending-decoding': 'einstufungstest-lesen-silben-und-woerter',
+  'sight-words': 'einstufungstest-merkwoerter',
+  'spelling-patterns': 'einstufungstest-rechtschreibung',
+  'sentence-writing': 'einstufungstest-saetze-schreiben',
+};
+const STEPS = loc === 'de' ? STEPS_DE : STEPS_EN;
+const SLUG = loc === 'de' ? SLUG_DE : SLUG_EN;
+// the sentence-writing path ends with a writing part where the language has its rubric (rubrics/<loc>.json)
+const RUBRICS = (() => { const f = path.join(__dirname, '..', 'rubrics', loc + '.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
+const WRITING = RUBRICS['placement-sentence-writing'] ? 'placement-sentence-writing' : null;
 // where a unit stands in the teaching order of its grade: its plan's place (math before literacy is no order: each path
 // is one subject) and its row in that plan
 const planAt = new Map();
@@ -84,7 +120,7 @@ for (const [pathId, list] of Object.entries(STEPS)) {
   }
   steps.sort((a, b) => (GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade)) || ((planAt.get(a.unit) ?? 99) - (planAt.get(b.unit) ?? 99)) || (a.n - b.n));
   const grades = [...new Set(steps.map((s) => s.grade))];
-  out.push({ id: 'placement-' + pathId, path: pathId, subject: SUBJECT[pathId] || 'literacy', slug: SLUG[pathId], grades, grade: steps[0] && steps[0].grade, parts: steps, ...(pathId === 'sentence-writing' ? { writing: 'placement-sentence-writing' } : {}) });
+  out.push({ id: 'placement-' + pathId, path: pathId, subject: SUBJECT[pathId] || 'literacy', slug: SLUG[pathId], grades, grade: steps[0] && steps[0].grade, parts: steps, ...(pathId === 'sentence-writing' && WRITING ? { writing: WRITING } : {}) });
 }
 // ---- the hand rulings ----
 const rulings = (before && before.rulings) || {};

@@ -1,0 +1,709 @@
+{
+ "$comment": "The blueprint of the placement checks (de). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.de.json) and the live unit checks (checks.de.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "de",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "einstufungstest-mathe-zahlen-und-zaehlen",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "de1-zahlen-bis-10",
+     "lesson": "K:count-how-many",
+     "n": 3,
+     "title": "Zahlen bis 10 im Zehnerfeld: fünf und noch mehr",
+     "type": "K-004",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-zahlen-bis-10",
+     "lesson": "1:compare-order-two-digit#mehr-weniger-gleich",
+     "n": 4,
+     "title": "Mehr, weniger, gleich viele: die Zeichen <, > und =",
+     "type": "G1-114",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-zahlen-bis-10",
+     "lesson": "K:before-after-back",
+     "n": 5,
+     "title": "Die Zahlenreihe bis 10: Vorgänger und Nachfolger",
+     "type": "K-021",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-zahlen-bis-20",
+     "lesson": "1:number-line-placement",
+     "n": 4,
+     "title": "Zahlen am Zahlenstrahl finden",
+     "type": "G1-275",
+     "grade": "1"
+    },
+    {
+     "unit": "de2-zahlen-bis-100",
+     "lesson": "1:compare-order-two-digit",
+     "n": 5,
+     "title": "Zweistellige Zahlen vergleichen und ordnen",
+     "type": "G1-135",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-zahlen-bis-100",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 6,
+     "title": "Ausschnitte aus dem Zahlenstrahl: Der Anfang ist nicht die Null",
+     "type": "G2-305",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-zahlen-bis-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 8,
+     "title": "Sprünge auf der Hundertertafel",
+     "type": "G2-321",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "einstufungstest-mathe-plus-und-minus",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "g1-add-subtract-within-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Zwei Gruppen zusammenzählen",
+     "type": "G1-101",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-add-subtract-within-10",
+     "lesson": "1:subtract-cross-out",
+     "n": 3,
+     "title": "Wegnehmen: Wie viele bleiben übrig?",
+     "type": "G1-103",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-add-subtract-within-10",
+     "lesson": "1:make-10",
+     "n": 5,
+     "title": "Verliebte Zahlen: zusammen 10",
+     "type": "G1-106",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-aufgabenfamilien-rechengeschichten",
+     "lesson": "1:missing-number-equations",
+     "n": 2,
+     "title": "Platzhalteraufgaben: Welche Zahl fehlt?",
+     "type": "G1-218",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-doubles-three-addends-number-walls",
+     "lesson": "1:doubles-halves",
+     "n": 2,
+     "title": "Verdoppeln und Halbieren",
+     "type": "G1-287",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-zehneruebergang",
+     "lesson": "1:fluency-within-20#plus-ueber-die-10",
+     "n": 1,
+     "title": "Plus über die 10: erst bis zur 10, dann weiter",
+     "type": "G1-439",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#kopfrechnen-bis-20",
+       "n": 6,
+       "title": "Kopfrechnen bis 20",
+       "type": "G1-208"
+      }
+     ]
+    },
+    {
+     "unit": "de1-zehneruebergang",
+     "lesson": "1:fluency-within-20#minus-ueber-die-10",
+     "n": 3,
+     "title": "Minus über die 10: erst zurück zur 10",
+     "type": "G1-556",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#kopfrechnen-bis-20",
+       "n": 6,
+       "title": "Kopfrechnen bis 20",
+       "type": "G1-208"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "einstufungstest-mathe-stellenwert",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "de1-zahlen-bis-20",
+     "lesson": "K:teen-numbers",
+     "n": 1,
+     "title": "Zahlen bis 20 in zwei Zehnerfeldern: ein Zehner und Einer",
+     "type": "K-448",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-zahlen-bis-20",
+     "lesson": "2:bundle-ten-ones#zehnerzahlen-bis-100",
+     "n": 5,
+     "title": "In Zehnern bündeln: Zehner und Einer",
+     "type": "G1-560",
+     "grade": "1"
+    },
+    {
+     "unit": "de2-zahlen-bis-100",
+     "lesson": "1:tens-and-ones",
+     "n": 2,
+     "title": "Zehner und Einer",
+     "type": "G1-120",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-zahlen-bis-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 4,
+     "title": "1 mehr, 1 weniger, 10 mehr, 10 weniger",
+     "type": "G1-131",
+     "grade": "2"
+    },
+    {
+     "unit": "de3-zahlen-bis-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 1,
+     "title": "Hunderter, Zehner und Einer",
+     "type": "G2-222",
+     "grade": "3"
+    },
+    {
+     "unit": "de3-zahlen-bis-1000",
+     "lesson": "2:expanded-form-digit-value",
+     "n": 2,
+     "title": "Zahlen zerlegen: Was ist die Ziffer wert?",
+     "type": "G2-223",
+     "grade": "3"
+    },
+    {
+     "unit": "de3-zahlen-bis-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 3,
+     "title": "Dreistellige Zahlen vergleichen und ordnen",
+     "type": "G2-219",
+     "grade": "3"
+    },
+    {
+     "unit": "de3-runden-schriftlich",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Auf Zehner runden",
+     "type": "G2-346",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "einstufungstest-einmaleins",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "de2-malnehmen",
+     "lesson": "2:equal-groups-times",
+     "n": 1,
+     "title": "Gleiche Gruppen: vom Plus zum Mal",
+     "type": "G2-210",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-malnehmen",
+     "lesson": "3:times-tables",
+     "n": 5,
+     "title": "Das 2er- und das 5er-Einmaleins",
+     "type": "G3-364",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-einmaleins-reihen",
+     "lesson": "3:times-tables#vierer-und-achter",
+     "n": 3,
+     "title": "Das 4er- und das 8er-Einmaleins: verdoppeln",
+     "type": "G3-368",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-einmaleins-reihen",
+     "lesson": "3:times-tables#dreier-und-sechser",
+     "n": 4,
+     "title": "Das 3er- und das 6er-Einmaleins",
+     "type": "G3-367",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-einmaleins-reihen",
+     "lesson": "3:times-tables#neuner-und-siebener",
+     "n": 5,
+     "title": "Das 9er- und das 7er-Einmaleins: von den Kernaufgaben aus",
+     "type": "G3-405",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-teilen",
+     "lesson": "3:mult-div-relationship#umkehraufgaben",
+     "n": 4,
+     "title": "Umkehraufgaben: Mal und Geteilt gehören zusammen",
+     "type": "G3-311",
+     "grade": "2"
+    },
+    {
+     "unit": "de3-mal-geteilt-gleichungen",
+     "lesson": "3:mult-div-relationship",
+     "n": 1,
+     "title": "Wiederholung: Der fehlende Faktor und Aufgabenfamilien",
+     "type": "G3-312",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "einstufungstest-buchstaben-und-laute",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "de1-ankommen",
+     "lesson": "K:beginning-sounds",
+     "n": 7,
+     "title": "Anlaute hören: die Anlauttabelle",
+     "type": "K-221",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-erste-buchstaben",
+     "lesson": "1:letter-sound-intro#m-und-a",
+     "n": 1,
+     "title": "Die Buchstaben M m und A a",
+     "type": "G1-681",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#l-und-i",
+       "n": 2,
+       "title": "Die Buchstaben L l und I i",
+       "type": "G1-682"
+      },
+      {
+       "lesson": "1:letter-sound-intro#o-und-s",
+       "n": 4,
+       "title": "Die Buchstaben O o und S s",
+       "type": "G1-684"
+      },
+      {
+       "lesson": "1:letter-sound-intro#e-und-r",
+       "n": 6,
+       "title": "Die Buchstaben E e und R r",
+       "type": "G1-686"
+      }
+     ]
+    },
+    {
+     "unit": "de1-buchstaben-bis-weihnachten",
+     "lesson": "1:letter-sound-intro#t-und-ei",
+     "n": 3,
+     "title": "Die Buchstaben T t und Ei ei",
+     "type": "G1-690",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#u-und-n",
+       "n": 1,
+       "title": "Die Buchstaben U u und N n",
+       "type": "G1-688"
+      },
+      {
+       "lesson": "1:letter-sound-intro#f-und-h",
+       "n": 5,
+       "title": "Die Buchstaben F f und H h",
+       "type": "G1-691"
+      }
+     ]
+    },
+    {
+     "unit": "de1-neue-laute-nach-weihnachten",
+     "lesson": "1:letter-sound-intro#sch-und-g",
+     "n": 4,
+     "title": "Die Buchstaben Sch sch und G g",
+     "type": "G1-697",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#au-und-p",
+       "n": 1,
+       "title": "Die Buchstaben Au au und P p",
+       "type": "G1-694"
+      },
+      {
+       "lesson": "1:letter-sound-intro#k-und-b",
+       "n": 2,
+       "title": "Die Buchstaben K k und B b",
+       "type": "G1-695"
+      },
+      {
+       "lesson": "1:letter-sound-intro#ch-und-z",
+       "n": 5,
+       "title": "Die Buchstabengruppe ch und der Buchstabe Z z",
+       "type": "G1-698"
+      }
+     ]
+    },
+    {
+     "unit": "de1-umlaute-und-seltene-buchstaben",
+     "lesson": "1:letter-sound-intro#umlaute",
+     "n": 1,
+     "title": "Die Umlaute Ä ä, Ö ö und Ü ü",
+     "type": "G1-701",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#eu-aeu-und-j",
+       "n": 2,
+       "title": "Eu eu, äu und J j",
+       "type": "G1-702"
+      },
+      {
+       "lesson": "1:letter-sound-intro#ie-und-v",
+       "n": 3,
+       "title": "ie und V v",
+       "type": "G1-703"
+      },
+      {
+       "lesson": "1:letter-sound-intro#st-und-sp",
+       "n": 4,
+       "title": "St st und Sp sp am Wortanfang",
+       "type": "G1-704"
+      },
+      {
+       "lesson": "1:letter-sound-intro#pf-und-ck",
+       "n": 5,
+       "title": "Pf pf und ck",
+       "type": "G1-705"
+      }
+     ]
+    },
+    {
+     "unit": "de1-umlaute-und-seltene-buchstaben",
+     "lesson": "1:letter-sound-intro#ss-ng-und-nk",
+     "n": 6,
+     "title": "ß, ng und nk",
+     "type": "G1-706",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#eu-aeu-und-j",
+       "n": 2,
+       "title": "Eu eu, äu und J j",
+       "type": "G1-702"
+      },
+      {
+       "lesson": "1:letter-sound-intro#ie-und-v",
+       "n": 3,
+       "title": "ie und V v",
+       "type": "G1-703"
+      },
+      {
+       "lesson": "1:letter-sound-intro#st-und-sp",
+       "n": 4,
+       "title": "St st und Sp sp am Wortanfang",
+       "type": "G1-704"
+      },
+      {
+       "lesson": "1:letter-sound-intro#pf-und-ck",
+       "n": 5,
+       "title": "Pf pf und ck",
+       "type": "G1-705"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "einstufungstest-lesen-silben-und-woerter",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "de1-ankommen",
+     "lesson": "K:count-syllables",
+     "n": 6,
+     "title": "Silben klatschen und zählen",
+     "type": "K-233",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-buchstaben-bis-weihnachten",
+     "lesson": "K:cvc-build",
+     "n": 2,
+     "title": "Lauttreue Wörter bauen",
+     "type": "G1-689",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-sounds-spelling-syllables",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 3,
+     "title": "Der Silbenteppich",
+     "type": "G1-330",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-sounds-spelling-syllables",
+     "lesson": "1:phoneme-boxes",
+     "n": 4,
+     "title": "Lautstreifen: Laute hören und zusammenschleifen",
+     "type": "G1-314",
+     "grade": "1"
+    },
+    {
+     "unit": "g2-stories-facts-and-writing",
+     "lesson": "2:read-and-answer",
+     "n": 1,
+     "title": "Eine Geschichte lesen und Fragen beantworten",
+     "type": "G2-254",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "einstufungstest-merkwoerter",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "de1-erste-buchstaben",
+     "lesson": "K:sight-words-reading",
+     "n": 7,
+     "title": "Die ersten Merkwörter: ist, und, der, die, das",
+     "type": "K-389",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-reading-sentences-and-stories",
+     "lesson": "1:cloze",
+     "n": 2,
+     "title": "Das fehlende Wort einsetzen",
+     "type": "G1-350",
+     "grade": "1"
+    },
+    {
+     "unit": "g1-reading-sentences-and-stories",
+     "lesson": "1:question-words",
+     "n": 4,
+     "title": "W-Fragen: wer, was, wo",
+     "type": "G1-353",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "einstufungstest-rechtschreibung",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "de2-rechtschreibstrategien",
+     "lesson": "2:lengthen-to-spell",
+     "n": 1,
+     "title": "Verlängern: Hund oder Hunt?",
+     "type": "G2-643",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-rechtschreibstrategien",
+     "lesson": "2:derive-to-spell",
+     "n": 2,
+     "title": "Ableiten: Bäume kommt von Baum",
+     "type": "G2-644",
+     "grade": "2"
+    },
+    {
+     "unit": "de2-rechtschreibstrategien",
+     "lesson": "2:spelling-rules#langes-ie",
+     "n": 5,
+     "title": "Langes i: Wörter mit ie",
+     "type": "G2-647",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#doppelte-mitlaute",
+       "n": 3,
+       "title": "Doppelte Mitlaute nach kurzem Selbstlaut",
+       "type": "G2-645"
+      }
+     ]
+    },
+    {
+     "unit": "de2-rechtschreibstrategien",
+     "lesson": "2:spelling-rules#eszett",
+     "n": 7,
+     "title": "Wörter mit ß",
+     "type": "G2-649",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#doppelte-mitlaute",
+       "n": 3,
+       "title": "Doppelte Mitlaute nach kurzem Selbstlaut",
+       "type": "G2-645"
+      }
+     ]
+    },
+    {
+     "unit": "de3-woerterbuch-und-rechtschreibung",
+     "lesson": "3:prefixes-ver-vor",
+     "n": 5,
+     "title": "Wörter mit ver- und vor-",
+     "type": "G3-669",
+     "grade": "3"
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "g1-sounds-spelling-syllables",
+     "lesson": "1:spell-picture-words",
+     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks."
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "einstufungstest-saetze-schreiben",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "g1-reading-sentences-and-stories",
+     "lesson": "1:unscramble-sentence",
+     "n": 3,
+     "title": "Schüttelsätze",
+     "type": "G1-282",
+     "grade": "1"
+    },
+    {
+     "unit": "g2-sentences-and-grammar",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Satzanfang, Nomen und Satzzeichen",
+     "type": "G2-274",
+     "grade": "2"
+    },
+    {
+     "unit": "de3-saetze-untersuchen",
+     "lesson": "3:sentence-parts",
+     "n": 1,
+     "title": "Die Umstellprobe: Satzglieder finden",
+     "type": "G3-659",
+     "grade": "3"
+    },
+    {
+     "unit": "de3-saetze-untersuchen",
+     "lesson": "3:commas-in-lists",
+     "n": 4,
+     "title": "Das Komma bei Aufzählungen",
+     "type": "G3-662",
+     "grade": "3"
+    },
+    {
+     "unit": "de3-saetze-untersuchen",
+     "lesson": "3:dialogue-and-description",
+     "n": 5,
+     "title": "Wörtliche Rede: Redezeichen setzen",
+     "type": "G3-663",
+     "grade": "3"
+    }
+   ]
+  }
+ ],
+ "rulings": {
+  "placement-spelling-patterns": {
+   "drop": [
+    {
+     "unit": "g1-sounds-spelling-syllables",
+     "lesson": "1:spell-picture-words",
+     "reason": "(F-5 review, German reader) Bilder beschriften has no box left once the unit check and the checks of the year have taken theirs, so the check had no Klasse 1 step while its title said Klasse 1-3. German Rechtschreibstrategien (verlängern, ableiten, ie, ß) begin in Klasse 2: the check is a Klasse 2-3 check, and a child of Klasse 1 who writes lautgetreu is placed with the Buchstaben und Laute and Lesen checks."
+    }
+   ]
+  },
+  "$pilot placement-letters-sounds": "(F-5 review, German reader) Stays pilot: the ladder has no step for the unit Buchstaben bis Weihnachten (T t und Ei ei, U u und N n, F f und H h). Their letter boxes stand in the unit check and in the checks of the year of Klasse 1, and form B finds no box for the letter form A asks. A child who knows L and I but not T, Ei, U, N, F and H would be placed at Sch and G, after Christmas: the check would misplace exactly the children it is for.",
+  "$no check placement-multiplication-facts": "(F-5 review, German reader) No Einmaleins placement check is built. Every step of the ladder (gleiche Gruppen, the 2er/5er, 4er/8er, 3er/6er, 9er/7er rows, Umkehraufgaben) has at most four facts left that no unit check or check of the year asks (a row has ten facts, and 4 · 3 is 3 · 4), and form B finds no fact near form A's; only Mal und Geteilt in Gleichungen (Klasse 3) has free boxes, and one step is no ladder. Letting a fact stand in two checks would break the no-repeat rule; the unit checks of de2-malnehmen, de2-einmaleins-reihen and de2-teilen and the checks of the year of Klasse 2 and 3 show a teacher where a child stands in the Einmaleins."
+ }
+}

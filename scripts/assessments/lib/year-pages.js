@@ -14,7 +14,9 @@ const GRADES = ['K', '1', '2', '3'];
 function yearHtml(c, h) {
   const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud } = h;
   const g = String(c.grade), time = c.year.time;
-  const entry = time === 'beginning' && g === 'K';
+  // the entry check of the first grade of a language (English: Kindergarten; German: Klasse 1): a beginning check whose
+  // parts are all lessons of its own grade (the beginning of a later grade asks the year before)
+  const entry = time === 'beginning' && c.sections.every((s) => gradeOf(s.unit) === g);
   const prev = GRADES[GRADES.indexOf(g) - 1];
   const how = entry ? ui.tpYearHow_entry : time === 'beginning' ? fill(ui.tpYearHow_beginning, { prev: ui['yearGrade_' + prev] }) : ui['tpYearHow_' + time];
   // a unit of another grade (the beginning of Grades 1-3 asks the year before) carries its grade after its title
@@ -39,7 +41,7 @@ function yearHtml(c, h) {
     + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpYearGridLead) + '</p><table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
     + '</body></html>';
 }
-const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^g(\d)-/.exec(unitId) || [])[1] || '');
+const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^(?:g|de|sv)(\d)-/.exec(unitId) || [])[1] || '');
 const YEAR_CSS = `
 .next td.url { font-size: 8.5pt; color: #46625b; word-break: break-all; width: 52mm; }
 .next td:nth-child(2) { width: 50mm; }

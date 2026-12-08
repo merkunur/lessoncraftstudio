@@ -395,6 +395,16 @@ const askTextOf = (html) => {
   }
   return null;
 };
+/** (Stage F-5b) the box of a text listing (dump.json: text, pictures, answer) as one key whatever the order of its options */
+// (a box of numbers is the same task whatever pictures stand for its numbers and whatever worksheet prints it: 22 : 5
+// with avocados or with turtles, 4 · 2 on the times-table page or on the equal-groups page; a box the listing names by
+// nothing but its answer, a ten-frame whose pictures it does not print, has no key: every 5 would be one box)
+const tkOfListing = (type, text, pictures, ans) => { const toks = [...new Set(String(text || '').toLowerCase().split(/[^\p{L}\p{N}:]+/u).filter(Boolean))].sort(), nums = toks.some((x) => /\d/.test(x)); if (!toks.length && !(pictures || []).length) return null; return 'tk:' + crypto.createHash('sha1').update((nums ? '#' : type) + '|' + toks.join(' ') + '|' + (nums ? '' : (pictures || []).slice().sort().join(',')) + '|' + String(ans)).digest('hex').slice(0, 16); };
+// (Stage F-5b) the right SENTENCE of a choice is the item, whatever options stand beside it: a question to ask back, a piece of
+// feedback, a sentence of direct speech the child circles (for direct speech the words spoken: "Mia fragt: „Darf ich
+// mitspielen?“" and "Amira fragt: …" are one task, three words or more; a quote that is no speech, „Dann“ in a piece of feedback, leaves the whole
+// sentence). Four words or more: a label (offene Frage, Natur und Wetter) is no item
+const saOf = (type, ans) => { const s = String(ans == null ? '' : ans).replace(/^\d+:/, '').trim(); if (!s || s.includes('|')) return null; const q = s.match(/^[^„:]+:\s*„([^“]+)“\s*$/u), v = (q ? q[1] : s).toLowerCase().replace(/\s+/g, ' ').trim(); return v.split(' ').length >= (q ? 3 : 4) ? 'sa:' + crypto.createHash('sha1').update(type + '|' + v).digest('hex').slice(0, 16) : null; };
 const moreOf = (c, type) => {
   const out = [];
   const ans = String(c.ans).split('|').map((x) => x.replace(/^\d+:/, '').trim().toLowerCase()).join('|');
@@ -413,7 +423,16 @@ const moreOf = (c, type) => {
   if (t) out.push('tx:' + crypto.createHash('sha1').update(String(t).split('|')[0]).digest('hex').slice(0, 16));
   // … the same PICTURE with the same answer word is the same box, whatever its options and their order (log lock, lock log)
   // (every copy of a picture: seven apples are not nine apples)
+  // (Stage F-5b) … and the same box whatever the ORDER of its options: the same worksheet type, the same set of words and
+  // numbers on it, the same pictures and the same answer (7 + 6 and 6 + 7 asked by one doubling; a clock with its three
+  // times in another order; a sentence with "laut, leise" or "leise, laut"). A check of the year reads it from the text
+  // listings of the unit checks too (tkOfListing above)
+  { const tk = tkOfListing(type, textOf(c) || boxText(c.html).replace(/^\d+\s*/, ''), all, c.ans); if (tk) out.push(tk); }
+  { const sa = saOf(type, c.ans); if (sa) out.push(sa); }
   if (all.length && /\p{L}{2,}/u.test(ans)) out.push('pa:' + crypto.createHash('sha1').update(all.join(',') + '|' + ans).digest('hex').slice(0, 16));
+  // (Stage F-5b) … and a box that shows one picture to put among the pictures of its options (the hat to sort into the box
+  // of clothes): its first picture with its answer word is the item, whatever the pictures of its boxes
+  { const first = boxPics(c.html)[0]; if (first && all.length >= 3 && /\p{L}{2,}/u.test(ans)) out.push('pf:' + crypto.createHash('sha1').update(type + '|' + first + '|' + ans).digest('hex').slice(0, 16)); }
   // … and a box of several sentences ("Every day Mia ___ in the park. (hop)"): every sentence with its verb is an item ('se:'),
   // and its frame without the verb ('fr:', for the two forms of one check only: the same frame with another verb)
   const sents = [...textOf(c).matchAll(/([^.?!()]*?[.?!])\s*\((\p{L}+)\)/gu)];
@@ -423,7 +442,7 @@ const moreOf = (c, type) => {
 /** (second fix round) the fingerprints that make two boxes ONE ITEM for a child taking form A and form B of one check: the
  *  item with its answer, the picture with its answer, a sentence, a sentence frame (not the text read: two parts of one form
  *  may read one text) */
-const itemKeys = (c, type) => (c._items && c._itemsType === type ? c._items : (c._itemsType = type, c._items = moreOf(c, type).filter((k) => /^(wa|pa|se|fr):/.test(k))));
+const itemKeys = (c, type) => (c._items && c._itemsType === type ? c._items : (c._itemsType = type, c._items = moreOf(c, type).filter((k) => /^(wa|pa|se|fr|tk|pf|sa):/.test(k))));   // (Stage F-5b: and tk, the same box in another order of its options, and pf, the one picture to place)
 let ITEMS_A = new Set(), ITEMS_B = new Set();
 /** two checks of the year whose boxes the rule keeps apart (ids year-<k|1|2|3>-<subject>-<time>) */
 const YEAR_ID = /^year-(k|\d)-([a-z]+)-(beginning|middle|end)$/;
@@ -600,6 +619,10 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
   const typedSigs = (parts, cards) => parts.flatMap((t, i) => (cards[i] || []).map((sig) => 'ts:' + t + '|' + sig));
   const unitPrints = YEAR ? (() => { const f = path.join(__dirname, 'year', 'unit-tasks.' + loc + '.json'); if (!fs.existsSync(f)) throw new Error('no ' + path.relative(REPO, f) + ' (run assemble.js --loc=' + loc + ' --unit-tasks first)'); const s = new Set(); for (const v of Object.values(JSON.parse(fs.readFileSync(f, 'utf8')).units)) for (const k of ['A', 'B']) for (const p of v[k].flat()) s.add(p);
     for (const c of JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json'), 'utf8')).checks) for (const k of ['A', 'B']) for (const x of typedSigs(c.parts.map((p) => p.type), c.forms[k].cards)) s.add(x);
+    // (Stage F-5b) … and every box of a unit check as its text listing reads it (out/assessments/<loc>/<unit>/dump.json),
+    // whatever the order of its options: the prints above compare the order too
+    for (const c of JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json'), 'utf8')).checks) { const f = path.join(REPO, 'out', 'assessments', loc, c.unit, 'dump.json'); if (!fs.existsSync(f)) continue;
+      const d = JSON.parse(fs.readFileSync(f, 'utf8')); for (const q of d.parts || []) for (const k of ['formA', 'formB']) for (const b of q[k] || []) { const tk = tkOfListing(q.type, b.text, b.pictures, b.answer); if (tk) s.add(tk); const sa = saOf(q.type, b.answer); if (sa) s.add(sa); } }
     // (a placement check) … and every box of the checks of the year (their prints and their typed fingerprints)
     if (PLACEMENT) { const yf = path.join(REPO, 'out', 'assessments', loc, 'year', 'checks.json'); if (!fs.existsSync(yf)) throw new Error('no ' + path.relative(REPO, yf) + ' (build the checks of the year first: a placement check keeps clear of their boxes)');
       for (const c of JSON.parse(fs.readFileSync(yf, 'utf8')).checks) for (const k of ['A', 'B']) for (const x of c.forms[k].tasks.flat().concat(typedSigs(c.sections.map((q) => q.type), c.forms[k].sigs), (c.forms[k].more || []).flat(2))) s.add(x); }

@@ -77,6 +77,15 @@ const BANNED = {
 // Skolverket's bedömningsstöd in reading and writing, so a page of ours with that name reads as a part of it (review
 // sv.review-1; the check is called "kunskapskoll")
 BANNED.sv = /(?<!\p{L})(gratis|kostnadsfri\p{L}*|percentil\p{L}*|diagnos\p{L}*|nationell\p{L}* prov\p{L}*|bedömningsstöd\p{L}*|kartläggning\p{L}*|avstämning\p{L}*)(?!\p{L})/iu;
+// (Stage F-5b) the stop rule of a placement check and the words of the entry check, per language (English the default)
+const STOP_RULE = {
+  en: [/stop after the first step/i, /two tasks/i],
+  de: [/(?<!\p{L})nach dem ersten Schritt auf(?!\p{L})/iu, /(?<!\p{L})zwei Aufgaben(?!\p{L})/iu],
+};
+const ENTRY_WORDS = {
+  en: [/already knows/i, /not what was taught/i],
+  de: [/(?<!\p{L})was ein Kind schon kann(?!\p{L})/iu, /(?<!\p{L})nicht, was im Unterricht schon dran war(?!\p{L})/iu],
+};
 const NOT_STANDARDIZED = { en: /\bnot a standardized test\b/i, de: /(?<!\p{L})kein standardisierter Test(?!\p{L})/i, sv: /(?<!\p{L})inget standardiserat test(?!\p{L})/i };
 const STANDARDIZED = { en: /\bstandardi[sz]ed\b/gi, de: /standardisiert\p{L}*/giu, sv: /standardisera\p{L}*/giu };
 
@@ -169,7 +178,7 @@ function relatedFails(loc, L, fail) {
 // ---- (Stage C-3) T16-T18: the placement checks ----
 function placementFails(loc, L, fail) {
   const w0 = loc + ' placement', ui = L.ui, G = ['K', '1', '2', '3'];
-  if (!/stop after the first step/i.test(ui.placeStop || '') || !/two tasks/i.test(ui.placeStop || '')) fail('T18', w0 + ': ui.placeStop does not give the stop rule (stop after the first step in which the child misses two tasks)');
+  if (!(STOP_RULE[loc] || STOP_RULE.en).every((re) => re.test(ui.placeStop || ''))) fail('T18', w0 + ': ui.placeStop does not give the stop rule (stop after the first step in which the child misses two tasks)');
   for (const k of ['placeHonest', 'tpPlaceHonest']) if (!NOT_STANDARDIZED[loc].test(ui[k] || '')) fail('T18', w0 + ': ui.' + k + ' does not say that the check is not a standardized test');
   // the boxes of the unit checks (prints, typed fingerprints) and of the checks of the year
   const unitPrints = new Set(), unitTyped = new Set(), yearPrints = new Set(), yearTyped = new Set();
@@ -225,7 +234,7 @@ function yearFails(loc, L, fail) {
   const ui = L.ui;
   for (const k of ['yearHonest', 'tpYearHonest']) if (!NOT_STANDARDIZED[loc].test(ui[k] || '')) fail('T15', w0 + ': ui.' + k + ' does not say that the check is not a standardized test');
   // the Kindergarten entry check: what a child already knows, not what was taught (its teacher page and its page)
-  for (const k of ['tpYearHow_entry', 'yearLeadEntry_math', 'yearLeadEntry_literacy']) if (!/already knows/i.test(ui[k] || '') || !/not what was taught/i.test(ui[k] || '')) fail('T15', w0 + ': ui.' + k + ' does not say that the entry check is about what a child already knows, not what was taught');
+  for (const k of ['tpYearHow_entry', 'yearLeadEntry_math', 'yearLeadEntry_literacy']) if (!(ENTRY_WORDS[loc] || ENTRY_WORDS.en).every((re) => re.test(ui[k] || ''))) fail('T15', w0 + ': ui.' + k + ' does not say that the entry check is about what a child already knows, not what was taught');
   // every box print of every committed unit check, from a list made of THESE unit checks
   const unitPrints = new Map();
   if (!L.unitTasks) fail('T14', w0 + ': no scripts/assessments/year/unit-tasks.' + loc + '.json (assemble.js --unit-tasks)');
@@ -306,8 +315,10 @@ function yearFails(loc, L, fail) {
     // BEGINNING: Grades 1-3 from the year before (the same subject); Kindergarten from its own plan
     if (c.time === 'beginning') {
       const G = ['K', '1', '2', '3'], g = String(c.grade);
-      const from = g === 'K' ? plan : L.plans.find((p) => String(p.grade) === G[G.indexOf(g) - 1] && p.subject === c.subject);
-      for (const p of c.parts) if (!from || !from.units.some((r) => r.id === p.unit)) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a unit of ' + (g === 'K' ? 'its own plan' : 'the year before'));
+      // the first grade with a plan of the subject in this language (English: Kindergarten; German: Klasse 1) has the entry check
+      const first = G.find((x) => L.plans.some((q) => String(q.grade) === x && q.subject === c.subject));
+      const from = g === first ? plan : L.plans.find((p) => String(p.grade) === G[G.indexOf(g) - 1] && p.subject === c.subject);
+      for (const p of c.parts) if (!from || !from.units.some((r) => r.id === p.unit)) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a unit of ' + (g === first ? 'its own plan' : 'the year before'));
     }
   }
   // the page of each grade and subject: its title and its description (what a search engine shows)
@@ -366,7 +377,9 @@ function run(d) {
   const fail = (g, m) => fails.push(g + '  ' + m);
   for (const [loc, L] of Object.entries(d)) {
     if (loc === '_en') continue;
-    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement)) fail('T8', loc + ' ui.' + k + ' is missing');
+    // (Stage F-5b) the strings of a grade a language does not have (German: no Kindergarten) are not asked of it
+    const noGrade = (k) => { const m = /^(?:yearMeta_|yearGrade_)(K|\d)(?:_|$)/.exec(k); return !!m && !(L.plans || []).some((q) => String(q.grade) === m[1]); };
+    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k)) fail('T8', loc + ' ui.' + k + ' is missing');
     // (Stage C-2) T11: the checks of the year of a language that has them
     if (L.year) yearFails(loc, L, fail);
     // (Stage C-3) T16-T18: the placement checks of a language that has them
@@ -510,7 +523,7 @@ const POISONS = [
   ['a middle check of five parts and no ruling', 'T13', (d) => { const c = yc(d, 'middle'); delete (d.en.blueprint.rulings[c.id] || {}).impossible; dropPart(c, 0); }],
   ['the stop rule taken out', 'T18', (d) => { d.en.ui.placeStop = 'Give the steps in order.'; }],
   ['the honest sentence of the placement checks taken out', 'T18', (d) => { d.en.ui.tpPlaceHonest = 'This is a classroom placement check.'; }],
-  ['a German file of checks of the year without their strings', 'T8', (d) => { if (d.de) d.de.year = []; else delete d.en.ui.tpGridLead; }],
+  ['a German file of checks of the year without their strings', 'T8', (d) => { if (d.de) { d.de.year = d.de.year || []; delete d.de.ui.yearPageLead; } else delete d.en.ui.tpGridLead; }],
 ];
 // (Wave 4) the control of each case of T10 (and of the writing part's count in T1): a change that is right must pass
 const CONTROLS = [
@@ -536,7 +549,7 @@ const CONTROLS = [
   ['the same sentence frame in two related checks with another verb', 'T19', (d) => { const [a, b] = yearPair(d, 'end', 'middle', 0); a.forms.A.more[0][0] = (a.forms.A.more[0][0] || []).concat(['fr:poison']); b.forms.B.more[0][0] = (b.forms.B.more[0][0] || []).concat(['fr:poison']); }],
   ['a middle check of five parts with a ruling that says why', 'T13', (d) => { const c = yc(d, 'middle'); dropPart(c, 0); (d.en.blueprint.rulings[c.id] = d.en.blueprint.rulings[c.id] || {}).impossible = 'No other unit is taught by the middle of the year.'; }],
   ['the stop rule in other words', 'T18', (d) => { d.en.ui.placeStop = 'Give the steps in order; stop after the first step where a child misses two tasks (or the one task of a short step).'; }],
-  ['a language without checks of the year and without their strings', 'T8', (d) => { if (d.de) for (const k of Object.keys(d.de.ui)) if (ENGLISH_FIRST(k)) delete d.de.ui[k]; }],
+  ['a language without checks of the year and without their strings', 'T8', (d) => { if (d.de) { delete d.de.year; delete d.de.placement; for (const k of Object.keys(d.de.ui)) if (ENGLISH_FIRST(k)) delete d.de.ui[k]; } }],
 ];
 /** (Wave 4, poisons) the first rubric of English; the English check of its unit with its writing part (one is made from
  *  the first check when no check has a writing part yet: the faults of T10 and T1 must be provable before the writing

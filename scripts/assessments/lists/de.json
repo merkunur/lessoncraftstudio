@@ -279,7 +279,20 @@
   "G3-342 avoidHtml": "[second review 2026-11-15] Stern 5, Quadrat 4, Dreieck 3: the answer was the number of corners in all three boxes. The square, the square on its tip, the equilateral triangle and the pentagon are not taken; the star and the hexagon stay (without them the two forms cannot both be filled), so at most one or two boxes of a form can be answered by counting corners.",
   "G2-353 onlyText": "[second review 2026-11-15] The pictures are grown-ups at work (a waitress, a police officer): only the places that fit them (park, school, home, beach, garden, kitchen, bus, zoo), not the sandbox or the rope in the gym.",
   "G2-507 keyAttr": "[second review 2026-11-15] Form B's second bag was form A's first (only circles): the bags tell the cards apart, and form B takes the card that shares no bag with form A.",
-  "K-064 askAgain": "[2026-11-15] The page now asks ON, UNDER and BESIDE in turn (it asked ON on every card). The place word is what a card asks, and there are three: form B may ask a place form A asks, with other pictures; a part never asks one place twice in a form."
+  "K-064 askAgain": "[2026-11-15] The page now asks ON, UNDER and BESIDE in turn (it asked ON on every card). The place word is what a card asks, and there are three: form B may ask a place form A asks, with other pictures; a part never asks one place twice in a form.",
+  "K-233 avoidPicturesOf": "[Stage F-5b, the checks of the year] The hen (birds 2/chicken) is Huhn (one syllable) or Henne (two): a syllable count with two right answers.",
+  "K-221 avoidPicturesOf": "[Stage F-5b, the checks of the year] The nest with two chicks is Nest, Vogelnest or Küken: a beginning sound with three right answers (the English lists keep the nest out of every check for the same reason).",
+  "year otherTask": "[Stage F-5b, the checks of the year] Form B of Deutsch Klasse 2 Schuljahresanfang asked the same plate for the same t as form A (other letters beside it): one task in both forms. In the part of the lesson T t und Ei ei, form B asks the other sound.",
+  "year avoidPicturesOf": "[Stage F-5b, the checks of the year] A check of the year asked the same picture of the same worksheet type as a unit check (the strawberry and the pig to sort, the surprised face, the shirt to lengthen, the pencil to borrow) or as a related check (the truck, the tractor). The item pictures of the unit checks of each type stay out of the checks of the year (the hen and the nest stay out as before). Not for the letter lessons of Klasse 1 (M m und A a, T t und Ei ei …): a lesson of two letters has a handful of pictures, and without the unit check's pictures the two forms cannot both be filled; there the print of the card (other letters beside the picture) keeps the task apart, as for every check.",
+  "year instruction G1-381": "[Stage F-5b] The entry check of Klasse 1 asks the shape names on the first day of school: the child cannot read them yet, the teacher reads the name aloud.",
+  "year avoidPicturesOf K-233 train": "[Stage F-5b] The toy steam train is Zug or Lok (one syllable), but also Eisenbahn (three) or Lokomotive (four): a syllable count with more than one right answer.",
+  "year avoidPicturesOf G1-160": "[Stage F-5b] The sorting part stands in four checks of the year (Klasse 1 end, middle, entry; Klasse 2 Schuljahresanfang): the entry check sorted the trousers and the sweater of the end and middle checks again. The pictures the end, middle and Klasse 2 checks sort stay out of the entry check.",
+  "year seeds Klasse 1": "[Stage F-5b] The sorting part (G1-160) and the letter parts of Klasse 1 (G1-681, G1-682, G1-684, G1-690) hold few different boxes on one page; once the boxes of the unit checks are taken out in any order of their options, the entry and middle checks found none left. 24 pages give the checks of the year boxes of their own.",
+  "year take G1-681 K-238": "[Stage F-5b] A letter lesson of Klasse 1 holds about ten boxes and the line-writing page few of one kind; with the unit check kept out, two boxes per form leave form B without a box of its own. One box per form: the entry check (M m und A a) and the middle check (Druckschrift) keep the part.",
+  "year avoidPicturesOf G2-315 G1-160 G1-562": "[Stage F-5b] The double-consonant part (G2-315) drew the bed of its unit check in both forms (Be_t: t or tt?); the sorting part drew the cow in the entry and the middle check of Klasse 1; the swap-the-addends part drew the rabbits in the end check of Klasse 1 and the beginning check of Klasse 2. Those pictures stay out of the checks of the year. The mitten, sorted in the end check of Klasse 1 and again in the beginning check of Klasse 2, stays out too.",
+  "year take G3-701": "[Stage F-5b] The writing-conference worksheet has six helpful pieces of feedback; the unit check prints four of them, so a check of the year takes one per form (the two that are left).",
+  "placement seeds take": "[Stage F-5b] The unit checks and the 18 checks of the year had taken the boxes of these types (number line steps, the times tables, the fact families, T t / Ei ei, word building, picture labels, the rearranging test); a placement part takes one box per form from a wider pool.",
+  "placement avoidPicturesOf G1-330": "[Stage F-5b] The unit check g1-sounds-spelling-syllables asks the first syllable of the rake (re) and the hummingbird (ko) with other options beside it; the placement check asked the same pictures with the same answers. The four pictures of that unit check stay out of the placement check."
  },
  "slotWide": {
   "G1-137": [
@@ -415,6 +428,230 @@
     "G2-640": "^[oöc]$",
     "G2-641": "^[OC]$"
    }
+  },
+  "g3-time-temperature-mass-volume": {
+   "$comment": "[Stage F-5b, the pilot check of the unit] Two cards a part (as the English check): one card a part asked too little to say whether a child can do it. seeds: the scale, thermometer, cup and elapsed-time pages hold few different tasks; more pages give form B a card of the same kind and size (without them the scale lesson, Gewicht, had no part although the check names it). sharesOk (G2-261): the weights of a scale are always 50, 100, 200 and 500 g, so two scales of one form share a weight; they ask different totals.",
+   "take": {
+    "G3-355": 2,
+    "G3-344": 2,
+    "G3-356": 2,
+    "G3-345": 2,
+    "G2-260": 2,
+    "G2-261": 2
+   },
+   "seeds": {
+    "G2-261": 24,
+    "G3-344": 24,
+    "G3-345": 24,
+    "G2-260": 24
+   },
+   "sharesOk": [
+    "G2-261"
+   ]
+  }
+ },
+ "avoidPicturesOf": {
+  "K-233": [
+   "chicken"
+  ],
+  "K-221": [
+   "nest"
+  ]
+ },
+ "year": {
+  "$comment": "Rulings for the checks of the year only (Stage F-5b, as lists/en.json year): build-checks.js --year (and --placement) lays them over the rulings of a part's source unit; a unit check never reads them. seeds: a type whose pages hold few different tasks builds more pages to choose from (the times tables: one table per page). (F-5 review, German reader) disjointWords G2-317: two sentences of the verb-form part of one form share no word (form B printed «Ich ___ gern im Garten.» twice, with spielen and malen). otherWords G2-655: form B takes the box that shares the fewest own words with form A (form B offered form A's right question, «Zu wem soll ich das Buch mitbringen?», as a wrong option).",
+  "seeds": {
+   "G3-368": 24,
+   "G3-367": 24,
+   "G3-405": 24,
+   "G1-449": 24,
+   "G1-689": 24,
+   "G1-691": 24,
+   "K-238": 24,
+   "G1-160": 24,
+   "G1-681": 24,
+   "G1-682": 24,
+   "G1-684": 24,
+   "G1-690": 24
+  },
+  "otherTask": [
+   "G1-690"
+  ],
+  "avoidPicturesOf": {
+   "K-233": [
+    "chicken",
+    "folder",
+    "giraffe",
+    "heart",
+    "jacket",
+    "leg",
+    "rocket",
+    "train"
+   ],
+   "K-221": [
+    "angel",
+    "bear",
+    "clock",
+    "nest",
+    "panda",
+    "shark",
+    "sun"
+   ],
+   "G1-444": [
+    "apple",
+    "lime",
+    "panda",
+    "turtle"
+   ],
+   "G1-160": [
+    "bus",
+    "car",
+    "cow",
+    "dog",
+    "helicopter",
+    "mitten",
+    "pants",
+    "pig",
+    "shoe",
+    "strawberry",
+    "sweater",
+    "t-shirt",
+    "tractor",
+    "truck",
+    "watermelon"
+   ],
+   "G2-659": [
+    "book",
+    "door",
+    "milk",
+    "pencil"
+   ],
+   "G2-643": [
+    "colander",
+    "hat",
+    "mountain",
+    "shirt"
+   ],
+   "G2-233": [
+    "coconut",
+    "fish",
+    "persimmon",
+    "turtle"
+   ],
+   "G1-395": [
+    "cake",
+    "race_car",
+    "surprised",
+    "tired"
+   ],
+   "G1-562": [
+    "pear",
+    "rabbit",
+    "turtle"
+   ],
+   "G1-103": [
+    "papaya",
+    "seagull"
+   ],
+   "G1-350": [
+    "lamb",
+    "whale"
+   ],
+   "G1-139": [
+    "fish",
+    "papaya"
+   ],
+   "G1-305": [
+    "apple",
+    "lemon",
+    "turtle",
+    "zebra"
+   ],
+   "G2-274": [
+    "turtle",
+    "watermelon"
+   ],
+   "G2-317": [
+    "hiking",
+    "jumping",
+    "singer"
+   ],
+   "G2-315": [
+    "bed",
+    "boat",
+    "flute",
+    "hammock",
+    "leaf",
+    "otter"
+   ]
+  },
+  "instruction": {
+   "G1-381": "Ich lese dir den Namen der Form vor. Kreise alle Formen ein, die wirklich so heißen."
+  },
+  "take": {
+   "G1-681": 1,
+   "K-238": 1,
+   "G3-701": 1
+  },
+  "disjointWords": [
+   "G2-317"
+  ],
+  "otherWords": [
+   "G2-655"
+  ]
+ },
+ "placement": {
+  "$comment": "Rulings for the placement checks only (Stage F-5b): build-checks.js --placement lays them over the rulings of a step's source unit and over the rulings for the checks of the year; a unit check and a check of the year never read them. Each type here was starved: the unit checks and the 18 checks of the year had taken its boxes, so a placement part takes one box per form from a wider pool. (F-5 review, German reader) avoidPicturesOf K-221 fish: the letters check asked Fisch twice in form B (F in the Anlauttabelle part, sch in the Sch/G part).",
+  "seeds": {
+   "K-021": 24,
+   "G1-101": 24,
+   "G1-218": 24,
+   "G1-287": 24,
+   "G2-223": 24,
+   "G2-210": 24,
+   "G3-364": 24,
+   "G3-368": 24,
+   "G3-367": 24,
+   "G3-405": 24,
+   "G3-311": 24,
+   "G3-312": 24,
+   "G1-690": 24,
+   "G1-689": 24,
+   "G1-688": 24,
+   "G1-260": 24,
+   "G3-659": 24,
+   "G1-691": 24
+  },
+  "take": {
+   "K-021": 1,
+   "G1-101": 1,
+   "G1-218": 1,
+   "G1-287": 1,
+   "G2-223": 1,
+   "G2-210": 1,
+   "G3-364": 1,
+   "G3-368": 1,
+   "G3-367": 1,
+   "G3-405": 1,
+   "G3-311": 1,
+   "G3-312": 1,
+   "G1-690": 1,
+   "G1-689": 1,
+   "G1-688": 1,
+   "G1-260": 1,
+   "G3-659": 1,
+   "G1-691": 1
+  },
+  "avoidPicturesOf": {
+   "G1-330": [
+    "hummingbird",
+    "pufferfish",
+    "rake",
+    "violin"
+   ],
+   "K-221": [
+    "fish"
+   ]
   }
  }
 }

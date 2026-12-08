@@ -19,10 +19,10 @@ const root = path.join(REPO, 'out', 'assessments', loc, 'year');
 const T = ['beginning', 'middle', 'end'], GS = ['K', '1', '2', '3'];
 const list = JSON.parse(fs.readFileSync(path.join(root, 'checks.json'), 'utf8')).checks.slice().sort((a, b) => (GS.indexOf(a.grade) - GS.indexOf(b.grade)) || a.subject.localeCompare(b.subject) * -1 || (T.indexOf(a.year.time) - T.indexOf(b.year.time)));
 const blueprint = JSON.parse(fs.readFileSync(path.join(__dirname, loc + '.json'), 'utf8'));
-const G = { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
+const G = loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
 const L = [];
 L.push('THE CHECKS OF THE YEAR (' + loc + '): ' + list.length + ' checks, forms A and B. Built ' + new Date().toISOString().slice(0, 10) + '.');
-L.push('Each part is cut from the worksheet a lesson hands out, at that lesson\'s level (the Kindergarten entry checks: the easy level).');
+L.push('Each part is cut from the worksheet a lesson hands out, at that lesson\'s level (the entry checks of the first grade: the easy level).');
 L.push('Rules of the blueprint: ' + Object.entries(blueprint.rules).map(([k, v]) => k.toUpperCase() + ': ' + v).join(' | '));
 L.push('Pictures are named folder/file; "key shows" is what the answer key prints where it differs from the child\'s box.');
 L.push('The text of a box is read from its markup: a letter set apart inside a word ("f ly", "Pu f fy", "n ext") is a listing artifact (a letter in a box of its own, or a ligature break); the page prints the word whole.');
@@ -55,8 +55,8 @@ for (const c of list) {
   });
 }
 // ---- the texts written for the checks of the year (Stage C-2), in full: they stand in no worksheet, so the reviewer reads
-// them here first (worksheet-gen/types/_shared/fact-text-k.js YEAR_TEXTS, story-g1.js YEAR_STORIES)
-{
+// them here first (worksheet-gen/types/_shared/fact-text-k.js YEAR_TEXTS, story-g1.js YEAR_STORIES); English only
+if (loc === 'en') {
   const SH = path.join(REPO, 'scripts', 'worksheet-gen', 'types', '_shared');
   const pic = (p) => p.theme + '/' + p.noun;
   const fk = require(path.join(SH, 'fact-text-k.js')), sg = require(path.join(SH, 'story-g1.js'));

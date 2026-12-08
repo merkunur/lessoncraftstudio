@@ -1,0 +1,7 @@
+{
+ "$comment": "The coverage gaps of de frozen by scripts/units/coverage.js --freeze. This list may only SHRINK: a gap that is closed is taken off it (the gate fails until it is), and no new gap may be added to make a build pass.",
+ "gaps": [
+  "placement:letters-sounds",
+  "placement:multiplication-facts"
+ ]
+}

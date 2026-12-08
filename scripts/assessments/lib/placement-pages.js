@@ -11,7 +11,7 @@
  *   placementHtml(c, h) → the page's HTML; `c` is a check of out/assessments/<loc>/placement/checks.json, `h` the helpers of
  *   build-teacher-pages.js: { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }
  */
-const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^g(\d)-/.exec(unitId) || [])[1] || '');
+const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^(?:g|de|sv)(\d)-/.exec(unitId) || [])[1] || '');
 
 function placementHtml(c, h) {
   const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS } = h;

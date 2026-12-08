@@ -3956,14 +3956,14 @@
   {
    "unit": "g3-time-temperature-mass-volume",
    "slug": "zeit-temperatur-gewicht-und-hohlmasse-klasse-3",
-   "status": "pilot",
+   "status": "live",
    "parts": [
     {
      "part": 1,
      "lesson": 2,
      "title": "Vormittag und Nachmittag: 3 Uhr und 15 Uhr",
      "type": "G3-355",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 2,
@@ -3977,7 +3977,7 @@
      "lesson": 4,
      "title": "Zeit dazurechnen und abziehen",
      "type": "G3-356",
-     "tasks": 1
+     "tasks": 2
     },
     {
      "part": 4,
@@ -3992,37 +3992,54 @@
      "title": "Messbecher ablesen: Milliliter",
      "type": "G2-260",
      "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 7,
+     "title": "Waagen und Messbecher ablesen: Gramm und Milliliter",
+     "type": "G2-261",
+     "tasks": 2
     }
    ],
    "notCovered": [
-    1,
-    7
+    1
    ],
    "forms": {
     "A": {
-     "pages": 3,
+     "pages": 5,
      "cards": [
       [
-       "dac52d1f79931966"
+       "671c83c6c6c3f46b",
+       "965a107b1918a037"
       ],
       [
        "c587db73cbbabfd8"
       ],
       [
-       "dd28967f7c55005a"
+       "dd28967f7c55005a",
+       "f690b36c754c8512"
       ],
       [
        "e2f0b0491b982931"
       ],
       [
        "4d7a714a1feaae92"
+      ],
+      [
+       "d9c0e462d665ff8d",
+       "b9569f86f0fbd5dc"
       ]
      ],
      "pos": [
       [
-       1
+       1,
+       2
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ],
       [
@@ -4032,17 +4049,20 @@
        null
       ],
       [
+       null,
        null
       ]
      ],
      "kinds": [
       [
-       "w w w w:w w:w w:w"
+       "w w w w:w w:w w:w",
+       "w:w w w w w w w w w w"
       ],
       [
        "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
       ],
       [
+       "write 1",
        "write 1"
       ],
       [
@@ -4050,16 +4070,22 @@
       ],
       [
        "w w w w w w ? w"
+      ],
+      [
+       "w w w w ? w",
+       "w w w w ? w"
       ]
      ],
      "sizes": [
       [
-       17
+       18,
+       14
       ],
       [
        12
       ],
       [
+       0,
        0
       ],
       [
@@ -4067,53 +4093,71 @@
       ],
       [
        1000
+      ],
+      [
+       750,
+       450
       ]
      ]
     },
     "B": {
-     "pages": 3,
+     "pages": 5,
      "cards": [
       [
-       "671c83c6c6c3f46b"
+       "887f9934a56f3243",
+       "bbda9102cb0328ce"
       ],
       [
        "5d0e416bb28d2941"
       ],
       [
-       "dfa3c763e84db730"
+       "dfa3c763e84db730",
+       "c5dda7484c12e0d9"
       ],
       [
        "7470e0f9c4b72854"
       ],
       [
        "beadee24ce739d31"
+      ],
+      [
+       "9973a5b543baebe4",
+       "374a8cd324e04c70"
       ]
      ],
      "pos": [
       [
+       0,
        0
       ],
       [
        null
       ],
       [
+       null,
        null
       ],
       [
        null
       ],
       [
+       null
+      ],
+      [
+       null,
        null
       ]
      ],
      "kinds": [
       [
-       "w w w w:w w:w w:w"
+       "w w w w:w w:w w:w",
+       "w:w w w w w w w w w w"
       ],
       [
        "w w w w w w w w w w w w → w w w w w w w w w w w w ?"
       ],
       [
+       "write 1",
        "write 1"
       ],
       [
@@ -4121,16 +4165,22 @@
       ],
       [
        "w w w w w w ? w"
+      ],
+      [
+       "w w w w ? w",
+       "w w w w ? w"
       ]
      ],
      "sizes": [
       [
-       18
+       20,
+       15
       ],
       [
        12
       ],
       [
+       0,
        0
       ],
       [
@@ -4138,6 +4188,10 @@
       ],
       [
        1000
+      ],
+      [
+       800,
+       500
       ]
      ]
     }
@@ -9545,8 +9599,8 @@
        "470264df9340ea98"
       ],
       [
-       "9d6da002c6d1d948",
-       "1225472936760984"
+       "a934bf62d5903ae8",
+       "2a3d3215167d53d2"
       ]
      ],
      "pos": [

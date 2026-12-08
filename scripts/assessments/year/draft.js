@@ -52,12 +52,29 @@ const MIDDLE_MIN = 6;
 const BEGIN_MAX = 8;
 const UNIT_END = 3;                                   // class days at the end of each unit (position.js)
 // the lessons of a Kindergarten entry check, by teaching point (what a child may already know when school starts)
-const ENTRY_POINTS = {
-  math: ['K:numeral-formation', 'K:count-how-many', 'K:count-out-n', 'K:shape-naming'],
-  literacy: ['K:letter-identification', 'K:letter-case', 'K:beginning-sounds'],
+// (Stage F-5b, 2026-12-08) per language. A language without Kindergarten (German: Klasse 1-3) gives its FIRST grade the
+// entry check. Its lessons are named by their key (l.id || l.point; English: the points of lessons without an id, as before).
+const ENTRY_BY_LOC = {
+  en: {
+    math: ['K:numeral-formation', 'K:count-how-many', 'K:count-out-n', 'K:shape-naming'],
+    literacy: ['K:letter-identification', 'K:letter-case', 'K:beginning-sounds'],
+  },
+  // German Schulanfang: sorting and counting to 10 (the shapes come in by a ruling: the shape unit is
+  // taught at the end of Klasse 1); syllables, beginning sounds and the first letters of the Fibel
+  de: {
+    // (the number line to 10, K-021, is not in it: its level-1 pool of ten numbers is used up by the unit check)
+    math: ['1:sort-three-groups', 'K:count-how-many'],
+    literacy: ['K:count-syllables', 'K:beginning-sounds', '1:letter-sound-intro#m-und-a'],
+  },
 };
-const SLUG_GRADE = { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' };
-const SLUG_SUBJECT = { math: 'math', literacy: 'ela' };
+const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_BY_LOC.en;
+const SLUGS = {
+  en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
+  de: { grade: { 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch' }, of: (g, s) => 'lernstand-' + s + '-' + g },
+};
+const SL = SLUGS[loc] || SLUGS.en;
+const SLUG_GRADE = SL.grade;
+const SLUG_SUBJECT = SL.subject;
 
 const units = new Map(unitsFile.units.map((u) => [u.id, u]));
 const checkOf = new Map(checks.map((c) => [c.unit, c]));
@@ -105,14 +122,16 @@ function middleOf(plan) {
   for (const r of taught) { if (parts.length >= MIDDLE_MIN) break; const p = ranked(r.unit)[1]; if (p) parts.push(partOf(r.unit, p, 2)); }
   return { parts: parts.sort(order(plan)), half, of: d.of, units: taught.map((r) => ({ unit: r.unit, lastDay: r.last })) };
 }
+/** the first grade of a subject that has a plan in this language (English: Kindergarten; German: Klasse 1) */
+const firstGrade = (s) => GRADES.find((g) => planOf(g, s));
 function beginningOf(g, s) {
-  if (g === 'K') {
-    const plan = planOf('K', s), third = Math.ceil(plan.weeks / 3);
+  if (g === firstGrade(s)) {
+    const plan = planOf(g, s), third = Math.ceil(plan.weeks / 3);
     const parts = [];
     for (const r of plan.units.filter((x) => x.from <= third)) {
       for (const p of ranked(r.id)) {
         const l = units.get(r.id).lessons.find((x) => x.n === p.lesson);
-        if (ENTRY_POINTS[s].includes(l.point) && !l.id) parts.push(partOf(r.id, p, null, { level: 1 }));
+        if (ENTRY_POINTS[s].includes(keyOf(l))) parts.push(partOf(r.id, p, null, { level: 1 }));
       }
     }
     return { parts: parts.sort(order(plan)), from: 'entry', weeks: third };
@@ -133,7 +152,7 @@ for (const g of GRADES) for (const s of SUBJECTS) {
   // boxes of the checks built before it where the pool allows, and the end check of the year should have the first pick)
   for (const t of BUILD_ORDER) {
     const id = 'year-' + g.toLowerCase() + '-' + s + '-' + t;
-    const c = { id, grade: g, subject: s, time: t, slug: SLUG_GRADE[g] + '-' + SLUG_SUBJECT[s] + '-beginning-middle-end-of-year', plan: plan.id };
+    const c = { id, grade: g, subject: s, time: t, slug: SL.of(SLUG_GRADE[g], SLUG_SUBJECT[s]), plan: plan.id };
     if (t === 'end') { const e = endOf(plan); c.parts = e.parts; if (e.left.length) c.left = e.left; }
     if (t === 'middle') { const m = middleOf(plan); c.parts = m.parts; c.taughtBy = { half: m.half, of: m.of, units: m.units }; }
     if (t === 'beginning') { const b = beginningOf(g, s); c.parts = b.parts; c.from = b.from; if (b.cut && b.cut.length) c.cut = b.cut; if (b.weeks) c.firstWeeks = b.weeks; }
@@ -173,7 +192,7 @@ for (const [id, r] of Object.entries(rulings)) {
     const p = l && (checkOf.get(a.unit) || { parts: [] }).parts.find((x) => x.lesson === l.n);
     if (!p) { problems.push(id + ': the ruling adds ' + a.unit + ' ' + a.lesson + ', which has no part in its unit check'); continue; }
     c.parts.push(partOf(a.unit, p, null, Object.assign({ ruled: a.reason }, a.level ? { level: a.level } : {})));
-    const plan = planOf(c.time === 'beginning' && c.grade !== 'K' ? GRADES[GRADES.indexOf(c.grade) - 1] : c.grade, c.subject);
+    const plan = planOf(c.time === 'beginning' && c.grade !== firstGrade(c.subject) ? GRADES[GRADES.indexOf(c.grade) - 1] : c.grade, c.subject);
     c.parts.sort(order(plan));
   }
 }
@@ -196,7 +215,7 @@ for (const c of out.filter((x) => x.time === 'middle')) {
 // four number bonds — whose every box the unit check already prints). The Kindergarten entry check has none: its parts
 // are the entry skills themselves.
 for (const c of out) {
-  if (c.time === 'beginning' && c.grade === 'K') continue;
+  if (c.time === 'beginning' && c.grade === firstGrade(c.subject)) continue;
   for (const p of c.parts) {
     // (a place ruling names its alternates itself; one that is a part of the check by another ruling is not an alternate)
     if (p.ruled) continue;                              // (a part added by a ruling is that lesson, with no alternate)
@@ -208,7 +227,7 @@ for (const c of out) {
 const text = JSON.stringify({
   $comment: 'The blueprint of the checks of the year (' + loc + '). DRAFTED by scripts/assessments/year/draft.js from the plans (units.' + loc + '.json) and the live unit checks (checks.' + loc + '.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.',
   locale: loc,
-  rules: { end: 'one part per unit: the part with the most tasks in its unit check (tie: the earlier part)', middle: 'one part per unit whose last class day (lessons days||2, +' + UNIT_END + ' per unit) is within the first half of the plan; topped up to ' + MIDDLE_MIN + ' with second-best parts', beginning: 'Grades 1-3: the previous grade\'s end list, at most ' + BEGIN_MAX + ' parts; Kindergarten: an entry check of ' + Object.values(ENTRY_POINTS).flat().join(', ') + ' at level 1' },
+  rules: { end: 'one part per unit: the part with the most tasks in its unit check (tie: the earlier part)', middle: 'one part per unit whose last class day (lessons days||2, +' + UNIT_END + ' per unit) is within the first half of the plan; topped up to ' + MIDDLE_MIN + ' with second-best parts', beginning: 'Grades 1-3: the previous grade\'s end list, at most ' + BEGIN_MAX + ' parts; ' + (firstGrade('math') === 'K' ? 'Kindergarten' : 'Grade ' + firstGrade('math')) + ': an entry check of ' + Object.values(ENTRY_POINTS).flat().join(', ') + ' at level 1' },
   checks: out,
   rulings,
 }, null, 1) + '\n';

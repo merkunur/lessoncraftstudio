@@ -19,7 +19,7 @@ const blueprint = JSON.parse(fs.readFileSync(path.join(__dirname, loc + '.json')
 const ui = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'ui.' + loc + '.json'), 'utf8'));
 const rubrics = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'rubrics', loc + '.json'), 'utf8'));
 const G = { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
-const gradeOf = (u) => (u.startsWith('k-') ? 'K' : (/^g(\d)-/.exec(u) || [])[1]);
+const gradeOf = (u) => (u.startsWith('k-') ? 'K' : (/^(?:g|de|sv)(\d)-/.exec(u) || [])[1]);
 const L = [];
 L.push('THE PLACEMENT CHECKS (' + loc + '): ' + list.length + ' checks, one per skill path, forms A and B. Built ' + new Date().toISOString().slice(0, 10) + '.');
 L.push('Each step is cut from the worksheet the lesson that teaches it hands out, at that lesson\'s level. STOP RULE (teacher pages and page): ' + ui.placeStop);

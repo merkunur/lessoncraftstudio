@@ -69,7 +69,7 @@ if (has('unit-tasks')) {
   if (!fs.existsSync(src)) { console.error('no ' + path.relative(REPO, src) + ' (run build-checks.js --placement first)'); process.exit(1); }
   const built = JSON.parse(fs.readFileSync(src, 'utf8')).checks;
   const before = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')).checks : [];
-  const gradeOf = (u) => (u.startsWith('k-') ? 'K' : (/^g(\d)-/.exec(u) || [])[1]);
+  const gradeOf = (u) => (u.startsWith('k-') ? 'K' : (/^(?:g|de|sv)(\d)-/.exec(u) || [])[1]);
   const checks = built.map((c) => ({
     id: c.unit, path: c.year.path, subject: c.year.subject, slug: c.year.page, grades: c.year.grades,
     status: (before.find((x) => x.id === c.unit) || {}).status || 'pilot',

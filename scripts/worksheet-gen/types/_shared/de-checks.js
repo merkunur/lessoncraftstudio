@@ -326,9 +326,11 @@ reg('G3-684', { page: pg(1, (rng) => {
   }
   return rng.shuffle(out.map(([h, k]) => choice(`<div class="dec-box">${h}</div>${p('Das ist …', 'dec-q')}`, mix(rng, { text: KINDS[k] }, KINDS.filter((x, i) => i !== k).map((x) => ({ text: x }))))));
 }) });
+// (F-5 review, German reader) a stanza is its POEM (data-lcs-text): form B printed the second stanza of form A's poems,
+// the same poem, rhyme form and answer. The unit check now takes the four poems, two in each form.
 reg('G3-685', { page: pg(2, (rng) => {
   const out = [];
-  for (const g of L3B().GEDICHTE) for (const [kind, label] of [['paar', 'Paarreim'], ['kreuz', 'Kreuzreim']]) for (const st of (g[kind] || {}).st || []) if (st.length === 4) out.push(choice(`<div class="dec-p" style="font-size:14.5px">${st.map(esc).join('<br>')}</div>`, mix(rng, { text: label }, [{ text: label === 'Paarreim' ? 'Kreuzreim' : 'Paarreim' }])));
+  for (const g of L3B().GEDICHTE) for (const [kind, label] of [['paar', 'Paarreim'], ['kreuz', 'Kreuzreim']]) for (const st of (g[kind] || {}).st || []) if (st.length === 4) out.push(choice(`<div class="dec-p" data-lcs-text="${esc(g[kind].title)}|reim" style="font-size:14.5px">${st.map(esc).join('<br>')}</div>`, mix(rng, { text: label }, [{ text: label === 'Paarreim' ? 'Kreuzreim' : 'Paarreim' }])));
   return rng.shuffle(out);
 }) });
 reg('G3-687', { write: () => L3B().VORLESEN.map((v) => ({ id: 'vorlesen:' + v.id, prompt: `${v.title}. Text: ${v.text.replace(/\s*\|+\s*/g, ' ').replace(/\s+/g, ' ').trim()}` })) });

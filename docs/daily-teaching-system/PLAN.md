@@ -3161,3 +3161,11 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   wired + batch D, 11.8 native string review, checklist pages, readers (pilot 12 → 300), the defect queue; then sv.
   For every later language the per-language list is the full one of §13: units and year plans, checklists, unit checks
   and checks of the year, sub plans, curriculum pages, READERS, 11.8, science/health/social, defect queue.
+- **2026-12-08 (evening) — LIVE: Part 11.8 German + false free-plan claims + every landing reaches the lesson plans.**
+  11.8 German (5db08306f): one native audit of 1,067 product-page strings, 46 changes; FALSE claims fixed in all 11
+  languages (a free account has ONE download a month; not every worksheet/maker page/Level Set has an answer key).
+  Landings ↔ lessons (d9989a15f, standing rule): a landing no lesson teaches with links its grade's lesson-plan page
+  (/<loc>/teach/<grade>, where that grade has live units); Level Set topic hubs link the lessons that use their pages.
+  Live counts: en 3,006 of 4,408 landings, de 1,402 of 2,808, sv 3,102 of 3,248, fr 3,133 of 3,295. Identity baseline
+  re-captured for the shorter German pricing description (0100b691a). Measured status per language + an index of every
+  planning document: `node scripts/daily/status.js` → STATUS.md (run first in every session).

@@ -2135,6 +2135,17 @@
    "pictures": [],
    "words": []
   },
+  "das-bin-ich-k344": {
+   "pictures": [
+    "face"
+   ],
+   "words": [
+    "auge",
+    "mund",
+    "nase",
+    "ohr"
+   ]
+  },
   "days-and-months-g1321": {
    "pictures": [],
    "words": []
@@ -2223,6 +2234,129 @@
     "zebra"
    ]
   },
+  "der-koerper-g1356": {
+   "pictures": [],
+   "words": []
+  },
+  "der-koerper-g1356-2": {
+   "pictures": [],
+   "words": []
+  },
+  "der-koerper-g3726": {
+   "pictures": [],
+   "words": [
+    "auge",
+    "augenbraue",
+    "reiben",
+    "sonne",
+    "sonnenbrille",
+    "wimpern"
+   ]
+  },
+  "der-koerper-g3727": {
+   "pictures": [],
+   "words": [
+    "augen",
+    "hut",
+    "lautsprecher",
+    "ohren",
+    "sitzen",
+    "sonne",
+    "sonnenbrille",
+    "sonnencreme",
+    "sonnenhut"
+   ]
+  },
+  "der-koerper-g3727-2": {
+   "pictures": [],
+   "words": [
+    "augen",
+    "ohren",
+    "sitzen",
+    "sonne",
+    "sonnenbrille",
+    "sonnencreme",
+    "sonnenhut",
+    "tragen"
+   ]
+  },
+  "der-koerper-k354": {
+   "pictures": [],
+   "words": [
+    "auge",
+    "ellbogen",
+    "hand",
+    "ohr",
+    "schulter"
+   ]
+  },
+  "der-koerper-k354-2": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "hals",
+    "hand",
+    "schulter"
+   ]
+  },
+  "der-koerper-k360": {
+   "pictures": [
+    "arm",
+    "eye",
+    "finger",
+    "leg",
+    "mouth",
+    "nose"
+   ],
+   "words": [
+    "arme",
+    "augen",
+    "finger",
+    "münder",
+    "nasen"
+   ]
+  },
+  "der-koerper-k361": {
+   "pictures": [],
+   "words": [
+    "arme",
+    "hände"
+   ]
+  },
+  "der-koerper-k362": {
+   "pictures": [
+    "arm",
+    "ear",
+    "elbow",
+    "eye",
+    "foot",
+    "hair",
+    "knee",
+    "leg",
+    "nose"
+   ],
+   "words": []
+  },
+  "der-koerper-k363": {
+   "pictures": [
+    "elbow",
+    "eye",
+    "foot",
+    "hand",
+    "head",
+    "knee",
+    "mouth",
+    "nose"
+   ],
+   "words": [
+    "auge",
+    "ellbogen",
+    "hand",
+    "knie",
+    "mund",
+    "nase"
+   ]
+  },
   "diagramme-fahrzeuge-g1141": {
    "pictures": [
     "bicycle",
@@ -2263,6 +2397,218 @@
    ],
    "words": [
     "detektiv"
+   ]
+  },
+  "die-fuenf-sinne-g1357": {
+   "pictures": [
+    "binoculars",
+    "candy",
+    "drum",
+    "ear",
+    "eye",
+    "feather",
+    "hand",
+    "jasmine",
+    "lollipop",
+    "nose",
+    "sand",
+    "star",
+    "tongue",
+    "violin"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-g1357-2": {
+   "pictures": [
+    "chocolate",
+    "ear",
+    "eye",
+    "guitar",
+    "hand",
+    "honey",
+    "nose",
+    "rainbow",
+    "rock",
+    "rose",
+    "sand",
+    "saxophone",
+    "telescope",
+    "tongue"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-g1358": {
+   "pictures": [
+    "cake",
+    "cookie",
+    "ear",
+    "eye",
+    "flashlight",
+    "guitar",
+    "hand",
+    "lights",
+    "nose",
+    "rock",
+    "rose",
+    "sand",
+    "tongue"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-g1358-2": {
+   "pictures": [
+    "chocolate",
+    "ear",
+    "eye",
+    "feather",
+    "guitar",
+    "hand",
+    "honey",
+    "lavender",
+    "nose",
+    "rainbow",
+    "star",
+    "tongue",
+    "whistle"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-g1359": {
+   "pictures": [
+    "cake",
+    "candy",
+    "chocolate",
+    "cookie",
+    "cupcake",
+    "drum",
+    "feather",
+    "flower",
+    "guitar",
+    "honey",
+    "lights",
+    "lollipop",
+    "piano",
+    "rainbow",
+    "sand",
+    "saxophone",
+    "star",
+    "telescope",
+    "whistle",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-g1360": {
+   "pictures": [
+    "ear",
+    "eye",
+    "hand",
+    "nose",
+    "tongue"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-k355": {
+   "pictures": [
+    "ear",
+    "eye",
+    "hand",
+    "lollipop",
+    "moon",
+    "nose",
+    "piano",
+    "rock",
+    "rose",
+    "tongue"
+   ],
+   "words": []
+  },
+  "die-fuenf-sinne-k355-2": {
+   "pictures": [
+    "cookie",
+    "ear",
+    "eye",
+    "feather",
+    "flashlight",
+    "hand",
+    "nose",
+    "onion",
+    "tongue",
+    "xylophone"
+   ],
+   "words": []
+  },
+  "die-vier-jahreszeiten-g1763": {
+   "pictures": [
+    "apple",
+    "pumpkin",
+    "strawberry"
+   ],
+   "words": [
+    "apfel",
+    "birnen",
+    "erdbeere",
+    "erdbeeren",
+    "gurken",
+    "herbst",
+    "himbeeren",
+    "kartoffeln",
+    "kirsche",
+    "kirschen",
+    "kürbis",
+    "kürbisse",
+    "pflaumen",
+    "spargel",
+    "tomaten",
+    "äpfel"
+   ]
+  },
+  "die-vier-jahreszeiten-k322": {
+   "pictures": [
+    "bud",
+    "chick",
+    "harvest",
+    "pumpkin",
+    "seashell",
+    "skating",
+    "sled",
+    "swimming"
+   ],
+   "words": [
+    "herbst"
+   ]
+  },
+  "die-vier-jahreszeiten-k339": {
+   "pictures": [],
+   "words": [
+    "herbst",
+    "uhr"
+   ]
+  },
+  "die-vier-jahreszeiten-k340": {
+   "pictures": [
+    "acorn",
+    "chick",
+    "harvest",
+    "lamb",
+    "mushroom",
+    "nest",
+    "pool",
+    "popsicle",
+    "pumpkin",
+    "sandcastle",
+    "skating",
+    "sled",
+    "sledding",
+    "surfboard",
+    "tulip"
+   ],
+   "words": []
+  },
+  "die-vier-jahreszeiten-k341": {
+   "pictures": [],
+   "words": [
+    "herbst"
    ]
   },
   "digraphs-g1380": {
@@ -2594,6 +2940,54 @@
    ],
    "words": []
   },
+  "entwicklung-von-tieren-g1377": {
+   "pictures": [],
+   "words": [
+    "schmetterling"
+   ]
+  },
+  "entwicklung-von-tieren-g1377-2": {
+   "pictures": [],
+   "words": [
+    "schmetterling"
+   ]
+  },
+  "entwicklung-von-tieren-g1390": {
+   "pictures": [],
+   "words": [
+    "frosch",
+    "marienkäfer",
+    "schmetterling"
+   ]
+  },
+  "entwicklung-von-tieren-g2365": {
+   "pictures": [],
+   "words": [
+    "puppe",
+    "raupe",
+    "schmetterling"
+   ]
+  },
+  "entwicklung-von-tieren-g2366": {
+   "pictures": [],
+   "words": []
+  },
+  "entwicklung-von-tieren-g3393": {
+   "pictures": [],
+   "words": [
+    "frosch",
+    "puppe",
+    "schmetterling"
+   ]
+  },
+  "entwicklung-von-tieren-g3393-2": {
+   "pictures": [],
+   "words": [
+    "frosch",
+    "puppe",
+    "schmetterling"
+   ]
+  },
   "fact-families-g1209": {
    "pictures": [],
    "words": []
@@ -2612,6 +3006,45 @@
   },
   "fact-families-g3369": {
    "pictures": [],
+   "words": []
+  },
+  "familie-und-verwandtschaft-g1658": {
+   "pictures": [],
+   "words": [
+    "computer",
+    "feder",
+    "ofen",
+    "tablet"
+   ]
+  },
+  "familie-und-verwandtschaft-g1658-2": {
+   "pictures": [],
+   "words": [
+    "computer",
+    "feder",
+    "tablet"
+   ]
+  },
+  "familie-und-verwandtschaft-k370": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-und-verwandtschaft-k370-2": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-und-verwandtschaft-k375": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-und-verwandtschaft-k375-2": {
+   "pictures": [],
+   "words": []
+  },
+  "familie-und-verwandtschaft-k716": {
+   "pictures": [
+    "lamp"
+   ],
    "words": []
   },
   "family-g1385": {
@@ -2849,6 +3282,16 @@
     "wolke"
    ]
   },
+  "fehlersuchbilder-g1414-9": {
+   "pictures": [],
+   "words": [
+    "biene",
+    "hirsch",
+    "kaninchen",
+    "pilz",
+    "schmetterling"
+   ]
+  },
   "fehlersuchbilder-g1415": {
    "pictures": [],
    "words": []
@@ -2858,6 +3301,48 @@
    "words": []
   },
   "fehlersuchbilder-g1415-12": {
+   "pictures": [],
+   "words": []
+  },
+  "fehlersuchbilder-g2388": {
+   "pictures": [],
+   "words": [
+    "garten"
+   ]
+  },
+  "fehlersuchbilder-g2388-4": {
+   "pictures": [],
+   "words": []
+  },
+  "fehlersuchbilder-g2389": {
+   "pictures": [],
+   "words": [
+    "blume",
+    "elefant",
+    "sonne",
+    "vogel",
+    "wolke"
+   ]
+  },
+  "fehlersuchbilder-g2389-8": {
+   "pictures": [],
+   "words": [
+    "biene",
+    "blume",
+    "schildkröte",
+    "sonne",
+    "wolke"
+   ]
+  },
+  "fehlersuchbilder-k398": {
+   "pictures": [],
+   "words": []
+  },
+  "fehlersuchbilder-k398-5": {
+   "pictures": [],
+   "words": []
+  },
+  "fehlersuchbilder-k398-6": {
    "pictures": [],
    "words": []
   },
@@ -3203,6 +3688,17 @@
     "wachsmalstift"
    ]
   },
+  "gefuehle-erkennen-g3609": {
+   "pictures": [
+    "angry",
+    "happy",
+    "sad",
+    "scared"
+   ],
+   "words": [
+    "schlange"
+   ]
+  },
   "gefuehle-erkennen-g3692": {
    "pictures": [
     "blocks",
@@ -3250,6 +3746,111 @@
    "words": [
     "stift"
    ]
+  },
+  "gefuehle-erkennen-k319": {
+   "pictures": [
+    "angry",
+    "happy",
+    "sad",
+    "scared",
+    "surprised",
+    "tired"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k331": {
+   "pictures": [
+    "bed",
+    "happy",
+    "medal",
+    "moon",
+    "pajamas",
+    "present",
+    "sad",
+    "scared",
+    "surprised",
+    "syringe",
+    "thunderstorm",
+    "tired"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k331-2": {
+   "pictures": [
+    "angry",
+    "cake",
+    "happy",
+    "moon",
+    "rainy",
+    "sad",
+    "scared",
+    "slippers",
+    "spider",
+    "surprised",
+    "tired"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k332": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k333": {
+   "pictures": [
+    "content",
+    "disgusted",
+    "happy",
+    "merry",
+    "sad",
+    "scared"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k334": {
+   "pictures": [
+    "angry",
+    "happy",
+    "sad",
+    "scared",
+    "surprised",
+    "tired"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k335": {
+   "pictures": [
+    "angry",
+    "happy",
+    "sad",
+    "scared",
+    "surprised",
+    "tired"
+   ],
+   "words": []
+  },
+  "gefuehle-erkennen-k710": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k710-2": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k712": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k712-2": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k713": {
+   "pictures": [],
+   "words": []
+  },
+  "gefuehle-erkennen-k713-2": {
+   "pictures": [],
+   "words": []
   },
   "gegenteile-g1336": {
    "pictures": [],
@@ -3487,6 +4088,22 @@
    "words": []
   },
   "gerade-und-ungerade-zahlen-g1351-2": {
+   "pictures": [],
+   "words": []
+  },
+  "gitterbilder-k286": {
+   "pictures": [],
+   "words": []
+  },
+  "gitterbilder-k286-2": {
+   "pictures": [],
+   "words": []
+  },
+  "gitterbilder-k502": {
+   "pictures": [],
+   "words": []
+  },
+  "gitterbilder-k502-2": {
    "pictures": [],
    "words": []
   },
@@ -3935,6 +4552,98 @@
    "pictures": [],
    "words": []
   },
+  "hygiene-und-koerperpflege-g1403": {
+   "pictures": [],
+   "words": []
+  },
+  "hygiene-und-koerperpflege-g1403-2": {
+   "pictures": [],
+   "words": []
+  },
+  "hygiene-und-koerperpflege-g1404": {
+   "pictures": [],
+   "words": []
+  },
+  "hygiene-und-koerperpflege-g1752": {
+   "pictures": [
+    "apple",
+    "cake",
+    "carrot"
+   ],
+   "words": [
+    "apfel",
+    "karotte",
+    "kuchen",
+    "schokolade",
+    "zahn",
+    "zahnpasta",
+    "zähne"
+   ]
+  },
+  "hygiene-und-koerperpflege-g1762": {
+   "pictures": [
+    "apple",
+    "bread",
+    "cheese",
+    "egg",
+    "oil",
+    "pasta",
+    "water"
+   ],
+   "words": [
+    "apfel",
+    "brot",
+    "butter",
+    "eier",
+    "fisch",
+    "gemüse",
+    "kartoffeln",
+    "käse",
+    "milch",
+    "nudeln",
+    "wurst"
+   ]
+  },
+  "hygiene-und-koerperpflege-g1762-2": {
+   "pictures": [
+    "broccoli",
+    "cheese",
+    "oil",
+    "potato",
+    "water"
+   ],
+   "words": [
+    "brokkoli",
+    "brötchen",
+    "butter",
+    "eier",
+    "fisch",
+    "gemüse",
+    "kartoffel",
+    "kartoffeln",
+    "käse",
+    "milch",
+    "wurst"
+   ]
+  },
+  "hygiene-und-koerperpflege-g3604": {
+   "pictures": [],
+   "words": [
+    "schlafen",
+    "uhr"
+   ]
+  },
+  "kalender-g1755": {
+   "pictures": [
+    "bed",
+    "playground"
+   ],
+   "words": [
+    "bett",
+    "schlafanzug",
+    "schlafen"
+   ]
+  },
   "kalender-g2277": {
    "pictures": [
     "cards",
@@ -3944,6 +4653,103 @@
    "words": [
     "kalender"
    ]
+  },
+  "karten-und-himmelsrichtungen-g1379": {
+   "pictures": [],
+   "words": [
+    "bank",
+    "brücke"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g1379-2": {
+   "pictures": [],
+   "words": [
+    "zelt"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g2369": {
+   "pictures": [],
+   "words": []
+  },
+  "karten-und-himmelsrichtungen-g2369-2": {
+   "pictures": [],
+   "words": []
+  },
+  "karten-und-himmelsrichtungen-g2371": {
+   "pictures": [],
+   "words": [
+    "bank",
+    "westen",
+    "zelt"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g2678": {
+   "pictures": [],
+   "words": [
+    "fenster",
+    "schrank",
+    "schränke",
+    "stuhl",
+    "tisch",
+    "tische",
+    "tür",
+    "vogel"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g2679": {
+   "pictures": [
+    "playground"
+   ],
+   "words": [
+    "autos",
+    "kirche",
+    "schaukeln",
+    "spielplatz",
+    "traktoren",
+    "u bahn"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g2695": {
+   "pictures": [],
+   "words": [
+    "bank",
+    "blumen",
+    "mülleimer",
+    "sandburg",
+    "sandkasten"
+   ]
+  },
+  "karten-und-himmelsrichtungen-g3396": {
+   "pictures": [],
+   "words": []
+  },
+  "karten-und-himmelsrichtungen-g3729": {
+   "pictures": [],
+   "words": [
+    "kirche",
+    "see",
+    "spielplatz",
+    "wald",
+    "westen"
+   ]
+  },
+  "karten-und-himmelsrichtungen-k377": {
+   "pictures": [],
+   "words": []
+  },
+  "karten-und-himmelsrichtungen-krankenhaus-g1529": {
+   "pictures": [
+    "bed",
+    "wheelchair"
+   ],
+   "words": []
+  },
+  "karten-und-himmelsrichtungen-sommer-g1529-2": {
+   "pictures": [
+    "spade",
+    "strawberry"
+   ],
+   "words": []
   },
   "kleines-einmaleins-g3358-2": {
    "pictures": [],
@@ -4236,6 +5042,74 @@
     "bus"
    ]
   },
+  "labyrinth-raetsel-g1423": {
+   "pictures": [
+    "badger",
+    "balloon",
+    "bird",
+    "cloud",
+    "clover",
+    "fox",
+    "kite",
+    "raccoon",
+    "squirrel"
+   ],
+   "words": [
+    "ballon",
+    "drachen"
+   ]
+  },
+  "labyrinth-raetsel-g1423-5": {
+   "pictures": [
+    "balloon",
+    "cloud",
+    "crab",
+    "kite",
+    "seagull",
+    "seal",
+    "seashell",
+    "sun",
+    "turtle"
+   ],
+   "words": [
+    "ballon",
+    "drachen"
+   ]
+  },
+  "labyrinth-raetsel-g1423-6": {
+   "pictures": [
+    "balloon",
+    "butterfly",
+    "cat",
+    "cloud",
+    "clover",
+    "dog",
+    "hamster",
+    "kite",
+    "rabbit"
+   ],
+   "words": [
+    "ballon",
+    "drachen"
+   ]
+  },
+  "labyrinth-raetsel-g1424": {
+   "pictures": [
+    "bucket",
+    "carrot",
+    "caterpillar",
+    "lettuce",
+    "pumpkin",
+    "rabbit",
+    "snail"
+   ],
+   "words": [
+    "eimer",
+    "kaninchen",
+    "karotte",
+    "karotten"
+   ]
+  },
   "labyrinth-raetsel-g1424-6": {
    "pictures": [
     "bee",
@@ -4265,6 +5139,50 @@
     "muschel",
     "muscheln",
     "sandburg"
+   ]
+  },
+  "labyrinth-raetsel-g1425": {
+   "pictures": [
+    "icicle",
+    "igloo",
+    "seal",
+    "snowflake",
+    "walrus"
+   ],
+   "words": [
+    "eisbären",
+    "iglu",
+    "walross"
+   ]
+  },
+  "labyrinth-raetsel-g1425-6": {
+   "pictures": [
+    "coral",
+    "fish",
+    "jellyfish",
+    "shark",
+    "starfish"
+   ],
+   "words": [
+    "fisch",
+    "hai",
+    "koralle",
+    "qualle"
+   ]
+  },
+  "labyrinth-raetsel-g1425-7": {
+   "pictures": [
+    "aster",
+    "butterfly",
+    "rose",
+    "spider",
+    "wasp"
+   ],
+   "words": [
+    "rose",
+    "schmetterling",
+    "spinne",
+    "wespe"
    ]
   },
   "labyrinth-raetsel-g1427": {
@@ -4507,6 +5425,93 @@
     "wasserball"
    ]
   },
+  "labyrinth-raetsel-k408": {
+   "pictures": [
+    "bee",
+    "buttercup",
+    "butterfly",
+    "calf",
+    "chick",
+    "cornflower",
+    "cow",
+    "foal",
+    "hen",
+    "horse"
+   ],
+   "words": []
+  },
+  "labyrinth-raetsel-k408-3": {
+   "pictures": [
+    "calf",
+    "cow",
+    "evergreen",
+    "foal",
+    "lamb",
+    "sheep",
+    "snowman"
+   ],
+   "words": []
+  },
+  "labyrinth-raetsel-k409": {
+   "pictures": [
+    "asteroid",
+    "comet",
+    "earth",
+    "moon",
+    "planet",
+    "rocket",
+    "satellite",
+    "saturn"
+   ],
+   "words": [
+    "fliegen",
+    "mond",
+    "rakete"
+   ]
+  },
+  "labyrinth-raetsel-k409-5": {
+   "pictures": [
+    "eagle",
+    "helicopter",
+    "moose",
+    "mountain"
+   ],
+   "words": [
+    "berg",
+    "hubschrauber"
+   ]
+  },
+  "labyrinth-raetsel-k410": {
+   "pictures": [
+    "clownfish",
+    "coral",
+    "crab",
+    "jellyfish",
+    "octopus",
+    "pufferfish",
+    "ray",
+    "seaweed",
+    "starfish"
+   ],
+   "words": [
+    "clownfisch",
+    "koralle",
+    "schwimmen"
+   ]
+  },
+  "labyrinth-raetsel-k410-5": {
+   "pictures": [
+    "ladybug",
+    "lettuce",
+    "snail",
+    "tulip",
+    "worm"
+   ],
+   "words": [
+    "salat",
+    "schnecke"
+   ]
+  },
   "labyrinth-raetsel-k411": {
    "pictures": [
     "bluebell",
@@ -4542,6 +5547,48 @@
    "words": [
     "ball",
     "hund"
+   ]
+  },
+  "labyrinth-raetsel-k413": {
+   "pictures": [
+    "boat",
+    "bucket",
+    "crab",
+    "fish",
+    "parasol",
+    "sandcastle",
+    "starfish"
+   ],
+   "words": [
+    "krabbe",
+    "sandburg",
+    "strand"
+   ]
+  },
+  "labyrinth-raetsel-k413-7": {
+   "pictures": [
+    "hay",
+    "horse",
+    "rooster",
+    "scarecrow",
+    "wheelbarrow"
+   ],
+   "words": [
+    "heu",
+    "pferd"
+   ]
+  },
+  "labyrinth-raetsel-k413-8": {
+   "pictures": [
+    "butterfly",
+    "hedgehog",
+    "ladybug",
+    "leaf",
+    "mushroom"
+   ],
+   "words": [
+    "igel",
+    "pilz"
    ]
   },
   "lagebeziehungen-formen-k064": {
@@ -4684,6 +5731,119 @@
    ],
    "words": []
   },
+  "lebensraeume-der-tiere-g1398": {
+   "pictures": [
+    "beaver",
+    "dolphin",
+    "dragonfly",
+    "grasshopper",
+    "squirrel",
+    "starfish",
+    "whale",
+    "woodpecker"
+   ],
+   "words": [
+    "wald"
+   ]
+  },
+  "lebensraeume-der-tiere-g1406": {
+   "pictures": [
+    "badger",
+    "beaver",
+    "bee",
+    "crab",
+    "deer",
+    "dragonfly",
+    "grasshopper",
+    "jellyfish",
+    "ladybug",
+    "macaw",
+    "ostrich",
+    "squirrel",
+    "swan",
+    "toucan",
+    "whale",
+    "woodpecker"
+   ],
+   "words": [
+    "wald"
+   ]
+  },
+  "lebensraeume-der-tiere-g2380": {
+   "pictures": [
+    "beaver",
+    "camel",
+    "elephant",
+    "penguin",
+    "ray",
+    "toucan",
+    "woodpecker"
+   ],
+   "words": [
+    "fliegen",
+    "flossen"
+   ]
+  },
+  "lebensraeume-der-tiere-g2380-2": {
+   "pictures": [
+    "bee",
+    "camel",
+    "duck",
+    "squirrel",
+    "toucan",
+    "walrus",
+    "woodpecker"
+   ],
+   "words": [
+    "zehen"
+   ]
+  },
+  "lebensraeume-der-tiere-g3712": {
+   "pictures": [],
+   "words": [
+    "ameisen",
+    "buche",
+    "eichhörnchen",
+    "fuchs",
+    "igel",
+    "kronen",
+    "pilze",
+    "regenwürmer",
+    "specht",
+    "wald"
+   ]
+  },
+  "lebensraeume-der-tiere-g3713": {
+   "pictures": [
+    "acorn",
+    "mouse",
+    "owl"
+   ],
+   "words": [
+    "eichel",
+    "eichen",
+    "eule",
+    "eulen",
+    "fuchs",
+    "füchse",
+    "maus",
+    "mäuse",
+    "wald"
+   ]
+  },
+  "lebensraeume-der-tiere-k383": {
+   "pictures": [
+    "ant",
+    "beaver",
+    "bee",
+    "bird",
+    "rabbit",
+    "spider"
+   ],
+   "words": [
+    "nest"
+   ]
+  },
   "lese-mal-blaetter-fruchte-sw-g1242": {
    "pictures": [
     "banana",
@@ -4787,6 +5947,19 @@
     "pfauen",
     "pinguine",
     "tukane"
+   ]
+  },
+  "leseverstaendnis-g1757": {
+   "pictures": [
+    "crown",
+    "dragon",
+    "horse"
+   ],
+   "words": [
+    "drachen",
+    "frosch",
+    "krone",
+    "schloss"
    ]
   },
   "leseverstaendnis-g2272": {
@@ -6140,6 +7313,22 @@
     "tor"
    ]
   },
+  "messen-g3714": {
+   "pictures": [],
+   "words": [
+    "hand",
+    "thermometer",
+    "wald"
+   ]
+  },
+  "messen-g3714-2": {
+   "pictures": [],
+   "words": [
+    "hand",
+    "thermometer",
+    "wald"
+   ]
+  },
   "messen-kleidung-sw-g2235-4": {
    "pictures": [
     "hat",
@@ -6261,6 +7450,186 @@
     "train"
    ],
    "words": []
+  },
+  "muelltrennung-g1364": {
+   "pictures": [
+    "bolt",
+    "honey",
+    "jam",
+    "notebook",
+    "package",
+    "paper",
+    "saucepan",
+    "spoon"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-g1364-2": {
+   "pictures": [
+    "bolt",
+    "can",
+    "glue",
+    "honey",
+    "jam",
+    "letter",
+    "package",
+    "water"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-g2348": {
+   "pictures": [
+    "bolt",
+    "can",
+    "cereal",
+    "comb",
+    "corn",
+    "envelope",
+    "glue",
+    "honey",
+    "jam",
+    "notebook",
+    "paper",
+    "saucepan",
+    "shampoo",
+    "spoon",
+    "sunscreen",
+    "toothbrush"
+   ],
+   "words": []
+  },
+  "muelltrennung-g2348-2": {
+   "pictures": [
+    "bolt",
+    "can",
+    "cereal",
+    "comb",
+    "glue",
+    "jam",
+    "package",
+    "paper",
+    "pear",
+    "saucepan",
+    "spoon",
+    "strawberry",
+    "sunscreen",
+    "tomato",
+    "toothbrush",
+    "water"
+   ],
+   "words": []
+  },
+  "muelltrennung-g2348-3": {
+   "pictures": [
+    "bolt",
+    "bread",
+    "can",
+    "cereal",
+    "comb",
+    "envelope",
+    "glue",
+    "jam",
+    "leaf",
+    "notebook",
+    "paper",
+    "saucepan",
+    "shampoo",
+    "spoon",
+    "sunscreen",
+    "toothbrush"
+   ],
+   "words": []
+  },
+  "muelltrennung-g2693": {
+   "pictures": [],
+   "words": [
+    "brotdose",
+    "sack"
+   ]
+  },
+  "muelltrennung-k357": {
+   "pictures": [
+    "bucket",
+    "carrot",
+    "glue",
+    "honey",
+    "notebook",
+    "paper",
+    "shampoo",
+    "spoon"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-k357-2": {
+   "pictures": [
+    "apple",
+    "bucket",
+    "can",
+    "honey",
+    "jam",
+    "leaf",
+    "notebook",
+    "toothbrush"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-k366": {
+   "pictures": [
+    "bucket",
+    "can",
+    "honey",
+    "letter",
+    "orange",
+    "package"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-k366-2": {
+   "pictures": [
+    "cereal",
+    "comb",
+    "corn",
+    "glue",
+    "jam",
+    "shampoo"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "muelltrennung-k367": {
+   "pictures": [
+    "bucket",
+    "cereal",
+    "comb",
+    "corn",
+    "honey",
+    "jam",
+    "package",
+    "pepper",
+    "shampoo",
+    "sunscreen"
+   ],
+   "words": [
+    "glas",
+    "papier"
+   ]
   },
   "multiplication-tables-g3364": {
    "pictures": [],
@@ -8768,6 +10137,37 @@
    "pictures": [],
    "words": []
   },
+  "rechnen-mit-geld-g2676": {
+   "pictures": [
+    "apple",
+    "milk"
+   ],
+   "words": [
+    "apfel",
+    "ball",
+    "brötchen",
+    "flasche",
+    "milch",
+    "schokolade",
+    "teddybär",
+    "trinken"
+   ]
+  },
+  "rechnen-mit-geld-g2676-2": {
+   "pictures": [
+    "milk",
+    "notebook",
+    "water"
+   ],
+   "words": [
+    "brötchen",
+    "flasche",
+    "milch",
+    "schokolade",
+    "teddybär",
+    "trinken"
+   ]
+  },
   "rechnen-mit-geld-g3640": {
    "pictures": [],
    "words": []
@@ -8889,6 +10289,81 @@
   "recycling-g1661": {
    "pictures": [],
    "words": []
+  },
+  "reihenfolge-und-lebenszyklen-g1203": {
+   "pictures": [
+    "chick",
+    "chicken",
+    "nest"
+   ],
+   "words": []
+  },
+  "reihenfolge-und-lebenszyklen-g1756": {
+   "pictures": [],
+   "words": []
+  },
+  "reihenfolge-und-lebenszyklen-g1756-2": {
+   "pictures": [],
+   "words": [
+    "garten"
+   ]
+  },
+  "reihenfolge-und-lebenszyklen-g2698": {
+   "pictures": [
+    "acorn",
+    "grass",
+    "grasshopper",
+    "hedgehog",
+    "lettuce",
+    "mouse",
+    "owl",
+    "robin"
+   ],
+   "words": [
+    "eichel",
+    "eule",
+    "gras",
+    "heuschrecke",
+    "igel",
+    "katze",
+    "maus",
+    "rotkehlchen",
+    "salat",
+    "schnecke"
+   ]
+  },
+  "reihenfolge-und-lebenszyklen-g2702": {
+   "pictures": [
+    "log"
+   ],
+   "words": [
+    "blockhütte",
+    "blockhütten",
+    "brücke",
+    "brücken",
+    "kirche",
+    "kirchen"
+   ]
+  },
+  "reihenfolge-und-lebenszyklen-g3709": {
+   "pictures": [],
+   "words": [
+    "spielplätze"
+   ]
+  },
+  "reihenfolge-und-lebenszyklen-g3733": {
+   "pictures": [],
+   "words": []
+  },
+  "reihenfolge-und-lebenszyklen-g3736": {
+   "pictures": [],
+   "words": [
+    "fahrrad",
+    "hand",
+    "sitzen",
+    "tragen",
+    "waschmaschine"
+   ]
   },
   "reimwoerter-g1309": {
    "pictures": [
@@ -9510,6 +10985,907 @@
     "tassen"
    ]
   },
+  "sachunterricht-sortieren-g1201": {
+   "pictures": [
+    "duck",
+    "iguana",
+    "panda",
+    "penguin",
+    "pig",
+    "turtle",
+    "woodpecker",
+    "zebra"
+   ],
+   "words": [
+    "vögel"
+   ]
+  },
+  "sachunterricht-sortieren-g1201-2": {
+   "pictures": [
+    "cat",
+    "cobra",
+    "gecko",
+    "iguana",
+    "penguin",
+    "pig",
+    "swan",
+    "tiger",
+    "vulture"
+   ],
+   "words": [
+    "vögel"
+   ]
+  },
+  "sachunterricht-sortieren-g1201-3": {
+   "pictures": [
+    "duck",
+    "fox",
+    "gecko",
+    "iguana",
+    "penguin",
+    "sheep",
+    "tiger",
+    "tortoise",
+    "woodpecker"
+   ],
+   "words": [
+    "vögel"
+   ]
+  },
+  "sachunterricht-sortieren-g1202": {
+   "pictures": [
+    "cat",
+    "dog",
+    "dolphin",
+    "fish",
+    "horse",
+    "jellyfish",
+    "lion",
+    "shark"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1202-2": {
+   "pictures": [
+    "cat",
+    "dolphin",
+    "fish",
+    "horse",
+    "lion",
+    "rabbit",
+    "shark",
+    "whale"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1204": {
+   "pictures": [
+    "boat",
+    "duck",
+    "feather",
+    "fork",
+    "key",
+    "rock"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1204-2": {
+   "pictures": [
+    "ball",
+    "bolt",
+    "duck",
+    "fork",
+    "hammer",
+    "leaf"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1204-3": {
+   "pictures": [
+    "apple",
+    "duck",
+    "fork",
+    "leaf",
+    "rock",
+    "scissors"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1205": {
+   "pictures": [
+    "chameleon",
+    "dog",
+    "duck",
+    "fish",
+    "lion",
+    "owl",
+    "parrot",
+    "rabbit",
+    "turtle"
+   ],
+   "words": [
+    "federn"
+   ]
+  },
+  "sachunterricht-sortieren-g1205-2": {
+   "pictures": [
+    "bear",
+    "chameleon",
+    "fish",
+    "fox",
+    "gecko",
+    "lion",
+    "owl",
+    "parrot",
+    "peacock"
+   ],
+   "words": [
+    "federn"
+   ]
+  },
+  "sachunterricht-sortieren-g1205-3": {
+   "pictures": [
+    "alligator",
+    "bear",
+    "cat",
+    "chameleon",
+    "iguana",
+    "parrot",
+    "peacock",
+    "penguin",
+    "rabbit"
+   ],
+   "words": [
+    "federn"
+   ]
+  },
+  "sachunterricht-sortieren-g1206": {
+   "pictures": [
+    "cow",
+    "deer",
+    "eagle",
+    "elephant",
+    "shark",
+    "tiger"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-g1207": {
+   "pictures": [
+    "bread",
+    "broccoli",
+    "egg",
+    "fish",
+    "lettuce",
+    "oatmeal",
+    "peach",
+    "pear"
+   ],
+   "words": [
+    "eier",
+    "fisch",
+    "gemüse"
+   ]
+  },
+  "sachunterricht-sortieren-g1207-2": {
+   "pictures": [
+    "baguette",
+    "banana",
+    "broccoli",
+    "egg",
+    "ham",
+    "lettuce",
+    "pear",
+    "toast"
+   ],
+   "words": [
+    "eier",
+    "fisch",
+    "gemüse"
+   ]
+  },
+  "sachunterricht-sortieren-g1207-3": {
+   "pictures": [
+    "bagel",
+    "carrot",
+    "celery",
+    "cereal",
+    "egg",
+    "ham",
+    "pear",
+    "strawberry"
+   ],
+   "words": [
+    "eier",
+    "fisch",
+    "gemüse"
+   ]
+  },
+  "sachunterricht-sortieren-g1753": {
+   "pictures": [
+    "badger",
+    "bat",
+    "hedgehog",
+    "squirrel",
+    "stork"
+   ],
+   "words": [
+    "dachs",
+    "eichhörnchen",
+    "elster",
+    "fische",
+    "fledermaus",
+    "fliegen",
+    "frösche",
+    "fuchs",
+    "herbst",
+    "hirsch",
+    "igel",
+    "schlafen",
+    "schwalbe",
+    "spatz",
+    "specht",
+    "storch"
+   ]
+  },
+  "sachunterricht-sortieren-g1768": {
+   "pictures": [],
+   "words": [
+    "hund",
+    "katze",
+    "ohren",
+    "zähne"
+   ]
+  },
+  "sachunterricht-sortieren-g2687": {
+   "pictures": [
+    "carpenter",
+    "doctor",
+    "farmer",
+    "mechanic",
+    "nurse"
+   ],
+   "words": [
+    "arzt",
+    "busfahrer",
+    "bäcker",
+    "koch",
+    "mechaniker",
+    "schränke",
+    "stühle",
+    "tische",
+    "zimmermann"
+   ]
+  },
+  "sachunterricht-sortieren-g2690": {
+   "pictures": [
+    "glass",
+    "plate",
+    "raincoat",
+    "umbrella"
+   ],
+   "words": [
+    "glas",
+    "hand",
+    "papier",
+    "regenschirm",
+    "schwamm",
+    "taschentuch",
+    "teller",
+    "tropfen"
+   ]
+  },
+  "sachunterricht-sortieren-g2692": {
+   "pictures": [
+    "milk"
+   ],
+   "words": [
+    "finger",
+    "flasche",
+    "milch",
+    "saft",
+    "tragen",
+    "trinken"
+   ]
+  },
+  "sachunterricht-sortieren-g2694": {
+   "pictures": [
+    "faucet",
+    "fridge",
+    "lamp",
+    "toaster",
+    "toilet"
+   ],
+   "words": [
+    "fernseher",
+    "hahn",
+    "kühlschrank",
+    "lampe",
+    "spüle",
+    "steckdose",
+    "toaster",
+    "toilette",
+    "waschmaschine",
+    "wasserhahn"
+   ]
+  },
+  "sachunterricht-sortieren-g3721": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "glas",
+    "schlauch",
+    "toilette",
+    "wasserhahn"
+   ]
+  },
+  "sachunterricht-sortieren-g3721-2": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "toilette",
+    "wasserhahn"
+   ]
+  },
+  "sachunterricht-sortieren-g3723": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "lampe",
+    "leiter",
+    "steckdose"
+   ]
+  },
+  "sachunterricht-sortieren-g3725": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "fahrrad",
+    "fenster",
+    "kühlschrank",
+    "sonne",
+    "steckdosen",
+    "wolken"
+   ]
+  },
+  "sachunterricht-sortieren-k201": {
+   "pictures": [
+    "ball",
+    "butterfly",
+    "dog",
+    "flower",
+    "snowflake",
+    "spoon"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k201-2": {
+   "pictures": [
+    "bird",
+    "butterfly",
+    "cup",
+    "rabbit",
+    "rock",
+    "spoon"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k201-3": {
+   "pictures": [
+    "car",
+    "cup",
+    "dog",
+    "flower",
+    "frog",
+    "spoon"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k202": {
+   "pictures": [
+    "banana",
+    "carrot",
+    "cherry",
+    "lettuce",
+    "onion",
+    "orange"
+   ],
+   "words": [
+    "gemüse"
+   ]
+  },
+  "sachunterricht-sortieren-k202-2": {
+   "pictures": [
+    "banana",
+    "broccoli",
+    "carrot",
+    "cherry",
+    "lettuce",
+    "pear"
+   ],
+   "words": [
+    "gemüse"
+   ]
+  },
+  "sachunterricht-sortieren-k203": {
+   "pictures": [
+    "broccoli",
+    "cupcake",
+    "donut",
+    "lollipop",
+    "milk",
+    "tomato"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k203-2": {
+   "pictures": [
+    "banana",
+    "cake",
+    "cupcake",
+    "lollipop",
+    "milk",
+    "tomato"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k204": {
+   "pictures": [
+    "elephant",
+    "gerbil",
+    "goldfish",
+    "hamster",
+    "lion",
+    "zebra"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k204-2": {
+   "pictures": [
+    "cat",
+    "elephant",
+    "giraffe",
+    "goldfish",
+    "hamster",
+    "zebra"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k206": {
+   "pictures": [
+    "airplane",
+    "butterfly",
+    "cat",
+    "fish",
+    "owl",
+    "rabbit"
+   ],
+   "words": [
+    "fliegen"
+   ]
+  },
+  "sachunterricht-sortieren-k206-2": {
+   "pictures": [
+    "airplane",
+    "bird",
+    "cat",
+    "fish",
+    "helicopter",
+    "horse"
+   ],
+   "words": [
+    "fliegen"
+   ]
+  },
+  "sachunterricht-sortieren-k207": {
+   "pictures": [
+    "boots",
+    "coat",
+    "shorts",
+    "sunglasses",
+    "sweater",
+    "t-shirt"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k207-2": {
+   "pictures": [
+    "cap",
+    "coat",
+    "mittens",
+    "scarf",
+    "shorts",
+    "sunglasses"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k208": {
+   "pictures": [
+    "bat",
+    "bird",
+    "comet",
+    "kite",
+    "rainbow",
+    "star"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k208-2": {
+   "pictures": [
+    "bat",
+    "bird",
+    "comet",
+    "rainbow",
+    "star",
+    "sun"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k208-3": {
+   "pictures": [
+    "bat",
+    "bird",
+    "comet",
+    "kite",
+    "star",
+    "sun"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k209": {
+   "pictures": [
+    "chicken",
+    "elephant",
+    "giraffe",
+    "goat",
+    "sheep",
+    "zebra"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k209-2": {
+   "pictures": [
+    "chicken",
+    "giraffe",
+    "horse",
+    "lion",
+    "monkey",
+    "pig"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k210": {
+   "pictures": [
+    "boat",
+    "bus",
+    "canoe",
+    "car",
+    "helicopter",
+    "motorcycle",
+    "rocket",
+    "submarine"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k210-2": {
+   "pictures": [
+    "bicycle",
+    "bus",
+    "helicopter",
+    "jet",
+    "rocket",
+    "sailboat",
+    "ship",
+    "submarine",
+    "train"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k211": {
+   "pictures": [
+    "grill",
+    "icicle",
+    "popsicle",
+    "snowflake",
+    "sun",
+    "toaster"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k211-2": {
+   "pictures": [
+    "campfire",
+    "icicle",
+    "igloo",
+    "oven",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k211-3": {
+   "pictures": [
+    "campfire",
+    "fireplace",
+    "icicle",
+    "popsicle",
+    "snowflake",
+    "toaster"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k212": {
+   "pictures": [
+    "ball",
+    "bread",
+    "doll",
+    "shirt",
+    "television",
+    "water"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k212-2": {
+   "pictures": [
+    "apple",
+    "candy",
+    "doll",
+    "house",
+    "shirt",
+    "television"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k212-3": {
+   "pictures": [
+    "ball",
+    "bread",
+    "candy",
+    "doll",
+    "house",
+    "shirt"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k214": {
+   "pictures": [
+    "ball",
+    "car",
+    "chair",
+    "flower",
+    "leaf",
+    "rock"
+   ],
+   "words": []
+  },
+  "sachunterricht-sortieren-k214-2": {
+   "pictures": [
+    "ball",
+    "car",
+    "flower",
+    "house",
+    "mountain",
+    "sun"
+   ],
+   "words": []
+  },
+  "sachunterricht-zuordnen-g1751": {
+   "pictures": [
+    "bee",
+    "chicken",
+    "cow",
+    "egg",
+    "milk",
+    "pig"
+   ],
+   "words": [
+    "biene",
+    "butter",
+    "eier",
+    "honig",
+    "huhn",
+    "joghurt",
+    "kuh",
+    "käse",
+    "milch",
+    "schaf",
+    "schinken",
+    "schwein",
+    "wurst",
+    "ziege"
+   ]
+  },
+  "sachunterricht-zuordnen-g2685": {
+   "pictures": [],
+   "words": [
+    "fenster",
+    "feuerlöscher",
+    "tür"
+   ]
+  },
+  "sachunterricht-zuordnen-g2686": {
+   "pictures": [],
+   "words": []
+  },
+  "sachunterricht-zuordnen-g2686-2": {
+   "pictures": [],
+   "words": []
+  },
+  "sachunterricht-zuordnen-g2689": {
+   "pictures": [],
+   "words": [
+    "lampe",
+    "sonne"
+   ]
+  },
+  "sachunterricht-zuordnen-g2689-2": {
+   "pictures": [],
+   "words": [
+    "lampe",
+    "sonne"
+   ]
+  },
+  "sachunterricht-zuordnen-g2699": {
+   "pictures": [
+    "hammer",
+    "handsaw",
+    "screwdriver"
+   ],
+   "words": [
+    "hammer",
+    "maßband",
+    "nagel",
+    "papier",
+    "schere",
+    "schraube",
+    "schrauben",
+    "tragen",
+    "wasserwaage"
+   ]
+  },
+  "sachunterricht-zuordnen-g2699-2": {
+   "pictures": [
+    "hammer",
+    "handsaw",
+    "screwdriver"
+   ],
+   "words": [
+    "hammer",
+    "maßband",
+    "nagel",
+    "papier",
+    "schere",
+    "schraube",
+    "schrauben",
+    "tisch",
+    "tragen",
+    "wasserwaage"
+   ]
+  },
+  "sachunterricht-zuordnen-g3708": {
+   "pictures": [],
+   "words": [
+    "pony"
+   ]
+  },
+  "sachunterricht-zuordnen-g3708-2": {
+   "pictures": [],
+   "words": [
+    "arzt",
+    "pony",
+    "trinken"
+   ]
+  },
+  "sachunterricht-zuordnen-g3719": {
+   "pictures": [],
+   "words": [
+    "deckel",
+    "eis am stiel",
+    "pfütze",
+    "schneemann",
+    "see",
+    "sonne",
+    "tropfen"
+   ]
+  },
+  "sachunterricht-zuordnen-g3719-2": {
+   "pictures": [],
+   "words": [
+    "deckel",
+    "eis am stiel",
+    "pfütze",
+    "schneemann",
+    "sonne",
+    "tropfen"
+   ]
+  },
+  "sachunterricht-zuordnen-g3722": {
+   "pictures": [],
+   "words": [
+    "glas",
+    "papier"
+   ]
+  },
+  "sachunterricht-zuordnen-g3724": {
+   "pictures": [],
+   "words": [
+    "badewanne",
+    "drachen",
+    "gabel",
+    "mund",
+    "steckdose"
+   ]
+  },
+  "sachunterricht-zuordnen-g3724-2": {
+   "pictures": [],
+   "words": [
+    "badewanne",
+    "drachen",
+    "gabel",
+    "mund",
+    "steckdose"
+   ]
+  },
+  "sachunterricht-zuordnen-k205": {
+   "pictures": [
+    "butterfly",
+    "calf",
+    "caterpillar",
+    "chick",
+    "cow",
+    "foal",
+    "hen",
+    "horse",
+    "lamb",
+    "sheep"
+   ],
+   "words": []
+  },
+  "sachunterricht-zuordnen-k213": {
+   "pictures": [
+    "book",
+    "carpenter",
+    "doctor",
+    "farmer",
+    "firefighter",
+    "hammer",
+    "ladder",
+    "teacher",
+    "thermometer",
+    "tractor"
+   ],
+   "words": []
+  },
+  "sachunterricht-zuordnen-k213-2": {
+   "pictures": [
+    "carpenter",
+    "chef",
+    "farmer",
+    "firefighter",
+    "hammer",
+    "ladder",
+    "nurse",
+    "syringe",
+    "tractor",
+    "whisk"
+   ],
+   "words": []
+  },
+  "sachunterricht-zuordnen-k213-3": {
+   "pictures": [
+    "carpenter",
+    "chef",
+    "doctor",
+    "farmer",
+    "firefighter",
+    "hammer",
+    "ladder",
+    "thermometer",
+    "tractor",
+    "whisk"
+   ],
+   "words": []
+  },
   "satzanfang-und-satzzeichen-fruchte-g2311": {
    "pictures": [
     "apple",
@@ -9861,6 +12237,41 @@
   "schuettelsaetze-g3707-3": {
    "pictures": [],
    "words": []
+  },
+  "schwimmen-und-sinken-g1408": {
+   "pictures": [
+    "apple",
+    "feather",
+    "hammer",
+    "log",
+    "nail",
+    "pinecone",
+    "potato",
+    "rock"
+   ],
+   "words": [
+    "schwimmen"
+   ]
+  },
+  "schwimmen-und-sinken-g2383": {
+   "pictures": [
+    "apple",
+    "feather",
+    "log",
+    "nail",
+    "potato",
+    "pumpkin",
+    "ship"
+   ],
+   "words": [
+    "apfel",
+    "feder",
+    "kartoffel",
+    "kürbis",
+    "nagel",
+    "schiff",
+    "schwimmen"
+   ]
   },
   "schwunguebungen-fruchte-k245": {
    "pictures": [
@@ -10808,6 +13219,77 @@
     "ship"
    ]
   },
+  "sonne-mond-und-planeten-g2367": {
+   "pictures": [],
+   "words": [
+    "mond"
+   ]
+  },
+  "sonne-mond-und-planeten-g2368": {
+   "pictures": [],
+   "words": [
+    "erde",
+    "sonne"
+   ]
+  },
+  "sonne-mond-und-planeten-g2368-2": {
+   "pictures": [],
+   "words": [
+    "erde",
+    "sonne"
+   ]
+  },
+  "sonne-mond-und-planeten-g2688": {
+   "pictures": [
+    "book",
+    "campfire",
+    "flashlight",
+    "mirror",
+    "moon"
+   ],
+   "words": [
+    "ball",
+    "buch",
+    "erde",
+    "lagerfeuer",
+    "lampe",
+    "mond",
+    "schlafen",
+    "sonne",
+    "taschenlampe"
+   ]
+  },
+  "sonne-mond-und-planeten-g3394": {
+   "pictures": [],
+   "words": [
+    "erde",
+    "jupiter",
+    "mars",
+    "merkur",
+    "neptun",
+    "planeten",
+    "saturn",
+    "sonne",
+    "uranus",
+    "venus"
+   ]
+  },
+  "sonne-mond-und-planeten-g3395": {
+   "pictures": [],
+   "words": [
+    "erde",
+    "jupiter",
+    "mars",
+    "merkur",
+    "mond",
+    "neptun",
+    "planet",
+    "saturn",
+    "sonne",
+    "uranus",
+    "venus"
+   ]
+  },
   "sound-boxes-beach-g1312-4": {
    "pictures": [
     "bucket",
@@ -11376,6 +13858,146 @@
    "pictures": [],
    "words": []
   },
+  "teile-der-pflanze-g1376": {
+   "pictures": [],
+   "words": []
+  },
+  "teile-der-pflanze-g1376-2": {
+   "pictures": [],
+   "words": []
+  },
+  "teile-der-pflanze-g1754": {
+   "pictures": [
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "herbst",
+    "krone",
+    "zweig"
+   ]
+  },
+  "teile-der-pflanze-g1754-2": {
+   "pictures": [
+    "leaf",
+    "pinecone"
+   ],
+   "words": [
+    "herbst",
+    "krone",
+    "zweig"
+   ]
+  },
+  "teile-der-pflanze-g1764": {
+   "pictures": [
+    "acorn"
+   ],
+   "words": [
+    "buche",
+    "eiche",
+    "eichel"
+   ]
+  },
+  "teile-der-pflanze-g1765": {
+   "pictures": [
+    "daffodil",
+    "tulip"
+   ],
+   "words": [
+    "blume",
+    "krokus",
+    "narzisse",
+    "schneeglöckchen",
+    "tulpe",
+    "zwiebel"
+   ]
+  },
+  "teile-der-pflanze-g2363": {
+   "pictures": [
+    "carrot",
+    "cauliflower",
+    "corn",
+    "eggplant",
+    "lettuce",
+    "pepper",
+    "radish",
+    "spinach"
+   ],
+   "words": []
+  },
+  "teile-der-pflanze-g2363-2": {
+   "pictures": [
+    "beetroot",
+    "broccoli",
+    "cabbage",
+    "corn",
+    "lettuce",
+    "pepper",
+    "radish",
+    "tomato"
+   ],
+   "words": []
+  },
+  "teile-der-pflanze-g2696": {
+   "pictures": [],
+   "words": [
+    "herbst",
+    "klee",
+    "löwenzahn",
+    "saft"
+   ]
+  },
+  "teile-der-pflanze-g3392": {
+   "pictures": [],
+   "words": [
+    "stempel"
+   ]
+  },
+  "teile-der-pflanze-g3715": {
+   "pictures": [
+    "corn"
+   ],
+   "words": [
+    "gras",
+    "mais"
+   ]
+  },
+  "teile-der-pflanze-g3717": {
+   "pictures": [],
+   "words": [
+    "augen",
+    "erde",
+    "herbst",
+    "kartoffel",
+    "kartoffeln"
+   ]
+  },
+  "teile-der-pflanze-k376": {
+   "pictures": [
+    "car",
+    "glove",
+    "pencil",
+    "raindrop",
+    "robot",
+    "shoe",
+    "sun",
+    "train"
+   ],
+   "words": []
+  },
+  "teile-der-pflanze-k376-2": {
+   "pictures": [
+    "blocks",
+    "book",
+    "drum",
+    "glove",
+    "guitar",
+    "pencil",
+    "raindrop",
+    "sun"
+   ],
+   "words": []
+  },
   "teilen-mit-rest-fruchte-g3380": {
    "pictures": [
     "banana",
@@ -11826,6 +14448,102 @@
    "pictures": [],
    "words": []
   },
+  "verkehrserziehung-g1384": {
+   "pictures": [],
+   "words": []
+  },
+  "verkehrserziehung-g1758": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "auto",
+    "hose",
+    "jacke",
+    "mütze"
+   ]
+  },
+  "verkehrserziehung-g1759": {
+   "pictures": [
+    "house"
+   ],
+   "words": [
+    "autos"
+   ]
+  },
+  "verkehrserziehung-g1767": {
+   "pictures": [],
+   "words": [
+    "autos"
+   ]
+  },
+  "verkehrserziehung-g2680": {
+   "pictures": [],
+   "words": [
+    "autos",
+    "bus",
+    "tür"
+   ]
+  },
+  "verkehrserziehung-g2680-2": {
+   "pictures": [],
+   "words": [
+    "autos",
+    "bus",
+    "tür"
+   ]
+  },
+  "verkehrserziehung-g2681": {
+   "pictures": [],
+   "words": [
+    "arm",
+    "helm",
+    "roller",
+    "schulter"
+   ]
+  },
+  "verkehrserziehung-g3731": {
+   "pictures": [],
+   "words": [
+    "fahrrad"
+   ]
+  },
+  "verkehrserziehung-g3732": {
+   "pictures": [],
+   "words": [
+    "auto",
+    "autos",
+    "ball",
+    "fahrrad"
+   ]
+  },
+  "verkehrserziehung-k369": {
+   "pictures": [],
+   "words": [
+    "lampe"
+   ]
+  },
+  "verkehrserziehung-k369-2": {
+   "pictures": [],
+   "words": [
+    "lampe"
+   ]
+  },
+  "verkehrserziehung-k373": {
+   "pictures": [],
+   "words": [
+    "lampe"
+   ]
+  },
+  "verkehrserziehung-k373-2": {
+   "pictures": [],
+   "words": [
+    "lampe"
+   ]
+  },
+  "verkehrserziehung-k374": {
+   "pictures": [],
+   "words": []
+  },
   "visual-discrimination-animals-k044": {
    "pictures": [
     "antelope",
@@ -12058,6 +14776,71 @@
     "see",
     "segelboot",
     "uhr"
+   ]
+  },
+  "wettersymbole-g2683": {
+   "pictures": [
+    "hot",
+    "ice"
+   ],
+   "words": [
+    "auto",
+    "gewitter",
+    "mütze",
+    "schwimmen",
+    "sonnencreme",
+    "trinken"
+   ]
+  },
+  "wettersymbole-g2683-2": {
+   "pictures": [
+    "hot",
+    "ice"
+   ],
+   "words": [
+    "auto",
+    "gewitter",
+    "mütze",
+    "schwimmen",
+    "see",
+    "sonnencreme",
+    "trinken"
+   ]
+  },
+  "wettersymbole-g3385": {
+   "pictures": [],
+   "words": []
+  },
+  "wettersymbole-g3720": {
+   "pictures": [
+    "cloudy",
+    "rainy",
+    "sunny"
+   ],
+   "words": [
+    "erde",
+    "flüsse",
+    "regen",
+    "regenschirm",
+    "sonne",
+    "wolken"
+   ]
+  },
+  "wettersymbole-k356": {
+   "pictures": [
+    "cloudy",
+    "rainbow",
+    "rainy",
+    "snowflake",
+    "sunny",
+    "thunderstorm"
+   ],
+   "words": [
+    "gewitter",
+    "regen",
+    "regenbogen",
+    "sonne",
+    "wolke"
    ]
   },
   "wochentage-und-monate-g1321": {

@@ -13,7 +13,8 @@
  "block_math": "Rechnen",
  "block_numbers": "Zahlen und Größen",
  "block_problems": "Sachaufgaben",
- "block_science": "Sachunterricht",
+ "block_science": "Natur und Technik",
+ "block_social": "Mensch und Gemeinschaft",
  "block_logic": "Knobeln",
  "block_drawing": "Zeichnen",
  "block_closing": "Abschluss",
@@ -130,9 +131,10 @@
  "weekPrev": "Woche {n}: die Woche davor",
  "weekNext": "Woche {n}: die Woche danach",
  "hubWeeksTitle": "Eine Stunde für jede Schulwoche",
- "hubWeeksLead": "Für jede Woche unserer Jahrespläne gibt es eine Vertretungsstunde Mathe und eine Vertretungsstunde Deutsch. Jede Stunde wiederholt nur, was die Einheiten ihrer Klassenstufe bis zu dieser Woche behandeln. So passt sie dazu, wo deine Klasse im Schuljahr gerade steht.",
+ "hubWeeksLead": "Für jede Woche unserer Jahrespläne gibt es eine Vertretungsstunde Mathe, eine Vertretungsstunde Deutsch und eine Vertretungsstunde Sachunterricht. Jede Stunde wiederholt nur, was die Einheiten ihrer Klassenstufe bis zu dieser Woche behandeln. So passt sie dazu, wo deine Klasse im Schuljahr gerade steht.",
  "hubWeeksSummary": "{grade}, {subject}: Wochen 1 bis {n}",
  "hubWeekLink": "Woche {n}",
  "hubWeeksSubject_math": "Mathe",
- "hubWeeksSubject_literacy": "Deutsch"
+ "hubWeeksSubject_literacy": "Deutsch",
+ "hubWeeksSubject_sachunterricht": "Sachunterricht"
 }

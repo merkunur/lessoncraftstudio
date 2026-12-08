@@ -115,3 +115,65 @@ module.exports = {
     },
   },
 };
+
+// Sachunterricht (Stage F, 2026-12-08): kinds morning · science (Natur und Technik) | social (Mensch, Zusammenleben,
+// Gesundheit, Schulweg; the main page is one of them, the second page the other) · closing. Every page is done on paper
+// at the seat: sorting, matching, labelling, reading, drawing, writing. Left out (EXCLUDED in lists/build-de-weeks.js):
+// experiments and observations over time, anything with fire, electricity, heat, knives or tasting, cutting and
+// pasting, pages that ask the class to vote or to interview someone, and pages a guest teacher should not open (the
+// say-no and secrets pages, festivals of religions).
+module.exports[1].sachunterricht = {
+  morning: 'K:living-nonliving K-201; K:day-night K-208; K:natural-made K-214; K:transport-flying K-206; K:transport-flying K-210; K:animal-groups-homes K-204; K:animal-groups-homes K-209;'
+    + 'K:fruit-vegetable K-202; K:seasons K-207; K:healthy-food K-203; K:animal-babies K-205; 1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:food-groups G1-207;'
+    + 'K:human-body K-363; K:seasons K-340; 1:five-senses G1-359',
+  science: 'K:five-senses K-355; K:human-body K-354; K:human-body K-344 from10; K:human-body K-360; K:human-body K-362; 1:body-parts G1-356 from12; 1:five-senses G1-357; 1:five-senses G1-358;'
+    + '1:five-senses G1-360 from12; 1:five-senses G1-361 from23; K:seasons K-322; K:seasons K-338; K:seasons G1-753; K:fruit-vegetable G1-763; K:plant-needs K-376; K:animal-groups-homes K-383;'
+    + '1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:spring-flowers G1-765; 1:plant-parts G1-376; 1:life-cycles G1-203; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:sink-float G1-204;'
+    + '1:sink-float G1-408; 1:mirrors-bounce-light G1-631; 1:dog-cat-body-language G1-768; 1:animal-products G1-751; 1:weather G1-362 from12; 1:weather G1-363 from20; 1:sun-earth-moon G1-378 from23;'
+    + '1:sun-earth-moon G1-391 from20',
+  social: 'K:class-rules K-712; K:take-turns-share K-713; K:space-bubble K-710; K:family K-370 from10; K:family K-375 from8; K:long-ago-today K-716; 1:school-play-long-ago G1-658; 1:my-day G1-755;'
+    + '1:my-timeline G1-756; 1:fact-or-fiction G1-757; K:road-safety K-369; K:road-safety K-374; K:road-safety G1-767; 1:road-signs G1-384; 1:road-signs G1-759; 1:be-seen-in-the-dark G1-758;'
+    + 'K:hygiene-habits K-380; K:hygiene-habits K-382; 1:healthy-habits G1-403; 1:healthy-habits G1-404; 1:healthy-habits G1-752; 1:nutrition-circle G1-762; 1:map-key G1-379',
+  closing: 'K:feelings K-331; K:feelings K-332 from8; K:feelings K-333 from10; K:feelings K-334 from10; K:feelings K-335; K:feelings K-319 from10; K:road-safety K-373; K:human-body K-361 from12;'
+    + 'K:seasons K-341; K:seasons K-339; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414 from12; K:mazes K-408; K:mazes K-413; 1:mazes G1-423;'
+    + '1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286',
+};
+module.exports[2].sachunterricht = {
+  morning: '1:animal-classes-coverings G1-201; 1:animal-classes-coverings G1-205; 1:food-groups G1-207; 2:materials G2-348; 1:sink-float G1-204; 1:five-senses G1-359; K:wants-needs K-212;'
+    + 'K:community-helpers K-213; K:weather-temperature K-211; K:weather-temperature K-356; K:recycling K-366; K:recycling K-357; 1:habitats-needs G1-202; 1:habitats-needs G1-206;'
+    + '1:habitats-needs G1-406',
+  science: '2:day-and-night G2-368; 2:day-and-night G2-688; 1:shadows-near-far G2-689; K:weather-ready G2-683; 2:water-is-liquid G2-690; 2:save-water-energy G2-694; 2:meadow-plants G2-696;'
+    + '1:habitats-needs G2-697; 1:habitats-needs G1-398; 1:habitats-needs G1-407; 2:food-chains G2-698; 2:build-to-plan G2-702; 2:life-cycles G2-365; 2:life-cycles G2-366; 2:moon-phases G2-367;'
+    + '2:sink-float G2-383; 1:life-cycles G1-377; 1:life-cycles G1-390; 1:plant-parts G1-376; 1:tree-parts G1-754; 1:tree-leaves-fruits G1-764; 1:spring-flowers G1-765; 1:five-senses G1-357;'
+    + '1:five-senses G1-358; 1:five-senses G1-360; 1:five-senses G1-361; 1:body-parts G1-356; K:five-senses K-355; K:human-body K-354; K:seasons G1-753; K:fruit-vegetable G1-763;'
+    + '1:animal-products G1-751; 1:dog-cat-body-language G1-768; 1:mirrors-bounce-light G1-631; 1:sun-earth-moon G1-378; 1:sun-earth-moon G1-391; 1:weather G1-362; 1:weather G1-363;'
+    + '1:materials-recycling G1-364',
+  social: '1:family-generations G1-385; 1:family-generations G1-386; 2:pocket-money G2-676; 2:ad-detective G2-677; K:birds-eye-view G2-678; K:birds-eye-view K-377; 1:city-suburb-town G2-679;'
+    + '2:safe-by-bus G2-680; 2:scooter-course G2-681; 2:fire-useful-dangerous G2-684; 2:fire-protection-school G2-685; 2:emergency-call G2-686; K:community-helpers G2-687; 1:ask-a-grown-up G2-692;'
+    + '2:avoid-waste G2-693; 1:caring-for-places G2-695; 1:caring-for-places G1-661; 2:tool-safety G2-699; 2:family-relationships G2-362; 2:road-signs G2-360; 2:road-signs G2-361; 2:continents G2-370;'
+    + '1:school-play-long-ago G1-658; 1:my-day G1-755; 1:my-timeline G1-756; 1:fact-or-fiction G1-757; K:road-safety G1-767; 1:road-signs G1-384; 1:road-signs G1-759; 1:be-seen-in-the-dark G1-758;'
+    + '1:healthy-habits G1-403; 1:healthy-habits G1-404; 1:healthy-habits G1-752; 1:nutrition-circle G1-762; K:class-rules K-712; K:take-turns-share K-713; K:long-ago-today K-716; 1:map-key G1-379;'
+    + '1:map-key G1-529',
+  closing: 'K:feelings K-331; K:feelings K-332; K:feelings K-333; K:feelings K-334; K:feelings K-335; K:feelings K-319; K:recycling K-367; K:road-safety K-373; K:human-body K-361; K:seasons K-341;'
+    + 'K:seasons K-339; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414; 2:find-differences G2-388; 2:find-differences G2-389; K:mazes K-408; K:mazes K-413;'
+    + '1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286; K:grid-copy K-502',
+};
+module.exports[3].sachunterricht = {
+  morning: '2:materials G2-348; 2:road-signs G2-360; 2:road-signs G2-361; 2:family-relationships G2-362; 2:moon-phases G2-367; 1:food-groups G1-207; 1:animal-classes-coverings G1-205;'
+    + '1:animal-classes-coverings G1-201; 1:habitats-needs G1-398; 1:habitats-needs G1-406; 1:habitats-needs G1-202; 1:habitats-needs G1-206; 1:materials-recycling G1-364; 2:sink-float G2-383;'
+    + '1:nutrition-circle G1-762; 3:flower-parts G3-392; 3:water-cycle G3-385; 3:planets G3-394; 3:planets G3-395; 2:life-cycles G2-365; 2:life-cycles G2-366; K:recycling K-366; 1:five-senses G1-360;'
+    + '2:cardinal-directions G2-371; 1:map-key G1-529; 1:map-key G1-379; 2:plant-parts G2-363',
+  science: '2:habitats-adaptations G2-380; 2:habitats-adaptations G3-712; 3:forest-food-web G3-713; 3:compare-habitats G3-714; 3:life-cycles-compare G3-393; 3:grain-types G3-715; 2:plant-parts G3-717;'
+    + '2:plant-parts G2-363; 2:plant-parts G2-364; 3:changes-of-state G3-719; 3:water-cycle G3-720; 3:save-water G3-721; 3:magnet-poles G3-722; 3:electric-circuit G3-723; 3:energy-sources G3-725;'
+    + '3:the-eye G3-726; 2:day-and-night G2-368; 2:day-and-night G2-688; 1:shadows-near-far G2-689; K:weather-ready G2-683; 2:water-is-liquid G2-690; 2:save-water-energy G2-694; 2:meadow-plants G2-696;'
+    + '1:habitats-needs G2-697; 2:food-chains G2-698; 2:build-to-plan G2-702; 1:sun-earth-moon G1-378; 1:weather G1-363; 1:life-cycles G1-377',
+  social: '3:childrens-rights G3-708; 3:ways-to-decide G3-709; 3:media-safety G3-711; 3:grain-to-bread G3-716; 2:where-it-comes-from G3-718; 3:electricity-safety G3-724; 2:healthy-habits-why G3-727;'
+    + '2:healthy-habits-why G2-379; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371; 3:map-scale G3-729; 3:continents-oceans G3-396; 3:continents-oceans G3-730; 3:safe-bicycle G3-731;'
+    + '3:anticipate-traffic-dangers G3-732; 3:timeline-decades G3-733; 3:stone-age G3-734; 3:primary-secondary G3-735; 3:inventions G3-736; 2:pocket-money G2-676; 2:ad-detective G2-677;'
+    + 'K:birds-eye-view G2-678; 1:city-suburb-town G2-679; 2:safe-by-bus G2-680; 2:scooter-course G2-681; 2:fire-useful-dangerous G2-684; 2:fire-protection-school G2-685; 2:emergency-call G2-686;'
+    + 'K:community-helpers G2-687; 1:ask-a-grown-up G2-692; 2:avoid-waste G2-693; 1:caring-for-places G2-695; 2:tool-safety G2-699; 2:continents G2-370; 1:family-generations G1-386; 3:sleep-screens-play G3-604',
+  closing: '3:big-feelings G3-609; K:spot-the-difference K-398; 1:find-the-differences G1-412; 1:find-the-differences G1-414; 2:find-differences G2-388; 2:find-differences G2-389; K:mazes K-408;'
+    + 'K:mazes K-413; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; K:grid-copy K-286; K:grid-copy K-502; 3:flower-parts G3-392; 3:planets G3-394; 3:planets G3-395; 3:water-cycle G3-385;'
+    + '2:moon-phases G2-367; 2:continents G2-370; 1:sun-earth-moon G1-391; K:mazes K-409; K:mazes K-410; K:mazes K-411; 1:mazes G1-422; 2:cardinal-directions G2-369; 2:cardinal-directions G2-371;'
+    + '3:continents-oceans G3-396',
+};

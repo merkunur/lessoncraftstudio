@@ -8010,6 +8010,3771 @@
      "type": "G1-414"
     }
    ]
+  },
+  {
+   "id": "s1-woche-1",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 1",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-2",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 2",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-3",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 3",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:animal-groups-homes",
+     "type": "K-383"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-4",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 4",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-5",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 5",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-363"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:road-safety",
+     "type": "K-369"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-203"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-6",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 6",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-408"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-7",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 7",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:road-signs",
+     "type": "G1-384"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-8",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 8",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-204"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:road-safety",
+     "type": "K-374"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-9",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 9",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:natural-made",
+     "type": "K-214"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:road-signs",
+     "type": "G1-759"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-10",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 10",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:fruit-vegetable",
+     "type": "G1-763"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-369"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-11",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 11",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:space-bubble",
+     "type": "K-710"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Biene, alle Sonnenblumen zu sammeln"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-12",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 12",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:body-parts",
+     "type": "G1-356"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "G1-767"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-13",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 13",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:five-senses",
+     "type": "G1-357"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:space-bubble",
+     "type": "K-710"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-361"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-14",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 14",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-groups-homes",
+     "type": "K-209"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:body-parts",
+     "type": "G1-356"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:family",
+     "type": "K-370"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-15",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 15",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-359"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-16",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 16",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:life-cycles",
+     "type": "G1-390"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:family",
+     "type": "K-370"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-17",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 17",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-340"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-18",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 18",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:healthy-food",
+     "type": "K-203"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:healthy-habits",
+     "type": "G1-403"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-344"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Fisch sicher zur Koralle"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-19",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 19",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-357"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-20",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 20",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:healthy-food",
+     "type": "K-203"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:my-day",
+     "type": "G1-755"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-341"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-21",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 21",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-206"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-360"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-22",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 22",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-339"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-23",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 23",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-362"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-24",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 24",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-358"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-25",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 25",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:spring-flowers",
+     "type": "G1-765"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:family",
+     "type": "K-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-332"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-26",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 26",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-27",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 27",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:healthy-habits",
+     "type": "G1-752"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-322"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-333"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-28",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 28",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:plant-needs",
+     "type": "K-376"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-29",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 29",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-334"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-30",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 30",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:living-nonliving",
+     "type": "K-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:plant-needs",
+     "type": "K-376"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:family",
+     "type": "K-375"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Blumenwiese aus"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-31",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 31",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:animal-babies",
+     "type": "K-205"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-335"
+    }
+   ]
+  },
+  {
+   "id": "s1-woche-32",
+   "slug": "vertretungsstunde-sachunterricht-klasse-1-woche-32",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 1: Woche 32",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 1, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 1 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:day-night",
+     "type": "K-208"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-products",
+     "type": "G1-751"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-403"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-1",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 1",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:life-cycles",
+     "type": "G2-365"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-2",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 2",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:moon-phases",
+     "type": "G2-367"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:my-day",
+     "type": "G1-755"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-3",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 3",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:sink-float",
+     "type": "G2-383"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:my-timeline",
+     "type": "G1-756"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-361"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-4",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 4",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-359"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:life-cycles",
+     "type": "G2-366"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:fact-or-fiction",
+     "type": "G1-757"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-341"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-5",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 5",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-6",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 6",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "K:birds-eye-view",
+     "type": "G2-678"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-7",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 7",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:city-suburb-town",
+     "type": "G2-679"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:tree-parts",
+     "type": "G1-754"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-8",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 8",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:tree-leaves-fruits",
+     "type": "G1-764"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-9",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 9",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:scooter-course",
+     "type": "G2-681"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:spring-flowers",
+     "type": "G1-765"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-10",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 10",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:weather-ready",
+     "type": "G2-683"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:road-signs",
+     "type": "G1-384"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-332"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-11",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 11",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:body-parts",
+     "type": "G1-356"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:be-seen-in-the-dark",
+     "type": "G1-758"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:seasons",
+     "type": "K-339"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-12",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 12",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:weather-ready",
+     "type": "G2-683"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-403"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-13",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 13",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:fire-protection-school",
+     "type": "G2-685"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:five-senses",
+     "type": "K-355"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-14",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 14",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:emergency-call",
+     "type": "G2-686"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "G1-763"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-333"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-15",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 15",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-products",
+     "type": "G1-751"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-16",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 16",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-356"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-368"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:class-rules",
+     "type": "K-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "K-373"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-17",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 17",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:dog-cat-body-language",
+     "type": "G1-768"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:take-turns-share",
+     "type": "K-713"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-18",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 18",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:long-ago-today",
+     "type": "K-716"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-334"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-19",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 19",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-688"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-20",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 20",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:sink-float",
+     "type": "G1-204"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:road-signs",
+     "type": "G1-759"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-335"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-21",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 21",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-404"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-22",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 22",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:water-is-liquid",
+     "type": "G2-690"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:road-safety",
+     "type": "G1-767"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-23",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 23",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:ask-a-grown-up",
+     "type": "G2-692"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-390"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-24",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 24",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:wants-needs",
+     "type": "K-212"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:avoid-waste",
+     "type": "G2-693"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-357"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-331"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-25",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 25",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:save-water-energy",
+     "type": "G2-694"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:healthy-habits",
+     "type": "G1-752"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-26",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 26",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:weather-temperature",
+     "type": "K-211"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "1:caring-for-places",
+     "type": "G2-695"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:human-body",
+     "type": "K-354"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-27",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 27",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:meadow-plants",
+     "type": "G2-696"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Biene, alle Sonnenblumen zu sammeln"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-28",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 28",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "K-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:feelings",
+     "type": "K-319"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-29",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 29",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-357"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:five-senses",
+     "type": "G1-358"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-30",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 30",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:tool-safety",
+     "type": "G2-699"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:plant-parts",
+     "type": "G1-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Fisch sicher zur Koralle"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-31",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 31",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "K-213"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "K:seasons",
+     "type": "G1-753"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:school-play-long-ago",
+     "type": "G1-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-367"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-32",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 32",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:build-to-plan",
+     "type": "G2-702"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:emergency-call",
+     "type": "G2-686"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Finde 10 Unterschiede: Im Park"
+    }
+   ]
+  },
+  {
+   "id": "s2-woche-33",
+   "slug": "vertretungsstunde-sachunterricht-klasse-2-woche-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 2: Woche 33",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 2, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 2 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:tool-safety",
+     "type": "G2-699"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-1",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 1",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:day-and-night",
+     "type": "G2-368"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-2",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 2",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:moon-phases",
+     "type": "G2-367"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:ways-to-decide",
+     "type": "G3-709"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-3",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 3",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:sleep-screens-play",
+     "type": "G3-604"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "G2-683"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-4",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 4",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:childrens-rights",
+     "type": "G3-708"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:meadow-plants",
+     "type": "G2-696"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-5",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 5",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-6",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 6",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:forest-food-web",
+     "type": "G3-713"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:birds-eye-view",
+     "type": "G2-678"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-7",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 7",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sink-float",
+     "type": "G2-383"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:compare-habitats",
+     "type": "G3-714"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:city-suburb-town",
+     "type": "G2-679"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-8",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 8",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:habitats-adaptations",
+     "type": "G3-712"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Fisch sicher zur Koralle"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-9",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 9",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:life-cycles",
+     "type": "G2-365"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:grain-types",
+     "type": "G3-715"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:scooter-course",
+     "type": "G2-681"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-10",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 10",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:life-cycles-compare",
+     "type": "G3-393"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:fire-protection-school",
+     "type": "G2-685"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-11",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 11",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:plant-parts",
+     "type": "G3-717"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:emergency-call",
+     "type": "G2-686"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-12",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 12",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:changes-of-state",
+     "type": "G3-719"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:avoid-waste",
+     "type": "G2-693"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-388",
+     "title": "Finde 10 Unterschiede: Im Park"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-13",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 13",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-206"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:water-cycle",
+     "type": "G3-720"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:caring-for-places",
+     "type": "G2-695"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-423",
+     "title": "Wem gehört der Drachen oder Ballon?"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-14",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 14",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:life-cycles",
+     "type": "G2-366"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:save-water",
+     "type": "G3-721"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:tool-safety",
+     "type": "G2-699"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-286"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-15",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 15",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:five-senses",
+     "type": "G1-360"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:changes-of-state",
+     "type": "G3-719"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "1:ask-a-grown-up",
+     "type": "G2-692"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-408"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-16",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 16",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:materials",
+     "type": "G2-348"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:magnet-poles",
+     "type": "G3-722"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "K:community-helpers",
+     "type": "G2-687"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:water-cycle",
+     "type": "G3-385"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-17",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 17",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:food-groups",
+     "type": "G1-207"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:food-chains",
+     "type": "G2-698"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:pocket-money",
+     "type": "G2-676"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-18",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 18",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:materials-recycling",
+     "type": "G1-364"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:electric-circuit",
+     "type": "G3-723"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:safe-by-bus",
+     "type": "G2-680"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring den Schmetterling sicher zur Rose"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-19",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 19",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:nutrition-circle",
+     "type": "G1-762"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:energy-sources",
+     "type": "G3-725"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:emergency-call",
+     "type": "G2-686"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:grid-copy",
+     "type": "K-502"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-20",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 20",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:recycling",
+     "type": "K-366"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "3:the-eye",
+     "type": "G3-726"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:tool-safety",
+     "type": "G2-699"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-413",
+     "title": "Löse das Labyrinth und male die Wiese aus"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-21",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 21",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-529"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:electricity-safety",
+     "type": "G3-724"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:water-is-liquid",
+     "type": "G2-690"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:find-differences",
+     "type": "G2-389"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-22",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 22",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-363"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:healthy-habits-why",
+     "type": "G3-727"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:save-water-energy",
+     "type": "G2-694"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-23",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 23",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:build-to-plan",
+     "type": "G2-702"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "3:electricity-safety",
+     "type": "G3-724"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:big-feelings",
+     "type": "G3-609"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-24",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 24",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-398"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:life-cycles",
+     "type": "G1-377"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-409",
+     "title": "Von A bis Z mit dem Hubschrauber zum Berg"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-25",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 25",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-529"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "2:day-and-night",
+     "type": "G2-688"
+    },
+    {
+     "key": "social",
+     "minutes": 10,
+     "point": "2:healthy-habits-why",
+     "type": "G3-727"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:flower-parts",
+     "type": "G3-392"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-26",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 26",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:cardinal-directions",
+     "type": "G2-371"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:safe-bicycle",
+     "type": "G3-731"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "2:habitats-adaptations",
+     "type": "G2-380"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-27",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 27",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:plant-parts",
+     "type": "G2-363"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:map-scale",
+     "type": "G3-729"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:compare-habitats",
+     "type": "G3-714"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:planets",
+     "type": "G3-394"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-28",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 28",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-201"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:continents-oceans",
+     "type": "G3-396"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:life-cycles-compare",
+     "type": "G3-393"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-410",
+     "title": "Von a bis z mit der Schnecke zum Salat"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-29",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 29",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-406"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:anticipate-traffic-dangers",
+     "type": "G3-732"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "3:save-water",
+     "type": "G3-721"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-30",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 30",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:map-key",
+     "type": "G1-379"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:timeline-decades",
+     "type": "G3-733"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "1:shadows-near-far",
+     "type": "G2-689"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:planets",
+     "type": "G3-395"
+    }
+   ]
+  },
+  {
+   "id": "s3-woche-31",
+   "slug": "vertretungsstunde-sachunterricht-klasse-3-woche-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "sachunterricht",
+   "title": "Vertretungsstunde Sachunterricht Klasse 3: Woche 31",
+   "metaTitle": "Vertretungsstunde Sachunterricht Klasse 3, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Sachunterricht für Klasse 3 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:habitats-needs",
+     "type": "G1-202"
+    },
+    {
+     "key": "social",
+     "minutes": 15,
+     "point": "3:inventions",
+     "type": "G3-736"
+    },
+    {
+     "key": "science",
+     "minutes": 10,
+     "point": "K:weather-ready",
+     "type": "G2-683"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+    }
+   ]
   }
  ]
 }

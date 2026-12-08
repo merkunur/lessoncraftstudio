@@ -31,7 +31,7 @@ export interface SubPack {
   /** 'week': a day for one week of the grade's plans (Part 5.4), with its `week` */
   position: 'early' | 'middle' | 'late' | 'week';
   week?: number;
-  /** German lesson form (form 'lesson', Stage E/F-5): the subject of the lesson, 'math' or 'literacy'; one week lesson per subject and week */
+  /** German lesson form (form 'lesson', Stage E/F-5): the subject of the lesson, 'math', 'literacy' or 'sachunterricht' (since Stage F, 2026-12-08); one week lesson per subject and week */
   form?: string;
   subject?: string;
   title: string;

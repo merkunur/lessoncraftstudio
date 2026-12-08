@@ -3,7 +3,10 @@
  * A German Vertretungsstunde for EVERY school week (Daily Teaching System, Part 5.4 in the German lesson form, Stage
  * F-5): for Klasse 1, 2 and 3, one Mathe lesson and one Deutsch lesson of 45 minutes for every week 1..N of the
  * Klasse's year plan of that subject (frontend/content/units/units.de.json: plan-<k>-math and plan-<k>-literacy; the
- * week counts are read from the plans). Written into frontend/content/sub-plans/defs/de.json AFTER the 18 lessons of
+ * week counts are read from the plans), and since Stage F (2026-12-08) one Sachunterricht lesson for every week of
+ * plan-<k>-sachunterricht, written after all Mathe and Deutsch lessons. A Sachunterricht lesson is safe for a teacher
+ * who does not know the class: sorting, reading, labelling, drawing, talking and writing pages only, no experiment
+ * (nothing with fire, electricity, heat, knives or tasting). Written into frontend/content/sub-plans/defs/de.json AFTER the 18 lessons of
  * lists/build-de-defs.js, which stay as they are (ids, slugs, titles, pages): the assembler hands each Klasse's pages
  * out in the order of the file, and this file simulates that order.
  *
@@ -37,11 +40,14 @@ const OUT = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json
 const PLAN_ONLY = process.argv.includes('--plan');
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 
-const SUBJECTS = { math: { id: 'm', word: 'Mathe', slug: 'mathe' }, literacy: { id: 'd', word: 'Deutsch', slug: 'deutsch' } };
+const SUBJECTS = { math: { id: 'm', word: 'Mathe', slug: 'mathe' }, literacy: { id: 'd', word: 'Deutsch', slug: 'deutsch' }, sachunterricht: { id: 's', word: 'Sachunterricht', slug: 'sachunterricht' } };
 // [kinds the phase may take, main phase?, minutes]
 const SLOTS = {
   math: [['morning', false, 10], ['math', true, 15], ['numbers|problems', false, 10], ['closing', false, 10]],
   literacy: [['morning', false, 10], ['reading|phonics|writing', true, 15], ['writing|phonics|reading', false, 10], ['closing', false, 10]],
+  // Sachunterricht (Stage F, 2026-12-08): the main page and the second page are one of nature and technology
+  // (science) and one of people, living together, health and the way to school (social)
+  sachunterricht: [['morning', false, 10], ['science|social', true, 15], ['social|science', false, 10], ['closing', false, 10]],
 };
 const POOLS = require('./de-weeks-pools.js');
 
@@ -61,6 +67,16 @@ const EXCLUDED = {
   'G3-315': 'fractions: German schools teach them from Klasse 5', 'G3-316': 'fractions', 'G3-317': 'fractions', 'G3-318': 'fractions', 'G3-319': 'fractions', 'G3-320': 'fractions', 'G3-321': 'fractions', 'G3-322': 'fractions', 'G3-406': 'fractions',
   'G2-319': 'logic grid (as in English)', 'G2-344': 'logic grid', 'G2-345': 'logic grid', 'G3-378': 'logic grid', 'G3-379': 'logic grid', 'G1-349': 'logic grid',
   'G3-355': 'the 24-hour clock (as in English)', 'G2-507': 'chance', 'G2-209': 'adding equal groups again and again: the multiplication pages of the same unit say it better',
+  // Sachunterricht (Stage F, 2026-12-08): what a guest teacher cannot do safely or without knowing the class
+  'K-702': 'a bean journal over several days', 'G1-760': 'sowing cress and watching it grow', 'G2-682': 'experiments with air', 'G1-630': 'an experiment with a torch',
+  'G3-585': 'testing things with a magnet', 'G2-691': 'dissolving things in water', 'G2-600': 'seeds to cut out and a model to build', 'G2-700': 'building a tower', 'G2-701': 'building and testing a car',
+  'G3-400': 'the record of an experiment', 'K-384': 'an experiment with water', 'G1-399': 'an experiment with water', 'G2-382': 'an experiment with water', 'K-688': 'watching the wind outside',
+  'K-364': 'the weather of a whole week', 'G2-595': 'watching ice melt for an hour', 'G2-596': 'warming and cooling things', 'G2-602': 'counting animals and plants outside', 'G1-634': 'shadows over a whole day',
+  'G1-405': 'a plan for a whole week', 'G1-761': 'a plan for a whole week', 'K-706': 'cut and paste', 'G1-388': 'cut and paste', 'G1-389': 'cut and paste',
+  'G1-387': 'each child draws its own family', 'K-714': 'each child draws its own family', 'G1-365': 'each child draws what it sorts at home', 'G2-381': 'a research sheet at a pond',
+  'G1-657': 'an interview with an older person at home', 'K-726': 'the class votes', 'G3-629': 'the class decides together in groups',
+  'G1-651': 'saying no to a touch: the class teacher leads this talk', 'K-707': 'adults a child trusts: the class teacher leads this talk', 'G3-728': 'good and bad secrets: the class teacher leads this talk',
+  'G1-766': 'festivals: they belong to their time of the year', 'G3-710': 'festivals of religions: they belong to their time of the year',
 };
 
 function parsePool(grade, subject) {
@@ -106,11 +122,19 @@ const hasPage = (used, type) => { const pg = pages.get(type); return !!pg && pg.
 
 const weekPacks = [], plan = [], report = {};
 const TYPES_TAKEN = new Set(), POINTS_TAKEN = new Set(), REUSE = Number((process.argv.find((a) => a.startsWith('--reuse=')) || '=40').split('=')[1]);
-for (const grade of ['1', '2', '3']) {
-  const used = new Set();
-  for (const d of fixed.filter((x) => String(x.grade) === grade)) for (const b of d.blocks) takePages(used, b.type, b.level);
-  const kindTypeUses = new Map();
-  for (const subject of ['math', 'literacy']) {
+// Mathe and Deutsch of every Klasse first, Sachunterricht after them (Stage F, 2026-12-08): the Sachunterricht lessons
+// stand at the end of the file, so the Mathe and Deutsch lessons get the same pages as before they existed; the pages
+// handed out and the phase counts stay one per Klasse across the three subjects
+const ORDER = [['1', 'math'], ['1', 'literacy'], ['2', 'math'], ['2', 'literacy'], ['3', 'math'], ['3', 'literacy'], ['1', 'sachunterricht'], ['2', 'sachunterricht'], ['3', 'sachunterricht']];
+const KLASSE = new Map();
+for (const [grade, subject] of ORDER) {
+  if (!KLASSE.has(grade)) {
+    const used = new Set();
+    for (const d of fixed.filter((x) => String(x.grade) === grade)) for (const b of d.blocks) takePages(used, b.type, b.level);
+    KLASSE.set(grade, { used, kindTypeUses: new Map() });
+  }
+  const { used, kindTypeUses } = KLASSE.get(grade);
+  {
     const S = SUBJECTS[subject];
     const N = unitsFile.plans.find((p) => p.id === 'plan-' + grade + '-' + subject).weeks;
     const pool = parsePool(grade, subject);
@@ -127,7 +151,7 @@ for (const grade of ['1', '2', '3']) {
     if (problems.length) continue;
     const firstWeek = new Map();
     for (const e of pool) if (!firstWeek.has(e.point)) { let f = null; for (let w = 1; w <= N; w++) if (!refused(points.get(e.point), grade, 'week', weeksOf, w)) { f = w; break; } firstWeek.set(e.point, f); }
-    const lastUse = new Map(), entryUses = new Map();
+    const lastUse = new Map(), entryUses = new Map(), typeUses = new Map();
     let prev = new Set();
     for (let w = 1; w <= N; w++) {
       const today = new Set(), todayTypes = [], todayKinds = new Set(), blocks = [];
@@ -152,9 +176,15 @@ for (const grade of ['1', '2', '3']) {
           if (clash) continue;
           if (!hasPage(used, e.type)) { R.ranOut.add(e.type); continue; }
           const gap = lastUse.has(e.point) ? w - lastUse.get(e.point) : 99;
-          const fresh = w - f <= 3 && points.get(e.point).grade === grade && !(points.get(e.point).grade === '1' && f === 1);
+          // Sachunterricht: the school year in which a German plan teaches the point (a Kindergarten point of the US
+          // catalogue that the Klasse 1 plan teaches is Klasse 1 content here)
+          const taughtIn = subject === 'sachunterricht' ? ((weeksOf.get(e.point) || {}).grade || points.get(e.point).grade) : points.get(e.point).grade;
+          const fresh = w - f <= 3 && taughtIn === grade && !(taughtIn === '1' && f === 1);
           // a type that already has its script (in any Klasse) comes before a new one: fewer scripts, each read from its pages
-          const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0);
+          const score = (main ? (fresh ? 200 : 0) : (fresh ? 8 : 0)) + Math.min(gap, 14) * 3 + (lastUse.has(e.point) ? 0 : 6) + ((TYPES_TAKEN.has(e.type) ? REUSE : 0) + (POINTS_TAKEN.has(e.point) ? REUSE : 0)) * (main ? 1 : 2) - e.order * 0.01 + (keep && keep === e.type ? 10000 : 0)
+            // Sachunterricht: a type the lessons of the Klasse already had waits behind one they had less often, so the
+            // same sorting page does not open lesson after lesson
+            - (subject === 'sachunterricht' ? (typeUses.get(e.type) || 0) * 80 : 0);
           if (!best || score > best.score) best = { e, score, fresh };
         }
         if (!best) {
@@ -165,7 +195,7 @@ for (const grade of ['1', '2', '3']) {
         const e = best.e;
         if (main && best.fresh) R.fresh++;
         const pg = takePages(used, e.type);
-        today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1);
+        today.add(e.point); todayTypes.push(e.type); todayKinds.add(e.kind); lastUse.set(e.point, w); entryUses.set(e, (entryUses.get(e) || 0) + 1); typeUses.set(e.type, (typeUses.get(e.type) || 0) + 1);
         kindTypeUses.set(e.kind + ' ' + e.type, (kindTypeUses.get(e.kind + ' ' + e.type) || 0) + 1);
         const printed = PAGE_TITLES[pg.core];
         blocks.push({ key: e.kind, minutes, point: e.point, type: e.type, ...(printed ? { title: printed } : {}) });

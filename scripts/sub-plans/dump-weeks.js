@@ -20,7 +20,7 @@ const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
 const packs = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs.filter((p) => p.week);
 const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
 const GRADE = loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
-const SUBJECT = { math: 'Mathe', literacy: 'Deutsch' };
+const SUBJECT = { math: 'Mathe', literacy: 'Deutsch', sachunterricht: 'Sachunterricht' };
 // point → field → text → set of "type (page)" that get it
 const byPoint = new Map();
 const L = [];

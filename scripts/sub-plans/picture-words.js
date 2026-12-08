@@ -124,10 +124,20 @@ const EXAMPLES_DE = {
   '3:noun-suffixes-ung-heit-keit': { freiheit: '"frei – die Freiheit", the example on the board' },
   '3:subject': { garten: '"Im Garten spielt der Hund", the example sentence on the board', hund: 'the example sentence on the board' },
   'K:rhyme': { maus: '"Haus und Maus", the pair said aloud to show a rhyme', haus: 'the pair "Haus und Maus"' },
+  // the Sachunterricht week lessons (Stage F, 2026-12-08)
+  '1:animal-classes-coverings': { federn: 'the rule "Fell, Federn oder Schuppen?"', milch: '"mit Milch gesäugt", what a mammal is' },
+  '1:food-groups': { brot: '"Brot und Nudeln werden aus Getreide gemacht", the example of the group', nudeln: 'the example of the group' },
+  '2:cardinal-directions': { westen: 'W, the name of the direction' },
+  '2:food-chains': { fuchs: '"Gras, Hase, Fuchs", the example chain on the board' },
+  '2:sink-float': { badewanne: '"aus der Badewanne", where the child has seen things float' },
+  '3:life-cycles-compare': { raupe: 'the stages written on the board', puppe: 'the stages written on the board', schmetterling: 'the stages written on the board', frosch: 'the stages written on the board' },
 };
+// things a type draws itself (German week lessons), read from its pages: the life cycle stages, the water cycle, sun and Earth
+const STAGES_DE = ['ei', 'eier', 'raupe', 'puppe', 'schmetterling', 'frosch', 'marienkäfer'];
+const DRAWN_DE = { 'G1-377': [...STAGES_DE, 'blume', 'blüte'], 'G1-390': STAGES_DE, 'G2-366': STAGES_DE, 'G3-385': ['sonne', 'wolke', 'wolken', 'regen', 'meer'], 'G2-368': ['sonne', 'erde'] };
 const LANG = {
   en: { letter: '[a-z]', letters: 'a-z', direction: DIRECTION_WORDS, generic: GENERIC, examples: EXAMPLES, drawn: DRAWN },
-  de: { letter: '[a-zäöüß]', letters: 'a-zäöüß', direction: DIRECTION_DE, generic: GENERIC_DE, examples: EXAMPLES_DE, drawn: {} },
+  de: { letter: '[a-zäöüß]', letters: 'a-zäöüß', direction: DIRECTION_DE, generic: GENERIC_DE, examples: EXAMPLES_DE, drawn: DRAWN_DE },
 };
 const VOCAB = {};
 /** the picture library's nouns in one language (en, or de since Stage F-5): each key's singular and plural, lowercased */

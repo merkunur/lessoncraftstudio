@@ -3134,3 +3134,10 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   drawings; the dogs, cats and road scenes redrawn once to the library's level) installed in the round-10 overlay as theme
   `sachunterricht` (page drawings, no word, never offered to makers; locked, server store 335 masters); G1-762..768 draw
   them, gate fails any placeholder. All 18 SU-1 types now live. NEXT: art batch B (Klasse 2, running), SU-3 (running).
+- **2026-12-08 — Sachunterricht Klasse 2 and 3 LIVE.** SU-2 drawings (28babde67, yfl, 39 pages: art batch B, 51
+  drawings, 3 redrawn once; the Klasse 2 waiting types complete). SU-3 (d260d0db2, yfm, 272 noindex pages): 27 new Klasse 3
+  types + 6 made German, one native review + fix (6 must; G3-728 prints 116 111 to copy). Art batch C (31 drawings) being
+  installed for G3-715 (Getreide) and G3-724 (Suchbild Strom). Installed but not yet used on a page: 23 batch-B and 29
+  batch-C drawings for rows whose pages draw text or library pictures today (a wiring pass). Rows not drawn yet: 001
+  Kinderrechte scenes, 002 Gemeinderat, 024 Situationskarten, 029 traffic scenes, 031 Jagd. NEXT: the Sachunterricht
+  units (place-ready, notes, site), checks and sub days.

@@ -135,7 +135,11 @@ export function getLandingLocales(): string[] {
  * Consumed only by the sitemap. A hub without finished copy is skipped, as the renderer does. */
 export interface LevelSetHub {
   slug: string;
-  type: string;
+  /** the one exercise type of a wave-1 hub; absent on a SUBJECT hub (build-sachunterricht-hubs.js) */
+  type?: string;
+  /** a SUBJECT hub (German Sachunterricht, 2026-12-08): its subject key and the types of its decks */
+  subject?: string;
+  types?: string[];
   topic: string;
   h1: string;
   title: string;

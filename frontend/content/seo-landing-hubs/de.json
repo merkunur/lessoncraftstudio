@@ -1337,6 +1337,5214 @@
    "p1": "Fuchs, Igel, Eichhörnchen und Eule: Im Wald leben viele Tiere, die Kinder aus Büchern und von Spaziergängen kennen. Diese Bildkarten zeigen die Waldtiere als klare Bilder mit dem Namen dazu. Sie eignen sich für eine Waldeinheit im Kindergarten oder im Sachunterricht, für Ratespiele und als Wortkarten an der Tafel.",
    "p2": "Die Sammlung umfasst drei Blätter, eines für jede Stufe. In der leichten Stufe sind es vier große Karten, die sich gut zum Zeigen und Benennen in der Gruppe eignen. Das mittlere Blatt hat acht Karten. Das schwere Blatt hat zwölf Lesekarten, bei denen der Tiername im Vordergrund steht und das Bild nur noch hilft. Die Karten werden ausgedruckt und ausgeschnitten; doppelt ausgedruckt werden sie zu einem Memory, bei dem die Kinder die Tiere benennen, sobald sie ein Paar finden.",
    "p3": "Im Kindergarten passen die Karten zu einem Waldtag oder zu Geschichten über Tiere im Herbst und Winter. In der Vorschule und in Klasse 1 helfen die Lesekarten beim Lesen der Tiernamen, und die Kinder können die Karten sortieren, zum Beispiel nach Tieren, die Winterschlaf halten, und solchen, die wach bleiben. Ein beliebtes Spiel: Ein Kind beschreibt ein Tier, ohne den Namen zu sagen, und die anderen suchen die richtige Karte. Dabei lernen die Kinder ganz nebenbei, die Tiere genau zu beschreiben."
+  },
+  {
+   "slug": "sachunterricht-klasse-1-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "calendar",
+    "healthy-habits",
+    "plants",
+    "road-safety",
+    "science-sort",
+    "reading-comprehension",
+    "seasons",
+    "science-match",
+    "science-sequence"
+   ],
+   "topic": "sachunterricht:klasse-1",
+   "kind": "grade",
+   "phrases": [
+    "sachunterricht klasse 1 arbeitsblätter kostenlos",
+    "sachunterricht 1. klasse themen",
+    "sachunterricht klasse 1 herbst"
+   ],
+   "demand": 120,
+   "faces": [
+    "G1-751",
+    "G1-752",
+    "G1-753",
+    "G1-754",
+    "G1-755",
+    "G1-756",
+    "G1-757",
+    "G1-758",
+    "G1-759",
+    "G1-760",
+    "G1-761",
+    "G1-762",
+    "G1-763",
+    "G1-764",
+    "G1-765",
+    "G1-766",
+    "G1-767",
+    "G1-768"
+   ],
+   "decks": [
+    {
+     "slug": "die-vier-jahreszeiten-leicht-g1763-2",
+     "title": "Erntekalender: Wann wird es geerntet? — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-2",
+     "title": "Mein Tag: morgens, mittags, abends — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-3",
+     "title": "Mein Tag: morgens, mittags, abends — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1766-2",
+     "title": "Feste im Jahreslauf — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-10",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1768-2",
+     "title": "Körpersprache von Hund und Katze — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-10",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g1758-2",
+     "title": "Sichtbar im Dunkeln — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "die-vier-jahreszeiten-g1763",
+     "title": "Erntekalender: Wann wird es geerntet? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1752",
+     "title": "Zähneputzen nach KAI — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1752-2",
+     "title": "Zähneputzen nach KAI — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "kalender-g1766",
+     "title": "Feste im Jahreslauf — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1753",
+     "title": "Tiere im Winter — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g1751",
+     "title": "Was uns die Tiere geben — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1764",
+     "title": "Welcher Baum ist das? Blätter und Früchte — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g1759",
+     "title": "Mein Schulweg: Karte und Zeichen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-10",
+     "title": "Der Ernährungskreis — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-11",
+     "title": "Der Ernährungskreis — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "leseverstaendnis-schwer-g1757-3",
+     "title": "Wahr oder erfunden? — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "leseverstaendnis-schwer-g1757-4",
+     "title": "Wahr oder erfunden? — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1761-3",
+     "title": "Pflegeplan für ein Haustier — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1754-11",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1765-3",
+     "title": "Frühblüher erkennen — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g1767-3",
+     "title": "Sichere und gefährliche Stellen an der Straße — Set 3",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 119,
+   "exclude": [],
+   "h1": "Sachunterricht Klasse 1: Arbeitsblätter",
+   "title": "Sachunterricht Klasse 1 Arbeitsblätter zum Ausdrucken",
+   "metaDescription": "Arbeitsblätter für den Sachunterricht in Klasse 1: Baum, Kresse, Schulweg, Ernährungskreis, Haustiere und Feste, jedes Thema in mehreren Stufen. Als PDF.",
+   "p1": "Diese Sammlung bündelt Arbeitsblätter aus dem ganzen ersten Schuljahr im Sachunterricht. Die Kinder ordnen die Teile eines Baumes zu und unterscheiden Laubbaum und Nadelbaum, beobachten in einem Versuch, was die Kresse zum Wachsen braucht, und schreiben zu Lebensmitteln die Zahl ihres Feldes im Ernährungskreis. Dazu kommen Blätter zum Schulweg, zu sicheren und gefährlichen Stellen an der Straße und zu der Frage, wie man im Dunkeln gesehen wird.",
+   "p2": "Weitere Themen sind der eigene Tag mit morgens, mittags und abends, die eigene Zeitleiste vom Baby bis heute, der Erntekalender, Feste im Jahreslauf, Frühblüher, Tiere im Winter, die Körpersprache von Hund und Katze und ein Pflegeplan für ein Haustier. Jedes Thema gibt es in mehreren Stufen. Auf der leichten Stufe verbinden die Kinder, kreuzen an oder schreiben Zahlen in Kästchen und malen zum Schluss oft etwas Eigenes. Auf der schweren Stufe kommen mehr Aufgaben dazu, häufig auch ein Satz oder eine Beobachtung, die die Kinder selbst aufschreiben.",
+   "p3": "Die Blätter eignen sich für den Einstieg in ein Thema, für die Freiarbeit oder als Wiederholung am Ende einer Einheit. Viele Aufgaben verbinden das Papier mit etwas, das die Kinder selbst tun: ein Blatt vom Baum sammeln und einkleben, die Kresse eine Woche lang beobachten oder den eigenen Schulweg malen und die Stellen markieren, an denen man aufpassen muss. Unten auf der Seite führen Links zu den einzelnen Themen, wo alle Blätter und Stufen eines Themas beisammenstehen."
+  },
+  {
+   "slug": "sachunterricht-klasse-2-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match",
+    "maps",
+    "science-sequence",
+    "earth-and-space",
+    "habitats",
+    "money",
+    "plants",
+    "recycling"
+   ],
+   "topic": "sachunterricht:klasse-2",
+   "kind": "grade",
+   "phrases": [
+    "sachunterricht 2. klasse themen",
+    "sachunterricht klasse 2 bäume arbeitsblätter kostenlos"
+   ],
+   "demand": 95,
+   "faces": [
+    "G2-676",
+    "G2-677",
+    "G2-678",
+    "G2-679",
+    "G2-680",
+    "G2-681",
+    "G2-682",
+    "G2-683",
+    "G2-684",
+    "G2-685",
+    "G2-686",
+    "G2-687",
+    "G2-688",
+    "G2-689",
+    "G2-690",
+    "G2-691",
+    "G2-692",
+    "G2-693",
+    "G2-694",
+    "G2-695",
+    "G2-696",
+    "G2-697",
+    "G2-698",
+    "G2-699",
+    "G2-700",
+    "G2-701",
+    "G2-702"
+   ],
+   "decks": [
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g2678-2",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-2",
+     "title": "Tiere in Wiese und Hecke — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2698-2",
+     "title": "Wer frisst wen? Nahrungsketten — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2682-3",
+     "title": "Luft ist nicht nichts — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2690-2",
+     "title": "Wasser ist flüssig — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2694-3",
+     "title": "Wasser und Strom sparen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2686-4",
+     "title": "Notruf 112 und erste Hilfe — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2700-6",
+     "title": "Ein Turm, der stehen bleibt — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g2679",
+     "title": "Unser Wohnort: Stadt oder Land? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "muelltrennung-g2693",
+     "title": "Müll vermeiden und wiederverwenden — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g2702",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2684",
+     "title": "Feuer: nützlich und gefährlich — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2691",
+     "title": "Was löst sich in Wasser? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2701",
+     "title": "Fahrzeuge bauen, die rollen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689",
+     "title": "Wie ein Schatten entsteht — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sonne-mond-und-planeten-g2688",
+     "title": "Die Sonne: Licht, Wärme, Tag und Nacht — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g2695-10",
+     "title": "Unser Schulhof: nutzen und schützen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-11",
+     "title": "Einkaufen mit Taschengeld — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2677-5",
+     "title": "Werbung und Medien in meinem Alltag — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2687-7",
+     "title": "Berufe in unserem Ort — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2692-3",
+     "title": "Vorsicht: gefährliche Flüssigkeiten — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2685-3",
+     "title": "Brandschutz in unserer Schule — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2699-9",
+     "title": "Werkzeuge sicher benutzen — Set 9",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2696-5",
+     "title": "Pflanzen der Wiese bestimmen — Set 5",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 178,
+   "exclude": [],
+   "h1": "Sachunterricht Klasse 2: Arbeitsblätter",
+   "title": "Sachunterricht Klasse 2 Arbeitsblätter – Themen als PDF",
+   "metaDescription": "Sachunterricht in Klasse 2: Arbeitsblätter zu Wetter, Feuer und Notruf, Licht und Schatten, Wasser, Wiese, Plänen und Bauen, jeweils in mehreren Stufen. PDF.",
+   "p1": "Im zweiten Schuljahr wird der Sachunterricht genauer: Die Kinder lesen einen Plan von oben, prüfen, welche Stoffe sich in Wasser lösen, und finden heraus, warum ein Turm beim Wackeln stehen bleibt. Diese Sammlung zeigt Arbeitsblätter aus allen Bereichen des Schuljahres, von der Natur über Technik und Sicherheit bis zum Zusammenleben im eigenen Ort.",
+   "p2": "Zu den Themen gehören das richtige Verhalten bei Gewitter, Hitze und Glätte, Feuer und Brandschutz, der Notruf 112, wie ein Schatten entsteht, Wasser als Flüssigkeit, Tiere in Wiese und Hecke, Nahrungsketten, Berufe im Ort, Werbung und Medien, das Einkaufen mit Taschengeld und das Leben in der Stadt und auf dem Land. Jedes Thema hat mehrere Stufen. Leichte Blätter arbeiten mehr mit Bildern, Verbinden und Ankreuzen; die schweren Blätter fragen öfter mit Sätzen, die die Kinder als richtig oder falsch beurteilen, und lassen sie Ergebnisse selbst aufschreiben.",
+   "p3": "Viele Blätter gehören zu einem Versuch oder einer Beobachtung: ein Fahrzeug bauen und messen, wie weit es rollt, Samen an einem Fell-Modell testen oder den eigenen Schatten morgens und mittags malen. Die Blätter eignen sich deshalb gut als Protokoll während der Stunde und danach zum Sichern des Gelernten. Unten auf der Seite führen Links zu den einzelnen Themen mit allen Blättern und Stufen. Wer mit einem Thema neu beginnt, nimmt die leichte Stufe; Kinder, die schon sicher sind, greifen gleich zu den schweren Blättern."
+  },
+  {
+   "slug": "sachunterricht-klasse-3-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match",
+    "science-sequence",
+    "habitats",
+    "human-body",
+    "maps",
+    "feelings",
+    "measurement"
+   ],
+   "topic": "sachunterricht:klasse-3",
+   "kind": "grade",
+   "phrases": [
+    "sachunterricht klasse 3 arbeitsblätter kostenlos",
+    "sachunterricht 3. klasse themen"
+   ],
+   "demand": 114,
+   "faces": [
+    "G3-708",
+    "G3-709",
+    "G3-710",
+    "G3-711",
+    "G3-712",
+    "G3-713",
+    "G3-714",
+    "G3-715",
+    "G3-716",
+    "G3-717",
+    "G3-718",
+    "G3-719",
+    "G3-720",
+    "G3-721",
+    "G3-722",
+    "G3-723",
+    "G3-724",
+    "G3-725",
+    "G3-726",
+    "G3-727",
+    "G3-728",
+    "G3-729",
+    "G3-730",
+    "G3-731",
+    "G3-732",
+    "G3-733",
+    "G3-734",
+    "G3-735",
+    "G3-736"
+   ],
+   "decks": [
+    {
+     "slug": "der-koerper-leicht-g3726-2",
+     "title": "Das Auge — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-10",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3713-2",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3716-2",
+     "title": "Vom Korn zum Brot — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-2",
+     "title": "Medien klug nutzen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3723-2",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3735-4",
+     "title": "Spuren der Vergangenheit in unserem Ort — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3719-3",
+     "title": "Eis, Wasser, Wasserdampf — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-g3727",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3730",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "messen-g3714",
+     "title": "Lebensräume vergleichen: Wald, Wiese und Teich — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718",
+     "title": "Woher unsere Lebensmittel kommen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3725",
+     "title": "Strom erzeugen und Energie sparen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3708",
+     "title": "Kinder haben Rechte — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3722",
+     "title": "Magnete: Pole und Kraft — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-g3728-10",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3712-10",
+     "title": "Die Stockwerke des Waldes — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-3",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3736-3",
+     "title": "Erfindungen verändern den Alltag — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3721-11",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3734-3",
+     "title": "Leben in der Steinzeit — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-10",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3724-5",
+     "title": "Sicher mit Strom umgehen — Set 5",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 257,
+   "exclude": [],
+   "h1": "Sachunterricht Klasse 3: Arbeitsblätter",
+   "title": "Sachunterricht Klasse 3 Arbeitsblätter zum Ausdrucken",
+   "metaDescription": "Arbeitsblätter für den Sachunterricht in Klasse 3: Wald, Strom, Magnete, das Auge, Kinderrechte, Karten und Zeitleiste, jedes Thema in mehreren Stufen. PDF.",
+   "p1": "In Klasse 3 arbeiten die Kinder mit Fachwörtern, Messwerten und Quellen. Diese Sammlung zeigt Arbeitsblätter aus dem ganzen Schuljahr: die Stockwerke des Waldes, ein Stromkreis mit Leitern und Nichtleitern, Pole und Kraft von Magneten, Eis, Wasser und Wasserdampf, die Teile des Auges und der Weg vom Korn zum Brot.",
+   "p2": "Daneben stehen Themen aus Gesellschaft und Geschichte: Kinderrechte, Wahlen in Klasse und Gemeinde, Feste und Bräuche verschiedener Kulturen, Medien und Internet, eine Zeitleiste mit Jahr, Jahrzehnt und Jahrhundert, das Leben in der Steinzeit und Spuren der Vergangenheit im eigenen Ort. Für die Orientierung gibt es Blätter vom Modell zur Karte mit Legende und Maßstab und zur Lage des Ortes in Landkreis, Bundesland, Deutschland und Europa.",
+   "p3": "Alle Themen sind in Stufen geordnet. Die leichten Blätter beginnen meist mit Zuordnen, Beschriften und Ankreuzen. Auf den schweren Blättern prüfen die Kinder häufiger Aussagen auf richtig oder falsch, rechnen mit Messwerten oder Jahreszahlen und schreiben eigene Antworten, etwa eine Sparidee für die Schule oder eine Frage an ein Kind aus der Steinzeit. Die Blätter eignen sich zur Erarbeitung, zum Üben und zur Wiederholung vor einer Lernkontrolle. Links unten auf der Seite führen zu den einzelnen Themen mit allen Blättern. Weil jedes Thema mehrere Stufen hat, kann die ganze Klasse am selben Thema arbeiten, auch wenn die Kinder unterschiedlich weit sind."
+  },
+  {
+   "slug": "verkehrserziehung-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "road-safety"
+   ],
+   "topic": "sachunterricht:verkehrserziehung",
+   "kind": "topic",
+   "phrases": [
+    "verkehrserziehung arbeitsblatt",
+    "verkehrserziehung klasse 1",
+    "verkehrserziehung 3 klasse arbeitsblätter",
+    "verkehrserziehung sachunterricht"
+   ],
+   "demand": 659,
+   "faces": [
+    "G1-758",
+    "G1-759",
+    "G1-767",
+    "G2-680",
+    "G2-681",
+    "G3-732"
+   ],
+   "decks": [
+    {
+     "slug": "verkehrserziehung-leicht-g1758-2",
+     "title": "Sichtbar im Dunkeln — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g1759-2",
+     "title": "Mein Schulweg: Karte und Zeichen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g1767-2",
+     "title": "Sichere und gefährliche Stellen an der Straße — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g2680-6",
+     "title": "Sicher unterwegs mit dem Bus — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g2681-2",
+     "title": "Mit dem Roller durch den Parcours — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g2681-3",
+     "title": "Mit dem Roller durch den Parcours — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g3732-2",
+     "title": "Gefahren im Verkehr vorausdenken — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g1758",
+     "title": "Sichtbar im Dunkeln — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g1759",
+     "title": "Mein Schulweg: Karte und Zeichen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g1767",
+     "title": "Sichere und gefährliche Stellen an der Straße — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2680",
+     "title": "Sicher unterwegs mit dem Bus — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2680-2",
+     "title": "Sicher unterwegs mit dem Bus — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2680-3",
+     "title": "Sicher unterwegs mit dem Bus — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2680-4",
+     "title": "Sicher unterwegs mit dem Bus — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2680-5",
+     "title": "Sicher unterwegs mit dem Bus — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g2681",
+     "title": "Mit dem Roller durch den Parcours — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g3732",
+     "title": "Gefahren im Verkehr vorausdenken — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g1758-3",
+     "title": "Sichtbar im Dunkeln — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g1759-3",
+     "title": "Mein Schulweg: Karte und Zeichen — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g1767-3",
+     "title": "Sichere und gefährliche Stellen an der Straße — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g2680-7",
+     "title": "Sicher unterwegs mit dem Bus — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g2681-4",
+     "title": "Mit dem Roller durch den Parcours — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3732-3",
+     "title": "Gefahren im Verkehr vorausdenken — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3732-4",
+     "title": "Gefahren im Verkehr vorausdenken — Set 4",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 26,
+   "exclude": [],
+   "h1": "Verkehrserziehung: Arbeitsblätter für Klasse 1 bis 3",
+   "title": "Verkehrserziehung Arbeitsblätter für Klasse 1 bis 3 (PDF)",
+   "metaDescription": "Verkehrserziehung in der Grundschule: Schulweg, sichtbar im Dunkeln, sichere Stellen an der Straße, Busfahren, Roller-Parcours und toter Winkel. Als PDF.",
+   "p1": "Ein sicherer Schulweg beginnt mit dem Wissen, wo man über die Straße geht und wie man gesehen wird. Diese Arbeitsblätter zur Verkehrserziehung begleiten die Kinder von Klasse 1 bis Klasse 3. In Klasse 1 entscheiden sie, ob eine Stelle sicher oder gefährlich ist – die Ampel bei Grün, der Zebrastreifen, die Lücke zwischen parkenden Autos oder eine Einfahrt –, verbinden Zeichen auf ihrem Schulweg mit ihrer Bedeutung und kreuzen an, was hilft, damit man sie im Dunkeln sieht.",
+   "p2": "In Klasse 2 geht es um das Busfahren: Die Kinder ordnen die Schritte vom Warten an der Haltestelle bis zum Überqueren der Straße nach dem Aussteigen und beurteilen Sätze als richtig oder falsch. Ein Roller-Parcours mit Stationen wie Slalom, Bremsen, Engstelle und Schulterblick verbindet das Blatt mit der Bewegung auf dem Schulhof. In Klasse 3 denken die Kinder Gefahren voraus: Welches Kind sieht der Lkw-Fahrer beim Rechtsabbiegen nicht, und was könnte gleich passieren, wenn ein Ball zwischen parkenden Autos auf die Straße rollt?",
+   "p3": "Die Blätter sind nach Stufen geordnet. Auf den leichten verbinden und kreuzen die Kinder an und malen zum Beispiel ihren Weg über den Zebrastreifen; die schweren verlangen eine Reihenfolge, das Prüfen von Aussagen oder eine eigene Zeichnung, etwa den eigenen Schulweg mit roten Punkten an den Stellen, an denen man gut aufpassen muss. Am meisten bringen die Blätter, wenn die Klasse den Weg vorher draußen abgeht und die gefährlichen Stellen mit eigenen Augen sieht."
+  },
+  {
+   "slug": "verkehrssicheres-fahrrad-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "road-safety"
+   ],
+   "topic": "sachunterricht:fahrrad",
+   "kind": "topic",
+   "phrases": [
+    "verkehrssicheres fahrrad grundschule",
+    "fahrrad arbeitsblatt",
+    "fahrrad teile arbeitsblatt",
+    "fahrrad sachunterricht 3 klasse"
+   ],
+   "demand": 289,
+   "faces": [
+    "G3-731"
+   ],
+   "decks": [
+    {
+     "slug": "verkehrserziehung-leicht-g3731-2",
+     "title": "Das verkehrssichere Fahrrad — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-leicht-g3731-3",
+     "title": "Das verkehrssichere Fahrrad — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-g3731",
+     "title": "Das verkehrssichere Fahrrad — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3731-4",
+     "title": "Das verkehrssichere Fahrrad — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3731-5",
+     "title": "Das verkehrssichere Fahrrad — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3731-6",
+     "title": "Das verkehrssichere Fahrrad — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3731-7",
+     "title": "Das verkehrssichere Fahrrad — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "verkehrserziehung-schwer-g3731-8",
+     "title": "Das verkehrssichere Fahrrad — Set 8",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 8,
+   "exclude": [],
+   "h1": "Das verkehrssichere Fahrrad: Arbeitsblätter",
+   "title": "Verkehrssicheres Fahrrad – Arbeitsblatt Grundschule (PDF)",
+   "metaDescription": "Das verkehrssichere Fahrrad in Klasse 3: Teile benennen, prüfen, was fehlt, und Verkehrszeichen für Radfahrer verstehen. Arbeitsblätter in zwei Stufen als PDF.",
+   "p1": "Bevor Kinder mit dem Rad zur Schule fahren, müssen sie wissen, was ein Fahrrad im Straßenverkehr braucht. Auf diesen Arbeitsblättern betrachten die Kinder ein gezeichnetes Fahrrad und schreiben die Nummern zu Teilen wie Klingel, Pedalrückstrahler und Speichenrückstrahler. Dazu verbinden sie drei Verkehrszeichen mit ihrer Bedeutung: Radfahren ist hier verboten, Achtung, Radfahrer kreuzen, und hier müssen Radfahrer fahren.",
+   "p2": "Die schwere Stufe dreht die Aufgabe um: Das Kind prüft ein Fahrrad und kreuzt an, was daran fehlt, zum Beispiel das Vorderlicht, das Rücklicht oder die Speichenrückstrahler. Danach beurteilt es Sätze als richtig oder falsch, etwa ob ein Helm den Kopf bei einem Sturz schützt oder ob man mit dem Fahrrad bei Rot über die Ampel fahren darf. So wird aus dem Beschriften eine kleine Fahrradkontrolle auf dem Papier.",
+   "p3": "Die Blätter passen in Klasse 3, wenn die Radfahrausbildung des vierten Schuljahres vorbereitet wird. Hilfreich ist es, ein echtes Fahrrad in die Klasse zu holen und die Teile daran zu zeigen, bevor die Kinder das Blatt bearbeiten. Wer ein eigenes Rad hat, kann zu Hause mit einem Erwachsenen nachsehen, ob alle Teile vorhanden sind und funktionieren, und die Klingel, das Licht und die Bremsen gleich ausprobieren. Im Gespräch danach erzählen die Kinder oft von selbst, was an ihrem eigenen Rad fehlt, und die Klasse kann daraus eine Liste für die nächste Fahrradkontrolle machen."
+  },
+  {
+   "slug": "strom-arbeitsblaetter-grundschule",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match"
+   ],
+   "topic": "sachunterricht:strom",
+   "kind": "topic",
+   "phrases": [
+    "strom arbeitsblätter",
+    "stromkreis arbeitsblatt",
+    "gefahren strom grundschule arbeitsblatt",
+    "strom arbeitsblatt 3 klasse"
+   ],
+   "demand": 639,
+   "faces": [
+    "G3-723",
+    "G3-724",
+    "G3-725"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3723-2",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3723-3",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3725-3",
+     "title": "Strom erzeugen und Energie sparen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3725-4",
+     "title": "Strom erzeugen und Energie sparen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3725-5",
+     "title": "Strom erzeugen und Energie sparen — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3724-3",
+     "title": "Sicher mit Strom umgehen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3724-4",
+     "title": "Sicher mit Strom umgehen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3723",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3725",
+     "title": "Strom erzeugen und Energie sparen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3725-2",
+     "title": "Strom erzeugen und Energie sparen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3724",
+     "title": "Sicher mit Strom umgehen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3724-2",
+     "title": "Sicher mit Strom umgehen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3723-4",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3723-5",
+     "title": "Ein Stromkreis: Leiter und Nichtleiter — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3725-6",
+     "title": "Strom erzeugen und Energie sparen — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3725-7",
+     "title": "Strom erzeugen und Energie sparen — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3725-8",
+     "title": "Strom erzeugen und Energie sparen — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3724-5",
+     "title": "Sicher mit Strom umgehen — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3724-6",
+     "title": "Sicher mit Strom umgehen — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3724-7",
+     "title": "Sicher mit Strom umgehen — Set 7",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 20,
+   "exclude": [],
+   "h1": "Strom im Sachunterricht: Arbeitsblätter für Klasse 3",
+   "title": "Strom Arbeitsblätter Grundschule – Stromkreis und Gefahren",
+   "metaDescription": "Strom in Klasse 3: Schaltzeichen und Stromkreis, Leiter und Nichtleiter, Gefahren durch Strom, erneuerbare Energie und Energiesparen. Arbeitsblätter als PDF.",
+   "p1": "Wann leuchtet das Lämpchen? Mit dieser Frage beginnen die Arbeitsblätter zum Stromkreis. Die Kinder verbinden Schaltzeichen wie Lampe, offener und geschlossener Schalter mit ihrem Namen und entscheiden an gezeichneten Stromkreisen, ob das Lämpchen leuchtet. Auf der schweren Stufe prüfen sie, welche Dinge den Strom leiten – eine Büroklammer, ein Wollfaden, ein Plastiklineal, Holz oder Glas – und beurteilen Sätze wie: Strom fließt nur in einem geschlossenen Stromkreis.",
+   "p2": "Ein eigenes Thema gilt den Gefahren. In einem Suchbild kreisen die Kinder vier gefährliche Situationen rot ein, etwa einen Föhn neben der vollen Badewanne oder einen Drachen nahe an einer Stromleitung, und verbinden jede mit der passenden Regel. Auf den höheren Stufen entscheiden sie außerdem, ob man ein kaputtes Gerät allein aufschrauben darf und wie man einen Stecker richtig aus der Steckdose zieht.",
+   "p3": "Woher der Strom kommt, zeigt das dritte Thema: Die Kinder sortieren Sonne, Wind und Wasser sowie Kohle, Erdöl und Erdgas danach, ob sie erneuerbar sind oder einmal zu Ende gehen, und kreuzen an, was Energie spart – das Licht ausschalten, kurz und kräftig lüften oder mit dem Fahrrad statt mit dem Auto fahren. Zum Schluss schreiben sie eine eigene Sparidee für die Schule auf. Versuche zum Stromkreis gehören mit Batterie und Lämpchen an den Tisch, nie an die Steckdose; auch diese Regel steht auf den Blättern."
+  },
+  {
+   "slug": "baeume-arbeitsblatt-grundschule",
+   "subject": "science",
+   "types": [
+    "plants"
+   ],
+   "topic": "sachunterricht:baeume",
+   "kind": "topic",
+   "phrases": [
+    "bäume arbeitsblatt grundschule",
+    "laubbaum nadelbaum unterschied",
+    "baum aufbau arbeitsblatt",
+    "blätter bestimmen grundschule"
+   ],
+   "demand": 438,
+   "faces": [
+    "G1-754",
+    "G1-764"
+   ],
+   "decks": [
+    {
+     "slug": "teile-der-pflanze-leicht-g1754-10",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1754-6",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1754-7",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1754-8",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1754-9",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1764-2",
+     "title": "Welcher Baum ist das? Blätter und Früchte — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1754",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1754-2",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1754-3",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1754-4",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1754-5",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1764",
+     "title": "Welcher Baum ist das? Blätter und Früchte — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1754-11",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1754-12",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1754-13",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1754-14",
+     "title": "Der Baum: Teile, Laubbaum und Nadelbaum — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1764-3",
+     "title": "Welcher Baum ist das? Blätter und Früchte — Set 3",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 17,
+   "exclude": [],
+   "h1": "Bäume im Sachunterricht: Arbeitsblätter",
+   "title": "Bäume Arbeitsblatt Grundschule – Laubbaum und Nadelbaum",
+   "metaDescription": "Bäume in Klasse 1: die Teile des Baumes benennen, Laubbaum und Nadelbaum unterscheiden, Blätter und Früchte von Eiche, Kastanie, Ahorn und Linde zuordnen.",
+   "p1": "Wurzel, Stamm, Ast und Krone: Auf diesen Arbeitsblättern lernen die Kinder, woraus ein Baum besteht. Auf der leichten Stufe schreiben sie die Zahl aus dem Bild zum passenden Wort und kreuzen den Nadelbaum an. Auf der mittleren und der schweren Stufe kommen Zweig und Blatt dazu; die Kinder schreiben die Wörter selbst zu den Zahlen und entscheiden bei jeder Reihe, ob sie zum Laubbaum oder zum Nadelbaum passt – bei Zapfen, bei breiten Blättern oder bei Blättern, die im Herbst bunt werden.",
+   "p2": "Ein zweites Thema führt zu den Bäumen in der Nähe der Schule: Von welchem Baum ist das Blatt? Die Kinder verbinden Blätter mit Eiche, Kastanie und Ahorn und kleben ein eigenes, gesammeltes Blatt ein. Auf der schweren Stufe gehören Früchte und Blätter von fünf Bäumen zusammen, auch von Buche und Linde, und die Kinder schreiben den Namen jedes Baumes auf.",
+   "p3": "Die Blätter wirken am besten nach einem Gang über den Schulhof oder in den Park, wenn die Kinder Rinde, Blätter und Früchte selbst gesehen und gesammelt haben. Im Herbst lassen sich Eicheln, Kastanien und Bucheckern leicht finden; der Unterschied zwischen Laub- und Nadelbaum fällt im Winter besonders auf, wenn die meisten Laubbäume kahl sind. Die Blätter stammen aus dem Sachunterricht des ersten Schuljahres und passen genauso in Klasse 2, wenn dort das Thema Baum wiederkehrt."
+  },
+  {
+   "slug": "getreide-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "plants",
+    "science-sequence"
+   ],
+   "topic": "sachunterricht:getreide",
+   "kind": "topic",
+   "phrases": [
+    "getreide arbeitsblatt",
+    "getreidearten arbeitsblatt",
+    "vom korn zum brot grundschule",
+    "getreide sachunterricht klasse 3"
+   ],
+   "demand": 375,
+   "faces": [
+    "G3-715",
+    "G3-716"
+   ],
+   "decks": [
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3716-2",
+     "title": "Vom Korn zum Brot — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g3715-2",
+     "title": "Getreidearten erkennen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g3715-3",
+     "title": "Getreidearten erkennen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3716",
+     "title": "Vom Korn zum Brot — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g3715",
+     "title": "Getreidearten erkennen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3716-3",
+     "title": "Vom Korn zum Brot — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3716-4",
+     "title": "Vom Korn zum Brot — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g3715-4",
+     "title": "Getreidearten erkennen — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g3715-5",
+     "title": "Getreidearten erkennen — Set 5",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 9,
+   "exclude": [],
+   "h1": "Getreide und Brot: Arbeitsblätter für Klasse 3",
+   "title": "Getreide Arbeitsblatt – Getreidearten und vom Korn zum Brot",
+   "metaDescription": "Getreidearten erkennen und vom Korn zum Brot: Arbeitsblätter für den Sachunterricht in Klasse 3 mit Weizen, Roggen, Gerste und Hafer. Zum Ausdrucken als PDF.",
+   "p1": "Weizen, Roggen, Gerste und Hafer sehen auf dem Feld ähnlich aus und haben doch jeweils eine eigene Form. Auf den Blättern zu den Getreidearten verbinden die Kinder jede Ähre mit ihrem Namen und beschriften die Getreidepflanze mit Wurzel, Blatt, Knoten und Korn. Auf der schweren Stufe kommt der Hafer mit seiner Rispe dazu, und die Kinder prüfen Sätze wie: Getreide ist ein Gras. Aus Haferkörnern macht man Haferflocken.",
+   "p2": "Das zweite Thema verfolgt den Weg vom Korn zum Brot: Der Landwirt sät, der Mähdrescher mäht das Getreide und drischt die Körner aus, in der Mühle wird Mehl gemahlen, und aus dem Teig wird im Ofen Brot. Die Kinder bringen diese Schritte in die richtige Reihenfolge und unterscheiden, ob ein Brot in der Bäckerei oder in der Brotfabrik entsteht. Auf der schweren Stufe schreiben sie einen Unterschied zwischen beiden auf.",
+   "p3": "Getreide ist ein Thema, das sich gut mit echten Ähren, einer Handmühle oder einem Besuch in der Bäckerei verbinden lässt. Wer selbst Körner gemahlen hat, versteht schneller, was Mehl eigentlich ist. Die Blätter stammen aus dem Sachunterricht in Klasse 3 und eignen sich für den Spätsommer, wenn die Felder abgeerntet werden, oder für die Wochen um Erntedank. Ein Brot, das die Klasse zum Abschluss gemeinsam backt, zeigt den ganzen Weg vom Korn bis zum fertigen Laib noch einmal in einer Stunde."
+  },
+  {
+   "slug": "wald-arbeitsblaetter-klasse-3",
+   "subject": "science",
+   "types": [
+    "habitats"
+   ],
+   "topic": "sachunterricht:wald",
+   "kind": "topic",
+   "phrases": [
+    "wald stockwerke arbeitsblatt",
+    "stockwerke des waldes grundschule",
+    "wald sachunterricht klasse 3",
+    "lebensraum wald grundschule"
+   ],
+   "demand": 349,
+   "faces": [
+    "G3-712",
+    "G3-713"
+   ],
+   "decks": [
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3712-6",
+     "title": "Die Stockwerke des Waldes — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3712-7",
+     "title": "Die Stockwerke des Waldes — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3713-2",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3713-3",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3712",
+     "title": "Die Stockwerke des Waldes — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3712-2",
+     "title": "Die Stockwerke des Waldes — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3712-3",
+     "title": "Die Stockwerke des Waldes — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3712-4",
+     "title": "Die Stockwerke des Waldes — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3712-5",
+     "title": "Die Stockwerke des Waldes — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3713",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3712-10",
+     "title": "Die Stockwerke des Waldes — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3712-11",
+     "title": "Die Stockwerke des Waldes — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3712-8",
+     "title": "Die Stockwerke des Waldes — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3712-9",
+     "title": "Die Stockwerke des Waldes — Set 9",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-4",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-5",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-6",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-7",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 7",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 18,
+   "exclude": [],
+   "h1": "Der Wald: Arbeitsblätter für Klasse 3",
+   "title": "Wald Arbeitsblätter Klasse 3 – Stockwerke und Nahrungsnetz",
+   "metaDescription": "Lebensraum Wald in Klasse 3: die Stockwerke des Waldes, Tiere und ihre Anpassung, Nahrungsketten und was dem Wald schadet. Arbeitsblätter als PDF.",
+   "p1": "Der Wald ist in Stockwerke gegliedert, von der Wurzelschicht im Boden bis zur Baumschicht oben. Auf diesen Arbeitsblättern schreiben die Kinder zu jedem Stockwerk den Buchstaben aus dem Bild und ordnen Pilze, Farn, Haselstrauch oder Buche dem richtigen Stockwerk zu. Auf der leichten Stufe verbinden sie außerdem Tiere wie Fuchs und Specht mit dem Satz, der zeigt, wie sie an den Wald angepasst sind. Auf der schweren Stufe prüfen sie Aussagen und schreiben auf, warum das Moos für den Wald wichtig ist.",
+   "p2": "Wer frisst wen im Wald? Das zweite Thema ordnet Nahrungsketten von der Eichel über die Maus bis zu Fuchs oder Eule und klärt, was der Pfeil in einer Nahrungskette bedeutet. Die Kinder überlegen, was passiert, wenn es im Wald keine Mäuse mehr gibt, und zeichnen auf der schweren Stufe ein eigenes Nahrungsnetz mit Pfeilen. Dazu kreuzen sie an, ob ein Verhalten den Wald schützt oder ihm schadet.",
+   "p3": "Die Blätter eignen sich zur Vor- und Nachbereitung eines Waldtages oder eines Unterrichtsgangs mit einer Försterin oder einem Waldpädagogen. Im Wald selbst lassen sich die Stockwerke gut zeigen: Moos am Boden, Kräuter und Farne, Sträucher und darüber die Kronen der Bäume. Die Sammlung stammt aus dem Sachunterricht in Klasse 3 und lässt sich mit den Blättern zu Nahrungsketten und zum Lebensraum Wiese verbinden."
+  },
+  {
+   "slug": "nahrungskette-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "habitats",
+    "science-sequence"
+   ],
+   "topic": "sachunterricht:nahrungskette",
+   "kind": "topic",
+   "phrases": [
+    "nahrungskette arbeitsblatt",
+    "nahrungskette wald grundschule",
+    "nahrungsnetz arbeitsblatt",
+    "nahrungskette grundschule sachunterricht"
+   ],
+   "demand": 206,
+   "faces": [
+    "G2-698",
+    "G3-713"
+   ],
+   "decks": [
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3713-2",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g3713-3",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2698-2",
+     "title": "Wer frisst wen? Nahrungsketten — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2698-3",
+     "title": "Wer frisst wen? Nahrungsketten — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2698-4",
+     "title": "Wer frisst wen? Nahrungsketten — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g3713",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g2698",
+     "title": "Wer frisst wen? Nahrungsketten — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-4",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-5",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-6",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g3713-7",
+     "title": "Nahrungsnetz im Wald und der Mensch — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2698-5",
+     "title": "Wer frisst wen? Nahrungsketten — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2698-6",
+     "title": "Wer frisst wen? Nahrungsketten — Set 6",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 13,
+   "exclude": [],
+   "h1": "Nahrungsketten: Arbeitsblätter für Klasse 2 und 3",
+   "title": "Nahrungskette Arbeitsblatt – Wer frisst wen? Klasse 2 und 3",
+   "metaDescription": "Nahrungsketten in der Grundschule: Wer frisst wen? Ketten ordnen, den Pfeil verstehen und ein Nahrungsnetz im Wald zeichnen. Arbeitsblätter für Klasse 2 und 3.",
+   "p1": "Eine Nahrungskette beginnt immer mit einer Pflanze. Auf den Blättern für Klasse 2 bekommt die Pflanze deshalb die 1, und die Kinder nummerieren, wer wen frisst: Salat, Schnecke und Igel oder Gras, Heuschrecke und Rotkehlchen. Eine wichtige Frage stellt das Blatt gleich mit: Was bedeutet der Pfeil zwischen Salat und Schnecke? Er heißt: wird gefressen von. Auf der schweren Stufe ist eine Kette vier Glieder lang, mit der Katze am Ende, und die Kinder prüfen Sätze wie „Das Gras frisst die Heuschrecke“.",
+   "p2": "Für Klasse 3 führen die Blätter in den Wald: Eichel, Maus, Fuchs und Eule bilden die Ketten. Die Kinder überlegen, was geschieht, wenn es im Wald keine Mäuse mehr gibt, und zeichnen auf der schweren Stufe ein Nahrungsnetz mit Pfeilen. Außerdem entscheiden sie, ob ein Verhalten den Wald schützt oder ihm schadet.",
+   "p3": "Der Pfeil ist die häufigste Stolperstelle: Viele Kinder lesen ihn als „frisst“ und drehen die Kette damit um. Es hilft, die Kette zuerst mit Bildkarten auf dem Boden zu legen und den Pfeil laut zu lesen: Das Gras wird gefressen von der Heuschrecke. Danach gelingen die Blätter sicherer, und die Wald-Blätter aus Klasse 3 knüpfen direkt an das an, was in Klasse 2 begonnen wurde. Wer die Pfeile sicher liest, kann am Ende auch erklären, warum dasselbe Tier in mehreren Ketten vorkommt."
+  },
+  {
+   "slug": "wetter-arbeitsblaetter-sachunterricht",
+   "subject": "science",
+   "types": [
+    "weather-symbols"
+   ],
+   "topic": "sachunterricht:wetter",
+   "kind": "topic",
+   "phrases": [
+    "wetter grundschule sachunterricht",
+    "gewitter arbeitsblatt",
+    "wind arbeitsblatt grundschule",
+    "wetter sachunterricht klasse 3"
+   ],
+   "demand": 370,
+   "faces": [
+    "G2-683",
+    "G3-720",
+    "K-688"
+   ],
+   "decks": [
+    {
+     "slug": "wettersymbole-leicht-g2683-4",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g2683-5",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g2683-6",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g2683-7",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g2683-8",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g3720-2",
+     "title": "Der Wasserkreislauf und das Wetter — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g3720-3",
+     "title": "Der Wasserkreislauf und das Wetter — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g3720-4",
+     "title": "Der Wasserkreislauf und das Wetter — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-g3720-5",
+     "title": "Der Wasserkreislauf und das Wetter — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-leicht-k688-6",
+     "title": "Windbeobachtung — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-g2683",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-g2683-2",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-g2683-3",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-g3720",
+     "title": "Der Wasserkreislauf und das Wetter — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-k688",
+     "title": "Windbeobachtung — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-schwer-g2683-10",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-schwer-g2683-11",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-schwer-g2683-9",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln — Set 9",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-schwer-g3720-6",
+     "title": "Der Wasserkreislauf und das Wetter — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "wettersymbole-schwer-k688-11",
+     "title": "Windbeobachtung — Set 11",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 20,
+   "exclude": [],
+   "h1": "Wetter im Sachunterricht: Arbeitsblätter",
+   "title": "Wetter Arbeitsblätter Sachunterricht – Gewitter und Wind",
+   "metaDescription": "Wetter im Sachunterricht: richtig handeln bei Gewitter, Hitze und Glätte, den Wind beobachten, eine Wettervorhersage lesen und den Wasserkreislauf. Als PDF.",
+   "p1": "Was tue ich, wenn es blitzt? Die Arbeitsblätter zu Gewitter, Hitze und Glätte verbinden das Wetter mit dem richtigen Verhalten: bei Gewitter nicht unter einen einzelnen Baum stellen und nicht schwimmen gehen, bei Hitze viel trinken und mittags im Schatten spielen, bei Glätte langsam mit kleinen Schritten gehen und sich am Geländer festhalten. Die Kinder kreuzen an, wo sie bei Gewitter am sichersten sind, und schreiben auf der schweren Stufe selbst eine Regel für Glätte auf.",
+   "p2": "Für Klasse 3 lesen die Kinder eine Wettervorhersage für mehrere Tage: An welchem Tag brauche ich einen Regenschirm, und wie warm wird es höchstens? Dazu verbinden sie Fachwörter wie verdunsten, kondensieren und Niederschlag mit dem, was beim Wasserkreislauf geschieht, und prüfen auf der schweren Stufe Sätze dazu.",
+   "p3": "Für jüngere Kinder gibt es eine Windbeobachtung über eine Woche: Jeden Tag kreisen sie das Fähnchen ein, das so aussieht wie das Fähnchen der Klasse – windstill, leichter Wind oder starker Wind –, und auf der schweren Stufe am Ende der Woche den windigsten und den ruhigsten Tag. Ein Fähnchen am Fenster oder auf dem Schulhof reicht dafür aus. Wetterbeobachtung lebt davon, dass sie regelmäßig stattfindet; am besten liegt das Blatt deshalb eine Woche lang griffbereit, und die Klasse schaut jeden Morgen zur gleichen Zeit nach draußen."
+  },
+  {
+   "slug": "brandschutz-feuer-notruf-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "science-match",
+    "science-sort"
+   ],
+   "topic": "sachunterricht:feuer",
+   "kind": "topic",
+   "phrases": [
+    "feuer arbeitsblatt",
+    "brandschutz grundschule unterrichtsmaterial",
+    "notruf arbeitsblatt",
+    "erste hilfe sachunterricht klasse 2"
+   ],
+   "demand": 628,
+   "faces": [
+    "G2-684",
+    "G2-685",
+    "G2-686"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2684-3",
+     "title": "Feuer: nützlich und gefährlich — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2684-4",
+     "title": "Feuer: nützlich und gefährlich — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2684-5",
+     "title": "Feuer: nützlich und gefährlich — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2684-6",
+     "title": "Feuer: nützlich und gefährlich — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2684-7",
+     "title": "Feuer: nützlich und gefährlich — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2685-2",
+     "title": "Brandschutz in unserer Schule — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2686-4",
+     "title": "Notruf 112 und erste Hilfe — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2684",
+     "title": "Feuer: nützlich und gefährlich — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2684-2",
+     "title": "Feuer: nützlich und gefährlich — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2685",
+     "title": "Brandschutz in unserer Schule — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2686",
+     "title": "Notruf 112 und erste Hilfe — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2686-2",
+     "title": "Notruf 112 und erste Hilfe — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2686-3",
+     "title": "Notruf 112 und erste Hilfe — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2684-8",
+     "title": "Feuer: nützlich und gefährlich — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2685-3",
+     "title": "Brandschutz in unserer Schule — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2686-5",
+     "title": "Notruf 112 und erste Hilfe — Set 5",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 16,
+   "exclude": [],
+   "h1": "Feuer, Brandschutz und Notruf: Arbeitsblätter",
+   "title": "Feuer und Brandschutz Arbeitsblatt – mit Notruf 112 (PDF)",
+   "metaDescription": "Feuer, Brandschutz und Notruf für Klasse 2: nützliches und gefährliches Feuer, Rauchmelder und Notausgang, Probealarm, Notruf 112 und erste Hilfe. Als PDF.",
+   "p1": "Feuer gibt Licht und Wärme – und es kann gefährlich werden. Auf den ersten Blättern entscheiden die Kinder, ob ein Feuer hilft oder gefährlich ist: das Feuer im Kamin, das Würstchengrillen am Lagerfeuer mit Erwachsenen, aber auch eine Kerze, die in einem leeren Zimmer brennt, oder ein Kind, das allein mit Streichhölzern spielt. Auf der schweren Stufe prüfen sie Regeln für den Umgang mit Kerzen und überlegen, was mit einer Kerze unter einem Glas passiert.",
+   "p2": "Ein zweites Thema bereitet den Probealarm vor: Die Kinder lernen Rauchmelder, Feuerlöscher, Notausgang und Sammelstelle kennen, halten fest, dass sie beim Alarm nichts mitnehmen, und bringen die Schritte vom Alarm bis zum Zählen an der Sammelstelle in die richtige Reihenfolge. Auf der leichten Stufe malen sie den Fluchtweg aus ihrer eigenen Klasse.",
+   "p3": "Zum Notruf 112 gehören die W-Fragen: Wo ist es passiert? Was ist passiert? Wie viele sind verletzt? Die Kinder ordnen den Fragen passende Antworten zu, üben den Anruf und lernen kleine Hilfen für Beule, Schürfwunde und Nasenbluten – den Kopf dabei nach vorn beugen, nicht in den Nacken legen. Ein Besuch bei der Feuerwehr oder ein geübter Notruf mit einem ausgeschalteten Telefon macht die Blätter für die Kinder greifbar. Die Blätter zum Probealarm passen gut in die Wochen vor dem ersten Feueralarm des Schuljahres."
+  },
+  {
+   "slug": "medienerziehung-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "science-sort"
+   ],
+   "topic": "sachunterricht:medien",
+   "kind": "topic",
+   "phrases": [
+    "medienerziehung grundschule arbeitsblätter",
+    "medien arbeitsblatt",
+    "werbung arbeitsblatt",
+    "werbung sachunterricht klasse 3"
+   ],
+   "demand": 324,
+   "faces": [
+    "G2-677",
+    "G3-711"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2677-4",
+     "title": "Werbung und Medien in meinem Alltag — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-2",
+     "title": "Medien klug nutzen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-3",
+     "title": "Medien klug nutzen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-4",
+     "title": "Medien klug nutzen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-5",
+     "title": "Medien klug nutzen — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3711-6",
+     "title": "Medien klug nutzen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2677",
+     "title": "Werbung und Medien in meinem Alltag — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2677-2",
+     "title": "Werbung und Medien in meinem Alltag — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2677-3",
+     "title": "Werbung und Medien in meinem Alltag — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3711",
+     "title": "Medien klug nutzen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2677-5",
+     "title": "Werbung und Medien in meinem Alltag — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3711-10",
+     "title": "Medien klug nutzen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3711-11",
+     "title": "Medien klug nutzen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3711-7",
+     "title": "Medien klug nutzen — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3711-8",
+     "title": "Medien klug nutzen — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3711-9",
+     "title": "Medien klug nutzen — Set 9",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 16,
+   "exclude": [],
+   "h1": "Medienerziehung: Arbeitsblätter für Klasse 2 und 3",
+   "title": "Medienerziehung Arbeitsblätter – Medien und Werbung (PDF)",
+   "metaDescription": "Medien und Werbung im Sachunterricht: Medientagebuch, Werbedetektiv, was im Internet geheim bleibt, und Regeln für die Bildschirmzeit. Für Klasse 2 und 3.",
+   "p1": "Buch, Hörspiel, Fernsehen oder Tablet: Auf dem ersten Blatt benennen die Kinder Medien und führen eine Woche lang ein Medientagebuch, in dem sie jeden Tag ankreuzen, was sie benutzt haben. Als Werbedetektive prüfen sie dann Werbeversprechen: Kann es stimmen, dass ein Saft aus Orangen gemacht ist? Und rennt man mit bestimmten Schuhen wirklich schneller als ein Auto? Auf der schweren Stufe schreiben sie auf, was Werbung von ihnen will.",
+   "p2": "Für Klasse 3 geht es um das Internet: Was darf ich verraten, und was bleibt geheim? Die Kinder sortieren Angaben wie die Lieblingsfarbe, die Telefonnummer, den Namen der Schule oder das Passwort. Auf der schweren Stufe prüfen sie Sätze wie „Was im Internet steht, ist immer wahr“ und lernen, dass man eine Nachricht in einer zweiten Quelle prüfen kann. Zum Schluss schreiben sie eine eigene Regel für ihre Bildschirmzeit auf.",
+   "p3": "Medienerziehung gelingt am besten im Gespräch. Das Medientagebuch liefert dafür echtes Material aus dem Alltag der Klasse, und die Werbeversprechen lassen sich mit Prospekten und Verpackungen aus dem Supermarkt ergänzen, die die Kinder mitbringen. Die Blätter zeigen auch Eltern, worüber ihre Kinder in der Schule nachdenken, und können so ein Gespräch über Mediennutzung zu Hause anstoßen. Die Blätter stammen aus dem Sachunterricht der Klassen 2 und 3 und lassen sich gut über beide Schuljahre verteilen."
+  },
+  {
+   "slug": "das-auge-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "human-body"
+   ],
+   "topic": "sachunterricht:auge",
+   "kind": "topic",
+   "phrases": [
+    "das auge arbeitsblatt pdf kostenlos",
+    "auge sachunterricht grundschule",
+    "auge grundschule 3 klasse"
+   ],
+   "demand": 253,
+   "faces": [
+    "G3-726"
+   ],
+   "decks": [
+    {
+     "slug": "der-koerper-leicht-g3726-2",
+     "title": "Das Auge — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3726-3",
+     "title": "Das Auge — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3726-4",
+     "title": "Das Auge — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3726-5",
+     "title": "Das Auge — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3726-6",
+     "title": "Das Auge — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-g3726",
+     "title": "Das Auge — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3726-10",
+     "title": "Das Auge — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3726-11",
+     "title": "Das Auge — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3726-7",
+     "title": "Das Auge — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3726-8",
+     "title": "Das Auge — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3726-9",
+     "title": "Das Auge — Set 9",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 11,
+   "exclude": [],
+   "h1": "Das Auge: Arbeitsblätter für Klasse 3",
+   "title": "Das Auge Arbeitsblatt – Teile des Auges und Pupille (PDF)",
+   "metaDescription": "Das Auge im Sachunterricht der Klasse 3: Augenbraue, Wimpern und Pupille benennen, die Pupille im Hellen und im Dunkeln vergleichen, die Augen schützen.",
+   "p1": "Warum wird die Pupille im Dunkeln groß? Die Arbeitsblätter zum Auge beginnen mit den Teilen, die die Kinder im Spiegel selbst sehen können. Auf der leichten Stufe schreiben sie die Nummern zu Augenbraue, Wimpern und Pupille, kreuzen an, welches Auge gerade im Dunkeln ist, und prüfen einen Satz, zum Beispiel: Die Wimpern halten Staub vom Auge fern.",
+   "p2": "Auf der schweren Stufe stehen Aussagen zum Schutz der Augen im Mittelpunkt: Schützt eine Sonnenbrille mit UV-Schutz die Augen? Reibt man kräftig daran, wenn etwas ins Auge fliegt? Die Kinder kreuzen richtig oder falsch an, vergleichen wieder eine große und eine kleine Pupille und beantworten eine Frage dazu, was die Pupille macht. So verbindet das Blatt den Aufbau des Auges mit seiner Aufgabe und mit dem, was man zu seinem Schutz tun kann.",
+   "p3": "Ein kleiner Versuch macht die Pupille sichtbar: Die Kinder schauen sich paarweise in die Augen, eines hält kurz die Hände vor die Augen, nimmt sie weg, und das andere beobachtet, wie die Pupille kleiner wird, sobald wieder Licht hineinfällt. Wer das gesehen hat, kann die Aufgabe zum Auge im Dunkeln sicher lösen. Die Blätter passen in eine Einheit zu den Sinnen und lassen sich gut mit den Blättern zu Licht und Schatten verbinden."
+  },
+  {
+   "slug": "gesundheit-arbeitsblaetter-grundschule",
+   "subject": "science",
+   "types": [
+    "healthy-habits",
+    "human-body"
+   ],
+   "topic": "sachunterricht:gesundheit",
+   "kind": "topic",
+   "phrases": [
+    "gesundheit arbeitsblatt pdf",
+    "gesundheit grundschule unterrichtsmaterial",
+    "sonnenschutz grundschule",
+    "lärm arbeitsblatt"
+   ],
+   "demand": 321,
+   "faces": [
+    "G3-727",
+    "G3-604",
+    "K-706"
+   ],
+   "decks": [
+    {
+     "slug": "der-koerper-leicht-g3727-4",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3727-5",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3727-6",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3727-7",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-leicht-g3727-8",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g3604-6",
+     "title": "Schlafen, Bildschirm und Bewegung — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k706-10",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k706-6",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k706-7",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k706-8",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k706-9",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-g3727",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-g3727-2",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-g3727-3",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g3604",
+     "title": "Schlafen, Bildschirm und Bewegung — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k706",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k706-2",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k706-3",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k706-4",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k706-5",
+     "title": "Schlafen und Bewegen helfen mir beim Wachsen — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3727-10",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3727-11",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "der-koerper-schwer-g3727-12",
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g3604-11",
+     "title": "Schlafen, Bildschirm und Bewegung — Set 11",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 31,
+   "exclude": [],
+   "h1": "Gesundheit: Arbeitsblätter für die Grundschule",
+   "title": "Gesundheit Arbeitsblätter Grundschule – Sonne, Lärm, Schlaf",
+   "metaDescription": "Gesund bleiben in der Grundschule: Sonnenschutz, Lärm und Rauchen, Schlaf, Bildschirmzeit und Bewegung. Arbeitsblätter zum Ausdrucken als PDF.",
+   "p1": "Sonnenbrille, Sonnencreme und Sonnenhut: Auf den Blättern für Klasse 3 verbinden die Kinder jeden Schutz mit dem, was er schützt, und entscheiden, ob ein Verhalten ihnen hilft oder schadet – ganz nah vor einem lauten Lautsprecher stehen, mittags im Schatten spielen, die Musik im Kopfhörer leise stellen oder neben jemandem sitzen, der raucht. Auf der schweren Stufe prüfen sie Aussagen zu Alkohol und Sonnenbrand und schreiben auf, was sie sagen, wenn ihnen jemand eine Zigarette anbietet.",
+   "p2": "Ein zweites Blatt macht den eigenen Tag sichtbar: Auf einem Streifen von 7 Uhr morgens bis 7 Uhr am nächsten Morgen malen die Kinder jede halbe Stunde an, in der sie schlafen oder sich viel bewegen. Auf den höheren Stufen kommen Schule und Bildschirm als eigene Farben dazu, die Kinder zählen ihre Stunden Schlaf und ihre Minuten Bewegung, und auf der schweren Stufe schreiben sie auf, was sie an ihrem Tag ändern wollen.",
+   "p3": "Für jüngere Kinder gibt es ein Blatt zum Ausschneiden und Kleben: Sie legen die Bilder für das Schlafengehen in die richtige Reihenfolge, kreisen Spiele ein, bei denen sich der ganze Körper bewegt, und malen das Herz unter ihrem Lieblingsspiel an. Zusammen zeigen die Blätter, dass Schlaf, Bewegung und der Schutz vor Sonne und Lärm zur Gesundheit gehören, und sie eignen sich für eine Gesundheitswoche ebenso wie für einzelne Stunden im Schuljahr."
+  },
+  {
+   "slug": "licht-und-schatten-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match",
+    "earth-and-space"
+   ],
+   "topic": "sachunterricht:licht",
+   "kind": "topic",
+   "phrases": [
+    "licht und schatten arbeitsblatt",
+    "licht und schatten grundschule klasse 2",
+    "schatten grundschule sachunterricht",
+    "licht sachunterricht grundschule"
+   ],
+   "demand": 541,
+   "faces": [
+    "G1-630",
+    "G1-631",
+    "G1-634",
+    "G2-689"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1630-2",
+     "title": "Geht das Licht hindurch? — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1630-3",
+     "title": "Geht das Licht hindurch? — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1630-4",
+     "title": "Geht das Licht hindurch? — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1631-6",
+     "title": "Spiegel lenken das Licht um — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2689-6",
+     "title": "Wie ein Schatten entsteht — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sonne-mond-und-planeten-leicht-g1634-6",
+     "title": "Der Schatten im Laufe des Tages — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1630",
+     "title": "Geht das Licht hindurch? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1631",
+     "title": "Spiegel lenken das Licht um — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1631-2",
+     "title": "Spiegel lenken das Licht um — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1631-3",
+     "title": "Spiegel lenken das Licht um — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1631-4",
+     "title": "Spiegel lenken das Licht um — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1631-5",
+     "title": "Spiegel lenken das Licht um — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689",
+     "title": "Wie ein Schatten entsteht — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689-2",
+     "title": "Wie ein Schatten entsteht — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689-3",
+     "title": "Wie ein Schatten entsteht — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689-4",
+     "title": "Wie ein Schatten entsteht — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2689-5",
+     "title": "Wie ein Schatten entsteht — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sonne-mond-und-planeten-g1634",
+     "title": "Der Schatten im Laufe des Tages — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1630-5",
+     "title": "Geht das Licht hindurch? — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1631-11",
+     "title": "Spiegel lenken das Licht um — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1631-12",
+     "title": "Spiegel lenken das Licht um — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1631-13",
+     "title": "Spiegel lenken das Licht um — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2689-7",
+     "title": "Wie ein Schatten entsteht — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sonne-mond-und-planeten-schwer-g1634-11",
+     "title": "Der Schatten im Laufe des Tages — Set 11",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 26,
+   "exclude": [],
+   "h1": "Licht und Schatten: Arbeitsblätter",
+   "title": "Licht und Schatten Arbeitsblatt – Versuche Klasse 1 und 2",
+   "metaDescription": "Licht und Schatten im Sachunterricht: Was lässt Licht durch, wie lenkt ein Spiegel das Licht, wie entsteht ein Schatten, und wann ist er am kürzesten? Als PDF.",
+   "p1": "Mit einer Taschenlampe beginnt die Forscherarbeit: Die Kinder leuchten auf verschiedene Dinge und halten fest, ob das Licht hindurchgeht. Auf der schweren Stufe schreiben sie die Fachwörter durchsichtig, durchscheinend oder undurchsichtig dazu und testen ein eigenes Ding. Ein weiteres Thema zeigt, wie Spiegel das Licht umlenken: Die Kinder fahren den Weg des Lichts von der Taschenlampe über den Spiegel bis zum Stern nach, suchen den richtig gedrehten Spiegel und zeichnen auf der schweren Stufe den Weg über beide Spiegel mit Pfeilen.",
+   "p2": "Wie ein Schatten entsteht, klären die Blätter für Klasse 2: Wo liegt der Schatten richtig, und wann wird der Schatten an der Wand größer? Auf der schweren Stufe malen die Kinder ihren eigenen Schatten morgens und mittags. Draußen beobachten sie außerdem den Schatten eines Stabes im Laufe des Tages, malen ihn zu jeder Zeit ein und kreisen ein, wann er am kürzesten war.",
+   "p3": "Licht und Schatten sind ein Thema zum Ausprobieren. Ein abgedunkelter Raum, eine Taschenlampe und ein paar Dinge vom Tisch reichen für die Versuche im Klassenzimmer; für den Schatten des Stabes braucht es einen sonnigen Tag und einen festen Platz auf dem Schulhof, an den die Klasse mehrmals zurückkehrt. Die Blätter dienen als Protokoll: Die Kinder halten fest, was sie beobachtet haben, und vergleichen es danach in der Gruppe."
+  },
+  {
+   "slug": "zeitleiste-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-sequence"
+   ],
+   "topic": "sachunterricht:zeitleiste",
+   "kind": "topic",
+   "phrases": [
+    "zeitleiste arbeitsblatt",
+    "zeitleiste mein leben",
+    "zeitleiste grundschule sachunterricht",
+    "zeitstrahl arbeitsblatt"
+   ],
+   "demand": 284,
+   "faces": [
+    "G1-756",
+    "G3-733"
+   ],
+   "decks": [
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-10",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-6",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-7",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-8",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g1756-9",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3733-10",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3733-6",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3733-7",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3733-8",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3733-9",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g1756",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g1756-2",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g1756-3",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g1756-4",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g1756-5",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733-2",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733-3",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733-4",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3733-5",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g1756-11",
+     "title": "Meine Zeitleiste: vom Baby bis heute — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3733-11",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3733-12",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3733-13",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert — Set 13",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 26,
+   "exclude": [],
+   "h1": "Zeitleiste: Arbeitsblätter für Klasse 1 und 3",
+   "title": "Zeitleiste Arbeitsblatt – mein Leben und Jahrzehnte (PDF)",
+   "metaDescription": "Zeitleisten im Sachunterricht: das eigene Leben vom Baby bis heute in Klasse 1, Jahr, Jahrzehnt und Jahrhundert in Klasse 3. Arbeitsblätter als PDF.",
+   "p1": "Die erste eigene Zeitleiste ist das eigene Leben. In Klasse 1 bringen die Kinder Bilder vom Baby über das Kindergartenkind und das Schulkind bis zum Erwachsenen in die richtige Reihenfolge und malen sich selbst als Baby und heute. Auf der schweren Stufe zeichnen sie vier Bilder von sich – als Baby, im Kindergarten, heute und wenn sie groß sind – und schreiben dazu, wie alt sie jeweils waren oder sein werden.",
+   "p2": "In Klasse 3 wird die Zeitleiste länger: Die Kinder ordnen Ereignisse aus einer Familie den Jahrzehnten zu, etwa die Einschulung der Uroma, die Geburt der Mutter und die Geburt eines Kindes im Jahr 2017, und schreiben ihr eigenes Geburtsjahr auf. Auch der Fall der Mauer in Berlin 1989 kommt vor. Auf der mittleren und schweren Stufe rechnen sie mit Jahren und Jahrzehnten: Wie viele Jahrzehnte liegen zwischen 1930 und 1980? Wie alt ist ein Kind, das 2017 geboren wurde, im Jahr 2029?",
+   "p3": "Beide Blätter hängen zusammen: Wer in Klasse 1 das eigene Leben geordnet hat, versteht später leichter, dass eine Zeitleiste die Zeit einteilt wie ein Lineal die Länge. Im Klassenzimmer hilft eine lange Leine, an der Kärtchen mit Jahreszahlen hängen. Fotos aus der eigenen Kindheit, die die Kinder von zu Hause mitbringen, machen die Zeitleiste in Klasse 1 persönlich."
+  },
+  {
+   "slug": "frueher-und-heute-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "family",
+    "science-sequence"
+   ],
+   "topic": "sachunterricht:frueher-heute",
+   "kind": "topic",
+   "phrases": [
+    "früher und heute arbeitsblatt",
+    "schule früher und heute grundschule",
+    "spielen früher und heute",
+    "früher und heute sachunterricht"
+   ],
+   "demand": 254,
+   "faces": [
+    "K-716",
+    "G1-657",
+    "G1-658",
+    "G3-736"
+   ],
+   "decks": [
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1657-2",
+     "title": "Frag einen älteren Menschen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1657-3",
+     "title": "Frag einen älteren Menschen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1657-4",
+     "title": "Frag einen älteren Menschen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1658-4",
+     "title": "Schule und Spielen früher und heute — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1658-5",
+     "title": "Schule und Spielen früher und heute — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-g1658-6",
+     "title": "Schule und Spielen früher und heute — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k716-2",
+     "title": "Früher und heute — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k716-3",
+     "title": "Früher und heute — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k716-4",
+     "title": "Früher und heute — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k716-5",
+     "title": "Früher und heute — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k716-6",
+     "title": "Früher und heute — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3736-2",
+     "title": "Erfindungen verändern den Alltag — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-g1657",
+     "title": "Frag einen älteren Menschen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-g1658",
+     "title": "Schule und Spielen früher und heute — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-g1658-2",
+     "title": "Schule und Spielen früher und heute — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-g1658-3",
+     "title": "Schule und Spielen früher und heute — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k716",
+     "title": "Früher und heute — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3736",
+     "title": "Erfindungen verändern den Alltag — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-g1657-5",
+     "title": "Frag einen älteren Menschen — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-g1657-6",
+     "title": "Frag einen älteren Menschen — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-g1657-7",
+     "title": "Frag einen älteren Menschen — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-g1658-7",
+     "title": "Schule und Spielen früher und heute — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k716-7",
+     "title": "Früher und heute — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3736-3",
+     "title": "Erfindungen verändern den Alltag — Set 3",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 25,
+   "exclude": [],
+   "h1": "Früher und heute: Arbeitsblätter",
+   "title": "Früher und heute Arbeitsblatt – Schule, Spielen, Alltag",
+   "metaDescription": "Früher und heute im Sachunterricht: Dinge von früher und heute verbinden, Schule und Spielen vergleichen, ältere Menschen befragen, Erfindungen ordnen. Als PDF.",
+   "p1": "Wie haben Kinder früher gelernt und gespielt? Die Arbeitsblätter zu früher und heute lassen die Kinder vergleichen. Auf dem ersten Blatt verbinden sie jedes Ding von früher mit dem Ding, das heute dieselbe Arbeit macht. Ein zweites Thema stellt Schule und Spielen früher und heute nebeneinander: ein Reifen mit Stock, eine Feder, die man in Tinte taucht, eine Schule mit nur einem Klassenzimmer, ein Computer. Auf den höheren Stufen kommen Sätze dazu, etwa „Ich schreibe mit dem Griffel auf meine Schiefertafel“.",
+   "p2": "Besonders lebendig wird das Thema, wenn die Kinder selbst fragen: Mit einem Interviewblatt befragen sie einen älteren Menschen aus Familie, Nachbarschaft oder Schule, was er als Kind mittags gegessen hat und wie er zur Schule gekommen ist. Auf der leichten Stufe malen sie die Antworten, auf der schweren schreiben sie sie auf, stellen eine eigene Frage und halten fest, was sie erfahren haben.",
+   "p3": "Für Klasse 3 zeigt ein Blatt, wie Erfindungen den Alltag verändern: Die Kinder ordnen die Entwicklung des Fahrrads von der Laufmaschine über Hochrad und Niederrad bis zum Elektrofahrrad und überlegen, womit man früher die Wäsche gewaschen hat. Zusammen ergeben die Blätter einen Weg durch die Grundschule: vom Vergleichen einzelner Dinge über das Befragen von Zeitzeugen bis zum Ordnen einer ganzen Entwicklung."
+  },
+  {
+   "slug": "ernaehrungskreis-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "healthy-habits"
+   ],
+   "topic": "sachunterricht:ernaehrung",
+   "kind": "topic",
+   "phrases": [
+    "ernährungskreis arbeitsblatt",
+    "ernährungskreis grundschule",
+    "gesunde ernährung arbeitsblatt",
+    "ernährung sachunterricht klasse 2"
+   ],
+   "demand": 264,
+   "faces": [
+    "G1-762"
+   ],
+   "decks": [
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1762-5",
+     "title": "Der Ernährungskreis — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1762-6",
+     "title": "Der Ernährungskreis — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1762-7",
+     "title": "Der Ernährungskreis — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1762-8",
+     "title": "Der Ernährungskreis — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1762-9",
+     "title": "Der Ernährungskreis — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1762",
+     "title": "Der Ernährungskreis — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1762-2",
+     "title": "Der Ernährungskreis — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1762-3",
+     "title": "Der Ernährungskreis — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1762-4",
+     "title": "Der Ernährungskreis — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-10",
+     "title": "Der Ernährungskreis — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-11",
+     "title": "Der Ernährungskreis — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-12",
+     "title": "Der Ernährungskreis — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-13",
+     "title": "Der Ernährungskreis — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1762-14",
+     "title": "Der Ernährungskreis — Set 14",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 14,
+   "exclude": [],
+   "h1": "Der Ernährungskreis: Arbeitsblätter",
+   "title": "Ernährungskreis Arbeitsblatt – Lebensmittel zuordnen (PDF)",
+   "metaDescription": "Der Ernährungskreis in der Grundschule: Lebensmittel den sieben Feldern zuordnen, von Getränken bis zu Ölen und Fetten. Arbeitsblätter als PDF.",
+   "p1": "Der Ernährungskreis teilt Essen und Trinken in sieben Felder: Getränke, Gemüse und Obst, Hülsenfrüchte und Nüsse, Getreide mit Getreideprodukten und Kartoffeln, Öle und Fette, Milch und Milchprodukte sowie Fisch, Fleisch, Wurst und Eier. Auf diesen Arbeitsblättern ist der Kreis mit seinen nummerierten Feldern abgebildet, und die Kinder schreiben zu jedem Lebensmittel die Zahl des Feldes, in das es gehört.",
+   "p2": "Auf der leichten Stufe sind es vertraute Lebensmittel wie Wasser, Brot, Käse, eine Birne oder eine Karotte. Auf der mittleren Stufe kommen mehr Lebensmittel dazu, darunter solche, deren Feld weniger offensichtlich ist, etwa Walnüsse, Öl oder Eier. Auf der schweren Stufe kreuzen die Kinder nach dem Zuordnen zusätzlich Antworten an: Was sollte man am meisten trinken, wovon viel essen und wovon nur wenig?",
+   "p3": "Die Größe der Felder ist die eigentliche Botschaft des Kreises: Gemüse und Obst nehmen viel Platz ein, Öle und Fette nur wenig. Es lohnt sich, mit den Kindern darüber zu sprechen, warum das so ist, und die Zuordnung danach mit dem eigenen Frühstück zu wiederholen. Die Blätter stammen aus dem Sachunterricht des ersten Schuljahres und passen gut zu einem gemeinsamen Klassenfrühstück. Wer mag, schneidet aus Prospekten Bilder von Lebensmitteln aus und klebt sie gemeinsam mit der Klasse auf einen großen Ernährungskreis an der Tafel. So lässt sich die Zuordnung auch mit Lebensmitteln üben, die auf den Blättern nicht vorkommen."
+  },
+  {
+   "slug": "woher-kommen-unsere-lebensmittel",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match",
+    "plants",
+    "seasons"
+   ],
+   "topic": "sachunterricht:lebensmittel",
+   "kind": "topic",
+   "phrases": [
+    "woher kommen lebensmittel",
+    "lebensmittel arbeitsblatt",
+    "lebensmittel grundschule"
+   ],
+   "demand": 644,
+   "faces": [
+    "G3-718",
+    "G3-717",
+    "G1-763",
+    "G1-751"
+   ],
+   "decks": [
+    {
+     "slug": "die-vier-jahreszeiten-leicht-g1763-2",
+     "title": "Erntekalender: Wann wird es geerntet? — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3718-10",
+     "title": "Woher unsere Lebensmittel kommen — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3718-6",
+     "title": "Woher unsere Lebensmittel kommen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3718-7",
+     "title": "Woher unsere Lebensmittel kommen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3718-8",
+     "title": "Woher unsere Lebensmittel kommen — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3718-9",
+     "title": "Woher unsere Lebensmittel kommen — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g1751-2",
+     "title": "Was uns die Tiere geben — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g3717-2",
+     "title": "Die Kartoffel: Anbau und Verwendung — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g3717-3",
+     "title": "Die Kartoffel: Anbau und Verwendung — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "die-vier-jahreszeiten-g1763",
+     "title": "Erntekalender: Wann wird es geerntet? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718",
+     "title": "Woher unsere Lebensmittel kommen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718-2",
+     "title": "Woher unsere Lebensmittel kommen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718-3",
+     "title": "Woher unsere Lebensmittel kommen — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718-4",
+     "title": "Woher unsere Lebensmittel kommen — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3718-5",
+     "title": "Woher unsere Lebensmittel kommen — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g1751",
+     "title": "Was uns die Tiere geben — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g3717",
+     "title": "Die Kartoffel: Anbau und Verwendung — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "die-vier-jahreszeiten-schwer-g1763-3",
+     "title": "Erntekalender: Wann wird es geerntet? — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g1751-3",
+     "title": "Was uns die Tiere geben — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g1751-4",
+     "title": "Was uns die Tiere geben — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g1751-5",
+     "title": "Was uns die Tiere geben — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g1751-6",
+     "title": "Was uns die Tiere geben — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g1751-7",
+     "title": "Was uns die Tiere geben — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g3717-4",
+     "title": "Die Kartoffel: Anbau und Verwendung — Set 4",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 29,
+   "exclude": [],
+   "h1": "Woher kommen unsere Lebensmittel? Arbeitsblätter",
+   "title": "Woher kommen Lebensmittel? Arbeitsblätter Grundschule",
+   "metaDescription": "Woher kommen unsere Lebensmittel? Erntekalender lesen, regional oder von weit her, was uns Tiere geben, und die Kartoffel vom Acker bis auf den Teller. Als PDF.",
+   "p1": "Milch von der Kuh, Eier vom Huhn, Honig von der Biene, Wolle vom Schaf: Auf den Blättern für Klasse 1 verbinden die Kinder Tiere mit dem, was sie uns geben, und ordnen auf der schweren Stufe kleine Ketten wie Gras, Kuh, Milch und Käse. Mit einem Erntekalender kreuzen sie an, in welcher Jahreszeit bei uns Erdbeeren, Kirschen, Äpfel, Kürbis, Spargel oder Grünkohl geerntet werden.",
+   "p2": "In Klasse 3 wird daraus ein Erntekalender mit allen zwölf Monaten: Werden im Juni bei uns Erdbeeren geerntet, im Februar Pflaumen? Die Kinder lesen die Tabelle, kreuzen an, ob ein Lebensmittel bei uns wächst oder von weit her kommt, und stellen auf der schweren Stufe einen Einkaufskorb für den Herbst zusammen.",
+   "p3": "Die Kartoffel steht für ein Lebensmittel, das fast jedes Kind kennt, aber selten wachsen sieht: Die Kinder beschriften die Kartoffelpflanze, lernen, dass ihre grünen Früchte giftig sind, und ordnen auf der schweren Stufe den Anbau von der Saatkartoffel im Frühling bis zur Ernte im Herbst. Gemeinsam zeigen die Blätter, dass jedes Lebensmittel eine Herkunft und eine Jahreszeit hat. Ein Besuch auf dem Wochenmarkt oder auf einem Bauernhof gibt dem Thema einen Ort. So wird aus einem Thema über Essen auch eines über Jahreszeiten, Landwirtschaft und die kurzen oder langen Wege, die ein Lebensmittel bis zu uns zurücklegt."
+  },
+  {
+   "slug": "tagesablauf-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "calendar"
+   ],
+   "topic": "sachunterricht:tagesablauf",
+   "kind": "topic",
+   "phrases": [
+    "tagesablauf arbeitsblatt",
+    "tagesablauf grundschule klasse 1",
+    "tageszeiten arbeitsblatt",
+    "mein tag arbeitsblätter"
+   ],
+   "demand": 248,
+   "faces": [
+    "G1-755"
+   ],
+   "decks": [
+    {
+     "slug": "kalender-leicht-g1755-2",
+     "title": "Mein Tag: morgens, mittags, abends — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-3",
+     "title": "Mein Tag: morgens, mittags, abends — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-4",
+     "title": "Mein Tag: morgens, mittags, abends — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-5",
+     "title": "Mein Tag: morgens, mittags, abends — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1755-6",
+     "title": "Mein Tag: morgens, mittags, abends — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-g1755",
+     "title": "Mein Tag: morgens, mittags, abends — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "kalender-schwer-g1755-7",
+     "title": "Mein Tag: morgens, mittags, abends — Set 7",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 7,
+   "exclude": [],
+   "h1": "Mein Tagesablauf: Arbeitsblätter für Klasse 1",
+   "title": "Tagesablauf Arbeitsblatt – morgens, mittags, abends (PDF)",
+   "metaDescription": "Der eigene Tagesablauf in Klasse 1: aufstehen, frühstücken, lernen und schlafen gehen ordnen, morgens und abends unterscheiden, den Tag malen. Als PDF.",
+   "p1": "Aufstehen, frühstücken, in der Schule lernen, schlafen gehen: Auf diesen Arbeitsblättern bringen die Kinder ihren eigenen Tag in eine Reihenfolge. Auf der leichten Stufe schreiben sie 1, 2, 3 und 4 in die Kästchen und malen dann, was sie nach der Schule machen. So verbinden sie die Reihenfolge auf dem Papier mit ihrem eigenen Nachmittag. Auf der mittleren Stufe sind es fünf Bilder, und danach kreuzen die Kinder an, ob etwas morgens oder abends geschieht.",
+   "p2": "Auf der schweren Stufe gestalten die Kinder ihren Schultag selbst: In vier Feldern malen sie, was sie morgens, mittags, nachmittags und abends tun, und schreiben einen kurzen Satz dazu. Das Blatt verlangt hier keine vorgegebene Antwort, sondern eine stimmige Reihenfolge, über die die Kinder anschließend sprechen können: Wer steht früh auf, wer hat nachmittags Training, wer liest abends noch ein Buch?",
+   "p3": "Der Tagesablauf ist ein guter Einstieg in das Thema Zeit im ersten Schuljahr. Er bereitet auf die Uhr, die Wochentage und den Kalender vor, weil die Kinder erleben, dass Dinge in einer festen Folge geschehen. Im Morgenkreis lässt sich das Blatt vorbereiten, indem die Kinder Bildkarten zu ihrem Morgen in die richtige Reihenfolge legen. Wer mag, hängt die gemalten Tage zu einem Klassenplakat zusammen und vergleicht, wie verschieden die Nachmittage aussehen."
+  },
+  {
+   "slug": "haustiere-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-sort"
+   ],
+   "topic": "sachunterricht:haustiere",
+   "kind": "topic",
+   "phrases": [
+    "haustiere arbeitsblatt pdf",
+    "körpersprache hund arbeitsblatt",
+    "haustiere sachunterricht klasse 2"
+   ],
+   "demand": 237,
+   "faces": [
+    "G1-761",
+    "G1-768"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1761-2",
+     "title": "Pflegeplan für ein Haustier — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g1768-2",
+     "title": "Körpersprache von Hund und Katze — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1761",
+     "title": "Pflegeplan für ein Haustier — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g1768",
+     "title": "Körpersprache von Hund und Katze — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1761-3",
+     "title": "Pflegeplan für ein Haustier — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1768-3",
+     "title": "Körpersprache von Hund und Katze — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1768-4",
+     "title": "Körpersprache von Hund und Katze — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1768-5",
+     "title": "Körpersprache von Hund und Katze — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g1768-6",
+     "title": "Körpersprache von Hund und Katze — Set 6",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 9,
+   "exclude": [],
+   "h1": "Haustiere: Arbeitsblätter für Klasse 1",
+   "title": "Haustiere Arbeitsblatt – Pflegeplan und Körpersprache",
+   "metaDescription": "Haustiere im Sachunterricht: was Hund, Katze, Kaninchen und Goldfisch brauchen, ein Pflegeplan zum Abhaken und die Körpersprache von Hund und Katze. Als PDF.",
+   "p1": "Ein Haustier braucht jeden Tag Pflege. Auf dem ersten Blatt verbinden die Kinder Hund, Katze, Kaninchen und Goldfisch mit dem, was sie brauchen: das Kaninchen viel Heu und Gesellschaft, der Goldfisch ein großes Aquarium mit sauberem Wasser, der Hund seinen täglichen Spaziergang und die Katze einen Kratzbaum. Auf der mittleren Stufe kreuzen die Kinder am Beispiel eines Kaninchens an, was jeden Tag und was einmal in der Woche zu tun ist, und haken in einem Wochenplan ab. Auf der schweren Stufe wählen sie ein Tier, schreiben einen eigenen Pflegeplan und haken jeden Tag ab.",
+   "p2": "Das zweite Thema hilft, Tiere richtig zu verstehen: Freut sich der Hund, warnt er oder hat er Angst? Die Kinder ordnen Zeichen wie Schwanzwedeln, Knurren und einen eingezogenen Schwanz zu, bei der Katze Schnurren, Fauchen oder angelegte Ohren. Danach prüfen sie, wie sie sich richtig verhalten: Man fragt, bevor man einen fremden Hund streichelt, nimmt einem fressenden Hund nicht das Futter weg und streichelt keine Katze, die faucht.",
+   "p3": "Viele Kinder haben selbst ein Haustier oder wünschen sich eines, und die Blätter geben dem Gespräch darüber eine Richtung: Welche Arbeit macht ein Tier jeden Tag, und woran merke ich, dass es in Ruhe gelassen werden möchte? Ein Besuch mit einem Schulhund oder ein Gespräch mit einer Tierärztin vertieft das Thema."
+  },
+  {
+   "slug": "kinderrechte-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-match"
+   ],
+   "topic": "sachunterricht:kinderrechte",
+   "kind": "topic",
+   "phrases": [
+    "kinderrechte arbeitsblatt",
+    "kinderrechte sachunterricht",
+    "kinderrechte sachunterricht klasse 3",
+    "kinderrechte arbeitsblatt grundschule"
+   ],
+   "demand": 205,
+   "faces": [
+    "G3-708"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3708-4",
+     "title": "Kinder haben Rechte — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3708-5",
+     "title": "Kinder haben Rechte — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3708-6",
+     "title": "Kinder haben Rechte — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3708-7",
+     "title": "Kinder haben Rechte — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3708-8",
+     "title": "Kinder haben Rechte — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3708",
+     "title": "Kinder haben Rechte — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3708-2",
+     "title": "Kinder haben Rechte — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3708-3",
+     "title": "Kinder haben Rechte — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3708-10",
+     "title": "Kinder haben Rechte — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3708-11",
+     "title": "Kinder haben Rechte — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3708-12",
+     "title": "Kinder haben Rechte — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3708-13",
+     "title": "Kinder haben Rechte — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3708-9",
+     "title": "Kinder haben Rechte — Set 9",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 13,
+   "exclude": [],
+   "h1": "Kinderrechte: Arbeitsblätter für die Grundschule",
+   "title": "Kinderrechte Arbeitsblatt – Rechte und Wünsche (PDF)",
+   "metaDescription": "Kinderrechte im Sachunterricht: Beispiele den Rechten auf Bildung, Gesundheit, Spiel und Privatsphäre zuordnen, Rechte von Wünschen unterscheiden.",
+   "p1": "Lena geht jeden Tag in die Schule, Mia wird von einer Ärztin untersucht, wenn sie Fieber hat, und Saras Tagebuch darf niemand heimlich lesen. Auf diesen Arbeitsblättern ordnen die Kinder solche Beispiele den Kinderrechten zu: dem Recht auf Bildung, auf Gesundheit, auf Spiel und Freizeit, auf Mitbestimmung, auf Gleichbehandlung und auf Privatsphäre.",
+   "p2": "Im zweiten Teil wird unterschieden: Ist das ein Recht für alle Kinder oder ein Wunsch? Zur Schule gehen, zum Arzt gehen, wenn man krank ist, seine Meinung sagen, spielen und sich ausruhen sind Rechte; ein eigenes Handy, ein Pony oder jeden Abend lange fernsehen sind Wünsche. Die leichte Stufe endet mit einer Schreibaufgabe: Wie setzt die eigene Schule ein Kinderrecht um? Auf der schweren Stufe prüfen die Kinder zuerst Sätze, etwa ob nach den Kinderrechten jeder Mensch unter 18 Jahren ein Kind ist, und schreiben am Ende auf, wo sie selbst mitbestimmen dürfen.",
+   "p3": "Die Rechte der Kinder stehen in der UN-Kinderrechtskonvention, die in Deutschland seit 1992 gilt. Die Blätter eignen sich für eine Einheit rund um den Weltkindertag am 20. September oder den Tag der Kinderrechte am 20. November. Am meisten bewegt das Thema, wenn die Kinder an eigenen Erfahrungen aus Klasse und Familie überlegen, wo ihre Rechte schon gelten und wo noch nicht. Ein Plakat mit den Rechten, die die Klasse selbst gefunden hat, hält das Thema im Klassenzimmer sichtbar."
+  },
+  {
+   "slug": "wahlen-und-mitbestimmung-grundschule",
+   "subject": "science",
+   "types": [
+    "graphing-data",
+    "science-sequence",
+    "feelings"
+   ],
+   "topic": "sachunterricht:wahlen",
+   "kind": "topic",
+   "phrases": [
+    "wahlen grundschule sachunterricht",
+    "mitbestimmung grundschule",
+    "wahlen arbeitsblatt",
+    "demokratie grundschule unterrichtsmaterial"
+   ],
+   "demand": 249,
+   "faces": [
+    "G3-709",
+    "K-726",
+    "G3-629"
+   ],
+   "decks": [
+    {
+     "slug": "diagramme-leicht-k726-10",
+     "title": "Unsere Klassenabstimmung — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-leicht-k726-6",
+     "title": "Unsere Klassenabstimmung — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-leicht-k726-7",
+     "title": "Unsere Klassenabstimmung — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-leicht-k726-8",
+     "title": "Unsere Klassenabstimmung — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-leicht-k726-9",
+     "title": "Unsere Klassenabstimmung — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-g3629-6",
+     "title": "Gemeinsam entscheiden — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g3709-2",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-k726",
+     "title": "Unsere Klassenabstimmung — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-k726-2",
+     "title": "Unsere Klassenabstimmung — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-k726-3",
+     "title": "Unsere Klassenabstimmung — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-k726-4",
+     "title": "Unsere Klassenabstimmung — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-k726-5",
+     "title": "Unsere Klassenabstimmung — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-g3629",
+     "title": "Gemeinsam entscheiden — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g3709",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-schwer-k726-11",
+     "title": "Unsere Klassenabstimmung — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-schwer-k726-12",
+     "title": "Unsere Klassenabstimmung — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-schwer-k726-13",
+     "title": "Unsere Klassenabstimmung — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "diagramme-schwer-k726-14",
+     "title": "Unsere Klassenabstimmung — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-g3629-11",
+     "title": "Gemeinsam entscheiden — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-3",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-4",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-5",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-6",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g3709-7",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde — Set 7",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 25,
+   "exclude": [],
+   "h1": "Wahlen und Mitbestimmung: Arbeitsblätter",
+   "title": "Wahlen Grundschule – Arbeitsblätter zur Mitbestimmung (PDF)",
+   "metaDescription": "Wahlen und Mitbestimmung in der Grundschule: eine Abstimmung auszählen, die Klassensprecherwahl ordnen, gemeinsam entscheiden, Kompromisse finden.",
+   "p1": "Mitbestimmung beginnt mit einer einfachen Abstimmung. Auf dem ersten Blatt stimmen die Kinder für ein Buch, zählen mit der Klasse die Stimmen aus und malen für jede Stimme ein Kästchen an – so entsteht ganz nebenbei ein Diagramm. Auf der mittleren Stufe sehen sie nach, ob ihr Buch gewonnen hat, auf der schweren schreiben sie die Stimmen jedes Buches auf und malen Vorschläge für die nächste Abstimmung.",
+   "p2": "In Klasse 3 geht es um die Klassensprecherwahl: Die Kinder bringen die Schritte einer geheimen Wahl in die richtige Reihenfolge, vom Stimmzettel bis zum Auszählen an der Tafel, zählen Stimmen aus und kreuzen an, wer gewählt ist. Auf der schweren Stufe prüfen sie Aussagen über Wahlen und darüber, was der Gemeinderat entscheidet, und schreiben einen Kompromiss auf.",
+   "p3": "Ein drittes Blatt begleitet eine echte Entscheidung der Klasse: Die Kinder notieren die Frage, drei Möglichkeiten mit Gründen und am Ende, worauf sich die Klasse geeinigt hat. Auf den höheren Stufen kommen Gründe dagegen dazu und die Frage, ob sich die eigene Meinung geändert hat und warum. So üben die Kinder, was Demokratie im Kleinen ausmacht: zuhören, abstimmen und eine Entscheidung mittragen, auch wenn sie nicht die eigene war. Die Blätter passen besonders gut an den Anfang des Schuljahres, wenn ohnehin eine Klassensprecherin oder ein Klassensprecher gewählt wird."
+  },
+  {
+   "slug": "magnete-arbeitsblatt-grundschule",
+   "subject": "science",
+   "types": [
+    "science-match",
+    "science-sort"
+   ],
+   "topic": "sachunterricht:magnete",
+   "kind": "topic",
+   "phrases": [
+    "magnete arbeitsblatt",
+    "magnete grundschule arbeitsblätter",
+    "magnet sachunterricht grundschule",
+    "magnete grundschule 3 klasse"
+   ],
+   "demand": 214,
+   "faces": [
+    "G3-585",
+    "G3-722"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3585-2",
+     "title": "Was zieht der Magnet an? — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3585-3",
+     "title": "Was zieht der Magnet an? — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3585-4",
+     "title": "Was zieht der Magnet an? — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3585-5",
+     "title": "Was zieht der Magnet an? — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3722-2",
+     "title": "Magnete: Pole und Kraft — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3722-3",
+     "title": "Magnete: Pole und Kraft — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3722-4",
+     "title": "Magnete: Pole und Kraft — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3585",
+     "title": "Was zieht der Magnet an? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3722",
+     "title": "Magnete: Pole und Kraft — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3585-6",
+     "title": "Was zieht der Magnet an? — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3722-5",
+     "title": "Magnete: Pole und Kraft — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3722-6",
+     "title": "Magnete: Pole und Kraft — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3722-7",
+     "title": "Magnete: Pole und Kraft — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3722-8",
+     "title": "Magnete: Pole und Kraft — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3722-9",
+     "title": "Magnete: Pole und Kraft — Set 9",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 15,
+   "exclude": [],
+   "h1": "Magnete: Arbeitsblätter für Klasse 3",
+   "title": "Magnete Arbeitsblatt – Versuche, Pole und Kraft (PDF)",
+   "metaDescription": "Magnete im Sachunterricht: vermuten und testen, was der Magnet anzieht, Anziehen und Abstoßen der Pole, die Kraft verschiedener Magnete. Als PDF.",
+   "p1": "Zieht der Magnet das an? Bevor die Kinder testen, kreisen sie ihre Vermutung ein – ja oder nein –, dann prüfen sie es mit einem Magneten und kreisen das Ergebnis ein. Getestet werden Dinge wie eine Büroklammer, eine Sicherheitsnadel und eine Schere aus Stahl oder eine 20-Cent-Münze aus Nordischem Gold. Auf der schweren Stufe beantworten die Kinder zum Schluss eine Frage mit dem, was ihr Versuch gezeigt hat.",
+   "p2": "Das zweite Thema gilt den Polen: Die Kinder kreuzen an, ob sich zwei Magnete anziehen oder abstoßen, und prüfen Sätze wie „Ein Magnet zieht alle Metalle an“ oder „Gleiche Pole stoßen sich ab“. Dazu lesen sie eine Messung: Aus welcher Entfernung zieht ein Stabmagnet und aus welcher ein Hufeisenmagnet eine Büroklammer an? Wer die Messung liest, kann den stärksten Magneten bestimmen.",
+   "p3": "Magnete sind ein dankbares Versuchsthema, weil jedes Kind sofort etwas ausprobieren kann. Für die Blätter reichen ein paar Magnete und eine Kiste mit Alltagsdingen aus Metall, Holz, Kunststoff und Papier. Wichtig ist die Reihenfolge, die das Blatt vorgibt: erst vermuten, dann testen, dann vergleichen. Die Blätter erinnern außerdem daran, Magnete von Computern, Tablets und Handys fernzuhalten und nie in den Mund zu stecken. Im Gespräch danach zeigt sich oft, dass nicht jedes Metall angezogen wird, eine Entdeckung, die viele Kinder überrascht."
+  },
+  {
+   "slug": "kresse-versuch-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "plants"
+   ],
+   "topic": "sachunterricht:kresse",
+   "kind": "topic",
+   "phrases": [
+    "kresse arbeitsblatt grundschule",
+    "kresse versuch schule",
+    "arbeitsblatt kresse säen"
+   ],
+   "demand": 208,
+   "faces": [
+    "G1-760",
+    "K-702"
+   ],
+   "decks": [
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-10",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-6",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-7",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-8",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g1760-9",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-k702-6",
+     "title": "Mein Bohnen-Tagebuch — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1760",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1760-2",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1760-3",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1760-4",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g1760-5",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-k702",
+     "title": "Mein Bohnen-Tagebuch — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1760-11",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1760-12",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1760-13",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1760-14",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g1760-15",
+     "title": "Versuch: Was braucht die Kresse zum Wachsen? — Set 15",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-k702-11",
+     "title": "Mein Bohnen-Tagebuch — Set 11",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 18,
+   "exclude": [],
+   "h1": "Kresse-Versuch: Arbeitsblätter",
+   "title": "Kresse Arbeitsblatt – Versuch: Was braucht die Kresse?",
+   "metaDescription": "Der Kresse-Versuch für Klasse 1: drei Töpfe mit und ohne Licht und Wasser vergleichen, eine Woche beobachten und das Ergebnis festhalten. Mit Bohnen-Tagebuch.",
+   "p1": "Was braucht die Kresse zum Wachsen? Diese Arbeitsblätter begleiten den klassischen Versuch mit drei Töpfen: Topf A steht gegossen im dunklen Schrank, Topf B am Fenster, wird aber nicht gegossen, und Topf C steht am Fenster und wird gegossen. Auf der leichten Stufe kreuzen die Kinder an, welche Kresse wohl am besten wächst, und verbinden nach einer Woche jeden Topf mit dem, was sie sehen. Auf der mittleren Stufe halten sie vorher fest, ob jeder Topf Licht und Wasser bekommt.",
+   "p2": "Auf der schweren Stufe wird das Blatt zum Forscherheft: Die Kinder schreiben ihre Vermutung auf, malen die Kresse in allen drei Töpfen an Tag 1, Tag 4 und Tag 7 und vervollständigen am Ende den Satz, was Kresse zum Wachsen braucht. Kresse eignet sich dafür besonders gut, weil sie schon nach wenigen Tagen sichtbar keimt und die Unterschiede zwischen den Töpfen nach einer Woche deutlich sind.",
+   "p3": "Für jüngere Kinder gibt es ein Bohnen-Tagebuch: Alle paar Tage schauen sie sich die Bohne im Becher an, schreiben den Tag auf und malen, was sie sehen. Auf den höheren Stufen kreisen sie zusätzlich ein, ob die Pflanze größer geworden oder gleich geblieben ist, und auf der schweren Stufe halten sie am Ende auch die Blätter fest. Beide Blätter üben genaues Beobachten über mehrere Tage, und der Kresse-Versuch zeigt dazu, was eine Pflanze zum Wachsen braucht."
+  },
+  {
+   "slug": "samenverbreitung-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "plants"
+   ],
+   "topic": "sachunterricht:samenverbreitung",
+   "kind": "topic",
+   "phrases": [
+    "samenverbreitung arbeitsblatt",
+    "samenverbreitung grundschule",
+    "verbreitung von samen und früchten"
+   ],
+   "demand": 219,
+   "faces": [
+    "G2-600"
+   ],
+   "decks": [
+    {
+     "slug": "teile-der-pflanze-leicht-g2600-10",
+     "title": "Wie Pflanzen sich ausbreiten — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g2600-6",
+     "title": "Wie Pflanzen sich ausbreiten — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g2600-8",
+     "title": "Wie Pflanzen sich ausbreiten — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2600",
+     "title": "Wie Pflanzen sich ausbreiten — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2600-2",
+     "title": "Wie Pflanzen sich ausbreiten — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2600-3",
+     "title": "Wie Pflanzen sich ausbreiten — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2600-4",
+     "title": "Wie Pflanzen sich ausbreiten — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2600-5",
+     "title": "Wie Pflanzen sich ausbreiten — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2600-11",
+     "title": "Wie Pflanzen sich ausbreiten — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2600-12",
+     "title": "Wie Pflanzen sich ausbreiten — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2600-13",
+     "title": "Wie Pflanzen sich ausbreiten — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2600-14",
+     "title": "Wie Pflanzen sich ausbreiten — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2600-15",
+     "title": "Wie Pflanzen sich ausbreiten — Set 15",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 13,
+   "exclude": [],
+   "h1": "Samenverbreitung: Arbeitsblätter mit Versuch",
+   "title": "Samenverbreitung Arbeitsblatt – Versuch mit dem Fell-Modell",
+   "metaDescription": "Wie Pflanzen sich ausbreiten: Samen am Fell-Modell testen und nach Wind, Tieren und Fell sortieren, mit Klette, Löwenzahn und Ahorn. Als PDF.",
+   "p1": "Wie kommt die Klette an einen neuen Ort? Auf diesen Arbeitsblättern testen die Kinder an einem Fell-Modell, welche Samen darin hängen bleiben und welche abfallen. Auf der leichten Stufe zeichnen sie ihr Modell und kreisen bei jedem Samen ein: bleibt hängen oder fällt ab. Getestet werden Löwenzahnsamen, Ahornsamen, Samen vom Klebkraut, Kirschen, Kletten und Eicheln.",
+   "p2": "Auf der mittleren Stufe schneiden die Kinder die Samen nach dem Test aus und kleben jeden in den passenden Kasten. Die Kästen stehen für drei Wege der Verbreitung: Manche Samen werden vom Wind getragen wie Löwenzahn- und Ahornsamen, manche bleiben im Fell hängen wie die Klette und die Samen vom Klebkraut, und andere werden von Tieren gefressen oder vergraben wie Kirschen und Eicheln. Auf der schweren Stufe sortieren die Kinder ebenfalls und schreiben einen Satz zu Ende, der das Ergebnis zusammenfasst.",
+   "p3": "Am anschaulichsten wird das Thema mit echten Samen: Im Spätsommer und Herbst lassen sich Kletten, Ahornfrüchte, Pusteblumen und Eicheln auf einem Unterrichtsgang sammeln. Eine alte Wollsocke über dem Schuh zeigt nach einem Gang über die Wiese, wie viele Samen ein Tier im Fell mitnehmen würde. Die Blätter stammen aus dem Sachunterricht in Klasse 2. Danach lässt sich besprechen, warum es für eine Pflanze gut ist, wenn ihre Samen weit weg keimen: Dort haben die jungen Pflanzen mehr Licht und Platz."
+  },
+  {
+   "slug": "wiese-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "habitats",
+    "plants"
+   ],
+   "topic": "sachunterricht:wiese",
+   "kind": "topic",
+   "phrases": [
+    "wiese arbeitsblatt",
+    "wiesenpflanzen arbeitsblatt",
+    "wiesentiere arbeitsblatt",
+    "hecke arbeitsblatt"
+   ],
+   "demand": 316,
+   "faces": [
+    "G2-696",
+    "G2-697",
+    "G2-602"
+   ],
+   "decks": [
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2602-6",
+     "title": "Tiere und Pflanzen zählen: Rasen und Garten — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-2",
+     "title": "Tiere in Wiese und Hecke — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-3",
+     "title": "Tiere in Wiese und Hecke — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-4",
+     "title": "Tiere in Wiese und Hecke — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-5",
+     "title": "Tiere in Wiese und Hecke — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-leicht-g2697-6",
+     "title": "Tiere in Wiese und Hecke — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g2696-2",
+     "title": "Pflanzen der Wiese bestimmen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g2696-3",
+     "title": "Pflanzen der Wiese bestimmen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-leicht-g2696-4",
+     "title": "Pflanzen der Wiese bestimmen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g2602",
+     "title": "Tiere und Pflanzen zählen: Rasen und Garten — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-g2697",
+     "title": "Tiere in Wiese und Hecke — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-g2696",
+     "title": "Pflanzen der Wiese bestimmen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g2602-11",
+     "title": "Tiere und Pflanzen zählen: Rasen und Garten — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "lebensraeume-der-tiere-schwer-g2697-7",
+     "title": "Tiere in Wiese und Hecke — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2696-5",
+     "title": "Pflanzen der Wiese bestimmen — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "teile-der-pflanze-schwer-g2696-6",
+     "title": "Pflanzen der Wiese bestimmen — Set 6",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 16,
+   "exclude": [],
+   "h1": "Die Wiese: Arbeitsblätter für Klasse 2",
+   "title": "Wiese Arbeitsblatt – Wiesenpflanzen und Wiesentiere (PDF)",
+   "metaDescription": "Lebensraum Wiese in Klasse 2: Wiesenpflanzen bestimmen, giftige Pflanzen erkennen, Wiesentiere erraten, Insekten und Spinnen unterscheiden. PDF.",
+   "p1": "Löwenzahn, Gänseblümchen, Klee und Spitzwegerich: Auf den Blättern zu den Wiesenpflanzen verbinden die Kinder jede Pflanze mit ihrem Namen. Ein Warnfeld zeigt Pflanzen, die man nicht pflücken soll, und die Kinder kreuzen an, was sie bei giftigen Pflanzen tun. Auf der schweren Stufe prüfen sie Sätze wie „Klee hat meist drei Blätter an einem Stiel“ oder „Der Löwenzahn wird zur Pusteblume“.",
+   "p2": "Bei den Tieren in Wiese und Hecke lesen die Kinder kurze Rätsel – „Ich habe acht Beine und baue ein Netz“ – und verbinden sie mit Spinne, Biene, Regenwurm, Marienkäfer, Heuschrecke oder Rotkehlchen. Auf der schweren Stufe entscheiden sie, welche Tiere Insekten sind: Ein Insekt hat sechs Beine, die Spinne hat acht, Schnecke und Regenwurm haben gar keine.",
+   "p3": "Ein Forscherblatt führt nach draußen: Die Kinder untersuchen ein Feld auf dem Rasen und ein Feld im Garten oder unter einem Baum, malen oder zählen die Tiere und Pflanzen, die sie finden, und vergleichen, wo es mehr Arten gibt. Auf der schweren Stufe malen sie dazu ein Diagramm und begründen das Ergebnis in einem Satz. So wird aus dem Bestimmen auf dem Papier eine kleine Untersuchung im echten Lebensraum. Eine Becherlupe und ein Bestimmungsbuch für Kinder machen den Gang auf die Wiese noch ergiebiger."
+  },
+  {
+   "slug": "aggregatzustaende-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-sort",
+    "science-match"
+   ],
+   "topic": "sachunterricht:aggregatzustaende",
+   "kind": "topic",
+   "phrases": [
+    "aggregatzustände arbeitsblatt",
+    "aggregatzustände grundschule arbeitsblätter",
+    "aggregatzustände wasser grundschule",
+    "eis wasser wasserdampf"
+   ],
+   "demand": 167,
+   "faces": [
+    "G3-719",
+    "G2-596",
+    "G2-595"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2595-6",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2595-7",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2596-2",
+     "title": "Schmelzen und wieder fest werden — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3719-3",
+     "title": "Eis, Wasser, Wasserdampf — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2595",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2595-2",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2595-3",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2595-4",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2595-5",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2596",
+     "title": "Schmelzen und wieder fest werden — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3719",
+     "title": "Eis, Wasser, Wasserdampf — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3719-2",
+     "title": "Eis, Wasser, Wasserdampf — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2595-11",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2595-12",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2595-13",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2595-14",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2595-15",
+     "title": "Wo schmilzt das Eis am schnellsten? — Set 15",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2596-3",
+     "title": "Schmelzen und wieder fest werden — Set 3",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3719-4",
+     "title": "Eis, Wasser, Wasserdampf — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3719-5",
+     "title": "Eis, Wasser, Wasserdampf — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3719-6",
+     "title": "Eis, Wasser, Wasserdampf — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3719-7",
+     "title": "Eis, Wasser, Wasserdampf — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3719-8",
+     "title": "Eis, Wasser, Wasserdampf — Set 8",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 23,
+   "exclude": [],
+   "h1": "Aggregatzustände: Arbeitsblätter mit Versuchen",
+   "title": "Aggregatzustände Arbeitsblatt – Eis, Wasser, Wasserdampf",
+   "metaDescription": "Aggregatzustände in der Grundschule: schmelzen, gefrieren, verdunsten und kondensieren, dazu Versuche mit Eis, Schokolade und Butter. Arbeitsblätter als PDF.",
+   "p1": "Fest, flüssig, gasförmig: Auf den Blättern für Klasse 3 verbinden die Kinder die Fachwörter schmelzen, gefrieren, verdunsten und kondensieren mit dem, was dabei mit dem Wasser passiert. Sie ordnen Beobachtungen aus dem Alltag zu – ein Eis am Stiel tropft in der Sonne, am Deckel des Kochtopfs hängen Wassertropfen, die nasse Wäsche trocknet auf der Leine. Auf der schweren Stufe füllen sie ein Versuchsprotokoll aus: Was passiert mit einem Eiswürfel, der eine Stunde lang im warmen Klassenzimmer liegt?",
+   "p2": "Zwei Versuchsblätter aus Klasse 2 bereiten diese Fachwörter vor. Beim ersten werden Eis, Schokolade und Butter im dichten Beutel in der Hand oder am Fenster erwärmt und wieder abgekühlt; die Kinder malen jedes Ding vorher, erwärmt und abgekühlt und kreisen ein, ob es wieder fest wurde. Beim zweiten legen sie gleich große Eiswürfel an verschiedene Orte – in die Sonne, in den Schatten und auf den höheren Stufen auch auf ein Blech oder in einen Handschuh – und malen alle zehn Minuten an, wie viel Eis noch übrig ist.",
+   "p3": "Am Ende steht die Frage, wo das Eis am schnellsten und wo am langsamsten geschmolzen ist, und auf der schweren Stufe ein Satz, der das Ergebnis erklärt. Die Versuche brauchen wenig Material und lassen sich an einem warmen Tag gut auf dem Schulhof durchführen. Wer die Beobachtungen aus Klasse 2 gemacht hat, versteht in Klasse 3 leichter, dass Schmelzen und Gefrieren zwei Richtungen desselben Vorgangs sind."
+  },
+  {
+   "slug": "wasser-sparen-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "science-sort"
+   ],
+   "topic": "sachunterricht:wasser-sparen",
+   "kind": "topic",
+   "phrases": [
+    "wasser sparen arbeitsblatt",
+    "wasserverbrauch arbeitsblatt",
+    "wasser sparen grundschule arbeitsblatt"
+   ],
+   "demand": 87,
+   "faces": [
+    "G2-694",
+    "G3-721"
+   ],
+   "decks": [
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2694-3",
+     "title": "Wasser und Strom sparen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2694-4",
+     "title": "Wasser und Strom sparen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3721-10",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3721-6",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3721-7",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3721-8",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g3721-9",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2694",
+     "title": "Wasser und Strom sparen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2694-2",
+     "title": "Wasser und Strom sparen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3721",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3721-2",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3721-3",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3721-4",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g3721-5",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2694-5",
+     "title": "Wasser und Strom sparen — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3721-11",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g3721-12",
+     "title": "Wasser ist kostbar: schützen und sparen — Set 12",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 17,
+   "exclude": [],
+   "h1": "Wasser sparen: Arbeitsblätter für die Grundschule",
+   "title": "Wasser sparen Arbeitsblatt – Wasser und Strom im Alltag",
+   "metaDescription": "Wasser sparen in der Grundschule: Geräte nach Strom und Wasser sortieren, sparen oder verschwenden, mit Litern rechnen und das Wasser sauber halten. Als PDF.",
+   "p1": "Braucht der Toaster Strom oder Wasser, und die Toilette? Auf den Blättern für Klasse 2 sortieren die Kinder Dinge aus dem Haushalt danach, ob sie Strom oder Wasser brauchen, und kreuzen an, wie man beides sparen kann. Auf der schweren Stufe prüfen sie Sätze wie „Duschen braucht meist weniger Wasser als Baden“ und schreiben ein eigenes Sparversprechen auf.",
+   "p2": "In Klasse 3 wird gerechnet: Die Kinder entscheiden, ob kurz duschen statt baden, beim Zähneputzen den Wasserhahn zudrehen oder das Auto jede Woche mit dem Schlauch waschen Wasser spart oder verschwendet, und rechnen danach mit Litern. Auf der schweren Stufe geht es um sauberes Wasser: Alte Medikamente gehören in die Apotheke und nicht in die Toilette, Altöl zur Sammelstelle und nicht in den Gully. Zum Schluss schreiben die Kinder drei eigene Sparideen auf.",
+   "p3": "Ein Messbecher macht das Thema greifbar: Die Klasse kann prüfen, wie viel Wasser in einer Minute aus dem Hahn läuft, oder einen Tag lang Striche machen, wie oft der Hahn im Klassenzimmer aufgedreht wird. In Deutschland braucht jeder Mensch am Tag etwa 125 Liter Wasser; die Blätter helfen den Kindern zu verstehen, wofür, und was jeder selbst ändern kann. Die Blätter aus Klasse 2 und Klasse 3 bauen aufeinander auf und lassen sich auch nacheinander im selben Schuljahr einsetzen."
+  },
+  {
+   "slug": "familien-sind-verschieden-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "family"
+   ],
+   "topic": "sachunterricht:familie",
+   "kind": "topic",
+   "phrases": [
+    "familien sind verschieden grundschule",
+    "familienformen arbeitsblatt",
+    "familie sachunterricht klasse 1"
+   ],
+   "demand": 218,
+   "faces": [
+    "K-714"
+   ],
+   "decks": [
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k714-10",
+     "title": "Familien sind verschieden — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k714-6",
+     "title": "Familien sind verschieden — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k714-7",
+     "title": "Familien sind verschieden — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k714-8",
+     "title": "Familien sind verschieden — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-leicht-k714-9",
+     "title": "Familien sind verschieden — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k714",
+     "title": "Familien sind verschieden — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k714-2",
+     "title": "Familien sind verschieden — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k714-3",
+     "title": "Familien sind verschieden — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k714-4",
+     "title": "Familien sind verschieden — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-k714-5",
+     "title": "Familien sind verschieden — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k714-11",
+     "title": "Familien sind verschieden — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k714-12",
+     "title": "Familien sind verschieden — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k714-13",
+     "title": "Familien sind verschieden — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k714-14",
+     "title": "Familien sind verschieden — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "familie-und-verwandtschaft-schwer-k714-15",
+     "title": "Familien sind verschieden — Set 15",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 15,
+   "exclude": [],
+   "h1": "Familien sind verschieden: Arbeitsblätter",
+   "title": "Familien sind verschieden – Arbeitsblatt Familienformen",
+   "metaDescription": "Familien sind verschieden: Familienbilder anschauen, die eigene Familie malen und die Namen dazuschreiben. Arbeitsblätter in drei Stufen als PDF.",
+   "p1": "Jede Familie sieht anders aus, und jede ist eine Familie. Dieses Arbeitsblatt zeigt verschiedene Familien nebeneinander und lässt den Kindern dann Platz für ihre eigene. Auf der leichten Stufe malen sie in den großen Kasten einen Menschen, der für sie sorgt, und schreiben den Namen dazu.",
+   "p2": "Auf der mittleren Stufe malen die Kinder alle, die bei ihnen zu Hause wohnen, und schreiben die Namen dazu. Auf der schweren Stufe kommt ein zweiter Kasten hinzu, in den sie etwas malen, das ihre Familie zusammen macht. Das Blatt fragt bewusst nicht nach Mutter und Vater, sondern nach den Menschen, die zu Hause wohnen und für das Kind sorgen. So passt es zu Kindern mit einem oder zwei Elternteilen, mit Großeltern, Pflegeeltern oder Geschwistern aus verschiedenen Familien.",
+   "p3": "Im Gespräch danach erzählen die Kinder von ihren Bildern, und die Klasse merkt, wie unterschiedlich Familien zusammengesetzt sind und was sie doch gemeinsam haben: Menschen, die füreinander da sind. Wichtig ist, dass kein Kind seine Familie zeigen muss, wenn es das nicht möchte. Das Blatt eignet sich für den Anfang einer Einheit über Familie und Zusammenleben und lässt sich gut mit einem Stammbaum oder einem Steckbrief verbinden. Bei den Namen dürfen die Kinder schreiben, wie sie die Menschen zu Hause nennen, auch wenn das Oma, Papa oder ein Spitzname ist."
+  },
+  {
+   "slug": "nein-sagen-arbeitsblatt-grundschule",
+   "subject": "science",
+   "types": [
+    "feelings",
+    "healthy-habits"
+   ],
+   "topic": "sachunterricht:nein-sagen",
+   "kind": "topic",
+   "phrases": [
+    "nein sagen arbeitsblatt grundschule",
+    "nein sagen grundschule",
+    "vertrauensperson grundschule",
+    "grenzen setzen grundschule"
+   ],
+   "demand": 158,
+   "faces": [
+    "G3-728",
+    "G1-651",
+    "K-710",
+    "K-707"
+   ],
+   "decks": [
+    {
+     "slug": "gefuehle-erkennen-leicht-g3728-3",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-g3728-4",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-g3728-5",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-g3728-6",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-g3728-7",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-k710-6",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1651-6",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-g1651-7",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k707-10",
+     "title": "Meine Vertrauenspersonen — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k707-6",
+     "title": "Meine Vertrauenspersonen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k707-7",
+     "title": "Meine Vertrauenspersonen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k707-8",
+     "title": "Meine Vertrauenspersonen — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-leicht-k707-9",
+     "title": "Meine Vertrauenspersonen — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-g3728",
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k710",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k710-2",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1651",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-g1651-2",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-k707",
+     "title": "Meine Vertrauenspersonen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k710-11",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k710-13",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k710-14",
+     "title": "Meine Wohlfühlblase: Erst fragen — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1651-11",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "hygiene-und-koerperpflege-schwer-g1651-14",
+     "title": "Nein sagen, weggehen, Hilfe holen — Set 14",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 40,
+   "exclude": [],
+   "h1": "Nein sagen und Hilfe holen: Arbeitsblätter",
+   "title": "Nein sagen Arbeitsblatt Grundschule – Grenzen und Hilfe",
+   "metaDescription": "Nein sagen, Grenzen achten und Hilfe holen: Vertrauenspersonen finden, die Wohlfühlblase, gute und schlechte Geheimnisse und die Nummer gegen Kummer. Als PDF.",
+   "p1": "Wer hilft mir, wenn ich Hilfe brauche? Auf dem ersten Blatt kreisen die Kinder alle Erwachsenen ein, die ihnen helfen können, lesen einen Satz gemeinsam mit der Klasse und malen auf der mittleren Stufe ihre eigene Vertrauensperson. Ein zweites Blatt handelt von der Wohlfühlblase: Bevor ich ein anderes Kind umarme, frage ich. Die Kinder kreisen ein, wie das Kind begrüßt werden möchte und was sie tun, wenn es „Stopp, bitte.“ sagt, und auf der schweren Stufe auch, was sie machen, wenn jemand nicht aufhört.",
+   "p2": "Für Klasse 1 üben die Kinder drei Schritte: Nein sagen, weggehen, Hilfe holen. Sie nummerieren die Schritte, malen sich, wie sie laut Nein sagen, und schreiben auf den höheren Stufen auf, wem sie es in der Schule, in der Pause und zu Hause erzählen können.",
+   "p3": "In Klasse 3 unterscheiden die Kinder gute von schlechten Geheimnissen: Ein gebasteltes Geschenk für die Oma darf geheim bleiben, ein Geheimnis, das Angst macht, darf erzählt werden, und das ist kein Petzen. Sie schreiben die Nummer gegen Kummer ab, notieren zwei Vertrauenspersonen und überlegen auf der schweren Stufe, was sie sagen, wenn sie ein Nein-Gefühl haben. Die Blätter ersetzen kein Präventionsprogramm, geben dem Thema aber eine ruhige Form, in der jedes Kind für sich arbeiten und danach Fragen stellen kann."
+  },
+  {
+   "slug": "feste-im-jahreskreis-grundschule",
+   "subject": "science",
+   "types": [
+    "science-match",
+    "calendar"
+   ],
+   "topic": "sachunterricht:feste",
+   "kind": "topic",
+   "phrases": [
+    "feste im jahreskreis grundschule",
+    "feste und bräuche grundschule",
+    "feste anderer kulturen",
+    "feste im jahreslauf"
+   ],
+   "demand": 133,
+   "faces": [
+    "G1-766",
+    "G3-710"
+   ],
+   "decks": [
+    {
+     "slug": "kalender-leicht-g1766-2",
+     "title": "Feste im Jahreslauf — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1766-3",
+     "title": "Feste im Jahreslauf — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-leicht-g1766-4",
+     "title": "Feste im Jahreslauf — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3710-3",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3710-4",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3710-5",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3710-6",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g3710-7",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "kalender-g1766",
+     "title": "Feste im Jahreslauf — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3710",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g3710-2",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "kalender-schwer-g1766-5",
+     "title": "Feste im Jahreslauf — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-10",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 10",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-11",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-12",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-8",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g3710-9",
+     "title": "Feste und Bräuche verschiedener Kulturen — Set 9",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 17,
+   "exclude": [],
+   "h1": "Feste im Jahreskreis: Arbeitsblätter",
+   "title": "Feste im Jahreskreis Grundschule – Feste und Bräuche (PDF)",
+   "metaDescription": "Feste im Jahreskreis und Feste verschiedener Kulturen: Feste erkennen und ordnen, Bräuche zuordnen, Religionen kennenlernen. Für Klasse 1 und 3.",
+   "p1": "Sankt Martin, Erntedank, Nikolaus, Weihnachten: Auf den Blättern für Klasse 1 verbinden die Kinder die Feste im Jahreslauf mit ihren Bildern und malen ihr Lieblingsfest. Auf der schweren Stufe bringen sie die Feste in die Reihenfolge, in der sie im Schuljahr kommen – das Schuljahr beginnt nach den Sommerferien, also steht Erntedank vor Sankt Martin –, ordnen dabei auch Fasching und Ostern ein, schreiben ihren Geburtstagsmonat auf und malen ein Fest, das ihre Familie feiert.",
+   "p2": "Für Klasse 3 öffnet sich der Blick auf Feste verschiedener Kulturen: Die Kinder ordnen Bräuche ihren Festen zu – Laternen an Sankt Martin, festliche Kleider und Besuche bei Verwandten zum Zuckerfest nach dem Fastenmonat Ramadan, Mazza an Pessach, ein Feuerwerk an Silvester – und kreuzen an, ob ein Fest zum Christentum, zum Islam, zum Judentum oder zum Hinduismus gehört, etwa Diwali oder Holi. Auf der schweren Stufe prüfen sie Aussagen wie „Holi ist ein Fest der Farben“ und befragen ein anderes Kind nach seinem Lieblingsfest.",
+   "p3": "Feste sind ein Thema, bei dem die Kinder selbst Fachleute sind: Jede Familie feiert anders, und in vielen Klassen kommen Feste aus mehreren Religionen zusammen. Die Blätter laden dazu ein, davon zu erzählen. Ein Jahreskreis an der Wand, in den die Klasse die Feste des Schuljahres einträgt, begleitet das Thema über das ganze Jahr."
+  },
+  {
+   "slug": "kartenkunde-arbeitsblaetter",
+   "subject": "science",
+   "types": [
+    "maps"
+   ],
+   "topic": "sachunterricht:kartenkunde",
+   "kind": "topic",
+   "phrases": [
+    "kartenkunde arbeitsblätter",
+    "karten lesen arbeitsblatt",
+    "vom modell zur karte sachunterricht",
+    "grundriss arbeitsblatt"
+   ],
+   "demand": 452,
+   "faces": [
+    "G3-729",
+    "G2-678",
+    "G3-730"
+   ],
+   "decks": [
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g2678-2",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g2678-3",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g2678-4",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-10",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-6",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-7",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-8",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3729-9",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3730-2",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-leicht-g3730-3",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g2678",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3729",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3729-2",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3729-3",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3729-4",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3729-5",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-g3730",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g2678-5",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 5",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g2678-6",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g2678-7",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g2678-8",
+     "title": "Von oben gesehen: Pläne lesen und zeichnen — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g3729-11",
+     "title": "Vom Modell zur Karte: Legende und Maßstab — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g3730-4",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 4",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "karten-und-himmelsrichtungen-schwer-g3730-5",
+     "title": "Unser Ort im Landkreis, Land und in Europa — Set 5",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 28,
+   "exclude": [],
+   "h1": "Kartenkunde: Arbeitsblätter für Klasse 2 und 3",
+   "title": "Kartenkunde Arbeitsblätter – Plan, Legende und Maßstab",
+   "metaDescription": "Kartenkunde in der Grundschule: das Klassenzimmer von oben, Kartenzeichen und Legende, Entfernungen mit dem Maßstab, der Ort in Land und Europa.",
+   "p1": "Bevor Kinder eine Karte lesen, müssen sie verstehen, wie etwas von oben aussieht. Auf den Blättern für Klasse 2 betrachten sie ein Klassenzimmer von oben, verbinden die Zeichen im Plan mit Fenster, Pult, Tisch und Stuhl und zählen die Tische und Stühle. Auf der schweren Stufe prüfen sie Aussagen über die Lage von Tür, Fenstern und Schrank und zeichnen selbst einen Tisch mit zwei Stühlen von oben.",
+   "p2": "In Klasse 3 kommt der Maßstab dazu: Auf einer Ortskarte mit Legende steht ein Kästchen für 100 Meter. Die Kinder verbinden Kartenzeichen wie Rathaus, Schule und Kirche mit ihrer Bedeutung und bestimmen Entfernungen in Luftlinie, zum Beispiel von der Schule zum Rathaus. Auf den höheren Stufen bestimmen sie die Himmelsrichtung von einem Ort zum anderen und beschreiben am Ende einen Weg auf der Karte.",
+   "p3": "Ein weiteres Blatt ordnet den eigenen Ort in größere Räume ein: Ort, Landkreis, Bundesland, Deutschland und Europa. Die Kinder ordnen vom Kleinsten zum Größten, kreuzen an, ob Hessen, Österreich oder Afrika ein Bundesland, ein Nachbarland oder ein Kontinent ist, und beantworten Fragen wie die nach der Hauptstadt Deutschlands. Ein Stadtplan des Schulortes, ein Modell aus Bausteinen oder ein Gang durch die Nachbarschaft machen den Schritt vom Modell zur Karte anschaulich."
+  },
+  {
+   "slug": "bauen-und-konstruieren-grundschule",
+   "subject": "science",
+   "types": [
+    "science-sequence",
+    "science-match",
+    "science-sort"
+   ],
+   "topic": "sachunterricht:bauen",
+   "kind": "topic",
+   "phrases": [
+    "bauen und konstruieren grundschule",
+    "türme bauen grundschule",
+    "fahrzeuge bauen grundschule"
+   ],
+   "demand": 204,
+   "faces": [
+    "G2-700",
+    "G2-701",
+    "G2-702"
+   ],
+   "decks": [
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2702-2",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 2",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2702-3",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 3",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2702-4",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 4",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-leicht-g2702-5",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 5",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-leicht-g2701-6",
+     "title": "Fahrzeuge bauen, die rollen — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-leicht-g2700-6",
+     "title": "Ein Turm, der stehen bleibt — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-g2702",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2701",
+     "title": "Fahrzeuge bauen, die rollen — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2701-2",
+     "title": "Fahrzeuge bauen, die rollen — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2701-3",
+     "title": "Fahrzeuge bauen, die rollen — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-g2701-4",
+     "title": "Fahrzeuge bauen, die rollen — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2700",
+     "title": "Ein Turm, der stehen bleibt — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2700-2",
+     "title": "Ein Turm, der stehen bleibt — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2700-3",
+     "title": "Ein Turm, der stehen bleibt — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2700-4",
+     "title": "Ein Turm, der stehen bleibt — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-g2700-5",
+     "title": "Ein Turm, der stehen bleibt — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2702-6",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 6",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2702-7",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2702-8",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 8",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "reihenfolge-und-lebenszyklen-schwer-g2702-9",
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke — Set 9",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-sortieren-schwer-g2701-7",
+     "title": "Fahrzeuge bauen, die rollen — Set 7",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "sachunterricht-zuordnen-schwer-g2700-7",
+     "title": "Ein Turm, der stehen bleibt — Set 7",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 22,
+   "exclude": [],
+   "h1": "Bauen und Konstruieren: Arbeitsblätter",
+   "title": "Bauen und Konstruieren Grundschule – Türme und Fahrzeuge",
+   "metaDescription": "Bauen und Konstruieren im Sachunterricht: stabile Türme bauen, Fahrzeuge rollen lassen, fair testen und nach Bauanleitung bauen. Arbeitsblätter für Klasse 2.",
+   "p1": "Welcher Turm bleibt beim Wackeln eher stehen? Die Kinder vergleichen gezeichnete Türme und finden heraus, was einen Turm stabil macht: eine breite Grundfläche, versetzte Steine und schwere Steine unten. Danach bauen sie selbst, machen den Wackeltest und halten im Protokoll die Höhe und das Ergebnis fest; auf der schweren Stufe bauen sie zweimal und schreiben auf, was sie verbessert haben.",
+   "p2": "Bei den Fahrzeugen geht es um das faire Testen: Wo rollt das Auto weiter? Die Kinder testen ihr eigenes Fahrzeug, messen die Rollweite und ändern bei jedem Versuch nur eine Sache. Eine Frage zeigt, warum das wichtig ist: Wenn Lena die Rampe und die Räder zugleich ändert, weiß sie nicht, welche Änderung geholfen hat.",
+   "p3": "Ein drittes Thema verbindet das Bauen mit Plänen: Die Kinder bringen die Schritte einer Bauanleitung in die richtige Reihenfolge, ordnen Bauwerken wie Kirche, Brücke oder Burg ihr Material zu – Holz, Naturstein oder Ziegel – und zeichnen ihr eigenes Modell von vorn oder in ein Raster. Für alle drei Themen braucht es Bausteine, Pappe und Platz auf dem Boden; die Blätter halten fest, was die Kinder beim Bauen herausgefunden haben, und machen aus dem Spielen ein Experiment. Nach jedem Versuch lohnt sich eine kurze Runde, in der die Gruppen zeigen, was gehalten hat und was nicht."
+  },
+  {
+   "slug": "klassenregeln-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "feelings"
+   ],
+   "topic": "sachunterricht:klassenregeln",
+   "kind": "topic",
+   "phrases": [
+    "klassenregeln arbeitsblatt",
+    "klassenregeln arbeitsblatt klasse 1",
+    "klassenregeln grundschule pdf"
+   ],
+   "demand": 166,
+   "faces": [
+    "K-712"
+   ],
+   "decks": [
+    {
+     "slug": "gefuehle-erkennen-leicht-k712-10",
+     "title": "Unsere Klassenregeln — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-k712-6",
+     "title": "Unsere Klassenregeln — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-k712-7",
+     "title": "Unsere Klassenregeln — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-k712-8",
+     "title": "Unsere Klassenregeln — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-leicht-k712-9",
+     "title": "Unsere Klassenregeln — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k712",
+     "title": "Unsere Klassenregeln — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k712-2",
+     "title": "Unsere Klassenregeln — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k712-3",
+     "title": "Unsere Klassenregeln — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k712-4",
+     "title": "Unsere Klassenregeln — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-k712-5",
+     "title": "Unsere Klassenregeln — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k712-11",
+     "title": "Unsere Klassenregeln — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k712-12",
+     "title": "Unsere Klassenregeln — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k712-13",
+     "title": "Unsere Klassenregeln — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k712-14",
+     "title": "Unsere Klassenregeln — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "gefuehle-erkennen-schwer-k712-15",
+     "title": "Unsere Klassenregeln — Set 15",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 15,
+   "exclude": [],
+   "h1": "Unsere Klassenregeln: Arbeitsblätter",
+   "title": "Klassenregeln Arbeitsblatt – Regeln erkennen und malen",
+   "metaDescription": "Klassenregeln für Kindergarten und Klasse 1: in jeder Reihe das Kind einkreisen, das eine Regel einhält, das andere durchstreichen und eine eigene Regel malen.",
+   "p1": "Regeln werden verständlich, wenn die Kinder sie sehen. Auf diesem Arbeitsblatt stehen in jeder Reihe zwei Bilder: Auf einem hält ein Kind eine Klassenregel ein, auf dem anderen nicht. Die Kinder kreisen das Bild mit der eingehaltenen Regel ein und streichen das andere durch. Weil die Bilder ohne Text auskommen, eignet sich das Blatt schon für den Schulanfang und für Kinder, die noch nicht lesen.",
+   "p2": "Die Stufen unterscheiden sich in der Zahl der Reihen: Die leichte Stufe hat zwei Bildpaare, die mittlere vier. Auf der schweren Stufe malen die Kinder nach den Bildpaaren in einen leeren Kasten, wie ein Kind noch eine Klassenregel einhält – eine Regel, die sie sich selbst überlegt haben. Dabei zeigt sich, welche Regeln den Kindern selbst wichtig sind.",
+   "p3": "Am besten entstehen Klassenregeln gemeinsam: Die Kinder erzählen, was ihnen in der Klasse wichtig ist, und die Klasse einigt sich auf wenige, positiv formulierte Regeln. Das Blatt eignet sich als Einstieg in dieses Gespräch oder als Wiederholung, wenn eine Regel in Vergessenheit geraten ist. Die gemalten Regeln der schweren Stufe lassen sich zu einem Plakat für die Klassenzimmerwand zusammenstellen. Bei jedem Bildpaar lohnt sich außerdem die Frage, wie sich die anderen Kinder auf dem Bild wohl fühlen, wenn die Regel nicht eingehalten wird."
+  },
+  {
+   "slug": "taschengeld-arbeitsblatt",
+   "subject": "science",
+   "types": [
+    "money"
+   ],
+   "topic": "sachunterricht:taschengeld",
+   "kind": "topic",
+   "phrases": [
+    "taschengeld arbeitsblatt",
+    "taschengeld grundschule sachunterricht",
+    "wünsche und bedürfnisse arbeitsblatt"
+   ],
+   "demand": 101,
+   "faces": [
+    "G2-676"
+   ],
+   "decks": [
+    {
+     "slug": "rechnen-mit-geld-leicht-g2676-10",
+     "title": "Einkaufen mit Taschengeld — Set 10",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-leicht-g2676-6",
+     "title": "Einkaufen mit Taschengeld — Set 6",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-leicht-g2676-7",
+     "title": "Einkaufen mit Taschengeld — Set 7",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-leicht-g2676-8",
+     "title": "Einkaufen mit Taschengeld — Set 8",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-leicht-g2676-9",
+     "title": "Einkaufen mit Taschengeld — Set 9",
+     "level": "easy",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-g2676",
+     "title": "Einkaufen mit Taschengeld — Set 1",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-g2676-2",
+     "title": "Einkaufen mit Taschengeld — Set 2",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-g2676-3",
+     "title": "Einkaufen mit Taschengeld — Set 3",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-g2676-4",
+     "title": "Einkaufen mit Taschengeld — Set 4",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-g2676-5",
+     "title": "Einkaufen mit Taschengeld — Set 5",
+     "level": "core",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-11",
+     "title": "Einkaufen mit Taschengeld — Set 11",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-12",
+     "title": "Einkaufen mit Taschengeld — Set 12",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-13",
+     "title": "Einkaufen mit Taschengeld — Set 13",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-14",
+     "title": "Einkaufen mit Taschengeld — Set 14",
+     "level": "hard",
+     "bw": false
+    },
+    {
+     "slug": "rechnen-mit-geld-schwer-g2676-15",
+     "title": "Einkaufen mit Taschengeld — Set 15",
+     "level": "hard",
+     "bw": false
+    }
+   ],
+   "deckTotal": 15,
+   "exclude": [],
+   "h1": "Taschengeld und Einkaufen: Arbeitsblätter",
+   "title": "Taschengeld Arbeitsblatt – Einkaufen, Wünsche, Bedürfnisse",
+   "metaDescription": "Taschengeld im Sachunterricht: Geldbeträge zählen, Wünsche und Bedürfnisse unterscheiden, mit 5 € im Kaufladen einkaufen. Arbeitsblätter für Klasse 2.",
+   "p1": "Was kann ich mir von meinem Taschengeld kaufen? Auf der leichten Stufe zählen die Kinder abgebildete Geldbeträge und schreiben sie in Euro auf. Danach entscheiden sie bei einem Ball, einem Teddybären, einem Apfel und einer Flasche Wasser: Brauche ich das, oder wünsche ich es mir? Diese Unterscheidung zwischen Wünschen und Bedürfnissen steht am Anfang jedes Gesprächs über Geld.",
+   "p2": "Auf der mittleren Stufe wird im Kaufladen eingekauft: Die Kinder haben 5 € und prüfen, ob das Geld für zwei Dinge reicht, etwa für einen Teddybären und einen Ball, und rechnen aus, wie viel Geld übrig bleibt. Auf der schweren Stufe berechnen sie, was mehrere Dinge zusammen kosten, und prüfen Sätze wie „100 Cent sind 1 Euro“ oder ob ein 10-Euro-Schein weniger wert ist als ein 5-Euro-Schein.",
+   "p3": "Das Thema verbindet Sachunterricht und Mathematik: Die Kinder rechnen mit Euro und Cent, lernen aber zugleich, Entscheidungen über Geld zu treffen. Ein Kaufladen in der Klasse mit Spielgeld und Preisschildern macht die Aufgaben greifbar. Im Gespräch lässt sich klären, wofür Kinder ihr Taschengeld ausgeben, ob sich Sparen lohnt und warum Werbung oft Wünsche weckt, die keine Bedürfnisse sind. Wer mag, lässt die Kinder zum Abschluss einen eigenen Einkaufszettel für 5 € schreiben und vergleicht, wer welche Dinge gewählt hat."
   }
  ]
 }

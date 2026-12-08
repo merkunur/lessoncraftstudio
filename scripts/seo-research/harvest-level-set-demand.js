@@ -15,7 +15,13 @@
  * (HEADS below). NON-DESTRUCTIVE: writes only docs/SEO/level-set-demand/harvest.<loc>.json.
  * Resumable: an existing output keeps its answered seeds, only missing seeds are fetched.
  *
+ * Topic mode (2026-12-08, German Sachunterricht): --topics=<file.json> reads { "<topic key>": ["seed", …] } and
+ * fetches exactly those seeds (no alphabet crossing: each seed already names the worksheet intent, e.g.
+ * "stromkreis arbeitsbl", "verkehrserziehung klasse "); answers are stored with type = the topic key and
+ * written to harvest.<loc>.<file basename>.json, so the type harvests above stay untouched.
+ *
  * Usage:
+ *   node scripts/seo-research/harvest-level-set-demand.js --locale=de --topics=docs/SEO/level-set-demand/topics.de.sachunterricht.json
  *   node scripts/seo-research/harvest-level-set-demand.js --locale=en [--delay=250] [--types=a,b]
  *   node scripts/seo-research/harvest-level-set-demand.js --all
  *   node scripts/seo-research/harvest-level-set-demand.js --locale=en --dry-run
@@ -76,12 +82,19 @@ function seedsFor(locale, types) {
   }
   return seeds;
 }
+function topicSeeds(file) {
+  const spec = JSON.parse(fs.readFileSync(path.resolve(ROOT, file), 'utf8'));
+  const seeds = [];
+  for (const [key, list] of Object.entries(spec)) if (!key.startsWith('_')) for (const q of list) seeds.push({ type: key, head: q.trim(), q });
+  return seeds;
+}
 async function run(locale) {
   const types = arg('types') ? arg('types').split(',') : TYPES;
-  const seeds = seedsFor(locale, types);
+  const topics = arg('topics');
+  const seeds = topics ? topicSeeds(topics) : seedsFor(locale, types);
   if (has('dry-run')) { console.log(locale, seeds.length, 'seeds;', [...new Set(seeds.map((s) => s.head))].slice(0, 12).join(' | ')); return; }
   fs.mkdirSync(OUT, { recursive: true });
-  const file = path.join(OUT, `harvest.${locale}.json`);
+  const file = path.join(OUT, topics ? `harvest.${locale}.${path.basename(topics, '.json').replace(/^topics\.[a-z]{2}\./, '')}.json` : `harvest.${locale}.json`);
   const doc = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { locale, market: MARKETS[locale], answers: {} };
   const delay = +arg('delay', 250); let n = 0, errs = 0, streak = 0;
   for (const s of seeds) {

@@ -1520,8 +1520,32 @@ function typeName(type, locale) {
 }
 /** The Level Set sub-category of a type on the /worksheets hub (where its sets live). */
 function typeSetsUrl(locale, type) { return `${localePath(locale, 'worksheets')}?type=${encodeURIComponent(type)}`; }
+/* A SUBJECT hub (build-sachunterricht-hubs.js: `subject` set, no `type`) gathers decks of several
+   types, so its breadcrumb, eyebrow and "all" link name the subject, not a type. */
+function subjectName(subject, locale) {
+  const e = TAXONOMY.subjects && TAXONOMY.subjects[subject];
+  return (e && e.name && (e.name[locale] || e.name.en)) || cap(subject);
+}
+function subjectSetsUrl(locale, subject) { return `${localePath(locale, 'worksheets')}?subject=${encodeURIComponent(subject)}`; }
+/** The siblings of a subject hub: a grade hub links every hub that shares one of its faces' grade
+ *  (the other grade hubs first); a topic hub links its grade hub(s), then the next topic hubs in file
+ *  order, wrapping round, so every topic hub is linked from several others. */
+function subjectSiblingHubs(locale, hub) {
+  const all = getAllHubs(locale).filter((h) => h.subject === hub.subject);
+  const gradeOf = (h) => new Set((h.faces || []).map((f) => f.slice(0, 2)).filter((g) => /^G\d$/.test(g)));
+  const grades = all.filter((h) => h.kind === 'grade' && h.slug !== hub.slug);
+  const topics = all.filter((h) => h.kind !== 'grade');
+  const mine = gradeOf(hub);
+  if (hub.kind === 'grade') {
+    return [...grades, ...topics.filter((t) => [...gradeOf(t)].some((g) => mine.has(g)))];
+  }
+  const i = topics.findIndex((h) => h.slug === hub.slug);
+  const next = Array.from({ length: Math.min(5, topics.length - 1) }, (_, k) => topics[(i + 1 + k) % topics.length]);
+  return [...grades.filter((g) => [...gradeOf(g)].some((x) => mine.has(x))), ...next];
+}
 /** Up to n other hubs of the same locale: same type first, then the same topic. */
 function siblingHubs(locale, hub, n) {
+  if (hub.subject) return subjectSiblingHubs(locale, hub);
   const all = getAllHubs(locale).filter((h) => h.slug !== hub.slug);
   const sameType = all.filter((h) => h.type === hub.type);
   const sameTopic = all.filter((h) => h.type !== hub.type && h.topic === hub.topic);
@@ -1547,8 +1571,9 @@ function renderHub(locale, hub) {
   const ui = UI_STRINGS[locale] || UI_STRINGS.en;
   const hs = HUB_STRINGS[locale] || HUB_STRINGS.en;
   const canonical = canonicalUrl(localePath(locale, 'worksheets', hub.slug));
-  const tName = typeName(hub.type, locale);
-  const setsUrl = typeSetsUrl(locale, hub.type);
+  const tName = hub.subject ? subjectName(hub.subject, locale) : typeName(hub.type, locale);
+  const setsUrl = hub.subject ? subjectSetsUrl(locale, hub.subject) : typeSetsUrl(locale, hub.type);
+  const makerType = hub.type || (hub.types || [])[0];
   const og = deckAssets(locale, hub.decks[0].slug).thumbnail;
   // A hub is a per-locale page: it declares itself, plus x-default only when it is English (§21.8-A).
   const languages = { [getHreflangCode(locale)]: canonical };
@@ -1634,7 +1659,7 @@ ${siteChrome.header(locale, 'landing')}
 <span class="sep" aria-hidden="true">›</span>
 <span class="here" aria-current="page">${esc(hub.h1)}</span>
     </nav>
-${makerLinks.block({ locale, makerId: (() => { const id = makerLinks.makerFor({ exerciseType: hub.type }); return id && makerLinks.landing(locale, id) ? id : null; })(), exerciseType: hub.type, line: 'topicLine' })}
+${makerLinks.block({ locale, makerId: (() => { const id = makerLinks.makerFor({ exerciseType: makerType }); return id && makerLinks.landing(locale, id) ? id : null; })(), exerciseType: makerType, line: 'topicLine' })}
 
     <p class="eyebrow"><span class="bar"></span>${esc(tName)}</p>
     <h1>${esc(hub.h1)}</h1>

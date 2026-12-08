@@ -1,0 +1,480 @@
+{
+ "_note": "Seeds for harvest-level-set-demand.js --topics (German Sachunterricht Level Set hubs, 2026-12-08). Each seed already carries the worksheet intent; \"arbeitsbl\" completes to both Arbeitsblatt and Arbeitsblätter.",
+ "sachunterricht": [
+  "sachunterricht arbeitsbl",
+  "sachunterricht arbeitsblätter ",
+  "sachunterricht arbeitsblatt ",
+  "sachunterricht klasse 1 ",
+  "sachunterricht klasse 2 ",
+  "sachunterricht klasse 3 ",
+  "sachunterricht 1. klasse ",
+  "sachunterricht 2. klasse ",
+  "sachunterricht 3. klasse ",
+  "sachunterricht grundschule ",
+  "sachunterricht übungen",
+  "sachunterricht material"
+ ],
+ "verkehrserziehung": [
+  "verkehrserziehung arbeitsbl",
+  "verkehrserziehung grundschule ",
+  "verkehrserziehung klasse ",
+  "verkehrserziehung sachunterricht",
+  "verkehrserziehung 1. klasse",
+  "verkehrserziehung 3. klasse"
+ ],
+ "fahrrad": [
+  "fahrrad arbeitsbl",
+  "fahrrad grundschule ",
+  "fahrrad sachunterricht",
+  "verkehrssicheres fahrrad ",
+  "fahrradprüfung arbeitsbl",
+  "fahrrad teile arbeitsbl",
+  "radfahrausbildung arbeitsbl"
+ ],
+ "schulweg": [
+  "schulweg arbeitsbl",
+  "schulweg grundschule ",
+  "schulweg sachunterricht",
+  "sicherer schulweg ",
+  "schulwegplan "
+ ],
+ "bus": [
+  "bus fahren grundschule",
+  "busschule arbeitsbl",
+  "sicher bus fahren ",
+  "bus sachunterricht"
+ ],
+ "verkehrszeichen": [
+  "verkehrszeichen arbeitsbl",
+  "verkehrszeichen grundschule "
+ ],
+ "sichtbar": [
+  "sichtbarkeit im straßenverkehr ",
+  "sehen und gesehen werden arbeitsbl",
+  "reflektoren grundschule"
+ ],
+ "zaehneputzen": [
+  "zähne putzen arbeitsbl",
+  "zähneputzen grundschule ",
+  "kai methode arbeitsbl",
+  "zahnpflege arbeitsbl",
+  "zähne sachunterricht"
+ ],
+ "ernaehrung": [
+  "ernährungskreis arbeitsbl",
+  "ernährungskreis grundschule ",
+  "gesunde ernährung arbeitsbl",
+  "gesunde ernährung grundschule ",
+  "ernährungspyramide arbeitsbl",
+  "ernährung sachunterricht"
+ ],
+ "baeume": [
+  "bäume arbeitsbl",
+  "bäume grundschule ",
+  "bäume sachunterricht",
+  "laubbäume arbeitsbl",
+  "laubbaum nadelbaum ",
+  "nadelbäume arbeitsbl",
+  "baum aufbau arbeitsbl",
+  "teile eines baumes ",
+  "blätter bestimmen grundschule",
+  "baumfrüchte arbeitsbl"
+ ],
+ "fruehblueher": [
+  "frühblüher arbeitsbl",
+  "frühblüher grundschule ",
+  "frühblüher sachunterricht",
+  "frühblüher klasse "
+ ],
+ "kresse": [
+  "kresse versuch ",
+  "kresse arbeitsbl",
+  "kresse grundschule",
+  "was braucht eine pflanze zum wachsen "
+ ],
+ "bohne": [
+  "bohnen tagebuch",
+  "bohne keimen arbeitsbl",
+  "bohnenversuch grundschule"
+ ],
+ "tiere_winter": [
+  "tiere im winter arbeitsbl",
+  "tiere im winter grundschule ",
+  "tiere im winter sachunterricht",
+  "überwinterung tiere arbeitsbl"
+ ],
+ "haustiere": [
+  "haustiere arbeitsbl",
+  "haustiere grundschule ",
+  "haustiere sachunterricht",
+  "haustier pflege arbeitsbl",
+  "körpersprache hund arbeitsbl",
+  "körpersprache katze "
+ ],
+ "nutztiere": [
+  "was uns tiere geben ",
+  "nutztiere arbeitsbl",
+  "nutztiere grundschule ",
+  "bauernhoftiere arbeitsbl"
+ ],
+ "zeitleiste": [
+  "zeitleiste arbeitsbl",
+  "zeitleiste grundschule ",
+  "zeitleiste sachunterricht",
+  "zeitleiste klasse ",
+  "zeitstrahl arbeitsbl",
+  "zeitstrahl grundschule ",
+  "mein leben zeitleiste",
+  "jahrhundert jahrzehnt arbeitsbl"
+ ],
+ "frueher_heute": [
+  "früher und heute arbeitsbl",
+  "früher und heute grundschule ",
+  "früher und heute sachunterricht",
+  "früher und heute klasse ",
+  "schule früher und heute ",
+  "spielen früher und heute "
+ ],
+ "tagesablauf": [
+  "tagesablauf arbeitsbl",
+  "tagesablauf grundschule ",
+  "mein tag arbeitsbl",
+  "tageszeiten arbeitsbl",
+  "morgens mittags abends "
+ ],
+ "feste": [
+  "feste im jahreskreis ",
+  "feste im jahreslauf ",
+  "feste und bräuche arbeitsbl",
+  "feste und bräuche grundschule ",
+  "feste anderer kulturen ",
+  "religiöse feste arbeitsbl"
+ ],
+ "ernte": [
+  "erntekalender ",
+  "saisonkalender obst gemüse ",
+  "obst und gemüse jahreszeiten arbeitsbl"
+ ],
+ "klassenregeln": [
+  "klassenregeln arbeitsbl",
+  "klassenregeln grundschule ",
+  "klassenregeln vorlage",
+  "gesprächsregeln arbeitsbl"
+ ],
+ "gefuehle": [
+  "gefühle arbeitsbl",
+  "gefühle grundschule ",
+  "gefühle sachunterricht",
+  "gefühle klasse "
+ ],
+ "koerper_grenzen": [
+  "mein körper gehört mir ",
+  "nein sagen arbeitsbl",
+  "nein sagen grundschule",
+  "grenzen setzen grundschule ",
+  "vertrauenspersonen arbeitsbl",
+  "vertrauensperson grundschule "
+ ],
+ "familie": [
+  "familie arbeitsbl",
+  "familie grundschule ",
+  "familie sachunterricht",
+  "familienformen arbeitsbl",
+  "familien sind verschieden "
+ ],
+ "taschengeld": [
+  "taschengeld arbeitsbl",
+  "taschengeld grundschule ",
+  "taschengeld sachunterricht",
+  "einkaufen sachunterricht",
+  "wünsche und bedürfnisse arbeitsbl"
+ ],
+ "plaene_karten": [
+  "karten lesen arbeitsbl",
+  "karten lesen grundschule ",
+  "karte legende arbeitsbl",
+  "maßstab arbeitsbl",
+  "maßstab grundschule ",
+  "vom modell zur karte ",
+  "grundriss arbeitsbl",
+  "grundriss grundschule ",
+  "lageplan arbeitsbl",
+  "kartenkunde arbeitsbl",
+  "kartenkunde grundschule ",
+  "kartenkunde klasse "
+ ],
+ "himmelsrichtungen": [
+  "himmelsrichtungen arbeitsbl",
+  "himmelsrichtungen grundschule "
+ ],
+ "heimat": [
+  "landkreis bundesland arbeitsbl",
+  "bundesländer arbeitsbl",
+  "wohnort arbeitsbl",
+  "stadt und land arbeitsbl",
+  "stadt und land grundschule ",
+  "mein wohnort grundschule",
+  "heimatkunde arbeitsbl"
+ ],
+ "luft": [
+  "luft arbeitsbl",
+  "luft grundschule ",
+  "luft sachunterricht",
+  "luft versuche grundschule",
+  "luft ist nicht nichts "
+ ],
+ "wetter": [
+  "wetter arbeitsbl",
+  "wetter grundschule ",
+  "wetter sachunterricht",
+  "gewitter arbeitsbl",
+  "gewitter grundschule ",
+  "unwetter grundschule",
+  "wind arbeitsbl",
+  "wind grundschule "
+ ],
+ "wasserkreislauf": [
+  "wasserkreislauf arbeitsbl",
+  "wasserkreislauf grundschule ",
+  "wasserkreislauf klasse "
+ ],
+ "feuer": [
+  "feuer arbeitsbl",
+  "feuer grundschule ",
+  "feuer sachunterricht",
+  "brandschutz grundschule ",
+  "brandschutzerziehung arbeitsbl",
+  "feuerwehr arbeitsbl",
+  "feuerwehr grundschule "
+ ],
+ "notruf": [
+  "notruf arbeitsbl",
+  "notruf 112 ",
+  "notruf grundschule ",
+  "erste hilfe arbeitsbl",
+  "erste hilfe grundschule ",
+  "erste hilfe sachunterricht"
+ ],
+ "berufe": [
+  "berufe arbeitsbl",
+  "berufe grundschule ",
+  "berufe sachunterricht",
+  "berufe klasse "
+ ],
+ "sonne_schatten": [
+  "schatten arbeitsbl",
+  "schatten grundschule ",
+  "schatten sachunterricht",
+  "sonne arbeitsbl",
+  "sonne grundschule ",
+  "tag und nacht arbeitsbl"
+ ],
+ "licht": [
+  "licht arbeitsbl",
+  "licht grundschule ",
+  "licht sachunterricht",
+  "spiegel licht grundschule",
+  "licht und schatten arbeitsbl",
+  "licht und schatten grundschule "
+ ],
+ "wasser": [
+  "wasser arbeitsbl",
+  "wasser grundschule ",
+  "wasser sachunterricht",
+  "wasser klasse ",
+  "wasser versuche grundschule",
+  "löslichkeit grundschule",
+  "was löst sich in wasser "
+ ],
+ "aggregatzustaende": [
+  "aggregatzustände arbeitsbl",
+  "aggregatzustände grundschule ",
+  "aggregatzustände wasser ",
+  "eis wasser wasserdampf ",
+  "schmelzen arbeitsbl",
+  "schmelzen grundschule"
+ ],
+ "wasser_sparen": [
+  "wasser sparen arbeitsbl",
+  "wasser sparen grundschule ",
+  "wasserverbrauch arbeitsbl"
+ ],
+ "energie": [
+  "energie sparen arbeitsbl",
+  "energie sparen grundschule ",
+  "strom sparen arbeitsbl",
+  "strom sparen grundschule ",
+  "energie sachunterricht",
+  "erneuerbare energien grundschule "
+ ],
+ "strom": [
+  "strom arbeitsbl",
+  "strom grundschule ",
+  "strom sachunterricht",
+  "stromkreis arbeitsbl",
+  "stromkreis grundschule ",
+  "stromkreis klasse ",
+  "leiter und nichtleiter ",
+  "elektrizität grundschule ",
+  "gefahren strom grundschule"
+ ],
+ "magnet": [
+  "magnete arbeitsbl",
+  "magnete grundschule ",
+  "magnetismus arbeitsbl",
+  "magnetismus grundschule ",
+  "magnet sachunterricht"
+ ],
+ "muell": [
+  "müll vermeiden arbeitsbl",
+  "müll vermeiden grundschule ",
+  "mülltrennung arbeitsbl",
+  "umweltschutz arbeitsbl",
+  "umweltschutz grundschule "
+ ],
+ "schulhof": [
+  "schulhof arbeitsbl",
+  "schulhof sachunterricht"
+ ],
+ "wiese": [
+  "wiese arbeitsbl",
+  "wiese grundschule ",
+  "wiese sachunterricht",
+  "wiesenpflanzen arbeitsbl",
+  "wiesenblumen arbeitsbl",
+  "wiesentiere arbeitsbl",
+  "hecke arbeitsbl",
+  "hecke grundschule "
+ ],
+ "nahrungskette": [
+  "nahrungskette arbeitsbl",
+  "nahrungskette grundschule ",
+  "nahrungskette wald ",
+  "nahrungsnetz arbeitsbl"
+ ],
+ "werkzeug": [
+  "werkzeug arbeitsbl",
+  "werkzeuge grundschule ",
+  "werkzeug sachunterricht"
+ ],
+ "bauen": [
+  "türme bauen grundschule",
+  "stabilität sachunterricht",
+  "brücken bauen grundschule",
+  "bauen und konstruieren grundschule",
+  "fahrzeuge bauen grundschule"
+ ],
+ "pflanzen": [
+  "pflanzen arbeitsbl",
+  "pflanzen grundschule ",
+  "pflanzen sachunterricht",
+  "samenverbreitung arbeitsbl",
+  "samenverbreitung grundschule",
+  "verbreitung von samen "
+ ],
+ "medien": [
+  "medien arbeitsbl",
+  "medien grundschule ",
+  "medienerziehung arbeitsbl",
+  "werbung arbeitsbl",
+  "werbung grundschule ",
+  "werbung sachunterricht",
+  "mediennutzung grundschule"
+ ],
+ "kinderrechte": [
+  "kinderrechte arbeitsbl",
+  "kinderrechte grundschule ",
+  "kinderrechte sachunterricht",
+  "kinderrechte klasse "
+ ],
+ "wahlen": [
+  "wahlen grundschule ",
+  "wahlen arbeitsbl",
+  "demokratie grundschule ",
+  "demokratie arbeitsbl",
+  "mitbestimmung grundschule ",
+  "klassenrat arbeitsbl"
+ ],
+ "wald": [
+  "wald arbeitsbl",
+  "wald grundschule ",
+  "wald sachunterricht",
+  "wald klasse ",
+  "stockwerke des waldes ",
+  "waldstockwerke arbeitsbl",
+  "lebensraum wald "
+ ],
+ "lebensraeume": [
+  "lebensräume arbeitsbl",
+  "lebensräume grundschule ",
+  "lebensraum teich ",
+  "lebensraum wiese "
+ ],
+ "getreide": [
+  "getreide arbeitsbl",
+  "getreide grundschule ",
+  "getreide sachunterricht",
+  "getreidearten arbeitsbl",
+  "getreidearten grundschule ",
+  "vom korn zum brot ",
+  "getreide klasse "
+ ],
+ "kartoffel": [
+  "kartoffel arbeitsbl",
+  "kartoffel grundschule ",
+  "kartoffel sachunterricht"
+ ],
+ "lebensmittel": [
+  "lebensmittel herkunft ",
+  "woher kommen lebensmittel ",
+  "lebensmittel arbeitsbl",
+  "lebensmittel grundschule "
+ ],
+ "auge": [
+  "das auge arbeitsbl",
+  "auge grundschule ",
+  "auge sachunterricht",
+  "sinne arbeitsbl",
+  "sinne grundschule "
+ ],
+ "koerper": [
+  "körper arbeitsbl",
+  "körper grundschule ",
+  "körper sachunterricht",
+  "gesundheit arbeitsbl",
+  "gesundheit grundschule ",
+  "sonnenschutz grundschule",
+  "lärm arbeitsbl"
+ ],
+ "schlaf_bewegung": [
+  "schlaf arbeitsbl",
+  "bewegung gesundheit grundschule",
+  "medienzeit kinder arbeitsbl"
+ ],
+ "steinzeit": [
+  "steinzeit arbeitsbl",
+  "steinzeit grundschule ",
+  "steinzeit sachunterricht"
+ ],
+ "geschichte": [
+  "ortsgeschichte grundschule",
+  "geschichte grundschule ",
+  "spuren der vergangenheit ",
+  "erfindungen arbeitsbl",
+  "erfindungen grundschule ",
+  "historische quellen grundschule"
+ ],
+ "diagramme_abstimmung": [
+  "abstimmung klasse ",
+  "strichliste arbeitsbl"
+ ],
+ "helfen_teilen": [
+  "teilen und helfen ",
+  "sozialverhalten arbeitsbl",
+  "freundschaft arbeitsbl"
+ ],
+ "wahr_erfunden": [
+  "wahr oder erfunden ",
+  "wahr oder falsch arbeitsbl"
+ ]
+}

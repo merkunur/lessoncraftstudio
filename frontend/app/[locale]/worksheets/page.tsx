@@ -517,7 +517,7 @@ export default async function AllWorksheetsPage({
       collections: (() => {
         /* with a worksheet type chosen, only that type's collections; otherwise all of the locale's */
         const words = HUB_RAIL_WORDS[locale] || HUB_RAIL_WORDS.en;
-        const hubs = getLevelSetHubs(locale).filter((h) => !filters.type || h.type === filters.type);
+        const hubs = getLevelSetHubs(locale).filter((h) => !filters.type || h.type === filters.type || (h.types || []).includes(filters.type));
         const item = (h: { slug: string; h1: string; decks: unknown[] }): RailLinkVM => ({ key: 'hub-' + h.slug, label: h.h1, href: `/${locale}/worksheets/${h.slug}`, count: h.decks.length, active: false });
         if (!hubs.length || activeLadder) return undefined;
         const head = hubs.slice(0, HUB_RAIL_HEAD).map(item), tail = hubs.slice(HUB_RAIL_HEAD).map(item);

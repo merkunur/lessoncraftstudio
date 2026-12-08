@@ -15,6 +15,8 @@
  * MERGE, never clobber: an existing hub (same locale+type+topic) keeps its authored copy, its
  * slug and any `exclude` list; only `decks` is recomputed (minus `exclude`).
  * Refuses to write when a slug collides with a landing or another hub, or a hub has < 3 decks.
+ * The Sachunterricht SUBJECT hubs (build-sachunterricht-hubs.js, `subject` set, no `type`) in the same
+ * file are carried over untouched.
  *
  * Usage: node scripts/seo-research/build-level-set-hubs.js --decks=<decks.tsv> [--locale=de] [--dry-run]
  */
@@ -110,6 +112,8 @@ function main() {
       if (landingSlugs.has(hub.slug)) problems.push(`${loc} ${hub.slug}: collides with a landing slug`);
       hubs.push(hub);
     }
+    // the Sachunterricht SUBJECT hubs (build-sachunterricht-hubs.js) live in the same file: kept as they are
+    for (const h of prev.filter((x) => x.subject)) hubs.push(h);
     const seen = new Map();
     for (const h of hubs) { if (seen.has(h.slug)) problems.push(`${loc} ${h.slug}: two hubs share this slug (${seen.get(h.slug)} / ${h.type}|${h.topic})`); seen.set(h.slug, `${h.type}|${h.topic}`); }
     docs[loc] = { _note: 'Level Set hub pages (build-level-set-hubs.js). decks are recomputed on every run; copy, slug and exclude are kept.', hubs };
@@ -121,4 +125,5 @@ function main() {
   for (const [loc, d] of Object.entries(docs)) fs.writeFileSync(path.join(OUT_DIR, `${loc}.json`), JSON.stringify(d, null, 1) + '\n');
   console.log('written to', path.relative(ROOT, OUT_DIR));
 }
-main();
+if (require.main === module) main();
+module.exports = { pick, levelOf, isBw, LEVEL_ORDER };

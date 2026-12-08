@@ -17,9 +17,9 @@
       "metaDescription": "Ogni simbolo nasconde un numero: il bambino decifra il codice e risolve l'addizione. Schede gioco da stampare gratis in PDF o da svolgere online."
     },
     "more-less": {
-      "title": "Di più o di meno – schede per l'infanzia",
+      "title": "Di più o di meno: confrontare quantità – schede infanzia",
       "h1": "Di più o di meno",
-      "metaDescription": "Dov'è di più? Dov'è di meno? Schede illustrate per confrontare le quantità alla scuola dell'infanzia, da stampare gratis in PDF o da giocare online."
+      "metaDescription": "Dove ci sono più oggetti e dove di meno? Schede illustrate per confrontare le quantità alla scuola dell’infanzia: da stampare in PDF gratis o da fare online."
     },
     "math-puzzle": {
       "title": "Puzzle matematici per bambini – gratis in PDF",
@@ -192,9 +192,9 @@
       "metaDescription": "Salta avanti e indietro sulla linea dei numeri: schede per contare e calcolare fino a 20, da stampare gratis in PDF o per esercitarsi online."
     },
     "base-ten": {
-      "title": "Decine e unità – schede da stampare gratis",
+      "title": "Decine e unità: esercizi da stampare – schede PDF",
       "h1": "Decine e unità",
-      "metaDescription": "Da decine e unità al numero e ritorno: schede per comporre e scomporre i numeri, da stampare gratis in PDF o per esercitarsi online con soluzioni."
+      "metaDescription": "Esercizi su decine e unità: comporre e scomporre i numeri con i blocchi delle decine e delle unità. Schede da stampare in PDF gratis o da fare online."
     },
     "telling-time": {
       "title": "Leggere l'orologio – schede ed esercizi",
@@ -445,6 +445,22 @@
       "title": "L'abbigliamento – schede e giochi illustrati",
       "h1": "L'abbigliamento",
       "metaDescription": "Magliette, cappelli e scarpe: schede sull'abbigliamento con abbinamenti e giochi di parole. Da stampare gratis in PDF o da giocare direttamente online."
+    },
+    "write-the-word": {
+      "title": "Dettato muto classe prima – schede da stampare PDF",
+      "metaDescription": "Schede di dettato muto per la classe prima: il bambino scrive il nome di ogni figura, con la lista di parole, con le caselle o senza aiuti. PDF gratis."
+    },
+    "dot-to-dot": {
+      "title": "Unisci i puntini da stampare PDF – da 1 a 10, 20 e 30",
+      "metaDescription": "Schede unisci i puntini: collega i numeri in ordine, da 1 a 10, da 1 a 20, da 11 a 30 e di 10 in 10, e scopri il disegno nascosto. PDF gratis da stampare."
+    },
+    "rhyming-words": {
+      "title": "Parole in rima classe prima – schede da stampare PDF",
+      "metaDescription": "Schede sulle parole in rima: cerchia il disegno che fa rima, decidi se due parole rimano, ordina le famiglie di rime e completa le filastrocche. PDF gratis."
+    },
+    "synonyms": {
+      "title": "I sinonimi: schede da stampare per la primaria (PDF)",
+      "metaDescription": "Schede sui sinonimi: cerchia la parola che vuol dire la stessa cosa, abbina le coppie, scegli tra sfumature di significato e i sinonimi di dire. PDF gratis."
     }
   },
   "intersection": {

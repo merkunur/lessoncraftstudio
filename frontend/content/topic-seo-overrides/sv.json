@@ -162,9 +162,9 @@
       "metaDescription": "Räkna med streck som de stora: räkna, bunta i femmor, läs av. Övningsblad om räknestreck för förskoleklass och åk 1 — samla data, gratis som PDF."
     },
     "number-charts": {
-      "title": "Hundraruta att skriva ut – övningar (PDF)",
+      "title": "Hundraruta att skriva ut – arbetsblad 0–100 (PDF)",
       "h1": "Hundraruta: övningar i talområdet 0-100",
-      "metaDescription": "Hitta tal, fyll i luckor, upptäck mönster: 34 hundraruta-blad i talområdet upp till 100 — övningar, inte bara tom ruta, gratis att skriva ut som PDF."
+      "metaDescription": "Arbetsblad med hundraruta: hitta tal, fyll i luckor och upptäck mönster i talområdet upp till 100. Övningar, inte bara en tom ruta. Gratis PDF att skriva ut."
     },
     "comparing-numbers": {
       "title": "Jämföra tal – större, mindre, lika (PDF)",
@@ -450,6 +450,14 @@
       "title": "Arbetsblad saker som flyger – gratis (PDF)",
       "h1": "Saker som flyger: arbetsblad om det som flyger",
       "metaDescription": "Flygplan, fåglar, ballonger och fjärilar: 58 arbetsblad om saker som flyger om att räkna och sortera för förskolan — gratis att skriva ut som PDF."
+    },
+    "multiplication-tables": {
+      "title": "Multiplikationstabellerna åk 3 – arbetsblad att skriva ut",
+      "metaDescription": "Arbetsblad för åk 3: träna multiplikationstabellerna en tabell i taget, som 2:ans tabell med dubblor och 5:ans tabell med femhopp. Gratis PDF att skriva ut."
+    },
+    "number-tracing": {
+      "title": "Spåra siffror – arbetsblad gratis att skriva ut (PDF)",
+      "metaDescription": "Arbetsblad där barnet spårar siffrorna 0–9 med startprick och pilar, så att siffrorna formas rätt från början. Gratis att skriva ut som PDF."
     }
   },
   "intersection": {

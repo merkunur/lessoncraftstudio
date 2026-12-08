@@ -1,4 +1,13 @@
-# Click-rate test: 25 changed titles/descriptions against 25 controls (started 2026-11-26)
+# Click-rate test: 25 changed titles/descriptions against 25 controls (started 2026-11-26, ENDED 2026-12-08)
+
+> **ENDED 2026-12-08, unmeasured (operator: best SEO possible on every page; nothing is held back).** The 25 control
+> pages and every other under-clicked landing/topic page now carry optimised titles and descriptions:
+> `apply-all.js` (115 pages, from the Search Console export of 2026-12-07: position <= 15, >= 150 impressions, CTR
+> below 0.6 x the site's own CTR-by-position curve, plus all 25 controls). The 25 pages changed on 2026-11-26 keep
+> their texts. Tools (`/tools/<slug>`, frozen by operator rule + `scripts/makers/gates/old-landings.js`), activities,
+> deck and maker-landing pages are not in this machinery and were not changed. `compare.js` is no longer a valid
+> measurement (the control group is gone).
+
 
 **Why.** Search Console (3 months to 24 Nov 2026) showed ~120 landing and topic pages in the top 15 that get fewer
 clicks than the site's own click rate for their position. Their titles already contained the searched phrase, so the
@@ -17,7 +26,8 @@ a native-speaker and pedagogy review (12 fixes applied) against the page's real 
 | `pages.json` | the 50 pages in 25 pairs, their 3-month clicks / impressions / position and their live title + description before the change |
 | `build-treatment.js` | the 25 new texts; writes `treatment.json` (fails on length or a non-test page) |
 | `apply-treatment.js` | writes the texts into `frontend/content/seo-landing/<loc>.json` and `topic-seo-overrides/<loc>.json`; proves only 2 fields per page change |
-| `compare.js` | the measurement |
+| `compare.js` | the measurement (void since 2026-12-08) |
+| `apply-all.js` | 2026-12-08: titles + descriptions for all 115 under-clicked pages; proves only those two fields change |
 
 Two pages live in code: `/fr/topic/sciences/ce1-cours-elementaire-1` (`PAGE_SEO_OVERRIDES` in `frontend/lib/subject-hub.ts`)
 and `/pt/topic/primavera` (`SEASON_COPY.pt.spring.title` in `frontend/lib/seasonal-hub.ts` + `topicMeta.spring` in

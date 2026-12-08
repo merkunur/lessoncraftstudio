@@ -64,6 +64,8 @@ node scripts/publish-cli/inject-deck-end-topic-links.js --locale=$LOC --slugs-fi
 node scripts/publish-cli/inject-embed-hide-style.js --locale=$LOC --slugs-file="$REC/$LOC-slugs.txt" > "$REC/$LOC-embedhide.log" 2>&1 || { echo "EMBED-HIDE FAILED — $REC/$LOC-embedhide.log"; tail -10 "$REC/$LOC-embedhide.log"; exit 2; }
 node scripts/publish-cli/inject-deck-actions.js --locale=$LOC --slugs-file="$REC/$LOC-slugs.txt" > "$REC/$LOC-actions.log" 2>&1 || { echo "DECK-ACTIONS FAILED — $REC/$LOC-actions.log"; tail -10 "$REC/$LOC-actions.log"; exit 2; }
 node scripts/publish-cli/inject-deck-maker-ribbon.js --locale=$LOC --slugs-file="$REC/$LOC-slugs.txt" > "$REC/$LOC-ribbon.log" 2>&1 || { echo "MAKER-RIBBON FAILED — $REC/$LOC-ribbon.log"; tail -10 "$REC/$LOC-ribbon.log"; exit 2; }
+# Level Set ladder strip: an in-place update writes a bare deck.html (lost on ~1/5 of ladder pages until 2026-12-08)
+node scripts/publish-cli/inject-deck-ladder.js --locale=$LOC --slugs-file="$REC/$LOC-slugs.txt" > "$REC/$LOC-ladder.log" 2>&1 || { echo "LADDER FAILED"; exit 2; }
 tail -1 "$REC/$LOC-actions.log"
 node scripts/publish-cli/meter-deck-downloads.js --locale=$LOC --slugs-file="$REC/$LOC-slugs.txt" > "$REC/$LOC-meter.log" 2>&1 || { echo "METER FAILED — $REC/$LOC-meter.log"; tail -10 "$REC/$LOC-meter.log"; exit 2; }
 tail -1 "$REC/$LOC-meter.log"

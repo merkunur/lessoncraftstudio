@@ -29,7 +29,8 @@ export async function generateMetadata({ params }: { params: PageParams }): Prom
   const [page, ui] = await Promise.all([getYearPage(locale, slug), getAssessmentUi(locale)]);
   if (!page || !ui?.yearPageMetaTitle) return { robots: { index: false, follow: false } };
   const words = { grade: ui[`yearGrade_${page.grade}`], subject: ui[`yearSubject_${page.subject}`] };
-  const title = fill(ui.yearPageMetaTitle, words);
+  // (2026-12-08) a subject may carry a title of its own (German Sachunterricht: what teachers type, within 60 characters)
+  const title = fill(ui[`yearPageMetaTitle_${page.subject}`] || ui.yearPageMetaTitle, words);
   const description = ui[`yearMeta_${page.grade}_${page.subject}`];
   const url = canonicalUrl(localePath(locale, 'assessments', slug));
   const languages = buildHreflangAlternates([locale], (l) => canonicalUrl(localePath(l, 'assessments', slug)), CANONICAL_HOST);

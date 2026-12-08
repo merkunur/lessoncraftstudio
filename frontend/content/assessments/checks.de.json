@@ -9660,6 +9660,4259 @@
      "observeLine": "Teil {part}: Lesen (Vorlesen), beobachtet von der Lehrkraft mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)"
     }
    }
+  },
+  {
+   "unit": "su1-wir-sind-eine-klasse",
+   "slug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ich bin ich: Das macht mich besonders",
+     "type": "K-344",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Gefühle erkennen und zeigen",
+     "type": "K-331",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Unsere Klassenregeln",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Abstimmen und Streit fair lösen",
+     "type": "K-726",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "9f451c4c6e435704",
+       "800ba85c5f59b27f"
+      ],
+      [
+       "186e8287cab68f25",
+       "341c71f2a69c776d"
+      ],
+      [
+       "d541a6c30c01716e",
+       "179806665a6c5d27"
+      ],
+      [
+       "9a82d89e325afbee",
+       "06023cb3e534dc6a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "eec7da1c9ffddbad",
+       "d3a8fad07da29029"
+      ],
+      [
+       "27c947a5d7cd3eac",
+       "7f3eca9a535f4785"
+      ],
+      [
+       "a50e32c9365e3f2b",
+       "68d1dc11bfc56cfc"
+      ],
+      [
+       "242f0d0c8e7ba4a4",
+       "59ee225031143a30"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-sicher-auf-dem-schulweg",
+   "slug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Sehen und gesehen werden",
+     "type": "G1-758",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Mein Schulweg: Zeichen und gefährliche Stellen",
+     "type": "G1-759",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "efc4c431ec8a1af9",
+       "76b3409a458077e7"
+      ],
+      [
+       "54f54eb23b3814c1",
+       "a88836a5b2917d5d"
+      ],
+      [
+       "b6ff6919190a3bcb",
+       "060a8530bfda647f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7ba54643dcb157a8",
+       "171ee208ee92c120"
+      ],
+      [
+       "a91114b55566a1cf",
+       "70310c7a737e0143"
+      ],
+      [
+       "5c26f86662e9a853",
+       "84b1011bb0879931"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-herbst-baeume-blaetter-fruechte",
+   "slug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Der Baum: Wurzel, Stamm und Krone",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Laubbäume an ihren Blättern erkennen",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Obst und Gemüse: Was im Herbst reif ist",
+     "type": "G1-763",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
+     "type": "G1-753",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b8ec940e8ac0626f",
+       "aa5df570a04264a6"
+      ],
+      [
+       "08af4312d16078e4",
+       "e83b4c10eb501ebe"
+      ],
+      [
+       "206163b842c2ee74",
+       "f86e808777ff5faf"
+      ],
+      [
+       "f915a81399e09e0b",
+       "f97907bc88f6f533"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "f1099476c5744356",
+       "eab8c12e3823b746"
+      ],
+      [
+       "4bcd3e5e96375d4e",
+       "fdfb242ed2768b1b"
+      ],
+      [
+       "4e6b1e3eeabdaf6e",
+       "2b49fbeb3a82d64e"
+      ],
+      [
+       "bbbbb5f11efd9d58",
+       "ac7f46168ba9c921"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-koerper-und-sinne",
+   "slug": "mein-koerper-und-meine-sinne-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mein Körper: Teile benennen",
+     "type": "G1-356",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Unsere fünf Sinne",
+     "type": "G1-357",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
+     "type": "G1-361",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Mein Körper gehört mir: Nein sagen",
+     "type": "G1-651",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "1943a6389282162d",
+       "9b99ef69de718d30"
+      ],
+      [
+       "39f2260a46c71a4a",
+       "a8011f3f956b6a56"
+      ],
+      [
+       "14bddd7f5b0557a3",
+       "0e66e2e497001b0e"
+      ],
+      [
+       "9893f67e4a2090e4",
+       "aaf315648cb8c3cc"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "9a8e6002a3e4b3d5",
+       "f15f14b10a5d1e4e"
+      ],
+      [
+       "a688ec76205a631b",
+       "f303ebf477b4600e"
+      ],
+      [
+       "974633fbdd940223",
+       "2e16f532c083d407"
+      ],
+      [
+       "0aeeed7bcc03e468",
+       "151e6a5dec2ab029"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-gesund-essen-zaehne-fit",
+   "slug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Ein gesundes Frühstück und Pausenbrot",
+     "type": "K-203",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Der Ernährungskreis",
+     "type": "G1-762",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Zähne putzen mit KAI",
+     "type": "G1-752",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "a9d6af89d1704069",
+       "117bd50058af1c87"
+      ],
+      [
+       "d914296b162cf29f",
+       "e6ebf8922bc07eb0"
+      ],
+      [
+       "e0d9e110c561d459",
+       "3627ec11f4ffb0b5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "abc22bbe1e3d7613",
+       "d8ecf8c4dddb6aa7"
+      ],
+      [
+       "e0c2c4a53120ed9f",
+       "3a0258e6f5758de5"
+      ],
+      [
+       "75a4806a8d3e19b1",
+       "9900928676817eb3"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-zeit-tag-jahr-frueher-heute",
+   "slug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Mein Tag: morgens, mittags, abends",
+     "type": "G1-755",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Feste im Jahreslauf",
+     "type": "G1-766",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Meine Zeitleiste: von der Geburt bis heute",
+     "type": "G1-756",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Wahr oder erfunden? Sachbuch und Märchen",
+     "type": "G1-757",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "97f6a9eefa8c5e2b",
+       "75b9935814e88e5f"
+      ],
+      [
+       "0e32823cc871e501",
+       "bf6eb78b26a87e9c"
+      ],
+      [
+       "026d6b956732cb4f",
+       "832688ce1096b8db"
+      ],
+      [
+       "5f9dd62295b88249",
+       "6fd5d9ed04f6cba9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "147f760d69090622",
+       "f5331b5e96f54a95"
+      ],
+      [
+       "fd724a932e5cf877",
+       "e8412c6c449660d9"
+      ],
+      [
+       "f42311d848e9e656",
+       "628238c0c83c8979"
+      ],
+      [
+       "9a5b5e2a918f1cac",
+       "e161adcdd29eeb49"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-fruehling-fruehblueher-samen",
+   "slug": "fruehling-fruehblueher-und-samen-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Frühblüher erkennen",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Die Teile einer Pflanze",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen",
+     "type": "G1-760",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b0fac71814319009",
+       "f994b7b2f2de5e40"
+      ],
+      [
+       "4476fc0120e8f553",
+       "6887f1caf182f638"
+      ],
+      [
+       "5126579b5082b90c",
+       "c004cf12d5a34b87"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e90d3211c8ae3c81",
+       "0fead07a90843ae1"
+      ],
+      [
+       "2607a28452c03476",
+       "7f509b5e11a7628e"
+      ],
+      [
+       "b1055a5c0b830142",
+       "2860622fa1ee89b6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su1-tiere-haustiere-bauernhof",
+   "slug": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Haustiere richtig pflegen",
+     "type": "G1-761",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hund und Katze verstehen",
+     "type": "G1-768",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Was uns die Tiere geben",
+     "type": "G1-751",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "bc67cedd8208e648",
+       "e1e0c8fbf4d34de5"
+      ],
+      [
+       "c9a0544dc6179e63",
+       "806cb27f58094116"
+      ],
+      [
+       "c829b91657af46d5",
+       "35dbd4b59a03d2b8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "dbdc83cf05a419ce",
+       "75efaa0ca167e8c1"
+      ],
+      [
+       "b5f0b4a854cf4f9e",
+       "88bef920c2f9959a"
+      ],
+      [
+       "3d3c87fa271dc225",
+       "c64d5109bb3e6ada"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-familie-wuensche-werbung",
+   "slug": "familie-wuensche-und-werbung-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Was wir brauchen und was wir uns wünschen",
+     "type": "K-212",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Einkaufen mit Taschengeld",
+     "type": "G2-676",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Werbung und Medien in meinem Alltag",
+     "type": "G2-677",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "bd887334b211f8f1",
+       "73304bc5c9c6f0fe"
+      ],
+      [
+       "2d959b1945e02a08",
+       "9934d133acc4b4f4"
+      ],
+      [
+       "a4f6c95273af449a",
+       "b5b49a5257f28a20"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8858432784522975",
+       "69bc9b3dd9b5d280"
+      ],
+      [
+       "4864947a963988e5",
+       "3f1dc56d83c9f5a6"
+      ],
+      [
+       "e63802ecc0d1de61",
+       "3b60fe051d9f053e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-unser-ort-plaene-wege",
+   "slug": "unser-ort-plaene-und-wege-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Von oben gesehen: Pläne lesen und zeichnen",
+     "type": "G2-678",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Unser Wohnort: Stadt oder Land?",
+     "type": "G2-679",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Mit dem Roller durch den Parcours",
+     "type": "G2-681",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "bcc51ea5d4466d8c",
+       "14399fd76a0295e1"
+      ],
+      [
+       "befa6a68310ae54c",
+       "fc9d24cab6a35b7e"
+      ],
+      [
+       "da021f15bc4ff78f",
+       "9114b4a803694443"
+      ],
+      [
+       "53b2e90f25381431",
+       "67dc728368f25dd8"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "ede00b570b9d5471",
+       "5ad4627f5e3d4e70"
+      ],
+      [
+       "17773dda544886da",
+       "605563ca0cc35105"
+      ],
+      [
+       "5e5e347f79e741dc",
+       "7ea466ffde5697b2"
+      ],
+      [
+       "16e6a246860d5c1b",
+       "b89acfba8622c49a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-luft-wind-wetter",
+   "slug": "luft-wind-und-wetter-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Luft ist nicht nichts",
+     "type": "G2-682",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wind ist bewegte Luft",
+     "type": "K-688",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+     "type": "G2-683",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "8d5d24858e6adf3d",
+       "2252ca755bbea6fe"
+      ],
+      [
+       "96c2c3717e075c58",
+       "6c35dd70f9932c4d"
+      ],
+      [
+       "17e12f466c43b4ca",
+       "26e15b8a85ec5844"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "de5d7751eb45a4a7",
+       "0b9ea066b2f9bf71"
+      ],
+      [
+       "1d7d18964e3ef921",
+       "5e52d5240bcabedd"
+      ],
+      [
+       "cebb722cb88b60fa",
+       "2587a09787ab0cba"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-feuer-notruf-berufe",
+   "slug": "feuer-notruf-112-und-berufe-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Feuer: nützlich und gefährlich",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Brandschutz in unserer Schule",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Notruf 112 und erste Hilfe",
+     "type": "G2-686",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Berufe in unserem Ort",
+     "type": "G2-687",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e3204f116f99fc6c",
+       "23ef76b774c19ff0"
+      ],
+      [
+       "7f85419a15938ab9",
+       "bcd82be46b6eab65"
+      ],
+      [
+       "edc7a75ad3fb6387"
+      ],
+      [
+       "d61c2114e005c816",
+       "e6556ef9d0eb38ef"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       123
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "833a19c67ce4dfaf",
+       "16a09ba0a074482e"
+      ],
+      [
+       "face236797d79958",
+       "acf850cf198c1be4"
+      ],
+      [
+       "3fa702553e71f65e"
+      ],
+      [
+       "0a7ee47c056a7618",
+       "78e61e4732a45807"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       123
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-licht-schatten-magnete",
+   "slug": "licht-schatten-und-magnete-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+     "type": "G2-688",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Wie ein Schatten entsteht",
+     "type": "G2-689",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Was zieht der Magnet an?",
+     "type": "G3-585",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "11f0c32298201017",
+       "7fe02eee28cba55a"
+      ],
+      [
+       "84b519e1abcaa2b7",
+       "89bfb9cb714c5dc3"
+      ],
+      [
+       "eba5d3aee86c07a9",
+       "726ae5059ce260bf"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "b9a2a6b13d5ed53b",
+       "d1f5cb573c39a3dc"
+      ],
+      [
+       "936d43524ac0a386",
+       "7859dd94c97c55ac"
+      ],
+      [
+       "5aae9186a94cb1e2",
+       "fa201a796f54837c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-wasser-und-stoffe",
+   "slug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Wasser ist flüssig",
+     "type": "G2-690",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Was löst sich in Wasser?",
+     "type": "G2-691",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Vorsicht: gefährliche Flüssigkeiten",
+     "type": "G2-692",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "57be377b7c2a8480",
+       "2f84ac63526b1106"
+      ],
+      [
+       "435d70d503df444a",
+       "486ac8e49ff4236a"
+      ],
+      [
+       "5fc637d0caaf6f8b",
+       "72739a8e7e382c9b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "8895822487860c21",
+       "1fd43a1ba0dac026"
+      ],
+      [
+       "737412659ea84e2f",
+       "71e2d300ffaa2b34"
+      ],
+      [
+       "54d76706f3b11732",
+       "7c7151f9dc4de0ea"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-umwelt-muell-wasser-energie",
+   "slug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Müll vermeiden und wiederverwenden",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Wasser und Strom sparen",
+     "type": "G2-694",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Unser Schulhof: nutzen und schützen",
+     "type": "G2-695",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b24b61aeab657d60",
+       "49c7d1303bb1ec08"
+      ],
+      [
+       "0d341a02b3a5dad2",
+       "b9ed7633995d74a2"
+      ],
+      [
+       "7be9462bd4523b8b",
+       "7ec89af226c3243b"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "b4fc7681dcfd4e67",
+       "11f81d208f81e1d8"
+      ],
+      [
+       "ad558ea3b3583844",
+       "c06a6502d3354b73"
+      ],
+      [
+       "6135abe6fb76968c",
+       "c66680aac8b171e9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-wiese-und-hecke",
+   "slug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Pflanzen der Wiese bestimmen",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Tiere in Wiese und Hecke",
+     "type": "G2-697",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Wer frisst wen? Nahrungsketten",
+     "type": "G2-698",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "a8282e4530f359bf",
+       "5ad717179f59d5fe"
+      ],
+      [
+       "6d8076d37efb9c3b",
+       "893d515f48b64eab"
+      ],
+      [
+       "3867dc4bb2854c15",
+       "4382f16f3ad8fc80"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "73f3eeb9940a0ef9",
+       "f6e1cc452c119d20"
+      ],
+      [
+       "ec26b7d1912dc042",
+       "c503ca9e26b06177"
+      ],
+      [
+       "2e57e85f1f59d197",
+       "91f97c96566c9cf6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su2-werkzeuge-tuerme-fahrzeuge",
+   "slug": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Werkzeuge sicher benutzen",
+     "type": "G2-699",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ein Turm, der stehen bleibt",
+     "type": "G2-700",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fahrzeuge bauen, die rollen",
+     "type": "G2-701",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Nach Plan bauen: Modellzeichnung und Bauwerke",
+     "type": "G2-702",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "588f5c7b24e9ee1b",
+       "d5dc27d64e0d44f2"
+      ],
+      [
+       "93152788f5b4b23c",
+       "04c35bc4114dc029"
+      ],
+      [
+       "1795719f796af28c",
+       "674a184808f91dc7"
+      ],
+      [
+       "a4546692abed69d6",
+       "5e8f1df65a75cfbd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "8dfb53cd15a68ccb",
+       "6ea3d197cb7c4ab8"
+      ],
+      [
+       "0a721f595ecfccb4",
+       "5c8079339d9254dd"
+      ],
+      [
+       "b98c397c500eef26",
+       "05b14b2c42607b5e"
+      ],
+      [
+       "f63020f40f73fe86",
+       "f821b05cc9192af2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-kinderrechte-mitbestimmung-medien",
+   "slug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kinder haben Rechte",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde",
+     "type": "G3-709",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Feste und Bräuche verschiedener Kulturen",
+     "type": "G3-710",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Medien klug nutzen",
+     "type": "G3-711",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "b982cdc161e1d2c3",
+       "c2abc30853c1b958"
+      ],
+      [
+       "a7e3053c91de0085",
+       "8204d79f0732402c"
+      ],
+      [
+       "de76b31291a64a44",
+       "a84ada71234fb53d"
+      ],
+      [
+       "f20ccee69b77b558",
+       "3b4a4d9441110ebb"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "ebee57d41bec7b10",
+       "4b98cdf78855c923"
+      ],
+      [
+       "b4ff0a265693b44d",
+       "fa2cea04cc2c76ab"
+      ],
+      [
+       "83f1a90f98bad80e",
+       "c330c697113470ee"
+      ],
+      [
+       "21b39cdd63375df4",
+       "f92cfdd02598eb6a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-der-wald",
+   "slug": "der-wald-sachunterricht-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Die Stockwerke des Waldes",
+     "type": "G3-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Nahrungsnetz im Wald und der Mensch",
+     "type": "G3-713",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Lebensräume vergleichen: Wald, Wiese und Teich",
+     "type": "G3-714",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "dd69be52408a6493",
+       "92f46d4d70ee5c20"
+      ],
+      [
+       "2dfd8209e89f36d4",
+       "3c763e0a609bb7ea"
+      ],
+      [
+       "f6dea19ca8be08df",
+       "a51c32f796a20048"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "089970ce6a1804eb",
+       "0d4e4f45d7b43313"
+      ],
+      [
+       "0e77228fcf9e05a9",
+       "8d44a769e64e69f8"
+      ],
+      [
+       "b5a811b49fbd833e",
+       "a207afe3b8328349"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-vom-korn-zum-brot",
+   "slug": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Getreidearten erkennen",
+     "type": "G3-715",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Vom Korn zum Brot",
+     "type": "G3-716",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Die Kartoffel: Anbau und Verwendung",
+     "type": "G3-717",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Woher unsere Lebensmittel kommen",
+     "type": "G3-718",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "7ac59a19180fb221",
+       "a9d2fc09d730845b"
+      ],
+      [
+       "c53284e6cc8acb75",
+       "03cf72333ff5ede7"
+      ],
+      [
+       "ca2a529e1a7cb9ae",
+       "4ed99ac78564d5fa"
+      ],
+      [
+       "6192face9481120a",
+       "e42ecc6c0949b58d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "792e98438ec18f96",
+       "9c9779182f83f5b3"
+      ],
+      [
+       "0e2517bc4c4c8029",
+       "2388b7014f6739b0"
+      ],
+      [
+       "05e4f54fcdffb39d",
+       "cadd205ccb538715"
+      ],
+      [
+       "d5041f81c1bac60e",
+       "083088bf65816955"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-wasser-fest-fluessig-gasfoermig",
+   "slug": "wasser-fest-fluessig-gasfoermig-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Eis, Wasser, Wasserdampf",
+     "type": "G3-719",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Der Wasserkreislauf und das Wetter",
+     "type": "G3-720",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Wasser ist kostbar: schützen und sparen",
+     "type": "G3-721",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6582d39439b1c67d",
+       "d1383f74e11494b8"
+      ],
+      [
+       "adbc5809310b4615",
+       "05784fb309f3d0bb"
+      ],
+      [
+       "2dc40568f232d7a0",
+       "e9c37305589062b4"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "3e82e123d6ee3e7f",
+       "dcf98422d1536620"
+      ],
+      [
+       "fd2780afa5db28d2",
+       "72ba0562d8b875dc"
+      ],
+      [
+       "66289d18678c4696",
+       "7d6e5ac707fd5431"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-magnete-und-strom",
+   "slug": "magnete-und-elektrischer-strom-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Magnete: Pole und Kraft",
+     "type": "G3-722",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Ein Stromkreis: Leiter und Nichtleiter",
+     "type": "G3-723",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sicher mit Strom umgehen",
+     "type": "G3-724",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Strom erzeugen und Energie sparen",
+     "type": "G3-725",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "fd06d3719bbd6d66",
+       "90546aa53136ccbf"
+      ],
+      [
+       "3a8e71da13bc8de5",
+       "825ccb15b3d31db4"
+      ],
+      [
+       "01a9c68a97a525a2",
+       "76edae9ae9af3f66"
+      ],
+      [
+       "bffeee22752d5f83",
+       "3ec7de271fa513d0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "da48ab14102378b8",
+       "d7afa6a051deae1f"
+      ],
+      [
+       "3ce130bf752f06b8",
+       "93d750a8c29457a3"
+      ],
+      [
+       "54c0a5b396a5823b",
+       "688e6f620d7171d5"
+      ],
+      [
+       "7373d0616496febc",
+       "f3d66ca302108b0a"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-gesund-bleiben",
+   "slug": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Das Auge",
+     "type": "G3-726",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Den Körper schützen: Lärm, Sonne, Drogen",
+     "type": "G3-727",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Erste Hilfe bei kleinen Verletzungen",
+     "type": "G2-686",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Mein Körper gehört mir: Gefühle und Grenzen",
+     "type": "G3-728",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "059fc3c26cfdd274",
+       "822fe1486577a8d3"
+      ],
+      [
+       "0b4d147cba4965c4",
+       "682c51f8adb76e07"
+      ],
+      [
+       "b8f48187acfbf0b8",
+       "f24b61efc99fb17e"
+      ],
+      [
+       "91ac34adcbc72091",
+       "e9f7dea60a314475"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "c9c84213ce15c5d7",
+       "3dc967ee99f5532b"
+      ],
+      [
+       "58a4238bc6b734f7",
+       "ff276903996ffcb6"
+      ],
+      [
+       "e682a0e7522dfe30",
+       "072aa228c8a08716"
+      ],
+      [
+       "82cde743b1f5be92",
+       "f824a114f4cb3231"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-orientierung",
+   "slug": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Vom Modell zur Karte: Legende und Maßstab",
+     "type": "G3-729",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Unser Ort im Landkreis, Land und in Europa",
+     "type": "G3-730",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Das verkehrssichere Fahrrad",
+     "type": "G3-731",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Gefahren im Verkehr vorausdenken",
+     "type": "G3-732",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "c391b8669eeee71b",
+       "3423bf284119e62a"
+      ],
+      [
+       "ad8aca4ca19f58b1",
+       "26c41fce6380181c"
+      ],
+      [
+       "dc5faa48c52acbee",
+       "dfe2de292ab13727"
+      ],
+      [
+       "e06ea4ed78835f52",
+       "fef6266fa5ba7398"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "1548b94124f19370",
+       "9dcfb0c299fe995b"
+      ],
+      [
+       "4fdfe8d7ff4c0295",
+       "d195baf3151ee0e3"
+      ],
+      [
+       "668e18ae8a39d11e",
+       "6b62f4fb6199e773"
+      ],
+      [
+       "b999a2daffba8bf4",
+       "d8307ea2dec778f5"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "su3-frueher-und-heute",
+   "slug": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
+     "type": "G3-733",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Leben in der Steinzeit",
+     "type": "G3-734",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Spuren der Vergangenheit in unserem Ort",
+     "type": "G3-735",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Erfindungen verändern den Alltag",
+     "type": "G3-736",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "08b007cd0f3883af",
+       "83ed678daaddc0a9"
+      ],
+      [
+       "231a780cbf8dcf5e",
+       "9faf0d47c2613aae"
+      ],
+      [
+       "2a25024fa1edd3ac",
+       "2f4fe400fd97ee8a"
+      ],
+      [
+       "e37129f4a2315be4",
+       "97a4afa062e6583c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "477fe1debdcc1b2c",
+       "55ae0e740aa06835"
+      ],
+      [
+       "21d6a8b7ae52ca55",
+       "777e408679de4b72"
+      ],
+      [
+       "5a358ec6b3eb38e1",
+       "9ac3671a3c39f318"
+      ],
+      [
+       "da8881bdf582d40d",
+       "e0358237eef2381e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

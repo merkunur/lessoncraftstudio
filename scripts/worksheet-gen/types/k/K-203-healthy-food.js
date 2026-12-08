@@ -6,3 +6,7 @@ module.exports = makeScienceCategorySort({
   data: require('../../data/science/healthy-vs-unhealthy-food.json'),
   i18n: { en: { title: 'Healthy and Not-Healthy Foods', instruction: 'Draw a line from each picture to the group it belongs to.' } },
 });
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-203'));

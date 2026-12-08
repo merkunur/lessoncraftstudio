@@ -47,7 +47,8 @@ const before = fs.existsSync(OUT) ? readJson(OUT) : null;
 
 const BUILD_ORDER = ['end', 'middle', 'beginning'];
 const GRADES = ['K', '1', '2', '3'];
-const SUBJECTS = ['math', 'literacy'];
+// (2026-12-08) Sachunterricht: German only (a language without a Sachunterricht plan drafts nothing for it)
+const SUBJECTS = ['math', 'literacy', 'sachunterricht'];
 const MIDDLE_MIN = 6;
 const BEGIN_MAX = 8;
 const UNIT_END = 3;                                   // class days at the end of each unit (position.js)
@@ -65,12 +66,15 @@ const ENTRY_BY_LOC = {
     // (the number line to 10, K-021, is not in it: its level-1 pool of ten numbers is used up by the unit check)
     math: ['1:sort-three-groups', 'K:count-how-many'],
     literacy: ['K:count-syllables', 'K:beginning-sounds', '1:letter-sound-intro#m-und-a'],
+    // (2026-12-08) what a child brings from the Kita and the way to school: the rules of a group, crossing the street at
+    // the zebra crossing and the green light, the parts of a tree, the animals before winter, what is ripe in autumn
+    sachunterricht: ['K:class-rules', 'K:road-safety#zebrastreifen-und-luecken', '1:tree-parts', 'K:fruit-vegetable', 'K:seasons'],
   },
 };
 const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_BY_LOC.en;
 const SLUGS = {
   en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
-  de: { grade: { 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch' }, of: (g, s) => 'lernstand-' + s + '-' + g },
+  de: { grade: { 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch', sachunterricht: 'sachunterricht' }, of: (g, s) => 'lernstand-' + s + '-' + g },
 };
 const SL = SLUGS[loc] || SLUGS.en;
 const SLUG_GRADE = SL.grade;

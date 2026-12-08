@@ -234,7 +234,9 @@ function yearFails(loc, L, fail) {
   const ui = L.ui;
   for (const k of ['yearHonest', 'tpYearHonest']) if (!NOT_STANDARDIZED[loc].test(ui[k] || '')) fail('T15', w0 + ': ui.' + k + ' does not say that the check is not a standardized test');
   // the Kindergarten entry check: what a child already knows, not what was taught (its teacher page and its page)
-  for (const k of ['tpYearHow_entry', 'yearLeadEntry_math', 'yearLeadEntry_literacy']) if (!(ENTRY_WORDS[loc] || ENTRY_WORDS.en).every((re) => re.test(ui[k] || ''))) fail('T15', w0 + ': ui.' + k + ' does not say that the entry check is about what a child already knows, not what was taught');
+  // (2026-12-08) and the entry lead of every other subject the language has checks of the year of (German: Sachunterricht)
+  const entryKeys = ['tpYearHow_entry', 'yearLeadEntry_math', 'yearLeadEntry_literacy'].concat([...new Set((L.year || []).map((q) => q.subject))].filter((s) => s !== 'math' && s !== 'literacy' && s !== 'theme').map((s) => 'yearLeadEntry_' + s));
+  for (const k of entryKeys) if (!(ENTRY_WORDS[loc] || ENTRY_WORDS.en).every((re) => re.test(ui[k] || ''))) fail('T15', w0 + ': ui.' + k + ' does not say that the entry check is about what a child already knows, not what was taught');
   // every box print of every committed unit check, from a list made of THESE unit checks
   const unitPrints = new Map();
   if (!L.unitTasks) fail('T14', w0 + ': no scripts/assessments/year/unit-tasks.' + loc + '.json (assemble.js --unit-tasks)');
@@ -324,7 +326,7 @@ function yearFails(loc, L, fail) {
   // the page of each grade and subject: its title and its description (what a search engine shows)
   for (const [gs, slug] of slugOf) {
     const [g, s] = gs.split('-');
-    const title = fillS(ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
+    const title = fillS(ui['yearPageMetaTitle_' + s] || ui.yearPageMetaTitle, { grade: ui['yearGrade_' + g], subject: ui['yearSubject_' + s] }), desc = ui['yearMeta_' + g + '_' + s] || '';
     if (/\{\w+\}/.test(title) || title.length > 65) fail('T15', w0 + ' page ' + slug + ': the title "' + title + '" is longer than 65 characters or has an unfilled name');
     if (desc.length < 120 || desc.length > 160) fail('T15', w0 + ' page ' + slug + ': the description has ' + desc.length + ' characters (120 to 160)');
     if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) fail('T15', w0 + ' page ' + slug + ': not a plain slug');
@@ -495,6 +497,8 @@ const POISONS = [
   ['a Grade 1 beginning part from a Grade 1 unit', 'T11', (d) => { const c = d.en.year.find((x) => x.time === 'beginning' && x.grade === '1'); const e = d.en.year.find((x) => x.time === 'end' && x.grade === '1' && x.subject === c.subject); const q = e.parts[0]; Object.assign(c.parts[0], { unit: q.unit, unitSlug: q.unitSlug, lesson: q.lesson, key: q.key, title: q.title }); const slot = d.en.blueprint.checks.find((x) => x.id === c.id).parts[c.parts[0].slot - 1]; slot.unit = q.unit; slot.lesson = q.key; }],
   ['a page title longer than 65 characters', 'T15', (d) => { d.en.ui.yearPageMetaTitle += ' for Teachers'; }],
   ['a page description of 119 characters', 'T15', (d) => { d.en.ui.yearMeta_K_math = 'x'.repeat(119); }],
+  ['a subject title of its own longer than 65 characters', 'T15', (d) => { d.en.ui.yearPageMetaTitle_math = 'Lernstand {subject} {grade}: ' + 'x'.repeat(50); }],
+  ['a German Sachunterricht entry lead that does not say it checks what a child already knows', 'T15', (d) => { d.de.ui.yearLeadEntry_sachunterricht = 'Eine Lernkontrolle zum Schulanfang: Regeln, Straße, Herbst.'; }],
   ['an entry check that does not say it checks what a child already knows', 'T15', (d) => { d.en.ui.tpYearHow_entry = 'Give this check when school starts.'; }],
   ['the honest sentence of the checks of the year taken out', 'T15', (d) => { d.en.ui.yearHonest = 'Each one is a classroom check of our units\u2019 lessons.'; }],
   // (Stage C-3) the placement checks

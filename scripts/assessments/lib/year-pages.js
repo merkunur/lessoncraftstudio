@@ -41,7 +41,7 @@ function yearHtml(c, h) {
     + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpYearGridLead) + '</p><table class="grid"><thead>' + head + '</thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
     + '</body></html>';
 }
-const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^(?:g|de|sv)(\d)-/.exec(unitId) || [])[1] || '');
+const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^(?:g|de|sv|su)(\d)-/.exec(unitId) || [])[1] || '');
 const YEAR_CSS = `
 .next td.url { font-size: 8.5pt; color: #46625b; word-break: break-all; width: 52mm; }
 .next td:nth-child(2) { width: 50mm; }

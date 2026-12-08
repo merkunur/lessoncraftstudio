@@ -8,3 +8,7 @@ module.exports = germanize(makeG3Type({
   difficulty: {"1":{"n":6},"2":{"n":12,"sort":true},"3":{"n":12,"frame":true}},
   i18n: { en: { title: "What Do Magnets Pull?", instruction: "Predict and test each object. Then sort the objects into “pulled” and “not pulled.”" } },
 }), 'su-de-2-german.js');
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('G3-585'));

@@ -1879,6 +1879,883 @@
      "61f41d012f278fa2"
     ]
    ]
+  },
+  "su1-wir-sind-eine-klasse": {
+   "of": "b6034f5ac8f3610c",
+   "A": [
+    [
+     "eca85e0197a98c7b",
+     "c1c688c2772ea8b5"
+    ],
+    [
+     "b49f8352244402a1",
+     "965156e74cb82df4"
+    ],
+    [
+     "68ea1e9abac222b1",
+     "cc9f69ab54aefb78"
+    ],
+    [
+     "cefae388e969388a",
+     "aff5cc343296de26"
+    ]
+   ],
+   "B": [
+    [
+     "73be1a56b2e82af3",
+     "3a38e92d358638f8"
+    ],
+    [
+     "81d8d611bcc0002c",
+     "81581f6ed871b99e"
+    ],
+    [
+     "9af2d2f55f6c1949",
+     "ec9e1438fdc0b40e"
+    ],
+    [
+     "f7688dbac152580b",
+     "cb9f55204205be3c"
+    ]
+   ]
+  },
+  "su1-sicher-auf-dem-schulweg": {
+   "of": "6ec647bb8ab352d6",
+   "A": [
+    [
+     "bf3c056d4e553f6f",
+     "950a3aa311f82f61"
+    ],
+    [
+     "bdcc218ea4e53cf3",
+     "d6ac387e777e59a8"
+    ],
+    [
+     "a96a4f21c3a1b29a",
+     "a0c6fd46ed65dbdf"
+    ]
+   ],
+   "B": [
+    [
+     "ba773953345cf695",
+     "62b51fc910efe49d"
+    ],
+    [
+     "bc8ac326ca5d005f",
+     "b53e1bf655d2c4dc"
+    ],
+    [
+     "e5db6866c2016723",
+     "7a96388cd2ce613f"
+    ]
+   ]
+  },
+  "su1-herbst-baeume-blaetter-fruechte": {
+   "of": "efee81985ee88dda",
+   "A": [
+    [
+     "55a05c36c014123d",
+     "bd72a10446bf5123"
+    ],
+    [
+     "18fc13d1a24fd9e8",
+     "7b1a223bc9f4eacf"
+    ],
+    [
+     "f412742eb952e053",
+     "f6f99eb0bc964e81"
+    ],
+    [
+     "7325da919a7d0a9b",
+     "f8f9d4e4d9e5b848"
+    ]
+   ],
+   "B": [
+    [
+     "3ce0a4ec0b430fd4",
+     "e1291d4cc0767bef"
+    ],
+    [
+     "73e6ec89c59c06c6",
+     "9e20d5e9fe765bac"
+    ],
+    [
+     "a792a6d661822e5d",
+     "af2b62b5bb68e096"
+    ],
+    [
+     "eb26b608d9e87d99",
+     "2744525ca2591cf7"
+    ]
+   ]
+  },
+  "su1-koerper-und-sinne": {
+   "of": "ccd0117f0409daf7",
+   "A": [
+    [
+     "f69762bbdc871bdb",
+     "08989fcc80a30f96"
+    ],
+    [
+     "5c33ab703d3b5afb",
+     "6f395830dd9a3d01"
+    ],
+    [
+     "15141f5ad800cd3a",
+     "5df045790e7cf51a"
+    ],
+    [
+     "559db918c1162348",
+     "1bcbb2b47fc83fdd"
+    ]
+   ],
+   "B": [
+    [
+     "af32b42b3e3a1620",
+     "1e2c5076a8553ee6"
+    ],
+    [
+     "7bb547d1c4e1dbc6",
+     "d1f83593b8d5951c"
+    ],
+    [
+     "6f74d50645c1ec80",
+     "3f28a79ad39fa6af"
+    ],
+    [
+     "29c930d2b002f22d",
+     "3ac4a77fca9a0d8e"
+    ]
+   ]
+  },
+  "su1-gesund-essen-zaehne-fit": {
+   "of": "07613a06ef4fdec3",
+   "A": [
+    [
+     "62510aa5485a76f8",
+     "979f3c1ab17db3a4"
+    ],
+    [
+     "61a3822197e4aa39",
+     "cc42b37a14fafbbc"
+    ],
+    [
+     "900da0d86647beaf",
+     "422ddc96dbf2c572"
+    ]
+   ],
+   "B": [
+    [
+     "1f2169dd8108ab9a",
+     "c86bb938306ca561"
+    ],
+    [
+     "5d7656899646a322",
+     "79e37f0be364af0d"
+    ],
+    [
+     "c01cbf629af470d2",
+     "c2cd542c9a71940e"
+    ]
+   ]
+  },
+  "su1-zeit-tag-jahr-frueher-heute": {
+   "of": "1f99ae4d69f9b679",
+   "A": [
+    [
+     "d7247ab75e10dc74",
+     "571ce3f732e078a0"
+    ],
+    [
+     "58377e19dc7f4dfc",
+     "b3ccc0ab48b962ca"
+    ],
+    [
+     "6e2134294a30e064",
+     "889e27226514740d"
+    ],
+    [
+     "f027a62abfc5caa7",
+     "17f4f43fee653b14"
+    ]
+   ],
+   "B": [
+    [
+     "8a97fbb4ced66a0b",
+     "f7337deff5d2e827"
+    ],
+    [
+     "fc71256b611b4f0e",
+     "149474782e40ca76"
+    ],
+    [
+     "f77bbda75752800f",
+     "5e241bfd288f77e7"
+    ],
+    [
+     "1d49c8f6379e3384",
+     "7d6212d87d174e54"
+    ]
+   ]
+  },
+  "su1-fruehling-fruehblueher-samen": {
+   "of": "c26aa8fa8dc6c833",
+   "A": [
+    [
+     "eaf58f11cbd849a3",
+     "de47ccd7eb50bcff"
+    ],
+    [
+     "226f9fe1fc1bc7c0",
+     "8db01602280f643a"
+    ],
+    [
+     "7d28924d3c1fda40",
+     "76c5cc796a0274b9"
+    ]
+   ],
+   "B": [
+    [
+     "45ca1660e079e80c",
+     "15c07ab0670cc2e8"
+    ],
+    [
+     "ce31501e7e22685e",
+     "8d5c9537f16356f4"
+    ],
+    [
+     "7ec3654d45f86d41",
+     "8e0a8eec7bf5fcdf"
+    ]
+   ]
+  },
+  "su1-tiere-haustiere-bauernhof": {
+   "of": "4a96d0cf53c75041",
+   "A": [
+    [
+     "b328e621e5bc9d34",
+     "cf98a5e46946b195"
+    ],
+    [
+     "fbb2ea360672be42",
+     "0683c7ec49238316"
+    ],
+    [
+     "c1720f6923eef8a2",
+     "e0ca92cd7018ab8d"
+    ]
+   ],
+   "B": [
+    [
+     "866a15c63c5738f0",
+     "9c8ecc60ec5b6b79"
+    ],
+    [
+     "1e9572622d1fd6ef",
+     "4676693b8a277696"
+    ],
+    [
+     "a9398263fe5afc78",
+     "7bb0f80fdfe044b9"
+    ]
+   ]
+  },
+  "su2-familie-wuensche-werbung": {
+   "of": "3ac85922e0cb195b",
+   "A": [
+    [
+     "b6a115d1fb35d556",
+     "01f9fdccb99c1455"
+    ],
+    [
+     "8b7f7ebccf308830",
+     "049194a23b6ae6ad"
+    ],
+    [
+     "f3d64c11e4b7fccb",
+     "4139847aec50d5e8"
+    ]
+   ],
+   "B": [
+    [
+     "683d4043cca31a7f",
+     "387c5fc3e986d63d"
+    ],
+    [
+     "cf45fe5ca5c62d49",
+     "128c19a2f41c72bd"
+    ],
+    [
+     "a811c2cc07bf1cd5",
+     "a165f73b0835af5b"
+    ]
+   ]
+  },
+  "su2-unser-ort-plaene-wege": {
+   "of": "36f2fbeb6d295cbd",
+   "A": [
+    [
+     "3f429585631d4c4c",
+     "e8fff27f5933757f"
+    ],
+    [
+     "42f320acb4fd9b4a",
+     "25afd830c1d64571"
+    ],
+    [
+     "d05d6ffe204dc6f4",
+     "1643f6c4e11c0f28"
+    ],
+    [
+     "21ff567a324c7d49",
+     "b13dda95d66032d5"
+    ]
+   ],
+   "B": [
+    [
+     "266bd803df7f315a",
+     "15e33ca2e43da020"
+    ],
+    [
+     "3e6c9d2ece64fe28",
+     "4f0546a33ca11ee3"
+    ],
+    [
+     "bee0e8f114edbca3",
+     "5cf8c3bd2c8bb7b7"
+    ],
+    [
+     "4e010ee8d97866a5",
+     "c0e2d4e278d3ae08"
+    ]
+   ]
+  },
+  "su2-luft-wind-wetter": {
+   "of": "416b95895aad4877",
+   "A": [
+    [
+     "7b869cda8435f187",
+     "4a898cd7e6b73484"
+    ],
+    [
+     "b50cca6fb3d4fd8a",
+     "6ad5a4324eaff36c"
+    ],
+    [
+     "904eb957f48121c2",
+     "7b120a1717633b5a"
+    ]
+   ],
+   "B": [
+    [
+     "ddb52c74d7a2c85f",
+     "47eec7938ea2981d"
+    ],
+    [
+     "6ac8dcac378c3304",
+     "7fb7dd6dc8bf2b4c"
+    ],
+    [
+     "51b00d75dffa16d2",
+     "f070df077be62e65"
+    ]
+   ]
+  },
+  "su2-feuer-notruf-berufe": {
+   "of": "95f57be1d41a17e6",
+   "A": [
+    [
+     "0ca68ecff7e52834",
+     "cc6cb929674d1c12"
+    ],
+    [
+     "86ac5fdeb14b0c84",
+     "e04dad2afef6431e"
+    ],
+    [
+     "805ad3641ef0264c"
+    ],
+    [
+     "397cd6512df0f0f8",
+     "26d90c59e2e77f86"
+    ]
+   ],
+   "B": [
+    [
+     "6d7d74eb9fea248e",
+     "b1514ed2edb1467a"
+    ],
+    [
+     "89071f9a43159159",
+     "acbcbb626531e2c6"
+    ],
+    [
+     "b510539138599f31"
+    ],
+    [
+     "48676c9d970f45a7",
+     "9b5c69e1da096f3d"
+    ]
+   ]
+  },
+  "su2-licht-schatten-magnete": {
+   "of": "53b8a72ddd8b97b4",
+   "A": [
+    [
+     "12404d9cecdbb241",
+     "11da53903d540f25"
+    ],
+    [
+     "68741c5888a4c8f2",
+     "3e04e693571d1b5b"
+    ],
+    [
+     "d193895990af5812",
+     "181185b930fc6026"
+    ]
+   ],
+   "B": [
+    [
+     "87b4baf66c3bcbe5",
+     "460f7ca6343ea7b8"
+    ],
+    [
+     "475e47c36298c96d",
+     "3900bfae2c6f0b8b"
+    ],
+    [
+     "103576cfe78f3ce2",
+     "5a332534ec624be8"
+    ]
+   ]
+  },
+  "su2-wasser-und-stoffe": {
+   "of": "6f4cf9c7afbc8ba3",
+   "A": [
+    [
+     "86c1c5c9dfb06f3a",
+     "50154f81aabccf7e"
+    ],
+    [
+     "d9dd13e3a6bd1d22",
+     "371877f6bab0ce50"
+    ],
+    [
+     "283aba5a47643e66",
+     "807ab25ad0fdf596"
+    ]
+   ],
+   "B": [
+    [
+     "d2bbca28fed297a1",
+     "23c2106228547b4a"
+    ],
+    [
+     "33e8a28a974b1d9d",
+     "fdf57e6ec0465218"
+    ],
+    [
+     "0e31bd2b1e57ce00",
+     "d2f02fcb2067731c"
+    ]
+   ]
+  },
+  "su2-umwelt-muell-wasser-energie": {
+   "of": "bd9bb94525aeb22a",
+   "A": [
+    [
+     "bf288743568b82f3",
+     "6d2e08fc023c1509"
+    ],
+    [
+     "2a273349e142b16a",
+     "9c1b79a90799422d"
+    ],
+    [
+     "7b03a43e1c4a5753",
+     "158f81f633c10010"
+    ]
+   ],
+   "B": [
+    [
+     "8b6d907d84cd4957",
+     "144ae00e527075a7"
+    ],
+    [
+     "10e9dda880eea2ee",
+     "ab75624b12142348"
+    ],
+    [
+     "eb887de22a860c13",
+     "3d445c9ce5f553c6"
+    ]
+   ]
+  },
+  "su2-wiese-und-hecke": {
+   "of": "039ab3882afcfcae",
+   "A": [
+    [
+     "41a29278903e86ca",
+     "4ba2d95b02bd2ae8"
+    ],
+    [
+     "b2f6b8c8fdc5f097",
+     "c0d8814ebc73e4e8"
+    ],
+    [
+     "0de70d6862dc913f",
+     "5c70e29d9d32b016"
+    ]
+   ],
+   "B": [
+    [
+     "2ce2bb68099a4d30",
+     "12d430b210b4773b"
+    ],
+    [
+     "543548f9012f46f6",
+     "484c24553da1d439"
+    ],
+    [
+     "28d0f67a90b5a1a2",
+     "5d78123280221953"
+    ]
+   ]
+  },
+  "su2-werkzeuge-tuerme-fahrzeuge": {
+   "of": "f617c15d5cadc58a",
+   "A": [
+    [
+     "28ff502f2bb9a3e6",
+     "45d8aa712e50bcee"
+    ],
+    [
+     "97047595e1b6f7ec",
+     "a60c60a60e6c3739"
+    ],
+    [
+     "8119c843e6b7aa1c",
+     "db63beb72afd743f"
+    ],
+    [
+     "1a9229c49dd77665",
+     "84d25686802f29c7"
+    ]
+   ],
+   "B": [
+    [
+     "4c16730137d80978",
+     "e5c5037d78d76800"
+    ],
+    [
+     "db0bcea4f5bae03e",
+     "a3bf5c2379147d0b"
+    ],
+    [
+     "91d467195f94a0b3",
+     "00a336d93b714209"
+    ],
+    [
+     "3270a7b1b09348ab",
+     "0a3d2ec209d5a021"
+    ]
+   ]
+  },
+  "su3-kinderrechte-mitbestimmung-medien": {
+   "of": "a06721a5469365e4",
+   "A": [
+    [
+     "3aa887d59af8d470",
+     "3de1f20f08ef82b9"
+    ],
+    [
+     "f1c52de7b79207e3",
+     "b943bda9fef5769e"
+    ],
+    [
+     "4e11de0c2f48d7ef",
+     "e81cc0c81573863f"
+    ],
+    [
+     "aeafd84098b1a368",
+     "618c11a2487df68f"
+    ]
+   ],
+   "B": [
+    [
+     "eba8d157d35ba846",
+     "b798de5435546759"
+    ],
+    [
+     "410167792e04f062",
+     "c2d96f82192a2989"
+    ],
+    [
+     "5d4ede19e0e29a27",
+     "7bdb938b2a82a0c9"
+    ],
+    [
+     "8ff948b185f53970",
+     "99e31f0a5978a50a"
+    ]
+   ]
+  },
+  "su3-der-wald": {
+   "of": "d5863598c9198209",
+   "A": [
+    [
+     "cde92a9e2da5891f",
+     "80e156b8eb7bc4ad"
+    ],
+    [
+     "9d5d3ea9f35df57d",
+     "8fc6bcd4d62ff913"
+    ],
+    [
+     "dcac5cb32ae0c1be",
+     "a9e33826ac0b1a2a"
+    ]
+   ],
+   "B": [
+    [
+     "624331bdb60fe8c0",
+     "26a4a06bcbea91fb"
+    ],
+    [
+     "809acc11e0d2d88b",
+     "4c577f999b72e23d"
+    ],
+    [
+     "9a7cd2c962ec2567",
+     "8c4d2d6e215cc0a6"
+    ]
+   ]
+  },
+  "su3-vom-korn-zum-brot": {
+   "of": "a114438e7a312286",
+   "A": [
+    [
+     "f1c6050506efb8af",
+     "daff0aa8180b0b12"
+    ],
+    [
+     "082a701c2bf9389d",
+     "8b366edd75f6146e"
+    ],
+    [
+     "38956aa9561d96e2",
+     "6442ee168a3adc53"
+    ],
+    [
+     "5118fc68b3b70359",
+     "6f919c11cabbb844"
+    ]
+   ],
+   "B": [
+    [
+     "f80f50adc0bc4741",
+     "6038e9fdf87d4c46"
+    ],
+    [
+     "61ec1ec568756a03",
+     "7ea95a8b16ae0f8a"
+    ],
+    [
+     "acd59dec550fd08c",
+     "5bc81b37556f66d3"
+    ],
+    [
+     "57934820cb7accf0",
+     "a74a3c47269c5e5a"
+    ]
+   ]
+  },
+  "su3-wasser-fest-fluessig-gasfoermig": {
+   "of": "e605c6a2adedbb5e",
+   "A": [
+    [
+     "f622000df7341411",
+     "5a31fcd902cd3898"
+    ],
+    [
+     "2d6c47f6fbaa9635",
+     "22470a7f6ae362db"
+    ],
+    [
+     "184ea66f3a97a572",
+     "f85561b178a0ce77"
+    ]
+   ],
+   "B": [
+    [
+     "4c0f56fc96a06aef",
+     "3f088d983b34c7c3"
+    ],
+    [
+     "85c584ab7c4b1847",
+     "45ce2f055a8000b4"
+    ],
+    [
+     "c896f5eaffda5ce5",
+     "1e2b2f2050dae8b3"
+    ]
+   ]
+  },
+  "su3-magnete-und-strom": {
+   "of": "a4a884d5d1ec74ff",
+   "A": [
+    [
+     "5e82f576f3213ab8",
+     "51cc7dc291326456"
+    ],
+    [
+     "7188725160fd8bac",
+     "784cb2127d61fe13"
+    ],
+    [
+     "7cb03d17555c0e02",
+     "1a08711b4f10467f"
+    ],
+    [
+     "d8ef597ac7e1bb14",
+     "05fb5a661a2b79de"
+    ]
+   ],
+   "B": [
+    [
+     "18ce9c2a4db6e739",
+     "5fa265af266144f2"
+    ],
+    [
+     "6923a6b789a9bc37",
+     "ed7cf9a0cdad6fdf"
+    ],
+    [
+     "8480677938aa34ce",
+     "b9e569f5599874db"
+    ],
+    [
+     "bd9d81d4b85cc9d8",
+     "5bd737dadef6a6ab"
+    ]
+   ]
+  },
+  "su3-gesund-bleiben": {
+   "of": "bf6c8f2e91b6b25f",
+   "A": [
+    [
+     "9158f52a61e2b64c",
+     "e2d2323eed837a9f"
+    ],
+    [
+     "d55a0ff8008428fa",
+     "1681516b214ad0e1"
+    ],
+    [
+     "cb96002b758ad90b",
+     "f34131885fd21e79"
+    ],
+    [
+     "2e892a6080beb935",
+     "7d39b33a1b204ef0"
+    ]
+   ],
+   "B": [
+    [
+     "1b1c57a55cdff80f",
+     "6b91f5691fb28843"
+    ],
+    [
+     "96267659356fd162",
+     "9d28ebb5ced9e720"
+    ],
+    [
+     "7e26293c894c4a8c",
+     "130dd676aed2d6d4"
+    ],
+    [
+     "f6d77aeb8525d3cc",
+     "fd60aadbe5028fa3"
+    ]
+   ]
+  },
+  "su3-orientierung": {
+   "of": "b0fbe63d17385634",
+   "A": [
+    [
+     "cf6226299c793494",
+     "d98f9f99c134f47b"
+    ],
+    [
+     "faa0cc9288ea96c4",
+     "cadddb083a01735d"
+    ],
+    [
+     "28817773cb043353",
+     "1c357faafe643fee"
+    ],
+    [
+     "879ccc995e583cf3",
+     "25f0bb931c0543f2"
+    ]
+   ],
+   "B": [
+    [
+     "287ffd54280ce35c",
+     "32ac77443511588f"
+    ],
+    [
+     "f011349bec36f9a8",
+     "d25eeaf39ecf40ff"
+    ],
+    [
+     "8e884bbadd678b53",
+     "83cd6d06cda17fb9"
+    ],
+    [
+     "f29877b81e179e63",
+     "271c05d5ea10b4d1"
+    ]
+   ]
+  },
+  "su3-frueher-und-heute": {
+   "of": "fe315674a17d55e8",
+   "A": [
+    [
+     "d10afd270f2ad5ad",
+     "1d2b157eb972e487"
+    ],
+    [
+     "b1e027fa240be35c",
+     "b907d9089c16e6b0"
+    ],
+    [
+     "09b9c3d5c8a906c6",
+     "76413c3a96805d4f"
+    ],
+    [
+     "bc5d63544119a555",
+     "2394ec7f008c62da"
+    ]
+   ],
+   "B": [
+    [
+     "e8e4300744e29d73",
+     "83598a5fd28b4b14"
+    ],
+    [
+     "e495d2ae1c3db598",
+     "91b5462894674254"
+    ],
+    [
+     "ff6df81abf915052",
+     "b12ccf7e591e3608"
+    ],
+    [
+     "1484a50f71505089",
+     "25cf065c1f95ef8a"
+    ]
+   ]
   }
  }
 }

@@ -8,3 +8,7 @@ module.exports = germanize(makeSkType({
   difficulty: {"1":{"books":2},"2":{"books":3,"mine":true},"3":{"books":3,"mine":true,"write":true,"newq":true}},
   i18n: { en: { title: "Our Class Vote", instruction: "Vote for one book: circle it. Count the votes with your teacher and color one box for each vote. Did your book win?" } },
 }));
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-726'));

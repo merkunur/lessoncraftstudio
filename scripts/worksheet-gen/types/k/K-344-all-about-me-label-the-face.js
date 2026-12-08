@@ -46,3 +46,7 @@ module.exports = {
   },
   i18n: { en: { title: "This Is Me: Label the Face", instruction: "Copy each word from the bank onto the line that points to that part of the face. Then draw your own face." } },
 };
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-344'));

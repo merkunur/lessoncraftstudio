@@ -8,3 +8,7 @@ module.exports = germanize(makeDkKinderType({
   difficulty: {"1":{"days":3},"2":{"days":5,"draw":true},"3":{"days":5,"draw":true,"extremes":true}},
   i18n: { en: { title: "Wind Watch", instruction: "Each day, circle the streamer that looks like our streamer. Then draw a flag or a tree in that wind." } },
 }), 'su-de-2-german.js');
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-688'));

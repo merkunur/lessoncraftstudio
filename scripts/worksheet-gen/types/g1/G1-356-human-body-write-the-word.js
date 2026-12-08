@@ -13,3 +13,7 @@ module.exports = {
   i18n: { en: { title: "Parts of the Body: Write the Word", instruction: "Find each numbered part on the figure and write its name, one letter in each box." } },
   gradeBand: "G1",
 };
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('G1-356'));

@@ -2343,6 +2343,1452 @@
    }
   },
   {
+   "id": "year-1-sachunterricht-end",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "time": "end",
+   "slug": "lernstand-sachunterricht-klasse-1",
+   "plan": "plan-1-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su1-wir-sind-eine-klasse",
+     "unitSlug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+     "lesson": 1,
+     "key": "K:human-body",
+     "title": "Ich bin ich: Das macht mich besonders",
+     "type": "K-344",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 1,
+     "key": "1:tree-parts",
+     "title": "Der Baum: Wurzel, Stamm und Krone",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su1-koerper-und-sinne",
+     "unitSlug": "mein-koerper-und-meine-sinne-klasse-1",
+     "lesson": 1,
+     "key": "1:body-parts",
+     "title": "Mein Körper: Teile benennen",
+     "type": "G1-356",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su1-gesund-essen-zaehne-fit",
+     "unitSlug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+     "lesson": 2,
+     "key": "1:nutrition-circle",
+     "title": "Der Ernährungskreis",
+     "type": "G1-762",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su1-zeit-tag-jahr-frueher-heute",
+     "unitSlug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+     "lesson": 1,
+     "key": "1:my-day",
+     "title": "Mein Tag: morgens, mittags, abends",
+     "type": "G1-755",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "su1-fruehling-fruehblueher-samen",
+     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
+     "lesson": 1,
+     "key": "1:spring-flowers",
+     "title": "Frühblüher erkennen",
+     "type": "G1-765",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "su1-tiere-haustiere-bauernhof",
+     "unitSlug": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+     "lesson": 1,
+     "key": "1:pet-care",
+     "title": "Haustiere richtig pflegen",
+     "type": "G1-761",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "48cfacac16c8e4da",
+       "6e6cf19d8b270e60"
+      ],
+      [
+       "9eb439ad16ee8d30",
+       "edcecd1da4527464"
+      ],
+      [
+       "918e85e30c7b1811",
+       "7f1278f25ba8ad0a"
+      ],
+      [
+       "3172320d5896b974",
+       "13ade2782f98876d"
+      ],
+      [
+       "116adbfb09442f36",
+       "38ee9feacb542bb8"
+      ],
+      [
+       "9154809cd9912726",
+       "3683571ad3d07c0a"
+      ],
+      [
+       "ce7b883bf352ec66",
+       "156bda48a4c74c17"
+      ],
+      [
+       "48b4e1a403039fd0",
+       "91649bc0fae70d5e"
+      ]
+     ],
+     "tasks": [
+      [
+       "2c92c10cbb762b77",
+       "6dbdabc5e7ab1080"
+      ],
+      [
+       "3e4a98c53b11a234",
+       "ade14664efd51c16"
+      ],
+      [
+       "8cb8f183be24d9af",
+       "f4c33cd6e8101494"
+      ],
+      [
+       "7ae9eb6716c6e6eb",
+       "4439c5e40c94f113"
+      ],
+      [
+       "0c28c64e5fb08f40",
+       "148357e5382cc6f3"
+      ],
+      [
+       "db89e1cd445a8822",
+       "e3e50475c851bb45"
+      ],
+      [
+       "cd859358f0fa3de9",
+       "7252be7875fd983a"
+      ],
+      [
+       "a2dd6af3dcb22bb1",
+       "8db24b2bc4a8bc1b"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:01ee7118f03f1294",
+        "tk:d6108f2e80fe638b"
+       ],
+       [
+        "wa:f6caf42a0add259e",
+        "tk:d9e9ca8d94b7289b"
+       ]
+      ],
+      [
+       [
+        "wa:49a454df375842b4",
+        "tk:b09f0a02358c4a13"
+       ],
+       [
+        "wa:8eab786ac6d621e3",
+        "tk:7e94567f01656240",
+        "sa:845592411aff4983"
+       ]
+      ],
+      [
+       [
+        "wa:81427ad52977e96a",
+        "tk:d303ed5f2d39da23"
+       ],
+       [
+        "wa:b86ae7774d25723c",
+        "tk:e6cad3ffc21b79c0"
+       ]
+      ],
+      [
+       [
+        "wa:ceb9c9f74112d68f",
+        "tk:b44ba2154e5fccf9"
+       ],
+       [
+        "wa:da8e1c3ea2601d64",
+        "tk:bcb24191d2719ea7"
+       ]
+      ],
+      [
+       [
+        "wa:113fd092d992c70d",
+        "tk:ac79f37bd3bb4420"
+       ],
+       [
+        "wa:14cf2c21067867ad",
+        "tk:c1793f0bbd3f2b84",
+        "pa:6c89e1101a9b0997"
+       ]
+      ],
+      [
+       [
+        "wa:a9d9a4a18ff25b74",
+        "tk:c0bd1782682777e1"
+       ],
+       [
+        "wa:ce41b24eec82bbbc",
+        "tk:87d7f09a51910c95",
+        "pa:763e1957c08f0a45"
+       ]
+      ],
+      [
+       [
+        "wa:497d90a1b8f9a330",
+        "tk:bbca0188f9ef99f8",
+        "pa:c823d974cb1c0bb5"
+       ],
+       [
+        "wa:fa1fbde180748e47",
+        "tk:33e690608672c4e4",
+        "sa:769d19ac20848631"
+       ]
+      ],
+      [
+       [
+        "wa:8decf86ca3a9177d",
+        "tk:6be26e455340c3ce"
+       ],
+       [
+        "wa:0bc786033c02b00d",
+        "tk:88de87ad6c24f27c"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "017178038571b4bf",
+       "a121c647598f8b92"
+      ],
+      [
+       "116fd54f45881c5a",
+       "948e9495e8dbca9e"
+      ],
+      [
+       "8039ae1cccee7bcc",
+       "2fd9a1d6d7f7aeb8"
+      ],
+      [
+       "07c2c224fb19e2c9",
+       "344d10aa2169c12d"
+      ],
+      [
+       "8a1811c9af873aa5",
+       "171f4fc30e339ebb"
+      ],
+      [
+       "dd3cc1dce283f27e",
+       "151ced151b8c099c"
+      ],
+      [
+       "9a5e0826204b7ef4",
+       "5a99d7103fbe53db"
+      ],
+      [
+       "fbd86aa0f0314f41",
+       "4598bcaec5273673"
+      ]
+     ],
+     "tasks": [
+      [
+       "db3f5e38c15bd73a",
+       "9e9114156729b75b"
+      ],
+      [
+       "008d0f9d4f624754",
+       "7ec1b599774c8e88"
+      ],
+      [
+       "184d7f21a618366b",
+       "70b7f83d20bb4787"
+      ],
+      [
+       "c1922bccbb470338",
+       "1d34ea8b66b1f20b"
+      ],
+      [
+       "e6f93f7699f30440",
+       "987fbd135afdc676"
+      ],
+      [
+       "f7bebfd3a002f178",
+       "19efe7c61c34a1ee"
+      ],
+      [
+       "c69d4de8d3656f3f",
+       "525add04aa05418e"
+      ],
+      [
+       "51a2d2f7fb97728b",
+       "0a2b5c7f3fbadcfa"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:9567129d6a8ba392",
+        "tk:5bf3d8d31c5733d2",
+        "sa:9778583e68d44188"
+       ],
+       [
+        "wa:773e7a31529586e8",
+        "tk:5e2f9ec8102916c5",
+        "sa:51706a1e9e534e51"
+       ]
+      ],
+      [
+       [
+        "wa:c3d7d847ee5fe2c3",
+        "tk:d0db4953c049af2c"
+       ],
+       [
+        "wa:3c619b46113fd2a2",
+        "tk:510a8840999e02a4",
+        "sa:29cdd1d628e0e0a0"
+       ]
+      ],
+      [
+       [
+        "wa:76fefabd9490f541",
+        "tk:c6121c772f91cd09"
+       ],
+       [
+        "wa:c910d6e963141ad5",
+        "tk:3a615158957e0dad"
+       ]
+      ],
+      [
+       [
+        "wa:29feec33dc5397a4",
+        "tk:3fd78ac7937c62b0"
+       ],
+       [
+        "wa:e0c0b44a2edc9204",
+        "tk:940984cdba7b91f7"
+       ]
+      ],
+      [
+       [
+        "wa:bad42f741aab3729",
+        "tk:96b91afa6d441de8",
+        "pa:72c10c8249d20fdc"
+       ],
+       [
+        "wa:24b55870f335f1da",
+        "tk:6efcf4978df6285c",
+        "pa:ad3a842875b5f7ac"
+       ]
+      ],
+      [
+       [
+        "wa:0792194ba6d646a4",
+        "tk:8faa6275e5e6d1b2",
+        "pa:c4d0e4e99ecb559e"
+       ],
+       [
+        "wa:c186b3a97ac3f0dd",
+        "tk:115232070763b187"
+       ]
+      ],
+      [
+       [
+        "wa:27e7bf229b9bdd9c",
+        "tk:9197a0ad9218d2cd",
+        "pa:ac09ae7b02836432"
+       ],
+       [
+        "wa:5ff6bc05fa52e9dc",
+        "tk:7e4f232f1464bae8",
+        "sa:5847a8261d2bc0a4"
+       ]
+      ],
+      [
+       [
+        "wa:a5042da4c9c5d8e7",
+        "tk:f8d876550d11703b"
+       ],
+       [
+        "wa:4df0ca31cac2f290",
+        "tk:469b1d698cd1dbcb"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-sachunterricht-middle",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "time": "middle",
+   "slug": "lernstand-sachunterricht-klasse-1",
+   "plan": "plan-1-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su1-wir-sind-eine-klasse",
+     "unitSlug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+     "lesson": 1,
+     "key": "K:human-body",
+     "title": "Ich bin ich: Das macht mich besonders",
+     "type": "K-344",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su1-wir-sind-eine-klasse",
+     "unitSlug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:feelings",
+     "title": "Gefühle erkennen und zeigen",
+     "type": "K-331",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 3,
+     "key": "1:be-seen-in-the-dark",
+     "title": "Sehen und gesehen werden",
+     "type": "G1-758",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 1,
+     "key": "1:tree-parts",
+     "title": "Der Baum: Wurzel, Stamm und Krone",
+     "type": "G1-754",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su1-koerper-und-sinne",
+     "unitSlug": "mein-koerper-und-meine-sinne-klasse-1",
+     "lesson": 2,
+     "key": "1:five-senses",
+     "title": "Unsere fünf Sinne",
+     "type": "G1-357",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "b0f543e95cb267a4",
+       "771e040021c8a800"
+      ],
+      [
+       "456c23df96a506f4",
+       "8aac9c1e4fd080c6"
+      ],
+      [
+       "56d81a84443cf4e2",
+       "ce51848ca84f4ae8"
+      ],
+      [
+       "ef186ac480c933fc",
+       "aac7718c0a7c1280"
+      ],
+      [
+       "2d06237c85ba3b18",
+       "d2b8a48f89de0135"
+      ],
+      [
+       "999e21f9d6bd7b10",
+       "0c5426f62af6ac1d"
+      ]
+     ],
+     "tasks": [
+      [
+       "5f743b57770c0c5d",
+       "300f484990fcde89"
+      ],
+      [
+       "03b289e69f405c50",
+       "4a8f3e442e3712bd"
+      ],
+      [
+       "098e5f9505683e0e",
+       "35ca6d4cccfc795c"
+      ],
+      [
+       "c53ead7ca33c7f3d",
+       "e54e8a1f29113554"
+      ],
+      [
+       "00244ea11fbe0fc8",
+       "07ecd01cd7e9e969"
+      ],
+      [
+       "3c00defff5dcda8c",
+       "5c26283380c2f354"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:7c96144235cec5f2",
+        "tk:9a73d14c10899bb2",
+        "sa:adf3b0d077374a4c"
+       ],
+       [
+        "wa:3e82fd822de0270a",
+        "tk:81907266d89971c5"
+       ]
+      ],
+      [
+       [
+        "wa:31839efd2b714f7f",
+        "tk:889333f0d9ba9c53"
+       ],
+       [
+        "wa:c51da600f16b7a6c",
+        "tk:90d958b9f8492ed3"
+       ]
+      ],
+      [
+       [
+        "wa:2142a5ee49a26833",
+        "tk:d5e457e64383c4de"
+       ],
+       [
+        "wa:e18f495da8f71bbe",
+        "tk:f2c9348f8dbc33b9",
+        "sa:b76bbd04ded3cdab"
+       ]
+      ],
+      [
+       [
+        "wa:64f8a38e9f84257c",
+        "tk:a8c53bb84101c923"
+       ],
+       [
+        "wa:b31242e54d2f2615",
+        "tk:8f1d924e645e6220",
+        "sa:8043e896454b388e"
+       ]
+      ],
+      [
+       [
+        "wa:b110298a5ce0cd50",
+        "tk:056281320e907c6e"
+       ],
+       [
+        "wa:761ff05370da1f66",
+        "tk:66049d4bf0522bbb"
+       ]
+      ],
+      [
+       [
+        "wa:c5c004cdf7f2a1f6",
+        "tk:8acaa09498b5a427"
+       ],
+       [
+        "wa:1fd51d536892d936",
+        "tk:ae1e5eb5d1ef0187"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "30ce0ef40d5d64e8",
+       "a45130de792df1fb"
+      ],
+      [
+       "e256c321ce39ac09",
+       "acd00d122d7d46ac"
+      ],
+      [
+       "e171613b4b1e62f3",
+       "829607edc467d5b3"
+      ],
+      [
+       "dac3de54df78f3e8",
+       "f842e9bcd394ff1e"
+      ],
+      [
+       "7ac1ddd863715eb0",
+       "58ac070c544c7dfd"
+      ],
+      [
+       "532c2710e9c015a2",
+       "6416a58c880e10d0"
+      ]
+     ],
+     "tasks": [
+      [
+       "19fb157c461e1c06",
+       "b3e6f9f247625511"
+      ],
+      [
+       "b6a73e82a4e1737f",
+       "28e3a80ee521f89a"
+      ],
+      [
+       "3f529085a420a4d0",
+       "1e258b98606aee15"
+      ],
+      [
+       "7bb5af5b52621ce6",
+       "e3d55015471e6fe4"
+      ],
+      [
+       "6e164007f96ee331",
+       "00f4eb5a00a0452f"
+      ],
+      [
+       "4a5d76c436ee13e4",
+       "37be4c552afa7e43"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:18b31cc672a91f0d",
+        "tk:37d6cb3b9c3bedf9",
+        "sa:184910be8f31bfd9"
+       ],
+       [
+        "wa:4abd12f80cd5323f",
+        "tk:229af4806574b092"
+       ]
+      ],
+      [
+       [
+        "wa:ca042eb1d815cd59",
+        "tk:44e58ca7614efb90"
+       ],
+       [
+        "wa:bb0a14a724332faf",
+        "tk:b260b01f80b9b0db"
+       ]
+      ],
+      [
+       [
+        "wa:8f1fec0556aff313",
+        "tk:55787e317fefdfa2",
+        "sa:d17feb90a0b620e4"
+       ],
+       [
+        "wa:0d7b474522e7a626",
+        "tk:58988d63dfac86e4",
+        "sa:b6dd810b41f72947"
+       ]
+      ],
+      [
+       [
+        "wa:6255dc77c8d432d3",
+        "tk:8b01ee08adbfbf9b",
+        "sa:a20660bb3cfbe65c"
+       ],
+       [
+        "wa:8a0173e0bfffe504",
+        "tk:2049edf46b808f0e"
+       ]
+      ],
+      [
+       [
+        "wa:731a2e4cfa2c5892",
+        "tk:a58f4dd520416a5c"
+       ],
+       [
+        "wa:5da6639d55516896",
+        "tk:0b6cb3593881324e"
+       ]
+      ],
+      [
+       [
+        "wa:c56f882cff4106a4",
+        "tk:6a0db49585c86216"
+       ],
+       [
+        "wa:3e71c6542196268d",
+        "tk:a5965bd6a0bb48e3"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-sachunterricht-beginning",
+   "grade": "1",
+   "subject": "sachunterricht",
+   "time": "beginning",
+   "slug": "lernstand-sachunterricht-klasse-1",
+   "plan": "plan-1-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su1-wir-sind-eine-klasse",
+     "unitSlug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+     "lesson": 3,
+     "key": "K:class-rules",
+     "title": "Unsere Klassenregeln",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 4,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 3,
+     "key": "K:fruit-vegetable",
+     "title": "Obst und Gemüse: Was im Herbst reif ist",
+     "type": "G1-763",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 5,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 4,
+     "key": "K:seasons",
+     "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten",
+     "type": "G1-753",
+     "tasks": 2
+    }
+   ],
+   "notBuilt": [
+    {
+     "slot": 3,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "lesson": 1,
+     "key": "1:tree-parts",
+     "title": "Der Baum: Wurzel, Stamm und Krone"
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "d38e954d42b42414",
+       "ee18ddf20509a988"
+      ],
+      [
+       "76443b1f97ca1d6b",
+       "a39bad9e642934a4"
+      ],
+      [
+       "24c6a5782d9c3a32",
+       "4a81d314c6769ef6"
+      ],
+      [
+       "43c389065de85c30",
+       "24b4ecf5f69f71d4"
+      ]
+     ],
+     "tasks": [
+      [
+       "5b9c2da8bb686675",
+       "8d9dd34f98b574b2"
+      ],
+      [
+       "a6a7abec76993dc9",
+       "e0c419363aee1781"
+      ],
+      [
+       "a519ff6ea7f9fb73",
+       "924b81401bba1cf9"
+      ],
+      [
+       "a5c00ab0cf8f65cf",
+       "497df2e5ae57de49"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:e222cf78b7ef6146",
+        "tk:c47fee677d3e9e02"
+       ],
+       [
+        "wa:c1dda99c27daaccd",
+        "tk:b4c820943874e26c"
+       ]
+      ],
+      [
+       [
+        "wa:f230b7b27388ffb5",
+        "tk:0154d7f769589805"
+       ],
+       [
+        "wa:de624272d2eb1faa",
+        "tk:ea7be9f1d176ac00",
+        "sa:444ecc0fc4f6a9ef"
+       ]
+      ],
+      [
+       [
+        "wa:eca2608d9d884c26",
+        "tk:5f95098816456b07",
+        "pa:7dba58480c455963"
+       ],
+       [
+        "wa:1b575da785846cb3",
+        "tk:48e436a7e155ca7e"
+       ]
+      ],
+      [
+       [
+        "wa:aff206f606470634",
+        "tk:9819caa2e20ea17d",
+        "pa:534f8b3a4b576beb"
+       ],
+       [
+        "wa:99906ecb221d0fff",
+        "tk:8d5f5a7491d92196"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "91d40848184246ab",
+       "9a9405f583fd6062"
+      ],
+      [
+       "09ab03441b7763b9",
+       "2ff7efcf41e4781f"
+      ],
+      [
+       "ee9faad2ad428cac",
+       "7bd46ebdbdd4dd6a"
+      ],
+      [
+       "a22de69e531525cb",
+       "c9108c712eeb5114"
+      ]
+     ],
+     "tasks": [
+      [
+       "69108b5a74dd74b3",
+       "a4dd8a5422ff664d"
+      ],
+      [
+       "c862cbba9ce9682b",
+       "072b9467eed6ef76"
+      ],
+      [
+       "18691d355bf93d36",
+       "a5dbb4d7a0c22e91"
+      ],
+      [
+       "94525ff64c1baf96",
+       "6f90b6c57d8cb036"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:e611574f751cedab",
+        "tk:ae7eab754e6f40cd",
+        "sa:7b4d37ea14a7f63f"
+       ],
+       [
+        "wa:f845b745056c150f",
+        "tk:b2051fec2817c9ea"
+       ]
+      ],
+      [
+       [
+        "wa:f37862d9661e7d22",
+        "tk:d5cbe137f7bf1510",
+        "sa:f40619faf3acf55d"
+       ],
+       [
+        "wa:9766c0f65f5abd84",
+        "tk:e29b22e203a3c448"
+       ]
+      ],
+      [
+       [
+        "wa:5428a13d089d4107",
+        "tk:31d4d2ccaad5f803",
+        "pa:1fc3ebeb45770573"
+       ],
+       [
+        "wa:7aea51265251be90",
+        "tk:d0a2fde53be49eab",
+        "pa:ec79c84ed47c7cab"
+       ]
+      ],
+      [
+       [
+        "wa:9b156bd80cea9ac2",
+        "tk:715415e3105a0034",
+        "sa:ed819c873f958dba",
+        "pa:8255051209198044"
+       ],
+       [
+        "wa:5f47fd5914e24421",
+        "tk:6b7d7044f183d97f",
+        "pa:080b6ca26b61b5db"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -5550,6 +6996,1752 @@
    }
   },
   {
+   "id": "year-2-sachunterricht-end",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "time": "end",
+   "slug": "lernstand-sachunterricht-klasse-2",
+   "plan": "plan-2-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su2-familie-wuensche-werbung",
+     "unitSlug": "familie-wuensche-und-werbung-klasse-2",
+     "lesson": 2,
+     "key": "K:wants-needs",
+     "title": "Was wir brauchen und was wir uns wünschen",
+     "type": "K-212",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su2-unser-ort-plaene-wege",
+     "unitSlug": "unser-ort-plaene-und-wege-klasse-2",
+     "lesson": 2,
+     "key": "1:city-suburb-town",
+     "title": "Unser Wohnort: Stadt oder Land?",
+     "type": "G2-679",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su2-luft-wind-wetter",
+     "unitSlug": "luft-wind-und-wetter-klasse-2",
+     "lesson": 1,
+     "key": "2:air-takes-space",
+     "title": "Luft ist nicht nichts",
+     "type": "G2-682",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su2-feuer-notruf-berufe",
+     "unitSlug": "feuer-notruf-112-und-berufe-klasse-2",
+     "lesson": 1,
+     "key": "2:fire-useful-dangerous",
+     "title": "Feuer: nützlich und gefährlich",
+     "type": "G2-684",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su2-licht-schatten-magnete",
+     "unitSlug": "licht-schatten-und-magnete-klasse-2",
+     "lesson": 1,
+     "key": "2:day-and-night",
+     "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+     "type": "G2-688",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su2-wasser-und-stoffe",
+     "unitSlug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+     "lesson": 1,
+     "key": "2:water-is-liquid",
+     "title": "Wasser ist flüssig",
+     "type": "G2-690",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "su2-umwelt-muell-wasser-energie",
+     "unitSlug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+     "lesson": 2,
+     "key": "2:avoid-waste",
+     "title": "Müll vermeiden und wiederverwenden",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "su2-wiese-und-hecke",
+     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+     "lesson": 1,
+     "key": "2:meadow-plants",
+     "title": "Pflanzen der Wiese bestimmen",
+     "type": "G2-696",
+     "tasks": 2
+    },
+    {
+     "part": 9,
+     "slot": 9,
+     "unit": "su2-werkzeuge-tuerme-fahrzeuge",
+     "unitSlug": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+     "lesson": 1,
+     "key": "2:tool-safety",
+     "title": "Werkzeuge sicher benutzen",
+     "type": "G2-699",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 9,
+     "cards": [
+      [
+       "fea659eb919012ea",
+       "9c866b317ea1fa80"
+      ],
+      [
+       "c230ad396179cdaf",
+       "79330f7f7786379f"
+      ],
+      [
+       "0a842b01c41fa7af",
+       "030fe40fb1d68277"
+      ],
+      [
+       "bc2a78f0ab23609f",
+       "18b276f7a81d146e"
+      ],
+      [
+       "832636737fbfbe86",
+       "2519c54e8c747cc6"
+      ],
+      [
+       "ef77b383e491e234",
+       "abc90ca78eef955b"
+      ],
+      [
+       "f329d5259669ef07",
+       "508c89fb2bbd13ef"
+      ],
+      [
+       "f3e39efa492a9b5c",
+       "4e4fc6f350a4a6d0"
+      ],
+      [
+       "194e4f6baf3a88a3",
+       "fac6f5146583e567"
+      ]
+     ],
+     "tasks": [
+      [
+       "d1988869e2a1e995",
+       "f03b19209a37b2d7"
+      ],
+      [
+       "a147f6faf4824eb4",
+       "ceba610af84ca7b2"
+      ],
+      [
+       "9839574340193e45",
+       "fd4894c32768a948"
+      ],
+      [
+       "f61808b72912ca5e",
+       "efee9a6ff4059d8f"
+      ],
+      [
+       "15c15b6bd0ade950",
+       "f97f7b360ec3b27a"
+      ],
+      [
+       "4ae66dd1095babdc",
+       "b1279e15df8c51b0"
+      ],
+      [
+       "7b4dcd48bd26f720",
+       "ec4b444e368c55b5"
+      ],
+      [
+       "b3cd1430320bc216",
+       "5e4bfb4fa0f3cb59"
+      ],
+      [
+       "50fa86861a496db8",
+       "eb2afb6c173763ae"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:9f021430f2d2da0c",
+        "tk:fdd4cb265628f004",
+        "sa:6bb8c5aec2972354"
+       ],
+       [
+        "wa:db83928b52b0d044",
+        "tk:f3f0f5ab405d4361"
+       ]
+      ],
+      [
+       [
+        "wa:d08499e9240bd832",
+        "tk:c6f9fb117a7af685",
+        "sa:de897e480f2524b7"
+       ],
+       [
+        "wa:2a5abd7908e857cd",
+        "tk:991a71de8e380728"
+       ]
+      ],
+      [
+       [
+        "wa:9b94be97ab20d636",
+        "tk:9d5a6d38b1435a82",
+        "sa:416f2cb36d005d76"
+       ],
+       [
+        "wa:9d1708e637fdf226",
+        "tk:14b96565fbdde389",
+        "sa:8182758aa19b504c"
+       ]
+      ],
+      [
+       [
+        "wa:9daf3ca7efb121a2",
+        "tk:f73538ce4ee3213c",
+        "sa:0a644b44be897d97"
+       ],
+       [
+        "wa:1525941bbd2777a8",
+        "tk:ecbaacc31ec88ca9",
+        "sa:de7691430b3a5458"
+       ]
+      ],
+      [
+       [
+        "wa:e31861a85e74bf65",
+        "tk:7b849c0a35173464"
+       ],
+       [
+        "wa:4e5ba2a0ad2e0333",
+        "tk:1b88cce823bed9a0",
+        "sa:8e09b4a64fc405bb"
+       ]
+      ],
+      [
+       [
+        "wa:58c722b3b7868d0e",
+        "tk:314e86803ed6a954",
+        "sa:2aae0de5e2daaefc"
+       ],
+       [
+        "wa:608483528a71cfb8",
+        "tk:dfeb749ee03acba7",
+        "sa:293859bd1cacf93e"
+       ]
+      ],
+      [
+       [
+        "wa:9154fc3a5f83627b",
+        "tk:b0d79c51e2d27631",
+        "sa:09adb781d4d30421"
+       ],
+       [
+        "wa:eca04166a77efa81",
+        "tk:84035f873786e4cd"
+       ]
+      ],
+      [
+       [
+        "wa:d6025ccd3af831ee",
+        "tk:b6e08d4e438ed042",
+        "pa:243388643bb9bd5e"
+       ],
+       [
+        "wa:4e8b6024d6c608f0",
+        "tk:fc8a7dc190f4fe41",
+        "sa:2be05f41a868dc06"
+       ]
+      ],
+      [
+       [
+        "wa:bac3a513ddc6a738",
+        "tk:5c5bdbe97fd9b531",
+        "pa:9523e5a48d8e8e39"
+       ],
+       [
+        "wa:91e91a90679ab958",
+        "tk:9b8ed4a34a5216b3",
+        "pa:11874716e8d69acc"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 9,
+     "cards": [
+      [
+       "52d619c738869f5f",
+       "a3fe1b1a1dcbea6b"
+      ],
+      [
+       "71ba1e8e81e67549",
+       "8f54b640a8803d8e"
+      ],
+      [
+       "e04f883c6be8a732",
+       "e055cae4b21e0c69"
+      ],
+      [
+       "25f6abea2ed98052",
+       "0002b1db3f64b0fb"
+      ],
+      [
+       "1075d493d5d15f8a",
+       "a548b8f3795bc161"
+      ],
+      [
+       "fd858acb4f1682d6",
+       "6592f9485e5e4d92"
+      ],
+      [
+       "0b4c46ad80dc7a2d",
+       "be5b13b64efa5021"
+      ],
+      [
+       "fa5f92c85c3b0bcb",
+       "58fcf16cf19820b0"
+      ],
+      [
+       "5775428015bf95b6",
+       "06202a9e938ce531"
+      ]
+     ],
+     "tasks": [
+      [
+       "1a5455a72be60be8",
+       "e1aa0ac39a1b50f9"
+      ],
+      [
+       "336dcff6f3d70084",
+       "17e84cd003762d9d"
+      ],
+      [
+       "5dc7d980210ca10c",
+       "bacefd3102e7043a"
+      ],
+      [
+       "0a59e1620651f3d8",
+       "ea0dd773f21d1a6c"
+      ],
+      [
+       "236b7065b7d22bea",
+       "f4d753318e674ac4"
+      ],
+      [
+       "ffc48dec83da68e2",
+       "c79e27505ce228ca"
+      ],
+      [
+       "a8a4e8c91ea83255",
+       "7d46f512e9176db9"
+      ],
+      [
+       "ee0fb1ca50e1f93f",
+       "0cc2ba4bc290b228"
+      ],
+      [
+       "8737e9db3ee709b6",
+       "7e2e1dfc8f9c237b"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:1d8d454d3574ef51",
+        "tk:db700fe127881d83"
+       ],
+       [
+        "wa:61f7be76901b8815",
+        "tk:a32bc27584dba7e7"
+       ]
+      ],
+      [
+       [
+        "wa:14cc872c33bdd542",
+        "tk:ee4710f9edf1f953",
+        "sa:36417f5d4befaa36"
+       ],
+       [
+        "wa:e1fb0e804c6e9b98",
+        "tk:0cb54fa1e14ec1d6"
+       ]
+      ],
+      [
+       [
+        "wa:91018bb0e768ac6b",
+        "tk:4fb5d9f752725332"
+       ],
+       [
+        "wa:c87846ceb3d197cf",
+        "tk:7927bc078dbb77f5",
+        "sa:6728b77d465a08a0"
+       ]
+      ],
+      [
+       [
+        "wa:07dfc7194aeaedab",
+        "tk:180b467ed84cd7e3",
+        "sa:f7a5a865e5ce9c49"
+       ],
+       [
+        "wa:4659f90383f4a765",
+        "tk:2c0bf31479c26b25",
+        "sa:7247d2d060451dfb"
+       ]
+      ],
+      [
+       [
+        "wa:75ebbf412d6d7b6d",
+        "tk:34fd456dc49afab5"
+       ],
+       [
+        "wa:fa5dea6d459d6b68",
+        "tk:1a01911722afe671"
+       ]
+      ],
+      [
+       [
+        "wa:0b018a881e0f1ebe",
+        "tk:25a25244146623cf",
+        "sa:d78655f1e438a425"
+       ],
+       [
+        "wa:2d9c1b1086fff231",
+        "tk:3cb6c51424cc3dd5"
+       ]
+      ],
+      [
+       [
+        "wa:06f3d8ad4af3bd0a",
+        "tk:fb5a321ff6c6efb1"
+       ],
+       [
+        "wa:5479c105d163828b",
+        "tk:bb02ca0330f6951b"
+       ]
+      ],
+      [
+       [
+        "wa:b1cad00b27a57ae2",
+        "tk:a1cb0b0aff6595fb",
+        "sa:9ea2acaeb0acf582"
+       ],
+       [
+        "wa:d5ceeb31aac18ae0",
+        "tk:3214df8d18093646",
+        "pa:a74ef05c0e142139"
+       ]
+      ],
+      [
+       [
+        "wa:dfce7816668d37df",
+        "tk:f4d64c710c19699f",
+        "pa:d5e5cd4976216cd7"
+       ],
+       [
+        "wa:f99384718962c127",
+        "tk:b33d6aee3eff1ab1",
+        "sa:10d7b564af1f04fa"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-sachunterricht-middle",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "time": "middle",
+   "slug": "lernstand-sachunterricht-klasse-2",
+   "plan": "plan-2-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su2-familie-wuensche-werbung",
+     "unitSlug": "familie-wuensche-und-werbung-klasse-2",
+     "lesson": 2,
+     "key": "K:wants-needs",
+     "title": "Was wir brauchen und was wir uns wünschen",
+     "type": "K-212",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su2-familie-wuensche-werbung",
+     "unitSlug": "familie-wuensche-und-werbung-klasse-2",
+     "lesson": 3,
+     "key": "2:pocket-money",
+     "title": "Einkaufen mit Taschengeld",
+     "type": "G2-676",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su2-unser-ort-plaene-wege",
+     "unitSlug": "unser-ort-plaene-und-wege-klasse-2",
+     "lesson": 3,
+     "key": "2:safe-by-bus",
+     "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su2-unser-ort-plaene-wege",
+     "unitSlug": "unser-ort-plaene-und-wege-klasse-2",
+     "lesson": 2,
+     "key": "1:city-suburb-town",
+     "title": "Unser Wohnort: Stadt oder Land?",
+     "type": "G2-679",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su2-luft-wind-wetter",
+     "unitSlug": "luft-wind-und-wetter-klasse-2",
+     "lesson": 1,
+     "key": "2:air-takes-space",
+     "title": "Luft ist nicht nichts",
+     "type": "G2-682",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su2-feuer-notruf-berufe",
+     "unitSlug": "feuer-notruf-112-und-berufe-klasse-2",
+     "lesson": 1,
+     "key": "2:fire-useful-dangerous",
+     "title": "Feuer: nützlich und gefährlich",
+     "type": "G2-684",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "db991e48c7f268bd",
+       "03bf36811eab4dcb"
+      ],
+      [
+       "708fcc22b394390d",
+       "d81facba44fc8a1a"
+      ],
+      [
+       "e56cc839cbd7ba81",
+       "f1165bc2dc6c2b6f"
+      ],
+      [
+       "f07c33f89f481757",
+       "dbb90bc006bd5a2e"
+      ],
+      [
+       "9b2dbec4ddac9cc7"
+      ],
+      [
+       "b4c8275f968cd22b",
+       "8295d5460a29e63e"
+      ]
+     ],
+     "tasks": [
+      [
+       "1820d3dc07cf3f32",
+       "9b7127d6090ad706"
+      ],
+      [
+       "e391c3b25c876c0a",
+       "7d9481b7203f1ce8"
+      ],
+      [
+       "a625c923ef0b01af",
+       "5ca8ca1fc31855eb"
+      ],
+      [
+       "dd32b28d20950e9e",
+       "f2f0883e8e047494"
+      ],
+      [
+       "94999a674f9e51d1"
+      ],
+      [
+       "4c95afa2059ab507",
+       "f34de95376a028e9"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:1df049f8a007426f",
+        "tk:dcd9a399240d3a3f"
+       ],
+       [
+        "wa:18018dc3173e09e7",
+        "tk:89d970ea787ab776"
+       ]
+      ],
+      [
+       [
+        "wa:8720aba751f843c6",
+        "tk:0db0846eda9bf49f"
+       ],
+       [
+        "wa:6249127cfb5de28e",
+        "tk:18e240c6a1938f7f",
+        "sa:eeadf346ac8f5b24"
+       ]
+      ],
+      [
+       [
+        "wa:b15e2b22d973d835",
+        "tk:06b3b85c880f1688",
+        "sa:ed1424189a5084fe"
+       ],
+       [
+        "wa:502cb11853c940d9",
+        "tk:4a64c297909bc677",
+        "sa:c5215f42dbe717e7"
+       ]
+      ],
+      [
+       [
+        "wa:659c62caecc2bda8",
+        "tk:885dcd7ab73b604a",
+        "sa:5c20373f21ebb289"
+       ],
+       [
+        "wa:d2f214c461f49c51",
+        "tk:d2f1ad1bf2b93d68",
+        "sa:aafc13523ff27b02"
+       ]
+      ],
+      [
+       [
+        "wa:1821b044a25ea1f7",
+        "tk:2284ea5d0f88d151"
+       ]
+      ],
+      [
+       [
+        "wa:ecb11419d3dcf267",
+        "tk:91bb6412bf5e5a7e",
+        "sa:d635023b1a26879c"
+       ],
+       [
+        "wa:2198c3196e6ecad0",
+        "tk:97437a94b90a861d",
+        "sa:1d296df26fab8bed"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "13794939527ebff0",
+       "a63ebd305a0235d2"
+      ],
+      [
+       "c264bd4d655ebd61",
+       "f2ddf35098e9352f"
+      ],
+      [
+       "604964edf23bef99",
+       "78fefee0f86949fa"
+      ],
+      [
+       "a99e40a51088efca",
+       "aa2c4550d8b90a22"
+      ],
+      [
+       "625a844ce8780e3e"
+      ],
+      [
+       "b6014cf613767718",
+       "c24b3cee1590dcdd"
+      ]
+     ],
+     "tasks": [
+      [
+       "9269ddbee270b97c",
+       "ae8ff8777ff152a7"
+      ],
+      [
+       "7c1bdd79955e6b8d",
+       "c0a0f2974a54881c"
+      ],
+      [
+       "c027e154a896d16b",
+       "2deae4f6ed802fa7"
+      ],
+      [
+       "25036070264d13b5",
+       "c747dbc895d4a94f"
+      ],
+      [
+       "28ae647337cb55fa"
+      ],
+      [
+       "3c1d6a61def5051d",
+       "d50b91bea84def31"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:29fbd0e6e10e6e46",
+        "tk:58dbdbb4614bac25"
+       ],
+       [
+        "wa:84d879b0c30298ba",
+        "tk:18f55c82c007df0f"
+       ]
+      ],
+      [
+       [
+        "wa:ad7154cce37d9fbb",
+        "tk:c0f4e4ee728e2fb6",
+        "sa:f75c842e7fa9b9b6"
+       ],
+       [
+        "wa:6e67cdb8c2d75034",
+        "tk:78182323adbca2f4"
+       ]
+      ],
+      [
+       [
+        "wa:68c992f223b7b136",
+        "tk:3bb2e377156179ae"
+       ],
+       [
+        "wa:691126ea0959362b",
+        "tk:4f13d499c7a6394e",
+        "sa:9e6bc1349cda3f13"
+       ]
+      ],
+      [
+       [
+        "wa:13ae87b144a52f20",
+        "tk:410c7876632b08bc"
+       ],
+       [
+        "wa:6aca7b9ee1c8a70a",
+        "tk:a5a4e62bc653acc4"
+       ]
+      ],
+      [
+       [
+        "wa:f4094634cba85bf0",
+        "tk:36b63d74c6387901",
+        "sa:b26b83d3d48f382d"
+       ]
+      ],
+      [
+       [
+        "wa:cb07f55b3174a154",
+        "tk:7bc65068d9734eed",
+        "sa:c969da18acc034db"
+       ],
+       [
+        "wa:97cb42f4dd11166f",
+        "tk:33e8b8dcb185a425",
+        "sa:65614e1b8382bde8"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-sachunterricht-beginning",
+   "grade": "2",
+   "subject": "sachunterricht",
+   "time": "beginning",
+   "slug": "lernstand-sachunterricht-klasse-2",
+   "plan": "plan-2-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su1-wir-sind-eine-klasse",
+     "unitSlug": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:feelings",
+     "title": "Gefühle erkennen und zeigen",
+     "type": "K-331",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su1-sicher-auf-dem-schulweg",
+     "unitSlug": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+     "lesson": 2,
+     "key": "K:road-safety#zebrastreifen-und-luecken",
+     "title": "Sicher über die Straße: Zebrastreifen und Lücken",
+     "type": "G1-767",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su1-herbst-baeume-blaetter-fruechte",
+     "unitSlug": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+     "lesson": 2,
+     "key": "1:tree-leaves-fruits",
+     "title": "Laubbäume an ihren Blättern erkennen",
+     "type": "G1-764",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su1-koerper-und-sinne",
+     "unitSlug": "mein-koerper-und-meine-sinne-klasse-1",
+     "lesson": 3,
+     "key": "1:five-senses#sinne-erforschen",
+     "title": "Sinne erforschen: tasten, riechen, hören, schmecken",
+     "type": "G1-361",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su1-gesund-essen-zaehne-fit",
+     "unitSlug": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+     "lesson": 2,
+     "key": "1:nutrition-circle",
+     "title": "Der Ernährungskreis",
+     "type": "G1-762",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su1-zeit-tag-jahr-frueher-heute",
+     "unitSlug": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+     "lesson": 1,
+     "key": "1:my-day",
+     "title": "Mein Tag: morgens, mittags, abends",
+     "type": "G1-755",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "su1-fruehling-fruehblueher-samen",
+     "unitSlug": "fruehling-fruehblueher-und-samen-klasse-1",
+     "lesson": 1,
+     "key": "1:spring-flowers",
+     "title": "Frühblüher erkennen",
+     "type": "G1-765",
+     "tasks": 1
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "su1-tiere-haustiere-bauernhof",
+     "unitSlug": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+     "lesson": 2,
+     "key": "1:dog-cat-body-language",
+     "title": "Hund und Katze verstehen",
+     "type": "G1-768",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "025f8fcc1567588b"
+      ],
+      [
+       "05c7db4a263d7a3a",
+       "ae9bf647afac78f9"
+      ],
+      [
+       "4d456e64f7a7c207",
+       "1f601ef7c485fac3"
+      ],
+      [
+       "99ce434ad567954f",
+       "6719e1a98b77281a"
+      ],
+      [
+       "452c5c2bbd263620",
+       "3e9af1325444aef1"
+      ],
+      [
+       "df74dda164a73aba"
+      ],
+      [
+       "7cd84d2638923913"
+      ],
+      [
+       "4e921ca4c2394cf4",
+       "7a57f19e01bcd568"
+      ]
+     ],
+     "tasks": [
+      [
+       "3ff504a7ac734123"
+      ],
+      [
+       "0744d379cf40437f",
+       "9e3df58d251aa653"
+      ],
+      [
+       "b7a2633728c52c43",
+       "4ad9a7c683c3d12d"
+      ],
+      [
+       "5e92a0bce9d74c36",
+       "455a60c54a8c7535"
+      ],
+      [
+       "822b6a0c44896a2d",
+       "0c44ca675206bbe4"
+      ],
+      [
+       "8444c3d3efe19bc9"
+      ],
+      [
+       "d123a661111cc690"
+      ],
+      [
+       "875f5b7e97c17ecb",
+       "5e1fd4c6ca7f2389"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b64732fb34bc6b9a",
+        "tk:342aafc34ff1af4e"
+       ]
+      ],
+      [
+       [
+        "wa:dddc71e89f946664",
+        "tk:3db7cce55333264b",
+        "sa:99b0aac2a81b5506"
+       ],
+       [
+        "wa:f37862d9661e7d22",
+        "tk:d5cbe137f7bf1510",
+        "sa:f40619faf3acf55d"
+       ]
+      ],
+      [
+       [
+        "wa:d46ee0f9c6f9e46a",
+        "tk:2d2278094c63853b",
+        "pa:112940200a14e1e7"
+       ],
+       [
+        "wa:f78204be6135e7d1",
+        "tk:3179a1a651c91b5f",
+        "pa:2bb2017081c328c6"
+       ]
+      ],
+      [
+       [
+        "wa:2073aeb1fe777ed9",
+        "tk:b006107133bcb7a9"
+       ],
+       [
+        "wa:00abd642a17866ce",
+        "tk:d31eef38a46fc247",
+        "sa:0f64e21f6fa476b6"
+       ]
+      ],
+      [
+       [
+        "wa:4820edea0169e41a",
+        "tk:00c859a0fc96c5aa",
+        "pa:28197a8b6a14333b"
+       ],
+       [
+        "wa:3bc1835c1c63c4f1",
+        "tk:804cee12c866584c",
+        "pa:0eec6467da16ba96"
+       ]
+      ],
+      [
+       [
+        "wa:c3f522e05669acee",
+        "tk:f4c7a7114a367582",
+        "pa:dcf970e5195b7d0d"
+       ]
+      ],
+      [
+       [
+        "wa:d192b04ccfc70ba7",
+        "tk:0d4a09f61078f98e",
+        "pa:30ef9e5a30fde48b"
+       ]
+      ],
+      [
+       [
+        "wa:28b717f8d31d6a4b",
+        "tk:393493a5c3c11442",
+        "sa:e37ec8488f781ac1"
+       ],
+       [
+        "wa:14accf94a915668c",
+        "tk:490f8f4d09f580bb",
+        "pa:b32f2ce39e89a5a6"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "d960e383d60f4866"
+      ],
+      [
+       "2b19792f1a72f22a",
+       "a39bad9e642934a4"
+      ],
+      [
+       "1e0bcfaed9760091",
+       "29ffcec6278df54d"
+      ],
+      [
+       "355f2d147ab44835",
+       "d873900260fe9fb7"
+      ],
+      [
+       "850bda23d524ca7e",
+       "31a663701eecb6f9"
+      ],
+      [
+       "4a3be7c45dbe82df"
+      ],
+      [
+       "5db56769bca47949"
+      ],
+      [
+       "1193d3752b443004",
+       "f5296fbafbdb6b46"
+      ]
+     ],
+     "tasks": [
+      [
+       "60143248ea6b5af8"
+      ],
+      [
+       "8a1bcb21272698b6",
+       "e0c419363aee1781"
+      ],
+      [
+       "7b18b1dec2290f1d",
+       "264b6e41893232a3"
+      ],
+      [
+       "edb82be1af6ddbfc",
+       "493dee2b29b8ac3c"
+      ],
+      [
+       "b608d67f0cfe86d5",
+       "4fe793b8cad46eb7"
+      ],
+      [
+       "98168283faa14fa7"
+      ],
+      [
+       "b09cd39ccbebe95f"
+      ],
+      [
+       "89881dd8386ebe54",
+       "fc2f520ade15deef"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b2acadf8921a5495",
+        "tk:0f0e954b98e3369c"
+       ]
+      ],
+      [
+       [
+        "wa:b9cd604388e6b239",
+        "tk:12680476ad1e6cc9",
+        "sa:0714c2d066ab15e2"
+       ],
+       [
+        "wa:de624272d2eb1faa",
+        "tk:ea7be9f1d176ac00",
+        "sa:444ecc0fc4f6a9ef"
+       ]
+      ],
+      [
+       [
+        "wa:32a0ff7aa2fd7ea5",
+        "tk:f02c4f2057f7df43",
+        "pa:c82705f89db7562a"
+       ],
+       [
+        "wa:9dbc705edcf74dff",
+        "tk:cba6fb3d8ceb1a57",
+        "pa:db76c05a646b1f6f"
+       ]
+      ],
+      [
+       [
+        "wa:c0838b54db52d540",
+        "tk:d10dc60d1522a71f"
+       ],
+       [
+        "wa:37c8defe9fa65d46",
+        "tk:4953b0247e9cb10e"
+       ]
+      ],
+      [
+       [
+        "wa:df78597548e6916e",
+        "tk:2d39749c8e4cf6b1",
+        "pa:a8a6f789f1b1b8c5"
+       ],
+       [
+        "wa:e9d0e16b9fb3e224",
+        "tk:4b1bf6aa4a80ef60",
+        "pa:e7ba01252c82ca45"
+       ]
+      ],
+      [
+       [
+        "wa:e1d7d600dcc5f8c4",
+        "tk:c59ea82d6baa9a1d",
+        "pa:d24b6a5232c127db"
+       ]
+      ],
+      [
+       [
+        "wa:a32127ab97b0abcf",
+        "tk:f9d107eafbba89c0",
+        "pa:7641b87789d409c0"
+       ]
+      ],
+      [
+       [
+        "wa:8474ab83227e8bb2",
+        "tk:c20cc1da388e17fd",
+        "sa:161007d5418c7c7b"
+       ],
+       [
+        "wa:9fd1c4a55ed32c1c",
+        "tk:f37a25e5ef7bb655",
+        "pa:2b345c2b77ba0f16"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -8617,6 +11809,1757 @@
        0
       ],
       [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-sachunterricht-end",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "time": "end",
+   "slug": "lernstand-sachunterricht-klasse-3",
+   "plan": "plan-3-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su3-kinderrechte-mitbestimmung-medien",
+     "unitSlug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+     "lesson": 1,
+     "key": "3:childrens-rights",
+     "title": "Kinder haben Rechte",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su3-der-wald",
+     "unitSlug": "der-wald-sachunterricht-klasse-3",
+     "lesson": 1,
+     "key": "2:habitats-adaptations",
+     "title": "Die Stockwerke des Waldes",
+     "type": "G3-712",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su3-vom-korn-zum-brot",
+     "unitSlug": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+     "lesson": 1,
+     "key": "3:grain-types",
+     "title": "Getreidearten erkennen",
+     "type": "G3-715",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su3-wasser-fest-fluessig-gasfoermig",
+     "unitSlug": "wasser-fest-fluessig-gasfoermig-klasse-3",
+     "lesson": 1,
+     "key": "3:changes-of-state",
+     "title": "Eis, Wasser, Wasserdampf",
+     "type": "G3-719",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su3-magnete-und-strom",
+     "unitSlug": "magnete-und-elektrischer-strom-klasse-3",
+     "lesson": 1,
+     "key": "3:magnet-poles",
+     "title": "Magnete: Pole und Kraft",
+     "type": "G3-722",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su3-gesund-bleiben",
+     "unitSlug": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+     "lesson": 1,
+     "key": "3:the-eye",
+     "title": "Das Auge",
+     "type": "G3-726",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "su3-orientierung",
+     "unitSlug": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+     "lesson": 2,
+     "key": "3:map-scale",
+     "title": "Vom Modell zur Karte: Legende und Maßstab",
+     "type": "G3-729",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "su3-frueher-und-heute",
+     "unitSlug": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+     "lesson": 1,
+     "key": "3:timeline-decades",
+     "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert",
+     "type": "G3-733",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 8,
+     "cards": [
+      [
+       "25c0f67554f6dfef",
+       "89505198d8bb5ab2"
+      ],
+      [
+       "2989fea65c7cc366",
+       "3826d17c5d6b3bad"
+      ],
+      [
+       "859b78e7f71a469a",
+       "a25c38b52c6212af"
+      ],
+      [
+       "8f1bdd3a47078fdf",
+       "f9c4585d020833e5"
+      ],
+      [
+       "8c9fac3285eea663",
+       "fdd7f414f66557ad"
+      ],
+      [
+       "03618a23133101ed",
+       "e0305d8f43364f2d"
+      ],
+      [
+       "8b920a24b77a2953",
+       "1728afbc02cce392"
+      ],
+      [
+       "2f10250f3b56a8b4",
+       "d7cf05790cb8ac1e"
+      ]
+     ],
+     "tasks": [
+      [
+       "7e9a687a8c7d9ae6",
+       "72499d9c6109e0d0"
+      ],
+      [
+       "f41145ceac210963",
+       "a03ba836cc8cc0a7"
+      ],
+      [
+       "db3f878bca739bc2",
+       "baac554f227cf7bb"
+      ],
+      [
+       "725201dea8a6e8d6",
+       "67bf43481870fc86"
+      ],
+      [
+       "277ea4bdf19e0592",
+       "47d772d719441c14"
+      ],
+      [
+       "2f810a8202364a5b",
+       "01ac373209024163"
+      ],
+      [
+       "58445a1e60ddecc5",
+       "b03b11a55ee961fb"
+      ],
+      [
+       "31eb6399b7ec84ed",
+       "053879075eb9e130"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:dbcda7442d53f44e",
+        "tk:6790f68bc64ca9e3"
+       ],
+       [
+        "wa:e67817bca704469b",
+        "tk:a95fddd2e9a9e103",
+        "sa:97e8f2b0fe1e3275"
+       ]
+      ],
+      [
+       [
+        "wa:331912cf8a9fca0a",
+        "tk:1727b3df08e148f1"
+       ],
+       [
+        "wa:4346837bcda753cf",
+        "tk:e83b79d300ced1ca",
+        "sa:6e8ce2c96021dda5"
+       ]
+      ],
+      [
+       [
+        "wa:d7b0cb7ab8f94b65",
+        "tk:95c9ab3783c8d9eb",
+        "sa:ab40978c5d29573d"
+       ],
+       [
+        "wa:af74189d99a1029b",
+        "tk:18bb193770ef25d8",
+        "sa:cabb6c091a9f4beb"
+       ]
+      ],
+      [
+       [
+        "wa:84cea24e263d7b48",
+        "tk:81d485ffcf341f4c",
+        "sa:330adb48f7282376"
+       ],
+       [
+        "wa:84225f1a56d36b61",
+        "tk:a967fe8b63373d8d"
+       ]
+      ],
+      [
+       [
+        "wa:07eaf2bf507fb5f9",
+        "tk:4b1b6249e3afed47",
+        "sa:1c6d2be238a36942"
+       ],
+       [
+        "wa:91441617644d50d8",
+        "tk:8f33f08b962aa103",
+        "sa:c44598822f0c8163"
+       ]
+      ],
+      [
+       [
+        "wa:097afca8a78c549a",
+        "tk:086bb4076afe3ef7",
+        "sa:8f333ab44a834490"
+       ],
+       [
+        "wa:1d82776a12951640",
+        "tk:0f463c21dfb73afd",
+        "sa:969da99b0afddacc"
+       ]
+      ],
+      [
+       [
+        "wa:604c5603fe6eca83",
+        "tk:e9dede57f0b9afd7",
+        "sa:bf50d04c9951e43d"
+       ],
+       [
+        "wa:ff69a64913857ffc",
+        "tk:482a63215e9f79bc",
+        "sa:eb504383415b97d8"
+       ]
+      ],
+      [
+       [
+        "wa:16fb4a274b970cb7",
+        "tk:10c20bd43b168235",
+        "sa:2757cac37621e25b"
+       ],
+       [
+        "wa:b853f595c1b49727",
+        "tk:1a8f534182dc0db4",
+        "sa:c7936e11d81977a0"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 8,
+     "cards": [
+      [
+       "b3f6477811898df9",
+       "361860b90b303b43"
+      ],
+      [
+       "9240a205e7936058",
+       "91d609f2e4c5089e"
+      ],
+      [
+       "d0f955a1a3221b4a",
+       "1de83ab8b111d5e6"
+      ],
+      [
+       "f22a456f27d0a5ea",
+       "741abed3674abf76"
+      ],
+      [
+       "4298635f90dc4349",
+       "7845da2b6b87205b"
+      ],
+      [
+       "f1a107a3997355de",
+       "202189266b01610f"
+      ],
+      [
+       "3316733082756189",
+       "db54d20f195ec46b"
+      ],
+      [
+       "7508146293d591de",
+       "52b45dbf4d3a57c9"
+      ]
+     ],
+     "tasks": [
+      [
+       "018e9a550e8c50b2",
+       "1eda412a84e32724"
+      ],
+      [
+       "8ec8409e70590076",
+       "13ab578c347b1ec2"
+      ],
+      [
+       "9c0fdeb3a47b1074",
+       "4480b37c895a4265"
+      ],
+      [
+       "82ed62c55bb6b49c",
+       "fcb675e06b95899a"
+      ],
+      [
+       "1bcbc4950b15d4c7",
+       "06051785d52d91c3"
+      ],
+      [
+       "69d43e16a0d9dee6",
+       "5cc1f3fae0089f47"
+      ],
+      [
+       "7c7e3ff8afc7bd5e",
+       "7bcec352a32c330f"
+      ],
+      [
+       "63ab5f7ed2e6280b",
+       "ab694dfba3fc1f28"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:93ede7ea143bc177",
+        "tk:8815c6795ce419ba",
+        "sa:9f5d387ee97e4498"
+       ],
+       [
+        "wa:f84f243d7356b27d",
+        "tk:c75e43aad1f12fb0",
+        "sa:97c07f31a0e97a18"
+       ]
+      ],
+      [
+       [
+        "wa:f09be64b84f57191",
+        "tk:a88c67970a835d29"
+       ],
+       [
+        "wa:9fa4dc372be7543c",
+        "tk:c78a5b2da57f853a"
+       ]
+      ],
+      [
+       [
+        "wa:ac0ce5836951ccbd",
+        "tk:e7b2d2af4472cea7",
+        "sa:f6c72b56efb40c08"
+       ],
+       [
+        "wa:8cd5d866600aa7f1",
+        "tk:3803061de2b06959",
+        "pa:2f130fc8ae8abadd"
+       ]
+      ],
+      [
+       [
+        "wa:b639542d8c756891",
+        "tk:f4d169e88cdbea0d"
+       ],
+       [
+        "wa:c0babd81f6ec858e",
+        "tk:63e814810e638486",
+        "sa:eaf5b3f9a11c172e"
+       ]
+      ],
+      [
+       [
+        "wa:02379f900f06922e",
+        "tk:7971520a96ad3152",
+        "sa:d1954e9cea05dedb"
+       ],
+       [
+        "wa:ab8cf098536065b0",
+        "tk:1a2946608acdbab4",
+        "sa:42a6347e0aa4c823"
+       ]
+      ],
+      [
+       [
+        "wa:f8c150e02715907d",
+        "tk:918261bf96b0651c",
+        "sa:65ee15b5fd519a7a"
+       ],
+       [
+        "wa:8492cf379e6ab39b",
+        "tk:5f48f43f992f8678"
+       ]
+      ],
+      [
+       [
+        "wa:ba002aa22f460739",
+        "tk:ce1dfae45616cda7"
+       ],
+       [
+        "wa:23026e6b501c029d",
+        "tk:73fb2fd1f0a3218d"
+       ]
+      ],
+      [
+       [
+        "wa:f0226edccaca60b9",
+        "tk:b1eee25375de09dd",
+        "sa:c2bdd692014bee0e"
+       ],
+       [
+        "wa:bfdbc39c86f7caa0",
+        "tk:eec089e3655d3127",
+        "sa:eec6ec0b4d5ad58c"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-sachunterricht-middle",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "time": "middle",
+   "slug": "lernstand-sachunterricht-klasse-3",
+   "plan": "plan-3-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su3-kinderrechte-mitbestimmung-medien",
+     "unitSlug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+     "lesson": 1,
+     "key": "3:childrens-rights",
+     "title": "Kinder haben Rechte",
+     "type": "G3-708",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su3-kinderrechte-mitbestimmung-medien",
+     "unitSlug": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+     "lesson": 2,
+     "key": "3:ways-to-decide",
+     "title": "Wählen und mitbestimmen: Klasse und Gemeinde",
+     "type": "G3-709",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su3-der-wald",
+     "unitSlug": "der-wald-sachunterricht-klasse-3",
+     "lesson": 1,
+     "key": "2:habitats-adaptations",
+     "title": "Die Stockwerke des Waldes",
+     "type": "G3-712",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su3-der-wald",
+     "unitSlug": "der-wald-sachunterricht-klasse-3",
+     "lesson": 2,
+     "key": "3:forest-food-web",
+     "title": "Nahrungsnetz im Wald und der Mensch",
+     "type": "G3-713",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su3-vom-korn-zum-brot",
+     "unitSlug": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+     "lesson": 1,
+     "key": "3:grain-types",
+     "title": "Getreidearten erkennen",
+     "type": "G3-715",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su3-wasser-fest-fluessig-gasfoermig",
+     "unitSlug": "wasser-fest-fluessig-gasfoermig-klasse-3",
+     "lesson": 1,
+     "key": "3:changes-of-state",
+     "title": "Eis, Wasser, Wasserdampf",
+     "type": "G3-719",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "baa08f898b52c546",
+       "86fd3420731d9ee7"
+      ],
+      [
+       "285110cc00c55560",
+       "0192bf5ef44e0d9c"
+      ],
+      [
+       "413ec6d8000c167a",
+       "0ca1efce054e0d3b"
+      ],
+      [
+       "df096356b5508b1a",
+       "9ace89b246981acd"
+      ],
+      [
+       "e4166211d58a8126",
+       "e70e0716ec660376"
+      ],
+      [
+       "643174e6792712fa",
+       "5a27c247a45785a1"
+      ]
+     ],
+     "tasks": [
+      [
+       "ed356a58e1a996ca",
+       "2a0bec40330cdcc4"
+      ],
+      [
+       "4f8a277e8764dfcf",
+       "64ae029f21fba410"
+      ],
+      [
+       "267ab8c8a88e506d",
+       "5b231e13ab87857c"
+      ],
+      [
+       "40a0f648eb37d275",
+       "e23688c8b5aaadf1"
+      ],
+      [
+       "093802e4200149bb",
+       "0d4c5e025a5378e6"
+      ],
+      [
+       "ff31f6de39d675ef",
+       "084136e4664c36cb"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:319206eac0b260a5",
+        "tk:97d8ec2cef210f31"
+       ],
+       [
+        "wa:1a4ba23623fd6974",
+        "tk:b1d7e33f20eae89e"
+       ]
+      ],
+      [
+       [
+        "wa:a6e2344960cbfac7",
+        "tk:788c9a9f3f42f612",
+        "sa:1e2acb7deb9e8aa1"
+       ],
+       [
+        "wa:6636e3249a2f9863",
+        "tk:f941dd2181b026d4",
+        "sa:6dbdbf54b6108f9d"
+       ]
+      ],
+      [
+       [
+        "wa:010e676012c989dd",
+        "tk:af919cd57536fffb"
+       ],
+       [
+        "wa:986c4e7a7c5ea6c7",
+        "tk:64c8b74fc3b4877b",
+        "sa:c3ec6aa238978995"
+       ]
+      ],
+      [
+       [
+        "wa:7919a1a169c815c8",
+        "tk:c20a3d9f0de21f01",
+        "sa:25e4aedb07bd2dae"
+       ],
+       [
+        "wa:39a0ad6d9567cb67",
+        "tk:060e1a42ee068bea",
+        "sa:3e6dbb661d880b0c"
+       ]
+      ],
+      [
+       [
+        "wa:7cc68cc32f717e8d",
+        "tk:f11254da539e097e",
+        "sa:373fe848a2e9d1fb"
+       ],
+       [
+        "wa:1ce0d37b98f58dc8",
+        "tk:83c42a95c4e3b135",
+        "pa:1a54d278f4b1e95c"
+       ]
+      ],
+      [
+       [
+        "wa:3104df4cea808373",
+        "tk:6de328fd5ddc43b0",
+        "sa:f8e93fbb320391e1"
+       ],
+       [
+        "wa:f469a15828dba392",
+        "tk:b1a5c7dbbc4ca7d2",
+        "sa:666b9e7538c6f7d5"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "8875bf483e219b92",
+       "4f71c77b82d2d619"
+      ],
+      [
+       "aed0f31b527cf93c",
+       "4ffa2e9748813ba5"
+      ],
+      [
+       "22e5e47b1abac550",
+       "dd6fe51f3e8d82cb"
+      ],
+      [
+       "5e1f7f4e29885e0f",
+       "4e8087f87af462ff"
+      ],
+      [
+       "6ce7f0a25ca84da6",
+       "e3735ab7853e7f73"
+      ],
+      [
+       "09230136153426ed",
+       "a4043fbaa26e964c"
+      ]
+     ],
+     "tasks": [
+      [
+       "aa92f2ad4c1a46a0",
+       "9df77d71f066deb7"
+      ],
+      [
+       "a55ee3c921c43e16",
+       "84daef6e7ef9c5ae"
+      ],
+      [
+       "ec7a582c7b5e4a9f",
+       "58e45ccc9a42ec56"
+      ],
+      [
+       "52f04232b75806d8",
+       "7a6b6f9fb6e459f9"
+      ],
+      [
+       "de45804c7836a9a3",
+       "7466434e4b90d017"
+      ],
+      [
+       "a9d33b23cb43c7fe",
+       "760a204a4ee746b6"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:73e50ac1be48a48b",
+        "tk:600adfb964aba632"
+       ],
+       [
+        "wa:a51f92e67565b285",
+        "tk:d4e97a78aa12c62d"
+       ]
+      ],
+      [
+       [
+        "wa:3322dd4a6bce87d0",
+        "tk:be2e86f695ee97d8",
+        "sa:779f5e6fc9448de7"
+       ],
+       [
+        "wa:0365ccbe9e7aa1a6",
+        "tk:8a9c9d4c23abd8cd"
+       ]
+      ],
+      [
+       [
+        "wa:6ba3befd78f6e3e7",
+        "tk:1bdb6e40a95f7073"
+       ],
+       [
+        "wa:24a2fe80e6e0f646",
+        "tk:c35ae6cb72afa6fb",
+        "sa:e9836d59f5b9a17a"
+       ]
+      ],
+      [
+       [
+        "wa:0c595da3964f98f5",
+        "tk:537163fb6af2e6a2",
+        "sa:c4bec73a7899ee20"
+       ],
+       [
+        "wa:a07ceff558a1bc3a",
+        "tk:50e296cdedccdef5",
+        "sa:7ea6f3346ffac94f"
+       ]
+      ],
+      [
+       [
+        "wa:7637cc812093d754",
+        "tk:14ccabacc8ea41ee",
+        "pa:710f19befb3c8eff"
+       ],
+       [
+        "wa:4f3b554fcf182a26",
+        "tk:456b4bcce26b3cf6",
+        "sa:97e0c87ca1120d02"
+       ]
+      ],
+      [
+       [
+        "wa:1443797f1a961530",
+        "tk:111460f53c7e1005",
+        "sa:57a6237aa1a66951"
+       ],
+       [
+        "wa:289daf901b60bb97",
+        "tk:bc136aebd8cf6ac5"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-sachunterricht-beginning",
+   "grade": "3",
+   "subject": "sachunterricht",
+   "time": "beginning",
+   "slug": "lernstand-sachunterricht-klasse-3",
+   "plan": "plan-3-sachunterricht",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "su2-familie-wuensche-werbung",
+     "unitSlug": "familie-wuensche-und-werbung-klasse-2",
+     "lesson": 4,
+     "key": "2:ad-detective",
+     "title": "Werbung und Medien in meinem Alltag",
+     "type": "G2-677",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "su2-unser-ort-plaene-wege",
+     "unitSlug": "unser-ort-plaene-und-wege-klasse-2",
+     "lesson": 3,
+     "key": "2:safe-by-bus",
+     "title": "Unterwegs zu Fuß, mit Bus und Bahn",
+     "type": "G2-680",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "su2-luft-wind-wetter",
+     "unitSlug": "luft-wind-und-wetter-klasse-2",
+     "lesson": 4,
+     "key": "K:weather-ready",
+     "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+     "type": "G2-683",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "su2-feuer-notruf-berufe",
+     "unitSlug": "feuer-notruf-112-und-berufe-klasse-2",
+     "lesson": 2,
+     "key": "2:fire-protection-school",
+     "title": "Brandschutz in unserer Schule",
+     "type": "G2-685",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "su2-licht-schatten-magnete",
+     "unitSlug": "licht-schatten-und-magnete-klasse-2",
+     "lesson": 1,
+     "key": "2:day-and-night",
+     "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+     "type": "G2-688",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "su2-wasser-und-stoffe",
+     "unitSlug": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+     "lesson": 1,
+     "key": "2:water-is-liquid",
+     "title": "Wasser ist flüssig",
+     "type": "G2-690",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "su2-umwelt-muell-wasser-energie",
+     "unitSlug": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+     "lesson": 2,
+     "key": "2:avoid-waste",
+     "title": "Müll vermeiden und wiederverwenden",
+     "type": "G2-693",
+     "tasks": 2
+    },
+    {
+     "part": 8,
+     "slot": 8,
+     "unit": "su2-wiese-und-hecke",
+     "unitSlug": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+     "lesson": 1,
+     "key": "2:meadow-plants",
+     "title": "Pflanzen der Wiese bestimmen",
+     "type": "G2-696",
+     "tasks": 2
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 8,
+     "cards": [
+      [
+       "5555946903e2acf6",
+       "5af09e59635efbbe"
+      ],
+      [
+       "a0b2bb6b1344ba3d",
+       "02b2e6dea3f6b0b6"
+      ],
+      [
+       "c960bdf6fafcd85d",
+       "14770d57ea5eeb13"
+      ],
+      [
+       "d7c3ff9cacc42a44",
+       "f3062cc56dbd1c09"
+      ],
+      [
+       "6e357119ce4ae8f1",
+       "4348f091afdbbb70"
+      ],
+      [
+       "871b3a0fee3027e7",
+       "a0ce84b2d3725cdb"
+      ],
+      [
+       "17955b97ad11586c",
+       "c6a9dcaac51233c7"
+      ],
+      [
+       "551efbf6da103029",
+       "b0585bc90d38f42a"
+      ]
+     ],
+     "tasks": [
+      [
+       "dd2b9aa9ed6d141f",
+       "485d210a5f083761"
+      ],
+      [
+       "9567830e67afbeb5",
+       "f13d7df4e0d2f7f3"
+      ],
+      [
+       "cc744e867d36ccb1",
+       "ad3b942d7cce3f94"
+      ],
+      [
+       "bec6082f498801da",
+       "0782fa4212c935ea"
+      ],
+      [
+       "b194522fd47d73c6",
+       "ebc160fd02eedfc4"
+      ],
+      [
+       "d711ba77705bb90c",
+       "23ad3491fc4ea14a"
+      ],
+      [
+       "5a573a617928b896",
+       "636958069673c82e"
+      ],
+      [
+       "41ed583a3775c97b",
+       "8a05962f455af4af"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:110e7ef468a83489",
+        "tk:bf6ec6545e8aab8b",
+        "sa:c278c9cfb503b5b3"
+       ],
+       [
+        "wa:2a369fa2ea96bfe6",
+        "tk:f1749b988f8acc0e",
+        "sa:b9b2f6cbc19d8428"
+       ]
+      ],
+      [
+       [
+        "wa:5fa6e8e5f56c90dc",
+        "tk:4c1ed32d2864820e",
+        "sa:2b6a8273606fb66c"
+       ],
+       [
+        "wa:b7eb5e2610f6128b",
+        "tk:0035b092231af296",
+        "sa:4a8849e40bcbce10"
+       ]
+      ],
+      [
+       [
+        "wa:f1bf1a6d48fadc47",
+        "tk:893167b928f5091a"
+       ],
+       [
+        "wa:bb120d2366bd2156",
+        "tk:44b801f3e86f84c1",
+        "sa:e2f88983d2e204e8"
+       ]
+      ],
+      [
+       [
+        "wa:44bccdf77dd759fc",
+        "tk:0dc6542d5d6db2a5",
+        "sa:b1c306ba2788783b"
+       ],
+       [
+        "wa:21f405ef0ef2fd42",
+        "tk:49d95d5f8852d844",
+        "sa:4f40c53e36fd0ad5"
+       ]
+      ],
+      [
+       [
+        "wa:4fcbbd0c84f8c83c",
+        "tk:9a33b0e52bee46f0"
+       ],
+       [
+        "wa:12c37e2746986bf4",
+        "tk:2f90a88da816c728"
+       ]
+      ],
+      [
+       [
+        "wa:f2ccf604069829eb",
+        "tk:6efd1298909394e8",
+        "sa:a0980f9dd84bb3e1"
+       ],
+       [
+        "wa:6ee1c056dbce1c4f",
+        "tk:842296da923110f9"
+       ]
+      ],
+      [
+       [
+        "wa:02156f714f2592e7",
+        "tk:8102d39802cd5605",
+        "sa:04c7cafecc46e244"
+       ],
+       [
+        "wa:9f5e258c80b57a1c",
+        "tk:0d826e59b1ee139a"
+       ]
+      ],
+      [
+       [
+        "wa:a2657c73923a37e3",
+        "tk:bde23f5475a0d42e",
+        "sa:c62505de51464799"
+       ],
+       [
+        "wa:4a3b71db083911de",
+        "tk:6c221774f64f3ab0",
+        "sa:45635795b2cf2bc9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 8,
+     "cards": [
+      [
+       "1e6890faa29cf19c",
+       "37cccf883c13a968"
+      ],
+      [
+       "d9f747d107446ab6",
+       "78fd0f3e74b2fb92"
+      ],
+      [
+       "65c48db10a67fe0e",
+       "09eabe672b4b5293"
+      ],
+      [
+       "bc2df1e5a075ecb8",
+       "f8156c4f83a98162"
+      ],
+      [
+       "a064e89db969e79d",
+       "2fc5ff4fe8196f35"
+      ],
+      [
+       "caf8300379767a49",
+       "a13b53dce5139d2d"
+      ],
+      [
+       "07b5686ccd48a943",
+       "8d04cb5fa324aad2"
+      ],
+      [
+       "cf018d57f10cd341",
+       "0e7fff0639908e16"
+      ]
+     ],
+     "tasks": [
+      [
+       "d9790160bbe4720d",
+       "d65abd4cb9f483bb"
+      ],
+      [
+       "e593447a3b72ca19",
+       "19c20973cfbb85ca"
+      ],
+      [
+       "dc77d62b2285ad20",
+       "b5d92dd98b17dea9"
+      ],
+      [
+       "9126046d8f2bc5f9",
+       "7e2845df08c9bae1"
+      ],
+      [
+       "1885c62c9aa4e952",
+       "d90d5646184b7836"
+      ],
+      [
+       "9f84d3d90adf6549",
+       "960d8a777355258b"
+      ],
+      [
+       "a77d5740574ccf3a",
+       "da428bdf582683ce"
+      ],
+      [
+       "cca5a1625bdde81b",
+       "b51065ed905e1ad9"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:7a6bf584913c6edb",
+        "tk:c587e27d897a455b"
+       ],
+       [
+        "wa:1e6e984e09751524",
+        "tk:d297afd1759d2f9b",
+        "sa:59b1248f3a828a45"
+       ]
+      ],
+      [
+       [
+        "wa:a6905967111d0801",
+        "tk:bdc3a6a225dc48e6",
+        "sa:831c5c5fe531c71c"
+       ],
+       [
+        "wa:efdffaa9218d6fb0",
+        "tk:88cffcdeb9f43100",
+        "sa:b02009f175d52d9a"
+       ]
+      ],
+      [
+       [
+        "wa:c79c05c395c22905",
+        "tk:b7529e7aca3a8253"
+       ],
+       [
+        "wa:4186d22288305cd1",
+        "tk:291436ea9f7c9a2b",
+        "sa:5da40159ce4dcb4a"
+       ]
+      ],
+      [
+       [
+        "wa:037473999a88b510",
+        "tk:557dc632dcc43458",
+        "sa:37637c81828e8ae4"
+       ],
+       [
+        "wa:b3ea81e09fa0cdd2",
+        "tk:93ada0e3a097f524",
+        "sa:6783c1a3a064a42d"
+       ]
+      ],
+      [
+       [
+        "wa:8acdcc7ed9501149",
+        "tk:66d64f60eec5d819",
+        "sa:e600e77cb7ac0f9c"
+       ],
+       [
+        "wa:139f1a7d9a67ee01",
+        "tk:1971372652bc8b7e"
+       ]
+      ],
+      [
+       [
+        "wa:cc25f04b436252fd",
+        "tk:2aabf0b6b9e57c4e"
+       ],
+       [
+        "wa:88dd6b5c135fbd41",
+        "tk:42c6b1bd1d9cac2c",
+        "sa:004b7cf76ad17628"
+       ]
+      ],
+      [
+       [
+        "wa:0dd13310cf1a62ec",
+        "tk:1914e4dbf0753d85",
+        "sa:14c5a583d2c94b42"
+       ],
+       [
+        "wa:a1e1b1ce8732c0d8",
+        "tk:06791fd96ccfb21b"
+       ]
+      ],
+      [
+       [
+        "wa:e1cbc0777485297d",
+        "tk:19a245039520bfa0",
+        "pa:0c65762f6003d050"
+       ],
+       [
+        "wa:8b180b335cc0e485",
+        "tk:6b5bed6651ae31f9"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
        0
       ],
       [

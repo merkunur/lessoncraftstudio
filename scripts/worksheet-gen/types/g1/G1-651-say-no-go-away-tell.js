@@ -8,3 +8,7 @@ module.exports = germanize(makeG1Type({
   difficulty: {"1":{"trace":true},"2":{"places":true},"3":{"places":true,"frame":true}},
   i18n: { en: { title: "Say No, Go Away, Tell", instruction: "Write 1, 2, 3 under the steps. Then write who you can tell at school, at recess, and at home." } },
 }));
+
+// (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
+// its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
+Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('G1-651'));

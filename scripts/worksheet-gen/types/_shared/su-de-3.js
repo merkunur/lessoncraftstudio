@@ -30,6 +30,8 @@ function makeSuDe3Type({ id, slug, mode, exerciseType, i18n, printTitle }) {
     ...(printTitle ? { printTitle } : {}),
     s1Mode: mode,
     s1Waits: WAITS.has(mode),
+    // (the Sachunterricht check cards: scripts/assessments builds each unit check from them; the page itself is untouched)
+    ...require('./de-checks.js').hooks(id),
     build({ difficulty: lv, locale }, ctx) {
       const L = String(locale || 'en').slice(0, 2);
       if (L !== 'de') throw new Error(`${id}: printed in German only (no ${locale} page; the type teaches a German Sachunterricht lesson)`);

@@ -2,8 +2,10 @@
  * data/sach/su-de-3.js — every word, sentence and fact of Batch SU-3 (German Sachunterricht Klasse 3, Daily Teaching
  * System, 2026-12-08): the banks of G3-708 … G3-736 (types/_shared/su-de-3*.js). A picture is { pic: 'theme/noun' } (a
  * COLOUR library picture, every one opened at print size on a contact sheet during the build), { svg: '<name>' }
- * (drawn in code, su-de-3-art.js) or { slot: '<name>' } (a drawing that does not exist yet: the page shows a named empty
- * frame and the type is not published before the drawing is made). Every fact is one a German teacher can confirm; where
+ * (drawn in code, su-de-3-art.js), { art: '<noun>' } (a page drawing of art batch C, 2026-12-08: the accepted, locked
+ * drawing sachunterricht/<noun> of the colour-art overlay, data/art/colour-art.json) or { slot: '<name>' } (a drawing that
+ * does not exist yet: the page shows a named empty frame and the type is not published before the drawing is made; no
+ * bank names a slot since art batch C). Every fact is one a German teacher can confirm; where
  * a second answer could be defended, the item is left out and the reason is written next to the bank.
  * Pictures left out after opening them: forest creatures/slug (a snail with a shell), forest creatures/deer (a spotted
  * fawn, not a Reh), around the house/key (pink: reads as plastic, not as a metal key in the conductor sort),
@@ -14,8 +16,11 @@
  */
 'use strict';
 const P = (pic, de) => ({ pic, de });
-/** a drawing still to come: slot name, the short German name shown in the empty frame, the brief for the artist */
-const S = (slot, de, brief) => ({ slot, de, brief });
+/** a drawing still to come: slot name, the short German name shown in the empty frame, the brief for the artist (no bank
+ *  names a slot since art batch C) */
+const S = (slot, de, brief) => ({ slot, de, brief });   // eslint-disable-line no-unused-vars
+/** a page drawing (art batch C, 2026-12-08): the installed drawing sachunterricht/<noun>, the short German name */
+const D = (art, de) => ({ art, de });
 const V = (svg, de) => ({ svg, de });
 
 /* ---------------------------------------------------------------- G3-708 Kinder haben Rechte (#001) */
@@ -166,23 +171,28 @@ const MESS_SAETZE = [
   ['Nach dem Beobachten lasse ich die Tiere dort frei, wo ich sie gefunden habe.', true], ['Ein Thermometer misst, wie hell es ist.', false],
 ];
 
-/* ---------------------------------------------------------------- G3-715 Getreidearten erkennen (#009, waits) */
-/** the five grains; the ear of each is drawn by an artist (the library has no ears) */
+/* ---------------------------------------------------------------- G3-715 Getreidearten erkennen (#009) */
+/** the five grains; the ear of each is a page drawing of art batch C (the library has no ears), Mais the library cob */
 const GETREIDE = {
-  weizen: S('weizen', 'Weizenähre', 'Weizen: kurze, dichte Ähre ohne lange Grannen'),
-  roggen: S('roggen', 'Roggenähre', 'Roggen: lange, dünne, nickende Ähre mit Grannen'),
-  gerste: S('gerste', 'Gerstenähre', 'Gerste: Ähre mit sehr langen Grannen'),
-  hafer: S('hafer', 'Haferrispe', 'Hafer: lockere Rispe mit hängenden Ährchen'),
+  weizen: D('weizen', 'Weizenähre'),
+  roggen: D('roggen', 'Roggenähre'),
+  gerste: D('gerste', 'Gerstenähre'),
+  hafer: D('hafer', 'Haferrispe'),
   mais: P('vegetables/corn', 'Mais'),
 };
 const GETREIDE_NAMEN = { weizen: 'Weizen', roggen: 'Roggen', gerste: 'Gerste', hafer: 'Hafer', mais: 'Mais' };
 /** the parts of a cereal plant, as the code diagram numbers them */
 const HALM_TEILE = ['Ähre', 'Korn', 'Knoten', 'Halm', 'Blatt', 'Wurzel'];
+/** true-or-false sentences of level 3; a third element is the grain whose look the sentence describes: the page leaves
+ *  it out when that grain is drawn in part 1 (the sentence would name the drawing). Native read 2026-12-08 (art batch C):
+ *  «Hafer hat keine Ähre, sondern eine Rispe» stood on pages that ask «Welches Getreide hat eine Rispe?» (it named the
+ *  answer; gone), and «Haferflocken werden aus Mais gemacht» stood beside «Aus Haferkörnern macht man Haferflocken» (one
+ *  answered the other; replaced by the Knoten sentence). */
 const GETREIDE_SAETZE = [
-  ['Hafer hat keine Ähre, sondern eine Rispe.', true], ['Die Maiskörner wachsen an einem Kolben.', true], ['Gerste hat lange Grannen.', true],
+  ['Die Maiskörner wachsen an einem Kolben.', true, 'mais'], ['Gerste hat lange Grannen.', true, 'gerste'],
   ['Der Halm ist innen hohl.', true], ['Roggen ist ein Gemüse.', false], ['Aus Haferkörnern macht man Haferflocken.', true],
   ['Getreide ist ein Gras.', true], ['Weizen wächst unter der Erde.', false],
-  ['Haferflocken werden aus Mais gemacht.', false], ['Getreide wird bei uns im Winter geerntet.', false],
+  ['Der Halm hat keine Knoten.', false], ['Getreide wird bei uns im Winter geerntet.', false],
 ];
 
 /* ---------------------------------------------------------------- G3-716 Vom Korn zum Brot (#010) */
@@ -342,20 +352,26 @@ const STROM_SAETZE = [
   ['Die Lampe leuchtet auch, wenn ein Kabel nicht angeschlossen ist.', false],
 ];
 
-/* ---------------------------------------------------------------- G3-724 Sicher mit Strom (#019, waits) */
-const SUCHBILD = S('suchbild-strom', 'Suchbild: Gefahren mit Strom', 'Ein Suchbild (Haus und Garten) mit genau vier Gefahren: ein Kind steckt eine Gabel in eine deutsche Steckdose; ein Föhn liegt am Rand einer vollen Badewanne; ein Kabel mit kaputter Isolierung; ein Drachen steigt nahe einer Stromleitung');
-/** a danger, and the rule that answers it */
+/* ---------------------------------------------------------------- G3-724 Sicher mit Strom (#019) */
+/** the Suchbild (art batch C): house cutaway and garden with exactly four dangers (girl with a fork at a socket, a plugged-in
+ *  hair dryer on the rim of a full bathtub, a lamp cable with torn insulation on the floor, a kite caught in the overhead line
+ *  with a boy holding the string) and only safe things besides */
+const SUCHBILD = D('suchbild-strom', 'Suchbild: Gefahren mit Strom');
+/** a danger, the rule that answers it, and its topic (a sentence of GEFAHR_SAETZE with the same topic never stands on
+ *  a page beside it: the rule would answer the sentence; native read 2026-12-08, art batch C) */
 const STROM_GEFAHR = [
-  ['Ein Kind steckt eine Gabel in die Steckdose.', 'In die Steckdose stecke ich nie etwas hinein.'],
-  ['Ein Föhn liegt neben der vollen Badewanne.', 'Elektrische Geräte benutze ich nie in der Nähe von Wasser.'],
-  ['Ein Kabel ist kaputt, man sieht die Drähte.', 'Kaputte Kabel fasse ich nicht an und sage es einem Erwachsenen.'],
-  ['Ein Drachen fliegt nahe an einer Stromleitung.', 'Drachen lasse ich nur weit weg von Stromleitungen steigen.'],
-  ['Ein Kind klettert auf einen Strommast.', 'Auf Strommasten und Bahnwaggons klettere ich nie.'],
+  ['Ein Kind steckt eine Gabel in die Steckdose.', 'In die Steckdose stecke ich nie etwas hinein.', 'steckdose'],
+  ['Ein Föhn liegt neben der vollen Badewanne.', 'Elektrische Geräte benutze ich nie in der Nähe von Wasser.', 'wasser'],
+  ['Ein Kabel ist kaputt, man sieht die Drähte.', 'Kaputte Kabel fasse ich nicht an und sage es einem Erwachsenen.', 'kaputt'],
+  ['Ein Drachen fliegt nahe an einer Stromleitung.', 'Drachen lasse ich nur weit weg von Stromleitungen steigen.', 'drachen'],
+  ['Ein Kind klettert auf einen Strommast.', 'Auf Strommasten und Bahnwaggons klettere ich nie.', 'klettern'],
 ];
+/** true-or-false sentences; a third element is the topic of a STROM_GEFAHR rule or of the level-3 question (drachen) */
 const GEFAHR_SAETZE = [
-  ['Mit nassen Händen fasse ich keinen Stecker an.', true], ['Einen Stecker ziehe ich am Stecker heraus, nicht am Kabel.', true],
+  ['Mit nassen Händen fasse ich keinen Stecker an.', true, 'wasser'], ['Einen Stecker ziehe ich am Stecker heraus, nicht am Kabel.', true],
   ['Strom aus der Steckdose kann lebensgefährlich sein.', true], ['Eine Batterie aus dem Spielzeug ist so gefährlich wie die Steckdose.', false],
-  ['Unter einer Bahnoberleitung darf ich Drachen steigen lassen.', false], ['Ein kaputtes Gerät darf ich allein aufschrauben.', false],
+  ['Unter einer Bahnoberleitung darf ich Drachen steigen lassen.', false, 'drachen'], ['Ein kaputtes Gerät darf ich allein aufschrauben.', false, 'kaputt'],
+  ['Auf einen abgestellten Bahnwaggon darf ich klettern, wenn kein Zug fährt.', false, 'klettern'],
 ];
 
 /* ---------------------------------------------------------------- G3-725 Strom erzeugen und Energie sparen (#020) */

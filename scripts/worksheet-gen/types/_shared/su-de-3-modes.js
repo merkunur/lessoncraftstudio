@@ -267,8 +267,10 @@ MODES.messen = (lv, rng) => {
   return { html, meta: { temp: ks.map((k) => t[k]), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Lebensräume vergleichen', [{ label: 'Lösung', text: key + ` · ${t.wiese - t.wald} °C · ` + rf(sents) }, sach]) };
 };
 
-/* ================================================================ G3-715 Getreidearten erkennen (waits for drawings) */
+/* ================================================================ G3-715 Getreidearten erkennen (page drawings, art batch C) */
 const slotsIn = (...lists) => [...new Set([].concat(...lists).filter((f) => f && f.slot).map((f) => f.slot))];
+/** the page drawings among the figures (art batch C, 2026-12-08: the ears, su-de-1-kit.js fig { art }) */
+const artsIn = (...lists) => [...new Set([].concat(...lists).filter((f) => f && f.art).map((f) => f.art))];
 MODES.getreide = (lv, rng) => {
   const sach = sachOf('Weizen hat eine dichte Ähre mit kurzen oder ohne Grannen, Roggen eine lange, schmale, nickende Ähre mit Grannen, Gerste eine Ähre mit sehr langen Grannen. Hafer trägt keine Ähre, sondern eine Rispe mit hängenden Ährchen, Mais einen Kolben. Getreide ist ein Gras: Der Halm ist hohl und hat Knoten; aus den Körnern macht man Mehl, Grieß und Haferflocken.');
   const G = D.GETREIDE, N = D.GETREIDE_NAMEN;
@@ -278,23 +280,24 @@ MODES.getreide = (lv, rng) => {
   const keyP = (ws) => keyLine(ws.map((w) => [w, nums[w]]));
   if (lv === 1) {
     const ks = take(rng, Object.keys(G), 3); const ws = take(rng, D.HALM_TEILE, 4);
-    const html = S.part(1, 'Welche Getreideart ist das? Verbinde.') + match(ks, 96, 88) +
+    const html = S.part(1, 'Welche Getreideart ist das? Verbinde.') + match(ks, 114, 106) +
       S.part(2, 'Schau dir die Getreidepflanze an. Schreibe die Nummer zu jedem Teil.') + labelled(plant(300), ws, (w) => nums[w], 't', 260);
-    return { html, meta: { getreide: ks, teile: ws, slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyLine(ks.map((k) => [G[k].de, N[k]])) + ' · ' + keyP(ws) }, sach]) };
+    return { html, meta: { getreide: ks, teile: ws, art: artsIn(ks.map((k) => G[k])), slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyLine(ks.map((k) => [G[k].de, N[k]])) + ' · ' + keyP(ws) }, sach]) };
   }
   if (lv === 2) {
     const ws = rng.shuffle(D.HALM_TEILE.slice());
     const ks = take(rng, Object.keys(G), 3);
     const html = S.part(1, 'Beschrifte die Getreidepflanze: Schreibe die Nummer zu jedem Teil.') + labelled(plant(330), ws, (w) => nums[w], 't', 260, 44, 6) +
-      S.part(2, 'Welche Getreideart ist das? Verbinde.') + match(ks, 80, 72);
-    return { html, meta: { teile: ws, getreide: ks, slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyP(D.HALM_TEILE) + ' · ' + keyLine(ks.map((k) => [G[k].de, N[k]])) }, sach]) };
+      S.part(2, 'Welche Getreideart ist das? Verbinde.') + match(ks, 100, 92);
+    return { html, meta: { teile: ws, getreide: ks, art: artsIn(ks.map((k) => G[k])), slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyP(D.HALM_TEILE) + ' · ' + keyLine(ks.map((k) => [G[k].de, N[k]])) }, sach]) };
   }
   const ks = take(rng, Object.keys(G), 4);
-  const sents = tfPick(rng, D.GETREIDE_SAETZE, 2, 2);
-  const html = S.part(1, 'Welche Getreideart ist das? Verbinde.') + match(ks, 76, 68) +
-    S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }) +
+  // a sentence that describes a grain drawn in part 1 is left out (it would name the drawing; native read, art batch C)
+  const sents = tfPick(rng, D.GETREIDE_SAETZE.filter((r) => !ks.includes(r[2])), 2, 2);
+  const html = S.part(1, 'Welche Getreideart ist das? Verbinde.') + match(ks, 80, 72) +
+    S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 46, gap: 5 }) +
     S.part(3, 'Welches Getreide hat eine Rispe?') + S.choose('Kreuze an.', ['Weizen', 'Hafer', 'Gerste'], 1, 'q1', rng); // not Mais: its tassel is a Rispe too
-  return { html, meta: { getreide: ks, saetze: sents.map((r) => r[0]), slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyLine(ks.map((k) => [G[k].de, N[k]])) + ' · ' + rf(sents) + ' · Hafer' }, sach]) };
+  return { html, meta: { getreide: ks, saetze: sents.map((r) => r[0]), art: artsIn(ks.map((k) => G[k])), slots: slotsIn(ks.map((k) => G[k])) }, extraPages: teacher('Getreidearten erkennen', [{ label: 'Lösung', text: keyLine(ks.map((k) => [G[k].de, N[k]])) + ' · ' + rf(sents) + ' · Hafer' }, sach]) };
 };
 
 /* ================================================================ G3-716 Vom Korn zum Brot */
@@ -509,4 +512,4 @@ MODES.sparen = (lv, rng) => {
   return { html, meta: { dinge: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, c2[r.key]])) + ' · ' + rf(sents) + ' · Die Sparideen sind die eigenen der Kinder.' }, sach]) };
 };
 
-module.exports = { MODES, two, spread, labelled, optRow, pairBoard, sachOf, wr, slotsIn };
+module.exports = { MODES, two, spread, labelled, optRow, pairBoard, sachOf, wr, slotsIn, artsIn };

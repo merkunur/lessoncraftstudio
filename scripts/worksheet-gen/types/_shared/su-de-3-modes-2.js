@@ -1,7 +1,7 @@
 /**
  * su-de-3-modes-2.js — the pages of Batch SU-3, part 2 (German Sachunterricht Klasse 3, 2026-12-08): G3-722 magnet,
- * G3-723 strom, G3-724 gefahr (waits for its Suchbild), G3-725 energie, G3-726 auge, G3-727 schutz, G3-728 grenzen,
- * G3-729 karte, G3-730 stufen, G3-731 fahrrad, G3-732 verkehr, G3-733 zeitleiste, G3-734 steinzeit, G3-735 quellen,
+ * G3-723 strom, G3-724 gefahr (its Suchbild a page drawing since art batch C), G3-725 energie, G3-726 auge,
+ * G3-727 schutz, G3-728 grenzen, G3-729 karte, G3-730 stufen, G3-731 fahrrad, G3-732 verkehr, G3-733 zeitleiste, G3-734 steinzeit, G3-735 quellen,
  * G3-736 erfindung. Same shape as part 1 (su-de-3-modes.js, whose helpers it uses); banks data/sach/su-de-3.js.
  */
 'use strict';
@@ -13,7 +13,7 @@ const { take, tfPick, ask, textOrder, flex } = require('./su-de-2-modes.js');
  *  a question takes no colon («Wie warm ist es im Wald? 16 °C») */
 const keyLine = (pairs) => pairs.map(([a, b]) => { const s = String(a).replace(/\.$/, ''); return /[?!]$/.test(s) ? `${s} ${b}` : `${s}: ${b}`; }).join(' · ');
 const rf = (rows) => keyLine(rows.map(([s, t]) => [s, t ? 'richtig' : 'falsch']));
-const { two, spread, labelled, optRow, pairBoard, sachOf, wr, slotsIn } = require('./su-de-3-modes.js');
+const { two, spread, labelled, optRow, pairBoard, sachOf, wr, slotsIn, artsIn } = require('./su-de-3-modes.js');
 
 const { K, W, A3, esc } = S;
 const MODES = {};
@@ -82,22 +82,23 @@ MODES.strom = (lv, rng) => {
   return { html, meta: { stoffe: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Ein Stromkreis', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, lc[r.key]])) + ' · ' + rf(sents) }, sach]) };
 };
 
-/* ================================================================ G3-724 Sicher mit Strom (waits for its Suchbild) */
+/* ================================================================ G3-724 Sicher mit Strom (the Suchbild a page drawing, art batch C) */
 MODES.gefahr = (lv, rng) => {
   const sach = sachOf('Strom aus der Steckdose (230 Volt) und aus Oberleitungen kann lebensgefährlich sein. Regeln: nie etwas in die Steckdose stecken; elektrische Geräte nie in der Nähe von Wasser benutzen und Stecker nicht mit nassen Händen anfassen; kaputte Kabel nicht berühren und einem Erwachsenen sagen; den Stecker am Stecker ziehen; Drachen weit weg von Stromleitungen steigen lassen; nie auf Strommasten oder abgestellte Bahnwaggons klettern. Eine kleine Batterie aus dem Spielzeug ist für Versuche ungefährlich; Knopfzellen gehören aber nie in den Mund, verschluckt sind sie lebensgefährlich.');
   const bild = (px) => `<div style="display:flex;justify-content:center;width:${W}px">${S.fig(D.SUCHBILD, px)}</div>`;
-  const slots = [D.SUCHBILD.slot];
+  const slots = slotsIn([D.SUCHBILD]), art = artsIn([D.SUCHBILD]);
   if (lv === 1 || lv === 2) {
     const G = take(rng, D.STROM_GEFAHR, 3);
-    let html = S.part(1, 'Suche die vier Gefahren im Bild und kreise sie rot ein.') + bild(lv === 1 ? 300 : 260) + S.part(2, 'Welche Regel passt? Verbinde.') + pairBoard(rng, G, 300, 310, 72, 6);
+    let html = S.part(1, 'Suche die vier Gefahren im Bild und kreise sie rot ein.') + bild(lv === 1 ? 424 : 274) + S.part(2, 'Welche Regel passt? Verbinde.') + pairBoard(rng, G, 300, 310, 72, 6);
     let key = keyLine(G);
-    if (lv === 2) { const sents = tfPick(rng, D.GEFAHR_SAETZE, 1, 1); html += S.part(3, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }); key += ' · ' + rf(sents); }
-    return { html, meta: { gefahren: G.map((g) => g[0]), slots }, extraPages: teacher('Sicher mit Strom', [{ label: 'Lösung', text: 'Im Suchbild: Gabel in der Steckdose, Föhn an der Badewanne, kaputtes Kabel, Drachen an der Stromleitung · ' + key }, sach]) };
+    // level 2: never a sentence that a rule on the page answers (native read, art batch C)
+    if (lv === 2) { const sents = tfPick(rng, D.GEFAHR_SAETZE.filter((r) => !G.some((g) => g[2] === r[2])), 1, 1); html += S.part(3, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }); key += ' · ' + rf(sents); }
+    return { html, meta: { gefahren: G.map((g) => g[0]), art, slots }, extraPages: teacher('Sicher mit Strom', [{ label: 'Lösung', text: 'Im Suchbild: Gabel in der Steckdose, Föhn an der Badewanne, kaputtes Kabel, Drachen an der Stromleitung · ' + key }, sach]) };
   }
-  const sents = tfPick(rng, D.GEFAHR_SAETZE, 2, 2);
-  const html = S.part(1, 'Suche die vier Gefahren im Bild und kreise sie rot ein.') + bild(240) + S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }) +
+  const sents = tfPick(rng, D.GEFAHR_SAETZE.filter((r) => r[2] !== 'drachen'), 2, 2);   // the question of part 3 answers the kite sentence
+  const html = S.part(1, 'Suche die vier Gefahren im Bild und kreise sie rot ein.') + bild(290) + S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }) +
     S.part(3, 'Warum darfst du einen Drachen nicht nahe an einer Stromleitung steigen lassen? Schreibe.') + wr(2);
-  return { html, meta: { saetze: sents.map((r) => r[0]), slots }, extraPages: teacher('Sicher mit Strom', [{ label: 'Lösung', text: rf(sents) + ' · Der Strom kann über die nasse Schnur in den Körper fließen; das ist lebensgefährlich.' }, sach]) };
+  return { html, meta: { saetze: sents.map((r) => r[0]), art, slots }, extraPages: teacher('Sicher mit Strom', [{ label: 'Lösung', text: rf(sents) + ' · Der Strom kann über die nasse Schnur in den Körper fließen; das ist lebensgefährlich.' }, sach]) };
 };
 
 /* ================================================================ G3-725 Strom erzeugen und Energie sparen */

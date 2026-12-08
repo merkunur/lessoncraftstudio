@@ -1,15 +1,15 @@
 {
- "captured": "2026-11-18T22:34:15.397Z",
+ "captured": "2026-12-08T18:31:37.220Z",
  "via": "origin 127.0.0.1",
  "shards": {
   "/sitemap/0.xml": 4930,
   "/sitemap/1.xml": 4862,
   "/sitemap/2.xml": 952,
-  "/sitemap/3.xml": 5014,
-  "/sitemap/4.xml": 9281,
-  "/sitemap/5.xml": 8900,
-  "/sitemap/6.xml": 9191,
-  "/sitemap/7.xml": 9118,
+  "/sitemap/3.xml": 5372,
+  "/sitemap/4.xml": 9291,
+  "/sitemap/5.xml": 8909,
+  "/sitemap/6.xml": 9202,
+  "/sitemap/7.xml": 9125,
   "/sitemap/8.xml": 1996,
   "/sitemap/9.xml": 1044,
   "/sitemap/10.xml": 647
@@ -5725,8 +5725,8 @@
   "https://www.lessoncraftstudio.com/sv/tools/moenster-arbetsblad-skapare": {
    "status": 200,
    "location": null,
-   "title": "Gör arbetsblad i mönster gratis — utskrivbara mönster | LessonCraftStudio",
-   "description": "Skapa gratis arbetsblad i mönster för 6-8 år. Barnen slutför rader med bild- och formmönster — utskrivbart med facit, 11 språk.",
+   "title": "Arbetsblad mönster för förskoleklass – skriv ut gratis",
+   "description": "Gör arbetsblad med mönster för förskoleklass och åk 1: barnen ser bild- och formmönster och ringar in det som kommer sedan. Skriv ut gratis, med facit.",
    "canonical": "https://www.lessoncraftstudio.com/sv/tools/moenster-arbetsblad-skapare",
    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
    "xRobotsTag": null,

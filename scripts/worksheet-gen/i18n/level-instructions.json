@@ -12434,5 +12434,243 @@
       "en": "Color each island in the matching color and finish the sentence starters. Write a tip for the children in the new third grade.",
       "de": "Male jede Insel in der passenden Farbe an und schreibe zu den Satzanfängen. Schreibe einen Tipp für die Kinder der neuen 3. Klasse."
     }
+  },
+  "G3-691": {
+    "1": {
+      "en": "Read how the class council works. For each concern, tick praise, problem or suggestion. Then fill in your slip: tick what you want to say and write your concern in one sentence.",
+      "de": "Lies, wie der Klassenrat abläuft. Kreuze bei jedem Anliegen an: Lob, Problem oder Vorschlag. Fülle dann deinen Zettel aus: Kreuze an, was du sagen möchtest, und schreibe dein Anliegen in einem Satz auf."
+    },
+    "2": {
+      "en": "Read how the class council works. For each concern, tick praise, problem or suggestion. Then fill in your slip: What is it about? What would you like?",
+      "de": "Lies, wie der Klassenrat abläuft. Kreuze bei jedem Anliegen an: Lob, Problem oder Vorschlag. Fülle dann deinen Zettel aus: Worum geht es? Was wünschst du dir?"
+    },
+    "3": {
+      "en": "Read how the class council works. Fill in your slip: What is it about? What would you like? If you name a problem, write two solutions you can suggest to the class.",
+      "de": "Lies, wie der Klassenrat abläuft. Fülle deinen Zettel aus: Worum geht es? Was wünschst du dir? Wenn du ein Problem nennst: Schreibe zwei Lösungen auf, die du der Klasse vorschlagen kannst."
+    }
+  },
+  "G3-692": {
+    "1": {
+      "en": "Read the you-message in each scene. Turn it into an I-message: write a feeling word on the line, and in the boxes the letter and the number of the matching sentence parts.",
+      "de": "Lies die Du-Botschaft in jeder Szene. Mach daraus eine Ich-Botschaft: Schreibe ein Gefühlswort auf die Linie und in die Kästchen den Buchstaben und die Zahl der passenden Bausteine."
+    },
+    "2": {
+      "en": "Read the you-message in each scene. Write an I-message: How do you feel, why, and what would you like?",
+      "de": "Lies die Du-Botschaft in jeder Szene. Schreibe eine Ich-Botschaft: Wie fühlst du dich, warum, und was wünschst du dir?"
+    },
+    "3": {
+      "en": "Read the you-message in each scene. Write an I-message, then the answer of the other child that shows it listened.",
+      "de": "Lies die Du-Botschaft in jeder Szene. Schreibe eine Ich-Botschaft und dann die Antwort des anderen Kindes, die zeigt, dass es zugehört hat."
+    }
+  },
+  "G3-693": {
+    "1": {
+      "en": "Read the question and the contribution ladder. For each contribution, tick whether the child stays on topic. Choose a sentence starter from the ladder and write your contribution. The observer fills in page 2.",
+      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Wähle einen Satzanfang von der Leiter und schreibe deinen Beitrag. Das Beobachterkind füllt Seite 2 aus."
+    },
+    "2": {
+      "en": "Read the question and the contribution ladder. For each contribution, tick whether the child stays on topic. Before the discussion, note your opinion and your reason. During the discussion, write down which contribution you link to. The observer fills in page 2.",
+      "de": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Notiere vor der Diskussion deine Meinung und deinen Grund. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus."
+    },
+    "3": {
+      "en": "Before the discussion, note your opinion, your reason, what a child might say against it and how you would reply. During the discussion, write down which contribution you link to. The observer fills in page 2 and sums up the result in two sentences.",
+      "de": "Notiere vor der Diskussion deine Meinung, deinen Grund, was ein Kind dagegen sagen könnte und was du darauf antwortest. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus und fasst das Ergebnis in zwei Sätzen zusammen."
+    }
+  },
+  "G3-694": {
+    "1": {
+      "en": "Vote first. For each sentence in the reason box, tick for, against or no reason. Build your argument burger with two reasons from the box. Vote again at the end.",
+      "de": "Stimme vorher ab. Kreuze bei jedem Satz im Gründekasten an: dafür, dagegen oder kein Grund. Baue deinen Argumente-Burger mit zwei Gründen aus dem Kasten. Stimme nachher noch einmal ab."
+    },
+    "2": {
+      "en": "Vote first. Build your argument burger: your opinion, two reasons of your own with an example, and a conclusion. Vote again at the end.",
+      "de": "Stimme vorher ab. Baue deinen Argumente-Burger: deine Meinung, zwei eigene Gründe mit einem Beispiel und einen Schluss. Stimme nachher noch einmal ab."
+    },
+    "3": {
+      "en": "Vote first. Build your argument burger with two reasons of your own. Also name a counter-reason and answer it. Vote again at the end.",
+      "de": "Stimme vorher ab. Baue deinen Argumente-Burger mit zwei eigenen Gründen. Nenne auch einen Gegengrund und antworte darauf. Stimme nachher noch einmal ab."
+    }
+  },
+  "G3-695": {
+    "1": {
+      "en": "Read what the children tell. For each contribution, tick the summary that says exactly what the child told. Write a question to the child.",
+      "de": "Lies, was die Kinder erzählen. Kreuze bei jedem Beitrag die Zusammenfassung an, die genau sagt, was das Kind erzählt hat. Schreibe eine Frage an das Kind auf."
+    },
+    "2": {
+      "en": "Read what the children tell. Sum up each contribution in your own words and ask a question about it.",
+      "de": "Lies, was die Kinder erzählen. Fasse jeden Beitrag mit eigenen Worten zusammen und stelle eine Frage dazu."
+    },
+    "3": {
+      "en": "Read what the children tell. Sum up each contribution, ask a question and give friendly feedback.",
+      "de": "Lies, was die Kinder erzählen. Fasse jeden Beitrag zusammen, stelle eine Frage und gib eine freundliche Rückmeldung."
+    }
+  },
+  "G3-696": {
+    "1": {
+      "en": "Read the request in versions A and B. For each person, tick how you would speak to them: A or B.",
+      "de": "Lies die Bitte in den Fassungen A und B. Kreuze bei jeder Person an, wie du sie ansprichst: A oder B."
+    },
+    "2": {
+      "en": "For each person, tick how you would speak to them: A or B. Then circle the matching word in each sentence. Pay attention to who the child is speaking to.",
+      "de": "Kreuze bei jeder Person an, wie du sie ansprichst: A oder B. Kreise dann in jedem Satz das passende Wort ein. Achte darauf, mit wem das Kind spricht."
+    },
+    "3": {
+      "en": "For each person, tick how you would speak to them: A or B. On page 2, write the same request to two people and change sentences into the Sie form.",
+      "de": "Kreuze bei jeder Person an, wie du sie ansprichst: A oder B. Schreibe auf Seite 2 dieselbe Bitte an zwei Personen und forme Sätze in die Sie-Form um."
+    }
+  },
+  "G3-697": {
+    "1": {
+      "en": "Read the three paragraphs. Which is the beginning, which the climax, which the ending? Write the letters in the boxes on the curve.",
+      "de": "Lies die drei Abschnitte. Welcher ist die Einleitung, welcher der Höhepunkt, welcher der Schluss? Schreibe die Buchstaben in die Kästchen auf der Kurve."
+    },
+    "2": {
+      "en": "Read the six paragraphs. Write the letters in the right order in the boxes on the curve. Draw a star next to the paragraph with the climax.",
+      "de": "Lies die sechs Abschnitte. Schreibe die Buchstaben in der richtigen Reihenfolge in die Kästchen auf der Kurve. Male einen Stern an den Abschnitt mit dem Höhepunkt."
+    },
+    "3": {
+      "en": "Read the five paragraphs and write their letters in the right order in the boxes. The story has no beginning: write it on page 2.",
+      "de": "Lies die fünf Abschnitte und schreibe ihre Buchstaben in der richtigen Reihenfolge in die Kästchen. Der Geschichte fehlt die Einleitung: Schreibe sie auf Seite 2."
+    }
+  },
+  "G3-698": {
+    "1": {
+      "en": "Each child first writes their ideas about the key word in their corner. Then agree in your group and tick on page 2 what you will use for your story.",
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und kreuzt auf Seite 2 an, was ihr für eure Geschichte nehmt."
+    },
+    "2": {
+      "en": "Each child first writes their ideas about the key word in their corner. Then agree in your group and fill in your plan on page 2 in keywords.",
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und tragt euren Plan auf Seite 2 in Stichwörtern ein."
+    },
+    "3": {
+      "en": "Each child first writes their ideas about the key word in their corner. Then fill in your plan on page 2, think of two endings and explain which one you choose.",
+      "de": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann tragt ihr euren Plan auf Seite 2 ein, denkt euch zwei Schlüsse aus und begründet, welchen ihr wählt."
+    }
+  },
+  "G3-699": {
+    "1": {
+      "en": "Read the dull text. Choose new sentence starters from the toolbox. Try it with sentences 1 and 2, then rewrite the text on page 2.",
+      "de": "Lies den langweiligen Text. Wähle aus der Werkzeugkiste neue Satzanfänge. Probiere es mit Satz 1 und Satz 2 und schreibe den Text dann auf Seite 2 neu."
+    },
+    "2": {
+      "en": "Read the dull text. Tick the strong verb in each sentence. Then rewrite the text on page 2 with new sentence starters and strong verbs.",
+      "de": "Lies den langweiligen Text. Kreuze in jedem Satz das treffende Verb an. Schreibe den Text dann auf Seite 2 neu: mit neuen Satzanfängen und treffenden Verben."
+    },
+    "3": {
+      "en": "Tick the strong verb in each sentence. Rewrite the text on page 2 with new sentence starters, strong verbs, direct speech and a sentence that shows a feeling.",
+      "de": "Kreuze in jedem Satz das treffende Verb an. Schreibe den Text auf Seite 2 neu: mit neuen Satzanfängen, treffenden Verben, wörtlicher Rede und einem Satz, der ein Gefühl zeigt."
+    }
+  },
+  "G3-700": {
+    "1": {
+      "en": "Read the draft. Check it with the first four questions of the checklist and tick yes or not yet. Write a tip. On page 2, check your own story with the same four questions.",
+      "de": "Lies den Entwurf. Prüfe ihn mit den ersten vier Fragen der Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung mit denselben vier Fragen."
+    },
+    "2": {
+      "en": "Read the draft. Check it with the whole checklist and tick yes or not yet. Write a tip. On page 2, check your own story.",
+      "de": "Lies den Entwurf. Prüfe ihn mit der ganzen Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung."
+    },
+    "3": {
+      "en": "Check the draft with the whole checklist and write a tip. On page 2, check your own story and write your goal for the next draft.",
+      "de": "Prüfe den Entwurf mit der ganzen Checkliste und schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung und schreibe dein Ziel für die nächste Fassung auf."
+    }
+  },
+  "G3-701": {
+    "1": {
+      "en": "Read how a writing conference works. Tick which feedback helps. In the conference, each child ticks a smiley and writes a tip. The author decides.",
+      "de": "Lies, wie eine Schreibkonferenz abläuft. Kreuze an, welche Rückmeldung hilft. In der Konferenz kreuzt jedes Kind einen Smiley an und schreibt einen Tipp. Das Autorenkind entscheidet."
+    },
+    "2": {
+      "en": "Tick which feedback helps. In the conference, each child writes a tip about the content and the structure. The author decides what to take on.",
+      "de": "Kreuze an, welche Rückmeldung hilft. In der Konferenz schreibt jedes Kind einen Tipp zum Inhalt und zum Aufbau. Das Autorenkind entscheidet, was es übernimmt."
+    },
+    "3": {
+      "en": "In the conference, each child writes tips about the content, the structure and the word choice. The author decides, revises the text in a different pen color and writes down what to change.",
+      "de": "In der Konferenz schreibt jedes Kind Tipps zum Inhalt, zum Aufbau und zur Wortwahl. Das Autorenkind entscheidet, überarbeitet seinen Text mit einer anderen Stiftfarbe und schreibt auf, was es ändert."
+    }
+  },
+  "G3-702": {
+    "1": {
+      "en": "The paragraphs are mixed up. Write 1, 2 or 3 in the boxes. Then write a fair copy of the story on page 2.",
+      "de": "Die Absätze sind durcheinander. Schreibe 1, 2 oder 3 in die Kästchen. Schreibe die Geschichte dann auf Seite 2 ins Reine."
+    },
+    "2": {
+      "en": "Read the text without paragraphs. Write down which sentence begins the middle part and which the ending. Then write a fair copy with paragraphs on page 2.",
+      "de": "Lies den Text ohne Absätze. Schreibe auf, mit welchem Satz der Hauptteil und der Schluss beginnen. Schreibe die Geschichte dann auf Seite 2 mit Absätzen ins Reine."
+    },
+    "3": {
+      "en": "Make up a title. Write a fair copy of your own revised story on page 2 with a margin, a title and paragraphs. Tick the rules you managed.",
+      "de": "Denke dir eine Überschrift aus. Schreibe deine eigene überarbeitete Erzählung auf Seite 2 ins Reine: mit Rand, Überschrift und Absätzen. Kreuze die Regeln an, die du geschafft hast."
+    }
+  },
+  "G3-703": {
+    "1": {
+      "en": "Look at the pictures and read the note. Tick the right answers. Then fill the words from the box into the report.",
+      "de": "Schau die Bilder an und lies die Notiz. Kreuze die richtigen Antworten an. Setze dann die Wörter aus dem Kasten in den Bericht ein."
+    },
+    "2": {
+      "en": "Look at the pictures and read the note. Write keywords for the question words and the consequences. Circle the words that do not belong in a report. Write your report on page 2.",
+      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Kreise die Wörter ein, die nicht in einen Bericht gehören. Schreibe deinen Bericht auf Seite 2."
+    },
+    "3": {
+      "en": "Look at the pictures and read the note. Write keywords for the question words and the consequences. On page 2, write a report for the school newspaper.",
+      "de": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Schreibe auf Seite 2 einen Bericht für die Schülerzeitung."
+    }
+  },
+  "G3-704": {
+    "1": {
+      "en": "Read what happened on the trip. For each reader, tick what they want to know. Write two sentences for each reader.",
+      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe für jeden Leser zwei Sätze."
+    },
+    "2": {
+      "en": "Read what happened on the trip. For each reader, tick what they want to know. On page 2, write a text for each reader.",
+      "de": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser."
+    },
+    "3": {
+      "en": "For each reader, tick what they want to know. On page 2, write a text for each reader and explain why your texts are different.",
+      "de": "Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser und erkläre, warum deine Texte verschieden sind."
+    }
+  },
+  "G3-705": {
+    "1": {
+      "en": "Look closely at the things in the lost property box. Read the notices and write the matching letter in the box. Then write why another thing does not fit.",
+      "de": "Schau die Sachen in der Fundkiste genau an. Lies die Anzeigen und schreibe den passenden Buchstaben in das Kästchen. Schreibe dann, warum eine andere Sache nicht passt."
+    },
+    "2": {
+      "en": "Look closely at the things in the lost property box. Describe the thing you lost in the notice: color, pattern, shape, size and what makes it special.",
+      "de": "Schau die Sachen in der Fundkiste genau an. Beschreibe die Sache, die du verloren hast, in der Suchanzeige: Farbe, Muster, Form, Größe und was sie besonders macht."
+    },
+    "3": {
+      "en": "Look closely at the things in the lost property box. Write a notice in whole sentences, so exact that only your thing fits.",
+      "de": "Schau die Sachen in der Fundkiste genau an. Schreibe eine Suchanzeige in ganzen Sätzen, so genau, dass nur deine Sache passt."
+    }
+  },
+  "G3-706": {
+    "1": {
+      "en": "Write the letter of the matching picture for each number. Then copy the instructions, taking the sentences in the right order.",
+      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe die Anleitung dann ab: Nimm die Sätze in der richtigen Reihenfolge."
+    },
+    "2": {
+      "en": "Write the letter of the matching picture for each number. Then write the instructions, starting each step with the word in front of it.",
+      "de": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe dann die Anleitung: Beginne jeden Schritt mit dem Wort, das davorsteht."
+    },
+    "3": {
+      "en": "Put the pictures in the right order and write the instructions. On page 2, describe a game you know well.",
+      "de": "Bringe die Bilder in die richtige Reihenfolge und schreibe die Anleitung. Beschreibe auf Seite 2 ein Spiel, das du gut kennst."
+    }
+  },
+  "G3-707": {
+    "1": {
+      "en": "Read the speech bubbles and the written beginning. Circle the words you only use when speaking. Write one sentence the way you would write it down.",
+      "de": "Lies die Sprechblasen und den geschriebenen Anfang. Kreise die Wörter ein, die man nur beim Sprechen sagt. Schreibe einen Satz so, wie man ihn aufschreibt."
+    },
+    "2": {
+      "en": "Read the speech bubbles and the written beginning. Write the three sentences the way you would write them in a report.",
+      "de": "Lies die Sprechblasen und den geschriebenen Anfang. Schreibe die drei Sätze so, wie man sie in einem Bericht schreibt."
+    },
+    "3": {
+      "en": "Write the three sentences the way you would write them in a report. On page 2, fill in the table: What is different when speaking and when writing?",
+      "de": "Schreibe die drei Sätze so, wie man sie in einem Bericht schreibt. Fülle auf Seite 2 die Tabelle aus: Was ist beim Sprechen anders als beim Schreiben?"
+    }
   }
 }

@@ -5568,5 +5568,73 @@
   "G3-690": {
     "title": "Meine Lernlandkarte: Was ich in Klasse 3 gelernt habe",
     "instruction": "Male jede Insel in der Farbe an, die zu dir passt. Schreibe dann zu den Satzanfängen."
+  },
+  "G3-691": {
+    "title": "Der Klassenrat: ein Anliegen vorbereiten",
+    "instruction": "Lies, wie der Klassenrat abläuft. Kreuze bei jedem Anliegen an: Lob, Problem oder Vorschlag. Fülle dann deinen Zettel aus: Worum geht es? Was wünschst du dir?"
+  },
+  "G3-692": {
+    "title": "Ich-Botschaften im Streit",
+    "instruction": "Lies die Du-Botschaft in jeder Szene. Schreibe eine Ich-Botschaft: Wie fühlst du dich, warum, und was wünschst du dir?"
+  },
+  "G3-693": {
+    "title": "Diskutieren: beim Thema bleiben",
+    "instruction": "Lies die Frage und die Beitragsleiter. Kreuze bei jedem Beitrag an, ob das Kind beim Thema bleibt. Notiere vor der Diskussion deine Meinung und deinen Grund. Schreibe in der Diskussion auf, an welchen Beitrag du anknüpfst. Das Beobachterkind füllt Seite 2 aus."
+  },
+  "G3-694": {
+    "title": "Meinung sagen und begründen: der Argumente-Burger",
+    "instruction": "Stimme vorher ab. Baue deinen Argumente-Burger: deine Meinung, zwei eigene Gründe mit einem Beispiel und einen Schluss. Stimme nachher noch einmal ab."
+  },
+  "G3-695": {
+    "title": "Nachfragen und zusammenfassen",
+    "instruction": "Lies, was die Kinder erzählen. Fasse jeden Beitrag mit eigenen Worten zusammen und stelle eine Frage dazu."
+  },
+  "G3-696": {
+    "title": "Du oder Sie? So spreche ich mit wem",
+    "instruction": "Kreuze bei jeder Person an, wie du sie ansprichst: A oder B. Kreise dann in jedem Satz das passende Wort ein. Achte darauf, mit wem das Kind spricht."
+  },
+  "G3-697": {
+    "title": "Der Aufbau einer Erzählung: die Spannungskurve",
+    "instruction": "Lies die sechs Abschnitte. Schreibe die Buchstaben in der richtigen Reihenfolge in die Kästchen auf der Kurve. Male einen Stern an den Abschnitt mit dem Höhepunkt."
+  },
+  "G3-698": {
+    "title": "Gemeinsam eine Geschichte planen",
+    "instruction": "Jedes Kind schreibt zuerst seine Ideen zum Reizwort in seine Ecke. Dann einigt ihr euch in der Gruppe und tragt euren Plan auf Seite 2 in Stichwörtern ein."
+  },
+  "G3-699": {
+    "title": "Spannend erzählen: Satzanfänge und treffende Wörter",
+    "instruction": "Lies den langweiligen Text. Kreuze in jedem Satz das treffende Verb an. Schreibe den Text dann auf Seite 2 neu: mit neuen Satzanfängen und treffenden Verben."
+  },
+  "G3-700": {
+    "title": "Die Checkliste für die Erzählung",
+    "instruction": "Lies den Entwurf. Prüfe ihn mit der ganzen Checkliste und kreuze ja oder noch nicht an. Schreibe einen Tipp. Prüfe auf Seite 2 deine eigene Erzählung."
+  },
+  "G3-701": {
+    "title": "Die Schreibkonferenz",
+    "instruction": "Kreuze an, welche Rückmeldung hilft. In der Konferenz schreibt jedes Kind einen Tipp zum Inhalt und zum Aufbau. Das Autorenkind entscheidet, was es übernimmt."
+  },
+  "G3-702": {
+    "title": "Die Reinschrift: Überschrift, Rand und Absätze",
+    "instruction": "Lies den Text ohne Absätze. Schreibe auf, mit welchem Satz der Hauptteil und der Schluss beginnen. Schreibe die Geschichte dann auf Seite 2 mit Absätzen ins Reine."
+  },
+  "G3-703": {
+    "title": "Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?",
+    "instruction": "Schau die Bilder an und lies die Notiz. Schreibe Stichwörter zu den W-Fragen und zu den Folgen. Kreise die Wörter ein, die nicht in einen Bericht gehören. Schreibe deinen Bericht auf Seite 2."
+  },
+  "G3-704": {
+    "title": "Für wen schreibe ich? Leser bedenken",
+    "instruction": "Lies, was beim Ausflug passiert ist. Kreuze bei jedem Leser an, was er wissen will. Schreibe auf Seite 2 einen Text für jeden Leser."
+  },
+  "G3-705": {
+    "title": "Einen Gegenstand beschreiben: die Fundsache",
+    "instruction": "Schau die Sachen in der Fundkiste genau an. Beschreibe die Sache, die du verloren hast, in der Suchanzeige: Farbe, Muster, Form, Größe und was sie besonders macht."
+  },
+  "G3-706": {
+    "title": "Eine Vorgangsbeschreibung: Kresse säen",
+    "instruction": "Schreibe zu jeder Zahl den Buchstaben des passenden Bildes. Schreibe dann die Anleitung: Beginne jeden Schritt mit dem Wort, das davorsteht."
+  },
+  "G3-707": {
+    "title": "Gesprochen und geschrieben: Was ist anders?",
+    "instruction": "Lies die Sprechblasen und den geschriebenen Anfang. Schreibe die drei Sätze so, wie man sie in einem Bericht schreibt."
   }
 }

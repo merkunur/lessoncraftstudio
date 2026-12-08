@@ -202,10 +202,19 @@ MODES.grenzen = (lv, rng) => {
       S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) + S.part(3, 'Merk dir die Nummer gegen Kummer. Schreibe sie ab.') + phone('z1');
     return { html, meta: { geheimnisse: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Mein Körper gehört mir', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rf(sents) + ' · 116 111' }, sach]) };
   }
-  const sents = tfPick(rng, D.GRENZEN_SAETZE, 2, 1);
-  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 54, gap: 5 }) + S.part(2, 'Merk dir die Nummer gegen Kummer. Schreibe sie ab.') + phone('z1') +
+  // Situationskarten (batch D, 2026-12-09): both Ja cards and two of the four Nein cards, in a non-telling order;
+  // the caption names the situation, the face carries the feeling: reading the face is the skill. They replace the
+  // true-or-false part of this level (level 2 keeps it): the faces need the room to be read
+  const ja = D.SITUATIONEN.filter((x) => x.ja), nein = take(rng, D.SITUATIONEN.filter((x) => !x.ja), 2);
+  const cards4 = ja.concat(nein); const sp = S.mix(rng, 4); const cards = sp.map((p) => cards4[p]);
+  const GF = ['Ja-Gefühl', 'Nein-Gefühl'];
+  const situ = `<div style="display:flex;justify-content:space-between;width:${W}px">` + cards.map((c, i) => K.card(`${S.fig(c.f, 128)}<div style="height:66px;display:flex;align-items:center">${S.sent(c.text, 140, 'style="text-align:center"')}</div>` +
+    `<div data-c3-item="g${i + 1}" data-c3-key="${c.ja ? GF[0] : GF[1]}" style="display:flex;flex-direction:column;gap:3px">${GF.map((l, j) => K.opt(l, j === 0 ? c.ja : !c.ja, '', 22)).join('')}</div>`,
+  160, 268, '', 'display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px 8px;')).join('') + '</div>';
+  const html = S.part(1, 'Ja-Gefühl oder Nein-Gefühl? Kreuze an.') + situ +
+    S.part(2, 'Merk dir die Nummer gegen Kummer. Schreibe sie ab.') + phone('z1') +
     S.part(3, 'Jemand will dich anfassen, und du hast ein Nein-Gefühl. Schreibe auf, was du sagst.') + wr(2);
-  return { html, meta: { saetze: sents.map((r) => r[0]) }, extraPages: teacher('Mein Körper gehört mir', [{ label: 'Lösung', text: rf(sents) + ' · 116 111 · zum Beispiel: Nein! Hör auf! Das will ich nicht.' }, sach]) };
+  return { html, meta: { situationen: cards.map((c) => c.f.art), art: S.artsOf(cards.map((c) => c.f)) }, extraPages: teacher('Mein Körper gehört mir', [{ label: 'Lösung', text: keyLine(cards.map((c) => [c.text, c.ja ? GF[0] : GF[1]])) + ' · 116 111 · zum Beispiel: Nein! Hör auf! Das will ich nicht.' }, sach]) };
 };
 
 /* ================================================================ G3-729 Ortskarte: Legende und Maßstab */
@@ -358,23 +367,25 @@ MODES.steinzeit = (lv, rng) => {
   const cols = [{ text: 'in der Steinzeit' }, { text: 'heute' }];
   const srt = (n) => rowsMixed(rng, two(rng, D.STEINZEIT, (r) => r[1] === 'steinzeit', n).map(([t, k]) => ({ text: t, key: k === 'steinzeit' ? 0 : 1 })));
   const tbl = (rows, h) => S.sortTable({ cols: cols.map((c) => c.text), rows, colW: 130, rowH: h, headH: 42, gap: 5 });
-  const ord = () => { const perm = S.mix(rng, 3); return { perm, html: textOrder(D.SESSHAFT, perm, 'n', 50) }; };
+  // every step shows its picture (batch D, 2026-12-09)
+  const ord = () => { const perm = S.mix(rng, 3); return { perm, html: textOrder(D.SESSHAFT, perm, 'n', 62, D.SESSHAFT_BILDER, 56) }; };
+  const art = S.artsOf(D.SESSHAFT_BILDER);
   const kl = (rows) => keyLine(rows.map((r) => [r.text, cols[r.key].text]));
   const ks = D.SESSHAFT.map((s, k) => `${k + 1}. ${s}`).join(' ');
   if (lv === 1) {
     const rows = srt(4); const O = ord();
-    const html = S.part(1, 'War das in der Steinzeit oder ist das heute so? Kreuze an.') + tbl(rows, 54) + S.part(2, 'Wie wurden die Menschen sesshaft? Schreibe 1 bis 3.') + O.html;
-    return { html, meta: { dinge: rows.map((r) => r.text), ordnen: O.perm }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: kl(rows) + ' · ' + ks }, sach]) };
+    const html = S.part(1, 'War das in der Steinzeit oder ist das heute so? Kreuze an.') + tbl(rows, 54) + S.part(2, 'Wie wurden die Menschen sesshaft? Nummeriere von 1 bis 3.') + O.html;
+    return { html, meta: { dinge: rows.map((r) => r.text), ordnen: O.perm, art }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: kl(rows) + ' · ' + ks }, sach]) };
   }
   if (lv === 2) {
     const rows = srt(6); const O = ord();
-    const html = S.part(1, 'War das in der Steinzeit oder ist das heute so? Kreuze an.') + tbl(rows, 48) + S.part(2, 'Wie wurden die Menschen sesshaft? Schreibe 1 bis 3.') + O.html;
-    return { html, meta: { dinge: rows.map((r) => r.text), ordnen: O.perm }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: kl(rows) + ' · ' + ks }, sach]) };
+    const html = S.part(1, 'War das in der Steinzeit oder ist das heute so? Kreuze an.') + tbl(rows, 48) + S.part(2, 'Wie wurden die Menschen sesshaft? Nummeriere von 1 bis 3.') + O.html;
+    return { html, meta: { dinge: rows.map((r) => r.text), ordnen: O.perm, art }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: kl(rows) + ' · ' + ks }, sach]) };
   }
   const sents = tfPick(rng, D.STEINZEIT_SAETZE, 2, 1); const O = ord();
-  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 54, gap: 5 }) + S.part(2, 'Wie wurden die Menschen sesshaft? Schreibe 1 bis 3.') + O.html +
+  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 54, gap: 5 }) + S.part(2, 'Wie wurden die Menschen sesshaft? Nummeriere von 1 bis 3.') + O.html +
     S.part(3, 'Welche Frage würdest du einem Kind aus der Steinzeit stellen? Schreibe.') + wr(1);
-  return { html, meta: { saetze: sents.map((r) => r[0]), ordnen: O.perm }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: rf(sents) + ' · ' + ks + ' · Die Frage ist die eigene der Kinder.' }, sach]) };
+  return { html, meta: { saetze: sents.map((r) => r[0]), ordnen: O.perm, art }, extraPages: teacher('Leben in der Steinzeit', [{ label: 'Lösung', text: rf(sents) + ' · ' + ks + ' · Die Frage ist die eigene der Kinder.' }, sach]) };
 };
 
 /* ================================================================ G3-735 Spuren der Vergangenheit: Quellen */

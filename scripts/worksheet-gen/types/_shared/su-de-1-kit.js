@@ -100,10 +100,12 @@ function orderCards({ cards, key, cardW, cardH, figSize, id = 'n', cap = 'word' 
 }
 
 /** rows of sentences, each with two ticked options (richtig / falsch or the pair given) */
-function tfRows({ rows, labels = ['richtig', 'falsch'], rowH = 54, gap = 6, id = 's' }) {
+function tfRows({ rows, labels = ['richtig', 'falsch'], rowH = 54, gap = 6, id = 's', figs = null, figSize = 50 }) {
   const ow = 120;
+  // figs (optional, one per row or null): a picture left of the sentence of that row
   return `<div style="display:flex;flex-direction:column;gap:${gap}px">` + rows.map(([s, right], i) => K.card(
-    `<div style="flex:1;display:flex;align-items:center">${sent(s, W - 32 - 2 * ow - 20)}</div>` +
+    (figs && figs[i] ? fig(figs[i], figSize) : '') +
+    `<div style="flex:1;display:flex;align-items:center">${sent(s, W - 32 - 2 * ow - 20 - (figs && figs[i] ? figSize + 10 : 0))}</div>` +
     `<div data-c3-item="${id}${i + 1}" data-c3-key="${esc(right ? labels[0] : labels[1])}" style="display:flex;gap:10px">${labels.map((l, j) => `<div style="width:${ow}px">${K.opt(l, j === 0 ? right : !right, '', 24)}</div>`).join('')}</div>`,
     W, rowH, '', 'display:flex;align-items:center;gap:10px;padding:0 12px;')).join('') + '</div>';
 }

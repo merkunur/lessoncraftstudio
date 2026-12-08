@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 417,
+ "count": 433,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -11097,6 +11097,46 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/gemeinderat": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "gemeinderat@3x.webp",
+   "page": true,
+   "svgSha1": "8742dacd967039fae5253bcd57ead6ed069a72a8",
+   "render": {
+    "512": "644ddb1c43833e20fb35c3c98d07e78cc66b691c",
+    "3x": "7c91ed034575af46af3c9d3afe17561cf33e4f76"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/gerste": {
    "kind": "new",
    "vocabKey": null,
@@ -11892,6 +11932,46 @@
      "w": 0.951,
      "h": 0.828,
      "foot": 0.499
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/jagd": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "jagd@3x.webp",
+   "page": true,
+   "svgSha1": "5a1cad93ad9f7bddc86ed4227327fe14e55f4cf7",
+   "render": {
+    "512": "b336abaddd8c2576ba763bafd9b84965ab4e49ab",
+    "3x": "2c27e00d1ca55d479630b357b6cfb5eda05b73c4"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
     }
    },
    "review": {},
@@ -13257,6 +13337,326 @@
    "review": {},
    "since": "2026-12-08"
   },
+  "sachunterricht/recht-bildung": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-bildung@3x.webp",
+   "page": true,
+   "svgSha1": "a000da3ca77787959df4fb24ca0ed714ed39e0e3",
+   "render": {
+    "512": "61a255afc0d9cb04b17e0ac25b075736010c5819",
+    "3x": "fab36e24b381ff68d67d58260f9cc626b7689f73"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-gesundheit": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-gesundheit@3x.webp",
+   "page": true,
+   "svgSha1": "51975362c6e6ecddc92eb5324797bc85b03fd770",
+   "render": {
+    "512": "eefd12a52dda1a51559fc3021892a56fc9f4f7e5",
+    "3x": "32b9f1ec819e6d1f131af69e990f8b7ebffa46aa"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-gleichbehandlung": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-gleichbehandlung@3x.webp",
+   "page": true,
+   "svgSha1": "ebb63706f84f09053c25735e195a0f8e3d3f64dc",
+   "render": {
+    "512": "1872e9314aaf81e888511f4a34fc7674885f3797",
+    "3x": "26617058fdcf20ff0a821b3d7a4c47a64f97ed82"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-mitbestimmung": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-mitbestimmung@3x.webp",
+   "page": true,
+   "svgSha1": "e8c4b597dcb1864d3cef0fcd237e2be5e3694c49",
+   "render": {
+    "512": "0b2bc5fdff58ffff772ae2fd4d7f58f74e4ce1a8",
+    "3x": "90003391774ecca2b8cdc2618fb1ae0f86116f57"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-name": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-name@3x.webp",
+   "page": true,
+   "svgSha1": "f04fd353c2414e8758e3eebf8b21b0d5d1c8e95e",
+   "render": {
+    "512": "e604d700a492f50f029860269ed91d681fcceb79",
+    "3x": "4f5b83c40dc49d83940d0b70947f8f4defe99f91"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-privatsphaere": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-privatsphaere@3x.webp",
+   "page": true,
+   "svgSha1": "5afa1112c73104930186d8117da798eac17eaa90",
+   "render": {
+    "512": "36f94119c594a4ec38607f32f9e3734ebea2f288",
+    "3x": "7a6d9aaef2424e05381d0b535f76bda352f68204"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-schutz": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-schutz@3x.webp",
+   "page": true,
+   "svgSha1": "baed114172ef042e74acc627c4b76b9916acd724",
+   "render": {
+    "512": "7d460cc74823f5b6bdfc553cae4616b35fe99284",
+    "3x": "c15e904c326bb1c202a53eeb5289fc20c695250e"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/recht-spiel": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "recht-spiel@3x.webp",
+   "page": true,
+   "svgSha1": "759115848c70a664dec09e1d46411d2de6872b06",
+   "render": {
+    "512": "d271a8698a6a14c576225ff37737d26ea1f438e9",
+    "3x": "ddeab4e521eaf781c74798cfd953baaf03d2e6da"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
   "sachunterricht/roggen": {
    "kind": "new",
    "vocabKey": null,
@@ -13491,6 +13891,246 @@
      "t": 0.028,
      "w": 0.604,
      "h": 0.951,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-ball-weg": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-ball-weg@3x.webp",
+   "page": true,
+   "svgSha1": "daed4ad188e23533f00a41cb874b026f503bc2b3",
+   "render": {
+    "512": "46b4b5837cc95fdd2ac7831ee48d98b951c26b39",
+    "3x": "9be93239478f4a3a213ecb78555c067391b5d5f1"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-fremder-auto": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-fremder-auto@3x.webp",
+   "page": true,
+   "svgSha1": "58b9de2f94e8e9ab463540f79ded8b1c1f175a83",
+   "render": {
+    "512": "ccafbd38218bfd71b7db14607115060f6c792d57",
+    "3x": "25509c6cb9b7e9445815018a1b294291fe26c71f"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-freunde-spielen": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-freunde-spielen@3x.webp",
+   "page": true,
+   "svgSha1": "3f8dac51b76e843e3a5937a0d75ef4ec44fe965a",
+   "render": {
+    "512": "78d233ea0ffd48d388611f3030b203bae2f23a63",
+    "3x": "fec26b6958351df10d00e3d048ba5537026133b6"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-geheimnis": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-geheimnis@3x.webp",
+   "page": true,
+   "svgSha1": "57f708522a7e70fe8e8b7d9b43692d529845a22f",
+   "render": {
+    "512": "eca20296f6e1350f832ba52dff9f1e9f01976f5a",
+    "3x": "024c743e9517ed6316c6c5a7b9381520136f1227"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-kitzeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-kitzeln@3x.webp",
+   "page": true,
+   "svgSha1": "b59815c10e17e78d06f70a25a6c316bc20c84864",
+   "render": {
+    "512": "23c27263e28127770835792025a05e00f9e8cda2",
+    "3x": "dcb055873680118bb0c84df07648d4ef49c50942"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-08"
+  },
+  "sachunterricht/situation-oma-umarmung": {
+   "kind": "new",
+   "vocabKey": null,
+   "set": "colour",
+   "file": "situation-oma-umarmung@3x.webp",
+   "page": true,
+   "svgSha1": "a2e301bc96736fb96446250d68393bd778beb895",
+   "render": {
+    "512": "d6e098648010355a9d3b9bf2287ccc89053aafca",
+    "3x": "8b6add3c933bc781b89f37de944444499ee19a4f"
+   },
+   "frame": {
+    "long": 0.9518229166666666,
+    "cx": 0.5,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "colour themes"
+   },
+   "derived": {
+    "extent": [
+     0.9518229166666666,
+     0.024088541666666668,
+     0.81640625,
+     0.09505208333333333
+    ],
+    "masks": {
+     "a": "0000000000007ffffeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7ffffe000000000000",
+     "i": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    "ink": {
+     "l": 0.024,
+     "t": 0.095,
+     "w": 0.952,
+     "h": 0.816,
      "foot": 0.5
     }
    },

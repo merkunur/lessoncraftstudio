@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 397,
+ "count": 413,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -243,6 +243,7 @@
   "sachunterricht/fingerhut": "b8c23d07f9dc4f3082d7eef2bf1d75912529d2d3",
   "sachunterricht/gaensebluemchen": "8532f10dbae6eff08882342e77c7bb1b26300f5c",
   "sachunterricht/geburtstagstorte": "fee508b71964107118256dad609de1b0af5f5502",
+  "sachunterricht/gemeinderat": "8742dacd967039fae5253bcd57ead6ed069a72a8",
   "sachunterricht/gerste": "7eb3aec5b5725b5ca65b3ff7c02e4dd0cfc710fd",
   "sachunterricht/getreide-waechst": "e856ae425dbda0f31d6dbc6503124d56436e4b83",
   "sachunterricht/gewitter-baum": "5d9971e94a49bcb67959acbbb306a8863fc3ab3f",
@@ -263,6 +264,7 @@
   "sachunterricht/hund-hat-angst": "1efe8af21957183aa405a1330d76ef9fa07cf320",
   "sachunterricht/hund-knurrt": "39dfd8d194e580f43b4699fbc57eca8df12d5b90",
   "sachunterricht/im-bus-festhalten": "40947966eed5d98c71f4f3acbc9306d5e77f0f1f",
+  "sachunterricht/jagd": "5a1cad93ad9f7bddc86ed4227327fe14e55f4cf7",
   "sachunterricht/kakaopulver": "7261d7647cb169153d070ea9724fe8e4a9432612",
   "sachunterricht/kastanie": "78d23da54b5b8d72ff84cdd70ca27d01ebe2680f",
   "sachunterricht/kastanienblatt": "a36d248468b8c326a316d79a2a6002bd66fba31e",
@@ -297,12 +299,26 @@
   "sachunterricht/plastikbeutel": "18bcd6935a4686e30cf3972efba682044721849d",
   "sachunterricht/pusteblume": "6e24d281bcfa5e0427bd33fcf46ad72edc0a221c",
   "sachunterricht/rathaus": "3adc12e4d29ac6e632da637bc38d509236b32fe9",
+  "sachunterricht/recht-bildung": "a000da3ca77787959df4fb24ca0ed714ed39e0e3",
+  "sachunterricht/recht-gesundheit": "51975362c6e6ecddc92eb5324797bc85b03fd770",
+  "sachunterricht/recht-gleichbehandlung": "ebb63706f84f09053c25735e195a0f8e3d3f64dc",
+  "sachunterricht/recht-mitbestimmung": "e8c4b597dcb1864d3cef0fcd237e2be5e3694c49",
+  "sachunterricht/recht-name": "f04fd353c2414e8758e3eebf8b21b0d5d1c8e95e",
+  "sachunterricht/recht-privatsphaere": "5afa1112c73104930186d8117da798eac17eaa90",
+  "sachunterricht/recht-schutz": "baed114172ef042e74acc627c4b76b9916acd724",
+  "sachunterricht/recht-spiel": "759115848c70a664dec09e1d46411d2de6872b06",
   "sachunterricht/roggen": "05dd404617f287d35f46b7d93a61e4f839f47ce2",
   "sachunterricht/saeen": "84ec525f75c345eb9197a78b5935a8f647e8f31a",
   "sachunterricht/salz": "8430ff5c40782b33183b2c820c582c6e6edd9652",
   "sachunterricht/schafgarbe": "6f5c9e9d5d1fd132e7d247daf904bbfde9a5895c",
   "sachunterricht/schneegloeckchen": "f4b9a301d0227ce57bdddc598589dc4584e34e1f",
   "sachunterricht/schulterblick": "f314bb6c1f614a8a3934c12a6c28543ae0556112",
+  "sachunterricht/situation-ball-weg": "daed4ad188e23533f00a41cb874b026f503bc2b3",
+  "sachunterricht/situation-fremder-auto": "58b9de2f94e8e9ab463540f79ded8b1c1f175a83",
+  "sachunterricht/situation-freunde-spielen": "3f8dac51b76e843e3a5937a0d75ef4ec44fe965a",
+  "sachunterricht/situation-geheimnis": "57f708522a7e70fe8e8b7d9b43692d529845a22f",
+  "sachunterricht/situation-kitzeln": "b59815c10e17e78d06f70a25a6c316bc20c84864",
+  "sachunterricht/situation-oma-umarmung": "a2e301bc96736fb96446250d68393bd778beb895",
   "sachunterricht/solaranlage": "5271eef4b43c4f674fa1beef37965d48bc406a5c",
   "sachunterricht/spargel": "4134307bb4fe09480592eff55d69dd5fbb05bf01",
   "sachunterricht/spitzwegerich": "15d48ef9148f258de5afedbdba702748dd2052e1",
@@ -1868,6 +1884,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/gemeinderat": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/gerste": {
    "kind": "new",
    "vocabKey": null,
@@ -2006,6 +2029,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/jagd": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/kakaopulver": {
@@ -2246,6 +2276,62 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/recht-bildung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-gesundheit": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-gleichbehandlung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-mitbestimmung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-name": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-privatsphaere": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-schutz": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/recht-spiel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/roggen": {
    "kind": "new",
    "vocabKey": null,
@@ -2286,6 +2372,48 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-ball-weg": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-fremder-auto": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-freunde-spielen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-geheimnis": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-kitzeln": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/situation-oma-umarmung": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/solaranlage": {

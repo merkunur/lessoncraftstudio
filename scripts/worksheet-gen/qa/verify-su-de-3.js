@@ -67,9 +67,13 @@ const MODE = {
 // (art batch C, 2026-12-08: no mode waits for drawings any more; a slot on any page is a drawing missing)
 const WAITS = new Set([]);
 /** the modes that draw page drawings (art batch C) and the drawings each must show */
-const ART_MODES = new Set(['getreide', 'gefahr', 'energie', 'brot']);
+const ART_MODES = new Set(['getreide', 'gefahr', 'energie', 'brot', 'rechte', 'steinzeit', 'grenzen', 'wahl']);
 /** the levels that show page drawings (art wiring 2026-12-08: energie and brot on level 1 only) */
-const ART_LEVELS = { getreide: [1, 2, 3], gefahr: [1, 2, 3], energie: [1], brot: [1] };
+const ART_LEVELS = { getreide: [1, 2, 3], gefahr: [1, 2, 3], energie: [1], brot: [1], rechte: [1, 2, 3], steinzeit: [1, 2, 3], grenzen: [3], wahl: [3] };
+/** the levels whose drawing shows only beside certain items, so a page may show none (batch D: the council beside the rows on who elects it) */
+const ART_OPTIONAL = { wahl: [3] };
+/** a word that names a feeling: a Situationskarte caption never holds one (the face carries the feeling; batch D) */
+const FEEL = /Gefühl|froh|fröhlich|traurig|Angst|ängstlich|gern|mag |wütend|glücklich|schön|blöd|unangenehm|lacht|weint|freut|fürchtet/;
 /** the levels whose sort must not tell its column by a picture */
 const PIC_BALANCE = { energie: [1] };
 const CA = require(path.join(WG, 'lib', 'colour-art.js'));
@@ -181,7 +185,20 @@ const F = {
   grainLook: [[/Grannen/, 'gerste'], [/Kolben/, 'mais'], [/Rispe/, 'hafer'], [/dichte Ähre/, 'weizen'], [/nickend/, 'roggen']],
   art: { weizen: 'Weizenähre', roggen: 'Roggenähre', gerste: 'Gerstenähre', hafer: 'Haferrispe', 'suchbild-strom': 'Suchbild: Gefahren mit Strom',
     windrad: 'Windrad', solaranlage: 'Solaranlage', wasserkraftwerk: 'Wasserkraftwerk',
-    kohle: 'Kohle', erdgas: 'Erdgas', erdoel: 'Erdöl', saeen: 'säen', maehdrescher: 'Mähdrescher', muehle: 'Mühle' },
+    kohle: 'Kohle', erdgas: 'Erdgas', erdoel: 'Erdöl', saeen: 'säen', maehdrescher: 'Mähdrescher', muehle: 'Mühle',
+    // batch D (2026-12-09)
+    'recht-bildung': 'Recht auf Bildung', 'recht-spiel': 'Recht auf Spiel und Freizeit', 'recht-gesundheit': 'Recht auf Gesundheit', 'recht-mitbestimmung': 'Recht auf Mitbestimmung',
+    'recht-schutz': 'Recht auf Schutz vor Gewalt', 'recht-name': 'Recht auf einen Namen', 'recht-gleichbehandlung': 'Recht auf Gleichbehandlung', 'recht-privatsphaere': 'Recht auf Privatsphäre',
+    jagd: 'Jagd', 'getreide-waechst': 'Getreidefeld', langhaus: 'Langhaus', gemeinderat: 'Gemeinderat',
+    'situation-oma-umarmung': 'Umarmung von Oma', 'situation-freunde-spielen': 'Mit einem Freund spielen', 'situation-kitzeln': 'Kitzeln, das nicht aufhört',
+    'situation-geheimnis': 'Schlechtes Geheimnis', 'situation-fremder-auto': 'Fremder im Auto', 'situation-ball-weg': 'Ball weggenommen' },
+  /** the right each Kinderrechte drawing shows (batch D) */
+  rechtBild: { 'recht-bildung': 'Recht auf Bildung', 'recht-spiel': 'Recht auf Spiel und Freizeit', 'recht-gesundheit': 'Recht auf Gesundheit', 'recht-mitbestimmung': 'Recht auf Mitbestimmung',
+    'recht-schutz': 'Recht auf Schutz vor Gewalt', 'recht-name': 'Recht auf einen Namen', 'recht-gleichbehandlung': 'Recht auf Gleichbehandlung', 'recht-privatsphaere': 'Recht auf Privatsphäre' },
+  /** the step of becoming settled each Steinzeit picture shows (batch D) */
+  sesshaftBild: { jagd: 1, 'getreide-waechst': 2, langhaus: 3 },
+  /** the feeling each Situationskarte face shows (batch D) */
+  gefuehl: { 'situation-oma-umarmung': 'Ja-Gefühl', 'situation-freunde-spielen': 'Ja-Gefühl', 'situation-kitzeln': 'Nein-Gefühl', 'situation-geheimnis': 'Nein-Gefühl', 'situation-fremder-auto': 'Nein-Gefühl', 'situation-ball-weg': 'Nein-Gefühl' },
   brotStep: [[/sät die Körner/, 1], [/wird im Sommer reif/, 2], [/Mähdrescher/, 3], [/Mühle/, 4], [/Teig geknetet/, 5], [/im Ofen gebacken/, 6]],
   /** the step each bread picture shows (art wiring 2026-12-08) */
   brotBild: { saeen: 1, maehdrescher: 3, muehle: 4, 'bakery/oven': 6 },
@@ -261,7 +278,7 @@ function bankFaults(B) {
   }
   const SLOT_BANKS = new Set([...WAITS]);
   for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is still a placeholder (a page that does not wait for drawings)`);
-  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD', 'ENERGIETRAEGER', 'BROT_SCHRITT_BILDER']);
+  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD', 'ENERGIETRAEGER', 'BROT_SCHRITT_BILDER', 'RECHTE', 'SESSHAFT_BILDER', 'SITUATIONEN', 'GEMEINDERAT_BILD']);
   for (const [a, where, de] of arts) {
     if (!ART_BANKS.has(where)) f.push(`${where}: the page drawing ${a} is in a bank of a page that draws none`);
     pageArtFaults(a).forEach((x) => f.push(`${where}: ${x}`));
@@ -276,6 +293,11 @@ function bankFaults(B) {
   for (const [name, rows] of Object.entries(B)) if (/SAETZE$/.test(name) && Array.isArray(rows)) for (const [s, t] of rows) if (sentOf(s) !== (t ? R : X)) f.push(`${name}: «${s}» is keyed ${t}, the gate reads ${sentOf(s)}`);
   // sorts and pairs
   for (const r of B.RECHTE) if (byRule(F.rechtBsp, r.bsp) !== r.recht) f.push(`RECHTE: «${r.bsp}» is keyed ${r.recht}, the gate reads ${byRule(F.rechtBsp, r.bsp)}`);
+  for (const r of B.RECHTE) if (!r.f || F.rechtBild[r.f.art] !== r.recht) f.push(`RECHTE: «${r.recht}» shows the drawing ${(r.f || {}).art}, the gate reads ${F.rechtBild[(r.f || {}).art]}`);
+  (B.SESSHAFT_BILDER || []).forEach((p, i) => { if (F.sesshaftBild[p.art] !== i + 1) f.push(`SESSHAFT_BILDER: step ${i + 1} shows the picture ${p.art}, the gate reads step ${F.sesshaftBild[p.art]}`); });
+  if ((B.SESSHAFT_BILDER || []).length !== B.SESSHAFT.length) f.push('SESSHAFT_BILDER: not one picture per step');
+  for (const x of B.SITUATIONEN || []) { if (F.gefuehl[x.f.art] !== (x.ja ? 'Ja-Gefühl' : 'Nein-Gefühl')) f.push(`SITUATIONEN: ${x.f.art} is keyed ${x.ja ? 'Ja' : 'Nein'}, the gate reads ${F.gefuehl[x.f.art]}`); if (FEEL.test(x.text)) f.push(`SITUATIONEN: the caption «${x.text}» names a feeling`); }
+  if ((B.GEMEINDERAT_BILD || {}).art !== 'gemeinderat') f.push('GEMEINDERAT_BILD: not the drawing gemeinderat');
   for (const r of B.RECHTE) if (r.bsp.includes(r.recht.replace(/^Recht auf (einen |Schutz vor )?/, ''))) f.push(`RECHTE: «${r.bsp}» names its own right`);
   for (const [s, k] of B.RECHT_WUNSCH) if (byRule(F.rechtWunsch, s) !== (k === 'recht' ? 'ist ein Recht' : 'ist ein Wunsch')) f.push(`RECHT_WUNSCH: «${s}» is keyed ${k}, the gate reads ${byRule(F.rechtWunsch, s)}`);
   B.WAHL_SCHRITTE.forEach((s, i) => { if (byRule(F.wahlStep, s) !== i + 1) f.push(`WAHL_SCHRITTE: «${s}» is step ${i + 1}, the gate reads ${byRule(F.wahlStep, s)}`); });
@@ -652,6 +674,7 @@ function expect(mode, lv, id, cx, $, P, e) {
       if (p === 's') return tf();
       return null;
     case 'grenzen':
+      if (p === 'g') return F.gefuehl[one(cx.arts)] || null;
       if (p === 'r') return byRule(F.geheimnis, T);
       if (p === 'z') return /Nummer gegen Kummer|Nummer hier ab/.test(T) ? '116 111' : null;
       if (p === 's') return tf();
@@ -721,7 +744,7 @@ const ORDER = {
   kartoffel: { n: (cx) => byRule(F.anbau, cx.text) },
   netz: { a: (cx) => { const k = one(cx.pics.map((x) => F.netzPic[x])); return k && k === cx.text ? F.chain[k] : null; } },
   stufen: { n: (cx) => F.ordnenStufe[cx.text] || null },
-  steinzeit: { n: (cx) => byRule(F.sesshaft, cx.text) },
+  steinzeit: { n: (cx) => { const s = byRule(F.sesshaft, cx.text), t = tok(cx); return t.length !== 1 || F.sesshaftBild[t[0]] !== s ? null : s; } },
   erfindung: { n: (cx) => byRule(F.fahrradZeit, cx.text) },
 };
 
@@ -750,7 +773,7 @@ function pageFaults(id, lv, built, T) {
   const arts = [...new Set($('[data-s1-art]').map((i, e) => $(e).attr('data-s1-art')).get())].sort();
   if (arts.length && !ART_MODES.has(mode)) f.push(`${PN}: a page drawing on a page that draws none (${arts.join(', ')})`);
   else if (arts.length && !(ART_LEVELS[mode] || []).includes(lv)) f.push(`${PN}: a page drawing on a level that draws none (${arts.join(', ')})`);
-  if ((ART_LEVELS[mode] || []).includes(lv) && !arts.length) f.push(`${PN}: a page that draws page drawings shows none`);
+  if ((ART_LEVELS[mode] || []).includes(lv) && !(ART_OPTIONAL[mode] || []).includes(lv) && !arts.length) f.push(`${PN}: a page that draws page drawings shows none`);
   // a sort never tells its column by a picture: the rows without a picture are as many in each column (art wiring 2026-12-08)
   if ((PIC_BALANCE[mode] || []).includes(lv)) {
     const cnt = {};
@@ -761,6 +784,11 @@ function pageFaults(id, lv, built, T) {
   }
   // the bread order of level 1: every step card shows its picture
   if (mode === 'brot' && lv === 1 && $('[data-c3-item^="n"]').filter((i, e) => !$(e).closest('.l2-card').find('[data-c3-pic], [data-s1-art]').length).length) f.push(`${PN}: a step card without its picture`);
+  // batch D (2026-12-09): each right shows its own drawing; the council only beside a row on who elects it; a
+  // Situationskarte caption never names a feeling
+  if (mode === 'rechte') $('[data-c3-item^="v"]').each((i, e) => { const cx = context($, e), a = one(cx.arts), k = $(e).attr('data-c3-key'); if (!a || F.rechtBild[a] !== k) f.push(`${PN}: the example keyed «${k}» shows the drawing ${cx.arts.join(',') || 'none'}`); });
+  if (mode === 'wahl') $('[data-s1-art="gemeinderat"]').each((i, e) => { const t = norm($(e).closest('.l2-card').text()); if (!/wählen den Gemeinderat|Den Gemeinderat wählen/.test(t)) f.push(`${PN}: the council drawing beside «${t.slice(0, 50)}»`); });
+  if (mode === 'grenzen') $('[data-c3-item^="g"]').each((i, e) => { const t = context($, e).text; if (FEEL.test(t.replace(/Ja-Gefühl|Nein-Gefühl/g, ''))) f.push(`${PN}: the Situationskarte «${t}» names a feeling`); });
   // a true-or-false sentence never names a drawing of part 1 or the answer of the Rispe question, and two sentences never
   // answer each other (native read, art batch C)
   if (mode === 'getreide') {
@@ -966,6 +994,10 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     { const save = ART_LOCK.files['sachunterricht/suchbild-strom']; _artOk.clear(); ART_LOCK.files['sachunterricht/suchbild-strom'] = '0'.repeat(40);
       judge('BP31 a drawing that is not the locked one', bankFaults(fresh()), /sachunterricht\/suchbild-strom is not the locked one/); ART_LOCK.files['sachunterricht/suchbild-strom'] = save; _artOk.clear(); }
     BP('BP33 an energy source with another picture', (b) => { b.ENERGIETRAEGER[0][2] = b.ENERGIETRAEGER[3][2]; }, /ENERGIETRAEGER: Wind shows the picture kohle/);
+    BP('BP35 a right with the drawing of another right', (b) => { b.RECHTE[0].f = b.RECHTE[1].f; }, /RECHTE: «Recht auf Bildung» shows the drawing recht-spiel/);
+    BP('BP36 a Steinzeit step with the picture of another step', (b) => { b.SESSHAFT_BILDER[0] = b.SESSHAFT_BILDER[2]; }, /SESSHAFT_BILDER: step 1 shows the picture langhaus/);
+    BP('BP37 a Situationskarte caption that names the feeling', (b) => { b.SITUATIONEN[2].text = 'Mein Bruder kitzelt mich, und ich habe Angst.'; }, /names a feeling/);
+    BP('BP38 a Situationskarte keyed the wrong feeling', (b) => { b.SITUATIONEN[4].ja = true; }, /situation-fremder-auto is keyed Ja/);
     BP('BP34 a bread step with the picture of another step', (b) => { b.BROT_SCHRITT_BILDER[0] = b.BROT_SCHRITT_BILDER[3]; }, /BROT_SCHRITT_BILDER: step 1 shows the picture muehle/);
     BP('BP12 the right answer made the longest', (b) => { b.STUFEN_FRAGEN[0][1][0] = 'Berlin an der Spree, die größte Stadt'; }, /is the longest option|the gate reads/);
     BP('BP13 an election step out of order', (b) => { [b.WAHL_SCHRITTE[1], b.WAHL_SCHRITTE[2]] = [b.WAHL_SCHRITTE[2], b.WAHL_SCHRITTE[1]]; }, /WAHL_SCHRITTE: .* is step 2, the gate reads 3/);
@@ -1022,6 +1054,10 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     PP('PP22 a key line «Satz.: richtig»', 'G3-713', 3, (b) => ({ ...b, extra: b.extra.map((x, i) => (i ? x : { ...x, bodyHtml: x.bodyHtml.replace('Lösung', 'Lösung Der Fuchs frisst Mäuse.: richtig') })) }), /before a colon/);
     PP('PP18 the page speaks to ihr', 'G3-728', 1, (b) => ({ ...b, html: b.html.replace('Kreuze an.', 'Kreuzt an, was ihr euch merkt.') }), /speaks to «ihr»/);
     PP('PP19 a timeline year keyed to the next decade', 'G3-733', 2, (b) => { const k = keyOf(b, 'j1'); return rekey('j1', String.fromCharCode(k.charCodeAt(0) === 74 ? 73 : k.charCodeAt(0) + 1))(b); }, /\(j1\) is keyed «[A-J]», the gate reads «[A-J]»/);
+    PP('PP39 an example with the drawing of another right', 'G3-708', 2, (b) => { const a = /data-s1-art="(recht-[a-z]+)"/.exec(b.html)[1]; const o = Object.keys(F.rechtBild).find((x) => x !== a && !b.html.includes(`data-s1-art="${x}"`)); return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${o}"`) }; }, /shows the drawing recht-|meta\.art/);
+    PP('PP40 a Steinzeit step with another picture', 'G3-734', 1, (b) => ({ ...b, html: b.html.replace('data-s1-art="jagd"', 'data-s1-art="langhaus"') }), /the gate cannot read the card of n\d|meta\.art/);
+    PP('PP41 a Situationskarte keyed the wrong feeling', 'G3-728', 3, (b) => { const k = keyOf(b, 'g1'); return rekey('g1', k === 'Ja-Gefühl' ? 'Nein-Gefühl' : 'Ja-Gefühl')(b); }, /\(g1\) is keyed «(Ja|Nein)-Gefühl», the gate reads/);
+    PP('PP42 a Situationskarte caption naming the feeling', 'G3-728', 3, (b) => ({ ...b, html: b.html.replace('Oma und ich umarmen uns.', 'Oma und ich umarmen uns, und ich bin froh.') }), /names a feeling/);
     PP('PP35 an energy source beside another picture', 'G3-725', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'kohle' ? 'windrad' : 'kohle'}"`) }; }, /the gate cannot read the item r\d/);
     PP('PP36 a bread step beside the picture of another step', 'G3-716', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'muehle' ? 'saeen' : 'muehle'}"`) }; }, /the gate cannot read the card of n\d/);
     PP('PP37 an energy picture on a level that draws none', 'G3-725', 2, (b) => ({ ...b, html: b.html.replace('<div', '<img class="ws-icon" src="x" alt="" data-s1-art="kohle"><div') }), /a page drawing on a level that draws none/);

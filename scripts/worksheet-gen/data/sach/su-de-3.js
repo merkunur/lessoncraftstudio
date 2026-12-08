@@ -26,14 +26,14 @@ const V = (svg, de) => ({ svg, de });
 /* ---------------------------------------------------------------- G3-708 Kinder haben Rechte (#001) */
 /** the rights (UN-Kinderrechtskonvention, in Deutschland seit 1992) and one example each that fits ONLY that right */
 const RECHTE = [
-  { recht: 'Recht auf Bildung', bsp: 'Lena geht jeden Tag in die Schule und lernt lesen und rechnen.' },
-  { recht: 'Recht auf Spiel und Freizeit', bsp: 'Nach den Hausaufgaben trifft sich Ali mit Freunden zum Fußballspielen.' },
-  { recht: 'Recht auf Gesundheit', bsp: 'Mia hat Fieber. Eine Ärztin untersucht sie und hilft ihr.' },
-  { recht: 'Recht auf Mitbestimmung', bsp: 'Die Klasse entscheidet gemeinsam, wohin der Ausflug gehen soll.' },
-  { recht: 'Recht auf Schutz vor Gewalt', bsp: 'Niemand darf Tim schlagen, auch kein Erwachsener.' },
-  { recht: 'Recht auf einen Namen', bsp: 'Nach der Geburt schreibt das Standesamt auf, wie das Baby heißt.' },
-  { recht: 'Recht auf Gleichbehandlung', bsp: 'Elif kommt aus der Türkei, Jan aus Polen. Für beide gelten dieselben Regeln.' },
-  { recht: 'Recht auf Privatsphäre', bsp: 'Saras Tagebuch gehört ihr. Andere dürfen es nicht heimlich lesen.' },
+  { recht: 'Recht auf Bildung', bsp: 'Lena geht jeden Tag in die Schule und lernt lesen und rechnen.', f: D('recht-bildung', 'Recht auf Bildung') },
+  { recht: 'Recht auf Spiel und Freizeit', bsp: 'Nach den Hausaufgaben trifft sich Ali mit Freunden zum Fußballspielen.', f: D('recht-spiel', 'Recht auf Spiel und Freizeit') },
+  { recht: 'Recht auf Gesundheit', bsp: 'Mia hat Fieber. Ein Arzt untersucht sie und hilft ihr.', f: D('recht-gesundheit', 'Recht auf Gesundheit') },
+  { recht: 'Recht auf Mitbestimmung', bsp: 'Die Klasse entscheidet gemeinsam, wohin der Ausflug gehen soll.', f: D('recht-mitbestimmung', 'Recht auf Mitbestimmung') },
+  { recht: 'Recht auf Schutz vor Gewalt', bsp: 'Niemand darf Tim schlagen, auch kein Erwachsener.', f: D('recht-schutz', 'Recht auf Schutz vor Gewalt') },
+  { recht: 'Recht auf einen Namen', bsp: 'Nach der Geburt schreibt das Standesamt auf, wie das Baby heißt.', f: D('recht-name', 'Recht auf einen Namen') },
+  { recht: 'Recht auf Gleichbehandlung', bsp: 'Elif kommt aus der Türkei, Jan aus Polen. Für beide gelten dieselben Regeln.', f: D('recht-gleichbehandlung', 'Recht auf Gleichbehandlung') },
+  { recht: 'Recht auf Privatsphäre', bsp: 'Saras Tagebuch gehört ihr. Andere dürfen es nicht heimlich lesen.', f: D('recht-privatsphaere', 'Recht auf Privatsphäre') },
 ];
 /** a right every child has, or a wish (nice, but no right) */
 const RECHT_WUNSCH = [
@@ -68,6 +68,8 @@ const GEMEINDE_SAETZE = [
   ['Der Gemeinderat entscheidet zum Beispiel, ob ein neuer Spielplatz gebaut wird.', true], ['Den Gemeinderat wählen die Kinder der Grundschule.', false],
   ['Eine Gemeinde muss nie über Geld entscheiden.', false], ['Der Bürgermeister entscheidet alles allein.', false],
 ];
+/** the council drawing, shown beside the true-or-false rows about who elects the council (one true, one false: it never tells) */
+const GEMEINDERAT_BILD = D('gemeinderat', 'Gemeinderat');
 const WAHL_FRAGEN = [
   ['Die Klasse kann sich nicht einigen: Die Hälfte will in den Zoo, die andere Hälfte in den Wald. Was ist ein Kompromiss?',
     ['Dieses Mal Zoo, nächstes Mal Wald.', 'Die lautesten Kinder entscheiden.', 'Wir machen gar keinen Ausflug mehr.'], 0],
@@ -444,6 +446,15 @@ const GRENZEN_SAETZE = [
   ['Wenn mir jemand nicht glaubt, erzähle ich es einem anderen Erwachsenen.', true], ['Ich muss jeden umarmen, der mich umarmen will.', false],
   ['Bei der Nummer gegen Kummer muss ich meinen Namen nicht sagen.', true], ['An einem Nein-Gefühl bin ich selbst schuld.', false],
 ];
+/** Situationskarten (batch-D wiring 2026-12-09): the caption names the situation, never the feeling; the face carries it */
+const SITUATIONEN = [
+  { f: D('situation-oma-umarmung', 'Umarmung von Oma'), text: 'Oma und ich umarmen uns.', ja: true },
+  { f: D('situation-freunde-spielen', 'Mit einem Freund spielen'), text: 'Ich lasse mit Ben einen Drachen steigen.', ja: true },
+  { f: D('situation-kitzeln', 'Kitzeln, das nicht aufhört'), text: 'Ich sage Stopp, aber mein Bruder kitzelt weiter.', ja: false },
+  { f: D('situation-geheimnis', 'Schlechtes Geheimnis'), text: 'Ein älteres Kind droht: „Verrat es nicht!“', ja: false },
+  { f: D('situation-fremder-auto', 'Fremder im Auto'), text: 'Ein Fremder im Auto bietet mir Bonbons an.', ja: false },
+  { f: D('situation-ball-weg', 'Ball weggenommen'), text: 'Ein Kind reißt mir den Ball weg.', ja: false },
+];
 
 /* ---------------------------------------------------------------- G3-729 Ortskarte: Legende und Maßstab (#026) */
 /** the map's buildings and places (drawn as map signs in su-de-3-art.js karteZeichen) */
@@ -527,7 +538,7 @@ const EREIGNISSE = [
 const STEINZEIT = [
   ['Die Menschen jagen mit Speeren und mit Pfeil und Bogen.', 'steinzeit'], ['Die Werkzeuge sind aus Stein, Knochen und Holz.', 'steinzeit'],
   ['Man näht Kleidung aus Fellen mit einer Nadel aus Knochen.', 'steinzeit'], ['Man schlägt mit zwei Steinen Funken und macht so Feuer.', 'steinzeit'],
-  ['Man kauft Brot im Supermarkt.', 'heute'], ['Licht kommt aus der elektrischen Lampe.', 'heute'], ['Die Menschen wohnen in Häusern aus Stein und Beton.', 'heute'],
+  ['Man kauft Brot im Supermarkt.', 'heute'], ['Licht kommt aus elektrischen Lampen.', 'heute'], ['Die Menschen wohnen in Häusern aus Stein und Beton.', 'heute'],
   ['Man kauft Kleidung im Geschäft.', 'heute'],
 ];
 const SESSHAFT = [
@@ -535,6 +546,8 @@ const SESSHAFT = [
   'Sie begannen, Getreide anzubauen und Tiere zu halten.',
   'Für ihre Felder blieben sie an einem Ort und bauten feste Häuser.',
 ];
+/** the picture of each step of SESSHAFT (batch-D wiring 2026-12-09): hunters, a growing field, a long house */
+const SESSHAFT_BILDER = [D('jagd', 'Jagd'), D('getreide-waechst', 'Getreidefeld'), D('langhaus', 'Langhaus')];
 const STEINZEIT_SAETZE = [
   ['In der Altsteinzeit lebten die Menschen als Jäger und Sammler.', true], ['In der Jungsteinzeit wurden die Menschen sesshaft.', true],
   ['In der Jungsteinzeit formten die Menschen Töpfe aus Ton.', true], ['Der Mann aus dem Eis, Ötzi, lebte vor etwa 5300 Jahren.', true],
@@ -587,7 +600,7 @@ const WASCHEN = { maschine: P('around the house/washing_machine', 'Waschmaschine
 
 module.exports = {
   RECHTE, RECHT_WUNSCH, RECHTE_SAETZE,
-  WAHL_SCHRITTE, KANDIDATEN, WAHL_SAETZE, GEMEINDE_SAETZE, WAHL_FRAGEN,
+  WAHL_SCHRITTE, KANDIDATEN, WAHL_SAETZE, GEMEINDE_SAETZE, GEMEINDERAT_BILD, WAHL_FRAGEN,
   FESTE, FESTE_SAETZE, RELIGIONEN,
   VERRATEN, ONLINE_SAETZE, ECHT_SAETZE, MEDIEN3,
   SCHICHTEN, SCHICHT_DINGE, ANGEPASST, WALD_SAETZE,
@@ -606,13 +619,13 @@ module.exports = {
   ENERGIETRAEGER, ENERGIE_SPAREN, ENERGIE_SAETZE, ENERGIE_FRAGEN,
   AUGE_TEILE, AUGE_SAETZE, AUGE_FRAGEN,
   SCHUETZER, SCHUTZ_SORT, DROGEN_SAETZE, SCHUTZ_FRAGEN,
-  GEHEIMNISSE, GRENZEN_SAETZE,
+  GEHEIMNISSE, GRENZEN_SAETZE, SITUATIONEN,
   KARTE_ORTE, KARTE_FALL, KARTE_SAETZE,
   STUFEN, RAUM_NAMEN, STUFEN_FRAGEN, STUFEN_SAETZE,
   RAD_TEILE, RAD_ZEICHEN, RAD_FRAGEN, RAD_SAETZE,
   VORAUS, WARTEN, VERKEHR_SAETZE,
   ZEIT_SAETZE, EREIGNISSE,
-  STEINZEIT, SESSHAFT, STEINZEIT_SAETZE,
+  STEINZEIT, SESSHAFT, SESSHAFT_BILDER, STEINZEIT_SAETZE,
   QUELLEN_ARTEN, QUELLEN, SAGE_QUELLE, QUELLEN_SAETZE,
   FAHRRAD_GESCHICHTE, PRINZIP, ERFINDUNG_SAETZE, ERFINDUNG_FRAGEN, WASCHEN,
 };

@@ -51,9 +51,9 @@ function optRow(html, labels, right, id, h, ow = 170) {
     W, h, '', 'display:flex;align-items:center;gap:12px;padding:0 14px;');
 }
 /** a numbered matching board of sentences (left) and answers (right); pairs = [[left, right]] */
-function pairBoard(rng, pairs, cardW, rightW, cardH, gap = 6, id = 'v') {
+function pairBoard(rng, pairs, cardW, rightW, cardH, gap = 6, id = 'v', figs = null, figSize = 60) {
   const perm = S.mix(rng, pairs.length);
-  return S.matchBoard({ lefts: pairs.map(([a]) => ({ text: a, long: true })), rights: perm.map((p) => ({ text: pairs[p][1], long: true })), key: pairs.map((_, i) => perm.indexOf(i)), cardW, rightW, cardH, gap, id });
+  return S.matchBoard({ lefts: pairs.map(([a], i) => ({ f: figs ? figs[i] : undefined, text: a, long: true })), rights: perm.map((p) => ({ text: pairs[p][1], long: true })), key: pairs.map((_, i) => perm.indexOf(i)), cardW, rightW, cardH, figSize, gap, id });
 }
 const sachOf = (text) => ({ label: 'Sachinformation', text });
 const wr = (n, h = 40) => K.writeRows(n, W, h, 8);
@@ -64,25 +64,26 @@ MODES.rechte = (lv, rng) => {
   const cols = ['ist ein Recht', 'ist ein Wunsch'];
   const n = lv === 1 ? 3 : 4;
   const R = take(rng, D.RECHTE, n);
-  const board = pairBoard(rng, R.map((r) => [r.bsp, r.recht]), 340, 250, lv === 1 ? 74 : 68, 6);
+  // every example shows its drawing (batch D, 2026-12-09): all rows pictured, so no picture tells a match
+  const board = pairBoard(rng, R.map((r) => [r.bsp, r.recht]), 390, 210, lv === 1 ? 74 : 68, 6, 'v', R.map((r) => r.f), 62);
   const srt = rowsMixed(rng, two(rng, D.RECHT_WUNSCH, (r) => r[1] === 'recht', lv === 1 ? 4 : 6).map(([t, k]) => ({ text: t, key: k === 'recht' ? 0 : 1 })));
   const key = keyLine(R.map((r) => [r.bsp, r.recht]));
   if (lv === 1) {
-    const html = S.part(1, 'Welches Recht passt zu dem Beispiel? Verbinde.') + board +
+    const html = S.part(1, 'Welches Recht passt zu welchem Beispiel? Verbinde.') + board +
       S.part(2, 'Ist das ein Recht für alle Kinder oder ein Wunsch? Kreuze an.') + S.sortTable({ cols, rows: srt, colW: 120, rowH: 48, headH: 40, gap: 5 }) +
       S.part(3, 'Schreibe auf, wie deine Schule ein Kinderrecht umsetzt.') + wr(2);
-    return { html, meta: { rechte: R.map((r) => r.recht), dinge: srt.map((r) => r.text) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: key + ' · ' + keyLine(srt.map((r) => [r.text, cols[r.key]])) }, sach]) };
+    return { html, meta: { rechte: R.map((r) => r.recht), dinge: srt.map((r) => r.text), art: S.artsOf(R.map((r) => r.f)) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: key + ' · ' + keyLine(srt.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
   if (lv === 2) {
-    const html = S.part(1, 'Welches Recht passt zu dem Beispiel? Verbinde.') + board +
+    const html = S.part(1, 'Welches Recht passt zu welchem Beispiel? Verbinde.') + board +
       S.part(2, 'Ist das ein Recht für alle Kinder oder ein Wunsch? Kreuze an.') + S.sortTable({ cols, rows: srt, colW: 120, rowH: 46, headH: 40, gap: 5 });
-    return { html, meta: { rechte: R.map((r) => r.recht), dinge: srt.map((r) => r.text) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: key + ' · ' + keyLine(srt.map((r) => [r.text, cols[r.key]])) }, sach]) };
+    return { html, meta: { rechte: R.map((r) => r.recht), dinge: srt.map((r) => r.text), art: S.artsOf(R.map((r) => r.f)) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: key + ' · ' + keyLine(srt.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
   const sents = tfPick(rng, D.RECHTE_SAETZE, 2, 1);
   const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) +
-    S.part(2, 'Welches Recht passt zu dem Beispiel? Verbinde.') + board +
+    S.part(2, 'Welches Recht passt zu welchem Beispiel? Verbinde.') + board +
     S.part(3, 'Wo darfst du in deiner Schule mitbestimmen? Schreibe es auf.') + wr(2);
-  return { html, meta: { saetze: sents.map((r) => r[0]), rechte: R.map((r) => r.recht) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: rf(sents) + ' · ' + key }, sach]) };
+  return { html, meta: { saetze: sents.map((r) => r[0]), rechte: R.map((r) => r.recht), art: S.artsOf(R.map((r) => r.f)) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: rf(sents) + ' · ' + key }, sach]) };
 };
 
 /* ================================================================ G3-709 Wählen und mitbestimmen */
@@ -116,10 +117,11 @@ MODES.wahl = (lv, rng) => {
   }
   const sents = tfPick(rng, D.WAHL_SAETZE.concat(D.GEMEINDE_SAETZE), 2, 1);
   const qs = take(rng, D.WAHL_FRAGEN, 2);
-  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 54, gap: 5 }) +
+  const rat = sents.map((r) => (/wählen den Gemeinderat|Den Gemeinderat wählen/.test(r[0]) ? D.GEMEINDERAT_BILD : null));
+  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 54, gap: 5, figs: rat.some(Boolean) ? rat : null }) +
     S.part(2, 'Kreuze die richtige Antwort an.') + `<div style="display:flex;flex-direction:column;gap:6px">${qs.map((q, i) => ask(rng, q, 'q' + (i + 1), 'col')).join('')}</div>` +
     S.part(3, 'Schreibe einen Kompromiss für einen Streit in deiner Klasse auf.') + wr(1);
-  return { html, meta: { saetze: sents.map((r) => r[0]), fragen: qs.map((q) => q[0]) }, extraPages: teacher('Wählen und mitbestimmen', [{ label: 'Lösung', text: rf(sents) + ' · ' + qs.map((q) => q[1][q[2]]).join(' · ') }, sach]) };
+  return { html, meta: { saetze: sents.map((r) => r[0]), fragen: qs.map((q) => q[0]), art: S.artsOf(rat) }, extraPages: teacher('Wählen und mitbestimmen', [{ label: 'Lösung', text: rf(sents) + ' · ' + qs.map((q) => q[1][q[2]]).join(' · ') }, sach]) };
 };
 
 /* ================================================================ G3-710 Feste und Bräuche */

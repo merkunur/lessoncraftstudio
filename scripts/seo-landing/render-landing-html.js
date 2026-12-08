@@ -165,9 +165,20 @@ function unitIndexFor(locale) {
 }
 function unitBlockHtml(locale, l) {
   const idx = unitIndexFor(locale);
-  const refs = idx ? idx.lessonsForLanding(l) : [];
-  if (!refs.length) return '';
-  const t = landingUnits.sectionText(locale, refs);
+  if (!idx) return '';
+  const refs = idx.lessonsForLanding(l);
+  if (refs.length) return unitSectionHtml(landingUnits.sectionText(locale, refs));
+  // no lesson teaches with this worksheet: link the lesson plans of its grade (every landing reaches the units)
+  const grade = idx.gradePageForLanding(l);
+  return grade ? unitSectionHtml(landingUnits.fallbackText(locale, grade)) : '';
+}
+/** a topic hub (Level Set hub): the lessons that hand out its pages or pages of its types */
+function hubUnitBlockHtml(locale, hub) {
+  const idx = unitIndexFor(locale);
+  const refs = idx ? idx.lessonsForDecks((hub.decks || []).map((d) => d.slug)) : [];
+  return refs.length ? unitSectionHtml(landingUnits.sectionText(locale, refs)) : '';
+}
+function unitSectionHtml(t) {
   return `
 <section class="in-unit" style="max-width:48rem;background:var(--teal-soft);border-left:5px solid var(--teal-deep);border-radius:.25rem .75rem .75rem .25rem;padding:1rem 1.25rem;margin-bottom:3rem">
   <h2 style="font-family:'Fraunces',serif;font-weight:700;font-size:1.125rem;color:var(--ink-900);margin-bottom:.375rem">${esc(t.title)}</h2>
@@ -1679,7 +1690,7 @@ ${cards}
       <p>${esc(hub.p3)}</p>
       <p><a class="huball" href="${esc(setsUrl)}">${esc(hs.all(tName))} →</a></p>
     </section>
-${sibHtml}
+${hubUnitBlockHtml(locale, hub)}${sibHtml}
   </div>
 </main>
 ${siteChrome.footer(locale, 'landing')}

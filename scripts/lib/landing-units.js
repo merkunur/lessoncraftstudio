@@ -53,6 +53,37 @@ const LABELS = {
   fi: { title: 'Käytössä näissä tuntisuunnitelmissa', lesson: 'Tunti {n}' },
 };
 
+/** the grade page of the lesson plans (/<loc>/teach/<slug>, frontend/app/[locale]/teach/[grade]) for a grade band: the
+ * taxonomy's educational-level slug in that language (topics-taxonomy.json axes['educational-level'], kindergarten…grade-3) */
+const TEACH_SLUG = {
+  en: { K: 'kindergarten', G1: 'grade-1', G2: 'grade-2', G3: 'grade-3' },
+  de: { K: 'kindergarten', G1: '1-klasse', G2: '2-klasse', G3: '3-klasse' },
+  es: { K: 'jardin-infantil', G1: 'grado-1', G2: 'grado-2', G3: 'grado-3' },
+  pt: { K: 'educacao-infantil-pre-escola-5-7-anos', G1: '1-ano-fundamental', G2: '2-ano-fundamental', G3: '3-ano-fundamental' },
+  fr: { K: 'ecole-maternelle-grande-section-5-7-ans', G1: 'cp-cours-preparatoire', G2: 'ce1-cours-elementaire-1', G3: 'ce2-cours-elementaire-2' },
+  it: { K: 'scuola-dell-infanzia-5-7-anni', G1: 'scuola-primaria-classe-prima', G2: 'scuola-primaria-classe-seconda', G3: 'scuola-primaria-classe-terza' },
+  nl: { K: 'kleuterklas', G1: 'groep-3', G2: 'groep-4', G3: 'groep-5' },
+  sv: { K: 'forskoleklass', G1: 'arskurs-1', G2: 'arskurs-2', G3: 'arskurs-3' },
+  da: { K: 'bornehaveklasse', G1: '1-klasse', G2: '2-klasse', G3: '3-klasse' },
+  no: { K: 'barnehage-5-7-ar', G1: '1-trinn', G2: '2-trinn', G3: '3-trinn' },
+  fi: { K: 'esiopetus', G1: '1-luokka', G2: '2-luokka', G3: '3-luokka' },
+};
+const GRADE_OF_BAND = { K: 'K', G1: '1', G2: '2', G3: '3' };
+/** a landing no lesson teaches with still links the lesson plans of its grade: heading + link text per language */
+const FALLBACK = {
+  en: { title: 'Lesson plans', text: 'All lesson plans for this grade, unit by unit' },
+  de: { title: 'Unterrichtseinheiten', text: 'Alle Unterrichtseinheiten dieser Klassenstufe, Stunde für Stunde' },
+  es: { title: 'Planes de clase', text: 'Todos los planes de clase de este grado, unidad por unidad' },
+  pt: { title: 'Planos de aula', text: 'Todos os planos de aula deste ano, unidade por unidade' },
+  fr: { title: 'Séquences', text: 'Toutes les séquences de ce niveau, séance par séance' },
+  it: { title: 'Unità didattiche', text: 'Tutte le unità didattiche di questa classe, lezione per lezione' },
+  nl: { title: 'Lessenseries', text: 'Alle lessenseries voor deze groep, les voor les' },
+  sv: { title: 'Lektionsplaneringar', text: 'Alla lektionsplaneringar för årskursen, lektion för lektion' },
+  da: { title: 'Undervisningsforløb', text: 'Alle undervisningsforløb for klassetrinnet, lektion for lektion' },
+  no: { title: 'Undervisningsopplegg', text: 'Alle undervisningsopplegg for trinnet, økt for økt' },
+  fi: { title: 'Tuntisuunnitelmat', text: 'Kaikki luokka-asteen tuntisuunnitelmat jakso jaksolta' },
+};
+
 /** the type code a page address carries: the last code-shaped part (…-g1101, …-g1309-10-og) — as build-assets.js reads it */
 function typeIdOfSlug(slug) {
   const all = String(slug || '').match(/-(?:k|g[0-9])[0-9]{3}(?=-|$)/g);
@@ -136,16 +167,54 @@ function buildIndex({ locale, units, landings, families }) {
     return out;
   }
 
+  /** up to three lessons (one per unit) that hand out one of these pages or a page of their types (a topic hub) */
+  function lessonsForDecks(deckSlugs) {
+    const decks = new Set(deckSlugs || []);
+    const types = new Set([...decks].map(typeIdOfSlug).filter(Boolean));
+    const scored = [];
+    for (const le of lessons) {
+      let tier = 0;
+      if ([...le.decks].some((d) => decks.has(d))) tier = 1;
+      else if ([...le.types].some((t) => types.has(t))) tier = 2;
+      if (tier) scored.push({ tier, le });
+    }
+    scored.sort((a, b) => a.tier - b.tier || a.le.unitOrder - b.le.unitOrder || a.le.n - b.le.n);
+    const out = [], seen = new Set();
+    for (const { le } of scored) {
+      if (seen.has(le.unitSlug)) continue;
+      seen.add(le.unitSlug);
+      out.push({ unitSlug: le.unitSlug, unitTitle: le.unitTitle, lesson: le.n, lessonTitle: le.lessonTitle, url: le.url });
+      if (out.length === MAX_LESSONS) break;
+    }
+    return out;
+  }
+
+  /** a landing no lesson teaches with: the grade page of its band when that grade has live units, else null */
+  const liveGrades = new Set(unitList.filter((u) => u && u.status === 'live').map((u) => String(u.grade)));
+  function gradePageForLanding(l) {
+    if (!l || (l.coordinate && l.coordinate.target)) return null;
+    const band = ((LEVEL_BAND[locale] || {})[l.coordinate && l.coordinate.level]) || null;
+    const slug = band && (TEACH_SLUG[locale] || {})[band];
+    if (!slug || !liveGrades.has(GRADE_OF_BAND[band])) return null;
+    return '/' + locale + '/teach/' + slug;
+  }
+
   /** the landing a page of a unit opens: the landing whose worksheet it is, else null (then the page itself) */
   const landingForDeck = (deckSlug) => deckToLanding.get(deckSlug) || null;
 
-  return { lessonsForLanding, landingForDeck };
+  return { lessonsForLanding, landingForDeck, lessonsForDecks, gradePageForLanding };
 }
 
 /** the section's words in a language, with each lesson's link text ("Unit title — Lesson 3: Lesson title") */
 function sectionText(locale, refs) {
   const L = LABELS[locale] || LABELS.en;
   return { title: L.title, items: refs.map((r) => ({ href: r.url, text: r.unitTitle + ' — ' + fill(L.lesson, r.lesson) + ': ' + r.lessonTitle })) };
+}
+
+/** the fallback section: the grade page of the lesson plans */
+function fallbackText(locale, href) {
+  const F = FALLBACK[locale] || FALLBACK.en;
+  return { title: F.title, items: [{ href, text: F.text }] };
 }
 
 /** type id → family from the worksheet type registry (scripts/worksheet-gen/types) */
@@ -159,5 +228,5 @@ function familiesFromTypes(types) {
 }
 const familiesFileText = (fams) => JSON.stringify({ $comment: 'GENERATED from the worksheet type registry (scripts/worksheet-gen/types, a type\'s family = its generator.app) by scripts/teaching-graph/build-assets.js (every catalogue refresh). Read by scripts/lib/landing-units.js. Do not edit by hand.', families: fams }, null, 1) + '\n';
 
-module.exports = { buildIndex, sectionText, FORMAT_FAMILIES, familiesFromTypes, familiesFileText, typeIdOfSlug, LEVEL_BAND, LABELS, MAX_LESSONS };
+module.exports = { buildIndex, sectionText, fallbackText, TEACH_SLUG, FORMAT_FAMILIES, familiesFromTypes, familiesFileText, typeIdOfSlug, LEVEL_BAND, LABELS, MAX_LESSONS };
 

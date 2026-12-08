@@ -159,7 +159,8 @@ function unitIndexFor(locale) {
   let idx = null;
   try {
     const units = JSON.parse(fs.readFileSync(path.join(ROOT, 'frontend', 'content', 'units', 'units.' + locale + '.json'), 'utf8'));
-    idx = landingUnits.buildIndex({ locale, units, landings: getAllLandings(locale), families: typeFamilies() });
+    const subjects = landingUnits.subjectsFromTaxonomy(JSON.parse(fs.readFileSync(path.join(ROOT, 'frontend', 'config', 'topics-taxonomy.json'), 'utf8')));
+    idx = landingUnits.buildIndex({ locale, units, landings: getAllLandings(locale), families: typeFamilies(), subjects });
   } catch (e) { /* a language without units has no block */ }
   return (_unitIndex[locale] = idx);
 }
@@ -168,9 +169,9 @@ function unitBlockHtml(locale, l) {
   if (!idx) return '';
   const refs = idx.lessonsForLanding(l);
   if (refs.length) return unitSectionHtml(landingUnits.sectionText(locale, refs));
-  // no lesson teaches with this worksheet: link the lesson plans of its grade (every landing reaches the units)
-  const grade = idx.gradePageForLanding(l);
-  return grade ? unitSectionHtml(landingUnits.fallbackText(locale, grade)) : '';
+  // no lesson teaches with this worksheet: related indexable unit pages of its grade and subject, else the units hub
+  const t = landingUnits.fallbackText(locale, idx.relatedUnitsForLanding(l), idx.unitsHub);
+  return t ? unitSectionHtml(t) : '';
 }
 /** a topic hub (Level Set hub): the lessons that hand out its pages or pages of its types */
 function hubUnitBlockHtml(locale, hub) {

@@ -3153,3 +3153,11 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   two-way links computed at render (251462596; standing rule). NEXT: wire the 49 installed-but-unused Sachunterricht
   drawings and draw the 5 missing rows; 11.8 native audit of the German product-page strings; the German DEFECT-QUEUE
   items; then Swedish (SV-2a brief ready).
+- **2026-12-08 — German completeness checked against the WHOLE plan (operator asked).** Two parts of this plan had
+  not been carried into German, now on German's list before Swedish: (1) **Part 8 readers in German** (8.4: the scope
+  `scripts/readers/scope.de.js` exists; lexicon, the 12-book pilot, then the ramp 60 → 150 → 300; /de/readers is 404
+  today); (2) **Part 6 / §13 checklist pages** for what German now teaches: Sachunterricht (Bayern HSU, NRW, Sachsen:
+  registries exist, 0 pages) and Deutsch Klasse 3-4 (Bayern 3-4, Sachsen 3). German order from here: the 47 drawings
+  wired + batch D, 11.8 native string review, checklist pages, readers (pilot 12 → 300), the defect queue; then sv.
+  For every later language the per-language list is the full one of §13: units and year plans, checklists, unit checks
+  and checks of the year, sub plans, curriculum pages, READERS, 11.8, science/health/social, defect queue.

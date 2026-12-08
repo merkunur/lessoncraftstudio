@@ -422,3 +422,5 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 2026-12-07 night: ONE language at a time, strictly (operator, again): German literacy (DE-2b, then DE-3) is the only language in work; the SV-2a brief (`lcs-stage-d/stage-f/batch-sv-2a/`) waits until German is live.
 
 - 2026-12-07 night, OPERATOR: finish EVERYTHING for one language (literacy, checks/sub days/11.8, science-health-social, its defect items), live, before the next. Order de → sv → fr → no → nl → group 2. See PLAN.md.
+
+- 2026-12-07 night: fr/no/nl teaching section LIVE (fbe196775): homepage room, grade pages /<l>/teach/<grade>, teaching band on worksheet/maker/tool/activity/topic hubs. RULE: a language that gets units also gets my-teaching + teacher-gate strings + looks (build-looks + upload-looks) in the same deploy, or nobody finds them.

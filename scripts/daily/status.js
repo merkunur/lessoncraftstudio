@@ -1,0 +1,80 @@
+#!/usr/bin/env node
+/**
+ * Daily Teaching System: the MEASURED state of every content type the plan (PLAN.md §13 and the per-language Parts)
+ * asks for, per language, plus the prepared work that already exists for each language. Written so a new session
+ * starts from facts, not from a handoff's prose, and never redoes or skips planned work.
+ *
+ *   node scripts/daily/status.js            → prints and writes docs/daily-teaching-system/STATUS.md
+ *   node scripts/daily/status.js --loc=sv   → prints one language
+ *
+ * Reads only files in the repository (frontend/content, scripts/readers) and the working folder
+ * C:\Users\rkgen\lcs-stage-d (prepared briefs, batches). A language is COMPLETE only when every row is done.
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const ROOT = path.join(__dirname, '..', '..');
+const C = path.join(ROOT, 'frontend', 'content');
+const STAGE = 'C:/Users/rkgen/lcs-stage-d';
+const ORDER = ['en', 'de', 'sv', 'fr', 'no', 'nl', 'fi', 'da', 'it', 'es', 'pt'];
+const NAME = { en: 'English', de: 'German', sv: 'Swedish', fr: 'French', no: 'Norwegian', nl: 'Dutch', fi: 'Finnish', da: 'Danish', it: 'Italian', es: 'Spanish (Mexico)', pt: 'Portuguese (Brazil)' };
+const only = (process.argv.find((a) => a.startsWith('--loc=')) || '').slice(6);
+
+const read = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; } };
+const arr = (j) => (Array.isArray(j) ? j : j && (j.units || j.checks || j.packs || j.pages) || []);
+const live = (a) => a.filter((x) => !x.status || x.status === 'live');
+const count = (a, k) => a.reduce((m, x) => ((m[x[k] || '?'] = (m[x[k] || '?'] || 0) + 1), m), {});
+const fmt = (m) => Object.entries(m).map(([k, v]) => `${k} ${v}`).join(', ') || '0';
+const exists = (p) => fs.existsSync(p);
+
+function lang(loc) {
+  const units = live(arr(read(path.join(C, 'units', `units.${loc}.json`))));
+  const subjects = [...new Set(units.map((u) => u.subject))];
+  const checks = live(arr(read(path.join(C, 'assessments', `checks.${loc}.json`))));
+  const year = live(arr(read(path.join(C, 'assessments', `year.${loc}.json`))));
+  const place = live(arr(read(path.join(C, 'assessments', `placement.${loc}.json`))));
+  const packs = live(arr(read(path.join(C, 'sub-plans', `packs.${loc}.json`))));
+  const cpages = live(arr(read(path.join(C, 'curriculum-pages', `pages.${loc}.json`))));
+  const unitIds = new Set(units.map((u) => u.id));
+  const checked = new Set(checks.map((c) => c.unit).filter((u) => unitIds.has(u)));
+  // checklist pages owed: every framework of the language's registries whose subject the live units teach
+  const subjOf = (s) => ({ math: ['math'], ela: ['ela', 'literacy'], literacy: ['ela', 'literacy'], sachunterricht: ['science-social', 'science', 'social', 'health'], science: ['science', 'science-social'], social: ['social', 'science-social'], health: ['health'] }[s] || [s]);
+  const taught = new Set(subjects.flatMap(subjOf));
+  const owed = [];
+  const regDir = path.join(C, 'curricula');
+  for (const r of fs.existsSync(regDir) ? fs.readdirSync(regDir) : []) {
+    if (r !== loc && !r.startsWith(loc + '-')) continue;
+    const f = read(path.join(regDir, r, 'framework.json'));
+    for (const fw of (f && f.frameworks) || []) if (taught.has(fw.subject)) owed.push({ reg: r, key: fw.key, subject: fw.subject, has: cpages.some((p) => p.framework === fw.key) });
+  }
+  const readersHub = exists(path.join(C, 'readers', `hubs.${loc}.json`));
+  const scope = exists(path.join(ROOT, 'scripts', 'readers', `scope.${loc}.js`));
+  const ui118 = ['units', 'assessments', 'sub-plans', 'curriculum-pages'].filter((d) => exists(path.join(C, d, `ui.${loc}.json`)));
+  const prepared = exists(path.join(STAGE, 'stage-f')) ? fs.readdirSync(path.join(STAGE, 'stage-f')).filter((n) => new RegExp(`(^|[-_.])${loc}([-_.]|$)`, 'i').test(n)) : [];
+  const rows = [
+    ['Units (live, by subject)', fmt(count(units, 'subject')), units.length > 0],
+    ['Unit checks (live units with a check)', `${checked.size} of ${units.length}`, units.length > 0 && checked.size === units.length],
+    ['Checks of the year', fmt(count(year, 'subject')), year.length > 0],
+    ['Placement checks', String(place.length), place.length > 0],
+    ['Sub plans (Vertretung etc.)', fmt(count(packs, 'subject')), packs.length > 0],
+    ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}`, cpages.length > 0 && owed.every((o) => o.has)],
+    ['Readers (Part 8)', readersHub ? 'hubs live' : (scope ? 'NONE — reading scope exists (scripts/readers/scope.' + loc + '.js)' : 'NONE — no reading scope yet'), readersHub],
+    ['11.8 product-page strings (ui files)', ui118.join(', ') || 'none', ui118.length === 4],
+  ];
+  return { loc, rows, prepared, subjects };
+}
+
+const out = ['# Daily Teaching System — measured status per language', '',
+  `Generated by \`node scripts/daily/status.js\` on ${new Date().toISOString().slice(0, 10)}. Re-run it at the start of every session;`,
+  'trust it over any prose. A language is complete only when every row is ✅ (PLAN.md §13 + the per-language Parts),',
+  'its science/health/social subject is built, and its DEFECT-QUEUE items are done. Order: ' + ORDER.join(' → ') + '.', ''];
+for (const loc of ORDER) {
+  if (only && loc !== only) continue;
+  const s = lang(loc);
+  out.push(`## ${NAME[loc]} (${loc})`, '', '| Content type | Measured | |', '|---|---|---|');
+  for (const [k, v, ok] of s.rows) out.push(`| ${k} | ${v} | ${ok ? '✅' : '❌'} |`);
+  out.push('', `Prepared work in lcs-stage-d/stage-f: ${s.prepared.join(', ') || 'none'}`, '');
+}
+const text = out.join('\n') + '\n';
+process.stdout.write(text);
+if (!only) fs.writeFileSync(path.join(ROOT, 'docs', 'daily-teaching-system', 'STATUS.md'), text);

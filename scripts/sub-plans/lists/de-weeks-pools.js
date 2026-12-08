@@ -1,0 +1,117 @@
+/**
+ * The worksheet types the German week lessons (Part 5.4 in the German lesson form) are chosen from: per Klasse, per
+ * subject, per kind of block, 'point type [from<week>] [to<week>]' separated by ';'. Read by lists/build-de-weeks.js.
+ *
+ * `from<n>` = not before week n even where the placement rule allows it: a page of US Kindergarten content counts as
+ * Klasse 1 review from the first day (scripts/sub-plans/position.js), but a German Klasse 1 reads its first words
+ * only after the first letters (week 8, de1-buchstaben-bis-weihnachten) and its first sentences in week 23
+ * (g1-reading-sentences-and-stories); such pages wait for the week the units reach. `to<n>` = not after week n (the
+ * tracing warm-ups of the first months).
+ *
+ * Chosen from scripts/sub-plans/candidates.js and the pages themselves: pages a class does alone at their seats after
+ * one example, with directions short enough to read aloud; types with several published pages (a page is handed out
+ * once per Klasse). Left out, with the reason: EXCLUDED in lists/build-de-weeks.js.
+ *
+ * Kinds: math lessons morning · math (the main page) · numbers|problems · closing; German lessons morning ·
+ * reading|phonics|writing (the main page) · another of the three · closing.
+ */
+'use strict';
+module.exports = {
+  1: {
+    math: {
+      morning: 'K:numeral-formation K-237 to10; K:dot-to-dot-sequence K-285 from12; K:dot-to-dot-sequence K-295 from6; K:dot-to-dot-sequence K-296 from14;'
+        + 'K:count-forward-missing K-019 to14; K:count-forward-missing K-020 from8; 1:fluency-within-20 G1-214 from12; 1:fluency-within-20 G1-216 from20;'
+        + '1:fluency-within-20 G1-217 from22; 1:missing-number-equations G1-218 from11; 1:number-of-the-day G1-243 from14; 1:skip-counting G1-125 from16',
+      math: 'K:conservation K-445 to8; K:position-words K-064 to6; K:position-words K-065 to6; K:order-by-size K-034 to6; K:count-out-n K-011 to6; K:subitize K-018 to6; K:count-how-many K-027 to12; K:count-how-many K-640 from12; K:before-after-back K-021; K:before-after-back K-022; K:before-after-back K-023;'
+        + '1:ordinal-numbers G1-315; 1:ordinal-numbers G1-317; K:number-bonds-k K-243; K:number-bonds-k K-274; K:number-bonds-k K-276; K:number-bonds-k K-456;'
+        + '1:add-within-10-models G1-110; 1:fact-families G1-219; 1:fact-families G1-221; 1:fact-families G1-209 from12; 1:missing-number-equations G1-218;'
+        + '1:write-the-equation G1-444; K:teen-numbers K-448; K:teen-numbers K-627; K:teen-numbers K-637; 1:number-line-placement G1-274; 1:number-line-placement G1-275;'
+        + '1:doubles-halves G1-287; 1:doubles-halves G1-288; 1:odd-even-pairs G1-351; 1:odd-even-pairs G1-370; 1:add-three-addends G1-445; 1:number-walls G1-266; 1:number-walls G1-246;'
+        + '1:near-doubles G1-449; 1:fluency-within-20 G1-439 from22; 1:fluency-within-20 G1-561; 1:time-read G1-148; 1:time-read G1-149; 1:time-set-hands G1-233; 1:time-set-hands G1-234;'
+        + '1:coins G1-228; 1:coins G1-232; 1:shape-attributes G1-382; 1:measure-length-units G1-139; 1:measure-length-units G1-140; 1:picture-graphs-sort-count G1-141; 1:bar-graphs G1-143',
+      numbers: 'K:compare-groups K-606 from12; K:conservation K-445; K:one-more-one-less K-443; K:count-on K-444 from6; K:take-away K-451 from6; K:shape-naming K-368 from23;'
+        + '1:skip-counting G1-123 from16; 1:skip-counting G1-124 from16; 1:number-words G1-223 from14; 1:days-months-seasons G1-321 from25; K:count-sides K-075',
+      problems: '1:word-problems G1-213; 1:word-problems G1-238; 1:word-problems G1-239; 1:word-problems G1-241; 1:true-false-equations G1-443 from10; 1:bar-model G1-448 from10;'
+        + '1:check-answers G1-447 from12',
+      closing: 'K:patterns K-047; K:patterns K-048; K:patterns K-049; K:patterns K-050; K:patterns K-053; K:draw-shapes K-372 from23; K:before-after-back K-308 from4;'
+        + '1:make-10 G1-427 from8; 1:make-10 K-457 from8; 1:fluency-within-20 G1-428 from22; K:mazes K-411 from14; 1:picture-sudoku G1-158; K:matrix-logic K-068; 1:picture-analogies G1-157',
+    },
+    literacy: {
+      morning: 'K:pre-writing-strokes K-244 to14; K:pre-writing-strokes K-245 to14; K:pre-writing-strokes K-246 to14; K:pre-writing-strokes K-386 to10; K:letter-identification K-229 to18; K:same-different-visual K-044 to8;'
+        + 'K:letter-formation K-238 from11; K:word-sentence-tracing K-289 from9; K:word-sentence-tracing K-284 from12; K:word-sentence-tracing K-311 from20; 1:alphabetical-order G1-262 from28',
+      phonics: 'K:letter-identification K-229 to18; K:rhyme K-232; K:rhyme K-352; K:count-syllables K-234; K:count-syllables K-233; K:beginning-sounds K-221; K:beginning-sounds K-228;'
+        + '1:letter-sound-intro G1-681; 1:letter-sound-intro G1-690; 1:letter-sound-intro G1-691; 1:letter-sound-intro G1-694; 1:letter-sound-intro G1-695; 1:letter-sound-intro G1-697; 1:letter-sound-intro G1-702; 1:letter-sound-intro G1-705;'
+        + 'K:cvc-build K-224 from8; K:sound-position K-227 from14; K:segment-phonemes K-318 from17; 1:phoneme-boxes G1-312; 1:similar-sounds G1-699; 1:digraphs G1-380; 1:digraphs G1-392;'
+        + '1:syllables-split G1-305; 1:syllables-split G1-326; 1:syllables-split G1-327; 1:word-families-syllable-reading G1-330; 1:word-families-syllable-reading G1-332; 1:rhyming G1-309; 1:rhyming G1-343; 1:syllable-vowel G1-329',
+      reading: 'K:category-sort K-235 to12; K:word-picture-match K-225 from13; 1:word-families-syllable-reading G1-334 from22; 1:digraphs G1-393; 1:read-and-follow G1-242 from24; 1:read-and-follow G1-338 from24; 1:read-and-follow G1-341 from24;'
+        + '1:cloze G1-350; 1:cloze G1-368; 1:question-words G1-374; 1:question-words G1-373; 1:story-sequencing G1-400; 1:story-sequencing G1-402; K:story-sequencing K-379;'
+        + '1:opposites G1-337; 1:word-classes G1-293; 1:articles G1-292',
+      writing: 'K:all-about-me-personal K-323 to5; K:all-about-me-personal K-342 from4 to10; K:word-sentence-tracing G1-430 to12; K:pre-writing-strokes K-419 to8; K:pre-writing-strokes K-420 to10; K:pre-writing-strokes K-424 to12; K:pre-writing-strokes K-426 to12; K:pre-writing-strokes K-431 to14; K:letter-formation K-238 from4; K:word-sentence-tracing K-290 from12; K:cvc-build K-231 from8; 1:spell-picture-words G1-259; 1:spell-picture-words G1-301;'
+        + '1:spell-picture-words G1-304; K:singular-plural K-302 from20; K:singular-plural K-287 from20; 1:unscramble-sentence G1-282; 1:unscramble-sentence G1-283; 1:capital-nouns G1-709',
+      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; K:shadow-closure K-057; K:shadow-closure K-069; K:same-different-visual K-039; K:spot-the-difference K-399;'
+        + '1:find-the-differences G1-413; 1:find-the-differences G1-415; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-425; K:category-sort K-235',
+    },
+  },
+  2: {
+    math: {
+      morning: '1:fluency-within-20 G1-208; 1:fluency-within-20 G1-216; 1:missing-number-equations G1-215; 1:skip-counting G1-123; 1:skip-counting G1-124; 1:skip-counting G1-125;'
+        + '1:hundreds-chart G1-129; 1:one-ten-more-less G1-131; 1:number-of-the-day G1-257; 1:doubles-halves G1-271; 1:mental-math-to-100 G1-446; 1:mental-math-to-100 G1-558; 1:mental-math-to-100 G1-559;'
+        + '2:skip-count-3-4 G2-207; 2:skip-count-3-4 G2-208; 3:times-tables G3-358; 3:times-tables G3-407',
+      math: '2:bundle-ten-ones G2-404; 2:bundle-ten-ones G1-560; 1:tens-and-ones G1-563; 1:hundreds-chart G1-130; 1:hundreds-chart G1-310; 1:hundreds-chart G1-347; 1:one-ten-more-less G1-132;'
+        + '2:number-line-not-from-zero G2-305; 2:number-line-not-from-zero G2-310; 2:hundreds-chart-moves G2-322; 2:hundreds-chart-moves G2-323; 1:mental-math-to-100 G1-557; 1:mental-math-to-100 G2-504; 1:mental-math-to-100 G2-634;'
+        + '1:open-number-line G2-500; 1:open-number-line G2-501; 2:add-sub-within-100-practice G2-313; 2:measure-with-ruler G2-235; 2:compare-lengths G2-236; 2:time-5-min-quarter G2-249; 2:time-5-min-quarter G2-250;'
+        + '2:calendar G2-277; 2:calendar G2-298; 2:bar-graphs G2-237; 2:bar-graphs G2-239; 2:line-plots G2-240; 2:scaled-pictograph G2-238; 2:equal-groups-times G2-210; 2:equal-groups-times G2-213; 2:arrays G2-211; 2:arrays G2-212;'
+        + '3:mult-equal-groups G3-301; 3:commutative G3-314; 3:mult-number-line G3-308; 3:times-tables G3-358; 2:share-and-group G2-217; 2:share-and-group K-639; 3:division-sharing G3-309; 3:division-repeated-subtraction G3-310;'
+        + '3:mult-div-relationship G3-369; 2:odd-even G2-218; 2:odd-even G2-351; 2:equal-shares-shapes G2-228; 2:equal-shares-shapes G2-232; 2:fraction-of-a-set G2-233;'
+        + '2:2d-attributes G2-241; 2:flat-or-solid G2-244; 2:solids-in-real-life G2-243; 2:symmetry-line G2-247; 2:symmetry-line G2-248; 2:grid-coordinates G2-302',
+      numbers: '1:number-walls G1-268; 1:number-walls G1-289; 1:fact-families G1-220; 1:fact-families G1-566; 1:true-false-equations G1-443; 1:check-answers G1-447; 1:doubles-halves G1-451; 2:choose-units G2-477 from12',
+      problems: '1:word-problems G1-567; 1:word-problems G1-571; 1:bar-model G1-448; 2:two-step-word-problems G2-506; 2:two-step-word-problems G2-510; 2:two-step-word-problems G2-511;'
+        + '2:shopping-money G2-289; 2:shopping-money G2-290; 2:shopping-money G2-293; 2:shopping-money G2-294',
+      closing: '2:skip-count-5-10-100 G2-304; 1:skip-counting G1-285; K:dot-to-dot-sequence K-296; 2:add-sub-within-100-practice G2-393; 1:fluency-within-20 G1-428; 1:make-10 G1-427;'
+        + '1:picture-sudoku G1-158; 2:symmetry-complete G1-432; 1:picture-analogies G1-157; K:matrix-logic K-068; 2:grid-coordinates G2-279; 2:symmetry-line G2-248 from31; 2:grid-coordinates G2-303 from33; 2:odd-even G2-218 from27; K:mazes K-411; 1:check-answers G1-447; 1:true-false-equations G1-443; 1:number-walls G1-246; 2:hundreds-chart-moves G2-321; 2:skip-count-3-4 G2-208 from23',
+    },
+    literacy: {
+      morning: '1:alphabetical-order G1-262; 1:alphabetical-order G1-264; 1:opposites G1-336; 1:spell-picture-words G1-259; 1:unscramble-sentence G1-302; 2:sentence-boundaries G2-281;'
+        + '2:word-classes G2-286; 2:synonyms G2-358; 1:syllables-split G1-327; 1:rhyming G1-346; 1:cloze G1-366',
+      reading: '1:read-and-follow G1-252; 1:read-and-follow G1-308; 1:read-and-follow G1-339; 1:read-and-follow G1-340; 1:read-and-follow G1-410; 1:cloze G1-367; 1:question-words G1-375;'
+        + '1:story-sequencing G1-402; 2:read-and-answer G2-272; 2:read-and-answer G2-273; 2:cloze-context G2-350; 2:digraphs G2-372; 2:root-words G2-359; 2:prefixes G2-376;'
+        + '2:synonyms G2-373; 1:shades-of-meaning G1-396; 1:words-by-category G2-651; 1:root-words G1-397; 2:sentence-types G2-638; 2:voice-and-effect G2-658; 2:polite-requests G2-659; 2:poem-parts G2-674',
+      phonics: '2:word-classes G2-275; 2:word-classes G2-285; 2:verb-forms G2-317; 2:verb-forms G2-335; 2:verb-forms G2-337; 2:articles-definite-indefinite G2-639; 2:spelling-rules G2-645; 2:spelling-rules G2-649;'
+        + '2:synonyms~doing-stage G2-374; 2:lengthen-to-spell G2-643; 2:derive-to-spell G2-644; 2:spelling-talk G2-650; 1:capital-nouns G1-709; 1:articles G1-292; 1:word-classes G1-300',
+      writing: '2:sentence-boundaries G2-282; 2:sentence-boundaries G2-307; 2:question-words G2-356; 2:describe-a-picture G2-278; 2:retell-with-starters G2-378; 2:copy-correctly G2-642;'
+        + '1:unscramble-sentence G1-282; 1:spell-picture-words G1-301; 1:spell-picture-words G1-304; 2:friendly-letter G2-673',
+      closing: 'K:mazes K-405; K:mazes K-406; K:mazes K-407; 1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
+        + '1:find-the-differences G1-415; K:shadow-closure K-057; K:shadow-closure K-069; 1:story-sequencing G1-400',
+    },
+  },
+  3: {
+    math: {
+      morning: '3:times-tables G3-358; 3:times-tables G3-407; 3:times-tables G3-482; 3:times-tables G3-491; 2:skip-count-3-4 G2-207; 2:skip-count-3-4 G2-208; 1:mental-math-to-100 G1-446;'
+        + '3:rounding G3-387; 3:rounding G3-390; 3:rounding G3-391; 3:mental-math-hundreds-tens G3-633; 2:hundred-more-less G2-226; 3:arithmetic-patterns G3-329; 2:expanded-form-digit-value G2-401',
+      math: '2:expanded-form-digit-value G2-401; 2:hundred-more-less G2-226; 2:number-line-not-from-zero G2-395; 3:mental-math-hundreds-tens G3-633; 1:open-number-line G3-630; 1:open-number-line G3-634;'
+        + '3:rounding G3-323; 3:rounding G3-388; 2:column-method G2-255; 2:column-method G2-256; 3:column-regrouping G3-357; 3:column-regrouping G3-360; 3:column-regrouping G3-361; 3:column-regrouping G3-362;'
+        + '3:mult-div-relationship G3-311; 3:mult-div-relationship G3-312; 3:multiply-multiples-of-10 G3-635; 3:multiply-in-steps G3-636; 3:divide-in-steps G3-637; 3:division-remainder G3-380; 3:division-remainder G3-381;'
+        + '3:kilometres-and-metres G3-639; 3:comma-notation-money-length G3-640; 3:time-to-minute G3-354; 3:elapsed-duration G3-344; 3:add-subtract-time G3-356; 3:thermometer G3-345; 2:mass-grams G2-261;'
+        + '3:area-model G3-313; 3:area-model G3-488; 3:perimeter G3-337; 3:perimeter G3-490; 3:same-area G3-338; 3:same-perimeter G3-339; 3:right-angles G3-341; 3:classify-quadrilaterals G3-340;'
+        + '3:scaled-graphs G3-332; 3:scaled-graphs G3-333; 3:chance-more-likely G3-484',
+      numbers: '3:estimate-by-rounding G3-389; 3:estimate-by-rounding G3-631; 3:parity-of-sums G3-386; 3:arithmetic-patterns G3-326; 3:arithmetic-patterns G3-327; 3:input-output G3-328;'
+        + '3:column-regrouping G3-363; 3:division-remainder G3-382; 3:division-remainder G3-383; 3:commutative G3-410; 3:mult-equal-groups G3-302; 3:scaled-graphs G3-645; 2:read-jugs G2-260',
+      problems: '3:muldiv-word-problems G3-370; 3:muldiv-word-problems G3-372; 3:muldiv-word-problems G3-374; 3:muldiv-word-problems G3-375; 3:muldiv-word-problems G3-642; 3:muldiv-word-problems G3-643;'
+        + '3:two-step-word-problems G3-485; 3:two-step-word-problems G3-486; 3:two-step-word-problems G3-487; 3:estimate-by-rounding G3-641; 2:two-step-word-problems G2-511; 2:shopping-money G2-294',
+      closing: '3:latin-square-sudoku G3-348; 3:two-attribute-sort~logic-cabinet G3-351; 3:two-attribute-sort G3-353; 3:symmetry G3-342; 3:volume-cubes G3-346; 2:grid-coordinates G2-303;'
+        + '2:grid-coordinates G2-308; 1:picture-analogies G1-157; 2:skip-count-5-10-100 G2-304; 1:picture-sudoku G1-158; 2:add-sub-within-100-practice G2-393; 3:rounding G3-390 from8; 3:arithmetic-patterns G3-327 from15; 2:symmetry-line G2-248; 2:odd-even G2-218; 1:check-answers G1-447; 3:input-output G3-328 from15',
+    },
+    literacy: {
+      morning: '3:word-fields G3-397; 3:root-words-in-context G3-399; 2:word-classes G2-286; 2:synonyms G2-358; 2:sentence-boundaries G2-311; 2:verb-forms G2-337; 3:commas-in-lists G3-662;'
+        + '3:noun-suffixes-ung-heit-keit G3-653; 3:dictionary-glossary G3-665; 3:abstract-nouns G3-658; 1:alphabetical-order G1-264',
+      reading: '2:read-and-answer G2-272; 2:read-and-answer G2-273; 2:cloze-context G2-350; 3:mark-key-words G3-671; 3:text-purposes G3-673; 3:story-arc G3-697; 3:i-messages G3-692; 3:du-or-sie G3-696;'
+        + '3:spoken-and-written G3-707; 2:root-words G2-359; 2:prefixes G2-376; 1:words-by-category G2-651',
+      phonics: '3:past-tense-verbs G3-654; 3:past-tense-verbs G3-655; 3:perfect-tense G3-656; 3:comparing-adjectives-adverbs G3-657; 3:abstract-nouns G3-658; 3:predicate G3-660; 3:subject G3-661;'
+        + '3:noun-suffixes-ung-heit-keit G3-653; 3:look-up-base-form G3-666; 1:pronouns G1-371; 2:pronouns G2-354; 2:pronouns G2-355; 2:word-classes G2-287; 2:verb-forms G2-338; 2:lengthen-to-spell G2-643; 2:derive-to-spell G2-644',
+      writing: '3:dialogue-and-description G3-663; 3:dialogue-and-description G3-664; 3:proofread-own-text G3-668; 3:write-instructions G3-706; 3:final-copy G3-702; 3:commas-in-lists G3-662;'
+        + '2:describe-a-picture G2-278; 2:retell-with-starters G2-378; 2:question-words G2-356; 2:sentence-boundaries G2-307; 2:copy-correctly G2-642',
+      closing: 'K:mazes K-405; 1:mazes G1-420; 1:mazes G1-422; 1:mazes G1-421; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414; 1:find-the-differences G1-415; 2:find-differences G2-389;'
+        + 'K:shadow-closure K-069; 2:synonyms~doing-stage G2-374; 1:shades-of-meaning G1-396; K:mazes K-406; K:mazes K-407; 1:mazes G1-424; 1:mazes G1-425; K:shadow-closure K-057; 2:find-differences G2-388; K:spot-the-difference K-399; K:spot-the-difference K-400',
+    },
+  },
+};

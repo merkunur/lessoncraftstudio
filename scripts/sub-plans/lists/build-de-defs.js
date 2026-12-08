@@ -79,5 +79,7 @@ for (const grade of Object.keys(LESSONS)) for (const subject of ['math', 'litera
 }
 for (const p of packs) { if (p.metaTitle.length > 70) throw new Error(p.id + ': metaTitle has ' + p.metaTitle.length + ' characters'); if (p.metaDescription.length < 110 || p.metaDescription.length > 170) throw new Error(p.id + ': the meta description has ' + p.metaDescription.length + ' characters'); }
 const comment = "The sub packs of this language: ONE 45-minute lesson of REVIEW for one subject, one school year and one time of year (form 'lesson'). WRITTEN by scripts/sub-plans/lists/build-de-defs.js (edit the lists there). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex, in no sitemap, linked from nowhere.";
-fs.writeFileSync(OUT, JSON.stringify({ $comment: comment, packs }, null, 1) + '\n');
-console.log('de: ' + packs.length + ' packs → ' + path.relative(REPO, OUT));
+// the week lessons (lists/build-de-weeks.js, Stage F-5) come after the 18 and stay as they are
+const weeks = before.filter((x) => x.position === 'week');
+fs.writeFileSync(OUT, JSON.stringify({ $comment: comment, packs: packs.concat(weeks) }, null, 1) + '\n');
+console.log('de: ' + packs.length + ' packs (+ ' + weeks.length + ' week lessons kept) → ' + path.relative(REPO, OUT));

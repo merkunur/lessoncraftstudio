@@ -35,8 +35,12 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
     })),
   }));
   const ordered = grades.flatMap((g) => g.positions.flatMap((p) => p.packs));
-  // the live week days (Part 5.4), by grade and week; shown only where the language has them and the strings for them
-  const weekGrades = ui.hubWeeksTitle ? GRADE_ORDER.filter((g) => weeks.some((p) => p.grade === g)).map((g) => ({ grade: g, days: weeks.filter((p) => p.grade === g) })) : [];
+  // the live week days (Part 5.4), by grade (and subject, in a language whose packs are lessons of one subject) and
+  // week; shown only where the language has them and the strings for them
+  const weekGrades = ui.hubWeeksTitle ? GRADE_ORDER.filter((g) => weeks.some((p) => p.grade === g)).flatMap((g) => {
+    const subjects = [...new Set(weeks.filter((p) => p.grade === g).map((p) => p.subject ?? ''))];
+    return subjects.map((s) => ({ grade: g, subject: s, days: weeks.filter((p) => p.grade === g && (p.subject ?? '') === s) }));
+  }) : [];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -101,8 +105,8 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
             <h2 id="weeks-title" className="un-hub-grade-title">{ui.hubWeeksTitle}</h2>
             <p className="un-hub-lead">{ui.hubWeeksLead}</p>
             {weekGrades.map((g) => (
-              <details key={g.grade} className="sp-weeks-grade">
-                <summary>{fill(ui.hubWeeksSummary, { grade: gradeLabel(g.grade), n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
+              <details key={g.grade + ' ' + g.subject} className="sp-weeks-grade">
+                <summary>{fill(ui.hubWeeksSummary, { grade: gradeLabel(g.grade), subject: ui[`hubWeeksSubject_${g.subject}`] ?? '', n: Math.max(...g.days.map((p) => p.week ?? 0)) })}</summary>
                 <ol className="sp-weeks-list">
                   {g.days.map((p) => <li key={p.id}><a href={`/${locale}/sub-plans/${p.slug}`}>{fill(ui.hubWeekLink, { n: p.week ?? '' })}</a></li>)}
                 </ol>

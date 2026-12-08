@@ -5,7 +5,8 @@
  * written from the picture and the text of its pages (Part 5 rule 4). Everything goes to out/sub-plans/thumbs/
  * (gitignored): pages/<slug>.png and text/<slug>.txt (pdftotext -enc UTF-8 of the printable PDF; the PDF is not kept).
  *
- *   node scripts/sub-plans/fetch-pages.js [--text]
+ *   node scripts/sub-plans/fetch-pages.js [--text] [--manifest] [--loc=de]   (--loc=de: the German week lessons,
+ *                                                                            out/sub-plans/weeks-plan-de.json)
  */
 'use strict';
 const fs = require('fs');
@@ -15,10 +16,11 @@ const REPO = path.join(__dirname, '..', '..');
 const T = path.join(REPO, 'out', 'sub-plans', 'thumbs');
 const TEXT = process.argv.includes('--text');
 const MANIFEST = process.argv.includes('--manifest');
-const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', 'weeks-plan.json'), 'utf8'));
+const LOC = ((process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').split('=')[1]);
+const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', LOC === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + LOC + '.json'), 'utf8'));
 const slugs = [...new Set(plan.map((b) => b.core))];
 for (const d of ['pages', 'text']) fs.mkdirSync(path.join(T, d), { recursive: true });
-const ORIGIN = 'https://www.lessoncraftstudio.com/en/decks/';
+const ORIGIN = 'https://www.lessoncraftstudio.com/' + LOC + '/decks/';
 // Through Cloudflare with our QA header (the origin only answers Cloudflare since 2026-11-26).
 // Resolves to the HTTP status as a string, like the curl -w '%{http_code}' it replaced.
 const https = require('https');

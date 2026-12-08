@@ -31,6 +31,9 @@ export interface SubPack {
   /** 'week': a day for one week of the grade's plans (Part 5.4), with its `week` */
   position: 'early' | 'middle' | 'late' | 'week';
   week?: number;
+  /** German lesson form (form 'lesson', Stage E/F-5): the subject of the lesson, 'math' or 'literacy'; one week lesson per subject and week */
+  form?: string;
+  subject?: string;
   title: string;
   metaTitle: string;
   metaDescription: string;
@@ -97,9 +100,9 @@ export async function listedSubPacks(locale: string): Promise<{ live: boolean; p
 export async function listedWeekPacks(locale: string): Promise<SubPack[]> {
   return (await getSubPacks(locale)).filter((p) => p.position === 'week' && p.status === 'live').sort((a, b) => (a.week ?? 0) - (b.week ?? 0));
 }
-/** the live week day before and after a week day in its grade (a pilot is linked from nowhere) */
+/** the live week day before and after a week day in its grade, of its subject where it has one (a pilot is linked from nowhere) */
 export async function weekNeighbours(locale: string, pack: SubPack): Promise<{ prev: SubPack | null; next: SubPack | null }> {
-  const all = (await getSubPacks(locale)).filter((p) => p.position === 'week' && p.grade === pack.grade && p.status === 'live');
+  const all = (await getSubPacks(locale)).filter((p) => p.position === 'week' && p.grade === pack.grade && (p.subject ?? '') === (pack.subject ?? '') && p.status === 'live');
   return { prev: all.find((p) => p.week === (pack.week ?? 0) - 1) ?? null, next: all.find((p) => p.week === (pack.week ?? 0) + 1) ?? null };
 }
 const BINDER_GRADE_ID: Record<string, string> = { P: 'p', K: 'k', '1': 'g1', '2': 'g2', '3': 'g3', '4': 'g4', '5': 'g5' };

@@ -688,6 +688,7328 @@
      "type": "G1-425"
     }
    ]
+  },
+  {
+   "id": "m1-woche-1",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 1",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-047"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-2",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 2",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-3",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 3",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Ziffer 0 schreiben"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-047"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-4",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 4",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "K:position-words",
+     "type": "K-064"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-5",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 5",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Ziffer 1 schreiben"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-048"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-6",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 6",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-110"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-7",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 7",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Ziffer 2 schreiben"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-048"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-8",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 8",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-110"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-9",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 9",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Ziffer 3 schreiben"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-049"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-10",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 10",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-11",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 11",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-295"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fact-families",
+     "type": "G1-219"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:one-more-one-less",
+     "type": "K-443"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-049"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-12",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 12",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:conservation",
+     "type": "K-445"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-13",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 13",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:fluency-within-20",
+     "type": "G1-561"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-050"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-14",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 14",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-019"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:write-the-equation",
+     "type": "G1-444"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-15",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 15",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-line-placement",
+     "type": "G1-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-sides",
+     "type": "K-075"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-050"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-16",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 16",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:ordinal-numbers",
+     "type": "G1-315"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "K-457"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-17",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 17",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:number-line-placement",
+     "type": "G1-274"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-18",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 18",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:doubles-halves",
+     "type": "G1-287"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "K-457"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-19",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 19",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:odd-even-pairs",
+     "type": "G1-351"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-308"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-20",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 20",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:doubles-halves",
+     "type": "G1-287"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "K-457"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-21",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 21",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:odd-even-pairs",
+     "type": "G1-351"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-053"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-22",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 22",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-285"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:near-doubles",
+     "type": "G1-449"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf der Puppe zum Pudding"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-23",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 23",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:add-within-10-models",
+     "type": "G1-110"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:patterns",
+     "type": "K-053"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-24",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 24",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-words",
+     "type": "G1-223"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf dem Marienkäfer zur Blume"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-25",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 25",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-set-hands",
+     "type": "G1-233"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-26",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 26",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-read",
+     "type": "G1-148"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:days-months-seasons",
+     "type": "G1-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf dem Chinchilla zur Himbeere"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-27",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 27",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:time-set-hands",
+     "type": "G1-233"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-28",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 28",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:coins",
+     "type": "G1-228"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:days-months-seasons",
+     "type": "G1-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-29",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 29",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:shape-attributes",
+     "type": "G1-382"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-30",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-30",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 30",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:measure-length-units",
+     "type": "G1-139"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:days-months-seasons",
+     "type": "G1-321"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:draw-shapes",
+     "type": "K-372"
+    }
+   ]
+  },
+  {
+   "id": "m1-woche-31",
+   "slug": "vertretungsstunde-mathe-klasse-1-woche-31",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 1: Woche 31",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 1, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 1 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:picture-graphs-sort-count",
+     "type": "G1-141"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-606"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-1",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-1",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 1",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:all-about-me-personal",
+     "type": "K-323"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-2",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-2",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 2",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-3",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-3",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 3",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:all-about-me-personal",
+     "type": "K-323"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Schwein zur Matschpfütze"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-4",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-4",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 4",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-5",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-5",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 5",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Jungen auf dem Rad zur Rutsche"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-6",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-6",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 6",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-7",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-7",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 7",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-8",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-8",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 8",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-9",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-9",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 9",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-identification",
+     "type": "K-229"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:category-sort",
+     "type": "K-235"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Kätzchen zur Milch"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-10",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-10",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 10",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-244"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-11",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-11",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 11",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe I i nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-232"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Pinguin zum Schneemann"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-12",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-12",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 12",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:letter-sound-intro",
+     "type": "G1-681"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "G1-430"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-13",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-13",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 13",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe K k nachspuren"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-14",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-14",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 14",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-245"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:similar-sounds",
+     "type": "G1-699"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-290"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-15",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-15",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 15",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe L l nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-309"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Paddle mit dem Kajak zur Hütte"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-16",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-16",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 16",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:similar-sounds",
+     "type": "G1-699"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-17",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-17",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 17",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe M m nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:rhyming",
+     "type": "G1-309"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "K:word-picture-match",
+     "type": "K-225"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Hilf der Ente, zum Wasserball zu schwimmen"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-18",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-18",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 18",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:same-different-visual",
+     "type": "K-039"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-19",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-19",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 19",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe N n nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:digraphs",
+     "type": "G1-380"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-20",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-20",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 20",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-21",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-21",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 21",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe O o nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:digraphs",
+     "type": "G1-380",
+     "title": "Buchstabengruppen ei, au und ng: Welche hörst du?"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-22",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-22",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 22",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "K:cvc-build",
+     "type": "K-231"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-23",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-23",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 23",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe P p nachspuren"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-24",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-24",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 24",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:similar-sounds",
+     "type": "G1-699"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-25",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-25",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 25",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe Q q nachspuren"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-309"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-26",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-26",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 26",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-242"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:phoneme-boxes",
+     "type": "G1-312"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-27",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-27",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 27",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe R r nachspuren"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:cloze",
+     "type": "G1-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:digraphs",
+     "type": "G1-380",
+     "title": "Buchstabengruppen pf, sch und ng: Welche hörst du?"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hilf dem Kaninchen zum Kohl"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-28",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-28",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 28",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:question-words",
+     "type": "G1-374"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:syllable-vowel",
+     "type": "G1-329"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d1-woche-29",
+   "slug": "vertretungsstunde-deutsch-klasse-1-woche-29",
+   "status": "live",
+   "grade": "1",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 1: Woche 29",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 1, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 1 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:letter-formation",
+     "type": "K-238",
+     "title": "Buchstabe A a nachspuren"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:opposites",
+     "type": "G1-337"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hilf der Schildkröte zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-1",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 1",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf der Puppe zum Pudding"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-2",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 2",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-3",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 3",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-4",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 4",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-5",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 5",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-322"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-6",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 6",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf dem Marienkäfer zur Blume"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-7",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 7",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-322"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-8",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 8",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-9",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 9",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-10",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 10",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-451"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Elefanten bis zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-11",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 11",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-220"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-428",
+     "title": "Hilf dem Chinchilla zur Himbeere"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-12",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 12",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:missing-number-equations",
+     "type": "G1-215"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-313"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:make-10",
+     "type": "G1-427"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-13",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 13",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-123"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-566"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-14",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 14",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:compare-lengths",
+     "type": "G2-236"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:matrix-logic",
+     "type": "K-068"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-15",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 15",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:time-5-min-quarter",
+     "type": "G2-249"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-566"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-411",
+     "title": "Zähl mit dem Hund bis zum Ball"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-16",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 16",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:calendar",
+     "type": "G2-277"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-17",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 17",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bar-graphs",
+     "type": "G2-237"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-566"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-18",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 18",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:line-plots",
+     "type": "G2-240"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-506"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-19",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 19",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:scaled-pictograph",
+     "type": "G2-238"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-566"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-20",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 20",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-groups-times",
+     "type": "G2-210"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:dot-to-dot-sequence",
+     "type": "K-296"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-21",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 21",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:arrays",
+     "type": "G2-211"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:fact-families",
+     "type": "G1-566"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hundreds-chart-moves",
+     "type": "G2-321"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-22",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 22",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:doubles-halves",
+     "type": "G1-271"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:tens-and-ones",
+     "type": "G1-563"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-23",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 23",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:bundle-ten-ones",
+     "type": "G2-404"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-24",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 24",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-305"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Plus und Minus auf dem Weg zum Weizen"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-25",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 25",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-217"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-26",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 26",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:measure-with-ruler",
+     "type": "G2-235"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Plus und Minus auf dem Weg zum Rucksack"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-27",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 27",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-125"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:share-and-group",
+     "type": "G2-217"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-28",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 28",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-29",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 29",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-124"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-228"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-30",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 30",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-31",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 31",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-124"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:equal-shares-shapes",
+     "type": "G2-228"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-32",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 32",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:fluency-within-20",
+     "type": "G1-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:2d-attributes",
+     "type": "G2-241"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157"
+    }
+   ]
+  },
+  {
+   "id": "m2-woche-33",
+   "slug": "vertretungsstunde-mathe-klasse-2-woche-33",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 33,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 2: Woche 33",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 2, Woche 33: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 2 in Woche 33 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:skip-counting",
+     "type": "G1-124"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:flat-or-solid",
+     "type": "G2-244"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "1:number-walls",
+     "type": "G1-268"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-1",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-1",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 1",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:capital-nouns",
+     "type": "G1-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-2",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-2",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 2",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-3",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-3",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 3",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:polite-requests",
+     "type": "G2-659"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:capital-nouns",
+     "type": "G1-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-4",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-4",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 4",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-5",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-5",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 5",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:polite-requests",
+     "type": "G2-659"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:capital-nouns",
+     "type": "G1-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Schwein zur Matschpfütze"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-6",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-6",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 6",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hilf dem Kaninchen zum Kohl"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-7",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-7",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 7",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:digraphs",
+     "type": "G2-372"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:capital-nouns",
+     "type": "G1-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-8",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-8",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 8",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-9",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-9",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 9",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Wörter mit ei in Sätzen finden und zählen"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:capital-nouns",
+     "type": "G1-709"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Jungen auf dem Rad zur Rutsche"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-10",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-10",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 10",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "1:articles",
+     "type": "G1-292"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hilf der Schildkröte zur Wassermelone"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-11",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-11",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 11",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:spell-picture-words",
+     "type": "G1-259"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-12",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-12",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 12",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:opposites",
+     "type": "G1-336"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:synonyms",
+     "type": "G2-373"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-13",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-13",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 13",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-14",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-14",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 14",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-272"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-15",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-15",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 15",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-16",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-16",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 16",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-272",
+     "title": "Lesen und verstehen: Das vergessene Pausenbrot"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Kätzchen zur Milch"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-17",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-17",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 17",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-18",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-18",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 18",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-19",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-19",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 19",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:polite-requests",
+     "type": "G2-659"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Pinguin zum Schneemann"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-20",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-20",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 20",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-21",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-21",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 21",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Wörter mit pf in Sätzen finden und zählen"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-22",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-22",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 22",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:cloze",
+     "type": "G1-366"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-275"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-23",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-23",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 23",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-24",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-24",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 24",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-252"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Paddle mit dem Kajak zur Hütte"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-25",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-25",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 25",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-272",
+     "title": "Lesen und verstehen: Der Klassenhamster"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hilf dem Regenwurm zum Blatt"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-26",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-26",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 26",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Hilf der Ente, zum Wasserball zu schwimmen"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-27",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-27",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 27",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:derive-to-spell",
+     "type": "G2-644"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:voice-and-effect",
+     "type": "G2-658"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hilf der Rennmaus zur Heidelbeere"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-28",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-28",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 28",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-talk",
+     "type": "G2-650"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:polite-requests",
+     "type": "G2-659"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-29",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-29",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 29",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:sentence-types",
+     "type": "G2-638"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-30",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-30",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 30",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "2:spelling-talk",
+     "type": "G2-650"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:digraphs",
+     "type": "G2-372",
+     "title": "Wörter mit ng in Sätzen finden und zählen"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-31",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-31",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 31",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:poem-parts",
+     "type": "G2-674"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Der kürzeste Weg zum Jungen"
+    }
+   ]
+  },
+  {
+   "id": "d2-woche-32",
+   "slug": "vertretungsstunde-deutsch-klasse-2-woche-32",
+   "status": "live",
+   "grade": "2",
+   "position": "week",
+   "week": 32,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 2: Woche 32",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 2, Woche 32: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 2 in Woche 32 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "2:friendly-letter",
+     "type": "G2-673"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-1",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 1",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-395"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-2",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 2",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-3",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 3",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:number-line-not-from-zero",
+     "type": "G2-395"
+    },
+    {
+     "key": "problems",
+     "minutes": 10,
+     "point": "2:two-step-word-problems",
+     "type": "G2-511"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-4",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 4",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-207"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-5",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 5",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-6",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 6",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "1:open-number-line",
+     "type": "G3-630"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-7",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 7",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:rounding",
+     "type": "G3-323"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-analogies",
+     "type": "G1-157"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-8",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 8",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:skip-count-5-10-100",
+     "type": "G2-304"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-9",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 9",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:rounding",
+     "type": "G3-323"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:picture-sudoku",
+     "type": "G1-158"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-10",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 10",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-357"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:add-sub-within-100-practice",
+     "type": "G2-393",
+     "title": "Plus und Minus auf dem Weg zum Weizen"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-11",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 11",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:hundred-more-less",
+     "type": "G2-226"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-311"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:commutative",
+     "type": "G3-410"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:check-answers",
+     "type": "G1-447"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-12",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 12",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:expanded-form-digit-value",
+     "type": "G2-401"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:column-regrouping",
+     "type": "G3-357"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:odd-even",
+     "type": "G2-218"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-13",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 13",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:mult-div-relationship",
+     "type": "G3-311"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-14",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 14",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-358"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:multiply-in-steps",
+     "type": "G3-636"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-15",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 15",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:mental-math-hundreds-tens",
+     "type": "G3-633"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:division-remainder",
+     "type": "G3-380"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-16",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 16",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390",
+     "title": "Welche Zahlen werden auf 70 gerundet?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-17",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 17",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:comma-notation-money-length",
+     "type": "G3-640"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:latin-square-sudoku",
+     "type": "G3-348"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-18",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 18",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390",
+     "title": "Welche Zahlen werden auf 20 gerundet?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:kilometres-and-metres",
+     "type": "G3-639"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-19",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 19",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:skip-count-3-4",
+     "type": "G2-208"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:comma-notation-money-length",
+     "type": "G3-640"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-20",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 20",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390",
+     "title": "Welche Zahlen werden auf 80 gerundet?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-21",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 21",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-22",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 22",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-390",
+     "title": "Welche Zahlen werden auf 40 gerundet?"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:time-to-minute",
+     "type": "G3-354"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:mult-equal-groups",
+     "type": "G3-302"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-23",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 23",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:elapsed-duration",
+     "type": "G3-344"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-24",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 24",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:thermometer",
+     "type": "G3-345"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort~logic-cabinet",
+     "type": "G3-351"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-25",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 25",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:area-model",
+     "type": "G3-313"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:two-attribute-sort",
+     "type": "G3-353"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-26",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 26",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:perimeter",
+     "type": "G3-337"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:volume-cubes",
+     "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-27",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 27",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:same-perimeter",
+     "type": "G3-339"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:column-regrouping",
+     "type": "G3-363"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-303"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-28",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 28",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:right-angles",
+     "type": "G3-341"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:division-remainder",
+     "type": "G3-382"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:volume-cubes",
+     "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-29",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 29",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-407"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:classify-quadrilaterals",
+     "type": "G3-340"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:estimate-by-rounding",
+     "type": "G3-389"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:grid-coordinates",
+     "type": "G2-303"
+    }
+   ]
+  },
+  {
+   "id": "m3-woche-30",
+   "slug": "vertretungsstunde-mathe-klasse-3-woche-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "math",
+   "title": "Vertretungsstunde Mathe Klasse 3: Woche 30",
+   "metaTitle": "Vertretungsstunde Mathe Klasse 3, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Mathe für Klasse 3 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:rounding",
+     "type": "G3-387"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:scaled-graphs",
+     "type": "G3-332"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "3:arithmetic-patterns",
+     "type": "G3-327"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:volume-cubes",
+     "type": "G3-346"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-1",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 1",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 1: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 1 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:i-messages",
+     "type": "G3-692"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-2",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 2",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 2: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 2 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:read-and-answer",
+     "type": "G2-272"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:derive-to-spell",
+     "type": "G2-644"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-3",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 3",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 3: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 3 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:word-classes",
+     "type": "G2-286"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:i-messages",
+     "type": "G3-692"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-4",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 4",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 4: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 4 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:du-or-sie",
+     "type": "G3-696"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-5",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 5",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 5: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 5 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:lengthen-to-spell",
+     "type": "G2-643"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-6",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 6",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 6: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 6 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:du-or-sie",
+     "type": "G3-696"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:derive-to-spell",
+     "type": "G2-644"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-7",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 7",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 7: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 7 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-405",
+     "title": "Hilf dem Schwein zur Matschpfütze"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-8",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 8",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 8: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 8 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-272",
+     "title": "Lesen und verstehen: Das vergessene Pausenbrot"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Hilf dem Kaninchen zum Kohl"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-9",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 9",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 9: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 9 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-412",
+     "title": "Finde 7 Unterschiede: Auf dem Bauernhof"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-10",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 10",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 10: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 10 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:i-messages",
+     "type": "G3-692"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-11",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 11",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 11: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 11 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:retell-with-starters",
+     "type": "G2-378"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-12",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 12",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 12: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 12 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:copy-correctly",
+     "type": "G2-642"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms~doing-stage",
+     "type": "G2-374"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-13",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 13",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 13: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 13 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:word-fields",
+     "type": "G3-397"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:predicate",
+     "type": "G3-660"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:cloze-context",
+     "type": "G2-350"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-14",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 14",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 14: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 14 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:root-words-in-context",
+     "type": "G3-399"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:i-messages",
+     "type": "G3-692"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-15",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 15",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 15: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 15 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-arc",
+     "type": "G3-697"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-16",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 16",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 16: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 16 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:look-up-base-form",
+     "type": "G3-666"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:du-or-sie",
+     "type": "G3-696"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-17",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 17",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 17: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 17 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-arc",
+     "type": "G3-697"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Hilf dem Kätzchen zur Milch"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-18",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 18",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 18: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 18 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:final-copy",
+     "type": "G3-702"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:root-words",
+     "type": "G2-359"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-422",
+     "title": "Der kürzeste Weg zum Jungen"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-19",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 19",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 19: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 19 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:prefixes",
+     "type": "G2-376"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:predicate",
+     "type": "G3-660"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-20",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 20",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 20: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 20 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:final-copy",
+     "type": "G3-702"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-057"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-21",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 21",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 21: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 21 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:abstract-nouns",
+     "type": "G3-658"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:spoken-and-written",
+     "type": "G3-707"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-22",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 22",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 22: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 22 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-23",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 23",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 23: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 23 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:spoken-and-written",
+     "type": "G3-707"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:look-up-base-form",
+     "type": "G3-666"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-24",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 24",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 24: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 24 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:dictionary-glossary",
+     "type": "G3-665"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-407",
+     "title": "Paddle mit dem Kajak zur Hütte"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-25",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 25",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 25: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 25 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-311"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:text-purposes",
+     "type": "G3-673"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:predicate",
+     "type": "G3-660"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-421",
+     "title": "Hilf dem Regenwurm zum Blatt"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-26",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 26",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 26: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 26 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:i-messages",
+     "type": "G3-692"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:comparing-adjectives-adverbs",
+     "type": "G3-657"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-27",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 27",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 27: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 27 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-662"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-arc",
+     "type": "G3-697"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:past-tense-verbs",
+     "type": "G3-654"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-28",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 28",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 28: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 28 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:verb-forms",
+     "type": "G2-337"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:final-copy",
+     "type": "G3-702"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:subject",
+     "type": "G3-661"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Biene, alle Sonnenblumen zu sammeln"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-29",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 29",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 29: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 29 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-662"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:spoken-and-written",
+     "type": "G3-707"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:look-up-base-form",
+     "type": "G3-666"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-400"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-30",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-30",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 30,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 30",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 30: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 30 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "type": "G3-653"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:mark-key-words",
+     "type": "G3-671"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:perfect-tense",
+     "type": "G3-656"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-424",
+     "title": "Hilf der Krabbe, alle Muscheln zu sammeln"
+    }
+   ]
+  },
+  {
+   "id": "d3-woche-31",
+   "slug": "vertretungsstunde-deutsch-klasse-3-woche-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vertretungsstunde Deutsch Klasse 3: Woche 31",
+   "metaTitle": "Vertretungsstunde Deutsch Klasse 3, Woche 31: Wiederholung",
+   "metaDescription": "Vertretungsstunde Deutsch für Klasse 3 in Woche 31 des Schuljahres: 4 Arbeitsblätter, die nur Gelerntes wiederholen, für 45 Minuten, mit Ablauf für die Vertretung.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-662"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:text-purposes",
+     "type": "G3-673"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:predicate",
+     "type": "G3-660"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
   }
  ]
 }

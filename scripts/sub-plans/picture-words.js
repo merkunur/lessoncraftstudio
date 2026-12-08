@@ -12,7 +12,7 @@
  * or written on the board as examples, never as pictures of the page), each with its reason. A script that names the
  * things of one page is a `byPage` text of that page.
  *
- *   node scripts/sub-plans/picture-words.js      lists every finding of the week days (exit 1 when there is one)
+ *   node scripts/sub-plans/picture-words.js [--loc=de]   lists every finding of the week days (exit 1 when there is one)
  *   used by gate P4 (scripts/units/gates.js), with a poison in each direction
  */
 'use strict';
@@ -103,57 +103,87 @@ const EXAMPLES = {
   'K:fruit-vegetable': { kitchen: '"a vegetable in the kitchen"' },
   'K:seasons': { beach: '"to the beach or in the snow?", the question about clothes' },
 };
-let VOCAB = null;
-function vocab() {
-  if (VOCAB) return VOCAB;
+// German (Stage F-5, the German week lessons): the same rule over the German forms of the library. GENERIC: the
+// classroom and the body; DIRECTION: library nouns that are words of the directions; DRAWN and EXAMPLES as above
+const GENERIC_DE = Object.fromEntries(['tafel', 'papier', 'blatt', 'blätter', 'stift', 'stifte', 'bleistift', 'buntstift', 'buntstifte', 'farbstift', 'farbstifte', 'buch', 'bücher', 'heft', 'hefte',
+  'stuhl', 'tisch', 'tür', 'uhr', 'kalender', 'fenster', 'lineal', 'radiergummi', 'schere', 'kleber', 'wörterbuch', 'wörterbücher', 'schachtel', 'hand', 'hände', 'finger', 'daumen', 'mund', 'zähne', 'zunge', 'auge', 'augen', 'ohr', 'ohren', 'arm', 'arme', 'knie', 'radiergummis', 'lineale'].map((w) => [w, 'the classroom or the body']));
+const DIRECTION_DE = new Set(['kreis', 'kreise', 'quadrat', 'quadrate', 'rechteck', 'rechtecke', 'dreieck', 'dreiecke', 'buchstabe', 'buchstaben', 'kasten', 'kästen', 'karte', 'karten', 'schlüssel', 'kreuz',
+  'rätsel', 'familie', 'familien', 'linie', 'linien', 'punkt', 'punkte', 'seite', 'seiten', 'bild', 'bilder', 'wort', 'wörter', 'zahl', 'zahlen', 'waage', 'stufe', 'stufen', 'baum', 'fahne', 'regal', 'ring',
+  'kompass', 'würfel', 'herz', 'spiegel', 'haus', 'kopf', 'rutsche', 'orange', 'wasser', 'pflanze', 'pflanzen', 'blatt', 'junge', 'mädchen', 'baby', 'babys', 'bruder', 'schwester', 'mutter', 'vater', 'mama', 'papa',
+  'oma', 'opa', 'tante', 'onkel', 'kind', 'kinder', 'lehrer', 'lehrerin', 'klasse', 'schule', 'gesicht', 'gesichter', 'geschenk', 'licht', 'essen', 'beine', 'füße', 'haare', 'eis', 'turm', 'türme', 'stern', 'sterne', 'mauer', 'mauern',
+  'stein', 'steine', 'kette', 'brief', 'post', 'kugel', 'kugeln', 'stange', 'stangen', 'feld', 'felder', 'reihe', 'reihen', 'weg', 'wege', 'ziel', 'start', 'pfeil', 'pfeile', 'schild', 'schilder', 'kerze', 'zug',
+  // library entries that are activities: in German the same word is the verb of a direction (lesen, malen, abdecken ...)
+  'lesen', 'malen', 'stehen', 'gehen', 'spielen', 'laufen', 'decken', 'schreiben', 'zählen', 'raute']);
+// the example words of a point's rule (German week lessons), said or written on the board, never pictures of the page
+const EXAMPLES_DE = {
+  '1:alphabetical-order': { bus: '"Bus und Ball", the example of two words with one first letter', ball: '"Bus und Ball"' },
+  '1:opposites': { schnecke: '"Die Schnecke ist langsam, der Hase ist ...?", the sentence that helps', saft: '"Der Tee ist heiß. Der Saft ist ...?", the sentence that helps' },
+  '1:picture-analogies': { vogel: '"Vogel gehört zu Nest, Hund gehört zu ...?", the example on the board', nest: 'the example on the board', hund: 'the example on the board', 'hütte': 'the example on the board' },
+  '1:similar-sounds': { puppe: '"Puppe" and "Bus" said with the hand before the mouth, the example of p', bus: 'the example of b' },
+  '2:spelling-talk': { hund: '"verlängern bei Hund – Hunde", the example of a strategy', hunde: 'the example of a strategy', vogel: '"merken bei Vogel", the example of a strategy' },
+  '3:noun-suffixes-ung-heit-keit': { freiheit: '"frei – die Freiheit", the example on the board' },
+  '3:subject': { garten: '"Im Garten spielt der Hund", the example sentence on the board', hund: 'the example sentence on the board' },
+  'K:rhyme': { maus: '"Haus und Maus", the pair said aloud to show a rhyme', haus: 'the pair "Haus und Maus"' },
+};
+const LANG = {
+  en: { letter: '[a-z]', letters: 'a-z', direction: DIRECTION_WORDS, generic: GENERIC, examples: EXAMPLES, drawn: DRAWN },
+  de: { letter: '[a-zäöüß]', letters: 'a-zäöüß', direction: DIRECTION_DE, generic: GENERIC_DE, examples: EXAMPLES_DE, drawn: {} },
+};
+const VOCAB = {};
+/** the picture library's nouns in one language (en, or de since Stage F-5): each key's singular and plural, lowercased */
+function vocab(loc = 'en') {
+  if (VOCAB[loc]) return VOCAB[loc];
+  const L = LANG[loc];
   const src = fs.readFileSync(path.join(REPO, 'REFERENCE TRANSLATIONS', 'image-vocabulary.js'), 'utf8');
   const keyForms = new Map(), formKeys = new Map();
-  for (const m of src.matchAll(/^\s*"([^"]+)":\s*\{"en":\["([^"]+)","([^"]*)"\],"de":\["[^"]*","[^"]*"(,"[mfn]")?/gm)) {
-    if (!m[4]) continue;
-    const forms = [...new Set([m[2].toLowerCase(), m[3].toLowerCase()].filter(Boolean).map((f) => f.replace(/-/g, ' ')))];
-    if (forms.some((f) => DIRECTION_WORDS.has(f))) continue;
+  for (const m of src.matchAll(/^\s*"([^"]+)":\s*\{"en":\["([^"]+)","([^"]*)"\],"de":\["([^"]*)","([^"]*)"(,"[mfn]")?/gm)) {
+    if (!m[6]) continue;
+    const forms = [...new Set((loc === 'de' ? [m[4], m[5]] : [m[2], m[3]]).map((f) => f.toLowerCase()).filter(Boolean).map((f) => f.replace(/-/g, ' ')))];
+    if (forms.some((f) => L.direction.has(f))) continue;
     keyForms.set(m[1], forms);
     for (const f of forms) { if (!formKeys.has(f)) formKeys.set(f, new Set()); formKeys.get(f).add(m[1]); }
   }
-  const all = [...formKeys.keys()].filter((f) => f.length >= 3 && /^[a-z][a-z ]*[a-z]$/.test(f));
-  const re = new RegExp('(?<![a-z])(' + all.sort((a, b) => b.length - a.length).map((f) => f.replace(/ /g, '[- ]')).join('|') + ')(?![a-z])', 'g');
-  VOCAB = { keyForms, formKeys, re };
-  return VOCAB;
+  const all = [...formKeys.keys()].filter((f) => f.length >= 3 && new RegExp('^' + L.letter + '[' + L.letters + ' ]*' + L.letter + '$').test(f));
+  const re = new RegExp('(?<!' + L.letter + ')(' + all.sort((a, b) => b.length - a.length).map((f) => f.replace(/ /g, '[- ]')).join('|') + ')(?!' + L.letter + ')', 'g');
+  VOCAB[loc] = { keyForms, formKeys, re };
+  return VOCAB[loc];
 }
 /** the picture words a text names (lowercased, in their library form) */
-function named(text) {
-  const { re } = vocab();
+function named(text, loc = 'en') {
+  const { re } = vocab(loc);
   return [...new Set([...String(text).toLowerCase().matchAll(re)].map((m) => m[1].replace(/-/g, ' ')))];
 }
 /** every form of the library entries a word belongs to (a page that prints "cups" shows a "cup") */
-function formsOf(w) {
-  const { keyForms, formKeys } = vocab();
+function formsOf(w, loc = 'en') {
+  const { keyForms, formKeys } = vocab(loc);
   const out = new Set([w]);
   for (const k of formKeys.get(w) || []) for (const f of keyForms.get(k)) out.add(f);
   return out;
 }
 /** findings for the week days of a packs file: [{ pack, block, point, type, core, word }] */
-function mismatches(packs, pagePictures) {
-  const { keyForms } = vocab();
+function mismatches(packs, pagePictures, loc = 'en') {
+  const { keyForms } = vocab(loc);
+  const L = LANG[loc];
   const out = [];
   for (const p of packs.filter((x) => x.week)) for (const b of p.blocks) {
     const page = pagePictures[b.core];
     const at = { pack: p.id, block: b.key, point: b.point, type: b.type, core: b.core };
     if (!page) { out.push({ ...at, word: '(the page is not in page-pictures.json)' }); continue; }
     const shown = new Set();
-    for (const w of [...page.words, ...(DRAWN[b.type] || [])]) for (const f of formsOf(w)) shown.add(f);
+    for (const w of [...page.words, ...(L.drawn[b.type] || [])]) for (const f of formsOf(w, loc)) shown.add(f);
     for (const k of page.pictures) { shown.add(k.replace(/-/g, ' ')); for (const f of keyForms.get(k) || []) shown.add(f); }
-    const ex = EXAMPLES[b.point] || {};
-    for (const w of named([b.script.say, b.script.first, b.script.stuck].join(' '))) if (!shown.has(w) && !GENERIC[w] && !ex[w]) out.push({ ...at, word: w });
+    const ex = L.examples[b.point] || {};
+    for (const w of named([b.script.say, b.script.first, b.script.stuck].join(' '), loc)) if (!shown.has(w) && !L.generic[w] && !ex[w]) out.push({ ...at, word: w });
   }
   return out;
 }
-module.exports = { mismatches, named, GENERIC, EXAMPLES, DRAWN };
+module.exports = { mismatches, named, GENERIC, EXAMPLES, DRAWN, LANG };
 
 if (require.main === module) {
-  const packs = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.en.json'), 'utf8')).packs;
+  const loc = (process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').slice(6);
+  const packs = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'sub-plans', 'packs.' + loc + '.json'), 'utf8')).packs;
   const pics = JSON.parse(fs.readFileSync(path.join(__dirname, 'page-pictures.json'), 'utf8')).pages;
-  const found = mismatches(packs, pics);
+  const found = mismatches(packs, pics, loc);
   const by = new Map();
   for (const f of found) { const k = f.point + ' ' + f.type + ' "' + f.word + '"'; if (!by.has(k)) by.set(k, []); by.get(k).push(f.pack); }
   for (const [k, v] of [...by].sort()) console.log(k + '  (' + v.join(' ') + ')');

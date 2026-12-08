@@ -123,5 +123,16 @@
  "hubPackBlocks": "Die Stunde: {list}",
  "hubNote": "Lesen kannst du jede Vertretungsstunde, auch ohne bezahlten Tarif. Wie viele Arbeitsblätter du ausdrucken kannst, ist ohne bezahlten Tarif begrenzt. Die Stunde als Datei und die Seiten für die Vertretung gehören zum bezahlten Tarif {plan}.",
  "moreTitle": "Weitere Vertretungsstunden: {grade}",
- "allPacks": "Alle Vertretungsstunden"
+ "allPacks": "Alle Vertretungsstunden",
+ "weekWord": "Woche {n}",
+ "weekFact": "Wiederholt nur, was die Klasse bis Woche {n} gelernt hat",
+ "weekNavTitle": "Weitere Wochen: {subject}, {grade}",
+ "weekPrev": "Woche {n}: die Woche davor",
+ "weekNext": "Woche {n}: die Woche danach",
+ "hubWeeksTitle": "Eine Stunde für jede Schulwoche",
+ "hubWeeksLead": "Für jede Woche unserer Jahrespläne gibt es eine Vertretungsstunde Mathe und eine Vertretungsstunde Deutsch. Jede Stunde wiederholt nur, was die Einheiten ihrer Klassenstufe bis zu dieser Woche behandeln. So passt sie dazu, wo deine Klasse im Schuljahr gerade steht.",
+ "hubWeeksSummary": "{grade}, {subject}: Wochen 1 bis {n}",
+ "hubWeekLink": "Woche {n}",
+ "hubWeeksSubject_math": "Mathe",
+ "hubWeeksSubject_literacy": "Deutsch"
 }

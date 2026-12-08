@@ -5,7 +5,9 @@
  * per teaching point the guest teacher's script: each of say / first / stuck once per distinct text, with the
  * worksheet types and pages that get it (a type's own sentences, or one page's picture words). Plain text.
  *
- *   node scripts/sub-plans/dump-weeks.js --loc=en --out=<file>
+ *   node scripts/sub-plans/dump-weeks.js --loc=en|de --out=<file>
+ *   (de, Stage F-5: the German week lessons, one Mathe and one Deutsch per week; headed by the guest teacher pages' own
+ *   strings, the overview and the class form, which every lesson shares)
  */
 'use strict';
 const fs = require('fs');
@@ -17,18 +19,26 @@ const out = arg('out', path.join(REPO, 'out', 'sub-plans', 'weeks-dump.txt'));
 const S = path.join(REPO, 'frontend', 'content', 'sub-plans');
 const packs = JSON.parse(fs.readFileSync(path.join(S, 'packs.' + loc + '.json'), 'utf8')).packs.filter((p) => p.week);
 const ui = JSON.parse(fs.readFileSync(path.join(S, 'ui.' + loc + '.json'), 'utf8'));
-const GRADE = { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
+const GRADE = loc === 'de' ? { 1: 'Klasse 1', 2: 'Klasse 2', 3: 'Klasse 3' } : { K: 'Kindergarten', 1: 'Grade 1', 2: 'Grade 2', 3: 'Grade 3' };
+const SUBJECT = { math: 'Mathe', literacy: 'Deutsch' };
 // point → field → text → set of "type (page)" that get it
 const byPoint = new Map();
 const L = [];
-L.push('WEEK DAYS OF THE ENGLISH (US) SUB PLANS — review dump (' + packs.length + ' days)');
+if (loc === 'de') {
+  L.push('GERMAN WEEK LESSONS (Vertretungsstunden, one Mathe and one Deutsch per school week) — review dump (' + packs.length + ' lessons)');
+  L.push('');
+  L.push('PART 0, what every lesson shares: the strings of the guest teacher pages (the overview, the class form, the report form) and of the web page.');
+  for (const [k, v] of Object.entries(ui).filter(([k]) => /^(pdf|week|hubWeek|block_)/.test(k))) L.push('  ' + k + ': ' + v);
+  L.push('');
+} else L.push('WEEK DAYS OF THE ENGLISH (US) SUB PLANS — review dump (' + packs.length + ' days)');
 L.push('');
-L.push('PART 1, the days. A block line: kind, minutes, teaching point, worksheet type, the page for everyone (its address: www.lessoncraftstudio.com/en/decks/<address>/), the title printed on it, and the instruction printed on it. A "+" after a type: its harder page is the page for everyone.');
+L.push('PART 1, the days. A block line: kind, minutes, teaching point, worksheet type, the page for everyone (its address: www.lessoncraftstudio.com/' + loc + '/decks/<address>/), the title printed on it, and the instruction printed on it. A "+" after a type: its harder page is the page for everyone.');
 L.push('PART 2, the scripts, once per teaching point: what the guest teacher SAYS, how to START TOGETHER (FIRST), and what to do when a child is STUCK. Where a type or a page has its own text, the text names the types and pages that get it.');
 let grade = '';
 for (const p of packs) {
-  if (p.grade !== grade) { grade = p.grade; L.push('', '=================== ' + GRADE[grade] + ' ===================='); }
-  L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks');
+  const head = GRADE[p.grade] + (p.subject ? ', ' + SUBJECT[p.subject] : '');
+  if (head !== grade) { grade = head; L.push('', '=================== ' + head + ' ===================='); }
+  L.push('', p.title + ' — ' + p.minutes + ' minutes, ' + p.blocks.length + ' blocks' + (loc === 'de' ? ' · meta title: ' + p.metaTitle + ' · meta description: ' + p.metaDescription : ''));
   for (const b of p.blocks) {
     const t = b.type + (b.level ? '+' : '');
     L.push('  ' + ui['block_' + b.key] + ' ' + b.minutes + ' min · ' + b.point + ' · ' + t + ' · ' + b.core + ' · "' + b.title + '" · ' + b.instruction);

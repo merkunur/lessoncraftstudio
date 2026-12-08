@@ -89,7 +89,7 @@ function refused(point, packGrade, position, weeks, week) {
 
 // a sub day can fall on any date, and not every child keeps every holiday: no pack hands out a page whose pictures
 // belong to one
-const HOLIDAY_PAGE = /(christmas|easter|halloween|thanksgiving|valentine|st-patrick|hanukkah|4th-of-july|weihnacht|ostern|nikolaus|advent|fasching|karneval|st-martin|muttertag)/;
+const HOLIDAY_PAGE = /(christmas|easter|halloween|thanksgiving|valentine|st-patrick|hanukkah|4th-of-july|weihnacht|ostern|nikolaus|advent|fasching|karneval|st-martin|muttertag|valentinstag|erntedank|silvester|fasnacht)/;
 // pages no pack hands out because something printed on them is wrong for a class without its teacher (found while
 // reading the pages for the week days, Part 5.4; listed for the content-fix session). A page here is skipped like a
 // holiday page. None of them is in a pack of Parts 5.1-5.2, so those packs keep their pages.

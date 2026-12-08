@@ -216,8 +216,8 @@ function run(d) {
           if (typeOf.has(k)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is also in pack ' + typeOf.get(k) + ' of the same grade'); else typeOf.set(k, p.id);
         }
       }
-      // the week days of a grade (Part 5.4): no point in two neighbouring weeks
-      if (p.week) { const prev = L.packs.find((x) => x.grade === p.grade && x.week === p.week - 1); if (prev) for (const b of p.blocks) if (prev.blocks.some((x) => x.point === b.point)) fail('P8', w + ' block ' + b.key + ' (' + b.point + '): the point is also in week ' + prev.week + ' of the grade'); }
+      // the week days of a grade (Part 5.4): no point in two neighbouring weeks (of one subject, where a pack has one)
+      if (p.week) { const prev = L.packs.find((x) => x.grade === p.grade && x.week === p.week - 1 && (x.subject || '') === (p.subject || ''));   /* a German lesson: the lesson of the same subject (Stage F-5) */ if (prev) for (const b of p.blocks) if (prev.blocks.some((x) => x.point === b.point)) fail('P8', w + ' block ' + b.key + ' (' + b.point + '): the point is also in week ' + prev.week + ' of the grade'); }
       // ... and no worksheet family twice in one week day; two reading pages only when one is a story and one an
       // informational text (review of Part 5.4: two mental-math pages, two spot-the-difference puzzles in one day)
       if (p.week) p.blocks.forEach((b, i) => {
@@ -254,7 +254,10 @@ function run(d) {
     // a week day's script names only things its page shows (scripts/sub-plans/picture-words.js)
     // ... and gives no answers of another page: "the page for everyone" is a page of the 24 days (Part 5.2)
     for (const p of L.packs.filter((x) => x.week)) for (const b of p.blocks) if (/page for everyone/i.test([b.script.say, b.script.first, b.script.stuck].join(' '))) fail('P4', l + ' pack ' + p.id + ' block ' + b.key + ': the script speaks of "the page for everyone", a page of another day');
-    if (l === 'en') for (const m of pictureMismatches(L.packs, d.subPages)) fail('P4', l + ' pack ' + m.pack + ' block ' + m.block + ' (' + m.point + ', ' + m.core + '): the script names "' + m.word + '", which the page does not show');
+    // ... in German too (Stage F-5): a German week lesson hands out another page than the 18 lessons, so its script gives
+    // no answers "zur Kontrolle auf dem Blatt für alle" (the 18 lessons' scripts print the answers of their one page)
+    if (l === 'de') for (const p of L.packs.filter((x) => x.week)) for (const b of p.blocks) if (/Blatt für alle/i.test([b.script.say, b.script.first, b.script.stuck].join(' '))) fail('P4', l + ' pack ' + p.id + ' block ' + b.key + ': the script gives the answers of "the page for everyone", another page');
+    if (l === 'en' || l === 'de') for (const m of pictureMismatches(L.packs, d.subPages, l)) fail('P4', l + ' pack ' + m.pack + ' block ' + m.block + ' (' + m.point + ', ' + m.core + '): the script names "' + m.word + '", which the page does not show');
     // the pages' own strings
     for (const [name, ui, base] of [['units/ui', L.uiU, d.loc.en && d.loc.en.uiU], ['sub-plans/ui', L.uiS, d.loc.en && d.loc.en.uiS]]) {
       if (!ui) { if ((name === 'units/ui' ? L.units : L.packs).length) fail('P6', l + ': no ' + name + ' file'); continue; }
@@ -313,6 +316,9 @@ const POISONS = [
   ['a lower-grade type in three Grade 3 blocks of one kind', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.grade === '3' && x.week).slice(0, 3); for (const p of ps) p.blocks.find((b) => b.key === 'logic').type = 'G1-420'; }],
   ['a script that names a picture its page does not show', 'P4', (d) => { const p = d.loc.en.packs.find((x) => x.week); const b = p.blocks.find((x) => !(d.subPages[x.core].pictures.includes('walrus'))); b.script.stuck += ' Point to the walrus.'; }],
   ['a page that does not show what its script names', 'P4', (d) => { const { named, GENERIC, EXAMPLES, DRAWN } = require('../sub-plans/picture-words.js'); for (const p of d.loc.en.packs.filter((x) => x.week)) for (const b of p.blocks) { const pg = d.subPages[b.core]; /* a word the gate also accepts another way (generic, a lesson example, drawn by the type) cannot bite (2026-11-23) */ const w = named([b.script.say, b.script.first, b.script.stuck].join(' ')).find((x) => pg.pictures.includes(x) && !GENERIC[x] && !(EXAMPLES[b.point] || {})[x] && !(DRAWN[b.type] || []).includes(x) && pg.pictures.filter((k) => k === x).length === 1); if (w) { const same = (x) => x === w || x === w + 's' || x === w + 'es' || w === x + 's' || w === x + 'es';   /* the word in every number form (2026-11-23: a page printing "cats" kept the poison from biting) */ d.subPages[b.core] = { pictures: pg.pictures.filter((x) => !same(x)), words: pg.words.filter((x) => !same(x)) }; return; } } throw new Error('no script names a picture of its page'); }],
+  ['a German week lesson that names a picture its page does not show', 'P4', (d) => { const p = d.loc.de.packs.find((x) => x.week); const b = p.blocks.find((x) => !(d.subPages[x.core].pictures.includes('walrus'))); b.script.stuck += ' Zeigen Sie auf das Walross.'; }],
+  ['a German week lesson with the answers of another page', 'P4', (d) => { const p = d.loc.de.packs.find((x) => x.week); p.blocks[1].script.stuck += ' Zur Kontrolle auf dem Blatt für alle: 3 und 4.'; }],
+  ['a German week lesson in two neighbouring weeks of one subject', 'P8', (d) => { const a = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 5 && x.subject === 'literacy'), b = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 6 && x.subject === 'literacy'); b.blocks[0].point = a.blocks[0].point; }],
   ['a week-day script with the answers of the page of another day', 'P4', (d) => { const p = d.loc.en.packs.find((x) => x.week); p.blocks[2].script.stuck += ' For your own reference, on the page for everyone the answers are 3 and 4.'; }],
   ['a page no pack may hand out', 'P8', (d) => { d.loc.en.packs[0].blocks[0].core = [...SKIP_PAGE][0]; }],
   ['a page in two packs of one grade', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.grade === 'K'); ps[1].blocks[0].core = ps[0].blocks[0].core; }],

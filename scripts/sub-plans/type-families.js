@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * The worksheet family of every type the English sub packs use (Part 5.4: no family twice in a week day), read from
+ * The worksheet family of every type the English and German sub packs use (Part 5.4: no family twice in a week day), read from
  * the catalogue table (out/teaching-graph/decks.tsv, column 3: the family a page was made by, e.g. "mental-math",
  * "find-the-differences"), and for the family "reading-comprehension" the kind of text: a story, an informational
  * text, or a lesson page about writing. Written to scripts/sub-plans/type-families.json, which the selector
@@ -24,10 +24,15 @@ const INFO = ['G1-575', 'G1-576', 'G1-577', 'G1-578', 'G2-519', 'G2-520', 'G2-52
 // two types of different families that teach the same thing (read from their pages): a day takes one of them
 // (review of Part 5.4: a size page beside a size page, two blends pages, two subtraction pages)
 const TOPIC = { 'K-044': 'comparing-sizes', 'G1-333': 'blends', 'G1-493': 'blends', 'G1-104': 'subtraction-to-20', 'G1-119': 'subtraction-to-20', 'G1-217': 'subtraction-to-20', 'G1-432': 'symmetry', 'G2-247': 'symmetry', 'G2-248': 'symmetry' };
-const fam = new Map();
-const codeOf = (t) => '-' + t.toLowerCase().replace('-', '');
+// the German lessons (lists/build-de-defs.js, lists/de-weeks-pools.js; Stage F-5): a type that has no English page
+// takes its family from the German rows of the table
+const deDefs = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json');
+if (fs.existsSync(deDefs)) for (const p of JSON.parse(fs.readFileSync(deDefs, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
+for (const g of Object.values(require('./lists/de-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
+const famOf = { en: new Map(), de: new Map() };
 for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'decks.tsv'), 'utf8').split('\n')) {
-  if (!line.startsWith('en\t')) continue;
+  const fam = famOf[line.slice(0, 2)];
+  if (!fam || line[2] !== '\t') continue;
   const [, slug, family] = line.split('\t');
   const m = slug.match(/-(?:k|g[0-9])[0-9]{3}(?=-|$)/g);
   if (!m) continue;
@@ -40,12 +45,12 @@ for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'dec
 }
 const out = {};
 for (const t of [...types].sort()) {
-  const f = fam.get(t);
+  const f = famOf.en.get(t) || famOf.de.get(t);
   if (!f) { console.log('FAIL  ' + t + ': no page in the catalogue table'); process.exitCode = 1; continue; }
   const family = [...f].sort((a, b) => b[1] - a[1])[0][0];
   out[t] = family === 'reading-comprehension' ? { family, kind: STORY.includes(t) ? 'story' : INFO.includes(t) ? 'info' : 'lesson' } : { family };
   if (TOPIC[t]) out[t].topic = TOPIC[t];
 }
-const text = JSON.stringify({ $comment: 'The worksheet family of each type the English sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.', types: out }, null, 1) + '\n';
+const text = JSON.stringify({ $comment: 'The worksheet family of each type the English and German sub packs use (scripts/sub-plans/type-families.js, from the catalogue table); kind: the kind of text of a reading-comprehension type; topic: a second family for a type that teaches what another family teaches. A week day hands out no family (or topic) twice, except a story and an informational text.', types: out }, null, 1) + '\n';
 if (process.argv.includes('--check')) { const have = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8').replace(/\r\n/g, '\n') : ''; if (have !== text) { console.log('FAIL  ' + path.relative(REPO, OUT) + ' is not what type-families.js writes'); process.exit(1); } console.log('type families: current'); }
 else { fs.writeFileSync(OUT, text); console.log(Object.keys(out).length + ' types -> ' + path.relative(REPO, OUT)); }

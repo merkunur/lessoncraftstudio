@@ -151,7 +151,7 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
         {/* a week day: the weeks before and after it in its grade */}
         {isWeek && (prev || next) ? (
           <nav className="sp-more" aria-labelledby="sp-weeks-title">
-            <h2 id="sp-weeks-title" className="un-lessons-title">{fill(ui.weekNavTitle, { grade: gradeLabel })}</h2>
+            <h2 id="sp-weeks-title" className="un-lessons-title">{fill(ui.weekNavTitle, { grade: gradeLabel, subject: ui[`hubWeeksSubject_${pack.subject ?? ''}`] ?? '' })}</h2>
             <ul>
               {prev ? <li><a href={`/${locale}/sub-plans/${prev.slug}`}>{fill(ui.weekPrev, { n: prev.week ?? '' })}</a></li> : null}
               {next ? <li><a href={`/${locale}/sub-plans/${next.slug}`}>{fill(ui.weekNext, { n: next.week ?? '' })}</a></li> : null}

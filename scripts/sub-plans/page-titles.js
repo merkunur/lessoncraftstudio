@@ -6,27 +6,36 @@
  * --text) and written to scripts/sub-plans/page-titles.json, which lists/build-en-weeks.js reads to give such a block
  * its `title` (so the day at a glance and the guest teacher pages name the page the class holds).
  *
- *   node scripts/sub-plans/page-titles.js
+ *   node scripts/sub-plans/page-titles.js [--loc=de]   (--loc=de: the pages of the German week lessons,
+ *                                                     out/sub-plans/weeks-plan-de.json; the other language's titles are kept)
  */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..');
 const T = path.join(REPO, 'out', 'sub-plans', 'thumbs', 'text');
-const plan = JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'sub-plans', 'weeks-plan.json'), 'utf8'));
-const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.en.json'), 'utf8'));
+const LOC = ((process.argv.find((a) => a.startsWith('--loc=')) || '--loc=en').split('=')[1]);
+const planOf = (l) => { const f = path.join(REPO, 'out', 'sub-plans', l === 'en' ? 'weeks-plan.json' : 'weeks-plan-' + l + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : []; };
+const plan = planOf(LOC);
+const strings = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'strings.' + LOC + '.json'), 'utf8'));
 const OUT = path.join(__dirname, 'page-titles.json');
 const have = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).titles : {};
-const letters = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const titles = {};
+const letters = (s) => s.toLowerCase().replace(/[^a-z0-9äöüß]/g, '');
+// the titles of the other language's pages stay as they are
+const mine = new Set(plan.map((b) => b.core));
+const titles = Object.fromEntries(Object.entries(have).filter(([k]) => !mine.has(k)));
 let n = 0;
 for (const b of plan) {
   const f = path.join(T, b.core + '.txt');
   if (!fs.existsSync(f)) continue;
   const s = strings[b.type];
   const own = s.printTitle || s.title;
-  const printed = fs.readFileSync(f, 'utf8').split(/Name:/)[0].replace(/\s+/g, ' ').trim();
-  if (!printed || letters(printed) === letters(own)) continue;
+  let printed = fs.readFileSync(f, 'utf8').split(/Name:/)[0].replace(/\s+/g, ' ').trim();
+  // a page that prints its directions above the name line: the title is what comes before them (and no task number)
+  const dir = (s.instruction || '').replace(/\s+/g, ' ').trim();
+  if (dir && printed.includes(dir)) printed = printed.split(dir)[0].trim();
+  // a task number printed right after the title is not part of it
+  if (!printed || letters(printed) === letters(own) || letters(printed.replace(/(\s+\d+)+$/, '')) === letters(own)) continue;
   if (!titles[b.core]) n++;
   titles[b.core] = printed;
 }

@@ -64,6 +64,50 @@
   {
    "slug": "maze-puzzles-g1420-7",
    "why": "a Christmas page (Santa, sleigh, elf, reindeer) whose address does not say so"
+  },
+  {
+   "slug": "labyrinth-raetsel-g1420-7",
+   "why": "a Christmas page whose address does not say so (printed title \"Hilf dem Weihnachtsmann zum Schlitten\"): a week lesson must not hand it out in May (German week lessons, Stage F-5)"
+  },
+  {
+   "slug": "labyrinth-raetsel-g1428",
+   "why": "a Christmas page whose address does not say so (printed title \"Hilf dem Lebkuchenmann zum Kuchen\"): a week lesson must not hand it out out of season (German week lessons, Stage F-5)"
+  },
+  {
+   "slug": "buchstaben-nachspuren-k238-11-j",
+   "why": "German week lessons: J j to trace in Klasse 1 week 13, six weeks before the class meets the letter J (de1 unit, around week 19)"
+  },
+  {
+   "slug": "buchstaben-nachspuren-schwer-k238-63-b",
+   "why": "German week lessons: B b to trace in week 11 before the class meets B (week 13); the level pages start at the letters the class already knows"
+  },
+  {
+   "slug": "buchstaben-nachspuren-leicht-k238-33-b",
+   "why": "German week lessons: B b to trace in week 11 before the class meets B (week 13)"
+  },
+  {
+   "slug": "buchstaben-nachspuren-schwer-k238-64-c",
+   "why": "German week lessons: C c to trace in week 13; German Klasse 1 meets C only with X, Y, Qu (around week 22)"
+  },
+  {
+   "slug": "buchstaben-nachspuren-leicht-k238-34-c",
+   "why": "German week lessons: C c to trace in week 13; German Klasse 1 meets C only around week 22"
+  },
+  {
+   "slug": "wortarten-fruchte-g2286",
+   "why": "LAUT in capitals is both the noun der Laut (a word Klasse 2 uses every day) and the adjective laut: two right boxes; KAKI is a fruit few children know"
+  },
+  {
+   "slug": "wortarten-accessoires-g2286-5",
+   "why": "LAUT in capitals is both the noun der Laut and the adjective laut: two right boxes"
+  },
+  {
+   "slug": "wortschatz-mit-bildern-k225-2",
+   "why": "German week lessons: Sieb, Tür, Fuß: ie, ü and ß, which German Klasse 1 meets only in weeks 19-22, on a page the builder places before them"
+  },
+  {
+   "slug": "wortschatz-mit-bildern-k225-3",
+   "why": "German week lessons: Sieb, Bär, Tür, Zug: ie, ä, ü before German Klasse 1 meets them (weeks 19-20)"
   }
  ]
 }

@@ -3120,3 +3120,9 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   7 more Klasse 1 types (G1-762..768) are built and wait for drawings. Art batch A (27 Klasse 1 drawings) waits for
   the operator's judgement (plants/objects fit; the six dogs/cats and three road scenes look below the library).
   NEXT: SU-2 (Klasse 2), SU-3 (Klasse 3), the art, then the units, notes, checks and sub days of Sachunterricht.
+- **2026-12-08 — German F-5b LIVE** (c85145db0): 18 checks of the year (Lernstand Mathe/Deutsch Klasse 1-3, beginning /
+  middle / end) + 7 placement checks (Einstufungstest), one native review + fix (8 must; the live unit check
+  de3-gedichte asked the same poems in A and B — rebuilt). Live check: 52 unit checks + 18 year checks, 1527 checks on
+  the live site pass. Buchstaben und Laute placement stays pilot (its ladder skips a unit); Einmaleins placement cannot
+  be built under the no-repeat rule. `coverage-known.de.json` frozen at those 2 gaps, gate in deploy.sh after en.
+  Open (should, recorded): a gate for "same question, another answer chosen" across checks.

@@ -3169,3 +3169,8 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   Live counts: en 3,006 of 4,408 landings, de 1,402 of 2,808, sv 3,102 of 3,248, fr 3,133 of 3,295. Identity baseline
   re-captured for the shorter German pricing description (0100b691a). Measured status per language + an index of every
   planning document: `node scripts/daily/status.js` → STATUS.md (run first in every session).
+- **2026-12-08 (late) — LIVE, correction (1fd499d03):** the landing fallback above linked `/<loc>/teach/<grade>`, which is
+  NOINDEX (no ranking value). Now a landing no lesson teaches with links up to 3 indexable unit pages of its grade and
+  subject (unit title as anchor, spread over the grade's units), else the indexable `/<loc>/units` hub; the Next landing
+  route got the same fallback. Live: 0 links to /teach; every landing except the learn-a-language pages carries the box
+  (de 2,659 of 2,808, en 3,006 = all non-learn). Rule: check the TARGET is indexable before adding any SEO link.

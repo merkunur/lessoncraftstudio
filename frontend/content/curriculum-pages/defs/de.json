@@ -165,6 +165,120 @@
    "title": "Lehrplan Deutsch Sachsen, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden",
    "metaTitle": "Lehrplan Deutsch Sachsen Klasse 1/2: Lernbereiche mit Material",
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt."
+  },
+  {
+   "id": "by-deutsch-34",
+   "status": "live",
+   "registry": "de-by",
+   "framework": "lpplus-deutsch",
+   "subject": "ela",
+   "grades": [
+    "3-4"
+   ],
+   "gradeLabel": "Jahrgangsstufen 3 und 4",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-deutsch-bayern-klasse-3-4",
+   "title": "Lehrplan Deutsch Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Deutsch Bayern Klasse 3/4: Lernbereiche & Material",
+   "metaDescription": "Lernbereiche des LehrplanPLUS Deutsch 3/4 in Bayern mit unseren Unterrichtsstunden und Arbeitsblättern für Klasse 3; für Klasse 4 gibt es noch keine Stunden."
+  },
+  {
+   "id": "sn-deutsch-3",
+   "status": "live",
+   "registry": "de-sn",
+   "framework": "lp-sn-deutsch",
+   "subject": "ela",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "Klassenstufe 3",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-deutsch-sachsen-klasse-3",
+   "title": "Lehrplan Deutsch Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Deutsch Sachsen Klasse 3: Lernbereiche mit Material",
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Deutsch für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Sprechen, Schreiben, Lesen, Sprache."
+  },
+  {
+   "id": "by-hsu-12",
+   "status": "live",
+   "registry": "de-by",
+   "framework": "lpplus-hsu",
+   "subject": "sachunterricht",
+   "grades": [
+    "1-2"
+   ],
+   "gradeLabel": "Jahrgangsstufen 1 und 2",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-hsu-bayern-klasse-1-2",
+   "title": "Lehrplan HSU Bayern, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan HSU Bayern Klasse 1/2: Lernbereiche mit Material",
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 1/2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu."
+  },
+  {
+   "id": "by-hsu-34",
+   "status": "live",
+   "registry": "de-by",
+   "framework": "lpplus-hsu",
+   "subject": "sachunterricht",
+   "grades": [
+    "3-4"
+   ],
+   "gradeLabel": "Jahrgangsstufen 3 und 4",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-hsu-bayern-klasse-3-4",
+   "title": "Lehrplan HSU Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan HSU Bayern Klasse 3/4: Lernbereiche mit Material",
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 3/4 in Bayern mit unseren Stunden für Klasse 3 und dem, was noch fehlt."
+  },
+  {
+   "id": "nw-sach",
+   "status": "live",
+   "registry": "de-nw",
+   "framework": "lp-nrw-sachunterricht",
+   "subject": "sachunterricht",
+   "grades": [
+    "1-4",
+    "1-2",
+    "3-4"
+   ],
+   "gradeLabel": "Klasse 1 bis 4",
+   "partsTitle": "Bereiche",
+   "slug": "lehrplan-sachunterricht-nrw-grundschule",
+   "title": "Lehrplan Sachunterricht NRW Grundschule: Bereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht NRW Grundschule: Bereiche & Material",
+   "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Sachunterricht NRW für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern."
+  },
+  {
+   "id": "sn-sach-12",
+   "status": "live",
+   "registry": "de-sn",
+   "framework": "lp-sn-sachunterricht",
+   "subject": "sachunterricht",
+   "grades": [
+    "1-2"
+   ],
+   "gradeLabel": "Klassenstufen 1 und 2",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-sachunterricht-sachsen-klasse-1-2",
+   "title": "Lehrplan Sachunterricht Sachsen, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht Sachsen 1/2: Lernbereiche & Material",
+   "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern zum Ausdrucken."
+  },
+  {
+   "id": "sn-sach-3",
+   "status": "live",
+   "registry": "de-sn",
+   "framework": "lp-sn-sachunterricht",
+   "subject": "sachunterricht",
+   "grades": [
+    "3"
+   ],
+   "gradeLabel": "Klassenstufe 3",
+   "partsTitle": "Lernbereiche",
+   "slug": "lehrplan-sachunterricht-sachsen-klasse-3",
+   "title": "Lehrplan Sachunterricht Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht Sachsen Klasse 3: Lernbereiche",
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Körper, Pflanzen, Wasser."
   }
  ]
 }

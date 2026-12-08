@@ -3600,9 +3600,18 @@
    "review": "year-design 2026-11-15"
   },
   "2:text-features": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "D.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children get an overview of a Sachtext on the fox via heading, Zwischenüberschriften and pictures (D.3.2.1 names exactly these 'textuelle Lesehilfen') and then find explicit answers in it (D.3.3.1).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:diagram-and-text": {
    "none": "not yet read against this curriculum",
@@ -3625,9 +3634,22 @@
    "review": "year-design 2026-11-16"
   },
   "3:main-idea-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D.3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "After reading a Sachtext on the squirrel, children assign subheadings to paragraphs, underline the key words, write five keywords and retell the content to a partner: 'zentrale Textaussagen wiedergeben' (D.3.4.3, D.4.3.2) and marking important statements (D.3.4.2).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-features-search-tools": {
    "none": "not yet read against this curriculum",
@@ -3650,14 +3672,36 @@
    "review": "year-design 2026-11-16"
   },
   "3:characters-actions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D.4.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children put themselves in Lotta's place, say what she feels and thinks, justify with text passages and (harder sheet) write her a letter: 'nehmen die Perspektive einer literarischen Figur ein ... in einem fiktiven Brief' and 'belegen Deutungsaussagen mit Textstellen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:story-discussion": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D.4.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A 'literarisches Gespräch' on an open-ended story with talk cards, noting one's own thought before and another child's afterwards: both D.4.3.11 and D.1.3.5 name 'literarisches Gespräch'; children 'formulieren eigene Gedanken zu Texten' (D.4.3.9).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:character-challenge": {
    "none": "not yet read against this curriculum",
@@ -3838,9 +3882,18 @@
    "review": "year-design 2026-11-18"
   },
   "2:tricky-words-could-would-should": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 2 (Part 12.3: long and short vowels, vowel teams, bossy r, two-syllable words, heart words); they are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German lesson is Merkwörter with Dehnungs-h (Möhre, Zahn, Uhr, Fahrrad), practised with look-cover-write-check and a Wörterkiste: D.2.2.1 'prägen sich Merkwörter ein'; the words are common content words, so D.2.2.2 'schreiben Kernwörter richtig'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "K:short-a-i": {
    "none": "not yet read against this curriculum",
@@ -3918,9 +3971,18 @@
    "review": "year-design 2026-11-18"
   },
   "3:tricky-words-enough-though-ocean": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 3 (Part 12.3: syllable types, the suffixes -able, -ment, -ness, -ful and -less, irregular words such as enough and though); these are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D.2.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The German rebuild is Fremdwörter (Orange, Computer, Pizza, Klavier): children mark the spot that is written differently from how it sounds and practise the words — 'schreiben häufig vorkommende Fremdwörter richtig' and 'unterscheiden zwischen Kernwörtern und Fremdwörtern'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:joining-words": {
    "none": "not yet read against this curriculum",
@@ -3933,9 +3995,18 @@
    "review": "year-design 2026-11-18"
   },
   "3:comparing-adjectives-adverbs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 3 (Part 12.3: joining words, kinds of sentences, comparing forms, possessives with an apostrophe, capitals in titles); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparison of adjectives (groß, größer, am größten) with the umlaut, and 'als'/'wie' in comparison sentences: a grammatical operation with its terms (D.5.4.3) and the adjective's contribution to building sentences (D.5.4.5).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:possessive-nouns": {
    "none": "not yet read against this curriculum",
@@ -3948,9 +4019,14 @@
    "review": "year-design 2026-11-18"
   },
   "1:words-by-category": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary and word reading of Grade 1 (Part 12.3: words by category and their definitions, the endings -s, -ed and -ing); the endings are forms of English, and another language teaches its own. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.5.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Odd-one-out in word groups, naming the Oberbegriff (Kleidung, Werkzeug, Obst) and collecting further words to category names organises and widens vocabulary: 'nutzen Wörter ... funktional und erweitern ihren Wortschatz'. KMK has no line naming Oberbegriffe.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:endings-s-ed-ing": {
    "none": "not yet read against this curriculum",
@@ -3963,9 +4039,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:dictionary-glossary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Grade 3 (Part 12.3: context clues, and the use of a dictionary and a glossary in ABC order); the skill is not bound to English, but the pages are. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.5.8.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading a printed dictionary page, ordering by 1st/2nd/3rd letter and looking words up in their own dictionary: 'nutzen Wörterbücher ... für das Nachschlagen' and 'nutzen Rechtschreibhilfen (Wörterbuch ...)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
@@ -3978,9 +4063,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:past-tense-verbs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.5.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Present vs Präteritum of regular and irregular verbs, put into sentences with 'Heute/Gestern' and into a short story: the grammatical operation and the terms Präsens/Präteritum belong to the KMK 'Übersicht' of D.5.4.3, and the work examines the verb's contribution to the sentence (D.5.4.5). KMK has no line naming tenses directly.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:subject-verb-agreement": {
    "none": "not yet read against this curriculum",
@@ -4027,9 +4121,22 @@
    "review": "year-design 2026-11-17"
   },
   "3:opinion-and-reasons": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing of Grade 3 (Part 12.3: opinion and reasons, linking words, a concluding statement, revising and editing with a checklist and a partner); the linking words and the comma rules are those of English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children sort pro/contra reasons, build an 'Argumente-Burger' (opinion, two reasons, conclusion with 'Deshalb') and vote again: oral 'argumentieren' (D.1.1.3), a contribution built 'nachvollziehbar und sinnvoll' (D.1.1.5) and in writing 'eine Meinung begründen (Argumentieren)' (D.2.4.3).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:linking-words": {
    "none": "not yet read against this curriculum",
@@ -4047,14 +4154,36 @@
    "review": "year-design 2026-11-17"
   },
   "3:plan-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Groups of four plan a story to a Reizwort with a placemat and agree on characters, place, time, problem, climax and solution: 'führen einzelne Planungsschritte (Inhalt, Aufbau) kooperativ durch' (D.2.3.5) and 'sammeln Ideen, ordnen Informationen' (D.2.3.1).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:dialogue-and-description": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Wörtliche Rede: setting colon and 'Anführungszeichen' (named in D.2.2.5), distinguishing Begleitsatz and Gesagtes in front and back position (terms for examining texts, D.5.5.1), and choosing verbs from the Wortfeld 'sagen' (D.5.4.2).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:time-words-in-stories": {
    "none": "not yet read against this curriculum",
@@ -4062,9 +4191,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:words-for-effect": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children revise a boring text (every sentence starts with 'Dann', only 'gehen'/'sagen') with new sentence starts and precise verbs (schlich, flüsterte): revising for 'treffende Wortwahl' (D.2.5.2) using formulation strategies (D.2.4.6).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:take-notes-and-sort": {
    "none": "not yet read against this curriculum",
@@ -4072,9 +4210,22 @@
    "review": "year-design 2026-11-17"
   },
   "3:introduce-and-group": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the informative writing and research of Grade 3 (Part 12.3: notes from sources, an introduction and grouped facts, facts with definitions and details, a short research report); the linking words and the sources are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fact cards are sorted onto the branches of a Cluster (named in D.2.3.1), then written up as an informing Sachtext (Darstellen/Informieren, D.2.4.3) with heading, a paragraph with subheading per branch, picture and caption (layout incl. 'Absätze', D.2.1.3).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:facts-definitions-details": {
    "none": "not yet read against this curriculum",
@@ -4097,9 +4248,18 @@
    "review": "year-design 2026-11-17"
   },
   "2:friendly-letter": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing and letters of Grade 2 (Part 12.3: planning and drafting an opinion piece, a friendly letter with its commas, capitals for holidays, places and product names); the linking words, the letter commas and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name the parts of a letter and write their own letter to someone they like, with the address on the envelope: D.2.4.3 lists the Textsorte 'Brief', and the letter is written for a concrete, known addressee (D.2.4.2).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:capitals-special-names": {
    "none": "not yet read against this curriculum",
@@ -4107,9 +4267,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:chapters-scenes-stanzas": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the reading of Grade 3 (Part 12.3: chapters, scenes and stanzas, point of view, literal and nonliteral language, two stories by one author, two texts on one topic); the sayings and the texts are English. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.4.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.4.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The same fable as story, poem and play scene; children tick Absätze, Verse, Strophen, Reime, Rollennamen, Regieanweisungen and name the text type: exactly 'unterscheiden erzählende, lyrische und szenische Texte', using terms such as Reim, Vers, Dialog (D.4.3.7).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:point-of-view": {
    "none": "not yet read against this curriculum",
@@ -4137,9 +4306,22 @@
    "review": "year-design 2026-11-17"
   },
   "1:opinion-and-reason": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the writing of Grade 1 (Part 12.3: a true story with first, next and last, an opinion with a reason, an All About page, revising and editing with a checklist); the frames, the time words and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.4.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Klasse 2 children rate a story read aloud and write their opinion with 'weil', on the harder sheet also whom they would recommend it to: 'nehmen zu Texten Stellung', 'wertende Einschätzung zum Text abgeben' after reading, and the Appellieren function of D.2.4.3 ('eine Meinung begründen', Textsorte 'Buchtipp') at a simple level.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:all-about-a-topic": {
    "none": "not yet read against this curriculum",
@@ -4167,14 +4349,44 @@
    "review": "year-design 2026-11-17"
   },
   "2:true-story-plan-draft": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story writing of Grade 2 (Part 12.3: planning and drafting a true story of one small moment, revising with a partner and editing capitals and end marks); the time words, the frames and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.2.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.2.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children plan their own experience (beginning with Wann/Wo/Wer, middle, end with a feeling), tell it to a partner and write it with a heading and sequence words: Erlebniserzählung under 'Ausdrücken' (D.2.4.3), planning/ordering ideas (D.2.3.1) and oral 'erzählen' (D.1.1.3).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:revise-edit-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story writing of Grade 2 (Part 12.3: planning and drafting a true story of one small moment, revising with a partner and editing capitals and end marks); the time words, the frames and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [],
+   "why": "Stunde 2: read a text aloud and check it with a checklist (repeated sentence starts, missing word, order, ending), then improve it — 'sich den Textentwurf laut vorlesen' (D.2.5.5) with criteria (D.2.5.1). Stunde 3: give a friendly, precise feedback to another child's text — 'formulieren selbst auch Feedback zu Texten anderer' (D.2.5.3). [pages-review de.review-new-2026-12-09.json, D.2.5.3 removed] „Meinen Text laut vorlesen und verbessern“ is a checklist self-check of a Mustertext; nobody „holen Text-Feedback ein und formulieren selbst auch Feedback“. [pages-review de.review-new-2026-12-09.json, D.2.5.1 removed] „Was mir an deinem Text gefällt“ gives personal feedback (Was gefällt mir? Welcher Wunsch?); no „textsortenspezifische Kriterien für die Textüberprüfung“. [pages-review de.review-new-2026-12-09.json, D.2.5.5 removed] Objective 5 is „Überarbeitungsstrategien (z. B. … sich den Textentwurf laut vorlesen …)“ — that is L273; L274 only listens and responds, nobody revises.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D.2.5.5",
+      "rel": "teaches"
+     },
+     {
+      "id": "D.2.5.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "D.2.5.3",
+      "rel": "teaches"
+     }
+    ]
+   },
+   "none": "Objective 5 is „Überarbeitungsstrategien (z. B. … sich den Textentwurf laut vorlesen …)“ — that is L273; L274 only listens and responds, nobody revises."
   },
   "2:story-beginning-ending": {
    "none": "not yet read against this curriculum",
@@ -4222,9 +4434,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:two-meanings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Kindergarten (Part 12.3: words with two meanings, and the sentence that tells which meaning is meant); the words are English, and another language has its own. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D.5.4.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D.5.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Teekesselchen (Hahn / Wasserhahn): children learn second meanings of known words and play with them in jokes and the guessing game, i.e. vocabulary widening and 'Einsichten ... durch den experimentellen und kreativen Umgang mit Sprache'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "K:compare-two-stories": {
    "none": "not yet read against this curriculum",

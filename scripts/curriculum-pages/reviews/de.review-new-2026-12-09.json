@@ -1,0 +1,614 @@
+{
+ "ui": {
+  "hubMetaDescription": "KMK-Bildungsstandards und Lehrpläne aus Bayern, NRW und Sachsen für Mathe, Deutsch und Sachunterricht: welche Bereiche unsere Stunden abdecken, was fehlt.",
+  "hubMissing": "Für Klasse 4 in Sachsen (Mathematik, Deutsch, Sachunterricht) gibt es noch keine Übersicht, weil unsere Unterrichtseinheiten bisher nur bis Klasse 3 reichen. Die Lehrpläne der anderen Bundesländer haben wir noch nicht erfasst.",
+  "lead_lpplus": "Die Lernbereiche des LehrplanPLUS {subject} für die {grade} in Bayern mit unseren Unterrichtsstunden und Arbeitsblättern dazu, soweit es sie schon gibt. Unsere Einheiten reichen von Klasse 1 bis Klasse 3.",
+  "subject_sachunterricht_lpplus": "Heimat- und Sachunterricht"
+ },
+ "pages": {
+  "by-deutsch-34": {
+   "metaTitle": "Lehrplan Deutsch Bayern Klasse 3/4: Lernbereiche & Material",
+   "metaDescription": "Lernbereiche des LehrplanPLUS Deutsch 3/4 in Bayern mit unseren Unterrichtsstunden und Arbeitsblättern für Klasse 3; für Klasse 4 gibt es noch keine Stunden."
+  },
+  "sn-deutsch-3": {
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Deutsch für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Sprechen, Schreiben, Lesen, Sprache."
+  },
+  "by-hsu-12": {
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 1/2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu."
+  },
+  "by-hsu-34": {
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 3/4 in Bayern mit unseren Stunden für Klasse 3 und dem, was noch fehlt."
+  },
+  "nw-sach": {
+   "metaTitle": "Lehrplan Sachunterricht NRW Grundschule: Bereiche & Material",
+   "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Sachunterricht NRW für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern."
+  },
+  "sn-sach-12": {
+   "metaTitle": "Lehrplan Sachunterricht Sachsen 1/2: Lernbereiche & Material",
+   "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern zum Ausdrucken."
+  },
+  "sn-sach-3": {
+   "metaTitle": "Lehrplan Sachunterricht Sachsen Klasse 3: Lernbereiche",
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Körper, Pflanzen, Wasser."
+  }
+ },
+ "lines": [
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-3 / L302 / 7",
+   "verdict": "drop",
+   "why": "L302 „Wörtliche Rede: Redezeichen setzen“ only marks speech with punctuation; objective 7 is „wählen … passende Wörter aus Wortfeldern“. No word-field work in the lesson (L303 and L287 carry that)."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-3 / L286 / 6",
+   "verdict": "prepares",
+   "why": "„„Du“ oder „Sie“?“ is about choosing the form of address, not „bestimmen die Merkmale von … Pronomen (z. B. Geschlecht, Fall)“. It touches pronouns only through the address form."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-3 / L290 / 6",
+   "verdict": "teaches",
+   "why": "Add: L290 „Er, sie oder es?“ — children choose the pronoun by the noun's gender, which is exactly „Merkmale von … Pronomen (z. B. Geschlecht)“. The lesson is currently not linked here."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-3 / L291 / 6",
+   "verdict": "prepares",
+   "why": "Add: L291 „Wer ist gemeint? Pronomen im Satz“ — replacing a name by a pronoun prepares work on pronoun features (objective 6) without naming them."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-1 / L259 / 1",
+   "verdict": "drop",
+   "why": "„Teekesselchen: ein Wort, zwei Bedeutungen“ is polysemy (Hahn/Wasserhahn); objective 1 is „untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. Werbung, Spendenappelle, Geschichten)“. No effect of language is examined."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-1 / L311 / 1",
+   "verdict": "teaches",
+   "why": "Add: L311 „Spannend erzählen: Satzanfänge und treffende Wörter“ — children replace „Dann … gehen … sagen“ to make a story exciting: language means chosen for an effect in „Geschichten“."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-1 / L282 / 2",
+   "verdict": "teaches",
+   "why": "Add: L282 „Auf andere eingehen: Ich-Botschaften“ turns „Du machst immer meinen Turm kaputt!“ into an Ich-Botschaft — this is „wertschätzende Haltung“ as a cause of gelingende Verständigung."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-4 / L244 / 5",
+   "verdict": "prepares",
+   "why": "L244 „Sätze in Schreibschrift abschreiben“ is a grade-2 lesson (tracing, then copying word by word); objective 5 asks for 3/4 „routiniert, zügig und fehlerlos von einer Vorlage ab“."
+  },
+  {
+   "id": "by-deutsch-34 / part-d3-4-4-4-b / L289 / 1",
+   "verdict": "prepares",
+   "why": "L289 „Wortfamilien im Satz“: children pick the family word that fits the sentence; objective 1 is spelling transfer „übertragen die Schreibweise von Wortstämmen auf verwandte Wörter (schieben – Schubkarre)“, which the lesson does not ask."
+  },
+  {
+   "id": "sn-deutsch-3 / part-de-3-5 / L290 / 13",
+   "verdict": "teaches",
+   "why": "Add: „Er, sie oder es?“ — the pronoun chosen „für ein Nomen“ is literally „Pronomen · Ersatz für Nomen“."
+  },
+  {
+   "id": "sn-deutsch-3 / part-de-3-5 / L291 / 13",
+   "verdict": "teaches",
+   "why": "Add: „Wer ist gemeint? Pronomen im Satz“ — rewriting a sentence with a pronoun „anstelle des Namens“ is „Stellvertreter für die Nominalgruppe“."
+  },
+  {
+   "id": "sn-deutsch-3 / part-de-3-5 / L286 / 13",
+   "verdict": "prepares",
+   "why": "„„Du“ oder „Sie“?“ is Anrede (it fits objective 3 „Adressatenorientierung“), not „Pronomen · Ersatz für Nomen“. Keep it on 13 only as a preparation."
+  },
+  {
+   "id": "sn-deutsch-3 / part-de-3-2 / L316 / 17",
+   "verdict": "teaches",
+   "why": "Add: L316 „Für wen schreibe ich? Leser bedenken“ — deciding what Oma and the Parallelklasse each want to know before writing is „Klären des Schreibziels“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L415 / 10",
+   "verdict": "drop",
+   "why": "Objective 10 is limited to „Tierarten aus den Lebensräumen Wiese oder Hecke“; L415 „Die Stockwerke des Waldes“ is the Wald, which LehrplanPLUS puts in 3/4 („Lebensräume Wald und Gewässer“)."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L415 / 3",
+   "verdict": "extends",
+   "why": "A grade-3 Wald lesson on the 1/2 page: „wie Tiere an ihren Lebensraum angepasst sind (der Specht …, das Eichhörnchen …)“ does meet objective 3, but at 3/4 level."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L421 / 11",
+   "verdict": "drop",
+   "why": "Objective 11 is „Pflanzenarten aus den Lebensräumen Wiese oder Hecke“; „Die Kartoffel: Anbau und Verwendung“ is a field crop, not a Wiese/Hecke plant."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L421 / 7",
+   "verdict": "teaches",
+   "why": "„Die Kartoffel: Anbau und Verwendung“ (Anbau, essbare Knolle, Verwendung) is exactly „Bedeutung von … Nutzpflanzen für den Menschen“; more than a preparation."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-2 / L433 / 3",
+   "verdict": "drop",
+   "why": "Objective 3 is „Gefahren im Umgang mit Feuer … Brandschutz“; L433 „Erste Hilfe bei kleinen Verletzungen“ (Schürfwunde, Beule, Nasenbluten) has nothing on fire."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-2-1 / L357 / 4",
+   "verdict": "teaches",
+   "why": "Objective 4 ends „stellen ihr Pausenbrot oder Frühstück … zusammen“; L357 „Ein gesundes Frühstück und Pausenbrot“ has children put together „ein gesundes Frühstück und eine Brotdose“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-2-1 / L358 / 5",
+   "verdict": "prepares",
+   "why": "„Der Ernährungskreis“ sorts foods; objective 5 asks children to „beurteilen ihre eigenen Ernährungsgewohnheiten“, which the lesson does not do."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-2-1 / L358 / 4",
+   "verdict": "teaches",
+   "why": "Add: sorting foods into the Ernährungskreis and saying „wovon wir viel und wovon wir wenig essen sollen“ is „bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-2-1 / L341 / 1",
+   "verdict": "teaches",
+   "why": "„Ich bin ich: Das macht mich besonders“ is the objective's own wording: „was sie selbst als Person einzigartig macht“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-1-2 / L376 / 2",
+   "verdict": "teaches",
+   "why": "„Was wir brauchen und was wir uns wünschen“ distinguishes Bedürfnisse from Wünsche — the whole of „unterscheiden zwischen Bedürfnissen und Wünschen“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-1-2 / L376 / 5",
+   "verdict": "teaches",
+   "why": "Same lesson, same content as „Grundbedürfnisse (z. B. Nahrung …, Kleidung) und Wünsche (z. B. … Spielwaren)“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-2-2 / L342 / 1",
+   "verdict": "teaches",
+   "why": "„Gefühle erkennen und zeigen“: children name feelings and show „am Gefühlswetter, wie es ihnen heute geht“ — „drücken eigene Gefühle … aus“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-3 / L385 / 3",
+   "verdict": "teaches",
+   "why": "L385 reads the thermometer and „zeichnen eine Woche lang das Wetter mit Wettersymbolen auf“ = „untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-3 / L385 / 7",
+   "verdict": "teaches",
+   "why": "„Das Thermometer: Temperatur messen“ is the content „Wettererscheinungen und ihre Messung“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-3 / L386 / 4",
+   "verdict": "teaches",
+   "why": "Add: objective 4 „nutzen ihr Wissen über Wettererscheinungen, um sich angemessen zu verhalten (z. B. bei Gewitter)“ is L386 „Bei Gewitter, Hitze und Glätte richtig handeln“, now only a part link."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-3 / L383 / 5",
+   "verdict": "teaches",
+   "why": "Add: „Luft ist nicht nichts“ — the Taschentuch stays dry in the glass: „Luft und ihre Wirkungen (z. B. … Wasser zu verdrängen)“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L351 / 6",
+   "verdict": "teaches",
+   "why": "„ordnen heimische Obst- und Gemüsesorten den typischen Zeiträumen ihrer Reife zu“ is what L351 does (Erdbeere im Sommer, Kürbis im Herbst, Spargel im Frühling)."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-3-1 / L406 / 2",
+   "verdict": "teaches",
+   "why": "Add: „Wie Pflanzen sich ausbreiten“ (Fell-Modell, Klette, Ahorn, Löwenzahn) is „beobachten und vergleichen Möglichkeiten der Ausbreitung von Pflanzen“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-4-1 / L362 / 5",
+   "verdict": "teaches",
+   "why": "Children lay the seasons „im Kreis“ — objective 5 „Darstellung für zeitliche Ereignisse (z. B. in einem Jahreskreis …)“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-4-2 / L365 / 5",
+   "verdict": "teaches",
+   "why": "Add: „Spielzeug früher und heute“ with questions to older people is „Quellen zu Veränderungen im Alltag von Kindern (z. B. Spiel …)“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-5-1 / L379 / 4",
+   "verdict": "teaches",
+   "why": "„Von oben gesehen: Pläne lesen und zeichnen“: reading a classroom plan with Legende and finding things on it = „lesen einfache Pläne … von vertrauten Räumen sinnerfassend“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-5-1 / L380 / 2",
+   "verdict": "teaches",
+   "why": "Add: „Unser Wohnort: Stadt oder Land?“ is „vergleichen verschiedene räumliche Situationen (z. B. … ländlich oder städtisch)“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-5-3 / L346 / 2",
+   "verdict": "teaches",
+   "why": "„Sicher über die Straße: Zebrastreifen und Lücken“ (Bordstein, links, rechts, links) is „nutzen Wege … als Fußgänger … sicherheitsbewusst“, not just a preparation."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-6-1 / L390 / 3",
+   "verdict": "teaches",
+   "why": "„Berufe in unserem Ort“ — children „ordnen Berufe den Bereichen Handwerk, Landwirtschaft, Dienstleistung und Industrie zu“ = „ordnen sie unterschiedlichen Arbeitsfeldern zu“."
+  },
+  {
+   "id": "by-hsu-12 / part-hsu1-2-6-1 / L390 / 5",
+   "verdict": "teaches",
+   "why": "Same lesson covers the content line „Berufe in Landwirtschaft, Handwerk, Industrie und Dienstleistung“ word for word."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-1 / L415 / 2",
+   "verdict": "teaches",
+   "why": "„Die Stockwerke des Waldes“ explains „wie Tiere an ihren Lebensraum angepasst sind (der Specht …)“ = „beschreiben das Prinzip der Angepasstheit … anhand ausgewählter heimischer“ species."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-1 / L416 / 14",
+   "verdict": "teaches",
+   "why": "Add: „Nahrungsnetz im Wald und der Mensch“ — „unterscheiden, was den Wald schützt und was ihm schadet“ is „Einfluss des Menschen auf die Lebensräume Wald und Gewässer“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-1 / L422 / 9",
+   "verdict": "teaches",
+   "why": "Add: „Woher unsere Lebensmittel kommen“ (Erntekalender, Ananas von weit her, regional ist besser) is „reflektieren, woher unsere Lebensmittel kommen … regionale und überregionale Produkte“; now only a part link."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-2-1 / L433 / 5",
+   "verdict": "teaches",
+   "why": "Add: objective 5 „wenden einfache Erste-Hilfe-Maßnahmen beim Auftreten von leichten Verletzungen … an“ is L433 „Erste Hilfe bei kleinen Verletzungen“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-2-2 / L434 / 1",
+   "verdict": "prepares",
+   "why": "„Mein Körper gehört mir: Gefühle und Grenzen“ is about good and bad secrets and Vertrauenspersonen; „Achtsamkeit gegenüber eigenen Gefühlen für Gesundheit und Wohlbefinden“ is only touched (objective 2 is the real fit)."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-2 / L428 / 3",
+   "verdict": "prepares",
+   "why": "„Ein Stromkreis: Leiter und Nichtleiter“ only shows the lamp lights; objective 3 asks to „erproben und beschreiben Wirkungen der elektrischen Energie und erklären ihre Bedeutung für den Menschen“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-3 / L423 / 1",
+   "verdict": "prepares",
+   "why": "„Eis, Wasser, Wasserdampf“ observes a given Versuch; objective 1 is „formulieren Forschungsfragen und Vermutungen … planen“ — that is L425."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-3-3 / L423 / 5",
+   "verdict": "teaches",
+   "why": "Add: the three states and „schmelzen, gefrieren, verdunsten, kondensieren“ are „Wasser, seine Eigenschaften … und seine Zustandsformen“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-5-1 / L435 / 5",
+   "verdict": "teaches",
+   "why": "„Himmelsrichtungen und Kompass“ (Windrose N/O/S/W) is the content line „Himmelsrichtungen“ itself, not a preparation."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-5-1 / L435 / 1",
+   "verdict": "teaches",
+   "why": "Children „bestimmen mit einem Kompass die Himmelsrichtungen auf dem Schulhof“ = „technische Hilfsmittel (z. B. Kompass …) zur Orientierung“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-5-1 / L436 / 2",
+   "verdict": "teaches",
+   "why": "Add: „Vom Modell zur Karte: Legende und Maßstab“ is „lesen Karten … (z. B. … Maßstab, Kartenzeichen und Legende …)“; now only a part link."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-5-1 / L437 / 4",
+   "verdict": "teaches",
+   "why": "„Unser Ort im Landkreis, Land und in Europa“ (Ort, Landkreis, Bundesland, Deutschland, Europa) is exactly „setzen den Heimatort in Beziehung zu größeren räumlichen Einheiten“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-5-3 / L439 / 6",
+   "verdict": "drop",
+   "why": "„Gefahren im Verkehr vorausdenken“ (toter Winkel, rollender Ball) has no comparison of transport; objective 6 is „bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten … (Umweltfreundlichkeit)“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-1-1 / L412 / 3",
+   "verdict": "teaches",
+   "why": "Add: L412 runs „eine geheime Klassensprecherwahl“ — the objective's own example „demokratische Prinzipien … (z. B. bei der Klassensprecherwahl)“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-1-1 / L412 / 11",
+   "verdict": "teaches",
+   "why": "Add: „in der Gemeinde der Gemeinderat entscheidet und die Bürgermeisterin … sie leitet“ = „Ämter (z. B. Bürgermeister, Gemeinderat/Stadtrat)“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-1-2 / L414 / 1",
+   "verdict": "drop",
+   "why": "„Medien klug nutzen“ is about safety and checking facts online; it does not „unterscheiden Medien nach ihrer Funktion und bewerten die eigenen Motive der Mediennutzung“. Its link to objective 2 („Wirklichkeitsnähe medialer Darstellungen“) stays."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-4-2 / L442 / 6",
+   "verdict": "teaches",
+   "why": "Add: L442 sorts „Schriftquelle, Bildquelle, Sachquelle und mündliche Quelle“ = „Quellen als Grundlage historischen Wissens (… Text-, Bild- und Sachquellen sowie Zeitzeugen)“."
+  },
+  {
+   "id": "by-hsu-34 / part-hsu3-4-4-3 / L442 / 4",
+   "verdict": "teaches",
+   "why": "Add: „unterscheiden Sagen, die erfunden sind, von Quellen“ = „Darstellungen von Geschichte (z. B. in Sagen, Legenden …)“."
+  },
+  {
+   "id": "nw-sach / part-su-1-1 / L414 / 9",
+   "verdict": "prepares",
+   "why": "„Medien klug nutzen“ says which data stay secret but has no „Codierung und Verschlüsselung von Daten“; only the second half (Schutz persönlicher Daten) is met."
+  },
+  {
+   "id": "nw-sach / part-su-1-1 / L344 / 5",
+   "verdict": "teaches",
+   "why": "Add: „Abstimmen und Streit fair lösen“ (vote, count, Mehrheit) is „beteiligen sich an demokratischen Entscheidungsprozessen … (u. a. Abstimmungen …)“."
+  },
+  {
+   "id": "nw-sach / part-su-1-1 / L343 / 3",
+   "verdict": "teaches",
+   "why": "Add: „Unsere Klassenregeln“ — children „vereinbaren gemeinsam die Regeln ihrer Klasse“ = „verhandeln Aufgaben und Regeln für das Zusammenleben in der Klasse“."
+  },
+  {
+   "id": "nw-sach / part-su-1-2 / L414 / 2",
+   "verdict": "drop",
+   "why": "„unterscheiden Medien nach ihrer Funktion“ is not in „Medien klug nutzen“ (secrets, Beleidigung im Netz, second source). Its link to objective 6 stays."
+  },
+  {
+   "id": "nw-sach / part-su-1-2 / L376 / 1",
+   "verdict": "teaches",
+   "why": "„Was wir brauchen und was wir uns wünschen“ is the first half of objective 1 verbatim: „unterscheiden eigene Bedürfnisse und Wünsche“."
+  },
+  {
+   "id": "nw-sach / part-su-1-2 / L378 / 3",
+   "verdict": "teaches",
+   "why": "Add: „Werbung und Medien in meinem Alltag“ — „prüfen als Werbedetektive … was Werbung von ihnen will“ = „beschreiben den Einfluss der Werbung auf Konsumbedürfnisse und -wünsche“."
+  },
+  {
+   "id": "nw-sach / part-su-1-3 / L413 / 2",
+   "verdict": "prepares",
+   "why": "Objective 2 asks to „recherchieren und präsentieren auch mit digitalen Werkzeugen“; L413 sorts Bräuche and asks one classmate — no research, no presentation."
+  },
+  {
+   "id": "nw-sach / part-su-2-1 / L426 / 2",
+   "verdict": "prepares",
+   "why": "„Wasser ist kostbar: schützen und sparen“ is about saving and not polluting water; „beurteilen den Einfluss der Umwelt auf die menschliche Gesundheit (u. a. Trinkwasser, Luft)“ is not discussed."
+  },
+  {
+   "id": "nw-sach / part-su-2-1 / L432 / 4",
+   "verdict": "teaches",
+   "why": "Add: L432 states „dass Rauchen und Alkohol für Kinder besonders schädlich sind“ = „beschreiben die Auswirkungen von Drogenkonsum auf die Gesundheit“."
+  },
+  {
+   "id": "nw-sach / part-su-2-1 / L357 / 1",
+   "verdict": "teaches",
+   "why": "A healthy breakfast and Brotdose is „gesunde Ernährung“, named in objective 1 itself."
+  },
+  {
+   "id": "nw-sach / part-su-2-2 / L356 / 1",
+   "verdict": "teaches",
+   "why": "Add: „Mein Körper gehört mir: Nein sagen“ = „fordern die Einhaltung von Grenzen für sich selbst“."
+  },
+  {
+   "id": "nw-sach / part-su-3-1 / L267 / 1",
+   "verdict": "prepares",
+   "why": "„Wer bin ich? Das Rätseltier“ is a German riddle-writing lesson; it does not „unterscheiden typische Tiere in deren Lebensräumen (u. a. Körperbau, Ernährung)“ as a Sachunterricht task."
+  },
+  {
+   "id": "nw-sach / part-su-3-1 / L415 / 2",
+   "verdict": "teaches",
+   "why": "Objective 2 even names the Wald: „Prinzip der Angepasstheit … an ihren Lebensraum (u. a. Wald)“ — L415 explains the Specht and Eichhörnchen adaptations."
+  },
+  {
+   "id": "nw-sach / part-su-3-2 / L394 / 7",
+   "verdict": "teaches",
+   "why": "Add: „Was zieht der Magnet an?“ fits „benennen und beschreiben Naturphänomene (u. a Magnetismus)“, now only a part link."
+  },
+  {
+   "id": "nw-sach / part-su-4-1 / L45 / 3",
+   "verdict": "prepares",
+   "why": "L45 „Rechts, links, oben, unten: Wege auf dem Gitterplan“ is a maths grid, not a „Plan von vertrauten Räumen“."
+  },
+  {
+   "id": "nw-sach / part-su-4-1 / L379 / 3",
+   "verdict": "teaches",
+   "why": "„Von oben gesehen: Pläne lesen und zeichnen“ (classroom plan, drawing a table from above) is „lesen und zeichnen einfache Pläne von vertrauten Räumen“."
+  },
+  {
+   "id": "nw-sach / part-su-4-1 / L435 / 2",
+   "verdict": "teaches",
+   "why": "Compass on the Schulhof and directions on a map = „orientieren sich mit … Karten und anderen Hilfsmittel in Räumen (Sonnenstand, markante Punkte, Kompass …)“."
+  },
+  {
+   "id": "nw-sach / part-su-4-1 / L380 / 5",
+   "verdict": "teaches",
+   "why": "Add: „Unser Wohnort: Stadt oder Land?“ = „unterscheiden Merkmale verschiedener räumlicher Strukturen (ländlich, städtisch)“."
+  },
+  {
+   "id": "nw-sach / part-su-4-2 / L402 / 3",
+   "verdict": "teaches",
+   "why": "Add: „Unser Schulhof: nutzen und schützen“ = „erkunden die Gestaltung und Nutzung eines vertrauten Raums durch den Menschen“."
+  },
+  {
+   "id": "nw-sach / part-su-4-3 / L438 / 6",
+   "verdict": "prepares",
+   "why": "„Das verkehrssichere Fahrrad“ checks equipment; objective 6 is „beherrschen das Fahrrad motorisch sicher und nehmen an einer Fahrradausbildung teil“."
+  },
+  {
+   "id": "nw-sach / part-su-5-3 / L390 / 3",
+   "verdict": "teaches",
+   "why": "Add: „ordnen Berufe den Bereichen Handwerk, Landwirtschaft, Dienstleistung und Industrie zu“ = „ordnen aus dem Alltag bekannte Berufe verschiedenen Arbeitsfeldern zu“."
+  },
+  {
+   "id": "nw-sach / part-su-6-2 / L365 / 1",
+   "verdict": "teaches",
+   "why": "Add: „Spielzeug früher und heute“ = „ordnen Beispiele aus der Lebenswelt „früher“, „heute“ … zu (… Spielzeug …)“."
+  },
+  {
+   "id": "nw-sach / part-su-6-3 / L442 / 2",
+   "verdict": "teaches",
+   "why": "Add: sorting Schrift-, Bild-, Sach- and mündliche Quellen is the „Quellenarbeit“ named in objective 2."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-3 / L352 / 3",
+   "verdict": "teaches",
+   "why": "L352 describes „wie ein Baum durch die vier Jahreszeiten aussieht“ = „Veränderungen an Laubbäumen“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-3 / L349 / 5",
+   "verdict": "teaches",
+   "why": "Add: „Der Baum: Wurzel, Stamm und Krone“ names Wurzel, Stamm, Ast, Zweig, Blatt, Krone = „Begriffe: Wurzel, Stamm, Ast, Zweig, Krone, Laubblatt“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-3 / L350 / 4",
+   "verdict": "teaches",
+   "why": "Add: Eiche, Kastanie, Ahorn, Buche und Linde are exactly „Unterscheiden von fünf Vertretern der Laubbäume“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-3 / L367 / 8",
+   "verdict": "teaches",
+   "why": "Add: Schneeglöckchen, Krokus, Osterglocke, Tulpe = „Unterscheiden von vier Vertretern der Frühblüher“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-3 / L370 / 9",
+   "verdict": "teaches",
+   "why": "Kresse in three pots, one condition changed: „Bedingungen für Keimung - Entwicklung - Wachstum“ is taught, not prepared."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-2 / L357 / 2",
+   "verdict": "teaches",
+   "why": "„unterscheiden Lebensmittel, die sie oft essen sollen“ and build a Brotdose = „Auswählen von Nahrungsmitteln für gesunde Ernährung“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-2 / L357 / 4",
+   "verdict": "teaches",
+   "why": "Add: „Ein gesundes Frühstück und Pausenbrot“ = „Gestalten eines gesunden Frühstücks“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-4 / L143 / 10",
+   "verdict": "extends",
+   "why": "L143 „Das Thermometer ablesen“ is a grade-3 maths lesson on a 1/2 Sachunterricht page; it fits „Temperaturmessung mit Skalenthermometer“ but sits above the band."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-4 / L385 / 9",
+   "verdict": "teaches",
+   "why": "„zeichnen eine Woche lang das Wetter mit Wettersymbolen auf“ = „Dokumentieren der Wetterbeobachtungen“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-4 / L391 / 3",
+   "verdict": "prepares",
+   "why": "„Die Sonne: Licht, Wärme, Tag und Nacht“ sorts light sources from reflecting things, but has no „Untersuchungen mit Licht“ (that is L392/L393); the Tag-und-Nacht part is beyond LB 4. „extends“ overstates it."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-4 / L391 / 2",
+   "verdict": "teaches",
+   "why": "Add: Kerze, Lagerfeuer, Taschenlampe as Lichtquellen = „Bedeutung künstlicher Lichtquellen“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-4 / L392 / 3",
+   "verdict": "teaches",
+   "why": "Add: „Licht geht durch – oder nicht“ (durchsichtig, durchscheinend, undurchsichtig) = „lichtdurchlässige, lichtundurchlässige … Materialien“."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-5 / L346 / 8",
+   "verdict": "teaches",
+   "why": "„Sicher über die Straße: Zebrastreifen und Lücken“ = „Überqueren der Straße unter verschiedenen Bedingungen“, taught in full."
+  },
+  {
+   "id": "sn-sach-12 / part-su-1-2-5 / L381 / 9",
+   "verdict": "teaches",
+   "why": "Add: „Unterwegs zu Fuß, mit Bus und Bahn“ (Haltestelle, festhalten im Bus) = „Verhalten an Haltestellen, in öffentlichen Verkehrsmitteln“."
+  },
+  {
+   "id": "sn-sach-3 / part-su-3-5 / L435 / 1",
+   "verdict": "teaches",
+   "why": "Windrose with Norden, Osten, Süden, Westen is „Haupthimmelsrichtungen“ — the lesson's core, not a preparation."
+  },
+  {
+   "id": "sn-sach-3 / part-su-3-5 / L435 / 2",
+   "verdict": "teaches",
+   "why": "„bestimmen mit einem Kompass die Himmelsrichtungen“ = „Orientierung mit Hilfsmitteln … Kompass“."
+  },
+  {
+   "id": "sn-sach-3 / part-su-3-5 / L438 / 10",
+   "verdict": "teaches",
+   "why": "Add: „Das verkehrssichere Fahrrad“ is the content line „verkehrssicheres Fahrrad“ verbatim."
+  },
+  {
+   "id": "sn-sach-3 / part-su-3-3 / L419 / 1",
+   "verdict": "teaches",
+   "why": "Add: „Getreidearten erkennen“ (Ähren oder Rispen, Teile der Getreidepflanze) = „Unterscheiden von drei Getreidearten · Teile der Getreidepflanze · Begriffe: Ähre, Rispe, Kolben“."
+  },
+  {
+   "id": "sn-sach-3 / part-su-3-2 / L432 / 4",
+   "verdict": "teaches",
+   "why": "Add: „Den Körper schützen: Lärm, Sonne, Drogen“ = „Gefährdung durch Drogen“."
+  },
+  {
+   "id": "kmk-deutsch / part-d-2-5 / L273 / 3",
+   "verdict": "drop",
+   "why": "„Meinen Text laut vorlesen und verbessern“ is a checklist self-check of a Mustertext; nobody „holen Text-Feedback ein und formulieren selbst auch Feedback“."
+  },
+  {
+   "id": "kmk-deutsch / part-d-2-5 / L274 / 1",
+   "verdict": "drop",
+   "why": "„Was mir an deinem Text gefällt“ gives personal feedback (Was gefällt mir? Welcher Wunsch?); no „textsortenspezifische Kriterien für die Textüberprüfung“."
+  },
+  {
+   "id": "kmk-deutsch / part-d-2-5 / L274 / 5",
+   "verdict": "drop",
+   "why": "Objective 5 is „Überarbeitungsstrategien (z. B. … sich den Textentwurf laut vorlesen …)“ — that is L273; L274 only listens and responds, nobody revises."
+  },
+  {
+   "id": "by-deutsch-12 / part-d1-2-1-5 / L220 / 2",
+   "verdict": "prepares",
+   "why": "„So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have."
+  },
+  {
+   "id": "by-deutsch-12 / part-d1-2-3-3 / L273 / 1",
+   "verdict": "drop",
+   "why": "L273 checks a Mustertext for faults („gleiche Satzanfänge, ein fehlendes Wort“); „benennen in eigenen und fremden Texten Gelungenes“ is L274."
+  },
+  {
+   "id": "by-deutsch-12 / part-d1-2-3-3 / L273 / 2",
+   "verdict": "prepares",
+   "why": "Children find faults with a checklist themselves; „geben zu Texten einen konkreten Überarbeitungshinweis“ (to another writer) is only prepared."
+  },
+  {
+   "id": "by-deutsch-12 / part-d1-2-3-3 / L274 / 3",
+   "verdict": "drop",
+   "why": "„Was mir an deinem Text gefällt: Rückmeldung geben“ gives feedback but nobody „nehmen eine Anregung für die Überarbeitung auf und setzen sie um“."
+  },
+  {
+   "id": "nw-deutsch / part-d-2-2 / L273 / 6",
+   "verdict": "drop",
+   "why": "„beraten über die Wirkung ihrer Textentwürfe … (u. a. in Schreibkonferenzen)“ needs a partner; L273 is a solo checklist check. L274 and L313 carry objective 6."
+  },
+  {
+   "id": "nw-deutsch / part-d-3-3 / L340 / 18",
+   "verdict": "prepares",
+   "why": "„Über das Lernen sprechen: Das kann ich jetzt“ is a Lernlandkarte reflection; „setzen analoge und digitale Medien zur Organisation von Lernprozessen und zur Dokumentation und Präsentation … ein“ is only touched."
+  },
+  {
+   "id": "nw-deutsch / part-d-3-4 / L330 / 4",
+   "verdict": "prepares",
+   "why": "„Ein Hörbuch hören“ compares hearing and reading one story; it does not „unterscheiden literarische Texte und Sachtexte in unterschiedlichen medialen Erscheinungsformen“. Its link to 5 (Hörspiele) stays."
+  },
+  {
+   "id": "nw-deutsch / part-d-4-1 / L286 / 9",
+   "verdict": "drop",
+   "why": "„„Du“ oder „Sie“?“ is about the addressee, not „Merkmale der Schriftlich- und Mündlichkeit in digitaler und analoger Kommunikation“ (that is L319)."
+  },
+  {
+   "id": "nw-deutsch / part-d-4-1 / L286 / 8",
+   "verdict": "teaches",
+   "why": "Add: choosing „du“ or „Sie“ for Tante, Nachbarin, Schulleiterin is „formulieren wertschätzend und sachlich, auch im Hinblick auf … Rollen“."
+  },
+  {
+   "id": "nw-deutsch / part-d-2-3 / L305 / 6",
+   "verdict": "teaches",
+   "why": "Add: „Wörter in der Grundform nachschlagen“ is the grade-3 dictionary use of „setzen gezielt Wörterbuch … zur Klärung ein“."
+  },
+  {
+   "id": "sn-deutsch-12 / part-de-1-2-2 / L273 / 31",
+   "verdict": "drop",
+   "why": "„Nutzen von Rückmeldungen zur Überprüfung von Texten“ — L273 uses a checklist, there is no Rückmeldung from anyone."
+  },
+  {
+   "id": "sn-deutsch-12 / part-de-1-2-2 / L274 / 30",
+   "verdict": "drop",
+   "why": "L274 gives feedback to a classmate; nobody does the „Überarbeiten nach ausgewählten Kriterien“ (that is L273)."
+  }
+ ],
+ "notes": [
+  "hubMetaDescription: the old text promised „zu jedem Bereich Unterrichtsstunden und Arbeitsblätter“, which is false — HSU 3/4 has two parts with no material and Bayern Deutsch/HSU 3/4 has nothing for Klasse 4. The new text (154 characters) says what the pages show.",
+  "subject_sachunterricht_lpplus: the Bavarian subject is „Heimat- und Sachunterricht“ (HSU), not „Sachunterricht“. CurriculumPage.tsx already tries subject_<subject>_<family> before subject_<subject>, so this one key fixes the lead on by-hsu-12 and by-hsu-34 without touching NRW or Sachsen.",
+  "lead_lpplus: „jeweils mit unseren Unterrichtsstunden“ was false on by-hsu-34 (2 parts without material) and by-deutsch-34 (no grade-4 lessons). The new lead adds „soweit es sie schon gibt“ and says our units run from Klasse 1 to 3.",
+  "metaDescriptions: by-deutsch-34, by-hsu-12, by-hsu-34, nw-sach and sn-sach-3 were 167–174 characters. All new ones are 120–160. sn-deutsch-3, nw-sach, sn-sach-12 and sn-sach-3 have no uncovered parts, so „und mit dem, was noch fehlt“ was removed there. by-hsu-34 keeps it because 2 parts are open.",
+  "metaTitles: by-deutsch-34 (61), nw-sach (62), sn-sach-12 (69) and sn-sach-3 (67) were over 60. The new ones are 54–60. by-hsu-12, by-hsu-34 and sn-deutsch-3 were already ≤60 and are unchanged. Keywords kept: „Lehrplan Deutsch Bayern Klasse 3/4“, „Lehrplan Sachunterricht NRW Grundschule“, „Lehrplan Sachunterricht Sachsen“. „Lehrplan HSU Bayern“ is kept in the unchanged HSU titles.",
+  "H1 titles of all seven pages read naturally and were left alone.",
+  "Grade-3 lessons sit on 1/2 pages (by-hsu-12: L415, L421, L432, L433; sn-sach-12: L143, L415, L421, L432, L433). Where the content still fits I left them or marked „extends“; where it does not fit the 1/2 objective (Wald on Wiese/Hecke, Erste Hilfe on Brandschutz, Wald layers on Sachsen LB 3) I dropped them.",
+  "One id uses „part“ as the objective (sn-sach-12 / part-su-1-2-3 / L415 / part): it drops a part-level link.",
+  "Lines marked „Add:“ are new links. They give a specific objective to lessons that were only linked to the part as a whole, or not linked at all (L290, L291, L311, L282 on by-deutsch-34; L290, L291, L316 on sn-deutsch-3).",
+  "Applied by hand (2026-12-09): the part-level drop sn-sach-12 / part-su-1-2-3 / L415 removes the row SU.1-2.3.5 of point 2:habitats-adaptations in de-sn (only L415 uses that point)."
+ ]
+}

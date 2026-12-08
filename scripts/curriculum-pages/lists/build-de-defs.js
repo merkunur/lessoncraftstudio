@@ -23,7 +23,7 @@ const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..', '..');
 const OUT = path.join(REPO, 'frontend', 'content', 'curriculum-pages', 'defs', 'de.json');
-const SUBJECT = { math: 'Mathematik', ela: 'Deutsch' };
+const SUBJECT = { math: 'Mathematik', ela: 'Deutsch', sachunterricht: 'Sachunterricht' };
 const PAGES = [
   { id: 'kmk-math', registry: 'de', framework: 'kmk-mathematik', subject: 'math', grades: ['1-4'], gradeLabel: 'Klasse 1 bis 4', partsTitle: 'Kompetenzbereiche',
     slug: 'bildungsstandards-mathematik-grundschule',
@@ -75,11 +75,49 @@ const PAGES = [
     title: 'Lehrplan Deutsch Sachsen, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden',
     metaTitle: 'Lehrplan Deutsch Sachsen Klasse 1/2: Lernbereiche mit Material',
     metaDescription: 'Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.' },
+  // 2026-12-09: Deutsch Klasse 3/4 (Bayern) and 3 (Sachsen), now that the German Klasse 3 literacy units are live, and
+  // Sachunterricht (Heimat- und Sachunterricht in Bavaria), now that the 25 German Sachunterricht units are live
+  { id: 'by-deutsch-34', registry: 'de-by', framework: 'lpplus-deutsch', subject: 'ela', grades: ['3-4'], gradeLabel: 'Jahrgangsstufen 3 und 4', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-deutsch-bayern-klasse-3-4',
+    title: 'Lehrplan Deutsch Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan Deutsch Bayern Klasse 3/4: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des LehrplanPLUS Deutsch für die Jahrgangsstufen 3 und 4 in Bayern mit unseren Unterrichtsstunden für Klasse 3 und mit dem, was für Klasse 4 noch fehlt.' },
+  { id: 'sn-deutsch-3', registry: 'de-sn', framework: 'lp-sn-deutsch', subject: 'ela', grades: ['3'], gradeLabel: 'Klassenstufe 3', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-deutsch-sachsen-klasse-3',
+    title: 'Lehrplan Deutsch Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan Deutsch Sachsen Klasse 3: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufe 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.' },
+  { id: 'by-hsu-12', registry: 'de-by', framework: 'lpplus-hsu', subject: 'sachunterricht', grades: ['1-2'], gradeLabel: 'Jahrgangsstufen 1 und 2', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-hsu-bayern-klasse-1-2',
+    title: 'Lehrplan HSU Bayern, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan HSU Bayern Klasse 1/2: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht für die Jahrgangsstufen 1 und 2 in Bayern, jeweils mit unseren Unterrichtsstunden und mit dem, was noch fehlt.' },
+  { id: 'by-hsu-34', registry: 'de-by', framework: 'lpplus-hsu', subject: 'sachunterricht', grades: ['3-4'], gradeLabel: 'Jahrgangsstufen 3 und 4', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-hsu-bayern-klasse-3-4',
+    title: 'Lehrplan HSU Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan HSU Bayern Klasse 3/4: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht für die Jahrgangsstufen 3 und 4 in Bayern mit unseren Stunden für Klasse 3 und mit dem, was für Klasse 4 fehlt.' },
+  { id: 'nw-sach', registry: 'de-nw', framework: 'lp-nrw-sachunterricht', subject: 'sachunterricht', grades: ['1-4', '1-2', '3-4'], gradeLabel: 'Klasse 1 bis 4', partsTitle: 'Bereiche',
+    slug: 'lehrplan-sachunterricht-nrw-grundschule',
+    title: 'Lehrplan Sachunterricht NRW Grundschule: Bereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan Sachunterricht NRW Grundschule: Bereiche mit Material',
+    metaDescription: 'Die Bereiche und Schwerpunkte des Lehrplans Sachunterricht für die Primarstufe in NRW, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern und mit dem, was noch fehlt.' },
+  { id: 'sn-sach-12', registry: 'de-sn', framework: 'lp-sn-sachunterricht', subject: 'sachunterricht', grades: ['1-2'], gradeLabel: 'Klassenstufen 1 und 2', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-sachunterricht-sachsen-klasse-1-2',
+    title: 'Lehrplan Sachunterricht Sachsen, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan Sachunterricht Sachsen Klasse 1/2: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des sächsischen Lehrplans Sachunterricht für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und mit dem, was noch fehlt.' },
+  { id: 'sn-sach-3', registry: 'de-sn', framework: 'lp-sn-sachunterricht', subject: 'sachunterricht', grades: ['3'], gradeLabel: 'Klassenstufe 3', partsTitle: 'Lernbereiche',
+    slug: 'lehrplan-sachunterricht-sachsen-klasse-3',
+    title: 'Lehrplan Sachunterricht Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden',
+    metaTitle: 'Lehrplan Sachunterricht Sachsen Klasse 3: Lernbereiche mit Material',
+    metaDescription: 'Die Lernbereiche des sächsischen Lehrplans Sachunterricht für die Klassenstufe 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.' },
 ];
 const before = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).pages : [];
 // the names the reviewer of the pages corrected (scripts/curriculum-pages/reviews/de.review.json → pages)
-const REVIEW = path.join(__dirname, '..', 'reviews', 'de.review.json');
-const reviewed = fs.existsSync(REVIEW) ? JSON.parse(fs.readFileSync(REVIEW, 'utf8')).pages || {} : {};
+// (and the review of the pages added 2026-12-09: Sachunterricht and Deutsch Klasse 3-4)
+const REVIEWS = ['de.review.json', 'de.review-new-2026-12-09.json'].map((x) => path.join(__dirname, '..', 'reviews', x));
+const reviewed = Object.assign({}, ...REVIEWS.filter((x) => fs.existsSync(x)).map((x) => JSON.parse(fs.readFileSync(x, 'utf8')).pages || {}));
 const pages = PAGES.map((p) => Object.assign({ id: p.id, status: (before.find((x) => x.id === p.id) || {}).status || 'pilot' }, p, reviewed[p.id] || {}));
 for (const p of pages) {
   if (!SUBJECT[p.subject]) throw new Error(p.id + ': subject');

@@ -12079,7 +12079,26 @@
      "point": "1:opinion-and-reason",
      "title": "Wie hat dir die Geschichte gefallen? Meine Meinung",
      "objective": "Die Kinder bewerten eine vorgelesene Geschichte mit Sternen, wählen passende Wörter aus dem Wortspeicher und schreiben ihre Meinung mit „weil“ auf, auf dem schwereren Blatt auch, wem sie die Geschichte empfehlen würden.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Lesefähigkeiten: Über Strategien zum Leseverstehen verfügen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      }
+     ],
      "paper": [
       {
        "type": "G2-668",
@@ -12502,7 +12521,14 @@
      "point": "2:tricky-words-could-would-should",
      "title": "Merkwörter mit Dehnungs-h",
      "objective": "Die Kinder schneiden Merkwortkarten mit Dehnungs-h aus (Möhre, Zahn, Uhr, Fahrrad), üben jedes Wort mit ansehen, abdecken, auswendig schreiben und vergleichen, legen sie in die Wörterkiste und setzen sie in Sätze ein.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Orthografisch schreiben"
+      }
+     ],
      "paper": [
       {
        "type": "G2-648",
@@ -12831,7 +12857,14 @@
      "point": "1:words-by-category",
      "title": "Oberbegriffe: Was gehört zusammen?",
      "objective": "Die Kinder finden in Wortgruppen das Kuckucksei, das nicht dazugehört, schreiben den Oberbegriff aus dem Wortspeicher auf (Kleidung, Werkzeug, Obst) und sammeln zu weiteren Oberbegriffen eigene Wörter.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G2-651",
@@ -12858,7 +12891,14 @@
      "point": "K:two-meanings",
      "title": "Teekesselchen: ein Wort, zwei Bedeutungen",
      "objective": "Die Kinder verbinden Bilder, die gleich heißen (der Hahn auf dem Hof und der Wasserhahn), malen zu einem Bild ohne Partner seine zweite Bedeutung, lesen kleine Witze, in denen ein Teekesselchen steckt, und spielen das Ratespiel Teekesselchen.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G2-652",
@@ -13307,7 +13347,20 @@
      "point": "2:text-features",
      "title": "Ein Sachtext: Überschriften und Bilder helfen",
      "objective": "Die Kinder verschaffen sich mit Überschrift, Zwischenüberschriften und Bildern einen Überblick über einen Sachtext über den Fuchs und finden darin gezielt Antworten auf Fragen.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Lesefertigkeiten: Über Lesetechniken verfügen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Lesefähigkeiten: Leseverstehen"
+      }
+     ],
      "paper": [
       {
        "type": "G2-660",
@@ -13404,7 +13457,26 @@
      "point": "2:true-story-plan-draft",
      "title": "Ein Erlebnis erzählen und aufschreiben",
      "objective": "Die Kinder planen ein eigenes Erlebnis mit Anfang (Wann? Wo? Wer?), Mitte und Schluss mit einem Gefühl, erzählen es einem Partner und schreiben es mit Überschrift und Wörtern für die Reihenfolge auf.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte planen und strukturieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Zu anderen sprechen"
+      }
+     ],
      "paper": [
       {
        "type": "G2-669",
@@ -13504,7 +13576,14 @@
      "point": "2:friendly-letter",
      "title": "Einen Brief schreiben",
      "objective": "Die Kinder benennen die Teile eines Briefes (Ort und Datum, Anrede, Brieftext, Gruß, Unterschrift), schreiben einen eigenen Brief an jemanden, den sie mögen, und schreiben die Adresse auf den Umschlag.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      }
+     ],
      "paper": [
       {
        "type": "G2-673",
@@ -13798,7 +13877,20 @@
      "point": "3:opinion-and-reasons",
      "title": "Meinung sagen und begründen",
      "objective": "Die Kinder stimmen über eine Frage ab (zum Beispiel „Sollen am Freitag die Hausaufgaben ausfallen?“), sortieren auf dem leichteren Blatt Sätze in dafür, dagegen oder kein Grund und bauen ihren Argumente-Burger: oben die Meinung, in der Mitte zwei Gründe, unten der Schluss mit „Deshalb“; danach stimmen sie noch einmal ab und sehen, ob Gründe etwas verändert haben.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Zu anderen sprechen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      }
+     ],
      "paper": [
       {
        "type": "G3-694",
@@ -14223,7 +14315,14 @@
      "point": "3:past-tense-verbs",
      "title": "Präsens und Präteritum: Was ist jetzt, was war?",
      "objective": "Die Kinder schreiben zu regelmäßigen Verben die Form von heute (Präsens) und die von gestern (Präteritum) in eine Tabelle, setzen das Verb in Sätze mit „Heute“ oder „Gestern“ in der richtigen Zeitform ein und schreiben auf dem schwereren Blatt einen kurzen Text in die Vergangenheit um.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G3-654",
@@ -14250,7 +14349,14 @@
      "point": "3:past-tense-verbs",
      "title": "Unregelmäßige Verben: ging, sah, kam",
      "objective": "Die Kinder spielen mit ausgeschnittenen Karten Memory aus Grundform und Präteritum unregelmäßiger Verben (finden – fand), schreiben die Paare auf und setzen auf dem Blatt für alle und dem schwereren die Verben im Präteritum in eine kurze Geschichte ein.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G3-655",
@@ -14312,7 +14418,14 @@
      "point": "3:comparing-adjectives-adverbs",
      "title": "Adjektive steigern: groß, größer, am größten",
      "objective": "Die Kinder schreiben zu Adjektiven die Vergleichsstufe und die Höchststufe unter Bildtreppen und in eine Tabelle, achten auf den Umlaut und setzen in Vergleichssätze „als“ oder „wie“ ein.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G3-657",
@@ -14527,7 +14640,26 @@
      "point": "3:dialogue-and-description",
      "title": "Wörtliche Rede: Redezeichen setzen",
      "objective": "Die Kinder malen in Bildern mit Sprechblasen das Gesagte gelb an, spuren die Redezeichen nach oder setzen sie in Kästchen (Doppelpunkt, Anführungszeichen unten und oben, das Satzzeichen im Gesagten) und schreiben auf dem schwereren Blatt ganze Sätze mit Begleitsatz.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Orthografisch schreiben"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Texte und Gespräche"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G3-663",
@@ -14554,7 +14686,26 @@
      "point": "3:dialogue-and-description",
      "title": "Wörtliche Rede: Begleitsatz vorn und hinten",
      "objective": "Die Kinder malen Begleitsatz und Gesagtes in zwei Farben an, bestimmen, ob der Begleitsatz vorn (A) oder hinten (B) steht, stellen Begleitsätze nach hinten und setzen Wörter aus dem Wortfeld „sagen“ (rufen, flüstern, fragen, antworten, schimpfen) passend ein.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Orthografisch schreiben"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Texte und Gespräche"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Wörter und Sätze"
+      }
+     ],
      "paper": [
       {
        "type": "G3-664",
@@ -14596,7 +14747,20 @@
      "point": "3:dictionary-glossary",
      "title": "Das Wörterbuch kennenlernen: nach dem Abc suchen",
      "objective": "Die Kinder lesen eine gedruckte Wörterbuchseite (Stichwort, Begleiter, Mehrzahl), beantworten Suchaufträge, ordnen Wörter nach dem ersten, zweiten oder dritten Buchstaben und schlagen dieselben Wörter in ihrem eigenen Wörterbuch nach und schreiben die Seite auf.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Sprachliche Strukturen untersuchen und nutzen — Ressourcen zur deutschen Sprache"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Orthografisch schreiben"
+      }
+     ],
      "paper": [
       {
        "type": "G3-665",
@@ -14657,7 +14821,14 @@
      "point": "3:tricky-words-enough-though-ocean",
      "title": "Fremdwörter richtig schreiben",
      "objective": "Die Kinder lesen Merkwortkarten zu Fremdwörtern (zum Beispiel Orange, Computer, Pizza, Klavier), kreisen die Stelle ein, die anders geschrieben wird, als man sie hört, und üben mit Lesen, Abdecken, Aufschreiben und Vergleichen; auf dem schwereren Blatt setzen sie die Wörter in Sätze ein und schlagen drei im Wörterbuch nach.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Orthografisch schreiben"
+      }
+     ],
      "paper": [
       {
        "type": "G3-667",
@@ -14800,7 +14971,14 @@
      "point": "3:plan-a-story",
      "title": "Gemeinsam eine Geschichte planen",
      "objective": "Die Kinder planen in Vierergruppen eine Geschichte zu einem Reizwort (zum Beispiel „Gewitter“ oder „Zauberstein“): Jedes Kind schreibt zuerst still seine Ideen in seine Ecke eines Placemats, dann einigt sich die Gruppe auf Figuren, Ort und Zeit, das Problem, den Höhepunkt und die Lösung; auf dem schwereren Blatt denkt sie sich zwei Schlüsse aus und begründet ihre Wahl.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte planen und strukturieren"
+      }
+     ],
      "paper": [
       {
        "type": "G3-698",
@@ -14827,7 +15005,20 @@
      "point": "3:words-for-effect",
      "title": "Spannend erzählen: Satzanfänge und treffende Wörter",
      "objective": "Die Kinder überarbeiten einen langweiligen Text, in dem jeder Satz mit „Dann“ beginnt und die Figuren nur „gehen“ und „sagen“: Sie nehmen neue Satzanfänge aus einer Werkzeugkiste, wählen treffende Verben (schlich, flüsterte, rannte) und schreiben den Text auf Seite 2 spannend neu; auf dem schwereren Blatt kommen wörtliche Rede und ein Satz mit einem Gefühl dazu.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte überarbeiten"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      }
+     ],
      "paper": [
       {
        "type": "G3-699",
@@ -15207,7 +15398,20 @@
      "point": "3:main-idea-key-details",
      "title": "Nach dem Lesen: das Wichtigste wiedergeben",
      "objective": "Die Kinder ordnen den drei Absätzen eines Sachtextes über das Eichhörnchen eine Zwischenüberschrift zu oder finden eine eigene, unterstreichen die Wörter, die das Wichtigste sagen, schreiben fünf Stichwörter auf einen Stichwortzettel und erzählen damit einem Partnerkind, was sie wissen.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Lesefähigkeiten: Über Strategien zum Leseverstehen verfügen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-672",
@@ -15294,7 +15498,26 @@
      "point": "3:introduce-and-group",
      "title": "Einen Sachtext schreiben",
      "objective": "Die Kinder schneiden acht Faktenkarten über ein Tier aus (zum Beispiel über das Eichhörnchen oder den Maulwurf), kleben sie an die passenden Äste eines Clusters (Aussehen, Nahrung, Lebensraum, Besonderes) und schreiben daraus einen Sachtext mit Überschrift, einem Absatz mit Zwischenüberschrift zu jedem Ast, einem Bild und einer Bildunterschrift.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte planen und strukturieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte verfassen — Texte formulieren"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Über Schreibfertigkeiten verfügen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-675",
@@ -15395,7 +15618,20 @@
      "point": "3:story-discussion",
      "title": "Das literarische Gespräch",
      "objective": "Die Kinder lesen die Geschichte „Der Zettel in der Eiche“ mit offenem Ende, wählen eine oder zwei Gesprächskarten (Was hat dich überrascht? Welche Figur möchtest du sein und warum? Was verstehst du nicht? Wie könnte es weitergehen?), schreiben vor dem Gespräch auf, was sie denken, und danach, was ein anderes Kind gesagt hat.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Mit anderen sprechen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-678",
@@ -15418,7 +15654,14 @@
      "point": "3:characters-actions",
      "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur",
      "objective": "Die Kinder lesen die Geschichte „Lotta liest vor“, versetzen sich in Lotta in dem Augenblick, in dem sie neben der Bühne sitzt, kreisen ein oder schreiben auf, wie sie sich fühlt und was sie denkt, begründen mit Stellen aus dem Text und schreiben auf dem schwereren Blatt Lotta einen Brief.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-679",
@@ -15579,7 +15822,20 @@
      "point": "3:chapters-scenes-stanzas",
      "title": "Geschichte, Gedicht oder Theaterszene?",
      "objective": "Die Kinder lesen dieselbe Fabel „Der Fuchs und der Rabe“ dreimal, als Geschichte, als Gedicht und als Theaterszene, kreuzen in einer Tabelle an, welcher Text Absätze, Verse, Strophen, Reime, Rollennamen, Regieanweisungen in Klammern und Redezeichen hat, benennen jede Textart und begründen mit einem Merkmal.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Über Textwissen verfügen"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Bildungsstandards (KMK)",
+       "code": null,
+       "title": "Texte in unterschiedlicher medialer Form erschließen und nutzen"
+      }
+     ],
      "paper": [
       {
        "type": "G3-684",

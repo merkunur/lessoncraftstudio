@@ -1753,12 +1753,12 @@
    "metaDescription": "Die Kompetenzbereiche der KMK-Bildungsstandards Deutsch für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 114,
-    "taught": 77,
-    "near": 1,
-    "open": 2,
-    "lessons": 150,
+    "taught": 94,
+    "near": 0,
+    "open": 1,
+    "lessons": 171,
     "parts": 26,
-    "partsTaught": 23
+    "partsTaught": 25
    },
    "groups": [
     {
@@ -1771,7 +1771,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -1786,6 +1786,17 @@
          ]
         },
         {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          }
+         ]
+        },
+        {
          "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
          "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
          "unitGrade": "3",
@@ -1793,6 +1804,10 @@
           {
            "n": 1,
            "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
           }
          ]
         },
@@ -1914,6 +1929,10 @@
          "unitTitle": "Bücher lesen, vorstellen und präsentieren",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          },
           {
            "n": 8,
            "title": "Ein Interview führen"
@@ -2059,6 +2078,17 @@
            "title": "Die Reinschrift: Überschrift, Rand und Absätze"
           }
          ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
+          }
+         ]
         }
        ]
       },
@@ -2069,7 +2099,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 7
+        "taught": 8
        },
        "units": [
         {
@@ -2199,6 +2229,10 @@
            "title": "Langes i: Wörter mit ie"
           },
           {
+           "n": 6,
+           "title": "Merkwörter mit Dehnungs-h"
+          },
+          {
            "n": 7,
            "title": "Wörter mit ß"
           }
@@ -2223,6 +2257,14 @@
           {
            "n": 4,
            "title": "Das Komma bei Aufzählungen"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
           }
          ]
         },
@@ -2232,8 +2274,16 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 1,
+           "title": "Das Wörterbuch kennenlernen: nach dem Abc suchen"
+          },
+          {
            "n": 2,
            "title": "Wörter in der Grundform nachschlagen"
+          },
+          {
+           "n": 3,
+           "title": "Fremdwörter richtig schreiben"
           },
           {
            "n": 4,
@@ -2254,7 +2304,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -2285,6 +2335,10 @@
          "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          },
+          {
            "n": 4,
            "title": "Eine Einladung schreiben"
           }
@@ -2302,6 +2356,17 @@
          ]
         },
         {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gemeinsam eine Geschichte planen"
+          }
+         ]
+        },
+        {
          "unit": "berichten-und-beschreiben-klasse-3",
          "unitTitle": "Berichten und beschreiben",
          "unitGrade": "3",
@@ -2309,6 +2374,17 @@
           {
            "n": 2,
            "title": "Für wen schreibe ich? Leser bedenken"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
           }
          ]
         }
@@ -2321,7 +2397,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -2343,6 +2419,10 @@
           {
            "n": 5,
            "title": "Ein Märchen nacherzählen"
+          },
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
           }
          ]
         },
@@ -2366,6 +2446,32 @@
          ]
         },
         {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          },
+          {
+           "n": 5,
+           "title": "Einen Brief schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
+          }
+         ]
+        },
+        {
          "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
          "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
          "unitGrade": "3",
@@ -2373,6 +2479,10 @@
           {
            "n": 1,
            "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          },
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
           }
          ]
         },
@@ -2394,6 +2504,17 @@
            "title": "Eine Vorgangsbeschreibung: Schritt für Schritt"
           }
          ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
+          }
+         ]
         }
        ]
       },
@@ -2404,7 +2525,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 1
+        "taught": 2
        },
        "units": [
         {
@@ -2412,6 +2533,10 @@
          "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
          "unitGrade": "3",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          },
           {
            "n": 4,
            "title": "Die Checkliste für die Erzählung"
@@ -2607,6 +2732,29 @@
       },
       {
        "code": "",
+       "title": "Lesefertigkeiten: Über Lesetechniken verfügen",
+       "key": "part-d-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 1,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
        "title": "Lesefähigkeiten: Leseverstehen",
        "key": "part-d-3-3",
        "state": "taught",
@@ -2661,6 +2809,10 @@
           {
            "n": 8,
            "title": "Zwei Tiere vergleichen"
+          },
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
           }
          ]
         },
@@ -2695,9 +2847,20 @@
        "state": "taught",
        "counts": {
         "objectives": 3,
-        "taught": 2
+        "taught": 3
        },
        "units": [
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
+          }
+         ]
+        },
         {
          "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
          "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
@@ -2710,17 +2873,14 @@
           {
            "n": 2,
            "title": "Beim Lesen: Wichtiges markieren, unbekannte Wörter klären"
+          },
+          {
+           "n": 3,
+           "title": "Nach dem Lesen: das Wichtigste wiedergeben"
           }
          ]
         }
        ]
-      }
-     ],
-     "openParts": [
-      {
-       "code": "",
-       "title": "Lesefertigkeiten: Über Lesetechniken verfügen",
-       "key": "part-d-3-2"
       }
      ]
     },
@@ -2734,7 +2894,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -2771,6 +2931,17 @@
           {
            "n": 5,
            "title": "Ein Hörbuch hören"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geschichte, Gedicht oder Theaterszene?"
           }
          ]
         }
@@ -2828,7 +2999,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 6
+        "taught": 11
        },
        "units": [
         {
@@ -2865,6 +3036,10 @@
           {
            "n": 3,
            "title": "Mein Lesetagebuch"
+          },
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
           }
          ]
         },
@@ -2876,6 +3051,43 @@
           {
            "n": 1,
            "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Nach dem Lesen: das Wichtigste wiedergeben"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          },
+          {
+           "n": 4,
+           "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geschichte, Gedicht oder Theaterszene?"
           }
          ]
         },
@@ -3180,6 +3392,14 @@
           {
            "n": 4,
            "title": "Wortfeld „sagen“: genauere Wörter"
+          },
+          {
+           "n": 5,
+           "title": "Oberbegriffe: Was gehört zusammen?"
+          },
+          {
+           "n": 6,
+           "title": "Teekesselchen: ein Wort, zwei Bedeutungen"
           }
          ]
         },
@@ -3220,8 +3440,20 @@
          "unitGrade": "3",
          "lessons": [
           {
+           "n": 1,
+           "title": "Präsens und Präteritum: Was ist jetzt, was war?"
+          },
+          {
+           "n": 2,
+           "title": "Unregelmäßige Verben: ging, sah, kam"
+          },
+          {
            "n": 3,
            "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen"
+          },
+          {
+           "n": 4,
+           "title": "Adjektive steigern: groß, größer, am größten"
           }
          ]
         },
@@ -3241,6 +3473,14 @@
           {
            "n": 3,
            "title": "Das Subjekt: Wer oder was?"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
           }
          ]
         }
@@ -3253,9 +3493,24 @@
        "state": "taught",
        "counts": {
         "objectives": 2,
-        "taught": 1
+        "taught": 2
        },
        "units": [
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
         {
          "unit": "gedichte-vorlesen-und-theater-klasse-3",
          "unitTitle": "Gedichte, Vorlesen und Theater",
@@ -3361,21 +3616,20 @@
        "code": "",
        "title": "Sprachliche Strukturen untersuchen und nutzen — Ressourcen zur deutschen Sprache",
        "key": "part-d-5-8",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 1,
-        "taught": 0
+        "taught": 1
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "abc-nomen-begleiter-und-gegenteile-klasse-1",
-         "unitTitle": "Abc, Nomen, Begleiter und Gegenteile",
-         "unitGrade": "1",
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
          "lessons": [
           {
            "n": 1,
-           "title": "Nach dem Abc ordnen"
+           "title": "Das Wörterbuch kennenlernen: nach dem Abc suchen"
           }
          ]
         }
@@ -4936,12 +5190,12 @@
    "metaDescription": "Die Lernbereiche des LehrplanPLUS Deutsch für die Jahrgangsstufen 1 und 2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 112,
-    "taught": 46,
-    "near": 1,
-    "open": 5,
-    "lessons": 75,
+    "taught": 68,
+    "near": 2,
+    "open": 0,
+    "lessons": 102,
     "parts": 20,
-    "partsTaught": 14
+    "partsTaught": 18
    },
    "groups": [
     {
@@ -4954,7 +5208,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 2
+        "taught": 4
        },
        "units": [
         {
@@ -4993,6 +5247,21 @@
            "title": "Zu einer Geschichte malen: So stelle ich mir das vor"
           }
          ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
+          },
+          {
+           "n": 2,
+           "title": "Mit einem Hörauftrag zuhören"
+          }
+         ]
         }
        ]
       },
@@ -5003,7 +5272,7 @@
        "state": "taught",
        "counts": {
         "objectives": 6,
-        "taught": 3
+        "taught": 5
        },
        "units": [
         {
@@ -5029,6 +5298,39 @@
          ]
         },
         {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
+          }
+         ]
+        },
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 11,
+           "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          }
+         ]
+        },
+        {
          "unit": "gedichte-und-fluessig-lesen-klasse-2",
          "unitTitle": "Gedichte und flüssig lesen",
          "unitGrade": "2",
@@ -5048,7 +5350,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 2
+        "taught": 3
        },
        "units": [
         {
@@ -5061,20 +5363,70 @@
            "title": "Gesprächsregeln für unsere Klasse"
           }
          ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Gesprächsrollen: Gesprächsleitung, Zeitwächter und Regelwächter"
+          },
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
+          }
+         ]
         }
        ]
-      }
-     ],
-     "openParts": [
+      },
       {
        "code": "D1/2 1.4",
        "title": "Über Lernen sprechen",
-       "key": "part-d1-2-1-4"
+       "key": "part-d1-2-1-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Lesetandem: zu zweit flüssiger lesen"
+          }
+         ]
+        }
+       ]
       },
       {
        "code": "D1/2 1.5",
        "title": "Szenisch spielen",
-       "key": "part-d1-2-1-5"
+       "key": "part-d1-2-1-5",
+       "state": "near",
+       "counts": {
+        "objectives": 4,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -5082,13 +5434,59 @@
      "title": "Lesen – mit Texten und weiteren Medien umgehen",
      "items": [
       {
+       "code": "D1/2 2.1",
+       "title": "Über Leseerfahrungen verfügen",
+       "key": "part-d1-2-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wir besuchen die Bücherei"
+          },
+          {
+           "n": 2,
+           "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren"
+          },
+          {
+           "n": 3,
+           "title": "Mein Lesetagebuch"
+          },
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
+        }
+       ]
+      },
+      {
        "code": "D1/2 2.2",
        "title": "Über Lesefertigkeiten verfügen",
        "key": "part-d1-2-2-2",
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -5254,6 +5652,21 @@
            "title": "Wer bin ich? Das Rätseltier"
           }
          ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Über das Zeilenende lesen: Sinnschritte und Satzgrenzen"
+          },
+          {
+           "n": 4,
+           "title": "Lesetandem: zu zweit flüssiger lesen"
+          }
+         ]
         }
        ]
       },
@@ -5264,7 +5677,7 @@
        "state": "taught",
        "counts": {
         "objectives": 11,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -5302,6 +5715,10 @@
           {
            "n": 8,
            "title": "Zwei Tiere vergleichen"
+          },
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
           }
          ]
         }
@@ -5314,7 +5731,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -5336,6 +5753,17 @@
           {
            "n": 5,
            "title": "Bildergeschichten: Was passiert als Nächstes?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Märchen erkennen: Es war einmal …"
           }
          ]
         }
@@ -5375,13 +5803,6 @@
         }
        ]
       }
-     ],
-     "openParts": [
-      {
-       "code": "D1/2 2.1",
-       "title": "Über Leseerfahrungen verfügen",
-       "key": "part-d1-2-2-1"
-      }
      ]
     },
     {
@@ -5394,7 +5815,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 4
+        "taught": 5
        },
        "units": [
         {
@@ -5532,6 +5953,10 @@
           {
            "n": 6,
            "title": "Schreibschrift: Buchstaben verbinden"
+          },
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
           }
          ]
         }
@@ -5544,7 +5969,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 4
+        "taught": 7
        },
        "units": [
         {
@@ -5563,6 +5988,14 @@
          "unitTitle": "Bücher, Bücherei und Märchen",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 3,
+           "title": "Mein Lesetagebuch"
+          },
+          {
+           "n": 4,
+           "title": "Märchen erkennen: Es war einmal …"
+          },
           {
            "n": 5,
            "title": "Ein Märchen nacherzählen"
@@ -5585,23 +6018,101 @@
           {
            "n": 5,
            "title": "Ein Tier-Steckbrief"
+          },
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          },
+          {
+           "n": 4,
+           "title": "Eine Einladung schreiben"
+          },
+          {
+           "n": 5,
+           "title": "Einen Brief schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
           }
          ]
         }
        ]
-      }
-     ],
-     "openParts": [
+      },
       {
        "code": "D1/2 3.3",
        "title": "Texte überarbeiten",
-       "key": "part-d1-2-3-3"
+       "key": "part-d1-2-3-3",
+       "state": "near",
+       "counts": {
+        "objectives": 6,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Meinen Text laut vorlesen und verbessern"
+          },
+          {
+           "n": 3,
+           "title": "Was mir an deinem Text gefällt: Rückmeldung geben"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
     {
      "title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
      "items": [
+      {
+       "code": "D1/2 4.1",
+       "title": "Sprachliche Verständigung untersuchen",
+       "key": "part-d1-2-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
+          }
+         ]
+        }
+       ]
+      },
       {
        "code": "D1/2 4.2",
        "title": "Gemeinsamkeiten und Unterschiede von Sprachen entdecken",
@@ -5632,7 +6143,7 @@
        "state": "taught",
        "counts": {
         "objectives": 11,
-        "taught": 9
+        "taught": 10
        },
        "units": [
         {
@@ -5711,6 +6222,14 @@
           {
            "n": 4,
            "title": "Verben verändern sich: ich, du, er, wir, ihr, sie"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
+          },
+          {
+           "n": 7,
+           "title": "Der Begleiter: der, die, das und ein, eine"
           }
          ]
         },
@@ -5759,6 +6278,28 @@
            "title": "Wortfeld „sagen“: genauere Wörter"
           }
          ]
+        },
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
         }
        ]
       },
@@ -5766,32 +6307,35 @@
        "code": "D1/2 4.4",
        "title": "Richtig schreiben",
        "key": "part-d1-2-4-4",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 0
+        "taught": 4
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "umlaute-buchstabengruppen-und-seltene-buchstaben-klasse-1",
-         "unitTitle": "Umlaute, Buchstabengruppen und seltene Buchstaben",
-         "unitGrade": "1",
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
          "lessons": [
           {
-           "n": 8,
-           "title": "Das Abc: alle Buchstaben der Reihe nach"
+           "n": 5,
+           "title": "Richtig abschreiben in fünf Schritten"
           }
          ]
         },
         {
-         "unit": "abc-nomen-begleiter-und-gegenteile-klasse-1",
-         "unitTitle": "Abc, Nomen, Begleiter und Gegenteile",
-         "unitGrade": "1",
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
          "lessons": [
           {
-           "n": 1,
-           "title": "Nach dem Abc ordnen"
+           "n": 6,
+           "title": "Merkwörter mit Dehnungs-h"
+          },
+          {
+           "n": 8,
+           "title": "Das Rechtschreibgespräch: Wie schreibt man das?"
           }
          ]
         }
@@ -6002,6 +6546,32 @@
            "title": "Vorsilben: un-, ein-, aus- und um-"
           }
          ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Verlängern: Hund oder Hunt?"
+          },
+          {
+           "n": 2,
+           "title": "Ableiten: Bäume kommt von Baum"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
+          }
+         ]
         }
        ]
       },
@@ -6073,13 +6643,6 @@
          ]
         }
        ]
-      }
-     ],
-     "openParts": [
-      {
-       "code": "D1/2 4.1",
-       "title": "Sprachliche Verständigung untersuchen",
-       "key": "part-d1-2-4-1"
       }
      ]
     }
@@ -7578,12 +8141,12 @@
    "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Deutsch für die Primarstufe in NRW, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 117,
-    "taught": 32,
-    "near": 3,
-    "open": 1,
-    "lessons": 80,
+    "taught": 84,
+    "near": 0,
+    "open": 0,
+    "lessons": 160,
     "parts": 14,
-    "partsTaught": 10
+    "partsTaught": 14
    },
    "groups": [
     {
@@ -7596,7 +8159,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 3
+        "taught": 7
        },
        "units": [
         {
@@ -7620,6 +8183,51 @@
            "title": "Deutlich sprechen: b oder p, d oder t, g oder k?"
           }
          ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Gesprächsrollen: Gesprächsleitung, Zeitwächter und Regelwächter"
+          }
+         ]
+        },
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 2,
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          },
+          {
+           "n": 3,
+           "title": "Diskutieren: beim Thema bleiben"
+          },
+          {
+           "n": 6,
+           "title": "„Du“ oder „Sie“? So spreche ich mit wem"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
+          }
+         ]
         }
        ]
       },
@@ -7630,7 +8238,7 @@
        "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 1
+        "taught": 7
        },
        "units": [
         {
@@ -7645,6 +8253,28 @@
          ]
         },
         {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 11,
+           "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          }
+         ]
+        },
+        {
          "unit": "gedichte-und-fluessig-lesen-klasse-2",
          "unitTitle": "Gedichte und flüssig lesen",
          "unitGrade": "2",
@@ -7652,6 +8282,59 @@
           {
            "n": 2,
            "title": "Ein Gedicht auswendig lernen"
+          }
+         ]
+        },
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 6,
+           "title": "Ein Kurzreferat planen und halten"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Einen Text zum Vorlesen vorbereiten"
+          },
+          {
+           "n": 4,
+           "title": "Meinen Lieblingstext vorlesen"
+          },
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
+          },
+          {
+           "n": 6,
+           "title": "Ein kleines Theaterstück aufführen"
           }
          ]
         }
@@ -7664,7 +8347,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 3
+        "taught": 6
        },
        "units": [
         {
@@ -7690,6 +8373,43 @@
           {
            "n": 7,
            "title": "Zu einer Geschichte malen: So stelle ich mir das vor"
+          }
+         ]
+        },
+        {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
+          },
+          {
+           "n": 2,
+           "title": "Mit einem Hörauftrag zuhören"
+          }
+         ]
+        },
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Nachfragen und zusammenfassen"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
           }
          ]
         }
@@ -7834,7 +8554,7 @@
        "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 3
+        "taught": 8
        },
        "units": [
         {
@@ -7875,6 +8595,102 @@
           {
            "n": 5,
            "title": "Ein Tier-Steckbrief"
+          },
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          },
+          {
+           "n": 2,
+           "title": "Meinen Text laut vorlesen und verbessern"
+          },
+          {
+           "n": 3,
+           "title": "Was mir an deinem Text gefällt: Rückmeldung geben"
+          },
+          {
+           "n": 4,
+           "title": "Eine Einladung schreiben"
+          },
+          {
+           "n": 5,
+           "title": "Einen Brief schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          },
+          {
+           "n": 2,
+           "title": "Gemeinsam eine Geschichte planen"
+          },
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          },
+          {
+           "n": 4,
+           "title": "Die Checkliste für die Erzählung"
+          },
+          {
+           "n": 5,
+           "title": "Die Schreibkonferenz"
+          },
+          {
+           "n": 6,
+           "title": "Die Reinschrift: Überschrift, Rand und Absätze"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?"
+          },
+          {
+           "n": 2,
+           "title": "Für wen schreibe ich? Leser bedenken"
+          },
+          {
+           "n": 3,
+           "title": "Einen Gegenstand beschreiben: die Fundsache"
+          },
+          {
+           "n": 4,
+           "title": "Eine Vorgangsbeschreibung: Schritt für Schritt"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
           }
          ]
         }
@@ -7887,7 +8703,7 @@
        "state": "taught",
        "counts": {
         "objectives": 7,
-        "taught": 3
+        "taught": 6
        },
        "units": [
         {
@@ -8045,10 +8861,29 @@
          ]
         },
         {
+         "unit": "schreibschrift-buchstaben-woerter-und-saetze-klasse-2",
+         "unitTitle": "Die Schreibschrift: Buchstaben, Wörter und Sätze verbunden schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Richtig abschreiben in fünf Schritten"
+          }
+         ]
+        },
+        {
          "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
          "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Verlängern: Hund oder Hunt?"
+          },
+          {
+           "n": 2,
+           "title": "Ableiten: Bäume kommt von Baum"
+          },
           {
            "n": 3,
            "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
@@ -8062,8 +8897,80 @@
            "title": "Langes i: Wörter mit ie"
           },
           {
+           "n": 6,
+           "title": "Merkwörter mit Dehnungs-h"
+          },
+          {
            "n": 7,
            "title": "Wörter mit ß"
+          },
+          {
+           "n": 8,
+           "title": "Das Rechtschreibgespräch: Wie schreibt man das?"
+          }
+         ]
+        },
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        },
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Nomen, die man nicht anfassen kann"
+          }
+         ]
+        },
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Das Komma bei Aufzählungen"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wörter in der Grundform nachschlagen"
+          },
+          {
+           "n": 3,
+           "title": "Fremdwörter richtig schreiben"
+          },
+          {
+           "n": 4,
+           "title": "Meinen Text auf Fehler prüfen"
+          },
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
           }
          ]
         }
@@ -8081,7 +8988,7 @@
        "state": "taught",
        "counts": {
         "objectives": 10,
-        "taught": 5
+        "taught": 6
        },
        "units": [
         {
@@ -8122,6 +9029,17 @@
          ]
         },
         {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
+          }
+         ]
+        },
+        {
          "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
          "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
          "unitGrade": "2",
@@ -8137,6 +9055,25 @@
           {
            "n": 7,
            "title": "Wer bin ich? Das Rätseltier"
+          },
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Über das Zeilenende lesen: Sinnschritte und Satzgrenzen"
+          },
+          {
+           "n": 4,
+           "title": "Lesetandem: zu zweit flüssiger lesen"
           }
          ]
         },
@@ -8157,21 +9094,28 @@
        "code": "",
        "title": "Lesestrategien nutzen",
        "key": "part-d-3-2",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 0
+        "taught": 3
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
-         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
-         "unitGrade": "2",
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
          "lessons": [
           {
-           "n": 8,
-           "title": "Zwei Tiere vergleichen"
+           "n": 1,
+           "title": "Vor dem Lesen: Was weiß ich schon?"
+          },
+          {
+           "n": 2,
+           "title": "Beim Lesen: Wichtiges markieren, unbekannte Wörter klären"
+          },
+          {
+           "n": 3,
+           "title": "Nach dem Lesen: das Wichtigste wiedergeben"
           }
          ]
         }
@@ -8184,7 +9128,7 @@
        "state": "taught",
        "counts": {
         "objectives": 18,
-        "taught": 1
+        "taught": 10
        },
        "units": [
         {
@@ -8197,6 +9141,84 @@
            "title": "Bildergeschichten: Was passiert als Nächstes?"
           }
          ]
+        },
+        {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Mein Lesetagebuch"
+          },
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
+          }
+         ]
+        },
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Texte, die informieren, anleiten oder regeln"
+          },
+          {
+           "n": 5,
+           "title": "Wo finde ich Informationen?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          },
+          {
+           "n": 4,
+           "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Ein kleines Theaterstück aufführen"
+          }
+         ]
         }
        ]
       },
@@ -8204,32 +9226,100 @@
        "code": "",
        "title": "Über Leseerfahrungen verfügen",
        "key": "part-d-3-4",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 8,
-        "taught": 0
+        "taught": 6
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "neue-laute-nach-weihnachten-klasse-1",
-         "unitTitle": "Neue Laute nach Weihnachten: Au, P, K, B, Sch, G, ch und Z",
-         "unitGrade": "1",
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
          "lessons": [
           {
+           "n": 1,
+           "title": "Wir besuchen die Bücherei"
+          },
+          {
+           "n": 2,
+           "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren"
+          },
+          {
            "n": 3,
-           "title": "Bilderbuchkino: Bild, Text und Ton"
+           "title": "Mein Lesetagebuch"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Buch auswählen: Cover und Klappentext"
+          },
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 5,
+           "title": "Ein Hörbuch hören"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geschichte, Gedicht oder Theaterszene?"
+          },
+          {
+           "n": 2,
+           "title": "Gedichte untersuchen: Reim, Wiederholung und Vergleich"
           }
          ]
         }
        ]
-      }
-     ],
-     "openParts": [
+      },
       {
        "code": "",
        "title": "Inhalte präsentieren",
-       "key": "part-d-3-5"
+       "key": "part-d-3-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -8240,36 +9330,87 @@
        "code": "",
        "title": "Sprachliche Verständigung erforschen",
        "key": "part-d-4-1",
-       "state": "near",
+       "state": "taught",
        "counts": {
         "objectives": 9,
-        "taught": 0
+        "taught": 5
        },
-       "rel": "prepares",
        "units": [
         {
-         "unit": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
-         "unitTitle": "Wortschatz: gleiche Bedeutung und Wortfelder",
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
          "unitGrade": "2",
          "lessons": [
           {
-           "n": 3,
-           "title": "Von ein bisschen bis sehr"
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
           },
           {
            "n": 4,
-           "title": "Wortfeld „sagen“: genauere Wörter"
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
+          },
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
           }
          ]
         },
         {
-         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
-         "unitTitle": "Wir sind eine Klasse",
-         "unitGrade": "1",
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
          "lessons": [
           {
            "n": 2,
-           "title": "Gefühle erkennen und zeigen"
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          },
+          {
+           "n": 6,
+           "title": "„Du“ oder „Sie“? So spreche ich mit wem"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Gesprochen und geschrieben: Was ist anders?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Rückmeldung zum Vortrag geben"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
           }
          ]
         }
@@ -8282,7 +9423,7 @@
        "state": "taught",
        "counts": {
         "objectives": 13,
-        "taught": 10
+        "taught": 13
        },
        "units": [
         {
@@ -8377,6 +9518,14 @@
           {
            "n": 5,
            "title": "Fragesätze schreiben"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
+          },
+          {
+           "n": 7,
+           "title": "Der Begleiter: der, die, das und ein, eine"
           }
          ]
         },
@@ -8404,6 +9553,21 @@
          ]
         },
         {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ableiten: Bäume kommt von Baum"
+          },
+          {
+           "n": 6,
+           "title": "Merkwörter mit Dehnungs-h"
+          }
+         ]
+        },
+        {
          "unit": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
          "unitTitle": "Wortschatz: gleiche Bedeutung und Wortfelder",
          "unitGrade": "2",
@@ -8423,6 +9587,25 @@
           {
            "n": 4,
            "title": "Wortfeld „sagen“: genauere Wörter"
+          },
+          {
+           "n": 5,
+           "title": "Oberbegriffe: Was gehört zusammen?"
+          },
+          {
+           "n": 6,
+           "title": "Teekesselchen: ein Wort, zwei Bedeutungen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
           }
          ]
         },
@@ -8450,6 +9633,86 @@
           {
            "n": 5,
            "title": "Wer ist gemeint? Pronomen im Satz"
+          },
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        },
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Präsens und Präteritum: Was ist jetzt, was war?"
+          },
+          {
+           "n": 2,
+           "title": "Unregelmäßige Verben: ging, sah, kam"
+          },
+          {
+           "n": 3,
+           "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen"
+          },
+          {
+           "n": 4,
+           "title": "Adjektive steigern: groß, größer, am größten"
+          },
+          {
+           "n": 5,
+           "title": "Nomen, die man nicht anfassen kann"
+          }
+         ]
+        },
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Umstellprobe: Satzglieder finden"
+          },
+          {
+           "n": 2,
+           "title": "Das Prädikat: das Verb im Satz"
+          },
+          {
+           "n": 3,
+           "title": "Das Subjekt: Wer oder was?"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gedichte untersuchen: Reim, Wiederholung und Vergleich"
           }
          ]
         }
@@ -8462,7 +9725,7 @@
        "state": "taught",
        "counts": {
         "objectives": 5,
-        "taught": 1
+        "taught": 4
        },
        "units": [
         {
@@ -8473,6 +9736,39 @@
           {
            "n": 3,
            "title": "Meine Sprachen: das Sprachenporträt"
+          }
+         ]
+        },
+        {
+         "unit": "wortschatz-gleiche-bedeutung-und-wortfelder-klasse-2",
+         "unitTitle": "Wortschatz: gleiche Bedeutung und Wortfelder",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Teekesselchen: ein Wort, zwei Bedeutungen"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fremdwörter richtig schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Gesprochen und geschrieben: Was ist anders?"
           }
          ]
         }
@@ -9539,10 +10835,10 @@
    "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Deutsch für die Klassenstufen 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu und mit dem, was noch fehlt.",
    "counts": {
     "objectives": 97,
-    "taught": 43,
+    "taught": 61,
     "near": 0,
     "open": 0,
-    "lessons": 80,
+    "lessons": 108,
     "parts": 5,
     "partsTaught": 5
    },
@@ -9557,7 +10853,7 @@
        "state": "taught",
        "counts": {
         "objectives": 17,
-        "taught": 6
+        "taught": 11
        },
        "units": [
         {
@@ -9609,6 +10905,55 @@
          ]
         },
         {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
+          },
+          {
+           "n": 2,
+           "title": "Mit einem Hörauftrag zuhören"
+          },
+          {
+           "n": 3,
+           "title": "Gesprächsrollen: Gesprächsleitung, Zeitwächter und Regelwächter"
+          },
+          {
+           "n": 4,
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
+          },
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
+          }
+         ]
+        },
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 11,
+           "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          }
+         ]
+        },
+        {
          "unit": "gedichte-und-fluessig-lesen-klasse-2",
          "unitTitle": "Gedichte und flüssig lesen",
          "unitGrade": "2",
@@ -9628,7 +10973,7 @@
        "state": "taught",
        "counts": {
         "objectives": 32,
-        "taught": 12
+        "taught": 17
        },
        "units": [
         {
@@ -9808,6 +11153,10 @@
           {
            "n": 1,
            "title": "Satzanfang, Nomen und Satzzeichen"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
           }
          ]
         },
@@ -9869,6 +11218,10 @@
           {
            "n": 4,
            "title": "Sätze in Schreibschrift abschreiben"
+          },
+          {
+           "n": 5,
+           "title": "Richtig abschreiben in fünf Schritten"
           }
          ]
         },
@@ -9877,6 +11230,14 @@
          "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Verlängern: Hund oder Hunt?"
+          },
+          {
+           "n": 2,
+           "title": "Ableiten: Bäume kommt von Baum"
+          },
           {
            "n": 3,
            "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
@@ -9890,8 +11251,16 @@
            "title": "Langes i: Wörter mit ie"
           },
           {
+           "n": 6,
+           "title": "Merkwörter mit Dehnungs-h"
+          },
+          {
            "n": 7,
            "title": "Wörter mit ß"
+          },
+          {
+           "n": 8,
+           "title": "Das Rechtschreibgespräch: Wie schreibt man das?"
           }
          ]
         },
@@ -9915,6 +11284,29 @@
           {
            "n": 6,
            "title": "Schreibschrift: Buchstaben verbinden"
+          },
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          }
+         ]
+        },
+        {
+         "unit": "erzaehlen-einladen-und-briefe-schreiben-klasse-2",
+         "unitTitle": "Erzählen, einladen und Briefe schreiben",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Erlebnis erzählen und aufschreiben"
+          },
+          {
+           "n": 4,
+           "title": "Eine Einladung schreiben"
+          },
+          {
+           "n": 5,
+           "title": "Einen Brief schreiben"
           }
          ]
         }
@@ -9927,7 +11319,7 @@
        "state": "taught",
        "counts": {
         "objectives": 12,
-        "taught": 6
+        "taught": 8
        },
        "units": [
         {
@@ -10100,6 +11492,10 @@
           {
            "n": 1,
            "title": "Satzanfang, Nomen und Satzzeichen"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
           }
          ]
         },
@@ -10149,6 +11545,25 @@
           {
            "n": 8,
            "title": "Zwei Tiere vergleichen"
+          },
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-und-fluessig-lesen-klasse-2",
+         "unitTitle": "Gedichte und flüssig lesen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Über das Zeilenende lesen: Sinnschritte und Satzgrenzen"
+          },
+          {
+           "n": 4,
+           "title": "Lesetandem: zu zweit flüssiger lesen"
           }
          ]
         },
@@ -10172,7 +11587,7 @@
        "state": "taught",
        "counts": {
         "objectives": 17,
-        "taught": 6
+        "taught": 10
        },
        "units": [
         {
@@ -10213,6 +11628,33 @@
          ]
         },
         {
+         "unit": "buecher-buecherei-und-maerchen-klasse-2",
+         "unitTitle": "Bücher, Bücherei und Märchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wir besuchen die Bücherei"
+          },
+          {
+           "n": 2,
+           "title": "Bücher aus der Klassenbücherei: Titel, Autorin und Figuren"
+          },
+          {
+           "n": 3,
+           "title": "Mein Lesetagebuch"
+          },
+          {
+           "n": 4,
+           "title": "Märchen erkennen: Es war einmal …"
+          },
+          {
+           "n": 6,
+           "title": "Wie hat dir die Geschichte gefallen? Meine Meinung"
+          }
+         ]
+        },
+        {
          "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
          "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
          "unitGrade": "2",
@@ -10220,6 +11662,18 @@
           {
            "n": 1,
            "title": "Eine Geschichte lesen und Fragen beantworten"
+          },
+          {
+           "n": 9,
+           "title": "Ein Sachtext: Überschriften und Bilder helfen"
+          },
+          {
+           "n": 10,
+           "title": "Ein Tierplakat gestalten"
+          },
+          {
+           "n": 11,
+           "title": "Mein Tier vorstellen: frei sprechen mit Stichwortkarten"
           }
          ]
         },
@@ -10228,6 +11682,10 @@
          "unitTitle": "Gedichte und flüssig lesen",
          "unitGrade": "2",
          "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Gedicht: Strophe, Vers und Reim"
+          },
           {
            "n": 2,
            "title": "Ein Gedicht auswendig lernen"
@@ -10243,7 +11701,7 @@
        "state": "taught",
        "counts": {
         "objectives": 19,
-        "taught": 13
+        "taught": 15
        },
        "units": [
         {
@@ -10307,6 +11765,25 @@
          ]
         },
         {
+         "unit": "miteinander-sprechen-und-zuhoeren-klasse-2",
+         "unitTitle": "Miteinander sprechen und zuhören",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Nachfragen, wenn ich etwas nicht verstehe"
+          },
+          {
+           "n": 4,
+           "title": "So klingt meine Stimme: laut, leise, schnell, langsam"
+          },
+          {
+           "n": 5,
+           "title": "Höflich bitten: Wie wirkt mein Satz?"
+          }
+         ]
+        },
+        {
          "unit": "saetze-und-grammatik-klasse-2",
          "unitTitle": "Sätze und Grammatik",
          "unitGrade": "2",
@@ -10330,6 +11807,14 @@
           {
            "n": 5,
            "title": "Fragesätze schreiben"
+          },
+          {
+           "n": 6,
+           "title": "Satzarten: Aussagesatz, Fragesatz und Ausrufesatz"
+          },
+          {
+           "n": 7,
+           "title": "Der Begleiter: der, die, das und ein, eine"
           }
          ]
         },
@@ -10376,6 +11861,4420 @@
           {
            "n": 4,
            "title": "Wortfeld „sagen“: genauere Wörter"
+          },
+          {
+           "n": 5,
+           "title": "Oberbegriffe: Was gehört zusammen?"
+          },
+          {
+           "n": 6,
+           "title": "Teekesselchen: ein Wort, zwei Bedeutungen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-deutsch-34",
+   "slug": "lehrplan-deutsch-bayern-klasse-3-4",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-by",
+   "framework": "lpplus-deutsch",
+   "frameworkShort": "LehrplanPLUS",
+   "frameworkTitle": "LehrplanPLUS Grundschule: Fachlehrplan Deutsch",
+   "publisher": "Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), im Auftrag des Bayerischen Staatsministeriums für Unterricht und Kultus",
+   "year": "2014",
+   "officialDocument": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/1/deutsch",
+   "grade": "3-4",
+   "gradeLabel": "Jahrgangsstufen 3 und 4",
+   "subject": "ela",
+   "title": "Lehrplan Deutsch Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Deutsch Bayern Klasse 3/4: Lernbereiche & Material",
+   "metaDescription": "Lernbereiche des LehrplanPLUS Deutsch 3/4 in Bayern mit unseren Unterrichtsstunden und Arbeitsblättern für Klasse 3; für Klasse 4 gibt es noch keine Stunden.",
+   "counts": {
+    "objectives": 116,
+    "taught": 66,
+    "near": 1,
+    "open": 0,
+    "lessons": 63,
+    "parts": 21,
+    "partsTaught": 20
+   },
+   "groups": [
+    {
+     "title": "Sprechen und Zuhören",
+     "items": [
+      {
+       "code": "D3/4 1.1",
+       "title": "Verstehend zuhören",
+       "key": "part-d3-4-1-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Nachfragen und zusammenfassen"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 1.2",
+       "title": "Zu anderen sprechen",
+       "key": "part-d3-4-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
+          },
+          {
+           "n": 5,
+           "title": "Nachfragen und zusammenfassen"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 6,
+           "title": "Ein Kurzreferat planen und halten"
+          },
+          {
+           "n": 7,
+           "title": "Rückmeldung zum Vortrag geben"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 1.3",
+       "title": "Gespräche führen",
+       "key": "part-d3-4-1-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 2,
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          },
+          {
+           "n": 3,
+           "title": "Diskutieren: beim Thema bleiben"
+          },
+          {
+           "n": 6,
+           "title": "„Du“ oder „Sie“? So spreche ich mit wem"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 1.4",
+       "title": "Über Lernen sprechen",
+       "key": "part-d3-4-1-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Über das Lernen sprechen: Das kann ich jetzt"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 1.5",
+       "title": "Szenisch spielen",
+       "key": "part-d3-4-1-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
+          },
+          {
+           "n": 6,
+           "title": "Ein kleines Theaterstück aufführen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Lesen – mit Texten und weiteren Medien umgehen",
+     "items": [
+      {
+       "code": "D3/4 2.1",
+       "title": "Über Leseerfahrungen verfügen",
+       "key": "part-d3-4-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Texte, die informieren, anleiten oder regeln"
+          },
+          {
+           "n": 5,
+           "title": "Wo finde ich Informationen?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Buch auswählen: Cover und Klappentext"
+          },
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          },
+          {
+           "n": 5,
+           "title": "Ein Hörbuch hören"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geschichte, Gedicht oder Theaterszene?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 2.2",
+       "title": "Über Lesefertigkeiten verfügen",
+       "key": "part-d3-4-2-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Einen Text zum Vorlesen vorbereiten"
+          },
+          {
+           "n": 4,
+           "title": "Meinen Lieblingstext vorlesen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 2.3",
+       "title": "Über Lesefähigkeiten verfügen",
+       "key": "part-d3-4-2-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vor dem Lesen: Was weiß ich schon?"
+          },
+          {
+           "n": 2,
+           "title": "Beim Lesen: Wichtiges markieren, unbekannte Wörter klären"
+          },
+          {
+           "n": 3,
+           "title": "Nach dem Lesen: das Wichtigste wiedergeben"
+          },
+          {
+           "n": 5,
+           "title": "Wo finde ich Informationen?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 2.4",
+       "title": "Texte erschließen",
+       "key": "part-d3-4-2-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gedichte untersuchen: Reim, Wiederholung und Vergleich"
+          },
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
+          },
+          {
+           "n": 6,
+           "title": "Ein kleines Theaterstück aufführen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 2.5",
+       "title": "Texte präsentieren",
+       "key": "part-d3-4-2-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 6,
+           "title": "Ein Kurzreferat planen und halten"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meinen Lieblingstext vorlesen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Schreiben",
+     "items": [
+      {
+       "code": "D3/4 3.1",
+       "title": "Über Schreibfertigkeiten verfügen",
+       "key": "part-d3-4-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Die Reinschrift: Überschrift, Rand und Absätze"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 3.2",
+       "title": "Texte planen und schreiben",
+       "key": "part-d3-4-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 11,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          },
+          {
+           "n": 2,
+           "title": "Gemeinsam eine Geschichte planen"
+          },
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?"
+          },
+          {
+           "n": 2,
+           "title": "Für wen schreibe ich? Leser bedenken"
+          },
+          {
+           "n": 3,
+           "title": "Einen Gegenstand beschreiben: die Fundsache"
+          },
+          {
+           "n": 4,
+           "title": "Eine Vorgangsbeschreibung: Schritt für Schritt"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Über das Lernen sprechen: Das kann ich jetzt"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 3.3",
+       "title": "Texte überarbeiten",
+       "key": "part-d3-4-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meinen Text auf Fehler prüfen"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          },
+          {
+           "n": 4,
+           "title": "Die Checkliste für die Erzählung"
+          },
+          {
+           "n": 5,
+           "title": "Die Schreibkonferenz"
+          },
+          {
+           "n": 6,
+           "title": "Die Reinschrift: Überschrift, Rand und Absätze"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+     "items": [
+      {
+       "code": "D3/4 4.1",
+       "title": "Sprachliche Verständigung untersuchen",
+       "key": "part-d3-4-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.2",
+       "title": "Gemeinsamkeiten und Unterschiede von Sprachen entdecken",
+       "key": "part-d3-4-4-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Gesprochen und geschrieben: Was ist anders?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.3",
+       "title": "Sprachliche Strukturen in Wörtern, Sätzen, Texten untersuchen und verwenden",
+       "key": "part-d3-4-4-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 15,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wortfelder: gehen und sehen"
+          },
+          {
+           "n": 2,
+           "title": "Wer macht das? Wörter mit -er und -erin"
+          },
+          {
+           "n": 3,
+           "title": "Wortfamilien im Satz"
+          },
+          {
+           "n": 4,
+           "title": "Er, sie oder es?"
+          },
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        },
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Präsens und Präteritum: Was ist jetzt, was war?"
+          },
+          {
+           "n": 2,
+           "title": "Unregelmäßige Verben: ging, sah, kam"
+          },
+          {
+           "n": 3,
+           "title": "Das Perfekt: ich habe gespielt, ich bin gelaufen"
+          },
+          {
+           "n": 4,
+           "title": "Adjektive steigern: groß, größer, am größten"
+          },
+          {
+           "n": 5,
+           "title": "Nomen, die man nicht anfassen kann"
+          }
+         ]
+        },
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Umstellprobe: Satzglieder finden"
+          },
+          {
+           "n": 2,
+           "title": "Das Prädikat: das Verb im Satz"
+          },
+          {
+           "n": 3,
+           "title": "Das Subjekt: Wer oder was?"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wörter in der Grundform nachschlagen"
+          },
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.4",
+       "title": "Richtig schreiben",
+       "key": "part-d3-4-4-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Fremdwörter richtig schreiben"
+          },
+          {
+           "n": 4,
+           "title": "Meinen Text auf Fehler prüfen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.4",
+       "title": "Phonologisches und silbisches Prinzip nutzen",
+       "key": "part-d3-4-4-4-a",
+       "state": "near",
+       "counts": {
+        "objectives": 2,
+        "taught": 0
+       },
+       "rel": "prepares",
+       "units": [
+        {
+         "unit": "laute-silben-und-erste-woerter-schreiben-klasse-1",
+         "unitTitle": "Laute, Silben und erste Wörter schreiben",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Silben schwingen und schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreiben-und-woerter-bilden-klasse-2",
+         "unitTitle": "Rechtschreiben und Wörter bilden",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Rechtschreibregeln: doppelte Mitlaute, ck und ie"
+          }
+         ]
+        },
+        {
+         "unit": "rechtschreibstrategien-nachdenken-und-merken-klasse-2",
+         "unitTitle": "Rechtschreibstrategien: nachdenken und merken",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Doppelte Mitlaute nach kurzem Selbstlaut"
+          },
+          {
+           "n": 4,
+           "title": "ck und tz nach kurzem Selbstlaut"
+          },
+          {
+           "n": 5,
+           "title": "Langes i: Wörter mit ie"
+          },
+          {
+           "n": 7,
+           "title": "Wörter mit ß"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.4",
+       "title": "Morphologisches Prinzip nutzen",
+       "key": "part-d3-4-4-4-b",
+       "state": "taught",
+       "counts": {
+        "objectives": 2,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.4",
+       "title": "Grammatisches Prinzip nutzen",
+       "key": "part-d3-4-4-4-c",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Adjektive steigern: groß, größer, am größten"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "D3/4 4.4",
+       "title": "Verbindung unterschiedlicher Prinzipien nutzen",
+       "key": "part-d3-4-4-4-d",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 1
+       },
+       "units": [
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wortfamilien im Satz"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn-deutsch-3",
+   "slug": "lehrplan-deutsch-sachsen-klasse-3",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-sn",
+   "framework": "lp-sn-deutsch",
+   "frameworkShort": "Lehrplan Sachsen",
+   "frameworkTitle": "Lehrplan Grundschule Deutsch",
+   "publisher": "Sächsisches Staatsministerium für Kultus",
+   "year": "2026",
+   "officialDocument": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/908/1tblk6cNNahu0dAWKRuO",
+   "grade": "3",
+   "gradeLabel": "Klassenstufe 3",
+   "subject": "ela",
+   "title": "Lehrplan Deutsch Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Deutsch Sachsen Klasse 3: Lernbereiche mit Material",
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Deutsch für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Sprechen, Schreiben, Lesen, Sprache.",
+   "counts": {
+    "objectives": 94,
+    "taught": 52,
+    "near": 0,
+    "open": 0,
+    "lessons": 59,
+    "parts": 5,
+    "partsTaught": 5
+   },
+   "groups": [
+    {
+     "title": "Lernbereiche",
+     "items": [
+      {
+       "code": "Kl. 3",
+       "title": "Sprechen und Zuhören",
+       "key": "part-de-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 17,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Klassenrat: ein Anliegen vorbereiten"
+          },
+          {
+           "n": 2,
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          },
+          {
+           "n": 3,
+           "title": "Diskutieren: beim Thema bleiben"
+          },
+          {
+           "n": 4,
+           "title": "Meinung sagen und begründen"
+          },
+          {
+           "n": 5,
+           "title": "Nachfragen und zusammenfassen"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 6,
+           "title": "Ein Kurzreferat planen und halten"
+          },
+          {
+           "n": 7,
+           "title": "Rückmeldung zum Vortrag geben"
+          },
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meinen Lieblingstext vorlesen"
+          },
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3",
+       "title": "Schreiben",
+       "key": "part-de-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 28,
+        "taught": 15
+       },
+       "units": [
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Wer macht das? Wörter mit -er und -erin"
+          },
+          {
+           "n": 3,
+           "title": "Wortfamilien im Satz"
+          },
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        },
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Nomen, die man nicht anfassen kann"
+          }
+         ]
+        },
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Das Komma bei Aufzählungen"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Das Wörterbuch kennenlernen: nach dem Abc suchen"
+          },
+          {
+           "n": 2,
+           "title": "Wörter in der Grundform nachschlagen"
+          },
+          {
+           "n": 3,
+           "title": "Fremdwörter richtig schreiben"
+          },
+          {
+           "n": 4,
+           "title": "Meinen Text auf Fehler prüfen"
+          },
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          },
+          {
+           "n": 2,
+           "title": "Gemeinsam eine Geschichte planen"
+          },
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          },
+          {
+           "n": 4,
+           "title": "Die Checkliste für die Erzählung"
+          },
+          {
+           "n": 5,
+           "title": "Die Schreibkonferenz"
+          },
+          {
+           "n": 6,
+           "title": "Die Reinschrift: Überschrift, Rand und Absätze"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Bericht: Wer? Was? Wann? Wo? Wie? Warum?"
+          },
+          {
+           "n": 2,
+           "title": "Für wen schreibe ich? Leser bedenken"
+          },
+          {
+           "n": 3,
+           "title": "Einen Gegenstand beschreiben: die Fundsache"
+          },
+          {
+           "n": 4,
+           "title": "Eine Vorgangsbeschreibung: Schritt für Schritt"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Einen Sachtext schreiben"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Über das Lernen sprechen: Das kann ich jetzt"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3",
+       "title": "Lesen",
+       "key": "part-de-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vor dem Lesen: Was weiß ich schon?"
+          },
+          {
+           "n": 2,
+           "title": "Beim Lesen: Wichtiges markieren, unbekannte Wörter klären"
+          },
+          {
+           "n": 3,
+           "title": "Nach dem Lesen: das Wichtigste wiedergeben"
+          },
+          {
+           "n": 4,
+           "title": "Texte, die informieren, anleiten oder regeln"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Einen Text zum Vorlesen vorbereiten"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3",
+       "title": "Sich mit Texten und anderen Medien auseinandersetzen",
+       "key": "part-de-3-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 18,
+        "taught": 12
+       },
+       "units": [
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Aufbau einer Erzählung: Einleitung, Hauptteil, Schluss"
+          }
+         ]
+        },
+        {
+         "unit": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+         "unitTitle": "Sachtexte erschließen: Lesestrategien und Informationen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Texte, die informieren, anleiten oder regeln"
+          },
+          {
+           "n": 5,
+           "title": "Wo finde ich Informationen?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein Buch auswählen: Cover und Klappentext"
+          },
+          {
+           "n": 2,
+           "title": "Eine Buchvorstellung"
+          },
+          {
+           "n": 3,
+           "title": "Das literarische Gespräch"
+          },
+          {
+           "n": 4,
+           "title": "Wie fühlt sich die Figur? Ein Brief an eine Figur"
+          },
+          {
+           "n": 5,
+           "title": "Ein Hörbuch hören"
+          }
+         ]
+        },
+        {
+         "unit": "gedichte-vorlesen-und-theater-klasse-3",
+         "unitTitle": "Gedichte, Vorlesen und Theater",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Geschichte, Gedicht oder Theaterszene?"
+          },
+          {
+           "n": 2,
+           "title": "Gedichte untersuchen: Reim, Wiederholung und Vergleich"
+          },
+          {
+           "n": 3,
+           "title": "Einen Text zum Vorlesen vorbereiten"
+          },
+          {
+           "n": 5,
+           "title": "Standbilder zu einer Geschichte"
+          },
+          {
+           "n": 6,
+           "title": "Ein kleines Theaterstück aufführen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3",
+       "title": "Sprache und Sprachgebrauch untersuchen",
+       "key": "part-de-3-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 25,
+        "taught": 13
+       },
+       "units": [
+        {
+         "unit": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+         "unitTitle": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Auf andere eingehen: Ich-Botschaften"
+          },
+          {
+           "n": 6,
+           "title": "„Du“ oder „Sie“? So spreche ich mit wem"
+          }
+         ]
+        },
+        {
+         "unit": "wortfelder-wortfamilien-und-pronomen-klasse-3",
+         "unitTitle": "Wortfelder, Wortfamilien und Pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wortfelder: gehen und sehen"
+          },
+          {
+           "n": 2,
+           "title": "Wer macht das? Wörter mit -er und -erin"
+          },
+          {
+           "n": 3,
+           "title": "Wortfamilien im Satz"
+          },
+          {
+           "n": 4,
+           "title": "Er, sie oder es?"
+          },
+          {
+           "n": 5,
+           "title": "Wer ist gemeint? Pronomen im Satz"
+          },
+          {
+           "n": 6,
+           "title": "Nachsilben -ung, -heit und -keit: aus Verben und Adjektiven werden Nomen"
+          }
+         ]
+        },
+        {
+         "unit": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+         "unitTitle": "Wortarten genauer: Zeitformen und Steigerung",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Präsens und Präteritum: Was ist jetzt, was war?"
+          },
+          {
+           "n": 2,
+           "title": "Unregelmäßige Verben: ging, sah, kam"
+          },
+          {
+           "n": 4,
+           "title": "Adjektive steigern: groß, größer, am größten"
+          },
+          {
+           "n": 5,
+           "title": "Nomen, die man nicht anfassen kann"
+          }
+         ]
+        },
+        {
+         "unit": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+         "unitTitle": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Umstellprobe: Satzglieder finden"
+          },
+          {
+           "n": 2,
+           "title": "Das Prädikat: das Verb im Satz"
+          },
+          {
+           "n": 3,
+           "title": "Das Subjekt: Wer oder was?"
+          },
+          {
+           "n": 5,
+           "title": "Wörtliche Rede: Redezeichen setzen"
+          },
+          {
+           "n": 6,
+           "title": "Wörtliche Rede: Begleitsatz vorn und hinten"
+          }
+         ]
+        },
+        {
+         "unit": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+         "unitTitle": "Nachschlagen und richtig schreiben: das Wörterbuch",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Wörter mit ver- und vor-"
+          }
+         ]
+        },
+        {
+         "unit": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+         "unitTitle": "Eine Erzählung planen, schreiben und überarbeiten",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spannend erzählen: Satzanfänge und treffende Wörter"
+          }
+         ]
+        },
+        {
+         "unit": "berichten-und-beschreiben-klasse-3",
+         "unitTitle": "Berichten und beschreiben",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Für wen schreibe ich? Leser bedenken"
+          },
+          {
+           "n": 5,
+           "title": "Gesprochen und geschrieben: Was ist anders?"
+          }
+         ]
+        },
+        {
+         "unit": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+         "unitTitle": "Bücher lesen, vorstellen und präsentieren",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 8,
+           "title": "Ein Interview führen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-hsu-12",
+   "slug": "lehrplan-hsu-bayern-klasse-1-2",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-by",
+   "framework": "lpplus-hsu",
+   "frameworkShort": "LehrplanPLUS",
+   "frameworkTitle": "LehrplanPLUS Grundschule: Fachlehrplan Heimat- und Sachunterricht",
+   "publisher": "Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), im Auftrag des Bayerischen Staatsministeriums für Unterricht und Kultus",
+   "year": "2014",
+   "officialDocument": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/1/hsu",
+   "grade": "1-2",
+   "gradeLabel": "Jahrgangsstufen 1 und 2",
+   "subject": "sachunterricht",
+   "title": "Lehrplan HSU Bayern, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan HSU Bayern Klasse 1/2: Lernbereiche mit Material",
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 1/2 in Bayern, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern dazu.",
+   "counts": {
+    "objectives": 101,
+    "taught": 75,
+    "near": 0,
+    "open": 0,
+    "lessons": 65,
+    "parts": 15,
+    "partsTaught": 15
+   },
+   "groups": [
+    {
+     "title": "Demokratie und Gesellschaft",
+     "items": [
+      {
+       "code": "HSU1/2 1.1",
+       "title": "Zusammenleben in Familie, Schule und Gemeinschaft",
+       "key": "part-hsu1-2-1-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Unsere Klassenregeln"
+          },
+          {
+           "n": 4,
+           "title": "Abstimmen und Streit fair lösen"
+          }
+         ]
+        },
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Familien sind verschieden"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 1.2",
+       "title": "Leben in einer Medien- und Konsumgesellschaft",
+       "key": "part-hsu1-2-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Was wir brauchen und was wir uns wünschen"
+          },
+          {
+           "n": 3,
+           "title": "Einkaufen mit Taschengeld"
+          },
+          {
+           "n": 4,
+           "title": "Werbung und Medien in meinem Alltag"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Körper und Gesundheit",
+     "items": [
+      {
+       "code": "HSU1/2 2.1",
+       "title": "Körper und gesunde Ernährung",
+       "key": "part-hsu1-2-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ich bin ich: Das macht mich besonders"
+          }
+         ]
+        },
+        {
+         "unit": "mein-koerper-und-meine-sinne-klasse-1",
+         "unitTitle": "Mein Körper und meine Sinne",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Körper: Teile benennen"
+          },
+          {
+           "n": 2,
+           "title": "Unsere fünf Sinne"
+          },
+          {
+           "n": 3,
+           "title": "Sinne erforschen: tasten, riechen, hören, schmecken"
+          },
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Nein sagen"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+         "unitTitle": "Gesund essen, Zähne putzen, fit bleiben",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein gesundes Frühstück und Pausenbrot"
+          },
+          {
+           "n": 2,
+           "title": "Der Ernährungskreis"
+          },
+          {
+           "n": 3,
+           "title": "Zähne putzen mit KAI"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Den Körper schützen: Lärm, Sonne, Drogen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 2.2",
+       "title": "Gefühle und Wohlbefinden",
+       "key": "part-hsu1-2-2-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gefühle erkennen und zeigen"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+         "unitTitle": "Gesund essen, Zähne putzen, fit bleiben",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Bewegung, Schlaf und Freizeit"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Natur und Umwelt",
+     "items": [
+      {
+       "code": "HSU1/2 3.1",
+       "title": "Tiere, Pflanzen, Lebensräume",
+       "key": "part-hsu1-2-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 13,
+        "taught": 11
+       },
+       "units": [
+        {
+         "unit": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+         "unitTitle": "Herbst: Bäume, Blätter und Früchte",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Laubbäume an ihren Blättern erkennen"
+          },
+          {
+           "n": 3,
+           "title": "Obst und Gemüse: Was im Herbst reif ist"
+          },
+          {
+           "n": 4,
+           "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten"
+          }
+         ]
+        },
+        {
+         "unit": "fruehling-fruehblueher-und-samen-klasse-1",
+         "unitTitle": "Frühling: Frühblüher und Samen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Frühblüher erkennen"
+          },
+          {
+           "n": 2,
+           "title": "Die Teile einer Pflanze"
+          }
+         ]
+        },
+        {
+         "unit": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+         "unitTitle": "Tiere um uns: Haustiere und Bauernhof",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Haustiere richtig pflegen"
+          },
+          {
+           "n": 2,
+           "title": "Hund und Katze verstehen"
+          },
+          {
+           "n": 3,
+           "title": "Tiere auf dem Bauernhof und ihre Kinder"
+          },
+          {
+           "n": 4,
+           "title": "Was uns die Tiere geben"
+          }
+         ]
+        },
+        {
+         "unit": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+         "unitTitle": "Wiese und Hecke: Pflanzen und Tiere",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pflanzen der Wiese bestimmen"
+          },
+          {
+           "n": 2,
+           "title": "Tiere in Wiese und Hecke"
+          },
+          {
+           "n": 3,
+           "title": "Wer frisst wen? Nahrungsketten"
+          },
+          {
+           "n": 4,
+           "title": "Wie Pflanzen sich ausbreiten"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Die Kartoffel: Anbau und Verwendung"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 3.2",
+       "title": "Stoffe und Energie",
+       "key": "part-hsu1-2-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Feuer: nützlich und gefährlich"
+          },
+          {
+           "n": 2,
+           "title": "Brandschutz in unserer Schule"
+          },
+          {
+           "n": 3,
+           "title": "Notruf 112 und erste Hilfe"
+          }
+         ]
+        },
+        {
+         "unit": "licht-schatten-und-magnete-klasse-2",
+         "unitTitle": "Licht, Schatten und Magnete",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Was zieht der Magnet an?"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+         "unitTitle": "Wasser und andere Stoffe untersuchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Was löst sich in Wasser?"
+          },
+          {
+           "n": 3,
+           "title": "Stoffe mit allen Sinnen untersuchen"
+          }
+         ]
+        },
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Müll trennen: Welche Tonne?"
+          },
+          {
+           "n": 2,
+           "title": "Müll vermeiden und wiederverwenden"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 3.3",
+       "title": "Luft, Wasser, Wetter",
+       "key": "part-hsu1-2-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "luft-wind-und-wetter-klasse-2",
+         "unitTitle": "Luft, Wind und Wetter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luft ist nicht nichts"
+          },
+          {
+           "n": 2,
+           "title": "Wind ist bewegte Luft"
+          },
+          {
+           "n": 3,
+           "title": "Das Thermometer: Temperatur messen"
+          },
+          {
+           "n": 4,
+           "title": "Bei Gewitter, Hitze und Glätte richtig handeln"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Zeit und Wandel",
+     "items": [
+      {
+       "code": "HSU1/2 4.1",
+       "title": "Zeitbewusstsein und Orientierung in der Zeit",
+       "key": "part-hsu1-2-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "uhr-kalender-und-geld-klasse-1",
+         "unitTitle": "Uhr, Kalender und Geld",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Gestern, heute, morgen und die Monate"
+          },
+          {
+           "n": 4,
+           "title": "Monate und Jahreszeiten"
+          }
+         ]
+        },
+        {
+         "unit": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+         "unitTitle": "Herbst: Bäume, Blätter und Früchte",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten"
+          }
+         ]
+        },
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Tag: morgens, mittags, abends"
+          },
+          {
+           "n": 2,
+           "title": "Woche, Monat, Jahr: der Jahreskreis"
+          },
+          {
+           "n": 3,
+           "title": "Feste im Jahreslauf"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 4.2",
+       "title": "Dauer und Wandel",
+       "key": "part-hsu1-2-4-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meine Zeitleiste: von der Geburt bis heute"
+          },
+          {
+           "n": 5,
+           "title": "Spielzeug früher und heute"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 4.3",
+       "title": "Fakten und Fiktion",
+       "key": "part-hsu1-2-4-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wahr oder erfunden? Sachbuch und Märchen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Raum und Mobilität",
+     "items": [
+      {
+       "code": "HSU1/2 5.1",
+       "title": "Räume wahrnehmen und sich orientieren",
+       "key": "part-hsu1-2-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mein Schulweg: Zeichen und gefährliche Stellen"
+          }
+         ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Von oben gesehen: Pläne lesen und zeichnen"
+          },
+          {
+           "n": 2,
+           "title": "Unser Wohnort: Stadt oder Land?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 5.2",
+       "title": "Räume nutzen und schützen",
+       "key": "part-hsu1-2-5-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Müll vermeiden und wiederverwenden"
+          },
+          {
+           "n": 4,
+           "title": "Unser Schulhof: nutzen und schützen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 5.3",
+       "title": "Mobilität im Raum",
+       "key": "part-hsu1-2-5-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Fußgängerampel: Rot heißt stehen"
+          },
+          {
+           "n": 2,
+           "title": "Sicher über die Straße: Zebrastreifen und Lücken"
+          },
+          {
+           "n": 3,
+           "title": "Sehen und gesehen werden"
+          },
+          {
+           "n": 4,
+           "title": "Mein Schulweg: Zeichen und gefährliche Stellen"
+          }
+         ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Unterwegs zu Fuß, mit Bus und Bahn"
+          },
+          {
+           "n": 4,
+           "title": "Mit dem Roller durch den Parcours"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Technik und Kultur",
+     "items": [
+      {
+       "code": "HSU1/2 6.1",
+       "title": "Arbeit, technische und kulturelle Entwicklung",
+       "key": "part-hsu1-2-6-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Berufe in unserem Ort"
+          }
+         ]
+        },
+        {
+         "unit": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+         "unitTitle": "Werkzeuge, Türme und Fahrzeuge",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Werkzeuge sicher benutzen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU1/2 6.2",
+       "title": "Bauen und Konstruieren",
+       "key": "part-hsu1-2-6-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+         "unitTitle": "Werkzeuge, Türme und Fahrzeuge",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Turm, der stehen bleibt"
+          },
+          {
+           "n": 3,
+           "title": "Fahrzeuge bauen, die rollen"
+          },
+          {
+           "n": 4,
+           "title": "Nach Plan bauen: Modellzeichnung und Bauwerke"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-hsu-34",
+   "slug": "lehrplan-hsu-bayern-klasse-3-4",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-by",
+   "framework": "lpplus-hsu",
+   "frameworkShort": "LehrplanPLUS",
+   "frameworkTitle": "LehrplanPLUS Grundschule: Fachlehrplan Heimat- und Sachunterricht",
+   "publisher": "Staatsinstitut für Schulqualität und Bildungsforschung München (ISB), im Auftrag des Bayerischen Staatsministeriums für Unterricht und Kultus",
+   "year": "2014",
+   "officialDocument": "https://www.lehrplanplus.bayern.de/fachlehrplan/grundschule/1/hsu",
+   "grade": "3-4",
+   "gradeLabel": "Jahrgangsstufen 3 und 4",
+   "subject": "sachunterricht",
+   "title": "Lehrplan HSU Bayern, Klasse 3 und 4: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan HSU Bayern Klasse 3/4: Lernbereiche mit Material",
+   "metaDescription": "Die Lernbereiche des LehrplanPLUS Heimat- und Sachunterricht 3/4 in Bayern mit unseren Stunden für Klasse 3 und dem, was noch fehlt.",
+   "counts": {
+    "objectives": 124,
+    "taught": 63,
+    "near": 0,
+    "open": 2,
+    "lessons": 30,
+    "parts": 15,
+    "partsTaught": 13
+   },
+   "groups": [
+    {
+     "title": "Demokratie und Gesellschaft",
+     "items": [
+      {
+       "code": "HSU3/4 1.1",
+       "title": "Zusammenleben in Familie, Schule und Gemeinschaft",
+       "key": "part-hsu3-4-1-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 13,
+        "taught": 8
+       },
+       "units": [
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kinder haben Rechte"
+          },
+          {
+           "n": 2,
+           "title": "Wählen und mitbestimmen: Klasse und Gemeinde"
+          },
+          {
+           "n": 3,
+           "title": "Feste und Bräuche verschiedener Kulturen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 1.2",
+       "title": "Leben in einer Medien- und Konsumgesellschaft",
+       "key": "part-hsu3-4-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Medien klug nutzen"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Woher unsere Lebensmittel kommen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Körper und Gesundheit",
+     "items": [
+      {
+       "code": "HSU3/4 2.1",
+       "title": "Körper und Entwicklung",
+       "key": "part-hsu3-4-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Notruf 112 und erste Hilfe"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Das Auge"
+          },
+          {
+           "n": 3,
+           "title": "Erste Hilfe bei kleinen Verletzungen"
+          },
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Gefühle und Grenzen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 2.2",
+       "title": "Gefühle und Wohlbefinden",
+       "key": "part-hsu3-4-2-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Gefühle und Grenzen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Natur und Umwelt",
+     "items": [
+      {
+       "code": "HSU3/4 3.1",
+       "title": "Tiere, Pflanzen, Lebensräume",
+       "key": "part-hsu3-4-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 15,
+        "taught": 10
+       },
+       "units": [
+        {
+         "unit": "der-wald-sachunterricht-klasse-3",
+         "unitTitle": "Der Wald",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Stockwerke des Waldes"
+          },
+          {
+           "n": 2,
+           "title": "Nahrungsnetz im Wald und der Mensch"
+          },
+          {
+           "n": 3,
+           "title": "Lebensräume vergleichen: Wald, Wiese und Teich"
+          },
+          {
+           "n": 4,
+           "title": "Vom Laich zum Frosch"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vom Korn zum Brot"
+          },
+          {
+           "n": 3,
+           "title": "Die Kartoffel: Anbau und Verwendung"
+          },
+          {
+           "n": 4,
+           "title": "Woher unsere Lebensmittel kommen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 3.2",
+       "title": "Stoffe und Energie",
+       "key": "part-hsu3-4-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "magnete-und-elektrischer-strom-klasse-3",
+         "unitTitle": "Magnete und elektrischer Strom",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Stromkreis: Leiter und Nichtleiter"
+          },
+          {
+           "n": 3,
+           "title": "Sicher mit Strom umgehen"
+          },
+          {
+           "n": 4,
+           "title": "Strom erzeugen und Energie sparen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 3.3",
+       "title": "Luft, Wasser, Wetter",
+       "key": "part-hsu3-4-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Eis, Wasser, Wasserdampf"
+          },
+          {
+           "n": 2,
+           "title": "Der Wasserkreislauf und das Wetter"
+          },
+          {
+           "n": 3,
+           "title": "Schwimmen und Sinken: einen Versuch planen"
+          },
+          {
+           "n": 4,
+           "title": "Wasser ist kostbar: schützen und sparen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Zeit und Wandel",
+     "items": [
+      {
+       "code": "HSU3/4 4.1",
+       "title": "Zeitbewusstsein und Orientierung in der Zeit",
+       "key": "part-hsu3-4-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 2
+       },
+       "units": [
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert"
+          },
+          {
+           "n": 3,
+           "title": "Spuren der Vergangenheit in unserem Ort"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 4.2",
+       "title": "Dauer und Wandel",
+       "key": "part-hsu3-4-4-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spuren der Vergangenheit in unserem Ort"
+          },
+          {
+           "n": 4,
+           "title": "Erfindungen verändern den Alltag"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 4.3",
+       "title": "Fakten und Fiktion",
+       "key": "part-hsu3-4-4-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spuren der Vergangenheit in unserem Ort"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Raum und Mobilität",
+     "items": [
+      {
+       "code": "HSU3/4 5.1",
+       "title": "Räume wahrnehmen und sich orientieren",
+       "key": "part-hsu3-4-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelsrichtungen und Kompass"
+          },
+          {
+           "n": 2,
+           "title": "Vom Modell zur Karte: Legende und Maßstab"
+          },
+          {
+           "n": 3,
+           "title": "Unser Ort im Landkreis, Land und in Europa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "HSU3/4 5.3",
+       "title": "Mobilität im Raum",
+       "key": "part-hsu3-4-5-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 10,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Das verkehrssichere Fahrrad"
+          },
+          {
+           "n": 5,
+           "title": "Gefahren im Verkehr vorausdenken"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Erfindungen verändern den Alltag"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "openParts": [
+      {
+       "code": "HSU3/4 5.2",
+       "title": "Räume nutzen und schützen",
+       "key": "part-hsu3-4-5-2"
+      }
+     ]
+    },
+    {
+     "title": "Technik und Kultur",
+     "items": [
+      {
+       "code": "HSU3/4 6.1",
+       "title": "Arbeit, technische und kulturelle Entwicklung",
+       "key": "part-hsu3-4-6-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vom Korn zum Brot"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Erfindungen verändern den Alltag"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "openParts": [
+      {
+       "code": "HSU3/4 6.2",
+       "title": "Bauen und Konstruieren",
+       "key": "part-hsu3-4-6-2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nw-sach",
+   "slug": "lehrplan-sachunterricht-nrw-grundschule",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-nw",
+   "framework": "lp-nrw-sachunterricht",
+   "frameworkShort": "Lehrplan NRW",
+   "frameworkTitle": "Lehrplan Sachunterricht für die Primarstufe in Nordrhein-Westfalen",
+   "publisher": "Ministerium für Schule und Bildung des Landes Nordrhein-Westfalen",
+   "year": "2021",
+   "officialDocument": "https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_su_einzeldatei_2021_08_02.pdf",
+   "grade": "1-4,1-2,3-4",
+   "gradeLabel": "Klasse 1 bis 4",
+   "subject": "sachunterricht",
+   "title": "Lehrplan Sachunterricht NRW Grundschule: Bereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht NRW Grundschule: Bereiche & Material",
+   "metaDescription": "Die Bereiche und Schwerpunkte des Lehrplans Sachunterricht NRW für die Grundschule, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern.",
+   "counts": {
+    "objectives": 98,
+    "taught": 77,
+    "near": 0,
+    "open": 0,
+    "lessons": 84,
+    "parts": 17,
+    "partsTaught": 17
+   },
+   "groups": [
+    {
+     "title": "Demokratie und Gesellschaft",
+     "items": [
+      {
+       "code": "",
+       "title": "Zusammenleben in der Klasse, in der Schule und in der Gesellschaft",
+       "key": "part-su-1-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Gefühle erkennen und zeigen"
+          },
+          {
+           "n": 3,
+           "title": "Unsere Klassenregeln"
+          },
+          {
+           "n": 4,
+           "title": "Abstimmen und Streit fair lösen"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Kinder haben Rechte"
+          },
+          {
+           "n": 2,
+           "title": "Wählen und mitbestimmen: Klasse und Gemeinde"
+          },
+          {
+           "n": 4,
+           "title": "Medien klug nutzen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Leben in der Medien- und Konsumgesellschaft",
+       "key": "part-su-1-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Was wir brauchen und was wir uns wünschen"
+          },
+          {
+           "n": 3,
+           "title": "Einkaufen mit Taschengeld"
+          },
+          {
+           "n": 4,
+           "title": "Werbung und Medien in meinem Alltag"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Medien klug nutzen"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Woher unsere Lebensmittel kommen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Leben in Vielfalt",
+       "key": "part-su-1-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Familien sind verschieden"
+          }
+         ]
+        },
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Feste und Bräuche verschiedener Kulturen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Körper und Gesundheit",
+     "items": [
+      {
+       "code": "",
+       "title": "Körper und gesunde Lebensführung",
+       "key": "part-su-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+         "unitTitle": "Gesund essen, Zähne putzen, fit bleiben",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein gesundes Frühstück und Pausenbrot"
+          },
+          {
+           "n": 3,
+           "title": "Zähne putzen mit KAI"
+          },
+          {
+           "n": 4,
+           "title": "Bewegung, Schlaf und Freizeit"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Wasser ist kostbar: schützen und sparen"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Den Körper schützen: Lärm, Sonne, Drogen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Körper und Entwicklung",
+       "key": "part-su-2-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "mein-koerper-und-meine-sinne-klasse-1",
+         "unitTitle": "Mein Körper und meine Sinne",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Körper: Teile benennen"
+          },
+          {
+           "n": 2,
+           "title": "Unsere fünf Sinne"
+          },
+          {
+           "n": 3,
+           "title": "Sinne erforschen: tasten, riechen, hören, schmecken"
+          },
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Nein sagen"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Gefühle und Grenzen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Natur und Umwelt",
+     "items": [
+      {
+       "code": "",
+       "title": "Tiere, Pflanzen, Lebensräume",
+       "key": "part-su-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Tier-Steckbrief"
+          },
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
+          }
+         ]
+        },
+        {
+         "unit": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+         "unitTitle": "Herbst: Bäume, Blätter und Früchte",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Baum: Wurzel, Stamm und Krone"
+          },
+          {
+           "n": 4,
+           "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten"
+          }
+         ]
+        },
+        {
+         "unit": "fruehling-fruehblueher-und-samen-klasse-1",
+         "unitTitle": "Frühling: Frühblüher und Samen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Die Teile einer Pflanze"
+          },
+          {
+           "n": 4,
+           "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen"
+          }
+         ]
+        },
+        {
+         "unit": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+         "unitTitle": "Tiere um uns: Haustiere und Bauernhof",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Tiere auf dem Bauernhof und ihre Kinder"
+          }
+         ]
+        },
+        {
+         "unit": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+         "unitTitle": "Wiese und Hecke: Pflanzen und Tiere",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Pflanzen der Wiese bestimmen"
+          },
+          {
+           "n": 2,
+           "title": "Tiere in Wiese und Hecke"
+          },
+          {
+           "n": 3,
+           "title": "Wer frisst wen? Nahrungsketten"
+          }
+         ]
+        },
+        {
+         "unit": "der-wald-sachunterricht-klasse-3",
+         "unitTitle": "Der Wald",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Stockwerke des Waldes"
+          },
+          {
+           "n": 2,
+           "title": "Nahrungsnetz im Wald und der Mensch"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Die Kartoffel: Anbau und Verwendung"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Stoffe, ihre Umwandlung und Stoffkreisläufe",
+       "key": "part-su-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 8,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "luft-wind-und-wetter-klasse-2",
+         "unitTitle": "Luft, Wind und Wetter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luft ist nicht nichts"
+          }
+         ]
+        },
+        {
+         "unit": "licht-schatten-und-magnete-klasse-2",
+         "unitTitle": "Licht, Schatten und Magnete",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Sonne: Licht, Wärme, Tag und Nacht"
+          },
+          {
+           "n": 2,
+           "title": "Licht geht durch – oder nicht"
+          },
+          {
+           "n": 3,
+           "title": "Wie ein Schatten entsteht"
+          },
+          {
+           "n": 4,
+           "title": "Was zieht der Magnet an?"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+         "unitTitle": "Wasser und andere Stoffe untersuchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wasser ist flüssig"
+          },
+          {
+           "n": 2,
+           "title": "Was löst sich in Wasser?"
+          },
+          {
+           "n": 3,
+           "title": "Stoffe mit allen Sinnen untersuchen"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Eis, Wasser, Wasserdampf"
+          },
+          {
+           "n": 2,
+           "title": "Der Wasserkreislauf und das Wetter"
+          },
+          {
+           "n": 3,
+           "title": "Schwimmen und Sinken: einen Versuch planen"
+          }
+         ]
+        },
+        {
+         "unit": "magnete-und-elektrischer-strom-klasse-3",
+         "unitTitle": "Magnete und elektrischer Strom",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Magnete: Pole und Kraft"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Energie und Ressourcen",
+       "key": "part-su-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wasser und Strom sparen"
+          }
+         ]
+        },
+        {
+         "unit": "magnete-und-elektrischer-strom-klasse-3",
+         "unitTitle": "Magnete und elektrischer Strom",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Stromkreis: Leiter und Nichtleiter"
+          },
+          {
+           "n": 3,
+           "title": "Sicher mit Strom umgehen"
+          },
+          {
+           "n": 4,
+           "title": "Strom erzeugen und Energie sparen"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Raum und Mobilität",
+     "items": [
+      {
+       "code": "",
+       "title": "Orientierung in Räumen",
+       "key": "part-su-4-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Mein Schulweg: Zeichen und gefährliche Stellen"
+          }
+         ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Von oben gesehen: Pläne lesen und zeichnen"
+          },
+          {
+           "n": 2,
+           "title": "Unser Wohnort: Stadt oder Land?"
+          }
+         ]
+        },
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelsrichtungen und Kompass"
+          },
+          {
+           "n": 2,
+           "title": "Vom Modell zur Karte: Legende und Maßstab"
+          },
+          {
+           "n": 3,
+           "title": "Unser Ort im Landkreis, Land und in Europa"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Räume nutzen und schützen",
+       "key": "part-su-4-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Unser Wohnort: Stadt oder Land?"
+          }
+         ]
+        },
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Müll trennen: Welche Tonne?"
+          },
+          {
+           "n": 2,
+           "title": "Müll vermeiden und wiederverwenden"
+          },
+          {
+           "n": 4,
+           "title": "Unser Schulhof: nutzen und schützen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Mobilität im Raum",
+       "key": "part-su-4-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Fußgängerampel: Rot heißt stehen"
+          },
+          {
+           "n": 3,
+           "title": "Sehen und gesehen werden"
+          },
+          {
+           "n": 4,
+           "title": "Mein Schulweg: Zeichen und gefährliche Stellen"
+          }
+         ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Unterwegs zu Fuß, mit Bus und Bahn"
+          },
+          {
+           "n": 4,
+           "title": "Mit dem Roller durch den Parcours"
+          }
+         ]
+        },
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Das verkehrssichere Fahrrad"
+          },
+          {
+           "n": 5,
+           "title": "Gefahren im Verkehr vorausdenken"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Technik, digitale Technologie und Arbeit",
+     "items": [
+      {
+       "code": "",
+       "title": "Bauen und Konstruieren",
+       "key": "part-su-5-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+         "unitTitle": "Werkzeuge, Türme und Fahrzeuge",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ein Turm, der stehen bleibt"
+          },
+          {
+           "n": 3,
+           "title": "Fahrzeuge bauen, die rollen"
+          },
+          {
+           "n": 4,
+           "title": "Nach Plan bauen: Modellzeichnung und Bauwerke"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Technische und digitale Entwicklungen",
+       "key": "part-su-5-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "werkzeuge-tuerme-und-fahrzeuge-klasse-2",
+         "unitTitle": "Werkzeuge, Türme und Fahrzeuge",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Werkzeuge sicher benutzen"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Erfindungen verändern den Alltag"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Arbeit und Beruf",
+       "key": "part-su-5-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Berufe in unserem Ort"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Vom Korn zum Brot"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Zeit und Wandel",
+     "items": [
+      {
+       "code": "",
+       "title": "Orientierung in der Zeit",
+       "key": "part-su-6-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 5
+       },
+       "units": [
+        {
+         "unit": "uhr-kalender-und-geld-klasse-1",
+         "unitTitle": "Uhr, Kalender und Geld",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Uhr lesen: volle und halbe Stunden"
+          },
+          {
+           "n": 3,
+           "title": "Gestern, heute, morgen und die Monate"
+          },
+          {
+           "n": 4,
+           "title": "Monate und Jahreszeiten"
+          }
+         ]
+        },
+        {
+         "unit": "messen-uhrzeit-geld-und-diagramme-klasse-2",
+         "unitTitle": "Messen, Uhrzeit, Geld und Diagramme",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Den Kalender lesen"
+          }
+         ]
+        },
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Woche, Monat, Jahr: der Jahreskreis"
+          },
+          {
+           "n": 4,
+           "title": "Meine Zeitleiste: von der Geburt bis heute"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Zeitleiste: Jahr, Jahrzehnt, Jahrhundert"
+          },
+          {
+           "n": 2,
+           "title": "Leben in der Steinzeit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Früher, heute und morgen",
+       "key": "part-su-6-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Spielzeug früher und heute"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Leben in der Steinzeit"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Fakten und Fiktion",
+       "key": "part-su-6-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Wahr oder erfunden? Sachbuch und Märchen"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spuren der Vergangenheit in unserem Ort"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn-sach-12",
+   "slug": "lehrplan-sachunterricht-sachsen-klasse-1-2",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-sn",
+   "framework": "lp-sn-sachunterricht",
+   "frameworkShort": "Lehrplan Sachsen",
+   "frameworkTitle": "Lehrplan Grundschule Sachunterricht",
+   "publisher": "Sächsisches Staatsministerium für Kultus",
+   "year": "2019",
+   "officialDocument": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/80/2DYw4je6s74vCaxRHqx6",
+   "grade": "1-2",
+   "gradeLabel": "Klassenstufen 1 und 2",
+   "subject": "sachunterricht",
+   "title": "Lehrplan Sachunterricht Sachsen, Klasse 1 und 2: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht Sachsen 1/2: Lernbereiche & Material",
+   "metaDescription": "Die Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 1 und 2, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern zum Ausdrucken.",
+   "counts": {
+    "objectives": 58,
+    "taught": 58,
+    "near": 0,
+    "open": 0,
+    "lessons": 48,
+    "parts": 6,
+    "partsTaught": 6
+   },
+   "groups": [
+    {
+     "title": "Lernbereiche",
+     "items": [
+      {
+       "code": "Kl. 1/2, LB 1",
+       "title": "Zusammen leben und lernen",
+       "key": "part-su-1-2-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "wir-sind-eine-klasse-sachunterricht-klasse-1",
+         "unitTitle": "Wir sind eine Klasse",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ich bin ich: Das macht mich besonders"
+          },
+          {
+           "n": 3,
+           "title": "Unsere Klassenregeln"
+          }
+         ]
+        },
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Tag: morgens, mittags, abends"
+          }
+         ]
+        },
+        {
+         "unit": "familie-wuensche-und-werbung-klasse-2",
+         "unitTitle": "Familie, Wünsche und Werbung",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Werbung und Medien in meinem Alltag"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 1/2, LB 2",
+       "title": "Mein Körper und meine Gesundheit",
+       "key": "part-su-1-2-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Sehen und gesehen werden"
+          }
+         ]
+        },
+        {
+         "unit": "mein-koerper-und-meine-sinne-klasse-1",
+         "unitTitle": "Mein Körper und meine Sinne",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mein Körper: Teile benennen"
+          },
+          {
+           "n": 4,
+           "title": "Mein Körper gehört mir: Nein sagen"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-essen-zaehne-putzen-fit-bleiben-klasse-1",
+         "unitTitle": "Gesund essen, Zähne putzen, fit bleiben",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ein gesundes Frühstück und Pausenbrot"
+          },
+          {
+           "n": 2,
+           "title": "Der Ernährungskreis"
+          },
+          {
+           "n": 3,
+           "title": "Zähne putzen mit KAI"
+          }
+         ]
+        },
+        {
+         "unit": "feuer-notruf-112-und-berufe-klasse-2",
+         "unitTitle": "Feuer, Notruf 112 und Berufe",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Feuer: nützlich und gefährlich"
+          },
+          {
+           "n": 3,
+           "title": "Notruf 112 und erste Hilfe"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+         "unitTitle": "Wasser und andere Stoffe untersuchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Vorsicht: gefährliche Flüssigkeiten"
+          }
+         ]
+        },
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Den Körper schützen: Lärm, Sonne, Drogen"
+          },
+          {
+           "n": 3,
+           "title": "Erste Hilfe bei kleinen Verletzungen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 1/2, LB 3",
+       "title": "Begegnungen mit Pflanzen und Tieren",
+       "key": "part-su-1-2-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 18,
+        "taught": 18
+       },
+       "units": [
+        {
+         "unit": "geschichten-steckbriefe-und-schreibschrift-klasse-2",
+         "unitTitle": "Geschichten, Steckbriefe und Schreibschrift",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Ein Tier-Steckbrief"
+          },
+          {
+           "n": 8,
+           "title": "Zwei Tiere vergleichen"
+          }
+         ]
+        },
+        {
+         "unit": "herbst-baeume-blaetter-und-fruechte-klasse-1",
+         "unitTitle": "Herbst: Bäume, Blätter und Früchte",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Der Baum: Wurzel, Stamm und Krone"
+          },
+          {
+           "n": 2,
+           "title": "Laubbäume an ihren Blättern erkennen"
+          },
+          {
+           "n": 4,
+           "title": "Wie Bäume und Tiere sich auf den Winter vorbereiten"
+          }
+         ]
+        },
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Woche, Monat, Jahr: der Jahreskreis"
+          }
+         ]
+        },
+        {
+         "unit": "fruehling-fruehblueher-und-samen-klasse-1",
+         "unitTitle": "Frühling: Frühblüher und Samen",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Frühblüher erkennen"
+          },
+          {
+           "n": 2,
+           "title": "Die Teile einer Pflanze"
+          },
+          {
+           "n": 3,
+           "title": "Bohnen keimen lassen und beobachten"
+          },
+          {
+           "n": 4,
+           "title": "Säen und pflegen: Was Pflanzen zum Wachsen brauchen"
+          }
+         ]
+        },
+        {
+         "unit": "tiere-um-uns-haustiere-und-bauernhof-klasse-1",
+         "unitTitle": "Tiere um uns: Haustiere und Bauernhof",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Haustiere richtig pflegen"
+          },
+          {
+           "n": 2,
+           "title": "Hund und Katze verstehen"
+          },
+          {
+           "n": 4,
+           "title": "Was uns die Tiere geben"
+          }
+         ]
+        },
+        {
+         "unit": "wiese-und-hecke-pflanzen-und-tiere-klasse-2",
+         "unitTitle": "Wiese und Hecke: Pflanzen und Tiere",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Tiere in Wiese und Hecke"
+          },
+          {
+           "n": 4,
+           "title": "Wie Pflanzen sich ausbreiten"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Die Kartoffel: Anbau und Verwendung"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 1/2, LB 4",
+       "title": "Begegnung mit Phänomenen der unbelebten Natur",
+       "key": "part-su-1-2-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 15,
+        "taught": 15
+       },
+       "units": [
+        {
+         "unit": "luft-wind-und-wetter-klasse-2",
+         "unitTitle": "Luft, Wind und Wetter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Luft ist nicht nichts"
+          },
+          {
+           "n": 2,
+           "title": "Wind ist bewegte Luft"
+          },
+          {
+           "n": 3,
+           "title": "Das Thermometer: Temperatur messen"
+          },
+          {
+           "n": 4,
+           "title": "Bei Gewitter, Hitze und Glätte richtig handeln"
+          }
+         ]
+        },
+        {
+         "unit": "licht-schatten-und-magnete-klasse-2",
+         "unitTitle": "Licht, Schatten und Magnete",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Sonne: Licht, Wärme, Tag und Nacht"
+          },
+          {
+           "n": 2,
+           "title": "Licht geht durch – oder nicht"
+          },
+          {
+           "n": 3,
+           "title": "Wie ein Schatten entsteht"
+          }
+         ]
+        },
+        {
+         "unit": "wasser-und-andere-stoffe-untersuchen-klasse-2",
+         "unitTitle": "Wasser und andere Stoffe untersuchen",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Wasser ist flüssig"
+          },
+          {
+           "n": 2,
+           "title": "Was löst sich in Wasser?"
+          },
+          {
+           "n": 4,
+           "title": "Vorsicht: gefährliche Flüssigkeiten"
+          }
+         ]
+        },
+        {
+         "unit": "achtsam-mit-der-umwelt-muell-wasser-energie-klasse-2",
+         "unitTitle": "Achtsam mit der Umwelt: Müll, Wasser, Energie",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Wasser und Strom sparen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 1/2, LB 5",
+       "title": "Begegnung mit Raum und Zeit",
+       "key": "part-su-1-2-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 9,
+        "taught": 9
+       },
+       "units": [
+        {
+         "unit": "sicher-auf-dem-schulweg-sachunterricht-klasse-1",
+         "unitTitle": "Sicher auf dem Schulweg",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Die Fußgängerampel: Rot heißt stehen"
+          },
+          {
+           "n": 2,
+           "title": "Sicher über die Straße: Zebrastreifen und Lücken"
+          },
+          {
+           "n": 4,
+           "title": "Mein Schulweg: Zeichen und gefährliche Stellen"
+          }
+         ]
+        },
+        {
+         "unit": "unser-ort-plaene-und-wege-klasse-2",
+         "unitTitle": "Unser Ort: Pläne und Wege",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Von oben gesehen: Pläne lesen und zeichnen"
+          },
+          {
+           "n": 2,
+           "title": "Unser Wohnort: Stadt oder Land?"
+          },
+          {
+           "n": 3,
+           "title": "Unterwegs zu Fuß, mit Bus und Bahn"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 1/2, LB 6",
+       "title": "Durch unsere ersten Schuljahre",
+       "key": "part-su-1-2-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "zeit-tag-jahr-frueher-und-heute-klasse-1",
+         "unitTitle": "Zeit: Tag, Jahr, früher und heute",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Meine Zeitleiste: von der Geburt bis heute"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn-sach-3",
+   "slug": "lehrplan-sachunterricht-sachsen-klasse-3",
+   "status": "live",
+   "mode": "parts",
+   "registry": "de-sn",
+   "framework": "lp-sn-sachunterricht",
+   "frameworkShort": "Lehrplan Sachsen",
+   "frameworkTitle": "Lehrplan Grundschule Sachunterricht",
+   "publisher": "Sächsisches Staatsministerium für Kultus",
+   "year": "2019",
+   "officialDocument": "https://www.schulportal.sachsen.de/lplandb/lehrplan/file/80/2DYw4je6s74vCaxRHqx6",
+   "grade": "3",
+   "gradeLabel": "Klassenstufe 3",
+   "subject": "sachunterricht",
+   "title": "Lehrplan Sachunterricht Sachsen, Klasse 3: Lernbereiche mit Unterrichtsstunden",
+   "metaTitle": "Lehrplan Sachunterricht Sachsen Klasse 3: Lernbereiche",
+   "metaDescription": "Lernbereiche des sächsischen Lehrplans Sachunterricht für Klasse 3, jeweils mit unseren Unterrichtsstunden und Arbeitsblättern: Körper, Pflanzen, Wasser.",
+   "counts": {
+    "objectives": 34,
+    "taught": 34,
+    "near": 0,
+    "open": 0,
+    "lessons": 17,
+    "parts": 6,
+    "partsTaught": 6
+   },
+   "groups": [
+    {
+     "title": "Lernbereiche",
+     "items": [
+      {
+       "code": "Kl. 3, LB 1",
+       "title": "Zusammen leben und lernen",
+       "key": "part-su-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "kinderrechte-mitbestimmung-und-medien-klasse-3",
+         "unitTitle": "Kinderrechte, Mitbestimmung und Medien",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Feste und Bräuche verschiedener Kulturen"
+          },
+          {
+           "n": 4,
+           "title": "Medien klug nutzen"
+          }
+         ]
+        },
+        {
+         "unit": "frueher-und-heute-zeit-und-geschichte-klasse-3",
+         "unitTitle": "Früher und heute: Zeit und Geschichte",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Spuren der Vergangenheit in unserem Ort"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3, LB 2",
+       "title": "Mein Körper und meine Gesundheit",
+       "key": "part-su-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "gesund-bleiben-sinne-erste-hilfe-grenzen-klasse-3",
+         "unitTitle": "Gesund bleiben: Sinne, Erste Hilfe, Grenzen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Das Auge"
+          },
+          {
+           "n": 2,
+           "title": "Den Körper schützen: Lärm, Sonne, Drogen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3, LB 3",
+       "title": "Begegnungen mit Pflanzen und Tieren",
+       "key": "part-su-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 6,
+        "taught": 6
+       },
+       "units": [
+        {
+         "unit": "der-wald-sachunterricht-klasse-3",
+         "unitTitle": "Der Wald",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Lebensräume vergleichen: Wald, Wiese und Teich"
+          }
+         ]
+        },
+        {
+         "unit": "vom-korn-zum-brot-getreide-und-kartoffel-klasse-3",
+         "unitTitle": "Vom Korn zum Brot: Getreide und Kartoffel",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Getreidearten erkennen"
+          },
+          {
+           "n": 2,
+           "title": "Vom Korn zum Brot"
+          },
+          {
+           "n": 3,
+           "title": "Die Kartoffel: Anbau und Verwendung"
+          },
+          {
+           "n": 4,
+           "title": "Woher unsere Lebensmittel kommen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3, LB 4",
+       "title": "Begegnung mit Phänomenen der unbelebten Natur",
+       "key": "part-su-3-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Eis, Wasser, Wasserdampf"
+          },
+          {
+           "n": 2,
+           "title": "Der Wasserkreislauf und das Wetter"
+          },
+          {
+           "n": 3,
+           "title": "Schwimmen und Sinken: einen Versuch planen"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3, LB 5",
+       "title": "Begegnung mit Raum und Zeit",
+       "key": "part-su-3-5",
+       "state": "taught",
+       "counts": {
+        "objectives": 11,
+        "taught": 11
+       },
+       "units": [
+        {
+         "unit": "orientierung-himmelsrichtungen-karten-verkehr-klasse-3",
+         "unitTitle": "Orientierung: Himmelsrichtungen, Karten und Verkehr",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Himmelsrichtungen und Kompass"
+          },
+          {
+           "n": 2,
+           "title": "Vom Modell zur Karte: Legende und Maßstab"
+          },
+          {
+           "n": 3,
+           "title": "Unser Ort im Landkreis, Land und in Europa"
+          },
+          {
+           "n": 4,
+           "title": "Das verkehrssichere Fahrrad"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "Kl. 3, LB 6",
+       "title": "Durch Experimentieren gezielt untersuchen",
+       "key": "part-su-3-6",
+       "state": "taught",
+       "counts": {
+        "objectives": 3,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "wasser-fest-fluessig-gasfoermig-klasse-3",
+         "unitTitle": "Wasser: fest, flüssig, gasförmig",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Schwimmen und Sinken: einen Versuch planen"
           }
          ]
         }

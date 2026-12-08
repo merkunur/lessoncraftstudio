@@ -2695,15 +2695,27 @@
    "rows": [
     {
      "id": "D3/4.4.3.6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "D1/2.4.3.5",
      "rel": "prepares"
     }
    ],
-   "why": "Bavaria names 'Pronomen' only in 3/4 ('bestimmen die Merkmale von Nomen, Adjektiven, Artikeln, Pronomen …'). In 1/2 er / sie / es appear only as the frame for 'Verben in der passenden Personalform', so a Jahrgangsstufe 1 sheet prepares both.",
-   "review": "author-rest"
+   "why": "Bavaria names 'Pronomen' only in 3/4 ('bestimmen die Merkmale von Nomen, Adjektiven, Artikeln, Pronomen …'). In 1/2 er / sie / es appear only as the frame for 'Verben in der passenden Personalform', so a Jahrgangsstufe 1 sheet prepares both. [pages-review de.review-new-2026-12-09.json, D3/4.4.3.6 teaches] Add: L290 „Er, sie oder es?“ — children choose the pronoun by the noun's gender, which is exactly „Merkmale von … Pronomen (z. B. Geschlecht)“. The lesson is currently not linked here.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.4.3.6",
+      "rel": "prepares"
+     },
+     {
+      "id": "D1/2.4.3.5",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "1:shades-of-meaning": {
    "rows": [
@@ -3131,15 +3143,31 @@
     },
     {
      "id": "D3/4.4.4.5",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "D3/4.3.1.1",
      "rel": "prepares"
     }
    ],
-   "why": "Bavaria places learning the joined script in 1/2 ('verbundene Schrift …'), so a Jahrgangsstufe 3 tracing sheet still serves that line. Copying a sentence meets the 3/4 'schreiben … fehlerlos von einer Vorlage ab'. The 3/4 goal is a 'persönliche Handschrift', which a traced model only prepares.",
-   "review": "author-rest"
+   "why": "Bavaria places learning the joined script in 1/2 ('verbundene Schrift …'), so a Jahrgangsstufe 3 tracing sheet still serves that line. Copying a sentence meets the 3/4 'schreiben … fehlerlos von einer Vorlage ab'. The 3/4 goal is a 'persönliche Handschrift', which a traced model only prepares. [pages-review de.review-new-2026-12-09.json, D3/4.4.4.5 prepares] L244 „Sätze in Schreibschrift abschreiben“ is a grade-2 lesson (tracing, then copying word by word); objective 5 asks for 3/4 „routiniert, zügig und fehlerlos von einer Vorlage ab“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "D1/2.3.1.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.4.5",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.3.1.1",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "3:word-fields": {
    "rows": [
@@ -3181,11 +3209,27 @@
     },
     {
      "id": "D3/4.4.4.b.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Choosing the right family member for a sentence joins the stem with the word class the sentence needs: 'kombinieren Erkenntnisse zu Wortstämmen mit grammatischen Überlegungen zur Wortart', inside a 'Wortfamilie', carrying the stem spelling over to related words.",
-   "review": "author-rest"
+   "why": "Choosing the right family member for a sentence joins the stem with the word class the sentence needs: 'kombinieren Erkenntnisse zu Wortstämmen mit grammatischen Überlegungen zur Wortart', inside a 'Wortfamilie', carrying the stem spelling over to related words. [pages-review de.review-new-2026-12-09.json, D3/4.4.4.b.1 prepares] L289 „Wortfamilien im Satz“: children pick the family word that fits the sentence; objective 1 is spelling transfer „übertragen die Schreibweise von Wortstämmen auf verwandte Wörter (schieben – Schubkarre)“, which the lesson does not ask.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.4.3.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.4.d.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.4.b.1",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "K:human-body": {
    "rows": [
@@ -3195,11 +3239,23 @@
     },
     {
      "id": "HSU1/2.2.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "The content line is 'mein Körper und meine Gefühle'. Naming body parts in the Vorschuljahr is the step before it and before describing 'eine positive Beziehung zum eigenen Körper'.",
-   "review": "author-rest"
+   "why": "The content line is 'mein Körper und meine Gefühle'. Naming body parts in the Vorschuljahr is the step before it and before describing 'eine positive Beziehung zum eigenen Körper'. [pages-review de.review-new-2026-12-09.json, HSU1/2.2.1.1 teaches] „Ich bin ich: Das macht mich besonders“ is the objective's own wording: „was sie selbst als Person einzigartig macht“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.2.1.i1",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.2.1.1",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:living-nonliving": {
    "rows": [
@@ -3215,7 +3271,7 @@
    "rows": [
     {
      "id": "HSU1/2.3.1.6",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.3.1.7",
@@ -3226,8 +3282,24 @@
      "rel": "prepares"
     }
    ],
-   "why": "Knowing fruit and vegetables comes before 'ordnen heimische Obst- und Gemüsesorten den typischen Zeiträumen ihrer Reife zu' and before describing 'die Bedeutung von … Nutzpflanzen für den Menschen'. The plan asks for ripening times, which these sheets do not cover.",
-   "review": "author-rest"
+   "why": "Knowing fruit and vegetables comes before 'ordnen heimische Obst- und Gemüsesorten den typischen Zeiträumen ihrer Reife zu' and before describing 'die Bedeutung von … Nutzpflanzen für den Menschen'. The plan asks for ripening times, which these sheets do not cover. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.6 teaches] „ordnen heimische Obst- und Gemüsesorten den typischen Zeiträumen ihrer Reife zu“ is what L351 does (Erdbeere im Sommer, Kürbis im Herbst, Spargel im Frühling).",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.1.6",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.3.1.7",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.3.1.i4",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:animal-groups-homes": {
    "rows": [
@@ -3269,15 +3341,35 @@
     },
     {
      "id": "HSU1/2.4.1.i2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.3.1.5",
      "rel": "prepares"
     }
    ],
-   "why": "The seasons belong to 'Jahresablauf' and to 'Veränderungen im Tages- und Jahresablauf'; the cycle picture is the 'Jahreskreis'; a tree through the year leads to 'jahreszeitliche Veränderungen typischer Tier- und Pflanzenarten'.",
-   "review": "author-rest"
+   "why": "The seasons belong to 'Jahresablauf' and to 'Veränderungen im Tages- und Jahresablauf'; the cycle picture is the 'Jahreskreis'; a tree through the year leads to 'jahreszeitliche Veränderungen typischer Tier- und Pflanzenarten'. [pages-review de.review-new-2026-12-09.json, HSU1/2.4.1.i2 teaches] Children lay the seasons „im Kreis“ — objective 5 „Darstellung für zeitliche Ereignisse (z. B. in einem Jahreskreis …)“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.4.1.2",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.4.1.i1",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.4.1.i2",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.3.1.5",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:day-night": {
    "rows": [
@@ -3297,15 +3389,27 @@
    "rows": [
     {
      "id": "HSU1/2.3.3.i3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.3.3.3",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Weather symbols, a week of weather and reading cold / warm / hot on a thermometer lead to 'Wettererscheinungen und ihre Messung' and to 'untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese'.",
-   "review": "author-rest"
+   "why": "Weather symbols, a week of weather and reading cold / warm / hot on a thermometer lead to 'Wettererscheinungen und ihre Messung' and to 'untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese'. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.3.3 teaches] L385 reads the thermometer and „zeichnen eine Woche lang das Wetter mit Wettersymbolen auf“ = „untersuchen mit einfachen Messgeräten Wettererscheinungen, dokumentieren diese“. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.3.i3 teaches] „Das Thermometer: Temperatur messen“ is the content „Wettererscheinungen und ihre Messung“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.3.i3",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.3.3.3",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:natural-made": {
    "rows": [
@@ -3542,16 +3646,24 @@
   "2:plant-parts": {
    "rows": [
     {
-     "id": "HSU1/2.3.1.i2",
-     "rel": "teaches"
-    },
-    {
      "id": "HSU1/2.3.1.7",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "'Bau und Aufgaben der Pflanzenorgane' again; which part we eat leads to 'die Bedeutung von … Nutzpflanzen für den Menschen', which the plan wants shown 'anhand konkreter Beispiele aus ihrer Umgebung'.",
-   "review": "author-rest"
+   "why": "'Bau und Aufgaben der Pflanzenorgane' again; which part we eat leads to 'die Bedeutung von … Nutzpflanzen für den Menschen', which the plan wants shown 'anhand konkreter Beispiele aus ihrer Umgebung'. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.i2 removed] Objective 11 is „Pflanzenarten aus den Lebensräumen Wiese oder Hecke“; „Die Kartoffel: Anbau und Verwendung“ is a field crop, not a Wiese/Hecke plant. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.7 teaches] „Die Kartoffel: Anbau und Verwendung“ (Anbau, essbare Knolle, Verwendung) is exactly „Bedeutung von … Nutzpflanzen für den Menschen“; more than a preparation.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.1.i2",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU1/2.3.1.7",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "2:life-cycles": {
    "rows": [
@@ -3591,19 +3703,31 @@
    "rows": [
     {
      "id": "HSU1/2.3.1.3",
-     "rel": "teaches"
-    },
-    {
-     "id": "HSU1/2.3.1.i1",
-     "rel": "teaches"
+     "rel": "extends"
     },
     {
      "id": "HSU3/4.3.1.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "'beschreiben, wie heimische Tier- und Pflanzenarten an ihren Lebensraum angepasst sind' is the skill. Bavaria means native species of meadow or hedge; sheets on desert or polar animals teach the idea but not the named species. The general 'Prinzip der Angepasstheit' is 3/4.",
-   "review": "author-rest"
+   "why": "'beschreiben, wie heimische Tier- und Pflanzenarten an ihren Lebensraum angepasst sind' is the skill. Bavaria means native species of meadow or hedge; sheets on desert or polar animals teach the idea but not the named species. The general 'Prinzip der Angepasstheit' is 3/4. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.i1 removed] Objective 10 is limited to „Tierarten aus den Lebensräumen Wiese oder Hecke“; L415 „Die Stockwerke des Waldes“ is the Wald, which LehrplanPLUS puts in 3/4 („Lebensräume Wald und Gewässer“). [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.3 extends] A grade-3 Wald lesson on the 1/2 page: „wie Tiere an ihren Lebensraum angepasst sind (der Specht …, das Eichhörnchen …)“ does meet objective 3, but at 3/4 level. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.1.2 teaches] „Die Stockwerke des Waldes“ explains „wie Tiere an ihren Lebensraum angepasst sind (der Specht …)“ = „beschreiben das Prinzip der Angepasstheit … anhand ausgewählter heimischer“ species.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.1.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU1/2.3.1.i1",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.3.1.2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "2:sink-float": {
    "rows": [
@@ -3692,11 +3816,23 @@
     },
     {
      "id": "HSU1/2.5.1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Seeing a thing from above is the idea behind 'Pläne als Abbildung von Realität (z. B. bei Grundrissen)' and the step before 'lesen einfache Pläne (z. B. Skizzen und Grundrisse)'.",
-   "review": "author-rest"
+   "why": "Seeing a thing from above is the idea behind 'Pläne als Abbildung von Realität (z. B. bei Grundrissen)' and the step before 'lesen einfache Pläne (z. B. Skizzen und Grundrisse)'. [pages-review de.review-new-2026-12-09.json, HSU1/2.5.1.4 teaches] „Von oben gesehen: Pläne lesen und zeichnen“: reading a classroom plan with Legende and finding things on it = „lesen einfache Pläne … von vertrauten Räumen sinnerfassend“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.5.1.i3",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.5.1.4",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:family": {
    "rows": [
@@ -3730,33 +3866,61 @@
    "rows": [
     {
      "id": "HSU1/2.1.2.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.1.2.i2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Word for word: 'unterscheiden zwischen Bedürfnissen und Wünschen', content 'Grundbedürfnisse … und Wünsche'. Only the year (Vorschule) makes it 'prepares'.",
-   "review": "author-rest"
+   "why": "Word for word: 'unterscheiden zwischen Bedürfnissen und Wünschen', content 'Grundbedürfnisse … und Wünsche'. Only the year (Vorschule) makes it 'prepares'. [pages-review de.review-new-2026-12-09.json, HSU1/2.1.2.2 teaches] „Was wir brauchen und was wir uns wünschen“ distinguishes Bedürfnisse from Wünsche — the whole of „unterscheiden zwischen Bedürfnissen und Wünschen“. [pages-review de.review-new-2026-12-09.json, HSU1/2.1.2.i2 teaches] Same lesson, same content as „Grundbedürfnisse (z. B. Nahrung …, Kleidung) und Wünsche (z. B. … Spielwaren)“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.1.2.2",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.1.2.i2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:community-helpers": {
    "rows": [
     {
      "id": "HSU1/2.6.1.3",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.6.1.i2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.6.1.2",
      "rel": "prepares"
     }
    ],
-   "why": "'beschreiben aus dem Alltag bekannte Berufe' with the content 'Berufe in … Handwerk … und Dienstleistung'; matching helpers to their tools leads to 'erklären die jeweilige Funktion ausgewählter Werkzeuge und Geräte'.",
-   "review": "author-rest"
+   "why": "'beschreiben aus dem Alltag bekannte Berufe' with the content 'Berufe in … Handwerk … und Dienstleistung'; matching helpers to their tools leads to 'erklären die jeweilige Funktion ausgewählter Werkzeuge und Geräte'. [pages-review de.review-new-2026-12-09.json, HSU1/2.6.1.3 teaches] „Berufe in unserem Ort“ — children „ordnen Berufe den Bereichen Handwerk, Landwirtschaft, Dienstleistung und Industrie zu“ = „ordnen sie unterschiedlichen Arbeitsfeldern zu“. [pages-review de.review-new-2026-12-09.json, HSU1/2.6.1.i2 teaches] Same lesson covers the content line „Berufe in Landwirtschaft, Handwerk, Industrie und Dienstleistung“ word for word.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.6.1.3",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.6.1.i2",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.6.1.2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "1:map-key": {
    "rows": [
@@ -3790,19 +3954,35 @@
    "rows": [
     {
      "id": "HSU3/4.5.1.i1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU3/4.5.1.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU3/4.5.1.2",
      "rel": "prepares"
     }
    ],
-   "why": "Bavaria places 'Himmelsrichtungen' in 3/4, with compass and sun ('Sonnenstand … Kompass') and the 'Nordung' of maps. A Jahrgangsstufe 2 sheet prepares all three.",
-   "review": "author-rest"
+   "why": "Bavaria places 'Himmelsrichtungen' in 3/4, with compass and sun ('Sonnenstand … Kompass') and the 'Nordung' of maps. A Jahrgangsstufe 2 sheet prepares all three. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.i1 teaches] „Himmelsrichtungen und Kompass“ (Windrose N/O/S/W) is the content line „Himmelsrichtungen“ itself, not a preparation. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.1 teaches] Children „bestimmen mit einem Kompass die Himmelsrichtungen auf dem Schulhof“ = „technische Hilfsmittel (z. B. Kompass …) zur Orientierung“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.5.1.i1",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU3/4.5.1.1",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU3/4.5.1.2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "2:continents": {
    "rows": [
@@ -3840,25 +4020,49 @@
     },
     {
      "id": "HSU3/4.5.1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Continents and oceans are the 'Kontinente' and 'Gewässer' of the content line on geographic units. The expectation asks to relate the home town to the larger units, which locating on a world map prepares.",
-   "review": "author-rest"
+   "why": "Continents and oceans are the 'Kontinente' and 'Gewässer' of the content line on geographic units. The expectation asks to relate the home town to the larger units, which locating on a world map prepares. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.4 teaches] „Unser Ort im Landkreis, Land und in Europa“ (Ort, Landkreis, Bundesland, Deutschland, Europa) is exactly „setzen den Heimatort in Beziehung zu größeren räumlichen Einheiten“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.5.1.i3",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.5.1.4",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:healthy-food": {
    "rows": [
     {
      "id": "HSU1/2.2.1.4",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.2.1.i3",
      "rel": "prepares"
     }
    ],
-   "why": "Everyday foods and sometimes foods is a first step toward 'bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung'.",
-   "review": "author-rest"
+   "why": "Everyday foods and sometimes foods is a first step toward 'bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung'. [pages-review de.review-new-2026-12-09.json, HSU1/2.2.1.4 teaches] Objective 4 ends „stellen ihr Pausenbrot oder Frühstück … zusammen“; L357 „Ein gesundes Frühstück und Pausenbrot“ has children put together „ein gesundes Frühstück und eine Brotdose“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.2.1.4",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.2.1.i3",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:hygiene-habits": {
    "rows": [
@@ -3882,15 +4086,31 @@
     },
     {
      "id": "HSU1/2.5.3.2",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.5.3.i2",
      "rel": "prepares"
     }
    ],
-   "why": "The traffic light and crossing steps prepare 'berücksichtigen wichtige Verkehrsregeln und Verkehrszeichen' and using ways 'als Fußgänger … sicherheitsbewusst'. Both are behaviour on the real way to school; paper can only prepare them.",
-   "review": "author-rest"
+   "why": "The traffic light and crossing steps prepare 'berücksichtigen wichtige Verkehrsregeln und Verkehrszeichen' and using ways 'als Fußgänger … sicherheitsbewusst'. Both are behaviour on the real way to school; paper can only prepare them. [pages-review de.review-new-2026-12-09.json, HSU1/2.5.3.2 teaches] „Sicher über die Straße: Zebrastreifen und Lücken“ (Bordstein, links, rechts, links) is „nutzen Wege … als Fußgänger … sicherheitsbewusst“, not just a preparation.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.5.3.3",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.5.3.2",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.5.3.i2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "1:food-groups": {
    "rows": [
@@ -4137,15 +4357,27 @@
    "rows": [
     {
      "id": "HSU1/2.2.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     },
     {
      "id": "HSU1/2.2.2.i1",
      "rel": "prepares"
     }
    ],
-   "why": "'drücken eigene Gefühle … aus und gestehen solche auch anderen zu', content 'meine Gefühle und mein Körper'. Recognising and naming feelings in the Vorschuljahr is the step before.",
-   "review": "author-rest"
+   "why": "'drücken eigene Gefühle … aus und gestehen solche auch anderen zu', content 'meine Gefühle und mein Körper'. Recognising and naming feelings in the Vorschuljahr is the step before. [pages-review de.review-new-2026-12-09.json, HSU1/2.2.2.1 teaches] „Gefühle erkennen und zeigen“: children name feelings and show „am Gefühlswetter, wie es ihnen heute geht“ — „drücken eigene Gefühle … aus“.",
+   "review": "author-rest",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.2.2.1",
+      "rel": "prepares"
+     },
+     {
+      "id": "HSU1/2.2.2.i1",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:measurable-attributes": {
    "none": "not yet read against this curriculum",
@@ -4277,9 +4509,22 @@
    "review": "year-design 2026-11-15"
   },
   "2:text-features": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-15 for the English informational texts of Grade 2 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-15"
+   "rows": [
+    {
+     "id": "D1/2.4.3.10",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Overview of a Sachtext on the fox via heading, subheadings and pictures, then answering questions from it: orientation with 'Überschrift ... Absatz', using heading and pictures, and showing understanding of a Sachtext by answering questions.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:diagram-and-text": {
    "none": "not yet read against this curriculum",
@@ -4302,9 +4547,18 @@
    "review": "year-design 2026-11-16"
   },
   "3:main-idea-key-details": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English informational texts of Grade 3 (Part 12.3); a language gets its own texts, and no unit of this language teaches the point yet. Read it against the wording when the first informational texts of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D3/4.2.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Subheadings to paragraphs, key words underlined, five keywords on a note and retelling to a partner: showing understanding of a Sachtext 'indem sie Informationen in eigenen Worten geordnet wiedergeben' and 'geben das Gelesene in eigenen Worten wieder'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-features-search-tools": {
    "none": "not yet read against this curriculum",
@@ -4327,14 +4581,28 @@
    "review": "year-design 2026-11-16"
   },
   "3:characters-actions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D3/4.2.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children put themselves in Lotta's place, name her feelings and thoughts with text evidence and (harder sheet) write her a letter: 'beschreiben eine Figur ... nach ... ihrem Handeln ... und nehmen ihre Sichtweise ein'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:story-discussion": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-16 for the English stories of Grade 3 (Part 12.3); a language gets its own stories, and no unit of this language teaches the point yet. Read it against the wording when the first stories of this language are written.",
-   "review": "year-design 2026-11-16"
+   "rows": [
+    {
+     "id": "D3/4.2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A literary conversation on an open-ended story with talk cards (what surprised you, which character would you be, how might it go on), noting one's own and another child's thought: a Lesekonferenz-type way of describing reading experience (D3/4.2.1.4) and relating characters and plot to one's own experience (D3/4.2.3.7).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:character-challenge": {
    "none": "not yet read against this curriculum",
@@ -4523,9 +4791,18 @@
    "review": "year-design 2026-11-18"
   },
   "2:tricky-words-could-would-should": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 2 (Part 12.3: long and short vowels, vowel teams, bossy r, two-syllable words, heart words); they are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D1/2.4.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "German lesson: Merkwörter with Dehnungs-h (Möhre, Zahn, Uhr) on cards, practised and kept in a Wörterkiste: 'schreiben Wörter ... mit Rechtschreibbesonderheiten richtig' and practising with a 'Lernwörterkartei'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "K:short-a-i": {
    "none": "not yet read against this curriculum",
@@ -4603,9 +4880,14 @@
    "review": "year-design 2026-11-18"
   },
   "3:tricky-words-enough-though-ocean": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English phonics of Grade 3 (Part 12.3: syllable types, the suffixes -able, -ment, -ness, -ful and -less, irregular words such as enough and though); these are spellings of English, and another language teaches its own. Read it against the wording when the phonics units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D3/4.4.4.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "German lesson: Fremdwörter (Orange, Computer, Pizza, Klavier), marking the spot not written as heard and practising: 'schreiben häufig gebrauchte Wörter mit nicht-regelhaften Rechtschreibbesonderheiten ... richtig'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:joining-words": {
    "none": "not yet read against this curriculum",
@@ -4618,9 +4900,18 @@
    "review": "year-design 2026-11-18"
   },
   "3:comparing-adjectives-adverbs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-18 for the English grammar of Grade 3 (Part 12.3: joining words, kinds of sentences, comparing forms, possessives with an apostrophe, capitals in titles); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-18"
+   "rows": [
+    {
+     "id": "D3/4.4.4.c.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparative and superlative under picture stairs and in a table, with umlaut, and 'als'/'wie': 'wenden Strategien zum Erkennen von Adjektiven an (z. B. steigern, vergleichen)' and determining adjective features by varying them.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:possessive-nouns": {
    "none": "not yet read against this curriculum",
@@ -4633,9 +4924,14 @@
    "review": "year-design 2026-11-18"
   },
   "1:words-by-category": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary and word reading of Grade 1 (Part 12.3: words by category and their definitions, the endings -s, -ed and -ing); the endings are forms of English, and another language teaches its own. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.4.3.7",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Odd-one-out and naming the Oberbegriff (Kleidung, Werkzeug, Obst), then collecting words to further category names: this builds the semantic fields Bavaria names in 3/4 ('Wortfelder (z. B. sehen, essen, Gebäude)'). The 1/2 Wortfeld line (D1/2.4.3.8) is about alternatives for gehen/sagen, not categories.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:endings-s-ed-ing": {
    "none": "not yet read against this curriculum",
@@ -4648,9 +4944,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:dictionary-glossary": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Grade 3 (Part 12.3: context clues, and the use of a dictionary and a glossary in ABC order); the skill is not bound to English, but the pages are. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D1/2.4.4.5",
+     "rel": "extends"
+    },
+    {
+     "id": "D3/4.4.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Reading a dictionary page, ordering by 2nd and 3rd letter and looking words up: the 1/2 line 'nutzen das Alphabet beim Nachschlagen in ... Wörterbüchern' is carried further (finer alphabetical order); it prepares revising one's texts 'mithilfe eines Wörterbuches' (D3/4.4.4.6).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:parts-of-speech": {
    "none": "not yet read against this curriculum",
@@ -4663,9 +4968,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:past-tense-verbs": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English grammar of Grade 3 (Part 12.3: the parts of speech, regular and irregular plurals, the past tense of regular and irregular verbs, subject-verb agreement); these are conventions of English, and another language teaches its own. Read it against the wording when the grammar units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.4.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Present and Präteritum of regular and irregular verbs in tables, sentences and a short story: 'verwenden Verben in den verschiedenen Zeitformen' and determining verb features ('Zeitstufe') by varying them.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:subject-verb-agreement": {
    "none": "not yet read against this curriculum",
@@ -4716,9 +5030,22 @@
    "review": "year-design 2026-11-17"
   },
   "3:opinion-and-reasons": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing of Grade 3 (Part 12.3: opinion and reasons, linking words, a concluding statement, revising and editing with a checklist and a partner); the linking words and the comma rules are those of English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.3.2.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting reasons for/against and building an 'Argumente-Burger' (opinion, two reasons, 'Deshalb') on a class question: 'sammeln und ordnen Gründe ... zu einer Position', a text following the model 'Darlegung des eigenen Standpunktes mit ... Gründen', and orally 'beim Begründen ihrer Meinung'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:linking-words": {
    "none": "not yet read against this curriculum",
@@ -4736,14 +5063,40 @@
    "review": "year-design 2026-11-17"
   },
   "3:plan-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Placemat planning to a Reizwort and agreeing on characters, place, time, problem, climax and solution: 'Methoden zur Sammlung und Ordnung von ... Schreibideen' and a sensible structure for one's own story.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:dialogue-and-description": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.4.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Setting Redezeichen, Begleitsatz in front and behind, and choosing verbs from the Wortfeld 'sagen': exactly 'markieren wörtliche Rede ... durch Anführungszeichen und schließen den Redebegleitsatz vor und nach der wörtlichen Rede mit richtigen Satzzeichen an', plus choosing from Wortfelder. [pages-review de.review-new-2026-12-09.json, D3/4.4.3.7 removed] L302 „Wörtliche Rede: Redezeichen setzen“ only marks speech with punctuation; objective 7 is „wählen … passende Wörter aus Wortfeldern“. No word-field work in the lesson (L303 and L287 carry that).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.4.3.8",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.3.7",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:time-words-in-stories": {
    "none": "not yet read against this curriculum",
@@ -4751,9 +5104,42 @@
    "review": "year-design 2026-11-17"
   },
   "3:words-for-effect": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the narrative writing of Grade 3 (Part 12.3: planning a story, dialogue with quotation marks and showing feelings, time words, revising for exact words); the quotation marks, the comma rules and the tired words are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.3.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Revising a dull 'Dann ... gehen/sagen' text with new sentence starts and precise verbs: making stories 'lebendig, wirkungsvoll und anschaulich', with the revision aim 'Erhöhung der Lebendigkeit und Spannung', choosing words from Wortfelder. [pages-review de.review-new-2026-12-09.json, D3/4.4.1.1 teaches] Add: L311 „Spannend erzählen: Satzanfänge und treffende Wörter“ — children replace „Dann … gehen … sagen“ to make a story exciting: language means chosen for an effect in „Geschichten“.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.3.2.4",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.3.3.2",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.3.7",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:take-notes-and-sort": {
    "none": "not yet read against this curriculum",
@@ -4761,9 +5147,22 @@
    "review": "year-design 2026-11-17"
   },
   "3:introduce-and-group": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the informative writing and research of Grade 3 (Part 12.3: notes from sources, an introduction and grouped facts, facts with definitions and details, a short research report); the linking words and the sources are English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Fact cards sorted into a cluster, then a Sachtext with heading, a paragraph with subheading per branch, picture and caption: ordering information before writing (Mindmap-type method), an informing text in logical order, and a finished text with 'Absätze ... Bilder'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:facts-definitions-details": {
    "none": "not yet read against this curriculum",
@@ -4786,9 +5185,14 @@
    "review": "year-design 2026-11-17"
   },
   "2:friendly-letter": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the opinion writing and letters of Grade 2 (Part 12.3: planning and drafting an opinion piece, a friendly letter with its commas, capitals for holidays, places and product names); the linking words, the letter commas and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D1/2.3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children name the parts of a letter and write a real letter to someone they like, addressing the envelope: a text 'zu für sie bedeutungsvollen Themen'. Bavaria 1/2 has no line naming the Brief as a genre, so only this general writing line fits.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:capitals-special-names": {
    "none": "not yet read against this curriculum",
@@ -4796,9 +5200,18 @@
    "review": "year-design 2026-11-17"
   },
   "3:chapters-scenes-stanzas": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the reading of Grade 3 (Part 12.3: chapters, scenes and stanzas, point of view, literal and nonliteral language, two stories by one author, two texts on one topic); the sayings and the texts are English. Read it against the wording when the first literacy units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D3/4.2.1.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The same fable as story, poem and play scene, features ticked and the text type named with a reason: 'unterscheiden Textarten, indem sie typische Elemente ... herausarbeiten: erzählende und poetische Texte (z. B. ... Fabeln)'. Seeing one material in three forms prepares transferring 'denselben Stoff in andere Textsorten' themselves.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:point-of-view": {
    "none": "not yet read against this curriculum",
@@ -4826,9 +5239,18 @@
    "review": "year-design 2026-11-17"
   },
   "1:opinion-and-reason": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the writing of Grade 1 (Part 12.3: a true story with first, next and last, an opinion with a reason, an All About page, revising and editing with a checklist); the frames, the time words and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D1/2.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children rate a story with stars and write why they liked it with 'weil', and whom they would recommend it to: describing their reading experience in writing (D1/2.2.1.2); 'zeigen und begründen ihre eigenen Vorlieben beim Lesen' is the 3/4 form.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:all-about-a-topic": {
    "none": "not yet read against this curriculum",
@@ -4856,14 +5278,44 @@
    "review": "year-design 2026-11-17"
   },
   "2:true-story-plan-draft": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story writing of Grade 2 (Part 12.3: planning and drafting a true story of one small moment, revising with a partner and editing capitals and end marks); the time words, the frames and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D1/2.3.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children plan their own experience (beginning, middle, end with a feeling), tell it to a partner and write it with heading and sequence words: 'verfassen kurze erzählende Texte (z. B. Erlebnisse ...)' and 'erzählen eigene Erlebnisse'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:revise-edit-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the story writing of Grade 2 (Part 12.3: planning and drafting a true story of one small moment, revising with a partner and editing capitals and end marks); the time words, the frames and the capital rules are those of American English. Read it against the wording when the first writing units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [
+    {
+     "id": "D1/2.3.3.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Stunde 2 checks and improves a model text (and on the harder sheet one's own) against a checklist; Stunde 3 gives friendly feedback: what I like, a nice word, a wish. That is naming 'Gelungenes', giving 'einen konkreten Überarbeitungshinweis' and taking up a suggestion to revise. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.1 removed] L273 checks a Mustertext for faults („gleiche Satzanfänge, ein fehlendes Wort“); „benennen in eigenen und fremden Texten Gelungenes“ is L274. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.2 prepares] Children find faults with a checklist themselves; „geben zu Texten einen konkreten Überarbeitungshinweis“ (to another writer) is only prepared. [pages-review de.review-new-2026-12-09.json, D1/2.3.3.3 removed] „Was mir an deinem Text gefällt: Rückmeldung geben“ gives feedback but nobody „nehmen eine Anregung für die Überarbeitung auf und setzen sie um“.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D1/2.3.3.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "D1/2.3.3.2",
+      "rel": "teaches"
+     },
+     {
+      "id": "D1/2.3.3.3",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "2:story-beginning-ending": {
    "none": "not yet read against this curriculum",
@@ -4911,9 +5363,18 @@
    "review": "year-design 2026-11-17"
   },
   "K:two-meanings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-17 for the English vocabulary of Kindergarten (Part 12.3: words with two meanings, and the sentence that tells which meaning is meant); the words are English, and another language has its own. Read it against the wording when the vocabulary units of this language are designed.",
-   "review": "year-design 2026-11-17"
+   "rows": [],
+   "why": "Teekesselchen pictures, a second meaning drawn, jokes that hinge on a double meaning and the guessing game. Bavaria has no 1/2 line on ambiguity; noticing how a joke works through a word is the step before 'untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. ... Witze)'. [pages-review de.review-new-2026-12-09.json, D3/4.4.1.1 removed] „Teekesselchen: ein Wort, zwei Bedeutungen“ is polysemy (Hahn/Wasserhahn); objective 1 is „untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. Werbung, Spendenappelle, Geschichten)“. No effect of language is examined.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.4.1.1",
+      "rel": "prepares"
+     }
+    ]
+   },
+   "none": "„Teekesselchen: ein Wort, zwei Bedeutungen“ is polysemy (Hahn/Wasserhahn); objective 1 is „untersuchen, welche sprachlichen Mittel genutzt werden, um bestimmte Wirkungen zu erreichen (z. B. Werbung, Spendenappelle, Geschichten)“. No effect of language is examined."
   },
   "K:compare-two-stories": {
    "none": "not yet read against this curriculum",
@@ -4942,8 +5403,17 @@
   },
   "K:weather-ready": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "The point was added on 2026-11-23 for the new Kindergarten science and health pages of the English year (Stage D-5 batch K); no unit teaches it yet. Read it against the wording when the Kindergarten science and health units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.3.4 teaches] Add: objective 4 „nutzen ihr Wissen über Wettererscheinungen, um sich angemessen zu verhalten (z. B. bei Gewitter)“ is L386 „Bei Gewitter, Hitze und Glätte richtig handeln“, now only a part link.",
+   "review": "batch-k 2026-11-23",
+   "rows": [
+    {
+     "id": "HSU1/2.3.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "K:animal-food": {
    "none": "not yet read against this curriculum",
@@ -5267,8 +5737,17 @@
   },
   "2:seeds-on-the-move": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages.",
-   "review": "batch-k 2026-11-23"
+   "why": "The point was added on 2026-11-23 for the new Grade 2 science and health pages of the English year (Stage D-5 batch 2); no unit teaches it yet. Read it against the wording when the Grade 2 science and health units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.1.2 teaches] Add: „Wie Pflanzen sich ausbreiten“ (Fell-Modell, Klette, Ahorn, Löwenzahn) is „beobachten und vergleichen Möglichkeiten der Ausbreitung von Pflanzen“.",
+   "review": "batch-k 2026-11-23",
+   "rows": [
+    {
+     "id": "HSU1/2.3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "2:be-a-pollinator": {
    "none": "not yet read against this curriculum",
@@ -5597,13 +6076,31 @@
   },
   "1:school-play-long-ago": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU1/2.4.2.i2 teaches] Add: „Spielzeug früher und heute“ with questions to older people is „Quellen zu Veränderungen im Alltag von Kindern (z. B. Spiel …)“.",
+   "review": "batch-s1 2026-11-24",
+   "rows": [
+    {
+     "id": "HSU1/2.4.2.i2",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "1:city-suburb-town": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages.",
-   "review": "batch-s1 2026-11-24"
+   "why": "The point was added on 2026-11-24 for the new Grade 1 social studies pages of the English year (Stage D-5 batch S1); no unit teaches it yet. Read it against the wording when the Grade 1 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU1/2.5.1.2 teaches] Add: „Unser Wohnort: Stadt oder Land?“ is „vergleichen verschiedene räumliche Situationen (z. B. … ländlich oder städtisch)“.",
+   "review": "batch-s1 2026-11-24",
+   "rows": [
+    {
+     "id": "HSU1/2.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "1:work-fits-land": {
    "none": "not yet read against this curriculum",
@@ -5692,8 +6189,17 @@
   },
   "2:where-it-comes-from": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages.",
-   "review": "batch-s2 2026-11-25"
+   "why": "The point was added on 2026-11-25 for the new Grade 2 social studies pages of the English year (Stage D-5 batch S2); no unit teaches it yet. Read it against the wording when the Grade 2 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.1.9 teaches] Add: „Woher unsere Lebensmittel kommen“ (Erntekalender, Ananas von weit her, regional ist besser) is „reflektieren, woher unsere Lebensmittel kommen … regionale und überregionale Produkte“; now only a part link.",
+   "review": "batch-s2 2026-11-25",
+   "rows": [
+    {
+     "id": "HSU3/4.3.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "2:made-here-sold-there": {
    "none": "not yet read against this curriculum",
@@ -5757,8 +6263,17 @@
   },
   "3:map-scale": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.1.2 teaches] Add: „Vom Modell zur Karte: Legende und Maßstab“ is „lesen Karten … (z. B. … Maßstab, Kartenzeichen und Legende …)“; now only a part link.",
+   "review": "batch-s3 2026-11-25",
+   "rows": [
+    {
+     "id": "HSU3/4.5.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "3:grid-map": {
    "none": "not yet read against this curriculum",
@@ -5792,8 +6307,21 @@
   },
   "3:ways-to-decide": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.1.1.3 teaches] Add: L412 runs „eine geheime Klassensprecherwahl“ — the objective's own example „demokratische Prinzipien … (z. B. bei der Klassensprecherwahl)“. [pages-review de.review-new-2026-12-09.json, HSU3/4.1.1.i3 teaches] Add: „in der Gemeinde der Gemeinderat entscheidet und die Bürgermeisterin … sie leitet“ = „Ämter (z. B. Bürgermeister, Gemeinderat/Stadtrat)“.",
+   "review": "batch-s3 2026-11-25",
+   "rows": [
+    {
+     "id": "HSU3/4.1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.1.1.i3",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "3:community-problem": {
    "none": "not yet read against this curriculum",
@@ -5802,8 +6330,21 @@
   },
   "3:primary-secondary": {
    "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages.",
-   "review": "batch-s3 2026-11-25"
+   "why": "The point was added on 2026-11-25 for the new Grade 3 social studies pages of the English year (Stage D-5 batch S3); no unit teaches it yet. Read it against the wording when the Grade 3 social studies units are placed and this language gets its pages. [pages-review de.review-new-2026-12-09.json, HSU3/4.4.2.i2 teaches] Add: L442 sorts „Schriftquelle, Bildquelle, Sachquelle und mündliche Quelle“ = „Quellen als Grundlage historischen Wissens (… Text-, Bild- und Sachquellen sowie Zeitzeugen)“. [pages-review de.review-new-2026-12-09.json, HSU3/4.4.3.i2 teaches] Add: „unterscheiden Sagen, die erfunden sind, von Quellen“ = „Darstellungen von Geschichte (z. B. in Sagen, Legenden …)“.",
+   "review": "batch-s3 2026-11-25",
+   "rows": [
+    {
+     "id": "HSU3/4.4.2.i2",
+     "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.4.3.i2",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "rows": []
+   }
   },
   "3:double-timeline": {
    "none": "not yet read against this curriculum",
@@ -6156,304 +6697,875 @@
    "review": "Stage F-3, 2026-11-30: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:sentence-types": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.3.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.9",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children read statements, questions and exclamations with the right melody, set full stop, question or exclamation mark and write one of each: 'setzen ein Satzschlusszeichen'. Bavaria names the Satzarten and their effect only in 3/4 (D3/4.4.3.9), which this lesson prepares.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:articles-definite-indefinite": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.3.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children write nouns with der/die/das and with ein/eine and fill them into short texts: 'bestimmen Nomen ... und Artikel' with the Artikel strategy. The features of Artikel (Geschlecht) are worked out in 3/4.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:copy-correctly": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Copying in five steps (read, memorise, cover, write, compare), crossing out and correcting errors: exactly 'schreiben planvoll und fehlerlos ab und finden Fehler durch Vergleichen mit der Vorlage'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:lengthen-to-spell": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.4.b.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Deciding d/t, b/p, g/k at the word end by lengthening (Hund – Hun-de, lebt – leben): 'schreiben ... Verhärtungen richtig (z. B. indem sie ein- und zweisilbige Wortformen verbinden: ... legen – legt, rot – rote)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:derive-to-spell": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.4.b.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Deciding ä/e and äu/eu by finding a related word with a/au (Bäume von Baum): 'finden gleiche Wortstämme in Wörtern und schreiben Umlaute ... richtig (... Haus – Häuser)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:spelling-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.4.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children look at the tricky spot of a word, choose the helpful strategy and explain to a partner why it is written so: 'zeigen Rechtschreibbewusstsein, indem sie ... Strategien und Rechtschreibkenntnisse gezielt anwenden'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:reading-in-phrases": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children arc across line ends, circle full stops and read in meaningful phrases, pausing at sentence ends not line ends: exactly 'setzen im geübten Lesevortrag bewusst sinnunterstützende Pausen, indem sie sich an Satzzeichen orientieren'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:partner-reading": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-11-30 for the German literacy year design (Stage F-3); the German note writer reads this state curriculum with the units (F-4).",
-   "review": "Stage F-3, 2026-11-30: the line the German designer of the year gave the lesson (design.de.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Lesetandem with four rules, recording words read per minute after each round: practice 'mit einem Lesepartner' to raise fluency (D1/2.2.2.4), reading correctly at a suitable pace (D1/2.2.2.1), and tracking 'Wie genau und flüssig lese ich?' (D1/2.1.4.5).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:ask-to-clarify": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children match talk scenes to the right clarifying question and role-play them: 'bekunden ihr Nicht-Verstehen, indem sie höflich Wiederholung erbitten sowie unbekannte Begriffe ... erfragen'. Recognising why one did not understand (too fast, too quiet, an unknown word) is the step before the 3/4 line 'benennen die Gründe für ihr Nicht-Verstehen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:listen-with-a-purpose": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "With a listening task read beforehand, children hear a Sachtext on the hedgehog twice and circle/note what it eats and where it sleeps: they take the essential information from a spoken contribution and show their understanding by answering questions and noting it.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:discussion-roles": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "In a talk circle children take roles (Gesprächsleitung, Zeitwächter, Regelwächter) and the Regelwächter tallies rule-keeping: 'beachten Regeln für gemeinsame Gespräche' and 'überprüfen Gespräche daraufhin, ob die Gesprächsregeln eingehalten wurden'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:voice-and-effect": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.5.2",
+     "rel": "prepares"
+    },
+    {
+     "id": "D3/4.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children decide whether short sentences are spoken loud/quiet, fast/slow, happy/sad/anxious, try them with a partner and hear the change: emphasis and clear speaking (D1/2.1.2.3), expressing feelings 'durch Worte, Stimme' (D1/2.1.5.2); the conscious control of 'Lautstärke, Tempo und Satzmelodie' is the 3/4 line. [pages-review de.review-new-2026-12-09.json, D1/2.1.5.2 prepares] „So klingt meine Stimme“ varies voice on short sentences; „gestalten eine Rolle im medialen Spiel (z. B. Hand- oder Fingerpuppen …) oder im personalen Spiel“ needs a role, which the lesson does not have.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D1/2.1.2.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "D1/2.1.5.2",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.1.2.2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "2:polite-requests": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children compare a command with a polite request and reformulate commands with bitte / Kannst du ...? / Würdest du ...?: the standard situation 'Bitten' with known formulations, and 'Formen gelingender Verständigung (z. B. wertschätzende statt beleidigende ... Ausdrucksweise)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:animal-poster": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.3.2.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.1.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.2.2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "From their animal profile children plan and make a poster with big heading, labelled picture and keywords on looks, food, home, specials, checked with a checklist: an informing text on a favourite animal with logical order (D1/2.3.2.6), designed for clarity and effect (D1/2.3.1.7); presenting with the poster follows in the next lesson (D1/2.1.2.2, 'selbst erstellte Plakate').",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:present-with-cue-cards": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.1.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children present their animal freely with three cue cards and their poster, loud and clear, looking at listeners, while a partner ticks a checklist: presenting with 'selbst erstellte Plakate', speaking 'verständlich und deutlich', preparing 'indem sie einfache Notizen ... verwenden ... und Rückmeldungen beachten'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:library-visit": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.1.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.10",
+     "rel": "prepares"
+    }
+   ],
+   "why": "On a library plan and in the real library children find the shelf with the right theme sign and read the lending rules: 'finden gezielt Medien (... zu bestimmten Themen), indem sie vorhandene Ordnungsprinzipien kennen und nutzen'; using Signaturen/Symbole in a regional library is the 3/4 step.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:book-profile": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.2.4.4",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children find title, author and illustrator on a cover and fill in a profile of a class-library book with main character and setting: a written description of their reading (themes and figures, D1/2.2.1.2); naming the main character is the step before describing a figure (D1/2.2.4.4).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:reading-journal": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A Lesetagebuch on their own book (date, title, pages, what happened, what they like and wonder): both lines name the Lesetagebuch explicitly.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:fairy-tale-features": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.4.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.5",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children read several Märchen, tick which fairy-tale features occur (recurring figures and places, compared across tales, D1/2.2.4.6) and copy the typical beginning and ending ('einleitende Redewendungen ... abschließende Sätze', D1/2.3.2.3); working out Märchen as a Textart by its elements is the 3/4 line.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:poem-parts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.2.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children number verses, colour rhyme pairs and answer questions on Strophe, Vers and Reim (recognising a Gedicht by its form, D1/2.2.1.3, with the right terms, D1/2.4.3.11); on the harder sheet they write a third stanza ('schreiben eigene kreative Texte ... (z. B. Gedichte)').",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "2:write-an-invitation": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-07 for the German literacy year design (Stage F-4, Klasse 2); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-07: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.3.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "From a model invitation children find the five details (who, why, when, where, what to bring) and write an invitation with greeting, all five details and closing: a text for a meaningful purpose of their own (D1/2.3.2.1) that informs completely and in a logical order (D1/2.3.2.6). Bavaria 1/2 names no letter/invitation genre.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:class-council": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children learn the Klassenrat procedure and offices, sort concerns as praise/problem/proposal and prepare their own concern, on the harder sheet with two proposed solutions: 'machen Vorschläge zur Lösung gemeinsamer ... Aufgaben, begründen' and building their contribution 'nachvollziehbar und logisch'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:i-messages": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children turn Du-Botschaften from quarrel scenes into Ich-Botschaften (feeling, reason, wish) and write the other child's listening reply: handling the standard situation of 'Versöhnung' 'in angemessener und wertschätzender Weise' and 'achten auf eine wertschätzende Gesprächsatmosphäre'. [pages-review de.review-new-2026-12-09.json, D3/4.4.1.2 teaches] Add: L282 „Auf andere eingehen: Ich-Botschaften“ turns „Du machst immer meinen Turm kaputt!“ into an Ich-Botschaft — this is „wertschätzende Haltung“ as a cause of gelingende Verständigung.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.1.3.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.1.3.2",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:discussion-stay-on-topic": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children judge whether contributions stay on topic, practise the sentence starters of the 'Beitragsleiter' ('Ich stimme ... zu, weil ...') and discuss while an observer records who links to others: 'gehen sinnvoll auf Beiträge ein und führen sie weiter' and taking part 'zuhörerbezogen ... begründen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:ask-and-summarize": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.1.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children choose or write a summary of what another child told that keeps only the essential, ask a follow-up question and (harder sheet) give friendly feedback: 'Gehörtes in eigenen Worten zusammenfassen, Kerngedanken wiedergeben' and 'geben wertschätzende Rückmeldung zu Redebeiträgen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:du-or-sie": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Choosing du or Sie for people in their life and rewriting the same request for two addressees: varying formulations 'auf den Gesprächspartner und die jeweilige Situation' (D3/4.1.3.1); recasting sentences into the Höflichkeitsform changes pronoun and verb Personalform (D3/4.4.3.6). [pages-review de.review-new-2026-12-09.json, D3/4.4.3.6 prepares] „„Du“ oder „Sie“?“ is about choosing the form of address, not „bestimmen die Merkmale von … Pronomen (z. B. Geschlecht, Fall)“. It touches pronouns only through the address form.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09",
+   "was": {
+    "rows": [
+     {
+      "id": "D3/4.1.3.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "D3/4.4.3.6",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:short-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A Kurzreferat of at most three minutes in four steps (choose a topic, collect information, write cue cards, practise): choosing a topic for 'kleine Referate', preparing with notes and practice, and giving the talk with a 'Stichwortzettel'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:feedback-on-a-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a talk and giving feedback orally, praise first then a friendly tip (harder sheet: where and why it helps): exactly 'erbitten und geben wertschätzende Rückmeldung zu Redebeiträgen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:interview": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Open vs yes/no questions, interviewing an adult at school with 'Sie' and noting answers in keywords: 'interviewen' is named in D3/4.1.3.4, and noting 'Schlüsselwörter und Kernaussagen' in D3/4.1.1.1.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:noun-suffixes-ung-heit-keit": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.b.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Adding -ung to verbs and -heit/-keit to adjectives and writing the new noun with capital and 'die': 'ändern ... Wortart bewusst durch Wortbausteine (... klug – Klugheit)' and 'nutzen Wortbausteine (z. B. -ung ...) um die Wortart zu bestimmen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:perfect-tense": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Perfekt with haben or sein, auxiliary and participle marked, Präteritum sentences rewritten into Perfekt: using verbs 'in den verschiedenen Zeitformen' and varying the verb's 'Zeitstufe'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:sentence-parts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.11",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.15",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Umstellprobe with cut-out Satzglieder, the verb keeping second place, and framing the words that stay together: 'verändern Sätze durch Umstellen ... von Satzgliedern', using the term Satzglied (D3/4.4.3.15).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:predicate": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.15",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.12",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children mark the Prädikat, write its infinitive, find two-part predicates (räumt ... auf) and its position (second in statements, first in yes/no questions): applying the term Prädikat to structures (D3/4.4.3.15); 'die Abhängigkeit der Satzglieder vom Prädikat' is not yet described, so D3/4.4.3.12 is prepared.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:subject": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.12",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking 'Wer oder was ...?' to find the Subjekt, also after the verb, and on the harder sheet making the verb agree with it: 'bestimmen das Subjekt' (a clearly stated part of D3/4.4.3.12) and verb Personalform (D3/4.4.3.6).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:abstract-nouns": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D1/2.4.4.c.1",
+     "rel": "extends"
+    }
+   ],
+   "why": "Feeling nouns with article (die Wut, die Angst) and capitalising every noun found with the Begleiterprobe: determining noun features (Geschlecht) and applying them in writing (D3/4.4.3.6); the 1/2 Artikelprobe strategy (D1/2.4.4.c.1) is carried beyond concrete nouns to abstract ones.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:commas-in-lists": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "none": "No Bavarian line in PART 2 names the comma or enumerations.",
+   "why": "The lesson sets commas in lists (none before 'und'). The listed Bavarian 3/4 lines cover Satzarten with their end marks (D3/4.4.3.9) and quotation marks for direct speech (D3/4.4.3.8) only; forcing either would misstate the content.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:look-up-base-form": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.3.6",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Children turn marked words into their base form (noun singular, infinitive, adjective uncompared) and look them up: varying nouns, verbs and adjectives back to the base form (D3/4.4.3.6) is the skill needed for 'überarbeiten eigene Texte mithilfe eines Wörterbuches' (D3/4.4.4.6).",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:proofread-own-text": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.4.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A six-step checklist (capitals, punctuation, syllables, lengthen/derive, dictionary), correcting each error and naming the step, then one's own text: revising 'rechtschriftlich nach Fehlerschwerpunkten', correcting oneself, and revising 'mithilfe eines Wörterbuches'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prefixes-ver-vor": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D1/2.4.4.b.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.4.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Building verbs with ver- and vor-, colouring the v, filling ver/vor into sentences and choosing f or v: 'schreiben häufig vorkommende Silben richtig (z. B. ver-, vor-)' — the exact content, placed in 1/2 — and changing meaning through Wortbausteine (D3/4.4.3.2, 'verlernen – erlernen').",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:story-arc": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.2.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Placing the sections of a story on a Spannungskurve, finding the climax and writing the missing introduction: the structure 'Erzählsituation – Ereignis – Ausgang' with the event at the centre, and visualising the 'Handlungsverlauf in Erzählungen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:revise-a-story": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.3.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking another child's draft with a checklist and writing a tip; a Schreibkonferenz that praises first then gives tips, and the author decides what to change: giving concrete suggestions 'und heben dabei die Stärken ... hervor', and taking them up with a revision aim.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:final-copy": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reinschrift rules: margin, centred heading, indented paragraphs, neat writing: 'gestalten ihren fertigen Text ansprechend ... (z. B. indem sie Absätze schaffen ...)' and 'gestalten Texte zweckmäßig, übersichtlich'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:write-a-report": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A factual report in the Präteritum on an accident in the break, answering the W-questions and leaving out emotive words: 'schreiben eigene informierende, berichtende Texte ... (z. B. in Berichten über ... einen Vorfall in der Pause)' — the plan's own example.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:write-for-a-reader": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Children write about a class trip for two readers (grandma; the parallel class planning its own trip) and explain why the texts differ: a report 'über einen Ausflug der Klasse' with complete information. Bavaria 3/4 has no separate addressee line for writing.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:describe-an-object": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A lost-property notice so precise that only one's own item fits (colour, pattern, shape, size, special feature): 'verfassen eigene informierende, beschreibende Texte und achten dabei auf ... eine logische Anordnung der Informationen'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:write-instructions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.3.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ordering pictures of sowing cress and writing the steps in the du-form with materials first, then describing a game: an informing text 'auf eine reihende Darstellung (z. B. bei der Abfolge von Arbeitsschritten in einem Versuch)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:spoken-and-written": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.4.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Comparing how a child tells about sports day ('äh', 'halt', 'und dann') with the written report and recasting spoken sentences in report language: 'beschreiben und vergleichen Aspekte konzeptioneller Mündlichkeit ... und konzeptioneller Schriftlichkeit'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prior-knowledge": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.3.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Before reading: heading and pictures, a reading goal, what they think they know; after reading: checking what the text really says (KWL): 'benennen ihr Vorwissen ... und formulieren entsprechende Erwartungen und Fragen' and 'belegen am Text, ob ihre Erwartungen zutreffen ... welche Informationen für sie neu sind'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:mark-key-words": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.3.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling only the key words that answer the reading goal, finding the paragraph, underlining unknown words and explaining them at the margin: 'markieren beim Lesen Wörter ..., die zentrale Information enthalten, machen ggf. Randnotizen' and 'klären Wörter ..., die ihr Leseverständnis behindern'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:text-purposes": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Deciding whether short texts inform, instruct or regulate and underlining the features (imperatives in instructions, müssen/dürfen in rules): 'unterscheiden Textarten, indem sie typische Elemente und Funktionen herausarbeiten: ... sachliche Texte ..., Gebrauchstexte (z. B. Rezepte, Anleitungen)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:information-sources": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.1.9",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.3.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Six sources (children's encyclopedia, Sachbuch, children's search engine, magazine, radio, an expert) matched to questions with a reason, then a question looked up and the source named: choosing media by 'Eignung für sachliche Information' and using research strategies to find information.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:choose-a-book": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.1.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ticking what they like to read, reading covers and blurbs, spotting the Sachbuch, choosing a book and noting what cover and blurb reveal: 'zeigen und begründen ihre eigenen Vorlieben beim Lesen' and choosing media 'nach eigenen Bedürfnissen und Interessen bewusst'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:book-presentation": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Planning a book presentation on six cards and practising with a checklist: preparing 'je nach Sprechabsicht (z. B. ... Buchvorstellung) ..., indem sie sich Notizen machen' and practise; Buchvorstellung is named in D3/4.2.1.4 and D3/4.2.5.1.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:audiobook-log": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.1.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "A listening log on an audiobook chapter (voices, sounds, music, narrator) and what is different from reading: reporting experiences with 'Hörmedien' and 'beschreiben Gemeinsamkeiten und Unterschiede von Texten in verschiedenen medialen Darstellungsformen (... Hörspiel)'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:poem-rhyme-simile-repetition": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Paarreim and Kreuzreim with rhyme letters, a simile with 'wie' and a repetition underlined, own similes written: grasping 'Gestaltungselemente (z. B. lautliche Besonderheiten ...)' of poems and explaining 'bildhafter Ausdrücke'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:prepare-reading-aloud": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Marking pauses, stress, rising voice and louder/softer, practising three times with a partner who ticks: 'zeigen beim geübten Lesevortrag ihr Verständnis durch gezielte Variation in Tempo, Lautstärke und sinnunterstützende Betonung' and feedback to others on reading.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:read-aloud-to-an-audience": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.2.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.2.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing a favourite text, planning a short introduction, practising and reading it to the class while two listeners fill in a sheet: 'tragen Texte ... vor', a practised reading with varied tempo and stress, and listeners giving feedback on reading.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:freeze-frames": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Groups build Standbilder to short scenes, showing feelings with face and posture, and the audience says who is who, what they feel and what happens next: interpreting a role 'durch ... Körperhaltung, Gestik und Mimik', observers describing the effect, and a text turned into 'szenische Darstellung'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:perform-a-play": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.2.4.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Casting, marking lines, planning props and rehearsals and performing 'Der Löwe und die Maus' (harder sheet: an own final scene): interpreting roles through voice, gesture and posture and turning a text into a scenic performance.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "3:reflect-on-learning": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); read this state curriculum with the German units.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "D3/4.1.4.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "D3/4.3.2.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "On a learning map of six islands children rate themselves and write what they are proud of, what helped and what they still want to practise: 'bewerten ... ihren eigenen Lernstand, setzen sich aufgrund dieser Einschätzung selbst ... Ziele' and 'beschreiben Lernerfahrungen und Lernfortschritte'.",
+   "review": "German Grundschule teacher, Deutsch crosswalk gap, 2026-12-09"
   },
   "1:be-seen-in-the-dark": {
    "rows": [
@@ -6572,11 +7684,23 @@
    "rows": [
     {
      "id": "HSU1/2.2.1.5",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU1/2.2.1.4",
      "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Der Ernährungskreis\" on HSU1/2.2.1.5.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Der Ernährungskreis\" on HSU1/2.2.1.5. [pages-review de.review-new-2026-12-09.json, HSU1/2.2.1.5 prepares] „Der Ernährungskreis“ sorts foods; objective 5 asks children to „beurteilen ihre eigenen Ernährungsgewohnheiten“, which the lesson does not do. [pages-review de.review-new-2026-12-09.json, HSU1/2.2.1.4 teaches] Add: sorting foods into the Ernährungskreis and saying „wovon wir viel und wovon wir wenig essen sollen“ is „bewerten Nahrungsmittel nach ihrem Beitrag zu einer gesunden und ausgewogenen Ernährung“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.2.1.5",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "2:pocket-money": {
    "rows": [
@@ -6617,10 +7741,22 @@
     {
      "id": "HSU1/2.3.3.1",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU1/2.3.3.i1",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Luft ist nicht nichts\" on HSU1/2.3.3.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Luft ist nicht nichts\" on HSU1/2.3.3.1. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.3.i1 teaches] Add: „Luft ist nicht nichts“ — the Taschentuch stays dry in the glass: „Luft und ihre Wirkungen (z. B. … Wasser zu verdrängen)“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.3.1",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "2:fire-useful-dangerous": {
    "rows": [
@@ -6645,12 +7781,21 @@
   "2:emergency-call": {
    "rows": [
     {
-     "id": "HSU1/2.3.2.3",
+     "id": "HSU3/4.2.1.5",
      "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Notruf 112 und erste Hilfe\" on HSU1/2.3.2.3.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Notruf 112 und erste Hilfe\" on HSU1/2.3.2.3. [pages-review de.review-new-2026-12-09.json, HSU1/2.3.2.3 removed] Objective 3 is „Gefahren im Umgang mit Feuer … Brandschutz“; L433 „Erste Hilfe bei kleinen Verletzungen“ (Schürfwunde, Beule, Nasenbluten) has nothing on fire. [pages-review de.review-new-2026-12-09.json, HSU3/4.2.1.5 teaches] Add: objective 5 „wenden einfache Erste-Hilfe-Maßnahmen beim Auftreten von leichten Verletzungen … an“ is L433 „Erste Hilfe bei kleinen Verletzungen“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU1/2.3.2.3",
+      "rel": "teaches"
+     }
+    ]
+   },
+   "none": "Objective 3 is „Gefahren im Umgang mit Feuer … Brandschutz“; L433 „Erste Hilfe bei kleinen Verletzungen“ (Schürfwunde, Beule, Nasenbluten) has nothing on fire."
   },
   "2:water-is-liquid": {
    "none": "the year design names no line of this Land for the lesson",
@@ -6785,26 +7930,46 @@
   "3:media-safety": {
    "rows": [
     {
-     "id": "HSU3/4.1.2.1",
-     "rel": "teaches"
-    },
-    {
      "id": "HSU3/4.1.2.2",
      "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Medien klug nutzen\" on HSU3/4.1.2.1 and HSU3/4.1.2.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Medien klug nutzen\" on HSU3/4.1.2.1 and HSU3/4.1.2.2. [pages-review de.review-new-2026-12-09.json, HSU3/4.1.2.1 removed] „Medien klug nutzen“ is about safety and checking facts online; it does not „unterscheiden Medien nach ihrer Funktion und bewerten die eigenen Motive der Mediennutzung“. Its link to objective 2 („Wirklichkeitsnähe medialer Darstellungen“) stays.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.1.2.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.1.2.2",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:forest-food-web": {
    "rows": [
     {
      "id": "HSU3/4.3.1.4",
      "rel": "teaches"
+    },
+    {
+     "id": "HSU3/4.3.1.i5",
+     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nahrungsnetz im Wald und der Mensch\" on HSU3/4.3.1.4.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Nahrungsnetz im Wald und der Mensch\" on HSU3/4.3.1.4. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.1.i5 teaches] Add: „Nahrungsnetz im Wald und der Mensch“ — „unterscheiden, was den Wald schützt und was ihm schadet“ is „Einfluss des Menschen auf die Lebensräume Wald und Gewässer“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.3.1.4",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:compare-habitats": {
    "rows": [
@@ -6839,11 +8004,23 @@
    "rows": [
     {
      "id": "HSU3/4.3.3.1",
+     "rel": "prepares"
+    },
+    {
+     "id": "HSU3/4.3.3.i1",
      "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Eis, Wasser, Wasserdampf\" on HSU3/4.3.3.1.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Eis, Wasser, Wasserdampf\" on HSU3/4.3.3.1. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.3.1 prepares] „Eis, Wasser, Wasserdampf“ observes a given Versuch; objective 1 is „formulieren Forschungsfragen und Vermutungen … planen“ — that is L425. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.3.i1 teaches] Add: the three states and „schmelzen, gefrieren, verdunsten, kondensieren“ are „Wasser, seine Eigenschaften … und seine Zustandsformen“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.3.3.1",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:save-water": {
    "rows": [
@@ -6876,11 +8053,27 @@
     },
     {
      "id": "HSU3/4.3.2.3",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" on HSU3/4.3.2.1 and HSU3/4.3.2.2 and HSU3/4.3.2.3.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Ein Stromkreis: Leiter und Nichtleiter\" on HSU3/4.3.2.1 and HSU3/4.3.2.2 and HSU3/4.3.2.3. [pages-review de.review-new-2026-12-09.json, HSU3/4.3.2.3 prepares] „Ein Stromkreis: Leiter und Nichtleiter“ only shows the lamp lights; objective 3 asks to „erproben und beschreiben Wirkungen der elektrischen Energie und erklären ihre Bedeutung für den Menschen“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.3.2.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.3.2.2",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.3.2.3",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:electricity-safety": {
    "rows": [
@@ -6924,15 +8117,31 @@
     },
     {
      "id": "HSU3/4.2.2.1",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "HSU3/4.2.2.2",
      "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" on HSU3/4.2.1.1 and HSU3/4.2.2.1 and HSU3/4.2.2.2.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Mein Körper gehört mir: Gefühle und Grenzen\" on HSU3/4.2.1.1 and HSU3/4.2.2.1 and HSU3/4.2.2.2. [pages-review de.review-new-2026-12-09.json, HSU3/4.2.2.1 prepares] „Mein Körper gehört mir: Gefühle und Grenzen“ is about good and bad secrets and Vertrauenspersonen; „Achtsamkeit gegenüber eigenen Gefühlen für Gesundheit und Wohlbefinden“ is only touched (objective 2 is the real fit).",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.2.1.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.2.2.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.2.2.2",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:safe-bicycle": {
    "rows": [
@@ -6953,14 +8162,26 @@
     {
      "id": "HSU3/4.5.3.5",
      "rel": "teaches"
-    },
-    {
-     "id": "HSU3/4.5.3.6",
-     "rel": "teaches"
     }
    ],
-   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Gefahren im Verkehr vorausdenken\" on HSU3/4.5.3.3 and HSU3/4.5.3.5 and HSU3/4.5.3.6.",
-   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+   "why": "The German year design of Sachunterricht teaches this point with the lesson \"Gefahren im Verkehr vorausdenken\" on HSU3/4.5.3.3 and HSU3/4.5.3.5 and HSU3/4.5.3.6. [pages-review de.review-new-2026-12-09.json, HSU3/4.5.3.6 removed] „Gefahren im Verkehr vorausdenken“ (toter Winkel, rollender Ball) has no comparison of transport; objective 6 is „bewerten Vor- und Nachteile unterschiedlicher Fortbewegungsarten … (Umweltfreundlichkeit)“.",
+   "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit",
+   "was": {
+    "rows": [
+     {
+      "id": "HSU3/4.5.3.3",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.5.3.5",
+      "rel": "teaches"
+     },
+     {
+      "id": "HSU3/4.5.3.6",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "3:timeline-decades": {
    "rows": [

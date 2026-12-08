@@ -63,6 +63,8 @@ function assemble(loc) {
 
   // the lessons of the live units, by teaching point; a lesson that names its own objectives keeps that list
   const lessonsOf = new Map();
+  const LAENDER_REG = { nw: 'de-nw', by: 'de-by', sn: 'de-sn' };
+  const citedLessons = new Map();
   for (const u of unitsFile.units) {
     if (u.status !== 'live') continue;
     // a PRESCHOOL THEME block (Stage D-4) practises the earliest step of a Kindergarten readiness point; it does not
@@ -72,9 +74,19 @@ function assemble(loc) {
     const d = unitDefs.get(u.id);
     for (const l of u.lessons) {
       // (the definition of THIS lesson: by its id where a point carries several lessons)
-      const own = d && d.lessons ? (d.lessons.find((x) => (x.id || x.point) === (l.id || l.point)) || {}).standards : null;
+      const dl = d && d.lessons ? d.lessons.find((x) => (x.id || x.point) === (l.id || l.point)) || {} : {};
+      const own = dl.standards || null;
       if (!lessonsOf.has(l.point)) lessonsOf.set(l.point, []);
-      lessonsOf.get(l.point).push({ unit: u.slug, unitTitle: u.title, unitGrade: String(u.grade), n: l.n, title: l.title, objective: l.objective, papers: (l.paper || []).length, own: own || null });
+      const rec = { unit: u.slug, unitTitle: u.title, unitGrade: String(u.grade), n: l.n, title: l.title, objective: l.objective, papers: (l.paper || []).length, own };
+      lessonsOf.get(l.point).push(rec);
+      // a German Sachunterricht lesson names the lines of the Länder plans its year-design row teaches (`cites`, the
+      // same claim its own lesson page shows as "teaches"; scripts/units/assemble.js LAENDER_OF): those lines count here
+      // as taught by the lesson (2026-12-09; Sachunterricht has no national standards and no crosswalk rows)
+      if (dl.cites && typeof dl.cites === 'object') for (const [land, ids] of Object.entries(dl.cites)) {
+        const reg = LAENDER_REG[land];
+        if (!reg || !Array.isArray(ids)) continue;
+        for (const id of ids) { const k = reg + '|' + id; if (!citedLessons.has(k)) citedLessons.set(k, []); citedLessons.get(k).push(rec); }
+      }
     }
   }
   const regs = new Map();
@@ -144,6 +156,14 @@ function assemble(loc) {
           // the count a part shows is "lessons for N of M": an objective that only a worksheet stands for is not in
           // it (the page shows a part's worksheets only when the part has no lesson, and then without a count)
           if (r.rel === 'teaches' && ls.length) leafTaught = true;
+        }
+        // a cited Lernziel teaches its own dash lines (Sachsen: the leaves under it), so a line counts when it or a
+        // line above it inside this part is cited
+        const citedHere = [];
+        for (let x = n, g = 0; x && g < 12; x = x === part.node ? null : up(x), g++) citedHere.push(...(citedLessons.get(d.registry + '|' + x.id) || []));
+        for (const l of citedHere) {
+          found.teaches.set(l.unit + '#' + l.n, { unit: l.unit, unitTitle: l.unitTitle, unitGrade: l.unitGrade, n: l.n, title: l.title });
+          leafTaught = true;
         }
         if (leafTaught && n !== part.node && !R.hasChild.has(n.id)) partTaught++;
       }

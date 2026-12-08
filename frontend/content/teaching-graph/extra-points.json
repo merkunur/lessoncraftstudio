@@ -2796,6 +2796,279 @@
    "strand": "Writing",
    "code": "READINESS:write-an-invitation",
    "skill": "Write an invitation that answers the five questions (who invites, what for, when, where, what to bring) with a greeting and a closing"
+  },
+  {
+   "tp": "3:class-council",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:class-council",
+   "skill": "Prepare a concern for the class council (praise, a problem or a suggestion) with notes on what happened and what one wishes, present it and look for a solution together"
+  },
+  {
+   "tp": "3:i-messages",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:i-messages",
+   "skill": "Turn a you-message in a quarrel into an I-message (how I feel, why, what I wish for) and answer one in a way that shows one has listened"
+  },
+  {
+   "tp": "3:discussion-stay-on-topic",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:discussion-stay-on-topic",
+   "skill": "Take part in a discussion on one question: stay on the topic, link one's turn to what someone said with a sentence starter, give a reason, and observe how a group discussion goes"
+  },
+  {
+   "tp": "3:ask-and-summarize",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:ask-and-summarize",
+   "skill": "Sum up in one's own words exactly what someone told, ask a question about it and give friendly feedback"
+  },
+  {
+   "tp": "3:du-or-sie",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:du-or-sie",
+   "skill": "Choose between the familiar and the polite form of address (du or Sie) by whom one speaks to, and turn a request into the polite form"
+  },
+  {
+   "tp": "3:short-talk",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:short-talk",
+   "skill": "Prepare a short talk on a topic: ask questions about it, collect information, write keyword cards, plan what to show, and practise the talk"
+  },
+  {
+   "tp": "3:feedback-on-a-talk",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:feedback-on-a-talk",
+   "skill": "Listen to a talk with a checklist, mark how loud, clear and free it was, and give praise and one concrete tip for the next time"
+  },
+  {
+   "tp": "3:interview",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:interview",
+   "skill": "Tell open questions from yes-no questions, write interview questions in the polite form, take keyword notes of the answers and write them up"
+  },
+  {
+   "tp": "3:noun-suffixes-ung-heit-keit",
+   "grade": "3",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "READINESS:noun-suffixes-ung-heit-keit",
+   "skill": "Form nouns from verbs and adjectives with the suffixes -ung, -heit and -keit, write them with their article and a capital letter, and use them in sentences"
+  },
+  {
+   "tp": "3:perfect-tense",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:perfect-tense",
+   "skill": "Form the spoken past (Perfekt) with haben or sein and the participle, choose sein for verbs of movement, and turn sentences into it"
+  },
+  {
+   "tp": "3:sentence-parts",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:sentence-parts",
+   "skill": "Find the parts of a sentence by moving them around (the words that stay together are one part, the verb stays in second place) and start a sentence with the part that answers a question"
+  },
+  {
+   "tp": "3:predicate",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:predicate",
+   "skill": "Find the predicate of a sentence, also when it has two parts, name its base form, and tell where it stands in a statement and in a question"
+  },
+  {
+   "tp": "3:subject",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:subject",
+   "skill": "Find the subject of a sentence with the question who or what, also when it does not stand first, and make the verb fit the subject"
+  },
+  {
+   "tp": "3:abstract-nouns",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:abstract-nouns",
+   "skill": "Recognise nouns for feelings and ideas that one cannot touch (joy, courage, idea) with the article test, and write them with a capital letter"
+  },
+  {
+   "tp": "3:commas-in-lists",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:commas-in-lists",
+   "skill": "Separate the items of a list of things or of actions with commas, with no comma before and or or"
+  },
+  {
+   "tp": "3:look-up-base-form",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:look-up-base-form",
+   "skill": "Find the base form of a word as it stands in a text (the singular of a noun, the infinitive of a verb, the plain form of an adjective) and look that form up in a dictionary"
+  },
+  {
+   "tp": "3:proofread-own-text",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:proofread-own-text",
+   "skill": "Check a text for mistakes with a checklist of steps (capitals, punctuation, syllables, lengthening or deriving, the dictionary), correct each word and name the step that found it"
+  },
+  {
+   "tp": "3:prefixes-ver-vor",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:prefixes-ver-vor",
+   "skill": "Build verbs with the prefixes ver- and vor-, always spelled with v, and tell f from v at the start of other words"
+  },
+  {
+   "tp": "3:story-arc",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:story-arc",
+   "skill": "Put the parts of a story on a tension curve (introduction, build-up, high point, ending) and write a missing introduction"
+  },
+  {
+   "tp": "3:revise-a-story",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:revise-a-story",
+   "skill": "Check a story draft against a checklist, give helpful feedback in a writing conference, and decide as the author what to change"
+  },
+  {
+   "tp": "3:final-copy",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:final-copy",
+   "skill": "Write a fair copy of a text with a title, a margin and paragraphs for its beginning, middle and end"
+  },
+  {
+   "tp": "3:write-a-report",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-report",
+   "skill": "Write a report of an event that answers who, what, when, where, how and why, in the past and in order, without words of feeling or exaggeration"
+  },
+  {
+   "tp": "3:write-for-a-reader",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-for-a-reader",
+   "skill": "Think about what a reader wants to know and write about the same event differently for different readers"
+  },
+  {
+   "tp": "3:describe-an-object",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:describe-an-object",
+   "skill": "Describe an object so exactly (colour, pattern, shape, size, material, what is special) that a reader can tell it from similar objects"
+  },
+  {
+   "tp": "3:write-instructions",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-instructions",
+   "skill": "Put the pictures of a process in order and write instructions step by step with order words, and describe a game one knows"
+  },
+  {
+   "tp": "3:spoken-and-written",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:spoken-and-written",
+   "skill": "Tell words one only says when speaking from words that fit a written text, and write spoken sentences as one writes them in a report"
+  },
+  {
+   "tp": "3:prior-knowledge",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:prior-knowledge",
+   "skill": "Before reading, set a reading goal from the title and the pictures, note what one already knows and wants to know, and after reading check what the text says"
+  },
+  {
+   "tp": "3:mark-key-words",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:mark-key-words",
+   "skill": "While reading, mark only the words that answer one's reading goal, mark unknown words and explain them, and note what each paragraph is about"
+  },
+  {
+   "tp": "3:text-purposes",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:text-purposes",
+   "skill": "Tell texts that inform, instruct or set rules apart by their features (facts, numbered steps and command words, must and may)"
+  },
+  {
+   "tp": "3:information-sources",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:information-sources",
+   "skill": "Choose the source that answers a question (a children's encyclopaedia, a non-fiction book, a timetable, a person to ask, the internet), look an answer up and name the source"
+  },
+  {
+   "tp": "3:choose-a-book",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:choose-a-book",
+   "skill": "Choose a book by what one likes to read, by its cover and its blurb, tell fiction from non-fiction and give a reason for the choice"
+  },
+  {
+   "tp": "3:book-presentation",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:book-presentation",
+   "skill": "Present a book to the class from keyword cards (title, author, characters, what happens, a passage, an opinion) and practise with a checklist"
+  },
+  {
+   "tp": "3:audiobook-log",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:audiobook-log",
+   "skill": "Listen to an audiobook with a listening log (characters, place, what happens, sounds), draw a favourite scene and tell how listening differs from reading"
+  },
+  {
+   "tp": "3:poem-rhyme-simile-repetition",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:poem-rhyme-simile-repetition",
+   "skill": "Find the rhyme scheme of a poem (couplets or alternate rhyme), a comparison with like and a repetition, and write comparisons of one's own"
+  },
+  {
+   "tp": "3:prepare-reading-aloud",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:prepare-reading-aloud",
+   "skill": "Prepare a text for reading aloud with reading marks (pauses, stressed words, the voice going up, louder and softer) and practise it"
+  },
+  {
+   "tp": "3:read-aloud-to-an-audience",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:read-aloud-to-an-audience",
+   "skill": "Choose a favourite text, plan a short introduction, read it aloud to listeners and take their feedback"
+  },
+  {
+   "tp": "3:freeze-frames",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:freeze-frames",
+   "skill": "Plan and build a freeze frame of a scene that shows each character's feeling with face and posture, and give each character a thought"
+  },
+  {
+   "tp": "3:perform-a-play",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:perform-a-play",
+   "skill": "Read a short play, find one's role and its lines, mark the words to stress, plan the props and perform the play"
+  },
+  {
+   "tp": "3:reflect-on-learning",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:reflect-on-learning",
+   "skill": "Look back on a school year with a learning map: mark what one can do well, what one is proud of and what one still practises, and tell others about it"
   }
  ]
 }

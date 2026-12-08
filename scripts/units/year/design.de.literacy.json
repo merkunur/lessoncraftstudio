@@ -1290,7 +1290,8 @@
             "days": 2,
             "tool": "Namensstäbchen",
             "source": "new",
-            "page": "Ein Klassenrats-Zettel: oben drei Kästchen zum Ankreuzen (Ich lobe …, Ich habe ein Problem mit …, Ich schlage vor …), darunter Notizzeilen zu Was ist passiert? und Was wünsche ich mir? und ein Feld für die Lösung, die die Klasse beschließt. Am Rand steht der Ablauf des Klassenrats als Bildleiste mit den Rollen (Leitung, Protokoll, Zeitwächter). Stufe 1: Kästchen ankreuzen und einen Satz schreiben; Stufe 2: Notizen zu beiden Fragen; Stufe 3: + zwei mögliche Lösungen vorschlagen."
+            "page": "Ein Klassenrats-Zettel: oben drei Kästchen zum Ankreuzen (Ich lobe …, Ich habe ein Problem mit …, Ich schlage vor …), darunter Notizzeilen zu Was ist passiert? und Was wünsche ich mir? und ein Feld für die Lösung, die die Klasse beschließt. Am Rand steht der Ablauf des Klassenrats als Bildleiste mit den Rollen (Leitung, Protokoll, Zeitwächter). Stufe 1: Kästchen ankreuzen und einen Satz schreiben; Stufe 2: Notizen zu beiden Fragen; Stufe 3: + zwei mögliche Lösungen vorschlagen.",
+            "placed": "3:class-council"
           },
           {
             "new": true,
@@ -1300,7 +1301,8 @@
             "days": 2,
             "tool": "Gefühlswetter",
             "source": "new",
-            "page": "Das Blatt zeigt sechs Streitsituationen aus Schule und Pause als Bild mit einer Du-Botschaft in der Sprechblase (Aktionsbilder nötig: Du nimmst immer meinen Stift! Du lässt mich nie mitspielen!). Darunter steht das Muster der Ich-Botschaft in drei Teilen (Ich fühle mich …, weil …, Ich wünsche mir …) mit einem Gefühlswortspeicher. Das Kind formt jede Du-Botschaft in eine Ich-Botschaft um und schreibt eine Antwort, die auf das andere Kind eingeht. Stufe 1: Ich-Botschaft aus drei Satzbausteinen zusammensetzen; Stufe 2: selbst formulieren; Stufe 3: + die Antwort des anderen Kindes."
+            "page": "Das Blatt zeigt sechs Streitsituationen aus Schule und Pause als Bild mit einer Du-Botschaft in der Sprechblase (Aktionsbilder nötig: Du nimmst immer meinen Stift! Du lässt mich nie mitspielen!). Darunter steht das Muster der Ich-Botschaft in drei Teilen (Ich fühle mich …, weil …, Ich wünsche mir …) mit einem Gefühlswortspeicher. Das Kind formt jede Du-Botschaft in eine Ich-Botschaft um und schreibt eine Antwort, die auf das andere Kind eingeht. Stufe 1: Ich-Botschaft aus drei Satzbausteinen zusammensetzen; Stufe 2: selbst formulieren; Stufe 3: + die Antwort des anderen Kindes.",
+            "placed": "3:i-messages"
           },
           {
             "new": true,
@@ -1310,7 +1312,8 @@
             "days": 2,
             "tool": "Klassen-Timer",
             "source": "new",
-            "page": "Das Blatt zeigt oben eine Diskussionsfrage und eine Beitragsleiter mit Satzanfängen, die an andere anknüpfen (Ich stimme Lena zu, weil … / Ich sehe das anders, weil … / Dazu möchte ich ergänzen …). Darunter ist ein Beobachtungsbogen: Ein Kind macht Striche, wenn jemand beim Thema bleibt, an einen Beitrag anknüpft oder vom Thema abschweift. Stufe 1: Satzanfänge auswählen; Stufe 2: den eigenen Beitrag vorher notieren; Stufe 3: das Beobachterkind fasst das Ergebnis in zwei Sätzen zusammen."
+            "page": "Das Blatt zeigt oben eine Diskussionsfrage und eine Beitragsleiter mit Satzanfängen, die an andere anknüpfen (Ich stimme Lena zu, weil … / Ich sehe das anders, weil … / Dazu möchte ich ergänzen …). Darunter ist ein Beobachtungsbogen: Ein Kind macht Striche, wenn jemand beim Thema bleibt, an einen Beitrag anknüpft oder vom Thema abschweift. Stufe 1: Satzanfänge auswählen; Stufe 2: den eigenen Beitrag vorher notieren; Stufe 3: das Beobachterkind fasst das Ergebnis in zwei Sätzen zusammen.",
+            "placed": "3:discussion-stay-on-topic"
           },
           {
             "new": true,
@@ -1320,7 +1323,8 @@
             "days": 2,
             "tool": "Klassendiagramm",
             "source": "new",
-            "page": "Das Blatt zeigt eine Frage aus dem Schulleben (Sollen am Freitag die Hausaufgaben ausfallen?) und einen Argumente-Burger: oben die Meinung (Ich finde …), in der Mitte zwei Gründe mit Beispielen (weil …, außerdem …), unten der Schluss (Deshalb …). Die Klasse stimmt vor und nach dem Austausch im Klassendiagramm ab und vergleicht. Stufe 1: Gründe aus einem Kasten auswählen; Stufe 2: zwei eigene Gründe; Stufe 3: + einen Gegengrund nennen und darauf antworten."
+            "page": "Das Blatt zeigt eine Frage aus dem Schulleben (Sollen am Freitag die Hausaufgaben ausfallen?) und einen Argumente-Burger: oben die Meinung (Ich finde …), in der Mitte zwei Gründe mit Beispielen (weil …, außerdem …), unten der Schluss (Deshalb …). Die Klasse stimmt vor und nach dem Austausch im Klassendiagramm ab und vergleicht. Stufe 1: Gründe aus einem Kasten auswählen; Stufe 2: zwei eigene Gründe; Stufe 3: + einen Gegengrund nennen und darauf antworten.",
+            "placed": "3:opinion-and-reasons"
           },
           {
             "new": true,
@@ -1330,7 +1334,8 @@
             "days": 2,
             "tool": "Namensstäbchen",
             "source": "new",
-            "page": "Das Blatt zeigt drei kurze Kinder-Beiträge in Sprechblasen (die Builder schreiben sie auf Deutsch: ein Ferienerlebnis, ein Vorschlag für den Ausflug, die Erklärung eines Spiels) und darunter je drei Felder: Zusammenfassen (Du meinst also, dass …), Nachfragen (Wie …? Warum …?), Rückmelden (Ich finde gut, dass …). Danach üben Paare dasselbe mündlich mit eigenen Beiträgen. Stufe 1: aus drei Zusammenfassungen die richtige ankreuzen; Stufe 2: selbst zusammenfassen und eine Frage schreiben; Stufe 3: alle drei Felder ausfüllen."
+            "page": "Das Blatt zeigt drei kurze Kinder-Beiträge in Sprechblasen (die Builder schreiben sie auf Deutsch: ein Ferienerlebnis, ein Vorschlag für den Ausflug, die Erklärung eines Spiels) und darunter je drei Felder: Zusammenfassen (Du meinst also, dass …), Nachfragen (Wie …? Warum …?), Rückmelden (Ich finde gut, dass …). Danach üben Paare dasselbe mündlich mit eigenen Beiträgen. Stufe 1: aus drei Zusammenfassungen die richtige ankreuzen; Stufe 2: selbst zusammenfassen und eine Frage schreiben; Stufe 3: alle drei Felder ausfüllen.",
+            "placed": "3:ask-and-summarize"
           },
           {
             "new": true,
@@ -1340,7 +1345,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs Personen (Freundin, Opa, Schulleiterin, Busfahrer, kleiner Bruder, Verkäuferin) und dieselbe Bitte in zwei Fassungen (Hey, gib mal das Heft! und Guten Tag, könnten Sie mir bitte das Heft geben?). Das Kind verbindet jede Person mit der passenden Fassung, setzt du oder Sie in Lückensätze ein und formt drei Sätze für ein anderes Gegenüber um. Stufe 1: verbinden; Stufe 2: + du oder Sie einsetzen; Stufe 3: + eine Bitte für zwei verschiedene Personen schreiben."
+            "page": "Das Blatt zeigt sechs Personen (Freundin, Opa, Schulleiterin, Busfahrer, kleiner Bruder, Verkäuferin) und dieselbe Bitte in zwei Fassungen (Hey, gib mal das Heft! und Guten Tag, könnten Sie mir bitte das Heft geben?). Das Kind verbindet jede Person mit der passenden Fassung, setzt du oder Sie in Lückensätze ein und formt drei Sätze für ein anderes Gegenüber um. Stufe 1: verbinden; Stufe 2: + du oder Sie einsetzen; Stufe 3: + eine Bitte für zwei verschiedene Personen schreiben.",
+            "placed": "3:du-or-sie"
           }
         ]
       },
@@ -1377,7 +1383,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt eine Wortbaustein-Maschine: links Verben und Adjektive auf Karten (wohnen, zeichnen, warnen, krank, gesund, frei, freundlich, sauber, ehrlich), rechts die Nachsilben -ung, -heit und -keit. Das Kind setzt Wort und Nachsilbe zusammen, schreibt das neue Nomen mit Begleiter und großem Anfangsbuchstaben auf (die Wohnung) und setzt sechs davon in Lückensätze ein. Stufe 1: nur -ung; Stufe 2: -ung und -heit; Stufe 3: alle drei Nachsilben und in einem Satz begründen, warum das neue Wort großgeschrieben wird."
+            "page": "Das Blatt zeigt eine Wortbaustein-Maschine: links Verben und Adjektive auf Karten (wohnen, zeichnen, warnen, krank, gesund, frei, freundlich, sauber, ehrlich), rechts die Nachsilben -ung, -heit und -keit. Das Kind setzt Wort und Nachsilbe zusammen, schreibt das neue Nomen mit Begleiter und großem Anfangsbuchstaben auf (die Wohnung) und setzt sechs davon in Lückensätze ein. Stufe 1: nur -ung; Stufe 2: -ung und -heit; Stufe 3: alle drei Nachsilben und in einem Satz begründen, warum das neue Wort großgeschrieben wird.",
+            "placed": "3:noun-suffixes-ung-heit-keit"
           }
         ]
       },
@@ -1394,7 +1401,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt eine Zeitleiste mit zwei Seiten (gestern und heute) und zwölf Verbkarten mit regelmäßigen Verben (spielen, malen, lachen, kochen, turnen, basteln). Das Kind schreibt zu jedem Verb die ich-Form im Präsens und im Präteritum in eine Tabelle und setzt in sechs Sätze mit Zeitangaben (Gestern …, Heute …) die richtige Form ein. Stufe 1: nur ich-Formen; Stufe 2: ich, du, er, sie, es; Stufe 3: einen kurzen Text von der Gegenwart in die Vergangenheit umschreiben."
+            "page": "Das Blatt zeigt eine Zeitleiste mit zwei Seiten (gestern und heute) und zwölf Verbkarten mit regelmäßigen Verben (spielen, malen, lachen, kochen, turnen, basteln). Das Kind schreibt zu jedem Verb die ich-Form im Präsens und im Präteritum in eine Tabelle und setzt in sechs Sätze mit Zeitangaben (Gestern …, Heute …) die richtige Form ein. Stufe 1: nur ich-Formen; Stufe 2: ich, du, er, sie, es; Stufe 3: einen kurzen Text von der Gegenwart in die Vergangenheit umschreiben.",
+            "placed": "3:past-tense-verbs"
           },
           {
             "new": true,
@@ -1404,7 +1412,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt ein Verben-Memory mit zwölf Kartenpaaren (Grundform und Präteritum: gehen und ging, sehen und sah, kommen und kam, laufen und lief, schreiben und schrieb, finden und fand, essen und aß, singen und sang) zum Ausschneiden und eine Lückengeschichte im Präteritum (die Builder schreiben sie auf Deutsch, etwa 80 Wörter), in die das Kind die passenden Formen einsetzt. Stufe 1: sechs Paare; Stufe 2: zwölf Paare und Lückentext; Stufe 3: + drei eigene Sätze mit unregelmäßigen Verben."
+            "page": "Das Blatt zeigt ein Verben-Memory mit zwölf Kartenpaaren (Grundform und Präteritum: gehen und ging, sehen und sah, kommen und kam, laufen und lief, schreiben und schrieb, finden und fand, essen und aß, singen und sang) zum Ausschneiden und eine Lückengeschichte im Präteritum (die Builder schreiben sie auf Deutsch, etwa 80 Wörter), in die das Kind die passenden Formen einsetzt. Stufe 1: sechs Paare; Stufe 2: zwölf Paare und Lückentext; Stufe 3: + drei eigene Sätze mit unregelmäßigen Verben.",
+            "placed": "3:past-tense-verbs#unregelmaessige-verben"
           },
           {
             "new": true,
@@ -1414,7 +1423,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt Sprechblasen, in denen Kinder vom Wochenende erzählen (Ich habe Fußball gespielt. Wir sind ins Schwimmbad gefahren.), daneben eine Tabelle mit drei Spalten: Grundform, habe oder bin, Partizip. Das Kind unterstreicht die zwei Teile des Perfekts in zwei Farben, sortiert die Verben nach haben oder sein (Verben der Bewegung mit sein) und schreibt eigene Sätze. Stufe 1: Perfekt in Sätzen unterstreichen; Stufe 2: Tabelle mit haben und sein; Stufe 3: drei Sätze vom Präteritum ins Perfekt umwandeln."
+            "page": "Das Blatt zeigt Sprechblasen, in denen Kinder vom Wochenende erzählen (Ich habe Fußball gespielt. Wir sind ins Schwimmbad gefahren.), daneben eine Tabelle mit drei Spalten: Grundform, habe oder bin, Partizip. Das Kind unterstreicht die zwei Teile des Perfekts in zwei Farben, sortiert die Verben nach haben oder sein (Verben der Bewegung mit sein) und schreibt eigene Sätze. Stufe 1: Perfekt in Sätzen unterstreichen; Stufe 2: Tabelle mit haben und sein; Stufe 3: drei Sätze vom Präteritum ins Perfekt umwandeln.",
+            "placed": "3:perfect-tense"
           },
           {
             "new": true,
@@ -1424,7 +1434,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt Dreiergruppen von Bildern in verschiedener Größe oder Länge (drei Hunde, drei Bleistifte, drei Türme; Bilder der Bildbibliothek in drei Größen) und daneben eine Steigerungstreppe mit drei Stufen. Das Kind schreibt zu jeder Gruppe die drei Formen (klein, kleiner, am kleinsten) und vervollständigt Vergleichssätze (Der Hund ist größer als die Katze. Der Ball ist so rund wie der Apfel.). Stufe 1: regelmäßige Adjektive; Stufe 2: + Adjektive mit Umlaut (lang, länger); Stufe 3: + gut, viel und gern."
+            "page": "Das Blatt zeigt Dreiergruppen von Bildern in verschiedener Größe oder Länge (drei Hunde, drei Bleistifte, drei Türme; Bilder der Bildbibliothek in drei Größen) und daneben eine Steigerungstreppe mit drei Stufen. Das Kind schreibt zu jeder Gruppe die drei Formen (klein, kleiner, am kleinsten) und vervollständigt Vergleichssätze (Der Hund ist größer als die Katze. Der Ball ist so rund wie der Apfel.). Stufe 1: regelmäßige Adjektive; Stufe 2: + Adjektive mit Umlaut (lang, länger); Stufe 3: + gut, viel und gern.",
+            "placed": "3:comparing-adjectives-adverbs"
           },
           {
             "new": true,
@@ -1434,7 +1445,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs Situationen mit Gesichtern (ein Geschenk, ein Gewitter, ein verlorener Ball, ein Tor beim Fußball, eine Glühbirne über dem Kopf, ein Streit) und einen Wortspeicher mit Nomen für Gefühle und Gedanken (die Freude, die Angst, die Wut, der Mut, das Glück, die Idee). Das Kind ordnet jedem Bild das passende Nomen mit Begleiter zu, macht in einem kleingeschriebenen Text die Begleiterprobe und schreibt die Nomen groß. Stufe 1: Bild und Nomen verbinden; Stufe 2: Begleiterprobe in Sätzen; Stufe 3: + eigene Sätze mit drei Gefühlsnomen."
+            "page": "Das Blatt zeigt sechs Situationen mit Gesichtern (ein Geschenk, ein Gewitter, ein verlorener Ball, ein Tor beim Fußball, eine Glühbirne über dem Kopf, ein Streit) und einen Wortspeicher mit Nomen für Gefühle und Gedanken (die Freude, die Angst, die Wut, der Mut, das Glück, die Idee). Das Kind ordnet jedem Bild das passende Nomen mit Begleiter zu, macht in einem kleingeschriebenen Text die Begleiterprobe und schreibt die Nomen groß. Stufe 1: Bild und Nomen verbinden; Stufe 2: Begleiterprobe in Sätzen; Stufe 3: + eigene Sätze mit drei Gefühlsnomen.",
+            "placed": "3:abstract-nouns"
           }
         ]
       },
@@ -1451,7 +1463,8 @@
             "days": 2,
             "tool": "Sinnschritt-Tafel",
             "source": "new",
-            "page": "Das Blatt zeigt vier Sätze auf Wortkarten zum Ausschneiden (Die Katze schläft heute auf dem Sofa.). Das Kind schneidet die Wörter aus, stellt sie um, merkt, welche Wörter zusammenbleiben müssen, klebt drei Fassungen des Satzes auf und zieht um jedes Satzglied einen Rahmen. Stufe 1: Sätze mit drei Satzgliedern, die Satzglieder sind schon auf einer Karte; Stufe 2: vier Satzglieder, einzelne Wörter; Stufe 3: + die Fassung wählen, die zu einer Frage am besten passt (Wo schläft die Katze?)."
+            "page": "Das Blatt zeigt vier Sätze auf Wortkarten zum Ausschneiden (Die Katze schläft heute auf dem Sofa.). Das Kind schneidet die Wörter aus, stellt sie um, merkt, welche Wörter zusammenbleiben müssen, klebt drei Fassungen des Satzes auf und zieht um jedes Satzglied einen Rahmen. Stufe 1: Sätze mit drei Satzgliedern, die Satzglieder sind schon auf einer Karte; Stufe 2: vier Satzglieder, einzelne Wörter; Stufe 3: + die Fassung wählen, die zu einer Frage am besten passt (Wo schläft die Katze?).",
+            "placed": "3:sentence-parts"
           },
           {
             "new": true,
@@ -1461,7 +1474,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt zwölf Sätze, deren Satzglieder schon eingerahmt sind. Das Kind malt das Prädikat rot an, zählt, an welcher Stelle es steht, und trägt die Nummer ein; bei zweiteiligen Prädikaten malt es beide Teile an. Danach stellt es zwei Sätze um und prüft, dass das Prädikat an der zweiten Stelle bleibt. Stufe 1: einteilige Prädikate; Stufe 2: + zweiteilige Prädikate (räumt auf, ruft an); Stufe 3: + Fragesätze, in denen das Prädikat vorn steht."
+            "page": "Das Blatt zeigt zwölf Sätze, deren Satzglieder schon eingerahmt sind. Das Kind malt das Prädikat rot an, zählt, an welcher Stelle es steht, und trägt die Nummer ein; bei zweiteiligen Prädikaten malt es beide Teile an. Danach stellt es zwei Sätze um und prüft, dass das Prädikat an der zweiten Stelle bleibt. Stufe 1: einteilige Prädikate; Stufe 2: + zweiteilige Prädikate (räumt auf, ruft an); Stufe 3: + Fragesätze, in denen das Prädikat vorn steht.",
+            "placed": "3:predicate"
           },
           {
             "new": true,
@@ -1471,7 +1485,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt Sätze mit eingerahmten Satzgliedern und Fragekärtchen (Wer oder was bellt?). Das Kind stellt die Frage, malt das Subjekt blau und das Prädikat rot an und verbindet beide mit einem Pfeil. Im zweiten Teil passt es in Lückensätzen das Prädikat an das Subjekt an (Die Kinder ___ (spielen).). Stufe 1: das Subjekt steht am Satzanfang; Stufe 2: das Subjekt steht auch an anderer Stelle; Stufe 3: + Subjekt und Prädikat in Einzahl und Mehrzahl abstimmen."
+            "page": "Das Blatt zeigt Sätze mit eingerahmten Satzgliedern und Fragekärtchen (Wer oder was bellt?). Das Kind stellt die Frage, malt das Subjekt blau und das Prädikat rot an und verbindet beide mit einem Pfeil. Im zweiten Teil passt es in Lückensätzen das Prädikat an das Subjekt an (Die Kinder ___ (spielen).). Stufe 1: das Subjekt steht am Satzanfang; Stufe 2: das Subjekt steht auch an anderer Stelle; Stufe 3: + Subjekt und Prädikat in Einzahl und Mehrzahl abstimmen.",
+            "placed": "3:subject"
           },
           {
             "new": true,
@@ -1481,7 +1496,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt einen Koffer, einen Einkaufskorb und eine Schultasche mit Bildern darin (Bilder der Bildbibliothek). Das Kind schreibt zu jedem Bild einen Aufzählungssatz (Im Korb sind Äpfel, Bananen und Birnen.) und setzt die Kommas; danach setzt es in sechs Sätzen die fehlenden Kommas. Stufe 1: drei Dinge; Stufe 2: vier bis fünf Dinge; Stufe 3: + Aufzählungen von Tätigkeiten (Ich wasche, föhne und kämme meine Haare.)."
+            "page": "Das Blatt zeigt einen Koffer, einen Einkaufskorb und eine Schultasche mit Bildern darin (Bilder der Bildbibliothek). Das Kind schreibt zu jedem Bild einen Aufzählungssatz (Im Korb sind Äpfel, Bananen und Birnen.) und setzt die Kommas; danach setzt es in sechs Sätzen die fehlenden Kommas. Stufe 1: drei Dinge; Stufe 2: vier bis fünf Dinge; Stufe 3: + Aufzählungen von Tätigkeiten (Ich wasche, föhne und kämme meine Haare.).",
+            "placed": "3:commas-in-lists"
           },
           {
             "new": true,
@@ -1491,7 +1507,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt vier Comic-Bilder mit Sprechblasen (Aktionsbilder nötig) und darunter dieselben Äußerungen als Sätze mit vorangestelltem Begleitsatz (Tom fragt: Wo ist mein Ball?), aber ohne Redezeichen. Das Kind malt die gesprochenen Wörter in der Farbe der Sprechblase an und setzt Doppelpunkt und Anführungszeichen. Stufe 1: Redezeichen nachspuren; Stufe 2: Redezeichen selbst setzen; Stufe 3: + aus zwei Sprechblasen selbst Sätze mit wörtlicher Rede schreiben."
+            "page": "Das Blatt zeigt vier Comic-Bilder mit Sprechblasen (Aktionsbilder nötig) und darunter dieselben Äußerungen als Sätze mit vorangestelltem Begleitsatz (Tom fragt: Wo ist mein Ball?), aber ohne Redezeichen. Das Kind malt die gesprochenen Wörter in der Farbe der Sprechblase an und setzt Doppelpunkt und Anführungszeichen. Stufe 1: Redezeichen nachspuren; Stufe 2: Redezeichen selbst setzen; Stufe 3: + aus zwei Sprechblasen selbst Sätze mit wörtlicher Rede schreiben.",
+            "placed": "3:dialogue-and-description"
           },
           {
             "new": true,
@@ -1501,7 +1518,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs Sätze mit wörtlicher Rede, bei denen der Begleitsatz einmal vorn und einmal hinten steht, als Farbschema (Begleitsatz grün, Rede gelb) mit den Zeichen-Bausteinen (Doppelpunkt, Anführungszeichen, Komma). Das Kind ordnet jeden Satz einem der zwei Muster zu, setzt die Zeichen und schreibt drei Sätze von Muster A in Muster B um; ein Wortfeld sagen (rufen, flüstern, fragen, antworten, schimpfen) hilft. Stufe 1: nur Begleitsatz vorn umschreiben; Stufe 2: Begleitsatz vorn und hinten; Stufe 3: ein kurzes Gespräch zwischen zwei Figuren schreiben."
+            "page": "Das Blatt zeigt sechs Sätze mit wörtlicher Rede, bei denen der Begleitsatz einmal vorn und einmal hinten steht, als Farbschema (Begleitsatz grün, Rede gelb) mit den Zeichen-Bausteinen (Doppelpunkt, Anführungszeichen, Komma). Das Kind ordnet jeden Satz einem der zwei Muster zu, setzt die Zeichen und schreibt drei Sätze von Muster A in Muster B um; ein Wortfeld sagen (rufen, flüstern, fragen, antworten, schimpfen) hilft. Stufe 1: nur Begleitsatz vorn umschreiben; Stufe 2: Begleitsatz vorn und hinten; Stufe 3: ein kurzes Gespräch zwischen zwei Figuren schreiben.",
+            "placed": "3:dialogue-and-description#begleitsatz-vorn-und-hinten"
           }
         ]
       },
@@ -1518,7 +1536,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt eine Wörterbuchseite als Abbildung (Leitwörter oben, Stichwörter fett, Daumenregister am Rand; die Builder erstellen eine kleine Muster-Wörterbuchseite auf Deutsch) und zwölf Suchaufträge. Das Kind ordnet Wörter nach dem zweiten und dritten Buchstaben, entscheidet mit den Leitwörtern, ob ein Wort auf dieser Seite steht, und schreibt aus seinem eigenen Wörterbuch die Seitenzahl auf. Stufe 1: nach dem ersten Buchstaben; Stufe 2: nach dem zweiten Buchstaben; Stufe 3: nach dem dritten Buchstaben und mit Leitwörtern."
+            "page": "Das Blatt zeigt eine Wörterbuchseite als Abbildung (Leitwörter oben, Stichwörter fett, Daumenregister am Rand; die Builder erstellen eine kleine Muster-Wörterbuchseite auf Deutsch) und zwölf Suchaufträge. Das Kind ordnet Wörter nach dem zweiten und dritten Buchstaben, entscheidet mit den Leitwörtern, ob ein Wort auf dieser Seite steht, und schreibt aus seinem eigenen Wörterbuch die Seitenzahl auf. Stufe 1: nach dem ersten Buchstaben; Stufe 2: nach dem zweiten Buchstaben; Stufe 3: nach dem dritten Buchstaben und mit Leitwörtern.",
+            "placed": "3:dictionary-glossary"
           },
           {
             "new": true,
@@ -1528,7 +1547,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt einen kurzen Text mit zehn markierten Wörtern in gebeugter Form (Häuser, er fährt, fiel, kälter, Füße) und eine Tabelle: gebeugte Form, Grundform, Seite im Wörterbuch, richtig geschrieben? Das Kind bildet die Grundform, schlägt nach, trägt die Seite ein und verbessert falsch geschriebene Wörter. Stufe 1: Nomen in der Mehrzahl; Stufe 2: + Verben; Stufe 3: + Adjektive und unregelmäßige Verben."
+            "page": "Das Blatt zeigt einen kurzen Text mit zehn markierten Wörtern in gebeugter Form (Häuser, er fährt, fiel, kälter, Füße) und eine Tabelle: gebeugte Form, Grundform, Seite im Wörterbuch, richtig geschrieben? Das Kind bildet die Grundform, schlägt nach, trägt die Seite ein und verbessert falsch geschriebene Wörter. Stufe 1: Nomen in der Mehrzahl; Stufe 2: + Verben; Stufe 3: + Adjektive und unregelmäßige Verben.",
+            "placed": "3:look-up-base-form"
           },
           {
             "new": true,
@@ -1538,7 +1558,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt zwölf Bildwörter, die aus anderen Sprachen kommen (Pizza, Computer, Clown, Melone, Banane, Vulkan, Maschine, Kakao, Joghurt, Taxi, Tomate, Spaghetti), jeweils mit einem kurzen Hinweis, aus welcher Sprache sie kommen. Das Kind kreist die besondere Stelle ein (zz, C, gh, v wie w, ch wie sch), schreibt die Wörter auf Merkwortkarten und setzt sie in Lückensätze ein. Stufe 1: sechs Wörter mit Bild; Stufe 2: zwölf Wörter; Stufe 3: + die Wörter im Wörterbuch nachschlagen und die Seite notieren."
+            "page": "Das Blatt zeigt zwölf Bildwörter, die aus anderen Sprachen kommen (Pizza, Computer, Clown, Melone, Banane, Vulkan, Maschine, Kakao, Joghurt, Taxi, Tomate, Spaghetti), jeweils mit einem kurzen Hinweis, aus welcher Sprache sie kommen. Das Kind kreist die besondere Stelle ein (zz, C, gh, v wie w, ch wie sch), schreibt die Wörter auf Merkwortkarten und setzt sie in Lückensätze ein. Stufe 1: sechs Wörter mit Bild; Stufe 2: zwölf Wörter; Stufe 3: + die Wörter im Wörterbuch nachschlagen und die Seite notieren.",
+            "placed": "3:tricky-words-enough-though-ocean"
           },
           {
             "new": true,
@@ -1548,7 +1569,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt eine Fehlerdetektiv-Checkliste mit sechs Prüfschritten und Symbolen (Satzanfänge, Nomen, Satzzeichen, Mitsprechen, Verlängern oder Ableiten, Wörterbuch) und einen Muster-Kindertext mit zehn Fehlern (die Builder schreiben ihn auf Deutsch). Das Kind prüft den Text Schritt für Schritt, markiert jeden Fehler, schreibt die richtige Form darüber und notiert die Strategie; danach prüft es einen eigenen Text. Stufe 1: fünf Fehler, die Zeilen mit Fehlern sind markiert; Stufe 2: zehn Fehler; Stufe 3: eigener Text mit Fehlerliste."
+            "page": "Das Blatt zeigt eine Fehlerdetektiv-Checkliste mit sechs Prüfschritten und Symbolen (Satzanfänge, Nomen, Satzzeichen, Mitsprechen, Verlängern oder Ableiten, Wörterbuch) und einen Muster-Kindertext mit zehn Fehlern (die Builder schreiben ihn auf Deutsch). Das Kind prüft den Text Schritt für Schritt, markiert jeden Fehler, schreibt die richtige Form darüber und notiert die Strategie; danach prüft es einen eigenen Text. Stufe 1: fünf Fehler, die Zeilen mit Fehlern sind markiert; Stufe 2: zehn Fehler; Stufe 3: eigener Text mit Fehlerliste.",
+            "placed": "3:proofread-own-text"
           },
           {
             "new": true,
@@ -1558,7 +1580,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt zwei Bausteinkästen (ver- und vor-) und zehn Verben (lesen, laufen, packen, kaufen, schenken, zeigen, stecken, singen). Das Kind baut neue Wörter, schreibt sie mit farbig markiertem v auf und setzt sie in Sätze ein; dann sortiert es zwölf Wörter mit f oder v am Anfang (fahren, Vogel, Fenster, vier, fallen, verlieren, Vater, fertig) in zwei Spalten. Stufe 1: ver- und vor- vor Verben setzen; Stufe 2: + Sätze; Stufe 3: + f oder v entscheiden und die Merkwörter Vogel, Vater, viel, vier einprägen."
+            "page": "Das Blatt zeigt zwei Bausteinkästen (ver- und vor-) und zehn Verben (lesen, laufen, packen, kaufen, schenken, zeigen, stecken, singen). Das Kind baut neue Wörter, schreibt sie mit farbig markiertem v auf und setzt sie in Sätze ein; dann sortiert es zwölf Wörter mit f oder v am Anfang (fahren, Vogel, Fenster, vier, fallen, verlieren, Vater, fertig) in zwei Spalten. Stufe 1: ver- und vor- vor Verben setzen; Stufe 2: + Sätze; Stufe 3: + f oder v entscheiden und die Merkwörter Vogel, Vater, viel, vier einprägen.",
+            "placed": "3:prefixes-ver-vor"
           }
         ]
       },
@@ -1575,7 +1598,8 @@
             "days": 2,
             "tool": "Die Geschichtenleine",
             "source": "new",
-            "page": "Das Blatt zeigt eine Spannungskurve als Berg mit drei beschrifteten Abschnitten und sechs durcheinander gewürfelte Abschnitte einer kurzen Erzählung (die Builder schreiben eine deutsche Erzählung von etwa 200 Wörtern: ein Kind verliert beim Ausflug seinen Rucksack und findet ihn wieder). Das Kind schneidet die Abschnitte aus, ordnet sie der Kurve zu und markiert den Höhepunkt. Stufe 1: drei Abschnitte; Stufe 2: sechs Abschnitte; Stufe 3: + eine fehlende Einleitung selbst schreiben."
+            "page": "Das Blatt zeigt eine Spannungskurve als Berg mit drei beschrifteten Abschnitten und sechs durcheinander gewürfelte Abschnitte einer kurzen Erzählung (die Builder schreiben eine deutsche Erzählung von etwa 200 Wörtern: ein Kind verliert beim Ausflug seinen Rucksack und findet ihn wieder). Das Kind schneidet die Abschnitte aus, ordnet sie der Kurve zu und markiert den Höhepunkt. Stufe 1: drei Abschnitte; Stufe 2: sechs Abschnitte; Stufe 3: + eine fehlende Einleitung selbst schreiben.",
+            "placed": "3:story-arc"
           },
           {
             "new": true,
@@ -1585,7 +1609,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Gruppenschreibplan im A3-Format mit fünf Feldern (Figuren, Ort und Zeit, Was ist das Problem?, Höhepunkt, Lösung und Schluss) und einem Ideen-Cluster in der Mitte um ein Reizwort (Gewitter, Zauberstein, verlaufen). Jedes Kind schreibt zuerst Ideen in seine Ecke, dann einigt sich die Gruppe und trägt den gemeinsamen Plan ein. Stufe 1: Plan mit Auswahlbildern; Stufe 2: Plan mit Stichwörtern; Stufe 3: + zwei verschiedene Schlüsse vergleichen und einen begründet wählen."
+            "page": "Ein Gruppenschreibplan im A3-Format mit fünf Feldern (Figuren, Ort und Zeit, Was ist das Problem?, Höhepunkt, Lösung und Schluss) und einem Ideen-Cluster in der Mitte um ein Reizwort (Gewitter, Zauberstein, verlaufen). Jedes Kind schreibt zuerst Ideen in seine Ecke, dann einigt sich die Gruppe und trägt den gemeinsamen Plan ein. Stufe 1: Plan mit Auswahlbildern; Stufe 2: Plan mit Stichwörtern; Stufe 3: + zwei verschiedene Schlüsse vergleichen und einen begründet wählen.",
+            "placed": "3:plan-a-story"
           },
           {
             "new": true,
@@ -1595,7 +1620,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt einen langweiligen Mustertext (alle Sätze beginnen mit Dann, das Verb ist immer gehen oder sagen; die Builder schreiben ihn auf Deutsch) und eine Werkzeugkiste mit drei Fächern: Satzanfänge (Plötzlich, Kurz darauf, Am Abend), treffende Verben (rennen, schleichen, flüstern, schreien), Gefühlswörter (zitternd, erleichtert). Das Kind schreibt den Text verbessert neu und markiert jede Änderung. Stufe 1: nur Satzanfänge ersetzen; Stufe 2: + Verben; Stufe 3: + einen Satz mit wörtlicher Rede und einen Gefühlssatz einbauen."
+            "page": "Das Blatt zeigt einen langweiligen Mustertext (alle Sätze beginnen mit Dann, das Verb ist immer gehen oder sagen; die Builder schreiben ihn auf Deutsch) und eine Werkzeugkiste mit drei Fächern: Satzanfänge (Plötzlich, Kurz darauf, Am Abend), treffende Verben (rennen, schleichen, flüstern, schreien), Gefühlswörter (zitternd, erleichtert). Das Kind schreibt den Text verbessert neu und markiert jede Änderung. Stufe 1: nur Satzanfänge ersetzen; Stufe 2: + Verben; Stufe 3: + einen Satz mit wörtlicher Rede und einen Gefühlssatz einbauen.",
+            "placed": "3:words-for-effect"
           },
           {
             "new": true,
@@ -1605,7 +1631,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Eine Erzähl-Checkliste mit acht Prüffragen und Symbolen (Passt die Überschrift? Sagt die Einleitung Wer, Wo und Wann? Gibt es einen Höhepunkt? Ist der Schluss klar? Steht alles im Präteritum? Wechseln die Satzanfänge? Gibt es wörtliche Rede? Kommen Gefühle vor?), jeweils mit den Kästchen ja und noch nicht und einer Zeile für eine Notiz. Ein geprüfter Mustertext zeigt, wie man es macht. Stufe 1: vier Fragen; Stufe 2: acht Fragen; Stufe 3: + ein Überarbeitungsziel für die Reinschrift formulieren."
+            "page": "Eine Erzähl-Checkliste mit acht Prüffragen und Symbolen (Passt die Überschrift? Sagt die Einleitung Wer, Wo und Wann? Gibt es einen Höhepunkt? Ist der Schluss klar? Steht alles im Präteritum? Wechseln die Satzanfänge? Gibt es wörtliche Rede? Kommen Gefühle vor?), jeweils mit den Kästchen ja und noch nicht und einer Zeile für eine Notiz. Ein geprüfter Mustertext zeigt, wie man es macht. Stufe 1: vier Fragen; Stufe 2: acht Fragen; Stufe 3: + ein Überarbeitungsziel für die Reinschrift formulieren.",
+            "placed": "3:revise-a-story"
           },
           {
             "new": true,
@@ -1615,7 +1642,8 @@
             "days": 3,
             "tool": "Klassen-Timer",
             "source": "new",
-            "page": "Ein Schreibkonferenz-Bogen: oben der Ablauf in fünf Schritten mit Bildern (vorlesen, zuhören, loben, Tipps geben, die Autorin entscheidet), darunter für jedes Konferenzkind ein Feld mit Satzanfängen (Gut gefällt mir …, Ich habe nicht verstanden …, Mein Tipp …) und ein Feld, in dem die Autorin notiert, was sie ändert. Stufe 1: Konferenz zu dritt mit Smileys und einem Satzanfang; Stufe 2: Rückmeldungen zu Inhalt und Aufbau; Stufe 3: + Rückmeldungen zur Wortwahl und Überarbeitung mit einer anderen Stiftfarbe."
+            "page": "Ein Schreibkonferenz-Bogen: oben der Ablauf in fünf Schritten mit Bildern (vorlesen, zuhören, loben, Tipps geben, die Autorin entscheidet), darunter für jedes Konferenzkind ein Feld mit Satzanfängen (Gut gefällt mir …, Ich habe nicht verstanden …, Mein Tipp …) und ein Feld, in dem die Autorin notiert, was sie ändert. Stufe 1: Konferenz zu dritt mit Smileys und einem Satzanfang; Stufe 2: Rückmeldungen zu Inhalt und Aufbau; Stufe 3: + Rückmeldungen zur Wortwahl und Überarbeitung mit einer anderen Stiftfarbe.",
+            "placed": "3:revise-a-story#schreibkonferenz"
           },
           {
             "new": true,
@@ -1625,7 +1653,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Reinschrift-Blatt mit Lineatur für Klasse 3, vorgezeichnetem Rand, einer Überschriftszeile und drei kleinen Absatz-Symbolen am Rand. Daneben zeigt ein kurzer Mustertext, wie Absätze aussehen (neue Zeile, eingerückt). Im ersten Teil setzt das Kind in einem Fließtext ohne Absätze ein Absatzzeichen dort, wo ein neuer Abschnitt beginnt; dann schreibt es seine Erzählung ins Reine. Stufe 1: Absätze im Mustertext finden; Stufe 2: Absätze im Fließtext setzen; Stufe 3: Reinschrift mit Absätzen und gestalteter Überschrift."
+            "page": "Ein Reinschrift-Blatt mit Lineatur für Klasse 3, vorgezeichnetem Rand, einer Überschriftszeile und drei kleinen Absatz-Symbolen am Rand. Daneben zeigt ein kurzer Mustertext, wie Absätze aussehen (neue Zeile, eingerückt). Im ersten Teil setzt das Kind in einem Fließtext ohne Absätze ein Absatzzeichen dort, wo ein neuer Abschnitt beginnt; dann schreibt es seine Erzählung ins Reine. Stufe 1: Absätze im Mustertext finden; Stufe 2: Absätze im Fließtext setzen; Stufe 3: Reinschrift mit Absätzen und gestalteter Überschrift.",
+            "placed": "3:final-copy"
           }
         ]
       },
@@ -1642,7 +1671,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt eine Bildfolge von vier Bildern zu einem kleinen Unfall auf dem Schulhof (Aktionsbilder nötig) und einen W-Fragen-Stern mit sechs Zacken. Das Kind beantwortet die W-Fragen in Stichwörtern, streicht in einem Mustertext die Gefühls- und Spannungswörter, die nicht in einen Bericht gehören (plötzlich, schrecklich, ich hatte solche Angst), und schreibt den Bericht. Stufe 1: W-Fragen ankreuzen und einen Lückenbericht füllen; Stufe 2: Stichwörter und Bericht mit Satzanfängen; Stufe 3: freier Bericht für die Schülerzeitung."
+            "page": "Das Blatt zeigt eine Bildfolge von vier Bildern zu einem kleinen Unfall auf dem Schulhof (Aktionsbilder nötig) und einen W-Fragen-Stern mit sechs Zacken. Das Kind beantwortet die W-Fragen in Stichwörtern, streicht in einem Mustertext die Gefühls- und Spannungswörter, die nicht in einen Bericht gehören (plötzlich, schrecklich, ich hatte solche Angst), und schreibt den Bericht. Stufe 1: W-Fragen ankreuzen und einen Lückenbericht füllen; Stufe 2: Stichwörter und Bericht mit Satzanfängen; Stufe 3: freier Bericht für die Schülerzeitung.",
+            "placed": "3:write-a-report"
           },
           {
             "new": true,
@@ -1652,7 +1682,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt ein Ereignis (unser Klassenausflug in den Zoo) und zwei Leserkarten: die Oma, die nicht dabei war, und die Parallelklasse, die nächste Woche hinfährt. Zu jedem Leser kreuzt das Kind an, was er wissen möchte (Wie war es? Was kostet der Eintritt? Welche Tiere gibt es? Wie hast du dich gefühlt?), und schreibt dann zwei kurze Texte. Stufe 1: ankreuzen und je zwei Sätze; Stufe 2: zwei Texte mit Satzanfängen; Stufe 3: + begründen, warum die beiden Texte verschieden sind."
+            "page": "Das Blatt zeigt ein Ereignis (unser Klassenausflug in den Zoo) und zwei Leserkarten: die Oma, die nicht dabei war, und die Parallelklasse, die nächste Woche hinfährt. Zu jedem Leser kreuzt das Kind an, was er wissen möchte (Wie war es? Was kostet der Eintritt? Welche Tiere gibt es? Wie hast du dich gefühlt?), und schreibt dann zwei kurze Texte. Stufe 1: ankreuzen und je zwei Sätze; Stufe 2: zwei Texte mit Satzanfängen; Stufe 3: + begründen, warum die beiden Texte verschieden sind.",
+            "placed": "3:write-for-a-reader"
           },
           {
             "new": true,
@@ -1662,7 +1693,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Fundbüro-Blatt: Das Blatt zeigt sechs ähnliche Gegenstände (drei Rucksäcke, drei Mützen; Bilder der Bildbibliothek mit kleinen Unterschieden in Farbe und Muster) und eine Suchanzeige mit Feldern (Was? Farbe, Form, Größe, Material, Besonderes). Das Kind liest zwei Muster-Suchanzeigen und findet den passenden Gegenstand, dann beschreibt es einen anderen Gegenstand so genau, dass ein Partner ihn findet. Ein Wortspeicher mit Adjektiven hilft. Stufe 1: Suchanzeigen lesen und den Gegenstand finden; Stufe 2: Felder ausfüllen; Stufe 3: Beschreibung in ganzen Sätzen."
+            "page": "Ein Fundbüro-Blatt: Das Blatt zeigt sechs ähnliche Gegenstände (drei Rucksäcke, drei Mützen; Bilder der Bildbibliothek mit kleinen Unterschieden in Farbe und Muster) und eine Suchanzeige mit Feldern (Was? Farbe, Form, Größe, Material, Besonderes). Das Kind liest zwei Muster-Suchanzeigen und findet den passenden Gegenstand, dann beschreibt es einen anderen Gegenstand so genau, dass ein Partner ihn findet. Ein Wortspeicher mit Adjektiven hilft. Stufe 1: Suchanzeigen lesen und den Gegenstand finden; Stufe 2: Felder ausfüllen; Stufe 3: Beschreibung in ganzen Sätzen.",
+            "placed": "3:describe-an-object"
           },
           {
             "new": true,
@@ -1672,7 +1704,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs Bilder zu Kresse säen, durcheinander (Aktionsbilder nötig: Watte in eine Schale legen, Watte anfeuchten, Samen streuen, gießen, ans Fenster stellen, ernten), ein Feld für das Material und ein Feld für die nummerierten Schritte. Das Kind ordnet die Bilder, schreibt das Material auf und beschreibt jeden Schritt mit Reihenfolgewörtern (zuerst, danach, anschließend, zum Schluss). Stufe 1: Satzbausteine den Bildern zuordnen; Stufe 2: Schritte mit Satzanfängen; Stufe 3: eigene Vorgangsbeschreibung zu einem Spiel."
+            "page": "Das Blatt zeigt sechs Bilder zu Kresse säen, durcheinander (Aktionsbilder nötig: Watte in eine Schale legen, Watte anfeuchten, Samen streuen, gießen, ans Fenster stellen, ernten), ein Feld für das Material und ein Feld für die nummerierten Schritte. Das Kind ordnet die Bilder, schreibt das Material auf und beschreibt jeden Schritt mit Reihenfolgewörtern (zuerst, danach, anschließend, zum Schluss). Stufe 1: Satzbausteine den Bildern zuordnen; Stufe 2: Schritte mit Satzanfängen; Stufe 3: eigene Vorgangsbeschreibung zu einem Spiel.",
+            "placed": "3:write-instructions"
           },
           {
             "new": true,
@@ -1682,7 +1715,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt links in Sprechblasen, wie ein Kind mündlich vom Sportfest erzählt (und dann, äh, halt, ham wir, abgebrochene Sätze; die Builder schreiben es auf Deutsch), und rechts den Anfang desselben Berichts in geschriebener Sprache. Das Kind markiert typische Merkmale des Gesprochenen (Füllwörter, und dann, abgebrochene Sätze, Umgangssprache) und schreibt den Rest in geschriebener Sprache. Stufe 1: Merkmale einkreisen; Stufe 2: drei Sätze umschreiben; Stufe 3: + eine Tabelle Gesprochen und Geschrieben mit eigenen Beispielen."
+            "page": "Das Blatt zeigt links in Sprechblasen, wie ein Kind mündlich vom Sportfest erzählt (und dann, äh, halt, ham wir, abgebrochene Sätze; die Builder schreiben es auf Deutsch), und rechts den Anfang desselben Berichts in geschriebener Sprache. Das Kind markiert typische Merkmale des Gesprochenen (Füllwörter, und dann, abgebrochene Sätze, Umgangssprache) und schreibt den Rest in geschriebener Sprache. Stufe 1: Merkmale einkreisen; Stufe 2: drei Sätze umschreiben; Stufe 3: + eine Tabelle Gesprochen und Geschrieben mit eigenen Beispielen.",
+            "placed": "3:spoken-and-written"
           }
         ]
       },
@@ -1699,7 +1733,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt oben nur die Überschrift und zwei Bilder eines Sachtextes über Fledermäuse, darunter eine Tabelle mit drei Spalten (Das weiß ich schon. Das möchte ich wissen. Das habe ich gelernt.). Das Kind füllt die ersten zwei Spalten aus, liest dann den Sachtext auf der Rückseite (die Builder schreiben ihn auf Deutsch, etwa 200 Wörter) und füllt die dritte Spalte. Stufe 1: Vorwissen mit Bildern ankreuzen; Stufe 2: Stichwörter in allen Spalten; Stufe 3: + prüfen, welche eigenen Fragen der Text nicht beantwortet."
+            "page": "Das Blatt zeigt oben nur die Überschrift und zwei Bilder eines Sachtextes über Fledermäuse, darunter eine Tabelle mit drei Spalten (Das weiß ich schon. Das möchte ich wissen. Das habe ich gelernt.). Das Kind füllt die ersten zwei Spalten aus, liest dann den Sachtext auf der Rückseite (die Builder schreiben ihn auf Deutsch, etwa 200 Wörter) und füllt die dritte Spalte. Stufe 1: Vorwissen mit Bildern ankreuzen; Stufe 2: Stichwörter in allen Spalten; Stufe 3: + prüfen, welche eigenen Fragen der Text nicht beantwortet.",
+            "placed": "3:prior-knowledge"
           },
           {
             "new": true,
@@ -1709,7 +1744,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Sachtext über den Biber in vier Abschnitten mit breitem Rand (die Builder schreiben ihn auf Deutsch, etwa 220 Wörter, mit sechs schwierigen Wörtern wie Damm, Nagezähne, Kelle, Biberburg). Oben steht das Leseziel (Wie baut der Biber seine Burg?). Das Kind markiert höchstens fünf Schlüsselwörter pro Abschnitt gelb, unterstreicht unbekannte Wörter und schreibt am Rand die Erklärung oder ein Fragezeichen. Stufe 1: zwei Abschnitte, Schlüsselwörter stehen zur Auswahl; Stufe 2: vier Abschnitte; Stufe 3: + zu jedem Abschnitt eine Randnotiz."
+            "page": "Ein Sachtext über den Biber in vier Abschnitten mit breitem Rand (die Builder schreiben ihn auf Deutsch, etwa 220 Wörter, mit sechs schwierigen Wörtern wie Damm, Nagezähne, Kelle, Biberburg). Oben steht das Leseziel (Wie baut der Biber seine Burg?). Das Kind markiert höchstens fünf Schlüsselwörter pro Abschnitt gelb, unterstreicht unbekannte Wörter und schreibt am Rand die Erklärung oder ein Fragezeichen. Stufe 1: zwei Abschnitte, Schlüsselwörter stehen zur Auswahl; Stufe 2: vier Abschnitte; Stufe 3: + zu jedem Abschnitt eine Randnotiz.",
+            "placed": "3:mark-key-words"
           },
           {
             "new": true,
@@ -1719,7 +1755,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt einen Sachtext über das Eichhörnchen in drei Abschnitten ohne Zwischenüberschriften (die Builder schreiben ihn auf Deutsch, etwa 200 Wörter). Zu jedem Abschnitt findet das Kind eine Zwischenüberschrift und schreibt einen Satz mit dem Wichtigsten, dann schreibt es einen Spickzettel mit fünf Stichwörtern, mit dem es einem Partner den Text erklärt, und füllt ein Feld für die eigene Einschätzung aus. Stufe 1: Zwischenüberschriften aus einer Auswahl wählen; Stufe 2: selbst finden und Sätze schreiben; Stufe 3: + den Text in drei Sätzen zusammenfassen."
+            "page": "Das Blatt zeigt einen Sachtext über das Eichhörnchen in drei Abschnitten ohne Zwischenüberschriften (die Builder schreiben ihn auf Deutsch, etwa 200 Wörter). Zu jedem Abschnitt findet das Kind eine Zwischenüberschrift und schreibt einen Satz mit dem Wichtigsten, dann schreibt es einen Spickzettel mit fünf Stichwörtern, mit dem es einem Partner den Text erklärt, und füllt ein Feld für die eigene Einschätzung aus. Stufe 1: Zwischenüberschriften aus einer Auswahl wählen; Stufe 2: selbst finden und Sätze schreiben; Stufe 3: + den Text in drei Sätzen zusammenfassen.",
+            "placed": "3:main-idea-key-details"
           },
           {
             "new": true,
@@ -1729,7 +1766,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs kurze Textbeispiele (die Builder schreiben sie auf Deutsch: ein Lexikonartikel über den Igel, eine Spielanleitung für Memory, die Regeln der Schulbücherei, ein Kuchenrezept, ein Tiersteckbrief, eine Pausenordnung) und drei Kästen mit Symbolen (Glühbirne: informiert, Werkzeug: leitet an, Schild: regelt). Das Kind ordnet die Texte zu und unterstreicht Merkmale (Nummern und Aufforderungen bei der Anleitung, müssen und dürfen bei Regeln). Stufe 1: drei Texte; Stufe 2: sechs Texte; Stufe 3: + einen eigenen kurzen Regeltext für die Klasse schreiben."
+            "page": "Das Blatt zeigt sechs kurze Textbeispiele (die Builder schreiben sie auf Deutsch: ein Lexikonartikel über den Igel, eine Spielanleitung für Memory, die Regeln der Schulbücherei, ein Kuchenrezept, ein Tiersteckbrief, eine Pausenordnung) und drei Kästen mit Symbolen (Glühbirne: informiert, Werkzeug: leitet an, Schild: regelt). Das Kind ordnet die Texte zu und unterstreicht Merkmale (Nummern und Aufforderungen bei der Anleitung, müssen und dürfen bei Regeln). Stufe 1: drei Texte; Stufe 2: sechs Texte; Stufe 3: + einen eigenen kurzen Regeltext für die Klasse schreiben.",
+            "placed": "3:text-purposes"
           },
           {
             "new": true,
@@ -1739,7 +1777,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt sechs Informationsquellen als Bilder (Lexikon, Sachbuch, Kinderzeitschrift, Tablet mit Kinderseite, Radio, eine Försterin als Expertin) und acht Forscherfragen (Wie schwer ist ein Elefant? Was passiert heute im Zoo? Wie baut man ein Vogelhaus?). Das Kind verbindet jede Frage mit einer oder zwei passenden Quellen und begründet eine Wahl. Im Klassenraum sucht es dann in einem Kinderlexikon eine Antwort und notiert Quelle und Seite. Stufe 1: vier Fragen; Stufe 2: acht Fragen; Stufe 3: + eine eigene Forscherfrage mit Quellenangabe beantworten."
+            "page": "Das Blatt zeigt sechs Informationsquellen als Bilder (Lexikon, Sachbuch, Kinderzeitschrift, Tablet mit Kinderseite, Radio, eine Försterin als Expertin) und acht Forscherfragen (Wie schwer ist ein Elefant? Was passiert heute im Zoo? Wie baut man ein Vogelhaus?). Das Kind verbindet jede Frage mit einer oder zwei passenden Quellen und begründet eine Wahl. Im Klassenraum sucht es dann in einem Kinderlexikon eine Antwort und notiert Quelle und Seite. Stufe 1: vier Fragen; Stufe 2: acht Fragen; Stufe 3: + eine eigene Forscherfrage mit Quellenangabe beantworten.",
+            "placed": "3:information-sources"
           },
           {
             "new": true,
@@ -1749,7 +1788,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Ein Schreibplan: in der Mitte ein Cluster mit dem Tiernamen und vier Ästen (Aussehen, Nahrung, Lebensraum, Besonderes), daneben Informationskarten zum Ausschneiden (die Builder schreiben je acht kurze Fakten auf Deutsch zu Eichhörnchen, Maulwurf und Storch). Das Kind ordnet die Karten den Ästen zu, schreibt zu jedem Ast einen Absatz mit Zwischenüberschrift und zeichnet ein Bild mit Bildunterschrift. Stufe 1: Karten sortieren und abschreiben; Stufe 2: eigene Sätze aus den Karten; Stufe 3: + eigene Informationen aus dem Kinderlexikon ergänzen."
+            "page": "Ein Schreibplan: in der Mitte ein Cluster mit dem Tiernamen und vier Ästen (Aussehen, Nahrung, Lebensraum, Besonderes), daneben Informationskarten zum Ausschneiden (die Builder schreiben je acht kurze Fakten auf Deutsch zu Eichhörnchen, Maulwurf und Storch). Das Kind ordnet die Karten den Ästen zu, schreibt zu jedem Ast einen Absatz mit Zwischenüberschrift und zeichnet ein Bild mit Bildunterschrift. Stufe 1: Karten sortieren und abschreiben; Stufe 2: eigene Sätze aus den Karten; Stufe 3: + eigene Informationen aus dem Kinderlexikon ergänzen.",
+            "placed": "3:introduce-and-group"
           }
         ]
       },
@@ -1766,7 +1806,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt vier ausgedachte Buchcover mit Klappentext (Abenteuer, Tiergeschichte, Detektivgeschichte, Sachbuch über den Weltraum; die Builder schreiben die Klappentexte auf Deutsch) und einen Auswahlbogen (Was verrät das Cover? Was verrät der Klappentext? Welches Buch würde ich lesen und warum?). Dazu gehört ein kurzer Fragebogen zu den eigenen Leseinteressen. Stufe 1: Interessen ankreuzen und ein Buch wählen; Stufe 2: + Begründung mit weil; Stufe 3: + ein echtes Buch aus der Bücherei mit demselben Bogen prüfen."
+            "page": "Das Blatt zeigt vier ausgedachte Buchcover mit Klappentext (Abenteuer, Tiergeschichte, Detektivgeschichte, Sachbuch über den Weltraum; die Builder schreiben die Klappentexte auf Deutsch) und einen Auswahlbogen (Was verrät das Cover? Was verrät der Klappentext? Welches Buch würde ich lesen und warum?). Dazu gehört ein kurzer Fragebogen zu den eigenen Leseinteressen. Stufe 1: Interessen ankreuzen und ein Buch wählen; Stufe 2: + Begründung mit weil; Stufe 3: + ein echtes Buch aus der Bücherei mit demselben Bogen prüfen.",
+            "placed": "3:choose-a-book"
           },
           {
             "new": true,
@@ -1776,7 +1817,8 @@
             "days": 2,
             "tool": "Klassen-Timer",
             "source": "new",
-            "page": "Ein Planungsbogen für die Buchvorstellung mit sechs Karten (Titel und Autorin, Hauptfiguren, Worum geht es? ohne das Ende, Meine Lieblingsstelle zum Vorlesen mit Seitenzahl, Warum ich das Buch empfehle, Eine Frage an die Klasse), dazu eine Sternbewertung und eine Checkliste für den Vortrag (laut, frei, Buch zeigen, Blickkontakt). Stufe 1: Karten mit Satzanfängen; Stufe 2: Stichwortkarten; Stufe 3: + eine Buchkiste mit drei Gegenständen zur Geschichte planen."
+            "page": "Ein Planungsbogen für die Buchvorstellung mit sechs Karten (Titel und Autorin, Hauptfiguren, Worum geht es? ohne das Ende, Meine Lieblingsstelle zum Vorlesen mit Seitenzahl, Warum ich das Buch empfehle, Eine Frage an die Klasse), dazu eine Sternbewertung und eine Checkliste für den Vortrag (laut, frei, Buch zeigen, Blickkontakt). Stufe 1: Karten mit Satzanfängen; Stufe 2: Stichwortkarten; Stufe 3: + eine Buchkiste mit drei Gegenständen zur Geschichte planen.",
+            "placed": "3:book-presentation"
           },
           {
             "new": true,
@@ -1786,7 +1828,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Gesprächsblatt: oben vier Impulskarten (Was hat dich überrascht? Welche Figur möchtest du sein und warum? Was verstehst du nicht? Wie könnte es weitergehen?), darunter Felder, in die jedes Kind vor dem Gespräch einen eigenen Gedanken schreibt und nach dem Gespräch einen Gedanken eines anderen Kindes, der ihm neu war. Die Geschichte mit offenem Ende schreiben die Builder auf Deutsch (etwa 300 Wörter). Stufe 1: ein Impuls; Stufe 2: zwei Impulse; Stufe 3: + den Gedanken eines anderen Kindes in zwei Sätzen weiterdenken."
+            "page": "Ein Gesprächsblatt: oben vier Impulskarten (Was hat dich überrascht? Welche Figur möchtest du sein und warum? Was verstehst du nicht? Wie könnte es weitergehen?), darunter Felder, in die jedes Kind vor dem Gespräch einen eigenen Gedanken schreibt und nach dem Gespräch einen Gedanken eines anderen Kindes, der ihm neu war. Die Geschichte mit offenem Ende schreiben die Builder auf Deutsch (etwa 300 Wörter). Stufe 1: ein Impuls; Stufe 2: zwei Impulse; Stufe 3: + den Gedanken eines anderen Kindes in zwei Sätzen weiterdenken.",
+            "placed": "3:story-discussion"
           },
           {
             "new": true,
@@ -1796,7 +1839,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt den Umriss einer Figur mit Denkblase und Herz: In die Denkblase schreibt das Kind, was die Figur an einer wichtigen Stelle denkt, ins Herz, was sie fühlt. Daneben steht ein Briefpapier mit Satzanfängen (Liebe … oder Lieber …, Ich habe gelesen, dass …, An deiner Stelle würde ich …, Deine … oder Dein …). Die Geschichte schreiben die Builder auf Deutsch (etwa 250 Wörter: ein Kind traut sich nicht, beim Schulfest vorzulesen). Stufe 1: Gefühlswörter auswählen; Stufe 2: Denkblase und Herz selbst füllen; Stufe 3: + den Brief an die Figur schreiben."
+            "page": "Das Blatt zeigt den Umriss einer Figur mit Denkblase und Herz: In die Denkblase schreibt das Kind, was die Figur an einer wichtigen Stelle denkt, ins Herz, was sie fühlt. Daneben steht ein Briefpapier mit Satzanfängen (Liebe … oder Lieber …, Ich habe gelesen, dass …, An deiner Stelle würde ich …, Deine … oder Dein …). Die Geschichte schreiben die Builder auf Deutsch (etwa 250 Wörter: ein Kind traut sich nicht, beim Schulfest vorzulesen). Stufe 1: Gefühlswörter auswählen; Stufe 2: Denkblase und Herz selbst füllen; Stufe 3: + den Brief an die Figur schreiben.",
+            "placed": "3:characters-actions"
           },
           {
             "new": true,
@@ -1806,7 +1850,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Hörprotokoll: Das Blatt hat Felder für Titel und Sprecherin, vier Symbole zum Ankreuzen (Stimmen, Geräusche, Musik, Erzähler) mit je einer Zeile (Welche Geräusche hast du gehört?), ein Feld für ein Bild der Lieblingsstelle und eine Vergleichsfrage (Was ist beim Hören anders als beim Lesen?). Die Lehrkraft spielt einen Ausschnitt aus einem Kinderhörbuch der Schulbücherei vor. Stufe 1: Symbole ankreuzen und malen; Stufe 2: + Geräusche notieren; Stufe 3: + den Vergleich von Hören und Lesen in zwei Sätzen."
+            "page": "Ein Hörprotokoll: Das Blatt hat Felder für Titel und Sprecherin, vier Symbole zum Ankreuzen (Stimmen, Geräusche, Musik, Erzähler) mit je einer Zeile (Welche Geräusche hast du gehört?), ein Feld für ein Bild der Lieblingsstelle und eine Vergleichsfrage (Was ist beim Hören anders als beim Lesen?). Die Lehrkraft spielt einen Ausschnitt aus einem Kinderhörbuch der Schulbücherei vor. Stufe 1: Symbole ankreuzen und malen; Stufe 2: + Geräusche notieren; Stufe 3: + den Vergleich von Hören und Lesen in zwei Sätzen.",
+            "placed": "3:audiobook-log"
           },
           {
             "new": true,
@@ -1816,7 +1861,8 @@
             "days": 3,
             "tool": "Klassen-Timer",
             "source": "new",
-            "page": "Ein Referatsplaner mit vier Schritten (Thema und drei Fragen, Informationen sammeln, Stichwortkarten schreiben, üben), darunter vier vorgedruckte Stichwortkarten mit Nummern (Einleitung, Teil 1, Teil 2, Schluss) und ein Übungsprotokoll (vor dem Spiegel, vor einem Partner, mit dem Timer). Stufe 1: Thema aus einer Auswahl mit vorbereiteten Infokarten; Stufe 2: eigenes Thema mit Stichwortkarten; Stufe 3: + ein Anschauungsmittel und eine Frage an die Zuhörer."
+            "page": "Ein Referatsplaner mit vier Schritten (Thema und drei Fragen, Informationen sammeln, Stichwortkarten schreiben, üben), darunter vier vorgedruckte Stichwortkarten mit Nummern (Einleitung, Teil 1, Teil 2, Schluss) und ein Übungsprotokoll (vor dem Spiegel, vor einem Partner, mit dem Timer). Stufe 1: Thema aus einer Auswahl mit vorbereiteten Infokarten; Stufe 2: eigenes Thema mit Stichwortkarten; Stufe 3: + ein Anschauungsmittel und eine Frage an die Zuhörer.",
+            "placed": "3:short-talk"
           },
           {
             "new": true,
@@ -1826,7 +1872,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Rückmeldebogen für Vorträge mit drei Bereichen und Symbolen (Inhalt: verständlich und gegliedert; Sprechen: laut, langsam, Blickkontakt; Anschauung: Plakat, Bild oder Gegenstand) mit je einer Smiley-Skala und zwei Satzanfängen (Besonders gut war …, Mein Tipp für das nächste Mal …). Stufe 1: Smileys ausmalen; Stufe 2: + Lob und Tipp schreiben; Stufe 3: + den Tipp an einer Stelle des Vortrags begründen."
+            "page": "Ein Rückmeldebogen für Vorträge mit drei Bereichen und Symbolen (Inhalt: verständlich und gegliedert; Sprechen: laut, langsam, Blickkontakt; Anschauung: Plakat, Bild oder Gegenstand) mit je einer Smiley-Skala und zwei Satzanfängen (Besonders gut war …, Mein Tipp für das nächste Mal …). Stufe 1: Smileys ausmalen; Stufe 2: + Lob und Tipp schreiben; Stufe 3: + den Tipp an einer Stelle des Vortrags begründen.",
+            "placed": "3:feedback-on-a-talk"
           },
           {
             "new": true,
@@ -1836,7 +1883,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Interviewbogen: oben Name und Beruf der befragten Person (Hausmeister, Sekretärin, Schulleiterin), darunter acht Fragefelder mit Satzanfängen (Seit wann …? Was gefällt Ihnen …? Wie …?) und Zeilen für die Stichwortantworten, unten ein Kasten für eine Nachfrage. Vorher sortiert das Kind Beispielfragen in offene Fragen und Ja-Nein-Fragen. Stufe 1: fünf vorgegebene Fragen; Stufe 2: eigene Fragen mit W-Wörtern; Stufe 3: + das Interview als kurzen Text für die Klassenzeitung aufschreiben."
+            "page": "Ein Interviewbogen: oben Name und Beruf der befragten Person (Hausmeister, Sekretärin, Schulleiterin), darunter acht Fragefelder mit Satzanfängen (Seit wann …? Was gefällt Ihnen …? Wie …?) und Zeilen für die Stichwortantworten, unten ein Kasten für eine Nachfrage. Vorher sortiert das Kind Beispielfragen in offene Fragen und Ja-Nein-Fragen. Stufe 1: fünf vorgegebene Fragen; Stufe 2: eigene Fragen mit W-Wörtern; Stufe 3: + das Interview als kurzen Text für die Klassenzeitung aufschreiben.",
+            "placed": "3:interview"
           }
         ]
       },
@@ -1853,7 +1901,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt drei kurze Texte zum selben Inhalt (ein Fuchs und ein Rabe: als Geschichte, als Gedicht und als Theaterszene; die Builder schreiben alle drei auf Deutsch) und eine Merkmaltabelle mit Symbolen (Absätze, Verse, Strophen, Reime, Rollennamen, Regieanweisungen in Klammern, Erzähler). Das Kind kreuzt an, welches Merkmal in welchem Text vorkommt, und benennt die Textart. Stufe 1: Merkmale ankreuzen; Stufe 2: + die Textart begründen; Stufe 3: + zwei Sätze der Geschichte als Theaterzeilen umschreiben."
+            "page": "Das Blatt zeigt drei kurze Texte zum selben Inhalt (ein Fuchs und ein Rabe: als Geschichte, als Gedicht und als Theaterszene; die Builder schreiben alle drei auf Deutsch) und eine Merkmaltabelle mit Symbolen (Absätze, Verse, Strophen, Reime, Rollennamen, Regieanweisungen in Klammern, Erzähler). Das Kind kreuzt an, welches Merkmal in welchem Text vorkommt, und benennt die Textart. Stufe 1: Merkmale ankreuzen; Stufe 2: + die Textart begründen; Stufe 3: + zwei Sätze der Geschichte als Theaterzeilen umschreiben.",
+            "placed": "3:chapters-scenes-stanzas"
           },
           {
             "new": true,
@@ -1863,7 +1912,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Das Blatt zeigt zwei kurze Gedichte (die Builder schreiben sie auf Deutsch: eines im Paarreim, eines im Kreuzreim mit einem Vergleich und einer Wiederholung). Das Kind markiert die Reime mit Buchstaben (a a b b oder a b a b), unterstreicht Vergleiche mit wie und Wiederholungen und kreuzt an, was sie bewirken (wird lustig, wird leise, bleibt im Kopf). Danach schreibt es drei eigene Vergleiche (so schnell wie …). Stufe 1: Reimwörter markieren; Stufe 2: Reimform bestimmen und Vergleiche finden; Stufe 3: + eine Strophe im Kreuzreim ergänzen."
+            "page": "Das Blatt zeigt zwei kurze Gedichte (die Builder schreiben sie auf Deutsch: eines im Paarreim, eines im Kreuzreim mit einem Vergleich und einer Wiederholung). Das Kind markiert die Reime mit Buchstaben (a a b b oder a b a b), unterstreicht Vergleiche mit wie und Wiederholungen und kreuzt an, was sie bewirken (wird lustig, wird leise, bleibt im Kopf). Danach schreibt es drei eigene Vergleiche (so schnell wie …). Stufe 1: Reimwörter markieren; Stufe 2: Reimform bestimmen und Vergleiche finden; Stufe 3: + eine Strophe im Kreuzreim ergänzen.",
+            "placed": "3:poem-rhyme-simile-repetition"
           },
           {
             "new": true,
@@ -1873,7 +1923,8 @@
             "days": 2,
             "tool": "Sinnschritt-Tafel",
             "source": "new",
-            "page": "Ein Vorlesetext von etwa 150 Wörtern mit wörtlicher Rede (die Builder schreiben ihn auf Deutsch) mit doppeltem Zeilenabstand und einer Zeichenlegende (ein Strich: kurze Pause, zwei Striche: lange Pause, Unterstreichen: betonen, Pfeil nach oben: Stimme hebt sich, kleiner und größer werdende Zeichen für leiser und lauter). Das Kind setzt die Zeichen, übt dreimal und hakt in einer Übungsleiste ab; ein Partner gibt mit einem kleinen Bogen Rückmeldung. Stufe 1: die Pausenzeichen sind gesetzt, das Kind ergänzt Betonungen; Stufe 2: alle Zeichen selbst; Stufe 3: + verschiedene Stimmen für zwei Figuren."
+            "page": "Ein Vorlesetext von etwa 150 Wörtern mit wörtlicher Rede (die Builder schreiben ihn auf Deutsch) mit doppeltem Zeilenabstand und einer Zeichenlegende (ein Strich: kurze Pause, zwei Striche: lange Pause, Unterstreichen: betonen, Pfeil nach oben: Stimme hebt sich, kleiner und größer werdende Zeichen für leiser und lauter). Das Kind setzt die Zeichen, übt dreimal und hakt in einer Übungsleiste ab; ein Partner gibt mit einem kleinen Bogen Rückmeldung. Stufe 1: die Pausenzeichen sind gesetzt, das Kind ergänzt Betonungen; Stufe 2: alle Zeichen selbst; Stufe 3: + verschiedene Stimmen für zwei Figuren.",
+            "placed": "3:prepare-reading-aloud"
           },
           {
             "new": true,
@@ -1883,7 +1934,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Vorlese-Plan: Felder für Titel und Seiten, für die Gründe der Auswahl und für eine kurze Einleitung, die das Kind vor dem Vorlesen sagt (Wer kommt vor? Was ist vorher passiert?), dazu eine Übungsleiste und ein Bogen für die Zuhörer (laut genug, betont, passendes Tempo, Blickkontakt). Stufe 1: ein kurzes Gedicht; Stufe 2: eine Buchstelle mit Einleitung; Stufe 3: Vorlesen für eine erste Klasse mit einer Frage an die Zuhörer."
+            "page": "Ein Vorlese-Plan: Felder für Titel und Seiten, für die Gründe der Auswahl und für eine kurze Einleitung, die das Kind vor dem Vorlesen sagt (Wer kommt vor? Was ist vorher passiert?), dazu eine Übungsleiste und ein Bogen für die Zuhörer (laut genug, betont, passendes Tempo, Blickkontakt). Stufe 1: ein kurzes Gedicht; Stufe 2: eine Buchstelle mit Einleitung; Stufe 3: Vorlesen für eine erste Klasse mit einer Frage an die Zuhörer.",
+            "placed": "3:read-aloud-to-an-audience"
           },
           {
             "new": true,
@@ -1893,7 +1945,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Ein Planungsblatt für Standbilder: drei Szenen einer vorgelesenen Geschichte als kurze Texte (die Builder schreiben sie auf Deutsch), zu jeder Szene ein Feld zum Skizzieren der Figuren als Strichmännchen, eine Rollenverteilung und Gefühlswörter für Gesicht und Haltung; unten Beobachtungsfragen für die Zuschauer (Wer ist wer? Was fühlen sie? Was passiert gleich?). Stufe 1: eine Szene; Stufe 2: drei Szenen; Stufe 3: + jede Figur im Standbild sagt auf ein Zeichen einen Gedankensatz."
+            "page": "Ein Planungsblatt für Standbilder: drei Szenen einer vorgelesenen Geschichte als kurze Texte (die Builder schreiben sie auf Deutsch), zu jeder Szene ein Feld zum Skizzieren der Figuren als Strichmännchen, eine Rollenverteilung und Gefühlswörter für Gesicht und Haltung; unten Beobachtungsfragen für die Zuschauer (Wer ist wer? Was fühlen sie? Was passiert gleich?). Stufe 1: eine Szene; Stufe 2: drei Szenen; Stufe 3: + jede Figur im Standbild sagt auf ein Zeichen einen Gedankensatz.",
+            "placed": "3:freeze-frames"
           },
           {
             "new": true,
@@ -1903,7 +1956,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Ein Theaterheft: ein kurzes Theaterstück mit vier Rollen nach einer Fabel (die Builder schreiben es auf Deutsch, etwa 300 Wörter) mit Rollennamen und Regieanweisungen in Klammern, dazu eine Tabelle für die Rollenverteilung, eine Requisitenliste zum Abhaken und ein Probenplan. Das Kind markiert seine Rolle farbig, setzt Betonungszeichen und trägt die Requisiten ein. Stufe 1: eine Rolle mit wenig Text; Stufe 2: eine größere Rolle; Stufe 3: + eine eigene Schlussszene schreiben."
+            "page": "Ein Theaterheft: ein kurzes Theaterstück mit vier Rollen nach einer Fabel (die Builder schreiben es auf Deutsch, etwa 300 Wörter) mit Rollennamen und Regieanweisungen in Klammern, dazu eine Tabelle für die Rollenverteilung, eine Requisitenliste zum Abhaken und ein Probenplan. Das Kind markiert seine Rolle farbig, setzt Betonungszeichen und trägt die Requisiten ein. Stufe 1: eine Rolle mit wenig Text; Stufe 2: eine größere Rolle; Stufe 3: + eine eigene Schlussszene schreiben.",
+            "placed": "3:perform-a-play"
           },
           {
             "new": true,
@@ -1913,7 +1967,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Eine Lernlandkarte für Klasse 3: eine Inselkarte mit einer Insel für jeden Bereich des Jahres (Gespräche, Wortarten und Sätze, Rechtschreiben und Wörterbuch, Erzählen und Berichten, Lesen, Vortragen und Theater), auf der das Kind mit Farben einträgt, wie sicher es sich fühlt, dazu drei Satzanfänge (Ich habe gelernt, dass … / Geholfen hat mir … / Ich möchte noch üben …) für ein Partnergespräch. Stufe 1: Inseln ausmalen; Stufe 2: + zwei Satzanfänge ergänzen; Stufe 3: + einen Tipp für die neue Klasse 3 schreiben."
+            "page": "Eine Lernlandkarte für Klasse 3: eine Inselkarte mit einer Insel für jeden Bereich des Jahres (Gespräche, Wortarten und Sätze, Rechtschreiben und Wörterbuch, Erzählen und Berichten, Lesen, Vortragen und Theater), auf der das Kind mit Farben einträgt, wie sicher es sich fühlt, dazu drei Satzanfänge (Ich habe gelernt, dass … / Geholfen hat mir … / Ich möchte noch üben …) für ein Partnergespräch. Stufe 1: Inseln ausmalen; Stufe 2: + zwei Satzanfänge ergänzen; Stufe 3: + einen Tipp für die neue Klasse 3 schreiben.",
+            "placed": "3:reflect-on-learning"
           }
         ]
       }

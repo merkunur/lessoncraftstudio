@@ -125,7 +125,8 @@
       "points": [
         "K:story-sequencing",
         "1:story-sequencing",
-        "2:retell-with-starters"
+        "2:retell-with-starters",
+        "3:story-arc"
       ]
     },
     "fraction-kitchen": {
@@ -188,7 +189,8 @@
     "feelings-check-in": {
       "points": [
         "K:feelings",
-        "1:feeling-and-sense-words"
+        "1:feeling-and-sense-words",
+        "3:i-messages"
       ]
     },
     "letter-studio": {
@@ -246,7 +248,9 @@
     },
     "reading-easel": {
       "points": [
-        "2:reading-in-phrases"
+        "2:reading-in-phrases",
+        "3:sentence-parts",
+        "3:prepare-reading-aloud"
       ],
       "note": "reading fluency (phrasing): no teaching point covers fluency yet"
     },

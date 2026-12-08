@@ -9832,6 +9832,26 @@
    "prerequisites": []
   },
   {
+   "id": "3:prefixes-ver-vor",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Build verbs with the prefixes ver- and vor-, always spelled with v, and tell f from v at the start of other words",
+   "code": "READINESS:prefixes-ver-vor",
+   "types": [
+    "G3-669"
+   ],
+   "families": [
+    "word-parts"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 206,
+   "prerequisites": []
+  },
+  {
    "id": "3:tricky-words-enough-though-ocean",
    "grade": "3",
    "subject": "literacy",
@@ -9841,7 +9861,8 @@
    "code": "RF.3.3.d",
    "types": [
     "G3-518",
-    "G3-519"
+    "G3-519",
+    "G3-667"
    ],
    "families": [
     "sight-words",
@@ -9851,7 +9872,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -9873,7 +9894,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 207,
+   "order": 208,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -9900,7 +9921,7 @@
     311
    ],
    "verdict": "partial",
-   "order": 208,
+   "order": 209,
    "prerequisites": [
     "2:synonyms",
     "1:shades-of-meaning"
@@ -9927,7 +9948,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 209,
+   "order": 210,
    "prerequisites": [
     "2:root-words"
    ]
@@ -9952,11 +9973,31 @@
     310
    ],
    "verdict": "partial",
-   "order": 210,
+   "order": 211,
    "prerequisites": [
     "3:person-words",
     "2:verb-forms"
    ]
+  },
+  {
+   "id": "3:noun-suffixes-ung-heit-keit",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Form nouns from verbs and adjectives with the suffixes -ung, -heit and -keit, write them with their article and a capital letter, and use them in sentences",
+   "code": "READINESS:noun-suffixes-ung-heit-keit",
+   "types": [
+    "G3-653"
+   ],
+   "families": [
+    "word-parts"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 212,
+   "prerequisites": []
   },
   {
    "id": "3:context-clues",
@@ -9976,7 +10017,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -9988,7 +10029,8 @@
    "code": "L.3.4.d",
    "types": [
     "G3-542",
-    "G3-543"
+    "G3-543",
+    "G3-665"
    ],
    "families": [
     "alphabetical-order",
@@ -9998,7 +10040,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 214,
+   "prerequisites": []
+  },
+  {
+   "id": "3:look-up-base-form",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find the base form of a word as it stands in a text (the singular of a noun, the infinitive of a verb, the plain form of an adjective) and look that form up in a dictionary",
+   "code": "READINESS:look-up-base-form",
+   "types": [
+    "G3-666"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 215,
+   "prerequisites": []
+  },
+  {
+   "id": "3:proofread-own-text",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Check a text for mistakes with a checklist of steps (capitals, punctuation, syllables, lengthening or deriving, the dictionary), correct each word and name the step that found it",
+   "code": "READINESS:proofread-own-text",
+   "types": [
+    "G3-668"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -10019,7 +10101,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 217,
    "prerequisites": []
   },
   {
@@ -10040,7 +10122,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 218,
    "prerequisites": []
   },
   {
@@ -10052,7 +10134,29 @@
    "code": "RL.3.3",
    "types": [
     "G3-506",
-    "G3-507"
+    "G3-507",
+    "G3-679"
+   ],
+   "families": [
+    "feelings",
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 219,
+   "prerequisites": []
+  },
+  {
+   "id": "3:choose-a-book",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Choose a book by what one likes to read, by its cover and its blurb, tell fiction from non-fiction and give a reason for the choice",
+   "code": "READINESS:choose-a-book",
+   "types": [
+    "G3-676"
    ],
    "families": [
     "reading-comprehension"
@@ -10061,7 +10165,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 215,
+   "order": 220,
+   "prerequisites": []
+  },
+  {
+   "id": "3:book-presentation",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Present a book to the class from keyword cards (title, author, characters, what happens, a passage, an opinion) and practise with a checklist",
+   "code": "READINESS:book-presentation",
+   "types": [
+    "G3-677"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 221,
+   "prerequisites": []
+  },
+  {
+   "id": "3:audiobook-log",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Listen to an audiobook with a listening log (characters, place, what happens, sounds), draw a favourite scene and tell how listening differs from reading",
+   "code": "READINESS:audiobook-log",
+   "types": [
+    "G3-680"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -10073,7 +10217,8 @@
    "code": "SL.3.1.a",
    "types": [
     "G3-508",
-    "G3-509"
+    "G3-509",
+    "G3-678"
    ],
    "families": [
     "reading-comprehension"
@@ -10082,7 +10227,167 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 216,
+   "order": 223,
+   "prerequisites": []
+  },
+  {
+   "id": "3:class-council",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Prepare a concern for the class council (praise, a problem or a suggestion) with notes on what happened and what one wishes, present it and look for a solution together",
+   "code": "READINESS:class-council",
+   "types": [
+    "G3-691"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 224,
+   "prerequisites": []
+  },
+  {
+   "id": "3:i-messages",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Turn a you-message in a quarrel into an I-message (how I feel, why, what I wish for) and answer one in a way that shows one has listened",
+   "code": "READINESS:i-messages",
+   "types": [
+    "G3-692"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 225,
+   "prerequisites": []
+  },
+  {
+   "id": "3:discussion-stay-on-topic",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Take part in a discussion on one question: stay on the topic, link one's turn to what someone said with a sentence starter, give a reason, and observe how a group discussion goes",
+   "code": "READINESS:discussion-stay-on-topic",
+   "types": [
+    "G3-693"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 226,
+   "prerequisites": []
+  },
+  {
+   "id": "3:ask-and-summarize",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Sum up in one's own words exactly what someone told, ask a question about it and give friendly feedback",
+   "code": "READINESS:ask-and-summarize",
+   "types": [
+    "G3-695"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 227,
+   "prerequisites": []
+  },
+  {
+   "id": "3:du-or-sie",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Choose between the familiar and the polite form of address (du or Sie) by whom one speaks to, and turn a request into the polite form",
+   "code": "READINESS:du-or-sie",
+   "types": [
+    "G3-696"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 228,
+   "prerequisites": []
+  },
+  {
+   "id": "3:short-talk",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Prepare a short talk on a topic: ask questions about it, collect information, write keyword cards, plan what to show, and practise the talk",
+   "code": "READINESS:short-talk",
+   "types": [
+    "G3-681"
+   ],
+   "families": [
+    "animal-fact-file"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 229,
+   "prerequisites": []
+  },
+  {
+   "id": "3:feedback-on-a-talk",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Listen to a talk with a checklist, mark how loud, clear and free it was, and give praise and one concrete tip for the next time",
+   "code": "READINESS:feedback-on-a-talk",
+   "types": [
+    "G3-682"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 230,
+   "prerequisites": []
+  },
+  {
+   "id": "3:interview",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Tell open questions from yes-no questions, write interview questions in the polite form, take keyword notes of the answers and write them up",
+   "code": "READINESS:interview",
+   "types": [
+    "G3-683"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 231,
    "prerequisites": []
   },
   {
@@ -10103,7 +10408,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 217,
+   "order": 232,
+   "prerequisites": []
+  },
+  {
+   "id": "3:prior-knowledge",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Before reading, set a reading goal from the title and the pictures, note what one already knows and wants to know, and after reading check what the text says",
+   "code": "READINESS:prior-knowledge",
+   "types": [
+    "G3-670"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 233,
+   "prerequisites": []
+  },
+  {
+   "id": "3:mark-key-words",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "While reading, mark only the words that answer one's reading goal, mark unknown words and explain them, and note what each paragraph is about",
+   "code": "READINESS:mark-key-words",
+   "types": [
+    "G3-671"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -10115,7 +10460,8 @@
    "code": "RI.3.2",
    "types": [
     "G3-496",
-    "G3-497"
+    "G3-497",
+    "G3-672"
    ],
    "families": [
     "reading-comprehension"
@@ -10124,7 +10470,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 235,
    "prerequisites": []
   },
   {
@@ -10145,7 +10491,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -10166,7 +10512,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 220,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -10187,7 +10533,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 221,
+   "order": 238,
+   "prerequisites": []
+  },
+  {
+   "id": "3:text-purposes",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell texts that inform, instruct or set rules apart by their features (facts, numbered steps and command words, must and may)",
+   "code": "READINESS:text-purposes",
+   "types": [
+    "G3-673"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 239,
+   "prerequisites": []
+  },
+  {
+   "id": "3:information-sources",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Choose the source that answers a question (a children's encyclopaedia, a non-fiction book, a timetable, a person to ask, the internet), look an answer up and name the source",
+   "code": "READINESS:information-sources",
+   "types": [
+    "G3-674"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -10199,7 +10585,8 @@
    "code": "W.3.1.a",
    "types": [
     "G3-548",
-    "G3-549"
+    "G3-549",
+    "G3-694"
    ],
    "families": [
     "reading-comprehension",
@@ -10209,7 +10596,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 222,
+   "order": 241,
    "prerequisites": []
   },
   {
@@ -10230,7 +10617,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 242,
    "prerequisites": []
   },
   {
@@ -10252,7 +10639,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 224,
+   "order": 243,
    "prerequisites": []
   },
   {
@@ -10274,7 +10661,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -10295,7 +10682,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 245,
+   "prerequisites": []
+  },
+  {
+   "id": "3:abstract-nouns",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Recognise nouns for feelings and ideas that one cannot touch (joy, courage, idea) with the article test, and write them with a capital letter",
+   "code": "READINESS:abstract-nouns",
+   "types": [
+    "G3-658"
+   ],
+   "families": [
+    "word-classes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -10316,7 +10723,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -10328,7 +10735,9 @@
    "code": "L.3.1.d",
    "types": [
     "G3-534",
-    "G3-535"
+    "G3-535",
+    "G3-654",
+    "G3-655"
    ],
    "families": [
     "verb-forms"
@@ -10337,7 +10746,87 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 248,
+   "prerequisites": []
+  },
+  {
+   "id": "3:perfect-tense",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Form the spoken past (Perfekt) with haben or sein and the participle, choose sein for verbs of movement, and turn sentences into it",
+   "code": "READINESS:perfect-tense",
+   "types": [
+    "G3-656"
+   ],
+   "families": [
+    "verb-forms"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 249,
+   "prerequisites": []
+  },
+  {
+   "id": "3:sentence-parts",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find the parts of a sentence by moving them around (the words that stay together are one part, the verb stays in second place) and start a sentence with the part that answers a question",
+   "code": "READINESS:sentence-parts",
+   "types": [
+    "G3-659"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 250,
+   "prerequisites": []
+  },
+  {
+   "id": "3:predicate",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find the predicate of a sentence, also when it has two parts, name its base form, and tell where it stands in a statement and in a question",
+   "code": "READINESS:predicate",
+   "types": [
+    "G3-660"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 251,
+   "prerequisites": []
+  },
+  {
+   "id": "3:subject",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find the subject of a sentence with the question who or what, also when it does not stand first, and make the verb fit the subject",
+   "code": "READINESS:subject",
+   "types": [
+    "G3-661"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -10358,7 +10847,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -10380,7 +10869,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 230,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -10392,9 +10881,11 @@
    "code": "W.3.2.a",
    "types": [
     "G3-558",
-    "G3-559"
+    "G3-559",
+    "G3-675"
    ],
    "families": [
+    "animal-fact-file",
     "reading-comprehension",
     "sentence-building"
    ],
@@ -10402,7 +10893,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 231,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -10424,7 +10915,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -10446,7 +10937,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 233,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -10467,7 +10958,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 234,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -10488,7 +10979,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 235,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -10500,7 +10991,8 @@
    "code": "L.3.1.g",
    "types": [
     "G3-524",
-    "G3-525"
+    "G3-525",
+    "G3-657"
    ],
    "families": [
     "word-classes"
@@ -10509,7 +11001,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 236,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -10530,7 +11022,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 237,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -10551,7 +11043,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 238,
+   "order": 262,
+   "prerequisites": []
+  },
+  {
+   "id": "3:commas-in-lists",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Separate the items of a list of things or of actions with commas, with no comma before and or or",
+   "code": "READINESS:commas-in-lists",
+   "types": [
+    "G3-662"
+   ],
+   "families": [
+    "capitals-punctuation"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 263,
+   "prerequisites": []
+  },
+  {
+   "id": "3:story-arc",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Put the parts of a story on a tension curve (introduction, build-up, high point, ending) and write a missing introduction",
+   "code": "READINESS:story-arc",
+   "types": [
+    "G3-697"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -10563,9 +11095,11 @@
    "code": "W.3.3.a",
    "types": [
     "G3-564",
-    "G3-565"
+    "G3-565",
+    "G3-698"
    ],
    "families": [
+    "picture-writing",
     "reading-comprehension",
     "story-sequencing"
    ],
@@ -10573,7 +11107,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 239,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -10585,7 +11119,9 @@
    "code": "W.3.3.b",
    "types": [
     "G3-566",
-    "G3-567"
+    "G3-567",
+    "G3-663",
+    "G3-664"
    ],
    "families": [
     "capitals-punctuation",
@@ -10595,7 +11131,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 240,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -10616,7 +11152,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 241,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -10628,16 +11164,160 @@
    "code": "L.3.3.a",
    "types": [
     "G3-570",
-    "G3-571"
+    "G3-571",
+    "G3-699"
    ],
    "families": [
+    "sentence-building",
     "synonyms"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 268,
+   "prerequisites": []
+  },
+  {
+   "id": "3:revise-a-story",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Check a story draft against a checklist, give helpful feedback in a writing conference, and decide as the author what to change",
+   "code": "READINESS:revise-a-story",
+   "types": [
+    "G3-700",
+    "G3-701"
+   ],
+   "families": [
+    "picture-writing",
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 269,
+   "prerequisites": []
+  },
+  {
+   "id": "3:final-copy",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write a fair copy of a text with a title, a margin and paragraphs for its beginning, middle and end",
+   "code": "READINESS:final-copy",
+   "types": [
+    "G3-702"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 270,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-a-report",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write a report of an event that answers who, what, when, where, how and why, in the past and in order, without words of feeling or exaggeration",
+   "code": "READINESS:write-a-report",
+   "types": [
+    "G3-703"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 271,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-for-a-reader",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Think about what a reader wants to know and write about the same event differently for different readers",
+   "code": "READINESS:write-for-a-reader",
+   "types": [
+    "G3-704"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 272,
+   "prerequisites": []
+  },
+  {
+   "id": "3:describe-an-object",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Describe an object so exactly (colour, pattern, shape, size, material, what is special) that a reader can tell it from similar objects",
+   "code": "READINESS:describe-an-object",
+   "types": [
+    "G3-705"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 273,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-instructions",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Put the pictures of a process in order and write instructions step by step with order words, and describe a game one knows",
+   "code": "READINESS:write-instructions",
+   "types": [
+    "G3-706"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 274,
+   "prerequisites": []
+  },
+  {
+   "id": "3:spoken-and-written",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Tell words one only says when speaking from words that fit a written text, and write spoken sentences as one writes them in a report",
+   "code": "READINESS:spoken-and-written",
+   "types": [
+    "G3-707"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -10649,7 +11329,8 @@
    "code": "RL.3.5",
    "types": [
     "G3-572",
-    "G3-573"
+    "G3-573",
+    "G3-684"
    ],
    "families": [
     "reading-comprehension"
@@ -10658,7 +11339,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 276,
+   "prerequisites": []
+  },
+  {
+   "id": "3:poem-rhyme-simile-repetition",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Find the rhyme scheme of a poem (couplets or alternate rhyme), a comparison with like and a repetition, and write comparisons of one's own",
+   "code": "READINESS:poem-rhyme-simile-repetition",
+   "types": [
+    "G3-685"
+   ],
+   "families": [
+    "rhyming-words"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 277,
+   "prerequisites": []
+  },
+  {
+   "id": "3:prepare-reading-aloud",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "skill": "Prepare a text for reading aloud with reading marks (pauses, stressed words, the voice going up, louder and softer) and practise it",
+   "code": "READINESS:prepare-reading-aloud",
+   "types": [
+    "G3-686"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 278,
+   "prerequisites": []
+  },
+  {
+   "id": "3:read-aloud-to-an-audience",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Choose a favourite text, plan a short introduction, read it aloud to listeners and take their feedback",
+   "code": "READINESS:read-aloud-to-an-audience",
+   "types": [
+    "G3-687"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 279,
+   "prerequisites": []
+  },
+  {
+   "id": "3:freeze-frames",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Plan and build a freeze frame of a scene that shows each character's feeling with face and posture, and give each character a thought",
+   "code": "READINESS:freeze-frames",
+   "types": [
+    "G3-688"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 280,
+   "prerequisites": []
+  },
+  {
+   "id": "3:perform-a-play",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a short play, find one's role and its lines, mark the words to stress, plan the props and perform the play",
+   "code": "READINESS:perform-a-play",
+   "types": [
+    "G3-689"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 281,
    "prerequisites": []
   },
   {
@@ -10679,7 +11460,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -10701,7 +11482,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 283,
    "prerequisites": []
   },
   {
@@ -10722,7 +11503,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -10743,7 +11524,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 247,
+   "order": 285,
+   "prerequisites": []
+  },
+  {
+   "id": "3:reflect-on-learning",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Look back on a school year with a learning map: mark what one can do well, what one is proud of and what one still practises, and tell others about it",
+   "code": "READINESS:reflect-on-learning",
+   "types": [
+    "G3-690"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 286,
    "prerequisites": []
   },
   {

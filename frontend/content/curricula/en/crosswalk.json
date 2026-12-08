@@ -4105,6 +4105,10 @@
    ],
    "by": "code"
   },
+  "3:prefixes-ver-vor": {
+   "none": "the point names no standard of these documents (\"READINESS:prefixes-ver-vor\")",
+   "by": "code"
+  },
   "3:tricky-words-enough-though-ocean": {
    "rows": [
     {
@@ -4169,6 +4173,10 @@
    ],
    "by": "review"
   },
+  "3:noun-suffixes-ung-heit-keit": {
+   "none": "the point names no standard of these documents (\"READINESS:noun-suffixes-ung-heit-keit\")",
+   "by": "code"
+  },
   "3:context-clues": {
    "rows": [
     {
@@ -4187,6 +4195,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:look-up-base-form": {
+   "none": "the point names no standard of these documents (\"READINESS:look-up-base-form\")",
+   "by": "code"
+  },
+  "3:proofread-own-text": {
+   "none": "the point names no standard of these documents (\"READINESS:proofread-own-text\")",
    "by": "code"
   },
   "3:story-evidence": {
@@ -4219,6 +4235,18 @@
    ],
    "by": "code"
   },
+  "3:choose-a-book": {
+   "none": "the point names no standard of these documents (\"READINESS:choose-a-book\")",
+   "by": "code"
+  },
+  "3:book-presentation": {
+   "none": "the point names no standard of these documents (\"READINESS:book-presentation\")",
+   "by": "code"
+  },
+  "3:audiobook-log": {
+   "none": "the point names no standard of these documents (\"READINESS:audiobook-log\")",
+   "by": "code"
+  },
   "3:story-discussion": {
    "rows": [
     {
@@ -4229,6 +4257,38 @@
    ],
    "by": "code"
   },
+  "3:class-council": {
+   "none": "the point names no standard of these documents (\"READINESS:class-council\")",
+   "by": "code"
+  },
+  "3:i-messages": {
+   "none": "the point names no standard of these documents (\"READINESS:i-messages\")",
+   "by": "code"
+  },
+  "3:discussion-stay-on-topic": {
+   "none": "the point names no standard of these documents (\"READINESS:discussion-stay-on-topic\")",
+   "by": "code"
+  },
+  "3:ask-and-summarize": {
+   "none": "the point names no standard of these documents (\"READINESS:ask-and-summarize\")",
+   "by": "code"
+  },
+  "3:du-or-sie": {
+   "none": "the point names no standard of these documents (\"READINESS:du-or-sie\")",
+   "by": "code"
+  },
+  "3:short-talk": {
+   "none": "the point names no standard of these documents (\"READINESS:short-talk\")",
+   "by": "code"
+  },
+  "3:feedback-on-a-talk": {
+   "none": "the point names no standard of these documents (\"READINESS:feedback-on-a-talk\")",
+   "by": "code"
+  },
+  "3:interview": {
+   "none": "the point names no standard of these documents (\"READINESS:interview\")",
+   "by": "code"
+  },
   "3:answer-with-evidence": {
    "rows": [
     {
@@ -4237,6 +4297,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:prior-knowledge": {
+   "none": "the point names no standard of these documents (\"READINESS:prior-knowledge\")",
+   "by": "code"
+  },
+  "3:mark-key-words": {
+   "none": "the point names no standard of these documents (\"READINESS:mark-key-words\")",
    "by": "code"
   },
   "3:main-idea-key-details": {
@@ -4277,6 +4345,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:text-purposes": {
+   "none": "the point names no standard of these documents (\"READINESS:text-purposes\")",
+   "by": "code"
+  },
+  "3:information-sources": {
+   "none": "the point names no standard of these documents (\"READINESS:information-sources\")",
    "by": "code"
   },
   "3:opinion-and-reasons": {
@@ -4329,6 +4405,10 @@
    ],
    "by": "code"
   },
+  "3:abstract-nouns": {
+   "none": "the point names no standard of these documents (\"READINESS:abstract-nouns\")",
+   "by": "code"
+  },
   "3:plural-nouns": {
    "rows": [
     {
@@ -4347,6 +4427,22 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:perfect-tense": {
+   "none": "the point names no standard of these documents (\"READINESS:perfect-tense\")",
+   "by": "code"
+  },
+  "3:sentence-parts": {
+   "none": "the point names no standard of these documents (\"READINESS:sentence-parts\")",
+   "by": "code"
+  },
+  "3:predicate": {
+   "none": "the point names no standard of these documents (\"READINESS:predicate\")",
+   "by": "code"
+  },
+  "3:subject": {
+   "none": "the point names no standard of these documents (\"READINESS:subject\")",
    "by": "code"
   },
   "3:subject-verb-agreement": {
@@ -4449,6 +4545,14 @@
    ],
    "by": "code"
   },
+  "3:commas-in-lists": {
+   "none": "the point names no standard of these documents (\"READINESS:commas-in-lists\")",
+   "by": "code"
+  },
+  "3:story-arc": {
+   "none": "the point names no standard of these documents (\"READINESS:story-arc\")",
+   "by": "code"
+  },
   "3:plan-a-story": {
    "rows": [
     {
@@ -4489,6 +4593,34 @@
    ],
    "by": "code"
   },
+  "3:revise-a-story": {
+   "none": "the point names no standard of these documents (\"READINESS:revise-a-story\")",
+   "by": "code"
+  },
+  "3:final-copy": {
+   "none": "the point names no standard of these documents (\"READINESS:final-copy\")",
+   "by": "code"
+  },
+  "3:write-a-report": {
+   "none": "the point names no standard of these documents (\"READINESS:write-a-report\")",
+   "by": "code"
+  },
+  "3:write-for-a-reader": {
+   "none": "the point names no standard of these documents (\"READINESS:write-for-a-reader\")",
+   "by": "code"
+  },
+  "3:describe-an-object": {
+   "none": "the point names no standard of these documents (\"READINESS:describe-an-object\")",
+   "by": "code"
+  },
+  "3:write-instructions": {
+   "none": "the point names no standard of these documents (\"READINESS:write-instructions\")",
+   "by": "code"
+  },
+  "3:spoken-and-written": {
+   "none": "the point names no standard of these documents (\"READINESS:spoken-and-written\")",
+   "by": "code"
+  },
   "3:chapters-scenes-stanzas": {
    "rows": [
     {
@@ -4497,6 +4629,26 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:poem-rhyme-simile-repetition": {
+   "none": "the point names no standard of these documents (\"READINESS:poem-rhyme-simile-repetition\")",
+   "by": "code"
+  },
+  "3:prepare-reading-aloud": {
+   "none": "the point names no standard of these documents (\"READINESS:prepare-reading-aloud\")",
+   "by": "code"
+  },
+  "3:read-aloud-to-an-audience": {
+   "none": "the point names no standard of these documents (\"READINESS:read-aloud-to-an-audience\")",
+   "by": "code"
+  },
+  "3:freeze-frames": {
+   "none": "the point names no standard of these documents (\"READINESS:freeze-frames\")",
+   "by": "code"
+  },
+  "3:perform-a-play": {
+   "none": "the point names no standard of these documents (\"READINESS:perform-a-play\")",
    "by": "code"
   },
   "3:point-of-view": {
@@ -4537,6 +4689,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:reflect-on-learning": {
+   "none": "the point names no standard of these documents (\"READINESS:reflect-on-learning\")",
    "by": "code"
   },
   "K:five-senses": {

@@ -4924,6 +4924,10 @@
    ],
    "by": "authored"
   },
+  "3:prefixes-ver-vor": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:tricky-words-enough-though-ocean": {
    "rows": [
     {
@@ -5009,6 +5013,10 @@
    ],
    "by": "authored"
   },
+  "3:noun-suffixes-ung-heit-keit": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:context-clues": {
    "rows": [
     {
@@ -5027,6 +5035,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:look-up-base-form": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:proofread-own-text": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:story-evidence": {
@@ -5074,6 +5090,18 @@
    ],
    "by": "authored"
   },
+  "3:choose-a-book": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:book-presentation": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:audiobook-log": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:story-discussion": {
    "rows": [
     {
@@ -5089,6 +5117,38 @@
    ],
    "by": "authored"
   },
+  "3:class-council": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:i-messages": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:discussion-stay-on-topic": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ask-and-summarize": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:du-or-sie": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:short-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:feedback-on-a-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:interview": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:answer-with-evidence": {
    "rows": [
     {
@@ -5102,6 +5162,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:prior-knowledge": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:mark-key-words": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:main-idea-key-details": {
@@ -5162,6 +5230,14 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:text-purposes": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:information-sources": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:opinion-and-reasons": {
@@ -5254,6 +5330,10 @@
    ],
    "by": "authored"
   },
+  "3:abstract-nouns": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:plural-nouns": {
    "rows": [
     {
@@ -5282,6 +5362,22 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:perfect-tense": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:sentence-parts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:predicate": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:subject": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:subject-verb-agreement": {
@@ -5454,6 +5550,14 @@
    ],
    "by": "authored"
   },
+  "3:commas-in-lists": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:story-arc": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:plan-a-story": {
    "rows": [
     {
@@ -5524,6 +5628,34 @@
    ],
    "by": "authored"
   },
+  "3:revise-a-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:final-copy": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-report": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-for-a-reader": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:describe-an-object": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-instructions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:spoken-and-written": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:chapters-scenes-stanzas": {
    "rows": [
     {
@@ -5542,6 +5674,26 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:poem-rhyme-simile-repetition": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:prepare-reading-aloud": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:read-aloud-to-an-audience": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:freeze-frames": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:perform-a-play": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:point-of-view": {
@@ -5602,6 +5754,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:reflect-on-learning": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:five-senses": {

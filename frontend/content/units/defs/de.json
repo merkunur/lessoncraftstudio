@@ -2789,6 +2789,67 @@
    ]
   },
   {
+   "id": "de3-gespraeche-fuehren",
+   "slug": "gespraeche-fuehren-klassenrat-meinung-und-diskussion-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Gespräche führen: Klassenrat, Meinung und Diskussion",
+   "metaTitle": "Deutsch Klasse 3: Gespräche führen – Klassenrat, Meinung, Diskussion",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zum Klassenrat, zu Ich-Botschaften, zum Diskutieren, zur begründeten Meinung, zum Zusammenfassen und zu „du“ oder „Sie“.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:class-council",
+     "types": [
+      "G3-691"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:i-messages",
+     "types": [
+      "G3-692"
+     ],
+     "tool": "feelings-check-in",
+     "activity": null
+    },
+    {
+     "point": "3:discussion-stay-on-topic",
+     "types": [
+      "G3-693"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:opinion-and-reasons",
+     "types": [
+      "G3-694"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-695"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:du-or-sie",
+     "types": [
+      "G3-696"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "g3-words-and-their-meanings",
    "slug": "wortfelder-wortfamilien-und-pronomen-klasse-3",
    "status": "live",
@@ -2796,7 +2857,7 @@
    "subject": "literacy",
    "title": "Wortfelder, Wortfamilien und Pronomen",
    "metaTitle": "Deutsch Klasse 3: Wortfelder, Wortfamilien und Pronomen",
-   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zu den Wortfeldern „gehen“ und „sehen“, Personenbezeichnungen auf -er und -erin, Wortfamilien im Satz und Pronomen er, sie, es.",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu den Wortfeldern „gehen“ und „sehen“, Personenbezeichnungen auf -er und -erin, Wortfamilien im Satz und Pronomen er, sie, es.",
    "weeks": 3,
    "lessons": [
     {
@@ -2832,6 +2893,505 @@
       "G2-353",
       "G2-355"
      ],
+     "activity": null
+    },
+    {
+     "point": "3:noun-suffixes-ung-heit-keit",
+     "types": [
+      "G3-653"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-wortarten-genauer",
+   "slug": "wortarten-genauer-zeitformen-und-steigerung-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Wortarten genauer: Zeitformen und Steigerung",
+   "metaTitle": "Deutsch Klasse 3: Wortarten genauer – Zeitformen und Steigerung",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zu Präsens und Präteritum, unregelmäßigen Verben, dem Perfekt, der Steigerung von Adjektiven und Nomen für Gefühle.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:past-tense-verbs",
+     "types": [
+      "G3-654"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:past-tense-verbs",
+     "id": "3:past-tense-verbs#unregelmaessige-verben",
+     "types": [
+      "G3-655"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:perfect-tense",
+     "types": [
+      "G3-656"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:comparing-adjectives-adverbs",
+     "types": [
+      "G3-657"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:abstract-nouns",
+     "types": [
+      "G3-658"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-saetze-untersuchen",
+   "slug": "saetze-untersuchen-satzglieder-komma-und-woertliche-rede-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sätze untersuchen: Satzglieder, Komma und wörtliche Rede",
+   "metaTitle": "Deutsch Klasse 3: Satzglieder, Komma und wörtliche Rede",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zur Umstellprobe, zu Prädikat und Subjekt, zum Komma bei Aufzählungen und zur wörtlichen Rede mit Begleitsatz.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:sentence-parts",
+     "types": [
+      "G3-659"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "3:predicate",
+     "types": [
+      "G3-660"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:subject",
+     "types": [
+      "G3-661"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-662"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-663"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "id": "3:dialogue-and-description#begleitsatz-vorn-und-hinten",
+     "types": [
+      "G3-664"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-woerterbuch-und-rechtschreibung",
+   "slug": "nachschlagen-und-richtig-schreiben-das-woerterbuch-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Nachschlagen und richtig schreiben: das Wörterbuch",
+   "metaTitle": "Deutsch Klasse 3: Nachschlagen und richtig schreiben",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zum Wörterbuch nach dem Abc, zur Grundform beim Nachschlagen, zu Fremdwörtern, zum Fehlerdetektiv und zu ver- und vor-.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-665"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:look-up-base-form",
+     "types": [
+      "G3-666"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:tricky-words-enough-though-ocean",
+     "types": [
+      "G3-667"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:proofread-own-text",
+     "types": [
+      "G3-668"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:prefixes-ver-vor",
+     "types": [
+      "G3-669"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-erzaehlung-schreiben",
+   "slug": "eine-erzaehlung-planen-schreiben-und-ueberarbeiten-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Eine Erzählung planen, schreiben und überarbeiten",
+   "metaTitle": "Deutsch Klasse 3: Eine Erzählung planen, schreiben und überarbeiten",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zur Spannungskurve, zum gemeinsamen Planen, zum spannenden Erzählen, zur Checkliste, zur Schreibkonferenz und zur Reinschrift.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:story-arc",
+     "types": [
+      "G3-697"
+     ],
+     "tool": "story-line",
+     "activity": null
+    },
+    {
+     "point": "3:plan-a-story",
+     "types": [
+      "G3-698"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:words-for-effect",
+     "types": [
+      "G3-699"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-700"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#schreibkonferenz",
+     "types": [
+      "G3-701"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-702"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-berichten-und-beschreiben",
+   "slug": "berichten-und-beschreiben-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Berichten und beschreiben",
+   "metaTitle": "Deutsch Klasse 3: Berichten und beschreiben",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 5 Stunden zum Bericht mit den W-Fragen, zum Schreiben für Leser, zur Suchanzeige, zur Vorgangsbeschreibung und zu gesprochener Sprache.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:write-a-report",
+     "types": [
+      "G3-703"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-704"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:describe-an-object",
+     "types": [
+      "G3-705"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-instructions",
+     "types": [
+      "G3-706"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-707"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-sachtexte-und-lesestrategien",
+   "slug": "sachtexte-erschliessen-lesestrategien-und-informationen-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sachtexte erschließen: Lesestrategien und Informationen",
+   "metaTitle": "Deutsch Klasse 3: Sachtexte erschließen – Lesestrategien",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 6 Stunden zu Lesestrategien vor, beim und nach dem Lesen, zu Textsorten, zu Quellen und zum eigenen Sachtext vom Cluster aus.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:prior-knowledge",
+     "types": [
+      "G3-670"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:mark-key-words",
+     "types": [
+      "G3-671"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:main-idea-key-details",
+     "types": [
+      "G3-672"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:text-purposes",
+     "types": [
+      "G3-673"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:information-sources",
+     "types": [
+      "G3-674"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:introduce-and-group",
+     "types": [
+      "G3-675"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-buecher-vorstellen",
+   "slug": "buecher-lesen-vorstellen-und-praesentieren-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Bücher lesen, vorstellen und präsentieren",
+   "metaTitle": "Deutsch Klasse 3: Bücher lesen, vorstellen und präsentieren",
+   "metaDescription": "Vier Wochen Deutsch Klasse 3: 8 Stunden zur Buchauswahl, Buchvorstellung, zum literarischen Gespräch, zu Figuren, zum Hörbuch, zum Kurzreferat und zum Interview.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:choose-a-book",
+     "types": [
+      "G3-676"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:book-presentation",
+     "types": [
+      "G3-677"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:story-discussion",
+     "types": [
+      "G3-678"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-679"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:audiobook-log",
+     "types": [
+      "G3-680"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-681"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-682"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-683"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "de3-gedichte-vorlesen-theater",
+   "slug": "gedichte-vorlesen-und-theater-klasse-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Gedichte, Vorlesen und Theater",
+   "metaTitle": "Deutsch Klasse 3: Gedichte, Vorlesen und Theater",
+   "metaDescription": "Drei Wochen Deutsch Klasse 3: 7 Stunden zu Textarten, Reim und Vergleich im Gedicht, zum Vorlesen, zu Standbildern, zum Theaterstück und zur Lernlandkarte.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:chapters-scenes-stanzas",
+     "types": [
+      "G3-684"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-685"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-686"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "3:read-aloud-to-an-audience",
+     "types": [
+      "G3-687"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:freeze-frames",
+     "types": [
+      "G3-688"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:perform-a-play",
+     "types": [
+      "G3-689"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:reflect-on-learning",
+     "types": [
+      "G3-690"
+     ],
+     "tool": null,
      "activity": null
     }
    ]
@@ -2933,6 +3493,27 @@
     "de2-rechtschreibstrategien",
     "de2-erzaehlen-und-briefe",
     "de2-gedichte-und-fluessig-lesen"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "stoffverteilung-deutsch-klasse-3",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Deutsch Klasse 3: Stoffverteilung für {weeks} Wochen",
+   "metaTitle": "Deutsch Klasse 3: Stoffverteilung für {weeks} Wochen ({units} Einheiten)",
+   "metaDescription": "{units} Unterrichtseinheiten für Deutsch Klasse 3 in Unterrichtsreihenfolge, etwa {weeks} Wochen (kein ganzes Schuljahr), mit den Stunden jeder Einheit.",
+   "units": [
+    "de3-gespraeche-fuehren",
+    "g3-words-and-their-meanings",
+    "de3-wortarten-genauer",
+    "de3-saetze-untersuchen",
+    "de3-woerterbuch-und-rechtschreibung",
+    "de3-erzaehlung-schreiben",
+    "de3-berichten-und-beschreiben",
+    "de3-sachtexte-und-lesestrategien",
+    "de3-buecher-vorstellen",
+    "de3-gedichte-vorlesen-theater"
    ]
   }
  ]

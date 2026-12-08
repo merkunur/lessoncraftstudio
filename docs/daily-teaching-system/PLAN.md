@@ -3101,3 +3101,14 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   nginx micro-cache on the SSR hubs (topic hubs 4-5 s → 0.05 s).
   NEXT for German: F-5 (unit checks of the new literacy units + the 5 math units without one, sub packs, coverage gate),
   then Part 11.8, science/health/social, the German DEFECT-QUEUE items.
+- **2026-12-08 — German F-5 LIVE (part 1).** Week Vertretungsstunden (ab98f34c6): 186 lessons, Mathe + Deutsch for every
+  teaching week of Klasse 1-3 (31/33/30 Mathe, 29/32/31 Deutsch), noindex, no sitemap, guest PDFs Teacher-only; a re-run
+  keeps each slot's reviewed type; one native review + fix (9 must: reading, number range and letters before they are
+  taught, LAUT with two answers, a script naming what one copy shows; 4 should); 18 older packs byte-identical.
+  Unit checks (1a798fa84): the 24 German units without one (20 literacy, 4 math) now have a live check: item parts from
+  additive check hooks (de-checks.js; 79,665 published pages and strings byte-identical), writing rubrics and observation
+  parts (rubrics/de.json; reading aloud under "Lesen"); one native review + fix (5 must, 15 should). Live: units de
+  2909/2909, unit checks 51 live of 52, 1030/1030. Identity baseline: the homepage title/h1 ×11 as signed off (063db201f).
+  Coverage de: 28 gaps left (18 checks of the year, 9 placement, the Stage E pilot g3-time-temperature) → F-5b building.
+  NEXT German: F-5b, then Sachunterricht (one German subject, design first; 141 of 191 English content types have no
+  German), then 11.8 (one native audit of every German product-page string), then the German DEFECT-QUEUE items.

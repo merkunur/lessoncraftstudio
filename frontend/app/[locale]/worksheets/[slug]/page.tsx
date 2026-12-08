@@ -36,6 +36,7 @@ import { getMakerContent, MAKER_KEYS, MakerKey } from '@/lib/seo/maker-content';
 import MakerRibbon from '@/components/maker-ribbon/MakerRibbon';
 import { makerForExerciseType, ribbonMaker } from '@/lib/makers/ribbon';
 import { licensableImageObject } from '@/lib/seo/licensable-image';
+import { landingUnitSection } from '@/lib/landing-units';
 
 // Per-locale framework: human-facing chip + JSON-LD name. Readiness/no-standard de landings carry NO
 // framework chip; standard-bearing coded landings (future de slices) cite Lehrplan / KMK Bildungsstandards.
@@ -284,6 +285,8 @@ export default async function WorksheetLandingPage(
   const newMaker = newMakerId ? await ribbonMaker(newMakerId, locale) : null;
   const makerHref = newMaker?.href ?? (maker ? localePath(locale, 'tools', maker.slug) : null);
   const makeYourOwnHref = !xlang ? makerHref : null;
+  // "Used in these lesson plans": the live unit lessons that teach with this landing's worksheets (lib/landing-units.ts)
+  const unitSection = xlang ? null : await landingUnitSection(locale, l);
   const targetName = xlang ? targetLangName(xlang, locale) : '';
   const learnCat = tLearn ? tLearn('category') : '';
   const learnCrumb = tLearn ? tLearn('learnH1', { lang: targetName }) : '';
@@ -617,6 +620,20 @@ export default async function WorksheetLandingPage(
               labels={{ button: ui.embedButton, copy: ui.embedCopy, copied: ui.embedCopied }}
             />
           </section>
+
+          {/* the unit lessons that teach with these worksheets (shown only where a live lesson does) */}
+          {unitSection && (
+            <section className="mb-12 max-w-3xl bg-lcs-teal-soft border-l-[5px] border-lcs-teal-deep rounded-r-xl px-5 py-4">
+              <h2 className="font-display font-bold text-lg text-ink-900 mb-1.5">{unitSection.title}</h2>
+              <ul>
+                {unitSection.items.map((it) => (
+                  <li key={it.href} className="text-ink-700 text-[0.9375rem] leading-relaxed mt-1">
+                    <a href={it.href} className="text-lcs-teal-deep font-bold hover:underline">{it.text}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* related carousel — gated: omit the section entirely when there are no honest same-(type,mode) siblings (e.g. the first landing of a new mode), never render a bare heading over an empty grid */}
           {l.carousel.length > 0 && (

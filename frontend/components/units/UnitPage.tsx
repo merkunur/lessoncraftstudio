@@ -13,7 +13,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { makerAppUrl } from '@/lib/makers/landings';
 import { teacherFileHref } from '@/lib/teacher-files';
-import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, fill, pageHref, pageThumb, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
+import { THEME_SUBJECT, Unit, UnitLesson, UnitPlan, UnitUi, fill, pageHref, pageThumb, paperHref, unitChecklistFile, unitGuideFile, unitPdfList } from '@/lib/units';
 import { curriculumCodeLinks } from '@/lib/curriculum-pages';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
 import UnitCheckSection from '@/components/units/UnitCheckSection';
@@ -150,16 +150,16 @@ function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson
           <ul className="un-pages">
             {lesson.paper.map((p) => (
               <li key={p.type} className="un-page">
-                <a className="un-page-thumb" href={pageHref(locale, p.core, p.landing)} aria-hidden="true" tabIndex={-1}>
+                <a className="un-page-thumb" href={paperHref(locale, p.core, p.landing)} aria-hidden="true" tabIndex={-1}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={pageThumb(locale, p.core)} alt="" width={120} height={155} loading="lazy" decoding="async" />
                 </a>
                 <div className="un-page-body">
                   <p className="un-page-title">{p.title}</p>
                   <p className="un-page-levels">
-                    <a href={pageHref(locale, p.core, p.landing)}>{lesson.week && ui.pageOpen ? ui.pageOpen : ui.levelCore}</a>
-                    {p.easy ? <a href={pageHref(locale, p.easy)}>{ui.levelEasy}</a> : null}
-                    {p.hard ? <a href={pageHref(locale, p.hard)}>{ui.levelHard}</a> : null}
+                    <a href={paperHref(locale, p.core, p.landing)}>{lesson.week && ui.pageOpen ? ui.pageOpen : ui.levelCore}</a>
+                    {p.easy ? <a href={paperHref(locale, p.easy)}>{ui.levelEasy}</a> : null}
+                    {p.hard ? <a href={paperHref(locale, p.hard)}>{ui.levelHard}</a> : null}
                   </p>
                 </div>
               </li>

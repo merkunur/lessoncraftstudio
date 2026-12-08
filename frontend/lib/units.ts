@@ -13,7 +13,7 @@
  * The same file carries the YEAR PLANS (Part 4.4): the units of one grade and subject in teaching order with the
  * weeks each takes, shown at /<locale>/units/<plan-slug>; and /<locale>/units is the hub that lists everything.
  */
-import { deckAssets } from '@/lib/seo/landing-content';
+import { deckAssets, landingSlugForDeck } from '@/lib/seo/landing-content';
 
 /** rel as it reads IN THE UNIT: 'reviews' = an objective of an earlier year, 'ahead' = of a later year (scripts/units/assemble.js) */
 export interface UnitStandard { rel: 'teaches' | 'reviews' | 'ahead' | 'prepares' | 'extends'; framework: string; code: string | null; title: string | null }
@@ -163,6 +163,14 @@ export const fill = (s: string, v: Record<string, string | number>) => s.replace
 /** where a worksheet page of a unit is opened: its landing when it has one, else the page itself (served by nginx) */
 export function pageHref(locale: string, slug: string, landing?: string): string {
   return landing ? `/${locale}/worksheets/${landing}` : `/${locale}/decks/${slug}/`;
+}
+/**
+ * where a printed page of a lesson (core, easier, harder) is opened: the landing whose worksheet it is, looked up at
+ * render time from the landing files (so a landing published after the unit was assembled is linked too), else the
+ * page itself. The assembled `landing` stays first. (Operator standing rule 2026-12-08, scripts/lib/landing-units.js.)
+ */
+export function paperHref(locale: string, slug: string, landing?: string): string {
+  return pageHref(locale, slug, landing ?? landingSlugForDeck(locale, slug) ?? undefined);
 }
 export const pageThumb = (locale: string, slug: string) => deckAssets(locale, slug).thumbnail;
 export const pagePdf = (locale: string, slug: string) => deckAssets(locale, slug).pdf;

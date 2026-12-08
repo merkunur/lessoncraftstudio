@@ -1,4 +1,38 @@
-# Daily Teaching System: handoff, last updated 2026-12-07 after the operator reset (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-08 (first written 2026-11-18)
+
+## ⭐ START HERE (2026-12-08) — this section supersedes every "where to start" note further down
+
+1. **Measure first:** `node scripts/daily/status.js` → `docs/daily-teaching-system/STATUS.md`: every content type the
+   plan asks for (PLAN.md §13 + the per-language Parts), measured per language from the real data files, plus the
+   prepared work that already exists per language. Trust it over any prose, including this file.
+2. **The plan is PLAN.md** (written in detail by a Fable model; the operator paid heavily for it). A language is
+   complete only when EVERY row of STATUS.md is done AND its science/health/social subject is built AND its
+   DEFECT-QUEUE items are done. Never work from a shorter list. Read §13 and the Part sections of anything you touch.
+   (status.js checks checklist pages per framework, not per grade band: also check that every grade band the units
+   teach has its page, e.g. German Deutsch Klasse 3-4.)
+3. **Never redo or skip prepared work:** before writing any brief, look in `C:\Users\rkgen\lcs-stage-d\stage-f\` for that
+   language's folders (STATUS.md lists them: designs, LINES files, batch folders, briefs), in `scripts/readers/scope.<loc>.js`,
+   `frontend/content/curricula/<loc>*` (registries) and `docs/daily-teaching-system/year/` (copyable briefs). Reuse them.
+4. **Order (operator goal 2026-12-08):** de → sv → fr → no → nl → fi → da → it → es-MX → pt-BR, one at a time, each
+   finished live before the next. English gaps found 2026-12-08 (85 science/health/social/theme/thinking units without
+   a unit check; NGSS/C3/NHES/TEKS checklist pages) are done right after German, before Swedish.
+5. **State at the end of 2026-12-08:** German is complete except:
+   - (a) 47 installed Sachunterricht drawings being wired into their pages (`sach-de/BRIEF-WIRE-ART.md`, running), and
+     the 16 batch-D drawings (`lcs-stage-d/stage-f/sach-de/art/batch-D/`; `situation-kitzeln` must be redrawn: it reads
+     as a tug) to install + wire; then republish their Level Sets in place (section 6 chain);
+   - (b) Part 11.8 native audit of 1,067 German strings (`sach-de/BRIEF-118-DE.md`, running);
+   - (c) checklist pages for Sachunterricht (Bayern HSU, NRW, Sachsen) and Deutsch Klasse 3-4 (Bayern 3-4, Sachsen 3);
+   - (d) German readers (Part 8.4: `scripts/readers/scope.de.js` exists → lexicon, pilot 12 → 60 → 150 → 300, hubs);
+   - (e) the German defect queue (`sach-de/BRIEF-DEFECT-DE.md`, written, not started; the source fix is global).
+   Then the English gaps, then Swedish from STATUS.md's Swedish rows and its prepared folders (batch-sv-2a brief ready).
+6. **Rules:** CLAUDE.md + MEMORY.md; at most 2 opus agents at a time (never a third, not even for a quick redraw);
+   decide, do not flag; best SEO always (indexed pages too); no tests of self-evident things; worksheet landings ↔
+   lesson plans are linked at render (automatic); in-place republish → section 6 chain; delete leftovers.
+7. **At the end of every session:** re-run status.js, append the day to PLAN.md, REPLACE this START HERE section (never
+   stack another note on top), and update the resume-prompt memory file.
+
+---
+
 
 Written at the operator's request so a new session can continue exactly here. Read this file first, then the last
 entry of `docs/daily-teaching-system/PLAN.md` and the last lines of the memory file

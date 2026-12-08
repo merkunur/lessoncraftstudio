@@ -452,7 +452,8 @@
     },
     "dot-to-dot": {
       "title": "Unisci i puntini da stampare PDF – da 1 a 10, 20 e 30",
-      "metaDescription": "Schede unisci i puntini: collega i numeri in ordine, da 1 a 10, da 1 a 20, da 11 a 30 e di 10 in 10, e scopri il disegno nascosto. PDF gratis da stampare."
+      "metaDescription": "Schede unisci i puntini: collega i numeri in ordine, da 1 a 10, da 1 a 20, da 11 a 30 e di 10 in 10, e scopri il disegno nascosto. PDF gratis da stampare.",
+      "h1": "Unisci i puntini: schede da stampare"
     },
     "rhyming-words": {
       "title": "Parole in rima classe prima – schede da stampare PDF",
@@ -460,7 +461,98 @@
     },
     "synonyms": {
       "title": "I sinonimi: schede da stampare per la primaria (PDF)",
-      "metaDescription": "Schede sui sinonimi: cerchia la parola che vuol dire la stessa cosa, abbina le coppie, scegli tra sfumature di significato e i sinonimi di dire. PDF gratis."
+      "metaDescription": "Schede sui sinonimi: cerchia la parola che vuol dire la stessa cosa, abbina le coppie, scegli tra sfumature di significato e i sinonimi di dire. PDF gratis.",
+      "h1": "I sinonimi: schede per la primaria"
+    },
+    "color-by-number": {
+      "title": "Conta e colora – schede da colorare per bambini (PDF)",
+      "h1": "Conta e colora: schede da stampare",
+      "metaDescription": "Schede conta e colora: leggi il numero, trova il colore giusto e colora il disegno. Per la scuola dell'infanzia e la primaria, da stampare in PDF gratis."
+    },
+    "read-and-color": {
+      "title": "Leggi e colora – schede di lettura per la primaria (PDF)",
+      "h1": "Leggi e colora: schede da stampare",
+      "metaDescription": "Schede leggi e colora: leggi la parola o la frase e colora il disegno come dice il testo. Lettura e comprensione per la primaria, da stampare in PDF gratis."
+    },
+    "number-of-the-day": {
+      "title": "Il numero del giorno – schede di matematica per la primaria",
+      "h1": "Il numero del giorno: schede da stampare",
+      "metaDescription": "Schede del numero del giorno: scrivi il numero, contalo, scomponilo e rappresentalo in modi diversi. Routine di matematica per la primaria, PDF gratis."
+    },
+    "calendar": {
+      "title": "Il calendario – schede su giorni, mesi e stagioni (PDF)",
+      "h1": "Il calendario: schede da stampare",
+      "metaDescription": "Schede sul calendario: giorni della settimana, mesi dell'anno, date e domande sul calendario per la scuola primaria. Da stampare in PDF gratis."
+    },
+    "letter-of-the-week": {
+      "title": "La lettera della settimana – schede per imparare l'alfabeto",
+      "h1": "La lettera della settimana: schede",
+      "metaDescription": "Schede per la lettera della settimana: riconosci la lettera, ricalcala, trova le parole che iniziano con il suo suono. Per infanzia e prima, PDF gratis."
+    },
+    "seasons": {
+      "title": "Le stagioni – schede per bambini da stampare (PDF)",
+      "h1": "Le stagioni: schede da stampare",
+      "metaDescription": "Schede sulle stagioni: primavera, estate, autunno e inverno, il tempo, gli alberi e i vestiti di ogni stagione. Per infanzia e primaria, PDF gratis."
+    },
+    "opposites": {
+      "title": "I contrari – schede per bambini da stampare (PDF)",
+      "h1": "I contrari: schede da stampare",
+      "metaDescription": "Schede sui contrari: grande e piccolo, alto e basso, pieno e vuoto. Abbina le coppie di parole e di immagini. Per infanzia e prima, da stampare in PDF gratis."
+    },
+    "read-and-do": {
+      "title": "Leggi ed esegui – schede di comprensione per la primaria",
+      "h1": "Leggi ed esegui: schede da stampare",
+      "metaDescription": "Schede leggi ed esegui: leggi la consegna e fai quello che dice, disegna, colora o segna. Comprensione delle istruzioni per la primaria, PDF gratis."
+    },
+    "verb-forms": {
+      "title": "Il presente dei verbi – schede per la primaria (PDF)",
+      "h1": "Il presente dei verbi: schede",
+      "metaDescription": "Schede sul presente indicativo: completa le frasi con la forma giusta del verbo e abbinala alla persona. Grammatica per la primaria, da stampare in PDF gratis."
+    },
+    "feelings": {
+      "title": "Le emozioni – schede per bambini da stampare (PDF)",
+      "h1": "Le emozioni: schede da stampare",
+      "metaDescription": "Schede sulle emozioni: riconosci gioia, tristezza, rabbia e paura nei volti e nelle situazioni e dai un nome a ciò che provi. Infanzia e primaria, PDF gratis."
+    },
+    "human-body": {
+      "title": "Il corpo umano – schede per la primaria da stampare (PDF)",
+      "h1": "Il corpo umano: schede da stampare",
+      "metaDescription": "Schede sul corpo umano: le parti del corpo, i nomi e la loro funzione, da riconoscere e abbinare. Scienze per l'infanzia e la primaria, PDF gratis."
+    },
+    "five-senses": {
+      "title": "I cinque sensi – schede per bambini da stampare (PDF)",
+      "h1": "I cinque sensi: schede da stampare",
+      "metaDescription": "Schede sui cinque sensi: vista, udito, olfatto, gusto e tatto. Abbina gli organi di senso alle cose che percepiamo. Per infanzia e primaria, PDF gratis."
+    },
+    "weather-symbols": {
+      "title": "Il tempo atmosferico – schede con i simboli del meteo (PDF)",
+      "h1": "Il tempo atmosferico: schede",
+      "metaDescription": "Schede sul tempo atmosferico: sole, pioggia, neve, vento e nuvole, i simboli del meteo e cosa indossare. Per infanzia e primaria, da stampare in PDF gratis."
+    },
+    "cloze": {
+      "title": "Completa le frasi – schede per la primaria (PDF)",
+      "h1": "Completa le frasi: schede da stampare",
+      "metaDescription": "Schede per completare le frasi: scegli la parola che manca e scrivila nello spazio. Lettura e comprensione per la scuola primaria, da stampare in PDF gratis."
+    },
+    "question-words": {
+      "title": "Chi, che cosa, dove, quando – schede per la primaria",
+      "h1": "Le domande della frase: schede",
+      "metaDescription": "Schede sulle parole delle domande: chi, che cosa, dove, quando e perché. Abbina la domanda alla risposta giusta. Per la scuola primaria, PDF gratis."
+    },
+    "family": {
+      "title": "La famiglia – schede sui membri della famiglia (PDF)",
+      "h1": "I membri della famiglia: schede",
+      "metaDescription": "Schede sulla famiglia: mamma, papà, fratelli, nonni e zii, i nomi dei membri della famiglia e l'albero genealogico. Per infanzia e primaria, PDF gratis."
+    },
+    "plants": {
+      "title": "Le parti della pianta – schede per la primaria (PDF)",
+      "h1": "Le parti della pianta: schede",
+      "metaDescription": "Schede sulle parti della pianta: radice, fusto, foglie, fiore e frutto, da riconoscere e scrivere. Scienze per la scuola primaria, da stampare in PDF gratis."
+    },
+    "animal-life-cycles": {
+      "title": "Il ciclo vitale degli animali – schede per la primaria",
+      "h1": "Il ciclo vitale degli animali: schede",
+      "metaDescription": "Schede sul ciclo vitale: dall'uovo alla farfalla, dal girino alla rana, dal pulcino alla gallina. Metti in ordine le fasi. Scienze per la primaria, PDF gratis."
     }
   },
   "intersection": {

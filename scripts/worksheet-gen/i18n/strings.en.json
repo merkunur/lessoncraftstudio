@@ -7665,5 +7665,113 @@
   "G1-768": {
     "title": "Dog and Cat Body Language (German)",
     "instruction": "What is the animal showing? Check in each row."
+  },
+  "G2-676": {
+    "title": "Shopping with Pocket Money (German)",
+    "instruction": "Look at the prices. You have 5 euros: check whether the money is enough. Then work out how much money is left."
+  },
+  "G2-677": {
+    "title": "Ads and Media in My Everyday Life (German)",
+    "instruction": "Ad detective: can the promise be true? Check. Then check whether each sentence is true, and draw your favorite medium."
+  },
+  "G2-678": {
+    "title": "Seen from Above: Reading and Drawing Plans (German)",
+    "instruction": "Look at the plan. Count the tables and the cabinets. Then check where the door, the windows and the teacher's desk are."
+  },
+  "G2-679": {
+    "title": "Where We Live: Town or Country? (German)",
+    "instruction": "Where would you more likely find it: in a village or in a town? Check. Then match each place with what happens there."
+  },
+  "G2-680": {
+    "title": "Riding the Bus Safely (German)",
+    "instruction": "In what order? Write 1 to 4. Then check when you cross the street, and whether each sentence is true."
+  },
+  "G2-681": {
+    "title": "Scooter Obstacle Course (German)",
+    "instruction": "What do you do at this station? Draw a line. Check whether each sentence is true, and color your course card."
+  },
+  "G2-682": {
+    "title": "Air Is Not Nothing (German)",
+    "instruction": "Do both experiments. First check what you predict, then what you observe. Then check whether each sentence is true."
+  },
+  "G2-683": {
+    "title": "Staying Safe in Thunderstorms, Heat and Ice (German)",
+    "instruction": "Which rule goes with which weather? Check. Then check where you are safest in a thunderstorm."
+  },
+  "G2-684": {
+    "title": "Fire: Useful and Dangerous (German)",
+    "instruction": "Does the fire help us, or is it dangerous? Check. Then check whether each rule is right."
+  },
+  "G2-685": {
+    "title": "Fire Safety at Our School (German)",
+    "instruction": "What does the sign show? Draw a line. Then write 1 to 4: what comes first in a fire drill?"
+  },
+  "G2-686": {
+    "title": "Emergency Number 112 and First Aid (German)",
+    "instruction": "What goes with the W questions of an emergency call? Draw a line. Then check which number you call."
+  },
+  "G2-687": {
+    "title": "Jobs in Our Town (German)",
+    "instruction": "Where does the person work: in a trade, in farming or in a service? Check. Then check what a service is."
+  },
+  "G2-688": {
+    "title": "The Sun: Light, Warmth, Day and Night (German)",
+    "instruction": "Does it shine by itself? Check. Then check why night comes."
+  },
+  "G2-689": {
+    "title": "How a Shadow Forms (German)",
+    "instruction": "Where is the shadow in the right place? Check. Then check where the shadow on the wall is bigger, and whether each sentence is true."
+  },
+  "G2-690": {
+    "title": "Water Is a Liquid (German)",
+    "instruction": "Does it soak up water? Check. Then check what happens to the drop, and whether the sentence is true."
+  },
+  "G2-691": {
+    "title": "What Dissolves in Water? (German)",
+    "instruction": "Stir all six substances into water. Does the substance dissolve? Check. Then check where the oil stays."
+  },
+  "G2-692": {
+    "title": "Caution: Dangerous Liquids (German)",
+    "instruction": "May you drink it? Check. Then match each hazard sign with what it says."
+  },
+  "G2-693": {
+    "title": "Avoiding Trash and Reusing Things (German)",
+    "instruction": "What avoids trash at snack time? Check. Then check which bin the empty juice carton goes in."
+  },
+  "G2-694": {
+    "title": "Saving Water and Electricity (German)",
+    "instruction": "What does the thing need: electricity or water? Check. Then check how you can save."
+  },
+  "G2-695": {
+    "title": "Our Schoolyard: Using It and Caring for It (German)",
+    "instruction": "Look at the plan. Read each question and write the number in the box."
+  },
+  "G2-696": {
+    "title": "Identifying Meadow Plants (German)",
+    "instruction": "What is the plant called? Draw a line. Then look closely at the warning box with the poisonous plants."
+  },
+  "G2-697": {
+    "title": "Animals in Meadows and Hedges (German)",
+    "instruction": "Who am I? Read and draw a line. Then check how many legs an insect has."
+  },
+  "G2-698": {
+    "title": "Who Eats Whom? Food Chains (German)",
+    "instruction": "Put all three food chains in the right order: the plant gets number 1. Write 1, 2, 3."
+  },
+  "G2-699": {
+    "title": "Using Tools Safely (German)",
+    "instruction": "What do you need the tool for? Draw a line. Then read the question and check."
+  },
+  "G2-700": {
+    "title": "A Tower That Stays Standing (German)",
+    "instruction": "Which tower is more likely to stay standing, and what helped it? Check. Then build a tower, do the shake test and fill in the record."
+  },
+  "G2-701": {
+    "title": "Building Vehicles That Roll (German)",
+    "instruction": "Where does the car roll farther? Check. Read the question and check. Then test your car and change only one thing each time."
+  },
+  "G2-702": {
+    "title": "Building from a Plan: Model Drawings and Buildings (German)",
+    "instruction": "Put the steps of the building instructions in the right order: 1 to 4. Then check what each building is made of."
   }
 }

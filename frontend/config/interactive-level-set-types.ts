@@ -83,6 +83,7 @@ export const INTERACTIVE_LEVEL_SET_TYPES: ReadonlySet<string> = new Set<string>(
 // Stage F-3 batch DE-3b: German Klasse 3 Deutsch pages (yfg), print only
 // Stage F-3 batch DE-3c: German Klasse 3 Deutsch pages (yfh), print only
 // German Sachunterricht SU-1 (Klasse 1), PDF only
+// German Sachunterricht SU-2 (Klasse 2), PDF only
 export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly string[]>> = {
   feelings: ['k331', 'k332', 'k708', 'k709', 'k710', 'g1649', 'g3609', 'g3610', 'k712', 'k713', 'k720', 'k721', 'g1653', 'g1654', 'g1665', 'g1669', 'g3612', 'g3613', 'g3629', 'g1679', 'g1732', 'k735', 'k740', 'g2655', 'g2657', 'g2658', 'g2659', 'g3679', 'g3688', 'g3692'],   // k331 how YOU would feel (an opinion: no face is the one right answer, 2026-11-30), g3612 civic virtues, g3613 our class constitution, g3629 deciding together (Grade 3 social studies, batch S3, 2026-11-25); k712, k713, k720, k721: Kindergarten social studies pages, g1653, g1654, g1665, g1669: Grade 1 (batch S1), print only (Stage D-5, 2026-11-24); k708-k710: Kindergarten health pages, print only (Stage D-5 batch K2, 2026-11-23); g3609-g3610: Grade 3 health pages, print only (batch 3, 2026-11-24)
   opposites: ['g1336'],   // Pair Up: sorting words into written pairs (Level Set 2026-09-28)
@@ -102,7 +103,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   'multiplication-tables': ['g3407', 'g3410', 'g3482', 'g3483', 'g3491', 'g3635'],   // g3491 Year pages W: Multiply by Tens (boxes to write in; PDF only)
   'telling-time': ['g1477', 'g2633'],
   measurement: ['g2476', 'g2477', 'g2503', 'g1574', 'g2517', 'g3493', 'g2632', 'g1675', 'g2636', 'g3638', 'g3639', 'g1676', 'g2637', 'g3650', 'k727'],   // g1574, g2517 Year pages X: rows of paper clips to judge, one ribbon in two units (marks and boxes; PDF only)
-  money: ['g2472', 'k717', 'g1668', 'g1670', 'g2628', 'g2629', 'g2630', 'g1671', 'g2631', 'g3640', 'g3641'],   // k717: Choosing One Thing, a record page (Stage D-5 batch SK, 2026-11-24); g1668 Saving for a Goal, g1670 Prices at the Market (batch S1); g2628-g2630 cost, banks and the class market (batch S2, 2026-11-25)
+  money: ['g2472', 'k717', 'g1668', 'g1670', 'g2628', 'g2629', 'g2630', 'g1671', 'g2631', 'g3640', 'g3641', 'g2676'],   // k717: Choosing One Thing, a record page (Stage D-5 batch SK, 2026-11-24); g1668 Saving for a Goal, g1670 Prices at the Market (batch S1); g2628-g2630 cost, banks and the class market (batch S2, 2026-11-25)
   'number-bonds': ['k456', 'k457', 'k634', 'k635', 'k638'],
   'number-charts': ['k632', 'k633', 'g3642', 'g3651'],   // Year pages F: published as PDF only (their base types have screens; these faces wait for theirs)
   'arrays-multiplication': ['k639', 'g2515', 'g3636'],   // g2515 Year pages W: Rows and Columns of Squares (lines drawn with a ruler; PDF only)

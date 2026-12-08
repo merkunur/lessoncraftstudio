@@ -5752,5 +5752,145 @@
   "G1-658": {
     "title": "Schule und Spielen früher und heute",
     "instruction": "Kreise bei jedem Bild und bei jedem Satz ein: früher oder heute?"
+  },
+  "G2-676": {
+    "title": "Einkaufen mit Taschengeld",
+    "instruction": "Schau dir die Preise an. Du hast 5 €: Kreuze an, ob das Geld reicht. Rechne dann aus, wie viel Geld übrig bleibt."
+  },
+  "G2-677": {
+    "title": "Werbung und Medien in meinem Alltag",
+    "instruction": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dein Lieblingsmedium."
+  },
+  "G2-678": {
+    "title": "Von oben gesehen: Pläne lesen und zeichnen",
+    "instruction": "Schau dir den Plan an. Zähle die Tische und die Schränke. Kreuze dann an, wo die Tür, die Fenster und das Pult sind."
+  },
+  "G2-679": {
+    "title": "Unser Wohnort: Stadt oder Land?",
+    "instruction": "Wo gibt es das eher: im Dorf oder in der Stadt? Kreuze an. Verbinde dann jeden Ort mit dem, was dort passiert."
+  },
+  "G2-680": {
+    "title": "Sicher unterwegs mit dem Bus",
+    "instruction": "In welcher Reihenfolge? Schreibe 1 bis 4. Kreuze dann an, wann du über die Straße gehst und ob der Satz stimmt."
+  },
+  "G2-681": {
+    "title": "Mit dem Roller durch den Parcours",
+    "instruction": "Was tust du an dieser Station? Verbinde. Kreuze an, ob der Satz stimmt, und male deine Laufkarte aus."
+  },
+  "G2-682": {
+    "title": "Luft ist nicht nichts",
+    "instruction": "Mach die beiden Versuche. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt."
+  },
+  "G2-683": {
+    "title": "Bei Gewitter, Hitze und Glätte richtig handeln",
+    "instruction": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist."
+  },
+  "G2-684": {
+    "title": "Feuer: nützlich und gefährlich",
+    "instruction": "Hilft das Feuer uns, oder ist es gefährlich? Kreuze an. Kreuze dann an, ob die Regel stimmt."
+  },
+  "G2-685": {
+    "title": "Brandschutz in unserer Schule",
+    "instruction": "Wozu ist das da? Verbinde. Schreibe dann 1 bis 4: Was kommt beim Probealarm zuerst?"
+  },
+  "G2-686": {
+    "title": "Notruf 112 und erste Hilfe",
+    "instruction": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst."
+  },
+  "G2-687": {
+    "title": "Berufe in unserem Ort",
+    "instruction": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist."
+  },
+  "G2-688": {
+    "title": "Die Sonne: Licht, Wärme, Tag und Nacht",
+    "instruction": "Leuchtet es selbst? Kreuze an. Kreuze dann an, warum es Nacht wird."
+  },
+  "G2-689": {
+    "title": "Wie ein Schatten entsteht",
+    "instruction": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt."
+  },
+  "G2-690": {
+    "title": "Wasser ist flüssig",
+    "instruction": "Saugt es Wasser auf? Kreuze an. Kreuze dann an, was mit dem Tropfen passiert und ob der Satz stimmt."
+  },
+  "G2-691": {
+    "title": "Was löst sich in Wasser?",
+    "instruction": "Rühre alle sechs Stoffe in Wasser. Löst sich der Stoff? Kreuze an. Kreuze dann an, wo das Öl bleibt."
+  },
+  "G2-692": {
+    "title": "Vorsicht: gefährliche Flüssigkeiten",
+    "instruction": "Darfst du das trinken? Kreuze an. Verbinde dann jedes Gefahrenzeichen mit dem, was es sagt."
+  },
+  "G2-693": {
+    "title": "Müll vermeiden und wiederverwenden",
+    "instruction": "Was vermeidet Müll in der Pause? Kreuze an. Kreuze dann an, in welche Tonne der leere Saftkarton kommt."
+  },
+  "G2-694": {
+    "title": "Wasser und Strom sparen",
+    "instruction": "Braucht es Strom oder Wasser? Kreuze an. Kreuze dann an, wie du sparen kannst."
+  },
+  "G2-695": {
+    "title": "Unser Schulhof: nutzen und schützen",
+    "instruction": "Schau dir den Plan an. Lies jede Frage und schreibe die Nummer in das Kästchen."
+  },
+  "G2-696": {
+    "title": "Pflanzen der Wiese bestimmen",
+    "instruction": "Wie heißt die Pflanze? Verbinde. Schau dir dann das Warnfeld mit den giftigen Pflanzen genau an."
+  },
+  "G2-697": {
+    "title": "Tiere in Wiese und Hecke",
+    "instruction": "Wer bin ich? Lies und verbinde. Kreuze dann an, wie viele Beine ein Insekt hat."
+  },
+  "G2-698": {
+    "title": "Wer frisst wen? Nahrungsketten",
+    "instruction": "Bringe alle drei Nahrungsketten in die richtige Reihenfolge: Die Pflanze bekommt die 1. Schreibe 1, 2, 3."
+  },
+  "G2-699": {
+    "title": "Werkzeuge sicher benutzen",
+    "instruction": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an."
+  },
+  "G2-700": {
+    "title": "Ein Turm, der stehen bleibt",
+    "instruction": "Welcher Turm bleibt eher stehen, und was hat ihm geholfen? Kreuze an. Baue dann einen Turm, mache den Wackeltest und fülle das Protokoll aus."
+  },
+  "G2-701": {
+    "title": "Fahrzeuge bauen, die rollen",
+    "instruction": "Wo rollt das Auto weiter? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache."
+  },
+  "G2-702": {
+    "title": "Nach Plan bauen: Modellzeichnung und Bauwerke",
+    "instruction": "Bringe die Schritte der Bauanleitung in die richtige Reihenfolge: 1 bis 4. Kreuze dann an, woraus jedes Bauwerk gebaut ist."
+  },
+  "K-714": {
+    "title": "Familien sind verschieden",
+    "instruction": "Schau dir die Familien an. Jede ist eine Familie. Male alle, die bei dir zu Hause wohnen, in den großen Kasten. Schreibe ihre Namen dazu."
+  },
+  "K-688": {
+    "title": "Windbeobachtung",
+    "instruction": "Kreise jeden Tag das Fähnchen ein, das so aussieht wie unser Fähnchen. Male dann eine Fahne oder einen Baum bei diesem Wind."
+  },
+  "G1-630": {
+    "title": "Geht das Licht hindurch?",
+    "instruction": "Leuchte mit der Taschenlampe auf jedes Ding. Male das Kästchen an, das zeigt, was das Licht macht."
+  },
+  "G1-631": {
+    "title": "Spiegel lenken das Licht um",
+    "instruction": "Das Licht soll den Stern treffen. Kreise den Spiegel ein, der richtig gedreht ist."
+  },
+  "G1-634": {
+    "title": "Der Schatten im Laufe des Tages",
+    "instruction": "Male zu jeder Zeit die Sonne und den Schatten des Stabs. Kreise ein, wann der Schatten am kürzesten war."
+  },
+  "G3-585": {
+    "title": "Was zieht der Magnet an?",
+    "instruction": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann und kreise das Ergebnis ein. Sortiere zum Schluss: „zieht an“ und „zieht nicht an“."
+  },
+  "G2-600": {
+    "title": "Wie Pflanzen sich ausbreiten",
+    "instruction": "Zeichne das Fell-Modell und teste jeden Samen. Schneide dann die Samen aus und klebe jeden in seinen Kasten."
+  },
+  "G1-661": {
+    "title": "Unser Park: nutzen und schützen",
+    "instruction": "Kreise auf Bild 2 die 5 Dinge ein, die Menschen verändert haben. Kreise auf Bild 3 alle ein, die helfen."
   }
 }

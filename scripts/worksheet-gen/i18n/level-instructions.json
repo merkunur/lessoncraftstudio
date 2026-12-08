@@ -8339,10 +8339,12 @@
   },
   "K-688": {
     "1": {
-      "en": "Each day, circle the streamer that looks like our streamer."
+      "en": "Each day, circle the streamer that looks like our streamer.",
+      "de": "Kreise jeden Tag das Fähnchen ein, das so aussieht wie unser Fähnchen."
     },
     "3": {
-      "en": "Each day, circle the streamer that looks like ours and draw a flag or a tree in that wind. At the end of the week, circle the windiest day and the calmest day (or days, if two are the same)."
+      "en": "Each day, circle the streamer that looks like ours and draw a flag or a tree in that wind. At the end of the week, circle the windiest day and the calmest day (or days, if two are the same).",
+      "de": "Kreise jeden Tag das Fähnchen ein, das so aussieht wie unser Fähnchen, und male eine Fahne oder einen Baum bei diesem Wind. Kreise am Ende der Woche den windigsten und den ruhigsten Tag ein (oder beide Tage, wenn zwei gleich sind)."
     }
   },
   "K-689": {
@@ -8549,15 +8551,18 @@
   },
   "G1-630": {
     "3": {
-      "en": "Shine the flashlight at each thing. Write “clear,” “cloudy,” or “blocks” on its line. Then test one more thing: draw it in the box and write its name."
+      "en": "Shine the flashlight at each thing. Write “clear,” “cloudy,” or “blocks” on its line. Then test one more thing: draw it in the box and write its name.",
+      "de": "Leuchte mit der Taschenlampe auf jedes Ding. Schreibe „durchsichtig“, „durchscheinend“ oder „undurchsichtig“ auf die Linie. Teste dann noch ein Ding: Male es in den Kasten und schreibe seinen Namen dazu."
     }
   },
   "G1-631": {
     "1": {
-      "en": "Trace the light’s path from the flashlight to the mirror to the star. Color each star when your light lands on it."
+      "en": "Trace the light’s path from the flashlight to the mirror to the star. Color each star when your light lands on it.",
+      "de": "Fahre den Weg des Lichts nach: von der Taschenlampe zum Spiegel und zum Stern. Male jeden Stern aus, auf den dein Licht trifft."
     },
     "3": {
-      "en": "Draw the light’s path with arrows from the flashlight to both mirrors and the star. Then circle the mirror that is turned the right way."
+      "en": "Draw the light’s path with arrows from the flashlight to both mirrors and the star. Then circle the mirror that is turned the right way.",
+      "de": "Zeichne den Weg des Lichts mit Pfeilen: von der Taschenlampe zu beiden Spiegeln und zum Stern. Kreise dann den Spiegel ein, der richtig gedreht ist."
     }
   },
   "G1-632": {
@@ -8575,10 +8580,12 @@
   },
   "G1-634": {
     "1": {
-      "en": "Draw the stick’s shadow in each picture. Circle when the shadow was shortest."
+      "en": "Draw the stick’s shadow in each picture. Circle when the shadow was shortest.",
+      "de": "Male in jedes Bild den Schatten des Stabs. Kreise ein, wann der Schatten am kürzesten war."
     },
     "3": {
-      "en": "Draw the Sun and the stick’s shadow at each time. Circle when the shadow was shortest. Then finish the sentence."
+      "en": "Draw the Sun and the stick’s shadow at each time. Circle when the shadow was shortest. Then finish the sentence.",
+      "de": "Male zu jeder Zeit die Sonne und den Schatten des Stabs. Kreise ein, wann der Schatten am kürzesten war. Schreibe dann den Satz zu Ende."
     }
   },
   "G1-635": {
@@ -8827,10 +8834,12 @@
   },
   "G2-600": {
     "1": {
-      "en": "Draw your fur model. Circle “stuck” or “fell off” for each seed."
+      "en": "Draw your fur model. Circle “stuck” or “fell off” for each seed.",
+      "de": "Zeichne das Fell-Modell. Kreise bei jedem Samen ein: „bleibt hängen“ oder „fällt ab“."
     },
     "3": {
-      "en": "Test each seed and sort the seeds. Then finish the sentence."
+      "en": "Test each seed and sort the seeds. Then finish the sentence.",
+      "de": "Teste jeden Samen und sortiere die Samen. Schreibe dann den Satz zu Ende."
     }
   },
   "G2-601": {
@@ -8962,10 +8971,12 @@
   },
   "G3-585": {
     "1": {
-      "en": "Circle your prediction for each object. Then test it with a magnet and circle the result."
+      "en": "Circle your prediction for each object. Then test it with a magnet and circle the result.",
+      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann mit einem Magneten und kreise das Ergebnis ein."
     },
     "3": {
-      "en": "Predict and test each object. Then answer the question with evidence."
+      "en": "Predict and test each object. Then answer the question with evidence.",
+      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann und kreise das Ergebnis ein. Beantworte zum Schluss die Frage mit dem, was dein Versuch zeigt."
     }
   },
   "G3-586": {
@@ -9188,10 +9199,12 @@
   },
   "K-714": {
     "1": {
-      "en": "Look at the families. Every one is a family. Draw one person who cares for you in the big box. Your teacher writes the name you say."
+      "en": "Look at the families. Every one is a family. Draw one person who cares for you in the big box. Your teacher writes the name you say.",
+      "de": "Schau dir die Familien an. Jede ist eine Familie. Male in den großen Kasten einen Menschen, der für dich sorgt. Schreibe den Namen dazu."
     },
     "3": {
-      "en": "Look at the families. Every one is a family. Draw everyone in your home in the big box and one thing your family does together in the other box. Your teacher writes the names you say."
+      "en": "Look at the families. Every one is a family. Draw everyone in your home in the big box and one thing your family does together in the other box. Your teacher writes the names you say.",
+      "de": "Schau dir die Familien an. Jede ist eine Familie. Male alle, die bei dir zu Hause wohnen, in den großen Kasten und in den anderen Kasten etwas, das deine Familie zusammen macht. Schreibe die Namen dazu."
     }
   },
   "K-715": {
@@ -9336,10 +9349,12 @@
   },
   "G1-661": {
     "1": {
-      "en": "Look at the park in the morning and in the evening. Circle the 3 things people changed in the evening."
+      "en": "Look at the park in the morning and in the evening. Circle the 3 things people changed in the evening.",
+      "de": "Schau dir den Park am Morgen und am Abend an. Kreise die 3 Dinge ein, die Menschen am Abend verändert haben."
     },
     "3": {
-      "en": "Circle the 5 changes people made in picture 2 and the people who help in picture 3. Then write how our class can help."
+      "en": "Circle the 5 changes people made in picture 2 and the people who help in picture 3. Then write how our class can help.",
+      "de": "Kreise die 5 Dinge ein, die Menschen auf Bild 2 verändert haben, und alle, die auf Bild 3 helfen. Schreibe dann, wie wir auf unserem Schulhof helfen können."
     }
   },
   "G1-662": {
@@ -12942,6 +12957,384 @@
     "3": {
       "en": "What is the animal showing? Check. Check whether each sentence is true. Then write what you do.",
       "de": "Was zeigt das Tier? Kreuze an. Kreuze an, ob der Satz stimmt. Schreibe dann, was du machst."
+    }
+  },
+  "G2-676": {
+    "1": {
+      "en": "How much money is it? Write the amount in euros. Then check: do you need it, or do you wish for it?",
+      "de": "Wie viel Geld ist das? Schreibe den Betrag in Euro. Kreuze dann an: Brauchst du das, oder wünschst du es dir?"
+    },
+    "2": {
+      "en": "Look at the prices. You have 5 euros: check whether the money is enough. Then work out how much money is left.",
+      "de": "Schau dir die Preise an. Du hast 5 €: Kreuze an, ob das Geld reicht. Rechne dann aus, wie viel Geld übrig bleibt."
+    },
+    "3": {
+      "en": "Look at the prices. What does the shopping cost in all? Write the amount. Then check whether each sentence is true.",
+      "de": "Schau dir die Preise an. Was kostet der Einkauf zusammen? Schreibe den Betrag. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G2-677": {
+    "1": {
+      "en": "What is the medium called? Draw a line. Then check each day which media you used.",
+      "de": "Wie heißt das Medium? Verbinde. Kreuze dann jeden Tag an, welche Medien du benutzt hast."
+    },
+    "2": {
+      "en": "Ad detective: can the promise be true? Check. Then check whether each sentence is true, and draw your favorite medium.",
+      "de": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dein Lieblingsmedium."
+    },
+    "3": {
+      "en": "Ad detective: can each promise be true? Check. Check whether each sentence is true, and write what ads want from you.",
+      "de": "Werbedetektiv: Kann das Versprechen stimmen? Kreuze bei jedem an. Kreuze dann an, ob der Satz stimmt, und schreibe, was Werbung von dir will."
+    }
+  },
+  "G2-678": {
+    "1": {
+      "en": "What do the symbols on the plan show? Draw a line. Then count the tables and the chairs on the plan.",
+      "de": "Was zeigen die Zeichen im Plan? Verbinde. Zähle dann die Tische und die Stühle im Plan."
+    },
+    "2": {
+      "en": "Look at the plan. Count the tables and the cabinets. Then check where the door, the windows and the teacher's desk are.",
+      "de": "Schau dir den Plan an. Zähle die Tische und die Schränke. Kreuze dann an, wo die Tür, die Fenster und das Pult sind."
+    },
+    "3": {
+      "en": "Look at the plan. Is each sentence true? Check. Then draw a table with two chairs as seen from above.",
+      "de": "Schau dir den Plan an. Stimmt der Satz? Kreuze an. Zeichne dann einen Tisch mit zwei Stühlen von oben."
+    }
+  },
+  "G2-679": {
+    "1": {
+      "en": "Look at the village and the town. Where would you more likely find it? Check. Then draw what there is where you live.",
+      "de": "Schau dir das Dorf und die Stadt an. Wo gibt es das eher? Kreuze an. Male dann, was es in deinem Ort gibt."
+    },
+    "2": {
+      "en": "Where would you more likely find it: in a village or in a town? Check. Then match each place with what happens there.",
+      "de": "Wo gibt es das eher: im Dorf oder in der Stadt? Kreuze an. Verbinde dann jeden Ort mit dem, was dort passiert."
+    },
+    "3": {
+      "en": "What happens at this place? Draw a line. Check where you live, write what there is where you live, and draw your favorite place.",
+      "de": "Was passiert an diesem Ort? Verbinde. Kreuze an, wo du wohnst, schreibe, was es in deinem Ort gibt, und male deinen Lieblingsort."
+    }
+  },
+  "G2-680": {
+    "1": {
+      "en": "Which sign shows a bus stop? Check. Then check whether each sentence is true, and draw yourself at the bus stop.",
+      "de": "Welches Schild zeigt eine Haltestelle? Kreuze an. Kreuze dann an, ob der Satz stimmt, und male dich an der Haltestelle."
+    },
+    "2": {
+      "en": "In what order? Write 1 to 4. Then check when you cross the street, and whether each sentence is true.",
+      "de": "In welcher Reihenfolge? Schreibe 1 bis 4. Kreuze dann an, wann du über die Straße gehst und ob der Satz stimmt."
+    },
+    "3": {
+      "en": "In what order? Write 1 to 5. Then check whether each sentence is true.",
+      "de": "In welcher Reihenfolge? Schreibe 1 bis 5. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G2-681": {
+    "1": {
+      "en": "Which station is it? Draw a line. Color each station you managed on your course card, and draw yourself on the scooter.",
+      "de": "Welche Station ist das? Verbinde. Male in der Laufkarte jede Station aus, die du geschafft hast, und male dich auf dem Roller."
+    },
+    "2": {
+      "en": "What do you do at this station? Draw a line. Check whether each sentence is true, and color your course card.",
+      "de": "Was tust du an dieser Station? Verbinde. Kreuze an, ob der Satz stimmt, und male deine Laufkarte aus."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Color your course card and write which station was hard for you.",
+      "de": "Stimmt der Satz? Kreuze an. Male deine Laufkarte aus und schreibe, welche Station schwer für dich war."
+    }
+  },
+  "G2-682": {
+    "1": {
+      "en": "Do the experiment. First check what you predict, then what you observe. Draw it, and check whether each sentence is true.",
+      "de": "Mach den Versuch. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Male es und kreuze an, ob der Satz stimmt."
+    },
+    "2": {
+      "en": "Do both experiments. First check what you predict, then what you observe. Then check whether each sentence is true.",
+      "de": "Mach die beiden Versuche. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Do all three experiments. Each time, first check what you predict, then what you observe. Then check whether each sentence is true.",
+      "de": "Mach alle drei Versuche. Kreuze jedes Mal zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G2-683": {
+    "1": {
+      "en": "What do you do in this weather? Draw a line. Then check where you are safest in a thunderstorm, and draw yourself in the shade.",
+      "de": "Was tust du bei diesem Wetter? Verbinde. Kreuze dann an, wo du bei Gewitter am sichersten bist, und male dich im Schatten."
+    },
+    "2": {
+      "en": "Which rule goes with which weather? Check. Then check where you are safest in a thunderstorm.",
+      "de": "Welche Regel gehört zu welchem Wetter? Kreuze an. Kreuze dann an, wo du bei Gewitter am sichersten bist."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then write a rule for icy ground, and draw yourself staying safe in a thunderstorm.",
+      "de": "Stimmt der Satz? Kreuze an. Schreibe dann eine Regel für Glätte auf und male dich, wie du bei Gewitter sicher bist."
+    }
+  },
+  "G2-684": {
+    "1": {
+      "en": "Does the fire help us, or is it dangerous? Check. Then draw how fire helps us.",
+      "de": "Hilft das Feuer uns, oder ist es gefährlich? Kreuze an. Male dann, wie Feuer uns hilft."
+    },
+    "2": {
+      "en": "Does the fire help us, or is it dangerous? Check. Then check whether each rule is right.",
+      "de": "Hilft das Feuer uns, oder ist es gefährlich? Kreuze an. Kreuze dann an, ob die Regel stimmt."
+    },
+    "3": {
+      "en": "Is each rule right? Check. Then check what happens to the candle under the glass, and draw a candle that stands safely.",
+      "de": "Stimmt die Regel? Kreuze an. Kreuze dann an, was mit der Kerze unter dem Glas passiert, und male eine Kerze, die sicher steht."
+    }
+  },
+  "G2-685": {
+    "1": {
+      "en": "Which sign is it? Draw a line. Then check what you take with you in a fire drill, and draw your way outside.",
+      "de": "Was ist das? Verbinde. Kreuze dann an, was du beim Probealarm mitnimmst, und male deinen Weg nach draußen."
+    },
+    "2": {
+      "en": "What does the sign show? Draw a line. Then write 1 to 4: what comes first in a fire drill?",
+      "de": "Wozu ist das da? Verbinde. Schreibe dann 1 bis 4: Was kommt beim Probealarm zuerst?"
+    },
+    "3": {
+      "en": "What comes first in a fire drill? Write 1 to 4. Then check whether each sentence is true and what you take with you.",
+      "de": "Was kommt beim Probealarm zuerst? Schreibe 1 bis 4. Kreuze dann an, ob der Satz stimmt und was du mitnimmst."
+    }
+  },
+  "G2-686": {
+    "1": {
+      "en": "Which number do you call? Check. Then match what helps, and draw the phone with 112.",
+      "de": "Welche Nummer wählst du? Kreuze an. Verbinde dann, was hilft, und male das Telefon mit der 112."
+    },
+    "2": {
+      "en": "What goes with the W questions of an emergency call? Draw a line. Then check which number you call.",
+      "de": "Was passt zu den W-Fragen beim Notruf? Verbinde. Kreuze dann an, welche Nummer du wählst."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Check the number. Then practice the emergency call and write: Where? What? How many?",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze die Nummer an. Übe dann den Notruf und schreibe auf: Wo? Was? Wie viele?"
+    }
+  },
+  "G2-687": {
+    "1": {
+      "en": "What does this person do at work? Draw a line. Then draw a job from your town.",
+      "de": "Was macht diese Person bei der Arbeit? Verbinde. Male dann einen Beruf aus deinem Ort."
+    },
+    "2": {
+      "en": "Where does the person work: in a trade, in farming or in a service? Check. Then check what a service is.",
+      "de": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist."
+    },
+    "3": {
+      "en": "In which field does the person work? Check. Then write which job you would like to learn one day.",
+      "de": "In welchem Bereich arbeitet die Person? Kreuze an. Schreibe dann, welchen Beruf du einmal lernen möchtest."
+    }
+  },
+  "G2-688": {
+    "1": {
+      "en": "Does it shine by itself? Check. Then draw a light source.",
+      "de": "Leuchtet es selbst? Kreuze an. Male dann eine Lichtquelle."
+    },
+    "2": {
+      "en": "Does it shine by itself? Check. Then check why night comes.",
+      "de": "Leuchtet es selbst? Kreuze an. Kreuze dann an, warum es Nacht wird."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Check the answer. Then draw the sun and the earth, and color the day side of the earth yellow.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze die Antwort an. Male dann die Sonne und die Erde und male die Tagseite der Erde gelb."
+    }
+  },
+  "G2-689": {
+    "1": {
+      "en": "Where is the shadow in the right place? Check one picture in each row. Then draw a lamp, a cup and its shadow.",
+      "de": "Wo liegt der Schatten richtig? Kreuze in jeder Reihe ein Bild an. Male dann eine Lampe, einen Becher und seinen Schatten."
+    },
+    "2": {
+      "en": "Where is the shadow in the right place? Check. Then check where the shadow on the wall is bigger, and whether each sentence is true.",
+      "de": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check the bigger shadow, and draw your own shadow in the morning and at noon.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann den größeren Schatten an und male deinen eigenen Schatten morgens und mittags."
+    }
+  },
+  "G2-690": {
+    "1": {
+      "en": "We pour the same water into other containers. Check what you see. Then check whether each thing soaks up water.",
+      "de": "Wir füllen das gleiche Wasser um. Kreuze an, was du siehst. Kreuze dann an, ob es Wasser aufsaugt."
+    },
+    "2": {
+      "en": "Does it soak up water? Check. Then check what happens to the drop, and whether the sentence is true.",
+      "de": "Saugt es Wasser auf? Kreuze an. Kreuze dann an, was mit dem Tropfen passiert und ob der Satz stimmt."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then check what you see when the water is poured into other containers.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann an, was du beim Umfüllen siehst."
+    }
+  },
+  "G2-691": {
+    "1": {
+      "en": "Stir each substance into water. Does it dissolve? Check. Then check where the oil stays, and draw the salt water.",
+      "de": "Rühre jeden Stoff in Wasser. Löst er sich? Kreuze an. Kreuze dann an, wo das Öl bleibt, und male das Salzwasser."
+    },
+    "2": {
+      "en": "Stir all six substances into water. Does the substance dissolve? Check. Then check where the oil stays.",
+      "de": "Rühre alle sechs Stoffe in Wasser. Löst sich der Stoff? Kreuze an. Kreuze dann an, wo das Öl bleibt."
+    },
+    "3": {
+      "en": "Does the substance dissolve in water? Check. Then check how you get the salt back, and draw it.",
+      "de": "Löst sich der Stoff in Wasser? Kreuze an. Kreuze dann an, wie du das Salz zurückbekommst, und male es."
+    }
+  },
+  "G2-692": {
+    "1": {
+      "en": "May you drink it? Check. Then draw a bottle you may drink from.",
+      "de": "Darfst du das trinken? Kreuze an. Male dann eine Flasche, aus der du trinken darfst."
+    },
+    "2": {
+      "en": "May you drink it? Check. Then match each hazard sign with what it says.",
+      "de": "Darfst du das trinken? Kreuze an. Verbinde dann jedes Gefahrenzeichen mit dem, was es sagt."
+    },
+    "3": {
+      "en": "What does the hazard sign say? Draw a line. Then check whether each sentence is true.",
+      "de": "Was sagt das Gefahrenzeichen? Verbinde. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G2-693": {
+    "1": {
+      "en": "What avoids trash at snack time? Check. Then draw your snack with no trash.",
+      "de": "Was vermeidet Müll in der Pause? Kreuze an. Male dann dein Pausenbrot ohne Müll."
+    },
+    "2": {
+      "en": "What avoids trash at snack time? Check. Then check which bin the empty juice carton goes in.",
+      "de": "Was vermeidet Müll in der Pause? Kreuze an. Kreuze dann an, in welche Tonne der leere Saftkarton kommt."
+    },
+    "3": {
+      "en": "What avoids trash? Check. Check whether each sentence is true, and write three ideas for less trash.",
+      "de": "Was vermeidet Müll? Kreuze an. Kreuze an, ob der Satz stimmt, und schreibe drei Ideen für weniger Müll auf."
+    }
+  },
+  "G2-694": {
+    "1": {
+      "en": "What does the thing need: electricity or water? Check. Then draw something you used today.",
+      "de": "Braucht es Strom oder Wasser? Kreuze an. Male dann ein Gerät, das du heute benutzt hast."
+    },
+    "2": {
+      "en": "What does the thing need: electricity or water? Check. Then check how you can save.",
+      "de": "Braucht es Strom oder Wasser? Kreuze an. Kreuze dann an, wie du sparen kannst."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Check how you save electricity and water, and write down your saving promise.",
+      "de": "Stimmt der Satz? Kreuze an. Kreuze an, wie du Strom und Wasser sparst, und schreibe dein Sparversprechen auf."
+    }
+  },
+  "G2-695": {
+    "1": {
+      "en": "Look at the plan. Read the question and write the number in the box. Then draw what you like about your schoolyard.",
+      "de": "Schau dir den Plan an. Lies die Frage und schreibe die Nummer in das Kästchen. Male dann, was dir auf deinem Schulhof gefällt."
+    },
+    "2": {
+      "en": "Look at the plan. Read each question and write the number in the box.",
+      "de": "Schau dir den Plan an. Lies jede Frage und schreibe die Nummer in das Kästchen."
+    },
+    "3": {
+      "en": "Count the benches and the trees on the plan. Then check whether each sentence is true, and write an idea for the class council.",
+      "de": "Zähle die Bänke und die Bäume im Plan. Kreuze dann an, ob der Satz stimmt, und schreibe einen Vorschlag für den Klassenrat."
+    }
+  },
+  "G2-696": {
+    "1": {
+      "en": "What is the plant called? Draw a line. Look at the warning box, and check what you do about poisonous plants.",
+      "de": "Wie heißt die Pflanze? Verbinde. Schau dir das Warnfeld an und kreuze an, was du bei giftigen Pflanzen machst."
+    },
+    "2": {
+      "en": "What is the plant called? Draw a line. Then look closely at the warning box with the poisonous plants.",
+      "de": "Wie heißt die Pflanze? Verbinde. Schau dir dann das Warnfeld mit den giftigen Pflanzen genau an."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Match each plant with its name, and check what you do about poisonous plants.",
+      "de": "Stimmt der Satz? Kreuze an. Verbinde jede Pflanze mit ihrem Namen und kreuze an, was du bei giftigen Pflanzen machst."
+    }
+  },
+  "G2-697": {
+    "1": {
+      "en": "Who am I? Read and draw a line. Then draw an animal you have seen in a meadow.",
+      "de": "Wer bin ich? Lies und verbinde. Male dann ein Tier, das du auf der Wiese gesehen hast."
+    },
+    "2": {
+      "en": "Who am I? Read and draw a line. Then check how many legs an insect has.",
+      "de": "Wer bin ich? Lies und verbinde. Kreuze dann an, wie viele Beine ein Insekt hat."
+    },
+    "3": {
+      "en": "Is the animal an insect? Check. Then check how many legs a spider has.",
+      "de": "Ist das Tier ein Insekt? Kreuze an. Kreuze dann an, wie viele Beine eine Spinne hat."
+    }
+  },
+  "G2-698": {
+    "1": {
+      "en": "Who eats whom? The plant gets number 1. Write 1, 2, 3. Then check what the arrow means.",
+      "de": "Wer frisst wen? Die Pflanze bekommt die 1. Schreibe 1, 2, 3. Kreuze dann an, was der Pfeil bedeutet."
+    },
+    "2": {
+      "en": "Put all three food chains in the right order: the plant gets number 1. Write 1, 2, 3.",
+      "de": "Bringe alle drei Nahrungsketten in die richtige Reihenfolge: Die Pflanze bekommt die 1. Schreibe 1, 2, 3."
+    },
+    "3": {
+      "en": "Who eats whom? Write 1, 2, 3, 4 and 1, 2, 3: the plant gets number 1. Then check whether each sentence is true.",
+      "de": "Wer frisst wen? Schreibe 1, 2, 3, 4 und 1, 2, 3: Die Pflanze bekommt die 1. Kreuze dann an, ob der Satz stimmt."
+    }
+  },
+  "G2-699": {
+    "1": {
+      "en": "What do you do with the tool? Draw a line. Then check how you carry scissors, and draw a tool you know.",
+      "de": "Was macht man mit dem Werkzeug? Verbinde. Kreuze dann an, wie du eine Schere trägst, und male ein Werkzeug, das du kennst."
+    },
+    "2": {
+      "en": "What do you need the tool for? Draw a line. Then read the question and check.",
+      "de": "Wozu braucht man das Werkzeug? Verbinde. Lies dann die Frage und kreuze an."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then read both questions and check.",
+      "de": "Stimmt der Satz? Kreuze an. Lies dann die beiden Fragen und kreuze an."
+    }
+  },
+  "G2-700": {
+    "1": {
+      "en": "Which tower is more likely to stay standing when it is shaken? Check in each row. Then build a tower and draw it.",
+      "de": "Welcher Turm bleibt beim Wackeln eher stehen? Kreuze in jeder Reihe an. Baue dann einen Turm und zeichne ihn."
+    },
+    "2": {
+      "en": "Which tower is more likely to stay standing, and what helped it? Check. Then build a tower, do the shake test and fill in the record.",
+      "de": "Welcher Turm bleibt eher stehen, und was hat ihm geholfen? Kreuze an. Baue dann einen Turm, mache den Wackeltest und fülle das Protokoll aus."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Then build twice, fill in the record and write what you made better.",
+      "de": "Stimmt der Satz? Kreuze an. Baue dann zweimal, fülle das Protokoll aus und schreibe, was du verbessert hast."
+    }
+  },
+  "G2-701": {
+    "1": {
+      "en": "Which car rolls, and where does it roll farther? Check. Then test your car and measure how far it rolls.",
+      "de": "Welches Auto rollt, und wo rollt es weiter? Kreuze an. Teste dann dein Auto und miss, wie weit es rollt."
+    },
+    "2": {
+      "en": "Where does the car roll farther? Check. Read the question and check. Then test your car and change only one thing each time.",
+      "de": "Wo rollt das Auto weiter? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache."
+    },
+    "3": {
+      "en": "Is each sentence true? Check. Read the question and check. Then test your car and change only one thing each time.",
+      "de": "Stimmt der Satz? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache."
+    }
+  },
+  "G2-702": {
+    "1": {
+      "en": "Which step of the building instructions comes first? Write 1 to 4. Check what the building is made of, and draw your model from the front.",
+      "de": "Welcher Schritt der Bauanleitung kommt zuerst? Schreibe 1 bis 4. Kreuze an, woraus das Bauwerk ist, und male dein Modell von vorn."
+    },
+    "2": {
+      "en": "Put the steps of the building instructions in the right order: 1 to 4. Then check what each building is made of.",
+      "de": "Bringe die Schritte der Bauanleitung in die richtige Reihenfolge: 1 bis 4. Kreuze dann an, woraus jedes Bauwerk gebaut ist."
+    },
+    "3": {
+      "en": "Write 1 to 4: which step comes first? Check what each building is made of, and draw your own model in the grid.",
+      "de": "Schreibe 1 bis 4: Welcher Schritt kommt zuerst? Kreuze an, woraus das Bauwerk ist, und zeichne dein eigenes Modell in das Raster."
     }
   }
 }

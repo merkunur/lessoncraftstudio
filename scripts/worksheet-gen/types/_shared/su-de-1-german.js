@@ -65,8 +65,10 @@ function translateHtml(html, labels, id) {
 /**
  * The spec (data/sach/su-de-1-german.js, by type id): { labels: { english text: German text }, swap?: () => restoreFn }
  */
-const specOf = (id) => { const s = require(path.join(WG, 'data', 'sach', 'su-de-1-german.js')).GERMAN[id]; if (!s) throw new Error(id + ': no German texts'); return s; };
-function germanize(type) {
+// bank: the file under data/sach/ that holds the German texts (SU-2, 2026-12-08: an optional second argument, so a later
+// batch keeps its own bank; every SU-1 type passes none and reads su-de-1-german.js as before)
+const specOf = (id, bank = 'su-de-1-german.js') => { const s = require(path.join(WG, 'data', 'sach', bank)).GERMAN[id]; if (!s) throw new Error(id + ': no German texts'); return s; };
+function germanize(type, bank = 'su-de-1-german.js') {
   const build = type.build, verify = type.verify;
   return Object.assign(type, {
     suGerman: true,
@@ -75,7 +77,7 @@ function germanize(type) {
     async verify(page) {
       const f = await verify.call(this, page);
       if (!(await page.evaluate(() => !!document.querySelector('[data-su-german]')))) return f;
-      const checks = specOf(type.id).textChecks || [];
+      const checks = specOf(type.id, bank).textChecks || [];
       const out = f.filter((m) => !checks.some((c) => c.drop.test(String(m))));
       for (const c of checks) {
         const got = await page.evaluate((sel) => { const e = document.querySelector(sel); return e ? e.textContent.replace(/\s+/g, ' ').trim() : null; }, c.selector);
@@ -85,7 +87,7 @@ function germanize(type) {
     },
     build(args, ctx) {
       if (String((args && args.locale) || 'en').slice(0, 2) !== 'de') return build.call(this, args, ctx);
-      const spec = specOf(type.id);
+      const spec = specOf(type.id, bank);
       const restore = spec.swap ? spec.swap() : null;
       let out;
       try { out = build.call(this, { ...args, locale: 'en' }, ctx); } finally { if (restore) restore(); }

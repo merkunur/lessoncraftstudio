@@ -64,7 +64,9 @@ const MODE = {
 // (art batch B, 2026-12-08: no mode waits for drawings any more; a slot on any page is a drawing missing)
 const WAITS = new Set([]);
 /** the modes that draw page drawings (art batch B) */
-const ART_MODES = new Set(['medien', 'ort', 'parcours', 'loesen', 'muell', 'wiese', 'bauen']);
+const ART_MODES = new Set(['medien', 'ort', 'parcours', 'loesen', 'muell', 'wiese', 'bauen', 'feuer']);
+/** the levels whose sort must not tell its column by a picture (art wiring 2026-12-08) */
+const PIC_BALANCE = { feuer: [2] };
 const CA = require(path.join(WG, 'lib', 'colour-art.js'));
 const ART_THEME = 'sachunterricht';
 const sha1f = (f) => crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex');
@@ -143,6 +145,8 @@ const F = {
   ],
   wetter: [[/Haus oder in ein Auto|einzelnen Baum|nicht schwimmen, wenn es blitzt/, 'Gewitter'], [/viel Wasser|mittags im Schatten|Sonnencreme/, 'Hitze'], [/kleinen Schritten|Geländer|Eisfläche/, 'Glätte']],
   feuer: [[/Kerze gibt uns Licht|Kamin wärmt|grillen wir|kochen wir/, 'hilft uns'], [/am Vorhang|allein mit Streichhölzern|niemand ist im Zimmer|Feuerzeug in der Hand/, 'ist gefährlich']],
+  /** the one sentence each fire picture shows (art wiring 2026-12-08): a picture beside another sentence is a fault */
+  feuerBild: { 'christmas/candle': /Kerze gibt uns Licht/, 'around the house/fireplace': /Kamin wärmt/, 'camping/campfire': /grillen wir/, 'kerze-am-vorhang': /am Vorhang/, streichhoelzer: /allein mit Streichhölzern/, feuerzeug: /Feuerzeug in der Hand/ },
   feld: [[/Autofabrik|in einer Fabrik/, 'Industrie'], [/melkt|erntet/, 'Landwirtschaft'], [/Heizung|streicht die Wände/, 'Handwerk'], [/verkauft im Laden|fährt den Bus/, 'Dienstleistung']],
   feldPic: { 'occupations/baker': 'Handwerk', 'occupations/carpenter': 'Handwerk', 'occupations/mechanic': 'Handwerk', 'occupations/farmer': 'Landwirtschaft', 'occupations/doctor': 'Dienstleistung', 'occupations/teacher': 'Dienstleistung', 'occupations/nurse': 'Dienstleistung' },
   berufTut: { 'occupations/baker': /Brot/, 'occupations/carpenter': /Dächer aus Holz/, 'occupations/mechanic': /Autos/, 'occupations/farmer': /Getreide/, 'occupations/doctor': /untersucht/, 'occupations/teacher': /unterrichtet/, 'occupations/nurse': /Verbände/ },
@@ -179,7 +183,8 @@ const F = {
     dorf: 'ein Dorf', stadt: 'eine Stadt', rathaus: 'Rathaus', 'buecherei': 'Bücherei', schulterblick: 'Schulterblick', handzeichen: 'Handzeichen',
     zucker: 'Zucker', brotdose: 'Brotdose', trinkflasche: 'Trinkflasche', alufolie: 'Alufolie', plastikbeutel: 'Plastikbeutel',
     loewenzahn: 'Löwenzahn', gaensebluemchen: 'Gänseblümchen', schafgarbe: 'Schafgarbe', wiesenschaumkraut: 'Wiesenschaumkraut', spitzwegerich: 'Spitzwegerich', hahnenfuss: 'Hahnenfuß', herbstzeitlose: 'Herbstzeitlose',
-    burg: 'Burg', kirche: 'Kirche', holzbruecke: 'Brücke', stadtmauer: 'Stadtmauer', ziegel: 'Ziegel' },
+    burg: 'Burg', kirche: 'Kirche', holzbruecke: 'Brücke', stadtmauer: 'Stadtmauer', ziegel: 'Ziegel',
+    'kerze-am-vorhang': 'Kerze am Vorhang', streichhoelzer: 'Streichhölzer', feuerzeug: 'Feuerzeug' },
   // the material a building's picture shows (the drawing, not the bank: grey natural stone, red brick, wood)
   stoffTok: { burg: 'Naturstein', kirche: 'Ziegel', holzbruecke: 'Holz', stadtmauer: 'Ziegel', 'camping/cabin': 'Holz' },
   // the two poisonous plants of the warning field
@@ -224,7 +229,7 @@ function bankFaults(B) {
   }
   const SLOT_BANKS = new Set([...WAITS]);
   for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is still a placeholder (a page that does not wait for drawings)`);
-  const ART_BANKS = new Set(['MEDIEN', 'WERBUNG', 'ORT_BILDER', 'ORTE', 'PARCOURS', 'LOESEN', 'PAUSE', 'WIESE', 'GIFTIG', 'BAUWERKE', 'BAUSTOFF']);
+  const ART_BANKS = new Set(['MEDIEN', 'WERBUNG', 'ORT_BILDER', 'ORTE', 'PARCOURS', 'LOESEN', 'PAUSE', 'WIESE', 'GIFTIG', 'BAUWERKE', 'BAUSTOFF', 'FEUER_SAETZE']);
   for (const [a, where, de] of arts) {
     if (!ART_BANKS.has(where)) f.push(`${where}: the page drawing ${a} is in a bank of a page that draws none`);
     artFaults(a).forEach((x) => f.push(`${where}: ${x}`));
@@ -243,6 +248,7 @@ function bankFaults(B) {
   for (const s of B.WETTER_FALSCH) if (sentOf(s) !== X) f.push(`WETTER_FALSCH: «${s}», the gate reads ${sentOf(s)}`);
   for (const [s, w] of B.WETTER_REGELN) if (byRule(F.wetter, s) !== B.WETTER[w].de) f.push(`WETTER_REGELN: «${s}» is keyed ${w}, the gate reads ${byRule(F.wetter, s)}`);
   for (const [s, k] of B.FEUER_SAETZE) if (byRule(F.feuer, s) !== (k === 'hilft' ? 'hilft uns' : 'ist gefährlich')) f.push(`FEUER_SAETZE: «${s}» is keyed ${k}, the gate reads ${byRule(F.feuer, s)}`);
+  for (const [s, , p] of B.FEUER_SAETZE) if (p) { const t = p.pic || p.art; if (!F.feuerBild[t] || !F.feuerBild[t].test(s)) f.push(`FEUER_SAETZE: «${s}» shows the picture ${t}, which is not that sentence`); }
   for (const [s, k] of B.BERUF_SAETZE) if (byRule(F.feld, s) !== B.FELDER[k]) f.push(`BERUF_SAETZE: «${s}» is keyed ${k}, the gate reads ${byRule(F.feld, s)}`);
   for (const b of B.BERUFE) { if (F.feldPic[b.f.pic] !== B.FELDER[b.feld]) f.push(`BERUFE: ${b.de} is keyed ${b.feld}, the gate reads ${F.feldPic[b.f.pic]}`); if (!F.berufTut[b.f.pic] || !F.berufTut[b.f.pic].test(b.tut)) f.push(`BERUFE: ${b.de} «${b.tut}», the gate reads ${F.berufTut[b.f.pic]}`); if (b.tut.toLowerCase().includes(b.de.toLowerCase().slice(0, 4))) f.push(`BERUFE: «${b.tut}» names its own job (${b.de})`); }
   for (const x of B.LEUCHTET) if (F.licht[x.f.pic] !== (x.selbst ? 1 : 0)) f.push(`LEUCHTET: ${x.f.de} is keyed ${x.selbst}, the gate reads ${F.licht[x.f.pic]}`);
@@ -411,7 +417,8 @@ function expect(mode, lv, id, cx, $, P, e) {
       if (p === 's') return tf();
       return null;
     case 'feuer':
-      if (p === 'r') return byRule(F.feuer, T);
+      // a pictured row: its one picture shows that sentence (art wiring 2026-12-08)
+      if (p === 'r') { const t = tok(cx); if (t.length && (t.length > 1 || !F.feuerBild[t[0]] || !F.feuerBild[t[0]].test(T))) return null; return byRule(F.feuer, T); }
       if (p === 'q') return q();
       if (p === 's') return tf();
       return null;
@@ -542,6 +549,14 @@ function pageFaults(id, lv, built, T) {
     let src = ''; try { src = decodeURIComponent($(e).attr('src') || '').replace(/\\/g, '/'); } catch (x) { /* */ }
     if (!en || !src.endsWith('/cache/overlay/themes-512/' + ART_THEME + '/' + en.file)) f.push(`${PN}: the drawing ${a} does not show the installed render (${src.slice(-70)})`);
   });
+  // a sort never tells its column by a picture: the rows without a picture are as many in each column (art wiring 2026-12-08)
+  if ((PIC_BALANCE[mode] || []).includes(lv)) {
+    const cnt = {};
+    $('[data-c3-item^="r"]').each((i, e) => { const k = $(e).attr('data-c3-key'); const c = cnt[k] || (cnt[k] = { rows: 0, pics: 0 }); c.rows++; if ($(e).find('[data-c3-pic], [data-s1-art], [data-s1-icon]').length) c.pics++; });
+    const cs = Object.values(cnt);
+    if (cs.length < 2) f.push(`${PN}: the gate finds no sort to weigh the pictures of`);
+    else if (!cs.every((c) => c.rows - c.pics === cs[0].rows - cs[0].pics)) f.push(`${PN}: the sort pictures ${Object.entries(cnt).map(([k, c]) => `${c.pics} of ${c.rows} «${k}»`).join(', ')} rows (a picture tells the column)`);
+  }
   if (WAITS.has(mode) && JSON.stringify(slots) !== JSON.stringify([...new Set(built.meta.slots || [])].sort())) f.push(`${PN}: meta.slots ${JSON.stringify(built.meta.slots)} is not the page's slots ${JSON.stringify(slots)}`);
   const P = { plan: readPlan($), hof: readHof($) };
   if (mode === 'grundriss' && !P.plan) f.push(`${PN}: no classroom plan`);
@@ -710,6 +725,7 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     BP('BP23 a drawing under another word', (b) => { b.WIESE[0].f = { art: 'hahnenfuss', de: 'Löwenzahn' }; }, /the drawing hahnenfuss is named «Löwenzahn», the gate reads «Hahnenfuß»/);
     BP('BP24 a harmless plant in the warning field', (b) => { b.GIFTIG[0].f = { art: 'loewenzahn', de: 'Hahnenfuß' }; }, /GIFTIG: the poisonous plant Hahnenfuß is drawn as loewenzahn/);
     BP('BP29 a building whose word names its material', (b) => { const x = b.BAUWERKE.find((y) => y.de === 'Brücke'); x.de = 'Holzbrücke'; x.f.de = 'Holzbrücke'; }, /the word «Holzbrücke» names its own material/);
+    BP('BP30 a fire picture on another sentence', (b) => { b.FEUER_SAETZE[0][2] = b.FEUER_SAETZE.find((r) => r[1] === 'gefahr' && r[2])[2]; }, /FEUER_SAETZE: «.*» shows the picture \S+, which is not that sentence/);
     BP('BP25 the brick church drawn as the stone castle', (b) => { b.BAUWERKE.find((x) => x.de === 'Kirche').f = { art: 'burg', de: 'Burg' }; }, /BAUWERKE: the drawing burg shows Naturstein, Kirche is built of Ziegel/);
     BP('BP26 an ad that can be true drawn as one that cannot', (b) => { b.WERBUNG.find((a) => a.kann).f = { art: 'werbung-riegel', de: 'Werbung für einen Schokoriegel' }; }, /WERBUNG: werbung-riegel is keyed true, the gate reads stimmt nicht/);
     { const real = CA.entry(ART_THEME, 'burg'), save = real.render['512']; _artOk.clear(); real.render['512'] = '0'.repeat(40);
@@ -745,6 +761,8 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     PP('PP18 an ad that cannot be true drawn on a card keyed «kann stimmen»', 'G2-677', 3, (b) => ({ ...b, html: b.html.replace(/data-s1-art="werbung-(saft|spielzeug)"/, 'data-s1-art="werbung-riegel"') }), /the gate cannot read the item a\d|is keyed «kann stimmen», the gate reads «stimmt nicht»/);
     PP('PP19 a page drawing on a page that draws none', 'G2-694', 2, (b) => ({ ...b, html: b.html.replace('<img ', '<img data-s1-art="zucker" ') }), /a page drawing on a page that draws none/);
     PP('PP20 a building whose drawing shows another material', 'G2-702', 2, (b) => ({ ...b, html: b.html.replace(/data-s1-art="holzbruecke"/, 'data-s1-art="stadtmauer"') }), /the gate cannot read the item r\d \(«Brücke/);
+    PP('PP21 a fire picture beside another sentence', 'G2-684', 2, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; const o = ['kerze-am-vorhang', 'streichhoelzer', 'feuerzeug'].find((x) => x !== a); return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${o}"`) }; }, /the gate cannot read the item r\d/);
+    PP('PP22 a fire sort that pictures one column more', 'G2-684', 2, (b) => ({ ...b, html: b.html.replace(/<img class="ws-icon"[^>]*data-s1-art="[^"]*"[^>]*>/, '') }), /a picture tells the column/);
     PP('PP13 a match line to the wrong card', 'G2-697', 2, (b) => { const k = /data-c3-item="v1" data-c3-key="([^"]*)"/.exec(b.html)[1]; return rekey('v1', k === 'Igel' ? 'Biene' : 'Igel')(b); }, /\(v1\) is keyed «(Biene|Igel)», the gate reads/);
     PP('PP14 the page speaks to ihr', 'G2-699', 1, (b) => ({ ...b, html: b.html.replace('Kreuze an.', 'Kreuzt an, was ihr wisst.') }), /speaks to «ihr»/);
     PP('PP15 a GHS sign keyed wrong', 'G2-692', 3, (b) => { const k = /data-c3-item="v1" data-c3-key="([^"]*)"/.exec(b.html)[1]; return rekey('v1', k === 'Das ist sehr giftig.' ? 'Das kann leicht brennen.' : 'Das ist sehr giftig.')(b); }, /\(v1\) is keyed «Das (ist sehr giftig|kann leicht brennen)\.», the gate reads/);

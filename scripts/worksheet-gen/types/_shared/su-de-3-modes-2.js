@@ -105,14 +105,16 @@ MODES.gefahr = (lv, rng) => {
 MODES.energie = (lv, rng) => {
   const sach = sachOf('Wind, Sonne und Wasser sind erneuerbare Energien: Sie gehen nicht zu Ende. Kohle, Erdöl und Erdgas sind vor sehr langer Zeit aus Pflanzen und Tieren entstanden und gehen einmal zu Ende; beim Verbrennen entsteht Kohlendioxid, das das Klima verändert. Energie sparen: Licht aus, Geräte ganz aus statt Stand-by, kurz und kräftig lüften statt Fenster kippen, Kühlschrank schnell schließen, Fahrrad statt Auto.');
   const c1 = ['erneuerbar', 'geht einmal zu Ende'], c2 = ['spart Energie', 'verschwendet Energie'];
-  const et = (n) => rowsMixed(rng, two(rng, D.ENERGIETRAEGER, (r) => r[1] === 'erneuerbar', n).map(([t, k]) => ({ text: t, key: k === 'erneuerbar' ? 0 : 1 })));
+  // level 1: each source beside its picture (art wiring 2026-12-08); level 2 (five sources, a question and a second sort)
+  // has no room for pictures that read and keeps the words
+  const et = (n, pics) => rowsMixed(rng, two(rng, D.ENERGIETRAEGER, (r) => r[1] === 'erneuerbar', n).map(([t, k, f]) => (pics ? { f, text: t, key: k === 'erneuerbar' ? 0 : 1 } : { text: t, key: k === 'erneuerbar' ? 0 : 1 })));
   const sp = (n) => rowsMixed(rng, two(rng, D.ENERGIE_SPAREN, (r) => r[1] === 'spart', n).map(([t, k]) => ({ text: t, key: k === 'spart' ? 0 : 1 })));
   const kl = (r1, r2) => keyLine(r1.map((r) => [r.text, c1[r.key]])) + (r2 ? ' · ' + keyLine(r2.map((r) => [r.text, c2[r.key]])) : '');
   if (lv === 1) {
-    const r1 = et(4), r2 = sp(4);
-    const html = S.part(1, 'Daraus wird Strom gemacht: Ist es erneuerbar, oder geht es einmal zu Ende? Kreuze an.') + S.sortTable({ cols: c1, rows: r1, colW: 140, rowH: 48, headH: 44, gap: 5 }) +
+    const r1 = et(4, true), r2 = sp(4);
+    const html = S.part(1, 'Daraus wird Strom gemacht: Ist es erneuerbar, oder geht es einmal zu Ende? Kreuze an.') + S.sortTable({ cols: c1, rows: r1, colW: 140, rowH: 72, figSize: 66, headH: 44, gap: 5 }) +
       S.part(2, 'Spart das Energie? Kreuze an.') + S.sortTable({ cols: c2, rows: r2, colW: 140, rowH: 54, headH: 44, gap: 5, id: 'e' });
-    return { html, meta: { traeger: r1.map((r) => r.text), sparen: r2.map((r) => r.text) }, extraPages: teacher('Strom erzeugen und Energie sparen', [{ label: 'Lösung', text: kl(r1) + ' · ' + keyLine(r2.map((r) => [r.text, c2[r.key]])) }, sach]) };
+    return { html, meta: { traeger: r1.map((r) => r.text), sparen: r2.map((r) => r.text), art: artsIn(r1.map((r) => r.f)) }, extraPages: teacher('Strom erzeugen und Energie sparen', [{ label: 'Lösung', text: kl(r1) + ' · ' + keyLine(r2.map((r) => [r.text, c2[r.key]])) }, sach]) };
   }
   if (lv === 2) {
     const r1 = et(5), r2 = sp(3);

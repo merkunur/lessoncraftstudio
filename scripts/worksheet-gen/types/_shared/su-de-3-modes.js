@@ -308,9 +308,10 @@ MODES.brot = (lv, rng) => {
   const tbl = (rows, h) => S.sortTable({ cols: [{ text: cols[0], f: D.BROT_BILDER.baecker }, { text: cols[1], f: D.BROT_BILDER.brot }], rows, colW: 130, rowH: h, headH: 84, headFig: 52, gap: 5 });
   if (lv === 1) {
     const idx = [0, 2, 3, 5]; const perm = S.mix(rng, 4); const rows = srt(4);
-    const html = S.part(1, 'Vom Korn zum Brot: In welcher Reihenfolge? Schreibe 1 bis 4.') + textOrder(idx.map((i) => D.BROT_SCHRITTE[i]), perm, 'n', 56) +
+    const figs = idx.map((i) => D.BROT_SCHRITT_BILDER[i]);   // each step beside its picture (art wiring 2026-12-08)
+    const html = S.part(1, 'Vom Korn zum Brot: In welcher Reihenfolge? Schreibe 1 bis 4.') + textOrder(idx.map((i) => D.BROT_SCHRITTE[i]), perm, 'n', 80, figs, 72) +
       S.part(2, 'Wo wird das Brot so gemacht? Kreuze an.') + tbl(rows, 50);
-    return { html, meta: { schritte: perm, backen: rows.map((r) => r.text) }, extraPages: teacher('Vom Korn zum Brot', [{ label: 'Lösung', text: idx.map((i, k) => `${k + 1}. ${D.BROT_SCHRITTE[i]}`).join(' ') + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) }, sach]) };
+    return { html, meta: { schritte: perm, backen: rows.map((r) => r.text), art: artsIn(figs) }, extraPages: teacher('Vom Korn zum Brot', [{ label: 'Lösung', text: idx.map((i, k) => `${k + 1}. ${D.BROT_SCHRITTE[i]}`).join(' ') + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
   if (lv === 2) {
     const perm = S.mix(rng, 6); const rows = srt(4);

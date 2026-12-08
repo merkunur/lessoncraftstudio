@@ -204,6 +204,9 @@ const BROT_SCHRITTE = [
   'Aus Mehl, Wasser, Salz und Hefe oder Sauerteig wird ein Teig geknetet.',
   'Der Teig geht auf, wird geformt und im Ofen gebacken.',
 ];
+/** the pictures of the four steps level 1 orders (index in BROT_SCHRITTE -> picture; art wiring 2026-12-08). The other
+ *  two steps (wachsen, Teig kneten) are ordered on level 2 only, which stays words until the Teig step has a drawing. */
+const BROT_SCHRITT_BILDER = { 0: D('saeen', 'säen'), 2: D('maehdrescher', 'Mähdrescher'), 3: D('muehle', 'Mühle'), 5: P('bakery/oven', 'Ofen') };
 /** the bakery or the bread factory */
 const BACKEN = [
   ['Jedes Brot wird mit den Händen geformt.', 'baeckerei'], ['Gebacken wird nachts, gleich hinter dem Laden.', 'baeckerei'],
@@ -375,7 +378,9 @@ const GEFAHR_SAETZE = [
 ];
 
 /* ---------------------------------------------------------------- G3-725 Strom erzeugen und Energie sparen (#020) */
-const ENERGIETRAEGER = [['Wind', 'erneuerbar'], ['Sonne', 'erneuerbar'], ['Wasser', 'erneuerbar'], ['Kohle', 'endlich'], ['Erdgas', 'endlich'], ['Erdöl', 'endlich']];
+/** [source, key, picture] (the pictures: art wiring 2026-12-08) */
+const ENERGIETRAEGER = [['Wind', 'erneuerbar', D('windrad', 'Windrad')], ['Sonne', 'erneuerbar', D('solaranlage', 'Solaranlage')], ['Wasser', 'erneuerbar', D('wasserkraftwerk', 'Wasserkraftwerk')],
+  ['Kohle', 'endlich', D('kohle', 'Kohle')], ['Erdgas', 'endlich', D('erdgas', 'Erdgas')], ['Erdöl', 'endlich', D('erdoel', 'Erdöl')]];
 const ENERGIE_SPAREN = [
   ['das Licht ausschalten, wenn ich den Raum verlasse', 'spart'], ['Geräte ganz ausschalten statt Stand-by', 'spart'], ['kurz und kräftig lüften', 'spart'],
   ['mit dem Fahrrad statt mit dem Auto fahren', 'spart'], ['die Kühlschranktür lange offen lassen', 'verschwendet'],
@@ -589,7 +594,7 @@ module.exports = {
   NETZ_TIERE, NETZ_KETTEN, NETZ_SAETZE, WALD_MENSCH, NETZ_FRAGEN,
   MESS_ORTE, MESS_SAETZE,
   GETREIDE, GETREIDE_NAMEN, HALM_TEILE, GETREIDE_SAETZE,
-  BROT_SCHRITTE, BACKEN, BROT_SAETZE, BROT_BILDER,
+  BROT_SCHRITTE, BACKEN, BROT_SAETZE, BROT_BILDER, BROT_SCHRITT_BILDER,
   KARTOFFEL_TEILE, KARTOFFEL_ESSBAR, KARTOFFEL_ANBAU, AUS_KARTOFFELN,
   SAISON, MONATE, HERKUNFT, SAISON_SAETZE, SAISON_FRAGEN,
   VORGAENGE, ZUSTAND_SZENEN, ZUSTAND_FRAGEN, PROTOKOLLE, VORGANG_TUT, ZUSTAND_SAETZE,

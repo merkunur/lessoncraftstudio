@@ -67,7 +67,11 @@ const MODE = {
 // (art batch C, 2026-12-08: no mode waits for drawings any more; a slot on any page is a drawing missing)
 const WAITS = new Set([]);
 /** the modes that draw page drawings (art batch C) and the drawings each must show */
-const ART_MODES = new Set(['getreide', 'gefahr']);
+const ART_MODES = new Set(['getreide', 'gefahr', 'energie', 'brot']);
+/** the levels that show page drawings (art wiring 2026-12-08: energie and brot on level 1 only) */
+const ART_LEVELS = { getreide: [1, 2, 3], gefahr: [1, 2, 3], energie: [1], brot: [1] };
+/** the levels whose sort must not tell its column by a picture */
+const PIC_BALANCE = { energie: [1] };
 const CA = require(path.join(WG, 'lib', 'colour-art.js'));
 const ART_THEME = 'sachunterricht';
 const sha1f = (fl) => crypto.createHash('sha1').update(fs.readFileSync(fl)).digest('hex');
@@ -175,8 +179,12 @@ const F = {
   /** the page drawings of art batch C and the short German name each carries in the bank */
   /** what a sentence says about the look of one grain (it names that grain's drawing; art batch C native read) */
   grainLook: [[/Grannen/, 'gerste'], [/Kolben/, 'mais'], [/Rispe/, 'hafer'], [/dichte Ähre/, 'weizen'], [/nickend/, 'roggen']],
-  art: { weizen: 'Weizenähre', roggen: 'Roggenähre', gerste: 'Gerstenähre', hafer: 'Haferrispe', 'suchbild-strom': 'Suchbild: Gefahren mit Strom' },
+  art: { weizen: 'Weizenähre', roggen: 'Roggenähre', gerste: 'Gerstenähre', hafer: 'Haferrispe', 'suchbild-strom': 'Suchbild: Gefahren mit Strom',
+    windrad: 'Windrad', solaranlage: 'Solaranlage', wasserkraftwerk: 'Wasserkraftwerk',
+    kohle: 'Kohle', erdgas: 'Erdgas', erdoel: 'Erdöl', saeen: 'säen', maehdrescher: 'Mähdrescher', muehle: 'Mühle' },
   brotStep: [[/sät die Körner/, 1], [/wird im Sommer reif/, 2], [/Mähdrescher/, 3], [/Mühle/, 4], [/Teig geknetet/, 5], [/im Ofen gebacken/, 6]],
+  /** the step each bread picture shows (art wiring 2026-12-08) */
+  brotBild: { saeen: 1, maehdrescher: 3, muehle: 4, 'bakery/oven': 6 },
   backen: [[/mit den Händen|hinter dem Laden|gleich dort/, 'in der Bäckerei'], [/Maschinen formen|Fließband|Lastwagen bringen/, 'in der Brotfabrik']],
   essbar: [[/gekochte Knolle|Kartoffelbrei/, 'essbar'], [/grünen Früchte|Blätter|Keime|grüne Stellen/, 'giftig']],
   anbau: [[/Saatkartoffeln/, 1], [/[Aa]us den Augen/, 2], [/blüht im Sommer/, 3], [/Nach der Blüte werden die neuen Knollen/, 4], [/gräbt man/, 5]],
@@ -201,6 +209,8 @@ const F = {
   /** the topic of a danger card, of a sentence, of the level-3 question: two of one topic on a page answer each other */
   gefahrTopic: [[/Gabel in die Steckdose/, 'steckdose'], [/Föhn liegt neben|nassen Händen/, 'wasser'], [/Kabel ist kaputt|kaputtes Gerät/, 'kaputt'], [/Drachen/, 'drachen'], [/klettert auf einen Strommast|Bahnwaggon darf ich klettern/, 'klettern']],
   traeger: { Wind: 'erneuerbar', Sonne: 'erneuerbar', Wasser: 'erneuerbar', Kohle: 'geht einmal zu Ende', Erdgas: 'geht einmal zu Ende', 'Erdöl': 'geht einmal zu Ende' },
+  /** the source each energy picture shows (art wiring 2026-12-08) */
+  traegerBild: { windrad: 'Wind', solaranlage: 'Sonne', wasserkraftwerk: 'Wasser', kohle: 'Kohle', erdgas: 'Erdgas', erdoel: 'Erdöl' },
   energieSpar: [[/Licht ausschalten|ganz ausschalten|kurz und kräftig|Fahrrad statt/, 'spart Energie'], [/Kühlschranktür|gekippt|niemand schaut/, 'verschwendet Energie']],
   schuetzer: { 'accessories/sunglasses': 'die Augen', 'beach/sunscreen': 'die Haut', 'summer/sun_hat': 'den Kopf' },
   schutz: [[/im Schatten spielen|Sonnencreme auftragen|Ohrstöpsel|leise stellen/, 'schützt mich'], [/laute Musik lange|ohne Hut|der raucht|nah vor einem lauten/, 'schadet mir']],
@@ -251,7 +261,7 @@ function bankFaults(B) {
   }
   const SLOT_BANKS = new Set([...WAITS]);
   for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is still a placeholder (a page that does not wait for drawings)`);
-  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD']);
+  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD', 'ENERGIETRAEGER', 'BROT_SCHRITT_BILDER']);
   for (const [a, where, de] of arts) {
     if (!ART_BANKS.has(where)) f.push(`${where}: the page drawing ${a} is in a bank of a page that draws none`);
     pageArtFaults(a).forEach((x) => f.push(`${where}: ${x}`));
@@ -282,6 +292,7 @@ function bankFaults(B) {
     if (!(Math.max(...t.wald.t) < Math.min(...t.teich.t) && Math.max(...t.teich.t) < Math.min(...t.wiese.t))) f.push('MESS_ORTE: the forest is not always the coolest and the meadow always the warmest'); }
   for (const [k, g] of Object.entries(B.GETREIDE)) if (F.getreide[g.art || g.slot || g.pic] !== B.GETREIDE_NAMEN[k]) f.push(`GETREIDE: ${k} is named ${B.GETREIDE_NAMEN[k]}, the gate reads ${F.getreide[g.art || g.slot || g.pic]}`);
   B.BROT_SCHRITTE.forEach((s, i) => { if (byRule(F.brotStep, s) !== i + 1) f.push(`BROT_SCHRITTE: «${s}» is step ${i + 1}, the gate reads ${byRule(F.brotStep, s)}`); });
+  for (const [i, p] of Object.entries(B.BROT_SCHRITT_BILDER)) if (F.brotBild[p.art || p.pic] !== +i + 1) f.push(`BROT_SCHRITT_BILDER: step ${+i + 1} shows the picture ${p.art || p.pic}, the gate reads step ${F.brotBild[p.art || p.pic]}`);
   for (const [s, k] of B.BACKEN) if (byRule(F.backen, s) !== (k === 'baeckerei' ? 'in der Bäckerei' : 'in der Brotfabrik')) f.push(`BACKEN: «${s}» is keyed ${k}`);
   for (const [s, k] of B.KARTOFFEL_ESSBAR) if (byRule(F.essbar, s) !== k) f.push(`KARTOFFEL_ESSBAR: «${s}» is keyed ${k}`);
   B.KARTOFFEL_ANBAU.forEach((s, i) => { if (byRule(F.anbau, s) !== i + 1) f.push(`KARTOFFEL_ANBAU: «${s}» is step ${i + 1}`); });
@@ -302,6 +313,7 @@ function bankFaults(B) {
   for (const x of B.LEITER) { const k = x.f ? (x.f.pic || x.f.svg) : x.text; if (F.leiter[k] !== (x.leitet ? 'leitet' : 'leitet nicht')) f.push(`LEITER: ${k} is keyed ${x.leitet}, the gate reads ${F.leiter[k]}`); }
   for (const [a, b] of B.STROM_GEFAHR) if (!F.gefahr.some(([x, y]) => x.test(a) && y.test(b))) f.push(`STROM_GEFAHR: «${a}» → «${b}»`);
   for (const [s, k] of B.ENERGIETRAEGER) if (F.traeger[s] !== (k === 'erneuerbar' ? 'erneuerbar' : 'geht einmal zu Ende')) f.push(`ENERGIETRAEGER: ${s} is keyed ${k}`);
+  for (const [s, , p] of B.ENERGIETRAEGER) if (p && F.traegerBild[p.art || p.pic] !== s) f.push(`ENERGIETRAEGER: ${s} shows the picture ${p.art || p.pic}, the gate reads ${F.traegerBild[p.art || p.pic]}`);
   for (const [s, k] of B.ENERGIE_SPAREN) if (byRule(F.energieSpar, s) !== (k === 'spart' ? 'spart Energie' : 'verschwendet Energie')) f.push(`ENERGIE_SPAREN: «${s}» is keyed ${k}`);
   for (const x of B.SCHUETZER) if (F.schuetzer[x.f.pic] !== x.schuetzt) f.push(`SCHUETZER: ${x.f.de} protects ${x.schuetzt}`);
   for (const [s, k] of B.SCHUTZ_SORT) if (byRule(F.schutz, s) !== (k === 'schuetzt' ? 'schützt mich' : 'schadet mir')) f.push(`SCHUTZ_SORT: «${s}» is keyed ${k}`);
@@ -619,7 +631,7 @@ function expect(mode, lv, id, cx, $, P, e) {
       if (p === 's') return tf();
       return null;
     case 'energie':
-      if (p === 'r' && lv !== 3) return F.traeger[T] || null;
+      if (p === 'r' && lv !== 3) { const t = tok(cx); if (t.length && (t.length > 1 || F.traegerBild[t[0]] !== T)) return null; return F.traeger[T] || null; }
       if (p === 'r' || p === 'e') return byRule(F.energieSpar, T);
       if (p === 's') return tf();
       if (p === 'q') return q();
@@ -705,7 +717,7 @@ function expect(mode, lv, id, cx, $, P, e) {
 /** order items: [prefix] -> the gate's rank of what the card shows */
 const ORDER = {
   wahl: { n: (cx) => byRule(F.wahlStep, cx.text) },
-  brot: { n: (cx) => byRule(F.brotStep, cx.text) },
+  brot: { n: (cx) => { const s = byRule(F.brotStep, cx.text), t = tok(cx); return t.length && (t.length > 1 || F.brotBild[t[0]] !== s) ? null : s; } },
   kartoffel: { n: (cx) => byRule(F.anbau, cx.text) },
   netz: { a: (cx) => { const k = one(cx.pics.map((x) => F.netzPic[x])); return k && k === cx.text ? F.chain[k] : null; } },
   stufen: { n: (cx) => F.ordnenStufe[cx.text] || null },
@@ -737,7 +749,18 @@ function pageFaults(id, lv, built, T) {
   // page drawings: each the installed overlay render; meta.art the page's drawings; the Suchbild on every gefahr page
   const arts = [...new Set($('[data-s1-art]').map((i, e) => $(e).attr('data-s1-art')).get())].sort();
   if (arts.length && !ART_MODES.has(mode)) f.push(`${PN}: a page drawing on a page that draws none (${arts.join(', ')})`);
-  if (ART_MODES.has(mode) && !arts.length) f.push(`${PN}: a page that draws page drawings shows none`);
+  else if (arts.length && !(ART_LEVELS[mode] || []).includes(lv)) f.push(`${PN}: a page drawing on a level that draws none (${arts.join(', ')})`);
+  if ((ART_LEVELS[mode] || []).includes(lv) && !arts.length) f.push(`${PN}: a page that draws page drawings shows none`);
+  // a sort never tells its column by a picture: the rows without a picture are as many in each column (art wiring 2026-12-08)
+  if ((PIC_BALANCE[mode] || []).includes(lv)) {
+    const cnt = {};
+    $('[data-c3-item^="r"]').each((i, e) => { const k = $(e).attr('data-c3-key'); const c = cnt[k] || (cnt[k] = { rows: 0, pics: 0 }); c.rows++; if ($(e).find('[data-c3-pic], [data-s1-art], [data-s1-icon]').length) c.pics++; });
+    const cs = Object.values(cnt);
+    if (cs.length < 2) f.push(`${PN}: the gate finds no sort to weigh the pictures of`);
+    else if (!cs.every((c) => c.rows - c.pics === cs[0].rows - cs[0].pics)) f.push(`${PN}: the sort pictures ${Object.entries(cnt).map(([k, c]) => `${c.pics} of ${c.rows} «${k}»`).join(', ')} rows (a picture tells the column)`);
+  }
+  // the bread order of level 1: every step card shows its picture
+  if (mode === 'brot' && lv === 1 && $('[data-c3-item^="n"]').filter((i, e) => !$(e).closest('.l2-card').find('[data-c3-pic], [data-s1-art]').length).length) f.push(`${PN}: a step card without its picture`);
   // a true-or-false sentence never names a drawing of part 1 or the answer of the Rispe question, and two sentences never
   // answer each other (native read, art batch C)
   if (mode === 'getreide') {
@@ -942,6 +965,8 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
       judge('BP30 a render that is not the one installed', bankFaults(fresh()), /the render of sachunterricht\/gerste is not the one installed/); real.render['512'] = save; _artOk.clear(); }
     { const save = ART_LOCK.files['sachunterricht/suchbild-strom']; _artOk.clear(); ART_LOCK.files['sachunterricht/suchbild-strom'] = '0'.repeat(40);
       judge('BP31 a drawing that is not the locked one', bankFaults(fresh()), /sachunterricht\/suchbild-strom is not the locked one/); ART_LOCK.files['sachunterricht/suchbild-strom'] = save; _artOk.clear(); }
+    BP('BP33 an energy source with another picture', (b) => { b.ENERGIETRAEGER[0][2] = b.ENERGIETRAEGER[3][2]; }, /ENERGIETRAEGER: Wind shows the picture kohle/);
+    BP('BP34 a bread step with the picture of another step', (b) => { b.BROT_SCHRITT_BILDER[0] = b.BROT_SCHRITT_BILDER[3]; }, /BROT_SCHRITT_BILDER: step 1 shows the picture muehle/);
     BP('BP12 the right answer made the longest', (b) => { b.STUFEN_FRAGEN[0][1][0] = 'Berlin an der Spree, die größte Stadt'; }, /is the longest option|the gate reads/);
     BP('BP13 an election step out of order', (b) => { [b.WAHL_SCHRITTE[1], b.WAHL_SCHRITTE[2]] = [b.WAHL_SCHRITTE[2], b.WAHL_SCHRITTE[1]]; }, /WAHL_SCHRITTE: .* is step 2, the gate reads 3/);
     BP('BP14 a custom that names its feast', (b) => { b.FESTE[0].brauch = 'An Weihnachten schmücken viele einen Tannenbaum.'; }, /the custom of Weihnachten names its feast/);
@@ -982,7 +1007,7 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     PP('PP23 a drawing slot left where a drawing belongs', 'G3-715', 1, (b) => ({ ...b, html: b.html.replace(/<img class="ws-icon" src="[^"]*" alt="" data-s1-art="(weizen|roggen|gerste|hafer)"[^>]*>/, (m, n) => `<div class="s1-slot" data-s1-slot="${n}">Zeichnung folgt: ${n}</div>`) }), /a drawing slot is still a placeholder/);
     PP('PP24 a drawing showing another file', 'G3-724', 1, (b) => ({ ...b, html: b.html.replace(/src="([^"]*)" alt="" data-s1-art="suchbild-strom"/, (m, u) => m.replace(u, u.replace('suchbild-strom@3x', 'laerm@3x'))) }), /the drawing suchbild-strom does not show the installed render/);
     PP('PP25 an ear swapped on the match board', 'G3-715', 3, (b) => { const on = ['weizen', 'roggen', 'gerste', 'hafer'].filter((g) => b.html.includes(`data-s1-art="${g}"`)); return { ...b, html: b.html.replace(`data-s1-art="${on[0]}"`, `data-s1-art="${on[1]}"`) }; }, /is keyed «\S+», the gate reads «\S+»|the gate cannot read the item v\d/);
-    PP('PP26 a page drawing on a page that draws none', 'G3-716', 2, (b) => ({ ...b, html: b.html.replace('<img ', '<img data-s1-art="weizen" ') }), /a page drawing on a page that draws none/);
+    PP('PP26 a page drawing on a page that draws none', 'G3-717', 2, (b) => ({ ...b, html: b.html.replace('<div', '<img class="ws-icon" src="x" alt="" data-s1-art="weizen"><div') }), /a page drawing on a page that draws none/);
     // (the poisons put a sentence on the page in the place of the first one: page text, not meta)
     const sentAs = (b, x, k = 0) => ({ ...b, html: b.html.split(b.meta.saetze[k]).join(x) });
     PP('PP28 a sentence that names a drawing of part 1', 'G3-715', 3, (b) => sentAs(b, b.meta.art.includes('gerste') ? 'Gerste hat lange Grannen.' : b.meta.getreide.includes('mais') ? 'Die Maiskörner wachsen an einem Kolben.' : 'Hafer hat keine Ähre, sondern eine Rispe.'), /names the drawing of (gerste|mais|hafer) in part 1/);
@@ -997,6 +1022,10 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     PP('PP22 a key line «Satz.: richtig»', 'G3-713', 3, (b) => ({ ...b, extra: b.extra.map((x, i) => (i ? x : { ...x, bodyHtml: x.bodyHtml.replace('Lösung', 'Lösung Der Fuchs frisst Mäuse.: richtig') })) }), /before a colon/);
     PP('PP18 the page speaks to ihr', 'G3-728', 1, (b) => ({ ...b, html: b.html.replace('Kreuze an.', 'Kreuzt an, was ihr euch merkt.') }), /speaks to «ihr»/);
     PP('PP19 a timeline year keyed to the next decade', 'G3-733', 2, (b) => { const k = keyOf(b, 'j1'); return rekey('j1', String.fromCharCode(k.charCodeAt(0) === 74 ? 73 : k.charCodeAt(0) + 1))(b); }, /\(j1\) is keyed «[A-J]», the gate reads «[A-J]»/);
+    PP('PP35 an energy source beside another picture', 'G3-725', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'kohle' ? 'windrad' : 'kohle'}"`) }; }, /the gate cannot read the item r\d/);
+    PP('PP36 a bread step beside the picture of another step', 'G3-716', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'muehle' ? 'saeen' : 'muehle'}"`) }; }, /the gate cannot read the card of n\d/);
+    PP('PP37 an energy picture on a level that draws none', 'G3-725', 2, (b) => ({ ...b, html: b.html.replace('<div', '<img class="ws-icon" src="x" alt="" data-s1-art="kohle"><div') }), /a page drawing on a level that draws none/);
+    PP('PP38 a bread step card without its picture', 'G3-716', 1, (b) => ({ ...b, html: b.html.replace(/<img class="ws-icon"[^>]*data-s1-art="[^"]*"[^>]*>/, '') }), /a step card without its picture/);
     PP('PP20 the missing bicycle part keyed wrong', 'G3-731', 3, (b) => { const k = keyOf(b, 'q1'); const o = F.radTeile.find((x) => x !== k && b.html.includes(`data-c3-opt="${x}"`)); return { ...b, html: rekey('q1', o)(b).html.replace(`data-c3-opt="${k}" data-c3-right="1"`, `data-c3-opt="${k}" data-c3-right="0"`).replace(`data-c3-opt="${o}" data-c3-right="0"`, `data-c3-opt="${o}" data-c3-right="1"`) }; }, /\(q1\) is keyed «\S+», the gate reads «\S+»/);
     // tells
     { const T = newT(); for (let s = 1; s <= 60; s++) pageFaults('G3-729', 2, page('G3-729', 2, s), T); clean('PT0 the right option\'s place (G3-729 L2)', tellFaults('x', T));

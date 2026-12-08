@@ -24,9 +24,10 @@ const tfPick = (rng, rows, n, m) => {
 };
 const rf = (rows) => keyLine(rows.map(([s, t]) => [s, t ? 'richtig' : 'falsch']));
 const ask = (rng, q, id, dir) => S.choose(q[0], q[1], q[2], id, rng, dir);
-/** sentences to number in order: one card each (sentence + number box); key = the rank in `order` */
-function textOrder(rows, perm, id, h = 56) {
-  return `<div style="display:flex;flex-direction:column;gap:6px">${perm.map((p, i) => K.card(`<div style="flex:1;display:flex;align-items:center">${S.sent(rows[p], W - 110)}</div><div data-c3-item="${id}${i + 1}" data-c3-key="${p + 1}">${S.numBox(40)}</div>`,
+/** sentences to number in order: one card each (sentence + number box); key = the rank in `order`. figs (optional, one
+ *  per row, art wiring 2026-12-08): the picture of each step left of its sentence, size px */
+function textOrder(rows, perm, id, h = 56, figs = null, size = 56) {
+  return `<div style="display:flex;flex-direction:column;gap:6px">${perm.map((p, i) => K.card(`${figs ? S.fig(figs[p], size) : ''}<div style="flex:1;display:flex;align-items:center">${S.sent(rows[p], W - 110 - (figs ? size + 10 : 0))}</div><div data-c3-item="${id}${i + 1}" data-c3-key="${p + 1}">${S.numBox(40)}</div>`,
     W, h, '', 'display:flex;align-items:center;gap:10px;padding:0 14px;')).join('')}</div>`;
 }
 const flex = (html, gap = 12, style = '') => `<div style="display:flex;align-items:center;justify-content:space-between;gap:${gap}px;width:${W}px${style ? ';' + style : ''}">${html}</div>`;
@@ -209,10 +210,13 @@ MODES.feuer = (lv, rng) => {
     return { html, meta: { saetze: rows.map((r) => r.text) }, extraPages: teacher('Feuer: nützlich und gefährlich', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
   if (lv === 2) {
-    const rows = sortOf(3); const sents = tfPick(rng, D.FEUER_REGELN, 2, 1);
-    const html = S.part(1, 'Hilft das Feuer uns, oder ist es gefährlich? Kreuze an.') + S.sortTable({ cols, rows, colW: 130, rowH: 52, headH: 36, gap: 5 }) +
-      S.part(2, 'Stimmt die Regel? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 });
-    return { html, meta: { saetze: rows.map((r) => r.text), regeln: sents.map((r) => r[0]) }, extraPages: teacher('Feuer: nützlich und gefährlich', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rf(sents) }, sach]) };
+    // each sentence beside the picture of its situation (art wiring 2026-12-08); the sentences are the ones the page
+    // always drew (a Level Set copy keeps its words), and picBalance keeps a picture from telling the column
+    const rows = picBalance(rowsMixed(rng, take(rng, D.FEUER_SAETZE.filter((r) => r[1] === 'hilft'), 3).concat(take(rng, D.FEUER_SAETZE.filter((r) => r[1] === 'gefahr'), 3)).map(([s, k, f]) => ({ f, text: s, long: true, key: k === 'hilft' ? 0 : 1 }))));
+    const sents = tfPick(rng, D.FEUER_REGELN, 2, 1);
+    const html = S.part(1, 'Hilft das Feuer uns, oder ist es gefährlich? Kreuze an.') + S.sortTable({ cols, rows, colW: 130, rowH: 72, figSize: 68, headH: 36, gap: 5 }) +
+      S.part(2, 'Stimmt die Regel? Kreuze an.') + S.tfRows({ rows: sents, rowH: 48, gap: 5 });
+    return { html, meta: { saetze: rows.map((r) => r.text), regeln: sents.map((r) => r[0]), art: S.artsOf(rows.map((r) => r.f)) }, extraPages: teacher('Feuer: nützlich und gefährlich', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rf(sents) }, sach]) };
   }
   const sents = tfPick(rng, D.FEUER_REGELN, 3, 2);
   const html = S.part(1, 'Stimmt die Regel? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) + S.part(2, 'Kreuze an.') + ask(rng, D.FEUER_GLAS, 'q1', 'col') +
@@ -318,4 +322,21 @@ MODES.licht = (lv, rng) => {
   return { html, meta: { saetze: sents.map((r) => r[0]) }, extraPages: teacher('Licht und Sonne', [{ label: 'Lösung', text: rf(sents) + ' · einen Tag' }, sach]) };
 };
 
-module.exports = { MODES, take, tfPick, rf, ask, textOrder, flex };
+/**
+ * picBalance(rows) — a sort's pictures never tell its column (art wiring 2026-12-08): the rows without a picture are
+ * as many in every column. Where a column has fewer, the pictures of its first rows on the page are left out; where
+ * that cannot balance, the sort shows no pictures. Uses no random numbers, so a page keeps the rows it always drew.
+ */
+function picBalance(rows) {
+  const keys = [...new Set(rows.map((r) => r.key))];
+  const bare = (k) => rows.filter((r) => r.key === k && !r.f).length;
+  const want = Math.max(...keys.map(bare));
+  for (const k of keys) {
+    let need = want - bare(k);
+    for (const r of rows) { if (need <= 0) break; if (r.key === k && r.f) { delete r.f; need--; } }
+  }
+  if (keys.some((k) => bare(k) !== want)) rows.forEach((r) => { delete r.f; });
+  return rows;
+}
+
+module.exports = { MODES, take, tfPick, rf, ask, textOrder, flex, picBalance };

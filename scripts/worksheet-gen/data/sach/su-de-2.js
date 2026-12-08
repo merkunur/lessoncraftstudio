@@ -135,9 +135,11 @@ const WETTER_FALSCH = ['Bei Gewitter stelle ich mich unter einen großen Baum.',
 
 /* ---------------------------------------------------------------- G2-684 Feuer: nützlich und gefährlich (#013) */
 const FEUER_BILDER = [P('christmas/candle', 'Kerze'), P('camping/campfire', 'Lagerfeuer'), P('around the house/fireplace', 'Kamin')];
+/** [sentence, key, picture?]: three of each side have a picture of the situation (art wiring 2026-12-08), one of each has
+ *  none, so a page can show the same number of pictures in both columns (a picture never tells the column) */
 const FEUER_SAETZE = [
-  ['Die Kerze gibt uns Licht.', 'hilft'], ['Das Feuer im Kamin wärmt das Zimmer.', 'hilft'], ['Am Lagerfeuer grillen wir mit Erwachsenen Würstchen.', 'hilft'], ['Auf dem Feuer kochen wir eine Suppe.', 'hilft'],
-  ['Die Kerze steht direkt am Vorhang.', 'gefahr'], ['Ein Kind spielt allein mit Streichhölzern.', 'gefahr'], ['Die Kerze brennt, und niemand ist im Zimmer.', 'gefahr'], ['Ein Kind hat ein Feuerzeug in der Hand.', 'gefahr'],
+  ['Die Kerze gibt uns Licht.', 'hilft', FEUER_BILDER[0]], ['Das Feuer im Kamin wärmt das Zimmer.', 'hilft', FEUER_BILDER[2]], ['Am Lagerfeuer grillen wir mit Erwachsenen Würstchen.', 'hilft', FEUER_BILDER[1]], ['Auf dem Feuer kochen wir eine Suppe.', 'hilft'],
+  ['Die Kerze steht direkt am Vorhang.', 'gefahr', D('kerze-am-vorhang', 'Kerze am Vorhang')], ['Ein Kind spielt allein mit Streichhölzern.', 'gefahr', D('streichhoelzer', 'Streichhölzer')], ['Die Kerze brennt, und niemand ist im Zimmer.', 'gefahr'], ['Ein Kind hat ein Feuerzeug in der Hand.', 'gefahr', D('feuerzeug', 'Feuerzeug')],
 ];
 const FEUER_REGELN = [
   ['Ich zünde eine Kerze nur an, wenn ein Erwachsener dabei ist.', true], ['Lange Haare binde ich zusammen, bevor ich an eine Kerze gehe.', true], ['Eine brennende Kerze darf ich allein lassen.', false],

@@ -3174,3 +3174,15 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   subject (unit title as anchor, spread over the grade's units), else the indexable `/<loc>/units` hub; the Next landing
   route got the same fallback. Live: 0 links to /teach; every landing except the learn-a-language pages carries the box
   (de 2,659 of 2,808, en 3,006 = all non-learn). Rule: check the TARGET is indexable before adding any SEO link.
+- **2026-12-08 (late) — LIVE: 12 Sachunterricht drawings on German pages; Level Set ladder restored catalog-wide.**
+  Drawings (53ab6c962): G2-684 Feuer L2 (kerze-am-vorhang, streichhoelzer, feuerzeug; unpictured rows balanced per column),
+  G3-725 Energie L1 (windrad, solaranlage, wasserkraftwerk, kohle, erdgas, erdoel), G3-716 Brot L1 (saeen, maehdrescher,
+  muehle + library oven); 6 live noindex Level Set pages republished in place, identity PASS. 35 drawings kept out on
+  purpose: a picture would tell the column/match (gewitter, haltestelle, first-aid, water rows, Steinzeit sort, feasts,
+  Bürgermeisterin), contradict its row (oel-in-den-abfluss shows a sink, not a Gully; pflaster etc. show the help), have
+  no row (fingerhut, eibe, amsel, meise, buchenzweig, hoehle, langhaus), stand out in a coded English set (pusteblume,
+  klette, strasse-mit-abgasen), or read fainter than the library (salz). Next drawings that unlock pages: Radiergummi,
+  Plastiklineal, Wollfaden, Teig kneten, Hochrad, Ohrstöpsel, water scenes + Altöl-in-den-Gully. Batch D (16) is still to
+  install + wire. Ladder (1afecb664): every in-place republish since Level Sets v2 (2026-10-15) dropped the "Level 1/2/3
+  + whole set" strip (only publish-wave.js re-added it); 33,588 pages in 11 languages restored, --check 0 missing in all
+  11, the 7 republish/publish scripts now run inject-deck-ladder.js after the maker ribbon.

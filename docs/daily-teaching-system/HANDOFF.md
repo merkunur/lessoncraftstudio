@@ -19,18 +19,31 @@
 4. **Order (operator goal 2026-12-08):** de → sv → fr → no → nl → fi → da → it → es-MX → pt-BR, one at a time, each
    finished live before the next. English gaps found 2026-12-08 (85 science/health/social/theme/thinking units without
    a unit check; NGSS/C3/NHES/TEKS checklist pages) are done right after German, before Swedish.
-5. **State at the end of 2026-12-08:** German is complete except:
-   - (a) 47 installed Sachunterricht drawings being wired into their pages (`sach-de/BRIEF-WIRE-ART.md`, running), and
-     the 16 batch-D drawings (`lcs-stage-d/stage-f/sach-de/art/batch-D/`; `situation-kitzeln` must be redrawn: it reads
-     as a tug) to install + wire; then republish their Level Sets in place (section 6 chain);
-   - (b) Part 11.8 native audit of 1,067 German strings (`sach-de/BRIEF-118-DE.md`, running);
-   - (c) checklist pages for Sachunterricht (Bayern HSU, NRW, Sachsen) and Deutsch Klasse 3-4 (Bayern 3-4, Sachsen 3);
-   - (d) German readers (Part 8.4: `scripts/readers/scope.de.js` exists → lexicon, pilot 12 → 60 → 150 → 300, hubs);
-   - (e) the German defect queue (`sach-de/BRIEF-DEFECT-DE.md`, written, not started; the source fix is global).
+5. **State at the end of 2026-12-08 (late; everything below is LIVE unless named):** German is complete except:
+   - (a) the 16 accepted batch-D drawings in `C:\Users\rkgen\lcs-stage-d\stage-f\sach-de\art\batch-D\` (Kinderrechte ×8,
+     Gemeinderat, Grenzen/Situationskarten ×6, Steinzeit-Jagd; notes BATCH-D-NOTES.md) are NOT installed: install them
+     into the colour-art overlay (art-src/colour/sachunterricht + lock + `tools/colour-art.js install`) and wire them
+     into the su-de-3 Kinderrechte / Gemeinderat / Grenzen / Steinzeit pages the same way commit 53ab6c962 wired 12
+     drawings (a picture never tells the answer: balance unpictured rows per column; a row's picture shows that row),
+     then republish those Level Sets in place (section 6 chain, live slugs from each deck's manifest deck_id). Of the
+     earlier 47 drawings 12 are wired and live; the other 35 stay out ON PURPOSE (each would give an answer away or
+     contradict its row — reasons in PLAN.md 2026-12-08 late). Drawings that would unlock more pages (draw in batch E):
+     Radiergummi, Plastiklineal, Wollfaden (Strom L3), Teig kneten (Brot L2), Hochrad (G3-736), Ohrstöpsel (G3-727),
+     water saving/wasting scenes + Altöl-in-den-Gully (G3-721);
+   - (b) checklist pages for Sachunterricht (Bayern HSU, NRW, Sachsen) and Deutsch Klasse 3-4 (Bayern 3-4, Sachsen 3);
+   - (c) German readers (Part 8.4, design PART-8-DESIGN.md; `scripts/readers/scope.de.js` exists → lexicon, pilot 12 → 60
+     → 150 → 300, hubs);
+   - (d) the German defect queue (`sach-de/BRIEF-DEFECT-DE.md`, written, not started; the source fix is global).
+   DONE today and live: Part 11.8 German (5db08306f) + false free-plan claims fixed in 11 languages; every worksheet
+   landing links lesson plans or indexable unit pages (1fd499d03 — never link /teach, it is noindex); the Level Set
+   ladder strip restored on 33,588 pages in 11 languages and every republish script now re-adds it (1afecb664).
    Then the English gaps, then Swedish from STATUS.md's Swedish rows and its prepared folders (batch-sv-2a brief ready).
 6. **Rules:** CLAUDE.md + MEMORY.md; at most 2 opus agents at a time (never a third, not even for a quick redraw);
    decide, do not flag; best SEO always (indexed pages too); no tests of self-evident things; worksheet landings ↔
-   lesson plans are linked at render (automatic); in-place republish → section 6 chain; delete leftovers.
+   lesson plans are linked at render (automatic); in-place republish → section 6 chain, then
+   `inject-deck-ladder.js --locale=<l> --check` must say missing 0 · stale 0; delete leftovers.
+   Before any SEO link: is the TARGET page indexed, is the anchor descriptive, is it relevant? Before trusting a
+   patch: did it print what it changed? (`node - <<EOF < /dev/null` runs an EMPTY script.)
 7. **At the end of every session:** re-run status.js, append the day to PLAN.md, REPLACE this START HERE section (never
    stack another note on top), and update the resume-prompt memory file.
 

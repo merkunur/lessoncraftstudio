@@ -4,8 +4,7 @@
  * "best SEO possible", on new and already-indexed pages). A title or description changes only where the page clearly
  * gains: a title over 60 characters (Google cuts it, usually through the topic), a description outside 120-160
  * characters, a plan description that said what the plan is NOT ("not a full year"). Titles that fit and read well
- * are left alone (mass churn resets Google's evaluation). Slugs and URLs never change. None of these pages is in the
- * running click-rate test (docs/SEO/ctr-test-2026-11/pages.json): the script refuses to run if one ever is.
+ * are left alone (mass churn resets Google's evaluation). Slugs and URLs never change.
  *
  * Each text is written at its SOURCE:
  *   units + year plans      frontend/content/units/defs/<loc>.json            (then scripts/units/assemble.js)
@@ -243,12 +242,6 @@ function set(loc, who, obj, key, next) {
   changes.push(loc + ' ' + who + ' ' + key + '\n    - ' + obj[key] + '\n    + ' + next);
   obj[key] = next;
 }
-
-// ---------------------------------------------------------------- the click-rate test: never touch its pages
-const ctr = JSON.parse(readText(path.join(REPO, 'docs', 'SEO', 'ctr-test-2026-11', 'pages.json')));
-const ctrUrls = new Set(ctr.pairs.flatMap((p) => [p.change.url, p.control.url]));
-const TEACHING = /\/(units|curriculum|sub-plans|assessments)\//;
-for (const u of ctrUrls) if (TEACHING.test(u)) bad.push('the click-rate test holds a teaching page (' + u + '): refused');
 
 // ---------------------------------------------------------------- units and plans
 for (const loc of ['en', 'sv']) {

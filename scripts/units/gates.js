@@ -62,7 +62,7 @@ const WHOLE_YEAR = { en: /(?<!not a )\b(whole|full|entire|complete)[- ](school[-
 const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null);
 const QUOTED = /["“„«»”][^"“”„«»]{3,}["”“»«]/;
 
-const { planWeeks, refused, HOLIDAY_PAGE, SKIP_PAGE, packShape } = require('../sub-plans/position.js');
+const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape } = require('../sub-plans/position.js');
 const { mismatches: pictureMismatches } = require('../sub-plans/picture-words.js');
 const SUB_DIR = path.join(REPO, 'scripts', 'sub-plans');
 const PACE = require('./pacing.js');
@@ -214,7 +214,7 @@ function run(d) {
         if (no) fail('P8', w + ' block ' + b.key + ' (' + b.point + '): ' + no);
         for (const slug of [b.core, b.easy, b.hard].filter(Boolean)) {
           const k = p.grade + ' ' + slug;
-          if (HOLIDAY_PAGE.test(slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' belongs to a holiday');
+          if (holidayPage(l, slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' belongs to a holiday');
           if (SKIP_PAGE.has(slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is on the list of pages no pack hands out (scripts/sub-plans/skip-pages.json)');
           if (typeOf.has(k)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is also in pack ' + typeOf.get(k) + ' of the same grade'); else typeOf.set(k, p.id);
         }
@@ -260,7 +260,10 @@ function run(d) {
     // ... in German too (Stage F-5): a German week lesson hands out another page than the 18 lessons, so its script gives
     // no answers "zur Kontrolle auf dem Blatt für alle" (the 18 lessons' scripts print the answers of their one page)
     if (l === 'de') for (const p of L.packs.filter((x) => x.week)) for (const b of p.blocks) if (/Blatt für alle/i.test([b.script.say, b.script.first, b.script.stuck].join(' '))) fail('P4', l + ' pack ' + p.id + ' block ' + b.key + ': the script gives the answers of "the page for everyone", another page');
-    if (l === 'en' || l === 'de') for (const m of pictureMismatches(L.packs, d.subPages, l)) fail('P4', l + ' pack ' + m.pack + ' block ' + m.block + ' (' + m.point + ', ' + m.core + '): the script names "' + m.word + '", which the page does not show');
+    // ... and in Swedish (Stage F, 2026-12-09): a Swedish lesson hands out another page of its type every week, so its
+    // script never speaks of "bladet för alla" as if it knew that page's answers
+    if (l === 'sv') for (const p of L.packs.filter((x) => x.week)) for (const b of p.blocks) if (/blad(et)? för alla/i.test([b.script.say, b.script.first, b.script.stuck].join(' '))) fail('P4', l + ' pack ' + p.id + ' block ' + b.key + ': the script speaks of "bladet för alla" as if it knew that page');
+    if (l === 'en' || l === 'de' || l === 'sv') for (const m of pictureMismatches(L.packs, d.subPages, l)) fail('P4', l + ' pack ' + m.pack + ' block ' + m.block + ' (' + m.point + ', ' + m.core + '): the script names "' + m.word + '", which the page does not show');
     // the pages' own strings
     for (const [name, ui, base] of [['units/ui', L.uiU, d.loc.en && d.loc.en.uiU], ['sub-plans/ui', L.uiS, d.loc.en && d.loc.en.uiS]]) {
       if (!ui) { if ((name === 'units/ui' ? L.units : L.packs).length) fail('P6', l + ': no ' + name + ' file'); continue; }
@@ -306,7 +309,7 @@ const POISONS = [
   ['a live year plan with a unit that is not live', 'P7', (d) => { const p = d.loc.en.plans[0]; p.status = 'live'; d.loc.en.units.find((u) => u.id === p.units[0].id).status = 'pilot'; }],
   ['a year plan that leaves a unit of its grade out', 'P7', (d) => { d.loc.en.plans[0].units.pop(); d.loc.en.plans[0].weeks = d.loc.en.plans[0].units.reduce((n, r) => n + r.weeks, 0); }],
   ['a year plan that claims the whole year', 'P7', (d) => { d.loc.en.plans[0].metaTitle = 'Kindergarten Math Curriculum Map for the Whole Year'; }],
-  ['a year plan that claims a full year in its description', 'P7', (d) => { d.loc.en.plans[0].metaDescription = d.loc.en.plans[0].metaDescription.replace('(not a full year)', 'for a full year'); }],
+  ['a year plan that claims a full year in its description', 'P7', (d) => { d.loc.en.plans[0].metaDescription = d.loc.en.plans[0].metaDescription.replace(/\.$/, ', for a full year.'); }],   /* 2026-12-09: the descriptions no longer say "(not a full year)" (SEO pass of 2026-12-08), so the old replace bit nothing */
   ['a year plan row that is not what its unit says', 'P7', (d) => { d.loc.en.plans[0].units[0].lessons[0] += ' again'; }],
   ['a pack that reviews what its grade teaches later in the year', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.grade === 'K' && x.position === 'early'); p.blocks[0].point = 'K:combine-groups'; }],
   ['a holiday page in a pack', 'P8', (d) => { d.loc.en.packs[0].blocks[0].core = 'word-problems-easy-christmas-g1213'; }],
@@ -321,6 +324,11 @@ const POISONS = [
   ['a page that does not show what its script names', 'P4', (d) => { const { named, GENERIC, EXAMPLES, DRAWN } = require('../sub-plans/picture-words.js'); for (const p of d.loc.en.packs.filter((x) => x.week)) for (const b of p.blocks) { const pg = d.subPages[b.core]; /* a word the gate also accepts another way (generic, a lesson example, drawn by the type) cannot bite (2026-11-23) */ const w = named([b.script.say, b.script.first, b.script.stuck].join(' ')).find((x) => pg.pictures.includes(x) && !GENERIC[x] && !(EXAMPLES[b.point] || {})[x] && !(DRAWN[b.type] || []).includes(x) && pg.pictures.filter((k) => k === x).length === 1); if (w) { const same = (x) => x === w || x === w + 's' || x === w + 'es' || w === x + 's' || w === x + 'es';   /* the word in every number form (2026-11-23: a page printing "cats" kept the poison from biting) */ d.subPages[b.core] = { pictures: pg.pictures.filter((x) => !same(x)), words: pg.words.filter((x) => !same(x)) }; return; } } throw new Error('no script names a picture of its page'); }],
   ['a German week lesson that names a picture its page does not show', 'P4', (d) => { const p = d.loc.de.packs.find((x) => x.week); const b = p.blocks.find((x) => !(d.subPages[x.core].pictures.includes('walrus'))); b.script.stuck += ' Zeigen Sie auf das Walross.'; }],
   ['a German week lesson with the answers of another page', 'P4', (d) => { const p = d.loc.de.packs.find((x) => x.week); p.blocks[1].script.stuck += ' Zur Kontrolle auf dem Blatt für alle: 3 und 4.'; }],
+  // the Swedish week lessons (Stage F, 2026-12-09): the same three checks over the Swedish files
+  ['a Swedish week lesson that names a picture its page does not show', 'P4', (d) => { const p = d.loc.sv.packs.find((x) => x.week); const b = p.blocks.find((x) => !(d.subPages[x.core].pictures.includes('walrus'))); b.script.stuck += ' Peka på valrossen och säg: ”Där är en valross.”'; }],
+  ['a Swedish week lesson with the answers of another page', 'P4', (d) => { const p = d.loc.sv.packs.find((x) => x.week); p.blocks[1].script.stuck += ' Facit på bladet för alla: 3 och 4.'; }],
+  ['a Swedish week lesson in two neighbouring weeks of one subject', 'P8', (d) => { const a = d.loc.sv.packs.find((x) => x.grade === '2' && x.week === 5 && x.subject === 'literacy'), b = d.loc.sv.packs.find((x) => x.grade === '2' && x.week === 6 && x.subject === 'literacy'); b.blocks[0].point = a.blocks[0].point; }],
+  ['a Swedish script that says free', 'P5', (d) => { d.loc.sv.packs.find((x) => x.week).blocks[0].script.stuck += ' Bladet är gratis för alla.'; }],
   ['a German week lesson in two neighbouring weeks of one subject', 'P8', (d) => { const a = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 5 && x.subject === 'literacy'), b = d.loc.de.packs.find((x) => x.grade === '2' && x.week === 6 && x.subject === 'literacy'); b.blocks[0].point = a.blocks[0].point; }],
   ['a week-day script with the answers of the page of another day', 'P4', (d) => { const p = d.loc.en.packs.find((x) => x.week); p.blocks[2].script.stuck += ' For your own reference, on the page for everyone the answers are 3 and 4.'; }],
   ['a page no pack may hand out', 'P8', (d) => { d.loc.en.packs[0].blocks[0].core = [...SKIP_PAGE][0]; }],

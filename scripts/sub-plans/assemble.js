@@ -27,7 +27,7 @@ const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k
 const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing'];
-const { planWeeks, refused, HOLIDAY_PAGE, SKIP_PAGE, packShape } = require('./position.js');
+const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape } = require('./position.js');
 
 function assemble(loc, opt = {}) {
   const problems = [];
@@ -79,7 +79,7 @@ function assemble(loc, opt = {}) {
       const pg = pages.get(b.type), s = strings[b.type];
       if (!pg || !pg.core.length || !s || !s.title || !s.instruction) { bad(bw + ': type ' + b.type + ' has no published core page, title or instruction in this language'); continue; }
       if (/\{[A-Za-z_]+\}/.test(s.printTitle || s.title)) { bad(bw + ': the title of type ' + b.type + ' carries a placeholder (' + (s.printTitle || s.title) + ')'); continue; }
-      const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !HOLIDAY_PAGE.test(y.slug) && !SKIP_PAGE.has(y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
+      const pick = (r) => { const x = pg[r].find((y) => !used.has(y.slug) && !holidayPage(loc, y.slug) && !SKIP_PAGE.has(y.slug)); if (x) used.add(x.slug); return x ? x.slug : null; };
       const core = pick(up ? 'hard' : 'core');
       if (!core) { bad(bw + ': every published page of type ' + b.type + ' is already in another pack of this grade'); continue; }
       // byPage: what is true of ONE page of the type (the picture words of a sound task, Part 5.4), over the type's script

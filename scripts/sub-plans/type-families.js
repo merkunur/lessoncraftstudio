@@ -29,7 +29,12 @@ const TOPIC = { 'K-044': 'comparing-sizes', 'G1-333': 'blends', 'G1-493': 'blend
 const deDefs = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'de.json');
 if (fs.existsSync(deDefs)) for (const p of JSON.parse(fs.readFileSync(deDefs, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
 for (const g of Object.values(require('./lists/de-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
-const famOf = { en: new Map(), de: new Map() };
+// the Swedish lessons (lists/build-sv-defs.js, lists/sv-weeks-pools.js; 2026-12-09): a type that has no English or
+// German page takes its family from the Swedish rows of the table
+const svDefs = path.join(REPO, 'frontend', 'content', 'sub-plans', 'defs', 'sv.json');
+if (fs.existsSync(svDefs)) for (const p of JSON.parse(fs.readFileSync(svDefs, 'utf8')).packs) for (const b of p.blocks) types.add(b.type);
+for (const g of Object.values(require('./lists/sv-weeks-pools.js'))) for (const s of Object.values(g)) for (const text of Object.values(s)) for (const raw of text.split(';')) { const t = raw.trim().split(/\s+/)[1]; if (t) types.add(t); }
+const famOf = { en: new Map(), de: new Map(), sv: new Map() };
 for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'decks.tsv'), 'utf8').split('\n')) {
   const fam = famOf[line.slice(0, 2)];
   if (!fam || line[2] !== '\t') continue;
@@ -45,7 +50,7 @@ for (const line of fs.readFileSync(path.join(REPO, 'out', 'teaching-graph', 'dec
 }
 const out = {};
 for (const t of [...types].sort()) {
-  const f = famOf.en.get(t) || famOf.de.get(t);
+  const f = famOf.en.get(t) || famOf.de.get(t) || famOf.sv.get(t);
   if (!f) { console.log('FAIL  ' + t + ': no page in the catalogue table'); process.exitCode = 1; continue; }
   const family = [...f].sort((a, b) => b[1] - a[1])[0][0];
   out[t] = family === 'reading-comprehension' ? { family, kind: STORY.includes(t) ? 'story' : INFO.includes(t) ? 'info' : 'lesson' } : { family };

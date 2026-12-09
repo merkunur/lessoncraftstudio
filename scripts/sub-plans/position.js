@@ -94,6 +94,12 @@ const HOLIDAY_PAGE = /(christmas|easter|halloween|thanksgiving|valentine|st-patr
 // reading the pages for the week days, Part 5.4; listed for the content-fix session). A page here is skipped like a
 // holiday page. None of them is in a pack of Parts 5.1-5.2, so those packs keep their pages.
 const SKIP_PAGE = new Set(require('./skip-pages.json').pages.map((x) => x.slug));
+// the holiday words of one language's page slugs that HOLIDAY_PAGE cannot take for every language: the Swedish slugs
+// write jul, påsk (pask), alla hjärtans dag and 4 juli; "4-juli" is also a German slug, and the German packs were
+// chosen without that test, so it holds for Swedish pages only (2026-12-09, the Swedish week lessons)
+const HOLIDAY_PAGE_OF = { sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/ };
+/** true when a page of this language belongs to a holiday (HOLIDAY_PAGE, and the language's own holiday words) */
+const holidayPage = (loc, slug) => HOLIDAY_PAGE.test(slug) || !!(HOLIDAY_PAGE_OF[loc] && HOLIDAY_PAGE_OF[loc].test(slug));
 /**
  * null when the blocks make a pack of this form, else what is wrong. A day (no form): at least five blocks, with
  * reading, writing and math. A lesson: one lesson of one subject, three or four blocks, 35 to 45 minutes, the
@@ -114,4 +120,4 @@ function packShape(form, blocks) {
   return null;
 }
 module.exports = {
-  packShape, HOLIDAY_PAGE, SKIP_PAGE, planWeeks, refused, refusedWeek, SHARE };
+  packShape, HOLIDAY_PAGE, holidayPage, SKIP_PAGE, planWeeks, refused, refusedWeek, SHARE };

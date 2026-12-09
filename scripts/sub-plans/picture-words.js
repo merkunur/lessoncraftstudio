@@ -12,7 +12,7 @@
  * or written on the board as examples, never as pictures of the page), each with its reason. A script that names the
  * things of one page is a `byPage` text of that page.
  *
- *   node scripts/sub-plans/picture-words.js [--loc=de]   lists every finding of the week days (exit 1 when there is one)
+ *   node scripts/sub-plans/picture-words.js [--loc=de|sv]   lists every finding of the week days (exit 1 when there is one)
  *   used by gate P4 (scripts/units/gates.js), with a poison in each direction
  */
 'use strict';
@@ -135,23 +135,50 @@ const EXAMPLES_DE = {
 // things a type draws itself (German week lessons), read from its pages: the life cycle stages, the water cycle, sun and Earth
 const STAGES_DE = ['ei', 'eier', 'raupe', 'puppe', 'schmetterling', 'frosch', 'marienkäfer'];
 const DRAWN_DE = { 'G1-377': [...STAGES_DE, 'blume', 'blüte'], 'G1-390': STAGES_DE, 'G2-366': STAGES_DE, 'G3-385': ['sonne', 'wolke', 'wolken', 'regen', 'meer'], 'G2-368': ['sonne', 'erde'] };
+// Swedish (Stage F, the Swedish week lessons, 2026-12-09): the same rule over the Swedish forms of the library
+const GENERIC_SV = Object.fromEntries(['tavla', 'tavlan', 'papper', 'pappret', 'penna', 'pennor', 'pennan', 'blyertspenna', 'krita', 'kritor', 'färgkrita', 'färgkritor', 'bok', 'böcker', 'boken',
+  'stol', 'bänk', 'bänken', 'bord', 'dörr', 'klocka', 'klockan', 'kalender', 'kalendern', 'fönster', 'linjal', 'sudd', 'sax', 'lim', 'hand', 'händer', 'handen', 'finger', 'fingrar', 'fingret', 'tumme', 'tummen',
+  'mun', 'tänder', 'tunga', 'öga', 'ögon', 'öra', 'öron', 'arm', 'armar', 'haka', 'hakan', 'kropp', 'kroppen', 'bokhylla', 'stolar', 'dörrar'].map((w) => [w, 'the classroom or the body']));
+const DIRECTION_SV = new Set(['cirkel', 'cirklar', 'kvadrat', 'kvadrater', 'rektangel', 'rektanglar', 'triangel', 'trianglar', 'bokstav', 'bokstäver', 'ruta', 'rutor', 'låda', 'lådor', 'kort', 'nyckel', 'kryss',
+  'pussel', 'familj', 'familjer', 'linje', 'linjer', 'prick', 'prickar', 'sida', 'sidor', 'bild', 'bilder', 'ord', 'tal', 'våg', 'steg', 'träd', 'flagga', 'hylla', 'ring', 'kompass', 'kub', 'kuber', 'hjärta',
+  'spegel', 'hus', 'huvud', 'rutschkana', 'apelsin', 'vatten', 'växt', 'växter', 'löv', 'blad', 'pojke', 'flicka', 'bebis', 'bror', 'syster', 'mamma', 'pappa', 'mormor', 'farmor', 'morfar', 'farfar',
+  'barn', 'lärare', 'klass', 'skola', 'ansikte', 'present', 'ljus', 'mat', 'ben', 'fötter', 'hår', 'is', 'torn', 'stjärna', 'stjärnor', 'sten', 'stenar', 'väg', 'vägar', 'pil', 'pilar', 'skylt', 'tåg', 'mål',
+  'start', 'rad', 'rader', 'bricka', 'brickor', 'block', 'kanter', 'kant', 'hörn', 'spel', 'läsa', 'måla', 'rita', 'skriva', 'räkna', 'leka', 'gå', 'springa', 'stå', 'sitta', 'äta', 'kul', 'mönster',
+  'gubbe', 'gubbar', 'hopp', 'båge', 'bågar', 'lapp', 'lappen', 'remsa', 'stapel', 'staplar', 'termometer', 'tärning', 'klot', 'cylinder', 'pyramid', 'lock', 'drake', 'ballong', 'snöre', 'snören', 'mynt',
+  'sedel', 'sedlar', 'krona', 'kronor', 'bägare', 'figur', 'figurer', 'smilis', 'smilisar', 'maskin', 'cirkeln',
+  // library entries that are also Swedish verbs or words of the directions: får (sheep; "you may", "gets"), märke, sjunga
+  'får', 'märke', 'sjunga']);
+// the example words of a point's rule (Swedish week lessons), said or written on the board, never pictures of the page
+const EXAMPLES_SV = {
+  '2:compound-words': { fotboll: '"fot | boll", the example of a compound word on the board', boll: 'fot | boll' },
+  '2:flat-or-solid': { boll: '"a ball and a die", things of the classroom the children name' },
+  '2:spelling-rules': { glas: '"glass – glas", the pair of the rule on the board', glass: 'the pair of the rule on the board' },
+  '2:vowel-length-word-pairs': { glas: '"glas – glass", the pair of the rule on the board', glass: 'the pair of the rule on the board' },
+};
+// things a type draws itself (Swedish week lessons), read from its pages
+const DRAWN_SV = {};
 const LANG = {
   en: { letter: '[a-z]', letters: 'a-z', direction: DIRECTION_WORDS, generic: GENERIC, examples: EXAMPLES, drawn: DRAWN },
   de: { letter: '[a-zäöüß]', letters: 'a-zäöüß', direction: DIRECTION_DE, generic: GENERIC_DE, examples: EXAMPLES_DE, drawn: DRAWN_DE },
+  sv: { letter: '[a-zåäöé]', letters: 'a-zåäöé', direction: DIRECTION_SV, generic: GENERIC_SV, examples: EXAMPLES_SV, drawn: DRAWN_SV },
 };
 const VOCAB = {};
-/** the picture library's nouns in one language (en, or de since Stage F-5): each key's singular and plural, lowercased */
+/** the picture library's nouns in one language (en, de since Stage F-5, sv since Stage F 2026-12-09): each key's singular and plural, lowercased */
 function vocab(loc = 'en') {
   if (VOCAB[loc]) return VOCAB[loc];
   const L = LANG[loc];
   const src = fs.readFileSync(path.join(REPO, 'REFERENCE TRANSLATIONS', 'image-vocabulary.js'), 'utf8');
   const keyForms = new Map(), formKeys = new Map();
-  for (const m of src.matchAll(/^\s*"([^"]+)":\s*\{"en":\["([^"]+)","([^"]*)"\],"de":\["([^"]*)","([^"]*)"(,"[mfn]")?/gm)) {
-    if (!m[6]) continue;
-    const forms = [...new Set((loc === 'de' ? [m[4], m[5]] : [m[2], m[3]]).map((f) => f.toLowerCase()).filter(Boolean).map((f) => f.replace(/-/g, ' ')))];
+  // en and de read the first two languages of each entry; another language (sv) parses the whole entry
+  const entries = loc === 'en' || loc === 'de'
+    ? [...src.matchAll(/^\s*"([^"]+)":\s*\{"en":\["([^"]+)","([^"]*)"\],"de":\["([^"]*)","([^"]*)"(,"[mfn]")?/gm)].map((m) => ({ key: m[1], noun: !!m[6], forms: loc === 'de' ? [m[4], m[5]] : [m[2], m[3]] }))
+    : [...src.matchAll(/^\s*"([^"]+)":\s*(\{.*\}),?\s*$/gm)].map((m) => { let e; try { e = JSON.parse(m[2]); } catch (_) { return null; } return e && e.de && e[loc] ? { key: m[1], noun: !!e.de[2], forms: e[loc].slice(0, 2) } : null; }).filter(Boolean);
+  for (const m of entries.map((e) => [e.key, e.noun, e.forms])) {
+    if (!m[1]) continue;
+    const forms = [...new Set(m[2].map((f) => f.toLowerCase()).filter(Boolean).map((f) => f.replace(/-/g, ' ')))];
     if (forms.some((f) => L.direction.has(f))) continue;
-    keyForms.set(m[1], forms);
-    for (const f of forms) { if (!formKeys.has(f)) formKeys.set(f, new Set()); formKeys.get(f).add(m[1]); }
+    keyForms.set(m[0], forms);
+    for (const f of forms) { if (!formKeys.has(f)) formKeys.set(f, new Set()); formKeys.get(f).add(m[0]); }
   }
   const all = [...formKeys.keys()].filter((f) => f.length >= 3 && new RegExp('^' + L.letter + '[' + L.letters + ' ]*' + L.letter + '$').test(f));
   const re = new RegExp('(?<!' + L.letter + ')(' + all.sort((a, b) => b.length - a.length).map((f) => f.replace(/ /g, '[- ]')).join('|') + ')(?!' + L.letter + ')', 'g');

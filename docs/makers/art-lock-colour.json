@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=colour). Keys are \"<theme>/<noun>\" (art-src/colour/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=colour --unlock=<theme>/<noun> → change → --lock.",
  "set": "colour",
- "count": 441,
+ "count": 443,
  "files": {
   "4th of July/balloon": "8e1df030c5ceb76557945a5904582b661b9bf6cf",
   "4th of July/drum": "c18e00eed7e07e7c49e7a59392eae0d52184ec94",
@@ -88,6 +88,7 @@
   "body parts/finger": "9a6522d6b73a7045b33fcb59baaf2271e163f1dd",
   "body parts/nail": "7a31d91d68a58b252c296bfc7244a95e54a9983f",
   "body parts/neck": "d6754917895759b5cc07ce1834830037f5491216",
+  "body parts/nose": "c9f2896e2d6ada99b7366ce1c6f5fd6f3a2728a2",
   "body parts/thumb": "449def925f17665865ace869da898522ffc40640",
   "body parts/toe": "de64c52a3f7b963095ab677d1e7117516ebd728e",
   "breakfast/biscuit": "9dd4997afefe83e8208aeff39b32f720e260f149",
@@ -210,6 +211,7 @@
   "ocean life/orca": "95903252b8e4422b4289ad82455d5fa7b8ff220e",
   "pets/ferret": "86f3be5288e505c47cd5e77a245ec3cd5d97a813",
   "pets/gecko": "52de2bc3363875ed2b5a88b9b055904a6cceee7f",
+  "pets/hamster": "aa580fa3a082968f33606616e2b61847fd5f5550",
   "post office/letter": "2422856dc1240309010948e8f6697bfe02d34e7f",
   "post office/package": "97d691e0d16b0e0c94db1652108c6c8dbf3e42ee",
   "post office/scissors": "ed7f107a33d65d3d23dc2ebd39c8dadbc690c946",
@@ -956,6 +958,12 @@
    "row": "#27 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "body parts/nose": {
+   "kind": "redraw",
+   "vocabKey": "nose",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
+  },
   "body parts/thumb": {
    "kind": "redraw",
    "vocabKey": "thumb",
@@ -1687,6 +1695,12 @@
    "vocabKey": "gecko",
    "row": "#155 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "pets/hamster": {
+   "kind": "redraw",
+   "vocabKey": "hamster",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
   },
   "post office/letter": {
    "kind": "redraw",

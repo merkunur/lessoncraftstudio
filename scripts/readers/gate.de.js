@@ -45,7 +45,9 @@ const heartStage = new Map(); for (const s of SCOPE.stages) for (const h of s.he
 const isVowel = (ph) => SCOPE.vowels.includes(ph);
 const VOWEL_LETTERS = 'aeiouäöüy';
 // the letters of a stage as a Fibel shows them, capital and small (the reviewer 2026-12-09: «T t, Ei ei», never «T Ei»)
-const stageName = (n) => ((SCOPE.stages.find((s) => s.n === n) || {}).name || '').split(/\s+/).filter(Boolean).map((t) => { const up = t[0].toUpperCase() + t.slice(1).toLowerCase(), lo = t.toLowerCase(); return up === lo ? t : up + ' ' + lo; }).join(', ');
+const stageName = (n) => ((SCOPE.stages.find((s) => s.n === n) || {}).name || '').split(/\s+/).filter(Boolean).map((t) => { const up = t[0].toUpperCase() + t.slice(1).toLowerCase(), lo = t.toLowerCase(); return up === lo || t === lo ? t : up + ' ' + lo; }).join(', ');
+// (2026-12-09 review) a spelling the scope writes in lower case never starts a word (ch, äu, ie, ck, ng): the Fibel
+// shows it in lower case only — „Stufe 12: ch, Z z", not „Ch ch, Z z"
 // the spellings of more than one letter, longest first; st/sp only at the start of a word (handled in parse)
 const MULTI = ['sch', 'äu', 'ch', 'ck', 'ei', 'eu', 'au', 'ie', 'pf', 'ng', 'nk', 'qu'];
 

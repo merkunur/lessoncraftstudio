@@ -1,7 +1,7 @@
 {
  "note": "The bw overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=bw --lock.",
  "set": "bw",
- "count": 20,
+ "count": 21,
  "files": {
   "Christmas bw/angel": {
    "kind": "new",
@@ -122,6 +122,12 @@
    "vocabKey": "heart",
    "row": "#72 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "vehicles bw/train": {
+   "kind": "redraw",
+   "vocabKey": "train",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
   }
  }
 }

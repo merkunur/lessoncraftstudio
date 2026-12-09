@@ -60,6 +60,10 @@ const LEVEL_ABOUT = {
 const LEVEL_GRADE = { A: 'kindergarten', B: 'kindergarten', C: 'kindergarten and first grade' };
 /** a key word for a spelling that the scope teaches twice (s, th): the sound it says in this set */
 const SOUND_EXAMPLE = { z: 'is', th: 'thin', dh: 'this' };
+// (German: a letter the scope teaches with two sounds carries a Fibel key word for each; review 2026-12-09)
+const SOUND_EXAMPLE_DE = { z: 'Sofa', s: 'Haus', e: 'Esel', schwa: 'Nase', d: 'Dose', t: 'Hund', b: 'Ball', p: 'Korb', g: 'Gabel', k: 'Zug', ach: 'Dach', ich: 'Licht', f: 'Vogel', v: 'Vase', i: 'Pony', ue: 'Typ', ts: 'Cent' };
+/** the German key word of a letter that has two sounds (c says k in Clown; z of s in Sofa) */
+const exampleDe = (spelling, sound) => (spelling === 'c' ? { k: 'Clown', ts: 'Cent' }[sound] : SOUND_EXAMPLE_DE[sound]);
 
 /** "E und R", "Ä, Ö und Ü": the letters of a German stage, as the scope names them */
 const undList = (xs) => (xs.length <= 2 ? xs.join(' und ') : `${xs.slice(0, -1).join(', ')} und ${xs[xs.length - 1]}`);
@@ -70,6 +74,7 @@ const TEXT = {
     levelSlug: (l) => `level-${l.toLowerCase()}`,
     skillOf: (st) => { const sk = SET_SKILL[st.n]; if (!sk) throw new Error(`set ${st.n} has live books and no SET_SKILL entry`); return sk; },
     checkSkill: true,
+    soundExample: SOUND_EXAMPLE,
     setTitle: (n, sk) => fitTitle(`Decodable Readers Set ${n}: ${sk.skill}`, ['Printable Mini-Books', 'Mini-Books', 'Printable']),
     setDescription: (st, sk) => {
       const head = `Decodable readers to print for phonics Set ${st.n}: ${sk.sounds}.`;
@@ -92,43 +97,46 @@ const TEXT = {
     // the stage's letters as the Anlauttabelle names them ("E und R"); the meta description lists its spellings
     skillOf: (st) => ({ skill: undList(st.name.split(/\s+/)), sounds: undList([...new Set(st.gpc.map((g) => g.split(':')[0]))]) }),
     checkSkill: false,
-    setTitle: (n, sk) => fitTitle(`Lesehefte Stufe ${n}: ${sk.skill}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1']),
+    soundExample: exampleDe,
+    // ("Ä, Ö, Ü" when "Ä, Ö und Ü" leaves no room for the search words)
+    setTitle: (n, sk) => [sk.skill, sk.skill.replace(' und ', ', ')].map((x) => `Lesehefte Stufe ${n}: ${x} | Erstlesehefte zum Ausdrucken`).find((t) => t.length <= 60) || fitTitle(`Lesehefte Stufe ${n}: ${sk.skill}`, ['zum Ausdrucken', 'Klasse 1']),
     setDescription: (st, sk) => {
       const head = `Lesehefte zum Ausdrucken für Stufe ${st.n} der Silbenmethode: neue Buchstaben ${sk.skill}.`;
-      const hearts = st.heart.length ? [`Merkwörter: ${st.heart.join(', ')}.`, ''] : [''];
-      const tails = ['Kleine Hefte aus einem Blatt, jedes mit einer Seite zum Lesen und Sprechen.', 'Kleine Hefte aus einem Blatt für Klasse 1.', 'Für Klasse 1.'];
-      return hearts.flatMap((h) => tails.map((t) => [head, h, t].filter(Boolean).join(' '))).find((x) => x.length <= 165) || `${head} ${tails[2]}`;
+      const hearts = st.heart.length ? [`${st.heart.length === 1 ? 'Merkwort' : 'Merkwörter'}: ${st.heart.join(', ')}.`, ''] : [''];
+      const tails = ['Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.', 'Kleine Hefte aus einem Blatt für Klasse 1.', 'Für Klasse 1.'];
+      return hearts.flatMap((h) => tails.map((t) => [head, h, t].filter(Boolean).join(' '))).find((x) => x.length <= 160) || `${head} ${tails[2]}`;
     },
     noteLine: /^Neu in diesem Heft: .*?\.(?=\s|$)/,
     levelTitle: (level) => fitTitle(`Bilderlesehefte Lesestufe ${level}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1']),
-    levelDescription: (level) => `Bilderlesehefte der Lesestufe ${level} zum Ausdrucken: ${LEVEL_ABOUT_DE[level]}. Kleine Hefte aus einem Blatt für Klasse 1.`,
+    levelDescription: (level) => `Bilderlesehefte der Lesestufe ${level} zum Ausdrucken: ${LEVEL_ABOUT_DE[level]}. Kleine Hefte für Klasse 1.`,
     notLetter: /[^a-zäöüß' ]+/g,
     index: {
-      metaTitle: 'Lesehefte für Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos',
-      metaDescription: 'Lesehefte zum Selbstlesen Stufe für Stufe nach der Silbenmethode und Bilderlesehefte der Lesestufen A bis C: kleine Hefte aus einem Blatt zum Falten.',
+      metaTitle: 'Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos',
+      metaDescription: 'Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–C), aus einem Blatt gefaltet.',
     },
   },
 };
 /** what a German Lesestufe asks of the child, for the meta description */
 const LEVEL_ABOUT_DE = {
   A: 'eine kurze Zeile je Seite, ein wiederholtes Satzmuster, ein klares Bild',
-  B: 'kurze Sätze und ein Satzmuster, das sich ändert, oft auf der letzten Seite',
+  B: 'kurze Sätze, das Satzmuster ändert sich, oft auf der letzten Seite',
   C: 'kleine Geschichten und Sachhefte, manche Seiten mit zwei Sätzen',
 };
 
 const spellingsBefore = (scope, n) => new Set(scope.stages.filter((s) => s.n < n).flatMap((s) => s.gpc.map((g) => g.split(':')[0])));
 /** the spellings a set teaches; one the scope teaches twice (s, th) carries a key word for the sound it says here */
-function soundsOf(scope, st) {
+function soundsOf(scope, st, ex = SOUND_EXAMPLE) {
   const before = spellingsBefore(scope, st.n);
   return st.gpc.map((g) => {
     const [spelling, sound] = g.split(':');
     const twice = before.has(spelling) || st.gpc.filter((x) => x.split(':')[0] === spelling).length > 1;
-    return twice && SOUND_EXAMPLE[sound] ? { spelling, example: SOUND_EXAMPLE[sound] } : { spelling };
+    const word = typeof ex === 'function' ? ex(spelling, sound) : ex[sound];
+    return twice && word ? { spelling, example: word } : { spelling };
   });
 }
 
 function fitTitle(head, tails) {
-  for (const t of tails) { const s = `${head} | ${t}`; if (s.length <= 62) return s; }
+  for (const t of tails) { const s = `${head} | ${t}`; if (s.length <= 60) return s; }
   return head;
 }
 /** "a, b, and c" (American English: the serial comma); "a and b" */
@@ -185,7 +193,7 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
       if (!said) throw new Error(`SET_SKILL[${st.n}].sounds does not name "${spelling}" (${g}) of scope.en.js`);
     }
     }
-    const sounds = soundsOf(scope, st);
+    const sounds = soundsOf(scope, st, T.soundExample);
     const description = T.setDescription(st, sk);
     sets.push({
       n: st.n,
@@ -196,7 +204,7 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
       heart: st.heart,
       blends: !!st.blends,
       // the sets before, as the set page names them ("Set 1 (m, s, a, t, p)"): their spellings, each once
-      before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: soundsOf(scope, s) })),
+      before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: soundsOf(scope, s, T.soundExample) })),
       metaTitle: T.setTitle(st.n, sk),
       metaDescription: description,
       books: own.map(({ b, pages }) => {

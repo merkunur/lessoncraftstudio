@@ -43,11 +43,41 @@ const WORDS = [
   'sagt', 'gelb', 'esse', 'Apfel', 'Birne', 'Banane', 'schwimmen', 'Schirm', 'regnet', 'Tag', 'ganzen', 'patsche', 'habe', 'Hunger', 'gut', 'schnell',
   // stage 13: ä ö ü
   'Blätter',
+  // ── added for the 60 books (2026-12-09), by the stage at which they become readable ──
+  // stage 3-5
+  'Mamas', 'Mios', 'Amsel', 'alles', 'Roller', 'Oles', 'Sommer', 'essen', 'Ananas', 'Rosinen', 'Nasen', 'Lenas',
+  // stage 6
+  'unter', 'unten', 'runter', 'Tims', 'Lottes', 'Entlein', 'satt', 'Salat', 'Mantel', 'Teller', 'toll', 'teilt',
+  'einem', 'Eier', 'rollt', 'Tomaten', 'Turm', 'Tanne',
+  // stage 7
+  'Hamster', 'holt', 'Futter', 'frisst', 'fressen', 'ruft', 'rufen', 'Tafel', 'Elefant', 'Sofa', 'Falter', 'hurra',
+  'hui', 'Hallo', 'Seife', 'Fell', 'Hummel',
+  // stage 8
+  'Erde', 'wird', 'drin', 'Wette', 'etwas', 'Nudeln', 'sind', 'drei', 'duftet', 'wartet', 'darf', 'Winter', 'rund',
+  'Mond', 'Weltall', 'finde', 'werfe', 'weit', 'Dorf', 'Wand',
+  // stage 9
+  'passt', 'pustet', 'Frau', 'Post',
+  // stage 10
+  'bekommen', 'klettert', 'aber', 'oben', 'bis', 'bald', 'bin', 'kommt', 'Musik', 'haben', 'Herbst', 'Berufe',
+  'arbeitet', 'baue', 'Laub', 'buntes', 'Kind', 'Bruder', 'Nebel', 'Kran',
+  // stage 11: sch g
+  'Schaukel', 'schaukeln', 'schubst', 'Fisch', 'Glas', 'schwimmt', 'schaut', 'Igel', 'Garten', 'weg', 'gibt', 'mag',
+  'Nudeln', 'gute', 'mischt', 'schlafen', 'Sonntag', 'Honig', 'Geburtstag', 'Schule', 'Schal', 'Schaf', 'Tasche',
+  'Gabel', 'Gras', 'Regen', 'Gurke', 'Schwester', 'Gans',
+  // stage 12: ch z
+  'Nacht', 'macht', 'Licht', 'Zirkus', 'tanzt', 'lachen', 'Zauberer', 'zaubert', 'Kuchen', 'Zelt', 'sich', 'zum',
+  'Kerzen', 'Katze', 'Buch', 'Dach', 'Milch', 'Pilz', 'Herz', 'zwei', 'Zimmer',
+  // stage 13: ä ö ü
+  'grün', 'müde', 'Bär', 'schläft', 'Brötchen', 'Käse', 'Müsli', 'Gemüse', 'Tür', 'Löwe', 'schön', 'Küken',
+  'Löffel', 'Würfel', 'Kürbis', 'Mütze', 'über', 'für',
+  // stage 14: eu äu j
+  'freut', 'jetzt', 'neu', 'Eule', 'Freund', 'Leute', 'Mäuse', 'Juni',
 ];
 const NAMES = ['Mila', 'Lilli', 'Lea', 'Leo', 'Emil', 'Lena', 'Nina', 'Nils', 'Anna', 'Ole', 'Tim', 'Tom', 'Tina', 'Mio', 'Lotte'];
 /** a parse the rule cannot give (none yet: German is read by rule) */
 const PARSES = {};
 /** words a book prints only where it allows them */
 const RARE = ['ross', 'saal'];
-const CARE = [];
+// a name with the s of the owner (Oles Roller, Tims Laterne): right in its book, but never a warm-up word on the companion page
+const CARE = ['oles', 'tims', 'lottes', 'lenas'];
 module.exports = { WORDS: [...new Set(WORDS)], NAMES, PARSES, RARE, CARE };

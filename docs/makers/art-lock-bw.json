@@ -1,7 +1,7 @@
 {
  "note": "The bw overlay drawings (redrawn and new library pictures, r10/INTEGRATION.md) the owner accepted, locked like the image library (tools/art-guard.js --set=bw). Keys are \"<theme>/<noun>\" (art-src/bw/<theme>/<noun>.svg). Never delete, move or overwrite one; a deliberate fix goes --set=bw --unlock=<theme>/<noun> → change → --lock.",
  "set": "bw",
- "count": 20,
+ "count": 21,
  "files": {
   "Christmas bw/angel": "12b531c62cc39bb282392eece5e21005f5c1c857",
   "dessert bw/apple": "65272921d4edcf3019ac178466b9be1c61699831",
@@ -22,7 +22,8 @@
   "travel and holiday bw/umbrella": "1d16055d7258595121010a3e128627ca367e08be",
   "valentine bw 2/diamond": "0c9611abcef820992da4988a45654d1e53b67124",
   "valentine bw/angel": "e92909547cfe4c98494e52a379a247dba0c311c5",
-  "valentine bw/heart": "c2801f6eacb3d59620675ebafc0a968e414fc3c6"
+  "valentine bw/heart": "c2801f6eacb3d59620675ebafc0a968e414fc3c6",
+  "vehicles bw/train": "8ab6d505e6c14503b32283aec3ed9c7ef79df184"
  },
  "meta": {
   "Christmas bw/angel": {
@@ -144,6 +145,12 @@
    "vocabKey": "heart",
    "row": "#72 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "vehicles bw/train": {
+   "kind": "redraw",
+   "vocabKey": "train",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
   }
  }
 }

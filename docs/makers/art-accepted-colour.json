@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 441,
+ "count": 443,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -512,6 +512,12 @@
    "vocabKey": "neck",
    "row": "#27 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "body parts/nose": {
+   "kind": "redraw",
+   "vocabKey": "nose",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
   },
   "body parts/thumb": {
    "kind": "redraw",
@@ -1244,6 +1250,12 @@
    "vocabKey": "gecko",
    "row": "#155 drawings-needed-10b.json",
    "accepted": "2026-12-06"
+  },
+  "pets/hamster": {
+   "kind": "redraw",
+   "vocabKey": "hamster",
+   "row": "QUEUE-RDR.json",
+   "accepted": "2026-12-09"
   },
   "post office/letter": {
    "kind": "redraw",

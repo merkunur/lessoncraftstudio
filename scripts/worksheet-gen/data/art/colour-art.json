@@ -1,6 +1,6 @@
 {
  "note": "Round 10 overlay (lib/colour-art.js, tools/colour-art.js install; livefix-1130/r10/INTEGRATION.md): the redrawn and new library drawings. `review` = where the native read passed the NEW drawing ({ lang: [role | \"*\"] }); empty = no rule is lifted and no new drawing appears. Never write a review here by hand without the read.",
- "count": 461,
+ "count": 464,
  "entries": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -3972,6 +3972,45 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "body parts/nose": {
+   "kind": "redraw",
+   "vocabKey": "nose",
+   "set": "colour",
+   "file": "nose@3x.webp",
+   "svgSha1": "c9f2896e2d6ada99b7366ce1c6f5fd6f3a2728a2",
+   "render": {
+    "512": "ef35e091aa1245ae7427fcc0bd7f878a221e0a8f",
+    "3x": "17a529839ad44d5e6a97dcb40e8bfa6ccf448437"
+   },
+   "frame": {
+    "long": 0.955078125,
+    "cx": 0.4973958333333333,
+    "cy": 0.5035807291666666,
+    "n": 20,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.7565104166666666,
+     0.119140625,
+     0.955078125,
+     0.025390625
+    ],
+    "masks": {
+     "a": "001c0000ff0001ffc003ffc003ffe007fff007fff007fff00ffff00ffff00ffff80ffff80ffff807fff003ffe003ffe001ffc003ff8007fe000ffe000fffc00ffff01ffff01ffff0",
+     "i": "00ff8003ffe007fff00ffff81ffffc1ffffc3ffffe3ffffe3ffffe3ffffe7fffff7fffff3fffff1ffffc0ffffc0ffff807fff00fffe01fff803ffe003ffff03ffffc7ffffefffffe"
+    },
+    "ink": {
+     "l": 0.119,
+     "t": 0.025,
+     "w": 0.757,
+     "h": 0.955,
+     "foot": 0.484
+    }
+   },
+   "review": {},
+   "since": "2026-12-09"
   },
   "body parts/thumb": {
    "kind": "redraw",
@@ -9777,6 +9816,45 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "pets/hamster": {
+   "kind": "redraw",
+   "vocabKey": "hamster",
+   "set": "colour",
+   "file": "hamster@3x.webp",
+   "svgSha1": "aa580fa3a082968f33606616e2b61847fd5f5550",
+   "render": {
+    "512": "eeee4fdb974ee35571e04eabec11a870050733bc",
+    "3x": "d301202c7c4d4f6cc3441d0fc8142caaee73dcb3"
+   },
+   "frame": {
+    "long": 0.9602864583333334,
+    "cx": 0.5,
+    "cy": 0.5071614583333334,
+    "n": 17,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.8763020833333334,
+     0.061848958333333336,
+     0.9602864583333334,
+     0.02734375
+    ],
+    "masks": {
+     "a": "0600600f00f00f3cf00ffff00ffff007ffe00ffff01ffff81ffff83ffffc3ffffc3ffffc1ffff80ffff00ffff00ffff00ffff00ffff00ffff00ffff007ffe007ffe00ffff00f81f0",
+     "i": "1e00783f00fc3ffffc1ffff80ffff00ffff01ffff83ffffc7ffffe7ffffe7ffffe7ffffe3ffffc1ffff81ffff81ffff83ffffc1ffff81ffff81ffff80ffff00ffff01ffff81fbdf8"
+    },
+    "ink": {
+     "l": 0.062,
+     "t": 0.027,
+     "w": 0.876,
+     "h": 0.96,
+     "foot": 0.5
+    }
+   },
+   "review": {},
+   "since": "2026-12-09"
   },
   "post office/letter": {
    "kind": "redraw",
@@ -18601,6 +18679,42 @@
     ]
    },
    "since": "2026-12-06"
+  },
+  "vehicles bw/train": {
+   "kind": "redraw",
+   "vocabKey": "train",
+   "set": "bw",
+   "file": "train@3x.webp",
+   "svgSha1": "8ab6d505e6c14503b32283aec3ed9c7ef79df184",
+   "render": {
+    "512": "71ca615824ad131a721b66733394fd15be90ad53",
+    "3x": "b7d0ca733ffe7a36ffcb78a29774291cb96304de"
+   },
+   "frame": {
+    "long": 0.9173177083333334,
+    "cx": 0.4993489583333333,
+    "cy": 0.5032552083333334,
+    "n": 20,
+    "scope": "theme"
+   },
+   "derived": {
+    "extent": [
+     0.91796875,
+     0.040364583333333336,
+     0.5397135416666666,
+     0.23307291666666666
+    ],
+    "masks": null,
+    "ink": {
+     "l": 0.04,
+     "t": 0.233,
+     "w": 0.917,
+     "h": 0.54,
+     "foot": 0.486
+    }
+   },
+   "review": {},
+   "since": "2026-12-09"
   },
   "vehicles/boat": {
    "kind": "redraw",

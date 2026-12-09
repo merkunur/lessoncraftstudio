@@ -5,3 +5,4 @@ module.exports = makeLasaType({
   id: "G1-721", slug: "heart-words-med-vad-hon-mig-and-dig", mode: "heart", exerciseType: "sight-words",
   i18n: { en: { title: "Heart Words med, vad, hon, mig and dig (Swedish)", instruction: "Read the heart words and trace them. Read the sentences and write the right heart word on the line." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-721'));

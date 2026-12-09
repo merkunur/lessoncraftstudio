@@ -1,0 +1,3649 @@
+{
+ "$comment": "The blueprint of the checks of the year (sv). DRAFTED by scripts/assessments/year/draft.js from the plans (units.sv.json) and the live unit checks (checks.sv.json); read by scripts/assessments/build-checks.js --year. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop / add, each with a reason) and is applied on every draft.",
+ "locale": "sv",
+ "rules": {
+  "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
+  "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:position-words, K:count-how-many, K:count-out-n, K:subitize, K:count-how-many#talen-till-10-i-tiorutan, K:before-after-back#talraden-till-10, K:number-bonds-k#talhus, 1:compare-order-two-digit#storre-mindre-lika, 1:add-within-10-models, K:rhyme, K:count-syllables, K:beginning-sounds, K:spoken-written-words, K:story-who-where, K:cvc-build, 1:phoneme-boxes, 1:syllables-split at level 1"
+ },
+ "checks": [
+  {
+   "id": "year-k-math-end",
+   "grade": "K",
+   "subject": "math",
+   "time": "end",
+   "slug": "kunskapskoll-matematik-forskoleklass",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Lägesord: på, under, bredvid, vänster och höger",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:scene-search",
+       "n": 2,
+       "title": "Hitta alla som är likadana",
+       "type": "K-059"
+      },
+      {
+       "lesson": "K:compare-size-extremes",
+       "n": 3,
+       "title": "Störst och högst",
+       "type": "K-032"
+      },
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Ordna efter storlek",
+       "type": "K-033"
+      },
+      {
+       "lesson": "1:measure-length-units#mata-langd-med-klossar",
+       "n": 5,
+       "title": "Mäta längd med klossar och steg",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Vad är tyngst?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "K:patterns",
+       "n": 8,
+       "title": "Mönster: vad kommer sedan?",
+       "type": "K-046"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Räkna och skriv hur många",
+     "type": "K-006",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:subitize",
+       "n": 4,
+       "title": "Se antalet utan att räkna",
+       "type": "K-018"
+      },
+      {
+       "lesson": "K:numeral-formation",
+       "n": 6,
+       "title": "Skriva siffrorna 0 till 9",
+       "type": "K-237"
+      },
+      {
+       "lesson": "K:count-out-n",
+       "n": 3,
+       "title": "Lika många som talet visar",
+       "type": "K-011"
+      },
+      {
+       "lesson": "K:compare-groups",
+       "n": 5,
+       "title": "Fler, färre och lika många",
+       "type": "K-008"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-former",
+     "lesson": "K:count-sides",
+     "n": 2,
+     "title": "Räkna sidorna",
+     "type": "K-075",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:shape-naming",
+       "n": 1,
+       "title": "Vad heter formen?",
+       "type": "K-368"
+      },
+      {
+       "lesson": "K:compose-shapes",
+       "n": 3,
+       "title": "Bygga figurer av två och tre bitar",
+       "type": "K-358"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-talraden-20",
+     "lesson": "K:count-forward-missing",
+     "n": 1,
+     "title": "Tal som saknas i talraden",
+     "type": "K-019",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:before-after-back",
+       "n": 2,
+       "title": "Talet före, talet efter och räkna baklänges",
+       "type": "K-023"
+      },
+      {
+       "lesson": "K:ordinal-position",
+       "n": 4,
+       "title": "Ordningstal: första, andra, tredje",
+       "type": "K-030"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-sortera-dela-upp",
+     "lesson": "K:number-bonds-k#dela-upp-6-till-10",
+     "n": 6,
+     "title": "Dela upp talen upp till 10",
+     "type": "K-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:classify-count-kinds",
+       "n": 1,
+       "title": "Sortera och räkna varje sort",
+       "type": "K-013"
+      },
+      {
+       "lesson": "1:bar-graphs#klassens-diagram",
+       "n": 2,
+       "title": "Klassens diagram: läs av staplarna",
+       "type": "G1-143"
+      },
+      {
+       "lesson": "K:estimate",
+       "n": 3,
+       "title": "Uppskatta: en bra gissning",
+       "type": "K-029"
+      },
+      {
+       "lesson": "K:combine-groups",
+       "n": 4,
+       "title": "Hur många tillsammans?",
+       "type": "K-028"
+      },
+      {
+       "lesson": "K:number-bonds-k",
+       "n": 5,
+       "title": "Femkamrater: dela upp talet 5",
+       "type": "K-273"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-lagga-till-ta-bort",
+     "lesson": "2:share-and-group#en-till-dig-en-till-mig",
+     "n": 3,
+     "title": "Dela lika: en till dig, en till mig",
+     "type": "K-639",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#nagra-kommer-till",
+       "n": 1,
+       "title": "Några kommer till: först, sedan, nu",
+       "type": "K-642"
+      },
+      {
+       "lesson": "1:word-problems#nagra-gar-ivag",
+       "n": 2,
+       "title": "Några går iväg: hur många är kvar?",
+       "type": "K-642"
+      },
+      {
+       "lesson": "1:word-problems#los-problemet-rita",
+       "n": 4,
+       "title": "Lös problemet: lägg, rita och berätta",
+       "type": "K-642"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-math-middle",
+   "grade": "K",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kunskapskoll-matematik-forskoleklass",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Lägesord: på, under, bredvid, vänster och höger",
+     "type": "K-064",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Ordna efter storlek",
+       "type": "K-033"
+      },
+      {
+       "lesson": "1:measure-length-units#mata-langd-med-klossar",
+       "n": 5,
+       "title": "Mäta längd med klossar och steg",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Vad är tyngst?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "K:patterns",
+       "n": 8,
+       "title": "Mönster: vad kommer sedan?",
+       "type": "K-046"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lesson": "K:scene-search",
+     "n": 2,
+     "title": "Hitta alla som är likadana",
+     "type": "K-059",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Ordna efter storlek",
+       "type": "K-033"
+      },
+      {
+       "lesson": "1:measure-length-units#mata-langd-med-klossar",
+       "n": 5,
+       "title": "Mäta längd med klossar och steg",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Vad är tyngst?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "K:patterns",
+       "n": 8,
+       "title": "Mönster: vad kommer sedan?",
+       "type": "K-046"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lesson": "K:compare-size-extremes",
+     "n": 3,
+     "title": "Störst och högst",
+     "type": "K-032",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:order-by-size",
+       "n": 4,
+       "title": "Ordna efter storlek",
+       "type": "K-033"
+      },
+      {
+       "lesson": "1:measure-length-units#mata-langd-med-klossar",
+       "n": 5,
+       "title": "Mäta längd med klossar och steg",
+       "type": "G1-139"
+      },
+      {
+       "lesson": "K:heavy-light",
+       "n": 6,
+       "title": "Vad är tyngst?",
+       "type": "K-038"
+      },
+      {
+       "lesson": "K:patterns",
+       "n": 8,
+       "title": "Mönster: vad kommer sedan?",
+       "type": "K-046"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Räkna och skriv hur många",
+     "type": "K-006",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:count-out-n",
+       "n": 3,
+       "title": "Lika många som talet visar",
+       "type": "K-011"
+      },
+      {
+       "lesson": "K:compare-groups",
+       "n": 5,
+       "title": "Fler, färre och lika många",
+       "type": "K-008"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:subitize",
+     "n": 4,
+     "title": "Se antalet utan att räkna",
+     "type": "K-018",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:count-out-n",
+       "n": 3,
+       "title": "Lika många som talet visar",
+       "type": "K-011"
+      },
+      {
+       "lesson": "K:compare-groups",
+       "n": 5,
+       "title": "Fler, färre och lika många",
+       "type": "K-008"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:numeral-formation",
+     "n": 6,
+     "title": "Skriva siffrorna 0 till 9",
+     "type": "K-237",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:count-out-n",
+       "n": 3,
+       "title": "Lika många som talet visar",
+       "type": "K-011"
+      },
+      {
+       "lesson": "K:compare-groups",
+       "n": 5,
+       "title": "Fler, färre och lika många",
+       "type": "K-008"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 43,
+    "of": 86,
+    "units": [
+     {
+      "unit": "sv-f-ma-lage-storlek-monster",
+      "lastDay": 19
+     },
+     {
+      "unit": "sv-f-ma-antal-0-10",
+      "lastDay": 36
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-math-beginning",
+   "grade": "K",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kunskapskoll-matematik-forskoleklass",
+   "plan": "plan-k-math",
+   "parts": [
+    {
+     "unit": "sv-f-ma-lage-storlek-monster",
+     "lesson": "K:position-words",
+     "n": 1,
+     "title": "Lägesord: på, under, bredvid, vänster och höger",
+     "type": "K-064",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Räkna och skriv hur många",
+     "type": "K-006",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-out-n",
+     "n": 3,
+     "title": "Lika många som talet visar",
+     "type": "K-011",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:subitize",
+     "n": 4,
+     "title": "Se antalet utan att räkna",
+     "type": "K-018",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 10
+  },
+  {
+   "id": "year-k-literacy-end",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kunskapskoll-svenska-forskoleklass",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "sv-f-sv-samtala-beratta",
+     "lesson": "K:spoken-written-words",
+     "n": 4,
+     "title": "Ord i meningen",
+     "type": "K-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:talk-rules",
+       "n": 1,
+       "title": "Våra samtalsregler",
+       "type": "K-735"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:count-syllables",
+     "n": 2,
+     "title": "Klappa stavelser",
+     "type": "K-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds",
+       "n": 3,
+       "title": "Första ljudet i ordet",
+       "type": "K-221"
+      },
+      {
+       "lesson": "K:sound-position",
+       "n": 4,
+       "title": "Sista ljudet och ljudet i mitten",
+       "type": "K-226"
+      },
+      {
+       "lesson": "K:segment-phonemes",
+       "n": 5,
+       "title": "Räkna ljuden i ordet",
+       "type": "K-329"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-ord-berattande",
+     "lesson": "K:category-sort",
+     "n": 1,
+     "title": "Sortera efter sort",
+     "type": "K-042",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:opposites",
+       "n": 3,
+       "title": "Motsatser",
+       "type": "K-351"
+      },
+      {
+       "lesson": "K:story-sequencing",
+       "n": 4,
+       "title": "Bildserie: först, sedan, till sist",
+       "type": "K-379"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-bokstaver",
+     "lesson": "K:letter-identification",
+     "n": 2,
+     "title": "Hitta bokstaven",
+     "type": "K-229",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:letter-case",
+       "n": 3,
+       "title": "Stora och små bokstäver",
+       "type": "K-222"
+      },
+      {
+       "lesson": "K:letter-formation",
+       "n": 4,
+       "title": "Skriva bokstäver",
+       "type": "K-238"
+      },
+      {
+       "lesson": "K:alphabet-order",
+       "n": 7,
+       "title": "Alfabetet i ordning",
+       "type": "K-223"
+      },
+      {
+       "lesson": "K:word-sentence-tracing",
+       "n": 5,
+       "title": "Spåra och skriva ord",
+       "type": "K-289"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-hoglasning-boksamtal",
+     "lesson": "K:story-who-where",
+     "n": 2,
+     "title": "Vem, var och vad hände?",
+     "type": "K-742",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:story-sequencing#sagor-med-tre",
+       "n": 3,
+       "title": "Sagor med tre: bockar och björnar",
+       "type": "K-743"
+      },
+      {
+       "lesson": "K:fact-book-or-story-book",
+       "n": 4,
+       "title": "Faktabok eller sagobok?",
+       "type": "K-744"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-forsta-bokstavsljuden",
+     "lesson": "K:beginning-sounds#s-och-o",
+     "n": 1,
+     "title": "Bokstäverna S och O",
+     "type": "K-730",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds#l-och-a",
+       "n": 2,
+       "title": "Bokstäverna L och A",
+       "type": "K-731"
+      },
+      {
+       "lesson": "K:beginning-sounds#r-i-och-m",
+       "n": 4,
+       "title": "Bokstäverna R, I och M",
+       "type": "K-733"
+      },
+      {
+       "lesson": "K:cvc-build#bygga-ord-med-magnetbokstaver",
+       "n": 5,
+       "title": "Bygga ord med bokstavskort",
+       "type": "K-734"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-literacy-middle",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kunskapskoll-svenska-forskoleklass",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "sv-f-sv-samtala-beratta",
+     "lesson": "K:talk-rules",
+     "n": 1,
+     "title": "Våra samtalsregler",
+     "type": "K-735",
+     "rank": 2
+    },
+    {
+     "unit": "sv-f-sv-samtala-beratta",
+     "lesson": "K:spoken-written-words",
+     "n": 4,
+     "title": "Ord i meningen",
+     "type": "K-738",
+     "rank": 1
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:count-syllables",
+     "n": 2,
+     "title": "Klappa stavelser",
+     "type": "K-233",
+     "rank": 1
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:beginning-sounds",
+     "n": 3,
+     "title": "Första ljudet i ordet",
+     "type": "K-221",
+     "rank": 2
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:sound-position",
+     "n": 4,
+     "title": "Sista ljudet och ljudet i mitten",
+     "type": "K-226",
+     "rank": 2,
+     "topUp": "after a ruling"
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:segment-phonemes",
+     "n": 5,
+     "title": "Räkna ljuden i ordet",
+     "type": "K-329",
+     "rank": null,
+     "ruled": "The first half of the förskoleklass plan holds two units (Samtala, lyssna och berätta; Språklekar), whose best and second-best parts give five: the sixth part is Räkna ljuden i ordet, taught in Språklekar in the first half."
+    }
+   ],
+   "taughtBy": {
+    "half": 44,
+    "of": 88,
+    "units": [
+     {
+      "unit": "sv-f-sv-samtala-beratta",
+      "lastDay": 15
+     },
+     {
+      "unit": "sv-f-sv-spraklekar",
+      "lastDay": 30
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-literacy-beginning",
+   "grade": "K",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kunskapskoll-svenska-forskoleklass",
+   "plan": "plan-k-literacy",
+   "parts": [
+    {
+     "unit": "sv-f-sv-samtala-beratta",
+     "lesson": "K:spoken-written-words",
+     "n": 4,
+     "title": "Ord i meningen",
+     "type": "K-738",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:count-syllables",
+     "n": 2,
+     "title": "Klappa stavelser",
+     "type": "K-233",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:beginning-sounds",
+     "n": 3,
+     "title": "Första ljudet i ordet",
+     "type": "K-221",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 6
+  },
+  {
+   "id": "year-1-math-end",
+   "grade": "1",
+   "subject": "math",
+   "time": "end",
+   "slug": "kunskapskoll-matematik-ak-1",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:count-how-many#talen-till-10-i-tiorutan",
+     "n": 1,
+     "title": "Talen upp till 10 i tiorutan",
+     "type": "K-004",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:before-after-back#talraden-till-10",
+       "n": 2,
+       "title": "Talraden till 10: före, efter och bakåt",
+       "type": "K-021"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#storre-mindre-lika",
+       "n": 3,
+       "title": "Större än, mindre än och lika med",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:fluency-within-20",
+     "n": 6,
+     "title": "Huvudräkning 0–10",
+     "type": "G1-214",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Addera två grupper",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Ta bort: hur många är kvar?",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "K:fact-fluency-colour-code",
+       "n": 4,
+       "title": "Räkna och måla efter kod",
+       "type": "K-268"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 5,
+       "title": "Räknehändelser till 10",
+       "type": "G1-240"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-talkamrater",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Talfamiljer till 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 3,
+       "title": "Öppna utsagor: vilket tal saknas?",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:number-walls",
+       "n": 5,
+       "title": "Talpyramider",
+       "type": "G1-266"
+      },
+      {
+       "lesson": "1:make-10",
+       "n": 1,
+       "title": "Tiokamrater",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 4,
+       "title": "Addera tre grupper",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-former-monster-langd",
+     "lesson": "1:shape-attributes",
+     "n": 2,
+     "title": "Vad gör en form till just den formen?",
+     "type": "G1-381",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Mönster: två bilder saknas",
+       "type": "G1-155"
+      },
+      {
+       "lesson": "1:measure-length-units",
+       "n": 6,
+       "title": "Mäta längd med rutor",
+       "type": "G1-139"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-tal-0-20",
+     "lesson": "1:number-words",
+     "n": 3,
+     "title": "Tal med bokstäver till 20",
+     "type": "G1-223",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves",
+       "n": 5,
+       "title": "Dubbelt och hälften",
+       "type": "G1-287"
+      },
+      {
+       "lesson": "K:odd-even-pairing",
+       "n": 6,
+       "title": "Udda eller jämnt: para ihop",
+       "type": "K-016"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 7,
+       "title": "Udda och jämna tal",
+       "type": "G1-370"
+      },
+      {
+       "lesson": "1:number-line-placement",
+       "n": 1,
+       "title": "Hitta talet på tallinjen",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "K:number-bonds-20",
+       "n": 4,
+       "title": "Tjugokamrater",
+       "type": "K-275"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-20",
+     "lesson": "1:fluency-within-20#samma-ental-en-tia-till",
+     "n": 1,
+     "title": "Samma ental, en tia till: 3 + 4 och 13 + 4",
+     "type": "G1-561",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:near-doubles",
+       "n": 2,
+       "title": "Dubblor och nästan dubblor",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:fact-families#talfamiljer-till-20",
+       "n": 6,
+       "title": "Talfamiljer till 20",
+       "type": "G1-220"
+      },
+      {
+       "lesson": "1:fluency-within-20#tiotalsovergang-addition",
+       "n": 3,
+       "title": "Tiotalsövergång i addition: först till tian",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#tiotalsovergang-subtraktion",
+       "n": 4,
+       "title": "Tiotalsövergång i subtraktion: först ner till tian",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-klockan-almanackan",
+     "lesson": "1:time-set-hands",
+     "n": 6,
+     "title": "Rita visarna på klockan",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:days-months-seasons",
+       "n": 2,
+       "title": "I går, i dag, i morgon och årets månader",
+       "type": "G1-319"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 4,
+       "title": "Ordningstal till tionde",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-raknehandelser-0-20",
+     "lesson": "1:word-problems#hur-manga-fler",
+     "n": 1,
+     "title": "Hur många fler? Jämföra två antal",
+     "type": "G1-511",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#vad-hande",
+       "n": 2,
+       "title": "Vad hände? Räknehändelser där något saknas",
+       "type": "G1-568"
+      },
+      {
+       "lesson": "1:word-problems#rita-rakna-svara",
+       "n": 4,
+       "title": "Rita, räkna, svara",
+       "type": "G1-572"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-utblick-100",
+     "lesson": "1:coins#mynten",
+     "n": 3,
+     "title": "Mynten: 1, 2, 5 och 10 kronor",
+     "type": "G1-228",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:bundle-ten-ones#bunta-tio",
+       "n": 2,
+       "title": "Bunta tio: tiotal och ental",
+       "type": "G1-560"
+      },
+      {
+       "lesson": "2:shopping-money#betala-pa-olika-satt",
+       "n": 4,
+       "title": "Betala på olika sätt",
+       "type": "G2-472"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-diagram",
+     "lesson": "1:sort-three-groups",
+     "n": 1,
+     "title": "Sortera i tre grupper",
+     "type": "G1-160",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:tally-marks",
+       "n": 2,
+       "title": "Räkna med streck: fem i varje knippe",
+       "type": "K-014"
+      },
+      {
+       "lesson": "1:picture-graphs-sort-count",
+       "n": 3,
+       "title": "Sortera, räkna och läsa ett bilddiagram",
+       "type": "G1-141"
+      },
+      {
+       "lesson": "1:bar-graphs",
+       "n": 4,
+       "title": "Läsa och rita stapeldiagram",
+       "type": "G1-143"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-math-middle",
+   "grade": "1",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kunskapskoll-matematik-ak-1",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:count-how-many#talen-till-10-i-tiorutan",
+     "n": 1,
+     "title": "Talen upp till 10 i tiorutan",
+     "type": "K-004",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:compare-order-two-digit#storre-mindre-lika",
+       "n": 3,
+       "title": "Större än, mindre än och lika med",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:before-after-back#talraden-till-10",
+     "n": 2,
+     "title": "Talraden till 10: före, efter och bakåt",
+     "type": "K-021",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:compare-order-two-digit#storre-mindre-lika",
+       "n": 3,
+       "title": "Större än, mindre än och lika med",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Addera två grupper",
+     "type": "G1-110",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Ta bort: hur många är kvar?",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "K:fact-fluency-colour-code",
+       "n": 4,
+       "title": "Räkna och måla efter kod",
+       "type": "K-268"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 5,
+       "title": "Räknehändelser till 10",
+       "type": "G1-240"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:fluency-within-20",
+     "n": 6,
+     "title": "Huvudräkning 0–10",
+     "type": "G1-214",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Ta bort: hur många är kvar?",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "K:fact-fluency-colour-code",
+       "n": 4,
+       "title": "Räkna och måla efter kod",
+       "type": "K-268"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 5,
+       "title": "Räknehändelser till 10",
+       "type": "G1-240"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-talkamrater",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Talfamiljer till 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 3,
+       "title": "Öppna utsagor: vilket tal saknas?",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:number-walls",
+       "n": 5,
+       "title": "Talpyramider",
+       "type": "G1-266"
+      },
+      {
+       "lesson": "1:make-10",
+       "n": 1,
+       "title": "Tiokamrater",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 4,
+       "title": "Addera tre grupper",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-former-monster-langd",
+     "lesson": "1:shape-attributes",
+     "n": 2,
+     "title": "Vad gör en form till just den formen?",
+     "type": "G1-381",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Mönster: två bilder saknas",
+       "type": "G1-155"
+      },
+      {
+       "lesson": "1:measure-length-units",
+       "n": 6,
+       "title": "Mäta längd med rutor",
+       "type": "G1-139"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 81.5,
+    "of": 163,
+    "units": [
+     {
+      "unit": "sv-1-ma-talen-0-10",
+      "lastDay": 13
+     },
+     {
+      "unit": "sv-1-ma-add-sub-0-10",
+      "lastDay": 31
+     },
+     {
+      "unit": "sv-1-ma-talkamrater",
+      "lastDay": 45
+     },
+     {
+      "unit": "sv-1-ma-former-monster-langd",
+      "lastDay": 64
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-math-beginning",
+   "grade": "1",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kunskapskoll-matematik-ak-1",
+   "plan": "plan-1-math",
+   "parts": [
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:count-how-many#talen-till-10-i-tiorutan",
+     "n": 1,
+     "title": "Talen upp till 10 i tiorutan",
+     "type": "K-004",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:before-after-back#talraden-till-10",
+     "n": 2,
+     "title": "Talraden till 10: före, efter och bakåt",
+     "type": "K-021",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "1:compare-order-two-digit#storre-mindre-lika",
+     "n": 3,
+     "title": "Större än, mindre än och lika med",
+     "type": "G1-114",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Addera två grupper",
+     "type": "G1-110",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 12
+  },
+  {
+   "id": "year-1-literacy-end",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kunskapskoll-svenska-ak-1",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-1",
+     "lesson": "1:letter-sound-intro#s-o-l-och-a",
+     "n": 1,
+     "title": "S, O, L och A: ljud man kan dra ut på",
+     "type": "G1-710",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
+       "n": 3,
+       "title": "Hjärteorden och, jag, är och det",
+       "type": "G1-712"
+      },
+      {
+       "lesson": "1:letter-sound-intro#r-i-och-m",
+       "n": 2,
+       "title": "R, I och M",
+       "type": "G1-711"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "K:cvc-build",
+     "n": 1,
+     "title": "Bygga ord med tre ljud",
+     "type": "K-231",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-families-syllable-reading",
+       "n": 3,
+       "title": "Ljuda ihop ord",
+       "type": "G1-330"
+      },
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 2,
+       "title": "Ljudremsan: ett ljud i varje ruta",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 4,
+       "title": "Stava ordet till bilden",
+       "type": "G1-260"
+      },
+      {
+       "lesson": "1:syllables-split",
+       "n": 6,
+       "title": "Dela upp ord i stavelser",
+       "type": "G1-305"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "1:letter-sound-intro#n-e-och-t",
+     "n": 1,
+     "title": "N, E och T",
+     "type": "G1-714",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:blends-start",
+       "n": 2,
+       "title": "Två konsonanter i början: sten, tre och stol",
+       "type": "G1-715"
+      },
+      {
+       "lesson": "1:letter-sound-intro#u-f-och-a",
+       "n": 3,
+       "title": "U, F och Å",
+       "type": "G1-716"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
+       "n": 4,
+       "title": "Hjärteorden de, som, på och till",
+       "type": "G1-717"
+      },
+      {
+       "lesson": "K:capital-letter",
+       "n": 5,
+       "title": "Läsa meningar med stor bokstav och punkt",
+       "type": "G1-718"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-hoglasning-berattande",
+     "lesson": "1:story-sequencing#lyssna-och-aterberatta",
+     "n": 4,
+     "title": "Lyssna och återberätta",
+     "type": "G1-735",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rhyming#sanger-ramsor-och-dikter",
+       "n": 5,
+       "title": "Rim och ramsor",
+       "type": "G1-736"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:letter-sound-intro#k-a-och-v",
+     "n": 1,
+     "title": "K, Ä och V",
+     "type": "G1-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-och-d",
+       "n": 2,
+       "title": "H, J och D",
+       "type": "G1-720"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
+       "n": 3,
+       "title": "Hjärteorden med, vad, hon, mig och dig",
+       "type": "G1-721"
+      },
+      {
+       "lesson": "1:spell-picture-words#diktamen",
+       "n": 5,
+       "title": "Diktamen: skriva ord som jag hör dem",
+       "type": "G1-723"
+      },
+      {
+       "lesson": "K:read-decodable-text",
+       "n": 4,
+       "title": "Läsa en liten text med flyt",
+       "type": "G1-722"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ord-meningar",
+     "lesson": "K:word-picture-match",
+     "n": 1,
+     "title": "Para ihop ord och bild",
+     "type": "K-225",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:sight-words-reading",
+       "n": 2,
+       "title": "Vanliga ord som ordbilder",
+       "type": "K-389"
+      },
+      {
+       "lesson": "1:cloze",
+       "n": 4,
+       "title": "Vilket ord passar i luckan?",
+       "type": "G1-350"
+      },
+      {
+       "lesson": "1:unscramble-sentence",
+       "n": 5,
+       "title": "Ordna orden till en mening",
+       "type": "G1-282"
+      },
+      {
+       "lesson": "1:question-words",
+       "n": 6,
+       "title": "Frågeord: vem, vad, var",
+       "type": "G1-353"
+      },
+      {
+       "lesson": "1:story-sequencing",
+       "n": 7,
+       "title": "Bildserie: vad händer sedan?",
+       "type": "G1-400"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-4",
+     "lesson": "1:letter-sound-intro#g-y-och-p",
+     "n": 1,
+     "title": "G, Y och P",
+     "type": "G1-724",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#b-och-o",
+       "n": 2,
+       "title": "B och Ö",
+       "type": "G1-725"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
+       "n": 5,
+       "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+       "type": "G1-728"
+      },
+      {
+       "lesson": "K:alphabet-order#alfabetet-fran-a-till-o",
+       "n": 6,
+       "title": "Alfabetet från A till Ö",
+       "type": "K-223"
+      },
+      {
+       "lesson": "K:letter-identification#b-d-och-p",
+       "n": 3,
+       "title": "B, D och P: lätta att blanda ihop",
+       "type": "G1-726"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-skriva-egna-texter",
+     "lesson": "K:spaces-between-words",
+     "n": 1,
+     "title": "Mellanrum mellan orden",
+     "type": "G1-730",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:revise-and-edit-checklist",
+       "n": 5,
+       "title": "Läsa upp och lägga till",
+       "type": "G1-742"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-faktatexter-lasfixare",
+     "lesson": "1:story-or-fact-text",
+     "n": 1,
+     "title": "Berättelse eller faktatext?",
+     "type": "G1-744",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:info-text-key-details",
+       "n": 2,
+       "title": "Läsa en faktatext om räven",
+       "type": "G1-745"
+      },
+      {
+       "lesson": "1:text-features",
+       "n": 3,
+       "title": "Rubrik, bild och bildtext",
+       "type": "G1-746"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-literacy-middle",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kunskapskoll-svenska-ak-1",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-1",
+     "lesson": "1:letter-sound-intro#s-o-l-och-a",
+     "n": 1,
+     "title": "S, O, L och A: ljud man kan dra ut på",
+     "type": "G1-710",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#r-i-och-m",
+       "n": 2,
+       "title": "R, I och M",
+       "type": "G1-711"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-1",
+     "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
+     "n": 3,
+     "title": "Hjärteorden och, jag, är och det",
+     "type": "G1-712",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#r-i-och-m",
+       "n": 2,
+       "title": "R, I och M",
+       "type": "G1-711"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "K:cvc-build",
+     "n": 1,
+     "title": "Bygga ord med tre ljud",
+     "type": "K-231",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 2,
+       "title": "Ljudremsan: ett ljud i varje ruta",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 4,
+       "title": "Stava ordet till bilden",
+       "type": "G1-260"
+      },
+      {
+       "lesson": "1:syllables-split",
+       "n": 6,
+       "title": "Dela upp ord i stavelser",
+       "type": "G1-305"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 3,
+     "title": "Ljuda ihop ord",
+     "type": "G1-330",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 2,
+       "title": "Ljudremsan: ett ljud i varje ruta",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 4,
+       "title": "Stava ordet till bilden",
+       "type": "G1-260"
+      },
+      {
+       "lesson": "1:syllables-split",
+       "n": 6,
+       "title": "Dela upp ord i stavelser",
+       "type": "G1-305"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "1:letter-sound-intro#n-e-och-t",
+     "n": 1,
+     "title": "N, E och T",
+     "type": "G1-714",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:blends-start",
+       "n": 2,
+       "title": "Två konsonanter i början: sten, tre och stol",
+       "type": "G1-715"
+      },
+      {
+       "lesson": "1:letter-sound-intro#u-f-och-a",
+       "n": 3,
+       "title": "U, F och Å",
+       "type": "G1-716"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
+       "n": 4,
+       "title": "Hjärteorden de, som, på och till",
+       "type": "G1-717"
+      },
+      {
+       "lesson": "K:capital-letter",
+       "n": 5,
+       "title": "Läsa meningar med stor bokstav och punkt",
+       "type": "G1-718"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-hoglasning-berattande",
+     "lesson": "1:story-sequencing#lyssna-och-aterberatta",
+     "n": 4,
+     "title": "Lyssna och återberätta",
+     "type": "G1-735",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rhyming#sanger-ramsor-och-dikter",
+       "n": 5,
+       "title": "Rim och ramsor",
+       "type": "G1-736"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 73,
+    "of": 146,
+    "units": [
+     {
+      "unit": "sv-1-sv-bokstaver-ljud-1",
+      "lastDay": 13
+     },
+     {
+      "unit": "sv-1-sv-ljuda-stava",
+      "lastDay": 34
+     },
+     {
+      "unit": "sv-1-sv-bokstaver-ljud-2",
+      "lastDay": 47
+     },
+     {
+      "unit": "sv-1-sv-hoglasning-berattande",
+      "lastDay": 64
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-literacy-beginning",
+   "grade": "1",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kunskapskoll-svenska-ak-1",
+   "plan": "plan-1-literacy",
+   "parts": [
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "K:cvc-build",
+     "n": 1,
+     "title": "Bygga ord med tre ljud",
+     "type": "K-231",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "1:phoneme-boxes",
+     "n": 2,
+     "title": "Ljudremsan: ett ljud i varje ruta",
+     "type": "G1-312",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "1:syllables-split",
+     "n": 6,
+     "title": "Dela upp ord i stavelser",
+     "type": "G1-305",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 10
+  },
+  {
+   "id": "year-2-math-end",
+   "grade": "2",
+   "subject": "math",
+   "time": "end",
+   "slug": "kunskapskoll-matematik-ak-2",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 4,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 5,
+       "title": "Hopp i hundrarutan",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 2,
+       "title": "Tiotal och ental",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "En tallinje som inte börjar på noll",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Jämföra och ordna tvåsiffriga tal",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 2,
+     "title": "Addera och subtrahera hela tiotal",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:coins",
+       "n": 9,
+       "title": "Räkna mynt",
+       "type": "G1-228"
+      },
+      {
+       "lesson": "2:add-with-blocks",
+       "n": 3,
+       "title": "Addera med tiostavar och entalskuber",
+       "type": "G2-203"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Subtrahera med tiostavar och entalskuber",
+       "type": "G2-205"
+      },
+      {
+       "lesson": "1:open-number-line",
+       "n": 7,
+       "title": "Subtrahera tvåsiffriga tal på tom tallinje",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-langd-tid",
+     "lesson": "2:time-5-min-quarter",
+     "n": 6,
+     "title": "Klockan: kvart över, halv, kvart i och fem minuter",
+     "type": "G2-249",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mäta med linjal",
+       "type": "G2-235"
+      },
+      {
+       "lesson": "2:read-jugs#liter-och-deciliter",
+       "n": 5,
+       "title": "Liter och deciliter",
+       "type": "G2-503"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:mult-equal-groups",
+     "n": 4,
+     "title": "Multiplikation: grupper och rutnät",
+     "type": "G3-302",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:arrays",
+       "n": 5,
+       "title": "Rader och kolumner",
+       "type": "G2-211"
+      },
+      {
+       "lesson": "3:times-tables",
+       "n": 8,
+       "title": "2:ans och 5:ans tabell",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "3:times-tables#tians-tabell",
+       "n": 9,
+       "title": "10:ans tabell",
+       "type": "G3-366"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-geometri",
+     "lesson": "2:symmetry-complete",
+     "n": 6,
+     "title": "Gör klart den andra halvan",
+     "type": "G2-264",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:flat-or-solid",
+       "n": 2,
+       "title": "Plan figur eller kropp?",
+       "type": "G2-244"
+      },
+      {
+       "lesson": "2:symmetry-line",
+       "n": 5,
+       "title": "Är det en symmetrilinje?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:tangram-orientation",
+       "n": 7,
+       "title": "Tangram: vilken figur ligger som skuggbilden?",
+       "type": "G2-347"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-rutnat-programmering",
+     "lesson": "2:grid-coordinates",
+     "n": 1,
+     "title": "Hitta rutan i rutnätet",
+     "type": "G2-279",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#programmera-med-pilar",
+       "n": 2,
+       "title": "Programmera med pilar i rutnät",
+       "type": "G1-528"
+      },
+      {
+       "lesson": "1:map-key#hitta-felet-i-programmet",
+       "n": 3,
+       "title": "Hitta felet i programmet",
+       "type": "G2-505"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-diagram",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Från streck till stapeldiagram",
+     "type": "G2-239",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 2,
+       "title": "Bilddiagram där varje bild står för 2",
+       "type": "G2-238"
+      },
+      {
+       "lesson": "3:scaled-graphs",
+       "n": 3,
+       "title": "Diagram där ett steg är 5",
+       "type": "G3-333"
+      },
+      {
+       "lesson": "2:line-plots",
+       "n": 4,
+       "title": "Läsa ett diagram med kryss",
+       "type": "G2-240"
+      },
+      {
+       "lesson": "2:chance-certain-possible",
+       "n": 5,
+       "title": "Slump: vad finns i påsen?",
+       "type": "G2-507"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-math-middle",
+   "grade": "2",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kunskapskoll-matematik-ak-2",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:tens-and-ones",
+     "n": 2,
+     "title": "Tiotal och ental",
+     "type": "G1-120",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "En tallinje som inte börjar på noll",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Jämföra och ordna tvåsiffriga tal",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 4,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "En tallinje som inte börjar på noll",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Jämföra och ordna tvåsiffriga tal",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "2:hundreds-chart-moves",
+     "n": 5,
+     "title": "Hopp i hundrarutan",
+     "type": "G2-321",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "En tallinje som inte börjar på noll",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Jämföra och ordna tvåsiffriga tal",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 2,
+     "title": "Addera och subtrahera hela tiotal",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Subtrahera med tiostavar och entalskuber",
+       "type": "G2-205"
+      },
+      {
+       "lesson": "1:open-number-line",
+       "n": 7,
+       "title": "Subtrahera tvåsiffriga tal på tom tallinje",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "2:add-with-blocks",
+     "n": 3,
+     "title": "Addera med tiostavar och entalskuber",
+     "type": "G2-203",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Subtrahera med tiostavar och entalskuber",
+       "type": "G2-205"
+      },
+      {
+       "lesson": "1:open-number-line",
+       "n": 7,
+       "title": "Subtrahera tvåsiffriga tal på tom tallinje",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "1:coins",
+     "n": 9,
+     "title": "Räkna mynt",
+     "type": "G1-228",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Subtrahera med tiostavar och entalskuber",
+       "type": "G2-205"
+      },
+      {
+       "lesson": "1:open-number-line",
+       "n": 7,
+       "title": "Subtrahera tvåsiffriga tal på tom tallinje",
+       "type": "G2-501"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 78,
+    "of": 156,
+    "units": [
+     {
+      "unit": "sv-2-ma-tal-0-100",
+      "lastDay": 24
+     },
+     {
+      "unit": "sv-2-ma-add-sub-0-100",
+      "lastDay": 54
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-math-beginning",
+   "grade": "2",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kunskapskoll-matematik-ak-2",
+   "plan": "plan-2-math",
+   "parts": [
+    {
+     "unit": "sv-1-ma-talen-0-10",
+     "lesson": "K:count-how-many#talen-till-10-i-tiorutan",
+     "n": 1,
+     "title": "Talen upp till 10 i tiorutan",
+     "type": "K-004",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:before-after-back#talraden-till-10",
+       "n": 2,
+       "title": "Talraden till 10: före, efter och bakåt",
+       "type": "K-021"
+      },
+      {
+       "lesson": "1:compare-order-two-digit#storre-mindre-lika",
+       "n": 3,
+       "title": "Större än, mindre än och lika med",
+       "type": "G1-114"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:fluency-within-20",
+     "n": 6,
+     "title": "Huvudräkning 0–10",
+     "type": "G1-214",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:add-within-10-models",
+       "n": 1,
+       "title": "Addera två grupper",
+       "type": "G1-110"
+      },
+      {
+       "lesson": "1:subtract-cross-out",
+       "n": 2,
+       "title": "Ta bort: hur många är kvar?",
+       "type": "G1-104"
+      },
+      {
+       "lesson": "K:fact-fluency-colour-code",
+       "n": 4,
+       "title": "Räkna och måla efter kod",
+       "type": "K-268"
+      },
+      {
+       "lesson": "1:word-problems",
+       "n": 5,
+       "title": "Räknehändelser till 10",
+       "type": "G1-240"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-talkamrater",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Talfamiljer till 10",
+     "type": "G1-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:missing-number-equations",
+       "n": 3,
+       "title": "Öppna utsagor: vilket tal saknas?",
+       "type": "G1-218"
+      },
+      {
+       "lesson": "1:number-walls",
+       "n": 5,
+       "title": "Talpyramider",
+       "type": "G1-266"
+      },
+      {
+       "lesson": "1:make-10",
+       "n": 1,
+       "title": "Tiokamrater",
+       "type": "G1-106"
+      },
+      {
+       "lesson": "1:add-three-addends",
+       "n": 4,
+       "title": "Addera tre grupper",
+       "type": "G1-112"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-former-monster-langd",
+     "lesson": "1:shape-attributes",
+     "n": 2,
+     "title": "Vad gör en form till just den formen?",
+     "type": "G1-381",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:patterns-missing",
+       "n": 4,
+       "title": "Mönster: två bilder saknas",
+       "type": "G1-155"
+      },
+      {
+       "lesson": "1:measure-length-units",
+       "n": 6,
+       "title": "Mäta längd med rutor",
+       "type": "G1-139"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-tal-0-20",
+     "lesson": "1:number-words",
+     "n": 3,
+     "title": "Tal med bokstäver till 20",
+     "type": "G1-223",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:doubles-halves",
+       "n": 5,
+       "title": "Dubbelt och hälften",
+       "type": "G1-287"
+      },
+      {
+       "lesson": "K:odd-even-pairing",
+       "n": 6,
+       "title": "Udda eller jämnt: para ihop",
+       "type": "K-016"
+      },
+      {
+       "lesson": "1:odd-even-pairs",
+       "n": 7,
+       "title": "Udda och jämna tal",
+       "type": "G1-370"
+      },
+      {
+       "lesson": "1:number-line-placement",
+       "n": 1,
+       "title": "Hitta talet på tallinjen",
+       "type": "G1-275"
+      },
+      {
+       "lesson": "K:number-bonds-20",
+       "n": 4,
+       "title": "Tjugokamrater",
+       "type": "K-275"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-20",
+     "lesson": "1:fluency-within-20#samma-ental-en-tia-till",
+     "n": 1,
+     "title": "Samma ental, en tia till: 3 + 4 och 13 + 4",
+     "type": "G1-561",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:near-doubles",
+       "n": 2,
+       "title": "Dubblor och nästan dubblor",
+       "type": "G1-449"
+      },
+      {
+       "lesson": "1:fact-families#talfamiljer-till-20",
+       "n": 6,
+       "title": "Talfamiljer till 20",
+       "type": "G1-220"
+      },
+      {
+       "lesson": "1:fluency-within-20#tiotalsovergang-addition",
+       "n": 3,
+       "title": "Tiotalsövergång i addition: först till tian",
+       "type": "G1-439"
+      },
+      {
+       "lesson": "1:fluency-within-20#tiotalsovergang-subtraktion",
+       "n": 4,
+       "title": "Tiotalsövergång i subtraktion: först ner till tian",
+       "type": "G1-556"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-klockan-almanackan",
+     "lesson": "1:time-set-hands",
+     "n": 6,
+     "title": "Rita visarna på klockan",
+     "type": "G1-233",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:days-months-seasons",
+       "n": 2,
+       "title": "I går, i dag, i morgon och årets månader",
+       "type": "G1-319"
+      },
+      {
+       "lesson": "1:ordinal-numbers",
+       "n": 4,
+       "title": "Ordningstal till tionde",
+       "type": "G1-315"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-raknehandelser-0-20",
+     "lesson": "1:word-problems#hur-manga-fler",
+     "n": 1,
+     "title": "Hur många fler? Jämföra två antal",
+     "type": "G1-511",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-problems#vad-hande",
+       "n": 2,
+       "title": "Vad hände? Räknehändelser där något saknas",
+       "type": "G1-568"
+      },
+      {
+       "lesson": "1:word-problems#rita-rakna-svara",
+       "n": 4,
+       "title": "Rita, räkna, svara",
+       "type": "G1-572"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "sv-1-ma-utblick-100",
+     "lesson": "1:coins#mynten",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "sv-1-ma-diagram",
+     "lesson": "1:sort-three-groups",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-end",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kunskapskoll-svenska-ak-2",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:spelling-rules#dubbelteckning",
+     "n": 2,
+     "title": "Dubbelteckning: kort vokal och dubbel konsonant",
+     "type": "G2-704",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:vowel-length-word-pairs",
+       "n": 4,
+       "title": "Ordpar: glas och glass, tak och tack",
+       "type": "G2-706"
+      },
+      {
+       "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
+       "n": 5,
+       "title": "Ck i stället för kk",
+       "type": "G2-707"
+      },
+      {
+       "lesson": "2:m-or-mm",
+       "n": 6,
+       "title": "Inget mm i slutet: hem, rum och kam",
+       "type": "G2-708"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ordkunskap",
+     "lesson": "1:opposites",
+     "n": 2,
+     "title": "Motsatsord",
+     "type": "G1-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:synonyms",
+       "n": 3,
+       "title": "Två ord som betyder samma sak",
+       "type": "G1-395"
+      },
+      {
+       "lesson": "2:synonyms",
+       "n": 4,
+       "title": "Synonymer",
+       "type": "G2-358"
+      },
+      {
+       "lesson": "1:alphabetical-order",
+       "n": 1,
+       "title": "Alfabetisk ordning",
+       "type": "G1-262"
+      },
+      {
+       "lesson": "1:shades-of-meaning",
+       "n": 5,
+       "title": "Ordens styrka: från lite till mycket",
+       "type": "G1-396"
+      },
+      {
+       "lesson": "1:root-words",
+       "n": 7,
+       "title": "Släktord: ord som är byggda av samma ord",
+       "type": "G1-397"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasa-skriva-texter",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Stor bokstav och punkt",
+     "type": "G2-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 3,
+       "title": "Läs en berättelse och svara på frågor",
+       "type": "G2-254"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 4,
+       "title": "Fyll i orden som saknas i berättelsen",
+       "type": "G2-350"
+      },
+      {
+       "lesson": "2:animal-fact-file",
+       "n": 7,
+       "title": "Ett faktablad om ett djur",
+       "type": "G2-339"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasfixarna",
+     "lesson": "2:pictures-in-the-head",
+     "n": 4,
+     "title": "Konstnären: bilder i huvudet",
+     "type": "G2-713",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:book-profile",
+       "n": 7,
+       "title": "Författare och illustratör: vem gjorde boken?",
+       "type": "G2-716"
+      },
+      {
+       "lesson": "2:hard-words-detective",
+       "n": 3,
+       "title": "Detektiven: svåra ord och oklarheter",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-substantiv",
+     "lesson": "K:articles",
+     "n": 1,
+     "title": "En eller ett?",
+     "type": "K-288",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:articles",
+       "n": 2,
+       "title": "Sortera en-ord och ett-ord",
+       "type": "G1-292"
+      },
+      {
+       "lesson": "K:singular-plural",
+       "n": 3,
+       "title": "En och flera",
+       "type": "K-302"
+      },
+      {
+       "lesson": "2:plural-nouns",
+       "n": 4,
+       "title": "Fler än en: substantiv i plural",
+       "type": "G2-349"
+      },
+      {
+       "lesson": "1:word-classes",
+       "n": 5,
+       "title": "Substantiv, verb och adjektiv",
+       "type": "G1-293"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ng-sj-tj-j-ljud",
+     "lesson": "2:sj-sound",
+     "n": 3,
+     "title": "Sj-ljudet: sj, sk, skj och stj",
+     "type": "G2-720",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:tj-sound",
+       "n": 4,
+       "title": "Tj-ljudet: tj, k och kj",
+       "type": "G2-721"
+      },
+      {
+       "lesson": "2:j-sound",
+       "n": 6,
+       "title": "J-ljudet: j, g, gj, hj, dj och lj",
+       "type": "G2-722"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-samtala-presentera",
+     "lesson": "2:build-on-others-talk",
+     "n": 1,
+     "title": "Samtal i grupp: bygga vidare och fråga",
+     "type": "G2-727",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spoken-and-written-language",
+       "n": 3,
+       "title": "Så säger vi, så skriver vi",
+       "type": "G2-729"
+      },
+      {
+       "lesson": "2:give-oral-instructions",
+       "n": 6,
+       "title": "Muntliga instruktioner: rita det jag säger",
+       "type": "G2-732"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-berattande-text",
+     "lesson": "2:story-beginning-ending",
+     "n": 1,
+     "title": "Berättelsens tre delar",
+     "type": "G2-733",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:describe-a-character",
+       "n": 2,
+       "title": "Personbeskrivning: hur ser hen ut och hur är hen?",
+       "type": "G2-734"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-faktatexter-instruktioner",
+     "lesson": "2:draft-facts-closing",
+     "n": 4,
+     "title": "Faktatext i stycken",
+     "type": "G2-739",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:text-features",
+       "n": 3,
+       "title": "Hitta fakta i en faktabok",
+       "type": "G2-738"
+      },
+      {
+       "lesson": "2:steps-in-order",
+       "n": 5,
+       "title": "Läsa och följa en instruktion",
+       "type": "G2-740"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-literacy-middle",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kunskapskoll-svenska-ak-2",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:spelling-rules#dubbelteckning",
+     "n": 2,
+     "title": "Dubbelteckning: kort vokal och dubbel konsonant",
+     "type": "G2-704",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
+       "n": 5,
+       "title": "Ck i stället för kk",
+       "type": "G2-707"
+      },
+      {
+       "lesson": "2:m-or-mm",
+       "n": 6,
+       "title": "Inget mm i slutet: hem, rum och kam",
+       "type": "G2-708"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:vowel-length-word-pairs",
+     "n": 4,
+     "title": "Ordpar: glas och glass, tak och tack",
+     "type": "G2-706",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
+       "n": 5,
+       "title": "Ck i stället för kk",
+       "type": "G2-707"
+      },
+      {
+       "lesson": "2:m-or-mm",
+       "n": 6,
+       "title": "Inget mm i slutet: hem, rum och kam",
+       "type": "G2-708"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ordkunskap",
+     "lesson": "1:opposites",
+     "n": 2,
+     "title": "Motsatsord",
+     "type": "G1-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:synonyms",
+       "n": 4,
+       "title": "Synonymer",
+       "type": "G2-358"
+      },
+      {
+       "lesson": "1:alphabetical-order",
+       "n": 1,
+       "title": "Alfabetisk ordning",
+       "type": "G1-262"
+      },
+      {
+       "lesson": "1:shades-of-meaning",
+       "n": 5,
+       "title": "Ordens styrka: från lite till mycket",
+       "type": "G1-396"
+      },
+      {
+       "lesson": "1:root-words",
+       "n": 7,
+       "title": "Släktord: ord som är byggda av samma ord",
+       "type": "G1-397"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ordkunskap",
+     "lesson": "1:synonyms",
+     "n": 3,
+     "title": "Två ord som betyder samma sak",
+     "type": "G1-395",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:synonyms",
+       "n": 4,
+       "title": "Synonymer",
+       "type": "G2-358"
+      },
+      {
+       "lesson": "1:alphabetical-order",
+       "n": 1,
+       "title": "Alfabetisk ordning",
+       "type": "G1-262"
+      },
+      {
+       "lesson": "1:shades-of-meaning",
+       "n": 5,
+       "title": "Ordens styrka: från lite till mycket",
+       "type": "G1-396"
+      },
+      {
+       "lesson": "1:root-words",
+       "n": 7,
+       "title": "Släktord: ord som är byggda av samma ord",
+       "type": "G1-397"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasa-skriva-texter",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Stor bokstav och punkt",
+     "type": "G2-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 3,
+       "title": "Läs en berättelse och svara på frågor",
+       "type": "G2-254"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 4,
+       "title": "Fyll i orden som saknas i berättelsen",
+       "type": "G2-350"
+      },
+      {
+       "lesson": "2:animal-fact-file",
+       "n": 7,
+       "title": "Ett faktablad om ett djur",
+       "type": "G2-339"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasfixarna",
+     "lesson": "2:pictures-in-the-head",
+     "n": 4,
+     "title": "Konstnären: bilder i huvudet",
+     "type": "G2-713",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:book-profile",
+       "n": 7,
+       "title": "Författare och illustratör: vem gjorde boken?",
+       "type": "G2-716"
+      },
+      {
+       "lesson": "2:hard-words-detective",
+       "n": 3,
+       "title": "Detektiven: svåra ord och oklarheter",
+       "type": "G2-712"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 75,
+    "of": 150,
+    "units": [
+     {
+      "unit": "sv-2-sv-langa-korta-vokaler",
+      "lastDay": 17
+     },
+     {
+      "unit": "sv-2-sv-ordkunskap",
+      "lastDay": 36
+     },
+     {
+      "unit": "sv-2-sv-lasa-skriva-texter",
+      "lastDay": 58
+     },
+     {
+      "unit": "sv-2-sv-lasfixarna",
+      "lastDay": 75
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-literacy-beginning",
+   "grade": "2",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kunskapskoll-svenska-ak-2",
+   "plan": "plan-2-literacy",
+   "parts": [
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-1",
+     "lesson": "1:letter-sound-intro#s-o-l-och-a",
+     "n": 1,
+     "title": "S, O, L och A: ljud man kan dra ut på",
+     "type": "G1-710",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
+       "n": 3,
+       "title": "Hjärteorden och, jag, är och det",
+       "type": "G1-712"
+      },
+      {
+       "lesson": "1:letter-sound-intro#r-i-och-m",
+       "n": 2,
+       "title": "R, I och M",
+       "type": "G1-711"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "K:cvc-build",
+     "n": 1,
+     "title": "Bygga ord med tre ljud",
+     "type": "K-231",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-families-syllable-reading",
+       "n": 3,
+       "title": "Ljuda ihop ord",
+       "type": "G1-330"
+      },
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 2,
+       "title": "Ljudremsan: ett ljud i varje ruta",
+       "type": "G1-312"
+      },
+      {
+       "lesson": "1:spell-picture-words",
+       "n": 4,
+       "title": "Stava ordet till bilden",
+       "type": "G1-260"
+      },
+      {
+       "lesson": "1:syllables-split",
+       "n": 6,
+       "title": "Dela upp ord i stavelser",
+       "type": "G1-305"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "1:letter-sound-intro#n-e-och-t",
+     "n": 1,
+     "title": "N, E och T",
+     "type": "G1-714",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:blends-start",
+       "n": 2,
+       "title": "Två konsonanter i början: sten, tre och stol",
+       "type": "G1-715"
+      },
+      {
+       "lesson": "1:letter-sound-intro#u-f-och-a",
+       "n": 3,
+       "title": "U, F och Å",
+       "type": "G1-716"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
+       "n": 4,
+       "title": "Hjärteorden de, som, på och till",
+       "type": "G1-717"
+      },
+      {
+       "lesson": "K:capital-letter",
+       "n": 5,
+       "title": "Läsa meningar med stor bokstav och punkt",
+       "type": "G1-718"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-hoglasning-berattande",
+     "lesson": "1:story-sequencing#lyssna-och-aterberatta",
+     "n": 4,
+     "title": "Lyssna och återberätta",
+     "type": "G1-735",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:rhyming#sanger-ramsor-och-dikter",
+       "n": 5,
+       "title": "Rim och ramsor",
+       "type": "G1-736"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:letter-sound-intro#k-a-och-v",
+     "n": 1,
+     "title": "K, Ä och V",
+     "type": "G1-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-och-d",
+       "n": 2,
+       "title": "H, J och D",
+       "type": "G1-720"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
+       "n": 3,
+       "title": "Hjärteorden med, vad, hon, mig och dig",
+       "type": "G1-721"
+      },
+      {
+       "lesson": "1:spell-picture-words#diktamen",
+       "n": 5,
+       "title": "Diktamen: skriva ord som jag hör dem",
+       "type": "G1-723"
+      },
+      {
+       "lesson": "K:read-decodable-text",
+       "n": 4,
+       "title": "Läsa en liten text med flyt",
+       "type": "G1-722"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-ord-meningar",
+     "lesson": "K:word-picture-match",
+     "n": 1,
+     "title": "Para ihop ord och bild",
+     "type": "K-225",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:sight-words-reading",
+       "n": 2,
+       "title": "Vanliga ord som ordbilder",
+       "type": "K-389"
+      },
+      {
+       "lesson": "1:cloze",
+       "n": 4,
+       "title": "Vilket ord passar i luckan?",
+       "type": "G1-350"
+      },
+      {
+       "lesson": "1:unscramble-sentence",
+       "n": 5,
+       "title": "Ordna orden till en mening",
+       "type": "G1-282"
+      },
+      {
+       "lesson": "1:question-words",
+       "n": 6,
+       "title": "Frågeord: vem, vad, var",
+       "type": "G1-353"
+      },
+      {
+       "lesson": "1:story-sequencing",
+       "n": 7,
+       "title": "Bildserie: vad händer sedan?",
+       "type": "G1-400"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-4",
+     "lesson": "1:letter-sound-intro#g-y-och-p",
+     "n": 1,
+     "title": "G, Y och P",
+     "type": "G1-724",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#b-och-o",
+       "n": 2,
+       "title": "B och Ö",
+       "type": "G1-725"
+      },
+      {
+       "lesson": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
+       "n": 5,
+       "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+       "type": "G1-728"
+      },
+      {
+       "lesson": "K:alphabet-order#alfabetet-fran-a-till-o",
+       "n": 6,
+       "title": "Alfabetet från A till Ö",
+       "type": "K-223"
+      },
+      {
+       "lesson": "K:letter-identification#b-d-och-p",
+       "n": 3,
+       "title": "B, D och P: lätta att blanda ihop",
+       "type": "G1-726"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-skriva-egna-texter",
+     "lesson": "K:spaces-between-words",
+     "n": 1,
+     "title": "Mellanrum mellan orden",
+     "type": "G1-730",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:revise-and-edit-checklist",
+       "n": 5,
+       "title": "Läsa upp och lägga till",
+       "type": "G1-742"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1",
+   "cut": [
+    {
+     "unit": "sv-1-sv-faktatexter-lasfixare",
+     "lesson": "1:story-or-fact-text",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-end",
+   "grade": "3",
+   "subject": "math",
+   "time": "end",
+   "slug": "kunskapskoll-matematik-ak-3",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 3,
+     "title": "Jämföra och ordna tresiffriga tal",
+     "type": "G2-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundred-more-less",
+       "n": 4,
+       "title": "100 mer, 100 mindre",
+       "type": "G2-226"
+      },
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 1,
+       "title": "Hundratal, tiotal och ental",
+       "type": "G2-222"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "3:column-regrouping#subtraktion-over-noll",
+     "n": 8,
+     "title": "Uppställning: subtraktion med växling över noll",
+     "type": "G3-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:round-to-ten",
+       "n": 1,
+       "title": "Avrunda till närmaste tiotal",
+       "type": "G2-346"
+      },
+      {
+       "lesson": "2:column-method",
+       "n": 6,
+       "title": "Uppställning utan växling",
+       "type": "G2-255"
+      },
+      {
+       "lesson": "3:column-regrouping",
+       "n": 7,
+       "title": "Uppställning med växling",
+       "type": "G3-359"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-mult-division",
+     "lesson": "2:share-and-group",
+     "n": 1,
+     "title": "Dela lika och bilda grupper",
+     "type": "G2-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 4,
+       "title": "Faktorn som saknas och talfamiljer",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 6,
+       "title": "Division med rest",
+       "type": "G3-377"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-matning",
+     "lesson": "3:time-12-24",
+     "n": 2,
+     "title": "Analog och digital tid",
+     "type": "G3-355",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-jugs",
+       "n": 4,
+       "title": "Läsa av mätkannan",
+       "type": "G2-260"
+      },
+      {
+       "lesson": "3:thermometer",
+       "n": 5,
+       "title": "Läsa av termometern",
+       "type": "G3-345"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-brak",
+     "lesson": "3:fraction-unit-build",
+     "n": 3,
+     "title": "Skriva och måla bråk",
+     "type": "G3-315",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:fraction-of-a-set",
+       "n": 6,
+       "title": "Del av antal: halv, tredjedel, fjärdedel",
+       "type": "G2-233"
+      },
+      {
+       "lesson": "3:partition-equal-areas",
+       "n": 1,
+       "title": "Lika stora delar",
+       "type": "G3-343"
+      },
+      {
+       "lesson": "3:whole-from-unit",
+       "n": 4,
+       "title": "Hitta det hela",
+       "type": "G3-321"
+      },
+      {
+       "lesson": "3:compare-fractions",
+       "n": 5,
+       "title": "Vilket bråk är störst?",
+       "type": "G3-319"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-algebra",
+     "lesson": "3:arithmetic-patterns",
+     "n": 2,
+     "title": "Talföljder: hitta regeln",
+     "type": "G3-327",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:balance-equations",
+       "n": 1,
+       "title": "Likheter: lika mycket på båda sidor",
+       "type": "G3-350"
+      },
+      {
+       "lesson": "3:parity-of-sums",
+       "n": 4,
+       "title": "Blir summan udda eller jämn?",
+       "type": "G3-386"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-geometri",
+     "lesson": "3:symmetry",
+     "n": 3,
+     "title": "Hur många symmetrilinjer?",
+     "type": "G3-342",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:perimeter",
+       "n": 4,
+       "title": "Omkrets: gå runt kanten",
+       "type": "G3-337"
+      },
+      {
+       "lesson": "3:classify-quadrilaterals",
+       "n": 1,
+       "title": "Är det en rektangel?",
+       "type": "G3-340"
+      },
+      {
+       "lesson": "3:right-angles",
+       "n": 2,
+       "title": "Jakten på räta vinklar",
+       "type": "G3-341"
+      },
+      {
+       "lesson": "3:area-model",
+       "n": 5,
+       "title": "Area: räkna rutorna",
+       "type": "G3-313"
+      },
+      {
+       "lesson": "3:same-area",
+       "n": 6,
+       "title": "Samma area, annan form",
+       "type": "G3-338"
+      },
+      {
+       "lesson": "3:same-perimeter",
+       "n": 7,
+       "title": "Samma omkrets, annan area",
+       "type": "G3-339"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-samband-slump-statistik",
+     "lesson": "3:proportional-tables",
+     "n": 1,
+     "title": "Proportionella samband: dubbelt så många, dubbelt så mycket",
+     "type": "G3-651",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:chance-more-likely",
+       "n": 2,
+       "title": "Slumpförsök: lika stor chans?",
+       "type": "G3-484"
+      },
+      {
+       "lesson": "3:scaled-graphs#egen-undersokning",
+       "n": 3,
+       "title": "Egen undersökning: från fråga till diagram",
+       "type": "G3-632"
+      }
+     ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#treans-och-fyrans-tabell",
+     "reason": "No part of the times-tables unit can be filled in both forms of the end check: the tables of 3, 4, 6, 7, 8 and 9 have few facts, and the unit check and the multiplication and division checks already ask them (no task stands in two checks). The end check asks multiplication through Multiplikation och division."
+    }
+   ]
+  },
+  {
+   "id": "year-3-math-middle",
+   "grade": "3",
+   "subject": "math",
+   "time": "middle",
+   "slug": "kunskapskoll-matematik-ak-3",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 3,
+     "title": "Jämföra och ordna tresiffriga tal",
+     "type": "G2-219",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 1,
+       "title": "Hundratal, tiotal och ental",
+       "type": "G2-222"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:hundred-more-less",
+     "n": 4,
+     "title": "100 mer, 100 mindre",
+     "type": "G2-226",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:read-build-3-digit",
+       "n": 1,
+       "title": "Hundratal, tiotal och ental",
+       "type": "G2-222"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Avrunda till närmaste tiotal",
+     "type": "G2-346",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 7,
+       "title": "Uppställning med växling",
+       "type": "G3-359"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "2:column-method",
+     "n": 6,
+     "title": "Uppställning utan växling",
+     "type": "G2-255",
+     "rank": null,
+     "ruled": "The part of 3:ans och 4:ans tabell cannot be filled in both forms (the facts of the 3 and 4 times tables are asked by the unit check and by the multiplication and division checks), nor can its alternates: the middle check takes Uppställning: addition, taught in the first half, as its sixth part."
+    },
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "3:column-regrouping#subtraktion-over-noll",
+     "n": 8,
+     "title": "Uppställning: subtraktion med växling över noll",
+     "type": "G3-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:column-regrouping",
+       "n": 7,
+       "title": "Uppställning med växling",
+       "type": "G3-359"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#treans-och-fyrans-tabell",
+     "n": 3,
+     "title": "3:ans och 4:ans tabell",
+     "type": "G3-367",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:times-tables#sexans-tabell-ur-tabeller-du-kan",
+       "n": 4,
+       "title": "6:ans tabell med hjälp av 5:ans tabell",
+       "type": "G3-482"
+      },
+      {
+       "lesson": "3:times-tables#sjuans-attans-och-nians-tabell",
+       "n": 5,
+       "title": "7:ans, 8:ans och 9:ans tabell: bryt isär den svåra",
+       "type": "G3-405"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-ma-mult-division",
+     "lesson": "2:share-and-group",
+     "n": 1,
+     "title": "Dela lika och bilda grupper",
+     "type": "G2-216",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:mult-div-relationship",
+       "n": 4,
+       "title": "Faktorn som saknas och talfamiljer",
+       "type": "G3-312"
+      },
+      {
+       "lesson": "3:division-remainder",
+       "n": 6,
+       "title": "Division med rest",
+       "type": "G3-377"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 77,
+    "of": 154,
+    "units": [
+     {
+      "unit": "sv-3-ma-tal-0-1000",
+      "lastDay": 13
+     },
+     {
+      "unit": "sv-3-ma-avrundning-uppstallning",
+      "lastDay": 37
+     },
+     {
+      "unit": "sv-3-ma-multiplikationstabellerna",
+      "lastDay": 51
+     },
+     {
+      "unit": "sv-3-ma-mult-division",
+      "lastDay": 69
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-math-beginning",
+   "grade": "3",
+   "subject": "math",
+   "time": "beginning",
+   "slug": "kunskapskoll-matematik-ak-3",
+   "plan": "plan-3-math",
+   "parts": [
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 4,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:hundreds-chart-moves",
+       "n": 5,
+       "title": "Hopp i hundrarutan",
+       "type": "G2-321"
+      },
+      {
+       "lesson": "1:tens-and-ones",
+       "n": 2,
+       "title": "Tiotal och ental",
+       "type": "G1-120"
+      },
+      {
+       "lesson": "2:number-line-not-from-zero",
+       "n": 6,
+       "title": "En tallinje som inte börjar på noll",
+       "type": "G2-305"
+      },
+      {
+       "lesson": "1:compare-order-two-digit",
+       "n": 7,
+       "title": "Jämföra och ordna tvåsiffriga tal",
+       "type": "G1-135"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 2,
+     "title": "Addera och subtrahera hela tiotal",
+     "type": "G1-558",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:coins",
+       "n": 9,
+       "title": "Räkna mynt",
+       "type": "G1-228"
+      },
+      {
+       "lesson": "2:add-with-blocks",
+       "n": 3,
+       "title": "Addera med tiostavar och entalskuber",
+       "type": "G2-203"
+      },
+      {
+       "lesson": "2:subtract-with-blocks",
+       "n": 4,
+       "title": "Subtrahera med tiostavar och entalskuber",
+       "type": "G2-205"
+      },
+      {
+       "lesson": "1:open-number-line",
+       "n": 7,
+       "title": "Subtrahera tvåsiffriga tal på tom tallinje",
+       "type": "G2-501"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-langd-tid",
+     "lesson": "2:time-5-min-quarter",
+     "n": 6,
+     "title": "Klockan: kvart över, halv, kvart i och fem minuter",
+     "type": "G2-249",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:measure-with-ruler",
+       "n": 1,
+       "title": "Mäta med linjal",
+       "type": "G2-235"
+      },
+      {
+       "lesson": "2:read-jugs#liter-och-deciliter",
+       "n": 5,
+       "title": "Liter och deciliter",
+       "type": "G2-503"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:mult-equal-groups",
+     "n": 4,
+     "title": "Multiplikation: grupper och rutnät",
+     "type": "G3-302",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:arrays",
+       "n": 5,
+       "title": "Rader och kolumner",
+       "type": "G2-211"
+      },
+      {
+       "lesson": "3:times-tables",
+       "n": 8,
+       "title": "2:ans och 5:ans tabell",
+       "type": "G3-364"
+      },
+      {
+       "lesson": "3:times-tables#tians-tabell",
+       "n": 9,
+       "title": "10:ans tabell",
+       "type": "G3-366"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-geometri",
+     "lesson": "2:symmetry-complete",
+     "n": 6,
+     "title": "Gör klart den andra halvan",
+     "type": "G2-264",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:flat-or-solid",
+       "n": 2,
+       "title": "Plan figur eller kropp?",
+       "type": "G2-244"
+      },
+      {
+       "lesson": "2:symmetry-line",
+       "n": 5,
+       "title": "Är det en symmetrilinje?",
+       "type": "G2-248"
+      },
+      {
+       "lesson": "2:tangram-orientation",
+       "n": 7,
+       "title": "Tangram: vilken figur ligger som skuggbilden?",
+       "type": "G2-347"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-rutnat-programmering",
+     "lesson": "2:grid-coordinates",
+     "n": 1,
+     "title": "Hitta rutan i rutnätet",
+     "type": "G2-279",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:map-key#programmera-med-pilar",
+       "n": 2,
+       "title": "Programmera med pilar i rutnät",
+       "type": "G1-528"
+      },
+      {
+       "lesson": "1:map-key#hitta-felet-i-programmet",
+       "n": 3,
+       "title": "Hitta felet i programmet",
+       "type": "G2-505"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-diagram",
+     "lesson": "2:bar-graphs",
+     "n": 1,
+     "title": "Från streck till stapeldiagram",
+     "type": "G2-239",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:scaled-pictograph",
+       "n": 2,
+       "title": "Bilddiagram där varje bild står för 2",
+       "type": "G2-238"
+      },
+      {
+       "lesson": "3:scaled-graphs",
+       "n": 3,
+       "title": "Diagram där ett steg är 5",
+       "type": "G3-333"
+      },
+      {
+       "lesson": "2:line-plots",
+       "n": 4,
+       "title": "Läsa ett diagram med kryss",
+       "type": "G2-240"
+      },
+      {
+       "lesson": "2:chance-certain-possible",
+       "n": 5,
+       "title": "Slump: vad finns i påsen?",
+       "type": "G2-507"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2"
+  }
+ ],
+ "rulings": {
+  "year-k-literacy-middle": {
+   "add": [
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:segment-phonemes",
+     "reason": "The first half of the förskoleklass plan holds two units (Samtala, lyssna och berätta; Språklekar), whose best and second-best parts give five: the sixth part is Räkna ljuden i ordet, taught in Språklekar in the first half."
+    }
+   ],
+   "impossible": "The first half of the förskoleklass plan holds two units with six parts in their unit checks. The part of Våra samtalsregler cannot be filled in both forms: the lesson has four talk rules and the unit check asks two of them. The middle check therefore has five parts."
+  },
+  "year-3-math-middle": {
+   "add": [
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "2:column-method",
+     "reason": "The part of 3:ans och 4:ans tabell cannot be filled in both forms (the facts of the 3 and 4 times tables are asked by the unit check and by the multiplication and division checks), nor can its alternates: the middle check takes Uppställning: addition, taught in the first half, as its sixth part."
+    }
+   ]
+  },
+  "year-3-math-end": {
+   "drop": [
+    {
+     "unit": "sv-3-ma-multiplikationstabellerna",
+     "lesson": "3:times-tables#treans-och-fyrans-tabell",
+     "reason": "No part of the times-tables unit can be filled in both forms of the end check: the tables of 3, 4, 6, 7, 8 and 9 have few facts, and the unit check and the multiplication and division checks already ask them (no task stands in two checks). The end check asks multiplication through Multiplikation och division."
+    }
+   ]
+  }
+ }
+}

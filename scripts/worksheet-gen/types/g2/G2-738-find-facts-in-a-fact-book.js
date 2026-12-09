@@ -5,3 +5,4 @@ module.exports = makeFaktaSv2bType({
   id: "G2-738", slug: "find-facts-in-a-fact-book", mode: "faktabok", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Find Facts in a Fact Book (Swedish)", instruction: "Read the questions. Look in the contents and write which page to look on. Read the page in the fact book and write the answer." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-738'));

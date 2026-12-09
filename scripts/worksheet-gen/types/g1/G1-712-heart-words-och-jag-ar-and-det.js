@@ -5,3 +5,4 @@ module.exports = makeLasaType({
   id: "G1-712", slug: "heart-words-och-jag-ar-and-det", mode: "heart", exerciseType: "sight-words",
   i18n: { en: { title: "Heart Words och, jag, är and det (Swedish)", instruction: "Read the heart words. The heart shows the part you learn by heart. Trace the words and write them yourself. Colour every box with a heart word." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-712'));

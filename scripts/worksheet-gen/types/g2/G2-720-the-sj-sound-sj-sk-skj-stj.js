@@ -5,3 +5,4 @@ module.exports = makeLjudSv2aType({
   id: "G2-720", slug: "the-sj-sound-sj-sk-skj-stj", mode: "sj", exerciseType: "digraphs",
   i18n: { en: { title: "The sj Sound: sj, sk, skj and stj (Swedish)", instruction: "Say the word for the picture. Write sj, sk, skj or stj in the gap. Then write the whole word in the right box." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-720'));

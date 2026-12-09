@@ -5,3 +5,4 @@ module.exports = makeBokstavType({
   id: "K-730", slug: "letters-s-and-o", exerciseType: "letter-of-the-week",
   i18n: { en: { title: "The Letters S and O (Swedish)", instruction: "Trace capital and small S and O. Say what the pictures are called. Colour the box that shows where you hear the sound: first, in the middle or last in the word." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'K-730'));

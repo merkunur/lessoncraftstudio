@@ -1,0 +1,660 @@
+{
+ "$comment": "The blueprint of the placement checks (sv). DRAFTED by scripts/assessments/placement/draft.js from its STEPS, the units (units.sv.json) and the live unit checks (checks.sv.json); read by build-checks.js --placement. Do not edit `checks` by hand: a hand ruling goes in `rulings` (per check id: drop, with a reason).",
+ "locale": "sv",
+ "rules": {
+  "order": "steps in teaching order: grade, the unit's place in its plan, the lesson",
+  "alternates": "the other lessons of the step's unit that teach the same skill (the same point before \"#\")",
+  "stop": "stop after the first step in which the child misses two tasks, or the only task of a one-task step"
+ },
+ "checks": [
+  {
+   "id": "placement-counting-number-sense",
+   "path": "counting-number-sense",
+   "subject": "math",
+   "slug": "nivakoll-matematik-tal-och-antal",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-how-many",
+     "n": 2,
+     "title": "Räkna och skriv hur många",
+     "type": "K-006",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-f-ma-antal-0-10",
+     "lesson": "K:count-out-n",
+     "n": 3,
+     "title": "Lika många som talet visar",
+     "type": "K-011",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-f-ma-talraden-20",
+     "lesson": "K:count-forward-missing",
+     "n": 1,
+     "title": "Tal som saknas i talraden",
+     "type": "K-019",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-f-ma-talraden-20",
+     "lesson": "K:before-after-back",
+     "n": 2,
+     "title": "Talet före, talet efter och räkna baklänges",
+     "type": "K-023",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-1-ma-tal-0-20",
+     "lesson": "1:number-line-placement",
+     "n": 1,
+     "title": "Hitta talet på tallinjen",
+     "type": "G1-275",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:one-ten-more-less",
+     "n": 4,
+     "title": "1 mer, 1 mindre, 10 mer, 10 mindre",
+     "type": "G1-131",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "2:number-line-not-from-zero",
+     "n": 6,
+     "title": "En tallinje som inte börjar på noll",
+     "type": "G2-305",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-addition-subtraction-facts",
+   "path": "addition-subtraction-facts",
+   "subject": "math",
+   "slug": "nivakoll-matematik-addition-och-subtraktion",
+   "grades": [
+    "K",
+    "1",
+    "2"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "sv-f-ma-sortera-dela-upp",
+     "lesson": "K:combine-groups",
+     "n": 4,
+     "title": "Hur många tillsammans?",
+     "type": "K-028",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:add-within-10-models",
+     "n": 1,
+     "title": "Addera två grupper",
+     "type": "G1-110",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-10",
+     "lesson": "1:subtract-cross-out",
+     "n": 2,
+     "title": "Ta bort: hur många är kvar?",
+     "type": "G1-104",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-ma-talkamrater",
+     "lesson": "1:fact-families",
+     "n": 2,
+     "title": "Talfamiljer till 10",
+     "type": "G1-219",
+     "grade": "1",
+     "startAt": {
+      "unit": "sv-1-ma-talkamrater",
+      "unitSlug": "talkamrater-och-likhetstecknet-ak-1",
+      "unitTitle": "Talkamrater och likhetstecknet",
+      "lesson": "1:make-10",
+      "n": 1,
+      "title": "Tiokamrater",
+      "grade": "1",
+      "reason": "Tiokamrater cannot be a step: the pairs that make 10 stand in the unit check and in the checks of the year, and form B finds no box once form A is known. A child who stops at Talfamiljer till 10 starts at Tiokamrater, the first lesson of that unit."
+     }
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-20",
+     "lesson": "1:fluency-within-20#tiotalsovergang-addition",
+     "n": 3,
+     "title": "Tiotalsövergång i addition: först till tian",
+     "type": "G1-439",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#samma-ental-en-tia-till",
+       "n": 1,
+       "title": "Samma ental, en tia till: 3 + 4 och 13 + 4",
+       "type": "G1-561"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-ma-add-sub-0-20",
+     "lesson": "1:fluency-within-20#tiotalsovergang-subtraktion",
+     "n": 4,
+     "title": "Tiotalsövergång i subtraktion: först ner till tian",
+     "type": "G1-556",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:fluency-within-20#samma-ental-en-tia-till",
+       "n": 1,
+       "title": "Samma ental, en tia till: 3 + 4 och 13 + 4",
+       "type": "G1-561"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-ma-add-sub-0-100",
+     "lesson": "1:mental-math-to-100",
+     "n": 2,
+     "title": "Addera och subtrahera hela tiotal",
+     "type": "G1-558",
+     "grade": "2"
+    }
+   ]
+  },
+  {
+   "id": "placement-place-value",
+   "path": "place-value",
+   "subject": "math",
+   "slug": "nivakoll-matematik-positionssystemet",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:tens-and-ones",
+     "n": 2,
+     "title": "Tiotal och ental",
+     "type": "G1-120",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-ma-tal-0-100",
+     "lesson": "1:compare-order-two-digit",
+     "n": 7,
+     "title": "Jämföra och ordna tvåsiffriga tal",
+     "type": "G1-135",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:read-build-3-digit",
+     "n": 1,
+     "title": "Hundratal, tiotal och ental",
+     "type": "G2-222",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:compare-order-3-digit",
+     "n": 3,
+     "title": "Jämföra och ordna tresiffriga tal",
+     "type": "G2-219",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-ma-tal-0-1000",
+     "lesson": "2:hundred-more-less",
+     "n": 4,
+     "title": "100 mer, 100 mindre",
+     "type": "G2-226",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-ma-avrundning-uppstallning",
+     "lesson": "2:round-to-ten",
+     "n": 1,
+     "title": "Avrunda till närmaste tiotal",
+     "type": "G2-346",
+     "grade": "3"
+    }
+   ]
+  },
+  {
+   "id": "placement-multiplication-facts",
+   "path": "multiplication-facts",
+   "subject": "math",
+   "slug": "nivakoll-multiplikationstabellerna",
+   "grades": [
+    "2",
+    "3"
+   ],
+   "grade": "2",
+   "parts": [
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:mult-equal-groups",
+     "n": 4,
+     "title": "Multiplikation: grupper och rutnät",
+     "type": "G3-302",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "2:arrays",
+     "n": 5,
+     "title": "Rader och kolumner",
+     "type": "G2-211",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-ma-multiplikation",
+     "lesson": "3:times-tables#tians-tabell",
+     "n": 9,
+     "title": "10:ans tabell",
+     "type": "G3-366",
+     "grade": "2",
+     "alts": [
+      {
+       "lesson": "3:times-tables",
+       "n": 8,
+       "title": "2:ans och 5:ans tabell",
+       "type": "G3-364"
+      }
+     ],
+     "startAt": {
+      "unit": "sv-2-ma-multiplikation",
+      "unitSlug": "multiplikation-lika-grupper-2an-och-5an-ak-2",
+      "unitTitle": "Multiplikation: lika grupper, 2:an, 5:an och 10:an",
+      "lesson": "3:times-tables",
+      "n": 8,
+      "title": "2:ans och 5:ans tabell",
+      "grade": "2",
+      "reason": "2:ans och 5:ans tabell cannot be a step: its facts stand in the unit checks and in the checks of the year. A child who stops at 10:ans tabell starts at 2:ans och 5:ans tabell, the first table no step has checked."
+     }
+    },
+    {
+     "unit": "sv-3-ma-mult-division",
+     "lesson": "3:mult-div-relationship",
+     "n": 4,
+     "title": "Faktorn som saknas och talfamiljer",
+     "type": "G3-312",
+     "grade": "3",
+     "startAt": {
+      "unit": "sv-3-ma-multiplikationstabellerna",
+      "unitSlug": "multiplikationstabellerna-ak-3",
+      "unitTitle": "Multiplikationstabellerna 1–10",
+      "lesson": "3:times-tables#treans-och-fyrans-tabell",
+      "n": 3,
+      "title": "3:ans och 4:ans tabell",
+      "grade": "3",
+      "reason": "The tables of 3, 4, 6, 7, 8 and 9 cannot be steps: their facts stand in the unit checks and in the checks of the year. A child who stops at Faktorn som saknas starts at 3:ans och 4:ans tabell, the first table no step has checked."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-letters-sounds",
+   "path": "letters-sounds",
+   "subject": "literacy",
+   "slug": "nivakoll-bokstaver-och-ljud",
+   "grades": [
+    "K",
+    "1"
+   ],
+   "grade": "K",
+   "parts": [
+    {
+     "unit": "sv-f-sv-spraklekar",
+     "lesson": "K:beginning-sounds",
+     "n": 3,
+     "title": "Första ljudet i ordet",
+     "type": "K-221",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-f-sv-bokstaver",
+     "lesson": "K:letter-identification",
+     "n": 2,
+     "title": "Hitta bokstaven",
+     "type": "K-229",
+     "grade": "K"
+    },
+    {
+     "unit": "sv-f-sv-forsta-bokstavsljuden",
+     "lesson": "K:beginning-sounds#s-och-o",
+     "n": 1,
+     "title": "Bokstäverna S och O",
+     "type": "K-730",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds#l-och-a",
+       "n": 2,
+       "title": "Bokstäverna L och A",
+       "type": "K-731"
+      }
+     ]
+    },
+    {
+     "unit": "sv-f-sv-forsta-bokstavsljuden",
+     "lesson": "K:beginning-sounds#r-i-och-m",
+     "n": 4,
+     "title": "Bokstäverna R, I och M",
+     "type": "K-733",
+     "grade": "K",
+     "alts": [
+      {
+       "lesson": "K:beginning-sounds#l-och-a",
+       "n": 2,
+       "title": "Bokstäverna L och A",
+       "type": "K-731"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "1:letter-sound-intro#u-f-och-a",
+     "n": 3,
+     "title": "U, F och Å",
+     "type": "G1-716",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#n-e-och-t",
+       "n": 1,
+       "title": "N, E och T",
+       "type": "G1-714"
+      }
+     ],
+     "startAt": {
+      "unit": "sv-1-sv-bokstaver-ljud-1",
+      "unitSlug": "bokstaver-och-ljud-s-o-l-a-r-i-m-ak-1",
+      "unitTitle": "Bokstäver och ljud: s, o, l, a, r, i och m",
+      "lesson": "1:letter-sound-intro#r-i-och-m",
+      "n": 2,
+      "title": "R, I och M",
+      "grade": "1",
+      "reason": "R, I och M of åk 1 cannot be a step: its letter boxes stand in the unit check and in the checks of the year. A child who stops at U, F och Å starts at R, I och M, the first letters of åk 1 no step has checked."
+     }
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:letter-sound-intro#k-a-och-v",
+     "n": 1,
+     "title": "K, Ä och V",
+     "type": "G1-719",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#h-j-och-d",
+       "n": 2,
+       "title": "H, J och D",
+       "type": "G1-720"
+      }
+     ]
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-4",
+     "lesson": "1:letter-sound-intro#b-och-o",
+     "n": 2,
+     "title": "B och Ö",
+     "type": "G1-725",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#g-y-och-p",
+       "n": 1,
+       "title": "G, Y och P",
+       "type": "G1-724"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "placement-blending-decoding",
+   "path": "blending-decoding",
+   "subject": "literacy",
+   "slug": "nivakoll-ljuda-ihop-och-lasa-ord",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "sv-1-sv-ljuda-stava",
+     "lesson": "1:word-families-syllable-reading",
+     "n": 3,
+     "title": "Ljuda ihop ord",
+     "type": "G1-330",
+     "grade": "1",
+     "startAt": {
+      "unit": "sv-f-sv-forsta-bokstavsljuden",
+      "unitSlug": "de-forsta-bokstavsljuden-forskoleklass",
+      "unitTitle": "De första bokstavsljuden",
+      "lesson": "K:cvc-build#bygga-ord-med-magnetbokstaver",
+      "n": 5,
+      "title": "Bygga ord med bokstavskort",
+      "grade": "K",
+      "reason": "Bygga ord med bokstavskort (förskoleklass) and Bygga ord med tre ljud (åk 1) cannot be steps: their words stand in the unit checks and in the checks of the year. A child who stops at Ljuda ihop ord starts at Bygga ord med bokstavskort, the first word building no step has checked."
+     }
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "K:capital-letter",
+     "n": 5,
+     "title": "Läsa meningar med stor bokstav och punkt",
+     "type": "G1-718",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "K:read-decodable-text",
+     "n": 4,
+     "title": "Läsa en liten text med flyt",
+     "type": "G1-722",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-ord-meningar",
+     "lesson": "K:word-picture-match",
+     "n": 1,
+     "title": "Para ihop ord och bild",
+     "type": "K-225",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-sight-words",
+   "path": "sight-words",
+   "subject": "literacy",
+   "slug": "nivakoll-hjartord",
+   "grades": [
+    "1"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-2",
+     "lesson": "1:tricky-words-said-was-of-could#de-som-pa-och-till",
+     "n": 4,
+     "title": "Hjärteorden de, som, på och till",
+     "type": "G1-717",
+     "grade": "1",
+     "startAt": {
+      "unit": "sv-1-sv-bokstaver-ljud-1",
+      "unitSlug": "bokstaver-och-ljud-s-o-l-a-r-i-m-ak-1",
+      "unitTitle": "Bokstäver och ljud: s, o, l, a, r, i och m",
+      "lesson": "1:tricky-words-said-was-of-could#och-jag-ar-och-det",
+      "n": 3,
+      "title": "Hjärteorden och, jag, är och det",
+      "grade": "1",
+      "reason": "Hjärtorden och, jag, är och det cannot be a step: the four words stand in the unit check and in the checks of the year. A child who stops at de, som, på och till starts at och, jag, är och det, the first heart words."
+     }
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:tricky-words-said-was-of-could#med-vad-hon-mig-och-dig",
+     "n": 3,
+     "title": "Hjärteorden med, vad, hon, mig och dig",
+     "type": "G1-721",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-ord-meningar",
+     "lesson": "K:sight-words-reading",
+     "n": 2,
+     "title": "Vanliga ord som ordbilder",
+     "type": "K-389",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-4",
+     "lesson": "1:tricky-words-said-was-of-could#kom-hade-dem-mycket-ocksa-och-nagon",
+     "n": 5,
+     "title": "Hjärteorden kom, hade, dem, mycket, också och någon",
+     "type": "G1-728",
+     "grade": "1"
+    }
+   ]
+  },
+  {
+   "id": "placement-spelling-patterns",
+   "path": "spelling-patterns",
+   "subject": "literacy",
+   "slug": "nivakoll-stavning",
+   "grades": [
+    "1",
+    "2",
+    "3"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "sv-1-sv-bokstaver-ljud-3",
+     "lesson": "1:spell-picture-words#diktamen",
+     "n": 5,
+     "title": "Diktamen: skriva ord som jag hör dem",
+     "type": "G1-723",
+     "grade": "1",
+     "startAt": {
+      "unit": "sv-1-sv-ljuda-stava",
+      "unitSlug": "ljuda-lasa-och-stava-ord-ak-1",
+      "unitTitle": "Ljuda, läsa och stava ord",
+      "lesson": "1:spell-picture-words",
+      "n": 4,
+      "title": "Stava ordet till bilden",
+      "grade": "1",
+      "reason": "Stava ordet till bilden cannot be a step: its picture words stand in the unit check and in the checks of the year. A child who stops at Diktamen starts at Stava ordet till bilden, the first spelling no step has checked."
+     }
+    },
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:spelling-rules#dubbelteckning",
+     "n": 2,
+     "title": "Dubbelteckning: kort vokal och dubbel konsonant",
+     "type": "G2-704",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
+     "n": 5,
+     "title": "Ck i stället för kk",
+     "type": "G2-707",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:m-or-mm",
+     "n": 6,
+     "title": "Inget mm i slutet: hem, rum och kam",
+     "type": "G2-708",
+     "grade": "2"
+    },
+    {
+     "unit": "sv-3-sv-stavning-ordbildning",
+     "lesson": "2:spelling-rules",
+     "n": 1,
+     "title": "Stavningsregler: vilka bokstäver ska stå här?",
+     "type": "G2-315",
+     "grade": "3",
+     "startAt": {
+      "unit": "sv-2-sv-ng-sj-tj-j-ljud",
+      "unitSlug": "ng-sj-tj-och-j-ljudet-ak-2",
+      "unitTitle": "Ljud som stavas på flera sätt: ng, sj, tj och j",
+      "lesson": "2:sj-sound",
+      "n": 3,
+      "title": "Sj-ljudet: sj, sk, skj och stj",
+      "grade": "2",
+      "reason": "Sj-ljudet (åk 2) cannot be a step: form B finds no word of the same spelling once form A is known. A child who passed the åk 2 steps and stops at the åk 3 step starts at Sj-ljudet, the first spelling of åk 2 no step has checked."
+     }
+    }
+   ]
+  },
+  {
+   "id": "placement-sentence-writing",
+   "path": "sentence-writing",
+   "subject": "literacy",
+   "slug": "nivakoll-skriva-meningar",
+   "grades": [
+    "1",
+    "2"
+   ],
+   "grade": "1",
+   "parts": [
+    {
+     "unit": "sv-1-sv-ord-meningar",
+     "lesson": "1:unscramble-sentence",
+     "n": 5,
+     "title": "Ordna orden till en mening",
+     "type": "G1-282",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-skriva-egna-texter",
+     "lesson": "K:spaces-between-words",
+     "n": 1,
+     "title": "Mellanrum mellan orden",
+     "type": "G1-730",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-1-sv-skriva-egna-texter",
+     "lesson": "1:revise-and-edit-checklist",
+     "n": 5,
+     "title": "Läsa upp och lägga till",
+     "type": "G1-742",
+     "grade": "1"
+    },
+    {
+     "unit": "sv-2-sv-lasa-skriva-texter",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Stor bokstav och punkt",
+     "type": "G2-274",
+     "grade": "2"
+    }
+   ]
+  }
+ ],
+ "rulings": {
+  "$pilot placement-multiplication-facts": "(checks-sv native read, 2026-12-09) Stays pilot: the ladder has no step for a times table beyond 10:ans tabell. The facts of the tables of 2, 3, 4, 5, 6, 7, 8 and 9 stand in the unit checks and in the checks of the year, and a placement box repeats none, so the steps are Multiplikation: grupper och rutnät, Rader och kolumner, 10:ans tabell and Faktorn som saknas, whose grid a child can count. A child who counts the grid but knows no table beyond 10 would pass every step and be placed after the tables: the check would misplace exactly the children it is for."
+ }
+}

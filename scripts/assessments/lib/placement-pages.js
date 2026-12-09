@@ -11,7 +11,8 @@
  *   placementHtml(c, h) → the page's HTML; `c` is a check of out/assessments/<loc>/placement/checks.json, `h` the helpers of
  *   build-teacher-pages.js: { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS }
  */
-const gradeOf = (unitId) => (unitId.startsWith('k-') ? 'K' : (/^(?:g|de|sv|su)(\d)-/.exec(unitId) || [])[1] || '');
+// (Swedish units: sv-f-… förskoleklass, sv-1-… åk 1)
+const gradeOf = (unitId) => (unitId.startsWith('k-') || unitId.startsWith('sv-f-') ? 'K' : (/^(?:g|de|sv-|sv|su)(\d)-/.exec(unitId) || [])[1] || '');
 
 function placementHtml(c, h) {
   const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS } = h;

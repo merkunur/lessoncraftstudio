@@ -5,3 +5,4 @@ module.exports = makeBerattelseSv2bType({
   id: "G2-736", slug: "write-a-story-beginning-event-ending", mode: "skriva", exerciseType: "story-sequencing",
   i18n: { en: { title: "Writing a Story (Swedish)", instruction: "Write a title and a story with a beginning, an event and an ending. The words in the margin help you tie the text together." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-736'));

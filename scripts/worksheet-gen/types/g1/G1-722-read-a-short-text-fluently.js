@@ -5,3 +5,4 @@ module.exports = makeLasaType({
   id: "G1-722", slug: "read-a-short-text-fluently", mode: "fluency", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Read a Short Text Fluently (Swedish)", instruction: "Read the text. The arcs show which words belong together. Tick a box each time you read the text. Then answer the questions: tick the right picture." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-722'));

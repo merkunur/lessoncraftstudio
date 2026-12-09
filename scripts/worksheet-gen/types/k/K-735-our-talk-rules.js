@@ -5,3 +5,4 @@ module.exports = makeSamtalType({
   id: "K-735", slug: "our-talk-rules", mode: "regler", exerciseType: "feelings",
   i18n: { en: { title: "Our Talk Rules (Swedish)", instruction: "Listen as your teacher reads the rule. Draw a line from the rule to the picture that shows it. Last, draw yourself listening." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'K-735'));

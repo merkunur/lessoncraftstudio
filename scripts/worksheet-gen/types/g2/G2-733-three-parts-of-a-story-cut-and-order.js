@@ -5,3 +5,4 @@ module.exports = makeBerattelseSv2bType({
   id: "G2-733", slug: "three-parts-of-a-story-cut-and-order", mode: "delar", exerciseType: "story-sequencing",
   i18n: { en: { title: "The Three Parts of a Story (Swedish)", instruction: "Cut out the paragraphs on the next page. Read them and glue them in the right order on the stairs: beginning, event and ending. Write a title." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-733'));

@@ -5,3 +5,4 @@ module.exports = makeBockerType({
   id: "G1-736", slug: "rhymes-and-poems", mode: "dikt", exerciseType: "rhyming-words",
   i18n: { en: { title: "Songs, Chants and Poems (Swedish)", instruction: "Read the chant together. Find the words that rhyme and ring them in the same colour. Put a dot over each syllable on the first line. Draw a picture for the chant." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-736'));

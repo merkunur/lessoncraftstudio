@@ -90,8 +90,33 @@ const SLUG_DE = {
   'spelling-patterns': 'einstufungstest-rechtschreibung',
   'sentence-writing': 'einstufungstest-saetze-schreiben',
 };
-const STEPS = loc === 'de' ? STEPS_DE : STEPS_EN;
-const SLUG = loc === 'de' ? SLUG_DE : SLUG_EN;
+// (Stage F, sv) the Swedish ladders: förskoleklass to åk 3 of the Swedish units (Lgr22)
+const STEPS_SV = {
+  'counting-number-sense': [['sv-f-ma-antal-0-10', 2], ['sv-f-ma-antal-0-10', 3], ['sv-f-ma-talraden-20', 1], ['sv-f-ma-talraden-20', 2], ['sv-1-ma-tal-0-20', 1], ['sv-2-ma-tal-0-100', 4], ['sv-2-ma-tal-0-100', 6]],
+  // (Stage F, sv: a lesson whose boxes the unit checks and the 21 checks of the year have all taken is no step; the next
+  // step starts a child who misses it at that lesson, the first one no step has checked — as STEPS_EN sight-words)
+  'addition-subtraction-facts': [['sv-f-ma-sortera-dela-upp', 4], ['sv-1-ma-add-sub-0-10', 1], ['sv-1-ma-add-sub-0-10', 2], ['sv-1-ma-talkamrater', 2, { startAt: ['sv-1-ma-talkamrater', 1], reason: 'Tiokamrater cannot be a step: the pairs that make 10 stand in the unit check and in the checks of the year, and form B finds no box once form A is known. A child who stops at Talfamiljer till 10 starts at Tiokamrater, the first lesson of that unit.' }], ['sv-1-ma-add-sub-0-20', 3], ['sv-1-ma-add-sub-0-20', 4], ['sv-2-ma-add-sub-0-100', 2]],
+  'place-value': [['sv-2-ma-tal-0-100', 2], ['sv-2-ma-tal-0-100', 7], ['sv-3-ma-tal-0-1000', 1], ['sv-3-ma-tal-0-1000', 3], ['sv-3-ma-tal-0-1000', 4], ['sv-3-ma-avrundning-uppstallning', 1]],
+  'multiplication-facts': [['sv-2-ma-multiplikation', 4], ['sv-2-ma-multiplikation', 5], ['sv-2-ma-multiplikation', 9, { startAt: ['sv-2-ma-multiplikation', 8], reason: '2:ans och 5:ans tabell cannot be a step: its facts stand in the unit checks and in the checks of the year. A child who stops at 10:ans tabell starts at 2:ans och 5:ans tabell, the first table no step has checked.' }], ['sv-3-ma-mult-division', 4, { startAt: ['sv-3-ma-multiplikationstabellerna', 3], reason: 'The tables of 3, 4, 6, 7, 8 and 9 cannot be steps: their facts stand in the unit checks and in the checks of the year. A child who stops at Faktorn som saknas starts at 3:ans och 4:ans tabell, the first table no step has checked.' }]],
+  'letters-sounds': [['sv-f-sv-spraklekar', 3], ['sv-f-sv-bokstaver', 2], ['sv-f-sv-forsta-bokstavsljuden', 1], ['sv-f-sv-forsta-bokstavsljuden', 4], ['sv-1-sv-bokstaver-ljud-2', 3, { startAt: ['sv-1-sv-bokstaver-ljud-1', 2], reason: 'R, I och M of åk 1 cannot be a step: its letter boxes stand in the unit check and in the checks of the year. A child who stops at U, F och Å starts at R, I och M, the first letters of åk 1 no step has checked.' }], ['sv-1-sv-bokstaver-ljud-3', 1], ['sv-1-sv-bokstaver-ljud-4', 2]],
+  'blending-decoding': [['sv-1-sv-ljuda-stava', 3, { startAt: ['sv-f-sv-forsta-bokstavsljuden', 5], reason: 'Bygga ord med bokstavskort (förskoleklass) and Bygga ord med tre ljud (åk 1) cannot be steps: their words stand in the unit checks and in the checks of the year. A child who stops at Ljuda ihop ord starts at Bygga ord med bokstavskort, the first word building no step has checked.' }], ['sv-1-sv-bokstaver-ljud-2', 5], ['sv-1-sv-bokstaver-ljud-3', 4], ['sv-1-sv-ord-meningar', 1]],
+  'sight-words': [['sv-1-sv-bokstaver-ljud-2', 4, { startAt: ['sv-1-sv-bokstaver-ljud-1', 3], reason: 'Hjärtorden och, jag, är och det cannot be a step: the four words stand in the unit check and in the checks of the year. A child who stops at de, som, på och till starts at och, jag, är och det, the first heart words.' }], ['sv-1-sv-bokstaver-ljud-3', 3], ['sv-1-sv-bokstaver-ljud-4', 5], ['sv-1-sv-ord-meningar', 2]],
+  'spelling-patterns': [['sv-1-sv-bokstaver-ljud-3', 5, { startAt: ['sv-1-sv-ljuda-stava', 4], reason: 'Stava ordet till bilden cannot be a step: its picture words stand in the unit check and in the checks of the year. A child who stops at Diktamen starts at Stava ordet till bilden, the first spelling no step has checked.' }], ['sv-2-sv-langa-korta-vokaler', 2], ['sv-2-sv-langa-korta-vokaler', 5], ['sv-2-sv-langa-korta-vokaler', 6], ['sv-3-sv-stavning-ordbildning', 1, { startAt: ['sv-2-sv-ng-sj-tj-j-ljud', 3], reason: 'Sj-ljudet (åk 2) cannot be a step: form B finds no word of the same spelling once form A is known. A child who passed the åk 2 steps and stops at the åk 3 step starts at Sj-ljudet, the first spelling of åk 2 no step has checked.' }]],
+  'sentence-writing': [['sv-1-sv-skriva-egna-texter', 1], ['sv-1-sv-ord-meningar', 5], ['sv-1-sv-skriva-egna-texter', 5], ['sv-2-sv-lasa-skriva-texter', 1]],
+};
+const SLUG_SV = {
+  'counting-number-sense': 'nivakoll-matematik-tal-och-antal',
+  'addition-subtraction-facts': 'nivakoll-matematik-addition-och-subtraktion',
+  'place-value': 'nivakoll-matematik-positionssystemet',
+  'multiplication-facts': 'nivakoll-multiplikationstabellerna',
+  'letters-sounds': 'nivakoll-bokstaver-och-ljud',
+  'blending-decoding': 'nivakoll-ljuda-ihop-och-lasa-ord',
+  'sight-words': 'nivakoll-hjartord',
+  'spelling-patterns': 'nivakoll-stavning',
+  'sentence-writing': 'nivakoll-skriva-meningar',
+};
+const STEPS = loc === 'de' ? STEPS_DE : loc === 'sv' ? STEPS_SV : STEPS_EN;
+const SLUG = loc === 'de' ? SLUG_DE : loc === 'sv' ? SLUG_SV : SLUG_EN;
 // the sentence-writing path ends with a writing part where the language has its rubric (rubrics/<loc>.json)
 const RUBRICS = (() => { const f = path.join(__dirname, '..', 'rubrics', loc + '.json'); return fs.existsSync(f) ? readJson(f) : {}; })();
 const WRITING = RUBRICS['placement-sentence-writing'] ? 'placement-sentence-writing' : null;

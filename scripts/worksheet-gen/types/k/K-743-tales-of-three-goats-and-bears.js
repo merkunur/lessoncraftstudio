@@ -5,3 +5,4 @@ module.exports = makeBockerType({
   id: "K-743", slug: "tales-of-three-goats-and-bears", mode: "sagotre", exerciseType: "story-sequencing",
   i18n: { en: { title: "Tales of Three: Goats and Bears (Swedish)", instruction: "Which bear has the small, the middle-sized and the big bowl, chair and bed? Draw the bear’s sign in the box under each thing." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'K-743'));

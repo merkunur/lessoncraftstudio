@@ -5,3 +5,4 @@ module.exports = makeFaktaSv2bType({
   id: "G2-740", slug: "read-and-follow-a-folding-instruction", mode: "folja", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Read and Follow an Instruction (Swedish)", instruction: "Read the instruction. The pictures are in the wrong order. Write the right number under each picture. Then do one step at a time and tick the box." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-740'));

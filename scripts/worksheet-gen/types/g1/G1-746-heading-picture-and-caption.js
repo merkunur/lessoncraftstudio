@@ -5,3 +5,4 @@ module.exports = makeBockerType({
   id: "G1-746", slug: "heading-picture-and-caption", mode: "bildtext", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Heading, Picture and Caption (Swedish)", instruction: "Ring the heading in red and the captions on the fact page in blue. Draw a line from the picture to the right caption. One picture has no caption: write it." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-746'));

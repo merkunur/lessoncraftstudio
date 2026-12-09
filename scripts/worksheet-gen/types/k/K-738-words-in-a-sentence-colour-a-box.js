@@ -5,3 +5,4 @@ module.exports = makeBockerType({
   id: "K-738", slug: "words-in-a-sentence-colour-a-box", mode: "ordrad", exerciseType: "sentence-building",
   i18n: { en: { title: "Words in a Sentence: Colour a Box (Swedish)", instruction: "Listen as your teacher reads the sentence for the picture. Colour one box for each word you hear. Do not forget the short words, like i and på." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'K-738'));

@@ -5,3 +5,4 @@ module.exports = makeSkrivaType({
   id: "G1-750", slug: "my-story-in-three-pictures", mode: "tre", exerciseType: "story-sequencing",
   i18n: { en: { title: "My Story in Three Pictures (Swedish)", instruction: "Draw your story in three pictures: the beginning, the middle and the end. Write a sentence under each picture. Start with the word on the line." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-750'));

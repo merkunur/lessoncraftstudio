@@ -5,3 +5,4 @@ module.exports = makeBokstavType({
   id: "G1-714", slug: "n-e-and-t", exerciseType: "letter-of-the-week",
   i18n: { en: { title: "N, E and T (Swedish)", instruction: "Trace and write capital and small N, E and T. Circle the pictures that begin with n and t, and the pictures where you hear e. Then read the words and draw lines to the right pictures." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-714'));

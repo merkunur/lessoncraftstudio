@@ -5,3 +5,4 @@ module.exports = makeLjudSv2aType({
   id: "G2-706", slug: "word-pairs-glas-or-glass", mode: "ordpar", exerciseType: "spelling-rules",
   i18n: { en: { title: "Word Pairs: glas or glass? (Swedish)", instruction: "Read the sentence with both words. Ring the word that fits. Then read the sentence aloud." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-706'));

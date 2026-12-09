@@ -5,3 +5,4 @@ module.exports = makeBokstavType({
   id: "G1-711", slug: "r-i-and-m", exerciseType: "letter-of-the-week",
   i18n: { en: { title: "R, I and M (Swedish)", instruction: "Trace and write capital and small R, I and M. Circle the pictures that begin with the letter. Then write the words in the boxes, one sound in each box." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-711'));

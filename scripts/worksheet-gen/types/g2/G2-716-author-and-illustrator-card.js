@@ -5,3 +5,4 @@ module.exports = makeLasaSv2aType({
   id: "G2-716", slug: "author-and-illustrator-card", mode: "forfattare", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Author and Illustrator: Who Made the Book? (Swedish)", instruction: "Choose an author or illustrator you have read. Write the name and books you have read, tick what the person does and draw a figure of your own. Last, tick yes or no at the statements." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-716'));

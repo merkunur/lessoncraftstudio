@@ -81,11 +81,16 @@ BANNED.sv = /(?<!\p{L})(gratis|kostnadsfri\p{L}*|percentil\p{L}*|diagnos\p{L}*|n
 const STOP_RULE = {
   en: [/stop after the first step/i, /two tasks/i],
   de: [/(?<!\p{L})nach dem ersten Schritt auf(?!\p{L})/iu, /(?<!\p{L})zwei Aufgaben(?!\p{L})/iu],
+  sv: [/(?<!\p{L})efter det första steget(?!\p{L})/iu, /(?<!\p{L})två uppgifter(?!\p{L})/iu],
 };
 const ENTRY_WORDS = {
   en: [/already knows/i, /not what was taught/i],
   de: [/(?<!\p{L})was ein Kind schon kann(?!\p{L})/iu, /(?<!\p{L})nicht, was im Unterricht schon dran war(?!\p{L})/iu],
+  sv: [/(?<!\p{L})vad barnet redan kan(?!\p{L})/iu, /(?<!\p{L})inte vad ni har arbetat med(?!\p{L})/iu],
 };
+// (Stage F-6) a grade whose check of the beginning is an ENTRY check although it is not the first grade of its language:
+// Swedish årskurs 1 (its beginning check asks the first lessons of åk 1, what a child brings from förskoleklass)
+const ENTRY_GRADES = { sv: ['1'] };
 const NOT_STANDARDIZED = { en: /\bnot a standardized test\b/i, de: /(?<!\p{L})kein standardisierter Test(?!\p{L})/i, sv: /(?<!\p{L})inget standardiserat test(?!\p{L})/i };
 const STANDARDIZED = { en: /\bstandardi[sz]ed\b/gi, de: /standardisiert\p{L}*/giu, sv: /standardisera\p{L}*/giu };
 
@@ -318,7 +323,7 @@ function yearFails(loc, L, fail) {
     if (c.time === 'beginning') {
       const G = ['K', '1', '2', '3'], g = String(c.grade);
       // the first grade with a plan of the subject in this language (English: Kindergarten; German: Klasse 1) has the entry check
-      const first = G.find((x) => L.plans.some((q) => String(q.grade) === x && q.subject === c.subject));
+      const first = (ENTRY_GRADES[loc] || []).includes(g) ? g : G.find((x) => L.plans.some((q) => String(q.grade) === x && q.subject === c.subject));
       const from = g === first ? plan : L.plans.find((p) => String(p.grade) === G[G.indexOf(g) - 1] && p.subject === c.subject);
       for (const p of c.parts) if (!from || !from.units.some((r) => r.id === p.unit)) fail('T11', w + ' part ' + p.part + ': ' + p.unit + ' is not a unit of ' + (g === first ? 'its own plan' : 'the year before'));
     }

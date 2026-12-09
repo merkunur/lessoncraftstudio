@@ -6,3 +6,4 @@ module.exports = makeMoneyMoreType({
   id: 'G2-472', slug: 'pay-the-exact-price', mode: 'pay', gradeBand: 'G2',
   i18n: { en: { title: "Pay the Exact Price", instruction: "Circle coins that make each price exactly." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-472'));

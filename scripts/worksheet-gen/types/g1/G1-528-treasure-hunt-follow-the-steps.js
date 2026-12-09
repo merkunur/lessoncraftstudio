@@ -108,3 +108,4 @@ module.exports = {
     });
   },
 };
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-528'));

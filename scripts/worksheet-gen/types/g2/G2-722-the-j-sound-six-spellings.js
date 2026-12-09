@@ -5,3 +5,4 @@ module.exports = makeLjudSv2aType({
   id: "G2-722", slug: "the-j-sound-six-spellings", mode: "jljud", exerciseType: "spelling-rules",
   i18n: { en: { title: "The j Sound: j, g, gj, hj, dj and lj (Swedish)", instruction: "Say the word. Write j, g, gj, hj, dj or lj in the gap. Last, draw a line from the word to the right picture and write the word in the right sentence." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-722'));

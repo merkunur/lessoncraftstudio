@@ -76,11 +76,24 @@ const ENTRY_BY_LOC = {
     // the zebra crossing and the green light, the parts of a tree, the animals before winter, what is ripe in autumn
     sachunterricht: ['K:class-rules', 'K:road-safety#zebrastreifen-und-luecken', '1:tree-parts', 'K:fruit-vegetable', 'K:seasons'],
   },
+  // (Stage F-6) Swedish: two entry checks. Förskoleklass: what a child brings from förskolan (counting a group, a number
+  // of things, where something is; rhymes, syllables, the first sound of a word, the words of a sentence, listening to a story). Årskurs 1: what a child brings from
+  // förskoleklass, asked through the first lessons of åk 1 (the numbers to 10 in the ten frame and on the number line,
+  // the number houses, more or less, adding two groups; building a word of three sounds, a sound in each box, a word in syllables: the letter lessons of åk 1 are asked by
+  // the unit check and the middle and end checks, whose boxes they use up)
+  sv: {
+    math: ['K:position-words', 'K:count-how-many', 'K:count-out-n', 'K:subitize',
+      'K:count-how-many#talen-till-10-i-tiorutan', 'K:before-after-back#talraden-till-10', 'K:number-bonds-k#talhus',
+      '1:compare-order-two-digit#storre-mindre-lika', '1:add-within-10-models'],
+    literacy: ['K:rhyme', 'K:count-syllables', 'K:beginning-sounds', 'K:spoken-written-words', 'K:story-who-where',
+      'K:cvc-build', '1:phoneme-boxes', '1:syllables-split'],
+  },
 };
 const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_BY_LOC.en;
 const SLUGS = {
   en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela', science: 'science', social: 'social-studies' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
   de: { grade: { 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch', sachunterricht: 'sachunterricht' }, of: (g, s) => 'lernstand-' + s + '-' + g },
+  sv: { grade: { K: 'forskoleklass', 1: 'ak-1', 2: 'ak-2', 3: 'ak-3' }, subject: { math: 'matematik', literacy: 'svenska' }, of: (g, s) => 'kunskapskoll-' + s + '-' + g },
 };
 const SL = SLUGS[loc] || SLUGS.en;
 const SLUG_GRADE = SL.grade;
@@ -134,8 +147,14 @@ function middleOf(plan) {
 }
 /** the first grade of a subject that has a plan in this language (English: Kindergarten; German: Klasse 1) */
 const firstGrade = (s) => GRADES.find((g) => planOf(g, s));
+// (Stage F-6) a grade whose check of the beginning is an entry check too: Swedish årskurs 1 (förskoleklass is a year of its
+// own, not the first grade of school: the check of the start of åk 1 asks the first lessons of åk 1, what a child brings)
+const ENTRY_GRADES = { sv: ['1'] };
+const isEntry = (g, s) => g === firstGrade(s) || (ENTRY_GRADES[loc] || []).includes(g);
+// (Stage F-6) a plan whose checks of the year wait: Swedish svenska åk 3 (its plan grows with new units soon)
+const WAITING = { sv: ['3-literacy'] };
 function beginningOf(g, s) {
-  if (g === firstGrade(s)) {
+  if (isEntry(g, s)) {
     const plan = planOf(g, s), third = Math.ceil(plan.weeks / 3);
     const parts = [];
     for (const r of plan.units.filter((x) => x.from <= third)) {
@@ -157,7 +176,7 @@ function beginningOf(g, s) {
 const out = [];
 for (const g of GRADES) for (const s of SUBJECTS) {
   const plan = planOf(g, s);
-  if (!plan) continue;
+  if (!plan || (WAITING[loc] || []).includes(g + '-' + s)) continue;
   // (the END check of a grade and subject is built first, then the middle, then the beginning: a check keeps clear of the
   // boxes of the checks built before it where the pool allows, and the end check of the year should have the first pick)
   for (const t of BUILD_ORDER) {
@@ -202,7 +221,7 @@ for (const [id, r] of Object.entries(rulings)) {
     const p = l && (checkOf.get(a.unit) || { parts: [] }).parts.find((x) => x.lesson === l.n);
     if (!p) { problems.push(id + ': the ruling adds ' + a.unit + ' ' + a.lesson + ', which has no part in its unit check'); continue; }
     c.parts.push(partOf(a.unit, p, null, Object.assign({ ruled: a.reason }, a.level ? { level: a.level } : {})));
-    const plan = planOf(c.time === 'beginning' && c.grade !== firstGrade(c.subject) ? GRADES[GRADES.indexOf(c.grade) - 1] : c.grade, c.subject);
+    const plan = planOf(c.time === 'beginning' && !isEntry(c.grade, c.subject) ? GRADES[GRADES.indexOf(c.grade) - 1] : c.grade, c.subject);
     c.parts.sort(order(plan));
   }
 }
@@ -225,7 +244,7 @@ for (const c of out.filter((x) => x.time === 'middle')) {
 // four number bonds — whose every box the unit check already prints). The Kindergarten entry check has none: its parts
 // are the entry skills themselves.
 for (const c of out) {
-  if (c.time === 'beginning' && c.grade === firstGrade(c.subject)) continue;
+  if (c.time === 'beginning' && isEntry(c.grade, c.subject)) continue;
   for (const p of c.parts) {
     // (a place ruling names its alternates itself; one that is a part of the check by another ruling is not an alternate)
     if (p.ruled) continue;                              // (a part added by a ruling is that lesson, with no alternate)

@@ -5,3 +5,4 @@ module.exports = makeSvType({
   id: 'G3-651', slug: 'proportional-relations-twice-as-many-twice-as-much', mode: 'sv-proportion', exerciseType: 'number-charts', gradeBand: 'G3',
   i18n: { en: { title: "Proportional Relations: Twice as Many, Twice as Much", instruction: "In each table all the things cost the same. Fill in the tables. Work out the recipe for other numbers of people. Circle the right words in the sentences." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-651'));

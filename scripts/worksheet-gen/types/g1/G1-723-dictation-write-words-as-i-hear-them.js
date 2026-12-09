@@ -5,3 +5,4 @@ module.exports = makeLasaType({
   id: "G1-723", slug: "dictation-write-words-as-i-hear-them", mode: "dictation", exerciseType: "sound-boxes",
   i18n: { en: { title: "Dictation: Write Words as I Hear Them (Swedish)", instruction: "Listen as your teacher says the word. Write one sound in each box. Then check with a green pen." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-723'));

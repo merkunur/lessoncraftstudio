@@ -5,3 +5,4 @@ module.exports = makeSkrivaType({
   id: "G1-742", slug: "read-aloud-and-add-on", mode: "lagga", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Read Aloud and Add On (Swedish)", instruction: "Read the text. Put in the missing full stop. Write a describing word at the arrow. Then read your own text to a friend and tick the list." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-742'));

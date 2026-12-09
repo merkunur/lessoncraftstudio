@@ -5,3 +5,4 @@ module.exports = makeLjudSv2aType({
   id: "G2-708", slug: "m-or-mm-hem-and-hemma", mode: "mm", exerciseType: "spelling-rules",
   i18n: { en: { title: "m or mm? hem and hemma (Swedish)", instruction: "Read the sentence. Write m or mm in the gap." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G2-708'));

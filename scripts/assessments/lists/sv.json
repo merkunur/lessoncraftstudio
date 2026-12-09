@@ -2,6 +2,12 @@
  "$comment": "What the readers of the checks ruled, for Swedish. The rulings about numbers and pictures were made on the English and German checks (the worksheet types draw the same numbers and pictures in every language) and are carried over; the rulings about Swedish words, direction lines and levels are the Swedish reader's (scripts/assessments/reviews/sv.review-1.json). The kinds of ruling are explained in lists/en.json and lists/de.json. Further kinds used here: dropType (a worksheet type that stands in no check of the language; the lesson's next type is tried), sayWords (the key names the word of a picture that prints none), sameGap (two groups to compare are about as far apart in form B as in form A), kindText with mixKinds (a kind of task named by what a box prints and answers), topFact (the top of a number wall counts as a fact of the form), avoidPicturesOf and avoidNums (per type), nearWrong (the wrong choice is close to the right one), otherRest (another number and another remainder in form B), otherLead (another ten in form B), disjointForm (a word stands once in a form, across its parts).",
  "sayWords": true,
  "drop": {
+  "sv-f-sv-samtala-beratta": {
+   "K:feelings": "[sv.review-2] The feelings pages ask how the child would feel in a picture: an opinion with no single right face, so no part of a check."
+  },
+  "sv-2-ma-langd-tid": {
+   "1:time-read#fem-i-halv": "[sv.review-2] The words-to-clock matching cuts into a clock and two time phrases that do not belong to it (a clock at 11:35 beside “klockan sju” and “tio över sju”): no part of a paper check."
+  },
   "sv-3-ma-brak": {
    "2:equal-shares-shapes": "[sv.review-1] The part repeats part 1 (which shape is cut into equal parts) and does not ask what the lesson teaches: knowing and naming halves, thirds and fourths."
   }
@@ -99,7 +105,65 @@
   "G2-315": "Titta på exemplen i rutan. Säg ordet till bilden och skriv de bokstäver som fattas i den streckade rutan.",
   "G2-375": "Ringa in den del som de tre orden har gemensamt och skriv ordstammen i den tomma rutan.",
   "G3-399": "Välj det ord som passar i meningen och skriv det i rutan.",
-  "G3-340": "Är det en rektangel? Kvadrater är också rektanglar. Dra ett streck från varje figur till rätt låda."
+  "G3-340": "Är det en rektangel? Kvadrater är också rektanglar. Dra ett streck från varje figur till rätt låda.",
+  "K-730": "Säg vad bilden heter. Ringa in bokstaven för ljudet.",
+  "K-731": "Säg vad bilden heter. Ringa in bokstaven för ljudet.",
+  "K-733": "Säg vad bilden heter. Ringa in bokstaven för ljudet.",
+  "K-734": "Lyssna när jag säger vad bilden heter. Läs de tre orden och ringa in ordet.",
+  "K-735": "Lyssna när jag läser en av våra samtalsregler. Ringa in bilden som visar regeln.",
+  "K-738": "Lyssna när jag läser meningen. Ringa in raden med lika många rutor som det finns ord i meningen.",
+  "K-742": "Lyssna när jag läser. Ringa in bilden som svarar på frågan.",
+  "K-743": "Lyssna på vad jag säger. Ringa in rätt sak.",
+  "K-744": "Lyssna när jag läser meningen. Ringa in boken som meningen hör till: faktaboken eller sagoboken.",
+  "G1-710": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-711": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-714": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-716": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-719": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-720": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-724": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-725": "Lyssna när jag säger vad bilden heter. Skriv bokstaven som fattas i ordet.",
+  "G1-712": "Läs meningen. Ringa in ordet som passar på linjen.",
+  "G1-717": "Läs meningen. Ringa in ordet som passar på linjen.",
+  "G1-721": "Läs meningen. Ringa in ordet som passar på linjen.",
+  "G1-728": "Läs meningen. Ringa in ordet som passar på linjen.",
+  "G1-713": "Läs ordet. Ringa in bilden som ordet säger.",
+  "G1-715": "Säg vad bilden heter. Ringa in de två bokstäverna som ordet börjar med.",
+  "G1-718": "Läs meningen. Ringa in bilden som passar.",
+  "G1-722": "Läs texten. Svara på frågan: ringa in rätt bild.",
+  "G1-723": "Lyssna när jag säger ordet. Skriv ordet.",
+  "G1-726": "Säg vad bilden heter. Ringa in bokstaven som fattas: b, d eller p.",
+  "G1-735": "Lyssna när jag läser. Ringa in bilden som svarar på frågan.",
+  "G1-736": "Säg vad bilderna heter. Ringa in bilden som rimmar på bilden till vänster.",
+  "G1-730": "Läs de tre meningarna. Ringa in meningen som har mellanrum mellan alla ord.",
+  "G1-742": "Läs de tre meningarna. Ringa in meningen som är rätt skriven, med stor bokstav och punkt.",
+  "G1-744": "Läs meningen. Ringa in saga eller fakta.",
+  "G1-745": "Läs meningen och frågan. Ringa in rätt svar.",
+  "G1-746": "Titta på bilden. Ringa in bildtexten som passar.",
+  "G2-704": "Läs meningen. Ringa in ordet som är rätt stavat.",
+  "G2-706": "Läs meningen. Ringa in ordet som passar.",
+  "G2-707": "Säg vad bilden heter. Ringa in k eller ck.",
+  "G2-708": "Läs meningen. Ringa in m eller mm.",
+  "G2-712": "Läs meningen. Ringa in vad ordet betyder i meningen.",
+  "G2-713": "Läs meningen och frågan. Ringa in rätt svar.",
+  "G2-716": "Läs bokens titel och frågan. Ringa in rätt namn.",
+  "G2-720": "Säg vad bilden heter. Ringa in hur ordet börjar.",
+  "G2-721": "Säg vad bilden heter. Ringa in hur ordet börjar.",
+  "G2-722": "Säg vad bilden heter. Ringa in hur ordet börjar.",
+  "G2-723": "Säg vad bilden heter. Ringa in sj-ljud eller tj-ljud.",
+  "G2-727": "Läs vad som händer i samtalet. Ringa in det du säger.",
+  "G2-729": "Läs hur man ofta säger. Ringa in hur man skriver meningen.",
+  "G2-732": "Läs meningen. Ringa in bilden som passar.",
+  "G2-733": "Läs meningen. Ringa in var i berättelsen den passar bäst.",
+  "G2-734": "Läs meningen. Ringa in ordet som beskriver personen.",
+  "G2-738": "Titta i innehållet. Ringa in rätt svar.",
+  "G2-739": "Läs meningen. Ringa in rubriken som den passar under.",
+  "G2-740": "Läs steget. Ringa in steget som kommer direkt efter.",
+  "G1-123": "Hoppräkna med 10. Skriv talet som fattas.",
+  "G2-472": "Läs priset. Ringa in mynten som blir exakt så mycket.",
+  "G1-528": "Börja vid flaggan och följ pilarna. Ringa in bilden där du hamnar.",
+  "G3-651": "Allt kostar lika mycket. Skriv vad det kostar.",
+  "G3-632": "Läs av diagrammet. Skriv svaret."
  },
  "noCheck": {},
  "avoid": {
@@ -174,7 +238,7 @@
   "K-008"
  ],
  "kindText": {
-  "K-368": "(?=.*kvadrat)(?=.*rektangel).*→ 1:(kvadrat|rektangel)",
+  "K-368": "→ 1:rektangel",
   "G3-315": "→ 1\\|",
   "G1-131": "−1 \\d*[09] \\+1",
   "G2-317": "→.*[a-zåäö](ade|de|te)(\\||$)"
@@ -285,13 +349,19 @@
   "K-368": "Läs de tre namnen uppifrån och ned och peka på varje namn medan du läser.",
   "G1-568": "Godta också en annan uträkning som stämmer med händelsen (till exempel 14 − 8 = 6 eller 6 + 8 = 14)."
  },
+ "shapesOk": [
+  "K-744",
+  "K-738",
+  "K-735"
+ ],
  "reasons": {
+  "shapesOk": "[sv.review-2] Boxes whose options are the same drawings by design, the read sentence (or rule) being what differs: K-744 the fact book and the story book of the lesson, K-738 rows of 2 to 5 squares (one square for each word), K-735 the drawn scenes of the four talk rules.",
   "carried over": "[from the English and German reviews] See lists/en.json and lists/de.json for the reason of each ruling carried over (avoid K-016 G2-351 G2-242, blend G3-364, sameGiven, lowestTerms, avoidAns G3-317 G2-223, pairKind, sameLook, theme K-063, avoidEcho, parity, disjointWords, slotWide, take, onlyText, the first eight dropType lines).",
   "the name": "[sv.review-1] \"Avstämning A\" and \"Avstämning B\" are the names of the points of Skolverket's bedömningsstöd in reading and writing (obligatory in year 1): a teacher would take the pages for a part of it. The check is called \"Kunskapskoll\". With that name the sentence about Skolverket's material is not needed and no official material is named on the pages (gate T6).",
   "instructions of the Swedish review": "[sv.review-1] 28 direction lines in the wording of the Swedish reader: what the child writes instead of \"numrera\"; \"tyngst\" for two things; the teacher reads the three shape names in förskoleklass; no \"kolla sen\" in an estimate; \"tillsammans\", \"femkamrat\", \"tjugokamrat\" (the words of the lessons); \"prickar\", not \"punkter\"; \"grupper\" for a division; no purse that is not drawn; \"area\" and \"omkrets\" in year 3.",
   "G1-131 blend G1-132": "[sv.review-1] The lesson is 1 more, 1 less, 10 more, 10 less; both boxes of both forms asked 1 more and 1 less, which is year 1. Box 2 is taken from the lesson's second worksheet.",
   "K-008 sameGap": "[sv.review-1] 3 against 8 is seen at a glance, 8 against 6 is counted: form B was far easier.",
-  "K-368 kindText": "[sv.review-1] Form A asked a rectangle among \"kvadrat\" and \"rektangel\", form B a circle among them: each form now has one box whose answer is a square or a rectangle with both names offered, and one other box.",
+  "K-368 kindText": "[sv.review-1] Form A asked a rectangle among \"kvadrat\" and \"rektangel\", form B a circle among them: each form now has one box whose answer is a square or a rectangle with both names offered, and one other box. [sv.review-2] The Swedish page offers both names only with a rectangle among kvadrat, rektangel and cirkel, one box that cannot stand in both forms under the no-repeat rule (the same names and answer): each form now has one box whose answer is a rectangle (turned or skinny), and one other box.",
   "G1-266 topFact and avoid": "[sv.review-1] The tops 9 and 7 were the sums of the fact families of part 2 in both forms, so 3 + 4 = 7 and 4 + 5 = 9 were asked twice in one form.",
   "K-275 avoidAns": "[sv.review-1] 20 = ? + 10 is a plain double and far easier than 20 = ? + 11; the partners 1, 2, 18 and 19 are counted on two fingers, and 5 with 15 is a count by fives.",
   "G1-397 avoidAns": "[sv.review-1] handlig (see avoidText; the words of this type stand in its drawing, so the answer is named here).",
@@ -395,5 +465,30 @@
  ],
  "askAgain": [
   "K-064"
- ]
+ ],
+ "placement": {
+  "$comment": "Rulings for the placement checks only (as lists/de.json placement): build-checks.js --placement lays them over the rulings of a step's source unit; a unit check and a check of the year never read them. Each type here was starved: the unit checks and the 21 checks of the year had taken its boxes (the times tables, the first letters and heart words hold few tasks), so a placement part takes one box per form from a wider pool of 24 pages.",
+  "seeds": {
+   "G3-302": 24,
+   "G2-211": 24,
+   "G3-366": 24,
+   "G1-219": 24,
+   "G1-714": 24,
+   "G1-716": 24,
+   "G1-717": 24,
+   "G2-704": 24,
+   "G1-730": 24
+  },
+  "take": {
+   "G3-302": 1,
+   "G2-211": 1,
+   "G3-366": 1,
+   "G1-219": 1,
+   "G1-714": 1,
+   "G1-716": 1,
+   "G1-717": 1,
+   "G2-704": 1,
+   "G1-730": 1
+  }
+ }
 }

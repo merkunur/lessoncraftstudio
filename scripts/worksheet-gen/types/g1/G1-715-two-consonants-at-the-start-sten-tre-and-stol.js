@@ -5,3 +5,4 @@ module.exports = makeLasaType({
   id: "G1-715", slug: "two-consonants-at-the-start-sten-tre-and-stol", mode: "cluster", exerciseType: "phonological-awareness",
   i18n: { en: { title: "Two Consonants at the Start: sten, tre and stol (Swedish)", instruction: "Say what the picture is called and listen to the first two sounds. Write the two letters the word begins with. Then say the whole word." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G1-715'));

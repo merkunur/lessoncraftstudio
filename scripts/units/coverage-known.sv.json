@@ -1,0 +1,7 @@
+{
+ "$comment": "The coverage gaps of sv that stay by ruling (checks-sv, 2026-12-09). This list may only SHRINK: a gap that is closed is taken off it (the gate fails until it is), and no new gap may be added to make a build pass. placement:multiplication-facts: the check is built but stays pilot (scripts/assessments/placement/sv.json, ruling '$pilot placement-multiplication-facts': the facts of the tables of 2 to 9 stand in the unit checks and the checks of the year, so no step asks a table beyond 10). weeks:plan-k-literacy: the förskoleklass Swedish plan holds 17 weeks of 28, a content gap of the plan, not of the checks.",
+ "gaps": [
+  "placement:multiplication-facts",
+  "weeks:plan-k-literacy"
+ ]
+}

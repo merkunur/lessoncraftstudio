@@ -4886,11 +4886,13 @@
       "readers": {
         "slug": {
           "en": "readers",
-          "de": "lesehefte"
+          "de": "lesehefte",
+          "sv": "smabocker"
         },
         "name": {
           "en": "Readers",
-          "de": "Lesehefte"
+          "de": "Lesehefte",
+          "sv": "Småböcker"
         }
       }
     },

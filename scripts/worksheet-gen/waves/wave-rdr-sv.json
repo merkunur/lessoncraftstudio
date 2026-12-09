@@ -1,0 +1,174 @@
+{
+ "id": "wave-rdr-sv",
+ "_note": "Småböcker (Daily Teaching System, Part 8.4): the Swedish series, pilot of 12 (2026-12-09): 5 ljudenliga småböcker, 7 småböcker med bilder, their versions to colour (where every picture has its line-art twin), and the Read and Talk page of every book. Lesson pages: not for search engines. The ljudenliga småböcker and the småböcker med bilder carry a page-turn screen.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-628",
+  "K-629",
+  "K-630",
+  "K-631"
+ ],
+ "levels": {
+  "K-628": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo-ritar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fia-och-osten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "var-ar-tuva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sota-graver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "max-och-wilma-pa-cirkus",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-629": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "i-skogen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mina-leksaker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jag-har-frukt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vem-ar-storst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-aker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ut-i-snon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vad-ater-djuren",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-630": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "mina-leksaker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jag-har-frukt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-aker",
+     "seedVariant": 1
+    }
+   ]
+  },
+  "K-631": {
+   "2": [
+    {
+     "copy": 1,
+     "unit": "leo-ritar",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fia-och-osten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "var-ar-tuva",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sota-graver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "max-och-wilma-pa-cirkus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-skogen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mina-leksaker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "jag-har-frukt",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vem-ar-storst",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vi-aker",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ut-i-snon",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "vad-ater-djuren",
+     "seedVariant": 1
+    }
+   ]
+  }
+ }
+}

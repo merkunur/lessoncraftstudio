@@ -5287,5 +5287,21 @@
   "G1-749": {
     "title": "Läsa en bildinstruktion",
     "instruction": "Läs instruktionen. Bilderna står i fel ordning. Skriv stegets nummer under varje bild och dra ett streck från bilden till rätt steg."
+  },
+  "K-628": {
+    "title": "{U}",
+    "instruction": "Vik den övre halvan bakåt och sedan den vänstra halvan bakåt, så blir det en liten bok. Läs varje sida. Rita sedan det som står där."
+  },
+  "K-629": {
+    "title": "{U}",
+    "instruction": "Vik den övre halvan bakåt och sedan den vänstra halvan bakåt, så blir det en liten bok. Benämn bilderna tillsammans först. Läs sedan och peka under varje ord."
+  },
+  "K-630": {
+    "title": "{U}",
+    "instruction": "Vik den övre halvan bakåt och sedan den vänstra halvan bakåt, så blir det en liten bok. Benämn bilderna tillsammans först. Läs sedan varje sida och färglägg bilderna."
+  },
+  "K-631": {
+    "title": "{U}: Läs och prata",
+    "instruction": "Läs boken en gång till. Prata sedan om den med en vuxen."
   }
 }

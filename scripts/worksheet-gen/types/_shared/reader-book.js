@@ -67,6 +67,12 @@ const SCREEN_UI = {
     done: 'Du hast das ganze Heft gelesen!', again: 'Noch einmal lesen', print: 'Dieses Heft drucken',
     retell: 'Erzähle jetzt jemandem, was im Heft passiert ist.',
   },
+  // Swedish (Part 8.4, 2026-12-09)
+  sv: {
+    back: 'Tillbaka', next: 'Nästa', end: 'Slut', page: 'Sida {n} av {total}', cover: 'Omslag',
+    done: 'Du har läst hela boken!', again: 'Läs igen', print: 'Skriv ut boken',
+    retell: 'Berätta nu för någon vad som hände i boken.',
+  },
 };
 const screenUi = (loc) => {
   const u = SCREEN_UI[loc];
@@ -114,7 +120,7 @@ function makeReaderBook(cfg) {
       if (cfg.mode === 'talk') {
         const w = gate.wordsOf(b, lex);
         const warm = gate.warmUp(b, lex);
-        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', S('wHeart')]] : [['new', S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
+        const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
         const chip = (x, kind) => `<span style="display:inline-block;padding:2px 11px;margin:3px 4px;border:2px solid ${GRID};border-radius:14px;font:800 19px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${esc(x)}</span>`;
         const head = (t) => `<div style="font:700 18px ${DISPLAY};color:${TEAL};margin:0 0 3px">${esc(t)}</div>`;
         // a book with two sentences a page prints its text a size smaller here, so the page keeps room for the questions
@@ -162,7 +168,7 @@ function makeReaderBook(cfg) {
       const sizeOf = (t) => { const longest = Math.max(...linesOf(t).map((l) => [...l].length)); return Math.max(22, Math.min(30, Math.floor(296 / (longest * 0.6)))); };
       const textH = (t) => Math.ceil(linesOf(t).length * sizeOf(t) * 1.3);
       const sentence = (t, k) => `<div style="font:800 ${sizeOf(t)}px/1.3 ${BODY};color:${INK};text-align:center;word-spacing:0.12em" data-lcs-text="${k}" data-lcs-lines="${linesOf(t).length}">${linesOf(t).map((l) => `<span style="display:block;white-space:nowrap" data-lcs-line>${esc(l)}</span>`).join('')}</div>`;
-      const titleHtml = `<div style="font:700 ${[...b.title].length > 14 ? 30 : 36}px/1.1 ${DISPLAY};color:${TEAL};text-align:center" data-lcs-cover-name>${esc(b.title)}</div>`;
+      const titleHtml = `<div style="font:700 ${[...b.title].length > 14 ? 30 : 36}px/1.1 ${DISPLAY};color:${TEAL};text-align:center" data-lcs-cover-name>${b.coverLines ? linesOf(b.coverLines).map(esc).join('<br>') : esc(b.title)}</div>`;
       const tagHtml = `<span style="position:absolute;left:10px;bottom:7px;font:700 12.5px ${BODY};color:${SOFT}" data-lcs-book-tag>${esc(tag)}</span>`;
       let pages; let pictures = [];
       if (cfg.mode === 'first') {

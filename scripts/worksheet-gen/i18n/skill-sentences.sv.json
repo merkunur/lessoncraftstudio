@@ -457,5 +457,10 @@
   "picture-tracing": {
     "full": "Att spåra hela bilder tränar en lugn pennföring, långa linjer i ett svep och att titta noga: en stabil grund inför skrivandet.",
     "short": "Finmotorik och pennföring med hela bilder"
+  },
+  "readers": {
+    "full": "En liten bok som barnet kan läsa själv ger läslust: varje ord går att ljuda med bokstäverna barnet redan har lärt sig, eller så är det ett hjärteord eller ett bildord som ni benämner tillsammans först.",
+    "short": "En liten bok att vika, läsa själv och ta med hem.",
+    "levelSetShort": "En liten bok att vika, läsa själv och ta med hem."
   }
 }

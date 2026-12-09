@@ -2449,6 +2449,78 @@
    ]
   },
   {
+   "id": "sv-2-sv-langa-korta-vokaler",
+   "slug": "langa-och-korta-vokaler-och-dubbelteckning-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Långa och korta vokaler och dubbelteckning",
+   "metaTitle": "Långa och korta vokaler och dubbelteckning – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om lång och kort vokal, dubbelteckning, ck, m eller mm, ordpar och diktamen. 7 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:short-or-long-vowel",
+     "types": [
+      "G2-703"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#dubbelteckning",
+     "types": [
+      "G2-704"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#kort-vokal-fore-tva-olika-konsonanter",
+     "types": [
+      "G2-705"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:vowel-length-word-pairs",
+     "types": [
+      "G2-706"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spelling-rules",
+     "id": "2:spelling-rules#ck-i-stallet-for-kk",
+     "types": [
+      "G2-707"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:m-or-mm",
+     "types": [
+      "G2-708"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:dictation-vowel-length",
+     "types": [
+      "G2-709"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "sv-2-sv-ordkunskap",
    "slug": "ordkunskap-och-alfabetisk-ordning-ak-2",
    "status": "live",
@@ -2456,8 +2528,8 @@
    "subject": "literacy",
    "title": "Ordkunskap och alfabetisk ordning",
    "metaTitle": "Ordkunskap och alfabetisk ordning – lektionsplanering åk 2",
-   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Ordkunskap och alfabetisk ordning”: 7 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 3,
+   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Ordkunskap och alfabetisk ordning”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "1:alphabetical-order",
@@ -2505,6 +2577,14 @@
      "types": [
       "G1-397"
      ]
+    },
+    {
+     "point": "2:two-meanings-in-sentences",
+     "types": [
+      "G2-724"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2516,7 +2596,7 @@
    "subject": "literacy",
    "title": "Läsa, förstå och skriva texter",
    "metaTitle": "Läsa, förstå och skriva texter – lektionsplanering åk 2",
-   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Läsa, förstå och skriva texter”: 7 lektioner med lärarkommentar och arbetsblad, cirka fyra veckor.",
+   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Läsa, förstå och skriva texter”: 9 lektioner med lärarkommentar och arbetsblad, cirka fyra veckor.",
    "weeks": 4,
    "lessons": [
     {
@@ -2576,6 +2656,91 @@
       "G2-339": "Faktablad om ett djur: ringa in rätt fakta",
       "G2-340": "Faktablad om ett djur med ordbank"
      }
+    },
+    {
+     "point": "2:sentence-types",
+     "types": [
+      "G2-725"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:capitals-special-names",
+     "types": [
+      "G2-726"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-lasfixarna",
+   "slug": "lasstrategier-med-lasfixarna-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Lässtrategier med läsfixarna",
+   "metaTitle": "Lässtrategier med läsfixarna – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om läsflyt, läsfixarna Spågumman, Detektiven, Konstnären, Reportern och Cowboyen. 7 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:reading-in-phrases",
+     "types": [
+      "G2-710"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "2:predict-and-check",
+     "types": [
+      "G2-711"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:hard-words-detective",
+     "types": [
+      "G2-712"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:pictures-in-the-head",
+     "types": [
+      "G2-713"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:questions-on-and-between-lines",
+     "types": [
+      "G2-714"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:tell-the-most-important",
+     "types": [
+      "G2-715"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:book-profile",
+     "types": [
+      "G2-716"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -2587,7 +2752,7 @@
    "subject": "literacy",
    "title": "Substantiv, verb och adjektiv",
    "metaTitle": "Substantiv, verb och adjektiv – lektionsplanering åk 2",
-   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Substantiv, verb och adjektiv”: 5 lektioner med lärarkommentar och arbetsblad, cirka tre veckor.",
+   "metaDescription": "Lektionsplanering i svenska för åk 2, arbetsområdet ”Substantiv, verb och adjektiv”: 7 lektioner med lärarkommentar och arbetsblad, cirka tre veckor.",
    "weeks": 3,
    "lessons": [
     {
@@ -2623,6 +2788,261 @@
       "G1-293",
       "G1-300"
      ],
+     "activity": null
+    },
+    {
+     "point": "2:articles-definite-indefinite",
+     "types": [
+      "G2-717"
+     ],
+     "tool": "picture-word-wall",
+     "activity": null
+    },
+    {
+     "point": "2:compare-with-adjectives",
+     "types": [
+      "G2-718"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-ng-sj-tj-j-ljud",
+   "slug": "ng-sj-tj-och-j-ljudet-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Ljud som stavas på flera sätt: ng, sj, tj och j",
+   "metaTitle": "Ng-, sj-, tj- och j-ljudet – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om ng-ljudet, hårda och mjuka vokaler och hur sj-, tj- och j-ljudet stavas. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "1:digraphs",
+     "types": [
+      "G1-311"
+     ],
+     "prefer": [
+      "veckans-bokstav-g1311"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:hard-and-soft-vowels",
+     "types": [
+      "G2-719"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:sj-sound",
+     "types": [
+      "G2-720"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:tj-sound",
+     "types": [
+      "G2-721"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:sj-or-tj",
+     "types": [
+      "G2-723"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:j-sound",
+     "types": [
+      "G2-722"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-samtala-presentera",
+   "slug": "samtala-beratta-och-presentera-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Samtala, berätta och presentera",
+   "metaTitle": "Samtala, berätta och presentera – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om samtal i grupp, att berätta och presentera, talspråk och skriftspråk. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:build-on-others-talk",
+     "types": [
+      "G2-727"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "types": [
+      "G2-728"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:spoken-and-written-language",
+     "types": [
+      "G2-729"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:present-with-cue-cards",
+     "types": [
+      "G2-730"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-731"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:give-oral-instructions",
+     "types": [
+      "G2-732"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-berattande-text",
+   "slug": "berattande-text-inledning-handelse-och-avslutning-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Berättande text: inledning, händelse och avslutning",
+   "metaTitle": "Berättande text – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om berättelsens tre delar, personbeskrivning, berättelsekarta och respons. 5 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:story-beginning-ending",
+     "types": [
+      "G2-733"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:describe-a-character",
+     "types": [
+      "G2-734"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:plan-story-map",
+     "types": [
+      "G2-735"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:write-story-three-parts",
+     "types": [
+      "G2-736"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:revise-edit-story",
+     "types": [
+      "G2-737"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-2-sv-faktatexter-instruktioner",
+   "slug": "faktatexter-och-instruktioner-ak-2",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Faktatexter och instruktioner",
+   "metaTitle": "Faktatexter och instruktioner – lektionsplanering åk 2",
+   "metaDescription": "Svenska åk 2: lektionsplanering om djurgåtor, att jämföra djur, faktaböcker, faktatexter och instruktioner. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:mystery-animal",
+     "types": [
+      "G2-343"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:compare-two-animals",
+     "types": [
+      "G2-342"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:text-features",
+     "types": [
+      "G2-738"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:draft-facts-closing",
+     "types": [
+      "G2-739"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:steps-in-order",
+     "types": [
+      "G2-740"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "2:write-an-instruction",
+     "types": [
+      "G2-741"
+     ],
+     "tool": null,
      "activity": null
     }
    ]
@@ -3341,9 +3761,15 @@
    "metaTitle": "Planering svenska åk 2 – {weeks} veckor",
    "metaDescription": "{units} arbetsområden i svenska för åk 2 i den ordning de undervisas, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
    "units": [
+    "sv-2-sv-langa-korta-vokaler",
     "sv-2-sv-ordkunskap",
     "sv-2-sv-lasa-skriva-texter",
-    "sv-2-sv-substantiv"
+    "sv-2-sv-lasfixarna",
+    "sv-2-sv-substantiv",
+    "sv-2-sv-ng-sj-tj-j-ljud",
+    "sv-2-sv-samtala-presentera",
+    "sv-2-sv-berattande-text",
+    "sv-2-sv-faktatexter-instruktioner"
    ]
   },
   {

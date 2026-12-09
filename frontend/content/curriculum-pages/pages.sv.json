@@ -1220,10 +1220,10 @@
    "metaDescription": "Det centrala innehållet i svenska för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.",
    "counts": {
     "objectives": 22,
-    "taught": 17,
+    "taught": 19,
     "near": 0,
     "open": 1,
-    "lessons": 79,
+    "lessons": 108,
     "parts": 5,
     "partsTaught": 4
    },
@@ -1488,6 +1488,37 @@
          ]
         },
         {
+         "unit": "langa-och-korta-vokaler-och-dubbelteckning-ak-2",
+         "unitTitle": "Långa och korta vokaler och dubbelteckning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Dubbelteckning: kort vokal och dubbel konsonant"
+          },
+          {
+           "n": 3,
+           "title": "Kort vokal före två olika konsonanter"
+          },
+          {
+           "n": 4,
+           "title": "Ordpar: glas och glass, tak och tack"
+          },
+          {
+           "n": 5,
+           "title": "Ck i stället för kk"
+          },
+          {
+           "n": 6,
+           "title": "Inget mm i slutet: hem, rum och kam"
+          },
+          {
+           "n": 7,
+           "title": "Diktamen med långa och korta vokaler"
+          }
+         ]
+        },
+        {
          "unit": "ordkunskap-och-alfabetisk-ordning-ak-2",
          "unitTitle": "Ordkunskap och alfabetisk ordning",
          "unitGrade": "2",
@@ -1515,6 +1546,10 @@
           {
            "n": 7,
            "title": "Släktord: ord som är byggda av samma ord"
+          },
+          {
+           "n": 8,
+           "title": "Ord med två betydelser"
           }
          ]
         },
@@ -1554,6 +1589,29 @@
          ]
         },
         {
+         "unit": "lasstrategier-med-lasfixarna-ak-2",
+         "unitTitle": "Lässtrategier med läsfixarna",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Spågumman: gissa vad som ska hända"
+          },
+          {
+           "n": 3,
+           "title": "Detektiven: svåra ord och oklarheter"
+          },
+          {
+           "n": 4,
+           "title": "Konstnären: bilder i huvudet"
+          },
+          {
+           "n": 5,
+           "title": "Reportern: frågor på och mellan raderna"
+          }
+         ]
+        },
+        {
          "unit": "substantiv-verb-och-adjektiv-ak-2",
          "unitTitle": "Substantiv, verb och adjektiv",
          "unitGrade": "2",
@@ -1569,6 +1627,67 @@
           {
            "n": 5,
            "title": "Substantiv, verb och adjektiv"
+          },
+          {
+           "n": 7,
+           "title": "Kort, kortare, kortast: adjektiv som jämför"
+          }
+         ]
+        },
+        {
+         "unit": "ng-sj-tj-och-j-ljudet-ak-2",
+         "unitTitle": "Ljud som stavas på flera sätt: ng, sj, tj och j",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Ng-ljudet: ng, n före k och g före n"
+          },
+          {
+           "n": 2,
+           "title": "Mjuka och hårda vokaler"
+          },
+          {
+           "n": 3,
+           "title": "Sj-ljudet: sj, sk, skj och stj"
+          },
+          {
+           "n": 4,
+           "title": "Tj-ljudet: tj, k och kj"
+          },
+          {
+           "n": 5,
+           "title": "Sj eller tj? Sortera efter ljudet"
+          },
+          {
+           "n": 6,
+           "title": "J-ljudet: j, g, gj, hj, dj och lj"
+          }
+         ]
+        },
+        {
+         "unit": "berattande-text-inledning-handelse-och-avslutning-ak-2",
+         "unitTitle": "Berättande text: inledning, händelse och avslutning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Skriva en berättelse med inledning, händelse och avslutning"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-instruktioner-ak-2",
+         "unitTitle": "Faktatexter och instruktioner",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Vem är jag? Gåtor om djur"
+          },
+          {
+           "n": 6,
+           "title": "Skriva en instruktion: så gör du"
           }
          ]
         },
@@ -1635,7 +1754,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -1654,6 +1773,36 @@
           {
            "n": 7,
            "title": "Gör som jag säger: muntliga instruktioner"
+          }
+         ]
+        },
+        {
+         "unit": "lasstrategier-med-lasfixarna-ak-2",
+         "unitTitle": "Lässtrategier med läsfixarna",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Cowboyen: berätta det viktigaste"
+          }
+         ]
+        },
+        {
+         "unit": "samtala-beratta-och-presentera-ak-2",
+         "unitTitle": "Samtala, berätta och presentera",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Berätta om en händelse så att andra förstår"
+          },
+          {
+           "n": 5,
+           "title": "Lyssna och ge en kommentar"
+          },
+          {
+           "n": 6,
+           "title": "Muntliga instruktioner: rita det jag säger"
           }
          ]
         }
@@ -1759,6 +1908,17 @@
            "title": "Ett faktablad om ett djur"
           }
          ]
+        },
+        {
+         "unit": "berattande-text-inledning-handelse-och-avslutning-ak-2",
+         "unitTitle": "Berättande text: inledning, händelse och avslutning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Personbeskrivning: hur ser hen ut och hur är hen?"
+          }
+         ]
         }
        ]
       },
@@ -1769,7 +1929,7 @@
        "state": "taught",
        "counts": {
         "objectives": 4,
-        "taught": 3
+        "taught": 4
        },
        "units": [
         {
@@ -1810,6 +1970,39 @@
           {
            "n": 7,
            "title": "Ett faktablad om ett djur"
+          }
+         ]
+        },
+        {
+         "unit": "samtala-beratta-och-presentera-ak-2",
+         "unitTitle": "Samtala, berätta och presentera",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Så säger vi, så skriver vi"
+          }
+         ]
+        },
+        {
+         "unit": "berattande-text-inledning-handelse-och-avslutning-ak-2",
+         "unitTitle": "Berättande text: inledning, händelse och avslutning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Planera berättelsen med en berättelsekarta"
+          }
+         ]
+        },
+        {
+         "unit": "faktatexter-och-instruktioner-ak-2",
+         "unitTitle": "Faktatexter och instruktioner",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Jämför två djur"
           }
          ]
         },

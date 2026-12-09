@@ -4852,14 +4852,15 @@
     }
    ],
    "notCovered": [
-    6
+    6,
+    8
    ],
    "forms": {
     "A": {
      "pages": 3,
      "cards": [
       [
-       "c75e9b929f9da798"
+       "2a30f6e160161d3e"
       ],
       [
        "c8f61a71c2e2be78",
@@ -4954,7 +4955,7 @@
      "pages": 3,
      "cards": [
       [
-       "6c91a6b385fccece"
+       "92871734624cbfc2"
       ],
       [
        "47014bf96bcf4cf1",
@@ -5084,14 +5085,16 @@
    "notCovered": [
     2,
     5,
-    6
+    6,
+    8,
+    9
    ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "3cadec6445af162a"
+       "a7f2eed4312b7202"
       ],
       [
        "daacde8c96fe755c"
@@ -5100,7 +5103,7 @@
        "b1f5f1accff10cb4"
       ],
       [
-       "186ce23beb1cc465"
+       "187d8203b982f0fa"
       ]
      ],
      "pos": [
@@ -5114,7 +5117,7 @@
        null
       ],
       [
-       0
+       2
       ]
      ],
      "kinds": [
@@ -5150,7 +5153,7 @@
      "pages": 2,
      "cards": [
       [
-       "d53bca1036305403"
+       "f07f7340ad59e620"
       ],
       [
        "cd34e954b098445d"
@@ -5159,7 +5162,7 @@
        "7d8ffe5de4db5b4e"
       ],
       [
-       "19aa618789eeb1b8"
+       "5980e0226d50a4bf"
       ]
      ],
      "pos": [
@@ -5248,18 +5251,21 @@
      "tasks": 1
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6,
+    7
+   ],
    "forms": {
     "A": {
      "pages": 2,
      "cards": [
       [
-       "38500ad1c1ba5cb2",
-       "e16d9efecab54e47"
+       "e350562b5cbc4a8b",
+       "1b28c51e12a55f4f"
       ],
       [
-       "f6d726b8a1ee1b96",
-       "71180de5f92fce44"
+       "27db8c6f17cb5ba6",
+       "7befae70ac69457c"
       ],
       [
        "e2a987b8bdceaba1"
@@ -5268,7 +5274,7 @@
        "60d1c0d2d57cb282"
       ],
       [
-       "cefd6d4407d6dcac"
+       "4ed773da5fca1e14"
       ]
      ],
      "pos": [
@@ -5337,8 +5343,8 @@
        "a4f26768cc9929d0"
       ],
       [
-       "77a150acd510cdaf",
-       "4f362889da876feb"
+       "02068c2abf3cf2a8",
+       "ff0f2741f9848f9e"
       ],
       [
        "f0b50a8abb67dd5e"
@@ -5347,7 +5353,7 @@
        "f956352838657336"
       ],
       [
-       "1c1ed84e107e8907"
+       "22c16d4d0b07c10a"
       ]
      ],
      "pos": [

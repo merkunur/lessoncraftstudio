@@ -6,3 +6,4 @@ module.exports = makeSciencePairMatch({
   data: require('../../data/science/baby-animals.json'),
   i18n: { en: { title: 'Animal Babies', instruction: 'Draw a line from each grown-up animal to its baby.' } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-205'));

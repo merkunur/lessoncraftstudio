@@ -95,3 +95,4 @@ module.exports = {
     });
   },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-351'));

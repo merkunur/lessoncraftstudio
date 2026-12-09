@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"bank":true},"2":{},"3":{"frame":true}},
   i18n: { en: { title: "Day Sky and Night Sky", instruction: "Draw what you can see in the day sky and in the night sky." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-636'));

@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Recycling Sort: Odd One Out", instruction: "In each row three things are made of the same material. Circle the one that is different." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-348'));

@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"started":true},"2":{},"3":{"directions":true}},
   i18n: { en: { title: "Our Community Grid Map", instruction: "Draw our school's neighborhood on the grid. Fill in the title, the compass rose, the scale and the key. Check off each place. Then write the squares of four places for a partner." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-616'));

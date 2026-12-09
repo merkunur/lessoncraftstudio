@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"dots":true},"2":{},"3":{"count":true}},
   i18n: { en: { title: "Our Flag", instruction: "Color the flag like the small flag: red and white stripes, red at the top and the bottom. Color the box blue around the stars. Leave the stars white." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-719'));

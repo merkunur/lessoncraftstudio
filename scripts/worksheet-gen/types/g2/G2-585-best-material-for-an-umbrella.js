@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"mats":3},"2":{"mats":5,"drops":true,"graph":true},"3":{"mats":5,"drops":true,"claim":true}},
   i18n: { en: { title: "Best Material for an Umbrella", instruction: "Test each roof. Write how many drops fell before it leaked and circle “wet” or “dry.” Then color the bar graph." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-585'));

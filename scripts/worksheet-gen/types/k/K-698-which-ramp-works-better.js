@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"tries":1},"2":{"tries":3},"3":{"tries":3,"total":true,"improve":true}},
   i18n: { en: { title: "Which Ramp Works Better?", instruction: "Roll a ball down each ramp three times. Make a tally mark for each block that fell. Circle the ramp that worked better. If they are the same, circle both." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-698'));

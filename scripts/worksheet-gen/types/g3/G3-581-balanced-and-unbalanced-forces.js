@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"n":3,"arrows":true},"2":{"n":6},"3":{"n":6,"frame":true}},
   i18n: { en: { title: "Balanced and Unbalanced Forces", instruction: "Draw the force arrows on each picture. Then circle “balanced” or “unbalanced” and “stays still” or “starts to move.”" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-581'));

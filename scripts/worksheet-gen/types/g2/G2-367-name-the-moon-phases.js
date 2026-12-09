@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Name the Moon Phases", instruction: "Look at each moon. Write its name on the lines. Use each word in the word bank twice." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-367'));

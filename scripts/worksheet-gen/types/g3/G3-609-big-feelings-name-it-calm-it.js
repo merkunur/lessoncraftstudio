@@ -8,3 +8,4 @@ module.exports = germanize(makeG3Type({
   difficulty: {"1":{"n":3},"2":{"n":2,"imsg":true},"3":{"n":2,"imsg":true,"partner":true}},
   i18n: { en: { title: "Big Feelings: Name It, Calm It", instruction: "Name each feeling, show how big it is and pick a calm-down tool. Then write an I-message." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-609'));

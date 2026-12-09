@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"cards":4},"2":{"cards":8},"3":{"cards":8,"source":true}},
   i18n: { en: { title: "Fast and Slow Earth Changes", instruction: "Cut out the cards. Glue each one on the side that tells how fast the change happens." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-591'));

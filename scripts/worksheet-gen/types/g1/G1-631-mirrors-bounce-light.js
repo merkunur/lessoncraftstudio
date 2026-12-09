@@ -8,3 +8,4 @@ module.exports = germanize(makeG1Type({
   difficulty: {"1":{"trace":true},"2":{"choose":2},"3":{"two":true,"choose":1}},
   i18n: { en: { title: "Mirrors Bounce Light", instruction: "The light must reach the star. Circle the mirror that is turned the right way." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-631'));

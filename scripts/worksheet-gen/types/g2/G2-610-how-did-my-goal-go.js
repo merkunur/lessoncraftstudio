@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"one":true},"3":{"both":true}},
   i18n: { en: { title: "How Did My Goal Go?", instruction: "Count your suns, circle how it went, and finish the sentence. Circle what you will do now." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-610'));

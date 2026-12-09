@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"rows":2},"2":{"rows":4},"3":{"rows":4,"draw":true}},
   i18n: { en: { title: "Ready for the Weather", instruction: "Look at the weather in each row. Circle what you should do, wear, or bring." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-690'));

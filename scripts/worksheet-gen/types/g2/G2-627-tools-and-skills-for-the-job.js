@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":1},"2":{"n":3},"3":{"n":3,"frame":true}},
   i18n: { en: { title: "Tools and Skills for the Job", instruction: "Color the box blue for each tool or machine and orange for each skill." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-627'));

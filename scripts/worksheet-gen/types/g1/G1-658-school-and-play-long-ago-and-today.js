@@ -8,3 +8,4 @@ module.exports = germanize(makeS1Type({
   difficulty: {"1":{"pics":4},"2":{"pics":4,"sentences":3},"3":{"pics":4,"sentences":3,"frame":true}},
   i18n: { en: { title: "School and Play Long Ago and Today", instruction: "Circle long ago or today for each picture and for each thing a child said." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-658'));

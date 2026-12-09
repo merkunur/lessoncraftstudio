@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"rows":2},"2":{"rows":3},"3":{"rows":3,"draw":true}},
   i18n: { en: { title: "Choosing One Thing", instruction: "You can have only one thing in each row. Circle the one you choose. Put an X on the one you do not pick. There is no wrong answer." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-717'));

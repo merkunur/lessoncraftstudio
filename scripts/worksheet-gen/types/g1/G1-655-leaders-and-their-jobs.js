@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4,"says":true},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Leaders and Their Jobs", instruction: "Draw a line from each leader to what that leader leads. Then circle the leader who says each sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-655'));

@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "How Animals Adapt", instruction: "Write the letter of the animal each sentence tells about in its box; one animal is left over." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-380'));

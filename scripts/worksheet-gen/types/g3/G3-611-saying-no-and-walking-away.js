@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{},"2":{"reason":true},"3":{"reason":true,"instead":true}},
   i18n: { en: { title: "Saying No and Walking Away", instruction: "Circle the clear way to say no. Then write no with a reason." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-611'));

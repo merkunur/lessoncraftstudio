@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"tests":3},"2":{"tests":4,"predict":true,"question":true},"3":{"tests":4,"predict":true,"frame":true}},
   i18n: { en: { title: "Balloon Tricks: Static Electricity", instruction: "Circle your prediction for each test. Then do the test and circle what happened." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-584'));

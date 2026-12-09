@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "The Water Cycle: Label the Diagram", instruction: "Read the four words in the bank and write each one on the line that has the same number as on the diagram." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-385'));

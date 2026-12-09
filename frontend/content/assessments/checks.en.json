@@ -14783,6 +14783,11472 @@
      ]
     }
    }
+  },
+  {
+   "unit": "k-senses-and-body",
+   "slug": "my-senses-and-my-body-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "My Five Senses",
+     "type": "K-355",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Parts of My Body",
+     "type": "K-354",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "What Does a Body Need to Live?",
+     "type": "K-687",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Living or Not Living?",
+     "type": "K-201",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "d0ce036fb1fa47f2",
+       "3a635f812431eaaf"
+      ],
+      [
+       "ff628ab6b910f57c",
+       "e9af1cb2125e60cf"
+      ],
+      [
+       "91ed1fdff868e9a9",
+       "b7deb86755e4eb86"
+      ],
+      [
+       "7afbd05f63dff7bf",
+       "5e09604f81d7a5ca"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "45b5b76ef108a20d",
+       "7088594fa1127423"
+      ],
+      [
+       "17615ec312183bd6",
+       "b35cdd59069b3eac"
+      ],
+      [
+       "fd1188ee80ed52ab",
+       "f0410ff03f5babfb"
+      ],
+      [
+       "f6993aa7c200e390",
+       "94fe5d610be52c61"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-weather-and-seasons",
+   "slug": "weather-and-the-seasons-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Wind Watch",
+     "type": "K-688",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Rain Gauge: How Much Rain Fell?",
+     "type": "K-689",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "The Four Seasons",
+     "type": "K-322",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Getting Ready for a Storm",
+     "type": "K-690",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "bb5ea1af335f76b6",
+       "c09bc23c1a4d764c"
+      ],
+      [
+       "e3ca1bff3c549091",
+       "c47bc91a8ea39c5d"
+      ],
+      [
+       "36f12ffb81c03bdf",
+       "82f3f5139879de1e"
+      ],
+      [
+       "cb3f44345f8e7866",
+       "271f13e4fdc7d111"
+      ],
+      [
+       "4d17e4fc32ea8d7c",
+       "f8315ff5d9f77fae"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e1ccea61171591fd",
+       "f648b060359407d6"
+      ],
+      [
+       "6f0cbc0199f30b64",
+       "fc96c395342ba8ef"
+      ],
+      [
+       "49d58479d136c242",
+       "0ae5209aad3ef9e6"
+      ],
+      [
+       "e1b5edeb7766baf9",
+       "973e4761ca055780"
+      ],
+      [
+       "f4cf5504b09a6c33",
+       "bd6be864ab84aef0"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-animals-and-homes",
+   "slug": "animals-and-their-homes-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Build a Home for an Animal",
+     "type": "K-692",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Animals Change Their World",
+     "type": "K-693",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "818644929039bfef",
+       "bdcc71d77ff1d7bd"
+      ],
+      [
+       "8798d53dcc897d6d",
+       "90e49ff6411cf532"
+      ],
+      [
+       "0eeaba136c455b97",
+       "b4265f4053c51b41"
+      ],
+      [
+       "90794dd0e4da8b65",
+       "9f609e7be10fe6dc"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a3c1fc4e39f28b89",
+       "6c1dc34988abd23b"
+      ],
+      [
+       "8e86bf5d2aa07779",
+       "1748de3b8b0e8820"
+      ],
+      [
+       "23b29e6cc1eb419e",
+       "be369882d03be5d5"
+      ],
+      [
+       "bd7df586b345b0fc",
+       "b0f683111cbf8427"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-pushes-and-pulls",
+   "slug": "pushes-and-pulls-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Push or Pull?",
+     "type": "K-694",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "A Harder Push, a Farther Roll",
+     "type": "K-695",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Change Its Direction",
+     "type": "K-696",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Make the Ball Hit the Target",
+     "type": "K-697",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Which Ramp Works Better?",
+     "type": "K-698",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "c4c10bd2f6feed62",
+       "c81ebeee153907b6"
+      ],
+      [
+       "3dcbed96079c9e86",
+       "fac92f2e24cd77a6"
+      ],
+      [
+       "81ecd4dfe5e9182e",
+       "3204078a281274f9"
+      ],
+      [
+       "ef466bcc359b980b",
+       "0aaf561b1bda50c0"
+      ],
+      [
+       "4779b350f58bce31",
+       "1eded2d8a9a51c8b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "a348eedfea261d2b",
+       "57b764d3ba9719cb"
+      ],
+      [
+       "acb87d3976a3f3be",
+       "46a80f62fb957cf8"
+      ],
+      [
+       "8943d39bbf49284f",
+       "686b45addb3ec138"
+      ],
+      [
+       "be438a7c5a6bee2d",
+       "66c325ae4834b7ce"
+      ],
+      [
+       "e747d17be0277e7b",
+       "8dd9ed6c030e0ef3"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-sink-float-boats",
+   "slug": "sink-float-and-build-a-boat-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sink or Float? Test It",
+     "type": "K-384",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Draw a Boat for the Bear",
+     "type": "K-699",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Build and Test Our Boats",
+     "type": "K-700",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Which Boat Carried More?",
+     "type": "K-701",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "ea50b4947f4bdb27",
+       "a71fd0450362dac1"
+      ],
+      [
+       "d7cae17fd85d3423",
+       "0f76dc76519047b1"
+      ],
+      [
+       "8436817d5903a554",
+       "f669618ada58dd58"
+      ],
+      [
+       "26273447bd721a7d",
+       "f5e5f25e95071b30"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "587a0bd7fcc3a388",
+       "38b85af791167a14"
+      ],
+      [
+       "a0e0539946c53d6d",
+       "4ef7e78c50bc2ae3"
+      ],
+      [
+       "7bb0d556a1460ac7",
+       "1ecb696da3ca1d49"
+      ],
+      [
+       "30e6ac99fdadb894",
+       "1c6213816e0f5262"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-plants-and-animals-grow",
+   "slug": "plants-and-animals-grow-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "What Plants Need to Grow",
+     "type": "K-376",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Plant a Seed and Watch It Grow",
+     "type": "K-702",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fruits and Vegetables: Food from Plants",
+     "type": "K-202",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Animal Babies and What They Need",
+     "type": "K-205",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "222611fc98685c56",
+       "aafa3f1184f4cc99"
+      ],
+      [
+       "f8cc446db635dee7",
+       "fe6f18dc920955c4"
+      ],
+      [
+       "8b58c4e808d126ca",
+       "98e7cbcf9e346972"
+      ],
+      [
+       "20016ec966886877",
+       "858c6db26486962f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7d38af71a6fcc384",
+       "1ad94ee30da5e236"
+      ],
+      [
+       "013ad3c5e1dce977",
+       "268a1213c692b201"
+      ],
+      [
+       "67e4909cd509a171",
+       "b9c602d7dbc55f7f"
+      ],
+      [
+       "d7df204a3c367ee6",
+       "c1a451922851fe48"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-sunlight-and-earth-care",
+   "slug": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Day and Night",
+     "type": "K-208",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sun or Shade: Which Is Warmer?",
+     "type": "K-703",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Make Shade for an Ice Cube",
+     "type": "K-704",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Natural or Made by People?",
+     "type": "K-214",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Recycle, Reuse, and Keep Earth Clean",
+     "type": "K-357",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "29d1e9af42ca3ab9",
+       "8de326e0ad466861"
+      ],
+      [
+       "17355c44eb792d46",
+       "9702d2f50212827d"
+      ],
+      [
+       "444ff4e270fbbffd",
+       "ff7ceaeae8ac2dba"
+      ],
+      [
+       "094635027823ab99",
+       "355d0efd1c8d627e"
+      ],
+      [
+       "c5c6f9df8b6d95a6",
+       "242d7633c6cc24f5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "700deee405278d8a",
+       "8bb3e67373c11b89"
+      ],
+      [
+       "fa6a930e19292d54",
+       "232289e9ec56f049"
+      ],
+      [
+       "17c003203d82bc51",
+       "1f5bb5fd69a7f78b"
+      ],
+      [
+       "d3d170dc717313c2",
+       "91259e5bc8a3833c"
+      ],
+      [
+       "df5aebaca021ba89",
+       "a0f1b6c26970781a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-feelings-and-friends",
+   "slug": "my-feelings-and-my-friends-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "How Do I Feel? Naming Feelings",
+     "type": "K-319",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Calm-Down Tools and Asking for Help",
+     "type": "K-708",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "I Can Do It! What I Am Good At",
+     "type": "K-705",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Kind Words and Kind Hands",
+     "type": "K-709",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "My Space Bubble: Ask First",
+     "type": "K-710",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "83c1cba71eb2c1d3",
+       "70aeb5b7a4e31450"
+      ],
+      [
+       "9a1f25b4aeb7b99b",
+       "4a0cb57c86e8b678"
+      ],
+      [
+       "58d31f849f8f1832",
+       "7502c611822174d8"
+      ],
+      [
+       "9473606b534f472b",
+       "8bfe6093f0dc1df2"
+      ],
+      [
+       "9538b579c5a9dc53",
+       "39df27c206795850"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "d831646fab6d2fb5",
+       "7d1cb21bccd3de5e"
+      ],
+      [
+       "31de3466d1a42065",
+       "cd46228b14d509c1"
+      ],
+      [
+       "bf3385fa7258896f",
+       "ab11f4409f44c0d9"
+      ],
+      [
+       "dfe53cc6099eff04",
+       "bc70e1b2b67c5f1b"
+      ],
+      [
+       "76e4594b4340434c",
+       "ee6f6067b905c982"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-healthy-and-safe",
+   "slug": "healthy-and-safe-me-kindergarten-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Washing Hands and Caring for My Body",
+     "type": "K-380",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Germ Busters: Scrub for 20 Seconds, Cough into Your Elbow",
+     "type": "K-711",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Everyday Foods and Sometimes Foods",
+     "type": "K-203",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Sleep and Play Help Me Grow",
+     "type": "K-706",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Trusted Adults and Safe Places",
+     "type": "K-707",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Crossing the Street with a Grown-Up",
+     "type": "K-374",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "46f09d78523f07df",
+       "9228df0371963d38"
+      ],
+      [
+       "836876eeef4fde73",
+       "a399afc7dea341fd"
+      ],
+      [
+       "7a3069e273e26e38",
+       "47699f44ebd23824"
+      ],
+      [
+       "cb94bf58b0fe7131",
+       "bacdf486883fb92a"
+      ],
+      [
+       "60b305defd7aff0f",
+       "bbc076673f8baf70"
+      ],
+      [
+       "f1eeeb9986554421",
+       "890a17837d39fd33"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "e9487367a0cb5a31",
+       "40c0bd58c865effa"
+      ],
+      [
+       "3d69b7ba0c2ef8c6",
+       "7d5d813bcb2df35d"
+      ],
+      [
+       "a96df7a803692bc2",
+       "e20b29048902eb7f"
+      ],
+      [
+       "9af5011e63d0401b",
+       "6adebcb652f94fd2"
+      ],
+      [
+       "932b50d9b93462d6",
+       "1a4d440c9b0ed020"
+      ],
+      [
+       "2bcd636f4f77c115",
+       "6891b8ef099eaeb4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-sound-and-vibrations",
+   "slug": "sound-and-vibrations-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Feel the Buzz: Vibrations Make Sound",
+     "type": "G1-626",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sound Makes Things Move",
+     "type": "G1-627",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Cup Telephones",
+     "type": "G1-628",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "eec519d3b3cb67da",
+       "f3997c5b2478ca78"
+      ],
+      [
+       "9f7c6a4b0394ca93",
+       "c5335be88722949e"
+      ],
+      [
+       "c3dd9648dc853b89",
+       "70a8d6f4ab9f27a4"
+      ],
+      [
+       "21c8a90ca133bc64",
+       "f761767afcf9137b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "051fe9f0eb160d6b",
+       "cb6ec2564b0b9cb0"
+      ],
+      [
+       "6c1983545e0d87b8",
+       "5100bc14f49af54f"
+      ],
+      [
+       "11ae1bd9f57e1c10",
+       "c36cf4dfb2b37430"
+      ],
+      [
+       "2a31fbb5fd0bb8f9",
+       "92e1435da7a4251f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-light-shadows-signals",
+   "slug": "light-shadows-and-signals-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Does Light Go Through?",
+     "type": "G1-630",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Mirrors Bounce Light",
+     "type": "G1-631",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Shadows",
+     "type": "G1-632",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Send a Message with Light",
+     "type": "G1-633",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "8de70d89a250026d",
+       "839c7eb33d7d2896"
+      ],
+      [
+       "56e58bf71654f8b8",
+       "8d7765611baf521b"
+      ],
+      [
+       "cd7df1623e66568a",
+       "078b9d2ce1b9e9b9"
+      ],
+      [
+       "41916b10dcddca57",
+       "cad25e369566fa1c"
+      ],
+      [
+       "941eeff313504ae6",
+       "9af1b890ab4fb3de"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "784ec23702d2af68",
+       "728a34becbf04f88"
+      ],
+      [
+       "a2768a814e05770a",
+       "70c26497e91d674f"
+      ],
+      [
+       "f459132fa6273846",
+       "e7b75df49a9b0dea"
+      ],
+      [
+       "81d844063f958add",
+       "07193f5372a3a7ac"
+      ],
+      [
+       "ca5f642e3a499d1b",
+       "53f0196a0646a85d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-weather-and-sky",
+   "slug": "weather-and-sky-patterns-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sun, Earth, and Moon",
+     "type": "G1-378",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "My Shadow Through the Day",
+     "type": "G1-634",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Moon Journal",
+     "type": "G1-635",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Stars Come Out at Night",
+     "type": "G1-636",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "How Long Is the Day?",
+     "type": "G1-637",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "9b391b173da5f0ac",
+       "6c2c6ae90f6fb592"
+      ],
+      [
+       "075c189b5eb0b295",
+       "15d9103d7eced41e"
+      ],
+      [
+       "b56dea8751ad22dc",
+       "5462cb406e2a5756"
+      ],
+      [
+       "605dc604cdc9f9d2",
+       "81b1262d4611048c"
+      ],
+      [
+       "439f733d783b775c",
+       "f2d0dba2e6566800"
+      ],
+      [
+       "9e23dac6634705fe",
+       "44ef3ea684c7654b"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "07864b36157cb401",
+       "d9a1a81da69c8b47"
+      ],
+      [
+       "989e73c65458e0b3",
+       "79880d5428a3ec5e"
+      ],
+      [
+       "c4067d6c387c4905",
+       "b2dbbd02c667fbf0"
+      ],
+      [
+       "f61d4a6ac0fc0fff",
+       "f4c514b2564e216e"
+      ],
+      [
+       "aed90b523d5da348",
+       "9440c60c2d313204"
+      ],
+      [
+       "c490fd0305b3d6b2",
+       "af4225d9cb93b37f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-animal-bodies-homes-families",
+   "slug": "animal-bodies-homes-and-families-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Animal Groups and Body Coverings",
+     "type": "G1-201",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Parts of Our Body and Their Jobs",
+     "type": "G1-356",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Where Animals Live and What They Need",
+     "type": "G1-398",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Animal Parents and Their Young",
+     "type": "G1-638",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Copy an Animal: Design a Helper",
+     "type": "G1-639",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "dede17a5995c8d0d",
+       "655c11d6c7ced9e3"
+      ],
+      [
+       "0387b3ff1b7e5a88",
+       "f6f2e8b637e9266a"
+      ],
+      [
+       "41424c7beb4b15b5",
+       "4b169ce0b8c7b240"
+      ],
+      [
+       "598feb4bbdf164ce",
+       "afb86db4b31e108e"
+      ],
+      [
+       "23c39db067531f45",
+       "cc342b1a07976c2a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "673c396dfd527beb",
+       "baa337642b8b0114"
+      ],
+      [
+       "4355b3d62fc4930a",
+       "d4fbd1b0ab63e9df"
+      ],
+      [
+       "aea9582c8e06597f",
+       "97e0a9c4679f6735"
+      ],
+      [
+       "b1652fc940287536",
+       "42399c232099f7c8"
+      ],
+      [
+       "8a2c62e7ab8f3586",
+       "30992d18aad5373c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-plants-and-young",
+   "slug": "plants-and-young-living-things-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Parts of a Plant",
+     "type": "G1-376",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Life Cycles in Order",
+     "type": "G1-203",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Like Their Parents, but Not Exactly",
+     "type": "G1-640",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Young Plants and Grown Plants",
+     "type": "G1-641",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9f3ac2d1932e2f00",
+       "b77efcd6f8d0e721"
+      ],
+      [
+       "9b5db9752a98513d",
+       "457738510033d2ec"
+      ],
+      [
+       "b40de0ca639f89bb",
+       "d1aaabc0136fd999"
+      ],
+      [
+       "181c457a6ab7d56b",
+       "8ff827aea7d8c900"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "ad0093e2f1c74fcf",
+       "0cc7af44f90ee442"
+      ],
+      [
+       "1106a57556a31e5a",
+       "3f53354c0f387c7a"
+      ],
+      [
+       "dd70fe8de8c52cf5",
+       "c6e9b8e77e64c310"
+      ],
+      [
+       "346f27db4995fd8f",
+       "45f2d082b6fd0a7f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-materials-and-rafts",
+   "slug": "materials-and-rafts-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "What Is It Made Of?",
+     "type": "G1-364",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Sink or Float? Predict and Test",
+     "type": "G1-204",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Design a Raft",
+     "type": "G1-642",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Test Two Rafts",
+     "type": "G1-643",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "3786b1f7411e9d0d",
+       "9297596ec1fbbbb4"
+      ],
+      [
+       "d4e245df4b87280a",
+       "e3d540ad9d717729"
+      ],
+      [
+       "11c5e65d58188e50",
+       "6caef08602862444"
+      ],
+      [
+       "7337745e32e5daf2",
+       "9eeb225465c2990f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "0f75936857492cd9",
+       "0e2dc04758a59fce"
+      ],
+      [
+       "254dc9d84916386e",
+       "6df492a5b4aae96b"
+      ],
+      [
+       "482fe5e7010ae55c",
+       "854a1fcd48247d98"
+      ],
+      [
+       "b3167d4dc530e8b0",
+       "f9d53098eb83f4cf"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-staying-safe",
+   "slug": "staying-safe-and-getting-help-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Listen with Your Whole Body",
+     "type": "G1-649",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Road Signs on the Way to School",
+     "type": "G1-384",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fire Safety and Calling 911",
+     "type": "G1-650",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Medicines Only from a Trusted Adult",
+     "type": "G1-644",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Say No, Go Away, Tell a Trusted Adult",
+     "type": "G1-651",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "2b610244952c405c",
+       "0c03761f615b1fd0"
+      ],
+      [
+       "4eb249d1dff9a0db",
+       "87a0c1e24e9ced8a"
+      ],
+      [
+       "a2f93e7b480f465e",
+       "b15a3536fb8cb1e7"
+      ],
+      [
+       "6bbdb4e4d866d36c",
+       "11c57bedb933275d"
+      ],
+      [
+       "5ea8113074194578",
+       "4248a408edcde7ac"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "e99ffda852a835e0",
+       "e6f5d5d64b6d9597"
+      ],
+      [
+       "d817513a03bff415",
+       "ace6f335d9de4e47"
+      ],
+      [
+       "4bee6860b65f806b",
+       "6429c410fe9b7c42"
+      ],
+      [
+       "a0e15be46645106c",
+       "316c84d77de44cd0"
+      ],
+      [
+       "b0a76c5f50f5b730",
+       "c50d8842c7db2c85"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-healthy-habits-food",
+   "slug": "healthy-habits-and-healthy-food-grade-1-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "MyPlate: The Five Food Groups",
+     "type": "G1-645",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Build a MyPlate Lunch",
+     "type": "G1-646",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Which Habit Will I Grow?",
+     "type": "G1-647",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Brushing Teeth, Stopping Germs, and My Habit Chart",
+     "type": "G1-403",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Helping a Friend Stay Healthy",
+     "type": "G1-652",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Health Helpers at School and in Town",
+     "type": "G1-648",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "78f38a621157fb16",
+       "bb9425a61a48abff"
+      ],
+      [
+       "0a13ec8d469efbca",
+       "1acf0580c4543bd6"
+      ],
+      [
+       "9c13977ee7c264ba",
+       "0a3a13f22b137e7f"
+      ],
+      [
+       "668884eb99d99c87",
+       "cbbeadc331cd3c01"
+      ],
+      [
+       "dd414ab7fb724262",
+       "46d12af722d778d2"
+      ],
+      [
+       "645ae27eac92e827",
+       "b0837389fdf10031"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "f8af07c517d0eb33",
+       "9c5a36f6c3f36078"
+      ],
+      [
+       "b4d94f8dc4a98ffb",
+       "a9bf77ec220e98a0"
+      ],
+      [
+       "5811b52db69401b1",
+       "a9f87bd0274991ce"
+      ],
+      [
+       "7edfff339204c41d",
+       "d84f5d3121b24f67"
+      ],
+      [
+       "10eea3d4c000d904",
+       "cf142cc65df70c7c"
+      ],
+      [
+       "d7f7b1e43c0d6397",
+       "7d5544688aad8ddd"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-properties-of-materials",
+   "slug": "properties-of-materials-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
+     "type": "G2-584",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Floating Facts: Shape the Clay",
+     "type": "G2-382",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "The Best Material for the Job",
+     "type": "G2-585",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Take It Apart, Build Something New",
+     "type": "G2-586",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "43c9e7bf42774896",
+       "25afb056b5017ebd"
+      ],
+      [
+       "f26a0be1ac519357",
+       "79bbcb244dd26bdc"
+      ],
+      [
+       "36c900b7d2ff399f",
+       "554f53a334c99a54"
+      ],
+      [
+       "02406f0f2666f908",
+       "9221787783282097"
+      ],
+      [
+       "86a1c17915d39a0f",
+       "be1d412215df7e0a"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "33d217ab31aabad6",
+       "479cddfd723ea90f"
+      ],
+      [
+       "afeebf4cdf8cb067",
+       "50de283a982cfe47"
+      ],
+      [
+       "762a3f047750d8cd",
+       "b3979820d3ad0461"
+      ],
+      [
+       "485ad073f3e5c062",
+       "7ca103a1ce685b15"
+      ],
+      [
+       "425c71025a065880",
+       "6de7a0c580801e5d"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-land-and-water",
+   "slug": "land-and-water-on-earth-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Shape the Land: A Landform Model",
+     "type": "G2-588",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Where Is Water on Earth?",
+     "type": "G2-589",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Globe Toss: More Water or Land?",
+     "type": "G2-590",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "7de74a3c7aa3b648",
+       "b370ea3bdfb3482e"
+      ],
+      [
+       "524d033d2d42ff24",
+       "92b761237f106a33"
+      ],
+      [
+       "92ba2cf457b6d880",
+       "24c25410f46fde54"
+      ],
+      [
+       "608d4e0eaf6636b5",
+       "0a85394d93e252e0"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "a6b5a1204fb01faa",
+       "90b5b9138933942f"
+      ],
+      [
+       "f02d6f9ffbf91825",
+       "97f83fa639544f8f"
+      ],
+      [
+       "52150b9a2d470afe",
+       "10a54e940628118d"
+      ],
+      [
+       "9575637bcbc4d153",
+       "d77bd05509314fc9"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-earth-changes",
+   "slug": "earth-changes-fast-and-slow-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Why Do We Have Day and Night?",
+     "type": "G2-368",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "The Moon's Shapes in a Month",
+     "type": "G2-367",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fast Changes: Earthquakes, Volcanoes, Landslides",
+     "type": "G2-591",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Slow Changes: Water Shapes the Land",
+     "type": "G2-592",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Stop the Sand from Washing Away",
+     "type": "G2-593",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Which Real Solution Is Best?",
+     "type": "G2-594",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "ddffff763a3c3951",
+       "99998be519e545d9"
+      ],
+      [
+       "e622a4a8d63071be",
+       "073f53e96e8b938a"
+      ],
+      [
+       "4875bf43e1d9e951",
+       "050f12487fc49e61"
+      ],
+      [
+       "743a432dbf74f59c",
+       "623ad3b844564e31"
+      ],
+      [
+       "6164232cc4cfeeca",
+       "97a9cb076e488d72"
+      ],
+      [
+       "51e993c0af2823dd",
+       "50094507a9c7110f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "e73a47c1236b7a24",
+       "c49b7bfaa5a96967"
+      ],
+      [
+       "367282a321808e67",
+       "b141770eba5d6fb7"
+      ],
+      [
+       "53a3857bafb4dca9",
+       "bc3468fbe4f697a9"
+      ],
+      [
+       "7bb2f62e43815fae",
+       "1139fef71b3a07ff"
+      ],
+      [
+       "13145c40fb0860b6",
+       "97805a3f1d494e7c"
+      ],
+      [
+       "19f8dd588da3e370",
+       "1909ffa34e6ad8ed"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-heating-and-cooling",
+   "slug": "heating-and-cooling-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Where Does Ice Melt Fastest?",
+     "type": "G2-595",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Melt It, Freeze It Back",
+     "type": "G2-596",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Changes We Cannot Undo",
+     "type": "G2-597",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Can It Change Back? Make an Argument",
+     "type": "G2-598",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "69e78f42519ae003",
+       "a2b09980d6b7a9b6"
+      ],
+      [
+       "d0d8fea2582ef24a",
+       "7a28611d5e7db4cb"
+      ],
+      [
+       "490b86015de80215",
+       "81fce69420b71406"
+      ],
+      [
+       "6c57a649655b524c",
+       "d02f2e20b0617ff2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "9baa8e2235b5ce41",
+       "87f6a4079ddb3477"
+      ],
+      [
+       "1ac4a90369e38ca5",
+       "09ccb48fcefeb5de"
+      ],
+      [
+       "b35c9448254213db",
+       "4f07c4657533adaf"
+      ],
+      [
+       "f5b765d044d5fa24",
+       "6dc9ea8666770c2b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-plants-and-pollinators",
+   "slug": "plants-pollinators-and-life-cycles-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Plant Parts and the Parts We Eat",
+     "type": "G2-363",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Do Plants Need Light and Water?",
+     "type": "G2-599",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Seeds on the Move",
+     "type": "G2-600",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Be a Pollinator",
+     "type": "G2-601",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Life Cycles: From Egg to Grown-Up",
+     "type": "G2-365",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "20346d7102e87f5a",
+       "2f19c89dc7fffbbc"
+      ],
+      [
+       "509d2887f06a0c1f",
+       "9ee34ded616c522a"
+      ],
+      [
+       "462d1ff15a4261d7",
+       "4a4643d6d55930bb"
+      ],
+      [
+       "a4c65474c5ecc362",
+       "1eba66bd448f7b97"
+      ],
+      [
+       "cf29ac1c01e9dbcb",
+       "bb85a3dda2d3aed7"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "1e5fe9b7844a19d1",
+       "89976068fe4b5068"
+      ],
+      [
+       "43d510c4f2dcb3bf",
+       "426de01bdb65e78d"
+      ],
+      [
+       "9c5f5155b7dce4f4",
+       "362203dda0c66039"
+      ],
+      [
+       "7e68272529065473",
+       "259fd372a143e0bf"
+      ],
+      [
+       "9b6def3934a3c2a4",
+       "b80242dcdb00d1b1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-habitats",
+   "slug": "habitats-many-kinds-of-life-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Habitats and How Animals Adapt",
+     "type": "G2-380",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Schoolyard Survey: How Many Kinds?",
+     "type": "G2-602",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Compare Habitats: Desert, Rain Forest, Ocean",
+     "type": "G2-603",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Plants for Every Habitat",
+     "type": "G2-604",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "78aea54db0c8767b",
+       "3436e9fec3410510"
+      ],
+      [
+       "a9d5cf91f2eece70",
+       "2b24775a00a8d2e3"
+      ],
+      [
+       "331ad86cb0ade44b",
+       "904cbdef21bcc20d"
+      ],
+      [
+       "03a23b785df6b901",
+       "e51356bcd0220fe1"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "c7c42366d2fd4415",
+       "788c1500a3b9b811"
+      ],
+      [
+       "ff4ae1afa6cf173b",
+       "7548672c211caceb"
+      ],
+      [
+       "f143b169d1726d2e",
+       "a59f5c1f8e908f0f"
+      ],
+      [
+       "51681cc09a076524",
+       "b3e94b8fc78ce772"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-healthy-choices-and-goals",
+   "slug": "healthy-choices-and-goals-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Healthy in Body, Feelings, and Friendships",
+     "type": "G2-605",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Why We Do Healthy Habits",
+     "type": "G2-379",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Who and What Influences My Choices?",
+     "type": "G2-606",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "What Does This Ad Want Me to Do?",
+     "type": "G2-607",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "My Health Goal and My Helper",
+     "type": "G2-608",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "When to See the Nurse, Doctor, or Dentist",
+     "type": "G2-609",
+     "tasks": 2
+    },
+    {
+     "part": 7,
+     "lesson": 7,
+     "title": "How Did My Goal Go?",
+     "type": "G2-610",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 7,
+     "cards": [
+      [
+       "5af4c2acd0844186",
+       "49046f4c43463f99"
+      ],
+      [
+       "ffc03ab7b3ff2bbe",
+       "216962e875b1708d"
+      ],
+      [
+       "9ef04b97e6577d99",
+       "d42dd2cf1785c16f"
+      ],
+      [
+       "57f61ea4f4e7f096",
+       "3870ae4bb86c0087"
+      ],
+      [
+       "ce3b45e66f3dc0c5",
+       "c55373b67e5cf455"
+      ],
+      [
+       "86f02e2b75c95852",
+       "a014a01f4cee79ab"
+      ],
+      [
+       "5c83b9413191b4b0",
+       "4fc6dcff468d576d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 7,
+     "cards": [
+      [
+       "998ab3f8a3550169",
+       "44ee7e3c90e09d90"
+      ],
+      [
+       "8cf14fa540edf7ac",
+       "58b4a06fbf0746f2"
+      ],
+      [
+       "9a983fbd77bc551d",
+       "28775b6b9894e327"
+      ],
+      [
+       "adf983d785b5bff3",
+       "bbce23c6bbf2ce37"
+      ],
+      [
+       "e1a69281c3d32baa",
+       "61a9a2dc2a6f5857"
+      ],
+      [
+       "c639dfc620349907",
+       "21468a532c9320db"
+      ],
+      [
+       "b1df07c53bc73cc9",
+       "c26b04f05cc10509"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-safe-choices-caring-friends",
+   "slug": "safe-choices-and-caring-friends-grade-2-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Kinds of Road Signs and Which One Fits",
+     "type": "G2-360",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Stop, Think, Choose: Helmets and Life Jackets",
+     "type": "G2-611",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sun, Heat, and Cold: Dressing for the Weather",
+     "type": "G2-612",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Be a Health Helper: Our Class Campaign",
+     "type": "G2-613",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "fc75aff263094b51",
+       "1f8612ec6e888580"
+      ],
+      [
+       "5b704689b2aa04d8",
+       "04b53befaf95291f"
+      ],
+      [
+       "a535a77104b0b651",
+       "4f8abdfb5472211e"
+      ],
+      [
+       "93708ef2b254553e",
+       "a45940d7a6782b70"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "1153af95b4a57620",
+       "da819cd1b1866b8a"
+      ],
+      [
+       "87d80f175cbe0606",
+       "3c3c448b32739e13"
+      ],
+      [
+       "1d10e13eb9bad4cd",
+       "1c046e28ac96824f"
+      ],
+      [
+       "55dda020572245c2",
+       "1ff4d197dec4aafc"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-forces-and-motion",
+   "slug": "forces-and-motion-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "A Fair Test: One Change at a Time",
+     "type": "G3-400",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Balanced and Unbalanced Forces",
+     "type": "G3-581",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Predict the Swing",
+     "type": "G3-582",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Friction Slows It Down",
+     "type": "G3-583",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "f3106259d067a6c5",
+       "084c051b51f1c6b5"
+      ],
+      [
+       "c2e5d1739e846f1c",
+       "d56fec8472b2a70f"
+      ],
+      [
+       "de712ef042ce1183",
+       "b50e6df8a1969b5e"
+      ],
+      [
+       "775a0d33fa780c2e",
+       "8b12b49c0fc1402f"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "af0c3bd53e781126",
+       "7979ff946d6a7ad8"
+      ],
+      [
+       "a9040feaf63c8baa",
+       "3bbd809bab135f42"
+      ],
+      [
+       "3feabf1f11f2eaca",
+       "f04c1bf5af434431"
+      ],
+      [
+       "990939b1484a8bef",
+       "e1a95d114a1edcf1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-magnets-and-static-electricity",
+   "slug": "magnets-and-static-electricity-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Balloon Tricks: Static Electricity",
+     "type": "G3-584",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Do Magnets Pull?",
+     "type": "G3-585",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Magnet Force from a Distance",
+     "type": "G3-586",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "A Problem Magnets Could Solve",
+     "type": "G3-587",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Design and Compare Magnet Solutions",
+     "type": "G3-588",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "8031fe4132377312",
+       "cedabfd45dd531c5"
+      ],
+      [
+       "9ebf8570e1dea83f",
+       "d0c004fa52de0547"
+      ],
+      [
+       "1988dddcee976895",
+       "0e3dd13ecd957f4c"
+      ],
+      [
+       "144e7309dadb2dcb",
+       "2e51ea6511ff7744"
+      ],
+      [
+       "a3f67a2acfced933",
+       "963b0d666fb00711"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "ebff21ae9d045a13",
+       "f19cd0550badb75e"
+      ],
+      [
+       "934528c27b3d5ec9",
+       "c5a31e164b347ae2"
+      ],
+      [
+       "2f4660e16d34c9b5",
+       "74c1204ed45e465d"
+      ],
+      [
+       "362084bf3bfcccd7",
+       "baea4b6f9f5bbf72"
+      ],
+      [
+       "1472738548a4ea27",
+       "29ecf9d3489a47ea"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-weather-and-climate",
+   "slug": "weather-and-climate-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Weather Data: Tables and Graphs",
+     "type": "G3-589",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Weather to Expect Each Season",
+     "type": "G3-590",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "The Water Cycle",
+     "type": "G3-385",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Climates Around the World",
+     "type": "G3-591",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Define a Weather Problem",
+     "type": "G3-592",
+     "tasks": 2
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Which Design Reduces the Damage?",
+     "type": "G3-593",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 6,
+     "cards": [
+      [
+       "62fb1f1062b2dbe6",
+       "096944a7bd16915f"
+      ],
+      [
+       "fbbe4ed35194bdfc",
+       "247a53376418b268"
+      ],
+      [
+       "975581badb00bfc1",
+       "6784d68281afc44b"
+      ],
+      [
+       "957c96c65fae9d02",
+       "4f3719a13b1d4464"
+      ],
+      [
+       "c98a209723d908e9",
+       "a19309ab90126a56"
+      ],
+      [
+       "65231a9ebf2758d5",
+       "baba66888ee32851"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 6,
+     "cards": [
+      [
+       "dd82a9b83f80ed1e",
+       "b3b2dc0dd075c014"
+      ],
+      [
+       "4e522060a29b6932",
+       "7cce7c7d14f21920"
+      ],
+      [
+       "2f451940d704a700",
+       "4d1bc9b7fe433033"
+      ],
+      [
+       "0ce385b345ac6275",
+       "7ba1990fdedeb5a9"
+      ],
+      [
+       "7823a47bdd8d3997",
+       "b0839a510bba7d56"
+      ],
+      [
+       "0e557da5d371e7f1",
+       "cfae7901b63ed589"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-life-cycles-and-traits",
+   "slug": "life-cycles-and-traits-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Butterfly and Frog Life Cycles Compared",
+     "type": "G3-393",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Flowers Make Seeds",
+     "type": "G3-392",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Raise Mealworms Through Their Life Cycle",
+     "type": "G3-594",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Traits from Parents",
+     "type": "G3-595",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Traits the Environment Changes",
+     "type": "G3-596",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "883f5fcc2654c4ae",
+       "d5e0dbde72f0fc23"
+      ],
+      [
+       "98299c9b34fa2b23",
+       "f8581758ea8c3424"
+      ],
+      [
+       "0fdbd3c6f3e5f342",
+       "6287c1ec7c6a3d5e"
+      ],
+      [
+       "5dacca461c554309",
+       "8d036bc6d7ead151"
+      ],
+      [
+       "451f2bcc0a754989",
+       "4d8a99885b198ceb"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "d2f5bd3f954890f8",
+       "f715a0f1d6a610ed"
+      ],
+      [
+       "1ee49d04b564776f",
+       "4d20ce54de48c08b"
+      ],
+      [
+       "5be7260cdcf99d18",
+       "5a987577fb114db8"
+      ],
+      [
+       "f679acd05cd3f407",
+       "4d683dc33b2874d6"
+      ],
+      [
+       "6cd4ecee57f26da2",
+       "c006b5321303fa48"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-surviving-in-a-changing-world",
+   "slug": "surviving-in-a-changing-world-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Animals in Groups",
+     "type": "G3-597",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hide and Survive: Camouflage",
+     "type": "G3-598",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Survive Well, Less Well, or Not at All",
+     "type": "G3-599",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Fossils Tell About Long Ago",
+     "type": "G3-600",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "When a Habitat Changes",
+     "type": "G3-601",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "f0abd6ef47a7fe65",
+       "c6ef2ce65f02cb31"
+      ],
+      [
+       "b85ce5134d8929dc",
+       "52d53ca06eedbcaa"
+      ],
+      [
+       "93409c4f4ffeb45a",
+       "b2d53e3bb13d4ef6"
+      ],
+      [
+       "426f04c46987c08d",
+       "981784898166799f"
+      ],
+      [
+       "5519b08210278ad9",
+       "35e848e5e85bdeb6"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "88c53d0780ba115e",
+       "24b61301e5aae272"
+      ],
+      [
+       "1e5e2bde06fa0650",
+       "82429bee3d2c195f"
+      ],
+      [
+       "028d4c78710de5d3",
+       "a07c0daa092b9d4c"
+      ],
+      [
+       "58c3e547fd83b611",
+       "9b5a8d1e979191d7"
+      ],
+      [
+       "e576b659caa66365",
+       "b2c69035bc0f7f15"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-healthy-body-healthy-choices",
+   "slug": "healthy-body-healthy-choices-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "How Germs Spread and How We Stop Them",
+     "type": "G3-602",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Fuel for the Day: MyPlate Meals and Drinks",
+     "type": "G3-603",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sleep, Screens, and an Hour of Play",
+     "type": "G3-604",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "What Sways My Choices?",
+     "type": "G3-605",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "My Goal: Plan It, Track It, Look Back",
+     "type": "G3-606",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "fdb6cccb2ddba083",
+       "b4a78bf3485cdf52"
+      ],
+      [
+       "206d0a623ac8a9e3",
+       "e8d34bce3e2062c5"
+      ],
+      [
+       "137877ca72f5beb9",
+       "ab0d75295930927f"
+      ],
+      [
+       "cef1d3ccbe234676",
+       "9140180c64388f96"
+      ],
+      [
+       "eed836980bf260f7",
+       "e2691b8e267cbb89"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "fe39ac042568f1f3",
+       "27e9bd53fd221b93"
+      ],
+      [
+       "c792dae92bf33a0d",
+       "689c194d63a6b286"
+      ],
+      [
+       "0203d8cbd243ffe9",
+       "6165f81d5e39d8d7"
+      ],
+      [
+       "e3880017499e0376",
+       "d0dc9b1524d0bd66"
+      ],
+      [
+       "b617b6f4d258f565",
+       "ffd76bb4caabda7d"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-safe-kind-and-ready-to-help",
+   "slug": "safe-kind-and-ready-to-help-grade-3-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Big Feelings: Name It, Calm It, Say It",
+     "type": "G3-609",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Working It Out: Solving a Conflict",
+     "type": "G3-610",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Saying No and Walking Away",
+     "type": "G3-611",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Our Home Fire Escape Plan",
+     "type": "G3-607",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Who Can Help? Trusted Adults and Health Resources",
+     "type": "G3-608",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "4ce0f9977d72fcf3",
+       "321d9006b3adb51f"
+      ],
+      [
+       "94a00df03911a9f4",
+       "e7c95228e868c6b8"
+      ],
+      [
+       "8687886f279538da",
+       "947ce9f2b85b475c"
+      ],
+      [
+       "0c1a1ef853dfcfde",
+       "05633c756d854194"
+      ],
+      [
+       "49ee80a9f7f3e42a",
+       "f638d57ae059ff1a"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "395cda382ccf54b2",
+       "483aeee23595d2ed"
+      ],
+      [
+       "a0c66ba889623c16",
+       "5ff3ca431a2db494"
+      ],
+      [
+       "3b13f9fd3e0a4ec4",
+       "12a068d9c72014a7"
+      ],
+      [
+       "70dd1672d410259d",
+       "fbecd68955f33719"
+      ],
+      [
+       "345a43ef0e5142af",
+       "b19c1a491fc27327"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-me-and-my-school",
+   "slug": "me-and-my-school-kindergarten-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Taking Turns and Sharing",
+     "type": "K-713",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Who Helps at Our School?",
+     "type": "K-725",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "The Room from Above",
+     "type": "K-377",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "7b95bd42fa1113bc",
+       "344b910c7b4faa6c"
+      ],
+      [
+       "3adffaa42ee585c2",
+       "b586b50ace4e4a6f"
+      ],
+      [
+       "5489d5014d45882b",
+       "17dec2149dcfac3d"
+      ],
+      [
+       "680075c7a50b1bd2",
+       "f01633881aee89c2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "2a9a6080eb5103bb",
+       "7fdf93366ec94441"
+      ],
+      [
+       "5303f39fa8b49e74",
+       "6c85f145f6a07b94"
+      ],
+      [
+       "56f4301e5e4730d1",
+       "c5e7bfb9df67e242"
+      ],
+      [
+       "f952b2aa89db8f93",
+       "8792cf32cc8fd016"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-my-family",
+   "slug": "my-family-kindergarten-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Families Come in Many Shapes",
+     "type": "K-714",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Family Traditions",
+     "type": "K-715",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Long Ago and Today",
+     "type": "K-716",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "6a417be78e4a0b0b",
+       "5fa497ba8ea81525"
+      ],
+      [
+       "da12cbc5f4b6b106",
+       "a4774a6e749afc28"
+      ],
+      [
+       "1153aa0f4d9274a9",
+       "5183db844ad57f79"
+      ],
+      [
+       "7790cd026ca37067",
+       "75502da1533fe174"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "bd9e1f485f207639",
+       "91ee2205d24202d8"
+      ],
+      [
+       "0726d986d88b24fb",
+       "18e9dd99727c789b"
+      ],
+      [
+       "e26cd9884a176700",
+       "ec89c844881c81b2"
+      ],
+      [
+       "93f5440871703e08",
+       "a0ab40791ef97ed1"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-helpers-needs-wants",
+   "slug": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Community Helpers and Their Tools",
+     "type": "K-213",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Needs and Wants",
+     "type": "K-212",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Choosing One Thing",
+     "type": "K-717",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Who Makes It? Who Does It?",
+     "type": "K-718",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "695a6fd63d794d43",
+       "6c4a723853ba325a"
+      ],
+      [
+       "9289fce58566170f",
+       "b8a4679938988c29"
+      ],
+      [
+       "38da92b4dbd66d3f",
+       "83c2e21ac1debbdf"
+      ],
+      [
+       "caf7cabd754ed455",
+       "d75ceedf92351b8c"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7dddad0b9ac7180a",
+       "81fa6bd576ab9966"
+      ],
+      [
+       "370ac29875027e28",
+       "8ce038c05a30fdab"
+      ],
+      [
+       "d7a68826cc5863ca",
+       "8feef83a05409faf"
+      ],
+      [
+       "45511f68cb34ebfd",
+       "2b7ebf571f1427fe"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-our-country-being-fair",
+   "slug": "our-country-and-being-fair-kindergarten-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Country and Its Flag",
+     "type": "K-719",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Martin Luther King Jr.",
+     "type": "K-720",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Fair for Everyone",
+     "type": "K-721",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Our Class Vote",
+     "type": "K-726",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "056ceb5c3ad7004b",
+       "705715db0ad33126"
+      ],
+      [
+       "a3000dbb75150556",
+       "a42ee487846e2cd1"
+      ],
+      [
+       "5f49cd4e8e501dbf",
+       "5ce8adea7eb70705"
+      ],
+      [
+       "6227fc326c93b056",
+       "b8290a46a7b456f0"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "94fe055f51a352af",
+       "29cdbef81ffd2e2d"
+      ],
+      [
+       "3b2236c5702ae84b",
+       "bef61c830e44ae7c"
+      ],
+      [
+       "7e3e4d38f981e976",
+       "a47d638d216e14d0"
+      ],
+      [
+       "ab0b8fe47ee53e2d",
+       "2a65cf5ff0dbb274"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-maps-places-getting-around",
+   "slug": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Land and Water on the Globe",
+     "type": "K-722",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "A Map of a Neighborhood",
+     "type": "K-723",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "On Land, on Water, in the Air",
+     "type": "K-210",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Hot Places, Cold Places",
+     "type": "K-724",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "9e796acfa82866e7",
+       "f2f0e8031fb871f2"
+      ],
+      [
+       "793e2f83dc4013c7",
+       "27eed0146bfab73e"
+      ],
+      [
+       "01e00f80b7834cfc",
+       "fac099be3e5c93e1"
+      ],
+      [
+       "2f687fab0cd41907",
+       "5b4aa2d7f5628b03"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "7125ce42062d601a",
+       "fafb18d97da34d60"
+      ],
+      [
+       "7a55063708bf5cdf",
+       "2cc423c4d0cbdef0"
+      ],
+      [
+       "ac5a2cab39fd0c73",
+       "4f739516d0f4cb0b"
+      ],
+      [
+       "9d67d57b75999d22",
+       "880c6afbe0440e62"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-rules-and-good-citizens",
+   "slug": "rules-and-good-citizens-grade-1-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Our Class Meeting",
+     "type": "G1-669",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Being a Good Citizen",
+     "type": "G1-654",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Leaders and Their Jobs",
+     "type": "G1-655",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "ee2d56a4a9a504fd",
+       "407168cf0429928a"
+      ],
+      [
+       "4f5dc592cd894360",
+       "6045ee77d0868ea0"
+      ],
+      [
+       "3832a4ac5ad5a274",
+       "1a02106a9a1dd636"
+      ],
+      [
+       "2d8c1cc74dc57abb",
+       "4b397aa09b441f87"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "6447082e57f7fd96",
+       "5c56ba8a44f2126a"
+      ],
+      [
+       "104a3c9d37e5ab21",
+       "78edce662a2ba643"
+      ],
+      [
+       "cf66813ec777d02c",
+       "8ee0b8e9f5fa9f9c"
+      ],
+      [
+       "10a9b362fb8c7e61",
+       "dfb81d3b92ee6b87"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-families-long-ago-and-today",
+   "slug": "families-long-ago-and-today-grade-1-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Family Generations",
+     "type": "G1-385",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Clues in an Old Photograph",
+     "type": "G1-656",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Ask Someone Older",
+     "type": "G1-657",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "School and Play Long Ago and Today",
+     "type": "G1-658",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "a982e7df7bc74b26",
+       "2283cb32268fe8c7"
+      ],
+      [
+       "67a5bfa9feeff388",
+       "20ea065c29f1d44d"
+      ],
+      [
+       "29a56069cad497d9",
+       "704a97ac413b66ef"
+      ],
+      [
+       "45a7df79df75a090",
+       "20960bea0bc6e665"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "548e2a2a7efe6e8c",
+       "ec1a8a0e0e559948"
+      ],
+      [
+       "1c492930c1a08a25",
+       "3435525e132c87d4"
+      ],
+      [
+       "35d003152fc2ea07",
+       "1b68380e30b746e7"
+      ],
+      [
+       "f47b0a65aff443eb",
+       "87ac425ca8f05f4f"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-maps-and-places",
+   "slug": "maps-and-places-grade-1-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Read the Map Key",
+     "type": "G1-379",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "City, Suburb and Small Town",
+     "type": "G1-659",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Work That Fits the Land",
+     "type": "G1-660",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Caring for the Places We Share",
+     "type": "G1-661",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "17f7051ca906e56e",
+       "92933bd221ba5181"
+      ],
+      [
+       "bbc7d0b1bca1ad3a",
+       "997ddc146a6f74f6"
+      ],
+      [
+       "b48f9eeaf2a3846f",
+       "979967b65dda83bd"
+      ],
+      [
+       "03520c9f4498d2d6",
+       "f38c5a4f0e710c94"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "41abc1d6afeadf32",
+       "05251f7ab1581a44"
+      ],
+      [
+       "e4ce428a3bb5e5c3",
+       "a824786ea2a6855d"
+      ],
+      [
+       "113e0cf208c2dbb4",
+       "629aed7ea4ce2f02"
+      ],
+      [
+       "6fcb0cd36bde9e2e",
+       "59c6c0aacdd78ddd"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-our-country-symbols-stories",
+   "slug": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Symbols of the United States",
+     "type": "G1-662",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "George Washington and Abraham Lincoln",
+     "type": "G1-663",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Why We Have the Fourth of July",
+     "type": "G1-664",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "People Who Made Life Fairer",
+     "type": "G1-665",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "24ee0a1b60481ea8",
+       "4167925d4a6eda08"
+      ],
+      [
+       "262315d3d7fa2210",
+       "bea2b4272c531290"
+      ],
+      [
+       "4b52a2e247e2954f",
+       "87d6d4686be8e98c"
+      ],
+      [
+       "5983b64604a7935d",
+       "e731d4fbaecae7d7"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "9631f88515d128b7",
+       "3ea1d8de60c30bcd"
+      ],
+      [
+       "f2f2ebec2a5afd6a",
+       "71bd90edfe0dbcde"
+      ],
+      [
+       "a99ef3ef29517ece",
+       "5e5aa4c1b2b4a259"
+      ],
+      [
+       "d6189ec99ab8d8f5",
+       "8df6e62abb7f29ce"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-goods-services-money",
+   "slug": "goods-services-and-money-grade-1-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Goods and Services Near and Far",
+     "type": "G1-666",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Jobs and Earning Money",
+     "type": "G1-667",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Prices at the Market",
+     "type": "G1-670",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Saving for a Goal",
+     "type": "G1-668",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "37688213ad0cac5f",
+       "848dfc77df158850"
+      ],
+      [
+       "8d36d0d27ab60cde",
+       "32064b635492b03b"
+      ],
+      [
+       "ee32283702b4afef",
+       "548895d2aea390ac"
+      ],
+      [
+       "af64fbf233f78fe9",
+       "2e21c727a6307812"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "bba0eab2f3816b46",
+       "b15387fb66224162"
+      ],
+      [
+       "1b1b7f16ce04d3f8",
+       "5fe54b44e6169a3f"
+      ],
+      [
+       "b7d3649eb054d30f",
+       "4837839b7a7eb1da"
+      ],
+      [
+       "d3b6b1067de93f29",
+       "defe0d03fb9ee458"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-our-class-and-community",
+   "slug": "our-class-and-our-community-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Laws in Our Community",
+     "type": "G2-615",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Local, State and National Government",
+     "type": "G2-616",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Services Our Government Provides",
+     "type": "G2-617",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "c546a93d3ab71119",
+       "4991afb5cec41631"
+      ],
+      [
+       "54c03a9c660a3040",
+       "351d71300386ca89"
+      ],
+      [
+       "ea74e31573dded93",
+       "3c5d6122a6c173ae"
+      ],
+      [
+       "923ba364552b95f0",
+       "cb6869a0d0573104"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "d0db7586de0d1a83",
+       "660a456ac1cae72a"
+      ],
+      [
+       "f959e01e797c9e99",
+       "a3b09ad3059afd25"
+      ],
+      [
+       "49b2a390912ec159",
+       "c131c0a821b0cf95"
+      ],
+      [
+       "560c11f06f531136",
+       "be892c6b4053d15c"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-maps-and-our-world",
+   "slug": "maps-and-our-world-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "The Seven Continents",
+     "type": "G2-370",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "How Places Change",
+     "type": "G2-618",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "When Disaster Strikes",
+     "type": "G2-619",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "2462a0e57e47a704",
+       "d2e77cca331b8ff3"
+      ],
+      [
+       "68c1c54d4de9b4ed",
+       "1a70e5e5844ed85e"
+      ],
+      [
+       "2f9ab53a3826598c",
+       "5cbc95b7e590ee03"
+      ],
+      [
+       "349ac22c7f6ceecf",
+       "d276b89591873db5"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2222ad9e68b83049",
+       "790c6333187211c2"
+      ],
+      [
+       "efc0d807ea69301e",
+       "2dc9789310e11a1a"
+      ],
+      [
+       "8d3a09f440bb249f",
+       "933b18ea7d7c93d7"
+      ],
+      [
+       "626cee9a98b4ebaa",
+       "027215557c867b8f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-communities-near-and-far",
+   "slug": "communities-near-and-far-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Winter Traditions Families May Keep",
+     "type": "G2-620",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Where Does It Come From?",
+     "type": "G2-621",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Made Here, Sold There",
+     "type": "G2-622",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Why Countries Trade",
+     "type": "G2-623",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "caa6a6432f07177c",
+       "7c14f98c94228dcd"
+      ],
+      [
+       "b37f426bcff8854c",
+       "ad6790856954c270"
+      ],
+      [
+       "20db2b3859c002a1",
+       "9c2d3734d1a47ccb"
+      ],
+      [
+       "761d259f8737f06d",
+       "091c22ebb9e52547"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "0274415084eef65a",
+       "a2e5270ab8d7f90e"
+      ],
+      [
+       "0bd48f73a9701179",
+       "c547541a42773a3f"
+      ],
+      [
+       "3a57aadcfab63d88",
+       "83da273315b3ee76"
+      ],
+      [
+       "907de47b259471cd",
+       "3e1e2871a0d17a5e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-history-of-our-community",
+   "slug": "history-of-our-community-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Aunts, Cousins and Grandparents",
+     "type": "G2-362",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Two Stories of the Same Day",
+     "type": "G2-624",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Questions About an Old Photograph",
+     "type": "G2-625",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Why Did the Town Change?",
+     "type": "G2-626",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "4d8a10870605b07c",
+       "90468b5eb9e5298b"
+      ],
+      [
+       "ffdeb3a09ec8c5fe",
+       "502b48bf98301bde"
+      ],
+      [
+       "466a5f19344c7537",
+       "acfebdcce6e407fc"
+      ],
+      [
+       "92e66a7ea05d83e6",
+       "caa6edda4555699b"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "03481656007b1e70",
+       "7539fb8fd66cf278"
+      ],
+      [
+       "77159a8a007d58a7",
+       "921a5c3669af77c6"
+      ],
+      [
+       "af4d68014b8918b4",
+       "d2f028ca44e67cfd"
+      ],
+      [
+       "94f32916b125f136",
+       "4031499d158d5da3"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-producers-consumers-money",
+   "slug": "producers-consumers-and-money-grade-2-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Tools and Skills for the Job",
+     "type": "G2-627",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Does It Cost to Make?",
+     "type": "G2-628",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "What Banks Do",
+     "type": "G2-629",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Class Market Day",
+     "type": "G2-630",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "a8ced0940f335f9b",
+       "a4a715de33786bd6"
+      ],
+      [
+       "52c1ab452e2e007e",
+       "5e56b1795e633156"
+      ],
+      [
+       "a5df610001211386",
+       "5c8e1f5cf0db0d90"
+      ],
+      [
+       "3b1d4435c889ded8",
+       "151867237e435810"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "9ba32851ee820d0b",
+       "cf3631c74fd6bfed"
+      ],
+      [
+       "db049400fbab0423",
+       "98a5e005d3d97a97"
+      ],
+      [
+       "2f969d94a1cde23d",
+       "3be053334a309d7a"
+      ],
+      [
+       "2a4662b1bbd1cd4c",
+       "8505904ff6586c72"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-citizens-rules-and-laws",
+   "slug": "citizens-rules-and-laws-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Civic Virtues at School",
+     "type": "G3-612",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "The Constitution and Our Class Constitution",
+     "type": "G3-613",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Deciding Together",
+     "type": "G3-629",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "How People Change Laws",
+     "type": "G3-614",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "f887822e12edf3b5",
+       "a0d484178fd80467"
+      ],
+      [
+       "e3c7c1aaa653adb2",
+       "de8a9bd137c9609b"
+      ],
+      [
+       "432281c1dd66406b",
+       "76e91b47a5d9f016"
+      ],
+      [
+       "85c350314605141f",
+       "640cc5ee97963089"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "2a93cdb676d55f1b",
+       "9426057ea2a90049"
+      ],
+      [
+       "d730bc79c6d74896",
+       "eb8e3270a71433c7"
+      ],
+      [
+       "a1803ac9becf6979",
+       "ce8ba9d3cec95082"
+      ],
+      [
+       "88b668c9ce3e85af",
+       "07bca02bc0ad9976"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-maps-world-and-state",
+   "slug": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Continents and Oceans",
+     "type": "G3-396",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "How Far Is It? Using a Map Scale",
+     "type": "G3-615",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Make a Grid Map of Our Community",
+     "type": "G3-616",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Where People Live and Why",
+     "type": "G3-617",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Towns Grow Near Resources",
+     "type": "G3-618",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "ba2450a735c5a5e5",
+       "a0ef9b8ca73cc05c"
+      ],
+      [
+       "892a6475932f2d9a",
+       "0ebc175dce147de7"
+      ],
+      [
+       "d874d0a261d0a9ed",
+       "86f5270af1093b33"
+      ],
+      [
+       "b726aa95ceccc9a7",
+       "8dd99a36718d767e"
+      ],
+      [
+       "4ae793872d844815",
+       "93a5d5ec215c22b2"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "fbbbd41f9b6768c8",
+       "3f03a0d3835257b8"
+      ],
+      [
+       "2cd473797a5392ff",
+       "bf1178ea1a8da8ba"
+      ],
+      [
+       "22ee3172c04dfe01",
+       "859584d36b519edc"
+      ],
+      [
+       "1134d783e4ec3cab",
+       "4ded7c413d569db9"
+      ],
+      [
+       "932e6c7d6482440a",
+       "73ea44c4d38684b5"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-how-our-government-works",
+   "slug": "how-our-government-works-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Three Levels of Government",
+     "type": "G3-619",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Three Branches",
+     "type": "G3-620",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Taxes Pay for Services",
+     "type": "G3-621",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Ways to Decide",
+     "type": "G3-622",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Solving a Community Problem",
+     "type": "G3-623",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "54cb12d3c65c0ac4",
+       "c7e3b57548f9e3f1"
+      ],
+      [
+       "6925f465b285322c",
+       "9743ff364eebd844"
+      ],
+      [
+       "19f9f95a7b1d41b0",
+       "b51971c9fa5553e1"
+      ],
+      [
+       "5fd4885b86db318c",
+       "9f6abe861b961f5f"
+      ],
+      [
+       "3980ea8073614605",
+       "a05b020cc1bba071"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "a70fc2133456cde4",
+       "b081a7e8d95e0651"
+      ],
+      [
+       "f8d4256e94cb863c",
+       "2e268a0b2fa42cdb"
+      ],
+      [
+       "e14e4936f7dda292",
+       "503edf06062abd4d"
+      ],
+      [
+       "6b1f067764c43d66",
+       "67e5aa728932a744"
+      ],
+      [
+       "006e9302f26fd116",
+       "515faa6a466debd4"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-our-community-then-and-now",
+   "slug": "our-community-then-and-now-grade-3-social-studies-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Primary and Secondary Sources",
+     "type": "G3-624",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "A Double Timeline",
+     "type": "G3-625",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Life Then and Now",
+     "type": "G3-626",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Resources and Jobs in Our Community",
+     "type": "G3-627",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Causes and Effects in a Town's History",
+     "type": "G3-628",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 5,
+     "cards": [
+      [
+       "8b5bfbf0585c3ea2",
+       "55937647921429fb"
+      ],
+      [
+       "cb5b3d77ccb05012",
+       "8b6073030cdbe505"
+      ],
+      [
+       "81cc76ebeaabcea8",
+       "88a1942200038a45"
+      ],
+      [
+       "25e4ed660be62610",
+       "bc1f1bf225924081"
+      ],
+      [
+       "c273a00a6119a65b",
+       "4e5c76e5fc8b6988"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 5,
+     "cards": [
+      [
+       "4b6562ecfd791cc8",
+       "ca393419fba841bc"
+      ],
+      [
+       "ae74752f5d84ee4e",
+       "465a5c2995cca688"
+      ],
+      [
+       "78405bf9b1908d61",
+       "2432d1ea8ae3bfa6"
+      ],
+      [
+       "a47b8f6e2e1fdec8",
+       "7523fc194feabee8"
+      ],
+      [
+       "1e2817d78152eb1c",
+       "1adc1bbc9ef5bdf2"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "k-look-closely-and-think",
+   "slug": "look-closely-and-think-kindergarten-critical-thinking-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Same or Different?",
+     "type": "K-039",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Spot What Changed",
+     "type": "K-397",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Shadows and Peekaboo Pictures",
+     "type": "K-069",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 5,
+     "title": "Copy the Picture Square by Square",
+     "type": "K-286",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "What Fits the Gap?",
+     "type": "K-068",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    4
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "b553fa10c0997587"
+      ],
+      [
+       "da02d4865ff4dbed"
+      ],
+      [
+       "ef832a4b3387e31f"
+      ],
+      [
+       "f235194e3acdbff5"
+      ],
+      [
+       "9b9f6661cb1965fd"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       ""
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "00290d1dac916db3"
+      ],
+      [
+       "c7034595ac446976"
+      ],
+      [
+       "d4edbc28449e506c"
+      ],
+      [
+       "edbd1ef2ce97a826"
+      ],
+      [
+       "1b15d5d46bbd41c5"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       ""
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g1-detective-thinking",
+   "slug": "detective-thinking-grade-1-logic-puzzles-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Find and Count the Differences",
+     "type": "G1-413",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Picture Analogies: Big and Little",
+     "type": "G1-157",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "4x4 Picture Sudoku",
+     "type": "G1-158",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 6,
+     "title": "Logic with Picture Clues",
+     "type": "G1-349",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "2ca384df7736cf03"
+      ],
+      [
+       "1aba07ca084729d5"
+      ],
+      [
+       "b6aa23802c0bba1a"
+      ],
+      [
+       "59f162d23d257fc9",
+       "a71676f1a5b4d47e"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       ": :: : ?"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "43895755bd8642ee"
+      ],
+      [
+       "6500c6d135655216"
+      ],
+      [
+       "6bd64eccf94b29a4"
+      ],
+      [
+       "0c4980556a5009a2",
+       "f4eb10174c4e772b"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       ": :: : ?"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g2-clues-and-reasons",
+   "slug": "clues-and-reasons-grade-2-logic-puzzles-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Find 10 Differences and Write About Them",
+     "type": "G2-388",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "The Shortest Way Through Town",
+     "type": "G1-422",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Picture Clue Logic: Every Clue Says No",
+     "type": "G1-349",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Logic Grids with Three Clues",
+     "type": "G2-319",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "7c37a72c2ad5003d"
+      ],
+      [
+       "d8d3e7cd0921d091",
+       "93ee2dee60f88c4b"
+      ],
+      [
+       "80fa618c21aea460",
+       "4be566c3581c4417"
+      ],
+      [
+       "331ea284330d6742",
+       "0d3381d216eb39d6"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3a289a86d5b5267e"
+      ],
+      [
+       "7899750e42342c0c",
+       "9bfab99ef9a40fc6"
+      ],
+      [
+       "5fe0621e2236652c",
+       "d013a57ef7091150"
+      ],
+      [
+       "918709538b7b1287",
+       "6ebf9215270d726e"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "g3-logic-lab",
+   "slug": "logic-lab-grade-3-logic-puzzles-unit",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Venn Diagram Sorts",
+     "type": "G3-353",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "What Completes the Puzzle?",
+     "type": "G3-351",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "6x6 Picture Sudoku",
+     "type": "G3-348",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Logic Grids with Six Clues",
+     "type": "G3-378",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "3197273170e8128a",
+       "b0b00d431c8905d7"
+      ],
+      [
+       "c8549e4f51ed4cff"
+      ],
+      [
+       "3e32746c2ddd1cbe"
+      ],
+      [
+       "026f293f8304e320",
+       "cc53a724cc9e035f"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "58c98d47ccbc6819",
+       "cb8b2c24eee98c3f"
+      ],
+      [
+       "54444a7b3c0b2db6"
+      ],
+      [
+       "76dae79b9107a847"
+      ],
+      [
+       "96051b789a5047a1",
+       "985df4343b322db6"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one",
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one",
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
   }
  ]
 }

@@ -1104,3 +1104,4 @@ const wrapped = withFixedTheme(TYPE, 'body parts');
 for (const k of Object.keys(TYPE)) if (!Object.prototype.hasOwnProperty.call(wrapped, k)) wrapped[k] = TYPE[k];
 module.exports = wrapped;
 module.exports._type = TYPE;   // the unwrapped spec (a gate seam)
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-354'));

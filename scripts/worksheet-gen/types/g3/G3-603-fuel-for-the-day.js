@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"meals":1},"2":{"meals":4},"3":{"meals":4,"missing":true}},
   i18n: { en: { title: "Fuel for the Day", instruction: "Plan the meals for one day. Check the food groups in each meal. Circle each drink’s answer." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-603'));

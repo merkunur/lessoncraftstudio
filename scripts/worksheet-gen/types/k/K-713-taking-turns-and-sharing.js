@@ -8,3 +8,4 @@ module.exports = germanize(makeSkType({
   difficulty: {"1":{"pictures":4},"2":{"pictures":6},"3":{"pictures":6,"draw":true}},
   i18n: { en: { title: "Taking Turns and Sharing", instruction: "Look at each picture. Circle the friends who take turns, share or help. Cross out the pictures that are not kind." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-713'));

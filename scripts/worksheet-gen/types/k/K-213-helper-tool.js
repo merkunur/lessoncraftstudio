@@ -8,3 +8,4 @@ module.exports = makeSciencePairMatch({
   difficulty: { 1: { pairs: 4, extra: 1 }, 2: { pairs: 5 }, 3: { pairs: 6 } },
   i18n: { en: { title: 'Community Helpers and Their Tools', instruction: 'Draw a line from each helper to the tool they use.' } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-213'));

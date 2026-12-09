@@ -8,3 +8,4 @@ module.exports = germanize(makeSkType({
   difficulty: {"1":{"families":3},"2":{"families":6},"3":{"families":6,"together":true}},
   i18n: { en: { title: "Many Kinds of Families", instruction: "Look at the families. Every one is a family. Draw everyone in your home in the big box. Your teacher writes the names you say." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-714'));

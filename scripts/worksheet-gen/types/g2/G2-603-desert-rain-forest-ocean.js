@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"bank":true},"2":{},"3":{"frame":true}},
   i18n: { en: { title: "Desert, Rain Forest, Ocean", instruction: "Draw or write five living things for each habitat from our books. Circle the habitat with the most kinds." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-603'));

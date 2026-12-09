@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"traits":4},"2":{"traits":8},"3":{"traits":8,"frame":true}},
   i18n: { en: { title: "Traits the Environment Changes", instruction: "Cut out the eight cards. Glue each one under “a trait from the parents” or “a trait changed by the environment.”" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-596'));

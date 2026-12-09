@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"choose":true},"2":{"frames":true},"3":{"two":true}},
   i18n: { en: { title: "Define a Weather Problem", instruction: "Write the hazard, the problem it causes, what a good solution must do and your limits. Sketch it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-592'));

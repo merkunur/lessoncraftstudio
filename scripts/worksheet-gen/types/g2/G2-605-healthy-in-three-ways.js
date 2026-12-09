@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"cards":6},"2":{"cards":9},"3":{"cards":9,"write":true}},
   i18n: { en: { title: "Healthy in Three Ways", instruction: "Cut out the cards. Glue each one under the part of being well it helps." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-605'));

@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"leaders":true},"2":{},"3":{"ask":true}},
   i18n: { en: { title: "Three Levels of Government", instruction: "Read each card. Write each leader and each service in the right column: local, state or national." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-619'));

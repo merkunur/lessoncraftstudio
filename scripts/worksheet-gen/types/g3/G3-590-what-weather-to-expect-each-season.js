@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"months":4},"2":{"months":12},"3":{"months":12,"frame":true}},
   i18n: { en: { title: "What Weather to Expect Each Season", instruction: "Graph the average high for every month. Write two words for each season." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-590'));

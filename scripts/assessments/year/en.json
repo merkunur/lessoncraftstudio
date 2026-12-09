@@ -4,7 +4,7 @@
  "rules": {
   "end": "one part per unit: the part with the most tasks in its unit check (tie: the earlier part)",
   "middle": "one part per unit whose last class day (lessons days||2, +3 per unit) is within the first half of the plan; topped up to 6 with second-best parts",
-  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:numeral-formation, K:count-how-many, K:count-out-n, K:shape-naming, K:letter-identification, K:letter-case, K:beginning-sounds at level 1"
+  "beginning": "Grades 1-3: the previous grade's end list, at most 8 parts; Kindergarten: an entry check of K:numeral-formation, K:count-how-many, K:count-out-n, K:shape-naming, K:letter-identification, K:letter-case, K:beginning-sounds, K:human-body, K:seasons, K:animal-food, K:take-turns-share, K:school-helpers, K:many-kinds-of-families at level 1"
  },
  "checks": [
   {
@@ -1089,6 +1089,752 @@
      "n": 4,
      "title": "Beginning sounds",
      "type": "K-221",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 10
+  },
+  {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "k-senses-and-body",
+     "lesson": "K:five-senses",
+     "n": 1,
+     "title": "My Five Senses",
+     "type": "K-355",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:human-body",
+       "n": 2,
+       "title": "Parts of My Body",
+       "type": "K-354"
+      },
+      {
+       "lesson": "K:body-needs",
+       "n": 3,
+       "title": "What Does a Body Need to Live?",
+       "type": "K-687"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 4,
+       "title": "Living or Not Living?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "k-weather-and-seasons",
+     "lesson": "K:weather-temperature",
+     "n": 1,
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:wind-watch",
+       "n": 2,
+       "title": "Wind Watch",
+       "type": "K-688"
+      },
+      {
+       "lesson": "K:rain-gauge",
+       "n": 3,
+       "title": "Rain Gauge: How Much Rain Fell?",
+       "type": "K-689"
+      },
+      {
+       "lesson": "K:seasons",
+       "n": 4,
+       "title": "The Four Seasons",
+       "type": "K-322"
+      },
+      {
+       "lesson": "K:weather-ready",
+       "n": 5,
+       "title": "Getting Ready for a Storm",
+       "type": "K-690"
+      }
+     ]
+    },
+    {
+     "unit": "k-animals-and-homes",
+     "lesson": "K:animal-groups-homes",
+     "n": 1,
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:animal-food",
+       "n": 2,
+       "title": "What Do Animals Eat?",
+       "type": "K-691"
+      },
+      {
+       "lesson": "K:animal-home",
+       "n": 3,
+       "title": "Build a Home for an Animal",
+       "type": "K-692"
+      },
+      {
+       "lesson": "K:animals-change-land",
+       "n": 4,
+       "title": "Animals Change Their World",
+       "type": "K-693"
+      }
+     ]
+    },
+    {
+     "unit": "k-pushes-and-pulls",
+     "lesson": "K:push-pull",
+     "n": 1,
+     "title": "Push or Pull?",
+     "type": "K-694",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:push-strength",
+       "n": 2,
+       "title": "A Harder Push, a Farther Roll",
+       "type": "K-695"
+      },
+      {
+       "lesson": "K:change-direction",
+       "n": 3,
+       "title": "Change Its Direction",
+       "type": "K-696"
+      },
+      {
+       "lesson": "K:ramp-to-target",
+       "n": 4,
+       "title": "Make the Ball Hit the Target",
+       "type": "K-697"
+      },
+      {
+       "lesson": "K:compare-ramps",
+       "n": 5,
+       "title": "Which Ramp Works Better?",
+       "type": "K-698"
+      }
+     ]
+    },
+    {
+     "unit": "k-sink-float-boats",
+     "lesson": "K:sink-float",
+     "n": 1,
+     "title": "Sink or Float? Test It",
+     "type": "K-384",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:boat-plan",
+       "n": 2,
+       "title": "Draw a Boat for the Bear",
+       "type": "K-699"
+      },
+      {
+       "lesson": "K:boat-test",
+       "n": 3,
+       "title": "Build and Test Our Boats",
+       "type": "K-700"
+      },
+      {
+       "lesson": "K:boat-compare",
+       "n": 4,
+       "title": "Which Boat Carried More?",
+       "type": "K-701"
+      }
+     ]
+    },
+    {
+     "unit": "k-plants-and-animals-grow",
+     "lesson": "K:plant-needs",
+     "n": 1,
+     "title": "What Plants Need to Grow",
+     "type": "K-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:seed-journal",
+       "n": 2,
+       "title": "Plant a Seed and Watch It Grow",
+       "type": "K-702"
+      },
+      {
+       "lesson": "K:fruit-vegetable",
+       "n": 3,
+       "title": "Fruits and Vegetables: Food from Plants",
+       "type": "K-202"
+      },
+      {
+       "lesson": "K:animal-babies",
+       "n": 4,
+       "title": "Animal Babies and What They Need",
+       "type": "K-205"
+      }
+     ]
+    },
+    {
+     "unit": "k-sunlight-and-earth-care",
+     "lesson": "K:day-night",
+     "n": 1,
+     "title": "Day and Night",
+     "type": "K-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:sun-warms",
+       "n": 2,
+       "title": "Sun or Shade: Which Is Warmer?",
+       "type": "K-703"
+      },
+      {
+       "lesson": "K:make-shade",
+       "n": 3,
+       "title": "Make Shade for an Ice Cube",
+       "type": "K-704"
+      },
+      {
+       "lesson": "K:natural-made",
+       "n": 4,
+       "title": "Natural or Made by People?",
+       "type": "K-214"
+      },
+      {
+       "lesson": "K:recycling",
+       "n": 5,
+       "title": "Recycle, Reuse, and Keep Earth Clean",
+       "type": "K-357"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "k-senses-and-body",
+     "lesson": "K:five-senses",
+     "n": 1,
+     "title": "My Five Senses",
+     "type": "K-355",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:body-needs",
+       "n": 3,
+       "title": "What Does a Body Need to Live?",
+       "type": "K-687"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 4,
+       "title": "Living or Not Living?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "k-senses-and-body",
+     "lesson": "K:human-body",
+     "n": 2,
+     "title": "Parts of My Body",
+     "type": "K-354",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:body-needs",
+       "n": 3,
+       "title": "What Does a Body Need to Live?",
+       "type": "K-687"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 4,
+       "title": "Living or Not Living?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "k-weather-and-seasons",
+     "lesson": "K:weather-temperature",
+     "n": 1,
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:rain-gauge",
+       "n": 3,
+       "title": "Rain Gauge: How Much Rain Fell?",
+       "type": "K-689"
+      },
+      {
+       "lesson": "K:seasons",
+       "n": 4,
+       "title": "The Four Seasons",
+       "type": "K-322"
+      },
+      {
+       "lesson": "K:weather-ready",
+       "n": 5,
+       "title": "Getting Ready for a Storm",
+       "type": "K-690"
+      }
+     ]
+    },
+    {
+     "unit": "k-weather-and-seasons",
+     "lesson": "K:wind-watch",
+     "n": 2,
+     "title": "Wind Watch",
+     "type": "K-688",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:rain-gauge",
+       "n": 3,
+       "title": "Rain Gauge: How Much Rain Fell?",
+       "type": "K-689"
+      },
+      {
+       "lesson": "K:seasons",
+       "n": 4,
+       "title": "The Four Seasons",
+       "type": "K-322"
+      },
+      {
+       "lesson": "K:weather-ready",
+       "n": 5,
+       "title": "Getting Ready for a Storm",
+       "type": "K-690"
+      }
+     ]
+    },
+    {
+     "unit": "k-animals-and-homes",
+     "lesson": "K:animal-groups-homes",
+     "n": 1,
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:animal-home",
+       "n": 3,
+       "title": "Build a Home for an Animal",
+       "type": "K-692"
+      },
+      {
+       "lesson": "K:animals-change-land",
+       "n": 4,
+       "title": "Animals Change Their World",
+       "type": "K-693"
+      }
+     ]
+    },
+    {
+     "unit": "k-animals-and-homes",
+     "lesson": "K:animal-food",
+     "n": 2,
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:animal-home",
+       "n": 3,
+       "title": "Build a Home for an Animal",
+       "type": "K-692"
+      },
+      {
+       "lesson": "K:animals-change-land",
+       "n": 4,
+       "title": "Animals Change Their World",
+       "type": "K-693"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 41.5,
+    "of": 83,
+    "units": [
+     {
+      "unit": "k-senses-and-body",
+      "lastDay": 11
+     },
+     {
+      "unit": "k-weather-and-seasons",
+      "lastDay": 24
+     },
+     {
+      "unit": "k-animals-and-homes",
+      "lastDay": 35
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "parts": [
+    {
+     "unit": "k-senses-and-body",
+     "lesson": "K:human-body",
+     "n": 2,
+     "title": "Parts of My Body",
+     "type": "K-354",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "k-weather-and-seasons",
+     "lesson": "K:seasons",
+     "n": 4,
+     "title": "The Four Seasons",
+     "type": "K-322",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "k-animals-and-homes",
+     "lesson": "K:animal-food",
+     "n": 2,
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "rank": null,
+     "level": 1
+    }
+   ],
+   "from": "entry",
+   "firstWeeks": 10
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:class-rules",
+     "n": 1,
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:take-turns-share",
+       "n": 2,
+       "title": "Taking Turns and Sharing",
+       "type": "K-713"
+      },
+      {
+       "lesson": "K:school-helpers",
+       "n": 3,
+       "title": "Who Helps at Our School?",
+       "type": "K-725"
+      },
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 4,
+       "title": "The Room from Above",
+       "type": "K-377"
+      }
+     ]
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:family",
+     "n": 1,
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 2,
+       "title": "Families Come in Many Shapes",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:family-traditions",
+       "n": 3,
+       "title": "Family Traditions",
+       "type": "K-715"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 4,
+       "title": "Long Ago and Today",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "k-helpers-needs-wants",
+     "lesson": "K:community-helpers",
+     "n": 1,
+     "title": "Community Helpers and Their Tools",
+     "type": "K-213",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:wants-needs",
+       "n": 2,
+       "title": "Needs and Wants",
+       "type": "K-212"
+      },
+      {
+       "lesson": "K:choosing-one-thing",
+       "n": 3,
+       "title": "Choosing One Thing",
+       "type": "K-717"
+      },
+      {
+       "lesson": "K:goods-and-services",
+       "n": 4,
+       "title": "Who Makes It? Who Does It?",
+       "type": "K-718"
+      }
+     ]
+    },
+    {
+     "unit": "k-our-country-being-fair",
+     "lesson": "K:our-flag",
+     "n": 1,
+     "title": "Our Country and Its Flag",
+     "type": "K-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:martin-luther-king",
+       "n": 2,
+       "title": "Martin Luther King Jr.",
+       "type": "K-720"
+      },
+      {
+       "lesson": "K:fair-for-everyone",
+       "n": 3,
+       "title": "Fair for Everyone",
+       "type": "K-721"
+      },
+      {
+       "lesson": "K:class-vote",
+       "n": 4,
+       "title": "Our Class Vote",
+       "type": "K-726"
+      }
+     ]
+    },
+    {
+     "unit": "k-maps-places-getting-around",
+     "lesson": "K:land-and-water",
+     "n": 1,
+     "title": "Land and Water on the Globe",
+     "type": "K-722",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:neighborhood-map",
+       "n": 2,
+       "title": "A Map of a Neighborhood",
+       "type": "K-723"
+      },
+      {
+       "lesson": "K:transport-flying",
+       "n": 3,
+       "title": "On Land, on Water, in the Air",
+       "type": "K-210"
+      },
+      {
+       "lesson": "K:hot-cold-places",
+       "n": 4,
+       "title": "Hot Places, Cold Places",
+       "type": "K-724"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:class-rules",
+     "n": 1,
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 4,
+       "title": "The Room from Above",
+       "type": "K-377"
+      }
+     ]
+    },
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:take-turns-share",
+     "n": 2,
+     "title": "Taking Turns and Sharing",
+     "type": "K-713",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 4,
+       "title": "The Room from Above",
+       "type": "K-377"
+      }
+     ]
+    },
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:school-helpers",
+     "n": 3,
+     "title": "Who Helps at Our School?",
+     "type": "K-725",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 4,
+       "title": "The Room from Above",
+       "type": "K-377"
+      }
+     ]
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:family",
+     "n": 1,
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:long-ago-today",
+       "n": 4,
+       "title": "Long Ago and Today",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:many-kinds-of-families",
+     "n": 2,
+     "title": "Families Come in Many Shapes",
+     "type": "K-714",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "K:long-ago-today",
+       "n": 4,
+       "title": "Long Ago and Today",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:family-traditions",
+     "n": 3,
+     "title": "Family Traditions",
+     "type": "K-715",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "K:long-ago-today",
+       "n": 4,
+       "title": "Long Ago and Today",
+       "type": "K-716"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 27.5,
+    "of": 55,
+    "units": [
+     {
+      "unit": "k-me-and-my-school",
+      "lastDay": 11
+     },
+     {
+      "unit": "k-my-family",
+      "lastDay": 22
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "parts": [
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:take-turns-share",
+     "n": 2,
+     "title": "Taking Turns and Sharing",
+     "type": "K-713",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:school-helpers",
+     "n": 3,
+     "title": "Who Helps at Our School?",
+     "type": "K-725",
+     "rank": null,
+     "level": 1
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:many-kinds-of-families",
+     "n": 2,
+     "title": "Families Come in Many Shapes",
+     "type": "K-714",
      "rank": null,
      "level": 1
     }
@@ -2653,6 +3399,996 @@
    ]
   },
   {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "g1-sound-and-vibrations",
+     "lesson": "1:five-senses",
+     "n": 1,
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:vibrations-make-sound",
+       "n": 2,
+       "title": "Feel the Buzz: Vibrations Make Sound",
+       "type": "G1-626"
+      },
+      {
+       "lesson": "1:sound-moves-things",
+       "n": 3,
+       "title": "Sound Makes Things Move",
+       "type": "G1-627"
+      },
+      {
+       "lesson": "1:cup-telephone",
+       "n": 4,
+       "title": "Cup Telephones",
+       "type": "G1-628"
+      }
+     ]
+    },
+    {
+     "unit": "g1-light-shadows-signals",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:light-through-materials",
+       "n": 2,
+       "title": "Does Light Go Through?",
+       "type": "G1-630"
+      },
+      {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Mirrors Bounce Light",
+       "type": "G1-631"
+      },
+      {
+       "lesson": "1:shadows-near-far",
+       "n": 4,
+       "title": "Shadows",
+       "type": "G1-632"
+      },
+      {
+       "lesson": "1:light-messages",
+       "n": 5,
+       "title": "Send a Message with Light",
+       "type": "G1-633"
+      }
+     ]
+    },
+    {
+     "unit": "g1-weather-and-sky",
+     "lesson": "1:weather",
+     "n": 1,
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 2,
+       "title": "Sun, Earth, and Moon",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:shadow-through-day",
+       "n": 3,
+       "title": "My Shadow Through the Day",
+       "type": "G1-634"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Moon Journal",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:day-night-sky",
+       "n": 5,
+       "title": "Stars Come Out at Night",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 6,
+       "title": "How Long Is the Day?",
+       "type": "G1-637"
+      }
+     ]
+    },
+    {
+     "unit": "g1-animal-bodies-homes-families",
+     "lesson": "1:animal-classes-coverings",
+     "n": 1,
+     "title": "Animal Groups and Body Coverings",
+     "type": "G1-201",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:body-parts",
+       "n": 2,
+       "title": "Parts of Our Body and Their Jobs",
+       "type": "G1-356"
+      },
+      {
+       "lesson": "1:habitats-needs",
+       "n": 3,
+       "title": "Where Animals Live and What They Need",
+       "type": "G1-398"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 4,
+       "title": "Animal Parents and Their Young",
+       "type": "G1-638"
+      },
+      {
+       "lesson": "1:design-like-an-animal",
+       "n": 5,
+       "title": "Copy an Animal: Design a Helper",
+       "type": "G1-639"
+      }
+     ]
+    },
+    {
+     "unit": "g1-plants-and-young",
+     "lesson": "1:plant-parts",
+     "n": 1,
+     "title": "Parts of a Plant",
+     "type": "G1-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:life-cycles",
+       "n": 2,
+       "title": "Life Cycles in Order",
+       "type": "G1-203"
+      },
+      {
+       "lesson": "1:like-parents",
+       "n": 3,
+       "title": "Like Their Parents, but Not Exactly",
+       "type": "G1-640"
+      },
+      {
+       "lesson": "1:seedlings-and-parent",
+       "n": 4,
+       "title": "Young Plants and Grown Plants",
+       "type": "G1-641"
+      }
+     ]
+    },
+    {
+     "unit": "g1-materials-and-rafts",
+     "lesson": "1:materials-recycling",
+     "n": 1,
+     "title": "What Is It Made Of?",
+     "type": "G1-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sink-float",
+       "n": 2,
+       "title": "Sink or Float? Predict and Test",
+       "type": "G1-204"
+      },
+      {
+       "lesson": "1:design-a-raft",
+       "n": 3,
+       "title": "Design a Raft",
+       "type": "G1-642"
+      },
+      {
+       "lesson": "1:test-two-rafts",
+       "n": 4,
+       "title": "Test Two Rafts",
+       "type": "G1-643"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "g1-sound-and-vibrations",
+     "lesson": "1:five-senses",
+     "n": 1,
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:cup-telephone",
+       "n": 4,
+       "title": "Cup Telephones",
+       "type": "G1-628"
+      }
+     ]
+    },
+    {
+     "unit": "g1-sound-and-vibrations",
+     "lesson": "1:vibrations-make-sound",
+     "n": 2,
+     "title": "Feel the Buzz: Vibrations Make Sound",
+     "type": "G1-626",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:cup-telephone",
+       "n": 4,
+       "title": "Cup Telephones",
+       "type": "G1-628"
+      }
+     ]
+    },
+    {
+     "unit": "g1-sound-and-vibrations",
+     "lesson": "1:sound-moves-things",
+     "n": 3,
+     "title": "Sound Makes Things Move",
+     "type": "G1-627",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "1:cup-telephone",
+       "n": 4,
+       "title": "Cup Telephones",
+       "type": "G1-628"
+      }
+     ]
+    },
+    {
+     "unit": "g1-light-shadows-signals",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:shadows-near-far",
+       "n": 4,
+       "title": "Shadows",
+       "type": "G1-632"
+      },
+      {
+       "lesson": "1:light-messages",
+       "n": 5,
+       "title": "Send a Message with Light",
+       "type": "G1-633"
+      }
+     ]
+    },
+    {
+     "unit": "g1-light-shadows-signals",
+     "lesson": "1:light-through-materials",
+     "n": 2,
+     "title": "Does Light Go Through?",
+     "type": "G1-630",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:shadows-near-far",
+       "n": 4,
+       "title": "Shadows",
+       "type": "G1-632"
+      },
+      {
+       "lesson": "1:light-messages",
+       "n": 5,
+       "title": "Send a Message with Light",
+       "type": "G1-633"
+      }
+     ]
+    },
+    {
+     "unit": "g1-light-shadows-signals",
+     "lesson": "1:mirrors-bounce-light",
+     "n": 3,
+     "title": "Mirrors Bounce Light",
+     "type": "G1-631",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "1:shadows-near-far",
+       "n": 4,
+       "title": "Shadows",
+       "type": "G1-632"
+      },
+      {
+       "lesson": "1:light-messages",
+       "n": 5,
+       "title": "Send a Message with Light",
+       "type": "G1-633"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 41.5,
+    "of": 83,
+    "units": [
+     {
+      "unit": "g1-sound-and-vibrations",
+      "lastDay": 13
+     },
+     {
+      "unit": "g1-light-shadows-signals",
+      "lastDay": 28
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "parts": [
+    {
+     "unit": "k-senses-and-body",
+     "lesson": "K:five-senses",
+     "n": 1,
+     "title": "My Five Senses",
+     "type": "K-355",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:human-body",
+       "n": 2,
+       "title": "Parts of My Body",
+       "type": "K-354"
+      },
+      {
+       "lesson": "K:body-needs",
+       "n": 3,
+       "title": "What Does a Body Need to Live?",
+       "type": "K-687"
+      },
+      {
+       "lesson": "K:living-nonliving",
+       "n": 4,
+       "title": "Living or Not Living?",
+       "type": "K-201"
+      }
+     ]
+    },
+    {
+     "unit": "k-weather-and-seasons",
+     "lesson": "K:weather-temperature",
+     "n": 1,
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:wind-watch",
+       "n": 2,
+       "title": "Wind Watch",
+       "type": "K-688"
+      },
+      {
+       "lesson": "K:rain-gauge",
+       "n": 3,
+       "title": "Rain Gauge: How Much Rain Fell?",
+       "type": "K-689"
+      },
+      {
+       "lesson": "K:seasons",
+       "n": 4,
+       "title": "The Four Seasons",
+       "type": "K-322"
+      },
+      {
+       "lesson": "K:weather-ready",
+       "n": 5,
+       "title": "Getting Ready for a Storm",
+       "type": "K-690"
+      }
+     ]
+    },
+    {
+     "unit": "k-animals-and-homes",
+     "lesson": "K:animal-groups-homes",
+     "n": 1,
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:animal-food",
+       "n": 2,
+       "title": "What Do Animals Eat?",
+       "type": "K-691"
+      },
+      {
+       "lesson": "K:animal-home",
+       "n": 3,
+       "title": "Build a Home for an Animal",
+       "type": "K-692"
+      },
+      {
+       "lesson": "K:animals-change-land",
+       "n": 4,
+       "title": "Animals Change Their World",
+       "type": "K-693"
+      }
+     ]
+    },
+    {
+     "unit": "k-pushes-and-pulls",
+     "lesson": "K:push-pull",
+     "n": 1,
+     "title": "Push or Pull?",
+     "type": "K-694",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:push-strength",
+       "n": 2,
+       "title": "A Harder Push, a Farther Roll",
+       "type": "K-695"
+      },
+      {
+       "lesson": "K:change-direction",
+       "n": 3,
+       "title": "Change Its Direction",
+       "type": "K-696"
+      },
+      {
+       "lesson": "K:ramp-to-target",
+       "n": 4,
+       "title": "Make the Ball Hit the Target",
+       "type": "K-697"
+      },
+      {
+       "lesson": "K:compare-ramps",
+       "n": 5,
+       "title": "Which Ramp Works Better?",
+       "type": "K-698"
+      }
+     ]
+    },
+    {
+     "unit": "k-sink-float-boats",
+     "lesson": "K:sink-float",
+     "n": 1,
+     "title": "Sink or Float? Test It",
+     "type": "K-384",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:boat-plan",
+       "n": 2,
+       "title": "Draw a Boat for the Bear",
+       "type": "K-699"
+      },
+      {
+       "lesson": "K:boat-test",
+       "n": 3,
+       "title": "Build and Test Our Boats",
+       "type": "K-700"
+      },
+      {
+       "lesson": "K:boat-compare",
+       "n": 4,
+       "title": "Which Boat Carried More?",
+       "type": "K-701"
+      }
+     ]
+    },
+    {
+     "unit": "k-plants-and-animals-grow",
+     "lesson": "K:plant-needs",
+     "n": 1,
+     "title": "What Plants Need to Grow",
+     "type": "K-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:seed-journal",
+       "n": 2,
+       "title": "Plant a Seed and Watch It Grow",
+       "type": "K-702"
+      },
+      {
+       "lesson": "K:fruit-vegetable",
+       "n": 3,
+       "title": "Fruits and Vegetables: Food from Plants",
+       "type": "K-202"
+      },
+      {
+       "lesson": "K:animal-babies",
+       "n": 4,
+       "title": "Animal Babies and What They Need",
+       "type": "K-205"
+      }
+     ]
+    },
+    {
+     "unit": "k-sunlight-and-earth-care",
+     "lesson": "K:day-night",
+     "n": 1,
+     "title": "Day and Night",
+     "type": "K-208",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:sun-warms",
+       "n": 2,
+       "title": "Sun or Shade: Which Is Warmer?",
+       "type": "K-703"
+      },
+      {
+       "lesson": "K:make-shade",
+       "n": 3,
+       "title": "Make Shade for an Ice Cube",
+       "type": "K-704"
+      },
+      {
+       "lesson": "K:natural-made",
+       "n": 4,
+       "title": "Natural or Made by People?",
+       "type": "K-214"
+      },
+      {
+       "lesson": "K:recycling",
+       "n": 5,
+       "title": "Recycle, Reuse, and Keep Earth Clean",
+       "type": "K-357"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K"
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "g1-rules-and-good-citizens",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:class-meeting",
+       "n": 2,
+       "title": "Our Class Meeting",
+       "type": "G1-669"
+      },
+      {
+       "lesson": "1:good-citizen",
+       "n": 3,
+       "title": "Being a Good Citizen",
+       "type": "G1-654"
+      },
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 4,
+       "title": "Leaders and Their Jobs",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "g1-families-long-ago-and-today",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Family Generations",
+     "type": "G1-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:old-postcard-clues",
+       "n": 2,
+       "title": "Clues in an Old Photograph",
+       "type": "G1-656"
+      },
+      {
+       "lesson": "1:ask-someone-older",
+       "n": 3,
+       "title": "Ask Someone Older",
+       "type": "G1-657"
+      },
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "School and Play Long Ago and Today",
+       "type": "G1-658"
+      }
+     ]
+    },
+    {
+     "unit": "g1-maps-and-places",
+     "lesson": "1:map-key",
+     "n": 1,
+     "title": "Read the Map Key",
+     "type": "G1-379",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:city-suburb-town",
+       "n": 2,
+       "title": "City, Suburb and Small Town",
+       "type": "G1-659"
+      },
+      {
+       "lesson": "1:work-fits-land",
+       "n": 3,
+       "title": "Work That Fits the Land",
+       "type": "G1-660"
+      },
+      {
+       "lesson": "1:caring-for-places",
+       "n": 4,
+       "title": "Caring for the Places We Share",
+       "type": "G1-661"
+      }
+     ]
+    },
+    {
+     "unit": "g1-our-country-symbols-stories",
+     "lesson": "1:us-symbols",
+     "n": 1,
+     "title": "Symbols of the United States",
+     "type": "G1-662",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:washington-lincoln",
+       "n": 2,
+       "title": "George Washington and Abraham Lincoln",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:fourth-of-july",
+       "n": 3,
+       "title": "Why We Have the Fourth of July",
+       "type": "G1-664"
+      },
+      {
+       "lesson": "1:people-made-fairer",
+       "n": 4,
+       "title": "People Who Made Life Fairer",
+       "type": "G1-665"
+      }
+     ]
+    },
+    {
+     "unit": "g1-goods-services-money",
+     "lesson": "1:goods-services-near-far",
+     "n": 1,
+     "title": "Goods and Services Near and Far",
+     "type": "G1-666",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:jobs-earning-money",
+       "n": 2,
+       "title": "Jobs and Earning Money",
+       "type": "G1-667"
+      },
+      {
+       "lesson": "1:prices-market",
+       "n": 3,
+       "title": "Prices at the Market",
+       "type": "G1-670"
+      },
+      {
+       "lesson": "1:saving-goal",
+       "n": 4,
+       "title": "Saving for a Goal",
+       "type": "G1-668"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "g1-rules-and-good-citizens",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 4,
+       "title": "Leaders and Their Jobs",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "g1-rules-and-good-citizens",
+     "lesson": "1:class-meeting",
+     "n": 2,
+     "title": "Our Class Meeting",
+     "type": "G1-669",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 4,
+       "title": "Leaders and Their Jobs",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "g1-rules-and-good-citizens",
+     "lesson": "1:good-citizen",
+     "n": 3,
+     "title": "Being a Good Citizen",
+     "type": "G1-654",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 4,
+       "title": "Leaders and Their Jobs",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "g1-families-long-ago-and-today",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Family Generations",
+     "type": "G1-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "School and Play Long Ago and Today",
+       "type": "G1-658"
+      }
+     ]
+    },
+    {
+     "unit": "g1-families-long-ago-and-today",
+     "lesson": "1:old-postcard-clues",
+     "n": 2,
+     "title": "Clues in an Old Photograph",
+     "type": "G1-656",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "School and Play Long Ago and Today",
+       "type": "G1-658"
+      }
+     ]
+    },
+    {
+     "unit": "g1-families-long-ago-and-today",
+     "lesson": "1:ask-someone-older",
+     "n": 3,
+     "title": "Ask Someone Older",
+     "type": "G1-657",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "School and Play Long Ago and Today",
+       "type": "G1-658"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 28,
+    "of": 56,
+    "units": [
+     {
+      "unit": "g1-rules-and-good-citizens",
+      "lastDay": 11
+     },
+     {
+      "unit": "g1-families-long-ago-and-today",
+      "lastDay": 22
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "parts": [
+    {
+     "unit": "k-me-and-my-school",
+     "lesson": "K:class-rules",
+     "n": 1,
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:take-turns-share",
+       "n": 2,
+       "title": "Taking Turns and Sharing",
+       "type": "K-713"
+      },
+      {
+       "lesson": "K:school-helpers",
+       "n": 3,
+       "title": "Who Helps at Our School?",
+       "type": "K-725"
+      },
+      {
+       "lesson": "K:birds-eye-view",
+       "n": 4,
+       "title": "The Room from Above",
+       "type": "K-377"
+      }
+     ]
+    },
+    {
+     "unit": "k-my-family",
+     "lesson": "K:family",
+     "n": 1,
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:many-kinds-of-families",
+       "n": 2,
+       "title": "Families Come in Many Shapes",
+       "type": "K-714"
+      },
+      {
+       "lesson": "K:family-traditions",
+       "n": 3,
+       "title": "Family Traditions",
+       "type": "K-715"
+      },
+      {
+       "lesson": "K:long-ago-today",
+       "n": 4,
+       "title": "Long Ago and Today",
+       "type": "K-716"
+      }
+     ]
+    },
+    {
+     "unit": "k-helpers-needs-wants",
+     "lesson": "K:community-helpers",
+     "n": 1,
+     "title": "Community Helpers and Their Tools",
+     "type": "K-213",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:wants-needs",
+       "n": 2,
+       "title": "Needs and Wants",
+       "type": "K-212"
+      },
+      {
+       "lesson": "K:choosing-one-thing",
+       "n": 3,
+       "title": "Choosing One Thing",
+       "type": "K-717"
+      },
+      {
+       "lesson": "K:goods-and-services",
+       "n": 4,
+       "title": "Who Makes It? Who Does It?",
+       "type": "K-718"
+      }
+     ]
+    },
+    {
+     "unit": "k-our-country-being-fair",
+     "lesson": "K:our-flag",
+     "n": 1,
+     "title": "Our Country and Its Flag",
+     "type": "K-719",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:martin-luther-king",
+       "n": 2,
+       "title": "Martin Luther King Jr.",
+       "type": "K-720"
+      },
+      {
+       "lesson": "K:fair-for-everyone",
+       "n": 3,
+       "title": "Fair for Everyone",
+       "type": "K-721"
+      },
+      {
+       "lesson": "K:class-vote",
+       "n": 4,
+       "title": "Our Class Vote",
+       "type": "K-726"
+      }
+     ]
+    },
+    {
+     "unit": "k-maps-places-getting-around",
+     "lesson": "K:land-and-water",
+     "n": 1,
+     "title": "Land and Water on the Globe",
+     "type": "K-722",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:neighborhood-map",
+       "n": 2,
+       "title": "A Map of a Neighborhood",
+       "type": "K-723"
+      },
+      {
+       "lesson": "K:transport-flying",
+       "n": 3,
+       "title": "On Land, on Water, in the Air",
+       "type": "K-210"
+      },
+      {
+       "lesson": "K:hot-cold-places",
+       "n": 4,
+       "title": "Hot Places, Cold Places",
+       "type": "K-724"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-K"
+  },
+  {
    "id": "year-2-math-end",
    "grade": "2",
    "subject": "math",
@@ -4169,6 +5905,974 @@
    ]
   },
   {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:materials",
+     "n": 1,
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:describe-materials",
+       "n": 2,
+       "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
+       "type": "G2-584"
+      },
+      {
+       "lesson": "2:sink-float",
+       "n": 3,
+       "title": "Floating Facts: Shape the Clay",
+       "type": "G2-382"
+      },
+      {
+       "lesson": "2:best-material",
+       "n": 4,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      }
+     ]
+    },
+    {
+     "unit": "g2-land-and-water",
+     "lesson": "2:land-water-map",
+     "n": 1,
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:landform-model",
+       "n": 2,
+       "title": "Shape the Land: A Landform Model",
+       "type": "G2-588"
+      },
+      {
+       "lesson": "2:water-on-earth",
+       "n": 3,
+       "title": "Where Is Water on Earth?",
+       "type": "G2-589"
+      },
+      {
+       "lesson": "2:globe-toss",
+       "n": 4,
+       "title": "Globe Toss: More Water or Land?",
+       "type": "G2-590"
+      }
+     ]
+    },
+    {
+     "unit": "g2-earth-changes",
+     "lesson": "2:day-and-night",
+     "n": 1,
+     "title": "Why Do We Have Day and Night?",
+     "type": "G2-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:moon-phases",
+       "n": 2,
+       "title": "The Moon's Shapes in a Month",
+       "type": "G2-367"
+      },
+      {
+       "lesson": "2:fast-slow-changes",
+       "n": 3,
+       "title": "Fast Changes: Earthquakes, Volcanoes, Landslides",
+       "type": "G2-591"
+      },
+      {
+       "lesson": "2:water-shapes-land",
+       "n": 4,
+       "title": "Slow Changes: Water Shapes the Land",
+       "type": "G2-592"
+      },
+      {
+       "lesson": "2:stop-the-sand",
+       "n": 5,
+       "title": "Stop the Sand from Washing Away",
+       "type": "G2-593"
+      },
+      {
+       "lesson": "2:best-solution",
+       "n": 6,
+       "title": "Which Real Solution Is Best?",
+       "type": "G2-594"
+      }
+     ]
+    },
+    {
+     "unit": "g2-heating-and-cooling",
+     "lesson": "2:ice-melt-fastest",
+     "n": 1,
+     "title": "Where Does Ice Melt Fastest?",
+     "type": "G2-595",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 2,
+       "title": "Melt It, Freeze It Back",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:changes-cannot-undo",
+       "n": 3,
+       "title": "Changes We Cannot Undo",
+       "type": "G2-597"
+      },
+      {
+       "lesson": "2:change-back-claim",
+       "n": 4,
+       "title": "Can It Change Back? Make an Argument",
+       "type": "G2-598"
+      }
+     ]
+    },
+    {
+     "unit": "g2-plants-and-pollinators",
+     "lesson": "2:plant-parts",
+     "n": 1,
+     "title": "Plant Parts and the Parts We Eat",
+     "type": "G2-363",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plants-light-water",
+       "n": 2,
+       "title": "Do Plants Need Light and Water?",
+       "type": "G2-599"
+      },
+      {
+       "lesson": "2:seeds-on-the-move",
+       "n": 3,
+       "title": "Seeds on the Move",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:be-a-pollinator",
+       "n": 4,
+       "title": "Be a Pollinator",
+       "type": "G2-601"
+      },
+      {
+       "lesson": "2:life-cycles",
+       "n": 5,
+       "title": "Life Cycles: From Egg to Grown-Up",
+       "type": "G2-365"
+      }
+     ]
+    },
+    {
+     "unit": "g2-habitats",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Habitats and How Animals Adapt",
+     "type": "G2-380",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:schoolyard-survey",
+       "n": 2,
+       "title": "Schoolyard Survey: How Many Kinds?",
+       "type": "G2-602"
+      },
+      {
+       "lesson": "2:compare-habitats",
+       "n": 3,
+       "title": "Compare Habitats: Desert, Rain Forest, Ocean",
+       "type": "G2-603"
+      },
+      {
+       "lesson": "2:plants-for-habitats",
+       "n": 4,
+       "title": "Plants for Every Habitat",
+       "type": "G2-604"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:materials",
+     "n": 1,
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 4,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      }
+     ]
+    },
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:describe-materials",
+     "n": 2,
+     "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
+     "type": "G2-584",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 4,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      }
+     ]
+    },
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:sink-float",
+     "n": 3,
+     "title": "Floating Facts: Shape the Clay",
+     "type": "G2-382",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:best-material",
+       "n": 4,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      }
+     ]
+    },
+    {
+     "unit": "g2-land-and-water",
+     "lesson": "2:land-water-map",
+     "n": 1,
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:globe-toss",
+       "n": 4,
+       "title": "Globe Toss: More Water or Land?",
+       "type": "G2-590"
+      }
+     ]
+    },
+    {
+     "unit": "g2-land-and-water",
+     "lesson": "2:landform-model",
+     "n": 2,
+     "title": "Shape the Land: A Landform Model",
+     "type": "G2-588",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:globe-toss",
+       "n": 4,
+       "title": "Globe Toss: More Water or Land?",
+       "type": "G2-590"
+      }
+     ]
+    },
+    {
+     "unit": "g2-land-and-water",
+     "lesson": "2:water-on-earth",
+     "n": 3,
+     "title": "Where Is Water on Earth?",
+     "type": "G2-589",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:globe-toss",
+       "n": 4,
+       "title": "Globe Toss: More Water or Land?",
+       "type": "G2-590"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 41.5,
+    "of": 83,
+    "units": [
+     {
+      "unit": "g2-properties-of-materials",
+      "lastDay": 15
+     },
+     {
+      "unit": "g2-land-and-water",
+      "lastDay": 27
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "parts": [
+    {
+     "unit": "g1-sound-and-vibrations",
+     "lesson": "1:five-senses",
+     "n": 1,
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:vibrations-make-sound",
+       "n": 2,
+       "title": "Feel the Buzz: Vibrations Make Sound",
+       "type": "G1-626"
+      },
+      {
+       "lesson": "1:sound-moves-things",
+       "n": 3,
+       "title": "Sound Makes Things Move",
+       "type": "G1-627"
+      },
+      {
+       "lesson": "1:cup-telephone",
+       "n": 4,
+       "title": "Cup Telephones",
+       "type": "G1-628"
+      }
+     ]
+    },
+    {
+     "unit": "g1-light-shadows-signals",
+     "lesson": "1:see-with-light",
+     "n": 1,
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:light-through-materials",
+       "n": 2,
+       "title": "Does Light Go Through?",
+       "type": "G1-630"
+      },
+      {
+       "lesson": "1:mirrors-bounce-light",
+       "n": 3,
+       "title": "Mirrors Bounce Light",
+       "type": "G1-631"
+      },
+      {
+       "lesson": "1:shadows-near-far",
+       "n": 4,
+       "title": "Shadows",
+       "type": "G1-632"
+      },
+      {
+       "lesson": "1:light-messages",
+       "n": 5,
+       "title": "Send a Message with Light",
+       "type": "G1-633"
+      }
+     ]
+    },
+    {
+     "unit": "g1-weather-and-sky",
+     "lesson": "1:weather",
+     "n": 1,
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sun-earth-moon",
+       "n": 2,
+       "title": "Sun, Earth, and Moon",
+       "type": "G1-378"
+      },
+      {
+       "lesson": "1:shadow-through-day",
+       "n": 3,
+       "title": "My Shadow Through the Day",
+       "type": "G1-634"
+      },
+      {
+       "lesson": "1:moon-journal",
+       "n": 4,
+       "title": "Moon Journal",
+       "type": "G1-635"
+      },
+      {
+       "lesson": "1:day-night-sky",
+       "n": 5,
+       "title": "Stars Come Out at Night",
+       "type": "G1-636"
+      },
+      {
+       "lesson": "1:daylight-hours",
+       "n": 6,
+       "title": "How Long Is the Day?",
+       "type": "G1-637"
+      }
+     ]
+    },
+    {
+     "unit": "g1-animal-bodies-homes-families",
+     "lesson": "1:animal-classes-coverings",
+     "n": 1,
+     "title": "Animal Groups and Body Coverings",
+     "type": "G1-201",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:body-parts",
+       "n": 2,
+       "title": "Parts of Our Body and Their Jobs",
+       "type": "G1-356"
+      },
+      {
+       "lesson": "1:habitats-needs",
+       "n": 3,
+       "title": "Where Animals Live and What They Need",
+       "type": "G1-398"
+      },
+      {
+       "lesson": "1:animal-parents",
+       "n": 4,
+       "title": "Animal Parents and Their Young",
+       "type": "G1-638"
+      },
+      {
+       "lesson": "1:design-like-an-animal",
+       "n": 5,
+       "title": "Copy an Animal: Design a Helper",
+       "type": "G1-639"
+      }
+     ]
+    },
+    {
+     "unit": "g1-plants-and-young",
+     "lesson": "1:plant-parts",
+     "n": 1,
+     "title": "Parts of a Plant",
+     "type": "G1-376",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:life-cycles",
+       "n": 2,
+       "title": "Life Cycles in Order",
+       "type": "G1-203"
+      },
+      {
+       "lesson": "1:like-parents",
+       "n": 3,
+       "title": "Like Their Parents, but Not Exactly",
+       "type": "G1-640"
+      },
+      {
+       "lesson": "1:seedlings-and-parent",
+       "n": 4,
+       "title": "Young Plants and Grown Plants",
+       "type": "G1-641"
+      }
+     ]
+    },
+    {
+     "unit": "g1-materials-and-rafts",
+     "lesson": "1:materials-recycling",
+     "n": 1,
+     "title": "What Is It Made Of?",
+     "type": "G1-364",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:sink-float",
+       "n": 2,
+       "title": "Sink or Float? Predict and Test",
+       "type": "G1-204"
+      },
+      {
+       "lesson": "1:design-a-raft",
+       "n": 3,
+       "title": "Design a Raft",
+       "type": "G1-642"
+      },
+      {
+       "lesson": "1:test-two-rafts",
+       "n": 4,
+       "title": "Test Two Rafts",
+       "type": "G1-643"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1"
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "g2-our-class-and-community",
+     "lesson": "2:class-agreement",
+     "n": 1,
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:community-laws",
+       "n": 2,
+       "title": "Laws in Our Community",
+       "type": "G2-615"
+      },
+      {
+       "lesson": "2:levels-of-government",
+       "n": 3,
+       "title": "Local, State and National Government",
+       "type": "G2-616"
+      },
+      {
+       "lesson": "2:government-services",
+       "n": 4,
+       "title": "Services Our Government Provides",
+       "type": "G2-617"
+      }
+     ]
+    },
+    {
+     "unit": "g2-maps-and-our-world",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:continents",
+       "n": 2,
+       "title": "The Seven Continents",
+       "type": "G2-370"
+      },
+      {
+       "lesson": "2:places-change",
+       "n": 3,
+       "title": "How Places Change",
+       "type": "G2-618"
+      },
+      {
+       "lesson": "2:disaster-ready",
+       "n": 4,
+       "title": "When Disaster Strikes",
+       "type": "G2-619"
+      }
+     ]
+    },
+    {
+     "unit": "g2-communities-near-and-far",
+     "lesson": "2:winter-traditions",
+     "n": 1,
+     "title": "Winter Traditions Families May Keep",
+     "type": "G2-620",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:where-it-comes-from",
+       "n": 2,
+       "title": "Where Does It Come From?",
+       "type": "G2-621"
+      },
+      {
+       "lesson": "2:made-here-sold-there",
+       "n": 3,
+       "title": "Made Here, Sold There",
+       "type": "G2-622"
+      },
+      {
+       "lesson": "2:why-countries-trade",
+       "n": 4,
+       "title": "Why Countries Trade",
+       "type": "G2-623"
+      }
+     ]
+    },
+    {
+     "unit": "g2-history-of-our-community",
+     "lesson": "2:family-relationships",
+     "n": 1,
+     "title": "Aunts, Cousins and Grandparents",
+     "type": "G2-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-accounts",
+       "n": 2,
+       "title": "Two Stories of the Same Day",
+       "type": "G2-624"
+      },
+      {
+       "lesson": "2:old-photo-questions",
+       "n": 3,
+       "title": "Questions About an Old Photograph",
+       "type": "G2-625"
+      },
+      {
+       "lesson": "2:why-town-changed",
+       "n": 4,
+       "title": "Why Did the Town Change?",
+       "type": "G2-626"
+      }
+     ]
+    },
+    {
+     "unit": "g2-producers-consumers-money",
+     "lesson": "2:tools-and-skills",
+     "n": 1,
+     "title": "Tools and Skills for the Job",
+     "type": "G2-627",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:cost-to-make",
+       "n": 2,
+       "title": "What Does It Cost to Make?",
+       "type": "G2-628"
+      },
+      {
+       "lesson": "2:what-banks-do",
+       "n": 3,
+       "title": "What Banks Do",
+       "type": "G2-629"
+      },
+      {
+       "lesson": "2:class-market",
+       "n": 4,
+       "title": "Class Market Day",
+       "type": "G2-630"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "g2-our-class-and-community",
+     "lesson": "2:class-agreement",
+     "n": 1,
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:government-services",
+       "n": 4,
+       "title": "Services Our Government Provides",
+       "type": "G2-617"
+      }
+     ]
+    },
+    {
+     "unit": "g2-our-class-and-community",
+     "lesson": "2:community-laws",
+     "n": 2,
+     "title": "Laws in Our Community",
+     "type": "G2-615",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:government-services",
+       "n": 4,
+       "title": "Services Our Government Provides",
+       "type": "G2-617"
+      }
+     ]
+    },
+    {
+     "unit": "g2-our-class-and-community",
+     "lesson": "2:levels-of-government",
+     "n": 3,
+     "title": "Local, State and National Government",
+     "type": "G2-616",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:government-services",
+       "n": 4,
+       "title": "Services Our Government Provides",
+       "type": "G2-617"
+      }
+     ]
+    },
+    {
+     "unit": "g2-maps-and-our-world",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:disaster-ready",
+       "n": 4,
+       "title": "When Disaster Strikes",
+       "type": "G2-619"
+      }
+     ]
+    },
+    {
+     "unit": "g2-maps-and-our-world",
+     "lesson": "2:continents",
+     "n": 2,
+     "title": "The Seven Continents",
+     "type": "G2-370",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:disaster-ready",
+       "n": 4,
+       "title": "When Disaster Strikes",
+       "type": "G2-619"
+      }
+     ]
+    },
+    {
+     "unit": "g2-maps-and-our-world",
+     "lesson": "2:places-change",
+     "n": 3,
+     "title": "How Places Change",
+     "type": "G2-618",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "2:disaster-ready",
+       "n": 4,
+       "title": "When Disaster Strikes",
+       "type": "G2-619"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 28,
+    "of": 56,
+    "units": [
+     {
+      "unit": "g2-our-class-and-community",
+      "lastDay": 11
+     },
+     {
+      "unit": "g2-maps-and-our-world",
+      "lastDay": 22
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "parts": [
+    {
+     "unit": "g1-rules-and-good-citizens",
+     "lesson": "1:rules-in-places",
+     "n": 1,
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:class-meeting",
+       "n": 2,
+       "title": "Our Class Meeting",
+       "type": "G1-669"
+      },
+      {
+       "lesson": "1:good-citizen",
+       "n": 3,
+       "title": "Being a Good Citizen",
+       "type": "G1-654"
+      },
+      {
+       "lesson": "1:leaders-jobs",
+       "n": 4,
+       "title": "Leaders and Their Jobs",
+       "type": "G1-655"
+      }
+     ]
+    },
+    {
+     "unit": "g1-families-long-ago-and-today",
+     "lesson": "1:family-generations",
+     "n": 1,
+     "title": "Family Generations",
+     "type": "G1-385",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:old-postcard-clues",
+       "n": 2,
+       "title": "Clues in an Old Photograph",
+       "type": "G1-656"
+      },
+      {
+       "lesson": "1:ask-someone-older",
+       "n": 3,
+       "title": "Ask Someone Older",
+       "type": "G1-657"
+      },
+      {
+       "lesson": "1:school-play-long-ago",
+       "n": 4,
+       "title": "School and Play Long Ago and Today",
+       "type": "G1-658"
+      }
+     ]
+    },
+    {
+     "unit": "g1-maps-and-places",
+     "lesson": "1:map-key",
+     "n": 1,
+     "title": "Read the Map Key",
+     "type": "G1-379",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:city-suburb-town",
+       "n": 2,
+       "title": "City, Suburb and Small Town",
+       "type": "G1-659"
+      },
+      {
+       "lesson": "1:work-fits-land",
+       "n": 3,
+       "title": "Work That Fits the Land",
+       "type": "G1-660"
+      },
+      {
+       "lesson": "1:caring-for-places",
+       "n": 4,
+       "title": "Caring for the Places We Share",
+       "type": "G1-661"
+      }
+     ]
+    },
+    {
+     "unit": "g1-our-country-symbols-stories",
+     "lesson": "1:us-symbols",
+     "n": 1,
+     "title": "Symbols of the United States",
+     "type": "G1-662",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:washington-lincoln",
+       "n": 2,
+       "title": "George Washington and Abraham Lincoln",
+       "type": "G1-663"
+      },
+      {
+       "lesson": "1:fourth-of-july",
+       "n": 3,
+       "title": "Why We Have the Fourth of July",
+       "type": "G1-664"
+      },
+      {
+       "lesson": "1:people-made-fairer",
+       "n": 4,
+       "title": "People Who Made Life Fairer",
+       "type": "G1-665"
+      }
+     ]
+    },
+    {
+     "unit": "g1-goods-services-money",
+     "lesson": "1:goods-services-near-far",
+     "n": 1,
+     "title": "Goods and Services Near and Far",
+     "type": "G1-666",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:jobs-earning-money",
+       "n": 2,
+       "title": "Jobs and Earning Money",
+       "type": "G1-667"
+      },
+      {
+       "lesson": "1:prices-market",
+       "n": 3,
+       "title": "Prices at the Market",
+       "type": "G1-670"
+      },
+      {
+       "lesson": "1:saving-goal",
+       "n": 4,
+       "title": "Saving for a Goal",
+       "type": "G1-668"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-1"
+  },
+  {
    "id": "year-3-math-end",
    "grade": "3",
    "subject": "math",
@@ -5605,6 +8309,960 @@
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
     }
    ]
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "g3-forces-and-motion",
+     "lesson": "3:investigation",
+     "n": 1,
+     "title": "A Fair Test: One Change at a Time",
+     "type": "G3-400",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:balanced-forces",
+       "n": 2,
+       "title": "Balanced and Unbalanced Forces",
+       "type": "G3-581"
+      },
+      {
+       "lesson": "3:predict-the-swing",
+       "n": 3,
+       "title": "Predict the Swing",
+       "type": "G3-582"
+      },
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friction Slows It Down",
+       "type": "G3-583"
+      }
+     ]
+    },
+    {
+     "unit": "g3-magnets-and-static-electricity",
+     "lesson": "3:static-electricity",
+     "n": 1,
+     "title": "Balloon Tricks: Static Electricity",
+     "type": "G3-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:what-magnets-pull",
+       "n": 2,
+       "title": "What Do Magnets Pull?",
+       "type": "G3-585"
+      },
+      {
+       "lesson": "3:magnet-distance",
+       "n": 3,
+       "title": "Magnet Force from a Distance",
+       "type": "G3-586"
+      },
+      {
+       "lesson": "3:magnet-problem",
+       "n": 4,
+       "title": "A Problem Magnets Could Solve",
+       "type": "G3-587"
+      },
+      {
+       "lesson": "3:compare-magnet-solutions",
+       "n": 5,
+       "title": "Design and Compare Magnet Solutions",
+       "type": "G3-588"
+      }
+     ]
+    },
+    {
+     "unit": "g3-weather-and-climate",
+     "lesson": "3:weather-data",
+     "n": 1,
+     "title": "Our Weather Data: Tables and Graphs",
+     "type": "G3-589",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:seasons-weather",
+       "n": 2,
+       "title": "What Weather to Expect Each Season",
+       "type": "G3-590"
+      },
+      {
+       "lesson": "3:water-cycle",
+       "n": 3,
+       "title": "The Water Cycle",
+       "type": "G3-385"
+      },
+      {
+       "lesson": "3:climates-of-the-world",
+       "n": 4,
+       "title": "Climates Around the World",
+       "type": "G3-591"
+      },
+      {
+       "lesson": "3:weather-problem",
+       "n": 5,
+       "title": "Define a Weather Problem",
+       "type": "G3-592"
+      },
+      {
+       "lesson": "3:reduce-weather-damage",
+       "n": 6,
+       "title": "Which Design Reduces the Damage?",
+       "type": "G3-593"
+      }
+     ]
+    },
+    {
+     "unit": "g3-life-cycles-and-traits",
+     "lesson": "3:life-cycles-compare",
+     "n": 1,
+     "title": "Butterfly and Frog Life Cycles Compared",
+     "type": "G3-393",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:flower-parts",
+       "n": 2,
+       "title": "Flowers Make Seeds",
+       "type": "G3-392"
+      },
+      {
+       "lesson": "3:mealworm-life-cycle",
+       "n": 3,
+       "title": "Raise Mealworms Through Their Life Cycle",
+       "type": "G3-594"
+      },
+      {
+       "lesson": "3:traits-from-parents",
+       "n": 4,
+       "title": "Traits from Parents",
+       "type": "G3-595"
+      },
+      {
+       "lesson": "3:traits-environment",
+       "n": 5,
+       "title": "Traits the Environment Changes",
+       "type": "G3-596"
+      }
+     ]
+    },
+    {
+     "unit": "g3-surviving-in-a-changing-world",
+     "lesson": "3:animals-in-groups",
+     "n": 1,
+     "title": "Animals in Groups",
+     "type": "G3-597",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:camouflage",
+       "n": 2,
+       "title": "Hide and Survive: Camouflage",
+       "type": "G3-598"
+      },
+      {
+       "lesson": "3:survive-well-or-not",
+       "n": 3,
+       "title": "Survive Well, Less Well, or Not at All",
+       "type": "G3-599"
+      },
+      {
+       "lesson": "3:fossils",
+       "n": 4,
+       "title": "Fossils Tell About Long Ago",
+       "type": "G3-600"
+      },
+      {
+       "lesson": "3:habitat-change",
+       "n": 5,
+       "title": "When a Habitat Changes",
+       "type": "G3-601"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "g3-forces-and-motion",
+     "lesson": "3:investigation",
+     "n": 1,
+     "title": "A Fair Test: One Change at a Time",
+     "type": "G3-400",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friction Slows It Down",
+       "type": "G3-583"
+      }
+     ]
+    },
+    {
+     "unit": "g3-forces-and-motion",
+     "lesson": "3:balanced-forces",
+     "n": 2,
+     "title": "Balanced and Unbalanced Forces",
+     "type": "G3-581",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friction Slows It Down",
+       "type": "G3-583"
+      }
+     ]
+    },
+    {
+     "unit": "g3-forces-and-motion",
+     "lesson": "3:predict-the-swing",
+     "n": 3,
+     "title": "Predict the Swing",
+     "type": "G3-582",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "3:friction",
+       "n": 4,
+       "title": "Friction Slows It Down",
+       "type": "G3-583"
+      }
+     ]
+    },
+    {
+     "unit": "g3-magnets-and-static-electricity",
+     "lesson": "3:static-electricity",
+     "n": 1,
+     "title": "Balloon Tricks: Static Electricity",
+     "type": "G3-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:magnet-problem",
+       "n": 4,
+       "title": "A Problem Magnets Could Solve",
+       "type": "G3-587"
+      },
+      {
+       "lesson": "3:compare-magnet-solutions",
+       "n": 5,
+       "title": "Design and Compare Magnet Solutions",
+       "type": "G3-588"
+      }
+     ]
+    },
+    {
+     "unit": "g3-magnets-and-static-electricity",
+     "lesson": "3:what-magnets-pull",
+     "n": 2,
+     "title": "What Do Magnets Pull?",
+     "type": "G3-585",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:magnet-problem",
+       "n": 4,
+       "title": "A Problem Magnets Could Solve",
+       "type": "G3-587"
+      },
+      {
+       "lesson": "3:compare-magnet-solutions",
+       "n": 5,
+       "title": "Design and Compare Magnet Solutions",
+       "type": "G3-588"
+      }
+     ]
+    },
+    {
+     "unit": "g3-magnets-and-static-electricity",
+     "lesson": "3:magnet-distance",
+     "n": 3,
+     "title": "Magnet Force from a Distance",
+     "type": "G3-586",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "3:magnet-problem",
+       "n": 4,
+       "title": "A Problem Magnets Could Solve",
+       "type": "G3-587"
+      },
+      {
+       "lesson": "3:compare-magnet-solutions",
+       "n": 5,
+       "title": "Design and Compare Magnet Solutions",
+       "type": "G3-588"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 38,
+    "of": 76,
+    "units": [
+     {
+      "unit": "g3-forces-and-motion",
+      "lastDay": 13
+     },
+     {
+      "unit": "g3-magnets-and-static-electricity",
+      "lastDay": 28
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "parts": [
+    {
+     "unit": "g2-properties-of-materials",
+     "lesson": "2:materials",
+     "n": 1,
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:describe-materials",
+       "n": 2,
+       "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
+       "type": "G2-584"
+      },
+      {
+       "lesson": "2:sink-float",
+       "n": 3,
+       "title": "Floating Facts: Shape the Clay",
+       "type": "G2-382"
+      },
+      {
+       "lesson": "2:best-material",
+       "n": 4,
+       "title": "The Best Material for the Job",
+       "type": "G2-585"
+      },
+      {
+       "lesson": "2:take-apart-build",
+       "n": 5,
+       "title": "Take It Apart, Build Something New",
+       "type": "G2-586"
+      }
+     ]
+    },
+    {
+     "unit": "g2-land-and-water",
+     "lesson": "2:land-water-map",
+     "n": 1,
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:landform-model",
+       "n": 2,
+       "title": "Shape the Land: A Landform Model",
+       "type": "G2-588"
+      },
+      {
+       "lesson": "2:water-on-earth",
+       "n": 3,
+       "title": "Where Is Water on Earth?",
+       "type": "G2-589"
+      },
+      {
+       "lesson": "2:globe-toss",
+       "n": 4,
+       "title": "Globe Toss: More Water or Land?",
+       "type": "G2-590"
+      }
+     ]
+    },
+    {
+     "unit": "g2-earth-changes",
+     "lesson": "2:day-and-night",
+     "n": 1,
+     "title": "Why Do We Have Day and Night?",
+     "type": "G2-368",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:moon-phases",
+       "n": 2,
+       "title": "The Moon's Shapes in a Month",
+       "type": "G2-367"
+      },
+      {
+       "lesson": "2:fast-slow-changes",
+       "n": 3,
+       "title": "Fast Changes: Earthquakes, Volcanoes, Landslides",
+       "type": "G2-591"
+      },
+      {
+       "lesson": "2:water-shapes-land",
+       "n": 4,
+       "title": "Slow Changes: Water Shapes the Land",
+       "type": "G2-592"
+      },
+      {
+       "lesson": "2:stop-the-sand",
+       "n": 5,
+       "title": "Stop the Sand from Washing Away",
+       "type": "G2-593"
+      },
+      {
+       "lesson": "2:best-solution",
+       "n": 6,
+       "title": "Which Real Solution Is Best?",
+       "type": "G2-594"
+      }
+     ]
+    },
+    {
+     "unit": "g2-heating-and-cooling",
+     "lesson": "2:ice-melt-fastest",
+     "n": 1,
+     "title": "Where Does Ice Melt Fastest?",
+     "type": "G2-595",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:melt-freeze-back",
+       "n": 2,
+       "title": "Melt It, Freeze It Back",
+       "type": "G2-596"
+      },
+      {
+       "lesson": "2:changes-cannot-undo",
+       "n": 3,
+       "title": "Changes We Cannot Undo",
+       "type": "G2-597"
+      },
+      {
+       "lesson": "2:change-back-claim",
+       "n": 4,
+       "title": "Can It Change Back? Make an Argument",
+       "type": "G2-598"
+      }
+     ]
+    },
+    {
+     "unit": "g2-plants-and-pollinators",
+     "lesson": "2:plant-parts",
+     "n": 1,
+     "title": "Plant Parts and the Parts We Eat",
+     "type": "G2-363",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:plants-light-water",
+       "n": 2,
+       "title": "Do Plants Need Light and Water?",
+       "type": "G2-599"
+      },
+      {
+       "lesson": "2:seeds-on-the-move",
+       "n": 3,
+       "title": "Seeds on the Move",
+       "type": "G2-600"
+      },
+      {
+       "lesson": "2:be-a-pollinator",
+       "n": 4,
+       "title": "Be a Pollinator",
+       "type": "G2-601"
+      },
+      {
+       "lesson": "2:life-cycles",
+       "n": 5,
+       "title": "Life Cycles: From Egg to Grown-Up",
+       "type": "G2-365"
+      }
+     ]
+    },
+    {
+     "unit": "g2-habitats",
+     "lesson": "2:habitats-adaptations",
+     "n": 1,
+     "title": "Habitats and How Animals Adapt",
+     "type": "G2-380",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:schoolyard-survey",
+       "n": 2,
+       "title": "Schoolyard Survey: How Many Kinds?",
+       "type": "G2-602"
+      },
+      {
+       "lesson": "2:compare-habitats",
+       "n": 3,
+       "title": "Compare Habitats: Desert, Rain Forest, Ocean",
+       "type": "G2-603"
+      },
+      {
+       "lesson": "2:plants-for-habitats",
+       "n": 4,
+       "title": "Plants for Every Habitat",
+       "type": "G2-604"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2"
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "g3-citizens-rules-and-laws",
+     "lesson": "3:civic-virtues",
+     "n": 1,
+     "title": "Civic Virtues at School",
+     "type": "G3-612",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:constitution",
+       "n": 2,
+       "title": "The Constitution and Our Class Constitution",
+       "type": "G3-613"
+      },
+      {
+       "lesson": "3:deciding-together",
+       "n": 3,
+       "title": "Deciding Together",
+       "type": "G3-629"
+      },
+      {
+       "lesson": "3:changing-laws",
+       "n": 4,
+       "title": "How People Change Laws",
+       "type": "G3-614"
+      }
+     ]
+    },
+    {
+     "unit": "g3-maps-world-and-state",
+     "lesson": "3:continents-oceans",
+     "n": 1,
+     "title": "Continents and Oceans",
+     "type": "G3-396",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:map-scale",
+       "n": 2,
+       "title": "How Far Is It? Using a Map Scale",
+       "type": "G3-615"
+      },
+      {
+       "lesson": "3:grid-map",
+       "n": 3,
+       "title": "Make a Grid Map of Our Community",
+       "type": "G3-616"
+      },
+      {
+       "lesson": "3:where-people-live",
+       "n": 4,
+       "title": "Where People Live and Why",
+       "type": "G3-617"
+      },
+      {
+       "lesson": "3:towns-near-resources",
+       "n": 5,
+       "title": "Towns Grow Near Resources",
+       "type": "G3-618"
+      }
+     ]
+    },
+    {
+     "unit": "g3-how-our-government-works",
+     "lesson": "3:levels-of-government",
+     "n": 1,
+     "title": "Three Levels of Government",
+     "type": "G3-619",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:three-branches",
+       "n": 2,
+       "title": "Three Branches",
+       "type": "G3-620"
+      },
+      {
+       "lesson": "3:taxes-services",
+       "n": 3,
+       "title": "Taxes Pay for Services",
+       "type": "G3-621"
+      },
+      {
+       "lesson": "3:ways-to-decide",
+       "n": 4,
+       "title": "Ways to Decide",
+       "type": "G3-622"
+      },
+      {
+       "lesson": "3:community-problem",
+       "n": 5,
+       "title": "Solving a Community Problem",
+       "type": "G3-623"
+      }
+     ]
+    },
+    {
+     "unit": "g3-our-community-then-and-now",
+     "lesson": "3:primary-secondary",
+     "n": 1,
+     "title": "Primary and Secondary Sources",
+     "type": "G3-624",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:double-timeline",
+       "n": 2,
+       "title": "A Double Timeline",
+       "type": "G3-625"
+      },
+      {
+       "lesson": "3:then-and-now",
+       "n": 3,
+       "title": "Life Then and Now",
+       "type": "G3-626"
+      },
+      {
+       "lesson": "3:economic-resources",
+       "n": 4,
+       "title": "Resources and Jobs in Our Community",
+       "type": "G3-627"
+      },
+      {
+       "lesson": "3:cause-effect-history",
+       "n": 5,
+       "title": "Causes and Effects in a Town's History",
+       "type": "G3-628"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "g3-citizens-rules-and-laws",
+     "lesson": "3:civic-virtues",
+     "n": 1,
+     "title": "Civic Virtues at School",
+     "type": "G3-612",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:changing-laws",
+       "n": 4,
+       "title": "How People Change Laws",
+       "type": "G3-614"
+      }
+     ]
+    },
+    {
+     "unit": "g3-citizens-rules-and-laws",
+     "lesson": "3:constitution",
+     "n": 2,
+     "title": "The Constitution and Our Class Constitution",
+     "type": "G3-613",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:changing-laws",
+       "n": 4,
+       "title": "How People Change Laws",
+       "type": "G3-614"
+      }
+     ]
+    },
+    {
+     "unit": "g3-citizens-rules-and-laws",
+     "lesson": "3:deciding-together",
+     "n": 3,
+     "title": "Deciding Together",
+     "type": "G3-629",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "3:changing-laws",
+       "n": 4,
+       "title": "How People Change Laws",
+       "type": "G3-614"
+      }
+     ]
+    },
+    {
+     "unit": "g3-maps-world-and-state",
+     "lesson": "3:continents-oceans",
+     "n": 1,
+     "title": "Continents and Oceans",
+     "type": "G3-396",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:where-people-live",
+       "n": 4,
+       "title": "Where People Live and Why",
+       "type": "G3-617"
+      },
+      {
+       "lesson": "3:towns-near-resources",
+       "n": 5,
+       "title": "Towns Grow Near Resources",
+       "type": "G3-618"
+      }
+     ]
+    },
+    {
+     "unit": "g3-maps-world-and-state",
+     "lesson": "3:map-scale",
+     "n": 2,
+     "title": "How Far Is It? Using a Map Scale",
+     "type": "G3-615",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:where-people-live",
+       "n": 4,
+       "title": "Where People Live and Why",
+       "type": "G3-617"
+      },
+      {
+       "lesson": "3:towns-near-resources",
+       "n": 5,
+       "title": "Towns Grow Near Resources",
+       "type": "G3-618"
+      }
+     ]
+    },
+    {
+     "unit": "g3-maps-world-and-state",
+     "lesson": "3:grid-map",
+     "n": 3,
+     "title": "Make a Grid Map of Our Community",
+     "type": "G3-616",
+     "rank": 2,
+     "topUp": "after a ruling",
+     "alts": [
+      {
+       "lesson": "3:where-people-live",
+       "n": 4,
+       "title": "Where People Live and Why",
+       "type": "G3-617"
+      },
+      {
+       "lesson": "3:towns-near-resources",
+       "n": 5,
+       "title": "Towns Grow Near Resources",
+       "type": "G3-618"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 25.5,
+    "of": 51,
+    "units": [
+     {
+      "unit": "g3-citizens-rules-and-laws",
+      "lastDay": 11
+     },
+     {
+      "unit": "g3-maps-world-and-state",
+      "lastDay": 25
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "parts": [
+    {
+     "unit": "g2-our-class-and-community",
+     "lesson": "2:class-agreement",
+     "n": 1,
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:community-laws",
+       "n": 2,
+       "title": "Laws in Our Community",
+       "type": "G2-615"
+      },
+      {
+       "lesson": "2:levels-of-government",
+       "n": 3,
+       "title": "Local, State and National Government",
+       "type": "G2-616"
+      },
+      {
+       "lesson": "2:government-services",
+       "n": 4,
+       "title": "Services Our Government Provides",
+       "type": "G2-617"
+      }
+     ]
+    },
+    {
+     "unit": "g2-maps-and-our-world",
+     "lesson": "2:cardinal-directions",
+     "n": 1,
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:continents",
+       "n": 2,
+       "title": "The Seven Continents",
+       "type": "G2-370"
+      },
+      {
+       "lesson": "2:places-change",
+       "n": 3,
+       "title": "How Places Change",
+       "type": "G2-618"
+      },
+      {
+       "lesson": "2:disaster-ready",
+       "n": 4,
+       "title": "When Disaster Strikes",
+       "type": "G2-619"
+      }
+     ]
+    },
+    {
+     "unit": "g2-communities-near-and-far",
+     "lesson": "2:winter-traditions",
+     "n": 1,
+     "title": "Winter Traditions Families May Keep",
+     "type": "G2-620",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:where-it-comes-from",
+       "n": 2,
+       "title": "Where Does It Come From?",
+       "type": "G2-621"
+      },
+      {
+       "lesson": "2:made-here-sold-there",
+       "n": 3,
+       "title": "Made Here, Sold There",
+       "type": "G2-622"
+      },
+      {
+       "lesson": "2:why-countries-trade",
+       "n": 4,
+       "title": "Why Countries Trade",
+       "type": "G2-623"
+      }
+     ]
+    },
+    {
+     "unit": "g2-history-of-our-community",
+     "lesson": "2:family-relationships",
+     "n": 1,
+     "title": "Aunts, Cousins and Grandparents",
+     "type": "G2-362",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:two-accounts",
+       "n": 2,
+       "title": "Two Stories of the Same Day",
+       "type": "G2-624"
+      },
+      {
+       "lesson": "2:old-photo-questions",
+       "n": 3,
+       "title": "Questions About an Old Photograph",
+       "type": "G2-625"
+      },
+      {
+       "lesson": "2:why-town-changed",
+       "n": 4,
+       "title": "Why Did the Town Change?",
+       "type": "G2-626"
+      }
+     ]
+    },
+    {
+     "unit": "g2-producers-consumers-money",
+     "lesson": "2:tools-and-skills",
+     "n": 1,
+     "title": "Tools and Skills for the Job",
+     "type": "G2-627",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:cost-to-make",
+       "n": 2,
+       "title": "What Does It Cost to Make?",
+       "type": "G2-628"
+      },
+      {
+       "lesson": "2:what-banks-do",
+       "n": 3,
+       "title": "What Banks Do",
+       "type": "G2-629"
+      },
+      {
+       "lesson": "2:class-market",
+       "n": 4,
+       "title": "Class Market Day",
+       "type": "G2-630"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2"
   }
  ],
  "rulings": {

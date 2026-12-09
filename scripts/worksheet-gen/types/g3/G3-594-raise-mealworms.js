@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"obs":4},"2":{"obs":8,"length":true},"3":{"obs":8,"length":true,"frame":true}},
   i18n: { en: { title: "Raise Mealworms", instruction: "Draw and measure your mealworm eight times and circle its stage. Then finish the life cycle." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-594'));

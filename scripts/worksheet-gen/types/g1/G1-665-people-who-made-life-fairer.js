@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"two":true}},
   i18n: { en: { title: "People Who Made Life Fairer", instruction: "Read about each person. Circle the person you want to ask. Circle Why or How and write your question." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-665'));

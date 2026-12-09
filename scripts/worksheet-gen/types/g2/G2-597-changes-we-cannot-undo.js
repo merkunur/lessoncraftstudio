@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"pairs":4},"2":{"pairs":6},"3":{"pairs":6,"frame":true}},
   i18n: { en: { title: "Changes We Cannot Undo", instruction: "Look at each change. Circle “can change back” or “cannot change back.”" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-597'));

@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"months":4,"started":true},"2":{"months":5,"hours":true},"3":{"months":5,"hours":true,"predict":true}},
   i18n: { en: { title: "How Long Is the Day?", instruction: "Write the hours of daylight we read on the 21st of each month and color its bar. Circle the month with the shortest day (if months are the same, circle all of them)." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-637'));

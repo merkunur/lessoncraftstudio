@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"flowers":2},"2":{"flowers":4},"3":{"flowers":4,"frame":true}},
   i18n: { en: { title: "Be a Pollinator", instruction: "Draw the bee’s path from flower to flower. If a flower got chalk from another flower, color its circle with that chalk color." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-601'));

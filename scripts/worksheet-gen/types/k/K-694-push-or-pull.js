@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"cards":4},"2":{"cards":8},"3":{"cards":6,"draw":true}},
   i18n: { en: { title: "Push or Pull?", instruction: "Look at each picture. Draw a line to push or to pull." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-694'));

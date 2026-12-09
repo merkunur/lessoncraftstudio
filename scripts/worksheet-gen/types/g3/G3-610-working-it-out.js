@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{},"2":{"order":true,"frames":true},"3":{"order":true,"sort":true,"coach":true}},
   i18n: { en: { title: "Working It Out", instruction: "Glue the steps in order. Circle every fair solution, finish the I-message and draw your solution." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-610'));

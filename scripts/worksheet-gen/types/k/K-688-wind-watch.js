@@ -12,3 +12,4 @@ module.exports = germanize(makeDkKinderType({
 // (Sachunterricht, 2026-12-08) the German check cards of this type for the Sachunterricht units; every other language keeps
 // its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
 Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-688'));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-688'));

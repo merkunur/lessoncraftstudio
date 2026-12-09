@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"steps":2},"2":{"steps":3,"why":true},"3":{"steps":3,"why":true,"backup":true}},
   i18n: { en: { title: "My Goal: Plan It, Track It", instruction: "Write your goal, why it matters and your plan. Track it for 21 days. Then look back." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-606'));

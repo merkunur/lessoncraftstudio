@@ -14,3 +14,4 @@ module.exports = {
   difficulty: { 1: D, 2: D, 3: D },
   i18n: { en: { title: "Crossing the Road Safely: the Steps", instruction: "Write 1 to 5 in the boxes to show how to cross the street with a grown-up." } },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-374'));

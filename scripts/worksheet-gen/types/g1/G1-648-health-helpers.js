@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"helpers":3},"2":{"helpers":4,"school":true},"3":{"helpers":4,"school":true,"frame":true}},
   i18n: { en: { title: "Health Helpers", instruction: "Draw a line from each helper to their name. Then finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-648'));

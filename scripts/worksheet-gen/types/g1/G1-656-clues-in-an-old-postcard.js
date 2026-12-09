@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"q":2,"rings":true},"2":{"q":3},"3":{"q":3,"frame":true}},
   i18n: { en: { title: "Clues in an Old Postcard", instruction: "Look at the front and the back of this old postcard. Find the clues. Circle the answer to each question." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-656'));

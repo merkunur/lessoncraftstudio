@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"pairs":2},"2":{"pairs":3},"3":{"pairs":3,"fix":true}},
   i18n: { en: { title: "Fair for Everyone", instruction: "Look at the two pictures in each row. They show the same moment. Circle the picture that is fair to everyone." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-721'));

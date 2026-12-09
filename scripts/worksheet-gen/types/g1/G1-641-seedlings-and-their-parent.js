@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"seedlings":1},"2":{"seedlings":3},"3":{"seedlings":3,"frame":true}},
   i18n: { en: { title: "Seedlings and Their Parent", instruction: "Draw each seedling and count its leaves. Circle “same” or “different” for each part." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-641'));

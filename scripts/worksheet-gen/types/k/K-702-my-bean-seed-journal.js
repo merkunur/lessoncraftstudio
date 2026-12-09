@@ -8,3 +8,4 @@ module.exports = germanize(makeDkKinderType({
   difficulty: {"1":{},"2":{"taller":true},"3":{"taller":true,"leaves":true}},
   i18n: { en: { title: "My Bean Seed Journal", instruction: "Look at our bean seed every few days. Write the day, draw what you see in the cup, and circle taller or the same." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-702'));

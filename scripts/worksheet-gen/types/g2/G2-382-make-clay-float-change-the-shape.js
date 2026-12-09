@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Make Clay Float: A Change the Shape Experiment", instruction: "Color the ring where each clay shape ends up, circle the thing that floats, then draw your own clay boat in the big tank." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-382'));

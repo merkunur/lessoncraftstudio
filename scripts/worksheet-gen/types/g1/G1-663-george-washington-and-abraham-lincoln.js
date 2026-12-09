@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "George Washington and Abraham Lincoln", instruction: "Write the kind of source under each picture. Then circle the president it tells about." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-663'));

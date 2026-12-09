@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":3},"3":{"n":3}},
   i18n: { en: { title: "Prices at the Market", instruction: "Look at each price tag. Circle the coins that pay the price exactly. Then circle the one in each pair that costs more." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-670'));

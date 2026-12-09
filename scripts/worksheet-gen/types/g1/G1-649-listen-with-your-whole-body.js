@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"parts":3},"2":{"parts":5},"3":{"parts":5,"frame":true}},
   i18n: { en: { title: "Listen with Your Whole Body", instruction: "Color the sun next to each part of your body that listened." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-649'));

@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"strings":1},"2":{"strings":2,"middle":true,"predict":true},"3":{"strings":3,"middle":true,"graph":true}},
   i18n: { en: { title: "Predict the Swing", instruction: "Count the swings for each string three times and find the middle count. Predict the 6-inch string before you test it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-582'));

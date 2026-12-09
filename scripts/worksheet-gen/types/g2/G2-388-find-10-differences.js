@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Find 10 Differences in the Garden", instruction: "Circle the 10 differences, 5 in each pair of pictures, and check a box under the pair for every one you find." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-388'));

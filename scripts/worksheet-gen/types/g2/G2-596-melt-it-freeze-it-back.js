@@ -8,3 +8,4 @@ module.exports = germanize(makeG2Type({
   difficulty: {"1":{"items":2},"2":{"items":3},"3":{"items":3,"frame":true}},
   i18n: { en: { title: "Melt It, Freeze It Back", instruction: "Draw each one before, after warming, and after cooling. Circle if it changed back." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-596'));

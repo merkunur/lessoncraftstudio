@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":4},"2":{"n":6},"3":{"n":6,"frame":true}},
   i18n: { en: { title: "Made Here, Sold There", instruction: "Read each card. Write each thing in the right arrow." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-622'));

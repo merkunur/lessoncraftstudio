@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{},"2":{"draw":"test"},"3":{"draw":"test+change"}},
   i18n: { en: { title: "We Test Our Boats", instruction: "Draw your boat in the water with our bear. After the test, circle whether our bear stayed dry or got wet." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-700'));

@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"parts":true},"3":{"parts":true,"frame":true}},
   i18n: { en: { title: "Plants for Every Habitat", instruction: "Draw a line from each plant to where it grows best. Circle the part that helps it grow there." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-604'));

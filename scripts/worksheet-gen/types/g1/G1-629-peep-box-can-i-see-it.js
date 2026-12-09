@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{},"2":{"draw":true},"3":{"draw":true,"frame":true}},
   i18n: { en: { title: "Peep Box: Can I See It?", instruction: "Look through the hole of each box. Circle “I saw it” or “I did not see it,” and draw what you saw." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-629'));

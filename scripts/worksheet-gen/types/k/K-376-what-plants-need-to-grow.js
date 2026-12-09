@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "What Plants Need to Grow", instruction: "In each row, circle the plant that gets both things it needs to grow." } },
   gradeBand: "K",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-376'));

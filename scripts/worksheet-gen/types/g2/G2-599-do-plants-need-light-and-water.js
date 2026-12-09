@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"cups":2},"2":{"cups":4},"3":{"cups":4,"graph":true}},
   i18n: { en: { title: "Do Plants Need Light and Water?", instruction: "Each week, measure each plant in inches and circle its leaf color. Then finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-599'));

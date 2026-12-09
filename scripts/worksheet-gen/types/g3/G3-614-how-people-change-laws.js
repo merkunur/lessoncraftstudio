@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":1},"2":{"n":3},"3":{"n":3,"ask":true}},
   i18n: { en: { title: "How People Change Laws", instruction: "Read the three stories. Fill in the chart: who wanted each change, what they did, and what changed." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-614'));

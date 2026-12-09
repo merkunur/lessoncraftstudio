@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"tests":2},"2":{"tests":3},"3":{"tests":3,"frame":true}},
   i18n: { en: { title: "Sound Makes Things Move", instruction: "Draw each test before the sound and with the sound. Then circle what happened." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-627'));

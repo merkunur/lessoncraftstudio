@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Parts of a Flower", instruction: "Write the name of each numbered part of the flower on its line. Cross out the word in the bank that is not a part of a flower." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-392'));

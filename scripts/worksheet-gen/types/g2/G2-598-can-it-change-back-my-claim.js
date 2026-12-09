@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"frames":true},"3":{"frames":true,"two":true}},
   i18n: { en: { title: "Can It Change Back? My Claim", instruction: "Circle a change. Write your claim, draw your test, and write your evidence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-598'));

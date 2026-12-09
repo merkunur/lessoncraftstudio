@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Why Do We Have Day and Night?", instruction: "Look where the Sun is. At each numbered pin, is it day or night? Circle the word in the table." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-368'));

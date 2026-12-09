@@ -750,3 +750,4 @@ module.exports = {
     }, { CUE_OF: COMMON.CUE_OF, GLYPH_PARTS: COMMON.GLYPH_PARTS, TOOL_OF: COMMON.TOOL_OF, TOOL_FORBIDDEN: COMMON.TOOL_FORBIDDEN, neverTogether: COMMON.neverTogether, UNHEALTHY_PARTS: COMMON.UNHEALTHY_PARTS, MARK_PARTS: require('../../primitives/habit-pictogram.js').MARK_PARTS });
   },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-380'));

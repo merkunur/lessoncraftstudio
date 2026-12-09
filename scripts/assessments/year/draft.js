@@ -48,7 +48,8 @@ const before = fs.existsSync(OUT) ? readJson(OUT) : null;
 const BUILD_ORDER = ['end', 'middle', 'beginning'];
 const GRADES = ['K', '1', '2', '3'];
 // (2026-12-08) Sachunterricht: German only (a language without a Sachunterricht plan drafts nothing for it)
-const SUBJECTS = ['math', 'literacy', 'sachunterricht'];
+// (2026-12-09) science and social studies: English (the plans of science and social studies; health has no plan)
+const SUBJECTS = ['math', 'literacy', 'sachunterricht', 'science', 'social'];
 const MIDDLE_MIN = 6;
 const BEGIN_MAX = 8;
 const UNIT_END = 3;                                   // class days at the end of each unit (position.js)
@@ -59,6 +60,11 @@ const ENTRY_BY_LOC = {
   en: {
     math: ['K:numeral-formation', 'K:count-how-many', 'K:count-out-n', 'K:shape-naming'],
     literacy: ['K:letter-identification', 'K:letter-case', 'K:beginning-sounds'],
+    // (2026-12-09) what a child brings to Kindergarten from home and preschool: the parts of the body, the seasons and their
+    // weather, what animals eat; the grown-ups who help at school, taking turns, the people of a family. (Not the first
+    // lesson of its unit: that lesson is the part of the unit's end-of-year question, and the entry check is built last.)
+    science: ['K:human-body', 'K:seasons', 'K:animal-food'],
+    social: ['K:take-turns-share', 'K:school-helpers', 'K:many-kinds-of-families'],
   },
   // German Schulanfang: sorting and counting to 10 (the shapes come in by a ruling: the shape unit is
   // taught at the end of Klasse 1); syllables, beginning sounds and the first letters of the Fibel
@@ -73,7 +79,7 @@ const ENTRY_BY_LOC = {
 };
 const ENTRY_POINTS = ENTRY_BY_LOC[loc] || ENTRY_BY_LOC.en;
 const SLUGS = {
-  en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
+  en: { grade: { K: 'kindergarten', 1: 'grade-1', 2: 'grade-2', 3: 'grade-3' }, subject: { math: 'math', literacy: 'ela', science: 'science', social: 'social-studies' }, of: (g, s) => g + '-' + s + '-beginning-middle-end-of-year' },
   de: { grade: { 1: 'klasse-1', 2: 'klasse-2', 3: 'klasse-3' }, subject: { math: 'mathe', literacy: 'deutsch', sachunterricht: 'sachunterricht' }, of: (g, s) => 'lernstand-' + s + '-' + g },
 };
 const SL = SLUGS[loc] || SLUGS.en;

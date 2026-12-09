@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Which Solution Is Best?", instruction: "Circle what each one slows. Write how it works and one problem with it. Color the star of your pick." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-594'));

@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Ready for Sun, Heat and Cold", instruction: "Draw a line from each kind of weather to everything that protects you in it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-612'));

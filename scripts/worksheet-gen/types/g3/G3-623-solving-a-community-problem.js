@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"given":true},"2":{},"3":{"carry":true}},
   i18n: { en: { title: "A Community Problem", instruction: "Read about the problem. Write three solutions, with a cost and a benefit for each. Then write a letter to the city council." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-623'));

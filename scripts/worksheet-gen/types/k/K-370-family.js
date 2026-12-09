@@ -1423,3 +1423,4 @@ TYPE.interactive = FS.SPECS.who;
 TYPE._browserVerify = browserVerify;
 
 module.exports = TYPE;
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-370'));

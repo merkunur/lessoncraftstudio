@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"circle":true},"2":{},"3":{"five":true}},
   i18n: { en: { title: "Landform Model Map", instruction: "Draw your model from the side and from above. Label three landforms." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-588'));

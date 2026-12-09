@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"cells":8,"key":true},"2":{"cells":31},"3":{"cells":31,"predict":true}},
   i18n: { en: { title: "My Moon Journal", instruction: "Each day, color the bright part of the Moon, like the shapes at the top. Write X if clouds hid it, or a dash if it was not in the sky." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-635'));

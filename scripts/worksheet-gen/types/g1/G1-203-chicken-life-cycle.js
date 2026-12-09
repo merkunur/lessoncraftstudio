@@ -6,3 +6,4 @@ module.exports = makeScienceSequence({
   data: require('../../data/science/chicken-life-cycle.json'),
   i18n: { en: { title: 'The Life Cycle of a Chicken', instruction: 'Write 1, 2, 3 to put the pictures in the right order.' } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-203'));

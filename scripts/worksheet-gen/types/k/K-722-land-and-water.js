@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"big":true,"dots":true},"2":{"more":true},"3":{"more":true,"star":true}},
   i18n: { en: { title: "Land and Water", instruction: "Color the water blue and the land green. Is there more water or more land? Circle the wave for more water or the tree for more land." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-722'));

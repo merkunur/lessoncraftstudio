@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"items":4},"2":{"items":6},"3":{"items":6,"draw":true}},
   i18n: { en: { title: "Hot Places, Cold Places", instruction: "Draw a line from each thing to the place where people would use it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-724'));

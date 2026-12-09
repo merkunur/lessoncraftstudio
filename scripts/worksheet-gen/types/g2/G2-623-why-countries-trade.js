@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":3},"3":{"n":3,"what":true}},
   i18n: { en: { title: "Why Countries Trade", instruction: "Draw an arrow from the island that has each thing to the island that needs it. Then finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-623'));

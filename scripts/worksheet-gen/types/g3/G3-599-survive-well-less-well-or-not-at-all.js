@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"cards":5},"2":{"cards":8},"3":{"cards":8,"frame":true}},
   i18n: { en: { title: "Survive Well, Less Well or Not at All", instruction: "Read the desert card. Sort the eight cards into the three columns and write why." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-599'));

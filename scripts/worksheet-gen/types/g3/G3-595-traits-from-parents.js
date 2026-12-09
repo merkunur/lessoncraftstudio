@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"traits":["fur","ears"]},"2":{"traits":["fur","ears","spots"],"questions":true},"3":{"traits":["fur","ears","spots"],"cats":true}},
   i18n: { en: { title: "Traits from Parents", instruction: "Circle the traits of each dog. Then answer the questions." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-595'));

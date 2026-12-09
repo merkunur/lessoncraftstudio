@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"drawn":true},"2":{},"3":{"spend":true}},
   i18n: { en: { title: "Where Taxes Go", instruction: "Follow the arrows. Draw or write a service in each box and the level of government that pays for it. Then finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-621'));

@@ -8,3 +8,4 @@ module.exports = germanize(makeDkKinderType({
   difficulty: {"1":{"grown":3,"kids":3},"2":{"grown":4,"kids":4,"draw":"adult"},"3":{"grown":4,"kids":4,"draw":"adult+place"}},
   i18n: { en: { title: "Trusted Grown-Ups", instruction: "Circle each grown-up who could help you if you need help. Read the line at the bottom together. Then draw your own trusted grown-up." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-707'));

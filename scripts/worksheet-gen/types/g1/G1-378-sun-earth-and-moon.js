@@ -630,3 +630,4 @@ module.exports = {
     }, { ID, FACTS: M.FACTS, BODIES, EXCLUDED: Object.keys(M.EXCLUDED_FACTS || {}) });
   },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-378'));

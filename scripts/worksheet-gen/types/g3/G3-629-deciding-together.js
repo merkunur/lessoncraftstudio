@@ -8,3 +8,4 @@ module.exports = germanize(makeS3Type({
   difficulty: {"1":{},"2":{},"3":{}},
   i18n: { en: { title: "Deciding Together", instruction: "Write our question and our three choices, with a reason for and against each. Write the question you asked another group, the choice the class reached and why you can accept it." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-629'));

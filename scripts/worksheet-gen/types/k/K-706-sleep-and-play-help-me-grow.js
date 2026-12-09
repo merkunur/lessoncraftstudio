@@ -8,3 +8,4 @@ module.exports = germanize(makeDkKinderType({
   difficulty: {"1":{"bed":3,"play":4},"2":{"bed":3,"play":6},"3":{"bed":3,"play":6,"draw":true}},
   i18n: { en: { title: "Sleep and Play Help Me Grow", instruction: "Cut out the bedtime pictures and glue them in order. Circle the ways to play that move your whole body. Color the heart under your favorite way to move." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-706'));

@@ -48,8 +48,14 @@ if (has('unit-tasks')) {
   const committed = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json'), 'utf8')).checks;
   const built = new Map(JSON.parse(fs.readFileSync(path.join(REPO, 'out', 'assessments', loc, 'checks.json'), 'utf8')).checks.map((c) => [c.unit, c]));
   const units = {}, bad = [];
+  // (2026-12-09) a unit check that is not built on this PC keeps its prints from the committed file when they were
+  // taken from the very forms that are committed now (the same fingerprint `of`): a print list of another build is
+  // still refused, and a rebuilt unit check must be built here
+  const tasksFile = path.join(__dirname, 'year', 'unit-tasks.' + loc + '.json');
+  const kept = fs.existsSync(tasksFile) ? JSON.parse(fs.readFileSync(tasksFile, 'utf8')).units || {} : {};
   for (const c of committed) {
     const b = built.get(c.unit), dumpFile = path.join(REPO, 'out', 'assessments', loc, c.unit, 'dump.json');
+    if ((!b || !fs.existsSync(dumpFile)) && kept[c.unit] && kept[c.unit].of === formsHash(c)) { units[c.unit] = kept[c.unit]; continue; }
     if (!b || !fs.existsSync(dumpFile)) { bad.push(c.unit + ': not built on this PC'); continue; }
     if (JSON.stringify([b.forms.A.sigs, b.forms.B.sigs]) !== JSON.stringify([c.forms.A.cards, c.forms.B.cards])) { bad.push(c.unit + ': the build in out/ is not the committed check'); continue; }
     const d = JSON.parse(fs.readFileSync(dumpFile, 'utf8'));

@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"match":true},"2":{},"3":{"frame":true}},
   i18n: { en: { title: "Design Like an Animal", instruction: "Circle one animal part. Draw an invention for people that copies it, and tell how it helps." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-639'));

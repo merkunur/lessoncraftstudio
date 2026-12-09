@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{},"2":{"tally":true},"3":{"tally":true,"judge":true}},
   i18n: { en: { title: "Test Two Rafts", instruction: "Make a tally mark for each penny each raft held. Write the total." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-643'));

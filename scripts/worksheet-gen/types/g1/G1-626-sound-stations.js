@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"stations":3},"2":{"stations":4,"draw":true},"3":{"stations":4,"draw":true,"frame":true}},
   i18n: { en: { title: "Sound Stations", instruction: "At each station, circle “I felt it shake,” “I saw it shake,” or both. Draw the part that moved." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-626'));

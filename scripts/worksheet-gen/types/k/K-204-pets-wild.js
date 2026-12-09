@@ -6,3 +6,4 @@ module.exports = makeScienceCategorySort({
   data: require('../../data/science/pets-vs-wild-animals.json'),
   i18n: { en: { title: 'Pets and Wild Animals', instruction: 'Draw a line from each animal to the group it belongs to.' } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-204'));

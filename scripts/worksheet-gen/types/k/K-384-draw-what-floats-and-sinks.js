@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Draw What Floats and Sinks: A Sink or Float Drawing", instruction: "Draw two things that float in the dashed boxes on the water and two that sink in the dashed boxes on the bottom." } },
   gradeBand: "K",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-384'));

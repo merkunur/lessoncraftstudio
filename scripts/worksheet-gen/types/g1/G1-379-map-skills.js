@@ -1139,3 +1139,4 @@ const TYPE = {
 };
 
 module.exports = TYPE;
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-379'));

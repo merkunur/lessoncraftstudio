@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":3,"hint":true},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "What Does It Cost to Make?", instruction: "Circle what the children must buy and add the costs. Write what 10 cups bring in at each price. Circle the lowest price that brings in more than they must pay." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-628'));

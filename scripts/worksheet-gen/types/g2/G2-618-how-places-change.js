@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":3,"because":true},"3":{"n":3,"because":true,"draw":true}},
   i18n: { en: { title: "How Places Change", instruction: "Circle who changed each place: nature or people. Then write why it changed." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-618'));

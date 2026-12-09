@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Butterfly and Frog Life Cycles Compared", instruction: "Read each sentence and put a check under the butterfly, the frog or both when it is true for that animal." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-393'));

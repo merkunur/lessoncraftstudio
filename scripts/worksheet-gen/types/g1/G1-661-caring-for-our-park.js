@@ -8,3 +8,4 @@ module.exports = germanize(makeS1Type({
   difficulty: {"1":{"pics":2,"changes":3},"2":{"pics":3,"changes":5},"3":{"pics":3,"changes":5,"frame":true}},
   i18n: { en: { title: "Caring for Our Park", instruction: "Circle the 5 things people changed in picture 2. In picture 3, circle every person who helps." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-661'));

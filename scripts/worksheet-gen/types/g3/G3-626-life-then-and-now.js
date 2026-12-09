@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"most":true}},
   i18n: { en: { title: "Life Then and Now", instruction: "Read about life around 1900 and look at each photo. Write what it is like today. Then finish the sentences." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-626'));

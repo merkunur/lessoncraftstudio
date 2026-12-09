@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"compare":1},"2":{"compare":2},"3":{"compare":2,"better":true}},
   i18n: { en: { title: "Shade for an Ice Cube", instruction: "Circle what you will use (or draw something else in the empty box), and draw your shade over the ice cube. After the test, color how much ice was left under each shade." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-704'));

@@ -15,3 +15,4 @@ module.exports = {
   i18n: { en: { title: "4 by 4 Logic Grid Puzzles: Six Clues", instruction: "Four children and four pictures. Use every clue: cross out what cannot be true and check what must be true until each row has one answer." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-378'));

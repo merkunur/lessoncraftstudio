@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":4},"2":{"n":8},"3":{"n":8,"map":true}},
   i18n: { en: { title: "Goods and Services", instruction: "Goods are things people make or grow. Services are work someone does for you. Color the box yellow for goods and green for services." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-666'));

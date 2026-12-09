@@ -15,3 +15,4 @@ module.exports = {
   i18n: { en: { title: "Picture Clue Logic Puzzles: Cross Out and Find", instruction: "A crossed-out picture means the child does not have it, a circled one means the child has it. Cross out on the grid, then circle each answer." } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-349'));

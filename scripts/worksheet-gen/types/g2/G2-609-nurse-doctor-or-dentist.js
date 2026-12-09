@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"cards":4},"2":{"cards":8},"3":{"cards":8,"frame":true}},
   i18n: { en: { title: "Nurse, Doctor or Dentist?", instruction: "Draw a line from each picture to who can help. Then circle the two checkups." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-609'));

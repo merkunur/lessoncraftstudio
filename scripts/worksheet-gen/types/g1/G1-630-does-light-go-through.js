@@ -8,3 +8,4 @@ module.exports = germanize(makeG1Type({
   difficulty: {"1":{"n":4},"2":{"n":6},"3":{"n":6,"write":true}},
   i18n: { en: { title: "Does Light Go Through?", instruction: "Shine the flashlight at each thing. Color the box that shows what the light did." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-630'));

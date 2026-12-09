@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2,"pictures":true},"2":{"n":4},"3":{"n":4,"more":true}},
   i18n: { en: { title: "Being a Good Citizen", instruction: "Read each story. Circle what a good citizen does. Then circle the word that tells how." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-654'));

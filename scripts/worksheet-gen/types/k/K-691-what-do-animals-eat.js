@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"rows":4},"2":{"rows":5},"3":{"rows":5,"draw":true}},
   i18n: { en: { title: "What Do Animals Eat?", instruction: "Circle every food each animal eats. Some animals eat plants and animals." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-691'));

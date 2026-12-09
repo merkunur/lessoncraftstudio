@@ -8,3 +8,4 @@ module.exports = germanize(makeK2Type({
   difficulty: {"1":{},"2":{"stop":true},"3":{"stop":true,"notStop":true}},
   i18n: { en: { title: "My Space Bubble: Ask First", instruction: "Circle the hello your friend picks. When your friend says “Stop, please,” circle what you do." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-710'));

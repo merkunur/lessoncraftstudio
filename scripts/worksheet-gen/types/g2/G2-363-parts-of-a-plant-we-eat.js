@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Parts of a Plant We Eat", instruction: "Look at each food. Circle the part of the plant that we eat." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-363'));

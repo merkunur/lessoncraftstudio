@@ -381,7 +381,10 @@ function run(d) {
     if (loc === '_en') continue;
     // (Stage F-5b) the strings of a grade a language does not have (German: no Kindergarten) are not asked of it
     const noGrade = (k) => { const m = /^(?:yearMeta_|yearGrade_)(K|\d)(?:_|$)/.exec(k); return !!m && !(L.plans || []).some((q) => String(q.grade) === m[1]); };
-    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k)) fail('T8', loc + ' ui.' + k + ' is missing');
+    // (2026-12-09) the words of a subject's checks of the year (English science and social studies) are asked of a language
+    // only when it has a plan of that subject (German has no science or social studies plan; its Sachunterricht has its own)
+    const noSubject = (k) => { const m = /^(?:yearSubject_|yearLeadEntry_|yearPageMetaTitle_|yearMeta_(?:K|\d)_)([a-z]+)$/.exec(k); return !!m && !(L.plans || []).some((q) => q.subject === m[1]); };
+    for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k) && !noSubject(k)) fail('T8', loc + ' ui.' + k + ' is missing');
     // (Stage C-2) T11: the checks of the year of a language that has them
     if (L.year) yearFails(loc, L, fail);
     // (Stage C-3) T16-T18: the placement checks of a language that has them
@@ -528,6 +531,8 @@ const POISONS = [
   ['the stop rule taken out', 'T18', (d) => { d.en.ui.placeStop = 'Give the steps in order.'; }],
   ['the honest sentence of the placement checks taken out', 'T18', (d) => { d.en.ui.tpPlaceHonest = 'This is a classroom placement check.'; }],
   ['a German file of checks of the year without their strings', 'T8', (d) => { if (d.de) { d.de.year = d.de.year || []; delete d.de.ui.yearPageLead; } else delete d.en.ui.tpGridLead; }],
+  // (2026-12-09) a language that has a plan of science must have the words of the science checks of the year
+  ['a language with a science plan without the words of its science checks of the year', 'T8', (d) => { if (d.de) d.de.plans = (d.de.plans || []).concat([{ subject: 'science', grade: '1' }]); else delete d.en.ui.tpGridLead; }],
 ];
 // (Wave 4) the control of each case of T10 (and of the writing part's count in T1): a change that is right must pass
 const CONTROLS = [

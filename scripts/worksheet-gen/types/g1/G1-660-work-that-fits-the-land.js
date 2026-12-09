@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Work That Fits the Land", instruction: "Draw a line from each worker to the land where the work is done." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-660'));

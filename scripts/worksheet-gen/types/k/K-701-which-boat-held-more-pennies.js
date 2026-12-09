@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"max":10},"2":{"max":20},"3":{"max":20,"write":true,"draw":true}},
   i18n: { en: { title: "Which Boat Held More Pennies?", instruction: "Add pennies one at a time. Color one circle for each penny the boat held before it sank. If it held more, color the + more box (if both boats do, your teacher counts the pennies). Circle the boat that held more." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-701'));

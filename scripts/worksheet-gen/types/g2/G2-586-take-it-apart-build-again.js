@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"count":true},"3":{"count":true,"frame":true}},
   i18n: { en: { title: "Take It Apart, Build Again", instruction: "Draw both objects and write how many pieces each one used. Circle “yes” or “no.”" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-586'));

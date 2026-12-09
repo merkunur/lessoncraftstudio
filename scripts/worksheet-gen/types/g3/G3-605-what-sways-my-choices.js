@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"scenes":3},"2":{"scenes":6},"3":{"scenes":6,"own":true}},
   i18n: { en: { title: "What Sways My Choices?", instruction: "Read each scene. Circle the influence and which way it pushes. Write what you could do." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-605'));

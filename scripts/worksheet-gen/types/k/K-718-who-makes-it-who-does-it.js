@@ -6,3 +6,4 @@ module.exports = makeSkType({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"draw":true}},
   i18n: { en: { title: "Who Makes It? Who Does It?", instruction: "Draw a line from each worker to what they make or do." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-718'));

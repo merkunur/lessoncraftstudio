@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"draw":true},"2":{"frame":true},"3":{"frame":true,"decided":true}},
   i18n: { en: { title: "Our Class Meeting", instruction: "At our class meeting, check each rule you followed. Write what you heard and what you think. Then circle a job you would like and how often jobs change." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-669'));

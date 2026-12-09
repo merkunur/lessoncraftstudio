@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"groups":4,"hints":true},"2":{"groups":5},"3":{"groups":5,"write":true}},
   i18n: { en: { title: "Build a MyPlate Lunch", instruction: "Circle the times you eat or drink on a school day. Cut out one food for each part of the plate and glue it on." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-646'));

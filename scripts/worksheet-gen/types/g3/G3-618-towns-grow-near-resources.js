@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":2},"2":{"n":3},"3":{"n":3,"own":true}},
   i18n: { en: { title: "Towns Grow Near Resources", instruction: "Look at the sample state. Write what each site has. Then write which site is the worst place for a town, and why." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-618'));

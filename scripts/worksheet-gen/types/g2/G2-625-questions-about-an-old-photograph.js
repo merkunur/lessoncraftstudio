@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"find":true},"2":{},"3":{"three":true}},
   i18n: { en: { title: "Questions About an Old Photograph", instruction: "Look closely at the old photograph. Write two things you see, what you think, and two questions you wonder about." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-625'));

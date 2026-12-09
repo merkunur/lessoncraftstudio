@@ -14,3 +14,4 @@ module.exports = {
   i18n: { en: { title: "Family Generations: Oldest to Youngest", instruction: "In each row, write 1, 2 and 3 in the boxes to put the family words in order from the oldest generation to the youngest." } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-385'));

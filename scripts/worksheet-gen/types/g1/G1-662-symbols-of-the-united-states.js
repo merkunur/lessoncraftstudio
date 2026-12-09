@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2,"trace":true},"2":{"n":4,"box":true},"3":{"n":4,"box":true,"draw":true}},
   i18n: { en: { title: "Symbols of the United States", instruction: "Read about each symbol. Write its name from the word box." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-662'));

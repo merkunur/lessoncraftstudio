@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Road Safety: Kinds of Traffic Signs", instruction: "Write the letter of each road sign in the boxes of its group." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-360'));

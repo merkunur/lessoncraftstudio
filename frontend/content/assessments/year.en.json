@@ -2540,6 +2540,1910 @@
    }
   },
   {
+   "id": "year-k-science-end",
+   "grade": "K",
+   "subject": "science",
+   "time": "end",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-senses-and-body",
+     "unitSlug": "my-senses-and-my-body-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:five-senses",
+     "title": "My Five Senses",
+     "type": "K-355",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-weather-and-seasons",
+     "unitSlug": "weather-and-the-seasons-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:weather-temperature",
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-animals-and-homes",
+     "unitSlug": "animals-and-their-homes-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:animal-groups-homes",
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-pushes-and-pulls",
+     "unitSlug": "pushes-and-pulls-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:push-pull",
+     "title": "Push or Pull?",
+     "type": "K-694",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-sink-float-boats",
+     "unitSlug": "sink-float-and-build-a-boat-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:sink-float",
+     "title": "Sink or Float? Test It",
+     "type": "K-384",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "k-plants-and-animals-grow",
+     "unitSlug": "plants-and-animals-grow-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:plant-needs",
+     "title": "What Plants Need to Grow",
+     "type": "K-376",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "k-sunlight-and-earth-care",
+     "unitSlug": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:day-night",
+     "title": "Day and Night",
+     "type": "K-208",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5137bfefcfab3dae"
+      ],
+      [
+       "f9c5f159873a2df3"
+      ],
+      [
+       "27232047cdfe84dc"
+      ],
+      [
+       "0da2e334ca088226"
+      ],
+      [
+       "1882190b037b96a3"
+      ],
+      [
+       "66ed56dde7bb2f89"
+      ],
+      [
+       "27e78672be9ecfb0"
+      ]
+     ],
+     "tasks": [
+      [
+       "e520ef432a027f3b"
+      ],
+      [
+       "b531c54352ee276b"
+      ],
+      [
+       "fd1b4b657c91672f"
+      ],
+      [
+       "854ef03cdee03eb1"
+      ],
+      [
+       "dac82456429e7d27"
+      ],
+      [
+       "a161846143d2011a"
+      ],
+      [
+       "afe6c04d5667eebb"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:05892851a548ea42",
+        "tk:2fdb04e1c3f46f8b",
+        "pa:e60e8c6ba42d77c4"
+       ]
+      ],
+      [
+       [
+        "wa:4b4bb18e1319d316",
+        "tk:dc5770455da0af9f",
+        "pa:4cbc6a817fc71082"
+       ]
+      ],
+      [
+       [
+        "wa:4c993fc9c8a53c1e",
+        "tk:afbdc07a08451de3",
+        "pa:19a31af60a568a2c",
+        "pf:0ae5d07d009b0707"
+       ]
+      ],
+      [
+       [
+        "wa:b3df9f818fd41730",
+        "tk:0f8fdb73d0d6f0cd",
+        "pa:3a68791fd41c1eff",
+        "pf:7c1155743e3e53c6"
+       ]
+      ],
+      [
+       [
+        "wa:e0fbdc2910141f73",
+        "tk:5fe6507cd4e85dbb",
+        "pa:b4479ec461d7a9a5",
+        "pf:c2cd730a19859d1d"
+       ]
+      ],
+      [
+       [
+        "wa:5b06a15a61a7a5aa",
+        "tk:8618ac832df8d5e3",
+        "sa:4c0074a98a057841"
+       ]
+      ],
+      [
+       [
+        "wa:ac5f493218f1ca61",
+        "tk:818a9f5a649c6cad"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "c89ef1ce8b26e1c4"
+      ],
+      [
+       "9b12c893b5e1cbf0"
+      ],
+      [
+       "66cb661165d1025d"
+      ],
+      [
+       "e6a2b2d1918d12b6"
+      ],
+      [
+       "56a5666ecf2b2ec9"
+      ],
+      [
+       "ef025537804658c5"
+      ],
+      [
+       "122b0fc7b2ee2a81"
+      ]
+     ],
+     "tasks": [
+      [
+       "edb6f934bad3c314"
+      ],
+      [
+       "99fba255bb8b163e"
+      ],
+      [
+       "57be780c36b74bd3"
+      ],
+      [
+       "2ebaef97dcd73227"
+      ],
+      [
+       "d11d2f20da260d80"
+      ],
+      [
+       "4ccee1121a539e11"
+      ],
+      [
+       "626902675696aded"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:20b60c53c103605a",
+        "tk:eb1d293543c7d994",
+        "pa:97c6cc06c7fff155"
+       ]
+      ],
+      [
+       [
+        "wa:f943be3659b3564a",
+        "tk:33b84ef7ed734824",
+        "pa:22536d70b8203bb4"
+       ]
+      ],
+      [
+       [
+        "wa:514cffc3d915ec97",
+        "tk:4344d24c08f020fe",
+        "pa:5426db9fbc1931fb",
+        "pf:8d7a1c2066675295"
+       ]
+      ],
+      [
+       [
+        "wa:52a0f4e138a480bd",
+        "tk:9e6503e7466d3c38",
+        "pa:e46de96d74d556cb",
+        "pf:e8e2282b897d8986"
+       ]
+      ],
+      [
+       [
+        "wa:22e61d9d36864814",
+        "tk:1030470f13321e63",
+        "pa:d23e546829467e27",
+        "pf:f9f8ab54cecb35d0"
+       ]
+      ],
+      [
+       [
+        "wa:ddd79b37ae99fee3",
+        "tk:9f18fad443ac1e5d"
+       ]
+      ],
+      [
+       [
+        "wa:c6ae837a4ce41221",
+        "tk:2dae0033117922c8"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-middle",
+   "grade": "K",
+   "subject": "science",
+   "time": "middle",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-senses-and-body",
+     "unitSlug": "my-senses-and-my-body-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:five-senses",
+     "title": "My Five Senses",
+     "type": "K-355",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-senses-and-body",
+     "unitSlug": "my-senses-and-my-body-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:human-body",
+     "title": "Parts of My Body",
+     "type": "K-354",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-weather-and-seasons",
+     "unitSlug": "weather-and-the-seasons-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:weather-temperature",
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-weather-and-seasons",
+     "unitSlug": "weather-and-the-seasons-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:wind-watch",
+     "title": "Wind Watch",
+     "type": "K-688",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-animals-and-homes",
+     "unitSlug": "animals-and-their-homes-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:animal-groups-homes",
+     "title": "Where Animals Live",
+     "type": "K-204",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "k-animals-and-homes",
+     "unitSlug": "animals-and-their-homes-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:animal-food",
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b00ce06e61b9044c"
+      ],
+      [
+       "bf04f5336e1b1cae"
+      ],
+      [
+       "dfda2228255c85f5"
+      ],
+      [
+       "56b42ed6a1f73590"
+      ],
+      [
+       "5fde92a0b902b26f"
+      ],
+      [
+       "761576083c6265e7"
+      ]
+     ],
+     "tasks": [
+      [
+       "4d672f831eb74c2e"
+      ],
+      [
+       "b25ffa95344cdde6"
+      ],
+      [
+       "e7a7a3313f460a1e"
+      ],
+      [
+       "9490026ad3d27428"
+      ],
+      [
+       "bcb0c198e7dc8af2"
+      ],
+      [
+       "372744ff290534a3"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:e0a235d8c29fc613",
+        "tk:f0e7d72241eb30bf",
+        "pa:e3423c0fe71aa4a4"
+       ]
+      ],
+      [
+       [
+        "wa:ef27116c68098104",
+        "tk:1f12fac113a5d70e",
+        "pa:97cf52ae4b7c35da",
+        "pf:c9dc86fb5f9a6107"
+       ]
+      ],
+      [
+       [
+        "wa:4a72c7d05eec3f3f",
+        "tk:00c42f0136a49f8d",
+        "pa:b6dc5ec3b3de0e59"
+       ]
+      ],
+      [
+       [
+        "wa:f546bbc258cb8182",
+        "tk:381257126ef121c0"
+       ]
+      ],
+      [
+       [
+        "wa:ccdbf7e1871867a6",
+        "tk:8729791b922a0f31",
+        "pa:966c0e59b2480594",
+        "pf:5130787fdb4fe0fb"
+       ]
+      ],
+      [
+       [
+        "wa:41d49ca7f6c92c72",
+        "tk:45f78ac1c1a52772",
+        "pa:b815b1358f246fbe",
+        "pf:5a0d907023aa1b20"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "d16e6905e2dc4e87"
+      ],
+      [
+       "6f2c489f10a1cee3"
+      ],
+      [
+       "c40873940bd41a48"
+      ],
+      [
+       "c18e4856e2c3c5f6"
+      ],
+      [
+       "c6369e0825a8ef55"
+      ],
+      [
+       "abe295b2af469386"
+      ]
+     ],
+     "tasks": [
+      [
+       "b40d8e9639d72772"
+      ],
+      [
+       "61752880636f0837"
+      ],
+      [
+       "e076f770cba8bb80"
+      ],
+      [
+       "6fd771c85611d376"
+      ],
+      [
+       "c696716835121d42"
+      ],
+      [
+       "c16a6b58782e8dc9"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:88f2efb7b0a91c07",
+        "tk:c679d8f34c3a9db4",
+        "pa:bbfae7a432f8ad5c"
+       ]
+      ],
+      [
+       [
+        "wa:438b7625a61630d6",
+        "tk:9839f44fc75b746f",
+        "pa:9ef8486834a17e46",
+        "pf:bd71e559272c8d11"
+       ]
+      ],
+      [
+       [
+        "wa:ecf0a9157af2145b",
+        "tk:a253e3c55129ea23",
+        "pa:8b721c24440d16b4"
+       ]
+      ],
+      [
+       [
+        "wa:c5a92987b8ffb3c4",
+        "tk:e1b310ff434a8140"
+       ]
+      ],
+      [
+       [
+        "wa:3ec48bba0ab5ffc9",
+        "tk:88d44ceb2dd67ae2",
+        "pa:9d7fd1a4d4a35f5e",
+        "pf:785e73e73ba58ca2"
+       ]
+      ],
+      [
+       [
+        "wa:2f40216441cbdca1",
+        "tk:9ca48d2777f1c439",
+        "pa:8f7c9da7bbdf6aee",
+        "pf:2deecc93539d4944"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-science-beginning",
+   "grade": "K",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "kindergarten-science-beginning-middle-end-of-year",
+   "plan": "plan-k-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-senses-and-body",
+     "unitSlug": "my-senses-and-my-body-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:human-body",
+     "title": "Parts of My Body",
+     "type": "K-354",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-weather-and-seasons",
+     "unitSlug": "weather-and-the-seasons-kindergarten-unit",
+     "lesson": 4,
+     "key": "K:seasons",
+     "title": "The Four Seasons",
+     "type": "K-322",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-animals-and-homes",
+     "unitSlug": "animals-and-their-homes-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:animal-food",
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "7df0de98a38a4138"
+      ],
+      [
+       "e8a1ad6e70fba169"
+      ],
+      [
+       "9f2de3252a868c31"
+      ]
+     ],
+     "tasks": [
+      [
+       "a3d94d2d87caa06b"
+      ],
+      [
+       "0e5639ea81cdad40"
+      ],
+      [
+       "17f6fdcb2d2b4f7e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:78a674a48677314b",
+        "tk:f6834a16f34c716d",
+        "pa:e673ff8260bd44ee",
+        "pf:51eb3cc7ede9ff3f"
+       ]
+      ],
+      [
+       [
+        "wa:9cf709fe8000247e",
+        "tk:9a67dc441db8661f"
+       ]
+      ],
+      [
+       [
+        "wa:fe65159052c73e62",
+        "tk:e4c22eba33360d32",
+        "pa:fd3e0f6c72112cc0",
+        "pf:da63e809f933ba37"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "864d9451b22da682"
+      ],
+      [
+       "ac1a89ca8325c4ce"
+      ],
+      [
+       "cf3be885eeddd17c"
+      ]
+     ],
+     "tasks": [
+      [
+       "5bf4dafa5ce6a340"
+      ],
+      [
+       "a98ad5fd89c95bbc"
+      ],
+      [
+       "4832700d19a90ab4"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:d86ec3726757ea76",
+        "tk:94b95602b7bf88ff",
+        "pa:1846239ad3c11fc2",
+        "pf:35e82e1822262d94"
+       ]
+      ],
+      [
+       [
+        "wa:5afd62a053d5cbc9",
+        "tk:67d0594f02608a78"
+       ]
+      ],
+      [
+       [
+        "wa:334bf389cb75007a",
+        "tk:3132ecbfdfecb946",
+        "pa:1607d61256735d07",
+        "pf:04f5c8d4b9a5dc19"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-end",
+   "grade": "K",
+   "subject": "social",
+   "time": "end",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:class-rules",
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:family",
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-helpers-needs-wants",
+     "unitSlug": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:community-helpers",
+     "title": "Community Helpers and Their Tools",
+     "type": "K-213",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-our-country-being-fair",
+     "unitSlug": "our-country-and-being-fair-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:our-flag",
+     "title": "Our Country and Its Flag",
+     "type": "K-719",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-maps-places-getting-around",
+     "unitSlug": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:land-and-water",
+     "title": "Land and Water on the Globe",
+     "type": "K-722",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "98914b76700f20aa"
+      ],
+      [
+       "185682eedd700855"
+      ],
+      [
+       "92d5c783d2c47d13"
+      ],
+      [
+       "4fccc611e564b7d8"
+      ],
+      [
+       "035c39bbee371235"
+      ]
+     ],
+     "tasks": [
+      [
+       "2d07b2ef30e61157"
+      ],
+      [
+       "dff3201d425b4edb"
+      ],
+      [
+       "d3c0f7c722d5ba0e"
+      ],
+      [
+       "d8b67d521755f60c"
+      ],
+      [
+       "6489c356936a3e1a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:fc5742c264de9ef3",
+        "tk:d9cc0ab81f496a82",
+        "sa:a41b8a2ee635b401"
+       ]
+      ],
+      [
+       [
+        "wa:897d52cec2c9e527",
+        "tk:31bc44188954f6c3"
+       ]
+      ],
+      [
+       [
+        "wa:58e03db3c8a2467b",
+        "tk:5654333eacb8b34c",
+        "pa:17122b9804132eb5",
+        "pf:17180fc12e85ccc7"
+       ]
+      ],
+      [
+       [
+        "wa:d85b6da2303f7d86",
+        "tk:15ed8518b0c4015e"
+       ]
+      ],
+      [
+       [
+        "wa:fd0240f116e827db",
+        "tk:78ea2584bcf26b1a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "b5c34eaac93eda6a"
+      ],
+      [
+       "b497214511bb6a60"
+      ],
+      [
+       "07548f2426c47610"
+      ],
+      [
+       "8c2862be19340e57"
+      ],
+      [
+       "dddb410d8e8914cf"
+      ]
+     ],
+     "tasks": [
+      [
+       "afa16acbe975aa9b"
+      ],
+      [
+       "9b0875c87ce352a8"
+      ],
+      [
+       "da1c71a2ba1dba2f"
+      ],
+      [
+       "eb78d782619d7dc9"
+      ],
+      [
+       "b94b0f0a6277e03a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:cb1bc1ad92c77ab9",
+        "tk:53ac599a536acbb3",
+        "sa:7c7771bc1a174a70"
+       ]
+      ],
+      [
+       [
+        "wa:bbef577fa589ec9a",
+        "tk:5d1cddca47b323fe"
+       ]
+      ],
+      [
+       [
+        "wa:ffe85acf4811ea64",
+        "tk:e29824548740a162",
+        "pa:a89c675f9dc6db09",
+        "pf:22481f40c942ce77"
+       ]
+      ],
+      [
+       [
+        "wa:6e3c9c3393d39f9b",
+        "tk:51a0278b1ab7be3b",
+        "sa:eb305871758489a2"
+       ]
+      ],
+      [
+       [
+        "wa:b1a86737dd1740b8",
+        "tk:d6a8d4bc99b99a27"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-middle",
+   "grade": "K",
+   "subject": "social",
+   "time": "middle",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:class-rules",
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 2,
+     "key": "K:take-turns-share",
+     "title": "Taking Turns and Sharing",
+     "type": "K-713",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 3,
+     "key": "K:school-helpers",
+     "title": "Who Helps at Our School?",
+     "type": "K-725",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:family",
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 2,
+     "key": "K:many-kinds-of-families",
+     "title": "Families Come in Many Shapes",
+     "type": "K-714",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 3,
+     "key": "K:family-traditions",
+     "title": "Family Traditions",
+     "type": "K-715",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c16e6352bdbc0277"
+      ],
+      [
+       "c4331b29db9e9d86"
+      ],
+      [
+       "4cb08b9292233e1d"
+      ],
+      [
+       "14556424597db684"
+      ],
+      [
+       "7f675334a125ffc1"
+      ],
+      [
+       "6b8539162410ce38"
+      ]
+     ],
+     "tasks": [
+      [
+       "859964067e80f94d"
+      ],
+      [
+       "efb417b77569834c"
+      ],
+      [
+       "29078db9d02458a3"
+      ],
+      [
+       "ec8bcf4cd796fb1d"
+      ],
+      [
+       "34f81f267ef1f4d1"
+      ],
+      [
+       "d2781fbb402f7cdc"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:f4ea47532144d6fa",
+        "tk:7b54a2449bbb4f5d",
+        "sa:0d2108e1fe186031"
+       ]
+      ],
+      [
+       [
+        "wa:c5a12b329fd5f9fa",
+        "tk:c0e5848a953df331"
+       ]
+      ],
+      [
+       [
+        "wa:a61cb7b3fa62555a",
+        "tk:68eaaa96c74578e8"
+       ]
+      ],
+      [
+       [
+        "wa:39a5a26955837fa9",
+        "tk:65050cf8b13aa01c"
+       ]
+      ],
+      [
+       [
+        "wa:bf4e56aeb88133eb",
+        "tk:159d90872f734950",
+        "sa:8d9393c323f58fdd"
+       ]
+      ],
+      [
+       [
+        "wa:e2e3f98d761b0fc9",
+        "tk:96bd8089329a191a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9cffb50b96ec47a2"
+      ],
+      [
+       "0443c7b0969447a2"
+      ],
+      [
+       "e673f58a3f15d428"
+      ],
+      [
+       "641dc56f5e641bc9"
+      ],
+      [
+       "fd6f869af497a120"
+      ],
+      [
+       "90e13e395ec1afa1"
+      ]
+     ],
+     "tasks": [
+      [
+       "503d154fac511f6e"
+      ],
+      [
+       "56af513368ad870a"
+      ],
+      [
+       "147557f5d1fdc9a1"
+      ],
+      [
+       "f6f3c1cd306fa283"
+      ],
+      [
+       "188cb1967560b604"
+      ],
+      [
+       "d087edbfcd02c156"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:2b6b081607c33572",
+        "tk:df271d5f21eba48c"
+       ]
+      ],
+      [
+       [
+        "wa:2e93b437a5085d8e",
+        "tk:06e0a2a915cb6366",
+        "sa:5cc0c2c6cb5c93e5"
+       ]
+      ],
+      [
+       [
+        "wa:5d4ce0f3465ffa50",
+        "tk:5548c9f6e406b961"
+       ]
+      ],
+      [
+       [
+        "wa:64dc184654606a4a",
+        "tk:4d3e0b276437222e"
+       ]
+      ],
+      [
+       [
+        "wa:dce4bb4d8c885d6b",
+        "tk:439520dae6deb5ff",
+        "sa:a380f32f6653e440"
+       ]
+      ],
+      [
+       [
+        "wa:06200107d7cddf13",
+        "tk:6d45554c47f944f3",
+        "sa:3270913be0614ca6"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-k-social-beginning",
+   "grade": "K",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "kindergarten-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-k-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 2,
+     "key": "K:take-turns-share",
+     "title": "Taking Turns and Sharing",
+     "type": "K-713",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 3,
+     "key": "K:school-helpers",
+     "title": "Who Helps at Our School?",
+     "type": "K-725",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 2,
+     "key": "K:many-kinds-of-families",
+     "title": "Families Come in Many Shapes",
+     "type": "K-714",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 1,
+     "cards": [
+      [
+       "1b650b2e1cc429bb"
+      ],
+      [
+       "25723861f8c7dbc9"
+      ],
+      [
+       "23b0753cabf11de1"
+      ]
+     ],
+     "tasks": [
+      [
+       "034da6323214595b"
+      ],
+      [
+       "b0424233ccf20793"
+      ],
+      [
+       "e9e713b2a7d7558e"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:68b5ee864b74b9c8",
+        "tk:e9c6801165692457",
+        "sa:8eb42e5acf6af4e4"
+       ]
+      ],
+      [
+       [
+        "wa:c76b5feb3f8b51c0",
+        "tk:a5fe29a79b461d2a"
+       ]
+      ],
+      [
+       [
+        "wa:17ceee59ebcebc47",
+        "tk:9ca6416c5418a672"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 1,
+     "cards": [
+      [
+       "7d14c1a166dc02c2"
+      ],
+      [
+       "aa53a71c786c06ab"
+      ],
+      [
+       "04545db34927b61e"
+      ]
+     ],
+     "tasks": [
+      [
+       "c2c6f651fbd7de69"
+      ],
+      [
+       "8c2a16adceed6615"
+      ],
+      [
+       "c3c96defb65f0805"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:2440e820c0064870",
+        "tk:8fd1b8cbc1c83a21",
+        "sa:39a07d96df9bf48b"
+       ]
+      ],
+      [
+       [
+        "wa:6ed7e59307d710c9",
+        "tk:a10f7e0a938b8cae"
+       ]
+      ],
+      [
+       [
+        "wa:6f0a4b877fab0e9f",
+        "tk:689bf360b60caf14",
+        "sa:9d75269788b6e10a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "year-1-math-end",
    "grade": "1",
    "subject": "math",
@@ -5613,6 +7517,2151 @@
       ],
       [
        0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-science-end",
+   "grade": "1",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-sound-and-vibrations",
+     "unitSlug": "sound-and-vibrations-grade-1-unit",
+     "lesson": 1,
+     "key": "1:five-senses",
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-light-shadows-signals",
+     "unitSlug": "light-shadows-and-signals-grade-1-unit",
+     "lesson": 1,
+     "key": "1:see-with-light",
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-weather-and-sky",
+     "unitSlug": "weather-and-sky-patterns-grade-1-unit",
+     "lesson": 1,
+     "key": "1:weather",
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-animal-bodies-homes-families",
+     "unitSlug": "animal-bodies-homes-and-families-grade-1-unit",
+     "lesson": 1,
+     "key": "1:animal-classes-coverings",
+     "title": "Animal Groups and Body Coverings",
+     "type": "G1-201",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-plants-and-young",
+     "unitSlug": "plants-and-young-living-things-grade-1-unit",
+     "lesson": 1,
+     "key": "1:plant-parts",
+     "title": "Parts of a Plant",
+     "type": "G1-376",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g1-materials-and-rafts",
+     "unitSlug": "materials-and-rafts-grade-1-unit",
+     "lesson": 1,
+     "key": "1:materials-recycling",
+     "title": "What Is It Made Of?",
+     "type": "G1-364",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5bff96be9f265700"
+      ],
+      [
+       "9da1fbe2ba8c1428"
+      ],
+      [
+       "4f4a53ce0986c38f"
+      ],
+      [
+       "24aa11d073a5cb86"
+      ],
+      [
+       "d1b78dd2eb00ca12"
+      ],
+      [
+       "ea74513105c90461"
+      ]
+     ],
+     "tasks": [
+      [
+       "6c09aaf1aa13c1a9"
+      ],
+      [
+       "1811c27a6911bec6"
+      ],
+      [
+       "e0c62c446897e26a"
+      ],
+      [
+       "5d2ad5056184ff03"
+      ],
+      [
+       "c7a2cf86c456f9a8"
+      ],
+      [
+       "5f5f9017a96940aa"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:5494cfebde7b4674",
+        "tk:4326825533caf56f"
+       ]
+      ],
+      [
+       [
+        "wa:19a70545d8e5f217",
+        "tk:68b04e6f5b1728f4",
+        "sa:bb0848ac996a1d6f"
+       ]
+      ],
+      [
+       [
+        "wa:3f5cb0399ca6876e",
+        "tk:5d5276079be778e0"
+       ]
+      ],
+      [
+       [
+        "wa:922f66c333ff14e4",
+        "tk:4ccd9e89e5427baf",
+        "sa:dbe4669851bb8b5c"
+       ]
+      ],
+      [
+       [
+        "wa:bf8755154920b2b5",
+        "tk:7c4c85a4957888b2"
+       ]
+      ],
+      [
+       [
+        "wa:07a8cf06a7e8d91d",
+        "tk:311b293da2326533"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a13536d5528b0205"
+      ],
+      [
+       "69ce3e66d0f5ce1f"
+      ],
+      [
+       "5b32b9e083baa6c0"
+      ],
+      [
+       "a431a468e0b1f895"
+      ],
+      [
+       "0e127d538562f8ca"
+      ],
+      [
+       "6354b208741cb7d5"
+      ]
+     ],
+     "tasks": [
+      [
+       "6e056839f0bddc5e"
+      ],
+      [
+       "13740e5fae3b8fa2"
+      ],
+      [
+       "aee6509bad5cfa61"
+      ],
+      [
+       "9fe221d3f8bfcb1d"
+      ],
+      [
+       "af0098520e6a4e1d"
+      ],
+      [
+       "7c10538a7d66458f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:c1cc6e2bdaae7b8d",
+        "tk:235fe470e1097b8a"
+       ]
+      ],
+      [
+       [
+        "wa:819baf010b36db30",
+        "tk:0b29ec1f496e42b8",
+        "sa:6f9c36ec23b9e90b"
+       ]
+      ],
+      [
+       [
+        "wa:c336dfd7f041be3f",
+        "tk:0a0b8aeb58384432"
+       ]
+      ],
+      [
+       [
+        "wa:c0efeddcb2542fa8",
+        "tk:fbad1381221498ed"
+       ]
+      ],
+      [
+       [
+        "wa:e92a9bdef4538129",
+        "tk:5f62a54ad6aa9328"
+       ]
+      ],
+      [
+       [
+        "wa:a0b56f4ff4f6367e",
+        "tk:97ca6a6aeb418226"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-science-middle",
+   "grade": "1",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-sound-and-vibrations",
+     "unitSlug": "sound-and-vibrations-grade-1-unit",
+     "lesson": 1,
+     "key": "1:five-senses",
+     "title": "Our Five Senses",
+     "type": "G1-357",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-sound-and-vibrations",
+     "unitSlug": "sound-and-vibrations-grade-1-unit",
+     "lesson": 2,
+     "key": "1:vibrations-make-sound",
+     "title": "Feel the Buzz: Vibrations Make Sound",
+     "type": "G1-626",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-sound-and-vibrations",
+     "unitSlug": "sound-and-vibrations-grade-1-unit",
+     "lesson": 3,
+     "key": "1:sound-moves-things",
+     "title": "Sound Makes Things Move",
+     "type": "G1-627",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-light-shadows-signals",
+     "unitSlug": "light-shadows-and-signals-grade-1-unit",
+     "lesson": 1,
+     "key": "1:see-with-light",
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-light-shadows-signals",
+     "unitSlug": "light-shadows-and-signals-grade-1-unit",
+     "lesson": 2,
+     "key": "1:light-through-materials",
+     "title": "Does Light Go Through?",
+     "type": "G1-630",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g1-light-shadows-signals",
+     "unitSlug": "light-shadows-and-signals-grade-1-unit",
+     "lesson": 3,
+     "key": "1:mirrors-bounce-light",
+     "title": "Mirrors Bounce Light",
+     "type": "G1-631",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "5e589cf022bdb459"
+      ],
+      [
+       "f76c560e60ae77b4"
+      ],
+      [
+       "7f073bccb8d8c0d5"
+      ],
+      [
+       "3547b54b40b4b8b9"
+      ],
+      [
+       "a44c5eb9b2ed2a6a"
+      ],
+      [
+       "501ed276197402ad"
+      ]
+     ],
+     "tasks": [
+      [
+       "92ad3779b94d7ca4"
+      ],
+      [
+       "4332e5929b03981c"
+      ],
+      [
+       "29979e9589293647"
+      ],
+      [
+       "a2f21c260206de03"
+      ],
+      [
+       "44cfc8bcc0da50e5"
+      ],
+      [
+       "91f0503784ecb41a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:23738c876e119129",
+        "tk:bd27ece69d8e313f"
+       ]
+      ],
+      [
+       [
+        "wa:b0117c58058eb758",
+        "tk:cba637804ae8cd5f"
+       ]
+      ],
+      [
+       [
+        "wa:8493b060077b49ce",
+        "tk:25bb08992a2e0576"
+       ]
+      ],
+      [
+       [
+        "wa:ad009849325796a2",
+        "tk:5f9d1ddd425759b2",
+        "sa:19ccfa4aeb08b487"
+       ]
+      ],
+      [
+       [
+        "wa:64044068b3126163",
+        "tk:f142564eeb1a80df"
+       ]
+      ],
+      [
+       [
+        "wa:a89108ef2c169778",
+        "tk:2b487d03d4da8470",
+        "sa:6fe1ea4379616264"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "a7363cb466e0e23c"
+      ],
+      [
+       "efbc9c343c238742"
+      ],
+      [
+       "1701c87cd0a770cf"
+      ],
+      [
+       "bb6b3877a3edf2af"
+      ],
+      [
+       "ff65027d12ab743d"
+      ],
+      [
+       "30ce8f87dc39197a"
+      ]
+     ],
+     "tasks": [
+      [
+       "07c5f39801f72e6e"
+      ],
+      [
+       "e9987b01eb9f9289"
+      ],
+      [
+       "68f6a79d361cde2f"
+      ],
+      [
+       "2a9d2723bd730cc1"
+      ],
+      [
+       "717df2f1d700e665"
+      ],
+      [
+       "15a826a232c438ce"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:03661f0486d2143e",
+        "tk:3bff56c053f82425",
+        "sa:1dab94b3e5921774"
+       ]
+      ],
+      [
+       [
+        "wa:9b918f89afd78d55",
+        "tk:cb403a8cf6fd21ac",
+        "sa:b5d6f86e7e47e5b0"
+       ]
+      ],
+      [
+       [
+        "wa:e80b197664654ad7",
+        "tk:328e7a63cda47023"
+       ]
+      ],
+      [
+       [
+        "wa:055177d962b57dda",
+        "tk:e6111d7e893a5abd"
+       ]
+      ],
+      [
+       [
+        "wa:7baae0f965622752",
+        "tk:b62ff66dcaf2b954"
+       ]
+      ],
+      [
+       [
+        "wa:2de048dba6eacafa",
+        "tk:62be2c8ca801275a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-science-beginning",
+   "grade": "1",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-1-science-beginning-middle-end-of-year",
+   "plan": "plan-1-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-senses-and-body",
+     "unitSlug": "my-senses-and-my-body-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:five-senses",
+     "title": "My Five Senses",
+     "type": "K-355",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-weather-and-seasons",
+     "unitSlug": "weather-and-the-seasons-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:weather-temperature",
+     "title": "Weather Words and Our Weather Chart",
+     "type": "K-364",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-animals-and-homes",
+     "unitSlug": "animals-and-their-homes-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:animal-food",
+     "title": "What Do Animals Eat?",
+     "type": "K-691",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-pushes-and-pulls",
+     "unitSlug": "pushes-and-pulls-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:push-strength",
+     "title": "A Harder Push, a Farther Roll",
+     "type": "K-695",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-sink-float-boats",
+     "unitSlug": "sink-float-and-build-a-boat-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:boat-plan",
+     "title": "Draw a Boat for the Bear",
+     "type": "K-699",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "k-plants-and-animals-grow",
+     "unitSlug": "plants-and-animals-grow-kindergarten-unit",
+     "lesson": 2,
+     "key": "K:seed-journal",
+     "title": "Plant a Seed and Watch It Grow",
+     "type": "K-702",
+     "tasks": 1
+    },
+    {
+     "part": 7,
+     "slot": 7,
+     "unit": "k-sunlight-and-earth-care",
+     "unitSlug": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+     "lesson": 1,
+     "key": "K:day-night",
+     "title": "Day and Night",
+     "type": "K-208",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "585d0ba989070d2e"
+      ],
+      [
+       "b2aa235b6bbc2a81"
+      ],
+      [
+       "cf3be885eeddd17c"
+      ],
+      [
+       "8738aa7486126c14"
+      ],
+      [
+       "4ee2525f7bdd2416"
+      ],
+      [
+       "0e8dff8b5ccab075"
+      ],
+      [
+       "91ade49a0d68af6b"
+      ]
+     ],
+     "tasks": [
+      [
+       "b6acb999b432eeb8"
+      ],
+      [
+       "4d16fb0e29f76465"
+      ],
+      [
+       "4832700d19a90ab4"
+      ],
+      [
+       "eeafa689bf0eba0c"
+      ],
+      [
+       "0daa10742560e5c6"
+      ],
+      [
+       "03d15c7fa4255410"
+      ],
+      [
+       "2d4fd7b2e9c34cbd"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:95281347d4eccbd7",
+        "tk:f3ccd53360fdd61b",
+        "pa:29f9917f262bc193"
+       ]
+      ],
+      [
+       [
+        "wa:30c8998d950e9261",
+        "tk:dfd92d23c410aab6",
+        "pa:7ff1e4f613415fb5"
+       ]
+      ],
+      [
+       [
+        "wa:334bf389cb75007a",
+        "tk:3132ecbfdfecb946",
+        "pa:1607d61256735d07",
+        "pf:584cc72024dccf09"
+       ]
+      ],
+      [
+       [
+        "wa:20b29c854ae696b9",
+        "tk:2c0363e7d1d6659b"
+       ]
+      ],
+      [
+       [
+        "wa:35487138bce7fe20",
+        "tk:7a16dc9f6ab56fa4"
+       ]
+      ],
+      [
+       [
+        "wa:cc68bbe4172d89e3",
+        "tk:cdba3bc38cc94b17",
+        "sa:ed9000a3d00f0ee5"
+       ]
+      ],
+      [
+       [
+        "wa:9eea303dc08888ae",
+        "tk:a8a5c7fa411e3812"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "2d7ea88aa406f4de"
+      ],
+      [
+       "6e7a254b09afd243"
+      ],
+      [
+       "9f2de3252a868c31"
+      ],
+      [
+       "3794f92024207f7c"
+      ],
+      [
+       "4b979e557c53de87"
+      ],
+      [
+       "140e48f053ddfa66"
+      ],
+      [
+       "6502de99793a4a18"
+      ]
+     ],
+     "tasks": [
+      [
+       "022f3027f8399322"
+      ],
+      [
+       "36e579e6d7b3e08d"
+      ],
+      [
+       "17f6fdcb2d2b4f7e"
+      ],
+      [
+       "7f6d2c4d2a91c6ce"
+      ],
+      [
+       "a306b0f09b918a1b"
+      ],
+      [
+       "7722bde5233bbdd8"
+      ],
+      [
+       "1555a7968fd3d398"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:c80133a063c998f2",
+        "tk:1f70a7b4a8e8107c",
+        "pa:24a68bac1febc677"
+       ]
+      ],
+      [
+       [
+        "wa:c79216cd2c66d874",
+        "tk:4d801540fb1ab92c",
+        "pa:1896a885b86e4102"
+       ]
+      ],
+      [
+       [
+        "wa:fe65159052c73e62",
+        "tk:e4c22eba33360d32",
+        "pa:fd3e0f6c72112cc0",
+        "pf:da63e809f933ba37"
+       ]
+      ],
+      [
+       [
+        "wa:000d329bb07e3094",
+        "tk:6b5f155a9bacd7a5",
+        "sa:fd709cb23a504fe8"
+       ]
+      ],
+      [
+       [
+        "wa:224174818b05694a",
+        "tk:9ea96624e8a937f3"
+       ]
+      ],
+      [
+       [
+        "wa:66bb061d6825c200",
+        "tk:b26c3312d4dcf77b"
+       ]
+      ],
+      [
+       [
+        "wa:0c4e827fb9a1b581",
+        "tk:643b575cde5c34de"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-social-end",
+   "grade": "1",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-rules-and-good-citizens",
+     "unitSlug": "rules-and-good-citizens-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:rules-in-places",
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-families-long-ago-and-today",
+     "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:family-generations",
+     "title": "Family Generations",
+     "type": "G1-385",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-maps-and-places",
+     "unitSlug": "maps-and-places-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:map-key",
+     "title": "Read the Map Key",
+     "type": "G1-379",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-our-country-symbols-stories",
+     "unitSlug": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:us-symbols",
+     "title": "Symbols of the United States",
+     "type": "G1-662",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-goods-services-money",
+     "unitSlug": "goods-services-and-money-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:goods-services-near-far",
+     "title": "Goods and Services Near and Far",
+     "type": "G1-666",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "68a2edef78c55d79"
+      ],
+      [
+       "4eb9df00bc0a744e"
+      ],
+      [
+       "1cf14d2f41566c78"
+      ],
+      [
+       "b199dd6997ae3722"
+      ],
+      [
+       "cd5982034df727d6"
+      ]
+     ],
+     "tasks": [
+      [
+       "91c3ce3722cac61e"
+      ],
+      [
+       "904b00084c9d6088"
+      ],
+      [
+       "d9c0ce5526c43357"
+      ],
+      [
+       "9ea23cfafc673553"
+      ],
+      [
+       "f8d0c4a5222de33c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:037219d6fea8bf91",
+        "tk:1eaa2478f96c0306"
+       ]
+      ],
+      [
+       [
+        "wa:e9468de2b9406ede",
+        "tk:8e022e6d7c3ba15a"
+       ]
+      ],
+      [
+       [
+        "wa:00defb193c0ae0a4",
+        "tk:119c691415b418c1",
+        "sa:8f897968cbab75c6"
+       ]
+      ],
+      [
+       [
+        "wa:cc0edf74f5d558fd",
+        "tk:04a45a7a8f7b1da5"
+       ]
+      ],
+      [
+       [
+        "wa:ff982b8980066608",
+        "tk:b5fb2b65f512d638",
+        "sa:8c603553085d42b2"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "621b707af5baaae9"
+      ],
+      [
+       "4a99316889c50241"
+      ],
+      [
+       "45cfff81beaf1734"
+      ],
+      [
+       "1f8961434cd7eb4e"
+      ],
+      [
+       "08245ca14cc0c433"
+      ]
+     ],
+     "tasks": [
+      [
+       "4dcfd73ac6ddc054"
+      ],
+      [
+       "ae099b098fbdab18"
+      ],
+      [
+       "5b4259d2d8a29f41"
+      ],
+      [
+       "e839a22180500241"
+      ],
+      [
+       "fcca81bbc739efc1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:75280d4174f45cef",
+        "tk:a5b62800f084e46f"
+       ]
+      ],
+      [
+       [
+        "wa:45844de2c4705d76",
+        "tk:08e149efa389085e"
+       ]
+      ],
+      [
+       [
+        "wa:cf9b39d56b3beb46",
+        "tk:f125c11465d07cc8",
+        "sa:92cf803de6735d8f"
+       ]
+      ],
+      [
+       [
+        "wa:e4bf8d9c1acf63e5",
+        "tk:03fae0d0537aa10c"
+       ]
+      ],
+      [
+       [
+        "wa:11ff71ac6c23f1b0",
+        "tk:21dd2f8c48bba0a6",
+        "sa:46af8adabd3f8696"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-social-middle",
+   "grade": "1",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-rules-and-good-citizens",
+     "unitSlug": "rules-and-good-citizens-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:rules-in-places",
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-rules-and-good-citizens",
+     "unitSlug": "rules-and-good-citizens-grade-1-social-studies-unit",
+     "lesson": 2,
+     "key": "1:class-meeting",
+     "title": "Our Class Meeting",
+     "type": "G1-669",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-rules-and-good-citizens",
+     "unitSlug": "rules-and-good-citizens-grade-1-social-studies-unit",
+     "lesson": 3,
+     "key": "1:good-citizen",
+     "title": "Being a Good Citizen",
+     "type": "G1-654",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-families-long-ago-and-today",
+     "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:family-generations",
+     "title": "Family Generations",
+     "type": "G1-385",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-families-long-ago-and-today",
+     "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
+     "lesson": 2,
+     "key": "1:old-postcard-clues",
+     "title": "Clues in an Old Photograph",
+     "type": "G1-656",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g1-families-long-ago-and-today",
+     "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
+     "lesson": 3,
+     "key": "1:ask-someone-older",
+     "title": "Ask Someone Older",
+     "type": "G1-657",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "160e5b6e34422fe3"
+      ],
+      [
+       "10f39644c5c80df1"
+      ],
+      [
+       "49f1370072e4b6ea"
+      ],
+      [
+       "7215798d28a2cd88"
+      ],
+      [
+       "601dda366115b8cf"
+      ],
+      [
+       "6321401f20705cee"
+      ]
+     ],
+     "tasks": [
+      [
+       "6d87149585d1d91c"
+      ],
+      [
+       "8fc7f35e1c1cadfe"
+      ],
+      [
+       "57f0e5abd04472c6"
+      ],
+      [
+       "d68fae2d938b0c41"
+      ],
+      [
+       "b0ff64114242612f"
+      ],
+      [
+       "52803a2141e57f95"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:fe4e05bc667168d4",
+        "tk:75d7b769d1ea538a",
+        "sa:3db19ed4dca9363c"
+       ]
+      ],
+      [
+       [
+        "wa:1b2f05115a9aacfd",
+        "tk:7e471c88e713b02f",
+        "sa:a13b97c14837c7a6"
+       ]
+      ],
+      [
+       [
+        "wa:6566cf007fc57799",
+        "tk:00be57e852d9a4d0"
+       ]
+      ],
+      [
+       [
+        "wa:4980287efb1177e6",
+        "tk:2531131ebbab0782"
+       ]
+      ],
+      [
+       [
+        "wa:fa2f21c3456989b5",
+        "tk:f59a370ac61a6fb2",
+        "sa:cb4e00db352eaa2e"
+       ]
+      ],
+      [
+       [
+        "wa:a088645064dcc555",
+        "tk:fb1b2d1b41f5bb05",
+        "sa:488a08ada7623a57"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ddb1566385bd95f3"
+      ],
+      [
+       "902ec86cb70e2454"
+      ],
+      [
+       "3cb9538a28dffe55"
+      ],
+      [
+       "4183ded33e30b4ed"
+      ],
+      [
+       "1cefdfde91a50277"
+      ],
+      [
+       "067210538248dc69"
+      ]
+     ],
+     "tasks": [
+      [
+       "68ef9c1218f7dcf5"
+      ],
+      [
+       "3b82150f4cea57d5"
+      ],
+      [
+       "d464b19f55d57fc7"
+      ],
+      [
+       "5deac7030b4feb69"
+      ],
+      [
+       "ec525428f276fbc9"
+      ],
+      [
+       "71a414b945eb7ad3"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:a154cb755bef2b5c",
+        "tk:c543493f287759db"
+       ]
+      ],
+      [
+       [
+        "wa:b471e41e1bdb0200",
+        "tk:c75bc47e1ae9edd9"
+       ]
+      ],
+      [
+       [
+        "wa:4e0165bcf12d7849",
+        "tk:d9de8b8329d68bc5"
+       ]
+      ],
+      [
+       [
+        "wa:e1194ccf63111534",
+        "tk:2d6dbfa4f1d281c0"
+       ]
+      ],
+      [
+       [
+        "wa:47bfa532c52806df",
+        "tk:6474caf6d61282c5",
+        "sa:796525b610e4fbb4"
+       ]
+      ],
+      [
+       [
+        "wa:5632590dc052704d",
+        "tk:3a57e64683ad3b42"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-1-social-beginning",
+   "grade": "1",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-1-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-1-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "k-me-and-my-school",
+     "unitSlug": "me-and-my-school-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:class-rules",
+     "title": "Our Class Rules",
+     "type": "K-712",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "k-my-family",
+     "unitSlug": "my-family-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:family",
+     "title": "Who Is in My Family?",
+     "type": "K-370",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "k-helpers-needs-wants",
+     "unitSlug": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:community-helpers",
+     "title": "Community Helpers and Their Tools",
+     "type": "K-213",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "k-our-country-being-fair",
+     "unitSlug": "our-country-and-being-fair-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:our-flag",
+     "title": "Our Country and Its Flag",
+     "type": "K-719",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "k-maps-places-getting-around",
+     "unitSlug": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+     "lesson": 1,
+     "key": "K:land-and-water",
+     "title": "Land and Water on the Globe",
+     "type": "K-722",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "fc77da164dc1061b"
+      ],
+      [
+       "2a7bc476b48c9eee"
+      ],
+      [
+       "471d86f4e6301b72"
+      ],
+      [
+       "e370308a9629d38a"
+      ],
+      [
+       "83f06a3a538960dd"
+      ]
+     ],
+     "tasks": [
+      [
+       "e7299a6e2b04e813"
+      ],
+      [
+       "648bcc396bfba01c"
+      ],
+      [
+       "4326d19dabce7e29"
+      ],
+      [
+       "0604a1876383f519"
+      ],
+      [
+       "a1530e516ec0abb6"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:87f02b59ea9cfbfe",
+        "tk:f4dcc1a49d368785"
+       ]
+      ],
+      [
+       [
+        "wa:ca8a1fdfdc273bcb",
+        "tk:582ab17327bb4900"
+       ]
+      ],
+      [
+       [
+        "wa:5d56b9d67d23bd7c",
+        "tk:459e70be47df4c8c",
+        "pa:0e9c3a70c1872c33",
+        "pf:1fb96656f7bde038"
+       ]
+      ],
+      [
+       [
+        "wa:99c21dce1c458a54",
+        "tk:c2497d034ae0aca2"
+       ]
+      ],
+      [
+       [
+        "wa:25374b7255eeb422",
+        "tk:4e82b885acda9e98"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e32dcf9da5b44669"
+      ],
+      [
+       "8c05cc45cc7fb293"
+      ],
+      [
+       "167c42903d57aa7a"
+      ],
+      [
+       "da2fcbc3cafcb6e3"
+      ],
+      [
+       "f2d5888577a07977"
+      ]
+     ],
+     "tasks": [
+      [
+       "6da79cdc759f5dc3"
+      ],
+      [
+       "4f184429ad211f23"
+      ],
+      [
+       "789171882eca177c"
+      ],
+      [
+       "a90d04879d6e7b8c"
+      ],
+      [
+       "52d5ff12734e1a63"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:27a5ed5be6605c97",
+        "tk:fdfc8d3127aef52d",
+        "sa:9de1d97836106dba"
+       ]
+      ],
+      [
+       [
+        "wa:ae995a38077034ee",
+        "tk:123b385e86ed2f5e"
+       ]
+      ],
+      [
+       [
+        "wa:4a851a4dae223576",
+        "tk:06181a35b2161529",
+        "pa:aea0bf82cfefbfa5",
+        "pf:f9bda27fe0cbb948"
+       ]
+      ],
+      [
+       [
+        "wa:bbb75499492a52ab",
+        "tk:d3242cafe6ee345c",
+        "sa:99a6cac319c8d154"
+       ]
+      ],
+      [
+       [
+        "wa:58e1c60899a6b97e",
+        "tk:df197c2e86a92abb"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]
@@ -8725,6 +12774,2089 @@
       ],
       [
        0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-science-end",
+   "grade": "2",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-properties-of-materials",
+     "unitSlug": "properties-of-materials-grade-2-unit",
+     "lesson": 1,
+     "key": "2:materials",
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-land-and-water",
+     "unitSlug": "land-and-water-on-earth-grade-2-unit",
+     "lesson": 1,
+     "key": "2:land-water-map",
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-earth-changes",
+     "unitSlug": "earth-changes-fast-and-slow-grade-2-unit",
+     "lesson": 1,
+     "key": "2:day-and-night",
+     "title": "Why Do We Have Day and Night?",
+     "type": "G2-368",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-heating-and-cooling",
+     "unitSlug": "heating-and-cooling-grade-2-unit",
+     "lesson": 1,
+     "key": "2:ice-melt-fastest",
+     "title": "Where Does Ice Melt Fastest?",
+     "type": "G2-595",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-plants-and-pollinators",
+     "unitSlug": "plants-pollinators-and-life-cycles-grade-2-unit",
+     "lesson": 1,
+     "key": "2:plant-parts",
+     "title": "Plant Parts and the Parts We Eat",
+     "type": "G2-363",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g2-habitats",
+     "unitSlug": "habitats-many-kinds-of-life-grade-2-unit",
+     "lesson": 1,
+     "key": "2:habitats-adaptations",
+     "title": "Habitats and How Animals Adapt",
+     "type": "G2-380",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "9c7826d57b7d7ae5"
+      ],
+      [
+       "fdfaa012ddc4d0c3"
+      ],
+      [
+       "a397b5e1fd3ec2fd"
+      ],
+      [
+       "ef70679a94b4d1b2"
+      ],
+      [
+       "da2e073a6a513ec2"
+      ],
+      [
+       "ad5b42a0fd571a65"
+      ]
+     ],
+     "tasks": [
+      [
+       "a72bbaf896cc5c30"
+      ],
+      [
+       "910510259d4e1670"
+      ],
+      [
+       "14419d6f1e232153"
+      ],
+      [
+       "27abf836d3e42e86"
+      ],
+      [
+       "47c06710baa86ebb"
+      ],
+      [
+       "e6f907b8bbbfcb20"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:a21e09f310be9783",
+        "tk:c17d0314ac36732f"
+       ]
+      ],
+      [
+       [
+        "wa:79d2e00b14f6557a",
+        "tk:0779aac6b5b6d718"
+       ]
+      ],
+      [
+       [
+        "wa:509aaa48f0e02957",
+        "tk:f4ea99d1a599ee35"
+       ]
+      ],
+      [
+       [
+        "wa:9c009f5cbfcfa548",
+        "tk:f98a2e1a02656e0b",
+        "sa:a534ae1ec85d793d"
+       ]
+      ],
+      [
+       [
+        "wa:55eb2836cce63ca7",
+        "tk:12ca2229550e1f10"
+       ]
+      ],
+      [
+       [
+        "wa:a8adbf9dabe95a3f",
+        "tk:dee0c70fb9e80f76",
+        "sa:fd4dc3e9424c7cb7"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "099cfe05ab567c2d"
+      ],
+      [
+       "3ee546d246d6a598"
+      ],
+      [
+       "9b4276a8a56c936e"
+      ],
+      [
+       "a8cd11025301f2f4"
+      ],
+      [
+       "5d37537fe8a93eff"
+      ],
+      [
+       "1a0bbbf841f1a500"
+      ]
+     ],
+     "tasks": [
+      [
+       "660dcc31c7fd7024"
+      ],
+      [
+       "d0f9b7992d8b13db"
+      ],
+      [
+       "f2fc172a9847bd70"
+      ],
+      [
+       "8918c75410b01d8c"
+      ],
+      [
+       "9f0ba4f89ec2c149"
+      ],
+      [
+       "5941ad4a1d267034"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:ff077f093dce134c",
+        "tk:2dd6b92d1c432609"
+       ]
+      ],
+      [
+       [
+        "wa:41dd297ea3adb377",
+        "tk:510fe7f93dae4abc",
+        "sa:24c839424354f2c5"
+       ]
+      ],
+      [
+       [
+        "wa:9d916f3ef3b3f49a",
+        "tk:c10404ae285e5443"
+       ]
+      ],
+      [
+       [
+        "wa:53420bbc1b833e72",
+        "tk:e8510692d12c2cbe",
+        "sa:ad03ecfa9409d05c"
+       ]
+      ],
+      [
+       [
+        "wa:36ea7ca173a4e51b",
+        "tk:b69fe3c7d15128eb"
+       ]
+      ],
+      [
+       [
+        "wa:8e0d96e3720a5b6d",
+        "tk:98edb42dae0757be",
+        "sa:5f66bc466c7667ea"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-science-middle",
+   "grade": "2",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-properties-of-materials",
+     "unitSlug": "properties-of-materials-grade-2-unit",
+     "lesson": 1,
+     "key": "2:materials",
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-properties-of-materials",
+     "unitSlug": "properties-of-materials-grade-2-unit",
+     "lesson": 2,
+     "key": "2:describe-materials",
+     "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water",
+     "type": "G2-584",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-properties-of-materials",
+     "unitSlug": "properties-of-materials-grade-2-unit",
+     "lesson": 3,
+     "key": "2:sink-float",
+     "title": "Floating Facts: Shape the Clay",
+     "type": "G2-382",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-land-and-water",
+     "unitSlug": "land-and-water-on-earth-grade-2-unit",
+     "lesson": 1,
+     "key": "2:land-water-map",
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-land-and-water",
+     "unitSlug": "land-and-water-on-earth-grade-2-unit",
+     "lesson": 2,
+     "key": "2:landform-model",
+     "title": "Shape the Land: A Landform Model",
+     "type": "G2-588",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g2-land-and-water",
+     "unitSlug": "land-and-water-on-earth-grade-2-unit",
+     "lesson": 3,
+     "key": "2:water-on-earth",
+     "title": "Where Is Water on Earth?",
+     "type": "G2-589",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e1875c847ebf61a1"
+      ],
+      [
+       "9a6fd6805b709146"
+      ],
+      [
+       "6c18bf98a0d593c8"
+      ],
+      [
+       "c90bf42f28c98b75"
+      ],
+      [
+       "0d5aeb532b56cbf4"
+      ],
+      [
+       "93d0283b0a94abdf"
+      ]
+     ],
+     "tasks": [
+      [
+       "d1c72e8f5fa9a06f"
+      ],
+      [
+       "14c9513b02b0c11e"
+      ],
+      [
+       "e6a62b4786fb9682"
+      ],
+      [
+       "eea681edc6582986"
+      ],
+      [
+       "9aa9876657b8d6d3"
+      ],
+      [
+       "166f272698217b49"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:66d14463fb0a6e88",
+        "tk:187397420c46c715"
+       ]
+      ],
+      [
+       [
+        "wa:7899ece204589c87",
+        "tk:f60065c884b32597",
+        "sa:6a3c2d386c9ec040"
+       ]
+      ],
+      [
+       [
+        "wa:949e2542e662486b",
+        "tk:002695c0f2959eb3"
+       ]
+      ],
+      [
+       [
+        "wa:03b50b56ac73ca42",
+        "tk:ad11686675a34a10",
+        "sa:99b85b37026a9a48"
+       ]
+      ],
+      [
+       [
+        "wa:16ccb9ac4870c558",
+        "tk:a56a4c1ee9475402",
+        "sa:2aa6ab1dd2ecff2c"
+       ]
+      ],
+      [
+       [
+        "wa:15c66f55e4dd37f2",
+        "tk:20b3ae0cdaf9fb13"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "389cfd55bd35d25b"
+      ],
+      [
+       "06d826c4d3e18681"
+      ],
+      [
+       "cda4f08714c38664"
+      ],
+      [
+       "c94e122ba2b0f947"
+      ],
+      [
+       "797e27d6264eb7a8"
+      ],
+      [
+       "d08053fe3d658cc3"
+      ]
+     ],
+     "tasks": [
+      [
+       "ca24b33fde60ee76"
+      ],
+      [
+       "8e7e510eabb030b3"
+      ],
+      [
+       "8a7ee2659e0af76f"
+      ],
+      [
+       "14f462e496bd6bbd"
+      ],
+      [
+       "a530a76b05f9a89d"
+      ],
+      [
+       "30c521771d81528c"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:7791de52322fe2c4",
+        "tk:a695c7f70b8b0fe3"
+       ]
+      ],
+      [
+       [
+        "wa:28747a4f13de8213",
+        "tk:bc56d1734c546955"
+       ]
+      ],
+      [
+       [
+        "wa:a1050698d8c41c94",
+        "tk:e48c420f59d77537"
+       ]
+      ],
+      [
+       [
+        "wa:273af15877be6671",
+        "tk:beae4d4eba836640"
+       ]
+      ],
+      [
+       [
+        "wa:1eb5b72c88a82705",
+        "tk:11dd060603fdfaa7"
+       ]
+      ],
+      [
+       [
+        "wa:37edf4434219f8e9",
+        "tk:5b4902cb79be2694",
+        "sa:b179925a6136c18a"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-science-beginning",
+   "grade": "2",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-2-science-beginning-middle-end-of-year",
+   "plan": "plan-2-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-sound-and-vibrations",
+     "unitSlug": "sound-and-vibrations-grade-1-unit",
+     "lesson": 4,
+     "key": "1:cup-telephone",
+     "title": "Cup Telephones",
+     "type": "G1-628",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-light-shadows-signals",
+     "unitSlug": "light-shadows-and-signals-grade-1-unit",
+     "lesson": 1,
+     "key": "1:see-with-light",
+     "title": "We See Only with Light",
+     "type": "G1-629",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-weather-and-sky",
+     "unitSlug": "weather-and-sky-patterns-grade-1-unit",
+     "lesson": 1,
+     "key": "1:weather",
+     "title": "Weather Words and the Weekly Forecast",
+     "type": "G1-362",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-animal-bodies-homes-families",
+     "unitSlug": "animal-bodies-homes-and-families-grade-1-unit",
+     "lesson": 1,
+     "key": "1:animal-classes-coverings",
+     "title": "Animal Groups and Body Coverings",
+     "type": "G1-201",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-plants-and-young",
+     "unitSlug": "plants-and-young-living-things-grade-1-unit",
+     "lesson": 1,
+     "key": "1:plant-parts",
+     "title": "Parts of a Plant",
+     "type": "G1-376",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g1-materials-and-rafts",
+     "unitSlug": "materials-and-rafts-grade-1-unit",
+     "lesson": 1,
+     "key": "1:materials-recycling",
+     "title": "What Is It Made Of?",
+     "type": "G1-364",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b842684525f2e561"
+      ],
+      [
+       "963bb4a3714e1414"
+      ],
+      [
+       "59526782601fe3dd"
+      ],
+      [
+       "bb425fa8ef5e93fb"
+      ],
+      [
+       "b570c5f0a9a6bb0d"
+      ],
+      [
+       "c1ff1c984b213888"
+      ]
+     ],
+     "tasks": [
+      [
+       "6999009ecc896394"
+      ],
+      [
+       "080ba4c98e5a4763"
+      ],
+      [
+       "6cf0e3f33ef5e643"
+      ],
+      [
+       "258f34342d9fd271"
+      ],
+      [
+       "2241b3fb091d1a4f"
+      ],
+      [
+       "08d119cf424a1744"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:3d381fab174214ee",
+        "tk:7201ea1217cc5856",
+        "sa:089cf0b6045be999"
+       ]
+      ],
+      [
+       [
+        "wa:0dea6b44b15d089a",
+        "tk:117a0812ee4d3d0e",
+        "sa:52f0586cd99024cd"
+       ]
+      ],
+      [
+       [
+        "wa:e8987d19ac758bc8",
+        "tk:cb12b6994bf5f320"
+       ]
+      ],
+      [
+       [
+        "wa:d137acb27ff6db00",
+        "tk:0ba2d234c7495f3e"
+       ]
+      ],
+      [
+       [
+        "wa:5bd7973d409f75f8",
+        "tk:49314a3fd9e18525"
+       ]
+      ],
+      [
+       [
+        "wa:88550d6715b56103",
+        "tk:cdf2940f63ab546d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "367f693677e01fb0"
+      ],
+      [
+       "6259abe0f20bdd37"
+      ],
+      [
+       "06f1cf9e47540a1b"
+      ],
+      [
+       "4b6bbcb4bd6b8a7c"
+      ],
+      [
+       "a123e32cfd3ea218"
+      ],
+      [
+       "a73aeb5285273ab4"
+      ]
+     ],
+     "tasks": [
+      [
+       "c98840b6d93d8c93"
+      ],
+      [
+       "2190310e2de68b1c"
+      ],
+      [
+       "d61b9efa20f5258e"
+      ],
+      [
+       "2c06e48830cb57d5"
+      ],
+      [
+       "d10dd2850384521d"
+      ],
+      [
+       "9efe46b85b9bd4fc"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:305311d07e7c6163",
+        "tk:ed924bb2eb61d8c9"
+       ]
+      ],
+      [
+       [
+        "wa:37beaca4e7b6dc8c",
+        "tk:a1d61c88b113488d"
+       ]
+      ],
+      [
+       [
+        "wa:f589503e0552c9e8",
+        "tk:1d3dfcb05cf3b8d9"
+       ]
+      ],
+      [
+       [
+        "wa:5db2a301da246ddf",
+        "tk:9957405d3e17351f",
+        "sa:82e7d35b00de48a5"
+       ]
+      ],
+      [
+       [
+        "wa:eb6425a208bbc215",
+        "tk:96ef9fd1b9f31148"
+       ]
+      ],
+      [
+       [
+        "wa:bee21e766e5d5f2b",
+        "tk:b305c59210471ffe"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-social-end",
+   "grade": "2",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-our-class-and-community",
+     "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:class-agreement",
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-maps-and-our-world",
+     "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:cardinal-directions",
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-communities-near-and-far",
+     "unitSlug": "communities-near-and-far-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:winter-traditions",
+     "title": "Winter Traditions Families May Keep",
+     "type": "G2-620",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-history-of-our-community",
+     "unitSlug": "history-of-our-community-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:family-relationships",
+     "title": "Aunts, Cousins and Grandparents",
+     "type": "G2-362",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-producers-consumers-money",
+     "unitSlug": "producers-consumers-and-money-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:tools-and-skills",
+     "title": "Tools and Skills for the Job",
+     "type": "G2-627",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "6483b804ad8d098e"
+      ],
+      [
+       "440bfc2ba2e544da"
+      ],
+      [
+       "d62c50b737c341ab"
+      ],
+      [
+       "753b4689617a4d4a"
+      ],
+      [
+       "37612e7e23fe1538"
+      ]
+     ],
+     "tasks": [
+      [
+       "6dc85425d6498d8d"
+      ],
+      [
+       "69e4eec2d3d60a95"
+      ],
+      [
+       "97f0b2cb7d9d6bbe"
+      ],
+      [
+       "85dcfc66f18964c7"
+      ],
+      [
+       "1a1562bf4749a8ec"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:e3d0a79b6c9e0674",
+        "tk:a19198931229099c",
+        "sa:4dfa16ae8e637cc5"
+       ]
+      ],
+      [
+       [
+        "wa:94de3494bce764b1",
+        "tk:dea2f4c342b8e91c"
+       ]
+      ],
+      [
+       [
+        "wa:0a1f9311b6ef4940",
+        "tk:dd39687badaacad5",
+        "sa:3b91ac20ab5ce8d9"
+       ]
+      ],
+      [
+       [
+        "wa:c14d856bd4a96403",
+        "tk:41f43896862dd5b4"
+       ]
+      ],
+      [
+       [
+        "wa:6bbbba484054d898",
+        "tk:b6b363ee3dece17d"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "9c605d697e145d5a"
+      ],
+      [
+       "677104d9bf0face8"
+      ],
+      [
+       "323a5c001655bf26"
+      ],
+      [
+       "353e15c43e9caf65"
+      ],
+      [
+       "90b4f7e8dfc428c6"
+      ]
+     ],
+     "tasks": [
+      [
+       "21b141e80d03cc5c"
+      ],
+      [
+       "fc57f5b14e7d8bdf"
+      ],
+      [
+       "866a59e4d15326c3"
+      ],
+      [
+       "d3848fd5dcb4e427"
+      ],
+      [
+       "0077f515a5c2b83d"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:40dc24f4ce5a3b6b",
+        "tk:27f7240f351065f0",
+        "sa:9c8bb7fab4e21bb3"
+       ]
+      ],
+      [
+       [
+        "wa:ebef8836643a03df",
+        "tk:3f012a9817009fc6"
+       ]
+      ],
+      [
+       [
+        "wa:a977556c51292eb5",
+        "tk:6686aa6ae9e7d96b",
+        "sa:789a77beb7352b71"
+       ]
+      ],
+      [
+       [
+        "wa:cf40a2270bc6236e",
+        "tk:8c6e1873eff80001"
+       ]
+      ],
+      [
+       [
+        "wa:5933ed83c0196c09",
+        "tk:c85e0c50d3330112",
+        "sa:c03d1189fd17bdab"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-social-middle",
+   "grade": "2",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-our-class-and-community",
+     "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:class-agreement",
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-our-class-and-community",
+     "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
+     "lesson": 2,
+     "key": "2:community-laws",
+     "title": "Laws in Our Community",
+     "type": "G2-615",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-our-class-and-community",
+     "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
+     "lesson": 3,
+     "key": "2:levels-of-government",
+     "title": "Local, State and National Government",
+     "type": "G2-616",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-maps-and-our-world",
+     "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:cardinal-directions",
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-maps-and-our-world",
+     "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
+     "lesson": 2,
+     "key": "2:continents",
+     "title": "The Seven Continents",
+     "type": "G2-370",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g2-maps-and-our-world",
+     "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
+     "lesson": 3,
+     "key": "2:places-change",
+     "title": "How Places Change",
+     "type": "G2-618",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "b0cdb7e980396c2d"
+      ],
+      [
+       "c95c4516ba55d1a4"
+      ],
+      [
+       "68e2bf2634684454"
+      ],
+      [
+       "c37fed97e615de6d"
+      ],
+      [
+       "f98dd7cea8cf2a02"
+      ],
+      [
+       "03579278f83173fd"
+      ]
+     ],
+     "tasks": [
+      [
+       "813b65e5594a41ec"
+      ],
+      [
+       "f6848253b10979e5"
+      ],
+      [
+       "04c1c881259018b5"
+      ],
+      [
+       "7030493e58fe3329"
+      ],
+      [
+       "9cdd273ecb70dcfd"
+      ],
+      [
+       "3465b4c9e9ec34c1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:a677cf0918274d5d",
+        "tk:9cb6d88c2811a425",
+        "sa:18f8de6e41e9e779"
+       ]
+      ],
+      [
+       [
+        "wa:f8f879cff3392fa5",
+        "tk:727bd4dcd7c6aeff",
+        "sa:e3d2be8e0868b029"
+       ]
+      ],
+      [
+       [
+        "wa:01feaea61d5cc0c9",
+        "tk:d54850301879edc5"
+       ]
+      ],
+      [
+       [
+        "wa:e1478a6c78d21a7d",
+        "tk:12a4ba6c3bfb8525"
+       ]
+      ],
+      [
+       [
+        "wa:bb048cbe656f2f84",
+        "tk:6174c446ccbbe1d5"
+       ]
+      ],
+      [
+       [
+        "wa:8fa535d465d63d74",
+        "tk:22abbbd0f7803d97",
+        "sa:1649d44b745ea099"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "8fb46c7fb4849910"
+      ],
+      [
+       "a35eb8fb5ea8cead"
+      ],
+      [
+       "e559d772e348e473"
+      ],
+      [
+       "99cb03052940fa2b"
+      ],
+      [
+       "f041b3ca84d15f64"
+      ],
+      [
+       "37320a5d6fb77d05"
+      ]
+     ],
+     "tasks": [
+      [
+       "93a109e3499bea23"
+      ],
+      [
+       "78e3aae64426c70a"
+      ],
+      [
+       "fe6a13f069037a77"
+      ],
+      [
+       "24c41f2382ef48ac"
+      ],
+      [
+       "7502ff08ba07bc53"
+      ],
+      [
+       "9a2c47edd3b6eb3f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:cdde3dcd2d5c9361",
+        "tk:e94e2ae02d5cd746",
+        "sa:554b714710d9d1af"
+       ]
+      ],
+      [
+       [
+        "wa:104060fb25cfac0a",
+        "tk:ebc3dbfad8f037ae",
+        "sa:dc0b952a9f5f92d8"
+       ]
+      ],
+      [
+       [
+        "wa:3bb575c221fc0aa4",
+        "tk:572905e451ffb0ff"
+       ]
+      ],
+      [
+       [
+        "wa:4fd7590cf0340f7c",
+        "tk:668206f74a61a960"
+       ]
+      ],
+      [
+       [
+        "wa:d4a8fc4dbf7b9bde",
+        "tk:d66a601e645a4dad"
+       ]
+      ],
+      [
+       [
+        "wa:7f888dafa16f8888",
+        "tk:ca1f75f5440b919f"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-2-social-beginning",
+   "grade": "2",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-2-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-2-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g1-rules-and-good-citizens",
+     "unitSlug": "rules-and-good-citizens-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:rules-in-places",
+     "title": "Rules in Different Places",
+     "type": "G1-653",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g1-families-long-ago-and-today",
+     "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:family-generations",
+     "title": "Family Generations",
+     "type": "G1-385",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g1-maps-and-places",
+     "unitSlug": "maps-and-places-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:map-key",
+     "title": "Read the Map Key",
+     "type": "G1-379",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g1-our-country-symbols-stories",
+     "unitSlug": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:us-symbols",
+     "title": "Symbols of the United States",
+     "type": "G1-662",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g1-goods-services-money",
+     "unitSlug": "goods-services-and-money-grade-1-social-studies-unit",
+     "lesson": 1,
+     "key": "1:goods-services-near-far",
+     "title": "Goods and Services Near and Far",
+     "type": "G1-666",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "671e09f70a5de4ad"
+      ],
+      [
+       "ead07e3cd89be283"
+      ],
+      [
+       "3678a700b78397d9"
+      ],
+      [
+       "a6c554207e2d19bf"
+      ],
+      [
+       "cded90cd00e11ec1"
+      ]
+     ],
+     "tasks": [
+      [
+       "b7f42a7df6f1e358"
+      ],
+      [
+       "3b5fb6bccc1d28dd"
+      ],
+      [
+       "e95ce3d3eb3769f7"
+      ],
+      [
+       "e7516a173d31704c"
+      ],
+      [
+       "d3d66787104009d2"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:23f6b470d648104e",
+        "tk:2c441f153996ca55"
+       ]
+      ],
+      [
+       [
+        "wa:966b92b3c8610d6f",
+        "tk:637e7565302e0827"
+       ]
+      ],
+      [
+       [
+        "wa:95aac4b761bdf5b9",
+        "tk:0d0d1623c1cac526"
+       ]
+      ],
+      [
+       [
+        "wa:3fcce7006aca3654",
+        "tk:0a64a7bc7ad79d14"
+       ]
+      ],
+      [
+       [
+        "wa:21502270d2836c29",
+        "tk:b2377e3026d0d4f0"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "41d854cd34b07719"
+      ],
+      [
+       "43ff5b9bf343fa50"
+      ],
+      [
+       "064e454d035d3569"
+      ],
+      [
+       "89046947aac1057a"
+      ],
+      [
+       "f2cd0cef78905fda"
+      ]
+     ],
+     "tasks": [
+      [
+       "d11dafa00b9a9ca8"
+      ],
+      [
+       "b819577b761460d2"
+      ],
+      [
+       "eec418201e337e27"
+      ],
+      [
+       "3a807e2205242fb9"
+      ],
+      [
+       "bebd15292a8bea8d"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:3d97919596118e2c",
+        "tk:f7facc13d4054c70",
+        "sa:ea692d351787d3ef"
+       ]
+      ],
+      [
+       [
+        "wa:ac88f54c9ff2b06f",
+        "tk:3aa1e005c4e713d5"
+       ]
+      ],
+      [
+       [
+        "wa:8b0b59bd590f76a2",
+        "tk:c2fbd5b30546994f"
+       ]
+      ],
+      [
+       [
+        "wa:454832e3fb508f9d",
+        "tk:12b7e48469cd3708"
+       ]
+      ],
+      [
+       [
+        "wa:61a906b21c993f61",
+        "tk:692fe8f81097084b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]
@@ -11868,6 +18000,1981 @@
       [
        0,
        0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-science-end",
+   "grade": "3",
+   "subject": "science",
+   "time": "end",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g3-forces-and-motion",
+     "unitSlug": "forces-and-motion-grade-3-unit",
+     "lesson": 1,
+     "key": "3:investigation",
+     "title": "A Fair Test: One Change at a Time",
+     "type": "G3-400",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g3-magnets-and-static-electricity",
+     "unitSlug": "magnets-and-static-electricity-grade-3-unit",
+     "lesson": 1,
+     "key": "3:static-electricity",
+     "title": "Balloon Tricks: Static Electricity",
+     "type": "G3-584",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g3-weather-and-climate",
+     "unitSlug": "weather-and-climate-grade-3-unit",
+     "lesson": 1,
+     "key": "3:weather-data",
+     "title": "Our Weather Data: Tables and Graphs",
+     "type": "G3-589",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g3-life-cycles-and-traits",
+     "unitSlug": "life-cycles-and-traits-grade-3-unit",
+     "lesson": 1,
+     "key": "3:life-cycles-compare",
+     "title": "Butterfly and Frog Life Cycles Compared",
+     "type": "G3-393",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g3-surviving-in-a-changing-world",
+     "unitSlug": "surviving-in-a-changing-world-grade-3-unit",
+     "lesson": 1,
+     "key": "3:animals-in-groups",
+     "title": "Animals in Groups",
+     "type": "G3-597",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "e835a6385669acb0"
+      ],
+      [
+       "8b6668c280a494cc"
+      ],
+      [
+       "632915fbd9b87f11"
+      ],
+      [
+       "13e333255a2b90fe"
+      ],
+      [
+       "ea2d4da7b0ce2a17"
+      ]
+     ],
+     "tasks": [
+      [
+       "8dc4a3ab8c07616f"
+      ],
+      [
+       "6ced807fbc6b72c9"
+      ],
+      [
+       "57e2f18fbee662a5"
+      ],
+      [
+       "c9069e097ed6a38f"
+      ],
+      [
+       "82cdec027bf97e8d"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:9dc5f2aa94276735",
+        "tk:6d73b8a87e65fa98"
+       ]
+      ],
+      [
+       [
+        "wa:fd7b6535c9cf6d8c",
+        "tk:fa9457c49f3a553d",
+        "sa:c25c2069fc0284a6"
+       ]
+      ],
+      [
+       [
+        "wa:f5f5f4f5698fb92c",
+        "tk:e7c8be8974f87b2c"
+       ]
+      ],
+      [
+       [
+        "wa:d98e5f44ebabd981",
+        "tk:4c8e22838a1f6d4b",
+        "sa:9c328197cdcfd84e"
+       ]
+      ],
+      [
+       [
+        "wa:01a541fbb2c916fe",
+        "tk:fb90a6f32a47218d",
+        "sa:c05a363bac9ea109"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ed8f4bc9f49dd590"
+      ],
+      [
+       "affa8d5b09784c0a"
+      ],
+      [
+       "f96d1a09ca5c744d"
+      ],
+      [
+       "45abff8c13f19188"
+      ],
+      [
+       "0bfc19c20efc0ab4"
+      ]
+     ],
+     "tasks": [
+      [
+       "b452358fd898e18e"
+      ],
+      [
+       "1bffb1ab8091733d"
+      ],
+      [
+       "f095358795216434"
+      ],
+      [
+       "f5b83dbdbc0ba37f"
+      ],
+      [
+       "0ae4a9ac5f0cf76a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:23da99cda06d6e4f",
+        "tk:b1fec08d012f2a83",
+        "sa:db95afffad4c2c82"
+       ]
+      ],
+      [
+       [
+        "wa:1c030853eada9e83",
+        "tk:225527769f053625",
+        "sa:ff251c1b1d255308"
+       ]
+      ],
+      [
+       [
+        "wa:c1f8b87160ac155c",
+        "tk:a81fa7c25d82e6c6"
+       ]
+      ],
+      [
+       [
+        "wa:ce89631fbcc65bba",
+        "tk:828c8dd671775bf0"
+       ]
+      ],
+      [
+       [
+        "wa:fb4396e4625dd8b5",
+        "tk:ff2174febe4627fa",
+        "sa:f601f5f9c3d27b3b"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-science-middle",
+   "grade": "3",
+   "subject": "science",
+   "time": "middle",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g3-forces-and-motion",
+     "unitSlug": "forces-and-motion-grade-3-unit",
+     "lesson": 4,
+     "key": "3:friction",
+     "title": "Friction Slows It Down",
+     "type": "G3-583",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g3-forces-and-motion",
+     "unitSlug": "forces-and-motion-grade-3-unit",
+     "lesson": 2,
+     "key": "3:balanced-forces",
+     "title": "Balanced and Unbalanced Forces",
+     "type": "G3-581",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g3-forces-and-motion",
+     "unitSlug": "forces-and-motion-grade-3-unit",
+     "lesson": 3,
+     "key": "3:predict-the-swing",
+     "title": "Predict the Swing",
+     "type": "G3-582",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g3-magnets-and-static-electricity",
+     "unitSlug": "magnets-and-static-electricity-grade-3-unit",
+     "lesson": 4,
+     "key": "3:magnet-problem",
+     "title": "A Problem Magnets Could Solve",
+     "type": "G3-587",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g3-magnets-and-static-electricity",
+     "unitSlug": "magnets-and-static-electricity-grade-3-unit",
+     "lesson": 2,
+     "key": "3:what-magnets-pull",
+     "title": "What Do Magnets Pull?",
+     "type": "G3-585",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g3-magnets-and-static-electricity",
+     "unitSlug": "magnets-and-static-electricity-grade-3-unit",
+     "lesson": 3,
+     "key": "3:magnet-distance",
+     "title": "Magnet Force from a Distance",
+     "type": "G3-586",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "f144527683a54f29"
+      ],
+      [
+       "52851bbd0ba73077"
+      ],
+      [
+       "e2cab0d91e1c584a"
+      ],
+      [
+       "eabb738b840c4152"
+      ],
+      [
+       "809737af24cd11cb"
+      ],
+      [
+       "38bc10a0a9cc70fd"
+      ]
+     ],
+     "tasks": [
+      [
+       "fd9483b244dc8d00"
+      ],
+      [
+       "9099ccf6c155177e"
+      ],
+      [
+       "c058dce6a4241289"
+      ],
+      [
+       "040ee18ae73ca8f9"
+      ],
+      [
+       "fec33cd701e31e5d"
+      ],
+      [
+       "01535f7000f92294"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:81df9a774a4637e6",
+        "tk:87c3bd64ba9cc293"
+       ]
+      ],
+      [
+       [
+        "wa:9e07329521b9747e",
+        "tk:3d331904a0b81f0f"
+       ]
+      ],
+      [
+       [
+        "wa:cfb982533986d09a",
+        "tk:abb3f0f63f7bde2f",
+        "sa:0ec10a496eddf43a"
+       ]
+      ],
+      [
+       [
+        "wa:46ce27e1c0ab22a7",
+        "tk:23269b292204fd0e",
+        "sa:c195c8f2b488f863"
+       ]
+      ],
+      [
+       [
+        "wa:79c1a66dab6c64ec",
+        "tk:27f37422bd6d1188",
+        "sa:071421d2883f396b"
+       ]
+      ],
+      [
+       [
+        "wa:9e2f2be7fe754c97",
+        "tk:1976e9e39364e2a7"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "ae5a63d7ca790e45"
+      ],
+      [
+       "89b021b4473f3b4f"
+      ],
+      [
+       "1b3639cdfa3b67ee"
+      ],
+      [
+       "cce8e96a97f070ae"
+      ],
+      [
+       "6c1913ebc5e3abed"
+      ],
+      [
+       "4d58481946dcd0f6"
+      ]
+     ],
+     "tasks": [
+      [
+       "36a86dde0023c0fd"
+      ],
+      [
+       "f9dee4246b54c28b"
+      ],
+      [
+       "2144b05980f12234"
+      ],
+      [
+       "24231e47564cc09b"
+      ],
+      [
+       "5fd85ad068210550"
+      ],
+      [
+       "aa3a1b8d26e8ad19"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:b7290c12012c91e3",
+        "tk:4848f6cb967e3e2c",
+        "sa:1e3b4c199144e3aa"
+       ]
+      ],
+      [
+       [
+        "wa:2befd82eccb5b8c7",
+        "tk:6fbf7cef66262ad9"
+       ]
+      ],
+      [
+       [
+        "wa:0a4ab6a8e22b21fb",
+        "tk:7e380675deb0f4e0",
+        "sa:a36f07a8e42746e9"
+       ]
+      ],
+      [
+       [
+        "wa:e887df30cc1fa55e",
+        "tk:61d75383299e04af",
+        "sa:ae2d528d4960c6e8"
+       ]
+      ],
+      [
+       [
+        "wa:8647bd1463db6c97",
+        "tk:21a6510d27211c75"
+       ]
+      ],
+      [
+       [
+        "wa:a9b2aa7b98cb18c4",
+        "tk:ecd5da61d58f8b23"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-science-beginning",
+   "grade": "3",
+   "subject": "science",
+   "time": "beginning",
+   "slug": "grade-3-science-beginning-middle-end-of-year",
+   "plan": "plan-3-science",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-properties-of-materials",
+     "unitSlug": "properties-of-materials-grade-2-unit",
+     "lesson": 1,
+     "key": "2:materials",
+     "title": "Sort by Material",
+     "type": "G2-348",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-land-and-water",
+     "unitSlug": "land-and-water-on-earth-grade-2-unit",
+     "lesson": 1,
+     "key": "2:land-water-map",
+     "title": "Make a Map: Land and Water",
+     "type": "G2-587",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-earth-changes",
+     "unitSlug": "earth-changes-fast-and-slow-grade-2-unit",
+     "lesson": 2,
+     "key": "2:moon-phases",
+     "title": "The Moon's Shapes in a Month",
+     "type": "G2-367",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-heating-and-cooling",
+     "unitSlug": "heating-and-cooling-grade-2-unit",
+     "lesson": 1,
+     "key": "2:ice-melt-fastest",
+     "title": "Where Does Ice Melt Fastest?",
+     "type": "G2-595",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-plants-and-pollinators",
+     "unitSlug": "plants-pollinators-and-life-cycles-grade-2-unit",
+     "lesson": 1,
+     "key": "2:plant-parts",
+     "title": "Plant Parts and the Parts We Eat",
+     "type": "G2-363",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g2-habitats",
+     "unitSlug": "habitats-many-kinds-of-life-grade-2-unit",
+     "lesson": 3,
+     "key": "2:compare-habitats",
+     "title": "Compare Habitats: Desert, Rain Forest, Ocean",
+     "type": "G2-603",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "200051d13c588e23"
+      ],
+      [
+       "994f799c49e8f02a"
+      ],
+      [
+       "9224c8bec2b5aa1f"
+      ],
+      [
+       "c8c1d89a41480585"
+      ],
+      [
+       "9b002ff3d03ec7ae"
+      ],
+      [
+       "ffa35265b06ee878"
+      ]
+     ],
+     "tasks": [
+      [
+       "bcdb42b82ed0b815"
+      ],
+      [
+       "05228bb95e1d803b"
+      ],
+      [
+       "491191e78d93a468"
+      ],
+      [
+       "79c60c3b64c838e3"
+      ],
+      [
+       "96dc16fce35a4139"
+      ],
+      [
+       "43a0a601103d4f3f"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:7436e7011f96c7d1",
+        "tk:2066a0a94acd09dc"
+       ]
+      ],
+      [
+       [
+        "wa:654a8f2c0faa11e6",
+        "tk:2f00b83821dcd67c"
+       ]
+      ],
+      [
+       [
+        "wa:be0b4249a0f4207a",
+        "tk:f53afbbe5f5e2179"
+       ]
+      ],
+      [
+       [
+        "wa:b749572b029daed9",
+        "tk:3555b2292f27ebe0",
+        "sa:b7b6d49d0ae07a5e"
+       ]
+      ],
+      [
+       [
+        "wa:fe40da48281e453f",
+        "tk:a51dedece6f7defd"
+       ]
+      ],
+      [
+       [
+        "wa:bd37ba67df35a22b",
+        "tk:fed411e8bd27d833"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "836804a946e96c2f"
+      ],
+      [
+       "06b982439309a578"
+      ],
+      [
+       "4eaa678977827911"
+      ],
+      [
+       "da7f4b8751aa5f40"
+      ],
+      [
+       "1ed669ee5e229c1c"
+      ],
+      [
+       "b409ff66acc2a18a"
+      ]
+     ],
+     "tasks": [
+      [
+       "740bb432a67226ee"
+      ],
+      [
+       "6fcfb5842bf60513"
+      ],
+      [
+       "3e725d1211aea943"
+      ],
+      [
+       "0c1fe1957543b8ce"
+      ],
+      [
+       "51342c917aa8909f"
+      ],
+      [
+       "361ab5335928a0f9"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:aa36aae846ea5ba9",
+        "tk:85ce00b21a5684f3"
+       ]
+      ],
+      [
+       [
+        "wa:64c92685fcfba1a2",
+        "tk:c080273dd98f1b89"
+       ]
+      ],
+      [
+       [
+        "wa:19ec01e405d3173a",
+        "tk:5c57da0e93b057cb"
+       ]
+      ],
+      [
+       [
+        "wa:1e8ba3e6d876f2ca",
+        "tk:53d15a4cb9a7f4a4",
+        "sa:9b5bb3ded7b52d09"
+       ]
+      ],
+      [
+       [
+        "wa:20a62b78b8cb6258",
+        "tk:0d3724aa99f1060a"
+       ]
+      ],
+      [
+       [
+        "wa:dd3884344897de46",
+        "tk:69c32e8c57f26462"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-social-end",
+   "grade": "3",
+   "subject": "social",
+   "time": "end",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g3-citizens-rules-and-laws",
+     "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:civic-virtues",
+     "title": "Civic Virtues at School",
+     "type": "G3-612",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g3-maps-world-and-state",
+     "unitSlug": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:continents-oceans",
+     "title": "Continents and Oceans",
+     "type": "G3-396",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g3-how-our-government-works",
+     "unitSlug": "how-our-government-works-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:levels-of-government",
+     "title": "Three Levels of Government",
+     "type": "G3-619",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g3-our-community-then-and-now",
+     "unitSlug": "our-community-then-and-now-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:primary-secondary",
+     "title": "Primary and Secondary Sources",
+     "type": "G3-624",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c4aa25a5b369ff62"
+      ],
+      [
+       "abbc33bb764971f8"
+      ],
+      [
+       "80b5fd35f46a4e54"
+      ],
+      [
+       "9a70230f755e72ed"
+      ]
+     ],
+     "tasks": [
+      [
+       "5702b6d82da22446"
+      ],
+      [
+       "96f65c402f8bb5b0"
+      ],
+      [
+       "66def1d79410dfc1"
+      ],
+      [
+       "67b5f38614fd4243"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:fc22e5199443e168",
+        "tk:2215cbae8bc16d7d"
+       ]
+      ],
+      [
+       [
+        "wa:4313a970c8025f78",
+        "tk:af89c2f07a88738e"
+       ]
+      ],
+      [
+       [
+        "wa:19262ac2b74994e2",
+        "tk:d131f5bce793d466"
+       ]
+      ],
+      [
+       [
+        "wa:79f8090adca18cef",
+        "tk:a1ee0a2c13788cf6"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "e74caea36a4b7432"
+      ],
+      [
+       "a0e3f3f88c1e428b"
+      ],
+      [
+       "8710b71c0a0f21aa"
+      ],
+      [
+       "3ae07cff00be6d86"
+      ]
+     ],
+     "tasks": [
+      [
+       "306ed293a9d5db55"
+      ],
+      [
+       "b0a10aaa5a1f6e8f"
+      ],
+      [
+       "cd9ea3bfab1cf87e"
+      ],
+      [
+       "0e6633a30a8093b1"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:89d6931212236d25",
+        "tk:c25f5f93fdb250d3"
+       ]
+      ],
+      [
+       [
+        "wa:5906915333286455",
+        "tk:af39be91243b26e9"
+       ]
+      ],
+      [
+       [
+        "wa:bc8e6781d69ca072",
+        "tk:624cdc006bfb8ad1"
+       ]
+      ],
+      [
+       [
+        "wa:db9cca870735d456",
+        "tk:c17b08b20766c279",
+        "sa:e2e3467eba5e04de"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-social-middle",
+   "grade": "3",
+   "subject": "social",
+   "time": "middle",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g3-citizens-rules-and-laws",
+     "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:civic-virtues",
+     "title": "Civic Virtues at School",
+     "type": "G3-612",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g3-citizens-rules-and-laws",
+     "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
+     "lesson": 2,
+     "key": "3:constitution",
+     "title": "The Constitution and Our Class Constitution",
+     "type": "G3-613",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g3-citizens-rules-and-laws",
+     "unitSlug": "citizens-rules-and-laws-grade-3-social-studies-unit",
+     "lesson": 3,
+     "key": "3:deciding-together",
+     "title": "Deciding Together",
+     "type": "G3-629",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g3-maps-world-and-state",
+     "unitSlug": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+     "lesson": 1,
+     "key": "3:continents-oceans",
+     "title": "Continents and Oceans",
+     "type": "G3-396",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g3-maps-world-and-state",
+     "unitSlug": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+     "lesson": 2,
+     "key": "3:map-scale",
+     "title": "How Far Is It? Using a Map Scale",
+     "type": "G3-615",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "slot": 6,
+     "unit": "g3-maps-world-and-state",
+     "unitSlug": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+     "lesson": 3,
+     "key": "3:grid-map",
+     "title": "Make a Grid Map of Our Community",
+     "type": "G3-616",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "98774f328b06032f"
+      ],
+      [
+       "53d318237fc24caa"
+      ],
+      [
+       "a1055e4cba95fa3a"
+      ],
+      [
+       "d15fdb4cce66a44a"
+      ],
+      [
+       "ef65020ae38c434e"
+      ],
+      [
+       "ec52a0166813f01a"
+      ]
+     ],
+     "tasks": [
+      [
+       "c5874390a3de0c90"
+      ],
+      [
+       "028c1cd4387ac32b"
+      ],
+      [
+       "48d62f3e91719bad"
+      ],
+      [
+       "1a992c6158414771"
+      ],
+      [
+       "267fafad2e57074c"
+      ],
+      [
+       "2077dc706dbc115a"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:abcfdae7949a5579",
+        "tk:2e71f37998243ce2"
+       ]
+      ],
+      [
+       [
+        "wa:cc4d8dde5d6b6883",
+        "tk:1d7a0f8909d45a2d"
+       ]
+      ],
+      [
+       [
+        "wa:a713a5e5f88db92d",
+        "tk:58a10e8ba20f0388",
+        "sa:35ebe1b8a0636109"
+       ]
+      ],
+      [
+       [
+        "wa:cb9610bbac4cb61d",
+        "tk:a5ff74f388d7ade7"
+       ]
+      ],
+      [
+       [
+        "wa:81a79c22d344e38b",
+        "tk:2722ec0966550e57"
+       ]
+      ],
+      [
+       [
+        "wa:94c4c0efa6118471",
+        "tk:0f2d5fed4504f93e"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "626d29e560019f6c"
+      ],
+      [
+       "4c09e05976e329e5"
+      ],
+      [
+       "cefde2d9a0fcdcf4"
+      ],
+      [
+       "80c755e7c8f2c0ef"
+      ],
+      [
+       "2ec765d178f39ec4"
+      ],
+      [
+       "dec50faf5e4730e7"
+      ]
+     ],
+     "tasks": [
+      [
+       "e6f38487c6689b89"
+      ],
+      [
+       "4c3f7f4545b51e08"
+      ],
+      [
+       "7b73a0bf93cbc707"
+      ],
+      [
+       "221f14d98ad89039"
+      ],
+      [
+       "3df97067c1944936"
+      ],
+      [
+       "9b9a21eca6432444"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:f574237ad7c871f1",
+        "tk:b6d58f6dd5d1734a"
+       ]
+      ],
+      [
+       [
+        "wa:43154b3dfc8ee8bd",
+        "tk:4893b07e1d44f20f"
+       ]
+      ],
+      [
+       [
+        "wa:d46ba5e69685337a",
+        "tk:2c02cf59c2cfa678",
+        "sa:3054dbda7be0ef2f"
+       ]
+      ],
+      [
+       [
+        "wa:c9af2317df6164d8",
+        "tk:0bf0281b85ee0ae1"
+       ]
+      ],
+      [
+       [
+        "wa:4f725bab546ce6b9",
+        "tk:22397ba0cbf60495"
+       ]
+      ],
+      [
+       [
+        "wa:b11201067367771f",
+        "tk:a542521edcb0a5f1"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-3-social-beginning",
+   "grade": "3",
+   "subject": "social",
+   "time": "beginning",
+   "slug": "grade-3-social-studies-beginning-middle-end-of-year",
+   "plan": "plan-3-social",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "slot": 1,
+     "unit": "g2-our-class-and-community",
+     "unitSlug": "our-class-and-our-community-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:class-agreement",
+     "title": "Our Class Agreement",
+     "type": "G2-614",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "slot": 2,
+     "unit": "g2-maps-and-our-world",
+     "unitSlug": "maps-and-our-world-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:cardinal-directions",
+     "title": "North, South, East and West",
+     "type": "G2-369",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "slot": 3,
+     "unit": "g2-communities-near-and-far",
+     "unitSlug": "communities-near-and-far-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:winter-traditions",
+     "title": "Winter Traditions Families May Keep",
+     "type": "G2-620",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "slot": 4,
+     "unit": "g2-history-of-our-community",
+     "unitSlug": "history-of-our-community-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:family-relationships",
+     "title": "Aunts, Cousins and Grandparents",
+     "type": "G2-362",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "slot": 5,
+     "unit": "g2-producers-consumers-money",
+     "unitSlug": "producers-consumers-and-money-grade-2-social-studies-unit",
+     "lesson": 1,
+     "key": "2:tools-and-skills",
+     "title": "Tools and Skills for the Job",
+     "type": "G2-627",
+     "tasks": 1
+    }
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "c16b2afa701332ff"
+      ],
+      [
+       "123d9bfd75ed868d"
+      ],
+      [
+       "981b91b8d4c143ef"
+      ],
+      [
+       "3ff38c2212ff86db"
+      ],
+      [
+       "5de40516875d76a7"
+      ]
+     ],
+     "tasks": [
+      [
+       "22455a32717e8014"
+      ],
+      [
+       "91bb4c03bcbec006"
+      ],
+      [
+       "c42851e73d00ec1b"
+      ],
+      [
+       "fa6296d8b6241e90"
+      ],
+      [
+       "d4d860142461eada"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:93200ce21b8ed45b",
+        "tk:6853010f055ff013",
+        "sa:0cd121a3211ce9b2"
+       ]
+      ],
+      [
+       [
+        "wa:af3587fd8eb5970b",
+        "tk:41c481df5206b872"
+       ]
+      ],
+      [
+       [
+        "wa:b081edb06085c811",
+        "tk:cb2cbcc8bfda4884"
+       ]
+      ],
+      [
+       [
+        "wa:21464a13bb44674d",
+        "tk:adff78f538601422"
+       ]
+      ],
+      [
+       [
+        "wa:1f0ef402bbbb3c44",
+        "tk:1c4102c8e8f3b8c1",
+        "sa:15227a08ac00437c"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "71da6d32d5950ea9"
+      ],
+      [
+       "c1baee5a000cac5b"
+      ],
+      [
+       "5a8e7de2f0e9b936"
+      ],
+      [
+       "787ecd04caa90764"
+      ],
+      [
+       "455c217619f1a9bb"
+      ]
+     ],
+     "tasks": [
+      [
+       "971c8a5f710a795f"
+      ],
+      [
+       "745b7b5e3add3c17"
+      ],
+      [
+       "b7161466f10c860d"
+      ],
+      [
+       "075e77fc4c851f5e"
+      ],
+      [
+       "74589ef37f014564"
+      ]
+     ],
+     "more": [
+      [
+       [
+        "wa:be9f9f077b45a2b6",
+        "tk:268ebff80837ee5b",
+        "sa:ca852db3c509ec5c"
+       ]
+      ],
+      [
+       [
+        "wa:3c24a259e9ba36ec",
+        "tk:3f2b32726e583239"
+       ]
+      ],
+      [
+       [
+        "wa:c34ce941b51371c7",
+        "tk:67fae43d2ee03f6f"
+       ]
+      ],
+      [
+       [
+        "wa:55ed44cb706f5f79",
+        "tk:2d371bbde16ce0d3"
+       ]
+      ],
+      [
+       [
+        "wa:14fd73ad3d59feb0",
+        "tk:f564a1dbcc77dc8e",
+        "sa:0b945435bdbd6ce1"
+       ]
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ],
+      [
+       "one"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ]
      ]

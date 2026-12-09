@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"tests":2},"2":{"tests":3,"circle":true},"3":{"tests":3,"circle":true,"count":true}},
   i18n: { en: { title: "A Harder Push, a Farther Roll", instruction: "Roll the ball with each push. Color its arrow and draw the ball where it stopped. If it rolled past the end, color the end box. Circle the push that sent it farthest." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-695'));

@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Rules in Different Places", instruction: "Read each rule. Draw a line from the rule to the place where it belongs." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-653'));

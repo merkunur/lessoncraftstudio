@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"ads":1},"2":{"ads":3},"3":{"ads":3,"frame":true}},
   i18n: { en: { title: "Ad Detective", instruction: "Circle every trick each ad uses and answer the question. Then draw an ad for an everyday food." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-607'));

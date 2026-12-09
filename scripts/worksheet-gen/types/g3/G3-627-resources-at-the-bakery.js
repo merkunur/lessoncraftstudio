@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":6},"2":{"n":9},"3":{"n":9,"own":true}},
   i18n: { en: { title: "Resources at the Bakery", instruction: "Look at the bakery. Write each card in its column: natural, human or capital resources." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-627'));

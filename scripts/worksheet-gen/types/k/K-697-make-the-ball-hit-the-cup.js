@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"change":"circle"},"2":{"change":"draw"},"3":{"tries":2}},
   i18n: { en: { title: "Make the Ball Hit the Cup", instruction: "Draw the ramp you built. Circle if it worked or if you will try again. If you will try again, draw the change you will make." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-697'));

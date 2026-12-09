@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"colors":2,"backgrounds":1},"2":{"colors":4,"backgrounds":2},"3":{"colors":4,"backgrounds":2,"graph":true,"frame":true}},
   i18n: { en: { title: "Hide and Survive: Camouflage", instruction: "Tally the moths found on each background. Then finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-598'));

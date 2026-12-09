@@ -8,3 +8,4 @@ module.exports = germanize(makeG2Type({
   difficulty: {"1":{"places":2},"2":{"places":4},"3":{"places":4,"frame":true}},
   i18n: { en: { title: "Where Does Ice Melt Fastest?", instruction: "Every 10 minutes, color the ice that is left. Then circle where it melted fastest and slowest." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-595'));

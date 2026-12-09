@@ -8,3 +8,4 @@ module.exports = germanize(makeSkType({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"draw":true}},
   i18n: { en: { title: "Long Ago and Today", instruction: "Draw a line from each thing from long ago to the thing we use today that does the same job." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-716'));

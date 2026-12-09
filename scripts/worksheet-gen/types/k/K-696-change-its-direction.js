@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"cards":2,"options":true},"2":{"cards":4},"3":{"cards":2,"game":true}},
   i18n: { en: { title: "Change Its Direction", instruction: "We look down at the floor from above. The ball rolls and gets a push. Draw an arrow to show where it goes." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-696'));

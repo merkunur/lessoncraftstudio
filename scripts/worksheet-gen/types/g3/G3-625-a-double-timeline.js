@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":4},"2":{"n":7},"3":{"n":7,"own":true}},
   i18n: { en: { title: "A Double Timeline", instruction: "Write each event's letter above its year on its timeline. Then draw a line between each two events, one on each timeline, that happened within five years of each other." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-625'));

@@ -6,3 +6,4 @@ module.exports = makeK2Type({
   difficulty: {"1":{"trace":true},"2":{"rows":3},"3":{"rows":3,"faces":true}},
   i18n: { en: { title: "Kind Words and Kind Hands", instruction: "Look at the child in each row. Circle what a kind friend does." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-709'));

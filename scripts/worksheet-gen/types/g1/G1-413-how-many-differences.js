@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "How Many Differences?", instruction: "Circle every difference in the bottom picture (some things may be gone), then write how many you found in the box." } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-413'));

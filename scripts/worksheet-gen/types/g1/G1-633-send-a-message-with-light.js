@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"signals":2},"2":{"signals":3,"draw":true},"3":{"signals":3,"draw":true,"change":true}},
   i18n: { en: { title: "Send a Message with Light", instruction: "Make a flash code and draw our signal light. For each test, circle the message we sent, the message our friend read, and “right” or “wrong.”" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-633'));

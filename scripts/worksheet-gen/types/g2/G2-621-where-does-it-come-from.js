@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"home":true}},
   i18n: { en: { title: "Where Does It Come From?", instruction: "Read each label. Find the country on the map, circle it and draw a line from it to the star." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-621'));

@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"choose":true},"2":{"frames":true},"3":{"two":true}},
   i18n: { en: { title: "A Problem Magnets Could Solve", instruction: "Write the problem, what a good solution must do and what you can use. Sketch the problem." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-587'));

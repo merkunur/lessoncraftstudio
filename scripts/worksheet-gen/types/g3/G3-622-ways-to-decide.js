@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"model":true},"2":{},"3":{"field":true}},
   i18n: { en: { title: "Ways to Decide", instruction: "Read the three texts. Fill in the chart: who decides, how they decide, and how people have a say." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-622'));

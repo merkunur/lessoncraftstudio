@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"surfaces":2,"trials":1},"2":{"surfaces":3,"trials":3,"frame":"farthest"},"3":{"surfaces":3,"trials":3,"graph":true,"frame":"friction"}},
   i18n: { en: { title: "Friction Slows It Down", instruction: "Roll the car onto three surfaces three times each. Find the middle distance. Finish the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-583'));

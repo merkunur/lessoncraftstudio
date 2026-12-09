@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"magnets":1,"trials":1},"2":{"magnets":2,"trials":3},"3":{"magnets":2,"trials":3,"frame":true}},
   i18n: { en: { title: "Magnet Force from a Distance", instruction: "Measure three times for each magnet. Then test if the pull goes through each thing." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-586'));

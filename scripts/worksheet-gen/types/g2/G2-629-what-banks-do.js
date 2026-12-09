@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":3},"3":{"n":3,"frame":true}},
   i18n: { en: { title: "What Banks Do", instruction: "Read the sentences. Write the right sentence next to each picture." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-629'));

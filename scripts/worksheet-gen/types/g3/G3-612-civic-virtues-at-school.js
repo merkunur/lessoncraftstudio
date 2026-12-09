@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":3},"2":{"n":5},"3":{"n":5,"own":true}},
   i18n: { en: { title: "Civic Virtues at School", instruction: "Read each situation. Write the virtue it calls for. Use each word one time. Then write what a good citizen would do." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-612'));

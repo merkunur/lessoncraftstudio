@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":3},"2":{"n":5},"3":{"n":5,"jobs":true}},
   i18n: { en: { title: "Local, State and National Government", instruction: "Read each leader card. Write each leader in the right box: local, state or national." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-616'));

@@ -8,3 +8,4 @@ module.exports = germanize(makeS1Type({
   difficulty: {"1":{"q":2,"draw":true},"2":{"q":3,"write":true},"3":{"q":2,"own":true}},
   i18n: { en: { title: "Ask Someone Older", instruction: "Ask an older person you know: a family member, a neighbor, or someone at school. Write the answers." } },
 }));
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-657'));

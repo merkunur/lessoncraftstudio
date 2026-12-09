@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"n":4},"2":{"n":8},"3":{"n":8,"next":true}},
   i18n: { en: { title: "Who Can Help?", instruction: "Draw a line from each problem to the best helper. Then write what you would say." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-608'));

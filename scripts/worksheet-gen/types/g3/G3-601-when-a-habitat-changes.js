@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"solutions":1,"circle":true},"2":{"solutions":2},"3":{"solutions":2,"frame":true}},
   i18n: { en: { title: "When a Habitat Changes", instruction: "Read about the highway. Write how each solution helps and what it costs. Then choose one." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-601'));

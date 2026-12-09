@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"habits":3},"2":{"habits":5},"3":{"habits":5,"frame":true}},
   i18n: { en: { title: "Which Habit Will I Grow?", instruction: "Color the sun next to each habit you did yesterday. Circle the one habit you will do more." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-647'));

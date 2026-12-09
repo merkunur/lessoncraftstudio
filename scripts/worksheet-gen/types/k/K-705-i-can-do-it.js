@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"frames":1},"2":{"frames":2},"3":{"frames":2,"write":true}},
   i18n: { en: { title: "I Can Do It!", instruction: "Draw something you are good at and something you are learning. Circle every person who helps you, and draw your family in the empty box." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-705'));

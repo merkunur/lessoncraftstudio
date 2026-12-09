@@ -1485,3 +1485,4 @@ module.exports = {
     }, SETS);
   },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-319'));

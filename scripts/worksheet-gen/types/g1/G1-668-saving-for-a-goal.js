@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"price":3},"2":{"price":5,"after":true},"3":{"price":5,"own":true,"after":true}},
   i18n: { en: { title: "Saving for a Goal", instruction: "Color one part of the jar for each week the child saves. Write how many weeks it takes. Circle why the child saved." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-668'));

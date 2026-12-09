@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"comms":2,"sentences":3},"2":{"comms":3,"sentences":6},"3":{"comms":3,"sentences":6,"frame":true}},
   i18n: { en: { title: "City, Suburb and Small Town", instruction: "Look at the places. Read each sentence. Write the letter of the place it tells about." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-659'));

@@ -8,3 +8,4 @@ module.exports = germanize(makeG1Type({
   difficulty: {"1":{"sun":true},"2":{},"3":{"frame":true}},
   i18n: { en: { title: "My Shadow Through the Day", instruction: "Draw the Sun and the stick’s shadow at each time. Circle when the shadow was shortest." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-634'));

@@ -8,3 +8,4 @@ module.exports = germanize(makeG3Type({
   difficulty: {"1":{},"2":{"four":true,"counts":true},"3":{"four":true,"counts":true,"change":true}},
   i18n: { en: { title: "Sleep, Screens and Play", instruction: "Color each half hour of your day from the key. Count your hours of sleep and your minutes of active play." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-604'));

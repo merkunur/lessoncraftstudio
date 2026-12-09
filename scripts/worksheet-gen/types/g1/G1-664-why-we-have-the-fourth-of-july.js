@@ -6,3 +6,4 @@ module.exports = makeS1Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Why We Have the Fourth of July", instruction: "On July 4, 1776, the 13 colonies declared independence from Great Britain. Circle each real reason they gave." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-664'));

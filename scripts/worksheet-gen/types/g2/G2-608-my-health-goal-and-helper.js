@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"circle":true},"2":{"steps":2},"3":{"steps":3,"reason":true}},
   i18n: { en: { title: "My Health Goal and Helper", instruction: "Write your goal and two steps. Draw your helper. Color a sun each day you keep your goal." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-608'));

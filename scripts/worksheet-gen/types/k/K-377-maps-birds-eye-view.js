@@ -14,3 +14,4 @@ module.exports = {
   i18n: { en: { title: "Bird's-Eye View: From the Side and From Above", instruction: "Each thing is drawn from the side. Draw a line to the same thing seen from above." } },
   gradeBand: "K",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-377'));

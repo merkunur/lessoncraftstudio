@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"sketches":2},"2":{"sketches":3,"table":true},"3":{"sketches":3,"table":true,"improve":true}},
   i18n: { en: { title: "Design and Compare Magnet Solutions", instruction: "Sketch three solutions and score them. Choose one to build and tell how the test went." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-588'));

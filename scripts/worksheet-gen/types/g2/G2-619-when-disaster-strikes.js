@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{},"2":{"kit":true},"3":{"kit":true,"coasts":true}},
   i18n: { en: { title: "When Disaster Strikes", instruction: "Circle the 3 things the flood changed. Then draw or write 4 things for a family emergency kit." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-619'));

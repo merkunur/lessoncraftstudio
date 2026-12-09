@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"own":true},"3":{"own":true,"reason":true}},
   i18n: { en: { title: "Our Health Poster", instruction: "Circle our class campaign. Draw your poster picture and write your own slogan." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-613'));

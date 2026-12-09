@@ -14,3 +14,4 @@ module.exports = {
   i18n: { en: { title: "North, East, South, West: Label the Four Directions", instruction: "The orange tip on each compass rose points north; write the three missing letters in the empty boxes." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-369'));

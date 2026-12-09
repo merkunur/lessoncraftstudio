@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"animals":2},"2":{"animals":4},"3":{"animals":4,"frame":true}},
   i18n: { en: { title: "Animals in Groups", instruction: "Read about four animal groups. Write how each group works and circle how it helps." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-597'));

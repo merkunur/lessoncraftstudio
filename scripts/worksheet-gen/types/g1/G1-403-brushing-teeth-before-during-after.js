@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Brushing Teeth: Before, During and After", instruction: "For each picture, circle before, during or after brushing." } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-403'));

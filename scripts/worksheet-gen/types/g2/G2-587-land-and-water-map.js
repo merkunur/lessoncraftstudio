@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"labels":true},"3":{"own":true}},
   i18n: { en: { title: "Land and Water Map", instruction: "Color the key, then the map. Write the word from the word bank for each number." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-587'));

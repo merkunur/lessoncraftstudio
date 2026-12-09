@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{},"2":{"count":true},"3":{"count":true,"judge":true}},
   i18n: { en: { title: "Stop the Sand Washing Away", instruction: "Draw both designs and write how many spoonfuls of sand washed down. Circle the one that kept more sand." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-593'));

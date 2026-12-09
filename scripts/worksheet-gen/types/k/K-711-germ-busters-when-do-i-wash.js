@@ -6,3 +6,4 @@ module.exports = makeK2Type({
   difficulty: {"1":{},"2":{"circle":true,"check":true},"3":{"circle":true,"check":true,"draw":true}},
   i18n: { en: { title: "Germ Busters: When Do I Wash?", instruction: "Circle the times you wash your hands. Color a cake each time you sing. Color each germ buster you did by yourself." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-711'));

@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"short":true},"2":{},"3":{"why":true}},
   i18n: { en: { title: "Two Stories of the Same Day", instruction: "Read both stories. Underline what both stories say in blue and what only one story says in orange." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-624'));

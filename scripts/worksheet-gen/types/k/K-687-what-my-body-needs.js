@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"needs":3,"wants":3,"words":true},"2":{"needs":4,"wants":4,"words":true},"3":{"needs":4,"wants":4,"draw":true,"words":true}},
   i18n: { en: { title: "What My Body Needs", instruction: "Circle each thing your body needs to live. Cross out each thing that is just nice to have." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-687'));

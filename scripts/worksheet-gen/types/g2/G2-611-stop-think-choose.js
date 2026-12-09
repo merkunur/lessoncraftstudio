@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"pairs":2},"2":{"pairs":4},"3":{"pairs":4,"rule":true}},
   i18n: { en: { title: "Stop, Think, Choose", instruction: "Circle the safe choice in each pair. Write what could happen next." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-611'));

@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"pairs":1},"2":{"pairs":3},"3":{"pairs":2,"frame":true}},
   i18n: { en: { title: "Like Parents, Not Exactly", instruction: "Look at each parent and its baby. Circle each clue that is the same for both. Cross out each clue that is different." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-640'));

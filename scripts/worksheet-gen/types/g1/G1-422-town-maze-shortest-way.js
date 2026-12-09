@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Town Maze: Find the Shortest Way", instruction: "Many streets lead to the green car. Draw the shortest way for the tow truck and write how many street pieces it takes.", printTitle: "The Shortest Way to the Green Car" } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-422'));

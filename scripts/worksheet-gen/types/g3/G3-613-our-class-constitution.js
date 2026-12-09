@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"match":true},"2":{},"3":{"protect":true}},
   i18n: { en: { title: "Our Class Constitution", instruction: "Read the first words of the Constitution and the three freedoms. Then write four rules for our class and why we need each one." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-613'));

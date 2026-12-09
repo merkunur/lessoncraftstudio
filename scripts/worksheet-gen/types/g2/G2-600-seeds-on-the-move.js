@@ -8,3 +8,4 @@ module.exports = germanize(makeG2Type({
   difficulty: {"1":{"seeds":3},"2":{"seeds":6,"sort":true},"3":{"seeds":6,"sort":true,"frame":true}},
   i18n: { en: { title: "Seeds on the Move", instruction: "Draw your fur model and test each seed. Then cut out the seeds and glue each one in its box." } },
 }), 'su-de-2-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-600'));

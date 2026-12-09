@@ -286,3 +286,4 @@ module.exports = {
 Object.defineProperty(module.exports, 'testHooks', { value: testHooks, enumerable: false });
 // the diagram's geometry, regions, key numbers and tap areas, for the other two-circle sorts (G1-485 shapes and colours)
 Object.defineProperty(module.exports, 'venn', { value: { geom, regionOf, keyNumbers, regionTargets, REGION_WORDS, REGIONS } });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-353'));

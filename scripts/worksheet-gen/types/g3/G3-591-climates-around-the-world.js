@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"places":2},"2":{"places":4},"3":{"places":4,"frame":true}},
   i18n: { en: { title: "Climates Around the World", instruction: "Read the graphs for four places. Write each letter from the map and circle each climate." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-591'));

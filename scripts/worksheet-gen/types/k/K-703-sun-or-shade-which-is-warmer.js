@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"pairs":2},"2":{"pairs":4},"3":{"pairs":3,"thermo":true}},
   i18n: { en: { title: "Sun or Shade: Which Is Warmer?", instruction: "Feel each thing in the sun and in the shade. Color the circle of the warmer one red and the cooler one blue." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-703'));

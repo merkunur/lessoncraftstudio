@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"trace":true},"2":{"scenes":3},"3":{"scenes":3,"frame":true}},
   i18n: { en: { title: "Help a Friend Stay Healthy", instruction: "Circle the reminder a friend would listen to. Then draw one way you helped a friend." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-652'));

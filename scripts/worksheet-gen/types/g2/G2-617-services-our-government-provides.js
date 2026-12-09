@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":5},"2":{"n":8,"uses":true},"3":{"n":8,"uses":true,"frame":true}},
   i18n: { en: { title: "Services Our Government Provides", instruction: "Circle every service of the government in the town. Then write who two of them help." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-617'));

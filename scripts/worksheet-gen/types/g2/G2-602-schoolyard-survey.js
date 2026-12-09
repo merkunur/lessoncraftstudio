@@ -8,3 +8,4 @@ module.exports = germanize(makeG2Type({
   difficulty: {"1":{},"2":{"tally":true},"3":{"tally":true,"graph":true}},
   i18n: { en: { title: "Schoolyard Survey", instruction: "Tally each animal and check each plant you find. Count the kinds in each square. Circle which square had more." } },
 }), 'su-de-3-german.js');
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-602'));

@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"frames":3},"2":{"frames":6},"3":{"frames":6,"ending":true}},
   i18n: { en: { title: "The Germ’s Trip", instruction: "Follow the germ. Circle each picture where a habit would stop it, and write the habit." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-602'));

@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"own":true}},
   i18n: { en: { title: "Causes and Effects in a Town's History", instruction: "Read the story. Draw a line from each cause to its effect. Use each effect one time." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-628'));

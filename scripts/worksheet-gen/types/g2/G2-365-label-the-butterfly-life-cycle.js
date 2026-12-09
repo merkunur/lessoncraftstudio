@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Label the Butterfly Life Cycle", instruction: "Write the four stage names from the word bank on the lines under their pictures, then cross out the name that does not belong." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-365'));

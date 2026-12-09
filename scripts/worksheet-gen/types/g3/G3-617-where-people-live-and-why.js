@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"own":true}},
   i18n: { en: { title: "Where People Live and Why", instruction: "Find each letter on both maps. Circle many people or few people. Use the land map to write a reason." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-617'));

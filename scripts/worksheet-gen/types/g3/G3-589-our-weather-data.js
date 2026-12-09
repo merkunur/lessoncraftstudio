@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"days":5},"2":{"days":10,"graph":true,"compare":true},"3":{"days":10,"graph":true,"compare":true,"celsius":true}},
   i18n: { en: { title: "Our Weather Data", instruction: "Record the weather for ten school days. Graph the highs and compare them with the fall." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-589'));

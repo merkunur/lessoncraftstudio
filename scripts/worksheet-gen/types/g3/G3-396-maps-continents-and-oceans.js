@@ -14,3 +14,4 @@ module.exports = {
   i18n: { en: { title: "Continents and Oceans", instruction: "Find each continent and ocean on the map. Write its number in the box next to its name." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-396'));

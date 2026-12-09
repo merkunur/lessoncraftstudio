@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{},"2":{"state":true},"3":{"state":true,"check":true}},
   i18n: { en: { title: "Three Branches", instruction: "Read each card. Write it under its branch, for our national government and for our state government. Write the three job cards in the national chart." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-620'));

@@ -12,3 +12,4 @@ module.exports = {
   difficulty: { 1: D, 2: D, 3: D },
   i18n: { en: { title: "Weather Chart, Monday to Sunday", instruction: "Every day this week, look outside and draw the weather symbol for that day in its box." } },
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-364'));

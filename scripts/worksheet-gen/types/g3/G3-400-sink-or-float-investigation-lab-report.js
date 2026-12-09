@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Sink or Float Investigation: My Lab Report", instruction: "Choose a question, write what you think, test it, then draw what happened and write what you learned." } },
   gradeBand: "G3",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-400'));

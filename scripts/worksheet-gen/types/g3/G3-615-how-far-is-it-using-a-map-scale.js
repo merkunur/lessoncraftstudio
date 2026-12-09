@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"compare":2},"2":{"half":true,"compare":3},"3":{"half":true,"compare":2,"trip":true}},
   i18n: { en: { title: "Using a Map Scale", instruction: "Use a ruler. Measure from dot to dot to the nearest half inch. Write the inches and the miles. Then circle the map." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-615'));

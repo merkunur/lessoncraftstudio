@@ -6,3 +6,4 @@ module.exports = makeS3Type({
   difficulty: {"1":{"n":4},"2":{"n":8},"3":{"n":8,"school":true}},
   i18n: { en: { title: "Primary or Secondary?", instruction: "Read each source. Write its name in the right column: primary or secondary." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-624'));

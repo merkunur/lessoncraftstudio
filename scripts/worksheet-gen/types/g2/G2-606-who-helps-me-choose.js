@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"choices":3},"2":{"choices":6},"3":{"choices":6,"frame":true}},
   i18n: { en: { title: "Who Helps Me Choose?", instruction: "Draw yourself in the middle. Glue each choice next to who or what helped you most." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-606'));

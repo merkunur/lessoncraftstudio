@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{},"2":{},"3":{}},
   i18n: { en: { title: "Class Market Day", instruction: "After our market, write what you bought, what it cost and how many of each coin you paid with. Then circle the coins that pay each price exactly." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-630'));

@@ -13,3 +13,4 @@ module.exports = {
   i18n: { en: { title: "Recycling Sort: What Is It Made Of?", instruction: "What is each thing made of? Write the word from the bank on the line." } },
   gradeBand: "G1",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-364'));

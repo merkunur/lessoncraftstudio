@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"cups":2},"2":{"cups":3},"3":{"cups":3,"count":true}},
   i18n: { en: { title: "Rain Gauge: How Much Rain Fell?", instruction: "After each rainy day, color the water up to the tape mark closest to the water. Circle the day with the most rain. If two are the same, circle both." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-689'));

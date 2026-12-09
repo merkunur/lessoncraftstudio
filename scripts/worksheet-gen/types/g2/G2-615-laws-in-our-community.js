@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":4},"3":{"n":4,"frame":true}},
   i18n: { en: { title: "Laws in Our Community", instruction: "Read each law. Write the letter of the problem the law stops. Use each letter one time." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-615'));

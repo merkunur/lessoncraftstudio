@@ -6,3 +6,4 @@ module.exports = makeDkKinderType({
   difficulty: {"1":{"cut":3},"2":{"cut":8,"misfit":2},"3":{"cut":0}},
   i18n: { en: { title: "A Home for a Frog", instruction: "Cut out the pictures. Glue in only what a frog needs. Then draw the frog." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-692'));

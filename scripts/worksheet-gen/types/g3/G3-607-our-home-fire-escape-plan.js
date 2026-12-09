@@ -6,3 +6,4 @@ module.exports = makeG3Type({
   difficulty: {"1":{"room":true},"2":{},"3":{"who":true}},
   i18n: { en: { title: "Our Home Fire Escape Plan", instruction: "Draw your home with two ways out of every room, the smoke alarms and the meeting place." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-607'));

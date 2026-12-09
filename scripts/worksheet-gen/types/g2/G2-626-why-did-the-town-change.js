@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":2},"2":{"n":3},"3":{"n":3,"why":true}},
   i18n: { en: { title: "Why Did the Town Change?", instruction: "Read the story of the town. Circle the most likely reason it grew. Copy the sentence that says the town grew and tells why." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-626'));

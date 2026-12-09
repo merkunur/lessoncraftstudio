@@ -6,3 +6,4 @@ module.exports = makeG2Type({
   difficulty: {"1":{"mats":4,"tests":2},"2":{"mats":6,"tests":4,"sort":true},"3":{"mats":6,"tests":4,"frame":true}},
   i18n: { en: { title: "Describe Materials", instruction: "Test each material and circle what you found. Then sort the materials two ways." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-584'));

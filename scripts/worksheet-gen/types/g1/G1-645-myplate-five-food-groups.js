@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"per":1,"labels":true},"2":{"per":2,"labels":true},"3":{"per":2,"labels":false}},
   i18n: { en: { title: "MyPlate: Five Food Groups", instruction: "Draw a line from each food to its food group on the plate." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-645'));

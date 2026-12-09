@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"pairs":4},"2":{"pairs":3,"draw":1},"3":{"pairs":3,"draw":2}},
   i18n: { en: { title: "Shadows Near and Far", instruction: "Draw a line from each toy to its shadow. Then draw a toy near the light and its shadow on the wall." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-632'));

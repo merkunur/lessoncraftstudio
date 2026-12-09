@@ -14,3 +14,4 @@ module.exports = {
   i18n: { en: { title: "Label the Continents", instruction: "Write the name of each numbered continent on its line. Use the names in the box." } },
   gradeBand: "G2",
 };
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-370'));

@@ -6,3 +6,4 @@ module.exports = makeS2Type({
   difficulty: {"1":{"n":3},"2":{"n":5},"3":{"n":5,"map":true}},
   i18n: { en: { title: "Winter Traditions Families May Keep", instruction: "Read about each tradition and draw a line to its symbol. If you want to, write a tradition you know." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-620'));

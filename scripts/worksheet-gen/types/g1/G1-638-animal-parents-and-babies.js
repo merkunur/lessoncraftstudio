@@ -6,3 +6,4 @@ module.exports = makeG1Type({
   difficulty: {"1":{"families":2},"2":{"families":4,"turtle":true},"3":{"families":3,"frame":true,"turtle":true}},
   i18n: { en: { title: "Animal Parents and Babies", instruction: "Circle what you found out each parent and baby does. Then circle the parent that never takes care of its babies." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-638'));

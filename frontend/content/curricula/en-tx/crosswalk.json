@@ -4637,6 +4637,10 @@
    ],
    "by": "authored"
   },
+  "2:write-an-instruction": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:compare-two-animals": {
    "rows": [
     {
@@ -4687,6 +4691,18 @@
    "by": "authored"
   },
   "2:present-with-cue-cards": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:listen-and-comment": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:give-oral-instructions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:spoken-and-written-language": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4770,6 +4786,18 @@
    ],
    "by": "authored"
   },
+  "2:describe-a-character": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:plan-story-map": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:write-story-three-parts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:character-voices": {
    "rows": [
     {
@@ -4848,6 +4876,10 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:tell-an-event-orally": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:ask-to-clarify": {

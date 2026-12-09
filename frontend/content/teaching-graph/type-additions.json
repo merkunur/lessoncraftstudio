@@ -977,6 +977,23 @@
   "G2-721": "2:tj-sound",
   "G2-722": "2:j-sound",
   "G2-723": "2:sj-or-tj",
-  "G2-724": "2:two-meanings-in-sentences"
+  "G2-724": "2:two-meanings-in-sentences",
+  "G2-725": "2:sentence-types",
+  "G2-726": "2:capitals-special-names",
+  "G2-727": "2:build-on-others-talk",
+  "G2-730": "2:present-with-cue-cards",
+  "G2-733": "2:story-beginning-ending",
+  "G2-737": "2:revise-edit-story",
+  "G2-738": "2:text-features",
+  "G2-739": "2:draft-facts-closing",
+  "G2-740": "2:steps-in-order",
+  "G2-728": "2:tell-an-event-orally",
+  "G2-731": "2:listen-and-comment",
+  "G2-732": "2:give-oral-instructions",
+  "G2-729": "2:spoken-and-written-language",
+  "G2-734": "2:describe-a-character",
+  "G2-735": "2:plan-story-map",
+  "G2-736": "2:write-story-three-parts",
+  "G2-741": "2:write-an-instruction"
  }
 }

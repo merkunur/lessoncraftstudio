@@ -45,6 +45,11 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
   (a box with holes in the lid is wanted for G2-711), `winter/sled` (not read as kälke), `clothing/shirt` (short-sleeved,
   reads as a blouse: draw a buttoned long-sleeved shirt), `around the house/kitchen` (reads as a room: show a stove and
   fridge) · redraw into the library, regenerate the live pages that show them.
+- all · library pictures found by the Swedish SV-2b review (2026-12-09; the new pages refuse them): `tools/nail` (a thin
+  line at print size: draw a nail with a clear head and point, at an angle), `camping/forest` (reads as a bush: a group of
+  fir trees), `animals/moose` and `forest creatures/moose` (read as a deer: a grown moose with broad flat antlers), and
+  two pictures the library lacks: a rowing boat with oars (`vehicles/boat` is a motorboat) and a lake fish such as a
+  perch or pike (`pets/fish` is a goldfish) · redraw/add into the library, regenerate the live pages that show them.
 
 ## Added later
 (one line per defect: language · page slug or library picture · what is wrong · the source fix)

@@ -13753,6 +13753,244 @@
       "de": "Stimmt der Satz? Kreuze an. Nummeriere dann von 1 bis 4 und schreibe auf, was mit dem Elektrofahrrad leichter geworden ist."
     }
   },
+  "G2-725": {
+    "1": {
+      "en": "Read the sentence for the picture. If it tells something, write a full stop in the box. If it asks something, write a question mark.",
+      "sv": "Läs meningen till bilden. Berättar den något, skriver du en punkt i rutan. Frågar den något, skriver du ett frågetecken."
+    },
+    "2": {
+      "en": "Read the sentence for the picture. Write a full stop, a question mark or an exclamation mark in the box. Then read the sentence aloud with the right voice.",
+      "sv": "Läs meningen till bilden. Skriv punkt, frågetecken eller utropstecken i rutan. Läs sedan meningen högt med rätt röst."
+    },
+    "3": {
+      "en": "Write the right mark in the box after each sentence. Last, write three sentences of your own about the picture: one that tells, one that asks and one that calls out.",
+      "sv": "Skriv rätt tecken i rutan efter varje mening. Skriv till sist tre egna meningar om bilden: en som berättar, en som frågar och en som ropar."
+    }
+  },
+  "G2-726": {
+    "1": {
+      "en": "Ring the words that are names of people. Write the names with a capital letter. Then correct the names in the sentences.",
+      "sv": "Ringa in orden som är namn på personer. Skriv namnen med stor bokstav. Rätta sedan namnen i meningarna."
+    },
+    "2": {
+      "en": "Ring the words that are names of people, animals or towns. Write the names with a capital letter. Then correct the names in the sentences.",
+      "sv": "Ringa in orden som är namn på personer, djur eller städer. Skriv namnen med stor bokstav. Rätta sedan namnen i meningarna."
+    },
+    "3": {
+      "en": "Ring all the names and write them with a capital letter. Then correct the two names in each sentence and write the missing mark in the box.",
+      "sv": "Ringa in alla namn och skriv dem med stor bokstav. Rätta sedan de två namnen i varje mening och skriv tecknet som fattas i rutan."
+    }
+  },
+  "G2-727": {
+    "1": {
+      "en": "Talk about the question in the middle. Use the two speech bubbles when you say something. Put a cross in a ring each time you have talked.",
+      "sv": "Prata om frågan i mitten. Använd de två pratbubblorna när du säger något. Sätt ett kryss i en ring varje gång du har pratat."
+    },
+    "2": {
+      "en": "Talk about the question in the middle. Use all four speech bubbles. Put a cross in a ring each time you have talked and let everyone have a say.",
+      "sv": "Prata om frågan i mitten. Använd alla fyra pratbubblorna. Sätt ett kryss i en ring varje gång du har pratat och låt alla få komma till tals."
+    },
+    "3": {
+      "en": "Talk about the question in the middle and use all four speech bubbles. Put a cross in a ring each time you talk. Last, write the group's most important thought in a sentence.",
+      "sv": "Prata om frågan i mitten och använd alla fyra pratbubblorna. Sätt ett kryss i en ring varje gång du pratar. Skriv till sist gruppens viktigaste tanke i en mening."
+    }
+  },
+  "G2-728": {
+    "1": {
+      "en": "Think of something you have been part of. Draw when, where, who and what happened. Tell a friend using the words first, then and at last.",
+      "sv": "Tänk på något du har varit med om. Rita när, var, vem och vad som hände. Berätta för en kompis med orden först, sedan och till sist."
+    },
+    "2": {
+      "en": "Think of something you have been part of. Write key words in the boxes: when, where, who and what happened first, then and at last. Tell a friend. The friend ticks what they hear and then retells it briefly.",
+      "sv": "Tänk på något du har varit med om. Skriv stödord i rutorna: när, var, vem och vad som hände först, sedan och till sist. Berätta för en kompis. Kompisen kryssar i det hen hör och berättar sedan kort vad hen hörde."
+    },
+    "3": {
+      "en": "Write key words in the boxes and also tell how it felt. Tell a friend. The friend ticks what they hear and then retells it briefly.",
+      "sv": "Skriv stödord i rutorna och berätta också hur det kändes. Berätta för en kompis. Kompisen kryssar i det hen hör och berättar sedan kort vad hen hörde."
+    }
+  },
+  "G2-729": {
+    "1": {
+      "en": "Read the speech bubble. We say one word one way and write it another way. Look in the box at the top and write the sentence the way it is written.",
+      "sv": "Läs pratbubblan. Ett ord säger vi på ett sätt och skriver på ett annat. Titta i rutan överst och skriv meningen som den skrivs."
+    },
+    "2": {
+      "en": "Read the speech bubble. We say two words one way and write them another way. Write the sentence the way it is written.",
+      "sv": "Läs pratbubblan. Två ord säger vi på ett sätt och skriver på ett annat. Skriv meningen som den skrivs."
+    },
+    "3": {
+      "en": "Read the letter. Underline the words that are written the way we say them. Then write them in the table the way they are written.",
+      "sv": "Läs brevet. Stryk under orden som är skrivna som man säger dem. Skriv dem sedan i tabellen som de skrivs."
+    }
+  },
+  "G2-730": {
+    "1": {
+      "en": "Draw your favourite animal and write its name. Choose words from the word bank and write where it lives, what it eats and what it looks like. Then practise telling about it.",
+      "sv": "Rita ditt favoritdjur och skriv vad det heter. Välj ord i ordbanken och skriv var det bor, vad det äter och hur det ser ut. Öva sedan på att berätta."
+    },
+    "2": {
+      "en": "Draw your favourite animal and write its name. Write your own key words about where it lives, what it eats and what it looks like. Then practise telling about it.",
+      "sv": "Rita ditt favoritdjur och skriv vad det heter. Skriv egna stödord om var det bor, vad det äter och hur det ser ut. Öva sedan på att berätta."
+    },
+    "3": {
+      "en": "Write key words about your favourite animal. Also write how you begin and how you end your talk. Then practise telling about it.",
+      "sv": "Skriv stödord om ditt favoritdjur. Skriv också hur du börjar och hur du slutar din presentation. Öva sedan på att berätta."
+    }
+  },
+  "G2-731": {
+    "1": {
+      "en": "Listen as a friend tells. Write the friend's name. Draw something good in the box by the star. By the question mark you write a question; your teacher helps you.",
+      "sv": "Lyssna när en kompis berättar. Skriv kompisens namn. Rita något som var bra i rutan vid stjärnan. Vid frågetecknet skriver du en fråga. Din lärare hjälper dig."
+    },
+    "2": {
+      "en": "Listen as a friend tells. Write the friend's name, something that was good and a question you want to ask.",
+      "sv": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra och en fråga du vill ställa."
+    },
+    "3": {
+      "en": "Listen as a friend tells. Write the friend's name, something that was good, a question and what you learned.",
+      "sv": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra, en fråga och vad du lärde dig."
+    }
+  },
+  "G2-732": {
+    "1": {
+      "en": "Cut the page apart. The one with the secret card tells what the picture looks like. The friend draws without looking. Then compare the pictures.",
+      "sv": "Klipp isär sidan. Den som har det hemliga kortet berättar hur bilden ser ut. Kompisen ritar utan att titta. Jämför sedan bilderna."
+    },
+    "2": {
+      "en": "Cut the page apart. Tell what the picture on the secret card looks like, shape by shape. Use the words in the box. The friend draws. Then compare the pictures.",
+      "sv": "Klipp isär sidan. Berätta hur bilden på det hemliga kortet ser ut, form för form. Använd orden i rutan. Kompisen ritar. Jämför sedan bilderna."
+    },
+    "3": {
+      "en": "Cut the page apart. Tell shape by shape what the secret card shows, and which colour each shape has. The friend draws and colours. Then compare the pictures.",
+      "sv": "Klipp isär sidan. Berätta form för form vad det hemliga kortet visar, och vilken färg varje form har. Kompisen ritar och färglägger. Jämför sedan bilderna."
+    }
+  },
+  "G2-733": {
+    "1": {
+      "en": "Cut out the paragraphs on the next page. Read them and look at the pictures. Glue them in the right order on the stairs: beginning, event and ending. Write a title.",
+      "sv": "Klipp ut styckena på nästa sida. Läs dem och titta på bilderna. Klistra in dem i rätt ordning på trappan: inledning, händelse och avslutning. Skriv en rubrik."
+    },
+    "2": {
+      "en": "Cut out the paragraphs on the next page. Read them and glue them in the right order on the stairs: beginning, event and ending. Write a title.",
+      "sv": "Klipp ut styckena på nästa sida. Läs dem och klistra in dem i rätt ordning på trappan: inledning, händelse och avslutning. Skriv en rubrik."
+    },
+    "3": {
+      "en": "Cut out the four paragraphs on the next page. Find the beginning, the problem, the solution and the ending. Glue them in the right order on the stairs and write a title.",
+      "sv": "Klipp ut de fyra styckena på nästa sida. Hitta inledningen, problemet, lösningen och avslutningen. Klistra in dem i rätt ordning på trappan och skriv en rubrik."
+    }
+  },
+  "G2-734": {
+    "1": {
+      "en": "Look at the picture and read the text. Write words from the word bank about what the person looks like and what they are like. Last, write what the person does that shows what they are like.",
+      "sv": "Titta på bilden och läs texten. Skriv ord ur ordbanken om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är."
+    },
+    "2": {
+      "en": "Look at the picture and read the text. Write your own words about what the person looks like and what they are like. Last, write what the person does that shows what they are like.",
+      "sv": "Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är."
+    },
+    "3": {
+      "en": "Look at the picture and read the text. Write key words about what the person looks like and what they are like. Then write a description of three sentences.",
+      "sv": "Titta på bilden och läs texten. Skriv stödord om hur personen ser ut och hur hen är. Skriv sedan en beskrivning med tre meningar."
+    }
+  },
+  "G2-735": {
+    "1": {
+      "en": "Plan a story of your own. Draw in each box: who it is about, where it happens, what the problem is, how it is solved and how it ends.",
+      "sv": "Planera en egen berättelse. Rita i varje ruta: vem den handlar om, var den händer, vad problemet är, hur det löses och hur den slutar."
+    },
+    "2": {
+      "en": "Plan a story of your own. Draw and write key words in each box: who, where, what the problem is, how it is solved and how it ends.",
+      "sv": "Planera en egen berättelse. Rita och skriv stödord i varje ruta: vem, var, vad problemet är, hur det löses och hur den slutar."
+    },
+    "3": {
+      "en": "Plan a story of your own with key words in each box. Write two different endings and tick the ending you choose.",
+      "sv": "Planera en egen berättelse med stödord i varje ruta. Skriv två olika slut och kryssa i det slut du väljer."
+    }
+  },
+  "G2-736": {
+    "1": {
+      "en": "Write a title and a story with a beginning, an event and an ending. Go on with the sentence at the start of each part. The words in the margin help you.",
+      "sv": "Skriv en rubrik och en berättelse med inledning, händelse och avslutning. Fortsätt meningen i början av varje del. Orden i kanten hjälper dig."
+    },
+    "2": {
+      "en": "Write a title and a story with a beginning, an event and an ending. The words in the margin help you tie the text together.",
+      "sv": "Skriv en rubrik och en berättelse med inledning, händelse och avslutning. Orden i kanten hjälper dig att binda ihop texten."
+    },
+    "3": {
+      "en": "Write a title and a story. Then mark the beginning, the event and the ending, each in its own colour. Colour the boxes below in the same colours.",
+      "sv": "Skriv en rubrik och en berättelse. Markera sedan inledningen, händelsen och avslutningen med varsin färg. Färglägg rutorna nedanför i samma färg."
+    }
+  },
+  "G2-737": {
+    "1": {
+      "en": "Read your story to a friend. Tick what is in the text. Improve the text and tick again. The friend draws the best part of the story.",
+      "sv": "Läs din berättelse för en kompis. Kryssa i det som finns i texten. Förbättra texten och kryssa igen. Kompisen ritar det bästa i berättelsen."
+    },
+    "2": {
+      "en": "Read your story to a friend. Tick what is in the text. The friend writes two stars and a wish. Improve the text and tick again.",
+      "sv": "Läs din berättelse för en kompis. Kryssa i det som finns i texten. Kompisen skriver två stjärnor och en önskan. Förbättra texten och kryssa igen."
+    },
+    "3": {
+      "en": "Read your story to a friend and get two stars and a wish. Copy one paragraph and write what you add in another colour.",
+      "sv": "Läs din berättelse för en kompis och få två stjärnor och en önskan. Skriv av ett stycke och skriv det du lägger till med en annan färg."
+    }
+  },
+  "G2-738": {
+    "1": {
+      "en": "Read the question. Look in the contents and write which page to look on. Read the page in the fact book and write the answer.",
+      "sv": "Läs en fråga i taget. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret."
+    },
+    "2": {
+      "en": "Read the questions. Look in the contents and write which page to look on. Read the page in the fact book and write the answer.",
+      "sv": "Läs frågorna. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret."
+    },
+    "3": {
+      "en": "Find the answers in the fact book and write the page and the answer. Last, write two questions of your own and the page the answer is on.",
+      "sv": "Hitta svaren i faktaboken och skriv sidan och svaret. Skriv till sist två egna frågor och på vilken sida svaret finns."
+    }
+  },
+  "G2-739": {
+    "1": {
+      "en": "Write a fact text about the animal. Write a title and go on with the sentence in each paragraph. Draw the animal and write a caption. Tick the remember list.",
+      "sv": "Skriv en faktatext om djuret. Skriv en rubrik och fortsätt meningen i varje stycke. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan."
+    },
+    "2": {
+      "en": "Write a fact text about the animal with a title and a paragraph under each subheading. Draw the animal and write a caption. Tick the remember list.",
+      "sv": "Skriv en faktatext om djuret med en rubrik och ett stycke under varje underrubrik. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan."
+    },
+    "3": {
+      "en": "Write a fact text about the animal. Write your own subheadings and a fourth paragraph about something exciting. Draw the animal and write a caption. Tick the remember list.",
+      "sv": "Skriv en faktatext om djuret. Skriv egna underrubriker och ett fjärde stycke om något spännande. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan."
+    }
+  },
+  "G2-740": {
+    "1": {
+      "en": "Read the instruction and look at the pictures. Do one step at a time and tick the box when you are done. Last, draw what you have folded.",
+      "sv": "Läs instruktionen och titta på bilderna. Gör ett steg i taget och kryssa i rutan när du är klar. Rita till sist det du har vikt."
+    },
+    "2": {
+      "en": "Read the instruction. The pictures are in the wrong order. Write the right number under each picture. Then do one step at a time and tick the box.",
+      "sv": "Läs instruktionen. Bilderna är i fel ordning. Skriv rätt nummer under varje bild. Gör sedan ett steg i taget och kryssa i rutan."
+    },
+    "3": {
+      "en": "Read the instruction. One step has no text. Look at the picture and write what to do. Then follow the instruction and tick the box for each step.",
+      "sv": "Läs instruktionen. Ett steg saknar text. Titta på bilden och skriv vad du ska göra. Följ sedan instruktionen och kryssa i rutan för varje steg."
+    }
+  },
+  "G2-741": {
+    "1": {
+      "en": "Write a title and what you need. Write three steps in the right order and draw a picture for each step. The words in the box help you.",
+      "sv": "Skriv en rubrik och vad man behöver. Skriv tre steg i rätt ordning och rita en bild till varje steg. Orden i rutan hjälper dig."
+    },
+    "2": {
+      "en": "Write a title and what you need. Write five steps in the right order and draw a picture for each step.",
+      "sv": "Skriv en rubrik och vad man behöver. Skriv fem steg i rätt ordning och rita en bild till varje steg."
+    },
+    "3": {
+      "en": "Write an instruction with five steps and a picture for each step. Also write a tip and draw what it looks like when it is done.",
+      "sv": "Skriv en instruktion med fem steg och en bild till varje steg. Skriv också ett tips och rita hur det ser ut när det är klart."
+    }
+  },
   "G2-703": {
     "1": {
       "en": "Say the word for the picture. Put a stroke under the vowel if it is long and a dot under it if it is short. Then write the word in the right box.",

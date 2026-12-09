@@ -3517,6 +3517,62 @@
    "strand": "Language",
    "code": "READINESS:two-meanings-in-sentences",
    "skill": "Read words with two meanings (krona, våg, mask) and choose the picture the meaning in a sentence fits"
+  },
+  {
+   "tp": "2:tell-an-event-orally",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:tell-an-event-orally",
+   "skill": "Tell a friend about something one has been part of, in order, with when, where, who and what happened, and let the friend retell it to show it was understood"
+  },
+  {
+   "tp": "2:listen-and-comment",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:listen-and-comment",
+   "skill": "Listen to a classmate's presentation, say something that was good about its content and ask a question that shows one has listened"
+  },
+  {
+   "tp": "2:give-oral-instructions",
+   "grade": "2",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:give-oral-instructions",
+   "skill": "Give and follow spoken instructions of several steps with position and order words, and check together whether the drawing came out as meant"
+  },
+  {
+   "tp": "2:spoken-and-written-language",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:spoken-and-written-language",
+   "skill": "Compare spoken and written Swedish (dom and de, mej and mig, nån and någon, sen and sedan) and write spoken sentences as they are written"
+  },
+  {
+   "tp": "2:describe-a-character",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:describe-a-character",
+   "skill": "Describe a person in a story, both how the person looks and what the person is like, and show a trait with something the person does in the text"
+  },
+  {
+   "tp": "2:plan-story-map",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:plan-story-map",
+   "skill": "Plan one's own story in a story map with person, place, problem, solution and ending before writing it"
+  },
+  {
+   "tp": "2:write-story-three-parts",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:write-story-three-parts",
+   "skill": "Write one's own story from a story map with a beginning that presents person and place, events with a problem, and an ending, joined by linking words"
+  },
+  {
+   "tp": "2:write-an-instruction",
+   "grade": "2",
+   "strand": "Writing",
+   "code": "READINESS:write-an-instruction",
+   "skill": "Write an instruction with a heading, a list of what one needs and numbered steps that begin with a verb, and let a friend try whether it can be followed"
   }
  ]
 }

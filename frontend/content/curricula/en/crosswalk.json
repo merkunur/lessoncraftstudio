@@ -3943,6 +3943,10 @@
    ],
    "by": "code"
   },
+  "2:write-an-instruction": {
+   "none": "the point names no standard of these documents (\"READINESS:write-an-instruction\")",
+   "by": "code"
+  },
   "2:compare-two-animals": {
    "rows": [
     {
@@ -3979,6 +3983,18 @@
   },
   "2:present-with-cue-cards": {
    "none": "the point names no standard of these documents (\"READINESS:present-with-cue-cards\")",
+   "by": "code"
+  },
+  "2:listen-and-comment": {
+   "none": "the point names no standard of these documents (\"READINESS:listen-and-comment\")",
+   "by": "code"
+  },
+  "2:give-oral-instructions": {
+   "none": "the point names no standard of these documents (\"READINESS:give-oral-instructions\")",
+   "by": "code"
+  },
+  "2:spoken-and-written-language": {
+   "none": "the point names no standard of these documents (\"READINESS:spoken-and-written-language\")",
    "by": "code"
   },
   "2:plan-informative-piece": {
@@ -4019,6 +4035,18 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:describe-a-character": {
+   "none": "the point names no standard of these documents (\"READINESS:describe-a-character\")",
+   "by": "code"
+  },
+  "2:plan-story-map": {
+   "none": "the point names no standard of these documents (\"READINESS:plan-story-map\")",
+   "by": "code"
+  },
+  "2:write-story-three-parts": {
+   "none": "the point names no standard of these documents (\"READINESS:write-story-three-parts\")",
    "by": "code"
   },
   "2:character-voices": {
@@ -4069,6 +4097,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:tell-an-event-orally": {
+   "none": "the point names no standard of these documents (\"READINESS:tell-an-event-orally\")",
    "by": "code"
   },
   "2:ask-to-clarify": {

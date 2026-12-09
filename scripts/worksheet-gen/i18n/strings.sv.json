@@ -5304,6 +5304,74 @@
     "title": "{U}: Läs och prata",
     "instruction": "Läs boken en gång till. Prata sedan om den med en vuxen."
   },
+  "G2-725": {
+    "title": "Punkt, frågetecken och utropstecken",
+    "instruction": "Läs meningen till bilden. Skriv punkt, frågetecken eller utropstecken i rutan. Läs sedan meningen högt med rätt röst."
+  },
+  "G2-726": {
+    "title": "Stor bokstav i namn",
+    "instruction": "Ringa in orden som är namn på personer, djur eller städer. Skriv namnen med stor bokstav. Rätta sedan namnen i meningarna."
+  },
+  "G2-727": {
+    "title": "Samtal i grupp",
+    "instruction": "Prata om frågan i mitten. Använd alla fyra pratbubblorna. Sätt ett kryss i en ring varje gång du har pratat och låt alla få komma till tals."
+  },
+  "G2-728": {
+    "title": "Berätta om en händelse",
+    "instruction": "Tänk på något du har varit med om. Skriv stödord i rutorna: när, var, vem och vad som hände först, sedan och till sist. Berätta för en kompis. Kompisen kryssar i det hen hör och berättar sedan kort vad hen hörde."
+  },
+  "G2-729": {
+    "title": "Så säger vi, så skriver vi",
+    "instruction": "Läs pratbubblan. Två ord säger vi på ett sätt och skriver på ett annat. Skriv meningen som den skrivs."
+  },
+  "G2-730": {
+    "title": "Min första presentation: mitt favoritdjur",
+    "instruction": "Rita ditt favoritdjur och skriv vad det heter. Skriv egna stödord om var det bor, vad det äter och hur det ser ut. Öva sedan på att berätta."
+  },
+  "G2-731": {
+    "title": "Lyssna och ge en kommentar",
+    "instruction": "Lyssna när en kompis berättar. Skriv kompisens namn, något som var bra och en fråga du vill ställa."
+  },
+  "G2-732": {
+    "title": "Muntliga instruktioner: rita det jag säger",
+    "instruction": "Klipp isär sidan. Berätta hur bilden på det hemliga kortet ser ut, form för form. Använd orden i rutan. Kompisen ritar. Jämför sedan bilderna."
+  },
+  "G2-733": {
+    "title": "Berättelsens tre delar",
+    "instruction": "Klipp ut styckena på nästa sida. Läs dem och klistra in dem i rätt ordning på trappan: inledning, händelse och avslutning. Skriv en rubrik."
+  },
+  "G2-734": {
+    "title": "Personbeskrivning",
+    "instruction": "Titta på bilden och läs texten. Skriv egna ord om hur personen ser ut och hur hen är. Skriv till sist vad personen gör som visar hur hen är."
+  },
+  "G2-735": {
+    "title": "Planera med berättelsekarta",
+    "instruction": "Planera en egen berättelse. Rita och skriv stödord i varje ruta: vem, var, vad problemet är, hur det löses och hur den slutar."
+  },
+  "G2-736": {
+    "title": "Skriva en berättelse",
+    "instruction": "Skriv en rubrik och en berättelse med inledning, händelse och avslutning. Orden i kanten hjälper dig att binda ihop texten."
+  },
+  "G2-737": {
+    "title": "Läsa för en kompis och förbättra",
+    "instruction": "Läs din berättelse för en kompis. Kryssa i det som finns i texten. Kompisen skriver två stjärnor och en önskan. Förbättra texten och kryssa igen."
+  },
+  "G2-738": {
+    "title": "Hitta fakta i en faktabok",
+    "instruction": "Läs frågorna. Titta i innehållet och skriv på vilken sida du ska leta. Läs sidan i faktaboken och skriv svaret."
+  },
+  "G2-739": {
+    "title": "Faktatext i stycken",
+    "instruction": "Skriv en faktatext om djuret med en rubrik och ett stycke under varje underrubrik. Rita djuret och skriv en bildtext. Kryssa i kom ihåg-listan."
+  },
+  "G2-740": {
+    "title": "Läsa och följa en instruktion",
+    "instruction": "Läs instruktionen. Bilderna är i fel ordning. Skriv rätt nummer under varje bild. Gör sedan ett steg i taget och kryssa i rutan."
+  },
+  "G2-741": {
+    "title": "Skriva en instruktion",
+    "instruction": "Skriv en rubrik och vad man behöver. Skriv fem steg i rätt ordning och rita en bild till varje steg."
+  },
   "G2-703": {
     "title": "Lång eller kort vokal? Lyssna och markera",
     "instruction": "Säg vad bilden föreställer. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta."

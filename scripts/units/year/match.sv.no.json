@@ -1,0 +1,1278 @@
+{
+  "$comment": "Swedish NO (biologi, fysik, kemi and teknik) (förskoleklass and åk 1-3): per designed lesson the existing worksheet types that fit, each with its Swedish status (sv = published in Swedish; sv-strings = Swedish strings exist, not published; en-only = English only, needs Swedish strings or a Swedish bank, see the size in docs/daily-teaching-system/year/YEAR-DESIGN.sv.noso.md; unfit = the type teaches US or German content that Swedish teachers do not teach), and the new type the lesson needs. Written with the year design (2026-12-09).",
+  "matches": [
+    {
+      "key": "sv-no-k-001",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Höstpromenad: vi samlar och sorterar",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-322",
+        "K-341"
+      ],
+      "typeStatus": {
+        "K-322": "sv",
+        "K-341": "sv"
+      },
+      "newType": "Samlarblad: höstpromenad och sortering",
+      "differs": "K-322 and K-341 sort season pictures; a page for what the children themselves collect outside is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-002",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Frukt och grönsaker från hösten",
+      "source": "point:K:fruit-vegetable",
+      "fit": "exact",
+      "types": [
+        "K-202",
+        "G1-763"
+      ],
+      "typeStatus": {
+        "K-202": "sv",
+        "G1-763": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-003",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Djur i skogen och på bondgården",
+      "source": "point:K:animal-groups-homes",
+      "fit": "exact",
+      "types": [
+        "K-204",
+        "K-209",
+        "K-383"
+      ],
+      "typeStatus": {
+        "K-204": "sv",
+        "K-209": "sv",
+        "K-383": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-004",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Levande eller inte levande?",
+      "source": "point:K:living-nonliving",
+      "fit": "exact",
+      "types": [
+        "K-201"
+      ],
+      "typeStatus": {
+        "K-201": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-005",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Vi är rädda om naturen",
+      "source": "point:K:recycling",
+      "fit": "exact",
+      "types": [
+        "K-357",
+        "K-366",
+        "K-367"
+      ],
+      "typeStatus": {
+        "K-357": "sv",
+        "K-366": "sv",
+        "K-367": "en-only"
+      },
+      "newType": "Allemansrätten: får eller får inte?",
+      "differs": "The recycling types sort rubbish; the do and do-not of the allemansrätt for the youngest is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-006",
+      "grade": "K",
+      "unit": "Naturen runt oss",
+      "title": "Dag och natt",
+      "source": "point:K:day-night",
+      "fit": "exact",
+      "types": [
+        "K-208"
+      ],
+      "typeStatus": {
+        "K-208": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-007",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Min kropp och mina sinnen",
+      "source": "point:K:human-body",
+      "fit": "exact",
+      "types": [
+        "K-354",
+        "K-344",
+        "K-360",
+        "K-363",
+        "K-355"
+      ],
+      "typeStatus": {
+        "K-354": "sv",
+        "K-344": "sv",
+        "K-360": "sv",
+        "K-363": "sv",
+        "K-355": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-008",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Mat, sömn och rörelse",
+      "source": "point:K:healthy-food",
+      "fit": "exact",
+      "types": [
+        "K-203",
+        "K-706"
+      ],
+      "typeStatus": {
+        "K-203": "sv",
+        "K-706": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-009",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Snö och is smälter",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-211",
+        "K-703"
+      ],
+      "typeStatus": {
+        "K-211": "sv",
+        "K-703": "en-only"
+      },
+      "newType": "Undersökningsprotokoll: gissa, testa, rita",
+      "differs": "K-211 sorts hot and cold pictures; a page for the children's own test is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-010",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Hur fungerar det? Saker vi använder",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-214"
+      ],
+      "typeStatus": {
+        "K-214": "sv"
+      },
+      "newType": "Föremål i vardagen: vad är de till för och hur kan de bli bättre?",
+      "differs": "K-214 sorts natural and made things; what a made thing does and which part moves is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-k-011",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Vi bygger torn och broar",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Konstruktionsprotokoll: skiss, bygg, testa, förbättra",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-k-012",
+      "grade": "K",
+      "unit": "Vi undersöker och bygger",
+      "title": "Frön gror på våren",
+      "source": "point:K:plant-needs",
+      "fit": "exact",
+      "types": [
+        "K-376",
+        "G1-760",
+        "K-702"
+      ],
+      "typeStatus": {
+        "K-376": "sv",
+        "G1-760": "en-only",
+        "K-702": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-013",
+      "grade": "1",
+      "unit": "Hösten i naturen",
+      "title": "Årstiderna växlar",
+      "source": "point:K:seasons",
+      "fit": "exact",
+      "types": [
+        "K-338",
+        "K-339",
+        "K-341",
+        "K-322",
+        "K-340"
+      ],
+      "typeStatus": {
+        "K-338": "sv",
+        "K-339": "sv",
+        "K-341": "sv",
+        "K-322": "sv",
+        "K-340": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-014",
+      "grade": "1",
+      "unit": "Hösten i naturen",
+      "title": "Trädets delar: lövträd och barrträd",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-754"
+      ],
+      "typeStatus": {
+        "G1-754": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-015",
+      "grade": "1",
+      "unit": "Hösten i naturen",
+      "title": "Vilket träd är det? Löv, frukter och kottar",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-764"
+      ],
+      "typeStatus": {
+        "G1-764": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-016",
+      "grade": "1",
+      "unit": "Hösten i naturen",
+      "title": "Svampar i skogen: titta men smaka inte",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Svampens delar: titta men smaka aldrig",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-017",
+      "grade": "1",
+      "unit": "Hösten i naturen",
+      "title": "Djuren gör sig redo för vintern",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-753"
+      ],
+      "typeStatus": {
+        "G1-753": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-018",
+      "grade": "1",
+      "unit": "Min kropp och mina sinnen",
+      "title": "Kroppens delar",
+      "source": "point:1:body-parts",
+      "fit": "exact",
+      "types": [
+        "G1-356",
+        "K-354",
+        "K-362"
+      ],
+      "typeStatus": {
+        "G1-356": "sv",
+        "K-354": "sv",
+        "K-362": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-019",
+      "grade": "1",
+      "unit": "Min kropp och mina sinnen",
+      "title": "Våra fem sinnen",
+      "source": "point:1:five-senses",
+      "fit": "exact",
+      "types": [
+        "G1-357",
+        "G1-358",
+        "G1-359",
+        "G1-360",
+        "G1-361"
+      ],
+      "typeStatus": {
+        "G1-357": "sv",
+        "G1-358": "sv",
+        "G1-359": "sv",
+        "G1-360": "sv",
+        "G1-361": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-020",
+      "grade": "1",
+      "unit": "Min kropp och mina sinnen",
+      "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-361"
+      ],
+      "typeStatus": {
+        "G1-361": "sv"
+      },
+      "newType": "Stationsprotokoll: sinnena",
+      "differs": "G1-361 is about hearing only; a four-station record is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-021",
+      "grade": "1",
+      "unit": "Min kropp och mina sinnen",
+      "title": "Rena händer och friska tänder",
+      "source": "point:1:healthy-habits",
+      "fit": "exact",
+      "types": [
+        "G1-403",
+        "G1-404",
+        "G1-405",
+        "K-382",
+        "G1-752"
+      ],
+      "typeStatus": {
+        "G1-403": "sv",
+        "G1-404": "sv",
+        "G1-405": "sv",
+        "K-382": "sv",
+        "G1-752": "unfit"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-022",
+      "grade": "1",
+      "unit": "Min kropp och mina sinnen",
+      "title": "Mat, sömn och rörelse",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-207",
+        "G1-645",
+        "G1-762",
+        "K-706"
+      ],
+      "typeStatus": {
+        "G1-207": "unfit",
+        "G1-645": "unfit",
+        "G1-762": "unfit",
+        "K-706": "en-only"
+      },
+      "newType": "Tallriksmodellen: lägg upp en lunch",
+      "differs": "The four US food groups, MyPlate and the German Ernährungskreis are not what Swedish schools teach; Livsmedelsverkets tallriksmodell is.",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-023",
+      "grade": "1",
+      "unit": "Vinter: is, snö och vatten",
+      "title": "Vatten som is, vatten och ånga",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-719",
+        "G2-596"
+      ],
+      "typeStatus": {
+        "G3-719": "en-only",
+        "G2-596": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-024",
+      "grade": "1",
+      "unit": "Vinter: is, snö och vatten",
+      "title": "Var smälter isbiten fortast?",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-595"
+      ],
+      "typeStatus": {
+        "G2-595": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-025",
+      "grade": "1",
+      "unit": "Vinter: is, snö och vatten",
+      "title": "Spår i snön: vem har gått här?",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Djurspår i snön",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-026",
+      "grade": "1",
+      "unit": "Vinter: is, snö och vatten",
+      "title": "Flyter eller sjunker?",
+      "source": "point:1:sink-float",
+      "fit": "exact",
+      "types": [
+        "G1-204",
+        "G1-399",
+        "G1-408",
+        "K-384"
+      ],
+      "typeStatus": {
+        "G1-204": "sv",
+        "G1-399": "sv",
+        "G1-408": "sv",
+        "K-384": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-027",
+      "grade": "1",
+      "unit": "Teknik i vardagen",
+      "title": "Saker runt oss: vad är de till för?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-214"
+      ],
+      "typeStatus": {
+        "K-214": "sv"
+      },
+      "newType": "Föremål i vardagen: vad är de till för och hur kan de bli bättre?",
+      "differs": "K-214 sorts natural and made things; purpose and improvement are new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-028",
+      "grade": "1",
+      "unit": "Teknik i vardagen",
+      "title": "Trä, metall, plast eller glas?",
+      "source": "point:1:materials-recycling",
+      "fit": "exact",
+      "types": [
+        "G1-364",
+        "G1-365",
+        "G2-348"
+      ],
+      "typeStatus": {
+        "G1-364": "sv",
+        "G1-365": "sv",
+        "G2-348": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-029",
+      "grade": "1",
+      "unit": "Teknik i vardagen",
+      "title": "Telefonen förr och nu",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-736"
+      ],
+      "typeStatus": {
+        "G3-736": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-030",
+      "grade": "1",
+      "unit": "Teknik i vardagen",
+      "title": "Vi bygger ett torn som står",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-700"
+      ],
+      "typeStatus": {
+        "G2-700": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-031",
+      "grade": "1",
+      "unit": "Våren: frön, blommor och djurungar",
+      "title": "Vårtecken: tussilago, blåsippa och vitsippa",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-765"
+      ],
+      "typeStatus": {
+        "G1-765": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-1-032",
+      "grade": "1",
+      "unit": "Våren: frön, blommor och djurungar",
+      "title": "Växtens delar",
+      "source": "point:1:plant-parts",
+      "fit": "exact",
+      "types": [
+        "G1-376",
+        "G2-364"
+      ],
+      "typeStatus": {
+        "G1-376": "sv",
+        "G2-364": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-033",
+      "grade": "1",
+      "unit": "Våren: frön, blommor och djurungar",
+      "title": "Vi sår och följer fröet",
+      "source": "point:1:life-cycles",
+      "fit": "exact",
+      "types": [
+        "G1-388",
+        "G1-389",
+        "G1-390",
+        "K-702"
+      ],
+      "typeStatus": {
+        "G1-388": "sv",
+        "G1-389": "sv",
+        "G1-390": "sv",
+        "K-702": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-1-034",
+      "grade": "1",
+      "unit": "Våren: frön, blommor och djurungar",
+      "title": "Djurungar på våren",
+      "source": "point:K:animal-babies",
+      "fit": "exact",
+      "types": [
+        "K-205",
+        "G1-638",
+        "G1-640"
+      ],
+      "typeStatus": {
+        "K-205": "sv",
+        "G1-638": "en-only",
+        "G1-640": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-2-035",
+      "grade": "2",
+      "unit": "Skogen",
+      "title": "Skogens våningar",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-712"
+      ],
+      "typeStatus": {
+        "G3-712": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-036",
+      "grade": "2",
+      "unit": "Skogen",
+      "title": "Djur i skogen och var de bor",
+      "source": "point:1:habitats-needs",
+      "fit": "exact",
+      "types": [
+        "G1-398",
+        "G1-202",
+        "G1-206",
+        "G1-406",
+        "G1-407",
+        "G2-697"
+      ],
+      "typeStatus": {
+        "G1-398": "sv",
+        "G1-202": "sv",
+        "G1-206": "sv",
+        "G1-406": "sv",
+        "G1-407": "sv",
+        "G2-697": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-2-037",
+      "grade": "2",
+      "unit": "Skogen",
+      "title": "Däggdjur, fåglar, fiskar, groddjur och insekter",
+      "source": "point:1:animal-classes-coverings",
+      "fit": "exact",
+      "types": [
+        "G1-201",
+        "G1-205"
+      ],
+      "typeStatus": {
+        "G1-201": "sv",
+        "G1-205": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-2-038",
+      "grade": "2",
+      "unit": "Skogen",
+      "title": "Vem äter vem? Näringskedjor i skogen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-698"
+      ],
+      "typeStatus": {
+        "G2-698": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-039",
+      "grade": "2",
+      "unit": "Skogen",
+      "title": "Fältstudie i skogen",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Fältblad: artjakt med bildnyckel",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-040",
+      "grade": "2",
+      "unit": "Vatten och luft",
+      "title": "Luft är inte ingenting",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-682"
+      ],
+      "typeStatus": {
+        "G2-682": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-041",
+      "grade": "2",
+      "unit": "Vatten och luft",
+      "title": "Vattnet byter form",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-719",
+        "G2-596"
+      ],
+      "typeStatus": {
+        "G3-719": "en-only",
+        "G2-596": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-042",
+      "grade": "2",
+      "unit": "Vatten och luft",
+      "title": "Vart tar vattnet vägen? Avdunstning",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Mätdagbok: något som förändras över flera dagar",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-043",
+      "grade": "2",
+      "unit": "Vatten och luft",
+      "title": "Rent vatten: vi filtrerar",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Undersökningsprotokoll: gissa, testa, rita",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-044",
+      "grade": "2",
+      "unit": "Vatten och luft",
+      "title": "Vad löser sig i vatten?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-691"
+      ],
+      "typeStatus": {
+        "G2-691": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-045",
+      "grade": "2",
+      "unit": "Ljus och ljud",
+      "title": "Ljus och skugga",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-689",
+        "G1-632",
+        "G1-634"
+      ],
+      "typeStatus": {
+        "G2-689": "en-only",
+        "G1-632": "en-only",
+        "G1-634": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-046",
+      "grade": "2",
+      "unit": "Ljus och ljud",
+      "title": "Speglar och ljus som studsar",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-630",
+        "G1-631",
+        "G1-758"
+      ],
+      "typeStatus": {
+        "G1-630": "en-only",
+        "G1-631": "en-only",
+        "G1-758": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-047",
+      "grade": "2",
+      "unit": "Ljus och ljud",
+      "title": "Ljudstationer: så låter det",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-626",
+        "G1-627",
+        "G1-628"
+      ],
+      "typeStatus": {
+        "G1-626": "en-only",
+        "G1-627": "en-only",
+        "G1-628": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-048",
+      "grade": "2",
+      "unit": "Ljus och ljud",
+      "title": "Ögat och örat: så ser och hör vi",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-726"
+      ],
+      "typeStatus": {
+        "G3-726": "en-only"
+      },
+      "differs": "G3-726 has the eye; its Swedish bank adds the ear.",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-049",
+      "grade": "2",
+      "unit": "Magneter och enkla mekanismer",
+      "title": "Vad drar magneten till sig?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-585"
+      ],
+      "typeStatus": {
+        "G3-585": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-050",
+      "grade": "2",
+      "unit": "Magneter och enkla mekanismer",
+      "title": "Magnetens poler",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-722",
+        "G3-586"
+      ],
+      "typeStatus": {
+        "G3-722": "en-only",
+        "G3-586": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-051",
+      "grade": "2",
+      "unit": "Magneter och enkla mekanismer",
+      "title": "Enkla mekanismer: hävstång, hjul och lutande plan",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Enkla mekanismer i vardagen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-052",
+      "grade": "2",
+      "unit": "Magneter och enkla mekanismer",
+      "title": "Vi bygger ett fordon som rullar",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-701",
+        "G2-702"
+      ],
+      "typeStatus": {
+        "G2-701": "en-only",
+        "G2-702": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-053",
+      "grade": "2",
+      "unit": "Smådjur och blommor på våren",
+      "title": "Fjärilens livscykel",
+      "source": "point:2:life-cycles",
+      "fit": "exact",
+      "types": [
+        "G2-365",
+        "G2-366",
+        "G1-377"
+      ],
+      "typeStatus": {
+        "G2-365": "sv",
+        "G2-366": "sv",
+        "G1-377": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-2-054",
+      "grade": "2",
+      "unit": "Smådjur och blommor på våren",
+      "title": "Smådjur i gräset: håv och lupp",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Fältblad: artjakt med bildnyckel",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-055",
+      "grade": "2",
+      "unit": "Smådjur och blommor på våren",
+      "title": "Blommor och bin: pollinering",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-601"
+      ],
+      "typeStatus": {
+        "G2-601": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-2-056",
+      "grade": "2",
+      "unit": "Smådjur och blommor på våren",
+      "title": "Frön på resa",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-600"
+      ],
+      "typeStatus": {
+        "G2-600": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-057",
+      "grade": "3",
+      "unit": "Kroppen: organ och hälsa",
+      "title": "Skelettet och musklerna",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Skelettet och musklerna",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-058",
+      "grade": "3",
+      "unit": "Kroppen: organ och hälsa",
+      "title": "Hjärtat och lungorna: vi känner pulsen",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Mätprotokoll: pulsen i vila och efter rörelse",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-059",
+      "grade": "3",
+      "unit": "Kroppen: organ och hälsa",
+      "title": "Från mun till mage: maten i kroppen",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Matens väg genom kroppen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-060",
+      "grade": "3",
+      "unit": "Kroppen: organ och hälsa",
+      "title": "Må bra: mat, sömn, rörelse och vänner",
+      "source": "point:2:healthy-habits-why",
+      "fit": "exact",
+      "types": [
+        "G2-379",
+        "G1-405",
+        "G3-604",
+        "G3-727"
+      ],
+      "typeStatus": {
+        "G2-379": "sv",
+        "G1-405": "sv",
+        "G3-604": "en-only",
+        "G3-727": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-061",
+      "grade": "3",
+      "unit": "Kraft och rörelse",
+      "title": "Tyngdkraften drar allt mot marken",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Undersökningsprotokoll: gissa, testa, rita",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-062",
+      "grade": "3",
+      "unit": "Kraft och rörelse",
+      "title": "Balans och tyngdpunkt",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Balans: hitta tyngdpunkten",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-063",
+      "grade": "3",
+      "unit": "Kraft och rörelse",
+      "title": "Friktion: halt eller strävt?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-583"
+      ],
+      "typeStatus": {
+        "G3-583": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-064",
+      "grade": "3",
+      "unit": "Kraft och rörelse",
+      "title": "Rampen: vad rullar längst?",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-698",
+        "G3-400"
+      ],
+      "typeStatus": {
+        "K-698": "en-only",
+        "G3-400": "sv"
+      },
+      "newType": "Undersökningsprotokoll: gissa, testa, rita",
+      "differs": "K-698 compares two ramps for Kindergarten and G3-400 is a sink-or-float report; a fair test with three measurements is the shared protocol.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-065",
+      "grade": "3",
+      "unit": "Rymden",
+      "title": "Jorden snurrar: dag och natt",
+      "source": "point:2:day-and-night",
+      "fit": "exact",
+      "types": [
+        "G2-368",
+        "G2-688"
+      ],
+      "typeStatus": {
+        "G2-368": "sv",
+        "G2-688": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-066",
+      "grade": "3",
+      "unit": "Rymden",
+      "title": "Månens faser",
+      "source": "point:2:moon-phases",
+      "fit": "exact",
+      "types": [
+        "G2-367",
+        "G1-391",
+        "G1-635"
+      ],
+      "typeStatus": {
+        "G2-367": "sv",
+        "G1-391": "sv",
+        "G1-635": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-067",
+      "grade": "3",
+      "unit": "Rymden",
+      "title": "Planeterna i solsystemet",
+      "source": "point:3:planets",
+      "fit": "exact",
+      "types": [
+        "G3-394",
+        "G3-395",
+        "G1-378"
+      ],
+      "typeStatus": {
+        "G3-394": "sv",
+        "G3-395": "sv",
+        "G1-378": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-068",
+      "grade": "3",
+      "unit": "Rymden",
+      "title": "Människan i rymden",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Tidslinje: människan och rymden",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-069",
+      "grade": "3",
+      "unit": "Programmering och teknik",
+      "title": "Datorns delar: in, ut och spara",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Datorns delar: in, ut och lagra",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-070",
+      "grade": "3",
+      "unit": "Programmering och teknik",
+      "title": "Saker som styrs av program",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Styrs av ett program? Sortera och ordna stegen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-071",
+      "grade": "3",
+      "unit": "Programmering och teknik",
+      "title": "Vi programmerar ett trafikljus",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-505"
+      ],
+      "typeStatus": {
+        "G2-505": "sv"
+      },
+      "newType": "Programmera ett föremål: steg och upprepning",
+      "differs": "G2-505 fixes an arrow program on a grid, which the åk 2 mathematics unit already hands out; steering an object with a sequence and a loop is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-072",
+      "grade": "3",
+      "unit": "Programmering och teknik",
+      "title": "Säker med el och på nätet",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-724",
+        "G3-711"
+      ],
+      "typeStatus": {
+        "G3-724": "en-only",
+        "G3-711": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-no-3-073",
+      "grade": "3",
+      "unit": "Vid sjön och havet",
+      "title": "Vattnets kretslopp",
+      "source": "point:3:water-cycle",
+      "fit": "exact",
+      "types": [
+        "G3-385",
+        "G3-720",
+        "G2-589"
+      ],
+      "typeStatus": {
+        "G3-385": "sv",
+        "G3-720": "en-only",
+        "G2-589": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-074",
+      "grade": "3",
+      "unit": "Vid sjön och havet",
+      "title": "Livet i sjön och vid havet",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-381",
+        "G1-398"
+      ],
+      "typeStatus": {
+        "G2-381": "sv",
+        "G1-398": "sv"
+      },
+      "newType": "Livet i sjön och vid havet: arter och näringskedja",
+      "differs": "G2-381 is a general habitat report and G1-398 matches animals to habitats; a Swedish lake and shore with a food chain is new.",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-075",
+      "grade": "3",
+      "unit": "Vid sjön och havet",
+      "title": "Grodan och fjärilen: två livscykler",
+      "source": "point:3:life-cycles-compare",
+      "fit": "exact",
+      "types": [
+        "G3-393",
+        "G1-389"
+      ],
+      "typeStatus": {
+        "G3-393": "sv",
+        "G1-389": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-076",
+      "grade": "3",
+      "unit": "Vid sjön och havet",
+      "title": "Blommans delar",
+      "source": "point:3:flower-parts",
+      "fit": "exact",
+      "types": [
+        "G3-392"
+      ],
+      "typeStatus": {
+        "G3-392": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-no-3-077",
+      "grade": "3",
+      "unit": "Vid sjön och havet",
+      "title": "Håvning vid stranden: en fältstudie",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Fältblad: artjakt med bildnyckel",
+      "published": "sv no"
+    }
+  ]
+}

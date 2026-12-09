@@ -50,6 +50,9 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
   fir trees), `animals/moose` and `forest creatures/moose` (read as a deer: a grown moose with broad flat antlers), and
   two pictures the library lacks: a rowing boat with oars (`vehicles/boat` is a motorboat) and a lake fish such as a
   perch or pike (`pets/fish` is a goldfish) · redraw/add into the library, regenerate the live pages that show them.
+- sv · G1-207 «De fyra matgrupperna» (published in Swedish) · teaches the US four food groups; Swedish schools teach
+  Livsmedelsverkets tallriksmodell (found by the NO/SO year design, 2026-12-09) · a Swedish bank on the plate model (or
+  refuse the type in sv and replace it by the NO plate-model page when that batch is built), regenerate the sv pages.
 
 ## Added later
 (one line per defect: language · page slug or library picture · what is wrong · the source fix)

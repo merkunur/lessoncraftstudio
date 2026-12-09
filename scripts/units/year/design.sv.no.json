@@ -1,0 +1,1318 @@
+{
+  "1": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-2",
+        "what": "Uppstart och inskolning i ettan: gruppen, rutinerna och arbetssätten"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:hosten-i-naturen",
+        "title": "Hösten i naturen",
+        "why": "Ettan börjar med hösten utanför fönstret: årstiderna, träden, svamparna och djuren som gör sig redo för vintern.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Årstiderna växlar",
+            "objective": "Eleverna ordnar årstiderna i ett år, beskriver vad som händer i naturen på hösten och jämför samma träd på hösten, vintern, våren och sommaren.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:seasons"
+          },
+          {
+            "new": true,
+            "title": "Trädets delar: lövträd och barrträd",
+            "objective": "Eleverna benämner rot, stam, gren, krona och blad eller barr på ett träd och skiljer lövträd som björk och ek från barrträd som gran och tall.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bild av ett träd att skriva orden vid (rot, stam, gren, krona, blad) och sex kort med svenska träd att sortera som lövträd eller barrträd (björk, ek, lönn, rönn, gran, tall). Nivå 1: dra streck till orden; nivå 2: skriva orden; nivå 3: skriva en skillnad mellan lövträd och barrträd."
+          },
+          {
+            "new": true,
+            "title": "Vilket träd är det? Löv, frukter och kottar",
+            "objective": "Eleverna samlar löv, frukter och kottar på en höstpromenad och artbestämmer fem vanliga svenska träd med hjälp av en bildnyckel.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Fältblad med en bildnyckel för blad och frukt hos björk, ek, lönn, rönn och gran; eleven klistrar eller ritar sina fynd vid rätt träd och prickar av vad hen hittat. Nivå 1: klistra; nivå 2: skriva trädets namn; nivå 3: skriva hur bladet ser ut. Ingen plockar eller äter bär under promenaden."
+          },
+          {
+            "new": true,
+            "title": "Svampar i skogen: titta men smaka inte",
+            "objective": "Eleverna benämner svampens hatt, skivor eller rör och fot, berättar att svampar varken är växter eller djur och vet att man aldrig smakar på en svamp man hittar.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En svamp att skriva delarna vid (hatt, skivor, fot) och sex bilder (kantarell, flugsvamp, karljohan, röksvamp, blåbärsris, mossa) att sortera i svamp eller växt; längst ner regeln Titta, rör inte, smaka aldrig. Nivå 1: dra streck; nivå 2: skriva orden; nivå 3: skriva varför man inte smakar på svamp."
+          },
+          {
+            "new": true,
+            "title": "Djuren gör sig redo för vintern",
+            "objective": "Eleverna berättar hur flyttfåglar, ekorrar, igelkottar och björnar klarar vintern och sorterar djur efter om de flyttar, går i ide eller är vakna hela vintern.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1",
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sorteringsblad med tre kolumner (flyttar söderut, sover största delen av vintern, vaken hela vintern) och tio djur ur svensk natur (svala, trana, igelkott, björn, grävling, ekorre, älg, räv, talgoxe, skata). Nivå 1: dra streck; nivå 2: klistra i rätt kolumn; nivå 3: skriva hur ett djur klarar kylan."
+          }
+        ]
+      },
+      {
+        "id": "new:min-kropp-och-mina-sinnen",
+        "title": "Min kropp och mina sinnen",
+        "why": "I oktober och november vänder ettan blicken mot sig själv: kroppens delar, sinnena och vad kroppen behöver för att må bra.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Kroppens delar",
+            "objective": "Eleverna benämner kroppens delar från huvud till fot med rätt ord och skriver orden vid en bild av en kropp.",
+            "standard": "NO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:body-parts"
+          },
+          {
+            "new": true,
+            "title": "Våra fem sinnen",
+            "objective": "Eleverna kopplar syn, hörsel, lukt, smak och känsel till sitt sinnesorgan och sorterar upplevelser efter vilket sinne de använder.",
+            "standard": "NO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:five-senses"
+          },
+          {
+            "new": true,
+            "title": "Sinnesstationer: lukta, smaka, känna och lyssna",
+            "objective": "Eleverna undersöker vid stationer vad de kan känna igen med bara ett sinne och dokumenterar på ett protokoll vilket sinne som hjälpte dem.",
+            "standard": "NO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.2",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Stationsprotokoll med fyra stationer (lukta i burkar, smaka med förbundna ögon, känna i en påse, lyssna på ljudburkar): eleven ritar eller skriver vad hen tror och vad det var. Nivå 1: rita; nivå 2: ringa in rätt bild; nivå 3: skriva. Allergier kontrolleras med vårdnadshavarna före smakstationen; inga nötter, bara frukt och bröd."
+          },
+          {
+            "new": true,
+            "title": "Rena händer och friska tänder",
+            "objective": "Eleverna tvättar händerna i rätt ordning, berättar när man ska tvätta dem och ordnar tandborstningen i före, under och efter.",
+            "standard": "NO.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.3"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:healthy-habits"
+          },
+          {
+            "new": true,
+            "title": "Mat, sömn och rörelse",
+            "objective": "Eleverna lägger upp en lunch efter tallriksmodellen, berättar varför kroppen behöver sömn och rörelse och planerar en dag med både lek och vila.",
+            "standard": "NO.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tallriksmodellen att fylla i: eleven klistrar eller ritar mat på tallriken (grönsaker, potatis, pasta eller ris, fisk, kött eller bönor) och väljer en dryck; nedanför ett dygn att färga in sömn, skola och lek. Nivå 1: klistra bilder; nivå 2: skriva maten; nivå 3: skriva varför kroppen behöver sömn."
+          }
+        ]
+      },
+      {
+        "id": "new:vinter-is-sno-och-vatten",
+        "title": "Vinter: is, snö och vatten",
+        "why": "När snön kommer undersöker ettan vattnets former: is som smälter, vatten som fryser, spår i snön och saker som flyter.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Vatten som is, vatten och ånga",
+            "objective": "Eleverna känner igen vatten som fast is, flytande vatten och ånga och berättar vad som händer när is smälter och vatten fryser.",
+            "standard": "NO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre rutor (is, vatten, ånga) med bilder att sortera: istapp, snögubbe, vattenpöl, vatten ur kranen, regn, ånga ur kastrullen; under varje bild skriver eleven fast, flytande eller gas. Nivå 1: dra streck; nivå 2: skriva ordet; nivå 3: skriva vad som får is att smälta."
+          },
+          {
+            "new": true,
+            "title": "Var smälter isbiten fortast?",
+            "objective": "Eleverna gissar var en isbit smälter fortast, lägger isbitar på olika platser i klassrummet och jämför efter en stund vilken som smält mest.",
+            "standard": "NO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.3",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll: fyra platser (fönsterbrädan, under bänken, i en plastpåse i handen, vid elementet) att gissa, kontrollera och rita; en ruta för vad vi kom fram till. Nivå 1: rita; nivå 2: ringa in gissning och resultat; nivå 3: skriva en mening om varför. Varmt vatten hanteras bara av läraren."
+          },
+          {
+            "new": true,
+            "title": "Spår i snön: vem har gått här?",
+            "objective": "Eleverna känner igen spåren efter räv, hare, rådjur, ekorre och fågel och kopplar spåret till djuret som har gått i snön.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Spårkort med sex spår i snö att para ihop med djuret (räv, hare, rådjur, ekorre, kråka, hund) och en ruta där eleven ritar ett spår hen sett på skolgården. Nivå 1: dra streck; nivå 2: skriva djurets namn; nivå 3: skriva vart djuret var på väg."
+          },
+          {
+            "new": true,
+            "title": "Flyter eller sjunker?",
+            "objective": "Eleverna gissar om saker flyter eller sjunker, testar i en balja och upptäcker att tunga saker inte alltid sjunker.",
+            "standard": "NO.1-3.4.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.1",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:sink-float"
+          }
+        ]
+      },
+      {
+        "id": "new:teknik-i-vardagen",
+        "title": "Teknik i vardagen",
+        "why": "Under senvintern tittar ettan på sakerna omkring sig: vad de är till för, vad de är gjorda av och hur de har förändrats, och bygger sedan själv.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Saker runt oss: vad är de till för?",
+            "objective": "Eleverna beskriver vad vardagsföremål som saxen, ryggsäcken och pennvässaren är till för, hur de passar människans hand och kropp och hur en sak kunde bli bättre.",
+            "standard": "TK.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.1.1",
+                "TK.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex föremål med frågan Vad är den till för? att dra streck till svaret, och en ryggsäck där eleven ritar en förbättring. Nivå 1: dra streck; nivå 2: skriva vad saken gör; nivå 3: rita och förklara förbättringen."
+          },
+          {
+            "new": true,
+            "title": "Trä, metall, plast eller glas?",
+            "objective": "Eleverna avgör vilket material vardagsföremål är gjorda av och sorterar dem som trä, metall, plast, glas eller papper inför återvinningen.",
+            "standard": "TK.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.2.3",
+                "NO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:materials-recycling"
+          },
+          {
+            "new": true,
+            "title": "Telefonen förr och nu",
+            "objective": "Eleverna ordnar bilder av telefoner, lampor och cyklar från förr till nu och berättar hur sakerna har förändrats och varför.",
+            "standard": "TK.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre rader (telefon, lampa, cykel) med tre bilder var att klippa och klistra i ordning från förr till nu; under raderna frågan Vad har blivit bättre? Nivå 1: klistra i ordning; nivå 2: skriva förr eller nu; nivå 3: skriva en förändring."
+          },
+          {
+            "new": true,
+            "title": "Vi bygger ett torn som står",
+            "objective": "Eleverna bygger ett så högt torn som möjligt av papper och tejp, ritar en skiss före och efter och berättar vad som gjorde tornet stadigt.",
+            "standard": "TK.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.2.3",
+                "TK.1-3.3.4"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Konstruktionsprotokoll: ruta för skissen före bygget, ruta för det färdiga tornet, höjden i pappersrullar eller centimeter och frågan Vad gjorde tornet stadigt? Nivå 1: rita; nivå 2: rita och mäta; nivå 3: skriva en förbättring. Saxar används vid bordet."
+          }
+        ]
+      },
+      {
+        "id": "new:varen-froer-och-djurungar",
+        "title": "Våren: frön, blommor och djurungar",
+        "why": "När snön har smält följer ettan våren: de första blommorna, frön som gror och djurungar.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Vårtecken: tussilago, blåsippa och vitsippa",
+            "objective": "Eleverna känner igen tussilago, blåsippa, vitsippa och sälgens videkissar, letar vårtecken på skolgården och vet att vissa vilda blommor är fridlysta och inte får plockas.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2",
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Vårtecken att pricka av på skolgården (tussilago, blåsippa, vitsippa, videkissar, krokus, flyttfåglar som kommer tillbaka) och en blomma att rita och skriva namnet på. Nivå 1: pricka av; nivå 2: skriva blommornas namn; nivå 3: skriva var och när eleven såg vårtecknet."
+          },
+          {
+            "new": true,
+            "title": "Växtens delar",
+            "objective": "Eleverna benämner rot, stjälk, blad, blomma och frö på en riktig växt och berättar vad varje del gör för växten.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:plant-parts"
+          },
+          {
+            "new": true,
+            "title": "Vi sår och följer fröet",
+            "objective": "Eleverna sår bönor eller solrosfrön, följer i en dagbok hur rot, stjälk och blad växer fram och ordnar växtens livscykel från frö till planta.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "point:1:life-cycles"
+          },
+          {
+            "new": true,
+            "title": "Djurungar på våren",
+            "objective": "Eleverna parar ihop djurungar som kalv, lamm, föl och grodyngel med sina föräldrar och beskriver hur ungen liknar och skiljer sig från föräldern.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:animal-babies"
+          }
+        ]
+      }
+    ],
+    "totalDays": 64,
+    "notCovered": []
+  },
+  "2": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:skogen",
+        "title": "Skogen",
+        "why": "Tvåan börjar i skogen medan hösten är som vackrast: skogens våningar, djuren, vem som äter vem och en fältstudie.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Skogens våningar",
+            "objective": "Eleverna beskriver skogens våningar från marken med mossa och svamp upp till trädkronorna och placerar växter och djur på rätt våning.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En svensk skog i genomskärning med fyra våningar (marken, fältskiktet, buskskiktet, trädskiktet) och tolv kort att klistra på rätt våning: mossa, blåbärsris, kantarell, myra, hare, en, hassel, rådjur, gran, ekorre, hackspett, uggla. Nivå 1: klistra; nivå 2: skriva namnen; nivå 3: skriva varför ett djur bor just där."
+          },
+          {
+            "new": true,
+            "title": "Djur i skogen och var de bor",
+            "objective": "Eleverna känner igen vanliga skogsdjur som älg, rådjur, räv, grävling och ekorre och berättar var de bor och vad de äter.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:habitats-needs"
+          },
+          {
+            "new": true,
+            "title": "Däggdjur, fåglar, fiskar, groddjur och insekter",
+            "objective": "Eleverna grupperar djur i däggdjur, fåglar, fiskar, groddjur, kräldjur och insekter efter hur kroppen är täckt och hur ungarna föds.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:animal-classes-coverings"
+          },
+          {
+            "new": true,
+            "title": "Vem äter vem? Näringskedjor i skogen",
+            "objective": "Eleverna bygger näringskedjor i skogen från växt till rovdjur, till exempel blåbär, sork och uggla, och förklarar vad pilarna betyder.",
+            "standard": "NO.1-3.1.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Fyra näringskedjor att klippa och klistra med pilar (gräs, hare, räv; blåbär, sork, uggla; kotte, ekorre, mård; löv, daggmask, koltrast) och en egen kedja att rita. Nivå 1: klistra i ordning; nivå 2: rita pilarna; nivå 3: skriva vad som händer om en länk försvinner."
+          },
+          {
+            "new": true,
+            "title": "Fältstudie i skogen",
+            "objective": "Eleverna genomför en fältstudie i skogen, letar efter arter med en bildnyckel och dokumenterar fynden med ord, bilder och foton.",
+            "standard": "NO.1-3.5.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.5.1",
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Fältblad med en bildnyckel för tio vanliga arter (gran, tall, björk, blåbär, lingon, mossa, myra, nyckelpiga, koltrast, ekorre), rutor att pricka av och en ruta att rita det bästa fyndet. Nivå 1: pricka av; nivå 2: skriva antal; nivå 3: skriva var fyndet gjordes. Gruppen håller ihop med vuxna, ingen smakar på bär eller svamp och alla letar efter fästingar efteråt."
+          }
+        ]
+      },
+      {
+        "id": "new:vatten-och-luft",
+        "title": "Vatten och luft",
+        "why": "Under den regniga senhösten undersöker tvåan luft och vatten: vattnets former, avdunstning, blandningar och filtrering.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Luft är inte ingenting",
+            "objective": "Eleverna visar med en påse, en ballong och ett glas i vatten att luft tar plats och kan kännas fast den inte syns.",
+            "standard": "NO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.3",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll med tre försök (blåsa upp en påse, sänka ett glas upp och ner i vatten, släppa luften ur en ballong): eleven gissar, ritar vad som hände och ringar in Luft tar plats. Nivå 1: rita; nivå 2: ringa in; nivå 3: skriva en förklaring."
+          },
+          {
+            "new": true,
+            "title": "Vattnet byter form",
+            "objective": "Eleverna beskriver smältning, stelning, avdunstning och kondensering och ordnar bilder i rätt följd från is till vatten till ånga och tillbaka.",
+            "standard": "NO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En cirkel med fyra pilar att skriva ordet vid (smälter, stelnar, avdunstar, kondenseras) och sex bilder att placera: snögubbe i solen, istärningar i frysen, pöl som torkar, imma på badrumsspegeln, kokande vatten, isig vattenpöl. Nivå 1: dra streck; nivå 2: skriva ordet vid pilen; nivå 3: skriva ett eget exempel."
+          },
+          {
+            "new": true,
+            "title": "Vart tar vattnet vägen? Avdunstning",
+            "objective": "Eleverna låter saltvatten och kranvatten stå i två fat i flera dagar, mäter hur vattnet minskar och upptäcker att saltet blir kvar när vattnet avdunstar.",
+            "standard": "NO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.2",
+                "NO.1-3.4.3",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Mätdagbok för fyra mätningar med linjal vid fatet (dag 1, 2, 3 och 5), en ruta för vad som blev kvar i fatet och frågan Vart tog vattnet vägen? Nivå 1: rita; nivå 2: skriva mätningarna; nivå 3: förklara med ordet avdunstar. Ingen smakar på saltvattnet."
+          },
+          {
+            "new": true,
+            "title": "Rent vatten: vi filtrerar",
+            "objective": "Eleverna filtrerar smutsigt vatten genom kaffefilter, sand och grus, jämför vattnet före och efter och samtalar om varför filtrerat vatten ändå inte är drickbart.",
+            "standard": "NO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.2",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll för filtret: rita filtret i lager, gissa hur vattnet ser ut efteråt, färga vattnet före och efter. Nivå 1: färga och rita; nivå 2: ringa in klarare eller lika; nivå 3: skriva varför man inte dricker vattnet. Ingen dricker vattnet, och alla tvättar händerna efteråt."
+          },
+          {
+            "new": true,
+            "title": "Vad löser sig i vatten?",
+            "objective": "Eleverna testar om socker, salt, sand, ris och kakao löser sig i vatten och sorterar ämnena efter vad som hände.",
+            "standard": "NO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tabell med fem ämnen att gissa och pricka av (löser sig, löser sig inte, sjunker till botten) och två glas att färga. Nivå 1: pricka av; nivå 2: skriva ämnenas namn; nivå 3: skriva hur man kan få tillbaka saltet. Ingen smakar på lösningarna."
+          }
+        ]
+      },
+      {
+        "id": "new:ljus-och-ljud",
+        "title": "Ljus och ljud",
+        "why": "Mitt i vintermörkret, i januari och februari, undersöker tvåan ljuset och ljudet: skuggor, speglar och reflexer, hur vi ser och hur vi hör.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Ljus och skugga",
+            "objective": "Eleverna visar att en skugga bildas när något stoppar ljuset och undersöker hur skuggan blir större när saken kommer närmare lampan.",
+            "standard": "NO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Skuggblad: tre bilder av en ficklampa och en figur på olika avstånd att para ihop med rätt skugga, och en ruta för elevens egen skuggteckning. Nivå 1: dra streck; nivå 2: rita skuggan; nivå 3: skriva varför den blev stor eller liten."
+          },
+          {
+            "new": true,
+            "title": "Speglar och ljus som studsar",
+            "objective": "Eleverna låter ljus studsa i en spegel, prövar vilka material som släpper igenom ljus och förklarar varför en reflex syns i billyset.",
+            "standard": "NO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Två delar: sortera tio material (glas, plastpåse, papp, aluminiumfolie, tyg, spegel …) i släpper igenom ljus, lite ljus eller inget ljus, och rita hur ljuset från en billykta studsar tillbaka i en reflex. Nivå 1: pricka av; nivå 2: rita pilarna; nivå 3: förklara reflexen."
+          },
+          {
+            "new": true,
+            "title": "Ljudstationer: så låter det",
+            "objective": "Eleverna undersöker vid stationer att ljud uppstår när något vibrerar, bygger en burktelefon och jämför starka och svaga, höga och låga ljud.",
+            "standard": "NO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.2",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Stationsprotokoll med fyra stationer (gummiband på en burk, ris på en trumma, burktelefon, flaskor med olika mycket vatten): eleven ritar och ringar in vibrerar, högt eller lågt, starkt eller svagt. Nivå 1: rita; nivå 2: ringa in; nivå 3: skriva vad som vibrerade. Starka ljud hålls korta så att ingen får ont i öronen."
+          },
+          {
+            "new": true,
+            "title": "Ögat och örat: så ser och hör vi",
+            "objective": "Eleverna benämner ögats och örats yttre delar, berättar hur ljus och ljud når in i kroppen och hur man skyddar ögon och öron.",
+            "standard": "NO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.1",
+                "NO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett öga (pupill, regnbågshinna, ögonlock, ögonfransar) och ett öra (ytteröra, hörselgång, trumhinna) att skriva orden vid, och fyra bilder att ringa in som skyddar (solglasögon, hörselkåpor) eller skadar (titta in i solen, för hög musik i lurarna). Nivå 1: dra streck; nivå 2: skriva orden; nivå 3: skriva ett råd."
+          }
+        ]
+      },
+      {
+        "id": "new:magneter-och-mekanismer",
+        "title": "Magneter och enkla mekanismer",
+        "why": "I mars och april undersöker tvåan krafter man kan känna: magneter som drar och stöter bort och mekanismer som gör arbetet lättare, och bygger ett fordon.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Vad drar magneten till sig?",
+            "objective": "Eleverna gissar och testar vilka föremål en magnet drar till sig och sorterar dem som magnetiska eller inte magnetiska.",
+            "standard": "NO.1-3.4.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Gissa-och-testa-tabell med tio föremål (gem, skruv, aluminiumfolie, glaskula, suddgummi, kapsyl, plastlinjal, spik, kork, träpinne): eleven prickar av gissning och resultat och ringar in att magneten drar till sig järn. Nivå 1: pricka av; nivå 2: räkna; nivå 3: skriva vad de magnetiska sakerna har gemensamt."
+          },
+          {
+            "new": true,
+            "title": "Magnetens poler",
+            "objective": "Eleverna upptäcker att lika poler stöter bort varandra och olika poler drar till sig varandra och testar genom vilka material en magnet verkar.",
+            "standard": "NO.1-3.4.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.1",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll med två stavmagneter: eleven ritar vad som händer vid nord mot syd, nord mot nord och syd mot syd och prövar magneten genom papper, kartong, tyg och en träskiva. Nivå 1: rita; nivå 2: ringa in drar eller stöter bort; nivå 3: skriva en regel. Magneter hålls borta från mobiler och datorer."
+          },
+          {
+            "new": true,
+            "title": "Enkla mekanismer: hävstång, hjul och lutande plan",
+            "objective": "Eleverna känner igen hävstången, hjulet och axeln och det lutande planet i verktyg och leksaker och förklarar hur mekanismen gör arbetet lättare.",
+            "standard": "TK.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Åtta föremål (gungbräda, skottkärra, sax, kapsylöppnare, ramp, cykel, leksaksbil, spett) att para ihop med rätt mekanism (hävstång, hjul och axel, lutande plan) och en gungbräda där eleven ritar var man ska sitta för att lyfta en tyngre kompis. Nivå 1: dra streck; nivå 2: skriva mekanismens namn; nivå 3: förklara varför den gör det lättare."
+          },
+          {
+            "new": true,
+            "title": "Vi bygger ett fordon som rullar",
+            "objective": "Eleverna skissar, bygger och provkör ett fordon med hjul och axlar av återvinningsmaterial och förbättrar det efter testet.",
+            "standard": "TK.1-3.3.2",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.3.2",
+                "TK.1-3.3.4",
+                "TK.1-3.2.3"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Konstruktionsprotokoll: skiss med hjul, axel och kaross, materiallista att pricka av (mjölkpaket, sugrör, grillpinnar, kapsyler, tejp), en provkörning i en backe med mått på hur långt fordonet rullade och en ruta för förbättringen. Nivå 1: rita; nivå 2: mäta; nivå 3: skriva förbättringen. En vuxen klipper av spetsarna på grillpinnarna."
+          }
+        ]
+      },
+      {
+        "id": "new:smadjur-och-blommor",
+        "title": "Smådjur och blommor på våren",
+        "why": "I maj och juni är tvåan ute igen: insekternas livscykler, smådjur i gräset, pollineringen och frön som sprids.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Fjärilens livscykel",
+            "objective": "Eleverna ordnar fjärilens livscykel från ägg via larv och puppa till fjäril och berättar vilka andra djur som byter form på vägen.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:life-cycles"
+          },
+          {
+            "new": true,
+            "title": "Smådjur i gräset: håv och lupp",
+            "objective": "Eleverna fångar smådjur i gräset med håv och burkar, tittar på dem med lupp, räknar benen och sorterar dem i insekter, spindlar och andra smådjur.",
+            "standard": "NO.1-3.5.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.5.1",
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Fältblad med en enkel bildnyckel (sex ben: insekt, åtta ben: spindel, många ben, inga ben) och en tabell att räkna och pricka av fynden; en ruta att rita ett smådjur sett i lupp. Nivå 1: pricka av; nivå 2: räkna benen; nivå 3: skriva var djuret hittades. Djuren släpps där de hittades, och ingen fångar bin eller getingar."
+          },
+          {
+            "new": true,
+            "title": "Blommor och bin: pollinering",
+            "objective": "Eleverna förklarar hur bin och humlor flyttar pollen mellan blommor och varför blommor och pollinerare behöver varandra.",
+            "standard": "NO.1-3.1.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.3",
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En blomma att skriva delarna vid (kronblad, ståndare, pistill) och en bildserie att numrera: humlan landar, får pollen på sig, flyger till nästa blomma, blomman blir frukt. Nivå 1: numrera; nivå 2: skriva orden; nivå 3: skriva varför blomman behöver humlan."
+          },
+          {
+            "new": true,
+            "title": "Frön på resa",
+            "objective": "Eleverna beskriver hur frön sprids med vinden, med djur och med vatten och sorterar maskrosens frön, lönnens vingar, kardborrar och bär efter hur de sprids.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sorteringsblad med tre kolumner (vinden, djuren, vattnet) och åtta frön ur svensk natur (maskros, lönn, björk, kardborre, rönnbär, ekollon, smultron, gul näckros). Nivå 1: dra streck; nivå 2: klistra i rätt kolumn; nivå 3: skriva varför ett frö har krokar eller vingar."
+          }
+        ]
+      }
+    ],
+    "totalDays": 66,
+    "notCovered": []
+  },
+  "3": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "29-30",
+        "what": "De nationella proven i svenska och matematik i årskurs 3: under vårens provperiod får NO- och SO-passen ofta ge plats åt provpassen, ungefär två veckors pass sammanlagt"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:kroppen-organ-och-halsa",
+        "title": "Kroppen: organ och hälsa",
+        "why": "Trean börjar med människokroppen på djupet: skelettet, musklerna och organen, och vad kroppen behöver för att må bra.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Skelettet och musklerna",
+            "objective": "Eleverna benämner några ben i skelettet som skallen, revbenen och ryggraden, berättar vad skelettet skyddar och känner hur musklerna drar när armen böjs.",
+            "standard": "NO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Skelettbild att skriva orden vid (skallen, ryggraden, revbenen, bäckenet, lårbenet) och armen böjd och sträckt där eleven färgar muskeln som drar. Nivå 1: dra streck; nivå 2: skriva orden; nivå 3: skriva vad skallen och revbenen skyddar."
+          },
+          {
+            "new": true,
+            "title": "Hjärtat och lungorna: vi känner pulsen",
+            "objective": "Eleverna räknar sin puls i vila och efter hopp, ritar hur blodet går från hjärtat ut i kroppen och förklarar varför vi andas snabbare när vi springer.",
+            "standard": "NO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.1",
+                "NO.1-3.2.3",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Mätprotokoll: pulsen i 15 sekunder i vila och efter en minuts hopp, med en stapel att färga för varje mätning; en kroppsbild med hjärta och lungor att färga och pilar att rita. Nivå 1: färga; nivå 2: skriva mätningarna; nivå 3: skriva varför pulsen steg. En elev som inte får anstränga sig mäter en kamrat."
+          },
+          {
+            "new": true,
+            "title": "Från mun till mage: maten i kroppen",
+            "objective": "Eleverna följer maten från munnen via matstrupen och magsäcken till tarmarna och benämner organen på vägen.",
+            "standard": "NO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Kroppsbild med matens väg att numrera och skriva orden vid (munnen, matstrupen, magsäcken, tunntarmen, tjocktarmen) och fyra bilder att ordna. Nivå 1: numrera; nivå 2: skriva orden; nivå 3: skriva vad som händer i magsäcken."
+          },
+          {
+            "new": true,
+            "title": "Må bra: mat, sömn, rörelse och vänner",
+            "objective": "Eleverna förklarar varför kost, sömn, hygien, motion och goda relationer får oss att må bra och gör en veckoplan för sin egen hälsa.",
+            "standard": "NO.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.2.3"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:healthy-habits-why"
+          }
+        ]
+      },
+      {
+        "id": "new:kraft-och-rorelse",
+        "title": "Kraft och rörelse",
+        "why": "Under hösten undersöker trean krafterna i lek och rörelse: tyngdkraften, balansen och friktionen när det blir halt ute.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Tyngdkraften drar allt mot marken",
+            "objective": "Eleverna förklarar att tyngdkraften drar allt mot jordens mitt och testar att två lika stora bollar, en tung och en lätt (en golfboll och en pingisboll), som släpps samtidigt från samma höjd landar nästan samtidigt.",
+            "standard": "NO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.1",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll: gissa vilken boll som landar först, släppa dem från samma höjd tre gånger och pricka av; bilder av saker som faller att rita pilar på. Nivå 1: pricka av; nivå 2: rita pilarna mot marken; nivå 3: skriva vad tyngdkraften gör. Bollarna släpps av läraren från en stol, inte av eleverna från bänkar."
+          },
+          {
+            "new": true,
+            "title": "Balans och tyngdpunkt",
+            "objective": "Eleverna balanserar en linjal, en gungbräda och en balansfigur, hittar tyngdpunkten och förklarar varför en lindansare håller ut armarna.",
+            "standard": "NO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.1",
+                "NO.1-3.5.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Undersökningsprotokoll med tre försök (balansera en linjal på fingret, en gungbräda av linjal och sudd med klossar, en balansfågel av papp och gem): eleven markerar tyngdpunkten och ritar var klossarna ska stå för att det ska väga jämnt. Nivå 1: rita; nivå 2: markera; nivå 3: skriva en regel om jämvikt."
+          },
+          {
+            "new": true,
+            "title": "Friktion: halt eller strävt?",
+            "objective": "Eleverna låter en kloss glida över bänkskivan, papper, sandpapper och en matta, jämför hur långt den kommer och förklarar varför man sandar när det är halt.",
+            "standard": "NO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Gissa-och-testa-tabell för fyra underlag med mått i centimeter och en stapel att färga; nedanför bilder från vintern att ringa in där friktionen hjälper (broddar, sand på trottoaren, vinterdäck). Nivå 1: färga; nivå 2: mäta; nivå 3: skriva varför sanden hjälper."
+          },
+          {
+            "new": true,
+            "title": "Rampen: vad rullar längst?",
+            "objective": "Eleverna rullar en bil nerför en ramp med olika lutning, mäter hur långt den rullar och drar en slutsats av ett rättvist test.",
+            "standard": "NO.1-3.5.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.5.1",
+                "NO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Mätprotokoll med tre lutningar (en, två och tre böcker under rampen), tre mätningar var och en ruta för slutsatsen; eleven ringar in vad som ska vara lika för att testet ska vara rättvist. Nivå 1: mäta en gång; nivå 2: mäta tre gånger; nivå 3: skriva slutsatsen."
+          }
+        ]
+      },
+      {
+        "id": "new:rymden",
+        "title": "Rymden",
+        "why": "De mörka vintermånaderna är rätt tid för himlen: dag och natt, månens faser, planeterna och människan i rymden.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Jorden snurrar: dag och natt",
+            "objective": "Eleverna visar med en jordglob och en lampa att jorden snurrar runt sin axel och att det är dag där solen lyser och natt på andra sidan.",
+            "standard": "NO.1-3.3.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:day-and-night"
+          },
+          {
+            "new": true,
+            "title": "Månens faser",
+            "objective": "Eleverna benämner nymåne, växande måne, fullmåne och avtagande måne och följer månen i en månadskalender.",
+            "standard": "NO.1-3.3.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:moon-phases"
+          },
+          {
+            "new": true,
+            "title": "Planeterna i solsystemet",
+            "objective": "Eleverna ordnar planeterna från solen och sorterar dem i stenplaneter och gasjättar.",
+            "standard": "NO.1-3.3.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:3:planets"
+          },
+          {
+            "new": true,
+            "title": "Människan i rymden",
+            "objective": "Eleverna berättar hur människor genom tiderna har studerat himlen, från sjöfarare som navigerade efter stjärnorna och Galileis kikare till Christer Fuglesangs resa till rymdstationen, och vad astronauter gör där.",
+            "standard": "NO.1-3.5.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.5.2",
+                "NO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tidslinje med fem bilder att klippa och klistra i ordning (sjöfarare navigerar efter stjärnorna, Galileis kikare, den första människan på månen 1969, Christer Fuglesang i rymden 2006, rymdstationen i dag) och en ruta för en fråga eleven vill ställa till en astronaut. Nivå 1: klistra; nivå 2: skriva årtalen; nivå 3: skriva vad bilden visar."
+          }
+        ]
+      },
+      {
+        "id": "new:programmering-och-teknik",
+        "title": "Programmering och teknik",
+        "why": "Under senvintern arbetar trean med datorer och styrning: datorns delar, saker som styrs av program, egen programmering och att vara säker med el och på nätet.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Datorns delar: in, ut och spara",
+            "objective": "Eleverna sorterar datorns delar i sådant som matar in information (tangentbord, mus, mikrofon), matar ut den (skärm, högtalare, skrivare) och lagrar den.",
+            "standard": "TK.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En dator med åtta delar att dra streck från till rätt ruta (in, ut, spara) och en ruta där eleven ritar vad som händer från knapptryck till bild. Nivå 1: dra streck; nivå 2: skriva delarnas namn; nivå 3: skriva ett eget exempel."
+          },
+          {
+            "new": true,
+            "title": "Saker som styrs av program",
+            "objective": "Eleverna känner igen vardagsföremål som styrs av program, till exempel tvättmaskinen, trafikljuset och mobilen, och beskriver vad programmet bestämmer.",
+            "standard": "TK.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.2.2",
+                "TK.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tio vardagssaker att sortera i styrs av ett program eller inte (tvättmaskin, trafikljus, mobil, mikrovågsugn, robotgräsklippare, sax, cykel, hammare, diskmaskin, spade) och en tvättmaskin där eleven ordnar programmets steg. Nivå 1: sortera; nivå 2: ordna stegen; nivå 3: skriva stegen i ett program för diskmaskinen."
+          },
+          {
+            "new": true,
+            "title": "Vi programmerar ett trafikljus",
+            "objective": "Eleverna skriver ett program med steg och upprepning som styr ett trafikljus eller en golvrobot, testar programmet och rättar felet när det inte fungerar.",
+            "standard": "TK.1-3.3.3",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.3.3",
+                "TK.1-3.3.4"
+              ]
+            },
+            "days": 3,
+            "tool": "Kommandorälsen",
+            "source": "teacher-led",
+            "page": "Programblad: trafikljusets lampor och en tom programremsa att fylla med kort (tänd röd, vänta, tänd gul, tänd grön, upprepa); en golvrobotbana med start, mål och hinder; ett färdigt program med en bugg att hitta. Nivå 1: fyra steg; nivå 2: steg med upprepning; nivå 3: hitta och rätta buggen."
+          },
+          {
+            "new": true,
+            "title": "Säker med el och på nätet",
+            "objective": "Eleverna berättar hur man använder el säkert hemma, att el och vatten aldrig ska blandas, och hur man skyddar sig på nätet med lösenord och genom att fråga en vuxen.",
+            "standard": "TK.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "TK.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tio situationer att märka säkert eller farligt (blöta händer vid vägguttaget, trasig sladd, laddaren i sängen, dela sitt lösenord, klicka på en okänd länk, fråga en vuxen …) och en ruta för en egen säkerhetsregel. Nivå 1: ringa in; nivå 2: skriva säkert eller farligt; nivå 3: skriva regeln."
+          }
+        ]
+      },
+      {
+        "id": "new:vid-sjon-och-havet",
+        "title": "Vid sjön och havet",
+        "why": "Vårens arbetsområde går till sjön eller havsstranden: vattnets kretslopp, livet i vattnet, livscykler och en fältstudie i maj eller juni.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Vattnets kretslopp",
+            "objective": "Eleverna beskriver vattnets kretslopp med avdunstning, kondensering, nederbörd och vatten som rinner tillbaka till sjöar och hav.",
+            "standard": "NO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.4.3"
+              ]
+            },
+            "days": 2,
+            "source": "point:3:water-cycle"
+          },
+          {
+            "new": true,
+            "title": "Livet i sjön och vid havet",
+            "objective": "Eleverna känner igen djur och växter i en svensk sjö, som abborre, gädda, groda, trollslända och näckros, eller vid havet, som blåmussla och strandkrabba, och bygger en näringskedja i vattnet.",
+            "standard": "NO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.2",
+                "NO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En sjö i genomskärning (strand, vattenyta, öppet vatten, botten) med tolv kort att klistra på rätt plats och en näringskedja att fylla i (alger, vattenloppa, abborre, gädda); en andra bank för havsstranden (blåstång, blåmussla, strandkrabba, tånglake). Nivå 1: klistra; nivå 2: skriva namnen; nivå 3: skriva vad som händer om gäddorna försvinner."
+          },
+          {
+            "new": true,
+            "title": "Grodan och fjärilen: två livscykler",
+            "objective": "Eleverna jämför grodans och fjärilens livscykler och sorterar påståenden som stämmer för grodan, för fjärilen eller för båda.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:3:life-cycles-compare"
+          },
+          {
+            "new": true,
+            "title": "Blommans delar",
+            "objective": "Eleverna benämner kronblad, foderblad, ståndare och pistill och berättar vad varje del gör när blomman blir frö.",
+            "standard": "NO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.1.1",
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:3:flower-parts"
+          },
+          {
+            "new": true,
+            "title": "Håvning vid stranden: en fältstudie",
+            "objective": "Eleverna håvar i strandkanten, artbestämmer djuren med en bildnyckel och dokumenterar fynden med ord, bilder och foton innan djuren släpps tillbaka.",
+            "standard": "NO.1-3.5.1",
+            "cites": {
+              "lgr22": [
+                "NO.1-3.5.1",
+                "NO.1-3.1.2"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Fältblad med en bildnyckel för tio djur i strandkanten (skräddare, ryggsimmare, trollsländelarv, nattsländelarv, snäcka, igel, grodyngel, vattenloppa, buksimmare, småfisk), rutor att räkna och en ruta att rita det bästa fyndet; djuren släpps tillbaka. Alla står där det är grunt, en vuxen per grupp finns vid vattnet, flytväst där det behövs, och alla tvättar händerna efteråt."
+          }
+        ]
+      }
+    ],
+    "totalDays": 61,
+    "notCovered": []
+  },
+  "pacing": {
+    "yearWeeks": 36,
+    "yearWeeksNote": "Ett svenskt läsår har minst 178 skoldagar, det vill säga ungefär 36 skolveckor när höstlov, jullov, sportlov och påsklov redan är borträknade.",
+    "teachingWeeks": {
+      "1": 32,
+      "2": 33,
+      "3": 31,
+      "K": 30
+    },
+    "daysPerWeek": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "K": 1
+    },
+    "why": "Från de 36 skolveckorna dras uppstart och inskolning, sista skolveckan och ungefär en vecka av utspridda friluftsdagar, temadagar, utvecklingssamtal och avslutningar; i årskurs 3 dessutom ungefär två veckor då NO-passen ger plats åt de nationella proven i svenska och matematik. Förskoleklassen har längre inskolning. Samma veckor som i den svenska planeringen för matematik.",
+    "rule": "Två NO-pass i veckan i årskurs 1, 2 och 3 (64, 66 och 62 pass om året), teknik inräknad. Timplanen från läsåret 2024/2025 ger lågstadiet 145 timmar NO (biologi, fysik, kemi) och 47 timmar teknik, tillsammans 192 timmar på tre år: 64 timmar om året, vid lektioner på 50–60 minuter ungefär två pass i veckan. De flesta skolor schemalägger NO och teknik som ett block och undervisar tekniken i NO-passen, därför ligger teknikens centrala innehåll i den här planen. Förskoleklassen har ingen timplan: läroplanens del 3 läses tematiskt, här ett NO-pass och ett SO-pass i veckan (30 pass om året), varje lektion två pass."
+  },
+  "K": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-3",
+        "what": "Uppstart och inskolning: lära känna gruppen, rutinerna och lokalerna"
+      },
+      {
+        "weeks": "17",
+        "what": "Lucia, julpyssel och terminsavslutning"
+      },
+      {
+        "weeks": "27",
+        "what": "Temadagar, friluftsdagar och utvecklingssamtal (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan: besök hos blivande ettan och skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:naturen-runt-oss",
+        "title": "Naturen runt oss",
+        "why": "Förskoleklassen börjar ute: hösten ger löv, kottar, frukter och djur att titta på och sortera, barnen lär sig tidigt att vara rädda om naturen, och när mörkret kommer samtalar gruppen om dag och natt.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Höstpromenad: vi samlar och sorterar",
+            "objective": "Eleverna samlar löv, kottar och frön på en höstpromenad och sorterar fynden i grupper efter färg, form och vilket träd de kommer från.",
+            "standard": "F.4.7",
+            "cites": {
+              "lgr22": [
+                "F.4.7",
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "tool": "Sorteringsringar",
+            "source": "teacher-led",
+            "page": "Samlarblad för höstpromenaden: sex bildrutor att pricka av (lönnlöv, björklöv, ekollon, kotte, rönnbär, kastanj) och två sorteringsringar att rita eller klistra fynden i. Nivå 1: pricka av; nivå 2: sortera i två grupper; nivå 3: berätta och rita varför fynden hör ihop. Barnen plockar inga svampar och smakar inte på bär."
+          },
+          {
+            "new": true,
+            "title": "Frukt och grönsaker från hösten",
+            "objective": "Eleverna känner igen frukt och grönsaker som skördas på hösten, som äpplen, päron, potatis och morötter, och sorterar dem i frukt och grönsaker.",
+            "standard": "F.4.7",
+            "cites": {
+              "lgr22": [
+                "F.4.7"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:fruit-vegetable"
+          },
+          {
+            "new": true,
+            "title": "Djur i skogen och på bondgården",
+            "objective": "Eleverna sorterar djur i husdjur, djur på bondgården och vilda djur i skogen och berättar var djuren bor.",
+            "standard": "F.4.7",
+            "cites": {
+              "lgr22": [
+                "F.4.7"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:animal-groups-homes"
+          },
+          {
+            "new": true,
+            "title": "Levande eller inte levande?",
+            "objective": "Eleverna sorterar saker i naturen och i klassrummet i levande och inte levande och berättar hur man kan se att något lever.",
+            "standard": "F.4.1",
+            "cites": {
+              "lgr22": [
+                "F.4.1",
+                "F.4.7"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:living-nonliving"
+          },
+          {
+            "new": true,
+            "title": "Vi är rädda om naturen",
+            "objective": "Eleverna berättar hur man är rädd om naturen: inte bryta grenar, inte skräpa ner och inte störa djuren, och sorterar skräp i rätt kärl efter promenaden.",
+            "standard": "F.5.3",
+            "cites": {
+              "lgr22": [
+                "F.5.3",
+                "F.4.11"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:recycling"
+          },
+          {
+            "new": true,
+            "title": "Dag och natt",
+            "objective": "Eleverna sorterar det som hör till dagen och natten, som solen, månen och stjärnorna, och berättar varför det är mörkt på morgonen i december.",
+            "standard": "F.4.8",
+            "cites": {
+              "lgr22": [
+                "F.4.8"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:day-night"
+          }
+        ]
+      },
+      {
+        "id": "new:vi-undersoker-och-bygger",
+        "title": "Vi undersöker och bygger",
+        "why": "Efter jul undersöker förskoleklassen kroppen, snön och isen och sakerna runt omkring sig och bygger själv; på våren sår barnen frön.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Min kropp och mina sinnen",
+            "objective": "Eleverna benämner kroppens delar, visar vilka delar som finns två av och kopplar ögon, öron, näsa, tunga och hud till vad de gör.",
+            "standard": "F.4.1",
+            "cites": {
+              "lgr22": [
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:human-body"
+          },
+          {
+            "new": true,
+            "title": "Mat, sömn och rörelse",
+            "objective": "Eleverna berättar vad kroppen behöver för att orka, sorterar mat vi äter varje dag och mat vi äter ibland och samtalar om sömn och lek.",
+            "standard": "F.5.4",
+            "cites": {
+              "lgr22": [
+                "F.5.4"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:healthy-food"
+          },
+          {
+            "new": true,
+            "title": "Snö och is smälter",
+            "objective": "Eleverna gissar var snön i en burk smälter fortast, ställer burkar inne, ute och vid fönstret och berättar vad som hände med snön.",
+            "standard": "F.4.8",
+            "cites": {
+              "lgr22": [
+                "F.4.8",
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Undersökningsblad: barnen ringar in sin gissning (inne, ute, vid fönstret), ritar burken före och efter och ringar in vad som hände. Nivå 1: rita; nivå 2: ringa in gissning och svar; nivå 3: berätta varför. Bara vanlig snö och is, ingen värmekälla som kan bränna."
+          },
+          {
+            "new": true,
+            "title": "Hur fungerar det? Saker vi använder",
+            "objective": "Eleverna berättar vad saxen, dragkedjan, kranen och klädnypan är till för och visar vilken del av saken som rör sig när den används.",
+            "standard": "F.4.9",
+            "cites": {
+              "lgr22": [
+                "F.4.9"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med sex vardagssaker (sax, dragkedja, kran, klädnypa, cykelklocka, paraply): barnen drar streck från saken till vad den gör och ringar in delen som rör sig. Nivå 1: dra streck; nivå 2: ringa in delen; nivå 3: rita en sak som kunde fungera bättre."
+          },
+          {
+            "new": true,
+            "title": "Vi bygger torn och broar",
+            "objective": "Eleverna bygger torn och broar av klossar, mjölkpaket eller papper och tejp, ritar det de byggt och berättar vad som gjorde bygget stadigt.",
+            "standard": "F.4.10",
+            "cites": {
+              "lgr22": [
+                "F.4.10"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Byggblad: ruta att rita tornet, en rad att pricka av hur många klossar högt det blev och en ruta att rita en bro mellan två torn. Nivå 1: rita; nivå 2: räkna och pricka av; nivå 3: rita bron och berätta vad som höll. Saxar används vid bordet tillsammans med en vuxen."
+          },
+          {
+            "new": true,
+            "title": "Frön gror på våren",
+            "objective": "Eleverna sår frön, vattnar och ställer dem i ljuset och berättar vad ett frö behöver för att gro och växa.",
+            "standard": "F.4.7",
+            "cites": {
+              "lgr22": [
+                "F.4.7",
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:plant-needs"
+          }
+        ]
+      }
+    ],
+    "totalDays": 30,
+    "notCovered": []
+  }
+}

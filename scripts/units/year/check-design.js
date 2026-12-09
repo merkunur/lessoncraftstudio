@@ -25,6 +25,9 @@
  *   D10 (German Sachunterricht: no national standards, three Länder curricula) a new lesson cites lines of NRW, Bayern
  *       and Sachsen in a band its Klasse may teach; every line of 1-2 is cited in Klasse 1 or 2, every line of 3-4 (3 in
  *       Sachsen) in Klasse 3, or stands in notCovered ({ land, code, why }) with a reason
+ *   D11 (Swedish NO and SO: Lgr22 states the centralt innehåll once for åk 1-3) a new lesson cites Lgr22 lines of its
+ *       subject (`cites: { lgr22: [...] }`), the förskoleklass only lines of F, åk 1-3 only lines of 1-3; every line the
+ *       subject owns is cited in its band, or stands in a grade's notCovered ({ code, why }) with a reason
  *
  *   node scripts/units/year/check-design.js --loc=en [--subject=math] [--file=<path>] [--poison]
  */
@@ -53,6 +56,18 @@ const isSU = () => loc === 'de' && subject === 'sachunterricht';
 // the band a Klasse may cite: Klasse 1 and 2 the lines of 1-2; Klasse 3 those of 1-2 (review), 3-4 (NRW, Bayern) or 3
 // (Sachsen); a line of Klasse 4 alone is never cited
 const SU_FITS = { 1: ['1-2'], 2: ['1-2'], 3: ['1-2', '3-4', '3'] };
+// (2026-12-09) Swedish NO and SO: two subjects as Swedish schools timetable them. Lgr22 states the centralt innehåll
+// once for åk 1-3: NO = biologi, fysik och kemi (lgr22-no) with teknik (lgr22-teknik, taught inside NO in åk 1-3);
+// SO = geografi, historia, religionskunskap och samhällskunskap (lgr22-so). The förskoleklass (grade K) cites the lines
+// of del 3 its NO or SO themes teach: area F.4 Natur, teknik och samhälle, and for NO two lines of F.5 (F.5.3 säkerhet
+// och hänsyn i naturmiljöer, F.5.4 kost, sömn och fysisk aktivitet). A new lesson names its lines in `cites`
+// ({ lgr22: [...] }) and its `standard` is one of them; K cites only F lines, åk 1-3 only lines of the band 1-3.
+// D11 is the coverage gate (see run()): every line a subject owns is cited, or stands in notCovered ({ code, why }).
+const NOSO = {
+  no: { fw: ['lgr22-no', 'lgr22-teknik'], fOwn: ['F.4.1', 'F.4.7', 'F.4.8', 'F.4.9', 'F.4.10', 'F.4.11', 'F.5.3', 'F.5.4'], fMay: [] },
+  so: { fw: ['lgr22-so'], fOwn: ['F.4.2', 'F.4.3', 'F.4.4', 'F.4.5', 'F.4.6'], fMay: ['F.4.1', 'F.4.11'] },
+};
+const isNOSO = () => loc === 'sv' && !!NOSO[subject];
 // a line of förskoleklass counts for literacy only under F.1, for mathematics only under F.3 (the other areas are
 // science, art and play)
 const F_AREA = { literacy: 'F.1', math: 'F.3' };
@@ -72,10 +87,20 @@ function load() {
     suLines[land] = new Map(lf.nodes.filter((n) => n.f === f && n.kind === 'standard' && !/^4/.test(String(n.grade))).map((n) => [String(n.id), String(n.grade)]));
     if (suLines[land].size < 20) throw new Error('the Sachunterricht curriculum of ' + reg + ' gave only ' + suLines[land].size + ' lines: D10 would measure nothing');
   }
-  const codes = isSU() ? new Set(Object.values(suLines).flatMap((m) => [...m.keys()])) : loc === 'en'
+  // (NO/SO) the lines a subject owns: its 1-3 content lines (grade '1-3'), and its förskoleklass lines (grade 'F');
+  // the lines it may also cite (fMay) are codes but need no coverage
+  const nosoLines = new Map();
+  if (isNOSO()) {
+    const S = NOSO[subject];
+    for (const n of fw.nodes) if (S.fw.includes(n.f) && n.kind === 'content' && String(n.grade) === '1-3') nosoLines.set(String(n.id), '1-3');
+    for (const id of S.fOwn) { if (!fw.nodes.some((n) => n.id === id && n.f === 'lgr22-forskoleklass')) throw new Error('the förskoleklass line ' + id + ' is not in the sv registry'); nosoLines.set(id, 'F'); }
+    if ([...nosoLines.values()].filter((b) => b === '1-3').length < 13) throw new Error('the ' + subject + ' curriculum of sv gave only ' + nosoLines.size + ' lines: D11 would measure nothing');
+  }
+  const nosoMay = isNOSO() ? new Set(NOSO[subject].fMay) : new Set();
+  const codes = isNOSO() ? new Set([...nosoLines.keys(), ...nosoMay]) : isSU() ? new Set(Object.values(suLines).flatMap((m) => [...m.keys()])) : loc === 'en'
     ? new Set(fw.nodes.map((n) => String(n.id)).filter((id) => /^(K|\d)\.[A-Z]+\.[A-Z]\.\d+(\.[a-z])?$/.test(id) || /^(RL|RI|RF|W|SL|L)\.(K|\d)\.\d+(\.[a-z])?$/.test(id) || /^(K|\d)-(PS|LS|ESS)\d-\d+$/.test(id) || /^(K-2|3-5)-ETS1-\d+$/.test(id) || /^D2\.(Civ|Eco|Geo|His)\.\d+\.(K-2|3-5)$/.test(id) || /^NHES\.\d+\.(2|5)\.\d+$/.test(id)))   // (2026-11-15: the English language arts codes name the strand first: RF.1.3.c; 2026-11-23: NGSS performance expectations, K-PS2-1, K-2-ETS1-1)
     : new Set([...fw.nodes.filter((n) => (FRAMEWORKS_OF(subject)[loc] || []).includes(n.f) && (n.kind === 'standard' || n.kind === 'content')).map((n) => String(n.id)), ...unitsFile.units.flatMap((u) => u.lessons.flatMap((l) => l.standards.map((x) => x.title).filter(Boolean)))]);
-  if (codes.size < 50) throw new Error('the framework of ' + loc + ' gave only ' + codes.size + ' standard codes: the design cannot be checked against it');
+  if (codes.size < (isNOSO() ? 20 : 50)) throw new Error('the framework of ' + loc + ' gave only ' + codes.size + ' standard codes: the design cannot be checked against it');
   const src = fs.readFileSync(path.join(REPO, 'frontend', 'lib', 'manipulatives.ts'), 'utf8');
   const tools = new Set(); const re = /id:\s*"([a-z0-9-]+)"/g; let m;
   while ((m = re.exec(src))) { const b = /title:\s*\{([\s\S]*?)\}/.exec(src.slice(m.index, m.index + 4000)); if (!b) continue; const t = new RegExp('\\b' + loc + ':\\s*"([^"]+)"').exec(b[1]) || /\ben:\s*"([^"]+)"/.exec(b[1]); if (t) tools.add(t[1]); }
@@ -110,7 +135,7 @@ function load() {
     if (allBand.length < 10) throw new Error('the band curriculum of ' + loc + ' literacy gave only ' + allBand.length + ' lines: D9 would measure nothing');
     bandLines = allBand.filter((id) => !taughtLine.has(id));
   }
-  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, suLines, yearWeeks: pacing.yearWeeks || 36 };
+  return { unitsFile, pointList, codes, tools, pacing, design, published, pes, band, bandLines, suLines, nosoLines, nosoMay, yearWeeks: pacing.yearWeeks || 36 };
 }
 
 function run(d) {
@@ -171,6 +196,19 @@ function run(d) {
           }
           if (!n) fail('D3', lw + ' "' + l.title + '": cites no line of a Land curriculum');
           if (!Object.values(cites).some((ids) => (ids || []).includes(l.standard))) fail('D3', lw + ' "' + l.title + '": its standard ' + l.standard + ' is none of the lines it cites');
+        }
+        // (NO/SO) every cited line is a line of the subject in the band of the grade (K: förskoleklass; åk 1-3: 1-3), and
+        // the standard is one of the cited lines
+        if (isNOSO()) {
+          const cites = l.cites || {}; const ids = Array.isArray(cites.lgr22) ? cites.lgr22 : [];
+          for (const k of Object.keys(cites)) if (k !== 'lgr22') fail('D3', lw + ' "' + l.title + '": cites "' + k + '", which is no curriculum of the design (lgr22)');
+          if (!ids.length) fail('D3', lw + ' "' + l.title + '": cites no line of Lgr22');
+          for (const id of ids) {
+            const band = d.nosoLines.get(id) || (d.nosoMay.has(id) ? 'F' : null);
+            if (!band) fail('D3', lw + ' "' + l.title + '": ' + id + ' is no Lgr22 line of ' + subject.toUpperCase() + ' for åk 1-3 or the förskoleklass');
+            else if ((grade === 'K') !== (band === 'F')) fail('D3', lw + ' "' + l.title + '": ' + id + ' is a line of ' + (band === 'F' ? 'the förskoleklass' : 'åk 1-3') + ', not for grade ' + grade);
+          }
+          if (!ids.includes(l.standard)) fail('D3', lw + ' "' + l.title + '": its standard ' + l.standard + ' is none of the lines it cites');
         }
         if (![2, 3].includes(l.days) || (grade === 'K' && l.days !== 2)) fail('D3', lw + ' "' + l.title + '": ' + l.days + ' days');
         days += [2, 3].includes(l.days) ? l.days : 2;
@@ -239,6 +277,24 @@ function run(d) {
     }
     for (const k of ['1', '2', '3']) for (const x of ((d.design[k] || {}).notCovered || [])) { const band = d.suLines[x.land] && d.suLines[x.land].get(x.code); if (!band || !(SU_FITS[k] || []).includes(band) || (k === '3' && band === '1-2')) fail('D10', 'Klasse ' + k + ': notCovered names ' + x.land + ' ' + x.code + ', which is no line of that Land for this Klasse'); }
   }
+  // D11 (Swedish NO/SO): every line the subject owns is cited by a lesson of its band (F: the förskoleklass; 1-3: åk 1,
+  // 2 or 3), or stands in the notCovered of such a grade with a reason; notCovered names only owned lines of its band
+  if (isNOSO()) {
+    const bandOf = (k) => (k === 'K' ? 'F' : '1-3');
+    const cited = new Set(); const named = new Set();
+    for (const [k, g] of Object.entries(d.design).filter(([x]) => x !== 'pacing')) {
+      for (const u of g.units || []) for (const l of u.lessons || []) for (const id of ((l.cites || {}).lgr22 || [])) cited.add(bandOf(k) + ':' + id);
+      for (const x of (g.notCovered || [])) {
+        if (d.nosoLines.get(x.code) !== bandOf(k)) fail('D11', 'grade ' + k + ': notCovered names ' + x.code + ', which is no ' + subject.toUpperCase() + ' line of this grade\'s band');
+        else if (String(x.why || '').trim().length >= 10) named.add(bandOf(k) + ':' + x.code);
+      }
+    }
+    const grades = Object.keys(d.pacing.teachingWeeks);
+    for (const [id, band] of d.nosoLines) {
+      if (band === 'F' && !grades.includes('K')) continue;   // a design without förskoleklass owes no F line
+      if (!cited.has(band + ':' + id) && !named.has(band + ':' + id)) fail('D11', (band === 'F' ? 'förskoleklass' : 'åk 1-3') + ': ' + id + ' is cited by no lesson and is not in notCovered with a reason');
+    }
+  }
   return fails;
 }
 
@@ -288,7 +344,18 @@ if (process.argv.includes('--poison')) {
     ['a cited line that is in no Land curriculum', 'D3', (d) => { const l = d.design['2'].units[0].lessons[0]; l.cites = Object.assign({}, l.cites, { by: (l.cites.by || []).concat(['HSU9/9.9.9.9']) }); }],
     ['a standard that the lesson does not cite', 'D3', (d) => { const l = d.design['1'].units[0].lessons[0]; const other = [...d.suLines.sn.keys()].find((id) => !Object.values(l.cites).some((ids) => ids.includes(id)) && d.suLines.sn.get(id) === '1-2'); l.standard = other; }],
   ];
-  const poisons = isSU() ? POISONS.slice(2).concat(SU_POISONS) : !AREA[subject] ? POISONS.concat(d0BandLines() ? LIT_BAND_POISONS : []) : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
+  // (NO/SO) no live lesson yet: the poisons of new lessons, and D11 and the Lgr22 citations in both directions
+  const spoilCite = (d, band) => { for (const [k, g] of gradeEntries(d)) { if ((k === 'K') !== (band === 'F')) continue; for (const u of g.units) for (const l of u.lessons) for (const id of ((l.cites || {}).lgr22 || [])) { if (d.nosoLines.get(id) !== band) continue; for (const [k2, g2] of gradeEntries(d)) { if ((k2 === 'K') !== (band === 'F')) continue; for (const u2 of g2.units) for (const l2 of u2.lessons) if (l2.cites && l2.cites.lgr22) { l2.cites.lgr22 = l2.cites.lgr22.filter((x) => x !== id); if (l2.standard === id) l2.cites.lgr22.push(l2.standard = [...d.nosoMay][0] || l2.cites.lgr22[0]); } g2.notCovered = (g2.notCovered || []).filter((x) => x.code !== id); } return; } } throw new Error('no cited line of ' + band + ' to spoil'); };
+  const NOSO_POISONS = [
+    ['an åk 1-3 line cited by no lesson and named nowhere', 'D11', (d) => spoilCite(d, '1-3')],
+    ['a förskoleklass line cited by no lesson and named nowhere', 'D11', (d) => spoilCite(d, 'F')],
+    ['a notCovered that names no line of the subject', 'D11', (d) => { d.design['3'].notCovered = (d.design['3'].notCovered || []).concat([{ code: 'XX.1-3.9.9', why: 'a line that does not exist in the curriculum' }]); }],
+    ['an åk 1 lesson that cites a förskoleklass line', 'D3', (d) => { const l = d.design['1'].units[0].lessons[0]; l.cites = { lgr22: l.cites.lgr22.concat([[...d.nosoLines].find(([, b]) => b === 'F')[0]]) }; }],
+    ['a förskoleklass lesson that cites an åk 1-3 line', 'D3', (d) => { const l = d.design.K.units[0].lessons[0]; l.cites = { lgr22: l.cites.lgr22.concat([[...d.nosoLines].find(([, b]) => b === '1-3')[0]]) }; }],
+    ['a cited line of the other subject', 'D3', (d) => { const l = d.design['2'].units[0].lessons[0]; l.cites = { lgr22: l.cites.lgr22.concat([subject === 'no' ? 'SO.1-3.1.5' : 'NO.1-3.1.1']) }; }],
+    ['a standard that the lesson does not cite', 'D3', (d) => { const l = d.design['1'].units[0].lessons[0]; l.standard = [...d.nosoLines].find(([id, b]) => b === '1-3' && !l.cites.lgr22.includes(id))[0]; }],
+  ];
+  const poisons = isNOSO() ? POISONS.slice(2).concat(NOSO_POISONS) : isSU() ? POISONS.slice(2).concat(SU_POISONS) : !AREA[subject] ? POISONS.concat(d0BandLines() ? LIT_BAND_POISONS : []) : POISONS.slice(2).concat(subject === 'science' ? AREA_POISONS : [AREA_POISONS[0], BAND_POISON]);
   for (const [name, gate, spoil] of poisons) { const d = load(); spoil(d); if (!run(d).some((f) => f.startsWith(gate))) { bad++; console.log('FAIL  poison not caught by ' + gate + ': ' + name); } }
   console.log(bad ? bad + ' poison problem(s)' : 'all ' + poisons.length + ' poisons caught, the real design passes');
   process.exit(bad ? 1 : 0);

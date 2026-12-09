@@ -1,0 +1,1382 @@
+{
+  "1": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-2",
+        "what": "Uppstart och inskolning i ettan: gruppen, rutinerna och arbetssätten"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:vi-i-klassen",
+        "title": "Vi i klassen",
+        "why": "Ettan börjar med klassen: vem vi är, hur vi vill ha det, hur vi bestämmer tillsammans och att min kropp är min.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Det här är jag och min klass",
+            "objective": "Eleverna presenterar sig för klassen, berättar vad som är viktigt för dem och samtalar om vad som gör en god kamrat.",
+            "standard": "SO.1-3.1.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett blad Det här är jag: porträtt, namn, familj, favoritsak och något jag är bra på; nedanför tre meningar att avsluta (En bra kompis …, Jag blir glad när …, Jag blir ledsen när …). Nivå 1: rita; nivå 2: skriva ord; nivå 3: skriva meningar."
+          },
+          {
+            "new": true,
+            "title": "Våra klassregler",
+            "objective": "Eleverna förklarar varför en klass behöver regler, föreslår regler för klassrummet, rasten och chatten och skriver klassens regler tillsammans.",
+            "standard": "SO.1-3.1.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.4"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen samlar förslag på regler på lappar, sorterar dem (i klassrummet, på rasten, i digitala miljöer) och väljer fem. Bladet har tre rutor att skriva eller rita en regel och varför den behövs. Nivå 1: rita; nivå 2: skriva regeln; nivå 3: skriva varför."
+          },
+          {
+            "new": true,
+            "title": "Klassråd: vi röstar",
+            "objective": "Eleverna håller ett klassråd med ordförande och sekreterare, säger sin åsikt, röstar om ett förslag och räknar ut vad majoriteten bestämde.",
+            "standard": "SO.1-3.3.9",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.9"
+              ]
+            },
+            "days": 3,
+            "tool": "Klassens diagram",
+            "source": "teacher-led",
+            "page": "Klassrådsprotokoll: dagordning med tre punkter, förslag att rösta om, en ruta för rösterna med streck och resultatet. Eleverna turas om att vara ordförande och sekreterare. Nivå 1: rita streck; nivå 2: räkna rösterna; nivå 3: skriva beslutet."
+          },
+          {
+            "new": true,
+            "title": "Bli sams igen",
+            "objective": "Eleverna övar i rollspel på att lösa en konflikt i tre steg: stanna, säg hur du känner, hitta en lösning som båda kan leva med.",
+            "standard": "SO.1-3.1.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.3",
+                "SO.1-3.1.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Seriestrip med fyra rutor där två barn vill ha samma boll: eleven numrerar stegen, skriver vad barnen kan säga och ritar lösningen. Nivå 1: numrera; nivå 2: skriva i pratbubblorna; nivå 3: skriva en egen lösning."
+          },
+          {
+            "new": true,
+            "title": "Min kropp är min",
+            "objective": "Eleverna vet att deras kropp är deras egen, att de får säga nej till beröring de inte vill ha och att de ska berätta för en vuxen de litar på.",
+            "standard": "SO.1-3.3.8",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.8",
+                "SO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med sex situationer att märka okej eller inte okej (en kram man vill ha, någon som kittlar fast man säger sluta, en läkare med en förälder bredvid …) och en hand där eleven ritar fem vuxna hen kan berätta för. Nivå 1: ringa in; nivå 2: rita; nivå 3: skriva namnen."
+          }
+        ]
+      },
+      {
+        "id": "new:hogtider-och-traditioner",
+        "title": "Högtider och traditioner",
+        "why": "Från oktober fram till jul lär sig ettan om högtider i klassens egna familjer och i kristendom, islam och judendom, och avslutar med advent, lucia och julen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Våra familjers högtider",
+            "objective": "Eleverna berättar om en högtid som deras familj firar, intervjuar en vuxen hemma och visar klassen en sak eller bild som hör till högtiden.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7",
+                "SO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Ett intervjublad att ta hem med tre frågor (Vilken högtid firar vi? Vad gör vi? Vad äter vi?) och en ruta för en bild eller teckning; i klassen sätts högtiderna på en årscirkel. Nivå 1: rita; nivå 2: skriva ord; nivå 3: skriva svaren."
+          },
+          {
+            "new": true,
+            "title": "Id och chanukka",
+            "objective": "Eleverna berättar hur id al-fitr firas efter ramadan och hur chanukka firas med ljusstaken i åtta dagar och jämför ljuset och festen i de tre högtiderna.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre kolumner (jul, id, chanukka) och tolv bilder att klistra in: nio hör till en högtid (krubba, julgran, adventsstjärna, moské, månskära, dadlar, niarmad ljusstake, snurra, munkar) och tre läggs i mitten under Det här finns i alla tre (presenter, ljus, en familj som äter tillsammans). Nivå 1: klistra; nivå 2: skriva namnen; nivå 3: skriva en likhet."
+          },
+          {
+            "new": true,
+            "title": "Advent och lucia",
+            "objective": "Eleverna berättar vad advent och lucia är, hur de firas i Sverige och vilka symboler som hör till, som adventsljusstaken, lussekatten och luciakronan.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med åtta symboler att para ihop med advent, lucia eller jul (adventsljusstake, luciakrona, lussekatt, stjärngosse, julgran, adventskalender, julklappar, tomte) och en adventsljusstake att färga ett ljus per söndag. Nivå 1: dra streck; nivå 2: skriva högtidens namn; nivå 3: skriva vad man gör."
+          },
+          {
+            "new": true,
+            "title": "Julen: berättelsen om Jesus födelse",
+            "objective": "Eleverna återberättar julevangeliet i ordning, med Maria, Josef, stallet, herdarna och de vise männen, och förklarar varför julen är en kristen högtid.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex bilder ur julberättelsen att klippa ut och klistra i ordning och en ruta att rita det eleven minns bäst. Nivå 1: klistra i ordning; nivå 2: skriva en mening till varje bild; nivå 3: återberätta med egna ord."
+          }
+        ]
+      },
+      {
+        "id": "new:trafiken-och-skolvagen",
+        "title": "Trafiken och skolvägen",
+        "why": "Mitt i vintermörkret, i december och januari, lär sig ettan att ta sig säkert till skolan: trafikljuset, trafikmärkena, sin egen skolväg och reflexen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Trafikljuset och övergångsstället",
+            "objective": "Eleverna läser trafikljuset och gubben för gående och går över gatan i rätt ordning: stanna, titta åt båda hållen, lyssna och gå när det är fritt.",
+            "standard": "SO.1-3.1.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.5"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:road-safety"
+          },
+          {
+            "new": true,
+            "title": "Trafikmärken på vägen",
+            "objective": "Eleverna känner igen vanliga trafikmärken som övergångsställe, cykelbana och gångbana och förklarar vad de betyder för den som går och cyklar.",
+            "standard": "SO.1-3.1.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.5"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:road-signs"
+          },
+          {
+            "new": true,
+            "title": "Min skolväg: en karta i huvudet",
+            "objective": "Eleverna går skolvägen med klassen, ritar en karta över sin egen skolväg med farliga och trygga platser och berättar hur de tar sig till skolan.",
+            "standard": "SO.1-3.4.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.3",
+                "SO.1-3.1.5"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Klassen går en del av skolvägen och stannar vid övergångsställen och korsningar. Bladet är en tom karta med skolan och hemmet där eleven ritar vägen, markerar en farlig plats med röd prick och en trygg med grön. Nivå 1: rita; nivå 2: markera; nivå 3: skriva varför platsen är farlig. En vuxen per fem barn under promenaden."
+          },
+          {
+            "new": true,
+            "title": "Reflexen: syns du i mörkret?",
+            "objective": "Eleverna undersöker i ett mörkt rum med en ficklampa hur mycket tidigare en reflex syns än mörka kläder och förklarar varför man bär reflex när det är mörkt.",
+            "standard": "SO.1-3.1.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med fyra barn i mörker (mörka kläder, ljusa kläder, reflex, reflexväst) att ordna efter hur tidigt bilisten ser dem och en jacka där eleven ritar var reflexerna ska sitta. Nivå 1: dra streck; nivå 2: numrera; nivå 3: skriva ett råd till en kompis."
+          }
+        ]
+      },
+      {
+        "id": "new:min-familj-forr-och-nu",
+        "title": "Min familj förr och nu",
+        "why": "Under vintern vänder ettan blicken bakåt: familjens generationer, hur barn levde förr och tiden på en tidslinje.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Mitt släktträd",
+            "objective": "Eleverna ordnar tre generationer från äldst till yngst, fyller i ett släktträd med sig själva, föräldrar och mor- och farföräldrar och använder orden mormor, farfar och syskon.",
+            "standard": "SO.1-3.4.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.4",
+                "SO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:1:family-generations"
+          },
+          {
+            "new": true,
+            "title": "Familjer ser olika ut",
+            "objective": "Eleverna samtalar om att familjer ser olika ut, med en eller två föräldrar, bonussyskon, två mammor eller två pappor, och att alla familjer är lika mycket värda.",
+            "standard": "SO.1-3.1.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.3",
+                "SO.1-3.3.8"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex familjebilder att beskriva med ord (hur många vuxna, barn, husdjur) och en ruta där eleven ritar sin familj, eller en familj hen hittar på. Nivå 1: räkna och ringa in; nivå 2: skriva ord; nivå 3: skriva en mening om varje familj."
+          },
+          {
+            "new": true,
+            "title": "Fråga någon som är äldre",
+            "objective": "Eleverna intervjuar en mor- eller farförälder eller en annan äldre person om hur det var att gå i skolan och leka förr och berättar för klassen vad de fick veta.",
+            "standard": "SO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.2",
+                "SO.1-3.4.1"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Intervjublad med fem frågor (Var gick du i skolan? Vad lekte du med? Vad åt ni? Hade ni tv? Vad var annorlunda?) att ta hem; i klassen samlas svaren i en tabell förr och nu. Nivå 1: rita svaren; nivå 2: skriva ord; nivå 3: skriva meningar."
+          },
+          {
+            "new": true,
+            "title": "Barnen i Bullerbyn: livet förr",
+            "objective": "Eleverna lyssnar på kapitel ur Barnen i Bullerbyn och jämför barnens vardag förr med sin egen: skola, lek, mat, arbete och hur man tog sig fram.",
+            "standard": "SO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tabell förr och nu med fem rader (skolan, leken, maten, sysslorna, att resa) där eleven ritar eller skriver hur det var i Bullerbyn och hur det är i dag. Nivå 1: rita; nivå 2: skriva ord; nivå 3: skriva en mening om vad som var bättre förr."
+          },
+          {
+            "new": true,
+            "title": "Min tidslinje",
+            "objective": "Eleverna gör en tidslinje över sitt eget liv från födseln till i dag och använder orden förr, nu och framtid.",
+            "standard": "SO.1-3.4.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tidslinje med sju år att fylla i med bilder eller ord (jag föds, jag går, förskolan, förskoleklass, ettan) och en ruta för framtiden: Det här vill jag göra när jag blir stor. Nivå 1: klistra; nivå 2: skriva åren; nivå 3: skriva en mening för varje år."
+          }
+        ]
+      },
+      {
+        "id": "new:naromradet-och-yrken",
+        "title": "Närområdet och yrken",
+        "why": "På våren går ettan ut i närområdet: kartan, en upptäcktsfärd, yrkena i närheten och hur vi är rädda om platsen där vi bor.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Kartan: skolan ovanifrån",
+            "objective": "Eleverna känner igen skolan och skolgården på en karta och ett flygfoto, hittar sin plats på kartan och förklarar varför en karta är ritad ovanifrån.",
+            "standard": "SO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.2",
+                "SO.1-3.4.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En enkel karta över en skola med skolgård, gata och skog och fem frågor att svara på genom att ringa in och rita (Var är ingången? Var är gungorna?); bredvid ett flygfoto av samma plats. Nivå 1: ringa in; nivå 2: rita vägen; nivå 3: skriva vad som finns norr om skolan."
+          },
+          {
+            "new": true,
+            "title": "Upptäcktsfärd i närområdet",
+            "objective": "Eleverna går på en upptäcktsfärd i närområdet, prickar av natur och byggnader, fotograferar och berättar vad platserna används till.",
+            "standard": "SO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.1",
+                "SO.1-3.4.1",
+                "SO.1-3.2.2"
+              ]
+            },
+            "days": 3,
+            "source": "teacher-led",
+            "page": "Upptäcktsblad med tolv bilder att pricka av (kyrka, affär, busshållplats, lekplats, skog, åker, bro, bibliotek …) och en ruta att rita det märkligaste eleven såg. Nivå 1: pricka av; nivå 2: skriva var; nivå 3: skriva vad platsen används till. En vuxen per fem barn, och klassen går på trottoaren och korsar bara vid övergångsställen."
+          },
+          {
+            "new": true,
+            "title": "Yrken i närområdet",
+            "objective": "Eleverna intervjuar eller besöker någon som arbetar i närområdet och berättar vad yrket går ut på, vilka verktyg som behövs och varför arbetet är viktigt.",
+            "standard": "SO.1-3.2.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Yrkeskort med tolv yrken (lärare, bonde, frisör, busschaufför, sjuksköterska, polis, kock, snickare …) att para ihop med verktyget och platsen, och ett intervjublad för ett besök. Nivå 1: dra streck; nivå 2: skriva yrket; nivå 3: skriva vad personen gör."
+          },
+          {
+            "new": true,
+            "title": "Vi är rädda om närområdet",
+            "objective": "Eleverna plockar skräp på skolgården, sorterar det och samtalar om hur trafik, skräp och onödiga inköp påverkar miljön där de bor.",
+            "standard": "SO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Räkneblad för skräpplockningen: tabell med sex sorters skräp att räkna med streck (plast, papper, burkar, fimpar, glas, annat) och frågan Hur kan vi bli av med skräpet? Nivå 1: streck; nivå 2: räkna; nivå 3: skriva ett förslag. Alla bär handskar, och glas och sprutor plockas bara av en vuxen."
+          }
+        ]
+      }
+    ],
+    "totalDays": 63,
+    "notCovered": []
+  },
+  "2": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:demokrati-och-barnkonventionen",
+        "title": "Demokrati och barnkonventionen",
+        "why": "Tvåan börjar med att bestämma tillsammans: klassråd och elevråd, majoriteten och minoriteten, och barnets rättigheter.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Klassråd och elevråd",
+            "objective": "Eleverna förbereder ett klassråd, väljer representanter till elevrådet och följer ett förslag från klassen hela vägen till ett beslut.",
+            "standard": "SO.1-3.3.9",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.9"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassrådsprotokoll med dagordning, förslag, röster och beslut; ett blad som visar vägen för ett förslag (klassrådet, elevrådet, rektorn) att numrera. Eleverna turas om att vara ordförande och sekreterare. Nivå 1: numrera; nivå 2: fylla i rösterna; nivå 3: skriva beslutet."
+          },
+          {
+            "new": true,
+            "title": "Majoriteten bestämmer — och de andra då?",
+            "objective": "Eleverna förklarar vad majoritetsprincipen och yttrandefrihet betyder i klassen och samtalar om hur de som röstade annorlunda ska bli lyssnade på.",
+            "standard": "SO.1-3.3.9",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.9",
+                "SO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "tool": "Klassens diagram",
+            "source": "new",
+            "page": "Fyra omröstningar i klassen med staplar att läsa (vilken utflykt, vilken lek på rasten …) och frågor: Vad vann? Hur många röstade annorlunda? Hur kan vi göra så att alla blir hörda? Nivå 1: ringa in vinnaren; nivå 2: räkna rösterna; nivå 3: skriva ett förslag."
+          },
+          {
+            "new": true,
+            "title": "Barnkonventionen",
+            "objective": "Eleverna känner till några av barnets rättigheter i barnkonventionen, att den är lag i Sverige och att vuxna har ansvar för att barnens rättigheter följs.",
+            "standard": "SO.1-3.3.8",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.8"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tio situationer att para ihop med rätt rättighet (att gå i skolan, att leka och vila, att bli lyssnad på, att inte bli slagen, att få vård) och en ruta: Den här rättigheten är viktigast för mig, för att … Nivå 1: dra streck; nivå 2: skriva rättigheten; nivå 3: skriva varför."
+          },
+          {
+            "new": true,
+            "title": "Alla människors lika värde",
+            "objective": "Eleverna samtalar om att alla människor är lika mycket värda oavsett var de kommer ifrån, hur de ser ut eller vad de tror på, och hur man säger ifrån när någon blir illa behandlad.",
+            "standard": "SO.1-3.3.8",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.8",
+                "SO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex korta berättelser om barn som blir lämnade utanför, retade eller orättvist behandlade; eleven ringar in vad som är fel och skriver eller ritar vad man kan göra. Nivå 1: ringa in; nivå 2: rita; nivå 3: skriva vad man säger."
+          }
+        ]
+      },
+      {
+        "id": "new:sverige-pa-kartan",
+        "title": "Sverige på kartan",
+        "why": "På hösten lär sig tvåan att läsa kartor: väderstrecken, kartans tecken, Sverige med sina landskap och städer och hela jorden på globen.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Väderstrecken",
+            "objective": "Eleverna benämner norr, söder, öster och väster, hittar väderstrecken på skolgården och använder dem för att beskriva vägen på en karta.",
+            "standard": "SO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:cardinal-directions"
+          },
+          {
+            "new": true,
+            "title": "Kartans tecken och skala",
+            "objective": "Eleverna läser kartans teckenförklaring, hittar platser med hjälp av tecknen och jämför hur stor en sak är på kartan och i verkligheten.",
+            "standard": "SO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En karta över en liten svensk ort med teckenförklaring (kyrka, skola, sjö, skog, järnväg, väg) och sex uppgifter (Hur många broar finns det? Hur långt är det från skolan till sjön, räknat i rutor?). Nivå 1: ringa in tecknen; nivå 2: räkna; nivå 3: mäta i rutor."
+          },
+          {
+            "new": true,
+            "title": "Sverige på kartan",
+            "objective": "Eleverna hittar Sverige, grannländerna, de största sjöarna, fjällen och några städer på kartan, och sin egen hemort.",
+            "standard": "SO.1-3.3.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.3",
+                "SO.1-3.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En karta över Sverige och Norden med tolv namn att skriva in (Norge, Finland, Danmark, Östersjön, Vänern, Vättern, fjällen, Stockholm, Göteborg, Malmö, Kiruna och den egna hemorten) och tre frågor om väderstreck. Nivå 1: dra streck; nivå 2: skriva namnen; nivå 3: skriva vilket land som ligger väster om Sverige."
+          },
+          {
+            "new": true,
+            "title": "Jordgloben och världskartan",
+            "objective": "Eleverna jämför jordgloben med en världskarta, hittar land och hav och de sju världsdelarna och visar var Sverige ligger.",
+            "standard": "SO.1-3.4.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.2",
+                "SO.1-3.3.3"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:continents"
+          }
+        ]
+      },
+      {
+        "id": "new:religionernas-berattelser",
+        "title": "Religionernas berättelser och högtider",
+        "why": "Under senhösten, fram till jul, lär sig tvåan berättelser och symboler i kristendom, islam och judendom och besöker kyrkan på hemorten.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Berättelser ur Bibeln",
+            "objective": "Eleverna återberättar några berättelser ur Bibeln, som skapelsen, Noas ark och den förlorade sonen, och samtalar om vad berättelserna vill säga.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre berättelser med fyra bilder var att klippa och klistra i ordning och en fråga till varje: Vad vill berättelsen lära oss? Nivå 1: klistra i ordning; nivå 2: skriva en mening per bild; nivå 3: skriva vad berättelsen vill säga."
+          },
+          {
+            "new": true,
+            "title": "Islam: moskén, ramadan och id",
+            "objective": "Eleverna berättar om några symboler och högtider i islam, som moskén, Koranen, ramadan och id al-fitr, och om berättelsen om profeten Muhammed.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med åtta symboler och platser (moské, minaret, Koranen, bönematta, månskära, dadlar, id-mat, Mecka) att para ihop med rätt ord och en ruta för vad som händer under ramadan. Nivå 1: dra streck; nivå 2: skriva orden; nivå 3: skriva om id."
+          },
+          {
+            "new": true,
+            "title": "Judendomen: synagogan, sabbaten och pesach",
+            "objective": "Eleverna berättar om några symboler och högtider i judendomen, som synagogan, Toran, sabbaten och pesach, och berättelsen om Mose.",
+            "standard": "SO.1-3.3.7",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.7"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med åtta symboler (synagoga, Toran, davidsstjärna, kippa, sabbatsljus, menora, pesachbröd, chanukkaljusstake) att para ihop med orden och en ruta att rita en scen ur berättelsen om Mose. Nivå 1: dra streck; nivå 2: skriva orden; nivå 3: skriva vad man gör på sabbaten."
+          },
+          {
+            "new": true,
+            "title": "Kyrkan på hemorten förr i tiden",
+            "objective": "Eleverna besöker kyrkan på hemorten, ser hur kyrkan och prästen en gång bestämde över skolan och söndagarna och jämför med hur det är i dag.",
+            "standard": "SO.1-3.2.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.3",
+                "SO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen besöker kyrkan (eller tittar på bilder av den) och letar efter fem saker på ett fältblad: dopfunten, predikstolen, kyrkklockan, en gammal gravsten och årtalet då kyrkan byggdes. Hemma i klassrummet: förr gick barnen i söndagsskola och prästen förhörde katekesen, i dag är skolan en egen sak."
+          }
+        ]
+      },
+      {
+        "id": "new:hemortens-historia",
+        "title": "Hemortens historia",
+        "why": "Under vintern tar tvåan reda på hur det var på hemorten förr: gamla bilder och föremål, byggnader som berättar och den egna släkten.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Hur såg det ut här förr?",
+            "objective": "Eleverna jämför gamla fotografier av hemorten med hur samma plats ser ut i dag och berättar vad som har förändrats och vad som är kvar.",
+            "standard": "SO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Läraren hämtar gamla bilder från hembygdsföreningen eller det lokala arkivet. Bladet har fyra bildpar förr och nu med frågan Vad har förändrats? Vad är kvar? och en ruta där eleven ritar platsen om hundra år. Nivå 1: ringa in; nivå 2: skriva ord; nivå 3: skriva meningar."
+          },
+          {
+            "new": true,
+            "title": "Gamla föremål berättar",
+            "objective": "Eleverna undersöker gamla vardagsföremål som en tvättbräda, en mjölkkanna och en griffeltavla, gissar vad de användes till och vad de berättar om livet förr.",
+            "standard": "SO.1-3.2.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.2",
+                "SO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Åtta gamla föremål att para ihop med vad de användes till och med föremålet vi använder i dag (tvättbräda och tvättmaskin, griffeltavla och surfplatta, fotogenlampa och lampa …). Nivå 1: dra streck; nivå 2: skriva föremålens namn; nivå 3: skriva vad föremålet berättar."
+          },
+          {
+            "new": true,
+            "title": "Gamla bilder som källa",
+            "objective": "Eleverna ställer frågor till en gammal bild, skiljer det bilden visar från det de gissar och samtalar om vad man kan lita på i en källa.",
+            "standard": "SO.1-3.4.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.1",
+                "SO.1-3.2.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En gammal bild från en svensk by (skola, häst och vagn, barn i förkläden) och tre kolumner: Det här ser jag, Det här tror jag, Det här undrar jag. Nivå 1: ringa in; nivå 2: skriva ord; nivå 3: skriva frågor."
+          },
+          {
+            "new": true,
+            "title": "Släktforskning i liten skala",
+            "objective": "Eleverna tar reda på hur de är släkt med kusiner, fastrar och morbröder, löser släktgåtor och ritar sin släkt så långt de kan med hjälp av en vuxen hemma.",
+            "standard": "SO.1-3.1.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.2",
+                "SO.1-3.4.4"
+              ]
+            },
+            "days": 2,
+            "source": "point:2:family-relationships"
+          }
+        ]
+      },
+      {
+        "id": "new:pengar-och-arbete",
+        "title": "Pengar och arbete",
+        "why": "Under våren undersöker tvåan pengar och arbete: hur man betalade förr och nu, vad saker kostar, varför vuxna arbetar och hur man sparar.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Pengar förr och nu",
+            "objective": "Eleverna berättar hur människor bytte varor innan det fanns pengar och jämför mynt, sedlar, kort och betalning med mobilen.",
+            "standard": "SO.1-3.3.10",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.10"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tidslinje med fem bilder att ordna (byteshandel, silvermynt, sedlar, kort, betalning med mobilen) och svenska mynt och sedlar att para ihop med sitt värde. Nivå 1: ordna; nivå 2: skriva värdet; nivå 3: skriva en fördel och en nackdel med kort."
+          },
+          {
+            "new": true,
+            "title": "Vad kostar det?",
+            "objective": "Eleverna jämför priser på vanliga varor och tjänster, betalar med låtsaspengar i klassens affär och räknar ut om pengarna räcker.",
+            "standard": "SO.1-3.3.10",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.10"
+              ]
+            },
+            "days": 2,
+            "tool": "Pengamattan",
+            "source": "new",
+            "page": "Prislappar från en affär med tolv varor och tjänster (mjölk, bröd, en bussbiljett, en klippning …) och sex inköpslistor att räkna: räcker 50 kronor? Nivå 1: ringa in det dyraste; nivå 2: lägga ihop två varor; nivå 3: räkna växel."
+          },
+          {
+            "new": true,
+            "title": "Arbete och lön",
+            "objective": "Eleverna berättar varför vuxna arbetar, att man får lön för sitt arbete och att en del av lönen går till skatt som betalar skola, sjukvård och vägar.",
+            "standard": "SO.1-3.2.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.5",
+                "SO.1-3.3.10"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett flödesblad: arbete, lön, och vad lönen används till (hyra, mat, kläder, sparande, skatt) att fylla i med bilder; nedanför sex samhällstjänster att ringa in som betalas med skatt. Nivå 1: klistra; nivå 2: skriva orden; nivå 3: skriva vad skatten används till."
+          },
+          {
+            "new": true,
+            "title": "Spara till något",
+            "objective": "Eleverna gör en sparplan för något de vill ha, räknar hur många veckor det tar och samtalar om skillnaden mellan att spara och att handla direkt.",
+            "standard": "SO.1-3.3.10",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.10"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sparplan: en vara med pris, en veckopeng och en spargris med tio rutor att färga en per vecka; frågan Hur många veckor tar det? Nivå 1: färga; nivå 2: räkna veckorna; nivå 3: skriva vad man kan göra för att det ska gå fortare."
+          }
+        ]
+      },
+      {
+        "id": "new:allemansratten-och-landskapet",
+        "title": "Allemansrätten och landskapet",
+        "why": "Under våren och försommaren är tvåan ute: allemansrätten, natur- och kulturlandskapet runt skolan, spåren av istiden och var maten kommer ifrån.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Allemansrätten: inte störa, inte förstöra",
+            "objective": "Eleverna förklarar vad allemansrätten tillåter och inte tillåter, till exempel att plocka blåbär men inte bryta levande grenar, och varför den gäller alla.",
+            "standard": "SO.1-3.1.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.4",
+                "SO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tolv bilder från skog och strand att märka får eller får inte (plocka blåbär, tälta en natt, elda när det är eldningsförbud, bryta grenar, gå över någons tomt, bada vid en strand, lämna skräp). Nivå 1: ringa in; nivå 2: skriva får eller får inte; nivå 3: skriva varför."
+          },
+          {
+            "new": true,
+            "title": "Natur- och kulturlandskapet runt skolan",
+            "objective": "Eleverna skiljer naturlandskap som skog, berg och sjö från kulturlandskap som åkrar, vägar och stenmurar och prickar av båda sorterna runt skolan.",
+            "standard": "SO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen går en runda och prickar av på ett fältblad: tio landskapsdrag att märka natur eller kultur (skog, åker, stenmur, väg, bäck, betesmark, kraftledning, berg, sjö, hus). Nivå 1: pricka av; nivå 2: märka natur eller kultur; nivå 3: skriva vem som har format platsen."
+          },
+          {
+            "new": true,
+            "title": "Spår av istiden",
+            "objective": "Eleverna berättar att Sverige var täckt av is för länge sedan och letar efter spår av isen, som flyttblock, rundade berghällar och åsar, i närområdet.",
+            "standard": "SO.1-3.2.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En bildserie i fyra steg (isen täcker Sverige, isen smälter, stenar och sand blir kvar, i dag) att numrera, och bilder av flyttblock, ås och isräfflade hällar att ringa in om eleven har sett något liknande. Nivå 1: numrera; nivå 2: skriva orden; nivå 3: skriva var spåret finns."
+          },
+          {
+            "new": true,
+            "title": "Varifrån kommer maten?",
+            "objective": "Eleverna tar reda på var maten de äter kommer ifrån, vad som odlas i Sverige och vad som fraktas långt, och hur val av mat påverkar miljön.",
+            "standard": "SO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.1",
+                "SO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tolv livsmedel att sortera i odlas eller produceras i Sverige och kommer från andra länder (potatis, äpple, mjölk, banan, ris, morot, havre, apelsin …) och en karta med pilar att rita. Nivå 1: sortera; nivå 2: skriva landet; nivå 3: skriva ett miljövänligt val."
+          }
+        ]
+      }
+    ],
+    "totalDays": 66,
+    "notCovered": []
+  },
+  "3": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1",
+        "what": "Uppstart: nya rutiner, gruppstärkande dagar och repetition"
+      },
+      {
+        "weeks": "17",
+        "what": "Friluftsdagar, temadagar, utvecklingssamtal, lucia och julavslutning (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "29-30",
+        "what": "De nationella proven i svenska och matematik i årskurs 3: under vårens provperiod får NO- och SO-passen ofta ge plats åt provpassen, ungefär två veckors pass sammanlagt"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan med skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:stenaldern",
+        "title": "Stenåldern",
+        "why": "Trean börjar med människans äldsta historia: de första människorna, istidens slut när Norden befolkas, jägare och samlare och de första bönderna.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "De första människorna",
+            "objective": "Eleverna berättar att människan uppstod i Afrika och vandrade ut över jorden och att de första människorna levde av jakt, fiske och samlande.",
+            "standard": "SO.1-3.3.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En världskarta med pilar för människans vandringar att följa och färga, och fyra bilder (jaga, fiska, samla bär, göra eld) att para ihop med verktygen. Nivå 1: färga; nivå 2: skriva världsdelarnas namn; nivå 3: skriva varför människorna vandrade."
+          },
+          {
+            "new": true,
+            "title": "Istiden tar slut och Norden befolkas",
+            "objective": "Eleverna förklarar hur isen smälte och hur de första människorna kom till Norden för ungefär 13 000 år sedan och följde renarna norrut.",
+            "standard": "SO.1-3.3.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.5",
+                "SO.1-3.2.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre kartor över Norden (istid, isen smälter, de första boplatserna) att ordna och färga, och en tidslinje att markera i tusental år. Nivå 1: ordna; nivå 2: färga isen och landet; nivå 3: skriva varför människorna kom."
+          },
+          {
+            "new": true,
+            "title": "Från jägare till bönder",
+            "objective": "Eleverna jämför livet som jägare och samlare med livet som bönder på stenåldern: boplatsen, maten, verktygen och djuren.",
+            "standard": "SO.1-3.3.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.4",
+                "SO.1-3.3.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tabell jägare och samlare mot bönder med fem rader (bostad, mat, verktyg, djur, flytta eller bo kvar) och tolv bilder att klistra in; under tabellen frågan Varför blev livet annorlunda? Nivå 1: klistra; nivå 2: skriva ord; nivå 3: skriva en förklaring."
+          },
+          {
+            "new": true,
+            "title": "Tidslinjen: hundratals och tusentals år",
+            "objective": "Eleverna placerar händelser på en tidslinje med hundratals och tusentals år och använder orden dåtid, nutid och framtid och före och efter Kristus.",
+            "standard": "SO.1-3.4.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En lång tidslinje från stenåldern till i dag att fylla i med sex bilder (de första människorna i Norden, de första bönderna, bronsåldern, vikingatiden, mormors barndom, i dag) och en ruta för framtiden. Nivå 1: klistra; nivå 2: skriva tiderna; nivå 3: räkna hur länge sedan."
+          }
+        ]
+      },
+      {
+        "id": "new:brons-och-jarnalder",
+        "title": "Brons- och järnålder",
+        "why": "Under hösten fortsätter trean genom forntiden till bronsålderns hällristningar och järnålderns runor och vikingar, och läser berättelser ur nordisk och antik mytologi och samisk religion.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Bronsåldern: brons och hällristningar",
+            "objective": "Eleverna berättar hur brons tillverkades och handlades, tolkar hällristningar av skepp, solhjul och människor och vad de kan berätta om livet då.",
+            "standard": "SO.1-3.3.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex hällristningar att tolka (skepp, solhjul, plöjande bonde, fotsulor, djur, människor med yxor) med tre förslag att ringa in och en ruta att rita en egen hällristning. Nivå 1: ringa in; nivå 2: skriva vad bilden visar; nivå 3: skriva vad den berättar om livet."
+          },
+          {
+            "new": true,
+            "title": "Järnåldern: gårdar och runor",
+            "objective": "Eleverna beskriver livet på en järnåldersgård och skriver sitt namn med runor från den yngre futharken.",
+            "standard": "SO.1-3.3.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Futharken med sexton runor och sitt eget namn att skriva med runor; en järnåldersgård att märka (långhus, fähus, åker, smedja). Nivå 1: spåra runorna; nivå 2: skriva sitt namn; nivå 3: läsa en kort runtext."
+          },
+          {
+            "new": true,
+            "title": "Vikingarna",
+            "objective": "Eleverna berättar om vikingarnas resor, handel och vardag och skiljer det vi vet från fynd och runstenar från det som är myter om vikingarna.",
+            "standard": "SO.1-3.3.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.5",
+                "SO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En karta med vikingarnas resor att följa (österut till Miklagård, västerut till England och Island) och åtta påståenden att märka sant eller myt (vikingarna hade horn på hjälmen …). Nivå 1: följa resan; nivå 2: märka sant eller myt; nivå 3: skriva hur vi kan veta det."
+          },
+          {
+            "new": true,
+            "title": "Nordisk och antik mytologi",
+            "objective": "Eleverna lyssnar på berättelser om Tor, Oden och Frej och ur den grekiska mytologin och jämför hur gudarna förklarar naturen.",
+            "standard": "SO.1-3.3.6",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.6"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex bilder från berättelsen om Tor och hammaren att ordna och sex gudar (Tor, Oden, Frej, Freja, Zeus, Poseidon) att para ihop med vad de styr över. Nivå 1: ordna; nivå 2: dra streck; nivå 3: skriva vad åskan förklaras med i berättelsen."
+          },
+          {
+            "new": true,
+            "title": "Samiska berättelser och samisk religion",
+            "objective": "Eleverna lyssnar på samiska berättelser, känner till att samerna är ett urfolk i Sverige och berättar om trumman, de heliga platserna och respekten för naturen.",
+            "standard": "SO.1-3.3.6",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.6",
+                "SO.1-3.1.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sápmi på en karta att färga, symboler från en trumma att para ihop med vad de betyder (solen, renen, människan, kåtan) och en ruta att återberätta en berättelse. Nivå 1: färga; nivå 2: dra streck; nivå 3: återberätta."
+          }
+        ]
+      },
+      {
+        "id": "new:trygghet-i-samhallet",
+        "title": "Trygghet i samhället",
+        "why": "I december och januari lär sig trean hur samhället skyddar oss: sjukvård, räddningstjänst och polis, att ringa 112, vad man gör om det brinner och hur man är trygg och kritisk på nätet.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Samhällets viktiga funktioner",
+            "objective": "Eleverna berättar vad sjukvården, räddningstjänsten, polisen och skolan gör, vem som betalar för dem och vart man vänder sig när man behöver hjälp.",
+            "standard": "SO.1-3.2.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tolv situationer att para ihop med rätt hjälp (vårdcentralen, ambulansen, räddningstjänsten, polisen, skolan, biblioteket) och en karta över hemorten där eleven markerar var hjälpen finns. Nivå 1: dra streck; nivå 2: skriva vem som hjälper; nivå 3: skriva vad som händer om funktionen saknas."
+          },
+          {
+            "new": true,
+            "title": "Ring 112",
+            "objective": "Eleverna vet när man ringer 112, övar på att säga vad som har hänt, var man är och hur många som behöver hjälp, och lär sig enkel första hjälp.",
+            "standard": "SO.1-3.2.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett samtalsmanus i fyra steg (Vad har hänt? Var är du? Hur många är skadade? Svara på frågor och lägg inte på) att fylla i för tre övningssituationer, och sex situationer att märka ring 112 eller inte. Nivå 1: ringa in; nivå 2: fylla i manuset; nivå 3: skriva vad man gör medan man väntar."
+          },
+          {
+            "new": true,
+            "title": "Om det brinner",
+            "objective": "Eleverna tränar skolans utrymning, ritar sin egen utrymningsväg hemma och vet varför brandvarnaren är viktig och var man samlas.",
+            "standard": "SO.1-3.2.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.2.4"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen övar utrymning tillsammans med skolans brandansvarige. Bladet är en planritning av hemmet att rita två vägar ut på, markera brandvarnarna och återsamlingsplatsen. Nivå 1: rita en väg; nivå 2: rita två vägar och brandvarnaren; nivå 3: skriva vad man gör om det ryker i trappan."
+          },
+          {
+            "new": true,
+            "title": "Trygg på nätet",
+            "objective": "Eleverna samtalar om regler i digitala miljöer, som att inte dela lösenord eller bilder på andra, att tänka på hur man skriver och att berätta för en vuxen när något känns fel.",
+            "standard": "SO.1-3.1.4",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tio situationer från chatt och spel att märka okej eller inte okej (dela sitt lösenord, skicka en bild på en kompis utan att fråga, skriva elakt, berätta för en vuxen …) och klassens fem nätregler att skriva. Nivå 1: ringa in; nivå 2: skriva okej eller inte; nivå 3: skriva en nätregel."
+          },
+          {
+            "new": true,
+            "title": "Kan man lita på det?",
+            "objective": "Eleverna jämför information om samma sak från en uppslagsbok, en reklam och ett inlägg på nätet och samtalar om vilken källa man kan lita på och varför.",
+            "standard": "SO.1-3.4.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.4.1",
+                "SO.1-3.1.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Tre korta texter om samma djur (en uppslagsbok, en reklam för leksaker, ett inlägg från en okänd person) med frågor: Vem har skrivit? Varför? Kan jag lita på det? Nivå 1: ringa in; nivå 2: skriva vem; nivå 3: skriva varför."
+          }
+        ]
+      },
+      {
+        "id": "new:varlden-och-flytten",
+        "title": "Världen och människor som flyttar",
+        "why": "Under senvintern vidgar trean blicken mot världen: världsdelar och hav, platser som betyder något, människor som flyttar, var människor bor och nyheter.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Världsdelar och världshav",
+            "objective": "Eleverna hittar de sju världsdelarna och de fem världshaven på en världskarta och på globen och placerar länder som betyder något för klassen.",
+            "standard": "SO.1-3.3.3",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.3"
+              ]
+            },
+            "days": 2,
+            "source": "point:3:continents-oceans"
+          },
+          {
+            "new": true,
+            "title": "Människor flyttar",
+            "objective": "Eleverna samtalar om varför människor flyttar inom ett land och mellan länder, till exempel för arbete, kärlek eller för att fly krig, och vad flytten kan betyda för dem.",
+            "standard": "SO.1-3.1.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.1",
+                "SO.1-3.3.3"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex korta berättelser om barn som har flyttat (från landet till staden, från ett annat land, i flykt) att para ihop med orsaken och en karta där eleven ritar en flytt i sin egen familj, om hen vill. Nivå 1: dra streck; nivå 2: skriva orsaken; nivå 3: skriva vad som var svårt och bra."
+          },
+          {
+            "new": true,
+            "title": "Var bor människorna?",
+            "objective": "Eleverna förklarar med en befolkningskarta varför många bor vid kusten och i söder och få i fjällen, och hur mark, vatten och klimat påverkar var människor bygger.",
+            "standard": "SO.1-3.3.2",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En karta över Sverige med prickar för städerna och frågor: Var bor många? Var bor få? Varför? och fyra bilder (åker, hamn, fjäll, älv) att para ihop med vad de ger människorna. Nivå 1: ringa in; nivå 2: skriva var; nivå 3: skriva varför."
+          },
+          {
+            "new": true,
+            "title": "Nyheter för barn",
+            "objective": "Eleverna tittar på eller läser nyheter för barn, samtalar om en aktuell samhällsfråga och skriver en egen kort nyhet från skolan.",
+            "standard": "SO.1-3.3.11",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.11",
+                "SO.1-3.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen tittar på ett inslag i Lilla Aktuellt eller läser en nyhet i en barntidning. Nyhetsbladet har frågorna Vad hände? Var? När? Vem? Varför? och en ruta för en egen nyhet från skolan. Nivå 1: rita; nivå 2: svara med ord; nivå 3: skriva nyheten."
+          }
+        ]
+      },
+      {
+        "id": "new:hallbar-framtid",
+        "title": "Hållbar framtid",
+        "why": "Läsårets sista arbetsområde knyter ihop: energi, mat, trafik och miljö, och klassen gör en plan för en hållbar skola.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Energi hemma och i skolan",
+            "objective": "Eleverna tar reda på var energin kommer ifrån, som vattenkraft, vindkraft och sol, och hur man sparar el och varmvatten hemma och i skolan.",
+            "standard": "SO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Energijakt i skolan: tio platser att pricka av där lampor eller apparater står på i onödan, och fyra kraftkällor att para ihop med bilder. Nivå 1: pricka av; nivå 2: dra streck; nivå 3: skriva ett sparråd för klassen."
+          },
+          {
+            "new": true,
+            "title": "Maten vi äter och miljön",
+            "objective": "Eleverna samtalar om hur mat som odlas nära, mat i säsong och mindre matsvinn kan vara bättre för miljön och mäter skolans matsvinn under en vecka.",
+            "standard": "SO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen väger skolans matsvinn i matsalen varje dag i en vecka. Bladet har en tabell för fem dagar, en stapel att färga och frågan Hur kan vi slänga mindre? Nivå 1: färga staplarna; nivå 2: skriva vikterna; nivå 3: skriva ett förslag."
+          },
+          {
+            "new": true,
+            "title": "Cykla säkert",
+            "objective": "Eleverna går igenom en trafiksäker cykel, tränar att ge tecken med armen och att se sig om och samtalar om varför cykeln är bra för miljön.",
+            "standard": "SO.1-3.1.5",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.1.5",
+                "SO.1-3.3.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "En cykel att märka med det som måste finnas (broms, ringklocka, lyse fram och bak, reflexer) och en hjälm som sitter rätt och fel; sex situationer i trafiken att ringa in den säkra. Nivå 1: ringa in; nivå 2: skriva delarna; nivå 3: skriva vad man gör i en korsning. Cykelträning sker på skolgården, inte i trafiken."
+          },
+          {
+            "new": true,
+            "title": "Vi gör en miljöplan för klassen",
+            "objective": "Eleverna väljer tre saker klassen kan göra för miljön, gör en plan och följer upp efter två veckor vad som fungerade.",
+            "standard": "SO.1-3.3.1",
+            "cites": {
+              "lgr22": [
+                "SO.1-3.3.1",
+                "SO.1-3.3.9"
+              ]
+            },
+            "days": 2,
+            "source": "teacher-led",
+            "page": "Klassen röstar fram tre förslag (släcka lampan, sortera skräpet, ta med matlåda utan plast …). Planbladet har tre rader: Vad gör vi? Vem ansvarar? Hur går det? med en ruta att pricka av varje dag i två veckor."
+          }
+        ]
+      }
+    ],
+    "totalDays": 59,
+    "notCovered": []
+  },
+  "pacing": {
+    "yearWeeks": 36,
+    "yearWeeksNote": "Ett svenskt läsår har minst 178 skoldagar, det vill säga ungefär 36 skolveckor när höstlov, jullov, sportlov och påsklov redan är borträknade.",
+    "teachingWeeks": {
+      "1": 32,
+      "2": 33,
+      "3": 31,
+      "K": 30
+    },
+    "daysPerWeek": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "K": 1
+    },
+    "why": "Från de 36 skolveckorna dras uppstart och inskolning, sista skolveckan och ungefär en vecka av utspridda friluftsdagar, temadagar, utvecklingssamtal och avslutningar; i årskurs 3 dessutom ungefär två veckor då SO-passen ger plats åt de nationella proven i svenska och matematik. Förskoleklassen har längre inskolning. Samma veckor som i den svenska planeringen för matematik.",
+    "rule": "Två SO-pass i veckan i årskurs 1, 2 och 3 (64, 66 och 62 pass om året). Timplanen från läsåret 2024/2025 ger lågstadiet 200 timmar SO (geografi, historia, religionskunskap och samhällskunskap) på tre år, ungefär 67 timmar om året: vid lektioner på 50–60 minuter drygt två pass i veckan; en del av tiden går på lågstadiet ofta in i svenskan genom läsning av SO-texter. Förskoleklassen har ingen timplan: läroplanens del 3 läses tematiskt, här ett SO-pass och ett NO-pass i veckan (30 pass om året), varje lektion två pass."
+  },
+  "K": {
+    "nonTeachingWeeks": [
+      {
+        "weeks": "1-3",
+        "what": "Uppstart och inskolning: lära känna gruppen, rutinerna och lokalerna"
+      },
+      {
+        "weeks": "17",
+        "what": "Lucia, julpyssel och terminsavslutning"
+      },
+      {
+        "weeks": "27",
+        "what": "Temadagar, friluftsdagar och utvecklingssamtal (dagarna ligger utspridda över läsåret och motsvarar tillsammans ungefär en vecka)"
+      },
+      {
+        "weeks": "36",
+        "what": "Sista skolveckan: besök hos blivande ettan och skolavslutning"
+      }
+    ],
+    "units": [
+      {
+        "id": "new:jag-du-och-vi",
+        "title": "Jag, du och vi",
+        "why": "Förskoleklassen börjar med gruppen: vem jag är, hur vi är mot varandra, vilka regler vi behöver och att alla barn har rättigheter.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Det här är jag",
+            "objective": "Eleverna berättar om sig själva, vad de tycker om och vad de kan, och upptäcker att kompisarna i gruppen både liknar och skiljer sig från dem.",
+            "standard": "F.4.5",
+            "cites": {
+              "lgr22": [
+                "F.4.5"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett blad Det här är jag: ett porträtt att rita, rutor för hår- och ögonfärg, en favoritsak och något jag kan; längst ner en ruta Det här har jag och en kompis gemensamt. Nivå 1: rita; nivå 2: ringa in bilder; nivå 3: skriva ett ord."
+          },
+          {
+            "new": true,
+            "title": "Känslor och kompisar",
+            "objective": "Eleverna sätter ord på glad, ledsen, arg och rädd, berättar vad som kan få dem att känna så och vad en kompis kan göra för att hjälpa.",
+            "standard": "F.4.5",
+            "cites": {
+              "lgr22": [
+                "F.4.5"
+              ]
+            },
+            "days": 2,
+            "tool": "Känslokoll",
+            "source": "teacher-led",
+            "page": "Samlingen börjar med Känslokoll: varje barn visar hur det känner sig. Bladet visar fyra situationer i leken (någon faller, någon blir utanför, någon får en present, något låter läskigt) att para ihop med ett ansikte och en ruta att rita hur man kan hjälpa."
+          },
+          {
+            "new": true,
+            "title": "Bra kompisar: turas om och dela",
+            "objective": "Eleverna övar på att turas om, dela och fråga om man får vara med och samtalar om hur en bra kompis är.",
+            "standard": "F.4.5",
+            "cites": {
+              "lgr22": [
+                "F.4.5",
+                "F.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med sex situationer att märka med glad eller ledsen mun (turas om på gungan, ta någons spade, fråga om man får vara med, säga nej du får inte vara med, dela kritorna, trösta). Nivå 1: ringa in; nivå 2: dra streck till rätt ansikte; nivå 3: rita en egen bra kompis-situation."
+          },
+          {
+            "new": true,
+            "title": "Regler i leken",
+            "objective": "Eleverna förklarar varför en lek behöver regler, spelar samma lek med och utan en regel och kommer överens om två regler för gruppen.",
+            "standard": "F.4.2",
+            "cites": {
+              "lgr22": [
+                "F.4.2"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Ett blad med en välkänd lek (kurragömma) och tre regler att ringa in eller stryka (räkna till tjugo, titta inte, alla får vara med) och två tomma rutor för gruppens egna regler. Nivå 1: ringa in; nivå 2: rita regeln; nivå 3: säga varför regeln behövs."
+          },
+          {
+            "new": true,
+            "title": "Alla barn har rättigheter",
+            "objective": "Eleverna känner till att alla barn i världen har rätt att leka, gå i skolan, få mat och känna sig trygga, och att barnkonventionen skyddar de rättigheterna.",
+            "standard": "F.4.4",
+            "cites": {
+              "lgr22": [
+                "F.4.4"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Bildblad med åtta bilder att sortera i en rättighet alla barn har (leka, gå i skolan, mat, vila, ett hem, bli lyssnad på) eller en sak man vill ha (en surfplatta, godis). Nivå 1: dra streck; nivå 2: klistra; nivå 3: rita sin viktigaste rättighet. Läses kring barnkonventionens dag den 20 november."
+          },
+          {
+            "new": true,
+            "title": "Vi bestämmer tillsammans",
+            "objective": "Eleverna röstar om vilken lek gruppen ska leka, räknar rösterna och samtalar om hur man löser en konflikt så att alla får säga sin mening.",
+            "standard": "F.4.3",
+            "cites": {
+              "lgr22": [
+                "F.4.3"
+              ]
+            },
+            "days": 2,
+            "tool": "Klassens diagram",
+            "source": "teacher-led",
+            "page": "Rösta med klossar: varje barn lägger en kloss på den lek det vill leka; staplarna räknas på bladet och vinnaren ringas in. På baksidan tre steg för att bli sams igen (stanna, säg vad du vill, hitta en lösning) att numrera."
+          }
+        ]
+      },
+      {
+        "id": "new:min-familj-och-min-hemort",
+        "title": "Min familj och min hemort",
+        "why": "Efter jul går förskoleklassen från familjen ut i hemorten: hur familjer ser ut, hur det var förr, vem som arbetar i närheten och hur skolan ser ut från ovan.",
+        "lessons": [
+          {
+            "new": true,
+            "title": "Min familj",
+            "objective": "Eleverna ritar och berättar om sin familj, benämner familjemedlemmar som mamma, pappa, syskon, mormor och farfar och upptäcker att familjer ser olika ut.",
+            "standard": "F.4.6",
+            "cites": {
+              "lgr22": [
+                "F.4.6"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:family"
+          },
+          {
+            "new": true,
+            "title": "När mormor var liten",
+            "objective": "Eleverna jämför leksaker, kläder och skola förr och nu på bilder och med saker hemifrån och berättar vad som har förändrats.",
+            "standard": "F.4.6",
+            "cites": {
+              "lgr22": [
+                "F.4.6",
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "new",
+            "page": "Sex bildpar (telefon, leksaksbil, skolbänk, kläder, tv, cykel) att para ihop förr och nu och en ruta där eleven ritar en sak som en vuxen hemma lekte med. Nivå 1: dra streck; nivå 2: klistra i rätt kolumn; nivå 3: berätta vad som är annorlunda."
+          },
+          {
+            "new": true,
+            "title": "Vem arbetar på hemorten?",
+            "objective": "Eleverna känner igen yrken i närheten, som busschaufför, sjuksköterska, brandman och kassörska, och vad de använder i sitt arbete.",
+            "standard": "F.4.6",
+            "cites": {
+              "lgr22": [
+                "F.4.6"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:community-helpers"
+          },
+          {
+            "new": true,
+            "title": "Vi tar oss fram: buss, båt och flyg",
+            "objective": "Eleverna sorterar fordon efter om de färdas på land, på vatten eller i luften och berättar hur de själva tar sig till skolan.",
+            "standard": "F.4.6",
+            "cites": {
+              "lgr22": [
+                "F.4.6",
+                "F.4.11"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:transport-flying"
+          },
+          {
+            "new": true,
+            "title": "Vår skola sedd ovanifrån",
+            "objective": "Eleverna jämför saker sedda från sidan och ovanifrån och lägger en enkel karta över klassrummet eller skolgården med klossar och bilder.",
+            "standard": "F.4.6",
+            "cites": {
+              "lgr22": [
+                "F.4.6",
+                "F.4.1"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:birds-eye-view"
+          },
+          {
+            "new": true,
+            "title": "Behöver jag det eller vill jag ha det?",
+            "objective": "Eleverna skiljer på saker man behöver och saker man vill ha och samtalar om hur man kan laga, låna och byta i stället för att köpa nytt.",
+            "standard": "F.4.11",
+            "cites": {
+              "lgr22": [
+                "F.4.11",
+                "F.4.5"
+              ]
+            },
+            "days": 2,
+            "source": "point:K:wants-needs"
+          }
+        ]
+      }
+    ],
+    "totalDays": 30,
+    "notCovered": []
+  }
+}

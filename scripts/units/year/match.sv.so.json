@@ -1,0 +1,1328 @@
+{
+  "$comment": "Swedish SO (geografi, historia, religionskunskap and samhällskunskap) (förskoleklass and åk 1-3): per designed lesson the existing worksheet types that fit, each with its Swedish status (sv = published in Swedish; sv-strings = Swedish strings exist, not published; en-only = English only, needs Swedish strings or a Swedish bank, see the size in docs/daily-teaching-system/year/YEAR-DESIGN.sv.noso.md; unfit = the type teaches US or German content that Swedish teachers do not teach), and the new type the lesson needs. Written with the year design (2026-12-09).",
+  "matches": [
+    {
+      "key": "sv-so-k-001",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Det här är jag",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-344",
+        "K-705"
+      ],
+      "typeStatus": {
+        "K-344": "sv",
+        "K-705": "en-only"
+      },
+      "newType": "Det här är jag och min grupp",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-002",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Känslor och kompisar",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-319",
+        "K-331",
+        "K-333",
+        "K-708",
+        "K-709"
+      ],
+      "typeStatus": {
+        "K-319": "sv",
+        "K-331": "sv",
+        "K-333": "sv",
+        "K-708": "en-only",
+        "K-709": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-003",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Bra kompisar: turas om och dela",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-713",
+        "K-709"
+      ],
+      "typeStatus": {
+        "K-713": "en-only",
+        "K-709": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-k-004",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Regler i leken",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-712",
+        "G1-653"
+      ],
+      "typeStatus": {
+        "K-712": "en-only",
+        "G1-653": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-k-005",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Alla barn har rättigheter",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-708"
+      ],
+      "typeStatus": {
+        "G3-708": "en-only"
+      },
+      "newType": "Barnkonventionen: rättigheter för alla barn",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-k-006",
+      "grade": "K",
+      "unit": "Jag, du och vi",
+      "title": "Vi bestämmer tillsammans",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-726",
+        "K-721"
+      ],
+      "typeStatus": {
+        "K-726": "en-only",
+        "K-721": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-k-007",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "Min familj",
+      "source": "point:K:family",
+      "fit": "exact",
+      "types": [
+        "K-370",
+        "K-375",
+        "K-714"
+      ],
+      "typeStatus": {
+        "K-370": "sv",
+        "K-375": "sv",
+        "K-714": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-008",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "När mormor var liten",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-716",
+        "G1-658"
+      ],
+      "typeStatus": {
+        "K-716": "en-only",
+        "G1-658": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-k-009",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "Vem arbetar på hemorten?",
+      "source": "point:K:community-helpers",
+      "fit": "exact",
+      "types": [
+        "K-213",
+        "K-725",
+        "G2-687"
+      ],
+      "typeStatus": {
+        "K-213": "sv",
+        "K-725": "en-only",
+        "G2-687": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-010",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "Vi tar oss fram: buss, båt och flyg",
+      "source": "point:K:transport-flying",
+      "fit": "exact",
+      "types": [
+        "K-210",
+        "K-206"
+      ],
+      "typeStatus": {
+        "K-210": "sv",
+        "K-206": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-011",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "Vår skola sedd ovanifrån",
+      "source": "point:K:birds-eye-view",
+      "fit": "exact",
+      "types": [
+        "K-377",
+        "K-563",
+        "G2-678"
+      ],
+      "typeStatus": {
+        "K-377": "sv",
+        "K-563": "sv-strings",
+        "G2-678": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-k-012",
+      "grade": "K",
+      "unit": "Min familj och min hemort",
+      "title": "Behöver jag det eller vill jag ha det?",
+      "source": "point:K:wants-needs",
+      "fit": "exact",
+      "types": [
+        "K-212",
+        "K-717"
+      ],
+      "typeStatus": {
+        "K-212": "sv",
+        "K-717": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-013",
+      "grade": "1",
+      "unit": "Vi i klassen",
+      "title": "Det här är jag och min klass",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-705"
+      ],
+      "typeStatus": {
+        "K-705": "en-only"
+      },
+      "newType": "Det här är jag och min grupp",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-014",
+      "grade": "1",
+      "unit": "Vi i klassen",
+      "title": "Våra klassregler",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-712",
+        "G1-653"
+      ],
+      "typeStatus": {
+        "K-712": "en-only",
+        "G1-653": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-015",
+      "grade": "1",
+      "unit": "Vi i klassen",
+      "title": "Klassråd: vi röstar",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-669",
+        "K-726"
+      ],
+      "typeStatus": {
+        "G1-669": "en-only",
+        "K-726": "en-only"
+      },
+      "newType": "Klassrådsprotokoll",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-016",
+      "grade": "1",
+      "unit": "Vi i klassen",
+      "title": "Bli sams igen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-610"
+      ],
+      "typeStatus": {
+        "G3-610": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-017",
+      "grade": "1",
+      "unit": "Vi i klassen",
+      "title": "Min kropp är min",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-728",
+        "G1-651",
+        "K-710",
+        "K-707"
+      ],
+      "typeStatus": {
+        "G3-728": "en-only",
+        "G1-651": "en-only",
+        "K-710": "en-only",
+        "K-707": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-018",
+      "grade": "1",
+      "unit": "Högtider och traditioner",
+      "title": "Våra familjers högtider",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-715"
+      ],
+      "typeStatus": {
+        "K-715": "en-only"
+      },
+      "newType": "Intervjublad: fråga en vuxen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-019",
+      "grade": "1",
+      "unit": "Högtider och traditioner",
+      "title": "Id och chanukka",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-710",
+        "G2-620"
+      ],
+      "typeStatus": {
+        "G3-710": "en-only",
+        "G2-620": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-020",
+      "grade": "1",
+      "unit": "Högtider och traditioner",
+      "title": "Advent och lucia",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-766"
+      ],
+      "typeStatus": {
+        "G1-766": "en-only"
+      },
+      "newType": "Högtider under året: symboler och berättelser",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-021",
+      "grade": "1",
+      "unit": "Högtider och traditioner",
+      "title": "Julen: berättelsen om Jesus födelse",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Berättelser ur religionerna: ordna bilderna",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-022",
+      "grade": "1",
+      "unit": "Trafiken och skolvägen",
+      "title": "Trafikljuset och övergångsstället",
+      "source": "point:K:road-safety",
+      "fit": "exact",
+      "types": [
+        "K-369",
+        "K-373",
+        "K-374",
+        "G1-767"
+      ],
+      "typeStatus": {
+        "K-369": "sv",
+        "K-373": "sv",
+        "K-374": "sv",
+        "G1-767": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-023",
+      "grade": "1",
+      "unit": "Trafiken och skolvägen",
+      "title": "Trafikmärken på vägen",
+      "source": "point:1:road-signs",
+      "fit": "exact",
+      "types": [
+        "G1-384",
+        "G1-759"
+      ],
+      "typeStatus": {
+        "G1-384": "sv",
+        "G1-759": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-024",
+      "grade": "1",
+      "unit": "Trafiken och skolvägen",
+      "title": "Min skolväg: en karta i huvudet",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-759",
+        "K-377"
+      ],
+      "typeStatus": {
+        "G1-759": "en-only",
+        "K-377": "sv"
+      },
+      "newType": "Mental karta: min väg",
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-025",
+      "grade": "1",
+      "unit": "Trafiken och skolvägen",
+      "title": "Reflexen: syns du i mörkret?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-758"
+      ],
+      "typeStatus": {
+        "G1-758": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-026",
+      "grade": "1",
+      "unit": "Min familj förr och nu",
+      "title": "Mitt släktträd",
+      "source": "point:1:family-generations",
+      "fit": "exact",
+      "types": [
+        "G1-385",
+        "G1-386",
+        "G1-387"
+      ],
+      "typeStatus": {
+        "G1-385": "sv",
+        "G1-386": "sv",
+        "G1-387": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-027",
+      "grade": "1",
+      "unit": "Min familj förr och nu",
+      "title": "Familjer ser olika ut",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-714",
+        "K-370"
+      ],
+      "typeStatus": {
+        "K-714": "en-only",
+        "K-370": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-028",
+      "grade": "1",
+      "unit": "Min familj förr och nu",
+      "title": "Fråga någon som är äldre",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-657"
+      ],
+      "typeStatus": {
+        "G1-657": "en-only"
+      },
+      "newType": "Intervjublad: fråga en vuxen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-029",
+      "grade": "1",
+      "unit": "Min familj förr och nu",
+      "title": "Barnen i Bullerbyn: livet förr",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-658",
+        "G3-626"
+      ],
+      "typeStatus": {
+        "G1-658": "en-only",
+        "G3-626": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-030",
+      "grade": "1",
+      "unit": "Min familj förr och nu",
+      "title": "Min tidslinje",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-756"
+      ],
+      "typeStatus": {
+        "G1-756": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-031",
+      "grade": "1",
+      "unit": "Närområdet och yrken",
+      "title": "Kartan: skolan ovanifrån",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-379",
+        "G2-678"
+      ],
+      "typeStatus": {
+        "G1-379": "sv",
+        "G2-678": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-1-032",
+      "grade": "1",
+      "unit": "Närområdet och yrken",
+      "title": "Upptäcktsfärd i närområdet",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G1-659",
+        "G2-679"
+      ],
+      "typeStatus": {
+        "G1-659": "en-only",
+        "G2-679": "en-only"
+      },
+      "newType": "Fältblad: upptäcktsfärd i närområdet",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-033",
+      "grade": "1",
+      "unit": "Närområdet och yrken",
+      "title": "Yrken i närområdet",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-687",
+        "G2-627"
+      ],
+      "typeStatus": {
+        "G2-687": "en-only",
+        "G2-627": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-1-034",
+      "grade": "1",
+      "unit": "Närområdet och yrken",
+      "title": "Vi är rädda om närområdet",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-695",
+        "G2-693",
+        "G1-661"
+      ],
+      "typeStatus": {
+        "G2-695": "en-only",
+        "G2-693": "en-only",
+        "G1-661": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-035",
+      "grade": "2",
+      "unit": "Demokrati och barnkonventionen",
+      "title": "Klassråd och elevråd",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-709",
+        "G3-622"
+      ],
+      "typeStatus": {
+        "G3-709": "en-only",
+        "G3-622": "en-only"
+      },
+      "newType": "Klassrådsprotokoll",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-036",
+      "grade": "2",
+      "unit": "Demokrati och barnkonventionen",
+      "title": "Majoriteten bestämmer — och de andra då?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-614",
+        "G3-629"
+      ],
+      "typeStatus": {
+        "G2-614": "en-only",
+        "G3-629": "en-only"
+      },
+      "newType": "Majoriteten bestämmer: läs omröstningen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-037",
+      "grade": "2",
+      "unit": "Demokrati och barnkonventionen",
+      "title": "Barnkonventionen",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-708"
+      ],
+      "typeStatus": {
+        "G3-708": "en-only"
+      },
+      "newType": "Barnkonventionen: rättigheter för alla barn",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-038",
+      "grade": "2",
+      "unit": "Demokrati och barnkonventionen",
+      "title": "Alla människors lika värde",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "K-721",
+        "G1-665"
+      ],
+      "typeStatus": {
+        "K-721": "en-only",
+        "G1-665": "unfit"
+      },
+      "newType": "Lika värde: vad gör vi när någon blir illa behandlad?",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-039",
+      "grade": "2",
+      "unit": "Sverige på kartan",
+      "title": "Väderstrecken",
+      "source": "point:2:cardinal-directions",
+      "fit": "exact",
+      "types": [
+        "G2-369",
+        "G2-371"
+      ],
+      "typeStatus": {
+        "G2-369": "sv",
+        "G2-371": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-2-040",
+      "grade": "2",
+      "unit": "Sverige på kartan",
+      "title": "Kartans tecken och skala",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-379",
+        "G3-729",
+        "G3-615"
+      ],
+      "typeStatus": {
+        "G1-379": "sv",
+        "G3-729": "en-only",
+        "G3-615": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-2-041",
+      "grade": "2",
+      "unit": "Sverige på kartan",
+      "title": "Sverige på kartan",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-730"
+      ],
+      "typeStatus": {
+        "G3-730": "en-only"
+      },
+      "newType": "Sverige och Norden på kartan",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-042",
+      "grade": "2",
+      "unit": "Sverige på kartan",
+      "title": "Jordgloben och världskartan",
+      "source": "point:2:continents",
+      "fit": "exact",
+      "types": [
+        "G2-370",
+        "G2-590"
+      ],
+      "typeStatus": {
+        "G2-370": "sv",
+        "G2-590": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-2-043",
+      "grade": "2",
+      "unit": "Religionernas berättelser och högtider",
+      "title": "Berättelser ur Bibeln",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Berättelser ur religionerna: ordna bilderna",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-044",
+      "grade": "2",
+      "unit": "Religionernas berättelser och högtider",
+      "title": "Islam: moskén, ramadan och id",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-710"
+      ],
+      "typeStatus": {
+        "G3-710": "en-only"
+      },
+      "newType": "Religionernas symboler och platser",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-045",
+      "grade": "2",
+      "unit": "Religionernas berättelser och högtider",
+      "title": "Judendomen: synagogan, sabbaten och pesach",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-710"
+      ],
+      "typeStatus": {
+        "G3-710": "en-only"
+      },
+      "newType": "Religionernas symboler och platser",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-046",
+      "grade": "2",
+      "unit": "Religionernas berättelser och högtider",
+      "title": "Kyrkan på hemorten förr i tiden",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-735"
+      ],
+      "typeStatus": {
+        "G3-735": "en-only"
+      },
+      "newType": "Fältblad: upptäcktsfärd i närområdet",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-047",
+      "grade": "2",
+      "unit": "Hemortens historia",
+      "title": "Hur såg det ut här förr?",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-618",
+        "G2-626"
+      ],
+      "typeStatus": {
+        "G2-618": "en-only",
+        "G2-626": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-048",
+      "grade": "2",
+      "unit": "Hemortens historia",
+      "title": "Gamla föremål berättar",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-736",
+        "G1-656"
+      ],
+      "typeStatus": {
+        "G3-736": "en-only",
+        "G1-656": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-049",
+      "grade": "2",
+      "unit": "Hemortens historia",
+      "title": "Gamla bilder som källa",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-625",
+        "G3-624"
+      ],
+      "typeStatus": {
+        "G2-625": "en-only",
+        "G3-624": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-050",
+      "grade": "2",
+      "unit": "Hemortens historia",
+      "title": "Släktforskning i liten skala",
+      "source": "point:2:family-relationships",
+      "fit": "exact",
+      "types": [
+        "G2-362",
+        "G1-387"
+      ],
+      "typeStatus": {
+        "G2-362": "sv",
+        "G1-387": "sv"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-2-051",
+      "grade": "2",
+      "unit": "Pengar och arbete",
+      "title": "Pengar förr och nu",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Pengar förr och nu: byteshandel till mobilen",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-052",
+      "grade": "2",
+      "unit": "Pengar och arbete",
+      "title": "Vad kostar det?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-670",
+        "G2-630",
+        "G2-676"
+      ],
+      "typeStatus": {
+        "G1-670": "en-only",
+        "G2-630": "en-only",
+        "G2-676": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-053",
+      "grade": "2",
+      "unit": "Pengar och arbete",
+      "title": "Arbete och lön",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-667",
+        "G3-621"
+      ],
+      "typeStatus": {
+        "G1-667": "en-only",
+        "G3-621": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-054",
+      "grade": "2",
+      "unit": "Pengar och arbete",
+      "title": "Spara till något",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-668"
+      ],
+      "typeStatus": {
+        "G1-668": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-055",
+      "grade": "2",
+      "unit": "Allemansrätten och landskapet",
+      "title": "Allemansrätten: inte störa, inte förstöra",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Allemansrätten: får eller får inte?",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-056",
+      "grade": "2",
+      "unit": "Allemansrätten och landskapet",
+      "title": "Natur- och kulturlandskapet runt skolan",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "K-722",
+        "G2-587"
+      ],
+      "typeStatus": {
+        "K-722": "en-only",
+        "G2-587": "en-only"
+      },
+      "newType": "Fältblad: upptäcktsfärd i närområdet",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-057",
+      "grade": "2",
+      "unit": "Allemansrätten och landskapet",
+      "title": "Spår av istiden",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-591"
+      ],
+      "typeStatus": {
+        "G2-591": "en-only"
+      },
+      "newType": "Spår av istiden",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-2-058",
+      "grade": "2",
+      "unit": "Allemansrätten och landskapet",
+      "title": "Varifrån kommer maten?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-718",
+        "G2-621"
+      ],
+      "typeStatus": {
+        "G3-718": "en-only",
+        "G2-621": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-059",
+      "grade": "3",
+      "unit": "Stenåldern",
+      "title": "De första människorna",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-734"
+      ],
+      "typeStatus": {
+        "G3-734": "en-only"
+      },
+      "newType": "Forntiden i Norden: så levde de",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-060",
+      "grade": "3",
+      "unit": "Stenåldern",
+      "title": "Istiden tar slut och Norden befolkas",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Forntiden i Norden: så levde de",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-061",
+      "grade": "3",
+      "unit": "Stenåldern",
+      "title": "Från jägare till bönder",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-734"
+      ],
+      "typeStatus": {
+        "G3-734": "en-only"
+      },
+      "newType": "Forntiden i Norden: så levde de",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-062",
+      "grade": "3",
+      "unit": "Stenåldern",
+      "title": "Tidslinjen: hundratals och tusentals år",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-733",
+        "G3-625"
+      ],
+      "typeStatus": {
+        "G3-733": "en-only",
+        "G3-625": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-063",
+      "grade": "3",
+      "unit": "Brons- och järnålder",
+      "title": "Bronsåldern: brons och hällristningar",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Forntiden i Norden: så levde de",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-064",
+      "grade": "3",
+      "unit": "Brons- och järnålder",
+      "title": "Järnåldern: gårdar och runor",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Runor: skriv med futharken",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-065",
+      "grade": "3",
+      "unit": "Brons- och järnålder",
+      "title": "Vikingarna",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-757"
+      ],
+      "typeStatus": {
+        "G1-757": "en-only"
+      },
+      "newType": "Forntiden i Norden: så levde de",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-066",
+      "grade": "3",
+      "unit": "Brons- och järnålder",
+      "title": "Nordisk och antik mytologi",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Berättelser ur religionerna: ordna bilderna",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-067",
+      "grade": "3",
+      "unit": "Brons- och järnålder",
+      "title": "Samiska berättelser och samisk religion",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Religionernas symboler och platser",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-068",
+      "grade": "3",
+      "unit": "Trygghet i samhället",
+      "title": "Samhällets viktiga funktioner",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-617",
+        "G2-609",
+        "G3-608"
+      ],
+      "typeStatus": {
+        "G2-617": "en-only",
+        "G2-609": "en-only",
+        "G3-608": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-069",
+      "grade": "3",
+      "unit": "Trygghet i samhället",
+      "title": "Ring 112",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-686"
+      ],
+      "typeStatus": {
+        "G2-686": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-070",
+      "grade": "3",
+      "unit": "Trygghet i samhället",
+      "title": "Om det brinner",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-607",
+        "G2-684",
+        "G2-685"
+      ],
+      "typeStatus": {
+        "G3-607": "en-only",
+        "G2-684": "en-only",
+        "G2-685": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-071",
+      "grade": "3",
+      "unit": "Trygghet i samhället",
+      "title": "Trygg på nätet",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-711"
+      ],
+      "typeStatus": {
+        "G3-711": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-072",
+      "grade": "3",
+      "unit": "Trygghet i samhället",
+      "title": "Kan man lita på det?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G1-757",
+        "G2-607",
+        "G2-677"
+      ],
+      "typeStatus": {
+        "G1-757": "en-only",
+        "G2-607": "en-only",
+        "G2-677": "en-only"
+      },
+      "newType": "Källkritik: kan man lita på det?",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-073",
+      "grade": "3",
+      "unit": "Världen och människor som flyttar",
+      "title": "Världsdelar och världshav",
+      "source": "point:3:continents-oceans",
+      "fit": "exact",
+      "types": [
+        "G3-396",
+        "G3-730"
+      ],
+      "typeStatus": {
+        "G3-396": "sv",
+        "G3-730": "en-only"
+      },
+      "published": "sv yes"
+    },
+    {
+      "key": "sv-so-3-074",
+      "grade": "3",
+      "unit": "Världen och människor som flyttar",
+      "title": "Människor flyttar",
+      "source": "new",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Människor flyttar: orsaker och följder",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-075",
+      "grade": "3",
+      "unit": "Världen och människor som flyttar",
+      "title": "Var bor människorna?",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-617",
+        "G3-618"
+      ],
+      "typeStatus": {
+        "G3-617": "en-only",
+        "G3-618": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-076",
+      "grade": "3",
+      "unit": "Världen och människor som flyttar",
+      "title": "Nyheter för barn",
+      "source": "teacher-led",
+      "fit": "none",
+      "types": [],
+      "typeStatus": {},
+      "newType": "Nyhetsblad: vad, var, när, vem och varför",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-077",
+      "grade": "3",
+      "unit": "Hållbar framtid",
+      "title": "Energi hemma och i skolan",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G2-694",
+        "G3-725"
+      ],
+      "typeStatus": {
+        "G2-694": "en-only",
+        "G3-725": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-078",
+      "grade": "3",
+      "unit": "Hållbar framtid",
+      "title": "Maten vi äter och miljön",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G3-716",
+        "G3-718"
+      ],
+      "typeStatus": {
+        "G3-716": "en-only",
+        "G3-718": "en-only"
+      },
+      "newType": "Mätdagbok: något som förändras över flera dagar",
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-079",
+      "grade": "3",
+      "unit": "Hållbar framtid",
+      "title": "Cykla säkert",
+      "source": "new",
+      "fit": "close",
+      "types": [
+        "G3-731",
+        "G3-732"
+      ],
+      "typeStatus": {
+        "G3-731": "en-only",
+        "G3-732": "en-only"
+      },
+      "published": "sv no"
+    },
+    {
+      "key": "sv-so-3-080",
+      "grade": "3",
+      "unit": "Hållbar framtid",
+      "title": "Vi gör en miljöplan för klassen",
+      "source": "teacher-led",
+      "fit": "close",
+      "types": [
+        "G2-693",
+        "G3-623"
+      ],
+      "typeStatus": {
+        "G2-693": "en-only",
+        "G3-623": "en-only"
+      },
+      "published": "sv no"
+    }
+  ]
+}

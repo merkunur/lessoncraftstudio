@@ -3575,6 +3575,66 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:vowel-length-word-pairs": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:hard-and-soft-vowels": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:sj-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:tj-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:j-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:sj-or-tj": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:vowel-teams-long-a-e-o": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3661,6 +3721,56 @@
    ],
    "by": "authored"
   },
+  "2:predict-and-check": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:hard-words-detective": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:pictures-in-the-head": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:questions-on-and-between-lines": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:tell-the-most-important": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:reading-in-phrases": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3718,6 +3828,26 @@
    ],
    "by": "authored"
   },
+  "2:m-or-mm": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:dictation-vowel-length": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3745,6 +3875,16 @@
    ],
    "by": "authored"
   },
+  "2:two-meanings-in-sentences": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "2:synonyms~doing-stage": {
    "rows": [
     {
@@ -3762,6 +3902,16 @@
   },
   "2:words-in-real-life": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:compare-with-adjectives": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "2:adjective-or-adverb": {

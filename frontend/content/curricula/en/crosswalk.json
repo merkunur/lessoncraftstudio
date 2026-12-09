@@ -3398,6 +3398,30 @@
    ],
    "by": "code"
   },
+  "2:vowel-length-word-pairs": {
+   "none": "the point names no standard of these documents (\"READINESS:vowel-length-word-pairs\")",
+   "by": "code"
+  },
+  "2:hard-and-soft-vowels": {
+   "none": "the point names no standard of these documents (\"READINESS:hard-and-soft-vowels\")",
+   "by": "code"
+  },
+  "2:sj-sound": {
+   "none": "the point names no standard of these documents (\"READINESS:sj-sound\")",
+   "by": "code"
+  },
+  "2:tj-sound": {
+   "none": "the point names no standard of these documents (\"READINESS:tj-sound\")",
+   "by": "code"
+  },
+  "2:j-sound": {
+   "none": "the point names no standard of these documents (\"READINESS:j-sound\")",
+   "by": "code"
+  },
+  "2:sj-or-tj": {
+   "none": "the point names no standard of these documents (\"READINESS:sj-or-tj\")",
+   "by": "code"
+  },
   "2:vowel-teams-long-a-e-o": {
    "rows": [
     {
@@ -3500,6 +3524,26 @@
    ],
    "by": "code"
   },
+  "2:predict-and-check": {
+   "none": "the point names no standard of these documents (\"READINESS:predict-and-check\")",
+   "by": "code"
+  },
+  "2:hard-words-detective": {
+   "none": "the point names no standard of these documents (\"READINESS:hard-words-detective\")",
+   "by": "code"
+  },
+  "2:pictures-in-the-head": {
+   "none": "the point names no standard of these documents (\"READINESS:pictures-in-the-head\")",
+   "by": "code"
+  },
+  "2:questions-on-and-between-lines": {
+   "none": "the point names no standard of these documents (\"READINESS:questions-on-and-between-lines\")",
+   "by": "code"
+  },
+  "2:tell-the-most-important": {
+   "none": "the point names no standard of these documents (\"READINESS:tell-the-most-important\")",
+   "by": "code"
+  },
   "2:reading-in-phrases": {
    "none": "the point names no standard of these documents (\"READINESS:reading-in-phrases\")",
    "by": "code"
@@ -3562,6 +3606,14 @@
    ],
    "by": "review"
   },
+  "2:m-or-mm": {
+   "none": "the point names no standard of these documents (\"READINESS:m-or-mm\")",
+   "by": "code"
+  },
+  "2:dictation-vowel-length": {
+   "none": "the point names no standard of these documents (\"READINESS:dictation-vowel-length\")",
+   "by": "code"
+  },
   "2:lengthen-to-spell": {
    "none": "the point names no standard of these documents (\"READINESS:lengthen-to-spell\")",
    "by": "code"
@@ -3589,6 +3641,10 @@
    ],
    "by": "code"
   },
+  "2:two-meanings-in-sentences": {
+   "none": "the point names no standard of these documents (\"READINESS:two-meanings-in-sentences\")",
+   "by": "code"
+  },
   "2:synonyms~doing-stage": {
    "rows": [
     {
@@ -3612,6 +3668,10 @@
      "grade": "2"
     }
    ],
+   "by": "code"
+  },
+  "2:compare-with-adjectives": {
+   "none": "the point names no standard of these documents (\"READINESS:compare-with-adjectives\")",
    "by": "code"
   },
   "2:adjective-or-adverb": {

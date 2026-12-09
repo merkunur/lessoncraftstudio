@@ -3412,6 +3412,111 @@
    "strand": "Social Studies",
    "code": "READINESS:inventions",
    "skill": "Put the development of an invention in order (the bicycle) and tell how inventions made work easier"
+  },
+  {
+   "tp": "2:vowel-length-word-pairs",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:vowel-length-word-pairs",
+   "skill": "Read word pairs where the length of the vowel changes the word (glas and glass, tak and tack, vit and vitt) and choose the word a sentence needs"
+  },
+  {
+   "tp": "2:m-or-mm",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:m-or-mm",
+   "skill": "Write one m at the end of a word (rum, hem, kam) and two when a vowel follows (rummet, hemma, kammen), and fill m or mm in sentences"
+  },
+  {
+   "tp": "2:dictation-vowel-length",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:dictation-vowel-length",
+   "skill": "Write words and short sentences from dictation, listen to the vowel before deciding on a double consonant, and check the spelling afterwards"
+  },
+  {
+   "tp": "2:predict-and-check",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:predict-and-check",
+   "skill": "Guess what will happen in a story from its title and picture, say what the guess builds on, read on and check whether it came true"
+  },
+  {
+   "tp": "2:hard-words-detective",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:hard-words-detective",
+   "skill": "Find a hard word in a text and work out what it means from the sentences around it, then choose the explanation that fits"
+  },
+  {
+   "tp": "2:pictures-in-the-head",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:pictures-in-the-head",
+   "skill": "Make a picture in one's head while reading: underline the words that tell colour, size and place, and draw what the text describes"
+  },
+  {
+   "tp": "2:questions-on-and-between-lines",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:questions-on-and-between-lines",
+   "skill": "Answer questions whose answer stands in the text and questions one must think out from the text, and tell the two kinds apart"
+  },
+  {
+   "tp": "2:tell-the-most-important",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "READINESS:tell-the-most-important",
+   "skill": "Sum up a short story with the most important parts only: who, where, what happened and how it ended"
+  },
+  {
+   "tp": "2:compare-with-adjectives",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:compare-with-adjectives",
+   "skill": "Compare with adjectives in three steps (kort, kortare, kortast), write the forms, and learn the few words that change completely (liten, mindre, minst)"
+  },
+  {
+   "tp": "2:hard-and-soft-vowels",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:hard-and-soft-vowels",
+   "skill": "Hear whether k, g and sk sound hard or soft and sort the words by the vowel that follows (a, o, u, å are hard; e, i, y, ä, ö are soft)"
+  },
+  {
+   "tp": "2:sj-sound",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:sj-sound",
+   "skill": "Hear the sj-sound and spell it as sj, sk, skj or stj, and sort words by the spelling of the sound"
+  },
+  {
+   "tp": "2:tj-sound",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:tj-sound",
+   "skill": "Hear the tj-sound and spell it as tj, k or kj, and tell it from the sj-sound in word pairs"
+  },
+  {
+   "tp": "2:j-sound",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:j-sound",
+   "skill": "Hear the j-sound and spell it as j, g, gj, hj, dj or lj, and choose the spelling a word needs"
+  },
+  {
+   "tp": "2:sj-or-tj",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "READINESS:sj-or-tj",
+   "skill": "Sort pictured words by the sound they begin with, the sj-sound or the tj-sound, and mark the words spelled with three letters"
+  },
+  {
+   "tp": "2:two-meanings-in-sentences",
+   "grade": "2",
+   "strand": "Language",
+   "code": "READINESS:two-meanings-in-sentences",
+   "skill": "Read words with two meanings (krona, våg, mask) and choose the picture the meaning in a sentence fits"
   }
  ]
 }

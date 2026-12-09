@@ -5303,5 +5303,93 @@
   "K-631": {
     "title": "{U}: Läs och prata",
     "instruction": "Läs boken en gång till. Prata sedan om den med en vuxen."
+  },
+  "G2-703": {
+    "title": "Lång eller kort vokal? Lyssna och markera",
+    "instruction": "Säg vad bilden föreställer. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta."
+  },
+  "G2-704": {
+    "title": "Dubbelteckning: en eller två konsonanter?",
+    "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal."
+  },
+  "G2-705": {
+    "title": "Kort vokal: dubbel konsonant eller två olika?",
+    "instruction": "Säg ordet och läs det. Ringa in vokalen och konsonanterna efter den. Är det samma bokstav två gånger eller två olika bokstäver? Skriv ordet i rätt ruta. Nu finns inga exempelord i rutorna."
+  },
+  "G2-706": {
+    "title": "Ordpar: glas eller glass?",
+    "instruction": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt."
+  },
+  "G2-707": {
+    "title": "K eller ck?",
+    "instruction": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du ck. Är den lång, skriver du k. Skriv ordet i rätt ruta. Skriv till sist ett eget ord i varje ruta."
+  },
+  "G2-708": {
+    "title": "M eller mm? Hem och hemma",
+    "instruction": "Läs meningen. Skriv m eller mm i luckan."
+  },
+  "G2-709": {
+    "title": "Diktamen: långa och korta vokaler",
+    "instruction": "Lyssna på ordet. Sätt ett streck i den lilla rutan om den första vokalen är lång och en prick om den är kort. Skriv sedan ordet. Skriv meningarna längst ner. Rätta med färgpenna."
+  },
+  "G2-710": {
+    "title": "Läsa med flyt: läsbågar",
+    "instruction": "Läs texten. Bågarna under första halvan visar vilka ord du läser ihop. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna."
+  },
+  "G2-711": {
+    "title": "Spågumman: gissa vad som ska hända",
+    "instruction": "Titta på rubriken och bilden. Skriv i den första spåkulan vad du tror att texten handlar om. Läs en del i taget och skriv din nästa gissning. Kryssa i om gissningen stämde."
+  },
+  "G2-712": {
+    "title": "Detektiven: svåra ord",
+    "instruction": "Läs texten. Ringa in ledtrådar runt de markerade orden och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista."
+  },
+  "G2-713": {
+    "title": "Konstnären: bilder i huvudet",
+    "instruction": "Läs de sex meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis."
+  },
+  "G2-714": {
+    "title": "Reportern: frågor på och mellan raderna",
+    "instruction": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset om svaret står i texten och tankebubblan om du måste tänka själv. Skriv sedan svaret."
+  },
+  "G2-715": {
+    "title": "Cowboyen: berätta det viktigaste",
+    "instruction": "Läs berättelsen på nästa sida. Skriv stödord i varje lasso: vem, var, vad som hände och hur det slutade. Skriv sedan en sammanfattning med tre meningar."
+  },
+  "G2-716": {
+    "title": "Författare och illustratör: vem gjorde boken?",
+    "instruction": "Välj en författare eller illustratör som du har läst. Skriv namnet och böcker du har läst, kryssa i vad personen gör och rita en figur ur böckerna. Kryssa till sist ja eller nej vid påståendena."
+  },
+  "G2-717": {
+    "title": "Obestämd och bestämd form: en katt och katten",
+    "instruction": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna."
+  },
+  "G2-718": {
+    "title": "Kort, kortare, kortast: adjektiv som jämför",
+    "instruction": "Läs adjektivet under den första bilden. Skriv de två formerna under de andra bilderna. Några ord får -re och -st: stor, större, störst."
+  },
+  "G2-719": {
+    "title": "Hårda och mjuka vokaler",
+    "instruction": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt."
+  },
+  "G2-720": {
+    "title": "Sj-ljudet: sj, sk, skj och stj",
+    "instruction": "Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta."
+  },
+  "G2-721": {
+    "title": "Tj-ljudet: tj, k och kj",
+    "instruction": "Säg vad bilden föreställer. Skriv tj, k eller kj i luckan. Ringa sedan in ordet med tj-ljud i varje ordpar."
+  },
+  "G2-722": {
+    "title": "J-ljudet: j, g, gj, hj, dj och lj",
+    "instruction": "Säg ordet. Skriv j, g, gj, hj, dj eller lj i luckan. Dra till sist ett streck från ordet till rätt bild och skriv ordet i rätt mening."
+  },
+  "G2-723": {
+    "title": "Sj eller tj? Sortera efter ljudet",
+    "instruction": "Säg vad bilden visar. Hör du sj-ljud eller tj-ljud? Skriv ordet i rätt ruta och ringa in bokstäverna som gör ljudet. Stryk under orden där ljudet stavas med tre bokstäver."
+  },
+  "G2-724": {
+    "title": "Ord med två betydelser",
+    "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar."
   }
 }

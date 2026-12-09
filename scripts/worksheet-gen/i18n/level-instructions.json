@@ -13752,5 +13752,313 @@
       "en": "Is each sentence true? Check. Then number from 1 to 4, and write what the e-bike has made easier.",
       "de": "Stimmt der Satz? Kreuze an. Nummeriere dann von 1 bis 4 und schreibe auf, was mit dem Elektrofahrrad leichter geworden ist."
     }
+  },
+  "G2-703": {
+    "1": {
+      "en": "Say the word for the picture. Put a stroke under the vowel if it is long and a dot under it if it is short. Then write the word in the right box.",
+      "sv": "Säg vad bilden föreställer. Sätt ett streck under vokalen om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta."
+    },
+    "2": {
+      "en": "Say the word for the picture. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box.",
+      "sv": "Säg vad bilden föreställer. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta."
+    },
+    "3": {
+      "en": "Read the word aloud. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box.",
+      "sv": "Läs ordet högt. Lyssna på den första vokalen. Sätt ett streck under den om den är lång och en prick under om den är kort. Skriv sedan ordet i rätt ruta."
+    }
+  },
+  "G2-704": {
+    "1": {
+      "en": "Say the word for the picture. If the vowel before the gap is short, write two t or two s. If it is long, write one. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
+      "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två t eller två s. Är den lång, skriver du ett. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal."
+    },
+    "2": {
+      "en": "Say the word for the picture. If the vowel before the gap is short, write two of the same consonant. If it is long, write one. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
+      "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du två likadana konsonanter. Är den lång, skriver du en. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal."
+    },
+    "3": {
+      "en": "Listen as your teacher reads the words. Write each word on its line. Think about whether the vowel is long or short. Last, in each word pair ring the word the sign asks for: a long or a short vowel.",
+      "sv": "Lyssna när din lärare läser orden. Skriv varje ord på sin rad. Tänk på om vokalen är lång eller kort. Ringa till sist in det ord i varje ordpar som tecknet visar: lång eller kort vokal."
+    }
+  },
+  "G2-705": {
+    "1": {
+      "en": "Say the word. Ring the vowel and the consonants after it. Is it the same letter twice or two different letters? Write the word in the right box.",
+      "sv": "Säg ordet. Ringa in vokalen och konsonanterna efter den. Är det samma bokstav två gånger eller två olika bokstäver? Skriv ordet i rätt ruta."
+    },
+    "2": {
+      "en": "Say the word and read it. Ring the vowel and the consonants after it. Is it the same letter twice or two different letters? Write the word in the right box. The boxes have no example words now.",
+      "sv": "Säg ordet och läs det. Ringa in vokalen och konsonanterna efter den. Är det samma bokstav två gånger eller två olika bokstäver? Skriv ordet i rätt ruta. Nu finns inga exempelord i rutorna."
+    },
+    "3": {
+      "en": "Read the sentence with both words. Ring the word that is spelled right. Last, write two words of your own with two different consonants after the vowel.",
+      "sv": "Läs meningen med båda orden. Ringa in det ord som är rätt stavat. Skriv till sist två egna ord med två olika konsonanter efter vokalen."
+    }
+  },
+  "G2-706": {
+    "1": {
+      "en": "Look at the picture and ring the word that goes with it. Then read the word pairs and put a stroke under a long vowel and a dot under a short vowel.",
+      "sv": "Titta på bilden och ringa in ordet som hör till den. Läs sedan ordparen och sätt ett streck under lång vokal och en prick under kort vokal."
+    },
+    "2": {
+      "en": "Read the sentence with both words. Ring the word that fits. Then read the sentence aloud.",
+      "sv": "Läs meningen med båda orden. Ringa in ordet som passar. Läs sedan meningen högt."
+    },
+    "3": {
+      "en": "Read the sentence with both words and ring the word that fits. Last, write a sentence of your own with each word of the two word pairs.",
+      "sv": "Läs meningen med båda orden och ringa in ordet som passar. Skriv till sist en egen mening med vart och ett av orden i de två ordparen."
+    }
+  },
+  "G2-707": {
+    "1": {
+      "en": "Say the word for the picture. If the vowel before the gap is short, write ck. If it is long, write k. Then write the word in the right box.",
+      "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du ck. Är den lång, skriver du k. Skriv sedan ordet i rätt ruta."
+    },
+    "2": {
+      "en": "Say the word for the picture. If the vowel before the gap is short, write ck. If it is long, write k. Write the word in the right box. Last, write a word of your own in each box.",
+      "sv": "Säg vad bilden föreställer. Är vokalen före luckan kort, skriver du ck. Är den lång, skriver du k. Skriv ordet i rätt ruta. Skriv till sist ett eget ord i varje ruta."
+    },
+    "3": {
+      "en": "Say the word for the picture and write k or ck in the gap. Then read the word pairs and write a sentence of your own with each word.",
+      "sv": "Säg ordet till bilden och skriv k eller ck i luckan. Läs sedan ordparen och skriv en egen mening med varje ord."
+    }
+  },
+  "G2-708": {
+    "1": {
+      "en": "Read the word that is printed. Write the other form of the word beside it. Remember: m at the end, two m when a vowel follows.",
+      "sv": "Läs ordet som står där. Skriv den andra formen av ordet bredvid. Kom ihåg: m i slutet, två m när en vokal kommer efter."
+    },
+    "2": {
+      "en": "Read the sentence. Write m or mm in the gap.",
+      "sv": "Läs meningen. Skriv m eller mm i luckan."
+    },
+    "3": {
+      "en": "Read the text. Three words have the wrong number of m. Ring them and write them correctly. Then write m or mm in the gaps of the sentences.",
+      "sv": "Läs texten. Tre ord har fel antal m. Ringa in dem och skriv dem rätt. Skriv sedan m eller mm i meningarnas luckor."
+    }
+  },
+  "G2-709": {
+    "1": {
+      "en": "Listen to the word. Put a stroke in the small box if the vowel is long and a dot if it is short. Then write the word. Write the sentences at the bottom. Check with a colour pen.",
+      "sv": "Lyssna på ordet. Sätt ett streck i den lilla rutan om vokalen är lång och en prick om den är kort. Skriv sedan ordet. Skriv meningarna längst ner. Rätta med färgpenna."
+    },
+    "2": {
+      "en": "Listen to the word. Put a stroke in the small box if the first vowel is long and a dot if it is short. Then write the word. Write the sentences at the bottom. Check with a colour pen.",
+      "sv": "Lyssna på ordet. Sätt ett streck i den lilla rutan om den första vokalen är lång och en prick om den är kort. Skriv sedan ordet. Skriv meningarna längst ner. Rätta med färgpenna."
+    },
+    "3": {
+      "en": "Listen to the word, put a stroke or a dot in the small box and write the word. Then write the four sentences. Check with a colour pen.",
+      "sv": "Lyssna på ordet, sätt ett streck eller en prick i den lilla rutan och skriv ordet. Skriv sedan de fyra meningarna. Rätta med färgpenna."
+    }
+  },
+  "G2-710": {
+    "1": {
+      "en": "Read the text. The arcs show which words you read together. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
+      "sv": "Läs texten. Bågarna visar vilka ord du läser ihop. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna."
+    },
+    "2": {
+      "en": "Read the text. The arcs under the first half show which words you read together. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
+      "sv": "Läs texten. Bågarna under första halvan visar vilka ord du läser ihop. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna."
+    },
+    "3": {
+      "en": "Draw your own arcs under the text before you read. Then read the words in each arc without stopping. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences.",
+      "sv": "Rita egna bågar under texten innan du läser. Läs sedan orden i varje båge utan att stanna. Läs den flera gånger och kryssa i en ruta varje gång. Rita till sist egna bågar under de två meningarna."
+    }
+  },
+  "G2-711": {
+    "1": {
+      "en": "Look at the title and the picture. In the first crystal ball, draw what you think the text is about. Read one part at a time and draw your next guess. Tick whether your guess was right.",
+      "sv": "Titta på rubriken och bilden. Rita i den första spåkulan vad du tror att texten handlar om. Läs en del i taget och rita din nästa gissning. Kryssa i om gissningen stämde."
+    },
+    "2": {
+      "en": "Look at the title and the picture. In the first crystal ball, write what you think the text is about. Read one part at a time and write your next guess. Tick whether your guess was right.",
+      "sv": "Titta på rubriken och bilden. Skriv i den första spåkulan vad du tror att texten handlar om. Läs en del i taget och skriv din nästa gissning. Kryssa i om gissningen stämde."
+    },
+    "3": {
+      "en": "Write your guess in the crystal ball and what made you guess so. Read one part at a time and guess again. Tick whether your guess was right.",
+      "sv": "Skriv din gissning i spåkulan och vad som fick dig att gissa så. Läs en del i taget och gissa igen. Kryssa i om gissningen stämde."
+    }
+  },
+  "G2-712": {
+    "1": {
+      "en": "Read the text. Look at the marked words and at the pictures. Ring clues in the text and tick the explanation that fits. Write a new word in your word list.",
+      "sv": "Läs texten. Titta på de markerade orden och på bilderna. Ringa in ledtrådar i texten och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista."
+    },
+    "2": {
+      "en": "Read the text. Ring clues around the marked words and tick the explanation that fits. Write a new word in your word list.",
+      "sv": "Läs texten. Ringa in ledtrådar runt de markerade orden och kryssa i den förklaring som passar. Skriv ett nytt ord i din ordlista."
+    },
+    "3": {
+      "en": "Read the text. Ring clues around the marked words and tick the explanation that fits. Then choose a word, explain it in your own words and write a sentence with it.",
+      "sv": "Läs texten. Ringa in ledtrådar runt de markerade orden och kryssa i den förklaring som passar. Välj sedan ett ord, förklara det med egna ord och skriv en mening med det."
+    }
+  },
+  "G2-713": {
+    "1": {
+      "en": "Read the four sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
+      "sv": "Läs de fyra meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis."
+    },
+    "2": {
+      "en": "Read the six sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend.",
+      "sv": "Läs de sex meningarna. Stryk under ord för färg med rött, storlek med blått och plats med grönt. Rita sedan det du har läst och jämför med en kompis."
+    },
+    "3": {
+      "en": "Read the sentences and underline colour, size and place. Draw what you have read. Last, write two sentences of your own about something more that a friend can draw.",
+      "sv": "Läs meningarna och stryk under färg, storlek och plats. Rita det du har läst. Skriv till sist två egna meningar om något mer som en kompis kan rita."
+    }
+  },
+  "G2-714": {
+    "1": {
+      "en": "Read the story on the next page. Read the question. Is the answer in the text? Tick the magnifying glass. Must you think for yourself? Tick the thought bubble. Then write the answer.",
+      "sv": "Läs berättelsen på nästa sida. Läs frågan. Står svaret i texten? Kryssa i förstoringsglaset. Måste du tänka själv? Kryssa i tankebubblan. Skriv sedan svaret."
+    },
+    "2": {
+      "en": "Read the story on the next page. Tick the magnifying glass if the answer is in the text and the thought bubble if you must think for yourself. Then write the answer.",
+      "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset om svaret står i texten och tankebubblan om du måste tänka själv. Skriv sedan svaret."
+    },
+    "3": {
+      "en": "Read the story on the next page. Tick the magnifying glass or the thought bubble and answer the questions. Last, write a question of each kind of your own for a friend.",
+      "sv": "Läs berättelsen på nästa sida. Kryssa i förstoringsglaset eller tankebubblan och svara på frågorna. Skriv till sist en egen fråga av varje sort till en kompis."
+    }
+  },
+  "G2-715": {
+    "1": {
+      "en": "Read the story on the next page. In each lasso, ring the answer that is true: who, where, what happened and how it ended.",
+      "sv": "Läs berättelsen på nästa sida. Ringa in det svar som stämmer i varje lasso: vem, var, vad som hände och hur det slutade."
+    },
+    "2": {
+      "en": "Read the story on the next page. Write key words in each lasso: who, where, what happened and how it ended. Then write a summary in three sentences.",
+      "sv": "Läs berättelsen på nästa sida. Skriv stödord i varje lasso: vem, var, vad som hände och hur det slutade. Skriv sedan en sammanfattning med tre meningar."
+    },
+    "3": {
+      "en": "Read the story on the next page and write key words in each lasso. Then write a summary of at most thirty words. Fill in a ring for each word.",
+      "sv": "Läs berättelsen på nästa sida och skriv stödord i varje lasso. Skriv sedan en sammanfattning med högst trettio ord. Fyll i en ring för varje ord."
+    }
+  },
+  "G2-716": {
+    "1": {
+      "en": "Listen as your teacher reads from a book. Tick whether the person writes, draws or does both. Write books you have read and draw a figure from the books. Last, tick yes or no at the statements.",
+      "sv": "Lyssna när din lärare läser ur en bok. Kryssa i om personen skriver, ritar eller gör både och. Skriv böcker du har läst och rita en figur ur böckerna. Kryssa till sist ja eller nej vid påståendena."
+    },
+    "2": {
+      "en": "Choose an author or illustrator you have read. Write the name and books you have read, tick what the person does and draw a figure from the books. Last, tick yes or no at the statements.",
+      "sv": "Välj en författare eller illustratör som du har läst. Skriv namnet och böcker du har läst, kryssa i vad personen gör och rita en figur ur böckerna. Kryssa till sist ja eller nej vid påståendena."
+    },
+    "3": {
+      "en": "Fill in a card for two authors or illustrators. Then compare the two and write something that is alike and something that is different.",
+      "sv": "Fyll i ett kort för två författare eller illustratörer. Jämför sedan de två och skriv något som är lika och något som är olika."
+    }
+  },
+  "G2-717": {
+    "1": {
+      "en": "Read the word under the picture. Write the word in definite form on the line: en hund, hunden. Last, fill in the sentences.",
+      "sv": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden. Fyll till sist i meningarna."
+    },
+    "2": {
+      "en": "Read the word under the picture. Write the word in definite form on the line: en hund, hunden, ett barn, barnet. Last, fill in the sentences.",
+      "sv": "Läs ordet under bilden. Skriv ordet i bestämd form på raden: en hund, hunden, ett barn, barnet. Fyll till sist i meningarna."
+    },
+    "3": {
+      "en": "Read the example on the first row. Then write the three other forms of each word: definite form, several and all. Last, fill in the sentence.",
+      "sv": "Läs exemplet på första raden. Skriv sedan de tre andra formerna av varje ord: bestämd form, flera och alla. Fyll till sist i meningen."
+    }
+  },
+  "G2-718": {
+    "1": {
+      "en": "Read the adjective under the first picture. Under the other pictures, write how the word changes when you compare: kort, kortare, kortast.",
+      "sv": "Läs adjektivet under den första bilden. Skriv under de andra bilderna hur ordet blir när du jämför: kort, kortare, kortast."
+    },
+    "2": {
+      "en": "Read the adjective under the first picture. Write the two forms under the other pictures. Some words get -re and -st: stor, större, störst.",
+      "sv": "Läs adjektivet under den första bilden. Skriv de två formerna under de andra bilderna. Några ord får -re och -st: stor, större, störst."
+    },
+    "3": {
+      "en": "Read the adjective under the first picture and write the two forms. Watch out: some words change completely, like bra, bättre, bäst.",
+      "sv": "Läs adjektivet under den första bilden och skriv de två formerna. Se upp: några ord ändrar sig helt, som bra, bättre, bäst."
+    }
+  },
+  "G2-719": {
+    "1": {
+      "en": "Look at the two rings with hard and soft vowels. Read the word and ring the vowel after k. Tick whether k sounds hard or soft.",
+      "sv": "Titta på de två ringarna med hårda och mjuka vokaler. Läs ordet och ringa in vokalen efter k. Kryssa i om k låter hårt eller mjukt."
+    },
+    "2": {
+      "en": "Write the hard and the soft vowels in the rings. Read the word and ring the vowel after k or g. Tick whether k or g sounds hard or soft.",
+      "sv": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k eller g. Kryssa i om k eller g låter hårt eller mjukt."
+    },
+    "3": {
+      "en": "Write the hard and the soft vowels in the rings. Read the word and ring the vowel after k, g or sk. Tick whether k, g or sk sounds hard or soft.",
+      "sv": "Skriv in de hårda och de mjuka vokalerna i ringarna. Läs ordet och ringa in vokalen efter k, g eller sk. Kryssa i om k, g eller sk låter hårt eller mjukt."
+    }
+  },
+  "G2-720": {
+    "1": {
+      "en": "Say the word for the picture. Write sj or sk in the gap. Then write the whole word in the right box.",
+      "sv": "Säg vad bilden föreställer. Skriv sj eller sk i luckan. Skriv sedan hela ordet i rätt ruta."
+    },
+    "2": {
+      "en": "Say the word for the picture. Write sj, sk, skj or stj in the gap. Then write the whole word in the right box.",
+      "sv": "Säg vad bilden föreställer. Skriv sj, sk, skj eller stj i luckan. Skriv sedan hela ordet i rätt ruta."
+    },
+    "3": {
+      "en": "Listen as your teacher reads the words. Write each word in the box that shows how the sj sound is spelled.",
+      "sv": "Lyssna när din lärare läser orden. Skriv varje ord i den ruta som visar hur sj-ljudet stavas."
+    }
+  },
+  "G2-721": {
+    "1": {
+      "en": "Say the word for the picture. Write tj or k in the gap. Then ring the word with the tj sound in each word pair.",
+      "sv": "Säg vad bilden föreställer. Skriv tj eller k i luckan. Ringa sedan in ordet med tj-ljud i varje ordpar."
+    },
+    "2": {
+      "en": "Say the word for the picture. Write tj, k or kj in the gap. Then ring the word with the tj sound in each word pair.",
+      "sv": "Säg vad bilden föreställer. Skriv tj, k eller kj i luckan. Ringa sedan in ordet med tj-ljud i varje ordpar."
+    },
+    "3": {
+      "en": "Read the words aloud. Write each word in the box for the sj sound or the tj sound. Then ring the word with the tj sound in each word pair.",
+      "sv": "Läs orden högt. Skriv varje ord i rutan för sj-ljud eller tj-ljud. Ringa sedan in ordet med tj-ljud i varje ordpar."
+    }
+  },
+  "G2-722": {
+    "1": {
+      "en": "Say the word. Write j, g or hj in the gap. Last, draw a line from the word to the right picture.",
+      "sv": "Säg ordet. Skriv j, g eller hj i luckan. Dra till sist ett streck från ordet till rätt bild."
+    },
+    "2": {
+      "en": "Say the word. Write j, g, gj, hj, dj or lj in the gap. Last, draw a line from the word to the right picture and write the word in the right sentence.",
+      "sv": "Säg ordet. Skriv j, g, gj, hj, dj eller lj i luckan. Dra till sist ett streck från ordet till rätt bild och skriv ordet i rätt mening."
+    },
+    "3": {
+      "en": "Listen as your teacher reads the words and the sentences. Write them. Think about how the j sound is spelled.",
+      "sv": "Lyssna när din lärare läser orden och meningarna. Skriv dem. Tänk på hur j-ljudet stavas."
+    }
+  },
+  "G2-723": {
+    "1": {
+      "en": "Say what the picture shows. Do you hear the sj sound or the tj sound? Write the word in the right box and ring the letters that make the sound.",
+      "sv": "Säg vad bilden visar. Hör du sj-ljud eller tj-ljud? Skriv ordet i rätt ruta och ringa in bokstäverna som gör ljudet."
+    },
+    "2": {
+      "en": "Say what the picture shows. Do you hear the sj sound or the tj sound? Write the word in the right box and ring the letters that make the sound. Underline the words where the sound is spelled with three letters.",
+      "sv": "Säg vad bilden visar. Hör du sj-ljud eller tj-ljud? Skriv ordet i rätt ruta och ringa in bokstäverna som gör ljudet. Stryk under orden där ljudet stavas med tre bokstäver."
+    },
+    "3": {
+      "en": "Listen as your teacher reads the words. Write each word in the box for the sj sound or the tj sound. Then write the two sentences.",
+      "sv": "Lyssna när din lärare läser orden. Skriv varje ord i rutan för sj-ljud eller tj-ljud. Skriv sedan de två meningarna."
+    }
+  },
+  "G2-724": {
+    "1": {
+      "en": "Look at the words and their two pictures. Read the sentence and tick the picture that fits.",
+      "sv": "Titta på orden och deras två bilder. Läs meningen och kryssa i den bild som passar."
+    },
+    "2": {
+      "en": "Read the sentence. What does the word mean here? Tick the picture that fits.",
+      "sv": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar."
+    },
+    "3": {
+      "en": "Read the sentence and tick the picture that fits. Last, choose a word and write two sentences where it means two different things.",
+      "sv": "Läs meningen och kryssa i den bild som passar. Välj till sist ett ord och skriv två meningar där det betyder två olika saker."
+    }
   }
 }

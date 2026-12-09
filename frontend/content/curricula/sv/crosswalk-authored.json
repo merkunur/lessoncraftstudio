@@ -6634,6 +6634,156 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-08 for the German Sachunterricht year design; no unit of this language teaches it yet. Read it again when one does.",
    "review": "German Sachunterricht, 2026-12-08: the Länder lines the German designer of the year gave the lesson (design.de.sachunterricht.json `cites`); read again by the German note writer with the unit"
+  },
+  "2:vowel-length-word-pairs": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:m-or-mm": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:dictation-vowel-length": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:predict-and-check": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:hard-words-detective": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:pictures-in-the-head": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:questions-on-and-between-lines": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.2.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:tell-the-most-important": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.2.2.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:compare-with-adjectives": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:hard-and-soft-vowels": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:sj-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:tj-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:j-sound": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:sj-or-tj": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "2:two-meanings-in-sentences": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.1.",
+   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   }
  }
 }

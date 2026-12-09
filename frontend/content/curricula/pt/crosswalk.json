@@ -3370,6 +3370,30 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:vowel-length-word-pairs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:hard-and-soft-vowels": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:sj-sound": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tj-sound": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:j-sound": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:sj-or-tj": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:vowel-teams-long-a-e-o": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3466,6 +3490,26 @@
    ],
    "by": "authored"
   },
+  "2:predict-and-check": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:hard-words-detective": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:pictures-in-the-head": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:questions-on-and-between-lines": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:tell-the-most-important": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:reading-in-phrases": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3523,6 +3567,14 @@
    ],
    "by": "authored"
   },
+  "2:m-or-mm": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:dictation-vowel-length": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:lengthen-to-spell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -3555,6 +3607,10 @@
    ],
    "by": "authored"
   },
+  "2:two-meanings-in-sentences": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:synonyms~doing-stage": {
    "rows": [
     {
@@ -3576,6 +3632,10 @@
    "by": "authored"
   },
   "2:words-in-real-life": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:compare-with-adjectives": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

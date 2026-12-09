@@ -7889,5 +7889,93 @@
   "G3-736": {
     "title": "Inventions Change Everyday Life (German)",
     "instruction": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer."
+  },
+  "G2-703": {
+    "title": "Long or Short Vowel? Listen and Mark (Swedish)",
+    "instruction": "Say the word for the picture. Listen to the first vowel. Put a stroke under it if it is long and a dot under it if it is short. Then write the word in the right box."
+  },
+  "G2-704": {
+    "title": "Double Consonants: One Letter or Two? (Swedish)",
+    "instruction": "Say the word for the picture. If the vowel before the gap is short, write two of the same consonant. If it is long, write one. Last, in each word pair ring the word the sign asks for: a long or a short vowel."
+  },
+  "G2-705": {
+    "title": "Short Vowel: a Double or Two Different Consonants? (Swedish)",
+    "instruction": "Say the word and read it. Ring the vowel and the consonants after it. Is it the same letter twice or two different letters? Write the word in the right box. The boxes have no example words now."
+  },
+  "G2-706": {
+    "title": "Word Pairs: glas or glass? (Swedish)",
+    "instruction": "Read the sentence with both words. Ring the word that fits. Then read the sentence aloud."
+  },
+  "G2-707": {
+    "title": "k or ck? (Swedish)",
+    "instruction": "Say the word for the picture. If the vowel before the gap is short, write ck. If it is long, write k. Write the word in the right box. Last, write a word of your own in each box."
+  },
+  "G2-708": {
+    "title": "m or mm? hem and hemma (Swedish)",
+    "instruction": "Read the sentence. Write m or mm in the gap."
+  },
+  "G2-709": {
+    "title": "Dictation: Long and Short Vowels (Swedish)",
+    "instruction": "Listen to the word. Put a stroke in the small box if the first vowel is long and a dot if it is short. Then write the word. Write the sentences at the bottom. Check with a colour pen."
+  },
+  "G2-710": {
+    "title": "Reading with Flow: Reading Arcs (Swedish)",
+    "instruction": "Read the text. The arcs under the first half show which words you read together. Read it several times and tick a box each time. Last, draw your own arcs under the two sentences."
+  },
+  "G2-711": {
+    "title": "The Fortune Teller: Guess What Will Happen (Swedish)",
+    "instruction": "Look at the title and the picture. In the first crystal ball, write what you think the text is about. Read one part at a time and write your next guess. Tick whether your guess was right."
+  },
+  "G2-712": {
+    "title": "The Detective: Hard Words (Swedish)",
+    "instruction": "Read the text. Ring clues around the marked words and tick the explanation that fits. Write a new word in your word list."
+  },
+  "G2-713": {
+    "title": "The Artist: Pictures in Your Head (Swedish)",
+    "instruction": "Read the six sentences. Underline colour words in red, size words in blue and place words in green. Then draw what you have read and compare with a friend."
+  },
+  "G2-714": {
+    "title": "The Reporter: Questions On and Between the Lines (Swedish)",
+    "instruction": "Read the story on the next page. Tick the magnifying glass if the answer is in the text and the thought bubble if you must think for yourself. Then write the answer."
+  },
+  "G2-715": {
+    "title": "The Cowboy: Tell What Matters Most (Swedish)",
+    "instruction": "Read the story on the next page. Write key words in each lasso: who, where, what happened and how it ended. Then write a summary in three sentences."
+  },
+  "G2-716": {
+    "title": "Author and Illustrator: Who Made the Book? (Swedish)",
+    "instruction": "Choose an author or illustrator you have read. Write the name and books you have read, tick what the person does and draw a figure from the books. Last, tick yes or no at the statements."
+  },
+  "G2-717": {
+    "title": "Indefinite and Definite Form: en katt and katten (Swedish)",
+    "instruction": "Read the word under the picture. Write the word in definite form on the line: en hund, hunden, ett barn, barnet. Last, fill in the sentences."
+  },
+  "G2-718": {
+    "title": "Short, Shorter, Shortest: Adjectives That Compare (Swedish)",
+    "instruction": "Read the adjective under the first picture. Write the two forms under the other pictures. Some words get -re and -st: stor, större, störst."
+  },
+  "G2-719": {
+    "title": "Hard and Soft Vowels (Swedish)",
+    "instruction": "Write the hard and the soft vowels in the rings. Read the word and ring the vowel after k or g. Tick whether k or g sounds hard or soft."
+  },
+  "G2-720": {
+    "title": "The sj Sound: sj, sk, skj and stj (Swedish)",
+    "instruction": "Say the word for the picture. Write sj, sk, skj or stj in the gap. Then write the whole word in the right box."
+  },
+  "G2-721": {
+    "title": "The tj Sound: tj, k and kj (Swedish)",
+    "instruction": "Say the word for the picture. Write tj, k or kj in the gap. Then ring the word with the tj sound in each word pair."
+  },
+  "G2-722": {
+    "title": "The j Sound: j, g, gj, hj, dj and lj (Swedish)",
+    "instruction": "Say the word. Write j, g, gj, hj, dj or lj in the gap. Last, draw a line from the word to the right picture and write the word in the right sentence."
+  },
+  "G2-723": {
+    "title": "sj or tj? Sort by the Sound (Swedish)",
+    "instruction": "Say what the picture shows. Do you hear the sj sound or the tj sound? Write the word in the right box and ring the letters that make the sound. Underline the words where the sound is spelled with three letters."
+  },
+  "G2-724": {
+    "title": "Words with Two Meanings (Swedish)",
+    "instruction": "Read the sentence. What does the word mean here? Tick the picture that fits."
   }
 }

@@ -1,0 +1,90 @@
+{
+ "id": "wave-yms-da",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-512 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-512"
+ ],
+ "levels": {
+  "G2-512": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "christmas"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 5,
+     "theme": "toys"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "food bw 2"
+    },
+    {
+     "copy": 2,
+     "theme": "christmas"
+    },
+    {
+     "copy": 3,
+     "theme": "fruits bw"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 5,
+     "theme": "vegetables bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "food bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "desserts and sweets"
+    }
+   ]
+  }
+ }
+}

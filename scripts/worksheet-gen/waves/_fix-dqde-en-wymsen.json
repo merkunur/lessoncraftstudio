@@ -1,0 +1,90 @@
+{
+ "id": "wave-yms-en",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-512 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "en"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-512"
+ ],
+ "levels": {
+  "G2-512": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "food bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "christmas"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 2,
+     "theme": "toys"
+    },
+    {
+     "copy": 3,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 4,
+     "theme": "accessories"
+    },
+    {
+     "copy": 5,
+     "theme": "classroom bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 5,
+     "theme": "toys"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "id": "wave-wcl-it",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-275/G2-285/G1-300/G1-293 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-275",
+  "G2-285",
+  "G1-300",
+  "G1-293"
+ ],
+ "levels": {
+  "G2-275": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "post office"
+    },
+    {
+     "copy": 3,
+     "theme": "christmas"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "flowers"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "winter"
+    },
+    {
+     "copy": 3,
+     "theme": "hospital"
+    },
+    {
+     "copy": 4,
+     "theme": "bakery"
+    },
+    {
+     "copy": 5,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 6,
+     "theme": "clothing"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "music"
+    },
+    {
+     "copy": 2,
+     "theme": "body parts"
+    },
+    {
+     "copy": 3,
+     "theme": "summer"
+    },
+    {
+     "copy": 4,
+     "theme": "easter"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    }
+   ]
+  },
+  "G2-285": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "tools"
+    },
+    {
+     "copy": 2,
+     "theme": "flowers"
+    },
+    {
+     "copy": 3,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 4,
+     "theme": "music"
+    },
+    {
+     "copy": 5,
+     "theme": "body parts"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "post office"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 6,
+     "theme": "around the house"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "dinosaurs"
+    },
+    {
+     "copy": 2,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 3,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 4,
+     "theme": "beach"
+    },
+    {
+     "copy": 5,
+     "theme": "shapes"
+    }
+   ]
+  },
+  "G1-300": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    },
+    {
+     "copy": 2,
+     "theme": "flowers"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "occupations"
+    },
+    {
+     "copy": 5,
+     "theme": "breakfast"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 3,
+     "theme": "clothing"
+    },
+    {
+     "copy": 4,
+     "theme": "vehicles"
+    },
+    {
+     "copy": 5,
+     "theme": "fruits"
+    },
+    {
+     "copy": 6,
+     "theme": "around the house"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "easter"
+    },
+    {
+     "copy": 2,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "birds"
+    },
+    {
+     "copy": 5,
+     "theme": "summer"
+    }
+   ]
+  },
+  "G1-293": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "around the house"
+    },
+    {
+     "copy": 2,
+     "theme": "post office"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "zoo animals"
+    },
+    {
+     "copy": 3,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 4,
+     "theme": "beach"
+    },
+    {
+     "copy": 5,
+     "theme": "shapes"
+    },
+    {
+     "copy": 6,
+     "theme": "desserts and sweets"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "occupations"
+    },
+    {
+     "copy": 2,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 3,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 4,
+     "theme": "farm animals"
+    },
+    {
+     "copy": 5,
+     "theme": "Things That Fly"
+    }
+   ]
+  }
+ }
+}

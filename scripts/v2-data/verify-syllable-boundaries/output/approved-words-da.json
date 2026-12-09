@@ -1,6 +1,6 @@
 {
   "locale": "da",
-  "generated_at": "2026-12-06T17:38:53.405Z",
+  "generated_at": "2026-12-08T23:01:17.264Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -10,8 +10,8 @@
     "vocabulary-phonics-syl-cross-check",
     "da-quarantine-regex"
   ],
-  "count_approved": 791,
-  "count_quarantined": 483,
+  "count_approved": 800,
+  "count_quarantined": 474,
   "entries": [
     {
       "key": "alpaca",
@@ -2055,6 +2055,25 @@
       "wiktionary_ipa": "/brøːˀð/"
     },
     {
+      "key": "bridge",
+      "word": "bro",
+      "split": [
+        "bro"
+      ],
+      "count": 1,
+      "chunks": [
+        "bro"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"bRo:?",
+      "wiktionary_ipa": "/broː/"
+    },
+    {
       "key": "briefcase",
       "word": "mappe",
       "split": [
@@ -2745,6 +2764,30 @@
         "s_stop_cluster_unaspirated"
       ],
       "nst_sampa": "sda$\"Ri:?n$%ly:?s"
+    },
+    {
+      "key": "candy",
+      "word": "bolsje",
+      "split": [
+        "bol",
+        "sje"
+      ],
+      "count": 2,
+      "chunks": [
+        "bol",
+        "sje"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "stod_on_vowel_no_consonant_cue"
+      ],
+      "nst_sampa": "\"b6l?$s'@"
     },
     {
       "key": "cap",
@@ -4066,6 +4109,24 @@
         "post_vocalic_r_vocalized"
       ],
       "nst_sampa": "fQ$\"vi:?$6D"
+    },
+    {
+      "key": "construction-crane",
+      "word": "kran",
+      "split": [
+        "kran"
+      ],
+      "count": 1,
+      "chunks": [
+        "kran"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"kRA:?n"
     },
     {
       "key": "construction-worker",
@@ -6391,6 +6452,32 @@
       ],
       "total_agreed": 3,
       "nst_sampa": "\"l6$m@$%l2g$d@"
+    },
+    {
+      "key": "flipper",
+      "word": "svømmefod",
+      "split": [
+        "svøm",
+        "me",
+        "fod"
+      ],
+      "count": 3,
+      "chunks": [
+        "svøm",
+        "me",
+        "fod"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "final_stop_not_realized"
+      ],
+      "nst_sampa": "\"sv9$m@$%foD?"
     },
     {
       "key": "floor-lamp",
@@ -10524,6 +10611,24 @@
       "wiktionary_ipa": "/najl/"
     },
     {
+      "key": "metal-nail",
+      "word": "søm",
+      "split": [
+        "søm"
+      ],
+      "count": 1,
+      "chunks": [
+        "søm"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"s9m?"
+    },
+    {
       "key": "narwhal",
       "word": "narhval",
       "split": [
@@ -13740,14 +13845,16 @@
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
       "policy_managed": true,
       "policy_managed_reasons": [
         "final_stop_not_realized",
         "ld_nd_rd_cluster_deletion"
       ],
+      "nst_sampa": "\"ju:$l@$%man?",
       "wiktionary_ipa": "[ˈjulemæˀ]"
     },
     {
@@ -13767,14 +13874,16 @@
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
       "policy_managed": true,
       "policy_managed_reasons": [
         "final_stop_not_realized",
         "ld_nd_rd_cluster_deletion"
       ],
+      "nst_sampa": "\"ju:$l@$%man?",
       "wiktionary_ipa": "[ˈjulemæˀ]"
     },
     {
@@ -14354,6 +14463,30 @@
       "wiktionary_ipa": "/hylə/"
     },
     {
+      "key": "shield",
+      "word": "skjold",
+      "split": [
+        "skjold"
+      ],
+      "count": 1,
+      "chunks": [
+        "skjold"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "final_stop_not_realized",
+        "ld_nd_rd_cluster_deletion"
+      ],
+      "nst_sampa": "\"sgj6l?",
+      "wiktionary_ipa": "/skjɔlˀ/"
+    },
+    {
       "key": "ship",
       "word": "skib",
       "split": [
@@ -14838,6 +14971,24 @@
       "total_agreed": 4,
       "nst_sampa": "\"he$m@l",
       "wiktionary_ipa": "/heməl/"
+    },
+    {
+      "key": "sled",
+      "word": "kælk",
+      "split": [
+        "kælk"
+      ],
+      "count": 1,
+      "chunks": [
+        "kælk"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "vocab-phonics-syl",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"kEl?g"
     },
     {
       "key": "sledding",
@@ -15749,6 +15900,27 @@
       "nst_sampa": "k6m$\"fu6?"
     },
     {
+      "key": "stovetop-kettle",
+      "word": "kedel",
+      "split": [
+        "ke",
+        "del"
+      ],
+      "count": 2,
+      "chunks": [
+        "ke",
+        "del"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"ke:D$@l",
+      "wiktionary_ipa": "/kedəl/"
+    },
+    {
       "key": "strawberry",
       "word": "jordbær",
       "split": [
@@ -16220,9 +16392,15 @@
       "sources_agreed": [
         "TeX",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "post_vocalic_r_vocalized"
+      ],
+      "nst_sampa": "\"sy:?$6$sg@",
       "wiktionary_ipa": "/syːərskə/"
     },
     {
@@ -17288,6 +17466,29 @@
         "final_stop_not_realized"
       ],
       "nst_sampa": "tROm$\"pe:?d"
+    },
+    {
+      "key": "tube",
+      "word": "rør",
+      "split": [
+        "rør"
+      ],
+      "count": 1,
+      "chunks": [
+        "rør"
+      ],
+      "sources_agreed": [
+        "TeX",
+        "Wiktionary-syl-count",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "post_vocalic_r_vocalized"
+      ],
+      "nst_sampa": "\"R96?",
+      "wiktionary_ipa": "/røːr/"
     },
     {
       "key": "tuna",

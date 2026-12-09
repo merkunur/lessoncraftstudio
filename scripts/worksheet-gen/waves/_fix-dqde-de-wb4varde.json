@@ -1,0 +1,44 @@
+{
+ "id": "wave-b4var-de",
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-360",
+  "K-362",
+  "G1-358",
+  "G1-359",
+  "G1-370",
+  "G1-369",
+  "G1-366",
+  "G1-367",
+  "G2-349",
+  "G2-350",
+  "G1-364",
+  "G2-348",
+  "K-366",
+  "K-367",
+  "G1-371",
+  "G1-372",
+  "G2-354",
+  "G2-355",
+  "G1-362",
+  "G1-363",
+  "K-364"
+ ],
+ "themeOverrides": {
+  "G1-370": "vehicles",
+  "G1-369": "zoo animals"
+ },
+ "_refused": {},
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

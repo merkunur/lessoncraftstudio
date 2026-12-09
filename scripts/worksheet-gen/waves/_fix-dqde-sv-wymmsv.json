@@ -1,0 +1,90 @@
+{
+ "id": "wave-ymm-sv",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-642 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-642"
+ ],
+ "levels": {
+  "K-642": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "easter"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 3,
+     "theme": "toys"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 5,
+     "theme": "accessories"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom"
+    },
+    {
+     "copy": 3,
+     "theme": "toys bw"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "Christmas bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "accessories"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "christmas"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 5,
+     "theme": "fruits"
+    }
+   ]
+  }
+ }
+}

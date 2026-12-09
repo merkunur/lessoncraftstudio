@@ -1,0 +1,90 @@
+{
+ "id": "wave-wtr-nl",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-291 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "nl"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-291"
+ ],
+ "levels": {
+  "K-291": {
+   "1": [
+    {
+     "copy": 3,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 14,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 40,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 54,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 66,
+     "theme": "tools"
+    }
+   ],
+   "2": [
+    {
+     "copy": 107,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 111,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 119,
+     "theme": "food bw"
+    },
+    {
+     "copy": 131,
+     "theme": "household bw"
+    },
+    {
+     "copy": 156,
+     "theme": "weather"
+    }
+   ],
+   "3": [
+    {
+     "copy": 161,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 177,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 192,
+     "theme": "home bw"
+    },
+    {
+     "copy": 194,
+     "theme": "hospital"
+    },
+    {
+     "copy": 206,
+     "theme": "sports bw"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "wave-art-fi",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-306/K-307 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "fi"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-306",
+  "K-307"
+ ],
+ "levels": {
+  "K-306": {
+   "2": [
+    {
+     "copy": 2,
+     "theme": "activities"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 4,
+     "theme": "camping"
+    },
+    {
+     "copy": 5,
+     "theme": "tools bw"
+    },
+    {
+     "copy": 6,
+     "theme": "flowers"
+    }
+   ]
+  },
+  "K-307": {
+   "2": [
+    {
+     "copy": 2,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 3,
+     "theme": "education bw"
+    },
+    {
+     "copy": 4,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 5,
+     "theme": "furniture bw"
+    },
+    {
+     "copy": 6,
+     "theme": "body parts"
+    }
+   ]
+  }
+ }
+}

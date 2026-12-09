@@ -1,0 +1,33 @@
+{
+ "id": "wave-b3var-es",
+ "seedEpoch": 1,
+ "locales": [
+  "es"
+ ],
+ "themes": [
+  "At the Supermarket",
+  "animals",
+  "around the house",
+  "clothing",
+  "farm animals",
+  "forest creatures",
+  "fruits",
+  "pets",
+  "toys",
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G2-330"
+ ],
+ "themeOverrides": {},
+ "_refused": {
+  "G2-329": "G2-316: es REFUSES the link face (refuse.F1 — the joint is no decision / has no joint here)",
+  "G2-331": "G2-316: es set A has 0 both-pictured pairs <= 12 letters, need 6 (refuse)"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

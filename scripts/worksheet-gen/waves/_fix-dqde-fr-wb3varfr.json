@@ -1,0 +1,39 @@
+{
+ "id": "wave-b3var-fr",
+ "seedEpoch": 1,
+ "locales": [
+  "fr"
+ ],
+ "themes": [
+  "At the Supermarket",
+  "animals",
+  "around the house",
+  "clothing",
+  "farm animals",
+  "forest creatures",
+  "fruits",
+  "pets",
+  "toys",
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G3-379",
+  "G2-344"
+ ],
+ "themeOverrides": {
+  "G3-379": "pets",
+  "G2-344": "fruits"
+ },
+ "_refused": {
+  "G1-329": "camping: G1-305/kings: theme camping/fr bank says kings:false (silent-e / mute-e locale: the Vowel King face is refused by design) — REFUSED",
+  "G2-329": "G2-316: fr REFUSES the link face (refuse.F1 — the joint is no decision / has no joint here)",
+  "G2-331": "G2-316: fr REFUSES the match face (refuse.F3)",
+  "G2-333": "G2-316: fr REFUSES the web face (refuse.F5)"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

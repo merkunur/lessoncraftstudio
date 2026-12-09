@@ -1,0 +1,36 @@
+{
+ "id": "wave-b2-pt",
+ "seedEpoch": 1,
+ "locales": [
+  "pt"
+ ],
+ "themes": [
+  "animals",
+  "vehicles",
+  "toys",
+  "fruits",
+  "animals bw",
+  "fruits bw",
+  "farm animals bw",
+  "toys bw"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G1-247",
+  "G1-244",
+  "G1-249",
+  "G2-276",
+  "G3-370"
+ ],
+ "themeOverrides": {
+  "G1-247": "fruits",
+  "G1-244": "fruits",
+  "G1-249": "animals",
+  "G2-276": "fruits",
+  "G3-370": "fruits"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

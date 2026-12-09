@@ -1,0 +1,90 @@
+{
+ "id": "wave-wtr-sv",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-315 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-315"
+ ],
+ "levels": {
+  "K-315": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 37,
+     "theme": "education bw"
+    },
+    {
+     "copy": 45,
+     "theme": "food bw 3"
+    },
+    {
+     "copy": 49,
+     "theme": "furniture"
+    },
+    {
+     "copy": 76,
+     "theme": "thanksgivinng"
+    }
+   ],
+   "2": [
+    {
+     "copy": 123,
+     "theme": "camping"
+    },
+    {
+     "copy": 137,
+     "theme": "flowers"
+    },
+    {
+     "copy": 146,
+     "theme": "home and nature bw"
+    },
+    {
+     "copy": 156,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 167,
+     "theme": "space bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 192,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 223,
+     "theme": "easter"
+    },
+    {
+     "copy": 244,
+     "theme": "music"
+    },
+    {
+     "copy": 250,
+     "theme": "post office"
+    },
+    {
+     "copy": 265,
+     "theme": "valentine bw"
+    }
+   ]
+  }
+ }
+}

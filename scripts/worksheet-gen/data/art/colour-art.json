@@ -1399,6 +1399,9 @@
    "review": {
     "en": [
      "rhyme"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -1441,7 +1444,8 @@
    },
    "review": {
     "de": [
-     "letter"
+     "letter",
+     "rhyme"
     ],
     "da": [
      "letter"
@@ -1488,7 +1492,11 @@
      "foot": 0.576
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "rhyme"
+    ]
+   },
    "since": "2026-12-06"
   },
   "animals/vulture": {
@@ -1625,6 +1633,9 @@
    "review": {
     "da": [
      "letter"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-07"
@@ -2183,6 +2194,9 @@
    "review": {
     "pt": [
      "letter"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -2373,7 +2387,8 @@
    },
    "review": {
     "de": [
-     "article page"
+     "article page",
+     "printed under its word"
     ]
    },
    "since": "2026-12-06"
@@ -2546,6 +2561,9 @@
    "review": {
     "fi": [
      "sound"
+    ],
+    "de": [
+     "printed under its word"
     ]
    },
    "since": "2026-12-06"
@@ -3073,7 +3091,9 @@
      "sound"
     ],
     "de": [
-     "printed under its word"
+     "printed under its word",
+     "rhyme",
+     "letter"
     ],
     "fr": [
      "printed under its word"
@@ -3160,7 +3180,11 @@
      "foot": 0.712
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "birds 2/finch": {
@@ -3329,6 +3353,9 @@
    "review": {
     "nl": [
      "letter"
+    ],
+    "de": [
+     "printed under its word"
     ]
    },
    "since": "2026-12-06"
@@ -4070,6 +4097,9 @@
    "review": {
     "nl": [
      "letter"
+    ],
+    "de": [
+     "sound"
     ]
    },
    "since": "2026-12-07"
@@ -4241,7 +4271,8 @@
    },
    "review": {
     "de": [
-     "sound"
+     "sound",
+     "rhyme"
     ]
    },
    "since": "2026-12-07"
@@ -4460,6 +4491,9 @@
    "review": {
     "da": [
      "printed under its word"
+    ],
+    "de": [
+     "sound"
     ]
    },
    "since": "2026-12-06"
@@ -4649,7 +4683,8 @@
    },
    "review": {
     "de": [
-     "sound"
+     "sound",
+     "letter"
     ],
     "no": [
      "letter"
@@ -4753,6 +4788,10 @@
     ],
     "it": [
      "letter"
+    ],
+    "de": [
+     "rhyme",
+     "sound"
     ]
    },
    "since": "2026-12-06"
@@ -4798,7 +4837,9 @@
      "printed under its word"
     ],
     "de": [
-     "printed under its word"
+     "printed under its word",
+     "letter",
+     "sound"
     ],
     "fr": [
      "printed under its word"
@@ -4874,6 +4915,9 @@
      "sound"
     ],
     "nl": [
+     "sound"
+    ],
+    "de": [
      "sound"
     ]
    },
@@ -4960,6 +5004,9 @@
     ],
     "fi": [
      "sound"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -5047,6 +5094,9 @@
      "letter"
     ],
     "da": [
+     "sound"
+    ],
+    "de": [
      "sound"
     ]
    },
@@ -5568,6 +5618,9 @@
    "review": {
     "nl": [
      "sound"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -6607,7 +6660,11 @@
      "foot": 0.5
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "printed under its word"
+    ]
+   },
    "since": "2026-12-06"
   },
   "dinosaurs/velociraptor": {
@@ -7471,6 +7528,9 @@
     ],
     "no": [
      "rhyme"
+    ],
+    "de": [
+     "sound"
     ]
    },
    "since": "2026-12-06"
@@ -7765,6 +7825,9 @@
     ],
     "es": [
      "printed under its word"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -8652,7 +8715,8 @@
      "sound"
     ],
     "de": [
-     "letter"
+     "letter",
+     "rhyme"
     ],
     "pt": [
      "letter",
@@ -9274,7 +9338,9 @@
      "printed under its word"
     ],
     "de": [
-     "printed under its word"
+     "printed under its word",
+     "sound",
+     "spelling"
     ],
     "pt": [
      "printed under its word"
@@ -9811,6 +9877,10 @@
     ],
     "fr": [
      "printed under its word"
+    ],
+    "de": [
+     "rhyme",
+     "letter"
     ]
    },
    "since": "2026-12-06"
@@ -16213,7 +16283,11 @@
      "foot": 0.497
     }
    },
-   "review": {},
+   "review": {
+    "de": [
+     "spelling"
+    ]
+   },
    "since": "2026-12-06"
   },
   "space/telescope": {
@@ -16971,7 +17045,8 @@
    },
    "review": {
     "de": [
-     "letter"
+     "letter",
+     "sound"
     ],
     "pt": [
      "rhyme"
@@ -17873,6 +17948,9 @@
    "review": {
     "fi": [
      "rhyme"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -18563,6 +18641,9 @@
    "review": {
     "nl": [
      "sound"
+    ],
+    "de": [
+     "rhyme"
     ]
    },
    "since": "2026-12-06"
@@ -18933,6 +19014,9 @@
    "review": {
     "es": [
      "printed under its word"
+    ],
+    "de": [
+     "printed under its word"
     ]
    },
    "since": "2026-12-06"
@@ -18978,6 +19062,9 @@
      "printed under its word"
     ],
     "pt": [
+     "printed under its word"
+    ],
+    "de": [
      "printed under its word"
     ]
    },
@@ -19538,6 +19625,9 @@
     ],
     "fi": [
      "printed under its word"
+    ],
+    "de": [
+     "article page"
     ]
    },
    "since": "2026-12-06"

@@ -1,0 +1,711 @@
+{
+ "id": "wave-nct-da",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-129/G3-329/G1-124/K-019/G1-126/G1-125/G2-208/K-023/K-020/G2-207 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-129",
+  "G3-329",
+  "G1-124",
+  "K-019",
+  "G1-126",
+  "G1-125",
+  "G2-208",
+  "K-023",
+  "K-020",
+  "G2-207"
+ ],
+ "levels": {
+  "G1-129": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "music"
+    },
+    {
+     "copy": 2,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 3,
+     "theme": "summer"
+    },
+    {
+     "copy": 4,
+     "theme": "birds bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "education bw"
+    },
+    {
+     "copy": 3,
+     "theme": "activities"
+    },
+    {
+     "copy": 4,
+     "theme": "furniture bw"
+    },
+    {
+     "copy": 5,
+     "theme": "camping"
+    },
+    {
+     "copy": 6,
+     "theme": "sea life bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "beach"
+    },
+    {
+     "copy": 2,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 3,
+     "theme": "colors"
+    },
+    {
+     "copy": 4,
+     "theme": "tools bw"
+    },
+    {
+     "copy": 5,
+     "theme": "furniture"
+    }
+   ]
+  },
+  "G3-329": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "easter"
+    },
+    {
+     "copy": 2,
+     "theme": "toys bw"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 5,
+     "theme": "space"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 3,
+     "theme": "tools"
+    },
+    {
+     "copy": 4,
+     "theme": "beach bw"
+    },
+    {
+     "copy": 5,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 6,
+     "theme": "food bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "weather"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "bakery"
+    },
+    {
+     "copy": 4,
+     "theme": "food bw 3"
+    },
+    {
+     "copy": 5,
+     "theme": "clothing"
+    }
+   ]
+  },
+  "G1-124": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 2,
+     "theme": "valentine bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "hospital"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "reptiles and Amphibians"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "animals bw 3"
+    },
+    {
+     "copy": 3,
+     "theme": "summer"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 6,
+     "theme": "food bw 2"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 2,
+     "theme": "farm animals bw"
+    },
+    {
+     "copy": 3,
+     "theme": "activities"
+    },
+    {
+     "copy": 4,
+     "theme": "home bw"
+    },
+    {
+     "copy": 5,
+     "theme": "camping"
+    }
+   ]
+  },
+  "K-019": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "colors"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "furniture"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "post office"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "animals bw 5"
+    },
+    {
+     "copy": 3,
+     "theme": "spring"
+    },
+    {
+     "copy": 4,
+     "theme": "dessert bw"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 6,
+     "theme": "furniture bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "household bw"
+    },
+    {
+     "copy": 5,
+     "theme": "breakfast"
+    }
+   ]
+  },
+  "G1-126": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "toys"
+    },
+    {
+     "copy": 2,
+     "theme": "education bw"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "furniture bw"
+    },
+    {
+     "copy": 5,
+     "theme": "breakfast"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 3,
+     "theme": "clothing"
+    },
+    {
+     "copy": 4,
+     "theme": "tools bw"
+    },
+    {
+     "copy": 5,
+     "theme": "fruits"
+    },
+    {
+     "copy": 6,
+     "theme": "vehicles bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "easter"
+    },
+    {
+     "copy": 2,
+     "theme": "valentine bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "space"
+    }
+   ]
+  },
+  "G1-125": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "around the house"
+    },
+    {
+     "copy": 2,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "tools bw"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "valentine bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 4,
+     "theme": "Christmas bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "space"
+    },
+    {
+     "copy": 6,
+     "theme": "apparel bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "occupations"
+    },
+    {
+     "copy": 2,
+     "theme": "animals bw 3"
+    },
+    {
+     "copy": 3,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 5,
+     "theme": "Things That Fly"
+    }
+   ]
+  },
+  "G2-208": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "bakery"
+    },
+    {
+     "copy": 2,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "clothing"
+    },
+    {
+     "copy": 4,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 5,
+     "theme": "fruits"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "zoo animals bw"
+    },
+    {
+     "copy": 5,
+     "theme": "space"
+    },
+    {
+     "copy": 6,
+     "theme": "apparel bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 2,
+     "theme": "animals bw"
+    },
+    {
+     "copy": 3,
+     "theme": "tools"
+    },
+    {
+     "copy": 4,
+     "theme": "birds bw"
+    },
+    {
+     "copy": 5,
+     "theme": "accessories"
+    }
+   ]
+  },
+  "K-023": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "tools"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 4,
+     "theme": "home bw"
+    },
+    {
+     "copy": 5,
+     "theme": "body parts"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "toys bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 6,
+     "theme": "vehicles bw 3"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "dinosaurs"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "shapes"
+    }
+   ]
+  },
+  "K-020": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 3,
+     "theme": "christmas"
+    },
+    {
+     "copy": 4,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 5,
+     "theme": "flowers"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "vegetables bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "hospital"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 6,
+     "theme": "beach bw 2"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "music"
+    },
+    {
+     "copy": 2,
+     "theme": "animals bw 5"
+    },
+    {
+     "copy": 3,
+     "theme": "summer"
+    },
+    {
+     "copy": 4,
+     "theme": "dessert bw"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    }
+   ]
+  },
+  "G2-207": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "dinosaurs"
+    },
+    {
+     "copy": 2,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 3,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 4,
+     "theme": "zoo animals bw"
+    },
+    {
+     "copy": 5,
+     "theme": "shapes"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "animals bw"
+    },
+    {
+     "copy": 3,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 4,
+     "theme": "birds bw"
+    },
+    {
+     "copy": 5,
+     "theme": "accessories"
+    },
+    {
+     "copy": 6,
+     "theme": "food bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "weather"
+    },
+    {
+     "copy": 2,
+     "theme": "education bw"
+    },
+    {
+     "copy": 3,
+     "theme": "animals"
+    },
+    {
+     "copy": 4,
+     "theme": "furniture bw"
+    },
+    {
+     "copy": 5,
+     "theme": "christmas"
+    }
+   ]
+  }
+ }
+}

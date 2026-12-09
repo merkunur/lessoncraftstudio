@@ -1,0 +1,43 @@
+{
+ "id": "wave-aam-pt",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-344 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "seedEpoch": 1,
+ "locales": [
+  "pt"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-344"
+ ],
+ "levels": {
+  "K-344": {
+   "1": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "2": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "3": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ }
+}

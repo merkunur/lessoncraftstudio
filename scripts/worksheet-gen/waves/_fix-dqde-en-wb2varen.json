@@ -1,0 +1,62 @@
+{
+ "id": "wave-b2var-en",
+ "seedEpoch": 1,
+ "locales": [
+  "en"
+ ],
+ "themes": [
+  "animals",
+  "vehicles",
+  "toys",
+  "fruits",
+  "animals bw",
+  "fruits bw",
+  "farm animals bw",
+  "toys bw"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-306",
+  "K-307",
+  "G2-296",
+  "G2-312",
+  "G2-307",
+  "G1-288",
+  "G1-287",
+  "G2-292",
+  "G2-295",
+  "G2-294",
+  "G1-282",
+  "K-316",
+  "K-313",
+  "G2-285",
+  "G3-372",
+  "K-311",
+  "G1-291",
+  "G1-259",
+  "G1-301"
+ ],
+ "themeOverrides": {
+  "K-306": "animals",
+  "K-307": "vehicles",
+  "G2-307": "animals",
+  "G1-288": "animals",
+  "G1-287": "fruits",
+  "G2-292": "fruits",
+  "G2-295": "toys",
+  "G2-294": "vehicles",
+  "G1-282": "fruits",
+  "K-316": "animals",
+  "K-313": "fruits",
+  "G2-285": "animals",
+  "G3-372": "fruits",
+  "K-311": "animals",
+  "G1-291": "animals",
+  "G1-259": "vehicles",
+  "G1-301": "vehicles"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

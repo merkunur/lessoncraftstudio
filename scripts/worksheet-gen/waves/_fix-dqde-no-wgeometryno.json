@@ -1,0 +1,27 @@
+{
+ "id": "wave-geometry-no",
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [
+  "animals",
+  "fruits",
+  "vehicles",
+  "toys"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  3
+ ],
+ "variantsPerType": 1,
+ "types": [
+  "G2-248",
+  "K-075"
+ ],
+ "themeOverrides": {
+  "G2-248": "fruits"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

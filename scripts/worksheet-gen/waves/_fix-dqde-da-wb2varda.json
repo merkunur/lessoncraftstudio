@@ -1,0 +1,68 @@
+{
+ "id": "wave-b2var-da",
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [
+  "animals",
+  "vehicles",
+  "toys",
+  "fruits",
+  "animals bw",
+  "fruits bw",
+  "farm animals bw",
+  "toys bw"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G1-263",
+  "G1-283",
+  "G1-282",
+  "G1-302",
+  "G1-288",
+  "G1-287",
+  "K-306",
+  "K-302",
+  "K-316",
+  "G2-296",
+  "G2-312",
+  "G2-285",
+  "G2-292",
+  "G2-294",
+  "G2-295",
+  "G3-373",
+  "G3-376",
+  "K-311",
+  "K-315",
+  "G1-291",
+  "G1-259",
+  "G1-301"
+ ],
+ "themeOverrides": {
+  "G1-263": "vehicles",
+  "G1-283": "animals",
+  "G1-282": "fruits",
+  "G1-302": "fruits",
+  "G1-288": "animals",
+  "G1-287": "fruits",
+  "K-306": "fruits",
+  "K-302": "animals",
+  "K-316": "animals",
+  "G2-285": "animals",
+  "G2-292": "fruits",
+  "G2-294": "vehicles",
+  "G2-295": "toys",
+  "G3-373": "toys",
+  "G3-376": "toys",
+  "K-311": "animals",
+  "K-315": "toys",
+  "G1-291": "animals",
+  "G1-259": "vehicles",
+  "G1-301": "vehicles"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

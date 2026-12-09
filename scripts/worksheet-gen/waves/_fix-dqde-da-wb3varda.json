@@ -1,0 +1,40 @@
+{
+ "id": "wave-b3var-da",
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [
+  "At the Supermarket",
+  "animals",
+  "around the house",
+  "clothing",
+  "farm animals",
+  "forest creatures",
+  "fruits",
+  "pets",
+  "toys",
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G2-344",
+  "G3-379",
+  "G2-330",
+  "G2-332",
+  "G2-333",
+  "G2-326"
+ ],
+ "themeOverrides": {
+  "G2-344": "fruits",
+  "G3-379": "pets"
+ },
+ "_refused": {
+  "G1-313": "At the Supermarket: K-318/tiers: theme At the Supermarket/da has 5 segmentable nouns < 8 (refused)"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

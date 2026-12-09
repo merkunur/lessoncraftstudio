@@ -1,0 +1,38 @@
+{
+ "id": "wave-b3var-pt",
+ "seedEpoch": 1,
+ "locales": [
+  "pt"
+ ],
+ "themes": [
+  "At the Supermarket",
+  "animals",
+  "around the house",
+  "clothing",
+  "farm animals",
+  "forest creatures",
+  "fruits",
+  "pets",
+  "toys",
+  "vehicles",
+  "zoo animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G3-379",
+  "G2-344"
+ ],
+ "themeOverrides": {
+  "G3-379": "pets",
+  "G2-344": "fruits"
+ },
+ "_refused": {
+  "G2-329": "G2-316: pt REFUSES the link face (refuse.F1 — the joint is no decision / has no joint here)",
+  "G2-330": "G2-316: pt cut pool has 7 pictured wholes <= 14 letters, need 8 (refuse)",
+  "G2-331": "G2-316: pt REFUSES the match face (refuse.F3)"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

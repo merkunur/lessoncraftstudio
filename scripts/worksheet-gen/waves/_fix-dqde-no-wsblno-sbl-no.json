@@ -1,0 +1,135 @@
+{
+ "id": "wave-sbl-no",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-314/G1-312 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-314",
+  "G1-312"
+ ],
+ "levels": {
+  "G1-314": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "camping"
+    },
+    {
+     "copy": 2,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 3,
+     "theme": "animals"
+    },
+    {
+     "copy": 4,
+     "theme": "around the house"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 3,
+     "theme": "spring"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom"
+    },
+    {
+     "copy": 5,
+     "theme": "winter"
+    },
+    {
+     "copy": 6,
+     "theme": "forest creatures"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "summer"
+    },
+    {
+     "copy": 2,
+     "theme": "clothing"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    }
+   ]
+  },
+  "G1-312": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "camping"
+    },
+    {
+     "copy": 3,
+     "theme": "around the house"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "occupations"
+    },
+    {
+     "copy": 3,
+     "theme": "beach"
+    },
+    {
+     "copy": 4,
+     "theme": "spring"
+    },
+    {
+     "copy": 5,
+     "theme": "classroom"
+    },
+    {
+     "copy": 6,
+     "theme": "vehicles"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "clothing"
+    },
+    {
+     "copy": 2,
+     "theme": "winter"
+    },
+    {
+     "copy": 3,
+     "theme": "flowers"
+    },
+    {
+     "copy": 4,
+     "theme": "accessories"
+    }
+   ]
+  }
+ }
+}

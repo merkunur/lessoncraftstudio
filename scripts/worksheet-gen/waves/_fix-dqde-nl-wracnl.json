@@ -1,0 +1,228 @@
+{
+ "id": "wave-rac-nl",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-411/G1-410/G1-409 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "nl"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-411",
+  "G1-410",
+  "G1-409"
+ ],
+ "levels": {
+  "G1-411": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 2,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 3,
+     "theme": "animals bw"
+    },
+    {
+     "copy": 4,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 5,
+     "theme": "dessert bw"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 2,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 3,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 4,
+     "theme": "vehicles bw 3"
+    },
+    {
+     "copy": 5,
+     "theme": "furniture bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "tools bw"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 3,
+     "theme": "household bw"
+    },
+    {
+     "copy": 4,
+     "theme": "animals bw 5"
+    },
+    {
+     "copy": 5,
+     "theme": "vehicles bw"
+    }
+   ]
+  },
+  "G1-410": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "education bw"
+    },
+    {
+     "copy": 2,
+     "theme": "toys bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "faces bw"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "fruits bw"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "fruits bw"
+    },
+    {
+     "copy": 2,
+     "theme": "education bw"
+    },
+    {
+     "copy": 3,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 4,
+     "theme": "farm bw"
+    },
+    {
+     "copy": 5,
+     "theme": "tools bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 2,
+     "theme": "dessert bw"
+    },
+    {
+     "copy": 3,
+     "theme": "valentine bw 2"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 5,
+     "theme": "objects bw"
+    }
+   ]
+  },
+  "G1-409": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "home bw"
+    },
+    {
+     "copy": 2,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 4,
+     "theme": "beach bw"
+    },
+    {
+     "copy": 5,
+     "theme": "tools bw"
+    }
+   ],
+   "2": [
+    {
+     "copy": 1,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 3,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 5,
+     "theme": "beach bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 2,
+     "theme": "home bw"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 4,
+     "theme": "sea life bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "education bw"
+    }
+   ]
+  }
+ }
+}

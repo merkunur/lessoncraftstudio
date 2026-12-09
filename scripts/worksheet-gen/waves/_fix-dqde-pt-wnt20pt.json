@@ -1,0 +1,28 @@
+{
+ "id": "wave-nt20-pt",
+ "seedEpoch": 1,
+ "locales": [
+  "pt"
+ ],
+ "themes": [
+  "animals",
+  "fruits",
+  "toys",
+  "vehicles"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-236",
+  "K-240",
+  "G1-213"
+ ],
+ "themeOverrides": {
+  "K-236": "animals",
+  "K-240": "animals",
+  "G1-213": "fruits"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

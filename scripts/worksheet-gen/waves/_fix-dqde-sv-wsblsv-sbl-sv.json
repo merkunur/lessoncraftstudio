@@ -1,0 +1,281 @@
+{
+ "id": "wave-sbl-sv",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-318/G1-312/K-329/G1-314 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-318",
+  "G1-312",
+  "K-329",
+  "G1-314"
+ ],
+ "levels": {
+  "K-318": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "toys"
+    },
+    {
+     "copy": 3,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 4,
+     "theme": "around the house"
+    },
+    {
+     "copy": 5,
+     "theme": "ocean life"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "beach"
+    },
+    {
+     "copy": 3,
+     "theme": "spring"
+    },
+    {
+     "copy": 4,
+     "theme": "clothing"
+    },
+    {
+     "copy": 5,
+     "theme": "winter"
+    },
+    {
+     "copy": 6,
+     "theme": "vegetables"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 2,
+     "theme": "accessories"
+    },
+    {
+     "copy": 3,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 4,
+     "theme": "camping"
+    }
+   ]
+  },
+  "G1-312": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "beach"
+    },
+    {
+     "copy": 3,
+     "theme": "around the house"
+    },
+    {
+     "copy": 4,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 5,
+     "theme": "birds 2"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "easter"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "occupations"
+    },
+    {
+     "copy": 5,
+     "theme": "body parts"
+    },
+    {
+     "copy": 6,
+     "theme": "toys"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "camping"
+    },
+    {
+     "copy": 2,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "winter"
+    },
+    {
+     "copy": 5,
+     "theme": "flowers"
+    }
+   ]
+  },
+  "K-329": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "spring"
+    },
+    {
+     "copy": 3,
+     "theme": "body parts"
+    },
+    {
+     "copy": 4,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "winter"
+    },
+    {
+     "copy": 3,
+     "theme": "summer"
+    },
+    {
+     "copy": 4,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 5,
+     "theme": "toys"
+    },
+    {
+     "copy": 6,
+     "theme": "camping"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "accessories"
+    },
+    {
+     "copy": 2,
+     "theme": "christmas"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "clothing"
+    }
+   ]
+  },
+  "G1-314": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "animals"
+    },
+    {
+     "copy": 2,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 3,
+     "theme": "camping"
+    },
+    {
+     "copy": 4,
+     "theme": "around the house"
+    },
+    {
+     "copy": 5,
+     "theme": "forest creatures"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "winter"
+    },
+    {
+     "copy": 3,
+     "theme": "spring"
+    },
+    {
+     "copy": 4,
+     "theme": "beach"
+    },
+    {
+     "copy": 5,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 6,
+     "theme": "classroom"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "accessories"
+    },
+    {
+     "copy": 2,
+     "theme": "christmas"
+    },
+    {
+     "copy": 3,
+     "theme": "clothing"
+    }
+   ]
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
   "locale": "sv",
-  "generated_at": "2026-12-06T17:38:53.383Z",
+  "generated_at": "2026-12-08T23:01:16.791Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -10,8 +10,8 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-sv"
   ],
-  "count_approved": 998,
-  "count_quarantined": 276,
+  "count_approved": 1002,
+  "count_quarantined": 272,
   "entries": [
     {
       "key": "accordion",
@@ -978,9 +978,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"bE:$bIs"
     },
     {
       "key": "baby's-onesie",
@@ -1638,9 +1640,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"bA:$sket$%bOl"
     },
     {
       "key": "bat",
@@ -3436,9 +3440,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "nst_sampa": "\"bru:",
       "wiktionary_ipa": "/bruː/"
     },
     {
@@ -4550,9 +4556,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "ka$ra$\"mEl"
     },
     {
       "key": "candy-cane",
@@ -6231,9 +6239,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "kle$men$\"ti:n"
     },
     {
       "key": "clock",
@@ -6831,9 +6841,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"lYft$%krA:n"
     },
     {
       "key": "construction-worker",
@@ -8356,9 +8368,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"tE:$n`IN"
     },
     {
       "key": "dimetrodon",
@@ -9969,6 +9983,39 @@
       "nst_sampa": "\"fjE:$der"
     },
     {
+      "key": "female-singer",
+      "word": "sångerska",
+      "split": [
+        "sång",
+        "ers",
+        "ka"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "s",
+          "å",
+          "ng"
+        ],
+        [
+          "e",
+          "r",
+          "s"
+        ],
+        [
+          "k",
+          "a"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"\"sON$e$s`ka"
+    },
+    {
       "key": "fence",
       "word": "staket",
       "split": [
@@ -10853,6 +10900,34 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "\"\"ga$fel$%tru0k"
+    },
+    {
+      "key": "fountain",
+      "word": "fontän",
+      "split": [
+        "fon",
+        "tän"
+      ],
+      "count": 2,
+      "chunks": [
+        [
+          "f",
+          "o",
+          "n"
+        ],
+        [
+          "t",
+          "ä",
+          "n"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "fOn$\"tE:n"
     },
     {
       "key": "fox",
@@ -13825,9 +13900,11 @@
         "TeX",
         "rule",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 4,
+      "total_agreed": 5,
+      "nst_sampa": "\"skrI$skU",
       "wiktionary_ipa": "/¹skrɪskʊ/"
     },
     {
@@ -16069,6 +16146,28 @@
       "total_agreed": 3
     },
     {
+      "key": "louse",
+      "word": "lus",
+      "split": [
+        "lus"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "l",
+          "u",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"l}:s"
+    },
+    {
       "key": "love-letter",
       "word": "kärleksbrev",
       "split": [
@@ -17327,9 +17426,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"mu0$fIns"
     },
     {
       "key": "muffin-tin",
@@ -17559,9 +17660,11 @@
         "TeX",
         "rule",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 4,
+      "total_agreed": 5,
+      "nst_sampa": "\"spi:k",
       "wiktionary_ipa": "/spiːk/"
     },
     {
@@ -17620,9 +17723,11 @@
         "TeX",
         "rule",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 4,
+      "total_agreed": 5,
+      "nst_sampa": "In$dI$\"A:n",
       "wiktionary_ipa": "/ˌɪndɪˈɑːn/"
     },
     {
@@ -19635,9 +19740,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "pe$\"gA:s"
     },
     {
       "key": "pelican",
@@ -23215,9 +23322,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"j}:l$%tOm$te"
     },
     {
       "key": "santa-claus",
@@ -23247,9 +23356,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"j}:l$%tOm$te"
     },
     {
       "key": "santa-hat",
@@ -24287,9 +24398,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "nst_sampa": "\"x\\9ld",
       "wiktionary_ipa": "/ɧœld/"
     },
     {
@@ -24719,9 +24832,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"dIsk$%bENk"
     },
     {
       "key": "sister",
@@ -24958,9 +25073,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"s'El$ke"
     },
     {
       "key": "sleeping-bag",
@@ -26474,9 +26591,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "nst_sampa": "\"\"s'I$tel",
       "wiktionary_ipa": "/ˈɕɪtːɛl/"
     },
     {
@@ -27426,9 +27545,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"s9$me$s`ka"
     },
     {
       "key": "tank",
@@ -28915,6 +29036,28 @@
       "total_agreed": 5,
       "nst_sampa": "\"\"tru0m$pet",
       "wiktionary_ipa": "/trɵmˈpeːt/"
+    },
+    {
+      "key": "tube",
+      "word": "rör",
+      "split": [
+        "rör"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "r",
+          "ö",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"r2:r"
     },
     {
       "key": "tulip",

@@ -1,0 +1,73 @@
+{
+ "id": "wave-008",
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [
+  "animals",
+  "fruits",
+  "vehicles",
+  "toys",
+  "shapes"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G2-233",
+  "G1-141",
+  "G2-239",
+  "K-019",
+  "K-034",
+  "K-066",
+  "G3-348",
+  "K-038",
+  "G1-140",
+  "G1-155",
+  "K-046",
+  "K-047",
+  "K-048",
+  "G2-211",
+  "G3-309",
+  "G3-314",
+  "K-013",
+  "K-060",
+  "G1-104",
+  "G1-101",
+  "G1-113",
+  "K-014",
+  "K-039",
+  "K-061",
+  "K-062"
+ ],
+ "themeOverrides": {
+  "G2-233": "vehicles",
+  "G1-141": "vehicles",
+  "G2-239": "vehicles",
+  "K-019": "vehicles",
+  "K-034": "fruits",
+  "K-066": "vehicles",
+  "G3-348": "fruits",
+  "K-038": "fruits",
+  "G1-140": "vehicles",
+  "G1-155": "fruits",
+  "K-046": "fruits",
+  "K-047": "vehicles",
+  "K-048": "vehicles",
+  "G2-211": "vehicles",
+  "G3-309": "vehicles",
+  "G3-314": "vehicles",
+  "K-013": "fruits",
+  "K-060": "fruits",
+  "G1-104": "fruits",
+  "G1-101": "vehicles",
+  "G1-113": "vehicles",
+  "K-014": "vehicles",
+  "K-039": "fruits",
+  "K-061": "vehicles",
+  "K-062": "vehicles"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

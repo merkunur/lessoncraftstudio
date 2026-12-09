@@ -1,0 +1,90 @@
+{
+ "id": "wave-syl-no",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-326 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-326"
+ ],
+ "levels": {
+  "G1-326": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "vehicles"
+    },
+    {
+     "copy": 2,
+     "theme": "fruits"
+    },
+    {
+     "copy": 3,
+     "theme": "animals"
+    },
+    {
+     "copy": 4,
+     "theme": "shapes"
+    },
+    {
+     "copy": 5,
+     "theme": "christmas"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "spring"
+    },
+    {
+     "copy": 3,
+     "theme": "flowers"
+    },
+    {
+     "copy": 4,
+     "theme": "winter"
+    },
+    {
+     "copy": 5,
+     "theme": "music"
+    },
+    {
+     "copy": 6,
+     "theme": "beach"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "flowers"
+    },
+    {
+     "copy": 2,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 3,
+     "theme": "music"
+    },
+    {
+     "copy": 4,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 5,
+     "theme": "summer"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "id": "wave-syl-de",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-326/G1-327 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-326",
+  "G1-327"
+ ],
+ "levels": {
+  "G1-326": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "farm animals"
+    },
+    {
+     "copy": 2,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 3,
+     "theme": "music"
+    },
+    {
+     "copy": 4,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 5,
+     "theme": "spring"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "christmas"
+    },
+    {
+     "copy": 3,
+     "theme": "toys"
+    },
+    {
+     "copy": 4,
+     "theme": "flowers"
+    },
+    {
+     "copy": 5,
+     "theme": "accessories"
+    },
+    {
+     "copy": 6,
+     "theme": "occupations"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "winter"
+    },
+    {
+     "copy": 2,
+     "theme": "hospital"
+    },
+    {
+     "copy": 3,
+     "theme": "bakery"
+    },
+    {
+     "copy": 4,
+     "theme": "shapes"
+    },
+    {
+     "copy": 5,
+     "theme": "clothing"
+    }
+   ]
+  },
+  "G1-327": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 2,
+     "theme": "spring"
+    },
+    {
+     "copy": 3,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 4,
+     "theme": "winter"
+    },
+    {
+     "copy": 5,
+     "theme": "kitchen tools"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 3,
+     "theme": "music"
+    },
+    {
+     "copy": 4,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 5,
+     "theme": "summer"
+    },
+    {
+     "copy": 6,
+     "theme": "easter"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "spring"
+    },
+    {
+     "copy": 2,
+     "theme": "flowers"
+    },
+    {
+     "copy": 3,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 4,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 5,
+     "theme": "animals"
+    }
+   ]
+  }
+ }
+}

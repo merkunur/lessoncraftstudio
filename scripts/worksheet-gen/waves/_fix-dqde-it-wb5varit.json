@@ -1,0 +1,27 @@
+{
+ "id": "wave-b5var-it",
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [
+  "animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-376"
+ ],
+ "themeOverrides": {},
+ "_refused": {
+  "K-378": "G1-380: it is REFUSED whole-family (design §1: its teams are owned by spelling-rules / syllable-reading or fall below 3 teams x 6 pictured words) — refuse",
+  "G1-392": "G1-380: it is REFUSED whole-family (design §1: its teams are owned by spelling-rules / syllable-reading or fall below 3 teams x 6 pictured words) — refuse",
+  "G1-393": "G1-380: it is REFUSED whole-family (design §1: its teams are owned by spelling-rules / syllable-reading or fall below 3 teams x 6 pictured words) — refuse",
+  "G1-394": "G1-380: it is REFUSED whole-family (design §1: its teams are owned by spelling-rules / syllable-reading or fall below 3 teams x 6 pictured words) — refuse",
+  "G2-372": "G1-380: it is REFUSED whole-family (design §1: its teams are owned by spelling-rules / syllable-reading or fall below 3 teams x 6 pictured words) — refuse",
+  "G2-375": "G2-359: it refuses the root-word face (bank.refuse)"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

@@ -1,0 +1,34 @@
+{
+ "id": "wave-b3-en",
+ "seedEpoch": 1,
+ "locales": [
+  "en"
+ ],
+ "themes": [
+  "animals",
+  "forest creatures",
+  "pets"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G2-316",
+  "K-317",
+  "K-320",
+  "K-324",
+  "K-322",
+  "G2-315",
+  "G1-306",
+  "G1-305",
+  "G2-317"
+ ],
+ "themeOverrides": {
+  "K-320": "animals",
+  "K-324": "animals",
+  "G1-305": "animals"
+ },
+ "_refused": {},
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

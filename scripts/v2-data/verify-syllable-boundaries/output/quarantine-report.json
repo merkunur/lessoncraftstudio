@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:38:53.481Z",
-  "total_quarantined": 3616,
+  "generated_at": "2026-12-08T23:01:19.031Z",
+  "total_quarantined": 3599,
   "summary": {
     "en": {
       "approved": 913,
@@ -31,16 +31,16 @@
       "quarantined": 204
     },
     "sv": {
-      "approved": 998,
-      "quarantined": 276
+      "approved": 1002,
+      "quarantined": 272
     },
     "da": {
-      "approved": 791,
-      "quarantined": 483
+      "approved": 800,
+      "quarantined": 474
     },
     "no": {
-      "approved": 831,
-      "quarantined": 443
+      "approved": 835,
+      "quarantined": 439
     },
     "fi": {
       "approved": 1124,
@@ -85807,7 +85807,7 @@
       ],
       "vocab_phonics_syl": 2,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 1,
       "source_outputs": {
         "T": [
           "cape"
@@ -85816,10 +85816,11 @@
           "ca",
           "pe"
         ],
-        "N": null,
+        "N": 1,
         "W": null,
         "S": 2
-      }
+      },
+      "nst_sampa": "\"kEjp"
     },
     {
       "locale": "sv",
@@ -87920,39 +87921,6 @@
     },
     {
       "locale": "sv",
-      "key": "female-singer",
-      "word": "sångerska",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "sång",
-        "ers",
-        "ka"
-      ],
-      "source_outputs": {
-        "T": [
-          "sång",
-          "ers",
-          "ka"
-        ],
-        "R": [
-          "sång",
-          "ers",
-          "ka"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
-    },
-    {
-      "locale": "sv",
       "key": "fire-extinguisher",
       "word": "brandsläckare",
       "verdict": "QUARANTINE",
@@ -87979,7 +87947,7 @@
       ],
       "vocab_phonics_syl": null,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 4,
       "source_outputs": {
         "T": [
           "brand",
@@ -87993,10 +87961,11 @@
           "a",
           "re"
         ],
-        "N": null,
+        "N": 4,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"\"brand$%slE$ka$re"
     },
     {
       "locale": "sv",
@@ -88316,36 +88285,6 @@
         "S": 3
       },
       "nst_sampa": "fO$\"s`y:$tI$a"
-    },
-    {
-      "locale": "sv",
-      "key": "fountain",
-      "word": "fontän",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "fon",
-        "tän"
-      ],
-      "source_outputs": {
-        "T": [
-          "fon",
-          "tän"
-        ],
-        "R": [
-          "fon",
-          "tän"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
     },
     {
       "locale": "sv",
@@ -90037,7 +89976,7 @@
       ],
       "vocab_phonics_syl": 3,
       "wiktionary_syl": 3,
-      "nst_syl_count": null,
+      "nst_syl_count": 3,
       "source_outputs": {
         "T": [
           "kän",
@@ -90049,10 +89988,11 @@
           "u",
           "ru"
         ],
-        "N": null,
+        "N": 3,
         "W": 3,
         "S": 3
       },
+      "nst_sampa": "\"s'EN$gu0$r}:",
       "wiktionary_ipa": "/ˈɕɛŋːɡɵrɵ/"
     },
     {
@@ -90418,10 +90358,11 @@
           "sy",
           "ren"
         ],
-        "N": null,
+        "N": 2,
         "W": null,
         "S": 1
-      }
+      },
+      "nst_sampa": "sY$\"re:n"
     },
     {
       "locale": "sv",
@@ -90537,33 +90478,6 @@
         "S": 2
       },
       "nst_sampa": "\"\"lA:$ma"
-    },
-    {
-      "locale": "sv",
-      "key": "louse",
-      "word": "lus",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "lus"
-      ],
-      "source_outputs": {
-        "T": [
-          "lus"
-        ],
-        "R": [
-          "lus"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
     },
     {
       "locale": "sv",
@@ -90992,7 +90906,7 @@
       ],
       "vocab_phonics_syl": 3,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 4,
       "source_outputs": {
         "T": [
           "mikrovågsugn"
@@ -91003,10 +90917,11 @@
           "våg",
           "sugn"
         ],
-        "N": null,
+        "N": 4,
         "W": null,
         "S": 3
-      }
+      },
+      "nst_sampa": "\"\"mI$krU$vo:gs$%u0Nn"
     },
     {
       "locale": "sv",
@@ -94132,7 +94047,7 @@
       ],
       "vocab_phonics_syl": null,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 2,
       "source_outputs": {
         "T": [
           "sug",
@@ -94142,10 +94057,11 @@
           "su",
           "grör"
         ],
-        "N": null,
+        "N": 2,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"\"s}:g$%r2:r"
     },
     {
       "locale": "sv",
@@ -95201,33 +95117,6 @@
     },
     {
       "locale": "sv",
-      "key": "tube",
-      "word": "rör",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "rör"
-      ],
-      "source_outputs": {
-        "T": [
-          "rör"
-        ],
-        "R": [
-          "rör"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
-    },
-    {
-      "locale": "sv",
       "key": "turnip",
       "word": "rova",
       "verdict": "QUARANTINE",
@@ -95573,7 +95462,7 @@
       ],
       "vocab_phonics_syl": 2,
       "wiktionary_syl": 2,
-      "nst_syl_count": null,
+      "nst_syl_count": 2,
       "source_outputs": {
         "T": [
           "viol"
@@ -95582,10 +95471,11 @@
           "vi",
           "ol"
         ],
-        "N": null,
+        "N": 2,
         "W": 2,
         "S": 2
       },
+      "nst_sampa": "vI$\"u:l",
       "wiktionary_ipa": "/vɪˈuːl/"
     },
     {
@@ -97853,32 +97743,6 @@
     },
     {
       "locale": "da",
-      "key": "bridge",
-      "word": "bro",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "Wiktionary-syl-count"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "bro"
-      ],
-      "source_outputs": {
-        "T": [
-          "bro"
-        ],
-        "R": null,
-        "N": null,
-        "W": 1,
-        "S": null
-      },
-      "wiktionary_ipa": "/broː/"
-    },
-    {
-      "locale": "da",
       "key": "brontosaurus",
       "word": "brontosaurus",
       "verdict": "QUARANTINE",
@@ -98278,33 +98142,6 @@
     },
     {
       "locale": "da",
-      "key": "candy",
-      "word": "bolsje",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "bol",
-        "sje"
-      ],
-      "source_outputs": {
-        "T": [
-          "bol",
-          "sje"
-        ],
-        "R": null,
-        "N": null,
-        "W": null,
-        "S": 2
-      }
-    },
-    {
-      "locale": "da",
       "key": "candy-cane",
       "word": "sukkerstang",
       "verdict": "QUARANTINE",
@@ -98636,6 +98473,10 @@
         {
           "source": "vocab-phonics-syl",
           "value": 3
+        },
+        {
+          "source": "NST-syl-count",
+          "value": 3
         }
       ],
       "sources_agreed": [
@@ -98647,10 +98488,11 @@
           "mæleon"
         ],
         "R": null,
-        "N": null,
+        "N": 3,
         "W": null,
         "S": 3
-      }
+      },
+      "nst_sampa": "ka$mEl$\"jo:?n"
     },
     {
       "locale": "da",
@@ -99472,31 +99314,6 @@
         "N": null,
         "W": null,
         "S": 6
-      }
-    },
-    {
-      "locale": "da",
-      "key": "construction-crane",
-      "word": "kran",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "kran"
-      ],
-      "source_outputs": {
-        "T": [
-          "kran"
-        ],
-        "R": null,
-        "N": null,
-        "W": null,
-        "S": 1
       }
     },
     {
@@ -101401,10 +101218,11 @@
       "verdict": "QUARANTINE",
       "reason": "insufficient_independent_sources",
       "sources_agreed": [
-        "TeX"
+        "TeX",
+        "NST-syl-count"
       ],
       "min_required": 3,
-      "total_agreed": 1,
+      "total_agreed": 2,
       "top_split": [
         "brand",
         "sluk",
@@ -101417,10 +101235,16 @@
           "ker"
         ],
         "R": null,
-        "N": null,
+        "N": 3,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"bRAn$%slO$g6",
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "post_vocalic_r_vocalized",
+        "ld_nd_rd_cluster_deletion"
+      ]
     },
     {
       "locale": "da",
@@ -101543,35 +101367,6 @@
     },
     {
       "locale": "da",
-      "key": "flipper",
-      "word": "svømmefod",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "svøm",
-        "me",
-        "fod"
-      ],
-      "source_outputs": {
-        "T": [
-          "svøm",
-          "me",
-          "fod"
-        ],
-        "R": null,
-        "N": null,
-        "W": null,
-        "S": 3
-      }
-    },
-    {
-      "locale": "da",
       "key": "flute",
       "word": "fløjte",
       "verdict": "QUARANTINE",
@@ -101647,10 +101442,11 @@
       "verdict": "QUARANTINE",
       "reason": "insufficient_independent_sources",
       "sources_agreed": [
-        "TeX"
+        "TeX",
+        "NST-syl-count"
       ],
       "min_required": 3,
-      "total_agreed": 1,
+      "total_agreed": 2,
       "top_split": [
         "spring",
         "vand"
@@ -101661,10 +101457,16 @@
           "vand"
         ],
         "R": null,
-        "N": null,
+        "N": 2,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"sbReN$%van?",
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "final_stop_not_realized",
+        "ld_nd_rd_cluster_deletion"
+      ]
     },
     {
       "locale": "da",
@@ -104898,10 +104700,11 @@
       "verdict": "QUARANTINE",
       "reason": "insufficient_independent_sources",
       "sources_agreed": [
-        "TeX"
+        "TeX",
+        "NST-syl-count"
       ],
       "min_required": 3,
-      "total_agreed": 1,
+      "total_agreed": 2,
       "top_split": [
         "lus"
       ],
@@ -104910,10 +104713,11 @@
           "lus"
         ],
         "R": null,
-        "N": null,
+        "N": 1,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"lu:?s"
     },
     {
       "locale": "da",
@@ -105957,31 +105761,6 @@
     },
     {
       "locale": "da",
-      "key": "metal-nail",
-      "word": "søm",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "søm"
-      ],
-      "source_outputs": {
-        "T": [
-          "søm"
-        ],
-        "R": null,
-        "N": null,
-        "W": null,
-        "S": 1
-      }
-    },
-    {
-      "locale": "da",
       "key": "native-american",
       "word": "indianer",
       "verdict": "QUARANTINE",
@@ -106960,10 +106739,11 @@
           "ri"
         ],
         "R": null,
-        "N": null,
+        "N": 3,
         "W": null,
         "S": 2
-      }
+      },
+      "nst_sampa": "ma:$l@$\"Ri:?"
     },
     {
       "locale": "da",
@@ -109571,37 +109351,6 @@
     },
     {
       "locale": "da",
-      "key": "shield",
-      "word": "skjold",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "Wiktionary-syl-count"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "skjold"
-      ],
-      "source_outputs": {
-        "T": [
-          "skjold"
-        ],
-        "R": null,
-        "N": null,
-        "W": 1,
-        "S": null
-      },
-      "wiktionary_ipa": "/skjɔlˀ/",
-      "policy_managed": true,
-      "policy_managed_reasons": [
-        "final_stop_not_realized",
-        "ld_nd_rd_cluster_deletion"
-      ]
-    },
-    {
-      "locale": "da",
       "key": "shopping-bag",
       "word": "indkøbspose",
       "verdict": "QUARANTINE",
@@ -109797,31 +109546,6 @@
         "N": null,
         "W": null,
         "S": 4
-      }
-    },
-    {
-      "locale": "da",
-      "key": "sled",
-      "word": "kælk",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "vocab-phonics-syl"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "kælk"
-      ],
-      "source_outputs": {
-        "T": [
-          "kælk"
-        ],
-        "R": null,
-        "N": null,
-        "W": null,
-        "S": 1
       }
     },
     {
@@ -110732,43 +110456,16 @@
     },
     {
       "locale": "da",
-      "key": "stovetop-kettle",
-      "word": "kedel",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "Wiktionary-syl-count"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "ke",
-        "del"
-      ],
-      "source_outputs": {
-        "T": [
-          "ke",
-          "del"
-        ],
-        "R": null,
-        "N": null,
-        "W": 2,
-        "S": null
-      },
-      "wiktionary_ipa": "/kedəl/"
-    },
-    {
-      "locale": "da",
       "key": "straw",
       "word": "sugerør",
       "verdict": "QUARANTINE",
       "reason": "insufficient_independent_sources",
       "sources_agreed": [
-        "TeX"
+        "TeX",
+        "NST-syl-count"
       ],
       "min_required": 3,
-      "total_agreed": 1,
+      "total_agreed": 2,
       "top_split": [
         "su",
         "ge",
@@ -110781,10 +110478,15 @@
           "rør"
         ],
         "R": null,
-        "N": null,
+        "N": 3,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"su:$@$%R96?",
+      "policy_managed": true,
+      "policy_managed_reasons": [
+        "post_vocalic_r_vocalized"
+      ]
     },
     {
       "locale": "da",
@@ -112254,32 +111956,6 @@
     },
     {
       "locale": "da",
-      "key": "tube",
-      "word": "rør",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "Wiktionary-syl-count"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "rør"
-      ],
-      "source_outputs": {
-        "T": [
-          "rør"
-        ],
-        "R": null,
-        "N": null,
-        "W": 1,
-        "S": null
-      },
-      "wiktionary_ipa": "/røːr/"
-    },
-    {
-      "locale": "da",
       "key": "tulip",
       "word": "tulipan",
       "verdict": "QUARANTINE",
@@ -112675,6 +112351,10 @@
         {
           "source": "vocab-phonics-syl",
           "value": 2
+        },
+        {
+          "source": "NST-syl-count",
+          "value": 2
         }
       ],
       "sources_agreed": [
@@ -112685,10 +112365,11 @@
           "viol"
         ],
         "R": null,
-        "N": null,
+        "N": 2,
         "W": null,
         "S": 2
-      }
+      },
+      "nst_sampa": "vi$\"o:?l"
     },
     {
       "locale": "da",
@@ -115186,33 +114867,6 @@
         "N": null,
         "W": null,
         "S": 4
-      }
-    },
-    {
-      "locale": "no",
-      "key": "bridge",
-      "word": "bru",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "bru"
-      ],
-      "source_outputs": {
-        "T": [
-          "bru"
-        ],
-        "R": [
-          "bru"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
       }
     },
     {
@@ -118231,7 +117885,7 @@
       ],
       "vocab_phonics_syl": 4,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 4,
       "source_outputs": {
         "T": [
           "tørke",
@@ -118244,10 +117898,11 @@
           "trom",
           "mel"
         ],
-        "N": null,
+        "N": 4,
         "W": null,
         "S": 4
-      }
+      },
+      "nst_sampa": "\"\"t9r$k@$%trU$m@l"
     },
     {
       "locale": "no",
@@ -119715,39 +119370,6 @@
         "S": 4
       },
       "nst_sampa": "fOr$\"glE$m{*I$%{*I"
-    },
-    {
-      "locale": "no",
-      "key": "fountain",
-      "word": "fontene",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "fon",
-        "te",
-        "ne"
-      ],
-      "source_outputs": {
-        "T": [
-          "fon",
-          "te",
-          "ne"
-        ],
-        "R": [
-          "fon",
-          "te",
-          "ne"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
     },
     {
       "locale": "no",
@@ -123041,33 +122663,6 @@
     },
     {
       "locale": "no",
-      "key": "louse",
-      "word": "lus",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "lus"
-      ],
-      "source_outputs": {
-        "T": [
-          "lus"
-        ],
-        "R": [
-          "lus"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
-    },
-    {
-      "locale": "no",
       "key": "macaron",
       "word": "makron",
       "verdict": "QUARANTINE",
@@ -125063,10 +124658,11 @@
           "le",
           "ri"
         ],
-        "N": null,
+        "N": 3,
         "W": null,
         "S": 2
-      }
+      },
+      "nst_sampa": "mA$l@$\"ri:"
     },
     {
       "locale": "no",
@@ -126755,10 +126351,11 @@
           "ves",
           "ke"
         ],
-        "N": null,
+        "N": 2,
         "W": null,
         "S": 3
-      }
+      },
+      "nst_sampa": "\"\"vE$sk@"
     },
     {
       "locale": "no",
@@ -127601,7 +127198,7 @@
       ],
       "vocab_phonics_syl": 4,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 4,
       "source_outputs": {
         "T": [
           "jule",
@@ -127614,10 +127211,11 @@
           "nis",
           "se"
         ],
-        "N": null,
+        "N": 4,
         "W": null,
         "S": 4
-      }
+      },
+      "nst_sampa": "\"\"j}:$l@$%nI$s@"
     },
     {
       "locale": "no",
@@ -127646,7 +127244,7 @@
       ],
       "vocab_phonics_syl": 4,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 4,
       "source_outputs": {
         "T": [
           "jule",
@@ -127659,10 +127257,11 @@
           "nis",
           "se"
         ],
-        "N": null,
+        "N": 4,
         "W": null,
         "S": 4
-      }
+      },
+      "nst_sampa": "\"\"j}:$l@$%nI$s@"
     },
     {
       "locale": "no",
@@ -129251,7 +128850,7 @@
       ],
       "vocab_phonics_syl": null,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 3,
       "source_outputs": {
         "T": [
           "suge",
@@ -129262,10 +128861,11 @@
           "ge",
           "rør"
         ],
-        "N": null,
+        "N": 3,
         "W": null,
         "S": null
-      }
+      },
+      "nst_sampa": "\"\"s}:$g@$%r2:r"
     },
     {
       "locale": "no",
@@ -129744,7 +129344,7 @@
       ],
       "vocab_phonics_syl": 2,
       "wiktionary_syl": 3,
-      "nst_syl_count": null,
+      "nst_syl_count": 3,
       "source_outputs": {
         "T": [
           "syers",
@@ -129755,10 +129355,11 @@
           "ers",
           "ke"
         ],
-        "N": null,
+        "N": 3,
         "W": 3,
         "S": 2
       },
+      "nst_sampa": "\"\"sy:$@$s`k@",
       "wiktionary_ipa": "/ˈsyː.ər.skə/"
     },
     {
@@ -130539,33 +130140,6 @@
     },
     {
       "locale": "no",
-      "key": "tube",
-      "word": "rør",
-      "verdict": "QUARANTINE",
-      "reason": "insufficient_independent_sources",
-      "sources_agreed": [
-        "TeX",
-        "rule"
-      ],
-      "min_required": 3,
-      "total_agreed": 2,
-      "top_split": [
-        "rør"
-      ],
-      "source_outputs": {
-        "T": [
-          "rør"
-        ],
-        "R": [
-          "rør"
-        ],
-        "N": null,
-        "W": null,
-        "S": null
-      }
-    },
-    {
-      "locale": "no",
       "key": "turkey",
       "word": "kalkun",
       "verdict": "QUARANTINE",
@@ -131216,7 +130790,7 @@
       ],
       "vocab_phonics_syl": 2,
       "wiktionary_syl": null,
-      "nst_syl_count": null,
+      "nst_syl_count": 2,
       "source_outputs": {
         "T": [
           "fiol"
@@ -131225,10 +130799,11 @@
           "fi",
           "ol"
         ],
-        "N": null,
+        "N": 2,
         "W": null,
         "S": 2
-      }
+      },
+      "nst_sampa": "fI$\"u:l"
     },
     {
       "locale": "no",

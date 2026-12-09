@@ -1,0 +1,951 @@
+{
+ "id": "wave-wtr-it",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-284/K-290/K-291/K-311/K-289/K-315 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-284",
+  "K-290",
+  "K-291",
+  "K-311",
+  "K-289",
+  "K-315"
+ ],
+ "levels": {
+  "K-284": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 2,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 7,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 8,
+     "theme": "accessories"
+    },
+    {
+     "copy": 9,
+     "theme": "activities"
+    },
+    {
+     "copy": 10,
+     "theme": "animals"
+    },
+    {
+     "copy": 17,
+     "theme": "around the house"
+    },
+    {
+     "copy": 18,
+     "theme": "bakery"
+    },
+    {
+     "copy": 19,
+     "theme": "beach"
+    },
+    {
+     "copy": 22,
+     "theme": "birds"
+    },
+    {
+     "copy": 23,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 26,
+     "theme": "body parts"
+    },
+    {
+     "copy": 27,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 28,
+     "theme": "camping"
+    },
+    {
+     "copy": 29,
+     "theme": "christmas"
+    },
+    {
+     "copy": 30,
+     "theme": "classroom"
+    },
+    {
+     "copy": 33,
+     "theme": "clothing"
+    },
+    {
+     "copy": 35,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 36,
+     "theme": "easter"
+    },
+    {
+     "copy": 39,
+     "theme": "farm animals"
+    },
+    {
+     "copy": 45,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 46,
+     "theme": "fruits"
+    },
+    {
+     "copy": 48,
+     "theme": "furniture"
+    },
+    {
+     "copy": 53,
+     "theme": "hospital"
+    },
+    {
+     "copy": 55,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 57,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 58,
+     "theme": "miscellaneous"
+    },
+    {
+     "copy": 59,
+     "theme": "music"
+    },
+    {
+     "copy": 61,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 62,
+     "theme": "occupations"
+    },
+    {
+     "copy": 63,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 64,
+     "theme": "pets"
+    },
+    {
+     "copy": 65,
+     "theme": "post office"
+    },
+    {
+     "copy": 66,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 69,
+     "theme": "shapes"
+    },
+    {
+     "copy": 70,
+     "theme": "space"
+    },
+    {
+     "copy": 71,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 73,
+     "theme": "spring"
+    },
+    {
+     "copy": 74,
+     "theme": "summer"
+    },
+    {
+     "copy": 75,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 76,
+     "theme": "tools"
+    },
+    {
+     "copy": 78,
+     "theme": "toys"
+    },
+    {
+     "copy": 82,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 84,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 87,
+     "theme": "vehicles"
+    },
+    {
+     "copy": 91,
+     "theme": "winter"
+    },
+    {
+     "copy": 92,
+     "theme": "zoo animals"
+    }
+   ],
+   "2": [
+    {
+     "copy": 94,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 95,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 100,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 101,
+     "theme": "accessories"
+    },
+    {
+     "copy": 102,
+     "theme": "activities"
+    },
+    {
+     "copy": 109,
+     "theme": "around the house"
+    },
+    {
+     "copy": 110,
+     "theme": "bakery"
+    },
+    {
+     "copy": 111,
+     "theme": "beach"
+    },
+    {
+     "copy": 114,
+     "theme": "birds"
+    },
+    {
+     "copy": 115,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 118,
+     "theme": "body parts"
+    },
+    {
+     "copy": 119,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 120,
+     "theme": "camping"
+    },
+    {
+     "copy": 121,
+     "theme": "christmas"
+    },
+    {
+     "copy": 122,
+     "theme": "classroom"
+    },
+    {
+     "copy": 125,
+     "theme": "clothing"
+    },
+    {
+     "copy": 127,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 128,
+     "theme": "easter"
+    },
+    {
+     "copy": 131,
+     "theme": "farm animals"
+    },
+    {
+     "copy": 134,
+     "theme": "flowers"
+    },
+    {
+     "copy": 138,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 139,
+     "theme": "fruits"
+    },
+    {
+     "copy": 141,
+     "theme": "furniture"
+    },
+    {
+     "copy": 146,
+     "theme": "hospital"
+    },
+    {
+     "copy": 148,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 150,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 151,
+     "theme": "miscellaneous"
+    },
+    {
+     "copy": 152,
+     "theme": "music"
+    },
+    {
+     "copy": 154,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 155,
+     "theme": "occupations"
+    },
+    {
+     "copy": 156,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 157,
+     "theme": "pets"
+    },
+    {
+     "copy": 158,
+     "theme": "post office"
+    },
+    {
+     "copy": 159,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 162,
+     "theme": "shapes"
+    },
+    {
+     "copy": 163,
+     "theme": "space"
+    },
+    {
+     "copy": 164,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 166,
+     "theme": "spring"
+    },
+    {
+     "copy": 167,
+     "theme": "summer"
+    },
+    {
+     "copy": 168,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 169,
+     "theme": "tools"
+    },
+    {
+     "copy": 171,
+     "theme": "toys"
+    },
+    {
+     "copy": 175,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 177,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 180,
+     "theme": "vehicles"
+    },
+    {
+     "copy": 184,
+     "theme": "weather"
+    },
+    {
+     "copy": 185,
+     "theme": "winter"
+    },
+    {
+     "copy": 186,
+     "theme": "zoo animals"
+    }
+   ],
+   "3": [
+    {
+     "copy": 188,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 189,
+     "theme": "At the Supermarket"
+    },
+    {
+     "copy": 194,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 195,
+     "theme": "accessories"
+    },
+    {
+     "copy": 196,
+     "theme": "activities"
+    },
+    {
+     "copy": 197,
+     "theme": "animals"
+    },
+    {
+     "copy": 204,
+     "theme": "around the house"
+    },
+    {
+     "copy": 205,
+     "theme": "bakery"
+    },
+    {
+     "copy": 206,
+     "theme": "beach"
+    },
+    {
+     "copy": 209,
+     "theme": "birds"
+    },
+    {
+     "copy": 210,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 213,
+     "theme": "body parts"
+    },
+    {
+     "copy": 214,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 215,
+     "theme": "camping"
+    },
+    {
+     "copy": 216,
+     "theme": "christmas"
+    },
+    {
+     "copy": 217,
+     "theme": "classroom"
+    },
+    {
+     "copy": 220,
+     "theme": "clothing"
+    },
+    {
+     "copy": 222,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 223,
+     "theme": "easter"
+    },
+    {
+     "copy": 226,
+     "theme": "farm animals"
+    },
+    {
+     "copy": 229,
+     "theme": "flowers"
+    },
+    {
+     "copy": 233,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 234,
+     "theme": "fruits"
+    },
+    {
+     "copy": 236,
+     "theme": "furniture"
+    },
+    {
+     "copy": 241,
+     "theme": "hospital"
+    },
+    {
+     "copy": 243,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 245,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 246,
+     "theme": "miscellaneous"
+    },
+    {
+     "copy": 247,
+     "theme": "music"
+    },
+    {
+     "copy": 249,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 250,
+     "theme": "occupations"
+    },
+    {
+     "copy": 251,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 252,
+     "theme": "pets"
+    },
+    {
+     "copy": 253,
+     "theme": "post office"
+    },
+    {
+     "copy": 254,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 257,
+     "theme": "shapes"
+    },
+    {
+     "copy": 258,
+     "theme": "space"
+    },
+    {
+     "copy": 259,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 261,
+     "theme": "spring"
+    },
+    {
+     "copy": 262,
+     "theme": "summer"
+    },
+    {
+     "copy": 263,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 264,
+     "theme": "tools"
+    },
+    {
+     "copy": 266,
+     "theme": "toys"
+    },
+    {
+     "copy": 270,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 272,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 275,
+     "theme": "vehicles"
+    },
+    {
+     "copy": 279,
+     "theme": "weather"
+    },
+    {
+     "copy": 280,
+     "theme": "winter"
+    },
+    {
+     "copy": 281,
+     "theme": "zoo animals"
+    }
+   ]
+  },
+  "K-290": {
+   "1": [
+    {
+     "copy": 18,
+     "theme": "beach bw"
+    },
+    {
+     "copy": 29,
+     "theme": "classroom bw 2"
+    },
+    {
+     "copy": 54,
+     "theme": "miscellaneous"
+    },
+    {
+     "copy": 68,
+     "theme": "spring"
+    },
+    {
+     "copy": 87,
+     "theme": "zoo animals"
+    }
+   ],
+   "2": [
+    {
+     "copy": 96,
+     "theme": "accessories"
+    },
+    {
+     "copy": 115,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 129,
+     "theme": "farm bw"
+    },
+    {
+     "copy": 141,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 160,
+     "theme": "sports bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 197,
+     "theme": "bakery"
+    },
+    {
+     "copy": 210,
+     "theme": "clothing"
+    },
+    {
+     "copy": 223,
+     "theme": "fruits"
+    },
+    {
+     "copy": 240,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 250,
+     "theme": "vegetables bw"
+    }
+   ]
+  },
+  "K-291": {
+   "1": [
+    {
+     "copy": 4,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 34,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 53,
+     "theme": "hospital"
+    },
+    {
+     "copy": 66,
+     "theme": "shapes"
+    },
+    {
+     "copy": 81,
+     "theme": "vegetables bw"
+    }
+   ],
+   "2": [
+    {
+     "copy": 90,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 103,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 119,
+     "theme": "dessert bw"
+    },
+    {
+     "copy": 131,
+     "theme": "food bw 3"
+    },
+    {
+     "copy": 156,
+     "theme": "summer"
+    }
+   ],
+   "3": [
+    {
+     "copy": 178,
+     "theme": "activities"
+    },
+    {
+     "copy": 196,
+     "theme": "camping"
+    },
+    {
+     "copy": 210,
+     "theme": "food bw"
+    },
+    {
+     "copy": 218,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 247,
+     "theme": "weather"
+    }
+   ]
+  },
+  "K-311": {
+   "1": [
+    {
+     "copy": 8,
+     "theme": "accessories"
+    },
+    {
+     "copy": 28,
+     "theme": "camping"
+    },
+    {
+     "copy": 42,
+     "theme": "food bw"
+    },
+    {
+     "copy": 50,
+     "theme": "home and nature bw"
+    },
+    {
+     "copy": 91,
+     "theme": "winter"
+    }
+   ],
+   "2": [
+    {
+     "copy": 96,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 134,
+     "theme": "flowers"
+    },
+    {
+     "copy": 139,
+     "theme": "fruits"
+    },
+    {
+     "copy": 153,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 172,
+     "theme": "toys bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 189,
+     "theme": "Christmas bw"
+    },
+    {
+     "copy": 223,
+     "theme": "flowers"
+    },
+    {
+     "copy": 237,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 239,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 244,
+     "theme": "space"
+    }
+   ]
+  },
+  "K-289": {
+   "1": [
+    {
+     "copy": 7,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 23,
+     "theme": "body parts"
+    },
+    {
+     "copy": 38,
+     "theme": "farm bw"
+    },
+    {
+     "copy": 49,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 71,
+     "theme": "tools"
+    }
+   ],
+   "2": [
+    {
+     "copy": 118,
+     "theme": "classroom"
+    },
+    {
+     "copy": 133,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 154,
+     "theme": "sea life bw"
+    },
+    {
+     "copy": 168,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 180,
+     "theme": "zoo animals bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 191,
+     "theme": "animals bw"
+    },
+    {
+     "copy": 216,
+     "theme": "easter"
+    },
+    {
+     "copy": 236,
+     "theme": "insects and bugs"
+    },
+    {
+     "copy": 250,
+     "theme": "shapes"
+    },
+    {
+     "copy": 269,
+     "theme": "vehicles bw"
+    }
+   ]
+  },
+  "K-315": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 13,
+     "theme": "animals bw 3"
+    },
+    {
+     "copy": 56,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 59,
+     "theme": "music"
+    },
+    {
+     "copy": 75,
+     "theme": "thanksgivinng"
+    }
+   ],
+   "2": [
+    {
+     "copy": 102,
+     "theme": "activities"
+    },
+    {
+     "copy": 142,
+     "theme": "furniture"
+    },
+    {
+     "copy": 144,
+     "theme": "home and nature bw"
+    },
+    {
+     "copy": 155,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 165,
+     "theme": "space bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 211,
+     "theme": "birds 2"
+    },
+    {
+     "copy": 237,
+     "theme": "furniture"
+    },
+    {
+     "copy": 242,
+     "theme": "hospital"
+    },
+    {
+     "copy": 248,
+     "theme": "nature bw"
+    },
+    {
+     "copy": 268,
+     "theme": "valentine bw"
+    }
+   ]
+  }
+ }
+}

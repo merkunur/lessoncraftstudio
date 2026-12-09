@@ -27,6 +27,7 @@ if (!LIVE) throw new Error('usage: guessfix-regen.js <live.jsonl> [--locales=..]
 const arg = (n, d) => { const h = argv.find((a) => a.startsWith('--' + n + '=')); return h ? h.slice(n.length + 3) : d; };
 const DRY = argv.includes('--dry-run');
 const ONLY_LIVE = argv.includes('--only-live');
+const SKIP_MISSING = argv.includes('--skip-missing');
 const TAG = arg('tag', 'guess');   // batch name: waves/_fix-<tag>-*, out/staging/_<tag>fix/ (default = the 2026-11-01 guessability batch)
 const NOTE = arg('note', '2026-11-01 guessability fix');
 const ONLY = arg('locales', '') ? new Set(arg('locales').split(',')) : null;
@@ -120,6 +121,16 @@ for (const key of Object.keys(groups).sort()) {
   });
   const ids = new Set(files.flatMap(dryIds));
   const missing = decks.filter((d) => !ids.has(d.deck_id));
+  // --skip-missing (2026-12-09, defect queue): a live deck its source wave no longer enumerates is reported and left out
+  // (it stays live as it is) instead of stopping the whole locale
+  if (missing.length && SKIP_MISSING) {
+    fs.mkdirSync(path.join(WG, 'out', 'staging', '_' + TAG + 'fix'), { recursive: true });
+    fs.appendFileSync(path.join(WG, 'out', 'staging', '_' + TAG + 'fix', 'not-enumerated.txt'), missing.map((d) => key + ' ' + d.loc + ' ' + d.slug + ' ' + d.deck_id).join('\n') + '\n');
+    console.error(key + ': pinned enumeration misses ' + missing.length + ' (left out, --skip-missing)');
+    for (const m of missing) decks.splice(decks.indexOf(m), 1);
+    missing.length = 0;
+    if (!decks.length) continue;
+  }
   if (missing.length) { console.error(key + ': pinned enumeration misses ' + missing.map((d) => d.deck_id).join(' ')); process.exit(1); }
   console.log(key + ': pinned enumeration covers all ' + decks.length + ' live decks (' + ids.size + ' ids)');
   if (DRY) continue;

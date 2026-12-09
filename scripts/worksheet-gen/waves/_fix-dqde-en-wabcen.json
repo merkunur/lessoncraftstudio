@@ -1,0 +1,297 @@
+{
+ "id": "wave-abc-en",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-262/G1-245/G1-264/G1-263 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "en"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-262",
+  "G1-245",
+  "G1-264",
+  "G1-263"
+ ],
+ "levels": {
+  "G1-262": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 2,
+     "theme": "animals bw 5"
+    },
+    {
+     "copy": 3,
+     "theme": "shapes"
+    },
+    {
+     "copy": 4,
+     "theme": "education bw"
+    },
+    {
+     "copy": 5,
+     "theme": "vehicles"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 4,
+     "theme": "household bw"
+    },
+    {
+     "copy": 5,
+     "theme": "beach"
+    },
+    {
+     "copy": 6,
+     "theme": "sports bw 2"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "around the house"
+    },
+    {
+     "copy": 2,
+     "theme": "sea life bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "camping"
+    },
+    {
+     "copy": 4,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 5,
+     "theme": "emotions"
+    }
+   ]
+  },
+  "G1-245": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "tools"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 4,
+     "theme": "household bw"
+    },
+    {
+     "copy": 5,
+     "theme": "beach"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "sea life bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "camping"
+    },
+    {
+     "copy": 4,
+     "theme": "valentine bw"
+    },
+    {
+     "copy": 5,
+     "theme": "emotions"
+    },
+    {
+     "copy": 6,
+     "theme": "Christmas bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 2,
+     "theme": "vehicles bw 2"
+    },
+    {
+     "copy": 3,
+     "theme": "furniture"
+    },
+    {
+     "copy": 4,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 5,
+     "theme": "pets"
+    }
+   ]
+  },
+  "G1-264": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "accessories"
+    },
+    {
+     "copy": 2,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 3,
+     "theme": "body parts"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 5,
+     "theme": "dinosaurs"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "vehicles bw"
+    },
+    {
+     "copy": 3,
+     "theme": "fruits"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "occupations"
+    },
+    {
+     "copy": 6,
+     "theme": "education bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 2,
+     "theme": "farm bw"
+    },
+    {
+     "copy": 3,
+     "theme": "shapes"
+    },
+    {
+     "copy": 4,
+     "theme": "household bw"
+    },
+    {
+     "copy": 5,
+     "theme": "weather"
+    }
+   ]
+  },
+  "G1-263": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "clothing"
+    },
+    {
+     "copy": 2,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 3,
+     "theme": "fruits"
+    },
+    {
+     "copy": 4,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 5,
+     "theme": "ocean life"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "birds bw"
+    },
+    {
+     "copy": 3,
+     "theme": "shapes"
+    },
+    {
+     "copy": 4,
+     "theme": "faces bw"
+    },
+    {
+     "copy": 5,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 6,
+     "theme": "home bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "tools"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "activities"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 5,
+     "theme": "beach"
+    }
+   ]
+  }
+ }
+}

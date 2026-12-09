@@ -1,0 +1,125 @@
+{
+ "id": "wave-cur-da",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-386/G2-387 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "da"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-386",
+  "G2-387"
+ ],
+ "levels": {
+  "G2-386": {
+   "1": [
+    {
+     "copy": 7,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 8,
+     "unit": null,
+     "seedVariant": 2
+    },
+    {
+     "copy": 9,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 10,
+     "unit": null,
+     "seedVariant": 6
+    },
+    {
+     "copy": 11,
+     "unit": null,
+     "seedVariant": 7
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 2
+    },
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 5
+    },
+    {
+     "copy": 5,
+     "unit": null,
+     "seedVariant": 6
+    },
+    {
+     "copy": 6,
+     "unit": null,
+     "seedVariant": 7
+    }
+   ]
+  },
+  "G2-387": {
+   "1": [
+    {
+     "copy": 5,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 6,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 7,
+     "unit": null,
+     "seedVariant": 4
+    },
+    {
+     "copy": 8,
+     "unit": null,
+     "seedVariant": 12
+    },
+    {
+     "copy": 9,
+     "unit": null,
+     "seedVariant": 41
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 10
+    },
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 14
+    }
+   ]
+  }
+ }
+}

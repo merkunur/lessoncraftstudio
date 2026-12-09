@@ -1,0 +1,176 @@
+{
+ "id": "wave-cmp-de",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-329/G2-330/G2-332/G2-333/G2-316/G2-331 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "de"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-329",
+  "G2-330",
+  "G2-332",
+  "G2-333",
+  "G2-316",
+  "G2-331"
+ ],
+ "levels": {
+  "G2-329": {
+   "1": [
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 40
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 21
+    }
+   ]
+  },
+  "G2-330": {
+   "1": [
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 29
+    }
+   ],
+   "3": [
+    {
+     "copy": 5,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 6,
+     "unit": null,
+     "seedVariant": 2
+    },
+    {
+     "copy": 7,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 8,
+     "unit": null,
+     "seedVariant": 4
+    },
+    {
+     "copy": 9,
+     "unit": null,
+     "seedVariant": 5
+    }
+   ]
+  },
+  "G2-332": {
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 39
+    }
+   ],
+   "3": [
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 2
+    },
+    {
+     "copy": 5,
+     "unit": null,
+     "seedVariant": 3
+    },
+    {
+     "copy": 6,
+     "unit": null,
+     "seedVariant": 4
+    },
+    {
+     "copy": 7,
+     "unit": null,
+     "seedVariant": 5
+    }
+   ]
+  },
+  "G2-333": {
+   "1": [
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 9
+    }
+   ]
+  },
+  "G2-316": {
+   "1": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 1
+    }
+   ]
+  },
+  "G2-331": {
+   "1": [
+    {
+     "copy": 2,
+     "unit": null,
+     "seedVariant": 1
+    },
+    {
+     "copy": 3,
+     "unit": null,
+     "seedVariant": 2
+    },
+    {
+     "copy": 4,
+     "unit": null,
+     "seedVariant": 9
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "wave-b4-no",
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [
+  "animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-357",
+  "G1-352",
+  "K-355",
+  "K-356"
+ ],
+ "themeOverrides": {},
+ "_refused": {},
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

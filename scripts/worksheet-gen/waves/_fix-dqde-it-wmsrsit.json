@@ -1,0 +1,464 @@
+{
+ "id": "wave-msrs-it",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G2-261/G1-139/G2-252/G2-262/G1-140/K-038/G2-235 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G2-261",
+  "G1-139",
+  "G2-252",
+  "G2-262",
+  "G1-140",
+  "K-038",
+  "G2-235"
+ ],
+ "levels": {
+  "G2-261": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 2,
+     "theme": "classroom"
+    },
+    {
+     "copy": 3,
+     "theme": "bakery"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "clothing"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "clothing"
+    },
+    {
+     "copy": 5,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 6,
+     "theme": "fruits"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 3,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 4,
+     "theme": "fruits"
+    }
+   ]
+  },
+  "G1-139": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "beach"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "hospital"
+    },
+    {
+     "copy": 4,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "winter"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "sea life bw"
+    },
+    {
+     "copy": 3,
+     "theme": "tools"
+    },
+    {
+     "copy": 4,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 5,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 6,
+     "theme": "Christmas bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "summer"
+    },
+    {
+     "copy": 2,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 3,
+     "theme": "breakfast"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom bw"
+    },
+    {
+     "copy": 5,
+     "theme": "hospital"
+    }
+   ]
+  },
+  "G2-252": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 2,
+     "theme": "fruits"
+    },
+    {
+     "copy": 3,
+     "theme": "bakery"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom"
+    },
+    {
+     "copy": 5,
+     "theme": "kitchen tools"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 3,
+     "theme": "fruits"
+    },
+    {
+     "copy": 4,
+     "theme": "bakery"
+    },
+    {
+     "copy": 5,
+     "theme": "classroom"
+    },
+    {
+     "copy": 6,
+     "theme": "kitchen tools"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "bakery"
+    },
+    {
+     "copy": 3,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 4,
+     "theme": "fruits"
+    },
+    {
+     "copy": 5,
+     "theme": "clothing"
+    }
+   ]
+  },
+  "G2-262": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "fruits"
+    },
+    {
+     "copy": 2,
+     "theme": "bakery"
+    },
+    {
+     "copy": 3,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 5,
+     "theme": "classroom"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "fruits"
+    },
+    {
+     "copy": 3,
+     "theme": "bakery"
+    },
+    {
+     "copy": 4,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 5,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 6,
+     "theme": "classroom"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "classroom"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 3,
+     "theme": "fruits"
+    },
+    {
+     "copy": 4,
+     "theme": "clothing"
+    }
+   ]
+  },
+  "G1-140": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 2,
+     "theme": "animals bw 5"
+    },
+    {
+     "copy": 3,
+     "theme": "furniture"
+    },
+    {
+     "copy": 4,
+     "theme": "dessert bw"
+    },
+    {
+     "copy": 5,
+     "theme": "summer"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "shapes"
+    },
+    {
+     "copy": 4,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "beach"
+    },
+    {
+     "copy": 6,
+     "theme": "sports bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "pets"
+    },
+    {
+     "copy": 2,
+     "theme": "sea life bw"
+    },
+    {
+     "copy": 3,
+     "theme": "Things That Fly"
+    },
+    {
+     "copy": 4,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 5,
+     "theme": "furniture"
+    }
+   ]
+  },
+  "K-038": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 2,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 3,
+     "theme": "vehicles"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 3,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 4,
+     "theme": "vehicles"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "vehicles"
+    }
+   ]
+  },
+  "G2-235": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "winter"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables bw"
+    },
+    {
+     "copy": 3,
+     "theme": "classroom"
+    },
+    {
+     "copy": 4,
+     "theme": "Easter bw"
+    },
+    {
+     "copy": 5,
+     "theme": "post office"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "apparel bw"
+    },
+    {
+     "copy": 3,
+     "theme": "music"
+    },
+    {
+     "copy": 4,
+     "theme": "classroom bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 6,
+     "theme": "food bw 3"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "hospital"
+    },
+    {
+     "copy": 2,
+     "theme": "food bw"
+    },
+    {
+     "copy": 3,
+     "theme": "winter"
+    },
+    {
+     "copy": 4,
+     "theme": "home bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "classroom"
+    }
+   ]
+  }
+ }
+}

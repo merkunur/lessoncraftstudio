@@ -1,0 +1,90 @@
+{
+ "id": "wave-ysb-sv",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-069 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "sv"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-069"
+ ],
+ "levels": {
+  "K-069": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "hospital"
+    },
+    {
+     "copy": 2,
+     "theme": "bakery"
+    },
+    {
+     "copy": 3,
+     "theme": "reptiles and Amphibians"
+    },
+    {
+     "copy": 4,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 5,
+     "theme": "vehicles"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "easter"
+    },
+    {
+     "copy": 3,
+     "theme": "4th of July"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen tools"
+    },
+    {
+     "copy": 5,
+     "theme": "body parts"
+    },
+    {
+     "copy": 6,
+     "theme": "space"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "activities"
+    },
+    {
+     "copy": 2,
+     "theme": "ocean life"
+    },
+    {
+     "copy": 3,
+     "theme": "camping"
+    },
+    {
+     "copy": 4,
+     "theme": "tools"
+    },
+    {
+     "copy": 5,
+     "theme": "flowers"
+    }
+   ]
+  }
+ }
+}

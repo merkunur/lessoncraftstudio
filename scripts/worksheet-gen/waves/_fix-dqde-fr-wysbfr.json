@@ -1,0 +1,90 @@
+{
+ "id": "wave-ysb-fr",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live K-069 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": true,
+ "seedEpoch": 1,
+ "locales": [
+  "fr"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "K-069"
+ ],
+ "levels": {
+  "K-069": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "dinosaurs"
+    },
+    {
+     "copy": 2,
+     "theme": "vegetables"
+    },
+    {
+     "copy": 3,
+     "theme": "forest creatures"
+    },
+    {
+     "copy": 4,
+     "theme": "activities"
+    },
+    {
+     "copy": 5,
+     "theme": "ocean life"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "beach"
+    },
+    {
+     "copy": 3,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 4,
+     "theme": "desserts and sweets"
+    },
+    {
+     "copy": 5,
+     "theme": "weather"
+    },
+    {
+     "copy": 6,
+     "theme": "furniture"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "thanksgivinng"
+    },
+    {
+     "copy": 2,
+     "theme": "flowers"
+    },
+    {
+     "copy": 3,
+     "theme": "accessories"
+    },
+    {
+     "copy": 4,
+     "theme": "miscellaneous"
+    },
+    {
+     "copy": 5,
+     "theme": "birds 2"
+    }
+   ]
+  }
+ }
+}

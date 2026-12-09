@@ -1,0 +1,33 @@
+{
+ "id": "wave-b8var-it",
+ "seedEpoch": 1,
+ "locales": [
+  "it"
+ ],
+ "themes": [
+  "animals"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "G1-420",
+  "G1-421",
+  "G1-422",
+  "G1-423",
+  "G1-424",
+  "G1-426",
+  "G2-392",
+  "G2-393",
+  "K-406",
+  "K-408",
+  "K-411",
+  "K-412"
+ ],
+ "themeOverrides": {},
+ "interactive": true,
+ "unitInSlug": false,
+ "_refused": {},
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

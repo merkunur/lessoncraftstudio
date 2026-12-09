@@ -1,0 +1,90 @@
+{
+ "id": "wave-wtw-no",
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live G1-304 pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file.",
+ "indexable": false,
+ "interactive": false,
+ "seedEpoch": 1,
+ "locales": [
+  "no"
+ ],
+ "themes": [],
+ "themesPerType": 1,
+ "difficulties": [
+  1,
+  2,
+  3
+ ],
+ "types": [
+  "G1-304"
+ ],
+ "levels": {
+  "G1-304": {
+   "1": [
+    {
+     "copy": 1,
+     "theme": "shapes"
+    },
+    {
+     "copy": 2,
+     "theme": "objects bw"
+    },
+    {
+     "copy": 3,
+     "theme": "camping"
+    },
+    {
+     "copy": 4,
+     "theme": "toys bw 2"
+    },
+    {
+     "copy": 5,
+     "theme": "occupations"
+    }
+   ],
+   "2": [
+    {
+     "copy": 2,
+     "theme": "furniture bw"
+    },
+    {
+     "copy": 3,
+     "theme": "body parts"
+    },
+    {
+     "copy": 4,
+     "theme": "kitchen bw"
+    },
+    {
+     "copy": 5,
+     "theme": "post office"
+    },
+    {
+     "copy": 6,
+     "theme": "vehicles bw"
+    }
+   ],
+   "3": [
+    {
+     "copy": 1,
+     "theme": "body parts"
+    },
+    {
+     "copy": 2,
+     "theme": "sports bw"
+    },
+    {
+     "copy": 3,
+     "theme": "easter"
+    },
+    {
+     "copy": 4,
+     "theme": "travel and holiday bw"
+    },
+    {
+     "copy": 5,
+     "theme": "miscellaneous"
+    }
+   ]
+  }
+ }
+}

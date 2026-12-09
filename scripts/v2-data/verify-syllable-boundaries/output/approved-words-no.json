@@ -1,6 +1,6 @@
 {
   "locale": "no",
-  "generated_at": "2026-12-06T17:38:53.464Z",
+  "generated_at": "2026-12-08T23:01:19.010Z",
   "gate_version": "1.1",
   "source_stack": [
     "TeX-hyphenation-via-hyphen-npm",
@@ -10,8 +10,8 @@
     "vocabulary-phonics-syl-cross-check",
     "curriculum-chunk-table-no"
   ],
-  "count_approved": 831,
-  "count_quarantined": 443,
+  "count_approved": 835,
+  "count_quarantined": 439,
   "entries": [
     {
       "key": "accordion",
@@ -2814,6 +2814,28 @@
       "wiktionary_ipa": "/brøː/"
     },
     {
+      "key": "bridge",
+      "word": "bru",
+      "split": [
+        "bru"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "b",
+          "r",
+          "u"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"br}:"
+    },
+    {
       "key": "briefcase",
       "word": "dokumentmappe",
       "split": [
@@ -3779,9 +3801,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "kA$rA$\"mEl"
     },
     {
       "key": "candy-cane",
@@ -6191,9 +6215,11 @@
         "TeX",
         "rule",
         "vocab-phonics-syl",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 4,
+      "total_agreed": 5,
+      "nst_sampa": "\"\"kro:$k@",
       "wiktionary_ipa": "/²kroːkə/"
     },
     {
@@ -6464,9 +6490,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "sYm$\"bA:$l@r"
     },
     {
       "key": "cypress-tree",
@@ -6803,9 +6831,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"t{:$n`IN"
     },
     {
       "key": "dinosaur",
@@ -8862,6 +8892,38 @@
       "total_agreed": 3
     },
     {
+      "key": "fountain",
+      "word": "fontene",
+      "split": [
+        "fon",
+        "te",
+        "ne"
+      ],
+      "count": 3,
+      "chunks": [
+        [
+          "f",
+          "o",
+          "n"
+        ],
+        [
+          "t",
+          "e"
+        ],
+        [
+          "n",
+          "e"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"\"fOn$tn=$@"
+    },
+    {
       "key": "fox",
       "word": "rev",
       "split": [
@@ -10411,9 +10473,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"pIn$%svi:n"
     },
     {
       "key": "heel",
@@ -13174,6 +13238,28 @@
       "nst_sampa": "\"\"so:l$%sEN"
     },
     {
+      "key": "louse",
+      "word": "lus",
+      "split": [
+        "lus"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "l",
+          "u",
+          "s"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"l}:s"
+    },
+    {
       "key": "love-letter",
       "word": "kjærlighetsbrev",
       "split": [
@@ -14511,9 +14597,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "vocab-phonics-syl"
+        "vocab-phonics-syl",
+        "NST-syl-count"
       ],
-      "total_agreed": 3
+      "total_agreed": 4,
+      "nst_sampa": "\"\"spi:$k@r"
     },
     {
       "key": "narwhal",
@@ -19382,9 +19470,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "nst_sampa": "\"SOl",
       "wiktionary_ipa": "[ʃɔlː]"
     },
     {
@@ -21361,9 +21451,11 @@
       "sources_agreed": [
         "TeX",
         "rule",
-        "Wiktionary-syl-count"
+        "Wiktionary-syl-count",
+        "NST-syl-count"
       ],
-      "total_agreed": 3,
+      "total_agreed": 4,
+      "nst_sampa": "\"\"Ce:$l@",
       "wiktionary_ipa": "/çeː.le/"
     },
     {
@@ -23651,6 +23743,28 @@
       ],
       "total_agreed": 4,
       "nst_sampa": "trUm$\"pe:t"
+    },
+    {
+      "key": "tube",
+      "word": "rør",
+      "split": [
+        "rør"
+      ],
+      "count": 1,
+      "chunks": [
+        [
+          "r",
+          "ø",
+          "r"
+        ]
+      ],
+      "sources_agreed": [
+        "TeX",
+        "rule",
+        "NST-syl-count"
+      ],
+      "total_agreed": 3,
+      "nst_sampa": "\"r2:r"
     },
     {
       "key": "tulip",

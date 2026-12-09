@@ -1,0 +1,30 @@
+{
+ "id": "wave-var-deco-es",
+ "seedEpoch": 1,
+ "locales": [
+  "es"
+ ],
+ "themes": [
+  "animals",
+  "fruits",
+  "vehicles",
+  "toys"
+ ],
+ "themesPerType": 1,
+ "difficulties": [
+  2
+ ],
+ "types": [
+  "K-248",
+  "K-245",
+  "K-247",
+  "K-246"
+ ],
+ "themeOverrides": {
+  "K-248": "animals",
+  "K-245": "fruits",
+  "K-247": "toys",
+  "K-246": "vehicles"
+ },
+ "_note": "2026-12-09 defect queue: round-10 redraws in the library: pinned re-generation of the live published pages; id kept so deckIdFor reproduces the live basenames. Never prune with this file."
+}

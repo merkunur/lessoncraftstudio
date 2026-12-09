@@ -27,6 +27,17 @@ const count = (a, k) => a.reduce((m, x) => ((m[x[k] || '?'] = (m[x[k] || '?'] ||
 const fmt = (m) => Object.entries(m).map(([k, v]) => `${k} ${v}`).join(', ') || '0';
 const exists = (p) => fs.existsSync(p);
 
+/** would a page of this framework pass the page rule in some grade? (true when it cannot be measured) */
+function couldHavePage(loc, o, f) {
+  try {
+    const A = require(path.join(ROOT, 'scripts', 'curriculum-pages', 'assemble.js'));
+    const grades = [...new Set(f.nodes.filter((n) => n.f === o.key && n.grade).map((n) => n.grade))];
+    const defs = grades.map((g, i) => ({ id: 'probe-' + i, slug: 'probe-' + i, status: 'pilot', registry: o.reg, framework: o.key, grade: g, subject: o.subject, title: 'x', metaTitle: 'x', metaDescription: 'x', gradeLabel: 'x' }));
+    const { file } = A.assemble(loc, { defs });
+    return file.pages.some((p) => (p.mode === 'parts' ? p.counts.taught >= A.MIN_TAUGHT : !A.thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)));
+  } catch (e) { return true; }
+}
+
 function lang(loc) {
   const units = live(arr(read(path.join(C, 'units', `units.${loc}.json`))));
   const subjects = [...new Set(units.map((u) => u.subject))];
@@ -37,6 +48,9 @@ function lang(loc) {
   const cpages = live(arr(read(path.join(C, 'curriculum-pages', `pages.${loc}.json`))));
   const unitIds = new Set(units.map((u) => u.id));
   const checked = new Set(checks.map((c) => c.unit).filter((u) => unitIds.has(u)));
+  // a preschool theme unit is measured by its observation checklist, not by a unit check (PLAN.md Stage D-4)
+  const owesCheck = units.filter((u) => u.subject !== 'theme');
+  const checkedOwed = owesCheck.filter((u) => checked.has(u.id)).length;
   // checklist pages owed: every framework of the language's registries whose subject the live units teach
   const subjOf = (s) => ({ math: ['math'], ela: ['ela', 'literacy'], literacy: ['ela', 'literacy'], sachunterricht: ['science-social', 'science', 'social', 'health'], science: ['science', 'science-social'], social: ['social', 'science-social'], health: ['health'] }[s] || [s]);
   const taught = new Set(subjects.flatMap(subjOf));
@@ -46,6 +60,9 @@ function lang(loc) {
     if (r !== loc && !r.startsWith(loc + '-')) continue;
     const f = read(path.join(regDir, r, 'framework.json'));
     for (const fw of (f && f.frameworks) || []) if (taught.has(fw.subject)) owed.push({ reg: r, key: fw.key, subject: fw.subject, has: cpages.some((p) => p.framework === fw.key) });
+    // a framework without a live page is owed only when a page of it would pass the page rule (assemble.js thin():
+    // 15 taught, or nearly all of a small grade): measured, by assembling each of its grades without writing anything
+    for (const o of owed) if (!o.has && o.reg === r) o.owed = couldHavePage(loc, o, f);
   }
   const readersHub = exists(path.join(C, 'readers', `hubs.${loc}.json`));
   const scope = exists(path.join(ROOT, 'scripts', 'readers', `scope.${loc}.js`));
@@ -53,11 +70,11 @@ function lang(loc) {
   const prepared = exists(path.join(STAGE, 'stage-f')) ? fs.readdirSync(path.join(STAGE, 'stage-f')).filter((n) => new RegExp(`(^|[-_.])${loc}([-_.]|$)`, 'i').test(n)) : [];
   const rows = [
     ['Units (live, by subject)', fmt(count(units, 'subject')), units.length > 0],
-    ['Unit checks (live units with a check)', `${checked.size} of ${units.length}`, units.length > 0 && checked.size === units.length],
+    ['Unit checks (live units with a check; preschool themes: observation checklist)', `${checkedOwed} of ${owesCheck.length}`, owesCheck.length > 0 && checkedOwed === owesCheck.length],
     ['Checks of the year', fmt(count(year, 'subject')), year.length > 0],
     ['Placement checks', String(place.length), place.length > 0],
     ['Sub plans (Vertretung etc.)', fmt(count(packs, 'subject')), packs.length > 0],
-    ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}`, cpages.length > 0 && owed.every((o) => o.has)],
+    ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has && o.owed).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}${owed.some((o) => !o.has && !o.owed) ? ` (too few taught for a page: ${owed.filter((o) => !o.has && !o.owed).map((o) => `${o.reg}/${o.key}`).join(', ')})` : ''}`, cpages.length > 0 && owed.every((o) => o.has || !o.owed)],
     ['Readers (Part 8)', readersHub ? 'hubs live' : (scope ? 'NONE — reading scope exists (scripts/readers/scope.' + loc + '.js)' : 'NONE — no reading scope yet'), readersHub],
     ['11.8 product-page strings (ui files)', ui118.join(', ') || 'none', ui118.length === 4],
   ];

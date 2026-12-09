@@ -9026,6 +9026,2944 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ngss-k",
+   "slug": "ngss-kindergarten-science-standards",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "frameworkShort": "NGSS",
+   "frameworkTitle": "Next Generation Science Standards",
+   "publisher": "Achieve, Inc. on behalf of the twenty-six states and partners that collaborated on the NGSS",
+   "year": "2013",
+   "officialDocument": "http://www.nextgenscience.org/sites/ngss/files/NGSS%20DCI%20Combined%2011.6.13.pdf",
+   "grade": "K",
+   "subject": "science",
+   "title": "Kindergarten NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "Kindergarten NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "Kindergarten NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet.",
+   "counts": {
+    "objectives": 13,
+    "taught": 12,
+    "near": 0,
+    "open": 1,
+    "lessons": 30
+   },
+   "groups": [
+    {
+     "title": "Motion and Stability: Forces and Interactions",
+     "items": [
+      {
+       "code": "K-PS2-1",
+       "state": "taught",
+       "text": "Children push a toy car gently and hard and compare how far it rolls, push it from different sides to change its direction, and tell how a harder or softer push changes the motion.",
+       "lessons": [
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Push or Pull?"
+        },
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "A Harder Push, a Farther Roll"
+        },
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Change Its Direction"
+        }
+       ]
+      },
+      {
+       "code": "K-PS2-2",
+       "state": "taught",
+       "text": "Children build a ramp from a board and blocks, roll a ball down it to knock over a paper cup, and change the ramp's height or direction until their design works.",
+       "lessons": [
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Make the Ball Hit the Target"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Energy",
+     "items": [
+      {
+       "code": "K-PS3-1",
+       "state": "taught",
+       "text": "Children put pairs of things outside, one in the sun and one in the shade, feel them an hour later, and find that sunlight warms what it shines on.",
+       "lessons": [
+        {
+         "unit": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+         "unitTitle": "Sunlight and Caring for Our Earth",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Sun or Shade: Which Is Warmer?"
+        }
+       ]
+      },
+      {
+       "code": "K-PS3-2",
+       "state": "taught",
+       "text": "Children build a small shade from paper, cloth, craft sticks, and cups to keep an ice cube from melting in the sun, then compare which shade kept its ice cube the longest.",
+       "lessons": [
+        {
+         "unit": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+         "unitTitle": "Sunlight and Caring for Our Earth",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Make Shade for an Ice Cube"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "From Molecules to Organisms: Structures and Processes",
+     "items": [
+      {
+       "code": "K-LS1-1",
+       "state": "taught",
+       "text": "Children grow grass seedlings with and without light and water, find out what different animals eat, and describe the pattern: plants need light and water, and animals, including people, need food and water to live.",
+       "lessons": [
+        {
+         "unit": "plants-and-animals-grow-kindergarten-unit",
+         "unitTitle": "Plants and Animals Grow",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "What Plants Need to Grow"
+        },
+        {
+         "unit": "plants-and-animals-grow-kindergarten-unit",
+         "unitTitle": "Plants and Animals Grow",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Plant a Seed and Watch It Grow"
+        },
+        {
+         "unit": "animals-and-their-homes-kindergarten-unit",
+         "unitTitle": "Animals and Their Homes",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "What Do Animals Eat?"
+        },
+        {
+         "unit": "my-senses-and-my-body-kindergarten-unit",
+         "unitTitle": "My Senses and My Body",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "What Does a Body Need to Live?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth's Systems",
+     "items": [
+      {
+       "code": "K-ESS2-1",
+       "state": "taught",
+       "text": "Children record each day's weather on a class chart, measure rain in a rain gauge, and watch the wind, then look back over the weeks to tell what patterns they see as the seasons change.",
+       "lessons": [
+        {
+         "unit": "weather-and-the-seasons-kindergarten-unit",
+         "unitTitle": "Weather and the Seasons",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Weather Words and Our Weather Chart"
+        },
+        {
+         "unit": "weather-and-the-seasons-kindergarten-unit",
+         "unitTitle": "Weather and the Seasons",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Wind Watch"
+        },
+        {
+         "unit": "weather-and-the-seasons-kindergarten-unit",
+         "unitTitle": "Weather and the Seasons",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Rain Gauge: How Much Rain Fell?"
+        },
+        {
+         "unit": "weather-and-the-seasons-kindergarten-unit",
+         "unitTitle": "Weather and the Seasons",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "The Four Seasons"
+        }
+       ]
+      },
+      {
+       "code": "K-ESS2-2",
+       "state": "taught",
+       "text": "Children look for signs that animals change the land to meet their needs (an anthill, a nest, a hole in the ground, a beaver lodge) and tell what each animal changed and why.",
+       "lessons": [
+        {
+         "unit": "animals-and-their-homes-kindergarten-unit",
+         "unitTitle": "Animals and Their Homes",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Animals Change Their World"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth and Human Activity",
+     "items": [
+      {
+       "code": "K-ESS3-1",
+       "state": "taught",
+       "text": "Children match animals to the places they live and tell what each finds there (food, water, shelter), then build a model home that gives one animal what it needs.",
+       "lessons": [
+        {
+         "unit": "animals-and-their-homes-kindergarten-unit",
+         "unitTitle": "Animals and Their Homes",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Where Animals Live"
+        },
+        {
+         "unit": "animals-and-their-homes-kindergarten-unit",
+         "unitTitle": "Animals and Their Homes",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Build a Home for an Animal"
+        },
+        {
+         "unit": "animal-bodies-homes-and-families-grade-1-unit",
+         "unitTitle": "Animal Bodies, Homes, and Families",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Where Animals Live and What They Need"
+        }
+       ]
+      },
+      {
+       "code": "K-ESS3-2",
+       "state": "taught",
+       "text": "Children listen to a short weather forecast, tell what to wear or bring for each kind of weather, choose the safe thing to do in a thunderstorm, and practice the school's storm and tornado drills.",
+       "lessons": [
+        {
+         "unit": "weather-and-the-seasons-kindergarten-unit",
+         "unitTitle": "Weather and the Seasons",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Getting Ready for a Storm"
+        }
+       ]
+      },
+      {
+       "code": "K-ESS3-3",
+       "state": "taught",
+       "text": "Children sort clean, empty things by what they are made of and into the class recycling and trash bins, find one thing they can use again, and help pick up litter around the school.",
+       "lessons": [
+        {
+         "unit": "sunlight-and-caring-for-our-earth-kindergarten-unit",
+         "unitTitle": "Sunlight and Caring for Our Earth",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Recycle, Reuse, and Keep Earth Clean"
+        },
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "What Is It Made Of?"
+        },
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Sort by Material"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Engineering Design",
+     "items": [
+      {
+       "code": "K-2-ETS1-2",
+       "state": "taught",
+       "text": "Children draw a boat that could carry the class bear across the water table, choose a material that floats, and tell how the boat's shape will keep the bear dry.",
+       "lessons": [
+        {
+         "unit": "sink-float-and-build-a-boat-kindergarten-unit",
+         "unitTitle": "Sink, Float, and Build a Boat",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Draw a Boat for the Bear"
+        },
+        {
+         "unit": "sink-float-and-build-a-boat-kindergarten-unit",
+         "unitTitle": "Sink, Float, and Build a Boat",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Build and Test Our Boats"
+        },
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Design a Raft"
+        }
+       ]
+      },
+      {
+       "code": "K-2-ETS1-3",
+       "state": "taught",
+       "text": "Children test a low ramp and a high ramp three times each, count how many blocks the ball knocks down, and tell which ramp works better and why.",
+       "lessons": [
+        {
+         "unit": "pushes-and-pulls-kindergarten-unit",
+         "unitTitle": "Pushes and Pulls",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Which Ramp Works Better?"
+        },
+        {
+         "unit": "sink-float-and-build-a-boat-kindergarten-unit",
+         "unitTitle": "Sink, Float, and Build a Boat",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Which Boat Carried More?"
+        },
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Test Two Rafts"
+        },
+        {
+         "unit": "earth-changes-fast-and-slow-grade-2-unit",
+         "unitTitle": "Earth Changes, Fast and Slow",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Stop the Sand from Washing Away"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "K-2-ETS1-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngss-g1",
+   "slug": "ngss-1st-grade-science-standards",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "frameworkShort": "NGSS",
+   "frameworkTitle": "Next Generation Science Standards",
+   "publisher": "Achieve, Inc. on behalf of the twenty-six states and partners that collaborated on the NGSS",
+   "year": "2013",
+   "officialDocument": "http://www.nextgenscience.org/sites/ngss/files/NGSS%20DCI%20Combined%2011.6.13.pdf",
+   "grade": "1",
+   "subject": "science",
+   "title": "First Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "1st Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "1st grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet.",
+   "counts": {
+    "objectives": 9,
+    "taught": 9,
+    "near": 0,
+    "open": 0,
+    "lessons": 23
+   },
+   "groups": [
+    {
+     "title": "Waves and their Applications in Technologies for Information Transfer",
+     "items": [
+      {
+       "code": "1-PS4-1",
+       "state": "taught",
+       "text": "Children pluck rubber bands, twang a ruler, and hum with fingers on their throat to feel that sounds come from shaking, then make a loud sound near a drum with rice on it and watch the rice jump.",
+       "lessons": [
+        {
+         "unit": "sound-and-vibrations-grade-1-unit",
+         "unitTitle": "Sound and Vibrations",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Feel the Buzz: Vibrations Make Sound"
+        },
+        {
+         "unit": "sound-and-vibrations-grade-1-unit",
+         "unitTitle": "Sound and Vibrations",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Sound Makes Things Move"
+        }
+       ]
+      },
+      {
+       "code": "1-PS4-2",
+       "state": "taught",
+       "text": "Children peek through a hole into a closed shoebox with a toy inside, then open a flap in the lid, and explain that they could see the toy only when light shone on it.",
+       "lessons": [
+        {
+         "unit": "light-shadows-and-signals-grade-1-unit",
+         "unitTitle": "Light, Shadows, and Signals",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "We See Only with Light"
+        }
+       ]
+      },
+      {
+       "code": "1-PS4-3",
+       "state": "taught",
+       "text": "Children shine a flashlight at wax paper, plastic wrap, cardboard, a clear cup, thick cloth, and foil, and sort each one: lets all light through, lets some through, or blocks it.",
+       "lessons": [
+        {
+         "unit": "light-shadows-and-signals-grade-1-unit",
+         "unitTitle": "Light, Shadows, and Signals",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Does Light Go Through?"
+        },
+        {
+         "unit": "light-shadows-and-signals-grade-1-unit",
+         "unitTitle": "Light, Shadows, and Signals",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Mirrors Bounce Light"
+        },
+        {
+         "unit": "light-shadows-and-signals-grade-1-unit",
+         "unitTitle": "Light, Shadows, and Signals",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Shadows"
+        }
+       ]
+      },
+      {
+       "code": "1-PS4-4",
+       "state": "taught",
+       "text": "Children build a cup-and-string telephone, test it with the string tight, loose, and touching a chair, and find the string must be tight to carry a whisper.",
+       "lessons": [
+        {
+         "unit": "sound-and-vibrations-grade-1-unit",
+         "unitTitle": "Sound and Vibrations",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Cup Telephones"
+        },
+        {
+         "unit": "light-shadows-and-signals-grade-1-unit",
+         "unitTitle": "Light, Shadows, and Signals",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Send a Message with Light"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "From Molecules to Organisms: Structures and Processes",
+     "items": [
+      {
+       "code": "1-LS1-1",
+       "state": "taught",
+       "text": "Children learn how plants and animals use their outside parts, such as body coverings and roots, to survive, then design and build a helper that copies one of those parts to solve a problem people have.",
+       "lessons": [
+        {
+         "unit": "sound-and-vibrations-grade-1-unit",
+         "unitTitle": "Sound and Vibrations",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Our Five Senses"
+        },
+        {
+         "unit": "plants-and-young-living-things-grade-1-unit",
+         "unitTitle": "Plants and Young Living Things",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Parts of a Plant"
+        },
+        {
+         "unit": "animal-bodies-homes-and-families-grade-1-unit",
+         "unitTitle": "Animal Bodies, Homes, and Families",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Animal Groups and Body Coverings"
+        },
+        {
+         "unit": "animal-bodies-homes-and-families-grade-1-unit",
+         "unitTitle": "Animal Bodies, Homes, and Families",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Copy an Animal: Design a Helper"
+        }
+       ]
+      },
+      {
+       "code": "1-LS1-2",
+       "state": "taught",
+       "text": "Children read about animal families, record what parents do (feed, carry, keep warm, protect) and what babies do (call, follow) to help the young survive, and find that some animals, like sea turtles, never care for their young.",
+       "lessons": [
+        {
+         "unit": "animal-bodies-homes-and-families-grade-1-unit",
+         "unitTitle": "Animal Bodies, Homes, and Families",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Animal Parents and Their Young"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Heredity: Inheritance and Variation of Traits",
+     "items": [
+      {
+       "code": "1-LS3-1",
+       "state": "taught",
+       "text": "Children compare bean seedlings with a grown bean plant and with each other, and find that young plants of one kind are like their parent but not exactly alike.",
+       "lessons": [
+        {
+         "unit": "plants-and-young-living-things-grade-1-unit",
+         "unitTitle": "Plants and Young Living Things",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Like Their Parents, but Not Exactly"
+        },
+        {
+         "unit": "plants-and-young-living-things-grade-1-unit",
+         "unitTitle": "Plants and Young Living Things",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Young Plants and Grown Plants"
+        },
+        {
+         "unit": "plants-pollinators-and-life-cycles-grade-2-unit",
+         "unitTitle": "Plants, Pollinators, and Life Cycles",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Life Cycles: From Egg to Grown-Up"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth's Place in the Universe",
+     "items": [
+      {
+       "code": "1-ESS1-1",
+       "state": "taught",
+       "text": "Children trace their shadow at different times of the day, keep a moon journal of the moon's changing shape, notice when the stars come out, and find that the sun, moon, and stars follow patterns they can predict.",
+       "lessons": [
+        {
+         "unit": "weather-and-sky-patterns-grade-1-unit",
+         "unitTitle": "Weather and Sky Patterns",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Sun, Earth, and Moon"
+        },
+        {
+         "unit": "weather-and-sky-patterns-grade-1-unit",
+         "unitTitle": "Weather and Sky Patterns",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "My Shadow Through the Day"
+        },
+        {
+         "unit": "weather-and-sky-patterns-grade-1-unit",
+         "unitTitle": "Weather and Sky Patterns",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Moon Journal"
+        },
+        {
+         "unit": "weather-and-sky-patterns-grade-1-unit",
+         "unitTitle": "Weather and Sky Patterns",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Stars Come Out at Night"
+        }
+       ]
+      },
+      {
+       "code": "1-ESS1-2",
+       "state": "taught",
+       "text": "Children color a bar for the hours of daylight on the 21st of each month from September on, and find that the days are shortest in December and grow longer again.",
+       "lessons": [
+        {
+         "unit": "weather-and-sky-patterns-grade-1-unit",
+         "unitTitle": "Weather and Sky Patterns",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "How Long Is the Day?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngss-g2",
+   "slug": "ngss-2nd-grade-science-standards",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "frameworkShort": "NGSS",
+   "frameworkTitle": "Next Generation Science Standards",
+   "publisher": "Achieve, Inc. on behalf of the twenty-six states and partners that collaborated on the NGSS",
+   "year": "2013",
+   "officialDocument": "http://www.nextgenscience.org/sites/ngss/files/NGSS%20DCI%20Combined%2011.6.13.pdf",
+   "grade": "2",
+   "subject": "science",
+   "title": "Second Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "2nd Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "2nd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet.",
+   "counts": {
+    "objectives": 11,
+    "taught": 11,
+    "near": 0,
+    "open": 0,
+    "lessons": 25
+   },
+   "groups": [
+    {
+     "title": "Matter and its Interactions",
+     "items": [
+      {
+       "code": "2-PS1-1",
+       "state": "taught",
+       "text": "Children describe and test materials by their properties (hard or soft, bendy or stiff, rough or smooth, soaks up water or not, sinks or floats) and sort objects by those properties.",
+       "lessons": [
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "What Is It Made Of?"
+        },
+        {
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Sink or Float? Predict and Test"
+        },
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Sort by Material"
+        },
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water"
+        }
+       ]
+      },
+      {
+       "code": "2-PS1-2",
+       "state": "taught",
+       "text": "Children test paper, plastic wrap, foil, cloth, and a paper towel as a roof for a toy, count the drops of water that come through each, and choose the best material for an umbrella using their data.",
+       "lessons": [
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Floating Facts: Shape the Clay"
+        },
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "The Best Material for the Job"
+        }
+       ]
+      },
+      {
+       "code": "2-PS1-3",
+       "state": "taught",
+       "text": "Children build a small house from ten building blocks, take it apart, use the same pieces to build something different, and explain how one set of pieces can make many objects.",
+       "lessons": [
+        {
+         "unit": "properties-of-materials-grade-2-unit",
+         "unitTitle": "Properties of Materials",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Take It Apart, Build Something New"
+        }
+       ]
+      },
+      {
+       "code": "2-PS1-4",
+       "state": "taught",
+       "text": "Children melt ice and freeze the water back, see that some heated things (such as a cooked egg) cannot change back, and make an argument with evidence about which heating and cooling changes can be undone.",
+       "lessons": [
+        {
+         "unit": "heating-and-cooling-grade-2-unit",
+         "unitTitle": "Heating and Cooling",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Where Does Ice Melt Fastest?"
+        },
+        {
+         "unit": "heating-and-cooling-grade-2-unit",
+         "unitTitle": "Heating and Cooling",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Melt It, Freeze It Back"
+        },
+        {
+         "unit": "heating-and-cooling-grade-2-unit",
+         "unitTitle": "Heating and Cooling",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Changes We Cannot Undo"
+        },
+        {
+         "unit": "heating-and-cooling-grade-2-unit",
+         "unitTitle": "Heating and Cooling",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Can It Change Back? Make an Argument"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ecosystems: Interactions, Energy, and Dynamics",
+     "items": [
+      {
+       "code": "2-LS2-1",
+       "state": "taught",
+       "text": "Children set up four cups of the same seedlings (light and water, light and no water, water and no light, neither), change only one thing per cup, and measure, draw, and describe the plants each week for three weeks.",
+       "lessons": [
+        {
+         "unit": "plants-pollinators-and-life-cycles-grade-2-unit",
+         "unitTitle": "Plants, Pollinators, and Life Cycles",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Do Plants Need Light and Water?"
+        }
+       ]
+      },
+      {
+       "code": "2-LS2-2",
+       "state": "taught",
+       "text": "Children examine seeds that hook, fly, or are eaten, make a model of an animal's fur from a sock or felt, and test which seeds it carries away.",
+       "lessons": [
+        {
+         "unit": "plants-pollinators-and-life-cycles-grade-2-unit",
+         "unitTitle": "Plants, Pollinators, and Life Cycles",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Seeds on the Move"
+        },
+        {
+         "unit": "plants-pollinators-and-life-cycles-grade-2-unit",
+         "unitTitle": "Plants, Pollinators, and Life Cycles",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Be a Pollinator"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biological Evolution: Unity and Diversity",
+     "items": [
+      {
+       "code": "2-LS4-1",
+       "state": "taught",
+       "text": "Children count the kinds of plants and animals they find in different spots of the schoolyard, compare the life in a desert, a rain forest, and the ocean, and tell which places have the most kinds of living things.",
+       "lessons": [
+        {
+         "unit": "habitats-many-kinds-of-life-grade-2-unit",
+         "unitTitle": "Habitats: Many Kinds of Life",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Habitats and How Animals Adapt"
+        },
+        {
+         "unit": "habitats-many-kinds-of-life-grade-2-unit",
+         "unitTitle": "Habitats: Many Kinds of Life",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Schoolyard Survey: How Many Kinds?"
+        },
+        {
+         "unit": "habitats-many-kinds-of-life-grade-2-unit",
+         "unitTitle": "Habitats: Many Kinds of Life",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Compare Habitats: Desert, Rain Forest, Ocean"
+        },
+        {
+         "unit": "habitats-many-kinds-of-life-grade-2-unit",
+         "unitTitle": "Habitats: Many Kinds of Life",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Plants for Every Habitat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth's Place in the Universe",
+     "items": [
+      {
+       "code": "2-ESS1-1",
+       "state": "taught",
+       "text": "Children read short texts and look at photos and videos of an earthquake, a volcanic eruption, a landslide, and a flood, and sort Earth events into those that happen in minutes, hours, or days and those that take many years.",
+       "lessons": [
+        {
+         "unit": "earth-changes-fast-and-slow-grade-2-unit",
+         "unitTitle": "Earth Changes, Fast and Slow",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Fast Changes: Earthquakes, Volcanoes, Landslides"
+        },
+        {
+         "unit": "earth-changes-fast-and-slow-grade-2-unit",
+         "unitTitle": "Earth Changes, Fast and Slow",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Slow Changes: Water Shapes the Land"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth's Systems",
+     "items": [
+      {
+       "code": "2-ESS2-1",
+       "state": "taught",
+       "text": "Children compare real solutions that slow wind or water (a seawall, a windbreak of trees, a sand fence, big rocks along a riverbank) with their own sand-tray tests, and tell how each works and one drawback.",
+       "lessons": [
+        {
+         "unit": "earth-changes-fast-and-slow-grade-2-unit",
+         "unitTitle": "Earth Changes, Fast and Slow",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Which Real Solution Is Best?"
+        }
+       ]
+      },
+      {
+       "code": "2-ESS2-2",
+       "state": "taught",
+       "text": "Children color a map of an island with a key, land in green or brown and water in blue, and label a lake, a river, a hill, and the ocean.",
+       "lessons": [
+        {
+         "unit": "land-and-water-on-earth-grade-2-unit",
+         "unitTitle": "Land and Water on Earth",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Make a Map: Land and Water"
+        },
+        {
+         "unit": "land-and-water-on-earth-grade-2-unit",
+         "unitTitle": "Land and Water on Earth",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Shape the Land: A Landform Model"
+        }
+       ]
+      },
+      {
+       "code": "2-ESS2-3",
+       "state": "taught",
+       "text": "Children use a globe and picture cards to find water in oceans, rivers, lakes, ponds, snow, and ice, and sort them into solid or liquid and salty or fresh.",
+       "lessons": [
+        {
+         "unit": "land-and-water-on-earth-grade-2-unit",
+         "unitTitle": "Land and Water on Earth",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Where Is Water on Earth?"
+        },
+        {
+         "unit": "land-and-water-on-earth-grade-2-unit",
+         "unitTitle": "Land and Water on Earth",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Globe Toss: More Water or Land?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ngss-g3",
+   "slug": "ngss-3rd-grade-science-standards",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "frameworkShort": "NGSS",
+   "frameworkTitle": "Next Generation Science Standards",
+   "publisher": "Achieve, Inc. on behalf of the twenty-six states and partners that collaborated on the NGSS",
+   "year": "2013",
+   "officialDocument": "http://www.nextgenscience.org/sites/ngss/files/NGSS%20DCI%20Combined%2011.6.13.pdf",
+   "grade": "3",
+   "subject": "science",
+   "title": "Third Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "3rd Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "3rd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet.",
+   "counts": {
+    "objectives": 18,
+    "taught": 17,
+    "near": 1,
+    "open": 0,
+    "lessons": 23
+   },
+   "groups": [
+    {
+     "title": "Motion and Stability: Forces and Interactions",
+     "items": [
+      {
+       "code": "3-PS2-1",
+       "state": "taught",
+       "text": "Children play tug-of-war with a rope and a stuffed animal in the middle, push a box from both sides, and find that equal pushes or pulls in opposite directions leave it still while unequal ones make it move; they show each case with force arrows.",
+       "lessons": [
+        {
+         "unit": "forces-and-motion-grade-3-unit",
+         "unitTitle": "Forces and Motion",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Balanced and Unbalanced Forces"
+        },
+        {
+         "unit": "forces-and-motion-grade-3-unit",
+         "unitTitle": "Forces and Motion",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Friction Slows It Down"
+        }
+       ]
+      },
+      {
+       "code": "3-PS2-2",
+       "state": "taught",
+       "text": "Children build a pendulum from string and a washer, count its swings in 15 seconds several times, find the count stays the same for the same string, and use the pattern to predict the count for a shorter string before testing it.",
+       "lessons": [
+        {
+         "unit": "forces-and-motion-grade-3-unit",
+         "unitTitle": "Forces and Motion",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Predict the Swing"
+        }
+       ]
+      },
+      {
+       "code": "3-PS2-3",
+       "state": "taught",
+       "text": "Children rub a balloon on a wool sweater or scarf, bring it near bits of paper, a thin stream of tap water, and another rubbed balloon, and record which things move without being touched.",
+       "lessons": [
+        {
+         "unit": "magnets-and-static-electricity-grade-3-unit",
+         "unitTitle": "Magnets and Static Electricity",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Balloon Tricks: Static Electricity"
+        },
+        {
+         "unit": "magnets-and-static-electricity-grade-3-unit",
+         "unitTitle": "Magnets and Static Electricity",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "What Do Magnets Pull?"
+        },
+        {
+         "unit": "magnets-and-static-electricity-grade-3-unit",
+         "unitTitle": "Magnets and Static Electricity",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Magnet Force from a Distance"
+        }
+       ]
+      },
+      {
+       "code": "3-PS2-4",
+       "state": "taught",
+       "text": "Children list everyday problems a magnet could help with (a cabinet door that swings open, a box of steel and aluminum cans to sort, a lost needle), choose one, and write what a good solution must do and what limits it has (materials, size, time).",
+       "lessons": [
+        {
+         "unit": "magnets-and-static-electricity-grade-3-unit",
+         "unitTitle": "Magnets and Static Electricity",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "A Problem Magnets Could Solve"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "From Molecules to Organisms: Structures and Processes",
+     "items": [
+      {
+       "code": "3-LS1-1",
+       "state": "taught",
+       "text": "Children compare the butterfly and frog life cycles, sort facts into true for one, the other, or both, and find that every life cycle includes birth, growth, reproduction, and death.",
+       "lessons": [
+        {
+         "unit": "life-cycles-and-traits-grade-3-unit",
+         "unitTitle": "Life Cycles and Traits",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Butterfly and Frog Life Cycles Compared"
+        },
+        {
+         "unit": "life-cycles-and-traits-grade-3-unit",
+         "unitTitle": "Life Cycles and Traits",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Raise Mealworms Through Their Life Cycle"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ecosystems: Interactions, Energy, and Dynamics",
+     "items": [
+      {
+       "code": "3-LS2-1",
+       "state": "taught",
+       "text": "Children read about wolves, honeybees, Canada geese, and schools of fish, list how living in a group helps members find food, stay safe, or save energy, and write an argument with evidence for one animal.",
+       "lessons": [
+        {
+         "unit": "surviving-in-a-changing-world-grade-3-unit",
+         "unitTitle": "Surviving in a Changing World",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Animals in Groups"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Heredity: Inheritance and Variation of Traits",
+     "items": [
+      {
+       "code": "3-LS3-1",
+       "state": "taught",
+       "text": "Children compare photos of parent animals and their young and a litter of puppies, record traits passed from parents (ear shape, fur color) and how the young differ from each other, and analyze the data in a table.",
+       "lessons": [
+        {
+         "unit": "life-cycles-and-traits-grade-3-unit",
+         "unitTitle": "Life Cycles and Traits",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Traits from Parents"
+        }
+       ]
+      },
+      {
+       "code": "3-LS3-2",
+       "state": "taught",
+       "text": "Children compare two bean plants of the same kind grown with plenty and with too little water and read about a dog that gets heavy from too much food and little exercise, and explain that the environment can change traits such as height and weight.",
+       "lessons": [
+        {
+         "unit": "life-cycles-and-traits-grade-3-unit",
+         "unitTitle": "Life Cycles and Traits",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Traits the Environment Changes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Biological Evolution: Unity and Diversity",
+     "items": [
+      {
+       "code": "3-LS4-1",
+       "state": "taught",
+       "text": "Children press a shell or a leaf into clay to make a model fossil, then study fossil photos (a fish fossil found high on a mountain, a fern fossil found in Antarctica) and explain what each tells about the living things and environments of long ago.",
+       "lessons": [
+        {
+         "unit": "surviving-in-a-changing-world-grade-3-unit",
+         "unitTitle": "Surviving in a Changing World",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Fossils Tell About Long Ago"
+        }
+       ]
+      },
+      {
+       "code": "3-LS4-2",
+       "state": "taught",
+       "text": "Children act as birds picking up colored paper moths from a newspaper and a green lawn in 30 seconds, count which colors were found least, and explain why moths that match their background are more likely to survive.",
+       "lessons": [
+        {
+         "unit": "surviving-in-a-changing-world-grade-3-unit",
+         "unitTitle": "Surviving in a Changing World",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Hide and Survive: Camouflage"
+        }
+       ]
+      },
+      {
+       "code": "3-LS4-3",
+       "state": "taught",
+       "text": "Children read about a pond or a desert habitat, sort its plants and animals into those that survive well, less well, or not at all there, and support each choice with evidence.",
+       "lessons": [
+        {
+         "unit": "surviving-in-a-changing-world-grade-3-unit",
+         "unitTitle": "Surviving in a Changing World",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Survive Well, Less Well, or Not at All"
+        }
+       ]
+      },
+      {
+       "code": "3-LS4-4",
+       "state": "taught",
+       "text": "Children read about a change to a habitat (a new highway through a forest, a river dammed for a town) and judge the merit of solutions such as wildlife crossings and fish ladders, making a claim with evidence.",
+       "lessons": [
+        {
+         "unit": "surviving-in-a-changing-world-grade-3-unit",
+         "unitTitle": "Surviving in a Changing World",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "When a Habitat Changes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth's Systems",
+     "items": [
+      {
+       "code": "3-ESS2-1",
+       "state": "taught",
+       "text": "Children put two weeks of the class's daily high temperature in degrees Fahrenheit, rain or snow, and cloud cover into a table and a bar graph, and compare them with the class's data from the fall.",
+       "lessons": [
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Our Weather Data: Tables and Graphs"
+        },
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "What Weather to Expect Each Season"
+        }
+       ]
+      },
+      {
+       "code": "3-ESS2-2",
+       "state": "taught",
+       "text": "Children read climate graphs for places such as northern Alaska, Miami, the Sahara, and the Amazon rain forest, compare their typical temperatures and rainfall across the year, and sort them into hot and dry, hot and wet, and cold.",
+       "lessons": [
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Climates Around the World"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Earth and Human Activity",
+     "items": [
+      {
+       "code": "3-ESS3-1",
+       "state": "taught",
+       "text": "Children test model solutions such as a wind barrier in front of a fan or a model house on stilts in a tray that floods, compare the results, and make a claim with evidence about which design best reduces the hazard.",
+       "lessons": [
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Which Design Reduces the Damage?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Engineering Design",
+     "items": [
+      {
+       "code": "3-5-ETS1-1",
+       "state": "taught",
+       "text": "Children choose a weather hazard of their region (a flood, high wind, a blizzard, lightning), describe a problem it causes for the school, and write the criteria a solution must meet and its constraints.",
+       "lessons": [
+        {
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Define a Weather Problem"
+        }
+       ]
+      },
+      {
+       "code": "3-5-ETS1-2",
+       "state": "taught",
+       "text": "Children sketch two or three solutions to their magnet problem, score each against their criteria and constraints, build the best one, and test it.",
+       "lessons": [
+        {
+         "unit": "magnets-and-static-electricity-grade-3-unit",
+         "unitTitle": "Magnets and Static Electricity",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Design and Compare Magnet Solutions"
+        }
+       ]
+      },
+      {
+       "code": "3-5-ETS1-3",
+       "state": "near",
+       "text": "Children plan a fair sink-or-float test that changes only one thing, keep everything else the same, run it, and write a lab report with their question, prediction, results, and conclusion.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "forces-and-motion-grade-3-unit",
+         "unitTitle": "Forces and Motion",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "A Fair Test: One Change at a Time"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3-k2",
+   "slug": "c3-social-studies-standards-k-2",
+   "status": "live",
+   "registry": "en",
+   "framework": "c3",
+   "frameworkShort": "C3 Framework",
+   "frameworkTitle": "College, Career, and Civic Life (C3) Framework for Social Studies State Standards",
+   "publisher": "National Council for the Social Studies, Silver Spring, MD",
+   "year": "2017",
+   "officialDocument": "http://www.socialstudies.org/system/files/c3/C3-Framework-for-Social-Studies.pdf",
+   "grade": "K-2",
+   "gradeLabel": "Grades K-2",
+   "subject": "social",
+   "title": "C3 Framework Social Studies Standards, Grades K-2: Checklist with Lessons",
+   "metaTitle": "C3 Social Studies Standards K-2: Checklist with Lessons",
+   "metaDescription": "Social studies standards checklist for grades K-2: each C3 Framework indicator by code, with the lessons and worksheets that teach it and any not covered yet.",
+   "counts": {
+    "objectives": 48,
+    "taught": 43,
+    "near": 4,
+    "open": 1,
+    "lessons": 52
+   },
+   "groups": [
+    {
+     "title": "Civics",
+     "items": [
+      {
+       "code": "D2.Civ.1.K-2",
+       "state": "taught",
+       "text": "Children walk the school with the teacher to meet the principal, the school nurse, the office staff, and the custodian, learn what each one is in charge of, and point to the person to ask for each kind of help.",
+       "lessons": [
+        {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Who Helps at Our School?"
+        },
+        {
+         "unit": "rules-and-good-citizens-grade-1-social-studies-unit",
+         "unitTitle": "Rules and Good Citizens",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Leaders and Their Jobs"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.2.K-2",
+       "state": "taught",
+       "text": "Children match community helpers to the tools they use (a firefighter's ladder, a doctor's thermometer, a farmer's tractor), act out one job, and tell how that helper's work helps everyone in the community.",
+       "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Community Helpers and Their Tools"
+        },
+        {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Who Helps at Our School?"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.3.K-2",
+       "state": "taught",
+       "text": "Children read short rules, match each rule to the place where it belongs (the classroom, the library, the pool, the street), and tell how each rule keeps people safe or makes things fair.",
+       "lessons": [
+        {
+         "unit": "rules-and-good-citizens-grade-1-social-studies-unit",
+         "unitTitle": "Rules and Good Citizens",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Rules in Different Places"
+        },
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Laws in Our Community"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.5.K-2",
+       "state": "taught",
+       "text": "Children learn that a government is the people who make laws and run services for a place, sort leaders into local (the mayor, the city council), state (the governor), and national (the president, Congress), and write one job of each level.",
+       "lessons": [
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Local, State and National Government"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.7.K-2",
+       "state": "taught",
+       "text": "Children practice taking turns with the fair name jar and sharing materials at a table, then circle pictures of friends who take turns, share, or help.",
+       "lessons": [
+        {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Taking Turns and Sharing"
+        },
+        {
+         "unit": "rules-and-good-citizens-grade-1-social-studies-unit",
+         "unitTitle": "Rules and Good Citizens",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Being a Good Citizen"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.8.K-2",
+       "state": "taught",
+       "text": "Children look at pairs of pictures of fair and unfair moments (one child keeping the swing, children taking turns on it), circle the fair ones, and act out how to make an unfair moment fair.",
+       "lessons": [
+        {
+         "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
+         "unitTitle": "Our Country and Being Fair",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Fair for Everyone"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.9.K-2",
+       "state": "taught",
+       "text": "Children hold a class meeting with three talking rules, say back what the last speaker said before adding their own idea, and decide together how the class jobs will work.",
+       "lessons": [
+        {
+         "unit": "rules-and-good-citizens-grade-1-social-studies-unit",
+         "unitTitle": "Rules and Good Citizens",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Our Class Meeting"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.10.K-2",
+       "state": "taught",
+       "text": "Children each write the class rule they think matters most and why, read a partner's rule and reason, show how the two views are alike and different, and help write a class agreement everyone signs.",
+       "lessons": [
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Our Class Agreement"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.11.K-2",
+       "state": "taught",
+       "text": "Children vote once each with a picture ballot to choose the next class read-aloud, watch the votes become a class graph, and learn that the choice with the most votes wins and the whole class goes along with it.",
+       "lessons": [
+        {
+         "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
+         "unitTitle": "Our Country and Being Fair",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Our Class Vote"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.12.K-2",
+       "state": "taught",
+       "text": "Children help make three or four class rules with picture signs, act out each rule, and tell how a rule keeps everyone safe or helps us learn.",
+       "lessons": [
+        {
+         "unit": "me-and-my-school-kindergarten-social-studies-unit",
+         "unitTitle": "Me and My School",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Our Class Rules"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.14.K-2",
+       "state": "taught",
+       "text": "Children hear the true story of Martin Luther King Jr., who worked peacefully with many others to change unfair laws that kept Black people and white people apart, and draw one way they can be fair and kind to everyone.",
+       "lessons": [
+        {
+         "unit": "our-country-and-being-fair-kindergarten-social-studies-unit",
+         "unitTitle": "Our Country and Being Fair",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Martin Luther King Jr."
+        }
+       ]
+      }
+     ],
+     "open": [
+      "D2.Civ.6.K-2"
+     ]
+    },
+    {
+     "title": "Economics",
+     "items": [
+      {
+       "code": "D2.Eco.1.K-2",
+       "state": "taught",
+       "text": "Children learn that people cannot have everything they want because money, time, and things are limited, so they must choose; then they pick one of two things and tell what they give up.",
+       "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Choosing One Thing"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.2.K-2",
+       "state": "taught",
+       "text": "Children choose between two things they cannot both have, circle their choice, put an X on the one they do not pick (the one they give up), and tell one good thing their choice brings and one thing it costs them.",
+       "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Choosing One Thing"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.3.K-2",
+       "state": "taught",
+       "text": "Children match workers to the goods they make or the services they give (a baker and bread, a builder and a house, a barber and a haircut, a mail carrier and a letter), and tell one thing each worker had to learn to do the job.",
+       "lessons": [
+        {
+         "unit": "helpers-needs-and-wants-kindergarten-social-studies-unit",
+         "unitTitle": "Helpers, Needs and Wants",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Who Makes It? Who Does It?"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.4.K-2",
+       "state": "taught",
+       "text": "Children sort pictures into goods (things people make or grow) and services (work someone does for you), and read short labels to tell which goods in a sample town are made there and which come from far away.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Goods and Services Near and Far"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.5.K-2",
+       "state": "taught",
+       "text": "Children read price tags at a pretend market, find the pennies, nickels, dimes, and quarters that pay each price exactly, and tell which of two things costs more.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Prices at the Market"
+        },
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Class Market Day"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.6.K-2",
+       "state": "taught",
+       "text": "Children read short sentences about workers who earn money (a baker, a bus driver, a dentist, a farmer), match each worker to what he or she is paid for, and tell what families use the money they earn for.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Jobs and Earning Money"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.7.K-2",
+       "state": "taught",
+       "text": "Children plan a lemonade stand, list what they must pay for before they can sell anything (lemons, sugar, cups, a sign), add the costs, and find the lowest price per cup that brings in more than the costs.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "What Does It Cost to Make?"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.9.K-2",
+       "state": "taught",
+       "text": "Children learn that a bank keeps people's money safe, pays savers a little extra called interest, and lends money to people who need it, then match each sentence to the picture that shows it.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "What Banks Do"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.10.K-2",
+       "state": "taught",
+       "text": "Children follow a child who saves one dollar a week for a goal, color the savings jar week by week, and tell why people save money for something they want later.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Saving for a Goal"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.12.K-2",
+       "state": "taught",
+       "text": "Children find the services a government provides in a picture of a town (a library, a park, a fire station, road repair, a public school, a mail carrier), tell them apart from businesses (a toy store, a pizza shop), and write who each service helps and why it helps everyone.",
+       "lessons": [
+        {
+         "unit": "our-class-and-our-community-grade-2-social-studies-unit",
+         "unitTitle": "Our Class and Our Community",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Services Our Government Provides"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.13.K-2",
+       "state": "taught",
+       "text": "Children sort what producers need into tools and machines (an oven, a tractor, a drill) and skills learned through school and practice (the steps to make bread, a good time to plant seeds), and explain how both help a worker make more and better goods.",
+       "lessons": [
+        {
+         "unit": "producers-consumers-and-money-grade-2-social-studies-unit",
+         "unitTitle": "Producers, Consumers and Money",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Tools and Skills for the Job"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.14.K-2",
+       "state": "taught",
+       "text": "Children study three islands that each make something another island needs (fruit, fish, wool), draw the trades that let every island have food and warm clothes, and write why countries trade goods with each other.",
+       "lessons": [
+        {
+         "unit": "communities-near-and-far-grade-2-social-studies-unit",
+         "unitTitle": "Communities Near and Far",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Why Countries Trade"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.15.K-2",
+       "state": "taught",
+       "text": "Children sort products into those grown or made in other countries and sold in the United States (bananas, cocoa beans, coffee) and those grown or made here and sold abroad (airplanes, soybeans, corn), and give one example of each.",
+       "lessons": [
+        {
+         "unit": "communities-near-and-far-grade-2-social-studies-unit",
+         "unitTitle": "Communities Near and Far",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Made Here, Sold There"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Geography",
+     "items": [
+      {
+       "code": "D2.Geo.1.K-2",
+       "state": "taught",
+       "text": "Children read a map key, follow step directions on a grid, and make their own map with a key.",
+       "lessons": [
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Read the Map Key"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.2.K-2",
+       "state": "taught",
+       "text": "Children look at a picture map of a neighborhood seen from above, find the school, the park, and the fire station by their map pictures, and draw a path from a house to the school.",
+       "lessons": [
+        {
+         "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+         "unitTitle": "Maps, Places and Getting Around",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "A Map of a Neighborhood"
+        },
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Read the Map Key"
+        },
+        {
+         "unit": "maps-and-our-world-grade-2-social-studies-unit",
+         "unitTitle": "Maps and Our World",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "North, South, East and West"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.3.K-2",
+       "state": "taught",
+       "text": "Children look at a globe, find that blue shows water and green or brown shows land, notice that there is more water than land, and color the land and water on a picture of the Earth.",
+       "lessons": [
+        {
+         "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+         "unitTitle": "Maps, Places and Getting Around",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Land and Water on the Globe"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.4.K-2",
+       "state": "taught",
+       "text": "Children compare a snowy mountain town and a hot beach town, match clothes and play to each place, and tell how the weather where we live changes what we wear and do outside.",
+       "lessons": [
+        {
+         "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+         "unitTitle": "Maps, Places and Getting Around",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Hot Places, Cold Places"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.5.K-2",
+       "state": "taught",
+       "text": "Children compare pictures of a park in the morning, in the evening after people left litter, and on a clean-up day, circle what people changed and who helps, and plan one way the class can care for the schoolyard.",
+       "lessons": [
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Caring for the Places We Share"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.6.K-2",
+       "state": "near",
+       "text": "Children look at pictures of traditions some families keep (a birthday, a Thanksgiving meal, Diwali lamps, a Lunar New Year visit), match each tradition to the thing that goes with it, and draw a tradition their own family keeps.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "my-family-kindergarten-social-studies-unit",
+         "unitTitle": "My Family",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Family Traditions"
+        },
+        {
+         "unit": "communities-near-and-far-grade-2-social-studies-unit",
+         "unitTitle": "Communities Near and Far",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Winter Traditions Families May Keep"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.7.K-2",
+       "state": "near",
+       "text": "Children sort vehicles by where they travel (on land, on water, in the air) and things that can fly from things that cannot, and tell how people and the things we buy get from place to place.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
+         "unitTitle": "Maps, Places and Getting Around",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "On Land, on Water, in the Air"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.8.K-2",
+       "state": "near",
+       "text": "Children compare pictures of a big city, a suburb, and a farm town, read short sentences about how people there live, travel, and get food, and write the letter of the community each sentence tells about.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "City, Suburb and Small Town"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.9.K-2",
+       "state": "taught",
+       "text": "Children match places (the ocean coast, a forest, flat farmland, snowy mountains) to the work people do there (fishing, cutting lumber, growing wheat, teaching skiing), and tell how the land makes that work possible.",
+       "lessons": [
+        {
+         "unit": "maps-and-places-grade-1-social-studies-unit",
+         "unitTitle": "Maps and Places",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Work That Fits the Land"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.10.K-2",
+       "state": "taught",
+       "text": "Children compare before-and-after pictures of places that change (a hill whose trees grow new leaves in spring, a desert after a rare rain, a fishing village that became a city), circle whether nature or people changed each place, and write why it changed.",
+       "lessons": [
+        {
+         "unit": "maps-and-our-world-grade-2-social-studies-unit",
+         "unitTitle": "Maps and Our World",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "How Places Change"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.11.K-2",
+       "state": "taught",
+       "text": "Children read sample labels on everyday things (bananas grown in Ecuador, avocados grown in Mexico, a T-shirt made in Vietnam, coffee beans grown in Colombia), find each country on a world map, and draw a line from it to our country to see how buying things connects us to faraway people.",
+       "lessons": [
+        {
+         "unit": "communities-near-and-far-grade-2-social-studies-unit",
+         "unitTitle": "Communities Near and Far",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Where Does It Come From?"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.12.K-2",
+       "state": "taught",
+       "text": "Children learn how a flood, a hurricane, or an earthquake can affect a place (roads, homes, power, schools), find on a U.S. map the Atlantic and Gulf coasts where hurricanes most often come ashore, and list ways families get ready and neighbors help.",
+       "lessons": [
+        {
+         "unit": "maps-and-our-world-grade-2-social-studies-unit",
+         "unitTitle": "Maps and Our World",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "When Disaster Strikes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "History",
+     "items": [
+      {
+       "code": "D2.His.1.K-2",
+       "state": "near",
+       "text": "Children order family words from the oldest generation to the youngest, read clues to fill in a family tree, and draw a tree of people important to them.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Family Generations"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.2.K-2",
+       "state": "taught",
+       "text": "Children compare pictures of things from long ago and today that do the same job, draw a line from each old thing to its new one, and ask a grown-up at home about a toy they played with when they were small.",
+       "lessons": [
+        {
+         "unit": "my-family-kindergarten-social-studies-unit",
+         "unitTitle": "My Family",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Long Ago and Today"
+        },
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "School and Play Long Ago and Today"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.3.K-2",
+       "state": "taught",
+       "text": "Children hear short true stories of people who worked to make life fairer (Martin Luther King Jr., Rosa Parks, Ruby Bridges, Helen Keller), read one fact about each, and write a question they would like to ask one of them.",
+       "lessons": [
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "People Who Made Life Fairer"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.4.K-2",
+       "state": "taught",
+       "text": "Children compare a school day and games of about 100 years ago with their own, read what a child back then might have said about school, and tell which school they would like and why.",
+       "lessons": [
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "School and Play Long Ago and Today"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.6.K-2",
+       "state": "taught",
+       "text": "Children read two short accounts of the same event (the day a new library opened, told by a child and by the librarian), mark what both say and what only one says, and explain why two people can tell one event differently.",
+       "lessons": [
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Two Stories of the Same Day"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.9.K-2",
+       "state": "taught",
+       "text": "Children learn that George Washington was the first president and that Abraham Lincoln, the 16th, led the country through the Civil War and worked to end slavery, and sort the sources that tell us about them.",
+       "lessons": [
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "George Washington and Abraham Lincoln"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.10.K-2",
+       "state": "taught",
+       "text": "Children prepare questions, interview an older person they know (a family member, a neighbor, or someone at school) about his or her childhood, and tell the class one thing the interview taught them about the past.",
+       "lessons": [
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Ask Someone Older"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.11.K-2",
+       "state": "taught",
+       "text": "Children study the front and back of an old photo postcard, find the clues that tell who took the photo, when, and where (the photo studio, the year, the town), and circle the answers to short questions.",
+       "lessons": [
+        {
+         "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
+         "unitTitle": "Families Long Ago and Today",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Clues in an Old Photograph"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.12.K-2",
+       "state": "taught",
+       "text": "Children look closely at an old photograph of a main street with a horse and wagon, early cars, a streetcar, and shop signs, list what they see, and write questions the photograph makes them ask about how the town has changed.",
+       "lessons": [
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Questions About an Old Photograph"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.14.K-2",
+       "state": "taught",
+       "text": "Children hear how the 13 colonies declared independence from Great Britain on July 4, 1776, circle the sentences that are real reasons the colonists gave (they wanted to make their own laws; they did not want taxes they had no say in), and tell a reason in their own words.",
+       "lessons": [
+        {
+         "unit": "our-countrys-symbols-and-stories-grade-1-social-studies-unit",
+         "unitTitle": "Our Country's Symbols and Stories",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Why We Have the Fourth of July"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.16.K-2",
+       "state": "taught",
+       "text": "Children read a short history of a sample town (a railroad station opened, then new stores and houses were built), choose which reason most likely explains why the town grew, and give the clue from the text that supports their choice.",
+       "lessons": [
+        {
+         "unit": "history-of-our-community-grade-2-social-studies-unit",
+         "unitTitle": "History of Our Community",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Why Did the Town Change?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3-g35",
+   "slug": "c3-social-studies-standards-3-5",
+   "status": "live",
+   "registry": "en",
+   "framework": "c3",
+   "frameworkShort": "C3 Framework",
+   "frameworkTitle": "College, Career, and Civic Life (C3) Framework for Social Studies State Standards",
+   "publisher": "National Council for the Social Studies, Silver Spring, MD",
+   "year": "2017",
+   "officialDocument": "http://www.socialstudies.org/system/files/c3/C3-Framework-for-Social-Studies.pdf",
+   "grade": "3-5",
+   "gradeLabel": "Grades 3-5",
+   "subject": "social",
+   "title": "C3 Framework Social Studies Standards, Grades 3-5: Checklist with Lessons",
+   "metaTitle": "C3 Social Studies Standards 3-5: Checklist with Lessons",
+   "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet.",
+   "counts": {
+    "objectives": 55,
+    "taught": 18,
+    "near": 1,
+    "open": 36,
+    "lessons": 19
+   },
+   "groups": [
+    {
+     "title": "Civics",
+     "items": [
+      {
+       "code": "D2.Civ.1.3-5",
+       "state": "taught",
+       "text": "Children sort leaders and services into local (the mayor and the city council: parks, the fire department, trash pickup), state (the governor and the state legislature: state highways, driver's licenses), and national (the president and Congress: the mail, national parks, coins and paper money), and tell which level to ask about a problem.",
+       "lessons": [
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Three Levels of Government"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.3.3-5",
+       "state": "taught",
+       "text": "Children learn that the U.S. Constitution, signed on September 17, 1787, is the plan for our national government and that the Bill of Rights protects freedoms such as speech and religion, then write a class constitution beginning \"We the students.\"",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "The Constitution and Our Class Constitution"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.5.3-5",
+       "state": "taught",
+       "text": "Children learn that the U.S. Constitution splits the national government into three branches (Congress makes the laws, the president carries them out, the courts decide what laws mean) that check each other, and that our state government has the same three parts.",
+       "lessons": [
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Three Branches"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.7.3-5",
+       "state": "taught",
+       "text": "Children read short school situations, name the civic virtue each one calls for (honesty, respect, responsibility, fairness, courage), and write what a good citizen would do.",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Civic Virtues at School"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.9.3-5",
+       "state": "taught",
+       "text": "Children deliberate on a real class question (how to use indoor recess, where to put a reading corner): they list the choices, give reasons with evidence, listen to every side, and reach a decision the whole group can accept.",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Deciding Together"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.11.3-5",
+       "state": "taught",
+       "text": "Children compare how decisions are made in a class vote, a town council meeting, and an election, where citizens 18 and older vote for leaders, and write one way each process gives people a say.",
+       "lessons": [
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Ways to Decide"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.12.3-5",
+       "state": "taught",
+       "text": "Children read two true stories of people changing national laws (the 19th Amendment, 1920; the Americans with Disabilities Act, 1990) and a sample town's crosswalk story, and record who wanted each change, what they did, and what changed.",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "How People Change Laws"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.13.3-5",
+       "state": "taught",
+       "text": "Children study a sample community problem (no safe place to cross a busy street near a park), list possible solutions, choose one by weighing its costs and benefits, and write a letter to the city council proposing it.",
+       "lessons": [
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Solving a Community Problem"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "D2.Civ.2.3-5",
+      "D2.Civ.4.3-5",
+      "D2.Civ.6.3-5",
+      "D2.Civ.8.3-5",
+      "D2.Civ.10.3-5",
+      "D2.Civ.14.3-5"
+     ]
+    },
+    {
+     "title": "Economics",
+     "items": [
+      {
+       "code": "D2.Eco.3.3-5",
+       "state": "taught",
+       "text": "Children sort the resources a local business uses into natural resources (wheat, water), human resources (a baker's skill), and capital resources (an oven, a delivery van), and do the same for a business in their own town.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Resources and Jobs in Our Community"
+        }
+       ]
+      },
+      {
+       "code": "D2.Eco.12.3-5",
+       "state": "taught",
+       "text": "Children trace how the taxes people and businesses pay become a fire truck, a library book, or a repaired road, and write which level of government provides each service and how it pays for it.",
+       "lessons": [
+        {
+         "unit": "how-our-government-works-grade-3-social-studies-unit",
+         "unitTitle": "How Our Government Works",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Taxes Pay for Services"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "D2.Eco.1.3-5",
+      "D2.Eco.2.3-5",
+      "D2.Eco.4.3-5",
+      "D2.Eco.5.3-5",
+      "D2.Eco.6.3-5",
+      "D2.Eco.7.3-5",
+      "D2.Eco.8.3-5",
+      "D2.Eco.9.3-5",
+      "D2.Eco.10.3-5",
+      "D2.Eco.11.3-5",
+      "D2.Eco.13.3-5",
+      "D2.Eco.14.3-5",
+      "D2.Eco.15.3-5"
+     ]
+    },
+    {
+     "title": "Geography",
+     "items": [
+      {
+       "code": "D2.Geo.1.3-5",
+       "state": "taught",
+       "text": "Children draw a map of the school neighborhood on a lettered and numbered grid with a title, a key, a compass rose with north at the top, and a scale, then write grid locations (B3, D1) for a partner to find.",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Make a Grid Map of Our Community"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.2.3-5",
+       "state": "near",
+       "text": "Children locate the seven continents and five oceans on a world map and number them, then name the oceans that touch North America and the continent that lies south of Europe.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Continents and Oceans"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.3.3-5",
+       "state": "taught",
+       "text": "Children measure distances on a town map with a ruler and the map scale (1 inch stands for 1 mile), compare a town map with a state map, and tell which map shows more detail and which shows more land.",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "How Far Is It? Using a Map Scale"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.6.3-5",
+       "state": "taught",
+       "text": "Children compare a U.S. population dot map with a land and water map, find that more people live along the coasts, big rivers, and the Great Lakes and fewer in deserts and high mountains, and write reasons why.",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Where People Live and Why"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.8.3-5",
+       "state": "taught",
+       "text": "Children study a map of a sample state with a river, a harbor, a forest, farmland, and a mine, choose good and poor places to start a town, and explain how water, soil, trees, or minerals helped real towns grow.",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Towns Grow Near Resources"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "D2.Geo.4.3-5",
+      "D2.Geo.5.3-5",
+      "D2.Geo.7.3-5",
+      "D2.Geo.9.3-5",
+      "D2.Geo.10.3-5",
+      "D2.Geo.11.3-5",
+      "D2.Geo.12.3-5"
+     ]
+    },
+    {
+     "title": "History",
+     "items": [
+      {
+       "code": "D2.His.1.3-5",
+       "state": "taught",
+       "text": "Children place events from a sample town's history and from U.S. history on two parallel timelines (the first transcontinental railroad in 1869, the town's first school in 1870, the Wright brothers' first powered flight in 1903, women winning the vote in 1920), and tell which events happened at about the same time.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "A Double Timeline"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.2.3-5",
+       "state": "taught",
+       "text": "Children compare life in a U.S. town around 1900 with life today (getting around, lighting homes, sending messages, going to school), using pictures and short texts, and write how one part of life changed and one stayed the same.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Life Then and Now"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.9.3-5",
+       "state": "taught",
+       "text": "Children sort sources into primary (a diary, an old photograph, a letter, a map made at the time) and secondary (a textbook page, an encyclopedia article written later), and explain what each kind can tell a historian about the past.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Primary and Secondary Sources"
+        }
+       ]
+      },
+      {
+       "code": "D2.His.14.3-5",
+       "state": "taught",
+       "text": "Children read a short history of a sample town, link each cause to its effect (a railroad came, so farmers could ship their crops; a factory closed, so families moved away), and write the most likely cause of one change in their own community.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Causes and Effects in a Town's History"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "D2.His.3.3-5",
+      "D2.His.4.3-5",
+      "D2.His.5.3-5",
+      "D2.His.6.3-5",
+      "D2.His.10.3-5",
+      "D2.His.11.3-5",
+      "D2.His.12.3-5",
+      "D2.His.13.3-5",
+      "D2.His.16.3-5",
+      "D2.His.17.3-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nhes-p2",
+   "slug": "health-education-standards-prek-2",
+   "status": "live",
+   "registry": "en",
+   "framework": "nhes",
+   "frameworkShort": "NHES",
+   "frameworkTitle": "National Health Education Standards",
+   "publisher": "SHAPE America",
+   "year": "2024",
+   "officialDocument": "https://shapeamerica.org/standards/health/new-he-standards/",
+   "grade": "P-2",
+   "gradeLabel": "Pre-K to Grade 2",
+   "subject": "health",
+   "title": "National Health Education Standards, Pre-K to Grade 2: Checklist with Lessons",
+   "metaTitle": "PreK-2 Health Education Standards: Checklist with Lessons",
+   "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet.",
+   "counts": {
+    "objectives": 33,
+    "taught": 27,
+    "near": 3,
+    "open": 3,
+    "lessons": 33
+   },
+   "groups": [
+    {
+     "title": "Standard 1: Use functional health information to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "1.2.1",
+       "state": "taught",
+       "text": "Children draw one thing they are good at and one thing they are learning to do, and circle the people who help them grow and stay healthy.",
+       "lessons": [
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "I Can Do It! What I Am Good At"
+        }
+       ]
+      },
+      {
+       "code": "1.2.2",
+       "state": "taught",
+       "text": "Children sort healthy actions into three parts of being well (my body: sleep, food, moving; my feelings: calming down, talking about a worry; my friendships: playing fair, including others) and name one thing they already do for each part.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Healthy in Body, Feelings, and Friendships"
+        }
+       ]
+      },
+      {
+       "code": "1.2.3",
+       "state": "taught",
+       "text": "Children learn ways to prevent illness and injury: washing hands and brushing teeth to stop germs, and crossing the street safely with a grown-up (stop at the curb, look left, right, and left again, then cross at the crosswalk).",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Washing Hands and Caring for My Body"
+        },
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Crossing the Street with a Grown-Up"
+        },
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Road Signs on the Way to School"
+        },
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Brushing Teeth, Stopping Germs, and My Habit Chart"
+        }
+       ]
+      },
+      {
+       "code": "1.2.4",
+       "state": "taught",
+       "text": "Children match each healthy habit to what it does (handwashing keeps germs away, brushing twice a day helps prevent cavities, sleep rests the body, active play strengthens the heart, sunscreen protects skin) and explain one habit in a full sentence.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Why We Do Healthy Habits"
+        }
+       ]
+      },
+      {
+       "code": "1.2.5",
+       "state": "taught",
+       "text": "Children tell why their body needs a good night's sleep and active play every day, put a bedtime routine in order, and show three ways to move their body at recess.",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Sleep and Play Help Me Grow"
+        }
+       ]
+      },
+      {
+       "code": "1.2.6",
+       "state": "taught",
+       "text": "Children tell how the sun, heat, and cold affect their health and choose what protects them: sunscreen, a hat, and shade on sunny days (even cool or cloudy ones), water on hot days, and a coat, hat, and mittens on cold days.",
+       "lessons": [
+        {
+         "unit": "safe-choices-and-caring-friends-grade-2-unit",
+         "unitTitle": "Safe Choices and Caring Friends",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Sun, Heat, and Cold: Dressing for the Weather"
+        }
+       ]
+      },
+      {
+       "code": "1.2.7",
+       "state": "taught",
+       "text": "Children sort situations into \"tell a grown-up and see the nurse, doctor, or dentist\" (a fever, a toothache or earache, a fall that hurts the next day) and \"a grown-up can help\" (a small scrape), and learn why checkups matter.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "When to See the Nurse, Doctor, or Dentist"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Standard 2: Analyze influences that affect health and well-being of self and others",
+     "items": [
+      {
+       "code": "2.2.1",
+       "state": "taught",
+       "text": "Children name the people and things that influence their health choices (family, friends, teachers, coaches, TV and videos, ads and packages) and decide for six everyday choices who or what influenced each one.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Who and What Influences My Choices?"
+        }
+       ]
+      },
+      {
+       "code": "2.2.2",
+       "state": "taught",
+       "text": "Children look at three pretend ads (a cereal, a soda, a fruit snack), find the trick each one uses (a cartoon character, a free prize, rainbow colors, \"everybody loves it\"), and tell if the ad says anything about health.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "What Does This Ad Want Me to Do?"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "2.2.3"
+     ]
+    },
+    {
+     "title": "Standard 3: Access valid and reliable resources to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "3.2.1",
+       "state": "near",
+       "text": "Children name grown-ups who can help them (family grown-ups, the teacher, the school nurse, a doctor, a police officer, a firefighter), learn to always check first with their grown-up before going anywhere with anyone, and draw their own trusted grown-up.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Trusted Adults and Safe Places"
+        }
+       ]
+      },
+      {
+       "code": "3.2.2",
+       "state": "taught",
+       "text": "Children practice getting out and staying out, crawling low under smoke, and stop, drop, and roll, tell what a smoke alarm sounds like, and learn to call 911 only in a real emergency, saying their name and address.",
+       "lessons": [
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Fire Safety and Calling 911"
+        }
+       ]
+      },
+      {
+       "code": "3.2.3",
+       "state": "taught",
+       "text": "Children visit the school nurse's office, name the health helpers in town (doctor, dentist, pharmacist, firefighter, paramedic) and what each does, and practice asking their teacher to see the nurse when they feel sick or get hurt.",
+       "lessons": [
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Health Helpers at School and in Town"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Standard 4: Use interpersonal communication skills to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "4.2.1",
+       "state": "near",
+       "text": "Children practice three calm-down tools and ask for what they need with \"I need a break, please.\" and \"Can you help me?\"",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "How Do I Feel? Naming Feelings"
+        },
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Calm-Down Tools and Asking for Help"
+        }
+       ]
+      },
+      {
+       "code": "4.2.2",
+       "state": "taught",
+       "text": "Children practice whole-body listening (eyes toward the speaker, quiet hands and feet, ears open, a calm body), repeat back what a partner said, and use the skill to follow a safety direction the first time it is given.",
+       "lessons": [
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Listen with Your Whole Body"
+        }
+       ]
+      },
+      {
+       "code": "4.2.3",
+       "state": "taught",
+       "text": "Children practice what to do when something feels uncomfortable or unsafe (say \"No!\" in a strong voice, go away, tell a trusted adult) and act it out in everyday playground scenes.",
+       "lessons": [
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Say No, Go Away, Tell a Trusted Adult"
+        }
+       ]
+      },
+      {
+       "code": "4.2.4",
+       "state": "taught",
+       "text": "Children stand in a hula hoop to feel their own space bubble, practice asking \"May I give you a hug?\" and answering \"Yes!\" or \"No, thank you.\", and learn that when a friend says \"Stop, please,\" we stop.",
+       "lessons": [
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "My Space Bubble: Ask First"
+        }
+       ]
+      },
+      {
+       "code": "4.2.5",
+       "state": "taught",
+       "text": "Children watch puppets make kind and unkind choices, practice kind words (please, thank you, \"Are you OK?\", \"Do you want to play?\") and kind hands, and show how to help a friend who feels sad.",
+       "lessons": [
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Kind Words and Kind Hands"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Standard 5: Use a decision-making process to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "5.2.1",
+       "state": "taught",
+       "text": "Children find the times in a school day when they must make a food or drink choice (breakfast, snack, lunch, a drink after recess), then build a lunch with a food from each MyPlate group and water or milk.",
+       "lessons": [
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Build a MyPlate Lunch"
+        }
+       ]
+      },
+      {
+       "code": "5.2.2",
+       "state": "taught",
+       "text": "Children learn that medicines and vitamins help only when a trusted adult gives them and are never candy, circle the things only a grown-up may give or use, and practice saying \"I need to ask a grown-up first.\"",
+       "lessons": [
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Medicines Only from a Trusted Adult"
+        }
+       ]
+      },
+      {
+       "code": "5.2.3",
+       "state": "taught",
+       "text": "Children use the stop, think, choose steps on bike, scooter, and water choices (wear a helmet every time you ride, wear a life jacket on a boat, swim only when a grown-up is watching), telling for each choice what could happen and choosing the safe option.",
+       "lessons": [
+        {
+         "unit": "safe-choices-and-caring-friends-grade-2-unit",
+         "unitTitle": "Safe Choices and Caring Friends",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Stop, Think, Choose: Helmets and Life Jackets"
+        }
+       ]
+      },
+      {
+       "code": "5.2.4",
+       "state": "taught",
+       "text": "Children sort food pictures into everyday foods (fruits, vegetables, milk, water) and sometimes foods (cake, candy, cookies, soda), learn that sometimes foods are fine for special times, and choose an everyday snack for a class picnic.",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Everyday Foods and Sometimes Foods"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Standard 6: Use a goal-setting process to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "6.2.1",
+       "state": "taught",
+       "text": "Children check which healthy habits they already do (brushing teeth twice, washing hands, drinking water, moving their body, going to bed on time) and choose one habit to do more for the next two weeks.",
+       "lessons": [
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Which Habit Will I Grow?"
+        }
+       ]
+      },
+      {
+       "code": "6.2.2",
+       "state": "taught",
+       "text": "Children choose one health goal (drink water at lunch, brush for two minutes, play actively every day, go to bed on time), write the steps they will take and the grown-up who will help, and track the goal at home on a two-week chart.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "My Health Goal and My Helper"
+        }
+       ]
+      },
+      {
+       "code": "6.2.5",
+       "state": "near",
+       "text": "Children sort the steps of brushing teeth, choose the ways that stop germs, and keep a habit chart at home for a week.",
+       "rel": "prepares",
+       "lessons": [
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Brushing Teeth, Stopping Germs, and My Habit Chart"
+        }
+       ]
+      },
+      {
+       "code": "6.2.6",
+       "state": "taught",
+       "text": "Children count the days they kept their goal on the two-week chart, tell what helped and what got in the way, and decide whether to keep the goal, change it, or choose a new one.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "How Did My Goal Go?"
+        }
+       ]
+      }
+     ],
+     "open": [
+      "6.2.3",
+      "6.2.4"
+     ]
+    },
+    {
+     "title": "Standard 7: Demonstrate practices and behaviors to support health and well-being of self and others",
+     "items": [
+      {
+       "code": "7.2.1",
+       "state": "taught",
+       "text": "Children put the steps of hand washing in order (wet, soap, scrub for 20 seconds, rinse, dry) and match each body-care job to its tool: soap, a toothbrush, a comb, a bed, a sun hat, and a tissue.",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Washing Hands and Caring for My Body"
+        },
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Germ Busters: Scrub for 20 Seconds, Cough into Your Elbow"
+        },
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Everyday Foods and Sometimes Foods"
+        },
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Crossing the Street with a Grown-Up"
+        }
+       ]
+      },
+      {
+       "code": "7.2.2",
+       "state": "taught",
+       "text": "Children wash their hands with soap for 20 seconds (singing \"Happy Birthday\" twice), cough and sneeze into their elbow, throw a used tissue in the trash, and tell when to wash: before eating, after using the bathroom, after recess, and after blowing their nose.",
+       "lessons": [
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Germ Busters: Scrub for 20 Seconds, Cough into Your Elbow"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Standard 8: Advocate to promote health and well-being of self and others",
+     "items": [
+      {
+       "code": "8.2.1",
+       "state": "taught",
+       "text": "Children practice three calm-down tools and ask for what they need with \"I need a break, please.\" and \"Can you help me?\"",
+       "lessons": [
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Calm-Down Tools and Asking for Help"
+        }
+       ]
+      },
+      {
+       "code": "8.2.2",
+       "state": "taught",
+       "text": "Children list ways to help a friend make healthy choices (a reminder to wash before lunch, an invitation to play, sharing a spot in the shade, getting a grown-up when a friend is hurt) and practice one kind reminder in a friendly voice.",
+       "lessons": [
+        {
+         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
+         "unitTitle": "Healthy Habits and Healthy Food",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Helping a Friend Stay Healthy"
+        }
+       ]
+      },
+      {
+       "code": "8.2.3",
+       "state": "taught",
+       "text": "Children choose one healthy choice they want more people at school to make (wash hands before lunch, wear a helmet, drink water), make a poster with a picture, a short slogan, and a reason, and share it with a kindergarten class.",
+       "lessons": [
+        {
+         "unit": "safe-choices-and-caring-friends-grade-2-unit",
+         "unitTitle": "Safe Choices and Caring Friends",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Be a Health Helper: Our Class Campaign"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 }

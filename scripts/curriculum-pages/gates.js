@@ -20,7 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const REPO = path.join(__dirname, '..', '..');
-const { assemble, fileText, MIN_TAUGHT } = require('./assemble.js');
+const { assemble, fileText, MIN_TAUGHT, thin } = require('./assemble.js');
 const { pagesOf } = require('../units/catalog.js');
 const C = path.join(REPO, 'frontend', 'content');
 // The worksheet half of Q2 reads the catalogue dump (out/teaching-graph/decks.tsv, written on the PC by
@@ -29,7 +29,8 @@ const C = path.join(REPO, 'frontend', 'content');
 const DUMP = path.join(REPO, 'out', 'teaching-graph', 'decks.tsv');
 const haveDump = () => fs.existsSync(DUMP);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const FREE = { en: /\bfree\b/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i };
+// (en: 'a free prize' is the trick of a pretend ad the health lesson takes apart, not a claim about our material)
+const FREE = { en: /\bfree\b(?! prizes?\b)/i, de: /\b(kostenlos|gratis|umsonst)\b/i, sv: /\b(gratis|kostnadsfri\w*)\b/i };
 // one official code as the name of a page: K.CC.A.1, 2.NBT.B.5, RF.1.3.a, 1.2.B
 const ONE_CODE = /(^|[\s(])(?:[K1-5]\.[A-Z]{1,3}\.[A-Z]\.\d+|[A-Z]{1,2}\.[K1-5]\.\d+(?:\.[a-z])?|[K1-5]\.\d+\.[A-Z])(?=$|[\s),:])/;
 const CLAIM = /\b(approved|endorsed|certified|published|authorized) by\b|\b(genehmigt|geprüft|zugelassen|anerkannt|empfohlen|herausgegeben) (von|vom|durch)\b|\b(godkän\w+|granskad\w*|rekommendera\w+|utgiv\w+) av\b/i;
@@ -76,12 +77,12 @@ function run(d, opt = {}) {
     }
     if (!L.ui.hubNote || (NOT[loc] && !NOT[loc].test(L.ui.hubNote))) fail('Q6', loc + ' ui.hubNote does not say that the pages are NOT approved');
     // Q8: a language has every string its pages read (a missing one renders an empty heading or button)
-    for (const k of Object.keys(d.en ? d.en.ui : {})) if (!/_[a-z]+(-[a-z]+)*$/.test(k) && !(k in L.ui)) fail('Q8', loc + ' ui.' + k + ' is missing');
+    for (const k of Object.keys(d.en ? d.en.ui : {})) if (!/_[a-z0-9]+(-[a-z0-9]+)*$/.test(k) && !(k in L.ui)) fail('Q8', loc + ' ui.' + k + ' is missing');
     if (L.pages.some((p) => p.mode === 'parts')) { for (const k of PARTS_KEYS) if (!L.ui[k]) fail('Q8', loc + ' ui.' + k + ' is missing (a page of parts reads it)'); for (const r of new Set(L.pages.filter((p) => p.mode === 'parts').map((p) => p.registry))) if (!L.ui['set_' + r]) fail('Q8', loc + ' ui.set_' + r + ' is missing'); }
     for (const p of L.pages) {
       const w = loc + ' page ' + p.id;
       const official = wordingOf(p.registry);
-      if (p.counts.taught < MIN_TAUGHT) fail('Q4', w + ': ' + p.counts.taught + ' taught objectives');
+      if (p.mode === 'parts' ? p.counts.taught < MIN_TAUGHT : thin(p.counts.taught, p.counts.taught + p.counts.near + p.counts.open)) fail('Q4', w + ': ' + p.counts.taught + ' taught objectives');
       // Q7: the per-code pages (/standards/<code>) own the search for one code; a checklist is named by framework,
       // grade and subject, and no two checklists share a title
       for (const s of [p.title, p.metaTitle]) { if (ONE_CODE.test(s)) fail('Q7', w + ': "' + s.slice(0, 50) + '" is titled with one code'); }

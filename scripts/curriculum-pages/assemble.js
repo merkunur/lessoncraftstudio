@@ -21,7 +21,8 @@
  * point. A line is "taught" when a crosswalk row says `teaches`, "near" when the content only prepares for it or goes
  * beyond it; an objective with nothing is listed by its code under "not covered". A lesson belongs to a line when its
  * teaching point has a row for the objective, unless the lesson names its own objectives (defs: `standards`) and
- * leaves this one out. A page with fewer than MIN_TAUGHT taught objectives fails (no page ships thin).
+ * leaves this one out. A page with fewer than MIN_TAUGHT taught objectives fails (no page ships thin), unless its grade
+ * has fewer lines than that and we teach nearly all of them (thin() below).
  */
 'use strict';
 const fs = require('fs');
@@ -32,6 +33,10 @@ const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k
 const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const MIN_TAUGHT = 15;
+// (2026-12-09) a grade whose framework has fewer than 15 objectives (NGSS Kindergarten has 13) is not thin when we teach
+// nearly all of it: a page also ships with at least MIN_COMPLETE taught objectives that are COMPLETE_SHARE of its lines
+const MIN_COMPLETE = 8, COMPLETE_SHARE = 0.8;
+const thin = (taught, lines) => taught < MIN_TAUGHT && !(taught >= MIN_COMPLETE && taught >= COMPLETE_SHARE * lines);
 // the strand names of the Common Core ELA standards by the letters their codes begin with (the site's own strand
 // labels, frontend/lib/seo/strand-names.ts, where the same names are keys)
 const ELA_STRANDS = { RL: 'Reading: Literature', RI: 'Reading: Informational Text', RF: 'Reading: Foundational Skills', W: 'Writing', SL: 'Speaking and Listening', L: 'Language' };
@@ -42,11 +47,12 @@ const HEADINGS = new Set(['domain', 'cluster', 'strand', 'topic', 'area', 'subar
 // codes in the order a teacher reads them: K.CC.A.2 before K.CC.A.10, 1.2.B before 1.10.A
 const natural = (a, b) => { const x = a.split(/[.\-]/), y = b.split(/[.\-]/); for (let i = 0; i < Math.max(x.length, y.length); i++) { const p = x[i] || '', q = y[i] || ''; if (p === q) continue; const R = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10, xi: 11, xii: 12 }; if (R[p] && R[q]) return R[p] - R[q]; const n = Number(p), m = Number(q); if (p !== '' && q !== '' && !Number.isNaN(n) && !Number.isNaN(m)) return n - m; return p < q ? -1 : 1; } return 0; };
 
-function assemble(loc) {
+function assemble(loc, opts = {}) {
   const problems = [];
   const bad = (m) => problems.push(m);
   const C = path.join(REPO, 'frontend', 'content');
-  const defs = readJson(path.join(C, 'curriculum-pages', 'defs', loc + '.json')).pages;
+  // (opts.defs: pages measured without writing them — scripts/daily/status.js asks which frameworks could have a page)
+  const defs = opts.defs || readJson(path.join(C, 'curriculum-pages', 'defs', loc + '.json')).pages;
   const display = readJson(path.join(C, 'curricula', 'display.json')).registries;
   const unitsFile = readJson(path.join(C, 'units', 'units.' + loc + '.json'));
   const unitDefs = new Map(readJson(path.join(C, 'units', 'defs', loc + '.json')).units.map((u) => [u.id, u]));
@@ -222,6 +228,19 @@ function assemble(loc) {
     const groupOf = (n) => {
       let title = null, order = 0;
       if (d.framework === 'ccss-ela') { const pre = n.id.split('.')[0]; title = ELA_STRANDS[pre] || pre; order = Object.keys(ELA_STRANDS).indexOf(pre); }
+      // (2026-12-09) NGSS: a performance expectation stands under its disciplinary core idea, whose node is its own id
+      // without the last number (K-PS2-1 → K-PS2 "Motion and Stability: Forces and Interactions"); in the order PS, LS,
+      // ESS, ETS of the standards' own arrangement
+      else if (d.framework === 'ngss') {
+        const tid = n.id.replace(/-\d+$/, ''), t = R.byId.get(tid), disc = (tid.match(/-(PS|LS|ESS|ETS)\d*$/) || [])[1];
+        title = t ? t.text : tid; order = ['PS', 'LS', 'ESS', 'ETS'].indexOf(disc) * 10 + Number((tid.match(/(\d+)$/) || [])[1] || 0);
+      }
+      // C3: the discipline (Civics, Economics, Geography, History); NHES: the numbered standard the indicator serves
+      else if (d.framework === 'c3' || d.framework === 'nhes') {
+        let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
+        if (d.framework === 'c3') { title = top.text; order = ['Civ', 'Eco', 'Geo', 'His'].indexOf(top.id.split('.')[1]); }
+        else { const k = Number(top.id.split('.')[1]); title = 'Standard ' + k + ': ' + top.text.replace(/\.$/, ''); order = k; }
+      }
       else {
         let top = n; for (let g = 0; top.parent && g < 12; g++) top = R.byId.get(top.parent);
         const number = Number(shown(R.registry, top).code.split('.').pop());
@@ -281,11 +300,11 @@ function assemble(loc) {
     groups.sort((a, b) => a.order - b.order);
     for (const g of groups) { g.items.sort((a, b) => natural(a.code, b.code)); g.open.sort(natural); }
     const kept = groups.filter((g) => g.items.length || g.open.length).map((g) => { const o = { title: g.title, items: g.items }; if (g.open.length) o.open = g.open; return o; });
-    if (taught < MIN_TAUGHT) bad(where + ': ' + taught + ' taught objectives (a page needs ' + MIN_TAUGHT + ')');
+    if (thin(taught, taught + near + open)) bad(where + ': ' + taught + ' taught objectives of ' + (taught + near + open) + ' (a page needs ' + MIN_TAUGHT + ', or ' + MIN_COMPLETE + ' that are ' + COMPLETE_SHARE * 100 + '% of its lines)');
     for (const g of kept) for (const it of g.items) if (!it.text) bad(where + ': ' + it.code + ' has no description');
     pages.push({
       id: d.id, slug: d.slug, status: d.status || 'pilot', registry: d.registry, framework: d.framework, frameworkShort: meta.short, frameworkTitle: meta.title, publisher: meta.publisher, year: meta.year, officialDocument: meta.officialDocument,
-      grade: String(d.grade), subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
+      grade: String(d.grade), ...(d.gradeLabel ? { gradeLabel: d.gradeLabel } : {}), subject: d.subject, title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription,
       counts: { objectives: taught + near + open, taught, near, open, lessons: lessonKeys.size }, groups: kept,
     });
   }
@@ -310,4 +329,4 @@ if (require.main === module) {
     for (const p of file.pages) console.log('  ' + p.id.padEnd(16) + (p.mode === 'parts' ? ' parts ' + String(p.counts.partsTaught).padStart(2) + '/' + String(p.counts.parts).padEnd(3) : '') + ' taught ' + String(p.counts.taught).padStart(3) + ' · near ' + String(p.counts.near).padStart(2) + ' · open ' + String(p.counts.open).padStart(3) + ' · lessons ' + p.counts.lessons);
   }
 }
-module.exports = { assemble, fileText, MIN_TAUGHT };
+module.exports = { assemble, fileText, MIN_TAUGHT, thin };

@@ -144,6 +144,93 @@
    "title": "Second Grade ELAR TEKS: Checklist with Lessons",
    "metaTitle": "2nd Grade ELAR TEKS: Checklist with Lessons and Worksheets",
    "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered."
+  },
+  {
+   "id": "ngss-k",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "grade": "K",
+   "subject": "science",
+   "slug": "ngss-kindergarten-science-standards",
+   "title": "Kindergarten NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "Kindergarten NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "Kindergarten NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  {
+   "id": "ngss-g1",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "grade": "1",
+   "subject": "science",
+   "slug": "ngss-1st-grade-science-standards",
+   "title": "First Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "1st Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "1st grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  {
+   "id": "ngss-g2",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "grade": "2",
+   "subject": "science",
+   "slug": "ngss-2nd-grade-science-standards",
+   "title": "Second Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "2nd Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "2nd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  {
+   "id": "ngss-g3",
+   "status": "live",
+   "registry": "en",
+   "framework": "ngss",
+   "grade": "3",
+   "subject": "science",
+   "slug": "ngss-3rd-grade-science-standards",
+   "title": "Third Grade NGSS Science Standards: Checklist with Lessons",
+   "metaTitle": "3rd Grade NGSS Science Standards: Checklist with Lessons",
+   "metaDescription": "3rd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  {
+   "id": "c3-k2",
+   "status": "live",
+   "registry": "en",
+   "framework": "c3",
+   "grade": "K-2",
+   "subject": "social",
+   "gradeLabel": "Grades K-2",
+   "slug": "c3-social-studies-standards-k-2",
+   "title": "C3 Framework Social Studies Standards, Grades K-2: Checklist with Lessons",
+   "metaTitle": "C3 Social Studies Standards K-2: Checklist with Lessons",
+   "metaDescription": "Social studies standards checklist for grades K-2: each C3 Framework indicator by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  {
+   "id": "c3-g35",
+   "status": "live",
+   "registry": "en",
+   "framework": "c3",
+   "grade": "3-5",
+   "subject": "social",
+   "gradeLabel": "Grades 3-5",
+   "slug": "c3-social-studies-standards-3-5",
+   "title": "C3 Framework Social Studies Standards, Grades 3-5: Checklist with Lessons",
+   "metaTitle": "C3 Social Studies Standards 3-5: Checklist with Lessons",
+   "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet."
+  },
+  {
+   "id": "nhes-p2",
+   "status": "live",
+   "registry": "en",
+   "framework": "nhes",
+   "grade": "P-2",
+   "subject": "health",
+   "gradeLabel": "Pre-K to Grade 2",
+   "slug": "health-education-standards-prek-2",
+   "title": "National Health Education Standards, Pre-K to Grade 2: Checklist with Lessons",
+   "metaTitle": "PreK-2 Health Education Standards: Checklist with Lessons",
+   "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet."
   }
  ]
 }

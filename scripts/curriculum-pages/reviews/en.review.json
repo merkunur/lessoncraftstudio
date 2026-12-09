@@ -1,13 +1,14 @@
 {
  "ui": {
-  "hubMetaDescription": "Standards checklists for kindergarten through third grade: Common Core math and ELA and the Texas TEKS, each code with our lessons and worksheets for it.",
-  "hubTitle": "Standards Checklists for Kindergarten Through Grade 3",
-  "hubLead": "Each checklist covers one grade and one subject and lists the standards by their official codes. After each code you see what children do in our lessons, the lessons that teach it, and the worksheets that go with them. Codes we have nothing for are listed too, so you can see what is covered and what is not.",
-  "hubMissing": "There is no checklist yet for third grade ELA or for science: our lessons cover too few of those standards for a checklist to be useful.",
+  "hubMetaDescription": "Standards checklists for kindergarten through 3rd grade: Common Core math and ELA, Texas TEKS, NGSS science, C3 social studies, and health education standards.",
+  "hubTitle": "Standards Checklists for Kindergarten Through Grade 3: Math, ELA, Science, Social Studies, and Health",
+  "hubLead": "Each checklist covers one subject for one grade or grade band (math, English language arts, science, social studies, or health) and lists the standards by their official codes. After each code you see what children do in our lessons, the lessons that teach it, and the worksheets that go with them. Codes we have nothing for are listed too, so you can see what is covered and what is not.",
+  "hubMissing": "There is no checklist yet for Common Core ELA in second and third grade, for TEKS ELAR in kindergarten and third grade, for the Texas science, social studies, and health TEKS, or for the National Health Education Standards in grades 3-5: our lessons cover too few of those standards for a checklist to be useful.",
   "hubNote": "These checklists are our own matching of lessons to the standards they name. They were not written, reviewed, or approved by the organizations that publish the standards.",
   "lead": "The {framework} {subject} standards for {grade}, listed by code, with our lessons and worksheets for each one we cover.",
   "howText": "Each line starts with the official code. The sentence after it is our own description of what children do in the lessons; it is not the wording of the standard. Some standards are covered only in part, and the sentence tells you which part.",
-  "officialLead": "For the exact wording of each standard, see the official document:"
+  "officialLead": "For the exact wording of each standard, see the official document:",
+  "hubMetaTitle": "K-3 Standards Checklists: Common Core, TEKS, NGSS, C3"
  },
  "pages": {
   "ccss-math-k": {
@@ -54,6 +55,27 @@
   },
   "teks-elar-g2": {
    "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered."
+  },
+  "ngss-k": {
+   "metaDescription": "Kindergarten NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  "ngss-g1": {
+   "metaDescription": "1st grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  "ngss-g2": {
+   "metaDescription": "2nd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  "ngss-g3": {
+   "metaDescription": "3rd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  "c3-k2": {
+   "metaDescription": "Social studies standards checklist for grades K-2: each C3 Framework indicator by code, with the lessons and worksheets that teach it and any not covered yet."
+  },
+  "c3-g35": {
+   "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet."
+  },
+  "nhes-p2": {
+   "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet."
   }
  },
  "lines": [

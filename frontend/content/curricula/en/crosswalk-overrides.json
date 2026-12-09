@@ -1803,15 +1803,27 @@
    "rows": [
     {
      "id": "3-5-ETS1-3",
-     "rel": "teaches"
+     "rel": "prepares"
     },
     {
      "id": "2-PS1-1",
      "rel": "extends"
     }
    ],
-   "why": "Left unmapped although 3-5-ETS1-3 asks for planning and carrying out fair tests; the sink-or-float content goes beyond the grade 2 investigation standard.",
-   "review": "review-ela-science"
+   "why": "Left unmapped although 3-5-ETS1-3 asks for planning and carrying out fair tests; the sink-or-float content goes beyond the grade 2 investigation standard. [pages-review en.review-2026-12-09.json, 3-5-ETS1-3 prepares] The lesson plans a one-variable fair test of sink or float; the PE asks children to test a model or prototype, consider failure points, and find what to improve. Controlling variables only leads up to it.",
+   "review": "review-ela-science",
+   "was": {
+    "rows": [
+     {
+      "id": "3-5-ETS1-3",
+      "rel": "teaches"
+     },
+     {
+      "id": "2-PS1-1",
+      "rel": "extends"
+     }
+    ]
+   }
   },
   "K:transport-flying": {
    "rows": [
@@ -2169,11 +2181,19 @@
    "rows": [
     {
      "id": "D2.Civ.2.K-2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Matching each helper to a tool names the work people do for a community; D2.Civ.2 (K-2) asks the child to explain how all people play important roles in it, which the page leads up to but does not ask.",
-   "review": "review-d0-social-health"
+   "why": "Matching each helper to a tool names the work people do for a community; D2.Civ.2 (K-2) asks the child to explain how all people play important roles in it, which the page leads up to but does not ask. [pages-review en.review-2026-12-09.json, D2.Civ.2.K-2 teaches] Children explain how non-official people (firefighter, doctor, farmer) help the whole community, which is exactly the indicator at K-2 level.",
+   "review": "review-d0-social-health",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Civ.2.K-2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "1:map-key": {
    "rows": [
@@ -2242,11 +2262,23 @@
     },
     {
      "id": "NHES.5.2.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting foods into everyday and sometimes foods identifies a practice that supports health (NHES 7.2.1, PreK-2) and gives the child what NHES 5.2.4 asks next: choosing the option that supports health.",
-   "review": "review-d0-social-health"
+   "why": "Sorting foods into everyday and sometimes foods identifies a practice that supports health (NHES 7.2.1, PreK-2) and gives the child what NHES 5.2.4 asks next: choosing the option that supports health. [pages-review en.review-2026-12-09.json, NHES.5.2.4 teaches] Children choose an everyday snack for a class picnic after sorting everyday and sometimes foods, which is choosing an option that supports health.",
+   "review": "review-d0-social-health",
+   "was": {
+    "rows": [
+     {
+      "id": "NHES.7.2.1",
+      "rel": "teaches"
+     },
+     {
+      "id": "NHES.5.2.4",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:hygiene-habits": {
    "rows": [
@@ -2344,11 +2376,19 @@
    "rows": [
     {
      "id": "NHES.4.2.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Naming how I feel and matching faces to feeling words is expressing feelings, which NHES 4.2.1 (PreK-2) asks for; the C3 Framework holds no social-emotional indicator.",
-   "review": "review-d0-social-health"
+   "why": "Naming how I feel and matching faces to feeling words is expressing feelings, which NHES 4.2.1 (PreK-2) asks for; the C3 Framework holds no social-emotional indicator. [pages-review en.review-2026-12-09.json, NHES.4.2.1 prepares] Naming feelings from faces builds the vocabulary for the indicator, but children do not yet express their own thoughts, feelings, wants, or needs.",
+   "review": "review-d0-social-health",
+   "was": {
+    "rows": [
+     {
+      "id": "NHES.4.2.1",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "K:i-can": {
    "rows": [
@@ -2378,11 +2418,19 @@
    "rows": [
     {
      "id": "NHES.3.2.1",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Circling the grown-ups who could help (a police officer, a firefighter, a doctor, a nurse, a teacher) among children, and the rule to check first with one's own grown-up, identify characteristics of trusted adults (NHES 3.2.1, PreK-2).",
-   "review": "batch-k 2026-11-23"
+   "why": "Circling the grown-ups who could help (a police officer, a firefighter, a doctor, a nurse, a teacher) among children, and the rule to check first with one's own grown-up, identify characteristics of trusted adults (NHES 3.2.1, PreK-2). [pages-review en.review-2026-12-09.json, NHES.3.2.1 prepares] Children name who their trusted adults are and draw one, but the indicator asks for the characteristics that make an adult trustworthy, which the sentence does not show. If the lesson does discuss those characteristics, mark it taught and say so in the sentence.",
+   "review": "batch-k 2026-11-23",
+   "was": {
+    "rows": [
+     {
+      "id": "NHES.3.2.1",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "K:calm-down": {
    "rows": [
@@ -2737,14 +2785,18 @@
    "review": "batch-sk 2026-11-24"
   },
   "K:many-kinds-of-families": {
-   "rows": [
-    {
-     "id": "D2.Civ.6.K-2",
-     "rel": "prepares"
-    }
-   ],
-   "why": "Seeing six kinds of family (one parent, two fathers, a grandmother raising grandchildren, a foster family, a big family) and drawing the people who care for me name the family as the first group whose members share tasks and care; D2.Civ.6 (K-2) asks how communities accomplish common tasks and fill roles, which the page leads up to but does not ask.",
-   "review": "batch-sk 2026-11-24"
+   "rows": [],
+   "why": "Seeing six kinds of family (one parent, two fathers, a grandmother raising grandchildren, a foster family, a big family) and drawing the people who care for me name the family as the first group whose members share tasks and care; D2.Civ.6 (K-2) asks how communities accomplish common tasks and fill roles, which the page leads up to but does not ask. [pages-review en.review-2026-12-09.json, D2.Civ.6.K-2 removed] A lesson on the many kinds of families says nothing about how communities accomplish common tasks, set responsibilities, or fill roles of authority; even 'prepares' over-claims.",
+   "review": "batch-sk 2026-11-24",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Civ.6.K-2",
+      "rel": "prepares"
+     }
+    ]
+   },
+   "none": "A lesson on the many kinds of families says nothing about how communities accomplish common tasks, set responsibilities, or fill roles of authority; even 'prepares' over-claims."
   },
   "K:family-traditions": {
    "rows": [
@@ -2784,11 +2836,19 @@
    "rows": [
     {
      "id": "D2.Eco.3.K-2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Matching each worker (a baker, a builder, a barber, a mail carrier) to the good they make or the service they do names goods and services and who produces them; D2.Eco.3 (K-2) asks for the skills and knowledge each job needs, which the lesson only begins (\"what did each worker have to learn?\").",
-   "review": "batch-sk 2026-11-24"
+   "why": "Matching each worker (a baker, a builder, a barber, a mail carrier) to the good they make or the service they do names goods and services and who produces them; D2.Eco.3 (K-2) asks for the skills and knowledge each job needs, which the lesson only begins (\"what did each worker have to learn?\"). [pages-review en.review-2026-12-09.json, D2.Eco.3.K-2 teaches] Children match workers to their goods and services and tell what each had to learn to do the job, which is describing the skills and knowledge required.",
+   "review": "batch-sk 2026-11-24",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Eco.3.K-2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:our-flag": {
    "rows": [
@@ -2866,11 +2926,23 @@
     },
     {
      "id": "D2.Civ.2.K-2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "After a school walk on which each adult says what they are in charge of, matching each problem (a hurt knee, a spill, a book to find, an empty lunch tray, going home early) to the school helper who handles it describes the roles and responsibilities of people in authority at school (D2.Civ.1, K-2), and leads up to how all people play important roles in a community (D2.Civ.2, K-2).",
-   "review": "batch-sk 2026-11-24"
+   "why": "After a school walk on which each adult says what they are in charge of, matching each problem (a hurt knee, a spill, a book to find, an empty lunch tray, going home early) to the school helper who handles it describes the roles and responsibilities of people in authority at school (D2.Civ.1, K-2), and leads up to how all people play important roles in a community (D2.Civ.2, K-2). [pages-review en.review-2026-12-09.json, D2.Civ.2.K-2 teaches] Children explain how non-official people (firefighter, doctor, farmer) help the whole community, which is exactly the indicator at K-2 level.",
+   "review": "batch-sk 2026-11-24",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Civ.1.K-2",
+      "rel": "teaches"
+     },
+     {
+      "id": "D2.Civ.2.K-2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "K:class-vote": {
    "rows": [
@@ -2950,11 +3022,23 @@
     },
     {
      "id": "D2.His.4.K-2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting pictures and sentences in a child's voice into long ago and today compares life in the past to life today (D2.His.2, K-2); the sentences told by children of each time lead up to comparing their perspectives (D2.His.4, K-2).",
-   "review": "batch-s1 2026-11-24"
+   "why": "Sorting pictures and sentences in a child's voice into long ago and today compares life in the past to life today (D2.His.2, K-2); the sentences told by children of each time lead up to comparing their perspectives (D2.His.4, K-2). [pages-review en.review-2026-12-09.json, D2.His.4.K-2 teaches] Children read what a child of about 100 years ago might have said about school and compare it with their own view, which is comparing past and present perspectives at K-2 level.",
+   "review": "batch-s1 2026-11-24",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.His.2.K-2",
+      "rel": "teaches"
+     },
+     {
+      "id": "D2.His.4.K-2",
+      "rel": "prepares"
+     }
+    ]
+   }
   },
   "1:city-suburb-town": {
    "rows": [
@@ -3130,11 +3214,19 @@
    "rows": [
     {
      "id": "D2.Geo.6.K-2",
-     "rel": "teaches"
+     "rel": "prepares"
     }
    ],
-   "why": "Matching winter traditions families may keep to their symbols (a menorah, a decorated tree, a kinara, a piñata, a red envelope) and drawing a line from Lunar New Year, Kwanzaa and Las Posadas to the country where each began identify cultural characteristics of specific places (D2.Geo.6, K-2).",
-   "review": "batch-s2 2026-11-25"
+   "why": "Matching winter traditions families may keep to their symbols (a menorah, a decorated tree, a kinara, a piñata, a red envelope) and drawing a line from Lunar New Year, Kwanzaa and Las Posadas to the country where each began identify cultural characteristics of specific places (D2.Geo.6, K-2). [pages-review en.review-2026-12-09.json, D2.Geo.6.K-2 prepares] Matching winter holidays to symbols and to the country where each began does not identify the cultural and environmental characteristics of specific places; it only leads up to it. (Also check the 'country where it began' answers for Hanukkah and Christmas, which began in places that are not today's countries.)",
+   "review": "batch-s2 2026-11-25",
+   "was": {
+    "rows": [
+     {
+      "id": "D2.Geo.6.K-2",
+      "rel": "teaches"
+     }
+    ]
+   }
   },
   "2:where-it-comes-from": {
    "rows": [

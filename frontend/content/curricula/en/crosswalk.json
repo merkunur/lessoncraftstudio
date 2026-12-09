@@ -6004,7 +6004,7 @@
    "rows": [
     {
      "id": "3-5-ETS1-3",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "3"
     },
     {
@@ -6074,13 +6074,7 @@
    "by": "review"
   },
   "K:many-kinds-of-families": {
-   "rows": [
-    {
-     "id": "D2.Civ.6.K-2",
-     "rel": "prepares",
-     "grade": "K-2"
-    }
-   ],
+   "none": "A lesson on the many kinds of families says nothing about how communities accomplish common tasks, set responsibilities, or fill roles of authority; even 'prepares' over-claims.",
    "by": "review"
   },
   "K:family-traditions": {
@@ -6207,7 +6201,7 @@
    "rows": [
     {
      "id": "D2.Civ.2.K-2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -6227,7 +6221,7 @@
    "rows": [
     {
      "id": "D2.Eco.3.K-2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -6252,7 +6246,7 @@
     },
     {
      "id": "D2.Civ.2.K-2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -6356,7 +6350,7 @@
     },
     {
      "id": "D2.His.4.K-2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -6582,7 +6576,7 @@
    "rows": [
     {
      "id": "D2.Geo.6.K-2",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "K-2"
     }
    ],
@@ -6950,7 +6944,7 @@
    "rows": [
     {
      "id": "NHES.3.2.1",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P-2"
     }
    ],
@@ -7025,7 +7019,7 @@
     },
     {
      "id": "NHES.5.2.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P-2"
     }
    ],
@@ -7546,7 +7540,7 @@
    "rows": [
     {
      "id": "NHES.4.2.1",
-     "rel": "teaches",
+     "rel": "prepares",
      "grade": "P-2"
     }
    ],

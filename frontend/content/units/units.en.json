@@ -21858,7 +21858,7 @@
      "objective": "Children name happy, sad, angry, scared, surprised, and tired from faces, match each face to its word, and learn that every feeling is okay and what we do with it is our choice.",
      "standards": [
       {
-       "rel": "teaches",
+       "rel": "prepares",
        "framework": "NHES",
        "code": "4.2.1",
        "title": null
@@ -22141,7 +22141,7 @@
        "title": null
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "NHES",
        "code": "5.2.4",
        "title": null
@@ -22221,7 +22221,7 @@
      "objective": "Children name grown-ups who can help them (family grown-ups, the teacher, the school nurse, a doctor, a police officer, a firefighter), learn to always check first with their grown-up before going anywhere with anyone, and draw their own trusted grown-up.",
      "standards": [
       {
-       "rel": "teaches",
+       "rel": "prepares",
        "framework": "NHES",
        "code": "3.2.1",
        "title": null
@@ -25166,7 +25166,7 @@
      "objective": "Children plan a fair sink-or-float test that changes only one thing, keep everything else the same, run it, and write a lab report with their question, prediction, results, and conclusion.",
      "standards": [
       {
-       "rel": "teaches",
+       "rel": "prepares",
        "framework": "NGSS",
        "code": "3-5-ETS1-3",
        "title": null
@@ -26419,7 +26419,7 @@
        "title": "Civic and Political Institutions"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Civ.2.K-2",
        "title": "Civic and Political Institutions"
@@ -26562,14 +26562,7 @@
      "point": "K:many-kinds-of-families",
      "title": "Families Come in Many Shapes",
      "objective": "Children look at pictures of many kinds of families (one parent, two parents, a grandparent raising grandchildren, a foster family, big and small families), hear that every one of them is a family, and draw the people who care for them at home.",
-     "standards": [
-      {
-       "rel": "prepares",
-       "framework": "C3 Framework",
-       "code": "D2.Civ.6.K-2",
-       "title": "Civic and Political Institutions"
-      }
-     ],
+     "standards": [],
      "paper": [
       {
        "type": "K-714",
@@ -26668,7 +26661,7 @@
      "objective": "Children match community helpers to the tools they use (a firefighter's ladder, a doctor's thermometer, a farmer's tractor), act out one job, and tell how that helper's work helps everyone in the community.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Civ.2.K-2",
        "title": "Civic and Political Institutions"
@@ -26788,7 +26781,7 @@
      "objective": "Children match workers to the goods they make or the services they give (a baker and bread, a builder and a house, a barber and a haircut, a mail carrier and a letter), and tell one thing each worker had to learn to do the job.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
@@ -27409,7 +27402,7 @@
        "title": "Change, Continuity, and Context"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.His.4.K-2",
        "title": "Perspectives"
@@ -28233,7 +28226,7 @@
      "objective": "Children read about winter traditions families may keep (Hanukkah, Christmas, Kwanzaa, Las Posadas, Lunar New Year), match each to its symbol, find on a world map the country where it began, and share a tradition from their own family if they wish.",
      "standards": [
       {
-       "rel": "teaches",
+       "rel": "prepares",
        "framework": "C3 Framework",
        "code": "D2.Geo.6.K-2",
        "title": "Human-Environment Interaction: Place, Regions, and Culture"
@@ -29814,7 +29807,7 @@
      "objective": "Children say how they would feel in everyday moments and sort faces into feelings that feel good and feelings that feel bad.",
      "standards": [
       {
-       "rel": "teaches",
+       "rel": "prepares",
        "framework": "NHES",
        "code": "4.2.1",
        "title": null
@@ -30038,14 +30031,7 @@
      "strand": "science",
      "title": "My Family: Many Kinds of Families",
      "objective": "Children see that families come in many kinds and draw a person who takes care of them.",
-     "standards": [
-      {
-       "rel": "prepares",
-       "framework": "C3 Framework",
-       "code": "D2.Civ.6.K-2",
-       "title": "Civic and Political Institutions"
-      }
-     ],
+     "standards": [],
      "paper": [
       {
        "type": "K-714",
@@ -30458,7 +30444,7 @@
      "objective": "Children match helpers (a teacher, a doctor, a builder, a gardener, a firefighter) to the tools they use.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Civ.2.K-2",
        "title": "Civic and Political Institutions"
@@ -31070,7 +31056,7 @@
      "objective": "Children match workers to what they make: the builder builds a house and the cook makes bread.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
@@ -32691,7 +32677,7 @@
        "title": null
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "NHES",
        "code": "5.2.4",
        "title": null
@@ -32880,7 +32866,7 @@
      "objective": "Children match workers to the job they do for people: the mail carrier brings the mail and the barber cuts hair.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
@@ -38404,7 +38390,6 @@
       "Friction Slows It Down"
      ],
      "standards": [
-      "3-5-ETS1-3",
       "3-PS2-1",
       "3-PS2-2"
      ]
@@ -38522,6 +38507,7 @@
      ],
      "standards": [
       "D2.Civ.1.K-2",
+      "D2.Civ.2.K-2",
       "D2.Civ.7.K-2",
       "D2.Civ.12.K-2"
      ]
@@ -38557,8 +38543,10 @@
       "Who Makes It? Who Does It?"
      ],
      "standards": [
+      "D2.Civ.2.K-2",
       "D2.Eco.1.K-2",
-      "D2.Eco.2.K-2"
+      "D2.Eco.2.K-2",
+      "D2.Eco.3.K-2"
      ]
     },
     {
@@ -38649,6 +38637,7 @@
      ],
      "standards": [
       "D2.His.2.K-2",
+      "D2.His.4.K-2",
       "D2.His.10.K-2",
       "D2.His.11.K-2"
      ]
@@ -38781,7 +38770,6 @@
      "standards": [
       "D2.Eco.14.K-2",
       "D2.Eco.15.K-2",
-      "D2.Geo.6.K-2",
       "D2.Geo.11.K-2"
      ]
     },
@@ -38982,9 +38970,7 @@
       "Feelings: How Would You Feel?",
       "Feelings Faces Pencil Paths: Lines and Crosses"
      ],
-     "standards": [
-      "4.2.1"
-     ],
+     "standards": [],
      "month": "September"
     },
     {
@@ -39209,6 +39195,7 @@
       "Healthy Eating Pencil Paths to Breakfast"
      ],
      "standards": [
+      "5.2.4",
       "7.2.1"
      ],
      "month": "January"

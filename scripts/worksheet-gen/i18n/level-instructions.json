@@ -14298,5 +14298,313 @@
       "en": "Read the sentence and tick the picture that fits. Last, choose a word and write two sentences where it means two different things.",
       "sv": "Läs meningen och kryssa i den bild som passar. Välj till sist ett ord och skriv två meningar där det betyder två olika saker."
     }
+  },
+  "G3-737": {
+    "1": {
+      "en": "Read the text with the reading arcs several times. Ring who says the line. Tick when you have read. Ask a friend to listen and colour stars.",
+      "sv": "Läs texten med läsbågarna flera gånger. Ringa in vem som säger repliken. Kryssa i när du har läst. Be en kompis lyssna och färglägga stjärnor."
+    },
+    "2": {
+      "en": "Read the text several times. Part 1 has reading arcs; in part 2 you read in phrases yourself. Ring who says the line. Ask a friend to listen and colour stars.",
+      "sv": "Läs texten flera gånger. Stycke 1 har läsbågar, i stycke 2 läser du själv i fraser. Ringa in vem som säger repliken. Be en kompis lyssna och färglägga stjärnor."
+    },
+    "3": {
+      "en": "Draw your own reading arcs under part 2. Then read the text several times with expression. Ring who says the line. Ask a friend to listen and colour stars.",
+      "sv": "Rita egna läsbågar under stycke 2. Läs sedan texten flera gånger med inlevelse. Ringa in vem som säger repliken. Be en kompis lyssna och färglägga stjärnor."
+    }
+  },
+  "G3-738": {
+    "1": {
+      "en": "Read the text. Tick the right answer to each question in the question's colour. Underline the clue in the text in the same colour.",
+      "sv": "Läs texten. Kryssa i rätt svar på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg."
+    },
+    "2": {
+      "en": "Read the text. Write the answer to each question in the question's colour. Underline the clue in the text in the same colour.",
+      "sv": "Läs texten. Skriv svaret på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg."
+    },
+    "3": {
+      "en": "Read the text and write the answers in the question's colour. Underline the clues. Last, write a question of your own whose answer is between the lines.",
+      "sv": "Läs texten och skriv svaren med frågans färg. Stryk under ledtrådarna. Skriv till sist en egen fråga där svaret står mellan raderna."
+    }
+  },
+  "G3-739": {
+    "1": {
+      "en": "Read the story. Draw a face at the beginning, the middle and the end. Ring the feeling and write the number of the sentence that shows it.",
+      "sv": "Läs berättelsen. Rita ett ansikte i början, i mitten och i slutet. Ringa in känslan och skriv numret på meningen som visar den."
+    },
+    "2": {
+      "en": "Read the story. Draw a face at the beginning, the middle and the end. Write the feeling and copy the sentence that shows it.",
+      "sv": "Läs berättelsen. Rita ett ansikte i början, i mitten och i slutet. Skriv känslan och skriv av meningen som visar den."
+    },
+    "3": {
+      "en": "Draw the faces, write the feelings and the sentences that show them. Last, explain why the feeling changed.",
+      "sv": "Rita ansiktena, skriv känslorna och meningarna som visar dem. Förklara till sist varför känslan ändrades."
+    }
+  },
+  "G3-740": {
+    "1": {
+      "en": "Read the fable. Tick the message, what the story wants to teach us. Write and draw what it reminds you of.",
+      "sv": "Läs fabeln. Kryssa i budskapet, det berättelsen vill lära oss. Skriv och rita vad den påminner dig om."
+    },
+    "2": {
+      "en": "Read the fable. Tick the message and write a sentence from the text that shows it. Write and draw what it reminds you of.",
+      "sv": "Läs fabeln. Kryssa i budskapet och skriv en mening ur texten som visar det. Skriv och rita vad den påminner dig om."
+    },
+    "3": {
+      "en": "Read the fable. Write the message in your own words. Write and draw what it reminds you of.",
+      "sv": "Läs fabeln. Skriv budskapet med egna ord. Skriv och rita vad den påminner dig om."
+    }
+  },
+  "G3-741": {
+    "1": {
+      "en": "Fill in the log after each chapter. Continue the sentences, write a thought, a feeling or a question and draw a small picture. Last, write what you thought of the book.",
+      "sv": "Fyll i loggen efter varje kapitel. Fortsätt meningarna, skriv en tanke, en känsla eller en fråga och rita en liten bild. Skriv till sist vad du tyckte om boken."
+    },
+    "2": {
+      "en": "Fill in the log after each chapter: what happened, a thought, a feeling or a question and a small picture. Last, write what you thought of the book and why.",
+      "sv": "Fyll i loggen efter varje kapitel: vad som hände, en tanke, en känsla eller en fråga och en liten bild. Skriv till sist vad du tyckte om boken och varför."
+    },
+    "3": {
+      "en": "Fill in the log after each chapter. Write what you thought of the book and why. Last, compare how the book began and how it ended.",
+      "sv": "Fyll i loggen efter varje kapitel. Skriv vad du tyckte om boken och varför. Jämför till sist hur boken började och hur den slutade."
+    }
+  },
+  "G3-742": {
+    "1": {
+      "en": "Colour the box by each verb in the colour for yesterday, today or tomorrow. Then write the sentences in the future with ska or kommer att.",
+      "sv": "Färglägg rutan vid varje verb med färgen för i går, i dag eller i morgon. Skriv sedan meningarna i framtid med ska eller kommer att."
+    },
+    "2": {
+      "en": "Colour the box by each verb in the right colour. Watch out for the irregular verbs. Then write the sentences in the future with ska or kommer att.",
+      "sv": "Färglägg rutan vid varje verb med rätt färg. Akta dig för de oregelbundna verben. Skriv sedan meningarna i framtid med ska eller kommer att."
+    },
+    "3": {
+      "en": "Colour the box by each verb in the right colour. Then write one sentence about yesterday, one about today and one about tomorrow.",
+      "sv": "Färglägg rutan vid varje verb med rätt färg. Skriv sedan en mening om i går, en om i dag och en om i morgon."
+    }
+  },
+  "G3-743": {
+    "1": {
+      "en": "Read the text. Colour the nouns blue and the verbs red. Use the tests. Write three words of each kind in the table.",
+      "sv": "Läs texten. Färglägg substantiven blå och verben röda. Använd testen. Skriv tre ord av varje sort i tabellen."
+    },
+    "2": {
+      "en": "Read the text. Colour nouns blue, verbs red, adjectives green and pronouns yellow. Write three words of each kind in the table.",
+      "sv": "Läs texten. Färglägg substantiv blå, verb röda, adjektiv gröna och pronomen gula. Skriv tre ord av varje sort i tabellen."
+    },
+    "3": {
+      "en": "Colour all four word classes and fill in the table. Last, swap three adjectives for words that say more.",
+      "sv": "Färglägg alla fyra ordklasserna och fyll i tabellen. Byt till sist tre adjektiv mot ord som säger mer."
+    }
+  },
+  "G3-744": {
+    "1": {
+      "en": "Read the four openings. Draw a line from each opening to the right kind. Ring the one you like best and write why.",
+      "sv": "Läs de fyra inledningarna. Dra ett streck från varje inledning till rätt sort. Ringa in den du tycker bäst om och skriv varför."
+    },
+    "2": {
+      "en": "Draw a line from each opening to the right kind. Then write an opening of your own and tick which kind it is.",
+      "sv": "Dra ett streck från varje inledning till rätt sort. Skriv sedan en egen inledning och kryssa i vilken sort den är."
+    },
+    "3": {
+      "en": "Draw a line from each opening to the right kind. Then write two openings of your own of different kinds and tick which kinds.",
+      "sv": "Dra ett streck från varje inledning till rätt sort. Skriv sedan två egna inledningar av olika sort och kryssa i vilka sorter."
+    }
+  },
+  "G3-745": {
+    "1": {
+      "en": "Look at the place. What do you see, hear, feel and smell there? Choose words from the boxes or write your own. Then describe the place in three sentences.",
+      "sv": "Titta på platsen. Vad ser, hör, känner och luktar du där? Välj ord ur rutorna eller skriv egna. Beskriv sedan platsen med tre meningar."
+    },
+    "2": {
+      "en": "Look at the place. Write what you see, hear, feel and smell there. Then describe the place in three sentences.",
+      "sv": "Titta på platsen. Skriv vad du ser, hör, känner och luktar där. Beskriv sedan platsen med tre meningar."
+    },
+    "3": {
+      "en": "Write what you see, hear, feel and smell at the place and describe it. Last, describe the same place in another season.",
+      "sv": "Skriv vad du ser, hör, känner och luktar på platsen och beskriv den. Beskriv till sist samma plats en annan årstid."
+    }
+  },
+  "G3-746": {
+    "1": {
+      "en": "Write a linking word from the word bank in each box. Then rewrite the sentences so that they do not all begin with sedan.",
+      "sv": "Skriv ett sambandsord ur ordbanken i varje ruta. Skriv sedan om meningarna så att de inte alla börjar med sedan."
+    },
+    "2": {
+      "en": "Write a linking word in each box. Then rewrite the sentences so that they do not all begin with sedan.",
+      "sv": "Skriv ett sambandsord i varje ruta. Skriv sedan om meningarna så att de inte alla börjar med sedan."
+    },
+    "3": {
+      "en": "Write a linking word in each box. Then join the five short sentences into a paragraph with linking words.",
+      "sv": "Skriv ett sambandsord i varje ruta. Bind sedan ihop de fem korta meningarna till ett stycke med sambandsord."
+    }
+  },
+  "G3-747": {
+    "1": {
+      "en": "Read the comic. Write the speech bubbles of pictures 1 and 2 as lines of dialogue after the dash. Choose a word from the box, for example ropade or viskade.",
+      "sv": "Läs serien. Skriv pratbubblorna i bild 1 och 2 som repliker efter pratminuset. Välj ett ord ur rutan, till exempel ropade eller viskade."
+    },
+    "2": {
+      "en": "Read the comic. Write all four speech bubbles as lines of dialogue. Begin each line on a new row with a dash.",
+      "sv": "Läs serien. Skriv alla fyra pratbubblorna som repliker. Börja varje replik på en ny rad med ett pratminus."
+    },
+    "3": {
+      "en": "Write a dialogue of your own between two people. Begin each line on a new row with a dash and use the words in the box.",
+      "sv": "Skriv en egen dialog mellan två personer. Börja varje replik på en ny rad med ett pratminus och använd orden i rutan."
+    }
+  },
+  "G3-748": {
+    "1": {
+      "en": "Look at the pictures. They show how the story begins. Fill in the plan and write the story on the next page. Tick the box by the sign when you have written the opening, the event and the ending.",
+      "sv": "Titta på bilderna. De visar hur berättelsen börjar. Fyll i planen och skriv berättelsen på nästa sida. Kryssa i rutan vid tecknet när du har skrivit inledning, händelse och avslutning."
+    },
+    "2": {
+      "en": "Choose a title for the picture. Fill in the plan and write the story on the next page. Tick the box by the sign when you have written the opening, the event and the ending.",
+      "sv": "Välj en titel till bilden. Fyll i planen och skriv berättelsen på nästa sida. Kryssa i rutan vid tecknet när du har skrivit inledning, händelse och avslutning."
+    },
+    "3": {
+      "en": "The story is called The Secret Door. Fill in the plan and write the story on the next page. Tick the box by the sign when you have written the opening, the event and the ending.",
+      "sv": "Berättelsen heter ”Den hemliga dörren”. Fyll i planen och skriv berättelsen på nästa sida. Kryssa i rutan vid tecknet när du har skrivit inledning, händelse och avslutning."
+    }
+  },
+  "G3-749": {
+    "1": {
+      "en": "Read the text. The places that need changing are marked. Look at the signs and write the text better.",
+      "sv": "Läs texten. Ställena som behöver ändras är markerade. Titta på tecknen och skriv texten bättre."
+    },
+    "2": {
+      "en": "Read the text and find the places that need changing. Draw the right tool at each place. Then write the text better.",
+      "sv": "Läs texten och hitta ställena som behöver ändras. Rita rätt verktyg vid varje ställe. Skriv sedan texten bättre."
+    },
+    "3": {
+      "en": "Find the places in the text and draw the tools. Then take out a story of your own, use the tools on it and write what you changed.",
+      "sv": "Hitta ställena i texten och rita verktygen. Ta sedan fram en egen berättelse, använd verktygen på den och skriv vad du ändrade."
+    }
+  },
+  "G3-750": {
+    "1": {
+      "en": "Read your friend's text. Tick yes or not yet for each point. Write two stars, what is good, and a wish.",
+      "sv": "Läs kompisens text. Kryssa i ja eller inte än för varje punkt. Skriv två stjärnor, det som är bra, och en önskan."
+    },
+    "2": {
+      "en": "Read your friend's text and go through the checklist. Write two stars and a wish in your own words. The writer writes what they will change.",
+      "sv": "Läs kompisens text och gå igenom checklistan. Skriv två stjärnor och en önskan med egna ord. Skribenten skriver vad hen ska ändra."
+    },
+    "3": {
+      "en": "Read the two texts and go through the checklist for both. Compare the texts. Write two stars and a wish for one of them.",
+      "sv": "Läs de två texterna och gå igenom checklistan för båda. Jämför texterna. Skriv två stjärnor och en önskan till en av dem."
+    }
+  },
+  "G3-751": {
+    "1": {
+      "en": "Read the tale. Look for three features. Underline in the colour by the sign and write what you found.",
+      "sv": "Läs sagan. Leta efter tre kännetecken. Stryk under med färgen vid tecknet och skriv vad du hittade."
+    },
+    "2": {
+      "en": "Read the tale. Look for all five features. Underline in the colour by the sign and write what you found.",
+      "sv": "Läs sagan. Leta efter alla fem kännetecknen. Stryk under med färgen vid tecknet och skriv vad du hittade."
+    },
+    "3": {
+      "en": "Read both tales and look for the features. Compare the tales: write what is different.",
+      "sv": "Läs båda sagorna och leta efter kännetecknen. Jämför sagorna: skriv vad som är olika."
+    }
+  },
+  "G3-752": {
+    "1": {
+      "en": "Read the tale of Cinderella and the tale of Rodopis from Egypt. Cut out the sentences and glue them in the right place in the diagram.",
+      "sv": "Läs sagan om Askungen och sagan om Rodopis från Egypten. Klipp ut meningarna och klistra dem på rätt plats i diagrammet."
+    },
+    "2": {
+      "en": "Read both tales. Write in your own words in the diagram what is only in one tale and what is in both.",
+      "sv": "Läs båda sagorna. Skriv med egna ord i diagrammet vad som bara finns i den ena sagan och vad som finns i båda."
+    },
+    "3": {
+      "en": "Read both tales and fill in the diagram in your own words. Last, write which tale you like best and why.",
+      "sv": "Läs båda sagorna och fyll i diagrammet med egna ord. Skriv till sist vilken saga du tycker bäst om och varför."
+    }
+  },
+  "G3-753": {
+    "1": {
+      "en": "Ring a hero, an opponent, a place and a magic object. Write the three tries. Write the tale on the next page.",
+      "sv": "Ringa in en hjälte, en motståndare, en plats och ett magiskt föremål. Skriv de tre försöken. Skriv sagan på nästa sida."
+    },
+    "2": {
+      "en": "Plan the tale: the hero, the opponent, the place, the magic object and the three tries. Write the tale on the next page.",
+      "sv": "Planera sagan: hjälten, motståndaren, platsen, det magiska föremålet och de tre försöken. Skriv sagan på nästa sida."
+    },
+    "3": {
+      "en": "Plan the tale and write a line of dialogue and a description of the place. Write the tale on the next page.",
+      "sv": "Planera sagan och skriv en replik och en beskrivning av platsen. Skriv sagan på nästa sida."
+    }
+  },
+  "G3-754": {
+    "1": {
+      "en": "Read the myth. Write T, O or L by each card: which god does it fit? Tick what the myth explains.",
+      "sv": "Läs myten. Skriv T, O eller L vid varje kort: vilken gud passar det till? Kryssa i vad myten förklarar."
+    },
+    "2": {
+      "en": "Read the myth. Fill in the cards on Thor, Odin and Loki: what the god can do, an object and a trait. Write what the myth explains.",
+      "sv": "Läs myten. Fyll i korten om Tor, Oden och Loke: vad guden kan, ett föremål och en egenskap. Skriv vad myten förklarar."
+    },
+    "3": {
+      "en": "Fill in the cards and write what the myth explains. Then write a myth of your own that explains something in nature.",
+      "sv": "Fyll i korten och skriv vad myten förklarar. Skriv sedan en egen myt som förklarar något i naturen."
+    }
+  },
+  "G3-755": {
+    "1": {
+      "en": "Read the poem. Ring the words that rhyme. Clap line 1 and make a mark for each clap. Draw the picture you see when you read.",
+      "sv": "Läs dikten. Ringa in orden som rimmar. Klappa rad 1 och sätt ett streck för varje klapp. Rita bilden du ser när du läser."
+    },
+    "2": {
+      "en": "Read both poems. Ring the rhyme words and tick which poem rhymes. Clap line 1. Write what is alike and different.",
+      "sv": "Läs båda dikterna. Ringa in rimorden och kryssa i vilken dikt som rimmar. Klappa rad 1. Skriv vad som är likt och olikt."
+    },
+    "3": {
+      "en": "Read both poems and ring the rhyme words. Write which poem you like best and why. Draw the picture it gives you.",
+      "sv": "Läs båda dikterna och ringa in rimorden. Skriv vilken dikt du tycker bäst om och varför. Rita bilden den ger dig."
+    }
+  },
+  "G3-756": {
+    "1": {
+      "en": "Write your name from top to bottom, one letter in each box. Write a line that begins with each letter.",
+      "sv": "Skriv ditt namn uppifrån och ner, en bokstav i varje ruta. Skriv en rad som börjar med varje bokstav."
+    },
+    "2": {
+      "en": "Write a five-line poem about winter. Follow the template and use the words in the box.",
+      "sv": "Skriv en femradig dikt om vintern. Följ mallen och ta hjälp av orden i rutan."
+    },
+    "3": {
+      "en": "Write a four-line poem of your own where lines 1 and 2 rhyme and lines 3 and 4 rhyme. Use the rhyme words.",
+      "sv": "Skriv en egen dikt på fyra rader där rad 1 och 2 rimmar och rad 3 och 4 rimmar. Ta hjälp av rimorden."
+    }
+  },
+  "G3-757": {
+    "1": {
+      "en": "Read the fact box. Copy the facts into the author portrait. Draw on the timeline when the author lived.",
+      "sv": "Läs faktarutan. Skriv av fakta till författarporträttet. Rita på tidslinjen när författaren levde."
+    },
+    "2": {
+      "en": "Read the fact text. Find the facts and fill in the author portrait. Draw on the timeline when the author lived.",
+      "sv": "Läs faktatexten. Leta reda på fakta och fyll i författarporträttet. Rita på tidslinjen när författaren levde."
+    },
+    "3": {
+      "en": "Read about both authors. Compare them in the table and draw on the timeline when they lived.",
+      "sv": "Läs om båda författarna. Jämför dem i tabellen och rita på tidslinjen när de levde."
+    }
+  },
+  "G3-758": {
+    "1": {
+      "en": "Ring speech bubbles, thought bubbles and sound words in the right colour. Write in the empty bubbles.",
+      "sv": "Ringa in pratbubblor, tankebubblor och ljudord med rätt färg. Skriv i de tomma bubblorna."
+    },
+    "2": {
+      "en": "Ring speech bubbles, thought bubbles and sound words in the right colour. Then plan and draw a comic of your own on the next page.",
+      "sv": "Ringa in pratbubblor, tankebubblor och ljudord med rätt färg. Planera och rita sedan en egen serie på nästa sida."
+    },
+    "3": {
+      "en": "Ring the bubbles and the sound words. Draw a comic of your own on the next page with a thought bubble and a sound word.",
+      "sv": "Ringa in bubblorna och ljudorden. Rita en egen serie på nästa sida med en tankebubbla och ett ljudord."
+    }
   }
 }

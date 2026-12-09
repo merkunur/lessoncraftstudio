@@ -4317,6 +4317,18 @@
    ],
    "by": "code"
   },
+  "3:folk-tale-features": {
+   "none": "the point names no standard of these documents (\"READINESS:folk-tale-features\")",
+   "by": "code"
+  },
+  "3:tales-from-around-the-world": {
+   "none": "the point names no standard of these documents (\"READINESS:tales-from-around-the-world\")",
+   "by": "code"
+  },
+  "3:norse-myths": {
+   "none": "the point names no standard of these documents (\"READINESS:norse-myths\")",
+   "by": "code"
+  },
   "3:characters-actions": {
    "rows": [
     {
@@ -4329,6 +4341,10 @@
   },
   "3:choose-a-book": {
    "none": "the point names no standard of these documents (\"READINESS:choose-a-book\")",
+   "by": "code"
+  },
+  "3:chapter-book-log": {
+   "none": "the point names no standard of these documents (\"READINESS:chapter-book-log\")",
    "by": "code"
   },
   "3:book-presentation": {
@@ -4525,6 +4541,10 @@
    "none": "the point names no standard of these documents (\"READINESS:perfect-tense\")",
    "by": "code"
   },
+  "3:future-tense": {
+   "none": "the point names no standard of these documents (\"READINESS:future-tense\")",
+   "by": "code"
+  },
   "3:sentence-parts": {
    "none": "the point names no standard of these documents (\"READINESS:sentence-parts\")",
    "by": "code"
@@ -4655,6 +4675,14 @@
    ],
    "by": "code"
   },
+  "3:story-opening": {
+   "none": "the point names no standard of these documents (\"READINESS:story-opening\")",
+   "by": "code"
+  },
+  "3:describe-the-setting": {
+   "none": "the point names no standard of these documents (\"READINESS:describe-the-setting\")",
+   "by": "code"
+  },
   "3:dialogue-and-description": {
    "rows": [
     {
@@ -4673,6 +4701,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:write-story-from-plan": {
+   "none": "the point names no standard of these documents (\"READINESS:write-story-from-plan\")",
+   "by": "code"
+  },
+  "3:write-a-fairy-tale": {
+   "none": "the point names no standard of these documents (\"READINESS:write-a-fairy-tale\")",
    "by": "code"
   },
   "3:words-for-effect": {
@@ -4727,6 +4763,10 @@
    "none": "the point names no standard of these documents (\"READINESS:poem-rhyme-simile-repetition\")",
    "by": "code"
   },
+  "3:write-a-poem": {
+   "none": "the point names no standard of these documents (\"READINESS:write-a-poem\")",
+   "by": "code"
+  },
   "3:prepare-reading-aloud": {
    "none": "the point names no standard of these documents (\"READINESS:prepare-reading-aloud\")",
    "by": "code"
@@ -4771,6 +4811,14 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:know-an-author": {
+   "none": "the point names no standard of these documents (\"READINESS:know-an-author\")",
+   "by": "code"
+  },
+  "3:comics-and-picture-books": {
+   "none": "the point names no standard of these documents (\"READINESS:comics-and-picture-books\")",
    "by": "code"
   },
   "3:two-texts-one-topic": {

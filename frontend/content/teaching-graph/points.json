@@ -10574,7 +10574,8 @@
    "code": "RL.3.1",
    "types": [
     "G3-502",
-    "G3-503"
+    "G3-503",
+    "G3-738"
    ],
    "families": [
     "reading-comprehension"
@@ -10595,7 +10596,8 @@
    "code": "RL.3.2",
    "types": [
     "G3-504",
-    "G3-505"
+    "G3-505",
+    "G3-740"
    ],
    "families": [
     "reading-comprehension"
@@ -10608,6 +10610,66 @@
    "prerequisites": []
   },
   {
+   "id": "3:folk-tale-features",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Find the features of a folk tale in a tale: the opening and the ending, things that come in threes, good and evil, and magic",
+   "code": "READINESS:folk-tale-features",
+   "types": [
+    "G3-751"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 242,
+   "prerequisites": []
+  },
+  {
+   "id": "3:tales-from-around-the-world",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Compare two versions of the same tale from different parts of the world and sort what is only in one and what is in both",
+   "code": "READINESS:tales-from-around-the-world",
+   "types": [
+    "G3-752"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 243,
+   "prerequisites": []
+  },
+  {
+   "id": "3:norse-myths",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a Norse myth about Tor, Oden and Loke, tell the gods apart by what they do and own, and tell what the myth explains",
+   "code": "READINESS:norse-myths",
+   "types": [
+    "G3-754"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 244,
+   "prerequisites": []
+  },
+  {
    "id": "3:characters-actions",
    "grade": "3",
    "subject": "literacy",
@@ -10617,7 +10679,8 @@
    "types": [
     "G3-506",
     "G3-507",
-    "G3-679"
+    "G3-679",
+    "G3-739"
    ],
    "families": [
     "feelings",
@@ -10627,7 +10690,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -10647,7 +10710,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 246,
+   "prerequisites": []
+  },
+  {
+   "id": "3:chapter-book-log",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a chapter book over several weeks and keep a reading log: what happened in each chapter, a person one likes, and a thought, a feeling or a question about the book",
+   "code": "READINESS:chapter-book-log",
+   "types": [
+    "G3-741"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -10667,7 +10750,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 248,
    "prerequisites": []
   },
   {
@@ -10687,7 +10770,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 249,
    "prerequisites": []
   },
   {
@@ -10709,7 +10792,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 250,
    "prerequisites": []
   },
   {
@@ -10729,7 +10812,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 247,
+   "order": 251,
    "prerequisites": []
   },
   {
@@ -10749,7 +10832,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 248,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -10769,7 +10852,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 249,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -10789,7 +10872,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 250,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -10809,7 +10892,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 251,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -10829,7 +10912,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 252,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -10849,7 +10932,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 253,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -10869,7 +10952,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 254,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -10890,7 +10973,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 255,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -10910,7 +10993,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 256,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -10930,7 +11013,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 257,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -10952,7 +11035,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 258,
+   "order": 262,
    "prerequisites": []
   },
   {
@@ -10973,7 +11056,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 259,
+   "order": 263,
    "prerequisites": []
   },
   {
@@ -10994,7 +11077,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 260,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -11015,7 +11098,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 261,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -11035,7 +11118,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 262,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -11055,7 +11138,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 263,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -11078,7 +11161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 264,
+   "order": 268,
    "prerequisites": []
   },
   {
@@ -11099,7 +11182,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 265,
+   "order": 269,
    "prerequisites": []
   },
   {
@@ -11121,7 +11204,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 266,
+   "order": 270,
    "prerequisites": []
   },
   {
@@ -11143,7 +11226,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 267,
+   "order": 271,
    "prerequisites": []
   },
   {
@@ -11155,7 +11238,8 @@
    "code": "L.3.1.a",
    "types": [
     "G3-530",
-    "G3-531"
+    "G3-531",
+    "G3-743"
    ],
    "families": [
     "word-classes"
@@ -11164,7 +11248,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 268,
+   "order": 272,
    "prerequisites": []
   },
   {
@@ -11184,7 +11268,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 269,
+   "order": 273,
    "prerequisites": []
   },
   {
@@ -11205,7 +11289,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 270,
+   "order": 274,
    "prerequisites": []
   },
   {
@@ -11228,7 +11312,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 271,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -11248,7 +11332,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 272,
+   "order": 276,
+   "prerequisites": []
+  },
+  {
+   "id": "3:future-tense",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Write about what will happen with ska or kommer att and the infinitive, and tell yesterday, today and tomorrow apart by the form of the verb",
+   "code": "READINESS:future-tense",
+   "types": [
+    "G3-742"
+   ],
+   "families": [
+    "verb-forms"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 277,
    "prerequisites": []
   },
   {
@@ -11268,7 +11372,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 273,
+   "order": 278,
    "prerequisites": []
   },
   {
@@ -11288,7 +11392,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 274,
+   "order": 279,
    "prerequisites": []
   },
   {
@@ -11308,7 +11412,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 275,
+   "order": 280,
    "prerequisites": []
   },
   {
@@ -11329,7 +11433,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 276,
+   "order": 281,
    "prerequisites": []
   },
   {
@@ -11351,7 +11455,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 277,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -11375,7 +11479,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 278,
+   "order": 283,
    "prerequisites": []
   },
   {
@@ -11397,7 +11501,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 279,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -11419,7 +11523,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 280,
+   "order": 285,
    "prerequisites": []
   },
   {
@@ -11440,7 +11544,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 281,
+   "order": 286,
    "prerequisites": []
   },
   {
@@ -11461,7 +11565,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 282,
+   "order": 287,
    "prerequisites": []
   },
   {
@@ -11483,7 +11587,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 283,
+   "order": 288,
    "prerequisites": []
   },
   {
@@ -11504,7 +11608,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 284,
+   "order": 289,
    "prerequisites": []
   },
   {
@@ -11525,7 +11629,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 285,
+   "order": 290,
    "prerequisites": []
   },
   {
@@ -11545,7 +11649,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 286,
+   "order": 291,
    "prerequisites": []
   },
   {
@@ -11565,7 +11669,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 287,
+   "order": 292,
    "prerequisites": []
   },
   {
@@ -11589,7 +11693,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 288,
+   "order": 293,
+   "prerequisites": []
+  },
+  {
+   "id": "3:story-opening",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Begin a story so that the reader wants to read on: with a question, a line of dialogue, a sound or a description of the place",
+   "code": "READINESS:story-opening",
+   "types": [
+    "G3-744"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 294,
+   "prerequisites": []
+  },
+  {
+   "id": "3:describe-the-setting",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Describe where and when a story happens with what one sees, hears, smells and feels there",
+   "code": "READINESS:describe-the-setting",
+   "types": [
+    "G3-745"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -11603,7 +11747,8 @@
     "G3-566",
     "G3-567",
     "G3-663",
-    "G3-664"
+    "G3-664",
+    "G3-747"
    ],
    "families": [
     "capitals-punctuation",
@@ -11613,7 +11758,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 289,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -11625,7 +11770,29 @@
    "code": "W.3.3.c",
    "types": [
     "G3-568",
-    "G3-569"
+    "G3-569",
+    "G3-746"
+   ],
+   "families": [
+    "sentence-building",
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 297,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-story-from-plan",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write one's own story from a plan with a beginning, an event and an ending, and tick each part when it is written",
+   "code": "READINESS:write-story-from-plan",
+   "types": [
+    "G3-748"
    ],
    "families": [
     "story-sequencing"
@@ -11634,7 +11801,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 290,
+   "order": 298,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-a-fairy-tale",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write one's own fairy tale with a fairy-tale opening and ending, a good and an evil character, something that happens three times and a magic object",
+   "code": "READINESS:write-a-fairy-tale",
+   "types": [
+    "G3-753"
+   ],
+   "families": [
+    "story-sequencing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -11657,7 +11844,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 291,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -11669,17 +11856,20 @@
    "code": "READINESS:revise-a-story",
    "types": [
     "G3-700",
-    "G3-701"
+    "G3-701",
+    "G3-749",
+    "G3-750"
    ],
    "families": [
     "picture-writing",
-    "reading-comprehension"
+    "reading-comprehension",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 292,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -11699,7 +11889,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 293,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -11719,7 +11909,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 294,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -11739,7 +11929,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -11759,7 +11949,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -11779,7 +11969,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -11799,7 +11989,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -11821,7 +12011,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 308,
    "prerequisites": []
   },
   {
@@ -11832,7 +12022,8 @@
    "skill": "Find the rhyme scheme of a poem (couplets or alternate rhyme), a comparison with like and a repetition, and write comparisons of one's own",
    "code": "READINESS:poem-rhyme-simile-repetition",
    "types": [
-    "G3-685"
+    "G3-685",
+    "G3-755"
    ],
    "families": [
     "rhyming-words"
@@ -11841,7 +12032,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 309,
+   "prerequisites": []
+  },
+  {
+   "id": "3:write-a-poem",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Write one's own short poem with rhyme or a repeated line and a picture in words",
+   "code": "READINESS:write-a-poem",
+   "types": [
+    "G3-756"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -11852,7 +12063,8 @@
    "skill": "Prepare a text for reading aloud with reading marks (pauses, stressed words, the voice going up, louder and softer) and practise it",
    "code": "READINESS:prepare-reading-aloud",
    "types": [
-    "G3-686"
+    "G3-686",
+    "G3-737"
    ],
    "families": [
     "reading-comprehension"
@@ -11861,7 +12073,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -11881,7 +12093,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -11901,7 +12113,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -11921,7 +12133,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -11942,7 +12154,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -11964,7 +12176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -11985,7 +12197,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 317,
+   "prerequisites": []
+  },
+  {
+   "id": "3:know-an-author",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Tell some facts about a children's book author (when and where she lived, which books she wrote and what they are about) and say what one likes in her books",
+   "code": "READINESS:know-an-author",
+   "types": [
+    "G3-757"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 318,
+   "prerequisites": []
+  },
+  {
+   "id": "3:comics-and-picture-books",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Read a comic, tell speech bubbles, thought bubbles and sound words apart, see how picture and text tell the story together, and plan an own comic",
+   "code": "READINESS:comics-and-picture-books",
+   "types": [
+    "G3-758"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -12006,7 +12258,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -12026,7 +12278,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 321,
    "prerequisites": []
   },
   {

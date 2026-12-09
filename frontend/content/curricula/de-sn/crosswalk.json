@@ -4651,6 +4651,18 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:folk-tale-features": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:tales-from-around-the-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:norse-myths": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:characters-actions": {
    "rows": [
     {
@@ -4679,6 +4691,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:chapter-book-log": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:book-presentation": {
@@ -5022,6 +5038,10 @@
    ],
    "by": "authored"
   },
+  "3:future-tense": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:sentence-parts": {
    "rows": [
     {
@@ -5179,6 +5199,14 @@
    ],
    "by": "authored"
   },
+  "3:story-opening": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:describe-the-setting": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:dialogue-and-description": {
    "rows": [
     {
@@ -5200,6 +5228,14 @@
    "by": "authored"
   },
   "3:time-words-in-stories": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-story-from-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-fairy-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5333,6 +5369,10 @@
    ],
    "by": "authored"
   },
+  "3:write-a-poem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:prepare-reading-aloud": {
    "rows": [
     {
@@ -5397,6 +5437,14 @@
    "by": "authored"
   },
   "3:two-books-one-author": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:know-an-author": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:comics-and-picture-books": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

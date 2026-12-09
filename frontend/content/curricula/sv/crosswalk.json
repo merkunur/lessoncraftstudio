@@ -4437,12 +4437,52 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:folk-tale-features": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tales-from-around-the-world": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:norse-myths": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:characters-actions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:choose-a-book": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:chapter-book-log": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.1",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:book-presentation": {
@@ -4561,6 +4601,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:future-tense": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:sentence-parts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4625,12 +4675,52 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:story-opening": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:describe-the-setting": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.2",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:dialogue-and-description": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:time-words-in-stories": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-story-from-plan": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:write-a-fairy-tale": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:words-for-effect": {
@@ -4673,6 +4763,16 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:write-a-poem": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:prepare-reading-aloud": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4699,6 +4799,26 @@
   },
   "3:two-books-one-author": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:know-an-author": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.3",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:comics-and-picture-books": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches",
+     "grade": "1-3"
+    }
+   ],
    "by": "authored"
   },
   "3:two-texts-one-topic": {

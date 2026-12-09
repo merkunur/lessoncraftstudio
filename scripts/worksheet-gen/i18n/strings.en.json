@@ -8045,5 +8045,93 @@
   "G2-724": {
     "title": "Words with Two Meanings (Swedish)",
     "instruction": "Read the sentence. What does the word mean here? Tick the picture that fits."
+  },
+  "G3-737": {
+    "title": "Reading with Fluency and Expression (Swedish)",
+    "instruction": "Read the text several times. Part 1 has reading arcs; in part 2 you read in phrases yourself. Ring who says the line. Ask a friend to listen and colour stars."
+  },
+  "G3-738": {
+    "title": "The Answer Is in the Text or Between the Lines (Swedish)",
+    "instruction": "Read the text. Write the answer to each question in the question's colour. Underline the clue in the text in the same colour."
+  },
+  "G3-739": {
+    "title": "How Does the Main Character Feel? (Swedish)",
+    "instruction": "Read the story. Draw a face at the beginning, the middle and the end. Write the feeling and copy the sentence that shows it."
+  },
+  "G3-740": {
+    "title": "The Message of the Story (Swedish)",
+    "instruction": "Read the fable. Tick the message and write a sentence from the text that shows it. Write and draw what it reminds you of."
+  },
+  "G3-741": {
+    "title": "Chapter Book and Reading Log (Swedish)",
+    "instruction": "Fill in the log after each chapter: what happened, a thought, a feeling or a question and a small picture. Last, write what you thought of the book and why."
+  },
+  "G3-742": {
+    "title": "The Future Tense: ska and kommer att (Swedish)",
+    "instruction": "Colour the box by each verb in the right colour. Watch out for the irregular verbs. Then write the sentences in the future with ska or kommer att."
+  },
+  "G3-743": {
+    "title": "Hunt for Word Classes in a Text (Swedish)",
+    "instruction": "Read the text. Colour nouns blue, verbs red, adjectives green and pronouns yellow. Write three words of each kind in the table."
+  },
+  "G3-744": {
+    "title": "An Opening That Catches Interest (Swedish)",
+    "instruction": "Draw a line from each opening to the right kind. Then write an opening of your own and tick which kind it is."
+  },
+  "G3-745": {
+    "title": "Describing the Setting (Swedish)",
+    "instruction": "Look at the place. Write what you see, hear, feel and smell there. Then describe the place in three sentences."
+  },
+  "G3-746": {
+    "title": "Linking Words (Swedish)",
+    "instruction": "Write a linking word in each box. Then rewrite the sentences so that they do not all begin with sedan."
+  },
+  "G3-747": {
+    "title": "Dialogue: When the Characters Talk (Swedish)",
+    "instruction": "Read the comic. Write all four speech bubbles as lines of dialogue. Begin each line on a new row with a dash."
+  },
+  "G3-748": {
+    "title": "From Plan to Story (Swedish)",
+    "instruction": "Choose a title for the picture. Fill in the plan and write the story on the next page. Tick the box by the sign when you have written the opening, the event and the ending."
+  },
+  "G3-749": {
+    "title": "Revising: Add, Take Away and Change Words (Swedish)",
+    "instruction": "Read the text and find the places that need changing. Draw the right tool at each place. Then write the text better."
+  },
+  "G3-750": {
+    "title": "Response: Two Stars and a Wish (Swedish)",
+    "instruction": "Read your friend's text and go through the checklist. Write two stars and a wish in your own words. The writer writes what they will change."
+  },
+  "G3-751": {
+    "title": "Features of a Folk Tale (Swedish)",
+    "instruction": "Read the tale. Look for all five features. Underline in the colour by the sign and write what you found."
+  },
+  "G3-752": {
+    "title": "Tales from Different Parts of the World (Swedish)",
+    "instruction": "Read both tales. Write in your own words in the diagram what is only in one tale and what is in both."
+  },
+  "G3-753": {
+    "title": "Writing Your Own Fairy Tale (Swedish)",
+    "instruction": "Plan the tale: the hero, the opponent, the place, the magic object and the three tries. Write the tale on the next page."
+  },
+  "G3-754": {
+    "title": "Norse Myths: Thor, Odin and Loki (Swedish)",
+    "instruction": "Read the myth. Fill in the cards on Thor, Odin and Loki: what the god can do, an object and a trait. Write what the myth explains."
+  },
+  "G3-755": {
+    "title": "Poems: Rhyme, Rhythm and Images (Swedish)",
+    "instruction": "Read both poems. Ring the rhyme words and tick which poem rhymes. Clap line 1. Write what is alike and different."
+  },
+  "G3-756": {
+    "title": "Writing Your Own Poem (Swedish)",
+    "instruction": "Write a five-line poem about winter. Follow the template and use the words in the box."
+  },
+  "G3-757": {
+    "title": "Astrid Lindgren and Elsa Beskow (Swedish)",
+    "instruction": "Read the fact text. Find the facts and fill in the author portrait. Draw on the timeline when the author lived."
+  },
+  "G3-758": {
+    "title": "Comics and Picture Books (Swedish)",
+    "instruction": "Ring speech bubbles, thought bubbles and sound words in the right colour. Then plan and draw a comic of your own on the next page."
   }
 }

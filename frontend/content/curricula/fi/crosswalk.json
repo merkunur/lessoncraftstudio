@@ -3815,11 +3815,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:folk-tale-features": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:tales-from-around-the-world": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:norse-myths": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:characters-actions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:choose-a-book": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:chapter-book-log": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -3939,6 +3955,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:future-tense": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:sentence-parts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4003,11 +4023,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:story-opening": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:describe-the-setting": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:dialogue-and-description": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:time-words-in-stories": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-story-from-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:write-a-fairy-tale": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -4051,6 +4087,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:write-a-poem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:prepare-reading-aloud": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4076,6 +4116,14 @@
    "by": "authored"
   },
   "3:two-books-one-author": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:know-an-author": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:comics-and-picture-books": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

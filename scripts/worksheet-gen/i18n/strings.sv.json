@@ -5459,5 +5459,93 @@
   "G2-724": {
     "title": "Ord med två betydelser",
     "instruction": "Läs meningen. Vilken betydelse har ordet här? Kryssa i den bild som passar."
+  },
+  "G3-737": {
+    "title": "Läsa med flyt och inlevelse",
+    "instruction": "Läs texten flera gånger. Stycke 1 har läsbågar, i stycke 2 läser du själv i fraser. Ringa in vem som säger repliken. Be en kompis lyssna och färglägga stjärnor."
+  },
+  "G3-738": {
+    "title": "Svaret står i texten eller mellan raderna",
+    "instruction": "Läs texten. Skriv svaret på varje fråga med frågans färg. Stryk under ledtråden i texten med samma färg."
+  },
+  "G3-739": {
+    "title": "Vad känner huvudpersonen?",
+    "instruction": "Läs berättelsen. Rita ett ansikte i början, i mitten och i slutet. Skriv känslan och skriv av meningen som visar den."
+  },
+  "G3-740": {
+    "title": "Budskapet i berättelsen",
+    "instruction": "Läs fabeln. Kryssa i budskapet och skriv en mening ur texten som visar det. Skriv och rita vad den påminner dig om."
+  },
+  "G3-741": {
+    "title": "Kapitelbok och läslogg",
+    "instruction": "Fyll i loggen efter varje kapitel: vad som hände, en tanke, en känsla eller en fråga och en liten bild. Skriv till sist vad du tyckte om boken och varför."
+  },
+  "G3-742": {
+    "title": "Verb i futurum: ska och kommer att",
+    "instruction": "Färglägg rutan vid varje verb med rätt färg. Akta dig för de oregelbundna verben. Skriv sedan meningarna i framtid med ska eller kommer att."
+  },
+  "G3-743": {
+    "title": "Jaga ordklasser i en text",
+    "instruction": "Läs texten. Färglägg substantiv blå, verb röda, adjektiv gröna och pronomen gula. Skriv tre ord av varje sort i tabellen."
+  },
+  "G3-744": {
+    "title": "En inledning som väcker intresse",
+    "instruction": "Dra ett streck från varje inledning till rätt sort. Skriv sedan en egen inledning och kryssa i vilken sort den är."
+  },
+  "G3-745": {
+    "title": "Beskriva miljön",
+    "instruction": "Titta på platsen. Skriv vad du ser, hör, känner och luktar där. Beskriv sedan platsen med tre meningar."
+  },
+  "G3-746": {
+    "title": "Sambandsord",
+    "instruction": "Skriv ett sambandsord i varje ruta. Skriv sedan om meningarna så att de inte alla börjar med sedan."
+  },
+  "G3-747": {
+    "title": "Repliker: när personerna pratar",
+    "instruction": "Läs serien. Skriv alla fyra pratbubblorna som repliker. Börja varje replik på en ny rad med ett pratminus."
+  },
+  "G3-748": {
+    "title": "Från plan till text",
+    "instruction": "Välj en titel till bilden. Fyll i planen och skriv berättelsen på nästa sida. Kryssa i rutan vid tecknet när du har skrivit inledning, händelse och avslutning."
+  },
+  "G3-749": {
+    "title": "Bearbeta texten: lägga till, ta bort och byta ord",
+    "instruction": "Läs texten och hitta ställena som behöver ändras. Rita rätt verktyg vid varje ställe. Skriv sedan texten bättre."
+  },
+  "G3-750": {
+    "title": "Respons: två stjärnor och en önskan",
+    "instruction": "Läs kompisens text och gå igenom checklistan. Skriv två stjärnor och en önskan med egna ord. Skribenten skriver vad hen ska ändra."
+  },
+  "G3-751": {
+    "title": "Folksagans kännetecken",
+    "instruction": "Läs sagan. Leta efter alla fem kännetecknen. Stryk under med färgen vid tecknet och skriv vad du hittade."
+  },
+  "G3-752": {
+    "title": "Sagor från olika delar av världen",
+    "instruction": "Läs båda sagorna. Skriv med egna ord i diagrammet vad som bara finns i den ena sagan och vad som finns i båda."
+  },
+  "G3-753": {
+    "title": "Skriva en egen saga",
+    "instruction": "Planera sagan: hjälten, motståndaren, platsen, det magiska föremålet och de tre försöken. Skriv sagan på nästa sida."
+  },
+  "G3-754": {
+    "title": "Nordiska myter: Tor, Oden och Loke",
+    "instruction": "Läs myten. Fyll i korten om Tor, Oden och Loke: vad guden kan, ett föremål och en egenskap. Skriv vad myten förklarar."
+  },
+  "G3-755": {
+    "title": "Dikter: rim, rytm och bilder",
+    "instruction": "Läs båda dikterna. Ringa in rimorden och kryssa i vilken dikt som rimmar. Klappa rad 1. Skriv vad som är likt och olikt."
+  },
+  "G3-756": {
+    "title": "Skriva en egen dikt",
+    "instruction": "Skriv en femradig dikt om vintern. Följ mallen och ta hjälp av orden i rutan."
+  },
+  "G3-757": {
+    "title": "Astrid Lindgren och Elsa Beskow",
+    "instruction": "Läs faktatexten. Leta reda på fakta och fyll i författarporträttet. Rita på tidslinjen när författaren levde."
+  },
+  "G3-758": {
+    "title": "Serier och bilderböcker",
+    "instruction": "Ringa in pratbubblor, tankebubblor och ljudord med rätt färg. Planera och rita sedan en egen serie på nästa sida."
   }
 }

@@ -3573,6 +3573,90 @@
    "strand": "Writing",
    "code": "READINESS:write-an-instruction",
    "skill": "Write an instruction with a heading, a list of what one needs and numbered steps that begin with a verb, and let a friend try whether it can be followed"
+  },
+  {
+   "tp": "3:chapter-book-log",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:chapter-book-log",
+   "skill": "Read a chapter book over several weeks and keep a reading log: what happened in each chapter, a person one likes, and a thought, a feeling or a question about the book"
+  },
+  {
+   "tp": "3:future-tense",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:future-tense",
+   "skill": "Write about what will happen with ska or kommer att and the infinitive, and tell yesterday, today and tomorrow apart by the form of the verb"
+  },
+  {
+   "tp": "3:story-opening",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:story-opening",
+   "skill": "Begin a story so that the reader wants to read on: with a question, a line of dialogue, a sound or a description of the place"
+  },
+  {
+   "tp": "3:describe-the-setting",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:describe-the-setting",
+   "skill": "Describe where and when a story happens with what one sees, hears, smells and feels there"
+  },
+  {
+   "tp": "3:write-story-from-plan",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-story-from-plan",
+   "skill": "Write one's own story from a plan with a beginning, an event and an ending, and tick each part when it is written"
+  },
+  {
+   "tp": "3:write-a-fairy-tale",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-fairy-tale",
+   "skill": "Write one's own fairy tale with a fairy-tale opening and ending, a good and an evil character, something that happens three times and a magic object"
+  },
+  {
+   "tp": "3:folk-tale-features",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:folk-tale-features",
+   "skill": "Find the features of a folk tale in a tale: the opening and the ending, things that come in threes, good and evil, and magic"
+  },
+  {
+   "tp": "3:tales-from-around-the-world",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:tales-from-around-the-world",
+   "skill": "Compare two versions of the same tale from different parts of the world and sort what is only in one and what is in both"
+  },
+  {
+   "tp": "3:norse-myths",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:norse-myths",
+   "skill": "Read a Norse myth about Tor, Oden and Loke, tell the gods apart by what they do and own, and tell what the myth explains"
+  },
+  {
+   "tp": "3:write-a-poem",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-poem",
+   "skill": "Write one's own short poem with rhyme or a repeated line and a picture in words"
+  },
+  {
+   "tp": "3:know-an-author",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:know-an-author",
+   "skill": "Tell some facts about a children's book author (when and where she lived, which books she wrote and what they are about) and say what one likes in her books"
+  },
+  {
+   "tp": "3:comics-and-picture-books",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "READINESS:comics-and-picture-books",
+   "skill": "Read a comic, tell speech bubbles, thought bubbles and sound words apart, see how picture and text tell the story together, and plan an own comic"
   }
  ]
 }

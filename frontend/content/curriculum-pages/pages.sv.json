@@ -1199,6 +1199,647 @@
      ]
     }
    ]
+  },
+  {
+   "id": "lgr22-svenska-13",
+   "slug": "centralt-innehall-svenska-ak-1-3",
+   "status": "live",
+   "mode": "parts",
+   "registry": "sv",
+   "framework": "lgr22-svenska",
+   "frameworkShort": "Lgr22",
+   "frameworkTitle": "Lgr22, kursplan i Svenska",
+   "publisher": "Skolverket",
+   "year": "2022",
+   "officialDocument": "https://www.skolverket.se/undervisning/grundskolan/laroplan-och-kursplaner-for-grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet",
+   "grade": "1-3",
+   "gradeLabel": "årskurs 1–3",
+   "subject": "literacy",
+   "title": "Centralt innehåll i svenska åk 1–3: översikt med lektioner",
+   "metaTitle": "Centralt innehåll svenska åk 1–3 (Lgr22) med lektioner",
+   "metaDescription": "Det centrala innehållet i svenska för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.",
+   "counts": {
+    "objectives": 22,
+    "taught": 17,
+    "near": 0,
+    "open": 1,
+    "lessons": 79,
+    "parts": 5,
+    "partsTaught": 4
+   },
+   "groups": [
+    {
+     "title": "Kunskapsområden",
+     "items": [
+      {
+       "code": "",
+       "title": "Läsa och skriva",
+       "key": "part-sv-1-3-1",
+       "state": "taught",
+       "counts": {
+        "objectives": 7,
+        "taught": 7
+       },
+       "units": [
+        {
+         "unit": "talen-0-20-dubbelt-halften-udda-och-jamnt-ak-1",
+         "unitTitle": "Talen 0–20: dubbelt, hälften, udda och jämnt",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Tal med bokstäver till 20"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-ljud-s-o-l-a-r-i-m-ak-1",
+         "unitTitle": "Bokstäver och ljud: s, o, l, a, r, i och m",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "S, O, L och A: ljud man kan dra ut på"
+          },
+          {
+           "n": 2,
+           "title": "R, I och M"
+          },
+          {
+           "n": 3,
+           "title": "Hjärteorden och, jag, är och det"
+          },
+          {
+           "n": 5,
+           "title": "Handstil: börja rätt och följ skrivlinjen"
+          }
+         ]
+        },
+        {
+         "unit": "ljuda-lasa-och-stava-ord-ak-1",
+         "unitTitle": "Ljuda, läsa och stava ord",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Ljudremsan: ett ljud i varje ruta"
+          },
+          {
+           "n": 3,
+           "title": "Ljuda ihop ord"
+          },
+          {
+           "n": 4,
+           "title": "Stava ordet till bilden"
+          },
+          {
+           "n": 5,
+           "title": "Rimord"
+          },
+          {
+           "n": 6,
+           "title": "Dela upp ord i stavelser"
+          },
+          {
+           "n": 7,
+           "title": "En vokal i varje stavelse"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-ljud-n-e-t-u-f-a-ak-1",
+         "unitTitle": "Bokstäver och ljud: n, e, t, u, f och å",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "N, E och T"
+          },
+          {
+           "n": 2,
+           "title": "Två konsonanter i början: sten, tre och stol"
+          },
+          {
+           "n": 3,
+           "title": "U, F och Å"
+          },
+          {
+           "n": 4,
+           "title": "Hjärteorden de, som, på och till"
+          },
+          {
+           "n": 5,
+           "title": "Läsa meningar med stor bokstav och punkt"
+          }
+         ]
+        },
+        {
+         "unit": "hoglasning-boksamtal-och-berattande-ak-1",
+         "unitTitle": "Högläsning, boksamtal och berättande",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Boksamtal: före, under och efter läsningen"
+          },
+          {
+           "n": 4,
+           "title": "Lyssna och återberätta"
+          },
+          {
+           "n": 5,
+           "title": "Rim och ramsor"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-ljud-k-a-v-h-j-d-ak-1",
+         "unitTitle": "Bokstäver och ljud: k, ä, v, h, j och d",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "K, Ä och V"
+          },
+          {
+           "n": 2,
+           "title": "H, J och D"
+          },
+          {
+           "n": 3,
+           "title": "Hjärteorden med, vad, hon, mig och dig"
+          },
+          {
+           "n": 4,
+           "title": "Läsa en liten text med flyt"
+          },
+          {
+           "n": 5,
+           "title": "Diktamen: skriva ord som jag hör dem"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-och-skriva-ord-och-meningar-ak-1",
+         "unitTitle": "Läsa och skriva ord och meningar",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Läs och gör"
+          },
+          {
+           "n": 4,
+           "title": "Vilket ord passar i luckan?"
+          },
+          {
+           "n": 5,
+           "title": "Ordna orden till en mening"
+          },
+          {
+           "n": 6,
+           "title": "Frågeord: vem, vad, var"
+          },
+          {
+           "n": 7,
+           "title": "Bildserie: vad händer sedan?"
+          },
+          {
+           "n": 8,
+           "title": "Läsa en kort berättelse"
+          }
+         ]
+        },
+        {
+         "unit": "bokstaver-och-ljud-g-y-p-b-o-och-de-ovanliga-ak-1",
+         "unitTitle": "Bokstäver och ljud: g, y, p, b, ö och de ovanliga",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "G, Y och P"
+          },
+          {
+           "n": 2,
+           "title": "B och Ö"
+          },
+          {
+           "n": 4,
+           "title": "C, X, Z, W och Q: de ovanliga bokstäverna"
+          },
+          {
+           "n": 5,
+           "title": "Hjärteorden kom, hade, dem, mycket, också och någon"
+          },
+          {
+           "n": 7,
+           "title": "Lång eller kort vokal?"
+          }
+         ]
+        },
+        {
+         "unit": "skriva-egna-texter-ak-1",
+         "unitTitle": "Skriva egna texter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Mellanrum mellan orden"
+          },
+          {
+           "n": 2,
+           "title": "Skriva om mig själv"
+          },
+          {
+           "n": 3,
+           "title": "Skriva en lista och en lapp"
+          },
+          {
+           "n": 4,
+           "title": "Min berättelse i tre bilder"
+          },
+          {
+           "n": 5,
+           "title": "Läsa upp och lägga till"
+          },
+          {
+           "n": 6,
+           "title": "Skriva på tangentbord"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-for-att-lara-faktatexter-och-lasfixare-ak-1",
+         "unitTitle": "Läsa för att lära: faktatexter och läsfixare",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Läsa en faktatext om räven"
+          },
+          {
+           "n": 4,
+           "title": "Läsfixare: ljuda, läsa om och titta på bilden"
+          },
+          {
+           "n": 5,
+           "title": "Skriva fakta om ett djur"
+          }
+         ]
+        },
+        {
+         "unit": "ordkunskap-och-alfabetisk-ordning-ak-2",
+         "unitTitle": "Ordkunskap och alfabetisk ordning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Alfabetisk ordning"
+          },
+          {
+           "n": 2,
+           "title": "Motsatsord"
+          },
+          {
+           "n": 3,
+           "title": "Två ord som betyder samma sak"
+          },
+          {
+           "n": 4,
+           "title": "Synonymer"
+          },
+          {
+           "n": 6,
+           "title": "Sammansatta ord"
+          },
+          {
+           "n": 7,
+           "title": "Släktord: ord som är byggda av samma ord"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-forsta-och-skriva-texter-ak-2",
+         "unitTitle": "Läsa, förstå och skriva texter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Stor bokstav och punkt"
+          },
+          {
+           "n": 2,
+           "title": "Ställ en fråga"
+          },
+          {
+           "n": 3,
+           "title": "Läs en berättelse och svara på frågor"
+          },
+          {
+           "n": 4,
+           "title": "Fyll i orden som saknas i berättelsen"
+          },
+          {
+           "n": 5,
+           "title": "Skriva till en bild"
+          },
+          {
+           "n": 6,
+           "title": "Skriva till en bildserie: först, sedan, till sist"
+          },
+          {
+           "n": 7,
+           "title": "Ett faktablad om ett djur"
+          }
+         ]
+        },
+        {
+         "unit": "substantiv-verb-och-adjektiv-ak-2",
+         "unitTitle": "Substantiv, verb och adjektiv",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 2,
+           "title": "Sortera en-ord och ett-ord"
+          },
+          {
+           "n": 4,
+           "title": "Fler än en: substantiv i plural"
+          },
+          {
+           "n": 5,
+           "title": "Substantiv, verb och adjektiv"
+          }
+         ]
+        },
+        {
+         "unit": "ordklasser-tempus-och-pronomen-ak-3",
+         "unitTitle": "Ordklasser, tempus och pronomen",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Substantiv, verb och adjektiv: sortera orden"
+          },
+          {
+           "n": 2,
+           "title": "Verb i presens och preteritum: nu och i går"
+          },
+          {
+           "n": 3,
+           "title": "Han, hon eller de"
+          },
+          {
+           "n": 4,
+           "title": "Vem står ordet för? Pronomen i meningen"
+          }
+         ]
+        },
+        {
+         "unit": "stavning-ordbildning-och-ordval-ak-3",
+         "unitTitle": "Stavning, ordbildning och ordval",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Stavningsregler: vilka bokstäver ska stå här?"
+          },
+          {
+           "n": 2,
+           "title": "Släktord: hitta den gemensamma delen"
+          },
+          {
+           "n": 3,
+           "title": "Släktord i meningar: välj rätt form"
+          },
+          {
+           "n": 4,
+           "title": "Förstavelser ändrar betydelsen"
+          },
+          {
+           "n": 5,
+           "title": "Vem gör det? Ord för personen"
+          },
+          {
+           "n": 7,
+           "title": "Mer exakta ord än ”sa”"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Tala, lyssna och samtala",
+       "key": "part-sv-1-3-2",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "hoglasning-boksamtal-och-berattande-ak-1",
+         "unitTitle": "Högläsning, boksamtal och berättande",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Lyssna, vänta och bygga vidare"
+          },
+          {
+           "n": 6,
+           "title": "Visa och berätta"
+          },
+          {
+           "n": 7,
+           "title": "Gör som jag säger: muntliga instruktioner"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Texter",
+       "key": "part-sv-1-3-3",
+       "state": "taught",
+       "counts": {
+        "objectives": 5,
+        "taught": 4
+       },
+       "units": [
+        {
+         "unit": "hoglasning-boksamtal-och-berattande-ak-1",
+         "unitTitle": "Högläsning, boksamtal och berättande",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Personerna i berättelsen"
+          },
+          {
+           "n": 4,
+           "title": "Lyssna och återberätta"
+          },
+          {
+           "n": 5,
+           "title": "Rim och ramsor"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-och-skriva-ord-och-meningar-ak-1",
+         "unitTitle": "Läsa och skriva ord och meningar",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Läs och gör"
+          },
+          {
+           "n": 7,
+           "title": "Bildserie: vad händer sedan?"
+          }
+         ]
+        },
+        {
+         "unit": "skriva-egna-texter-ak-1",
+         "unitTitle": "Skriva egna texter",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 4,
+           "title": "Min berättelse i tre bilder"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-for-att-lara-faktatexter-och-lasfixare-ak-1",
+         "unitTitle": "Läsa för att lära: faktatexter och läsfixare",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 1,
+           "title": "Berättelse eller faktatext?"
+          },
+          {
+           "n": 2,
+           "title": "Läsa en faktatext om räven"
+          },
+          {
+           "n": 3,
+           "title": "Rubrik, bild och bildtext"
+          },
+          {
+           "n": 5,
+           "title": "Skriva fakta om ett djur"
+          },
+          {
+           "n": 6,
+           "title": "Läsa en bildinstruktion"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-forsta-och-skriva-texter-ak-2",
+         "unitTitle": "Läsa, förstå och skriva texter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 5,
+           "title": "Skriva till en bild"
+          },
+          {
+           "n": 6,
+           "title": "Skriva till en bildserie: först, sedan, till sist"
+          },
+          {
+           "n": 7,
+           "title": "Ett faktablad om ett djur"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "code": "",
+       "title": "Språkbruk",
+       "key": "part-sv-1-3-4",
+       "state": "taught",
+       "counts": {
+        "objectives": 4,
+        "taught": 3
+       },
+       "units": [
+        {
+         "unit": "hoglasning-boksamtal-och-berattande-ak-1",
+         "unitTitle": "Högläsning, boksamtal och berättande",
+         "unitGrade": "1",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Personerna i berättelsen"
+          }
+         ]
+        },
+        {
+         "unit": "ordkunskap-och-alfabetisk-ordning-ak-2",
+         "unitTitle": "Ordkunskap och alfabetisk ordning",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 3,
+           "title": "Två ord som betyder samma sak"
+          },
+          {
+           "n": 4,
+           "title": "Synonymer"
+          },
+          {
+           "n": 5,
+           "title": "Ordens styrka: från lite till mycket"
+          }
+         ]
+        },
+        {
+         "unit": "lasa-forsta-och-skriva-texter-ak-2",
+         "unitTitle": "Läsa, förstå och skriva texter",
+         "unitGrade": "2",
+         "lessons": [
+          {
+           "n": 7,
+           "title": "Ett faktablad om ett djur"
+          }
+         ]
+        },
+        {
+         "unit": "stavning-ordbildning-och-ordval-ak-3",
+         "unitTitle": "Stavning, ordbildning och ordval",
+         "unitGrade": "3",
+         "lessons": [
+          {
+           "n": 6,
+           "title": "Ord för att gå och ord för att titta"
+          },
+          {
+           "n": 7,
+           "title": "Mer exakta ord än ”sa”"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "openParts": [
+      {
+       "code": "",
+       "title": "Informationssökning och källkritik",
+       "key": "part-sv-1-3-5"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

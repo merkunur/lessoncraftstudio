@@ -24,6 +24,13 @@ const PAGES = [
     title: 'Centralt innehåll i matematik åk 1–3: översikt med lektioner',
     metaTitle: 'Centralt innehåll matematik åk 1–3 (Lgr22): översikt med lektioner',
     metaDescription: 'Kunskapsområdena i det centrala innehållet i matematik för årskurs 1–3 enligt Lgr22, vart och ett med våra lektioner och arbetsblad och antalet punkter som lektionerna täcker.' },
+  // (2026-12-09) svenska passes the page rule now that the åk 1-2 literacy units are live; "lgr22 svenska" and
+  // "centralt innehåll svenska" are the searched phrases (report.sv.md)
+  { id: 'lgr22-svenska-13', registry: 'sv', framework: 'lgr22-svenska', subject: 'literacy', grades: ['1-3'], gradeLabel: 'årskurs 1–3', partsTitle: 'Kunskapsområden',
+    slug: 'centralt-innehall-svenska-ak-1-3',
+    title: 'Centralt innehåll i svenska åk 1–3: översikt med lektioner',
+    status: 'live', metaTitle: 'Centralt innehåll svenska åk 1–3 (Lgr22) med lektioner',
+    metaDescription: 'Det centrala innehållet i svenska för åk 1–3 enligt Lgr22, kunskapsområde för kunskapsområde, med våra lektioner och arbetsblad och hur mycket de täcker.' },
 ];
 const before = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).pages : [];
 const REVIEW = path.join(__dirname, '..', 'reviews', 'sv.review.json');

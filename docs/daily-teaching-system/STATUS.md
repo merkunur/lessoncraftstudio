@@ -43,11 +43,11 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
-| Checklist / curriculum pages | 1 live; owed by the taught subjects: sv/lgr22-svenska | ❌ |
+| Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
 | Readers (Part 8) | NONE — reading scope exists (scripts/readers/scope.sv.js) | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, curriculum-pages | ❌ |
 
-Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-a, batch-sv-b, BRIEF-DESIGN.sv.md, BRIEF-MATCH.sv.md, f4-sv-1, FINDINGS-DESIGN.sv.md, LINES-sv-1.md, LINES-sv-2.md, LINES-sv-3.md, LINES-sv-K.md
+Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-a, batch-sv-b, BRIEF-DESIGN.sv.md, BRIEF-MATCH.sv.md, f4-sv-1, FINDINGS-DESIGN.sv.md, LINES-sv-1.md, LINES-sv-2.md, LINES-sv-3.md, LINES-sv-K.md, readers-sv
 
 ## French (fr)
 

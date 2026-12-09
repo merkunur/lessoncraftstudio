@@ -46,13 +46,14 @@ const TALK = 'K-631';
 const LANG = {
   en: { prefix: 'readers', setSlug: (n) => `set-${n}`, levelSlug: (l) => `level-${String(l).toLowerCase()}`, aboutRule: true },
   de: { prefix: 'lesehefte', setSlug: (n) => `stufe-${n}`, levelSlug: (l) => `lesestufe-${String(l).toLowerCase()}`, aboutRule: false },
+  sv: { prefix: 'smabocker', setSlug: (n) => `steg-${n}`, levelSlug: (l) => `niva-${String(l).toLowerCase()}`, aboutRule: false },
 };
 let LOC = 'en';
 const L = () => LANG[LOC];
 /** "free" may stand in metadata only (a download is metered), in either language */
-const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b/i;
+const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})avgiftsfri\p{L}*/iu;
 /** nothing asks the child to guess from the picture */
-const SAYS_GUESS = /\bguess|\berrat|\bratet\b|\braten\b/i;
+const SAYS_GUESS = /\bguess|\berrat|\bratet\b|\braten\b|(?<!\p{L})giss\p{L}*/iu;
 const unitOf = (id) => id.replace(/-/g, '');
 const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 

@@ -1,0 +1,2227 @@
+{
+ "locale": "sv",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Småböcker att skriva ut för förskoleklass och åk 1",
+  "metaDescription": "Ljudenliga småböcker steg för steg och småböcker med bilder på nivå A–C. Varje bok skrivs ut på ett papper och viks ihop, med frågor att prata om till varje bok."
+ },
+ "sets": [
+  {
+   "n": 3,
+   "slug": "steg-3",
+   "hasPage": true,
+   "skill": "N, E och T",
+   "sounds": [
+    {
+     "spelling": "n"
+    },
+    {
+     "spelling": "e"
+    },
+    {
+     "spelling": "t"
+    }
+   ],
+   "heart": [
+    "de",
+    "som"
+   ],
+   "blends": true,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 3: N, E och T",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 3: de nya bokstäverna N, E och T och hjärteorden de och som. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "leo-ritar",
+     "title": "Leo ritar",
+     "line": "Nytt i den här boken: n, e och t samt två konsonanter i rad (tre, mormor).",
+     "pages": {
+      "book": "smabocker-k628-leoritar",
+      "color": null,
+      "talk": "smabocker-k631-leoritar"
+     }
+    },
+    {
+     "id": "nils-samlar-stenar",
+     "title": "Nils samlar stenar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nilssamlarstenar",
+      "color": null,
+      "talk": "smabocker-k631-nilssamlarstenar"
+     }
+    },
+    {
+     "id": "mira-och-renen",
+     "title": "Mira och renen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-miraochrenen",
+      "color": null,
+      "talk": "smabocker-k631-miraochrenen"
+     }
+    },
+    {
+     "id": "lite-ost",
+     "title": "Lite ost",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-liteost",
+      "color": null,
+      "talk": "smabocker-k631-liteost"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "steg-4",
+   "hasPage": true,
+   "skill": "U, F och Å",
+   "sounds": [
+    {
+     "spelling": "u"
+    },
+    {
+     "spelling": "f"
+    },
+    {
+     "spelling": "å"
+    }
+   ],
+   "heart": [
+    "på",
+    "till"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 4: U, F och Å",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 4: de nya bokstäverna U, F och Å och hjärteorden på och till. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "fia-och-osten",
+     "title": "Fia och osten",
+     "line": "Nytt i den här boken: u, f och å (musen, Fia, så).",
+     "pages": {
+      "book": "smabocker-k628-fiaochosten",
+      "color": null,
+      "talk": "smabocker-k631-fiaochosten"
+     }
+    },
+    {
+     "id": "ture-och-manen",
+     "title": "Ture och månen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-tureochmanen",
+      "color": null,
+      "talk": "smabocker-k631-tureochmanen"
+     }
+    },
+    {
+     "id": "nio-ar",
+     "title": "Nio år!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nioar",
+      "color": null,
+      "talk": "smabocker-k631-nioar"
+     }
+    },
+    {
+     "id": "farfar-malar",
+     "title": "Farfar målar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-farfarmalar",
+      "color": null,
+      "talk": "smabocker-k631-farfarmalar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "steg-5",
+   "hasPage": true,
+   "skill": "K, Ä och V",
+   "sounds": [
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "ä"
+    },
+    {
+     "spelling": "v"
+    }
+   ],
+   "heart": [
+    "med",
+    "vad"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 5: K, Ä och V",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 5: de nya bokstäverna K, Ä och V och hjärteorden med och vad. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "var-ar-tuva",
+     "title": "Var är Tuva?",
+     "line": "Nytt i den här boken: k, ä och v (Vera, kaninen, väskan).",
+     "pages": {
+      "book": "smabocker-k628-varartuva",
+      "color": null,
+      "talk": "smabocker-k631-varartuva"
+     }
+    },
+    {
+     "id": "vi-fikar",
+     "title": "Vi fikar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vifikar",
+      "color": null,
+      "talk": "smabocker-k631-vifikar"
+     }
+    },
+    {
+     "id": "nu-ar-det-var",
+     "title": "Nu är det vår",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-nuardetvar",
+      "color": null,
+      "talk": "smabocker-k631-nuardetvar"
+     }
+    },
+    {
+     "id": "tuva-ater",
+     "title": "Tuva äter",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-tuvaater",
+      "color": null,
+      "talk": "smabocker-k631-tuvaater"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "steg-6",
+   "hasPage": true,
+   "skill": "H, J och D",
+   "sounds": [
+    {
+     "spelling": "h"
+    },
+    {
+     "spelling": "j"
+    },
+    {
+     "spelling": "d"
+    }
+   ],
+   "heart": [
+    "hon",
+    "mig",
+    "dig"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 6: H, J och D",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 6: de nya bokstäverna H, J och D och hjärteorden hon, mig och dig. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "julen-ar-har",
+     "title": "Julen är här",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-julenarhar",
+      "color": null,
+      "talk": "smabocker-k631-julenarhar"
+     }
+    },
+    {
+     "id": "vid-havet",
+     "title": "Vid havet",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vidhavet",
+      "color": null,
+      "talk": "smabocker-k631-vidhavet"
+     }
+    },
+    {
+     "id": "farfar-drar",
+     "title": "Farfar drar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-farfardrar",
+      "color": null,
+      "talk": "smabocker-k631-farfardrar"
+     }
+    },
+    {
+     "id": "tva-hander",
+     "title": "Två händer",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-tvahander",
+      "color": null,
+      "talk": "smabocker-k631-tvahander"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "steg-7",
+   "hasPage": true,
+   "skill": "G, Y och P",
+   "sounds": [
+    {
+     "spelling": "g"
+    },
+    {
+     "spelling": "y"
+    },
+    {
+     "spelling": "p"
+    }
+   ],
+   "heart": [
+    "kom",
+    "hade"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 7: G, Y och P",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 7: de nya bokstäverna G, Y och P och hjärteorden kom och hade. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "sota-graver",
+     "title": "Sota gräver",
+     "line": "Nytt i den här boken: g, y och p (gräver, nya, Pia).",
+     "pages": {
+      "book": "smabocker-k628-sotagraver",
+      "color": null,
+      "talk": "smabocker-k631-sotagraver"
+     }
+    },
+    {
+     "id": "fagelmat",
+     "title": "Fågelmat",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-fagelmat",
+      "color": null,
+      "talk": "smabocker-k631-fagelmat"
+     }
+    },
+    {
+     "id": "pia-aker-tag",
+     "title": "Pia åker tåg",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-piaakertag",
+      "color": null,
+      "talk": "smabocker-k631-piaakertag"
+     }
+    },
+    {
+     "id": "grisen",
+     "title": "Grisen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-grisen",
+      "color": null,
+      "talk": "smabocker-k631-grisen"
+     }
+    },
+    {
+     "id": "sniglarna",
+     "title": "Sniglarna",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-sniglarna",
+      "color": null,
+      "talk": "smabocker-k631-sniglarna"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "steg-8",
+   "hasPage": true,
+   "skill": "B och Ö",
+   "sounds": [
+    {
+     "spelling": "b"
+    },
+    {
+     "spelling": "ö"
+    }
+   ],
+   "heart": [
+    "dem",
+    "mycket"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 8: B och Ö",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 8: de nya bokstäverna B och Ö och hjärteorden dem och mycket. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "det-snoar",
+     "title": "Det snöar!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-detsnoar",
+      "color": null,
+      "talk": "smabocker-k631-detsnoar"
+     }
+    },
+    {
+     "id": "bjornen",
+     "title": "Björnen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-bjornen",
+      "color": null,
+      "talk": "smabocker-k631-bjornen"
+     }
+    },
+    {
+     "id": "grot-och-brod",
+     "title": "Gröt och bröd",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-grotochbrod",
+      "color": null,
+      "talk": "smabocker-k631-grotochbrod"
+     }
+    },
+    {
+     "id": "host",
+     "title": "Höst",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-host",
+      "color": null,
+      "talk": "smabocker-k631-host"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "steg-9",
+   "hasPage": true,
+   "skill": "C, X, Z, W och Q",
+   "sounds": [
+    {
+     "spelling": "c"
+    },
+    {
+     "spelling": "x"
+    },
+    {
+     "spelling": "z"
+    },
+    {
+     "spelling": "w"
+    },
+    {
+     "spelling": "q"
+    }
+   ],
+   "heart": [
+    "också",
+    "någon"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 9: C, X, Z, W och Q",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 9: de nya bokstäverna C, X, Z, W och Q och hjärteorden också och någon. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "max-och-wilma-pa-cirkus",
+     "title": "Max och Wilma på cirkus",
+     "line": "Nytt i den här boken: c, x och w (cirkus, Max, taxi, Wilma).",
+     "pages": {
+      "book": "smabocker-k628-maxochwilmapacirkus",
+      "color": null,
+      "talk": "smabocker-k631-maxochwilmapacirkus"
+     }
+    },
+    {
+     "id": "felix-cyklar",
+     "title": "Felix cyklar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-felixcyklar",
+      "color": null,
+      "talk": "smabocker-k631-felixcyklar"
+     }
+    },
+    {
+     "id": "max-fiskar",
+     "title": "Max fiskar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-maxfiskar",
+      "color": null,
+      "talk": "smabocker-k631-maxfiskar"
+     }
+    },
+    {
+     "id": "froena-vaxer",
+     "title": "Fröna växer",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-froenavaxer",
+      "color": null,
+      "talk": "smabocker-k631-froenavaxer"
+     }
+    },
+    {
+     "id": "sex-kakor",
+     "title": "Sex kakor",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-sexkakor",
+      "color": null,
+      "talk": "smabocker-k631-sexkakor"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "steg-10",
+   "hasPage": true,
+   "skill": "korta vokaler",
+   "sounds": [
+    {
+     "spelling": "a",
+     "example": "katt"
+    },
+    {
+     "spelling": "e",
+     "example": "en"
+    },
+    {
+     "spelling": "i",
+     "example": "sill"
+    },
+    {
+     "spelling": "o",
+     "example": "ost"
+    },
+    {
+     "spelling": "u",
+     "example": "buss"
+    },
+    {
+     "spelling": "y",
+     "example": "mygga"
+    },
+    {
+     "spelling": "å",
+     "example": "åtta"
+    },
+    {
+     "spelling": "ä",
+     "example": "häst"
+    },
+    {
+     "spelling": "ö",
+     "example": "mössa"
+    },
+    {
+     "spelling": "o",
+     "example": "som"
+    },
+    {
+     "spelling": "o",
+     "example": "sova"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 10: korta vokaler",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 10: korta vokaler. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "min-van",
+     "title": "Min vän",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-minvan",
+      "color": null,
+      "talk": "smabocker-k631-minvan"
+     }
+    },
+    {
+     "id": "klara-ska-sova",
+     "title": "Klara ska sova",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-klaraskasova",
+      "color": null,
+      "talk": "smabocker-k631-klaraskasova"
+     }
+    },
+    {
+     "id": "vem-kan",
+     "title": "Vem kan?",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vemkan",
+      "color": null,
+      "talk": "smabocker-k631-vemkan"
+     }
+    },
+    {
+     "id": "vi-bakar",
+     "title": "Vi bakar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-vibakar",
+      "color": null,
+      "talk": "smabocker-k631-vibakar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "steg-11",
+   "hasPage": true,
+   "skill": "dubbelteckning och ck",
+   "sounds": [
+    {
+     "spelling": "bb"
+    },
+    {
+     "spelling": "dd"
+    },
+    {
+     "spelling": "ff"
+    },
+    {
+     "spelling": "gg"
+    },
+    {
+     "spelling": "ck"
+    },
+    {
+     "spelling": "ll"
+    },
+    {
+     "spelling": "mm"
+    },
+    {
+     "spelling": "nn"
+    },
+    {
+     "spelling": "pp"
+    },
+    {
+     "spelling": "rr"
+    },
+    {
+     "spelling": "ss"
+    },
+    {
+     "spelling": "tt"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "en"
+      },
+      {
+       "spelling": "i",
+       "example": "sill"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "mygga"
+      },
+      {
+       "spelling": "å",
+       "example": "åtta"
+      },
+      {
+       "spelling": "ä",
+       "example": "häst"
+      },
+      {
+       "spelling": "ö",
+       "example": "mössa"
+      },
+      {
+       "spelling": "o",
+       "example": "som"
+      },
+      {
+       "spelling": "o",
+       "example": "sova"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker, steg 11: dubbelteckning och ck",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 11: dubbelteckning och ck. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "misse-vill-ha-mat",
+     "title": "Misse vill ha mat",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-missevillhamat",
+      "color": null,
+      "talk": "smabocker-k631-missevillhamat"
+     }
+    },
+    {
+     "id": "glass",
+     "title": "Glass!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-glass",
+      "color": null,
+      "talk": "smabocker-k631-glass"
+     }
+    },
+    {
+     "id": "bollen",
+     "title": "Bollen",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-bollen",
+      "color": null,
+      "talk": "smabocker-k631-bollen"
+     }
+    },
+    {
+     "id": "elin-simmar",
+     "title": "Elin simmar",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-elinsimmar",
+      "color": null,
+      "talk": "smabocker-k631-elinsimmar"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "steg-12",
+   "hasPage": false,
+   "skill": "ng-ljudet",
+   "sounds": [
+    {
+     "spelling": "ng"
+    },
+    {
+     "spelling": "nk"
+    },
+    {
+     "spelling": "gn"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "m"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "t"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "å"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "v"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "h"
+      },
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "ö"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "q"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a",
+       "example": "katt"
+      },
+      {
+       "spelling": "e",
+       "example": "en"
+      },
+      {
+       "spelling": "i",
+       "example": "sill"
+      },
+      {
+       "spelling": "o",
+       "example": "ost"
+      },
+      {
+       "spelling": "u",
+       "example": "buss"
+      },
+      {
+       "spelling": "y",
+       "example": "mygga"
+      },
+      {
+       "spelling": "å",
+       "example": "åtta"
+      },
+      {
+       "spelling": "ä",
+       "example": "häst"
+      },
+      {
+       "spelling": "ö",
+       "example": "mössa"
+      },
+      {
+       "spelling": "o",
+       "example": "som"
+      },
+      {
+       "spelling": "o",
+       "example": "sova"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "bb"
+      },
+      {
+       "spelling": "dd"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "gg"
+      },
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "mm"
+      },
+      {
+       "spelling": "nn"
+      },
+      {
+       "spelling": "pp"
+      },
+      {
+       "spelling": "rr"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "tt"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Ljudenliga småböcker att skriva ut, steg 12: ng-ljudet",
+   "metaDescription": "Ljudenliga småböcker att skriva ut, steg 12: ng-ljudet. Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "gunga",
+     "title": "Gunga!",
+     "line": null,
+     "pages": {
+      "book": "smabocker-k628-gunga",
+      "color": null,
+      "talk": "smabocker-k631-gunga"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "niva-a",
+   "hasPage": true,
+   "metaTitle": "Småböcker med bilder, nivå A | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå A att skriva ut: en kort rad på varje sida, ett meningsmönster som upprepas och en tydlig bild. Lättlästa texter för förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "i-skogen",
+     "title": "I skogen",
+     "pictureWords": [
+      "räv",
+      "ekorre",
+      "älg"
+     ],
+     "newWords": [
+      "skogen"
+     ],
+     "pages": {
+      "book": "smabocker-k629-iskogen",
+      "color": null,
+      "talk": "smabocker-k631-iskogen"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "mina-leksaker",
+     "title": "Mina leksaker",
+     "pictureWords": [
+      "bil",
+      "båt",
+      "tåg"
+     ],
+     "newWords": [
+      "leksaker"
+     ],
+     "pages": {
+      "book": "smabocker-k629-minaleksaker",
+      "color": "smabocker-k630-minaleksaker",
+      "talk": "smabocker-k631-minaleksaker"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "car"
+     }
+    },
+    {
+     "id": "jag-har-frukt",
+     "title": "Jag har frukt",
+     "pictureWords": [
+      "äpple",
+      "päron",
+      "ananas"
+     ],
+     "newWords": [
+      "frukt"
+     ],
+     "pages": {
+      "book": "smabocker-k629-jagharfrukt",
+      "color": "smabocker-k630-jagharfrukt",
+      "talk": "smabocker-k631-jagharfrukt"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "husdjur",
+     "title": "Husdjur",
+     "pictureWords": [
+      "hamster",
+      "guldfisk",
+      "sköldpadda"
+     ],
+     "newWords": [
+      "husdjur"
+     ],
+     "pages": {
+      "book": "smabocker-k629-husdjur",
+      "color": "smabocker-k630-husdjur",
+      "talk": "smabocker-k631-husdjur"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "hamster"
+     }
+    },
+    {
+     "id": "faglar",
+     "title": "Fåglar",
+     "pictureWords": [
+      "uggla",
+      "pingvin",
+      "påfågel"
+     ],
+     "newWords": [
+      "fåglar"
+     ],
+     "pages": {
+      "book": "smabocker-k629-faglar",
+      "color": "smabocker-k630-faglar",
+      "talk": "smabocker-k631-faglar"
+     },
+     "cover": {
+      "theme": "birds",
+      "noun": "owl"
+     }
+    },
+    {
+     "id": "i-skolan",
+     "title": "I skolan",
+     "pictureWords": [
+      "bok",
+      "penna",
+      "sax"
+     ],
+     "newWords": [
+      "skolan"
+     ],
+     "pages": {
+      "book": "smabocker-k629-iskolan",
+      "color": null,
+      "talk": "smabocker-k631-iskolan"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "stor-och-liten",
+     "title": "Stor och liten",
+     "pictureWords": [
+      "elefant",
+      "mus",
+      "val"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-storochliten",
+      "color": "smabocker-k630-storochliten",
+      "talk": "smabocker-k631-storochliten"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "elephant"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "niva-b",
+   "hasPage": true,
+   "metaTitle": "Småböcker med bilder, nivå B | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå B att skriva ut: korta meningar och ett mönster som ändras, ofta på sista sidan. Lättlästa texter för förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "vem-ar-storst",
+     "title": "Vem är störst?",
+     "pictureWords": [
+      "kalven",
+      "kon",
+      "tjuren"
+     ],
+     "newWords": [
+      "störst"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vemarstorst",
+      "color": null,
+      "talk": "smabocker-k631-vemarstorst"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "bull"
+     }
+    },
+    {
+     "id": "vi-aker",
+     "title": "Vi åker!",
+     "pictureWords": [
+      "bil",
+      "buss",
+      "båt"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-viaker",
+      "color": "smabocker-k630-viaker",
+      "talk": "smabocker-k631-viaker"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    },
+    {
+     "id": "kan-du",
+     "title": "Kan du?",
+     "pictureWords": [
+      "fågel",
+      "säl",
+      "snigel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-kandu",
+      "color": null,
+      "talk": "smabocker-k631-kandu"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "bird"
+     }
+    },
+    {
+     "id": "i-parken",
+     "title": "I parken",
+     "pictureWords": [
+      "gunga",
+      "rutschkana",
+      "sandlådan"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-iparken",
+      "color": null,
+      "talk": "smabocker-k631-iparken"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "slide"
+     }
+    },
+    {
+     "id": "vi-handlar",
+     "title": "Vi handlar",
+     "pictureWords": [
+      "bröd",
+      "mjölk",
+      "glass"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vihandlar",
+      "color": null,
+      "talk": "smabocker-k631-vihandlar"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "bread"
+     }
+    },
+    {
+     "id": "vadret",
+     "title": "Vädret",
+     "pictureWords": [
+      "sol",
+      "regnar",
+      "snöar"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vadret",
+      "color": null,
+      "talk": "smabocker-k631-vadret"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sun"
+     }
+    },
+    {
+     "id": "vi-spelar",
+     "title": "Vi spelar",
+     "pictureWords": [
+      "trumma",
+      "flöjt",
+      "fiol"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vispelar",
+      "color": "smabocker-k630-vispelar",
+      "talk": "smabocker-k631-vispelar"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "niva-c",
+   "hasPage": true,
+   "metaTitle": "Småböcker med bilder, nivå C | att skriva ut",
+   "metaDescription": "Småböcker med bilder på nivå C att skriva ut: korta berättelser och faktaböcker, några sidor med två meningar. Lättlästa texter för förskoleklass och åk 1.",
+   "books": [
+    {
+     "id": "ut-i-snon",
+     "title": "Ut i snön!",
+     "pictureWords": [
+      "jackan",
+      "mössan",
+      "vantarna"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-utisnon",
+      "color": null,
+      "talk": "smabocker-k631-utisnon"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "hat"
+     }
+    },
+    {
+     "id": "vad-ater-djuren",
+     "title": "Vad äter djuren?",
+     "pictureWords": [
+      "älgen",
+      "igelkotten",
+      "ugglan"
+     ],
+     "newWords": [
+      "djuren",
+      "möss"
+     ],
+     "pages": {
+      "book": "smabocker-k629-vadaterdjuren",
+      "color": null,
+      "talk": "smabocker-k631-vadaterdjuren"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "moose"
+     }
+    },
+    {
+     "id": "mu-ba-noff",
+     "title": "Mu, bä, nöff!",
+     "pictureWords": [
+      "kon",
+      "fåret",
+      "grisen"
+     ],
+     "newWords": [
+      "nöff"
+     ],
+     "pages": {
+      "book": "smabocker-k629-mubanoff",
+      "color": "smabocker-k630-mubanoff",
+      "talk": "smabocker-k631-mubanoff"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "cow"
+     }
+    },
+    {
+     "id": "vem-hoppar",
+     "title": "Vem hoppar?",
+     "pictureWords": [
+      "grodan",
+      "fisken",
+      "katten"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-vemhoppar",
+      "color": null,
+      "talk": "smabocker-k631-vemhoppar"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "frog"
+     }
+    },
+    {
+     "id": "i-graset",
+     "title": "I gräset",
+     "pictureWords": [
+      "biet",
+      "masken",
+      "fjärilen"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-igraset",
+      "color": null,
+      "talk": "smabocker-k631-igraset"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "till-stranden",
+     "title": "Till stranden",
+     "pictureWords": [
+      "solen",
+      "sandslott",
+      "krabba"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-tillstranden",
+      "color": "smabocker-k630-tillstranden",
+      "talk": "smabocker-k631-tillstranden"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "kalas",
+     "title": "Kalas!",
+     "pictureWords": [
+      "ballong",
+      "tårta",
+      "paketet"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "smabocker-k629-kalas",
+      "color": null,
+      "talk": "smabocker-k631-kalas"
+     },
+     "cover": {
+      "theme": "christmas",
+      "noun": "present"
+     }
+    }
+   ]
+  }
+ ]
+}

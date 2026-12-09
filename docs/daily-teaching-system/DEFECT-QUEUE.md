@@ -23,6 +23,28 @@ its word) is fixed the same day, not queued.
    copy-range, zoom-checks; the full suite already passed everything else on 2026-12-07), `release-pack.js`, deploy,
    browser check that a redrawn picture is served from `/makers-assets/overlay-512/<sha>/…`.
 3. **The phonics pipeline rerun** for sv/da/de/fi (NEXT-SESSION.md: de evergreen, da sled back into the sound boxes).
+   **DONE 2026-12-09** (711d91b51, approved-words + quarantine reports).
+
+**Batch DQDE, 2026-12-09 (711d91b51; chain `livefix-1130/r10/dqde/chain-dqde.sh`):** the 256 round-10 redraws became the
+library pictures (backup first), German reads applied, and every live page that shows a replaced picture was rebuilt
+and republished in place: 35,197 pages in 22 folders (11 languages × indexed/noindex), 0 failed; HANDOFF §6 done
+(injections restored, titles and descriptions restored against 08:00 that day, repoint, identity), ladder missing 0 in
+all 11. Items 1 and 3 above are done except for what is listed here, which stays for the final batch:
+- **766 live pages show a replaced picture but could not be rebuilt** (`r10/dqde/not-rebuilt.jsonl`): mostly a pinned
+  theme that no longer has enough pictures to render the page (fruits 83, post office 33, reptiles 21, farm animals 18,
+  animals 18, pets 17, spring 16, toys 13, insects 12, …: the theme gets pictures, never a substitute theme), 138 with
+  no fresh ZIP, and the K-405/G1-420 maze scenes whose hero or goal drawing no longer fits its cut (place them again).
+- **305 held pages** (`r10/dqde/held-dq.jsonl`): 223 wait for drawings, 58 for a ruling, 24 for a read; 30 of them
+  German (`de-held-final.txt`: winter/hat, camping/camper, boots redraws; stapler, octopus, ox, Strauß rulings).
+- 2 pages held for a description below the band: es palabras-que-riman-k352, en money-easy-desserts-and-sweets-g2290.
+- Item 2 (the maker release with the round-10 drawings) is not done.
+
+- all · library pictures found by the Swedish SV-2a review (2026-12-09; the new pages avoid them or print the word):
+  `around the house/pillow` (reads as a book or soap), `around the house/stairs` (reads as toy blocks; the library has no
+  staircase), `post office/scale` (reads as a lamp or post: draw a kitchen or bathroom scale), `post office/package`
+  (a box with holes in the lid is wanted for G2-711), `winter/sled` (not read as kälke), `clothing/shirt` (short-sleeved,
+  reads as a blouse: draw a buttoned long-sleeved shirt), `around the house/kitchen` (reads as a room: show a stove and
+  fridge) · redraw into the library, regenerate the live pages that show them.
 
 ## Added later
 (one line per defect: language · page slug or library picture · what is wrong · the source fix)

@@ -65,6 +65,10 @@ const SOUND_EXAMPLE_DE = { z: 'Sofa', s: 'Haus', e: 'Esel', schwa: 'Nase', d: 'D
 /** the German key word of a letter that has two sounds (c says k in Clown; z of s in Sofa) */
 const exampleDe = (spelling, sound) => (spelling === 'c' ? { k: 'Clown', ts: 'Cent' }[sound] : SOUND_EXAMPLE_DE[sound]);
 
+/** "K, Ä och V": the letters of a Swedish stage */
+const ochList = (xs) => (xs.length <= 2 ? xs.join(' och ') : `${xs.slice(0, -1).join(', ')} och ${xs[xs.length - 1]}`);
+/** the Swedish key word of a spelling the scope teaches with two sounds (c says s in cirkus; o says å in som) */
+const SOUND_EXAMPLE_SV = (spelling, sound) => ({ 'c:s': 'cirkus', 'z:s': 'zebra', 'x:ks': 'sax', 'w:v': 'Wilma', 'q:k': 'quiz', 'o:å': 'som', 'o:åå': 'sova', 'o:o': 'ost', 'e:e': 'en', 'ä:ä': 'häst', 'a:a': 'katt', 'i:i': 'sill', 'u:u': 'buss', 'y:y': 'mygga', 'å:å': 'åtta', 'ö:ö': 'mössa' })[spelling + ':' + sound];
 /** "E und R", "Ä, Ö und Ü": the letters of a German stage, as the scope names them */
 const undList = (xs) => (xs.length <= 2 ? xs.join(' und ') : `${xs.slice(0, -1).join(', ')} und ${xs[xs.length - 1]}`);
 /** the text of the hubs per language; English is the text of 2026-11-22 */
@@ -115,6 +119,43 @@ const TEXT = {
       metaDescription: 'Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–C), aus einem Blatt gefaltet.',
     },
   },
+  // (2026-12-09) Swedish: "småböcker" + "ljudenliga" + "lättlästa texter för barn att skriva ut" (report.sv.md)
+  sv: {
+    setSlug: (n) => `steg-${n}`,
+    levelSlug: (l) => `niva-${l.toLowerCase()}`,
+    // a letter stage is named by its capitals ("K, Ä och V"); a stage named by its sound keeps its name in lower case
+    // ("korta vokaler": it follows a colon in headings and titles)
+    skillOf: (st) => {
+      const letters = st.name.split(/\s+/);
+      if (letters.every((x) => [...x].length === 1)) { const L = letters.map((x) => x.toUpperCase()); return { skill: ochList(L), sounds: ochList(L) }; }
+      return { skill: st.name, sounds: st.name };
+    },
+    checkSkill: false,
+    soundExample: SOUND_EXAMPLE_SV,
+    setTitle: (n, sk) => [`Ljudenliga småböcker att skriva ut, steg ${n}: ${sk.skill}`, `Ljudenliga småböcker, steg ${n}: ${sk.skill}`].find((t) => t.length <= 60) || `Småböcker, steg ${n}: ${sk.skill}`,
+    setDescription: (st, sk) => {
+      const letters = /^[A-ZÅÄÖ](, | och |$)/.test(sk.skill);
+      const what = letters ? (sk.skill.includes(' och ') ? 'de nya bokstäverna ' : 'den nya bokstaven ') + sk.skill : sk.skill;
+      const hearts = st.heart.length ? (st.heart.length === 1 ? ` och hjärtordet ${st.heart[0]}` : ` och hjärteorden ${ochList(st.heart)}`).replace('hjärtordet', 'hjärteordet') : '';
+      const heads = [`Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}${hearts}.`, `Ljudenliga småböcker att skriva ut, steg ${st.n}: ${what}.`];
+      const tails = ['Varje bok viks av ett papper och har frågor till texten. För förskoleklass och åk 1.', 'För förskoleklass och åk 1.'];
+      return heads.flatMap((h) => tails.map((t) => `${h} ${t}`)).find((x) => x.length <= 160) || `${heads[1]} ${tails[1]}`;
+    },
+    noteLine: /^Nytt i den här boken: .*?\.(?=\s|$)/,
+    levelTitle: (level) => fitTitle(`Småböcker med bilder, nivå ${level}`, ['lättlästa böcker att skriva ut', 'att skriva ut', 'åk 1']),
+    levelDescription: (level) => `Småböcker med bilder på nivå ${level} att skriva ut: ${LEVEL_ABOUT_SV[level]}. Lättlästa texter för förskoleklass och åk 1.`,
+    notLetter: /[^a-zåäöé' ]+/g,
+    index: {
+      metaTitle: 'Småböcker att skriva ut för förskoleklass och åk 1',
+      metaDescription: 'Ljudenliga småböcker steg för steg och småböcker med bilder på nivå A–C. Varje bok skrivs ut på ett papper och viks ihop, med frågor att prata om till varje bok.',
+    },
+  },
+};
+/** what a Swedish nivå asks of the child, for the meta description */
+const LEVEL_ABOUT_SV = {
+  A: 'en kort rad på varje sida, ett meningsmönster som upprepas och en tydlig bild',
+  B: 'korta meningar och ett mönster som ändras, ofta på sista sidan',
+  C: 'korta berättelser och faktaböcker, några sidor med två meningar',
 };
 /** what a German Lesestufe asks of the child, for the meta description */
 const LEVEL_ABOUT_DE = {

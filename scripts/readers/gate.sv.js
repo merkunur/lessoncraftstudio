@@ -195,8 +195,8 @@ function refuseFirst(tok, stage, lex) {
 // A: åk 1 before the jullov (stage 4); B: after it (stage 7); C: the spring (stage 9).
 const LEVELS = {
   A: { stage: 4, words: 6, sentences: 1, sight: ['jag', 'en', 'ett', 'titta', 'här', 'är', 'det', 'och', 'min', 'mitt', 'mina', 'har', 'stor', 'stort', 'liten', 'litet'] },
-  B: { stage: 7, words: 8, sentences: 1, sight: ['du', 'han', 'hon', 'vi', 'kan', 'vill', 'inte', 'också', 'ja', 'nej', 'på', 'i', 'med', 'till', 'dig', 'mig', 'vem', 'var', 'den', 'de', 'bor', 'kommer', 'alla', 'där'] },
-  C: { stage: 9, words: 9, sentences: 2, sight: ['vad', 'idag', 'sedan', 'nu', 'men', 'uppe', 'nere', 'mycket', 'äter', 'dricker', 'sover', 'simmar', 'springer', 'hoppar', 'flyger', 'åker', 'gärna', 'när', 'säger', 'får'] },
+  B: { stage: 7, words: 8, sentences: 1, sight: ['du', 'han', 'hon', 'vi', 'kan', 'vill', 'inte', 'också', 'ja', 'nej', 'på', 'i', 'med', 'till', 'dig', 'mig', 'vem', 'var', 'den', 'de', 'bor', 'kommer', 'alla', 'där', 'som'] },
+  C: { stage: 9, words: 9, sentences: 2, sight: ['vad', 'idag', 'sedan', 'nu', 'men', 'uppe', 'nere', 'mycket', 'äter', 'dricker', 'sover', 'simmar', 'springer', 'hoppar', 'flyger', 'åker', 'gärna', 'när', 'säger', 'får', 'åt', 'sitter', 'tittar', 'finns'] },
 };
 const sightOf = (level) => { const out = new Set(); for (const k of ['A', 'B', 'C']) { for (const w of LEVELS[k].sight) out.add(w.toLowerCase()); if (k === level) break; } return out; };
 const special = (w, b) => ((RARE.includes(w) || CARE.includes(w)) && !(b.allow || []).includes(w) ? (RARE.includes(w) ? 'a rare word' : 'a word that needs care') : null);
@@ -333,6 +333,7 @@ if (require.main === module) {
       ['parse: hej waits for stage 10 (short e before a final j)', 'stage', () => (st('hej') === 10 ? ['stage'] : ['got ' + st('hej')])],
       ['a word that needs care where the book does not allow it', 'F5', () => { const b = clone(books.find((x) => (x.allow || []).length)); b.allow = []; return checkBook(b, lex); }],
       ['o read as å (som) waits for stage 10', 'stage', () => (stageOfParse(PARSES.som) === 10 ? ['stage'] : ['got ' + stageOfParse(PARSES.som)])],
+      ['o read as å before two consonants (post) waits for stage 10', 'stage', () => (stageOfParse(PARSES.post) === 10 ? ['stage'] : ['got ' + stageOfParse(PARSES.post)])],
       ['a heart word is refused before its stage (också at stage 8)', 'heart word', () => [refuseFirst('också', 8, lex) || '']],
       ['parse: choklad is refused (ch)', 'refuse', () => (parse('choklad').refuse ? ['refuse'] : [])],
       ['parse: zoo is refused (a doubled vowel)', 'refuse', () => (parse('zoo').refuse ? ['refuse'] : [])],

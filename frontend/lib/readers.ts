@@ -17,7 +17,7 @@ import { deckAssets } from '@/lib/seo/landing-content';
 import type { TeachNav } from '@/lib/category-nav-data';
 
 /** the languages that have reader hubs */
-export const READER_HUB_LOCALES = ['en', 'de'] as const;
+export const READER_HUB_LOCALES = ['en', 'de', 'sv'] as const;
 
 export interface ReaderPages { book: string; color: string | null; talk: string | null }
 export interface ReaderBook {

@@ -30,7 +30,9 @@ function themeAxisKey(cacheTheme) {
   return String(cacheTheme).trim().toLowerCase().replace(/\s+/g, '_');
 }
 
-function ageRangeForSpec(spec) {
+function ageRangeForSpec(spec, locale) {
+  // a type whose band differs in one language (2026-12-09: the German Lesehefte are Klasse-1 books, the English ones K)
+  if (locale && spec.ageRangeByLocale && spec.ageRangeByLocale[locale]) return spec.ageRangeByLocale[locale];
   const prefix = String(spec.id).split('-')[0];
   const age = AGE_BY_ID_PREFIX[prefix];
   if (!age) throw new Error('manifest: unknown id prefix for ' + spec.id);
@@ -78,7 +80,7 @@ function buildManifest(o) {
   const { spec, difficulty, locale, deckId, generatedAt, strings } = o;
   const variant = o.variant || 1;
   const themeKey = themeAxisKey(o.cacheTheme);
-  const ageRange = ageRangeForSpec(spec);
+  const ageRange = ageRangeForSpec(spec, locale);
   const imagesUsed = o.imagesUsed || [];
 
   // images_used: clean vocab-resolvable paths (/images/<themeKey>/<noun>.webp)

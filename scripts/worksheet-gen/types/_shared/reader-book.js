@@ -78,7 +78,7 @@ function makeReaderBook(cfg) {
   // the version to colour exists only for a book whose EVERY picture has its line-art twin (the same drawing)
   const mine = (loc) => booksOf(loc).filter((b) => (cfg.mode === 'talk' ? true : b.series === cfg.mode && (!cfg.bw || [b.cover, ...b.pics].every(twin))));
   return {
-    id: cfg.id, slug: cfg.slug, gradeBand: cfg.gradeBand || 'K',
+    id: cfg.id, slug: cfg.slug, gradeBand: cfg.gradeBand || 'K', ageRangeByLocale: cfg.ageRangeByLocale,
     assetClass: 'icon-placement',
     exerciseType: 'readers',
     themeAxis: { applicable: false },

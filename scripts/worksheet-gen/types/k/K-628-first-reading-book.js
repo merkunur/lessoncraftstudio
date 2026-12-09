@@ -4,6 +4,6 @@
 'use strict';
 const { makeReaderBook } = require('../_shared/reader-book.js');
 module.exports = makeReaderBook({
-  id: 'K-628', slug: 'first-reading-book', mode: 'first', gradeBand: 'K',
-  i18n: { de: {title: '{U}', instruction: 'Falte die obere Hälfte nach hinten, dann die linke Hälfte nach hinten: So entsteht ein kleines Heft. Lies jede Seite. Male dann, was dort steht.', by: 'Gemalt von', seoName: '{T}: Leseheft für Klasse 1', stage: 'Leseheft · Stufe {N}: {L}', level: 'Lesestufe {N}'}, en: { title: '{U}', instruction: 'Fold the top half back, then fold the left half back to make a little book. Read each page. Then draw what it says.', by: 'Pictures by', seoName: '{T}: A Decodable Mini-Book', stage: 'Decodable · Set {N}: {L}', level: 'Level {N}' } },
+  id: 'K-628', slug: 'first-reading-book', mode: 'first', gradeBand: 'K', ageRangeByLocale: { de: '6-8' },
+  i18n: { de: {title: '{U}', instruction: 'Falte die obere Hälfte nach hinten, dann die linke Hälfte nach hinten: So entsteht ein kleines Heft. Lies jede Seite. Male dann, was dort steht.', by: 'Gemalt von', seoName: '{T}: Leseheft', stage: 'Leseheft · Stufe {N}: {L}', level: 'Lesestufe {N}'}, en: { title: '{U}', instruction: 'Fold the top half back, then fold the left half back to make a little book. Read each page. Then draw what it says.', by: 'Pictures by', seoName: '{T}: A Decodable Mini-Book', stage: 'Decodable · Set {N}: {L}', level: 'Level {N}' } },
 });

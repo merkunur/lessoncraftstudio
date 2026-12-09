@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * The gate of the English reader hubs (Daily Teaching System, Part 8.2): /en/readers, /en/readers/set-<n>,
- * /en/readers/level-<a|b|c>.
+ * The gate of the reader hubs (Daily Teaching System, Part 8.2): /<loc>/readers and its set (stufe) and level
+ * (lesestufe) pages, for every language whose hubs file exists (or --locale=<l>). English /en/readers/set-<n>,
+ * /en/readers/level-<a|b|c>; German /de/readers/stufe-<n>, /de/readers/lesestufe-<a|b|c>.
  *
  *   node scripts/readers/gate-hubs.js --live=<live.jsonl>                  the hubs file against the books and a live list
  *   node scripts/readers/gate-hubs.js --decks-root=/var/www/lcs-media/decks   … against the deck folders on the server
@@ -41,8 +42,17 @@ const MIN_BOOKS = 3;
 const MINI = { first: 'K-628', theme: 'K-629' };
 const COLOR = 'K-630';
 const TALK = 'K-631';
-const typeOfSlug = (slug) => { const m = String(slug).match(/^readers-k(\d{3})-/); return m ? `K-${m[1]}` : null; };
-const unitOfSlug = (slug) => { const m = String(slug).match(/^readers-k\d{3}-([a-z0-9]+)$/); return m ? m[1] : null; };
+/** what differs per language: the deck prefix, the hub slugs, the metadata files of the site, the "about Level" rule */
+const LANG = {
+  en: { prefix: 'readers', setSlug: (n) => `set-${n}`, levelSlug: (l) => `level-${String(l).toLowerCase()}`, aboutRule: true },
+  de: { prefix: 'lesehefte', setSlug: (n) => `stufe-${n}`, levelSlug: (l) => `lesestufe-${String(l).toLowerCase()}`, aboutRule: false },
+};
+let LOC = 'en';
+const L = () => LANG[LOC];
+/** "free" may stand in metadata only (a download is metered), in either language */
+const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b/i;
+/** nothing asks the child to guess from the picture */
+const SAYS_GUESS = /\bguess|\berrat|\bratet\b|\braten\b/i;
 const unitOf = (id) => id.replace(/-/g, '');
 const norm = (s) => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
@@ -52,7 +62,7 @@ function liveFromList(file) {
   for (const line of fs.readFileSync(file, 'utf8').split(/\r?\n/)) {
     if (!line.trim()) continue;
     const d = JSON.parse(line);
-    if (d.loc !== 'en') continue;
+    if (d.loc !== LOC) continue;
     const m = String(d.deck_id || '').match(/-u([a-z0-9]+)$/);
     live.set(d.slug, { type: d.type, unit: m ? m[1] : null });
   }
@@ -63,8 +73,8 @@ function liveFromDecks(root, books) {
   for (const b of books) {
     const types = [b.series === 'first' ? MINI.first : MINI.theme, TALK].concat(b.series === 'theme' ? [COLOR] : []);
     for (const t of types) {
-      const slug = `readers-${t.toLowerCase().replace('-', '')}-${unitOf(b.id)}`;
-      if (fs.existsSync(path.join(root, 'en', slug, 'deck.html'))) live.set(slug, { type: t, unit: unitOf(b.id) });
+      const slug = `${L().prefix}-${t.toLowerCase().replace('-', '')}-${unitOf(b.id)}`;
+      if (fs.existsSync(path.join(root, LOC, slug, 'deck.html'))) live.set(slug, { type: t, unit: unitOf(b.id) });
     }
   }
   return live;
@@ -75,11 +85,11 @@ function existingMeta() {
   const out = [];
   const add = (where, t, d) => { if (t) out.push({ where, kind: 'title', text: t }); if (d) out.push({ where, kind: 'description', text: d }); };
   const read = (p) => { try { return JSON.parse(fs.readFileSync(path.join(FRONT, p), 'utf8')); } catch { return null; } };
-  const units = read('content/units/units.en.json');
+  const units = read(`content/units/units.${LOC}.json`);
   if (units) for (const u of [...(units.units || []), ...(units.plans || [])]) add(`units/${u.slug}`, u.metaTitle, u.metaDescription);
-  const landings = read('content/seo-landing/en.json');
+  const landings = read(`content/seo-landing/${LOC}.json`);
   if (landings) for (const l of landings.landings || []) add(`worksheets/${l.slug}`, l.title, l.metaDescription);
-  for (const p of ['content/units/ui.en.json', 'content/assessments/ui.en.json']) { const u = read(p); if (u) add(p, u.hubMetaTitle, u.hubMetaDescription); }
+  for (const p of [`content/units/ui.${LOC}.json`, `content/assessments/ui.${LOC}.json`]) { const u = read(p); if (u) add(p, u.hubMetaTitle, u.hubMetaDescription); }
   return out;
 }
 
@@ -118,6 +128,7 @@ function visibleTexts(hubs, ui) {
   return out;
 }
 function levelNamedBare(text) {
+  if (!L().aboutRule) return null;   // German names its own Lesestufen; the US "about Level" rule is English
   // every "Level A" / "Levels A to C" / "Level {level}" must follow "about"
   for (const m of text.matchAll(/\b(Levels?)\s+(?:[A-C]\b|\{level\})/g)) {
     const before = text.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
@@ -149,9 +160,9 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
       const b = byId.get(x.id);
       if (seen.has(x.id)) fail('H3', `"${x.id}" is listed twice`);
       seen.add(x.id);
-      if (!b) { fail('H3', `"${x.id}" on ${g.slug} is not a book of books.en.js`); continue; }
+      if (!b) { fail('H3', `"${x.id}" on ${g.slug} is not a book of books.${LOC}.js`); continue; }
       if (g.kind === 'set' ? b.series !== 'first' || b.stage !== g.key : b.series !== 'theme' || b.level !== g.key) fail('H3', `"${x.id}" is on ${g.slug}, not on its own set or level`);
-      if (x.title !== b.title) fail('H3', `"${x.id}" is titled "${x.title}" on the hubs and "${b.title}" in books.en.js`);
+      if (x.title !== b.title) fail('H3', `"${x.id}" is titled "${x.title}" on the hubs and "${b.title}" in books.${LOC}.js`);
       const want = { book: MINI[b.series], color: COLOR, talk: TALK };
       for (const k of ['book', 'color', 'talk']) {
         const slug = x.pages[k];
@@ -171,7 +182,7 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
     if (!g.books.length) fail('H4', `${g.slug} has no book and must not be in the file`);
     if (g.hasPage && g.books.length < MIN_BOOKS) fail('H4', `${g.slug} has a page with ${g.books.length} book(s); a page needs ${MIN_BOOKS}`);
     if (!g.hasPage && g.books.length >= MIN_BOOKS) fail('H4', `${g.slug} holds ${g.books.length} books and has no page`);
-    if (g.slug !== (g.kind === 'set' ? `set-${g.key}` : `level-${String(g.key).toLowerCase()}`)) fail('H4', `${g.slug} is not the address of ${g.kind} ${g.key}`);
+    if (g.slug !== (g.kind === 'set' ? L().setSlug(g.key) : L().levelSlug(g.key))) fail('H4', `${g.slug} is not the address of ${g.kind} ${g.key}`);
   }
   // H5 + H6: titles and descriptions of the pages that exist
   const pages = [{ slug: 'readers', ...hubs.index }, ...groups.filter((g) => g.hasPage).map((g) => ({ slug: `readers/${g.slug}`, metaTitle: g.metaTitle, metaDescription: g.metaDescription }))];
@@ -185,18 +196,18 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
     if (!p.metaTitle || p.metaTitle.length < 30 || p.metaTitle.length > 65) fail('H6', `${p.slug}: title of ${String(p.metaTitle || '').length} characters (30 to 65)`);
     if (!p.metaDescription || p.metaDescription.length < 110 || p.metaDescription.length > 170) fail('H6', `${p.slug}: description of ${String(p.metaDescription || '').length} characters (110 to 170)`);
     for (const t of [p.metaTitle, p.metaDescription]) { const bare = levelNamedBare(t || ''); if (bare) fail('H7', `${p.slug}: "${bare}" in the metadata without "about"`); }
-    if (/\bguess/i.test(`${p.metaTitle} ${p.metaDescription}`)) fail('H7', `${p.slug}: the metadata speaks of guessing`);
+    if (SAYS_GUESS.test(`${p.metaTitle} ${p.metaDescription}`)) fail('H7', `${p.slug}: the metadata speaks of guessing`);
   }
   // H7: visible text
   for (const v of visibleTexts(hubs, ui)) {
-    if (/\bfree\b/i.test(v.text)) fail('H7', `${v.where} says "free" on the page: "${v.text}"`);
-    if (/\bguess/i.test(v.text)) fail('H7', `${v.where} speaks of guessing: "${v.text}"`);
+    if (SAYS_FREE.test(v.text)) fail('H7', `${v.where} says "free" on the page: "${v.text}"`);
+    if (SAYS_GUESS.test(v.text)) fail('H7', `${v.where} speaks of guessing: "${v.text}"`);
     if (!LEVEL_ANY_KEYS.has(v.key)) { const bare = levelNamedBare(v.text); if (bare) fail('H7', `${v.where} names "${bare}" without "about": "${v.text}"`); }
   }
   // H8: strings used and existing
   const { used, prefixes } = uiUse;
   for (const k of Object.keys(ui)) if (!used.has(k) && ![...prefixes].some((p) => k.startsWith(p))) fail('H8', `ui.${k} is used by no page`);
-  for (const k of used) if (!(k in ui)) fail('H8', `a page reads ui.${k}, which ui.en.json does not have`);
+  for (const k of used) if (!(k in ui)) fail('H8', `a page reads ui.${k}, which ui.${LOC}.json does not have`);
   return f;
 }
 
@@ -204,10 +215,10 @@ function check({ hubs, ui, books, live, existing, uiUse }) {
 function pageExpectation(hubs, slug) {
   if (slug === 'readers') {
     const books = [...hubs.sets, ...hubs.levels].flatMap((g) => g.books);
-    return { path: '/en/readers', metaTitle: hubs.index.metaTitle, metaDescription: hubs.index.metaDescription, books };
+    return { path: `/${LOC}/readers`, index: true, metaTitle: hubs.index.metaTitle, metaDescription: hubs.index.metaDescription, books };
   }
   const g = [...hubs.sets, ...hubs.levels].find((x) => `readers/${x.slug}` === slug);
-  return { path: `/en/${slug}`, metaTitle: g.metaTitle, metaDescription: g.metaDescription, books: g.books };
+  return { path: `/${LOC}/${slug}`, index: false, metaTitle: g.metaTitle, metaDescription: g.metaDescription, books: g.books };
 }
 const decode = (s) => String(s).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 function checkRendered(html, exp) {
@@ -222,7 +233,11 @@ function checkRendered(html, exp) {
   const robots = (html.match(/<meta name="robots" content="([^"]*)"/) || [])[1] || '';
   if (!/^index, follow\b/.test(robots) || /noindex/.test(robots)) fail(`robots is "${robots}"`);
   const alts = [...html.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/gi)].map((m) => `${m[1]}=${m[2]}`).sort();
-  if (alts.join(' ') !== [`en=${url}`, `x-default=${url}`].join(' ')) fail(`hreflang is [${alts.join(', ')}], not en + x-default`);
+  // the index declares every language whose hubs exist (x-default = English); a set or level page only itself
+  const hubLocs = exp.index ? HUB_LOCALES : [LOC];
+  const wantAlts = hubLocs.map((l) => `${l}=${HOST}/${l}/readers${exp.index ? '' : exp.path.slice(`/${LOC}/readers`.length)}`);
+  if (hubLocs.includes('en')) wantAlts.push(`x-default=${HOST}/en/readers${exp.index ? '' : exp.path.slice(`/${LOC}/readers`.length)}`);
+  if (alts.join(' ') !== wantAlts.sort().join(' ')) fail(`hreflang is [${alts.join(', ')}], not [${wantAlts.join(', ')}]`);
   const h1 = (html.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) fail(`${h1} h1 elements`);
   const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1]); } catch { return null; } }).filter(Boolean);
@@ -232,13 +247,13 @@ function checkRendered(html, exp) {
   if (!coll) fail('no CollectionPage JSON-LD');
   else if (!coll.mainEntity || coll.mainEntity.numberOfItems !== exp.books.length) fail(`the ItemList holds ${coll.mainEntity && coll.mainEntity.numberOfItems} books, not ${exp.books.length}`);
   const want = new Set(exp.books.flatMap((b) => [b.pages.book, b.pages.color, b.pages.talk]).filter(Boolean));
-  const got = new Set([...html.matchAll(/href="\/en\/decks\/([^"/]+)\/"/g)].map((m) => m[1]));
+  const got = new Set([...html.matchAll(new RegExp(`href="/${LOC}/decks/([^"/]+)/"`, 'g'))].map((m) => m[1]));
   for (const s of want) if (!got.has(s)) fail(`no link to the page ${s}`);
   for (const s of got) if (!want.has(s)) fail(`a link to ${s}, which is not a page of its books`);
   // the page's own content (the site's header and footer are not the hub's text)
   const main = (html.match(/<main[\s>][\s\S]*?<\/main>/) || [''])[0];
   if (!main) fail('no <main>');
-  if (/\bfree\b/i.test(decode(main.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')))) fail('the visible page says "free"');
+  if (SAYS_FREE.test(decode(main.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')))) fail('the visible page says "free"');
   return f;
 }
 async function render(base, hubs) {
@@ -251,11 +266,12 @@ async function render(base, hubs) {
     if (r.status !== 200) { f.push({ rule: 'R1', msg: `${exp.path} answers ${r.status}` }); continue; }
     f.push(...checkRendered(r.html, exp));
   }
-  const absent = [...hubs.sets, ...hubs.levels].filter((g) => !g.hasPage).map((g) => `/en/readers/${g.slug}`)
-    .concat(['/en/readers/set-99', '/en/readers/level-d', '/en/readers/set-0', '/de/readers', '/fr/readers/level-a', '/sv/readers']);
+  const absent = [...hubs.sets, ...hubs.levels].filter((g) => !g.hasPage).map((g) => `/${LOC}/readers/${g.slug}`)
+    .concat([`/${LOC}/readers/${L().setSlug(99)}`, `/${LOC}/readers/${L().levelSlug('d')}`, `/${LOC}/readers/${L().setSlug(0)}`, `/${LOC}/readers/${LOC === 'en' ? 'stufe-4' : 'set-4'}`])
+    .concat(['fr', 'sv', 'es', 'fi'].filter((l) => !HUB_LOCALES.includes(l)).map((l) => `/${l}/readers`));
   for (const p of absent) { const r = await get(p); if (r.status !== 404) f.push({ rule: 'R1', msg: `${p} answers ${r.status}, not 404` }); }
-  const units = await get('/en/units');
-  if (!/href="\/en\/readers"/.test(units.html)) f.push({ rule: 'R1', msg: '/en/units has no link to /en/readers' });
+  const units = await get(`/${LOC}/units`);
+  if (units.status === 200 && !new RegExp(`href="/${LOC}/readers"`).test(units.html)) f.push({ rule: 'R1', msg: `/${LOC}/units has no link to /${LOC}/readers` });
   return f;
 }
 
@@ -268,8 +284,8 @@ function poison(base) {
   const dropFromLive = (c, b) => { for (const k of ['book', 'color', 'talk']) if (b.pages[k]) c.live.delete(b.pages[k]); };
   const cases = [
     ['H1', 'a live book left off its page', (c) => { page(c).books.pop(); }],
-    ['H1', 'a live book with another mini-book slug', (c) => { c.live.set('readers-k629-isepets', { type: anyBook(c).pages.book.includes('k628') ? 'K-628' : 'K-629', unit: 'x' }); anyBook(c).pages.book = 'readers-k629-isepets'; }],
-    ['H2', 'a slug that is not live', (c) => { anyBook(c).pages.talk = 'readers-k631-notlive'; }],
+    ['H1', 'a live book with another mini-book slug', (c) => { c.live.set(`${L().prefix}-k629-isepets`, { type: anyBook(c).pages.book.includes('k628') ? 'K-628' : 'K-629', unit: 'x' }); anyBook(c).pages.book = `${L().prefix}-k629-isepets`; }],
+    ['H2', 'a slug that is not live', (c) => { anyBook(c).pages.talk = `${L().prefix}-k631-notlive`; }],
     ['H2', 'a Read and Talk page standing as the mini-book', (c) => { const b = anyBook(c); if (b.pages.talk) b.pages.book = b.pages.talk; }],
     ['H2', 'a live Read and Talk page left out', (c) => { anyBook(c).pages.talk = null; }],
     ['H3', 'a book moved to another set or level', (c) => { const g = c.hubs.levels.find((l) => l.level !== 'C') || c.hubs.levels[0]; const other = c.hubs.levels.find((l) => l !== g); other.books.push(g.books.shift()); }],
@@ -277,7 +293,7 @@ function poison(base) {
     ['H3', 'a book that books.en.js does not have', (c) => { page(c).books[0].id = 'no-such-book'; }],
     ['H4', 'a page with 2 books', (c) => { const g = page(c); while (g.books.length > 2) dropFromLive(c, g.books.pop()); }],
     ['H4', 'a set or level with 3 books and no page', (c) => { const g = page(c); while (g.books.length > 3) dropFromLive(c, g.books.pop()); g.hasPage = false; }],
-    ['H4', 'an empty level in the file', (c) => { c.hubs.levels.push({ level: 'C', slug: 'level-c', hasPage: false, metaTitle: 'x', metaDescription: 'y', books: [] }); }],
+    ['H4', 'an empty level in the file', (c) => { c.hubs.levels.push({ level: 'C', slug: L().levelSlug('c'), hasPage: false, metaTitle: 'x', metaDescription: 'y', books: [] }); }],
     ['H5', 'two pages with one title', (c) => { page(c).metaTitle = c.hubs.index.metaTitle.toUpperCase(); }],
     ['H5', 'two pages with one description', (c) => { page(c).metaDescription = `  ${c.hubs.index.metaDescription} `; }],
     ['H5', 'the title of an existing landing', (c) => { c.hubs.index.metaTitle = base.existing.find((e) => e.kind === 'title' && e.text.length >= 30 && e.text.length <= 65).text; }],
@@ -286,8 +302,13 @@ function poison(base) {
     ['H7', '"free" in a visible string', (c) => { c.ui.indexLead = 'Free little books for children who are learning to read.'; }],
     ['H7', '"free" in a book line', (c) => { const g = c.hubs.levels[0]; g.books[0].newWords = ['free']; }],
     ['H7', 'guessing from the picture', (c) => { c.ui.howPicture2 = 'If a word is hard, use the picture to guess it.'; }],
+    ...(L().aboutRule ? [
     ['H7', '"Level B" without "about"', (c) => { c.ui.levelLeadB = 'Little books at Level B: short sentences.'; }],
     ['H7', '"Level A" without "about" in a description', (c) => { page(c).metaDescription = 'Level A picture readers to print: one short line on each page, a repeating sentence pattern and one clear picture.'; }],
+    ] : [
+    ['H7', '"kostenlos" in a visible string', (c) => { c.ui.indexLead = 'Kostenlose kleine Hefte für Kinder, die lesen lernen.'; }],
+    ['H7', 'raten from the picture', (c) => { c.ui.howPicture2 = 'Ist ein Wort schwer, darf das Kind es am Bild erraten.'; }],
+    ]),
     ['H8', 'a string no page uses', (c) => { c.ui.orphan = 'A sentence nobody reads.'; }],
     ['H8', 'a string a page uses and the file lacks', (c) => { delete c.ui.talkLink; }],
   ];
@@ -320,21 +341,22 @@ function poison(base) {
   const good = [
     `<html><head><title>${esc(g.metaTitle)}</title><meta name="description" content="${esc(g.metaDescription)}"/>`,
     `<meta name="robots" content="index, follow, max-image-preview:large"/><link rel="canonical" href="${url}"/>`,
-    `<link rel="alternate" hrefLang="en" href="${url}"/><link rel="alternate" hrefLang="x-default" href="${url}"/></head><body><main class="un"><h1>T</h1>`,
-    ...g.books.flatMap((b) => [b.pages.book, b.pages.color, b.pages.talk]).filter(Boolean).map((s) => `<a href="/en/decks/${s}/">x</a>`),
+    `<link rel="alternate" hrefLang="${LOC}" href="${url}"/>${LOC === 'en' ? `<link rel="alternate" hrefLang="x-default" href="${url}"/>` : ''}</head><body><main class="un"><h1>T</h1>`,
+    ...g.books.flatMap((b) => [b.pages.book, b.pages.color, b.pages.talk]).filter(Boolean).map((s) => `<a href="/${LOC}/decks/${s}/">x</a>`),
     `<script type="application/ld+json">${JSON.stringify({ '@type': 'CollectionPage', mainEntity: { numberOfItems: g.books.length } })}</script>`,
     `<script type="application/ld+json">${JSON.stringify({ '@type': 'BreadcrumbList' })}</script></main></body></html>`,
   ].join('');
   const htmlCases = [
-    ['a missing book link', good.replace(`<a href="/en/decks/${g.books[0].pages.book}/">x</a>`, '')],
-    ['a link to a page that is not its book', good.replace('<h1>T</h1>', '<h1>T</h1><a href="/en/decks/readers-k628-other/">x</a>')],
+    ['a missing book link', good.replace(`<a href="/${LOC}/decks/${g.books[0].pages.book}/">x</a>`, '')],
+    ['a link to a page that is not its book', good.replace('<h1>T</h1>', `<h1>T</h1><a href="/${LOC}/decks/${L().prefix}-k628-other/">x</a>`)],
     ['noindex', good.replace('index, follow', 'noindex, follow')],
     ['a wrong canonical', good.replace(`canonical" href="${url}"`, `canonical" href="${url}/"`)],
-    ['a German alternate', good.replace('</head>', `<link rel="alternate" hrefLang="de" href="${HOST}/de/readers"/></head>`)],
+    ['an alternate in another language', good.replace('</head>', `<link rel="alternate" hrefLang="${LOC === 'en' ? 'de' : 'en'}" href="${HOST}/${LOC === 'en' ? 'de' : 'en'}/readers/${L().setSlug(4)}"/></head>`)],
     ['two h1', good.replace('<h1>T</h1>', '<h1>T</h1><h1>U</h1>')],
     ['no BreadcrumbList', good.replace('"BreadcrumbList"', '"Thing"')],
     ['another title', good.replace(`<title>${esc(g.metaTitle)}`, '<title>Readers')],
     ['"free" on the page', good.replace('<h1>T</h1>', '<h1>T</h1><p>Free books</p>')],
+    ['"kostenlos" on the page', good.replace('<h1>T</h1>', '<h1>T</h1><p>Kostenlose Hefte</p>')],
   ];
   const goodGot = checkRendered(good, g);
   if (goodGot.length) bad++;
@@ -349,25 +371,34 @@ function poison(base) {
   return bad;
 }
 
-async function main() {
-  const args = process.argv.slice(2);
-  const opt = (k) => { const a = args.find((x) => x.startsWith(`--${k}=`)); return a ? a.slice(k.length + 3) : null; };
-  const hubsFile = opt('hubs') || path.join(FRONT, 'content/readers/hubs.en.json');
-  const uiFile = opt('ui') || path.join(FRONT, 'content/readers/ui.en.json');
-  const books = require('./books.en.js');
+/** the languages whose hubs exist on disk (the rendered index declares exactly these) */
+const HUB_LOCALES = Object.keys(LANG).filter((l) => fs.existsSync(path.join(FRONT, `content/readers/hubs.${l}.json`)));
+
+async function gateOne(args, opt) {
+  const hubsFile = opt('hubs') || path.join(FRONT, `content/readers/hubs.${LOC}.json`);
+  const uiFile = opt('ui') || path.join(FRONT, `content/readers/ui.${LOC}.json`);
+  const books = require(`./books.${LOC}.js`);
   let live;
   if (opt('live')) live = liveFromList(opt('live'));
   else if (opt('decks-root')) live = liveFromDecks(opt('decks-root'), books);
-  else { console.error('usage: gate-hubs.js --live=<live.jsonl> | --decks-root=<dir> [--render=<base>] [--poison] [--hubs=<file>] [--ui=<file>]'); process.exit(2); }
+  else { console.error('usage: gate-hubs.js --live=<live.jsonl> | --decks-root=<dir> [--locale=<l>] [--render=<base>] [--poison] [--hubs=<file>] [--ui=<file>]'); process.exit(2); }
   const base = { hubs: JSON.parse(fs.readFileSync(hubsFile, 'utf8')), ui: JSON.parse(fs.readFileSync(uiFile, 'utf8')), books, live, existing: existingMeta(), uiUse: usedUiKeys() };
-  if (args.includes('--poison')) process.exit(poison(base) ? 1 : 0);
+  if (args.includes('--poison')) return poison(base) ? 1 : 0;
   const findings = check(base);
   if (opt('render')) findings.push(...await render(opt('render').replace(/\/+$/, ''), base.hubs));
   const groups = [...base.hubs.sets, ...base.hubs.levels];
   const pages = groups.filter((g) => g.hasPage).map((g) => g.slug);
-  for (const x of findings) console.log(`FAIL ${x.rule}  ${x.msg}`);
-  console.log(`[gate-hubs] ${groups.reduce((n, g) => n + g.books.length, 0)} books in ${groups.length} sets and levels; pages: readers${pages.length ? `, ${pages.join(', ')}` : ''}; live pages known: ${live.size}${opt('render') ? `; rendered from ${opt('render')}` : ''}`);
-  console.log(findings.length ? `[gate-hubs] ${findings.length} finding(s)` : '[gate-hubs] clean');
-  process.exit(findings.length ? 1 : 0);
+  for (const x of findings) console.log(`FAIL ${x.rule}  [${LOC}] ${x.msg}`);
+  console.log(`[gate-hubs ${LOC}] ${groups.reduce((n, g) => n + g.books.length, 0)} books in ${groups.length} sets and levels; pages: readers${pages.length ? `, ${pages.join(', ')}` : ''}; live pages known: ${live.size}${opt('render') ? `; rendered from ${opt('render')}` : ''}`);
+  console.log(findings.length ? `[gate-hubs ${LOC}] ${findings.length} finding(s)` : `[gate-hubs ${LOC}] clean`);
+  return findings.length ? 1 : 0;
+}
+async function main() {
+  const args = process.argv.slice(2);
+  const opt = (k) => { const a = args.find((x) => x.startsWith(`--${k}=`)); return a ? a.slice(k.length + 3) : null; };
+  const locales = opt('locale') ? [opt('locale')] : HUB_LOCALES;
+  let bad = 0;
+  for (const l of locales) { if (!LANG[l]) { console.error(`gate-hubs: no settings for the language ${l}`); process.exit(2); } LOC = l; bad += await gateOne(args, opt); }
+  process.exit(bad ? 1 : 0);
 }
 main().catch((e) => { console.error(e); process.exit(2); });

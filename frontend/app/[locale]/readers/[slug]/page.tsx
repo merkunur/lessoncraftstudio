@@ -5,7 +5,7 @@ import { INDEXABLE_ROBOTS } from '@/lib/seo/robots';
 import { CANONICAL_HOST, canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildHreflangAlternates } from '@/lib/seo/hreflang';
 import { ogLocaleMap } from '@/lib/schema-generator';
-import { READER_HUB_LOCALES, findReaderGroup, getReaderHubs, getReaderUi, readerThumb } from '@/lib/readers';
+import { findReaderGroup, getReaderHubs, getReaderUi, readerThumb } from '@/lib/readers';
 import ReaderGroupPage from '@/components/readers/ReaderGroupPage';
 
 /**
@@ -30,7 +30,9 @@ export async function generateMetadata({ params }: { params: PageParams }): Prom
   if (!group) return { robots: { index: false, follow: false } };
   const page = group.kind === 'set' ? group.set : group.level;
   const url = canonicalUrl(localePath(locale, 'readers', page.slug));
-  const languages = buildHreflangAlternates(READER_HUB_LOCALES, (l) => canonicalUrl(localePath(l, 'readers', page.slug)), CANONICAL_HOST);
+  // a set or level page has no counterpart in another language (each language has its own books and stages): it
+  // declares itself only (English: en + x-default, as before)
+  const languages = buildHreflangAlternates([locale], (l) => canonicalUrl(localePath(l, 'readers', page.slug)), CANONICAL_HOST);
   const first = page.books[0];
   return {
     title: { absolute: page.metaTitle },

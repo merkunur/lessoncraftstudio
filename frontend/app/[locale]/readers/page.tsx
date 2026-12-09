@@ -12,7 +12,7 @@ import ReadersHub from '@/components/readers/ReadersHub';
  * The readers hub: /<locale>/readers (Daily Teaching System, Part 8.2). The decodable readers by phonics set and the
  * picture readers by level, with how to print, fold and use a mini-book. English only: every other language, and a
  * language without a book whose mini-book page is live, answers 404. hreflang declares the languages whose hub
- * exists (today English alone, with x-default = English).
+ * exists (English and German; x-default = English).
  * No searchParams or cookie reads: the page is the same for everyone.
  */
 // The root layout reads headers(): an on-demand static page is HTTP 500 in production (same ruling as /units).
@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: { params: PageParams }): Prom
   // (a missing page answers 404 through notFound() below; noindex keeps the 404 shell out of any index)
   if (!hubs || !ui) return { robots: { index: false, follow: false } };
   const url = canonicalUrl(localePath(locale, 'readers'));
-  const languages = buildHreflangAlternates(READER_HUB_LOCALES, (l) => canonicalUrl(localePath(l, 'readers')), CANONICAL_HOST);
+  // only the languages whose hubs exist (a language listed in READER_HUB_LOCALES before its books are live has none)
+  const withHubs = (await Promise.all(READER_HUB_LOCALES.map(async (l) => ((await getReaderHubs(l)) ? l : null)))).filter((l): l is (typeof READER_HUB_LOCALES)[number] => !!l);
+  const languages = buildHreflangAlternates(withHubs, (l) => canonicalUrl(localePath(l, 'readers')), CANONICAL_HOST);
   const first = hubs.sets[0]?.books[0] ?? hubs.levels[0]?.books[0];
   const { metaTitle, metaDescription } = hubs.index;
   return {

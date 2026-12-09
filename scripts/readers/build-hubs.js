@@ -29,7 +29,7 @@ const fs = require('fs');
 const path = require('path');
 
 const REPO = path.resolve(__dirname, '..', '..');
-const OUT_DEFAULT = path.join(REPO, 'frontend', 'content', 'readers', 'hubs.en.json');
+const OUT_OF = (locale) => path.join(REPO, 'frontend', 'content', 'readers', `hubs.${locale}.json`);
 const MIN_BOOKS = 3;
 const TYPES = { book: { first: 'K-628', theme: 'K-629' }, color: 'K-630', talk: 'K-631' };
 
@@ -60,6 +60,61 @@ const LEVEL_ABOUT = {
 const LEVEL_GRADE = { A: 'kindergarten', B: 'kindergarten', C: 'kindergarten and first grade' };
 /** a key word for a spelling that the scope teaches twice (s, th): the sound it says in this set */
 const SOUND_EXAMPLE = { z: 'is', th: 'thin', dh: 'this' };
+
+/** "E und R", "Ä, Ö und Ü": the letters of a German stage, as the scope names them */
+const undList = (xs) => (xs.length <= 2 ? xs.join(' und ') : `${xs.slice(0, -1).join(', ')} und ${xs[xs.length - 1]}`);
+/** the text of the hubs per language; English is the text of 2026-11-22 */
+const TEXT = {
+  en: {
+    setSlug: (n) => `set-${n}`,
+    levelSlug: (l) => `level-${l.toLowerCase()}`,
+    skillOf: (st) => { const sk = SET_SKILL[st.n]; if (!sk) throw new Error(`set ${st.n} has live books and no SET_SKILL entry`); return sk; },
+    checkSkill: true,
+    setTitle: (n, sk) => fitTitle(`Decodable Readers Set ${n}: ${sk.skill}`, ['Printable Mini-Books', 'Mini-Books', 'Printable']),
+    setDescription: (st, sk) => {
+      const head = `Decodable readers to print for phonics Set ${st.n}: ${sk.sounds}.`;
+      const hearts = [`Heart words ${andList(quoted(st.heart))}.`, `${NUMBER_WORDS[st.heart.length] || st.heart.length} new heart words.`];
+      const tails = ['Little books that fold from one sheet, each with a Read and Talk page.', 'Little books that fold from one sheet of paper.', 'Mini-books for K–1.'];
+      return hearts.flatMap((h) => tails.map((t) => `${head} ${h} ${t}`)).find((x) => x.length <= 165) || `${head} ${tails[2]}`;
+    },
+    noteLine: /^New in this book: .*?\.(?=\s|$)/,
+    levelTitle: (level) => fitTitle(`Picture Readers About Level ${level}`, [`Printable Mini-Books for ${level === 'C' ? 'K–1' : 'K'}`, 'Printable Mini-Books', 'Mini-Books']),
+    levelDescription: (level) => `Picture readers about Level ${level} to print: ${LEVEL_ABOUT[level]}. One-sheet emergent readers for ${LEVEL_GRADE[level]}.`,
+    notLetter: /[^a-z' ]+/g,
+    index: {
+      metaTitle: 'Free Printable Decodable Readers for Kindergarten and 1st Grade',
+      metaDescription: 'Decodable readers by phonics set and picture readers about Levels A to C, as little books that fold from one sheet of paper. Each book has a Read and Talk page.',
+    },
+  },
+  de: {
+    setSlug: (n) => `stufe-${n}`,
+    levelSlug: (l) => `lesestufe-${l.toLowerCase()}`,
+    // the stage's letters as the Anlauttabelle names them ("E und R"); the meta description lists its spellings
+    skillOf: (st) => ({ skill: undList(st.name.split(/\s+/)), sounds: undList([...new Set(st.gpc.map((g) => g.split(':')[0]))]) }),
+    checkSkill: false,
+    setTitle: (n, sk) => fitTitle(`Lesehefte Stufe ${n}: ${sk.skill}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1']),
+    setDescription: (st, sk) => {
+      const head = `Lesehefte zum Ausdrucken für Stufe ${st.n} der Silbenmethode: neue Buchstaben ${sk.skill}.`;
+      const hearts = st.heart.length ? [`Merkwörter: ${st.heart.join(', ')}.`, ''] : [''];
+      const tails = ['Kleine Hefte aus einem Blatt, jedes mit einer Seite zum Lesen und Sprechen.', 'Kleine Hefte aus einem Blatt für Klasse 1.', 'Für Klasse 1.'];
+      return hearts.flatMap((h) => tails.map((t) => [head, h, t].filter(Boolean).join(' '))).find((x) => x.length <= 165) || `${head} ${tails[2]}`;
+    },
+    noteLine: /^Neu in diesem Heft: .*?\.(?=\s|$)/,
+    levelTitle: (level) => fitTitle(`Bilderlesehefte Lesestufe ${level}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1']),
+    levelDescription: (level) => `Bilderlesehefte der Lesestufe ${level} zum Ausdrucken: ${LEVEL_ABOUT_DE[level]}. Kleine Hefte aus einem Blatt für Klasse 1.`,
+    notLetter: /[^a-zäöüß' ]+/g,
+    index: {
+      metaTitle: 'Lesehefte für Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos',
+      metaDescription: 'Lesehefte zum Selbstlesen Stufe für Stufe nach der Silbenmethode und Bilderlesehefte der Lesestufen A bis C: kleine Hefte aus einem Blatt zum Falten.',
+    },
+  },
+};
+/** what a German Lesestufe asks of the child, for the meta description */
+const LEVEL_ABOUT_DE = {
+  A: 'eine kurze Zeile je Seite, ein wiederholtes Satzmuster, ein klares Bild',
+  B: 'kurze Sätze und ein Satzmuster, das sich ändert, oft auf der letzten Seite',
+  C: 'kleine Geschichten und Sachhefte, manche Seiten mit zwei Sätzen',
+};
 
 const spellingsBefore = (scope, n) => new Set(scope.stages.filter((s) => s.n < n).flatMap((s) => s.gpc.map((g) => g.split(':')[0])));
 /** the spellings a set teaches; one the scope teaches twice (s, th) carries a key word for the sound it says here */
@@ -99,6 +154,8 @@ function readLive(file, locale) {
 }
 
 function buildHubs({ books, scope, live, locale = 'en' }) {
+  const T = TEXT[locale];
+  if (!T) throw new Error(`build-hubs: no text for the language ${locale}`);
   const unitOf = (id) => id.replace(/-/g, '');
   const units = new Map();
   for (const b of books) {
@@ -117,8 +174,8 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
   for (const st of scope.stages) {
     const own = books.filter((b) => b.series === 'first' && b.stage === st.n).map((b) => ({ b, pages: booksOn(b) })).filter((x) => x.pages.book);
     if (!own.length) continue;
-    const sk = SET_SKILL[st.n];
-    if (!sk) throw new Error(`set ${st.n} has live books and no SET_SKILL entry`);
+    const sk = T.skillOf(st);
+    if (T.checkSkill) {
     const tokens = new Set(sk.sounds.toLowerCase().split(/[^a-z_/]+/).filter(Boolean));
     const taughtBefore = spellingsBefore(scope, st.n);
     for (const g of st.gpc) {
@@ -127,15 +184,12 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
       const said = tokens.has(spelling) && (!taughtBefore.has(spelling) || tokens.has(`/${sound}/`));
       if (!said) throw new Error(`SET_SKILL[${st.n}].sounds does not name "${spelling}" (${g}) of scope.en.js`);
     }
+    }
     const sounds = soundsOf(scope, st);
-    // the longest description that fits a search result (≤ 165 characters)
-    const head = `Decodable readers to print for phonics Set ${st.n}: ${sk.sounds}.`;
-    const hearts = [`Heart words ${andList(quoted(st.heart))}.`, `${NUMBER_WORDS[st.heart.length] || st.heart.length} new heart words.`];
-    const tails = ['Little books that fold from one sheet, each with a Read and Talk page.', 'Little books that fold from one sheet of paper.', 'Mini-books for K–1.'];
-    const description = hearts.flatMap((h) => tails.map((t) => `${head} ${h} ${t}`)).find((s) => s.length <= 165) || `${head} ${tails[2]}`;
+    const description = T.setDescription(st, sk);
     sets.push({
       n: st.n,
-      slug: `set-${st.n}`,
+      slug: T.setSlug(st.n),
       hasPage: own.length >= MIN_BOOKS,
       skill: sk.skill,
       sounds,
@@ -143,10 +197,10 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
       blends: !!st.blends,
       // the sets before, as the set page names them ("Set 1 (m, s, a, t, p)"): their spellings, each once
       before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: soundsOf(scope, s) })),
-      metaTitle: fitTitle(`Decodable Readers Set ${st.n}: ${sk.skill}`, ['Printable Mini-Books', 'Mini-Books', 'Printable']),
+      metaTitle: T.setTitle(st.n, sk),
       metaDescription: description,
       books: own.map(({ b, pages }) => {
-        const m = String(b.note || '').match(/^New in this book: .*?\.(?=\s|$)/);
+        const m = String(b.note || '').match(T.noteLine);
         return { id: b.id, title: b.title, line: m ? m[0] : null, pages };
       }),
     });
@@ -158,17 +212,17 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
     if (!own.length) continue;
     levels.push({
       level,
-      slug: `level-${level.toLowerCase()}`,
+      slug: T.levelSlug(level),
       hasPage: own.length >= MIN_BOOKS,
-      metaTitle: fitTitle(`Picture Readers About Level ${level}`, [`Printable Mini-Books for ${level === 'C' ? 'K–1' : 'K'}`, 'Printable Mini-Books', 'Mini-Books']),
-      metaDescription: `Picture readers about Level ${level} to print: ${LEVEL_ABOUT[level]}. One-sheet emergent readers for ${LEVEL_GRADE[level]}.`,
+      metaTitle: T.levelTitle(level),
+      metaDescription: T.levelDescription(level),
       books: own.map(({ b, pages }) => {
         // the words each picture carries, as the Read and Talk page lists them: one phrase when they stand side by
         // side in the page's text ("teddy bear", "ice cream"), else each word apart ("nest", "chicks")
         const words = [];
         for (const [i, p] of (b.pics || []).entries()) {
           const ws = p.words || [];
-          const text = ` ${String((b.pages || [])[i] || '').replace(/ \| /g, ' ').toLowerCase().replace(/[^a-z' ]+/g, ' ')} `.replace(/\s+/g, ' ');
+          const text = ` ${String((b.pages || [])[i] || '').replace(/ \| /g, ' ').toLowerCase().replace(T.notLetter, ' ')} `.replace(/\s+/g, ' ');
           const phrase = ws.join(' ');
           for (const w of ws.length > 1 && text.includes(` ${phrase.toLowerCase()} `) ? [phrase] : ws) if (w && !words.includes(w)) words.push(w);
         }
@@ -183,10 +237,7 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
     hubs: {
       locale,
       minBooks: MIN_BOOKS,
-      index: {
-        metaTitle: 'Free Printable Decodable Readers for Kindergarten and 1st Grade',
-        metaDescription: 'Decodable readers by phonics set and picture readers about Levels A to C, as little books that fold from one sheet of paper. Each book has a Read and Talk page.',
-      },
+      index: { metaTitle: T.index.metaTitle, metaDescription: T.index.metaDescription },
       sets,
       levels,
     },
@@ -198,14 +249,15 @@ function main() {
   const args = process.argv.slice(2);
   const liveFile = args.find((a) => !a.startsWith('--'));
   if (!liveFile) { console.error('usage: node scripts/readers/build-hubs.js <live.jsonl> [--check] [--out=<path>]'); process.exit(2); }
-  const out = (args.find((a) => a.startsWith('--out=')) || '').slice(6) || OUT_DEFAULT;
-  const books = require('./books.en.js');
-  const scope = require('./scope.en.js');
-  const { hubs, unused } = buildHubs({ books, scope, live: readLive(liveFile, 'en') });
+  const locale = (args.find((a) => a.startsWith('--locale=')) || '--locale=en').slice(9);
+  const out = (args.find((a) => a.startsWith('--out=')) || '').slice(6) || OUT_OF(locale);
+  const books = require(`./books.${locale}.js`);
+  const scope = require(`./scope.${locale}.js`);
+  const { hubs, unused } = buildHubs({ books, scope, live: readLive(liveFile, locale), locale });
   const text = `${JSON.stringify(hubs, null, 1)}\n`;
   const nBooks = hubs.sets.concat(hubs.levels).reduce((n, g) => n + g.books.length, 0);
   const pages = hubs.sets.concat(hubs.levels).filter((g) => g.hasPage).map((g) => g.slug);
-  if (unused.length) console.warn(`[build-hubs] ${unused.length} live deck(s) belong to no book of books.en.js: ${unused.join(', ')}`);
+  if (unused.length) console.warn(`[build-hubs] ${unused.length} live deck(s) belong to no book of books.${locale}.js: ${unused.join(', ')}`);
   if (args.includes('--check')) {
     const now = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : '';
     if (now !== text) { console.error(`[build-hubs] ${path.relative(REPO, out)} is not up to date: run node scripts/readers/build-hubs.js ${liveFile}`); process.exit(1); }
@@ -217,5 +269,5 @@ function main() {
   console.log(`[build-hubs] wrote ${path.relative(REPO, out)}: ${nBooks} books on the hubs; pages: index${pages.length ? `, ${pages.join(', ')}` : ''}`);
 }
 
-module.exports = { buildHubs, readLive, MIN_BOOKS, TYPES };
+module.exports = { buildHubs, readLive, MIN_BOOKS, TYPES, TEXT };
 if (require.main === module) main();

@@ -488,7 +488,14 @@ export default async function HomePage({ params }: { params: { locale: string } 
 
 /** The Reading Room's data (homepage, 2026-11-22): a shelf of seven books (picture readers and decodable readers in
  *  turn, from the first set to the last), the sets and levels, from content/readers. null in a language without readers. */
+/** the room's own three strings (everything else comes from content/readers/ui.<loc>.json) */
+const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: string }> = {
+  en: { title: 'Little books for children learning to read', tag: 'Set {n}', cta: 'See all {n} readers' },
+  de: { title: 'Kleine Hefte für Kinder, die lesen lernen', tag: 'Stufe {n}', cta: 'Alle {n} Lesehefte ansehen' },
+};
 async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
+  const R = READERS_ROOM_TEXT[locale];
+  if (!R) return null;
   const hubs = await getReaderHubs(locale);
   const ui = await getReaderUi(locale);
   if (!hubs || !ui) return null;
@@ -504,12 +511,15 @@ async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   // a cover opens its own book: on a group page at the book's anchor, on the index at the group (one anchor per link)
   const bookHref = (groupPage: string, id: string) => (groupPage.includes('#') ? groupPage : groupPage + '#' + id);
   const level = (l: string, i: number) => { const g = levels.find((x) => x.level === l); const b = g && (g.books[i] || g.books[0]); return b ? { title: b.title, href: bookHref(levelPage(l), b.id), kind: 'picture' as const, tag: fill(ui.levelHeading, { level: l }), cover: b.cover ? pic(b.cover.theme, b.cover.noun) : null } : null; };
-  const set = (n: number) => { const g = sets.find((x) => x.n === n); const b = g && g.books[0]; return b ? { title: b.title, href: bookHref(setPage(n), b.id), kind: 'decodable' as const, tag: 'Set ' + n, letters: [...new Set(g.sounds.map((x) => x.spelling))].slice(0, 5) } : null; };
-  const books = [level('A', 0), set(2), level('B', 1), set(6), level('C', 0), set(8), set(10)].filter(Boolean) as ReadersRoomData['books'];
+  const set = (n: number) => { const g = sets.find((x) => x.n === n); const b = g && g.books[0]; return b ? { title: b.title, href: bookHref(setPage(n), b.id), kind: 'decodable' as const, tag: fill(R.tag, { n }), letters: [...new Set(g.sounds.map((x) => x.spelling))].slice(0, 5) } : null; };
+  // four decodable sets across the series: 2, 6, 8 and 10 where all four have books (English), else four spread evenly
+  const ns = sets.map((g) => g.n);
+  const picks = [2, 6, 8, 10].every((n) => ns.includes(n)) ? [2, 6, 8, 10] : [...new Set([0, 1, 2, 3].map((i) => ns[Math.round((i * (ns.length - 1)) / 3)]))];
+  const books = [level('A', 0), set(picks[0]), level('B', 1), set(picks[1]), level('C', 0), ...picks.slice(2).map(set)].filter(Boolean) as ReadersRoomData['books'];
   const total = sets.reduce((k, g) => k + g.books.length, 0) + levels.reduce((k, g) => k + g.books.length, 0);
   const lead = ui.indexLead.split(/(?<=\.)\s+/);
   return {
-    title: 'Little books for children learning to read',
+    title: R.title,
     lead: lead.slice(2).join(' ') || ui.indexLead,
     books,
     decodableTitle: ui.kindDecodableTitle,
@@ -521,7 +531,7 @@ async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
     pictureText: first(ui.kindPictureText),
     levels: levels.map((l) => ({ label: l.level, href: levelPage(l.level), name: fill(ui.levelHeading, { level: l.level }) })),
     fold: lead[1] || ui.fold3,
-    cta: 'See all ' + total + ' readers',
+    cta: fill(R.cta, { n: total }),
     ctaHref: '/' + locale + '/readers',
   };
 }

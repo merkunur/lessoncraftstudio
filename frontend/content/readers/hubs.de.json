@@ -1,0 +1,2303 @@
+{
+ "locale": "de",
+ "minBooks": 3,
+ "index": {
+  "metaTitle": "Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos",
+  "metaDescription": "Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–C), aus einem Blatt gefaltet."
+ },
+ "sets": [
+  {
+   "n": 4,
+   "slug": "stufe-4",
+   "hasPage": true,
+   "skill": "E und R",
+   "sounds": [
+    {
+     "spelling": "e",
+     "example": "Esel"
+    },
+    {
+     "spelling": "e",
+     "example": "Nase"
+    },
+    {
+     "spelling": "r"
+    }
+   ],
+   "heart": [
+    "der",
+    "die",
+    "das"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 4: E und R | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 4 der Silbenmethode: neue Buchstaben E und R. Merkwörter: der, die, das. Kleine Hefte aus einem Blatt für Klasse 1.",
+   "books": [
+    {
+     "id": "esel-und-lama",
+     "title": "Esel und Lama",
+     "line": "Neu in diesem Heft: e und r, die Merkwörter der, die, das.",
+     "pages": {
+      "book": "lesehefte-k628-eselundlama",
+      "color": null,
+      "talk": "lesehefte-k631-eselundlama"
+     }
+    },
+    {
+     "id": "omas-sessel",
+     "title": "Omas Sessel",
+     "line": "Neu in diesem Heft: e und r.",
+     "pages": {
+      "book": "lesehefte-k628-omassessel",
+      "color": null,
+      "talk": "lesehefte-k631-omassessel"
+     }
+    },
+    {
+     "id": "los-ole-los",
+     "title": "Los, Ole, los!",
+     "line": "Neu in diesem Heft: e und r.",
+     "pages": {
+      "book": "lesehefte-k628-losolelos",
+      "color": null,
+      "talk": "lesehefte-k631-losolelos"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "stufe-5",
+   "hasPage": true,
+   "skill": "U und N",
+   "sounds": [
+    {
+     "spelling": "u"
+    },
+    {
+     "spelling": "n"
+    }
+   ],
+   "heart": [
+    "ich"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 5: U und N | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 5 der Silbenmethode: neue Buchstaben U und N. Merkwort: ich. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "ich-male",
+     "title": "Ich male",
+     "line": "Neu in diesem Heft: u und n, das Merkwort ich.",
+     "pages": {
+      "book": "lesehefte-k628-ichmale",
+      "color": null,
+      "talk": "lesehefte-k631-ichmale"
+     }
+    },
+    {
+     "id": "melone-und-ananas",
+     "title": "Melone und Ananas",
+     "line": "Neu in diesem Heft: u und n, das Merkwort ich.",
+     "pages": {
+      "book": "lesehefte-k628-meloneundananas",
+      "color": null,
+      "talk": "lesehefte-k631-meloneundananas"
+     }
+    },
+    {
+     "id": "alle-rennen",
+     "title": "Alle rennen",
+     "line": "Neu in diesem Heft: u und n.",
+     "pages": {
+      "book": "lesehefte-k628-allerennen",
+      "color": null,
+      "talk": "lesehefte-k631-allerennen"
+     }
+    },
+    {
+     "id": "nasen",
+     "title": "Nasen",
+     "line": "Neu in diesem Heft: n (das u üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-nasen",
+      "color": null,
+      "talk": "lesehefte-k631-nasen"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "stufe-6",
+   "hasPage": true,
+   "skill": "T und Ei",
+   "sounds": [
+    {
+     "spelling": "t"
+    },
+    {
+     "spelling": "ei"
+    }
+   ],
+   "heart": [
+    "nicht"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 6: T und Ei | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 6 der Silbenmethode: neue Buchstaben T und Ei. Merkwort: nicht. Kleine Hefte aus einem Blatt für Klasse 1.",
+   "books": [
+    {
+     "id": "ein-eis",
+     "title": "Ein Eis",
+     "line": "Neu in diesem Heft: t und ei, das Merkwort nicht.",
+     "pages": {
+      "book": "lesehefte-k628-eineis",
+      "color": null,
+      "talk": "lesehefte-k631-eineis"
+     }
+    },
+    {
+     "id": "das-nest",
+     "title": "Das Nest",
+     "line": "Neu in diesem Heft: t und ei.",
+     "pages": {
+      "book": "lesehefte-k628-dasnest",
+      "color": null,
+      "talk": "lesehefte-k631-dasnest"
+     }
+    },
+    {
+     "id": "meine-laterne",
+     "title": "Meine Laterne",
+     "line": "Neu in diesem Heft: t und ei.",
+     "pages": {
+      "book": "lesehefte-k628-meinelaterne",
+      "color": null,
+      "talk": "lesehefte-k631-meinelaterne"
+     }
+    },
+    {
+     "id": "mutter-ente",
+     "title": "Mutter Ente",
+     "line": "Neu in diesem Heft: t und ei.",
+     "pages": {
+      "book": "lesehefte-k628-mutterente",
+      "color": null,
+      "talk": "lesehefte-k631-mutterente"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "stufe-7",
+   "hasPage": true,
+   "skill": "F und H",
+   "sounds": [
+    {
+     "spelling": "f"
+    },
+    {
+     "spelling": "h"
+    }
+   ],
+   "heart": [
+    "sie"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 7: F und H | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 7 der Silbenmethode: neue Buchstaben F und H. Merkwort: sie. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "lottes-hamster",
+     "title": "Lottes Hamster",
+     "line": "Neu in diesem Heft: f und h.",
+     "pages": {
+      "book": "lesehefte-k628-lotteshamster",
+      "color": null,
+      "talk": "lesehefte-k631-lotteshamster"
+     }
+    },
+    {
+     "id": "der-hase",
+     "title": "Der Hase",
+     "line": "Neu in diesem Heft: f und h.",
+     "pages": {
+      "book": "lesehefte-k628-derhase",
+      "color": null,
+      "talk": "lesehefte-k631-derhase"
+     }
+    },
+    {
+     "id": "hose-und-mantel",
+     "title": "Hose und Mantel",
+     "line": "Neu in diesem Heft: h (das f üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-hoseundmantel",
+      "color": null,
+      "talk": "lesehefte-k631-hoseundmantel"
+     }
+    },
+    {
+     "id": "an-der-tafel",
+     "title": "An der Tafel",
+     "line": "Neu in diesem Heft: f und h.",
+     "pages": {
+      "book": "lesehefte-k628-andertafel",
+      "color": null,
+      "talk": "lesehefte-k631-andertafel"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "stufe-8",
+   "hasPage": true,
+   "skill": "W und D",
+   "sounds": [
+    {
+     "spelling": "w"
+    },
+    {
+     "spelling": "d",
+     "example": "Dose"
+    },
+    {
+     "spelling": "d",
+     "example": "Hund"
+    }
+   ],
+   "heart": [
+    "wie",
+    "von"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 8: W und D | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 8 der Silbenmethode: neue Buchstaben W und D. Merkwörter: wie, von. Kleine Hefte aus einem Blatt für Klasse 1.",
+   "books": [
+    {
+     "id": "wo-ist-der-hut",
+     "title": "Wo ist der Hut?",
+     "line": "Neu in diesem Heft: w und d.",
+     "pages": {
+      "book": "lesehefte-k628-woistderhut",
+      "color": null,
+      "talk": "lesehefte-k631-woistderhut"
+     }
+    },
+    {
+     "id": "wer-will-torte",
+     "title": "Wer will Torte?",
+     "line": "Neu in diesem Heft: w und d.",
+     "pages": {
+      "book": "lesehefte-k628-werwilltorte",
+      "color": null,
+      "talk": "lesehefte-k631-werwilltorte"
+     }
+    },
+    {
+     "id": "wo-ist-mio",
+     "title": "Wo ist Mio?",
+     "line": "Neu in diesem Heft: w und d.",
+     "pages": {
+      "book": "lesehefte-k628-woistmio",
+      "color": null,
+      "talk": "lesehefte-k631-woistmio"
+     }
+    },
+    {
+     "id": "der-wurm",
+     "title": "Der Wurm",
+     "line": "Neu in diesem Heft: w und d.",
+     "pages": {
+      "book": "lesehefte-k628-derwurm",
+      "color": null,
+      "talk": "lesehefte-k631-derwurm"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "stufe-9",
+   "hasPage": true,
+   "skill": "Au und P",
+   "sounds": [
+    {
+     "spelling": "au"
+    },
+    {
+     "spelling": "p"
+    }
+   ],
+   "heart": [
+    "auch"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 9: Au und P | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 9 der Silbenmethode: neue Buchstaben Au und P. Merkwort: auch. Kleine Hefte aus einem Blatt für Klasse 1.",
+   "books": [
+    {
+     "id": "die-raupe",
+     "title": "Die Raupe",
+     "line": "Neu in diesem Heft: au und p.",
+     "pages": {
+      "book": "lesehefte-k628-dieraupe",
+      "color": null,
+      "talk": "lesehefte-k631-dieraupe"
+     }
+    },
+    {
+     "id": "pause",
+     "title": "Pause!",
+     "line": "Neu in diesem Heft: au und p.",
+     "pages": {
+      "book": "lesehefte-k628-pause",
+      "color": null,
+      "talk": "lesehefte-k631-pause"
+     }
+    },
+    {
+     "id": "post-von-opa",
+     "title": "Post von Opa",
+     "line": "Neu in diesem Heft: au und p, das Merkwort von (aus Stufe 8).",
+     "pages": {
+      "book": "lesehefte-k628-postvonopa",
+      "color": null,
+      "talk": "lesehefte-k631-postvonopa"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "stufe-10",
+   "hasPage": true,
+   "skill": "K und B",
+   "sounds": [
+    {
+     "spelling": "k"
+    },
+    {
+     "spelling": "b",
+     "example": "Ball"
+    },
+    {
+     "spelling": "b",
+     "example": "Korb"
+    }
+   ],
+   "heart": [
+    "zu"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 10: K und B | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 10 der Silbenmethode: neue Buchstaben K und B. Merkwort: zu. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "opa-baut",
+     "title": "Opa baut",
+     "line": "Neu in diesem Heft: k und b (au und p schon aus Stufe 9).",
+     "pages": {
+      "book": "lesehefte-k628-opabaut",
+      "color": null,
+      "talk": "lesehefte-k631-opabaut"
+     }
+    },
+    {
+     "id": "tor",
+     "title": "Tor!",
+     "line": "Neu in diesem Heft: b (das k üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-tor",
+      "color": null,
+      "talk": "lesehefte-k631-tor"
+     }
+    },
+    {
+     "id": "ein-keks",
+     "title": "Ein Keks",
+     "line": "Neu in diesem Heft: k und b, das Merkwort auch (aus Stufe 9).",
+     "pages": {
+      "book": "lesehefte-k628-einkeks",
+      "color": null,
+      "talk": "lesehefte-k631-einkeks"
+     }
+    },
+    {
+     "id": "auf-dem-baum",
+     "title": "Auf dem Baum",
+     "line": "Neu in diesem Heft: k und b.",
+     "pages": {
+      "book": "lesehefte-k628-aufdembaum",
+      "color": null,
+      "talk": "lesehefte-k631-aufdembaum"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "stufe-11",
+   "hasPage": true,
+   "skill": "Sch und G",
+   "sounds": [
+    {
+     "spelling": "sch"
+    },
+    {
+     "spelling": "g",
+     "example": "Gabel"
+    },
+    {
+     "spelling": "g",
+     "example": "Zug"
+    }
+   ],
+   "heart": [
+    "ja"
+   ],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "b",
+       "example": "Ball"
+      },
+      {
+       "spelling": "b",
+       "example": "Korb"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 11: Sch und G | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 11 der Silbenmethode: neue Buchstaben Sch und G. Merkwort: ja. Kleine Hefte aus einem Blatt für Klasse 1.",
+   "books": [
+    {
+     "id": "die-schaukel",
+     "title": "Die Schaukel",
+     "line": "Neu in diesem Heft: sch (das g üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dieschaukel",
+      "color": null,
+      "talk": "lesehefte-k631-dieschaukel"
+     }
+    },
+    {
+     "id": "tims-fisch",
+     "title": "Tims Fisch",
+     "line": "Neu in diesem Heft: sch und g.",
+     "pages": {
+      "book": "lesehefte-k628-timsfisch",
+      "color": null,
+      "talk": "lesehefte-k631-timsfisch"
+     }
+    },
+    {
+     "id": "der-igel",
+     "title": "Der Igel",
+     "line": "Neu in diesem Heft: g.",
+     "pages": {
+      "book": "lesehefte-k628-derigel",
+      "color": null,
+      "talk": "lesehefte-k631-derigel"
+     }
+    },
+    {
+     "id": "was-gibt-es",
+     "title": "Was gibt es?",
+     "line": "Neu in diesem Heft: g.",
+     "pages": {
+      "book": "lesehefte-k628-wasgibtes",
+      "color": null,
+      "talk": "lesehefte-k631-wasgibtes"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "stufe-12",
+   "hasPage": true,
+   "skill": "ch und Z",
+   "sounds": [
+    {
+     "spelling": "ch",
+     "example": "Dach"
+    },
+    {
+     "spelling": "ch",
+     "example": "Licht"
+    },
+    {
+     "spelling": "z"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "b",
+       "example": "Ball"
+      },
+      {
+       "spelling": "b",
+       "example": "Korb"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "g",
+       "example": "Gabel"
+      },
+      {
+       "spelling": "g",
+       "example": "Zug"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 12: ch und Z | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 12 der Silbenmethode: neue Buchstaben ch und Z. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "gute-nacht",
+     "title": "Gute Nacht",
+     "line": "Neu in diesem Heft: ch (das z üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-gutenacht",
+      "color": null,
+      "talk": "lesehefte-k631-gutenacht"
+     }
+    },
+    {
+     "id": "im-zirkus",
+     "title": "Im Zirkus",
+     "line": "Neu in diesem Heft: ch und z.",
+     "pages": {
+      "book": "lesehefte-k628-imzirkus",
+      "color": null,
+      "talk": "lesehefte-k631-imzirkus"
+     }
+    },
+    {
+     "id": "ein-kuchen",
+     "title": "Ein Kuchen",
+     "line": "Neu in diesem Heft: ch (das z üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-einkuchen",
+      "color": null,
+      "talk": "lesehefte-k631-einkuchen"
+     }
+    },
+    {
+     "id": "das-zelt",
+     "title": "Das Zelt",
+     "line": "Neu in diesem Heft: ch und z.",
+     "pages": {
+      "book": "lesehefte-k628-daszelt",
+      "color": null,
+      "talk": "lesehefte-k631-daszelt"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "stufe-13",
+   "hasPage": true,
+   "skill": "Ä, Ö und Ü",
+   "sounds": [
+    {
+     "spelling": "ä"
+    },
+    {
+     "spelling": "ö"
+    },
+    {
+     "spelling": "ü"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "b",
+       "example": "Ball"
+      },
+      {
+       "spelling": "b",
+       "example": "Korb"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "g",
+       "example": "Gabel"
+      },
+      {
+       "spelling": "g",
+       "example": "Zug"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ch",
+       "example": "Dach"
+      },
+      {
+       "spelling": "ch",
+       "example": "Licht"
+      },
+      {
+       "spelling": "z"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 13: Ä, Ö, Ü | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 13 der Silbenmethode: neue Buchstaben Ä, Ö und Ü. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "die-ampel",
+     "title": "Die Ampel",
+     "line": "Neu in diesem Heft: ü (ä und ö üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dieampel",
+      "color": null,
+      "talk": "lesehefte-k631-dieampel"
+     }
+    },
+    {
+     "id": "der-muede-baer",
+     "title": "Der müde Bär",
+     "line": "Neu in diesem Heft: ä und ü (das ö üben die Wörter zum Aufwärmen).",
+     "pages": {
+      "book": "lesehefte-k628-dermuedebaer",
+      "color": null,
+      "talk": "lesehefte-k631-dermuedebaer"
+     }
+    },
+    {
+     "id": "broetchen",
+     "title": "Brötchen",
+     "line": "Neu in diesem Heft: ä, ö und ü.",
+     "pages": {
+      "book": "lesehefte-k628-broetchen",
+      "color": null,
+      "talk": "lesehefte-k631-broetchen"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "stufe-14",
+   "hasPage": false,
+   "skill": "Eu, äu und J",
+   "sounds": [
+    {
+     "spelling": "eu"
+    },
+    {
+     "spelling": "äu"
+    },
+    {
+     "spelling": "j"
+    }
+   ],
+   "heart": [],
+   "blends": false,
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "a"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "l"
+      },
+      {
+       "spelling": "i"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "s",
+       "example": "Sofa"
+      },
+      {
+       "spelling": "s",
+       "example": "Haus"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "e",
+       "example": "Esel"
+      },
+      {
+       "spelling": "e",
+       "example": "Nase"
+      },
+      {
+       "spelling": "r"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "n"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "ei"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "d",
+       "example": "Dose"
+      },
+      {
+       "spelling": "d",
+       "example": "Hund"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "b",
+       "example": "Ball"
+      },
+      {
+       "spelling": "b",
+       "example": "Korb"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "sch"
+      },
+      {
+       "spelling": "g",
+       "example": "Gabel"
+      },
+      {
+       "spelling": "g",
+       "example": "Zug"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "ch",
+       "example": "Dach"
+      },
+      {
+       "spelling": "ch",
+       "example": "Licht"
+      },
+      {
+       "spelling": "z"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "ä"
+      },
+      {
+       "spelling": "ö"
+      },
+      {
+       "spelling": "ü"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Lesehefte Stufe 14: Eu, äu, J | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Lesehefte zum Ausdrucken für Stufe 14 der Silbenmethode: neue Buchstaben Eu, äu und J. Kleine Hefte aus einem Blatt für Klasse 1, mit Fragen zum Text.",
+   "books": [
+    {
+     "id": "lenas-geburtstag",
+     "title": "Lenas Geburtstag",
+     "line": "Neu in diesem Heft: eu und j.",
+     "pages": {
+      "book": "lesehefte-k628-lenasgeburtstag",
+      "color": null,
+      "talk": "lesehefte-k631-lenasgeburtstag"
+     }
+    }
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": "A",
+   "slug": "lesestufe-a",
+   "hasPage": true,
+   "metaTitle": "Bilderlesehefte Lesestufe A | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Bilderlesehefte der Lesestufe A zum Ausdrucken: eine kurze Zeile je Seite, ein wiederholtes Satzmuster, ein klares Bild. Kleine Hefte für Klasse 1.",
+   "books": [
+    {
+     "id": "im-zoo",
+     "title": "Im Zoo",
+     "pictureWords": [
+      "Löwen",
+      "Giraffe",
+      "Zebra"
+     ],
+     "newWords": [
+      "Zoo"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-imzoo",
+      "color": "lesehefte-k630-imzoo",
+      "talk": "lesehefte-k631-imzoo"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "lion"
+     }
+    },
+    {
+     "id": "ich-esse-obst",
+     "title": "Ich esse Obst",
+     "pictureWords": [
+      "Apfel",
+      "Banane",
+      "Birne"
+     ],
+     "newWords": [
+      "Obst"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-ichesseobst",
+      "color": "lesehefte-k630-ichesseobst",
+      "talk": "lesehefte-k631-ichesseobst"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "apple"
+     }
+    },
+    {
+     "id": "mein-spielzeug",
+     "title": "Mein Spielzeug",
+     "pictureWords": [
+      "Ball",
+      "Teddy",
+      "Drachen"
+     ],
+     "newWords": [
+      "Spielzeug"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-meinspielzeug",
+      "color": null,
+      "talk": "lesehefte-k631-meinspielzeug"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "ball"
+     }
+    },
+    {
+     "id": "mein-koerper",
+     "title": "Mein Körper",
+     "pictureWords": [
+      "Nase",
+      "Mund",
+      "Hand"
+     ],
+     "newWords": [
+      "Körper"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-meinkoerper",
+      "color": null,
+      "talk": "lesehefte-k631-meinkoerper"
+     },
+     "cover": {
+      "theme": "body parts",
+      "noun": "nose"
+     }
+    },
+    {
+     "id": "meine-schulsachen",
+     "title": "Meine Schulsachen",
+     "pictureWords": [
+      "Buch",
+      "Stift",
+      "Schere"
+     ],
+     "newWords": [
+      "Schulsachen"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-meineschulsachen",
+      "color": null,
+      "talk": "lesehefte-k631-meineschulsachen"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "book"
+     }
+    },
+    {
+     "id": "im-meer",
+     "title": "Im Meer",
+     "pictureWords": [
+      "Fisch",
+      "Krabbe",
+      "Wal"
+     ],
+     "newWords": [
+      "Meer"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-immeer",
+      "color": null,
+      "talk": "lesehefte-k631-immeer"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "fish"
+     }
+    },
+    {
+     "id": "fahrzeuge",
+     "title": "Fahrzeuge",
+     "pictureWords": [
+      "Auto",
+      "Bus",
+      "Zug"
+     ],
+     "newWords": [
+      "Fahrzeuge"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-fahrzeuge",
+      "color": "lesehefte-k630-fahrzeuge",
+      "talk": "lesehefte-k631-fahrzeuge"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bus"
+     }
+    }
+   ]
+  },
+  {
+   "level": "B",
+   "slug": "lesestufe-b",
+   "hasPage": true,
+   "metaTitle": "Bilderlesehefte Lesestufe B | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Bilderlesehefte der Lesestufe B zum Ausdrucken: kurze Sätze, das Satzmuster ändert sich, oft auf der letzten Seite. Kleine Hefte für Klasse 1.",
+   "books": [
+    {
+     "id": "auf-dem-bauernhof",
+     "title": "Auf dem Bauernhof",
+     "pictureWords": [
+      "Schwein",
+      "Schaf",
+      "Pferd"
+     ],
+     "newWords": [
+      "Bauernhof"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-aufdembauernhof",
+      "color": null,
+      "talk": "lesehefte-k631-aufdembauernhof"
+     },
+     "cover": {
+      "theme": "farm animals",
+      "noun": "pig"
+     }
+    },
+    {
+     "id": "wer-kann-das",
+     "title": "Wer kann das?",
+     "pictureWords": [
+      "Hund",
+      "Ente",
+      "Gepard"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-werkanndas",
+      "color": null,
+      "talk": "lesehefte-k631-werkanndas"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "dog"
+     }
+    },
+    {
+     "id": "im-winter",
+     "title": "Im Winter",
+     "pictureWords": [
+      "Schneemann",
+      "Schlitten",
+      "Mütze"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imwinter",
+      "color": null,
+      "talk": "lesehefte-k631-imwinter"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "auf-dem-spielplatz",
+     "title": "Auf dem Spielplatz",
+     "pictureWords": [
+      "Schaukel",
+      "Rutsche",
+      "Sandkasten"
+     ],
+     "newWords": [
+      "Spielplatz"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-aufdemspielplatz",
+      "color": null,
+      "talk": "lesehefte-k631-aufdemspielplatz"
+     },
+     "cover": {
+      "theme": "toys",
+      "noun": "swing"
+     }
+    },
+    {
+     "id": "haustiere",
+     "title": "Haustiere",
+     "pictureWords": [
+      "Hamster",
+      "Goldfisch",
+      "Schildkröte"
+     ],
+     "newWords": [
+      "Haustiere"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-haustiere",
+      "color": "lesehefte-k630-haustiere",
+      "talk": "lesehefte-k631-haustiere"
+     },
+     "cover": {
+      "theme": "pets",
+      "noun": "hamster"
+     }
+    },
+    {
+     "id": "laut-und-leise",
+     "title": "Laut und leise",
+     "pictureWords": [
+      "Trommel",
+      "Flöte",
+      "Trompete"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-lautundleise",
+      "color": "lesehefte-k630-lautundleise",
+      "talk": "lesehefte-k631-lautundleise"
+     },
+     "cover": {
+      "theme": "music",
+      "noun": "drum"
+     }
+    },
+    {
+     "id": "im-herbst",
+     "title": "Im Herbst",
+     "pictureWords": [
+      "Blatt",
+      "Eichel",
+      "Kürbis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imherbst",
+      "color": null,
+      "talk": "lesehefte-k631-imherbst"
+     },
+     "cover": {
+      "theme": "miscellaneous",
+      "noun": "leaf"
+     }
+    }
+   ]
+  },
+  {
+   "level": "C",
+   "slug": "lesestufe-c",
+   "hasPage": true,
+   "metaTitle": "Bilderlesehefte Lesestufe C | Erstlesehefte zum Ausdrucken",
+   "metaDescription": "Bilderlesehefte der Lesestufe C zum Ausdrucken: kleine Geschichten und Sachhefte, manche Seiten mit zwei Sätzen. Kleine Hefte für Klasse 1.",
+   "books": [
+    {
+     "id": "wer-frisst-was",
+     "title": "Wer frisst was?",
+     "pictureWords": [
+      "Affe",
+      "Giraffe",
+      "Panda"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-werfrisstwas",
+      "color": "lesehefte-k630-werfrisstwas",
+      "talk": "lesehefte-k631-werfrisstwas"
+     },
+     "cover": {
+      "theme": "zoo animals",
+      "noun": "monkey"
+     }
+    },
+    {
+     "id": "heute-regnet-es",
+     "title": "Heute regnet es",
+     "pictureWords": [
+      "Schirm",
+      "Gummistiefel",
+      "Pfütze"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-heuteregnetes",
+      "color": null,
+      "talk": "lesehefte-k631-heuteregnetes"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "umbrella"
+     }
+    },
+    {
+     "id": "was-fliegt-da",
+     "title": "Was fliegt da?",
+     "pictureWords": [
+      "Flugzeug",
+      "Schmetterling",
+      "Luftballon"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-wasfliegtda",
+      "color": null,
+      "talk": "lesehefte-k631-wasfliegtda"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "airplane"
+     }
+    },
+    {
+     "id": "im-sommer",
+     "title": "Im Sommer",
+     "pictureWords": [
+      "Sandburg",
+      "Wasserball",
+      "Eis"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imsommer",
+      "color": null,
+      "talk": "lesehefte-k631-imsommer"
+     },
+     "cover": {
+      "theme": "summer",
+      "noun": "sandcastle"
+     }
+    },
+    {
+     "id": "im-wald",
+     "title": "Im Wald",
+     "pictureWords": [
+      "Fuchs",
+      "Eichhörnchen",
+      "Igel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imwald",
+      "color": null,
+      "talk": "lesehefte-k631-imwald"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "fox"
+     }
+    },
+    {
+     "id": "gemuese",
+     "title": "Gemüse",
+     "pictureWords": [
+      "Tomate",
+      "Karotte",
+      "Mais"
+     ],
+     "newWords": [
+      "orange"
+     ],
+     "pages": {
+      "book": "lesehefte-k629-gemuese",
+      "color": "lesehefte-k630-gemuese",
+      "talk": "lesehefte-k631-gemuese"
+     },
+     "cover": {
+      "theme": "vegetables",
+      "noun": "tomato"
+     }
+    },
+    {
+     "id": "berufe",
+     "title": "Berufe",
+     "pictureWords": [
+      "Bäcker",
+      "Tierärztin",
+      "Katze",
+      "Bauer"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-berufe",
+      "color": null,
+      "talk": "lesehefte-k631-berufe"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "baker"
+     }
+    },
+    {
+     "id": "im-weltall",
+     "title": "Im Weltall",
+     "pictureWords": [
+      "Erde",
+      "Rakete",
+      "Astronaut"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "lesehefte-k629-imweltall",
+      "color": null,
+      "talk": "lesehefte-k631-imweltall"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "rocket"
+     }
+    }
+   ]
+  }
+ ]
+}

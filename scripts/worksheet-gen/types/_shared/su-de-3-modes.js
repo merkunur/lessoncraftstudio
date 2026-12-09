@@ -11,7 +11,7 @@
 const S = require('./su-de-3-kit.js');
 const D = require('../../data/sach/su-de-3.js');
 const { rowsMixed, draw, teacher } = require('./su-de-1-modes.js');
-const { take, tfPick, ask, textOrder, flex } = require('./su-de-2-modes.js');
+const { take, tfPick, ask, textOrder, flex, picBalance } = require('./su-de-2-modes.js');
 /** the teacher's key line: a sentence keeps no full stop before its colon («… im Supermarkt: heute», not «….: heute»);
  *  a question takes no colon («Wie warm ist es im Wald? 16 °C») */
 const keyLine = (pairs) => pairs.map(([a, b]) => { const s = String(a).replace(/\.$/, ''); return /[?!]$/.test(s) ? `${s} ${b}` : `${s}: ${b}`; }).join(' · ');
@@ -79,7 +79,8 @@ MODES.rechte = (lv, rng) => {
       S.part(2, 'Ist das ein Recht für alle Kinder oder ein Wunsch? Kreuze an.') + S.sortTable({ cols, rows: srt, colW: 120, rowH: 46, headH: 40, gap: 5 });
     return { html, meta: { rechte: R.map((r) => r.recht), dinge: srt.map((r) => r.text), art: S.artsOf(R.map((r) => r.f)) }, extraPages: teacher('Kinder haben Rechte', [{ label: 'Lösung', text: key + ' · ' + keyLine(srt.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
-  const sents = tfPick(rng, D.RECHTE_SAETZE, 2, 1);
+  const tim = R.some((r) => /Tim schlagen/.test(r.bsp));
+  const sents = tfPick(rng, D.RECHTE_SAETZE.map((s) => (tim && D.RECHTE_ERSATZ[s[0]]) || s), 2, 1);
   const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) +
     S.part(2, 'Welches Recht passt zu welchem Beispiel? Verbinde.') + board +
     S.part(3, 'Wo darfst du in deiner Schule mitbestimmen? Schreibe es auf.') + wr(2);
@@ -317,9 +318,10 @@ MODES.brot = (lv, rng) => {
   }
   if (lv === 2) {
     const perm = S.mix(rng, 6); const rows = srt(4);
-    const html = S.part(1, 'Vom Korn zum Brot: In welcher Reihenfolge? Schreibe 1 bis 6.') + textOrder(D.BROT_SCHRITTE, perm, 'n', 50) +
+    const figs = D.BROT_SCHRITTE.map((_, i) => D.BROT_SCHRITT_BILDER[i]);   // all six steps pictured (art batch E, 2026-12-09)
+    const html = S.part(1, 'Vom Korn zum Brot: In welcher Reihenfolge? Schreibe 1 bis 6.') + textOrder(D.BROT_SCHRITTE, perm, 'n', 56, figs, 50) +
       S.part(2, 'Wo wird das Brot so gemacht? Kreuze an.') + tbl(rows, 46);
-    return { html, meta: { schritte: perm, backen: rows.map((r) => r.text) }, extraPages: teacher('Vom Korn zum Brot', [{ label: 'Lösung', text: D.BROT_SCHRITTE.map((s, k) => `${k + 1}. ${s}`).join(' ') + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) }, sach]) };
+    return { html, meta: { schritte: perm, backen: rows.map((r) => r.text), art: artsIn(figs) }, extraPages: teacher('Vom Korn zum Brot', [{ label: 'Lösung', text: D.BROT_SCHRITTE.map((s, k) => `${k + 1}. ${s}`).join(' ') + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) }, sach]) };
   }
   const sents = tfPick(rng, D.BROT_SAETZE, 2, 1); const rows = srt(4);
   const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) +
@@ -488,31 +490,35 @@ MODES.vorhersage = (lv, rng) => {
 MODES.sparen = (lv, rng) => {
   const sach = sachOf('In Deutschland braucht jeder Mensch am Tag etwa 125 Liter Wasser. Ein Vollbad braucht etwa 140 bis 160 Liter, eine kurze Dusche etwa 40 bis 60 Liter, eine Toilettenspülung mit der großen Taste 6 bis 9 Liter, mit der kleinen etwa 3 Liter. Unser Trinkwasser kommt meist aus dem Grundwasser. Altöl, Farbreste und Medikamente gehören nie in den Ausguss oder die Toilette: Medikamente in den Restmüll oder in die Apotheke, Altöl und Farben zur Sammelstelle.');
   const cols = ['spart Wasser', 'verschwendet Wasser'];
-  const srt = (n) => rowsMixed(rng, two(rng, D.WASSER_SPAREN, (x) => x.key === 'spart', n).map((x) => ({ text: x.text, key: x.key === 'spart' ? 0 : 1 })));
+  // every row beside its picture (art batch E, 2026-12-09): every row of the bank is pictured, so no picture tells its column
+  // a row a sum of the same page answers («Wie viele Liter sparst du, wenn du duschst …») never stands in the sort (pedagogical check 2026-12-09):
+  // level 1 always sums the shower, level 2 may sum the shower and the small flush button
+  const told = (lv) => (lv === 1 ? /duschen/ : /duschen|Spültaste/);
+  const srt = (n) => rowsMixed(rng, two(rng, D.WASSER_SPAREN.filter((x) => !told(lv).test(x.text)), (x) => x.key === 'spart', n).map((x) => ({ f: x.f, text: x.text, long: true, key: x.key === 'spart' ? 0 : 1 })));
   const L = D.LITER; const bad = rng.pick(L.bad), du = rng.pick(L.dusche), gr = rng.pick(L.gross), kl = L.klein[0], n = 3 + Math.floor(rng.next() * 4);
   const r1 = [`Ein Vollbad braucht etwa ${bad} Liter Wasser, eine kurze Dusche etwa ${du} Liter. Wie viele Liter sparst du, wenn du duschst, statt zu baden?`, bad - du];
-  const r2 = [`Eine kurze Dusche braucht etwa ${du} Liter Wasser. Wie viele Liter sind ${n} Duschen?`, n * du];
+  const r2 = [`Eine kurze Dusche braucht etwa ${du} Liter Wasser. Wie viele Liter brauchen ${n} Duschen?`, n * du];
   const r3 = [`Die große Spültaste braucht ${gr} Liter Wasser, die kleine ${kl} Liter. Wie viele Liter sparst du bei ${n} Spülungen mit der kleinen Taste?`, n * (gr - kl)];
   const calc = (rows, id0 = 1) => rows.map(([s, k], i) => S.numRow(S.sent(s, W - 190), k, 'z' + (i + id0), 72, 'Liter')).join('');
   if (lv === 1) {
     const rows = srt(4);
-    const html = S.part(1, 'Spart das Wasser, oder verschwendet es Wasser? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 54, headH: 40, gap: 5 }) +
-      S.part(2, 'Rechne.') + calc([r1]) + S.part(3, 'Male, wie du Wasser sparst.') + draw('ich spare Wasser', 160);
-    return { html, meta: { dinge: rows.map((r) => r.text), liter: [bad, du] }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ` · ${bad - du} Liter` }, sach]) };
+    const html = S.part(1, 'Wird hier Wasser gespart oder verschwendet? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 64, figSize: 58, headH: 40, gap: 5 }) +
+      S.part(2, 'Rechne.') + calc([r1]) + S.part(3, 'Male, wie du Wasser sparst.') + draw('Ich spare Wasser', 160);
+    return { html, meta: { dinge: rows.map((r) => r.text), liter: [bad, du], art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ` · ${bad - du} Liter` }, sach]) };
   }
   if (lv === 2) {
     const rows = srt(5); const rr = rng.shuffle([r1, r2, r3]).slice(0, 2);
-    const html = S.part(1, 'Spart das Wasser, oder verschwendet es Wasser? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 50, headH: 40, gap: 5 }) +
+    const html = S.part(1, 'Wird hier Wasser gespart oder verschwendet? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 60, figSize: 54, headH: 40, gap: 5 }) +
       S.part(2, 'Rechne.') + calc(rr);
-    return { html, meta: { dinge: rows.map((r) => r.text), liter: rr.map((r) => r[1]) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rr.map((r) => r[1] + ' Liter').join(' · ') }, sach]) };
+    return { html, meta: { dinge: rows.map((r) => r.text), liter: rr.map((r) => r[1]), art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rr.map((r) => r[1] + ' Liter').join(' · ') }, sach]) };
   }
   const c2 = ['verschmutzt das Wasser', 'schützt das Wasser'];
-  const rows = rowsMixed(rng, two(rng, D.WASSER_SCHUTZ, (r) => r[1] === 'verschmutzt', 5).map(([t, k]) => ({ text: t, key: k === 'verschmutzt' ? 0 : 1 })));
+  const rows = rowsMixed(rng, two(rng, D.WASSER_SCHUTZ, (r) => r[1] === 'verschmutzt', 5).map(([t, k]) => ({ f: D.WASSER_SCHUTZ_BILDER[t], text: t, long: true, key: k === 'verschmutzt' ? 0 : 1 })));
   const sents = tfPick(rng, D.WASSER3_SAETZE, 1, 2);
-  const html = S.part(1, 'Verschmutzt das Wasser, oder schützt es das Wasser? Kreuze an.') + S.sortTable({ cols: c2, rows, colW: 140, rowH: 48, headH: 46, gap: 5 }) +
+  const html = S.part(1, 'Wird das Wasser verschmutzt oder geschützt? Kreuze an.') + S.sortTable({ cols: c2, rows, colW: 140, rowH: 56, figSize: 52, headH: 46, gap: 5 }) +
     S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) +
-    S.part(3, 'Schreibe drei Ideen auf, wie du zu Hause Wasser sparst.') + wr(2);
-  return { html, meta: { dinge: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, c2[r.key]])) + ' · ' + rf(sents) + ' · Die Sparideen sind die eigenen der Kinder.' }, sach]) };
+    S.part(3, 'Schreibe zwei Ideen auf, wie du zu Hause Wasser sparst.') + wr(2);
+  return { html, meta: { dinge: rows.map((r) => r.text), saetze: sents.map((r) => r[0]), art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Wasser ist kostbar', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, c2[r.key]])) + ' · ' + rf(sents) + ' · Die Sparideen sind die eigenen der Kinder.' }, sach]) };
 };
 
 module.exports = { MODES, two, spread, labelled, optRow, pairBoard, sachOf, wr, slotsIn, artsIn };

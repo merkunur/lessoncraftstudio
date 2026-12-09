@@ -67,15 +67,15 @@ const MODE = {
 // (art batch C, 2026-12-08: no mode waits for drawings any more; a slot on any page is a drawing missing)
 const WAITS = new Set([]);
 /** the modes that draw page drawings (art batch C) and the drawings each must show */
-const ART_MODES = new Set(['getreide', 'gefahr', 'energie', 'brot', 'rechte', 'steinzeit', 'grenzen', 'wahl']);
+const ART_MODES = new Set(['getreide', 'gefahr', 'energie', 'brot', 'rechte', 'steinzeit', 'grenzen', 'wahl', 'strom', 'sparen', 'schutz', 'erfindung']);
 /** the levels that show page drawings (art wiring 2026-12-08: energie and brot on level 1 only) */
-const ART_LEVELS = { getreide: [1, 2, 3], gefahr: [1, 2, 3], energie: [1], brot: [1], rechte: [1, 2, 3], steinzeit: [1, 2, 3], grenzen: [3], wahl: [3] };
+const ART_LEVELS = { getreide: [1, 2, 3], gefahr: [1, 2, 3], energie: [1], brot: [1, 2], rechte: [1, 2, 3], steinzeit: [1, 2, 3], grenzen: [3], wahl: [3], strom: [3], sparen: [1, 2, 3], schutz: [1, 2], erfindung: [1, 2, 3] };
 /** the levels whose drawing shows only beside certain items, so a page may show none (batch D: the council beside the rows on who elects it) */
-const ART_OPTIONAL = { wahl: [3] };
+const ART_OPTIONAL = { wahl: [3], schutz: [1, 2] };
 /** a word that names a feeling: a Situationskarte caption never holds one (the face carries the feeling; batch D) */
 const FEEL = /Gefühl|froh|fröhlich|traurig|Angst|ängstlich|gern|mag |wütend|glücklich|schön|blöd|unangenehm|lacht|weint|freut|fürchtet/;
 /** the levels whose sort must not tell its column by a picture */
-const PIC_BALANCE = { energie: [1] };
+const PIC_BALANCE = { energie: [1], schutz: [1, 2] };
 const CA = require(path.join(WG, 'lib', 'colour-art.js'));
 const ART_THEME = 'sachunterricht';
 const sha1f = (fl) => crypto.createHash('sha1').update(fs.readFileSync(fl)).digest('hex');
@@ -114,7 +114,7 @@ const ADDR_IHR = /(?<!\p{L})(euch|euer|eure[mnrs]?)(?!\p{L})|(?:^|[.!?:]\s+)Ihr\
 const F = {
   sent: [
     // Kinderrechte, Wahl, Gemeinde
-    [/Kinderrechte gelten für alle Kinder/, R], [/gelten nur für Kinder in Deutschland/, X], [/Kinder dürfen ihre Meinung sagen/, R], [/Erwachsene dürfen Kinder schlagen/, X],
+    [/Kinderrechte gelten für alle Kinder/, R], [/gelten nur für Kinder in Deutschland/, X], [/Kinder dürfen ihre Meinung sagen/, R], [/Erwachsene dürfen Kinder schlagen/, X], [/Kinderrechte gelten erst für Kinder ab zehn Jahren/, X],
     [/jeder Mensch unter 18 Jahren ein Kind/, R], [/Nur Erwachsene dürfen in der Schule mitbestimmen/, X], [/Vertrag der Vereinten Nationen/, R], [/Kinder müssen arbeiten/, X],
     [/geheimen Wahl sieht niemand/, R], [/Jedes Kind hat eine Stimme/, R], [/meisten Stimmen hat, ist gewählt/, R], [/am lautesten ruft/, X], [/zwei Namen ankreuzen/, X], [/Lehrerin bestimmt allein/, X],
     [/Bürger wählen den Gemeinderat/, R], [/Bürgermeister leitet die Gemeinde/, R], [/Gemeinderat entscheidet zum Beispiel/, R], [/wählen die Kinder der Grundschule/, X], [/nie über Geld entscheiden/, X], [/Bürgermeister entscheidet alles allein/, X],
@@ -135,10 +135,10 @@ const F = {
     // Wasser
     [/gefriert bei 0 °C zu Eis/, R], [/Wasser kocht bei 100 °C/, R], [/Eis ist Wasser im festen Zustand/, R], [/Wasserdampf ist ein Gas und unsichtbar/, R], [/Eis schmilzt im Gefrierfach/, X], [/verdunstet nur, wenn es kocht/, X], [/Wenn Wasser gefriert, wird es zu Wasserdampf/, X], [/Wasser kann nur flüssig sein/, X],
     [/immer im Kreislauf unterwegs/, R], [/Wolken bestehen aus winzigen/, R], [/blauen Himmel ohne Wolken/, X], [/Sonne lässt Wasser verdunsten/, R], [/Grundwasser ist Wasser in der Luft/, X],
-    [/Ohne Wasser kann kein Mensch/, R], [/kleiner Teil des Wassers auf der Erde ist Süßwasser/, R], [/etwa 125 Liter/, R], [/Trinkwasser kommt in Deutschland meist aus dem Grundwasser/, R], [/Meerwasser kann man ohne Weiteres trinken/, X], [/überall auf der Welt genug/, X],
+    [/Ohne Wasser kann kein Mensch/, R], [/kleiner Teil des Wassers auf der Erde ist Süßwasser/, R], [/etwa 125 Liter/, R], [/Trinkwasser kommt in Deutschland meist aus dem Grundwasser/, R], [/Meerwasser kann man einfach so trinken/, X], [/Überall auf der Welt gibt es genug sauberes Trinkwasser/, X],
     // Magnete, Strom
     [/^Gleiche Pole stoßen sich ab/, R], [/^Ungleiche Pole ziehen sich an/, R], [/An den Polen ist die Kraft/, R], [/wirkt auch durch Papier/, R], [/wirkt auch durch Wasser/, R], [/desto stärker zieht der Magnet/, X], [/zieht alle Metalle an/, X], [/Zwei Nordpole ziehen sich an/, X],
-    [/nur in einem geschlossenen Stromkreis/, R], [/^Metalle leiten den Strom/, R], [/Holz leitet den Strom gut/, X], [/offener Schalter unterbricht/, R], [/nur mit einer Batterie, nie mit der Steckdose/, R], [/leuchtet auch, wenn ein Kabel/, X],
+    [/nur in einem geschlossenen Stromkreis/, R], [/^Metalle leiten den Strom/, R], [/Holz leitet den Strom gut/, X], [/offener Schalter unterbricht/, R], [/nur mit einer Batterie, nie mit der Steckdose/, R], [/leuchtet auch, wenn ein Kabel/, X], [/Lämpchen leuchtet auch ohne Batterie/, X],
     [/nassen Händen fasse ich keinen Stecker/, R], [/am Stecker heraus, nicht am Kabel/, R], [/Steckdose kann lebensgefährlich/, R], [/Bahnwaggon darf ich klettern, wenn kein Zug/, X], [/Batterie aus dem Spielzeug ist so gefährlich/, X], [/Bahnoberleitung darf ich Drachen/, X], [/kaputtes Gerät darf ich allein/, X],
     [/Windrad macht aus Wind Strom/, R], [/Solaranlagen machen nur nachts/, X], [/vor sehr langer Zeit aus Pflanzen und Tieren/, R], [/Kohlendioxid, das das Klima/, R], [/Wind und Sonne gehen irgendwann zu Ende/, X], [/Kohle wächst jedes Jahr neu/, X],
     // Körper
@@ -154,7 +154,7 @@ const F = {
     [/^Ein Jahrzehnt hat 10 Jahre/, R], [/^Ein Jahrhundert hat 100 Jahre/, R], [/Jahrhundert hat 10 Jahrzehnte/, R], [/Jahrzehnt hat 100 Jahre/, X], [/1990 wurde Deutschland wiedervereinigt/, R], [/Mauer in Berlin fiel im Jahr 1989/, R], [/Jahrhundert ist kürzer als ein Jahrzehnt/, X],
     [/Altsteinzeit lebten die Menschen als Jäger und Sammler/, R], [/Jungsteinzeit wurden die Menschen sesshaft/, R], [/Jungsteinzeit formten die Menschen Töpfe aus Ton/, R], [/Ötzi, lebte vor etwa 5300 Jahren/, R], [/konnten schon lesen und schreiben/, X], [/Steinzeit gab es schon Autos/, X],
     [/Sage erzählt oft von Riesen/, R], [/In einer Sage ist alles wahr/, X], [/wahren Kern/, R], [/altes Foto ist eine Quelle/, R], [/Museum werden alte Dinge aufbewahrt/, R], [/Quelle muss immer aus Papier/, X], [/Nur Bücher erzählen/, X], [/Oma und Opa können nichts/, X],
-    [/Karl Drais erfand 1817 die Laufmaschine/, R], [/ersten Fahrräder hatten schon einen Motor/, X], [/mit der Hand auf einem Waschbrett/, R], [/Niederrad treibt eine Kette/, R], [/Waschmaschine braucht Strom/, R], [/Hochrad hatte zwei gleich große Räder/, X],
+    [/Karl Drais erfand 1817 die Laufmaschine/, R], [/ersten Fahrräder hatten schon einen Motor/, X], [/mit der Hand auf einem Waschbrett/, R], [/Niederrad treibt eine Kette/, R], [/Waschmaschine braucht Strom/, R], [/Hochrad hatte zwei gleich große Räder/, X], [/Waschmaschine wurde vor über tausend Jahren erfunden/, X], [/langen Hebel braucht man mehr Kraft/, X], [/wäscht die Wäsche ohne Wasser/, X],
   ],
   chooseQ: [
     [/Was ist ein Kompromiss/, /^Dieses Mal Zoo, nächstes Mal Wald\.$/], [/Wer leitet eine Gemeinde/, 'die Bürgermeisterin'], [/Was macht der Gemeinderat/, 'Er entscheidet über die Gemeinde.'],
@@ -191,17 +191,35 @@ const F = {
     'recht-schutz': 'Recht auf Schutz vor Gewalt', 'recht-name': 'Recht auf einen Namen', 'recht-gleichbehandlung': 'Recht auf Gleichbehandlung', 'recht-privatsphaere': 'Recht auf Privatsphäre',
     jagd: 'Jagd', 'getreide-waechst': 'Getreidefeld', langhaus: 'Langhaus', gemeinderat: 'Gemeinderat',
     'situation-oma-umarmung': 'Umarmung von Oma', 'situation-freunde-spielen': 'Mit einem Freund spielen', 'situation-kitzeln': 'Kitzeln, das nicht aufhört',
-    'situation-geheimnis': 'Schlechtes Geheimnis', 'situation-fremder-auto': 'Fremder im Auto', 'situation-ball-weg': 'Ball weggenommen' },
+    'situation-geheimnis': 'Schlechtes Geheimnis', 'situation-fremder-auto': 'Fremder im Auto', 'situation-ball-weg': 'Ball weggenommen',
+    // batch E (2026-12-09)
+    'getreide-reif': 'reifes Getreide', 'teig-kneten': 'Teig kneten', ackerbau: 'Ackerbau und Viehzucht',
+    alufolie: 'Alufolie', bueroklammer: 'Büroklammer', radiergummi: 'Radiergummi', glas: 'Glas', plastiklineal: 'Plastiklineal', wollfaden: 'Wollfaden',
+    laufmaschine: 'Laufmaschine', hochrad: 'Hochrad', niederrad: 'Niederrad', 'e-bike': 'Elektrofahrrad',
+    'ohrstoepsel-konzert': 'Ohrstöpsel', 'kopfhoerer-leise': 'Kopfhörer leise', 'kopfhoerer-laut': 'Kopfhörer laut', 'lautsprecher-nah': 'nah am Lautsprecher',
+    dusche: 'duschen', 'wasserhahn-zudrehen': 'Wasserhahn zudrehen', 'spueltaste-klein': 'kleine Spültaste', 'waschmaschine-voll': 'volle Waschmaschine',
+    regentonne: 'Regentonne', 'hahn-reparieren': 'Wasserhahn reparieren', 'einseifen-wasser-laeuft': 'einseifen', 'auto-schlauch': 'Auto waschen', 'glas-wegschuetten': 'Glas wegschütten',
+    'altoel-gully': 'Altöl in den Gully', 'farbreste-ausguss': 'Farbreste in den Ausguss', 'medikamente-toilette': 'Medikamente in die Toilette', 'muell-am-bach': 'Müll in den Bach',
+    'bratfett-restmuell': 'Bratfett in den Restmüll', 'altoel-sammelstelle': 'Altöl zur Sammelstelle', 'medikamente-apotheke': 'Medikamente in die Apotheke' },
+  /** what the row beside each batch-E sort drawing must say (the picture shows its own row, never another) */
+  rowBild: { alufolie: /^Alufolie$/, bueroklammer: /^Büroklammer$/, radiergummi: /^Radiergummi$/, glas: /^Glas$/, plastiklineal: /^Plastiklineal$/, wollfaden: /^Wollfaden$/,
+    'ohrstoepsel-konzert': /Konzert Ohrstöpsel/, 'kopfhoerer-leise': /Kopfhörer leise/, 'kopfhoerer-laut': /laute Musik lange über Kopfhörer/, 'lautsprecher-nah': /nah vor einem lauten Lautsprecher/,
+    dusche: /kurz duschen/, 'wasserhahn-zudrehen': /Zähneputzen den Wasserhahn zudrehen/, 'spueltaste-klein': /kleine Spültaste/, 'waschmaschine-voll': /Waschmaschine nur voll/,
+    regentonne: /Regenwasser/, 'hahn-reparieren': /tropfenden Wasserhahn/, 'einseifen-wasser-laeuft': /beim Einseifen/, 'auto-schlauch': /Auto .*Schlauch/, 'glas-wegschuetten': /Glas Wasser wegschütten/,
+    'altoel-gully': /Altöl in den Gully/, 'farbreste-ausguss': /Farbreste in den Ausguss/, 'medikamente-toilette': /Medikamente in die Toilette/, 'muell-am-bach': /Müll in den Bach/,
+    'bratfett-restmuell': /Bratfett in den Restmüll/, 'altoel-sammelstelle': /Altöl zur Sammelstelle/, 'medikamente-apotheke': /Medikamente in der Apotheke/ },
+  /** the bicycle each picture shows (batch E) */
+  fahrradBild: { laufmaschine: 1, hochrad: 2, niederrad: 3, 'e-bike': 4 },
   /** the right each Kinderrechte drawing shows (batch D) */
   rechtBild: { 'recht-bildung': 'Recht auf Bildung', 'recht-spiel': 'Recht auf Spiel und Freizeit', 'recht-gesundheit': 'Recht auf Gesundheit', 'recht-mitbestimmung': 'Recht auf Mitbestimmung',
     'recht-schutz': 'Recht auf Schutz vor Gewalt', 'recht-name': 'Recht auf einen Namen', 'recht-gleichbehandlung': 'Recht auf Gleichbehandlung', 'recht-privatsphaere': 'Recht auf Privatsphäre' },
   /** the step of becoming settled each Steinzeit picture shows (batch D) */
-  sesshaftBild: { jagd: 1, 'getreide-waechst': 2, langhaus: 3 },
+  sesshaftBild: { jagd: 1, ackerbau: 2, langhaus: 3 },
   /** the feeling each Situationskarte face shows (batch D) */
   gefuehl: { 'situation-oma-umarmung': 'Ja-Gefühl', 'situation-freunde-spielen': 'Ja-Gefühl', 'situation-kitzeln': 'Nein-Gefühl', 'situation-geheimnis': 'Nein-Gefühl', 'situation-fremder-auto': 'Nein-Gefühl', 'situation-ball-weg': 'Nein-Gefühl' },
   brotStep: [[/sät die Körner/, 1], [/wird im Sommer reif/, 2], [/Mähdrescher/, 3], [/Mühle/, 4], [/Teig geknetet/, 5], [/im Ofen gebacken/, 6]],
   /** the step each bread picture shows (art wiring 2026-12-08) */
-  brotBild: { saeen: 1, maehdrescher: 3, muehle: 4, 'bakery/oven': 6 },
+  brotBild: { saeen: 1, 'getreide-reif': 2, maehdrescher: 3, muehle: 4, 'teig-kneten': 5, 'bakery/oven': 6 },
   backen: [[/mit den Händen|hinter dem Laden|gleich dort/, 'in der Bäckerei'], [/Maschinen formen|Fließband|Lastwagen bringen/, 'in der Brotfabrik']],
   essbar: [[/gekochte Knolle|Kartoffelbrei/, 'essbar'], [/grünen Früchte|Blätter|Keime|grüne Stellen/, 'giftig']],
   anbau: [[/Saatkartoffeln/, 1], [/[Aa]us den Augen/, 2], [/blüht im Sommer/, 3], [/Nach der Blüte werden die neuen Knollen/, 4], [/gräbt man/, 5]],
@@ -216,7 +234,7 @@ const F = {
   wetterPic: { 'weather/sunny': 'sonne', 'weather/partly_cloudy': 'wolkig', 'weather/cloudy': 'bedeckt', 'weather/rainy': 'regen' },
   kreislauf: { verdunsten: /steigt als Wasserdampf auf/, kondensieren: /bilden sich Wolken/, Niederschlag: /fällt als Regen/, versickern: /in den Boden/ },
   wasserSpar: [[/kurz duschen|Wasserhahn zudrehen|kleine Spültaste|voll beladen|Regenwasser|reparieren/, 'spart Wasser'], [/beim Einseifen laufen|mit dem Schlauch|wegschütten/, 'verschwendet Wasser']],
-  wasserSchutz: [[/Altöl in den Gully|Farbreste|Medikamente in die Toilette|Müll in den Bach/, 'verschmutzt das Wasser'], [/sparsam|Altöl zur Sammelstelle|in der Apotheke/, 'schützt das Wasser']],
+  wasserSchutz: [[/Altöl in den Gully|Farbreste|Medikamente in die Toilette|Müll in den Bach/, 'verschmutzt das Wasser'], [/Bratfett in den Restmüll|Altöl zur Sammelstelle|in der Apotheke/, 'schützt das Wasser']],
   // school values (litres) a calculation may use
   liter: { bad: [140, 160], dusche: [40, 60], gross: [6, 9], klein: [3, 3] },
   magnetName: ['Stabmagnet', 'Hufeisenmagnet', 'Scheibenmagnet'],
@@ -278,7 +296,8 @@ function bankFaults(B) {
   }
   const SLOT_BANKS = new Set([...WAITS]);
   for (const [s, where] of slots) if (!SLOT_BANKS.has(where)) f.push(`${where}: the drawing slot ${s} is still a placeholder (a page that does not wait for drawings)`);
-  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD', 'ENERGIETRAEGER', 'BROT_SCHRITT_BILDER', 'RECHTE', 'SESSHAFT_BILDER', 'SITUATIONEN', 'GEMEINDERAT_BILD']);
+  const ART_BANKS = new Set(['GETREIDE', 'SUCHBILD', 'ENERGIETRAEGER', 'BROT_SCHRITT_BILDER', 'RECHTE', 'SESSHAFT_BILDER', 'SITUATIONEN', 'GEMEINDERAT_BILD',
+    'LEITER', 'WASSER_SPAREN', 'WASSER_SCHUTZ_BILDER', 'SCHUTZ_BILDER', 'FAHRRAD_BILDER']);
   for (const [a, where, de] of arts) {
     if (!ART_BANKS.has(where)) f.push(`${where}: the page drawing ${a} is in a bank of a page that draws none`);
     pageArtFaults(a).forEach((x) => f.push(`${where}: ${x}`));
@@ -298,6 +317,17 @@ function bankFaults(B) {
   if ((B.SESSHAFT_BILDER || []).length !== B.SESSHAFT.length) f.push('SESSHAFT_BILDER: not one picture per step');
   for (const x of B.SITUATIONEN || []) { if (F.gefuehl[x.f.art] !== (x.ja ? 'Ja-Gefühl' : 'Nein-Gefühl')) f.push(`SITUATIONEN: ${x.f.art} is keyed ${x.ja ? 'Ja' : 'Nein'}, the gate reads ${F.gefuehl[x.f.art]}`); if (FEEL.test(x.text)) f.push(`SITUATIONEN: the caption «${x.text}» names a feeling`); }
   if ((B.GEMEINDERAT_BILD || {}).art !== 'gemeinderat') f.push('GEMEINDERAT_BILD: not the drawing gemeinderat');
+  // batch E (2026-12-09)
+  const rowPic = (where, text, p) => { if (!p) return; const a = p.art || p.pic; if (F.rowBild[a] ? !F.rowBild[a].test(text) : !!p.art) f.push(`${where}: «${text}» shows the drawing ${a}, the gate reads another row`); };
+  for (const x of B.LEITER) { if (!x.f) f.push(`LEITER: «${x.text}» has no picture (every row is pictured)`); else rowPic('LEITER', x.f.de, x.f); }
+  for (const x of B.WASSER_SPAREN) { if (!x.f) f.push(`WASSER_SPAREN: «${x.text}» has no picture (every row is pictured)`); else rowPic('WASSER_SPAREN', x.text, x.f); }
+  for (const [t] of B.WASSER_SCHUTZ) { if (!B.WASSER_SCHUTZ_BILDER[t]) f.push(`WASSER_SCHUTZ: «${t}» has no picture (every row is pictured)`); else rowPic('WASSER_SCHUTZ_BILDER', t, B.WASSER_SCHUTZ_BILDER[t]); }
+  for (const [t, p] of Object.entries(B.SCHUTZ_BILDER)) { const r = B.SCHUTZ_SORT.find((x) => x[0] === t); if (!r) f.push(`SCHUTZ_BILDER: «${t}» is no row of SCHUTZ_SORT`); rowPic('SCHUTZ_BILDER', t, p); }
+  { const k = Object.keys(B.SCHUTZ_BILDER).map((t) => (B.SCHUTZ_SORT.find((x) => x[0] === t) || [])[1]); if (k.filter((x) => x === 'schuetzt').length !== k.filter((x) => x === 'schadet').length) f.push('SCHUTZ_BILDER: not as many pictured rows in each column'); }
+  (B.FAHRRAD_BILDER || []).forEach((p, i) => { if (F.fahrradBild[p.art] !== i + 1) f.push(`FAHRRAD_BILDER: bicycle ${i + 1} shows the picture ${p.art}, the gate reads ${F.fahrradBild[p.art]}`); });
+  if ((B.FAHRRAD_BILDER || []).length !== B.FAHRRAD_GESCHICHTE.length) f.push('FAHRRAD_BILDER: not one picture per bicycle');
+  // level 3 orders the bicycles on its page: a sentence there never has its answer printed by that list
+  for (const [s] of B.ERFINDUNG_SAETZE) if (/Kette|Hochrad|Motor|Pedal|Elektrofahrrad|Niederrad/.test(s)) f.push(`ERFINDUNG_SAETZE: «${s}» is answered by the bicycle list of the same page`);
   for (const r of B.RECHTE) if (r.bsp.includes(r.recht.replace(/^Recht auf (einen |Schutz vor )?/, ''))) f.push(`RECHTE: «${r.bsp}» names its own right`);
   for (const [s, k] of B.RECHT_WUNSCH) if (byRule(F.rechtWunsch, s) !== (k === 'recht' ? 'ist ein Recht' : 'ist ein Wunsch')) f.push(`RECHT_WUNSCH: «${s}» is keyed ${k}, the gate reads ${byRule(F.rechtWunsch, s)}`);
   B.WAHL_SCHRITTE.forEach((s, i) => { if (byRule(F.wahlStep, s) !== i + 1) f.push(`WAHL_SCHRITTE: «${s}» is step ${i + 1}, the gate reads ${byRule(F.wahlStep, s)}`); });
@@ -332,7 +362,7 @@ function bankFaults(B) {
   for (const [k, v] of Object.entries(B.LITER)) if (!F.liter[k] || v.some((x) => x < F.liter[k][0] || x > F.liter[k][1])) f.push(`LITER: ${k} ${v} is outside the gate's school values ${F.liter[k]}`);
   if (JSON.stringify(B.MAGNETE) !== JSON.stringify(F.magnetName)) f.push('MAGNETE: not the three magnets');
   for (const [k, n] of Object.entries(B.SCHALTZEICHEN)) if (F.schalt[k] !== n) f.push(`SCHALTZEICHEN: ${k} is named ${n}`);
-  for (const x of B.LEITER) { const k = x.f ? (x.f.pic || x.f.svg) : x.text; if (F.leiter[k] !== (x.leitet ? 'leitet' : 'leitet nicht')) f.push(`LEITER: ${k} is keyed ${x.leitet}, the gate reads ${F.leiter[k]}`); }
+  for (const x of B.LEITER) { const k = x.f ? (x.f.pic || x.f.svg || x.f.de) : x.text; if (F.leiter[k] !== (x.leitet ? 'leitet' : 'leitet nicht')) f.push(`LEITER: ${k} is keyed ${x.leitet}, the gate reads ${F.leiter[k]}`); }
   for (const [a, b] of B.STROM_GEFAHR) if (!F.gefahr.some(([x, y]) => x.test(a) && y.test(b))) f.push(`STROM_GEFAHR: «${a}» → «${b}»`);
   for (const [s, k] of B.ENERGIETRAEGER) if (F.traeger[s] !== (k === 'erneuerbar' ? 'erneuerbar' : 'geht einmal zu Ende')) f.push(`ENERGIETRAEGER: ${s} is keyed ${k}`);
   for (const [s, , p] of B.ENERGIETRAEGER) if (p && F.traegerBild[p.art || p.pic] !== s) f.push(`ENERGIETRAEGER: ${s} shows the picture ${p.art || p.pic}, the gate reads ${F.traegerBild[p.art || p.pic]}`);
@@ -631,7 +661,7 @@ function expect(mode, lv, id, cx, $, P, e) {
     case 'sparen':
       if (p === 'r') return byRule(F.wasserSpar, T) || byRule(F.wasserSchutz, T);
       if (p === 'z') { let m = /Vollbad braucht etwa (\d+) Liter Wasser, eine kurze Dusche etwa (\d+) Liter\. Wie viele Liter sparst du/.exec(T); if (m) return String(+m[1] - +m[2]);
-        m = /Dusche braucht etwa (\d+) Liter Wasser\. Wie viele Liter sind (\d+) Duschen/.exec(T); if (m) return String(+m[1] * +m[2]);
+        m = /Dusche braucht etwa (\d+) Liter Wasser\. Wie viele Liter brauchen (\d+) Duschen/.exec(T); if (m) return String(+m[1] * +m[2]);
         m = /große Spültaste braucht (\d+) Liter Wasser, die kleine (\d+) Liter\. Wie viele Liter sparst du bei (\d+) Spülungen/.exec(T); if (m) return String(+m[3] * (+m[1] - +m[2])); return null; }
       if (p === 's') return tf();
       return null;
@@ -745,7 +775,7 @@ const ORDER = {
   netz: { a: (cx) => { const k = one(cx.pics.map((x) => F.netzPic[x])); return k && k === cx.text ? F.chain[k] : null; } },
   stufen: { n: (cx) => F.ordnenStufe[cx.text] || null },
   steinzeit: { n: (cx) => { const s = byRule(F.sesshaft, cx.text), t = tok(cx); return t.length !== 1 || F.sesshaftBild[t[0]] !== s ? null : s; } },
-  erfindung: { n: (cx) => byRule(F.fahrradZeit, cx.text) },
+  erfindung: { n: (cx) => { const s = byRule(F.fahrradZeit, cx.text), t = tok(cx); return t.length !== 1 || F.fahrradBild[t[0]] !== s ? null : s; } },
 };
 
 /** a past-tense verb: a then-or-now sort must not be answerable by its grammar */
@@ -780,6 +810,7 @@ function pageFaults(id, lv, built, T) {
     $('[data-c3-item^="r"]').each((i, e) => { const k = $(e).attr('data-c3-key'); const c = cnt[k] || (cnt[k] = { rows: 0, pics: 0 }); c.rows++; if ($(e).find('[data-c3-pic], [data-s1-art], [data-s1-icon]').length) c.pics++; });
     const cs = Object.values(cnt);
     if (cs.length < 2) f.push(`${PN}: the gate finds no sort to weigh the pictures of`);
+    else if (!cs.some((c) => c.pics)) { /* no picture on the page: nothing can tell a column */ }
     else if (!cs.every((c) => c.rows - c.pics === cs[0].rows - cs[0].pics)) f.push(`${PN}: the sort pictures ${Object.entries(cnt).map(([k, c]) => `${c.pics} of ${c.rows} «${k}»`).join(', ')} rows (a picture tells the column)`);
   }
   // the bread order of level 1: every step card shows its picture
@@ -788,6 +819,13 @@ function pageFaults(id, lv, built, T) {
   // Situationskarte caption never names a feeling
   if (mode === 'rechte') $('[data-c3-item^="v"]').each((i, e) => { const cx = context($, e), a = one(cx.arts), k = $(e).attr('data-c3-key'); if (!a || F.rechtBild[a] !== k) f.push(`${PN}: the example keyed «${k}» shows the drawing ${cx.arts.join(',') || 'none'}`); });
   if (mode === 'wahl') $('[data-s1-art="gemeinderat"]').each((i, e) => { const t = norm($(e).closest('.l2-card').text()); if (!/wählen den Gemeinderat|Den Gemeinderat wählen/.test(t)) f.push(`${PN}: the council drawing beside «${t.slice(0, 50)}»`); });
+  if (['strom', 'sparen', 'schutz'].includes(mode)) $('[data-c3-item^="r"]').each((i, e) => { const cx = context($, e); for (const a of cx.arts) if (!F.rowBild[a] || !F.rowBild[a].test(cx.text)) f.push(`${PN}: the row «${cx.text}» shows the drawing ${a}`); });
+  // a true/false sentence never repeats a sort row or a matching card of its own page (teacher review 2026-12-09)
+  if (mode === 'strom' || mode === 'rechte') { const txt = norm($.root().text());
+    if (mode === 'strom' && /Holz leitet den Strom gut/.test(txt) && (txt.match(/Holz/g) || []).length >= 2) f.push(`${PN}: the sentence «Holz leitet den Strom gut.» stands beside the row «Holz»`);
+    if (mode === 'rechte' && /Erwachsene dürfen Kinder schlagen/.test(txt) && /Tim schlagen/.test(txt)) f.push(`${PN}: the sentence about hitting stands beside the card «Niemand darf Tim schlagen»`); }
+  // a sum of the page never answers a sort row (pedagogical check 2026-12-09)
+  if (mode === 'sparen') { const txt = norm($.root().text()); $('[data-c3-item^="r"]').each((i, e) => { const t = context($, e).text; if ((/duschen/.test(t) && /wenn du duschst/.test(txt)) || (/Spültaste/.test(t) && /mit der kleinen Taste/.test(txt))) f.push(`${PN}: the sum of the page answers the row «${t}»`); }); }
   if (mode === 'grenzen') $('[data-c3-item^="g"]').each((i, e) => { const t = context($, e).text; if (FEEL.test(t.replace(/Ja-Gefühl|Nein-Gefühl/g, ''))) f.push(`${PN}: the Situationskarte «${t}» names a feeling`); });
   // a true-or-false sentence never names a drawing of part 1 or the answer of the Rispe question, and two sentences never
   // answer each other (native read, art batch C)
@@ -998,6 +1036,13 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     BP('BP36 a Steinzeit step with the picture of another step', (b) => { b.SESSHAFT_BILDER[0] = b.SESSHAFT_BILDER[2]; }, /SESSHAFT_BILDER: step 1 shows the picture langhaus/);
     BP('BP37 a Situationskarte caption that names the feeling', (b) => { b.SITUATIONEN[2].text = 'Mein Bruder kitzelt mich, und ich habe Angst.'; }, /names a feeling/);
     BP('BP38 a Situationskarte keyed the wrong feeling', (b) => { b.SITUATIONEN[4].ja = true; }, /situation-fremder-auto is keyed Ja/);
+    BP('BP39 a water row with the picture of another row', (b) => { b.WASSER_SPAREN[2].f = b.WASSER_SPAREN[3].f; }, /WASSER_SPAREN: «die kleine Spültaste der Toilette drücken» shows the drawing waschmaschine-voll/);
+    BP('BP40 a water row without its picture', (b) => { delete b.WASSER_SCHUTZ_BILDER['Bratfett in den Restmüll geben']; }, /WASSER_SCHUTZ: «Bratfett in den Restmüll geben» has no picture/);
+    BP('BP41 the ear pictures not balanced', (b) => { delete b.SCHUTZ_BILDER['laute Musik lange über Kopfhörer hören']; }, /SCHUTZ_BILDER: not as many pictured rows/);
+    BP('BP42 a bicycle with the picture of another', (b) => { b.FAHRRAD_BILDER[1] = b.FAHRRAD_BILDER[2]; }, /FAHRRAD_BILDER: bicycle 2 shows the picture niederrad/);
+    BP('BP43 a level-3 sentence the bicycle list answers', (b) => { b.ERFINDUNG_SAETZE.push(['Beim Niederrad treibt eine Kette das Hinterrad an.', true]); }, /answered by the bicycle list/);
+    BP('BP44 a conductor with the picture of another', (b) => { b.LEITER[4].f = Object.assign({}, b.LEITER[4].f, { art: 'glas' }); }, /LEITER: «Radiergummi» shows the drawing glas/);
+    BP('BP45 a bread step with the picture of another', (b) => { b.BROT_SCHRITT_BILDER[4] = b.BROT_SCHRITT_BILDER[1]; }, /BROT_SCHRITT_BILDER: step 5 shows the picture getreide-reif/);
     BP('BP34 a bread step with the picture of another step', (b) => { b.BROT_SCHRITT_BILDER[0] = b.BROT_SCHRITT_BILDER[3]; }, /BROT_SCHRITT_BILDER: step 1 shows the picture muehle/);
     BP('BP12 the right answer made the longest', (b) => { b.STUFEN_FRAGEN[0][1][0] = 'Berlin an der Spree, die größte Stadt'; }, /is the longest option|the gate reads/);
     BP('BP13 an election step out of order', (b) => { [b.WAHL_SCHRITTE[1], b.WAHL_SCHRITTE[2]] = [b.WAHL_SCHRITTE[2], b.WAHL_SCHRITTE[1]]; }, /WAHL_SCHRITTE: .* is step 2, the gate reads 3/);
@@ -1057,6 +1102,12 @@ const newT = () => ({ pos: {}, first: {}, cols: {}, colFirst: {}, straight: {}, 
     PP('PP39 an example with the drawing of another right', 'G3-708', 2, (b) => { const a = /data-s1-art="(recht-[a-z]+)"/.exec(b.html)[1]; const o = Object.keys(F.rechtBild).find((x) => x !== a && !b.html.includes(`data-s1-art="${x}"`)); return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${o}"`) }; }, /shows the drawing recht-|meta\.art/);
     PP('PP40 a Steinzeit step with another picture', 'G3-734', 1, (b) => ({ ...b, html: b.html.replace('data-s1-art="jagd"', 'data-s1-art="langhaus"') }), /the gate cannot read the card of n\d|meta\.art/);
     PP('PP41 a Situationskarte keyed the wrong feeling', 'G3-728', 3, (b) => { const k = keyOf(b, 'g1'); return rekey('g1', k === 'Ja-Gefühl' ? 'Nein-Gefühl' : 'Ja-Gefühl')(b); }, /\(g1\) is keyed «(Ja|Nein)-Gefühl», the gate reads/);
+    PP('PP43 a water row with another row\'s picture', 'G3-721', 3, (b) => ({ ...b, html: b.html.replace(/data-s1-art="(altoel-gully|farbreste-ausguss|medikamente-toilette|muell-am-bach)"/, 'data-s1-art="altoel-sammelstelle"') }), /shows the drawing altoel-sammelstelle|meta\.art/);
+    PP('PP44 a bicycle card with another bicycle\'s picture', 'G3-736', 1, (b) => ({ ...b, html: b.html.replace('data-s1-art="laufmaschine"', 'data-s1-art="hochrad"') }), /the gate cannot read the card of n\d|meta\.art/);
+    PP('PP45 a bread card of level 2 with another step\'s picture', 'G3-716', 2, (b) => ({ ...b, html: b.html.replace('data-s1-art="teig-kneten"', 'data-s1-art="muehle"') }), /the gate cannot read the card of n\d|meta\.art/);
+    PP('PP47 a sentence repeats a sort row', 'G3-723', 3, (b) => ({ ...b, html: b.html + '<p>Holz</p><p>Holz leitet den Strom gut.</p>' }), /stands beside the row «Holz»/);
+    PP('PP48 a sentence the Tim card answers', 'G3-708', 3, (b) => ({ ...b, html: b.html + '<p>Niemand darf Tim schlagen</p><p>Erwachsene dürfen Kinder schlagen, wenn sie nicht hören.</p>' }), /card «Niemand darf Tim schlagen»/);
+    PP('PP46 a water row a sum of the page answers', 'G3-721', 1, (b) => ({ ...b, html: b.html.replace(/die Waschmaschine nur voll beladen anstellen|das Auto jede Woche mit dem Schlauch waschen|beim Zähneputzen den Wasserhahn zudrehen|das Wasser beim Einseifen laufen lassen|ein volles Glas Wasser wegschütten|Regenwasser zum Blumengießen sammeln|einen tropfenden Wasserhahn reparieren lassen|die kleine Spültaste der Toilette drücken/, 'kurz duschen statt baden') }), /the sum of the page answers/);
     PP('PP42 a Situationskarte caption naming the feeling', 'G3-728', 3, (b) => ({ ...b, html: b.html.replace('Oma und ich umarmen uns.', 'Oma und ich umarmen uns, und ich bin froh.') }), /names a feeling/);
     PP('PP35 an energy source beside another picture', 'G3-725', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'kohle' ? 'windrad' : 'kohle'}"`) }; }, /the gate cannot read the item r\d/);
     PP('PP36 a bread step beside the picture of another step', 'G3-716', 1, (b) => { const a = /data-s1-art="([^"]+)"/.exec(b.html)[1]; return { ...b, html: b.html.replace(`data-s1-art="${a}"`, `data-s1-art="${a === 'muehle' ? 'saeen' : 'muehle'}"`) }; }, /the gate cannot read the card of n\d/);

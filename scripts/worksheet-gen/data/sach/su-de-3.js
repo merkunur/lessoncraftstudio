@@ -40,6 +40,8 @@ const RECHT_WUNSCH = [
   ['sauberes Wasser trinken', 'recht'], ['zur Schule gehen', 'recht'], ['spielen und sich ausruhen', 'recht'], ['zum Arzt gehen, wenn man krank ist', 'recht'],
   ['seine Meinung sagen', 'recht'], ['ein eigenes Handy haben', 'wunsch'], ['jeden Tag Eis essen', 'wunsch'], ['ein Pony haben', 'wunsch'], ['jeden Abend lange fernsehen', 'wunsch'],
 ];
+/** the card «Niemand darf Tim schlagen» answers this sentence: on its page the sentence is replaced (teacher review 2026-12-09) */
+const RECHTE_ERSATZ = { 'Erwachsene dürfen Kinder schlagen, wenn sie nicht hören.': ['Die Kinderrechte gelten erst für Kinder ab zehn Jahren.', false] };
 const RECHTE_SAETZE = [
   ['Die Kinderrechte gelten für alle Kinder.', true], ['Die Kinderrechte gelten nur für Kinder in Deutschland.', false],
   ['Kinder dürfen ihre Meinung sagen, wenn es um sie geht.', true], ['Erwachsene dürfen Kinder schlagen, wenn sie nicht hören.', false],
@@ -207,8 +209,8 @@ const BROT_SCHRITTE = [
   'Der Teig geht auf, wird geformt und im Ofen gebacken.',
 ];
 /** the pictures of the four steps level 1 orders (index in BROT_SCHRITTE -> picture; art wiring 2026-12-08). The other
- *  two steps (wachsen, Teig kneten) are ordered on level 2 only, which stays words until the Teig step has a drawing. */
-const BROT_SCHRITT_BILDER = { 0: D('saeen', 'säen'), 2: D('maehdrescher', 'Mähdrescher'), 3: D('muehle', 'Mühle'), 5: P('bakery/oven', 'Ofen') };
+ *  two steps (wachsen, Teig kneten) are ordered on level 2 only, which shows all six pictures (art batch E, 2026-12-09). */
+const BROT_SCHRITT_BILDER = { 0: D('saeen', 'säen'), 1: D('getreide-reif', 'reifes Getreide'), 2: D('maehdrescher', 'Mähdrescher'), 3: D('muehle', 'Mühle'), 4: D('teig-kneten', 'Teig kneten'), 5: P('bakery/oven', 'Ofen') };
 /** the bakery or the bread factory */
 const BACKEN = [
   ['Jedes Brot wird mit den Händen geformt.', 'baeckerei'], ['Gebacken wird nachts, gleich hinter dem Laden.', 'baeckerei'],
@@ -312,26 +314,36 @@ const KREISLAUF_SAETZE = [
 ];
 
 /* ---------------------------------------------------------------- G3-721 Wasser ist kostbar (#016) */
+/** every row beside its picture (art batch E, 2026-12-09): every row is pictured, so no picture tells its column */
 const WASSER_SPAREN = [
-  { text: 'kurz duschen statt baden', key: 'spart' },
-  { text: 'beim Zähneputzen den Wasserhahn zudrehen', key: 'spart' },
-  { text: 'die kleine Spültaste der Toilette drücken', key: 'spart' },
-  { text: 'die Waschmaschine nur voll beladen anstellen', key: 'spart' },
-  { text: 'Regenwasser zum Blumengießen sammeln', key: 'spart' }, { text: 'einen tropfenden Wasserhahn reparieren lassen', key: 'spart' },
-  { text: 'das Wasser beim Einseifen laufen lassen', key: 'verschwendet' }, { text: 'das Auto jede Woche mit dem Schlauch waschen', key: 'verschwendet' },
-  { text: 'ein volles Glas Wasser wegschütten', key: 'verschwendet' },
+  { text: 'kurz duschen statt baden', key: 'spart', f: D('dusche', 'duschen') },
+  { text: 'beim Zähneputzen den Wasserhahn zudrehen', key: 'spart', f: D('wasserhahn-zudrehen', 'Wasserhahn zudrehen') },
+  { text: 'die kleine Spültaste der Toilette drücken', key: 'spart', f: D('spueltaste-klein', 'kleine Spültaste') },
+  { text: 'die Waschmaschine nur voll beladen anstellen', key: 'spart', f: D('waschmaschine-voll', 'volle Waschmaschine') },
+  { text: 'Regenwasser zum Blumengießen sammeln', key: 'spart', f: D('regentonne', 'Regentonne') },
+  { text: 'einen tropfenden Wasserhahn reparieren lassen', key: 'spart', f: D('hahn-reparieren', 'Wasserhahn reparieren') },
+  { text: 'das Wasser beim Einseifen laufen lassen', key: 'verschwendet', f: D('einseifen-wasser-laeuft', 'einseifen') },
+  { text: 'das Auto jede Woche mit dem Schlauch waschen', key: 'verschwendet', f: D('auto-schlauch', 'Auto waschen') },
+  { text: 'ein volles Glas Wasser wegschütten', key: 'verschwendet', f: D('glas-wegschuetten', 'Glas wegschütten') },
 ];
 /** how much water (litres, rounded school values) */
 const LITER = { bad: [140, 150, 160], dusche: [40, 50, 60], gross: [6, 9], klein: [3] };
 const WASSER_SCHUTZ = [
   ['Altöl in den Gully gießen', 'verschmutzt'], ['Farbreste in den Ausguss kippen', 'verschmutzt'], ['alte Medikamente in die Toilette werfen', 'verschmutzt'],
-  ['Müll in den Bach werfen', 'verschmutzt'], ['Putzmittel sparsam benutzen', 'schuetzt'], ['Altöl zur Sammelstelle bringen', 'schuetzt'],
+  ['Müll in den Bach werfen', 'verschmutzt'], ['Bratfett in den Restmüll geben', 'schuetzt'], ['Altöl zur Sammelstelle bringen', 'schuetzt'],
   ['alte Medikamente in der Apotheke abgeben', 'schuetzt'],
 ];
+/** the picture of each row of WASSER_SCHUTZ (art batch E): every row pictured */
+const WASSER_SCHUTZ_BILDER = {
+  'Altöl in den Gully gießen': D('altoel-gully', 'Altöl in den Gully'), 'Farbreste in den Ausguss kippen': D('farbreste-ausguss', 'Farbreste in den Ausguss'),
+  'alte Medikamente in die Toilette werfen': D('medikamente-toilette', 'Medikamente in die Toilette'), 'Müll in den Bach werfen': D('muell-am-bach', 'Müll in den Bach'),
+  'Bratfett in den Restmüll geben': D('bratfett-restmuell', 'Bratfett in den Restmüll'), 'Altöl zur Sammelstelle bringen': D('altoel-sammelstelle', 'Altöl zur Sammelstelle'),
+  'alte Medikamente in der Apotheke abgeben': D('medikamente-apotheke', 'Medikamente in die Apotheke'),
+};
 const WASSER3_SAETZE = [
   ['Ohne Wasser kann kein Mensch, kein Tier und keine Pflanze leben.', true], ['Nur ein kleiner Teil des Wassers auf der Erde ist Süßwasser.', true],
   ['Jeder Mensch in Deutschland braucht am Tag etwa 125 Liter Wasser.', true], ['Unser Trinkwasser kommt in Deutschland meist aus dem Grundwasser.', true],
-  ['Das Meerwasser kann man ohne Weiteres trinken.', false], ['Sauberes Trinkwasser gibt es überall auf der Welt genug.', false],
+  ['Meerwasser kann man einfach so trinken.', false], ['Überall auf der Welt gibt es genug sauberes Trinkwasser.', false],
 ];
 
 /* ---------------------------------------------------------------- G3-722 Magnete: Pole und Kraft (#017) */
@@ -347,10 +359,12 @@ const MAGNET_SAETZE = [
 const SCHALTZEICHEN = { batterie: 'Batterie', lampe: 'Lampe', 'schalter-auf': 'offener Schalter', 'schalter-zu': 'geschlossener Schalter' };
 /** a conductor or not (pictures opened at print size; words where no picture is clear) */
 const LEITER = [
-  { f: P('tools/nail', 'Eisennagel'), leitet: true }, { f: V('s3-muenze', 'Münze'), leitet: true }, { text: 'Alufolie', leitet: true }, { text: 'Büroklammer', leitet: true },
-  { text: 'Radiergummi', leitet: false }, { f: P('camping/log', 'Holz'), leitet: false }, { text: 'Glas', leitet: false },
-  { text: 'Plastiklineal', leitet: false }, { text: 'Wollfaden', leitet: false },
+  { f: P('tools/nail', 'Eisennagel'), leitet: true }, { f: V('s3-muenze', 'Münze'), leitet: true }, { f: D('alufolie', 'Alufolie'), leitet: true }, { f: D('bueroklammer', 'Büroklammer'), leitet: true },
+  { f: D('radiergummi', 'Radiergummi'), leitet: false }, { f: P('camping/log', 'Holz'), leitet: false }, { f: D('glas', 'Glas'), leitet: false },
+  { f: D('plastiklineal', 'Plastiklineal'), leitet: false }, { f: D('wollfaden', 'Wollfaden'), leitet: false },
 ];
+/** a sentence a row of the same page answers word for word is replaced by this one (teacher review 2026-12-09) */
+const STROM_ERSATZ = { 'Holz leitet den Strom gut.': ['Ein Lämpchen leuchtet auch ohne Batterie.', false] };
 const STROM_SAETZE = [
   ['Strom fließt nur in einem geschlossenen Stromkreis.', true], ['Metalle leiten den Strom.', true], ['Holz leitet den Strom gut.', false],
   ['Ein offener Schalter unterbricht den Stromkreis.', true], ['Versuche mache ich nur mit einer Batterie, nie mit der Steckdose.', true],
@@ -426,6 +440,11 @@ const SCHUTZ_SORT = [
   ['die Musik im Kopfhörer leise stellen', 'schuetzt'], ['laute Musik lange über Kopfhörer hören', 'schadet'], ['in der Mittagssonne ohne Hut spielen', 'schadet'],
   ['neben jemandem sitzen, der raucht', 'schadet'], ['ganz nah vor einem lauten Lautsprecher stehen', 'schadet'],
 ];
+/** the four ear rows of SCHUTZ_SORT have a picture (art batch E), two in each column: a picture never tells a column */
+const SCHUTZ_BILDER = {
+  'bei einem lauten Konzert Ohrstöpsel tragen': D('ohrstoepsel-konzert', 'Ohrstöpsel'), 'die Musik im Kopfhörer leise stellen': D('kopfhoerer-leise', 'Kopfhörer leise'),
+  'laute Musik lange über Kopfhörer hören': D('kopfhoerer-laut', 'Kopfhörer laut'), 'ganz nah vor einem lauten Lautsprecher stehen': D('lautsprecher-nah', 'nah am Lautsprecher'),
+};
 const DROGEN_SAETZE = [
   ['Rauchen schadet der Lunge und dem Herzen.', true], ['Alkohol ist für Kinder besonders gefährlich.', true], ['Das Nikotin in Zigaretten macht süchtig.', true],
   ['In Deutschland dürfen Kinder Zigaretten kaufen.', false], ['Auch der Rauch von anderen schadet mir.', true], ['Alkohol macht Kinder gesund und stark.', false],
@@ -546,8 +565,8 @@ const SESSHAFT = [
   'Sie begannen, Getreide anzubauen und Tiere zu halten.',
   'Für ihre Felder blieben sie an einem Ort und bauten feste Häuser.',
 ];
-/** the picture of each step of SESSHAFT (batch-D wiring 2026-12-09): hunters, a growing field, a long house */
-const SESSHAFT_BILDER = [D('jagd', 'Jagd'), D('getreide-waechst', 'Getreidefeld'), D('langhaus', 'Langhaus')];
+/** the picture of each step of SESSHAFT (batch-D wiring 2026-12-09): hunters, Stone Age farmers at their field and pen (batch E), a long house */
+const SESSHAFT_BILDER = [D('jagd', 'Jagd'), D('ackerbau', 'Ackerbau und Viehzucht'), D('langhaus', 'Langhaus')];
 const STEINZEIT_SAETZE = [
   ['In der Altsteinzeit lebten die Menschen als Jäger und Sammler.', true], ['In der Jungsteinzeit wurden die Menschen sesshaft.', true],
   ['In der Jungsteinzeit formten die Menschen Töpfe aus Ton.', true], ['Der Mann aus dem Eis, Ötzi, lebte vor etwa 5300 Jahren.', true],
@@ -583,22 +602,26 @@ const FAHRRAD_GESCHICHTE = [
   'Das Niederrad: Eine Kette treibt das Hinterrad an.',
   'Das Elektrofahrrad: Ein Motor hilft beim Treten.',
 ];
+/** the picture of each bicycle of FAHRRAD_GESCHICHTE (art batch E), side view at one scale */
+const FAHRRAD_BILDER = [D('laufmaschine', 'Laufmaschine'), D('hochrad', 'Hochrad'), D('niederrad', 'Niederrad'), D('e-bike', 'Elektrofahrrad')];
 /** the principle that makes work easier (no «Rolle»: its sentence would name a wheel and fit «Rad» too) */
 const PRINZIP = [
   ['Rad', 'Schwere Lasten fährt man auf einem Wagen, statt sie zu tragen.'], ['Hebel', 'Mit einer langen Stange hebt man Schweres leichter an.'],
   ['Motor', 'Eine Maschine nimmt dem Menschen die schwere Arbeit ab.'],
 ];
+/** level 3 orders the four bicycles on the same page: a sentence whose answer that list prints (the chain, the high
+ *  wheel, the motor) never stands there (pedagogical check 2026-12-09); two false sentences the page does not answer */
 const ERFINDUNG_SAETZE = [
-  ['Karl Drais erfand 1817 die Laufmaschine.', true], ['Die ersten Fahrräder hatten schon einen Motor.', false],
-  ['Früher wusch man die Wäsche mit der Hand auf einem Waschbrett.', true], ['Beim Niederrad treibt eine Kette das Hinterrad an.', true],
-  ['Eine Waschmaschine braucht Strom.', true], ['Das Hochrad hatte zwei gleich große Räder.', false],
+  ['Karl Drais erfand 1817 die Laufmaschine.', true], ['Früher wusch man die Wäsche mit der Hand auf einem Waschbrett.', true],
+  ['Eine Waschmaschine braucht Strom.', true], ['Die Waschmaschine wurde vor über tausend Jahren erfunden.', false],
+  ['Mit einem langen Hebel braucht man mehr Kraft.', false], ['Eine Waschmaschine wäscht die Wäsche ohne Wasser.', false],
 ];
 const ERFINDUNG_FRAGEN = [
   ['Wie hat die Waschmaschine den Alltag verändert?', ['Waschen kostet weniger Zeit und Kraft.', 'Man muss die Wäsche jetzt mit der Hand schrubben.', 'Die Wäsche wird nicht mehr nass.'], 0],
 ];
 const WASCHEN = { maschine: P('around the house/washing_machine', 'Waschmaschine'), brett: V('s3-waschbrett', 'Waschbrett') };
 
-module.exports = {
+module.exports = { STROM_ERSATZ, RECHTE_ERSATZ,
   RECHTE, RECHT_WUNSCH, RECHTE_SAETZE,
   WAHL_SCHRITTE, KANDIDATEN, WAHL_SAETZE, GEMEINDE_SAETZE, GEMEINDERAT_BILD, WAHL_FRAGEN,
   FESTE, FESTE_SAETZE, RELIGIONEN,
@@ -612,13 +635,13 @@ module.exports = {
   SAISON, MONATE, HERKUNFT, SAISON_SAETZE, SAISON_FRAGEN,
   VORGAENGE, ZUSTAND_SZENEN, ZUSTAND_FRAGEN, PROTOKOLLE, VORGANG_TUT, ZUSTAND_SAETZE,
   WETTERBILD, TAGE, KREISLAUF, KREISLAUF_SAETZE,
-  WASSER_SPAREN, LITER, WASSER_SCHUTZ, WASSER3_SAETZE,
+  WASSER_SPAREN, LITER, WASSER_SCHUTZ, WASSER_SCHUTZ_BILDER, WASSER3_SAETZE,
   MAGNETE, MAGNET_SAETZE,
   SCHALTZEICHEN, LEITER, STROM_SAETZE,
   SUCHBILD, STROM_GEFAHR, GEFAHR_SAETZE,
   ENERGIETRAEGER, ENERGIE_SPAREN, ENERGIE_SAETZE, ENERGIE_FRAGEN,
   AUGE_TEILE, AUGE_SAETZE, AUGE_FRAGEN,
-  SCHUETZER, SCHUTZ_SORT, DROGEN_SAETZE, SCHUTZ_FRAGEN,
+  SCHUETZER, SCHUTZ_SORT, SCHUTZ_BILDER, DROGEN_SAETZE, SCHUTZ_FRAGEN,
   GEHEIMNISSE, GRENZEN_SAETZE, SITUATIONEN,
   KARTE_ORTE, KARTE_FALL, KARTE_SAETZE,
   STUFEN, RAUM_NAMEN, STUFEN_FRAGEN, STUFEN_SAETZE,
@@ -627,5 +650,5 @@ module.exports = {
   ZEIT_SAETZE, EREIGNISSE,
   STEINZEIT, SESSHAFT, SESSHAFT_BILDER, STEINZEIT_SAETZE,
   QUELLEN_ARTEN, QUELLEN, SAGE_QUELLE, QUELLEN_SAETZE,
-  FAHRRAD_GESCHICHTE, PRINZIP, ERFINDUNG_SAETZE, ERFINDUNG_FRAGEN, WASCHEN,
+  FAHRRAD_GESCHICHTE, FAHRRAD_BILDER, PRINZIP, ERFINDUNG_SAETZE, ERFINDUNG_FRAGEN, WASCHEN,
 };

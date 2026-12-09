@@ -8,7 +8,7 @@
 const S = require('./su-de-3-kit.js');
 const D = require('../../data/sach/su-de-3.js');
 const { rowsMixed, draw, teacher } = require('./su-de-1-modes.js');
-const { take, tfPick, ask, textOrder, flex } = require('./su-de-2-modes.js');
+const { take, tfPick, ask, textOrder, flex, picBalance } = require('./su-de-2-modes.js');
 /** the teacher's key line: a sentence keeps no full stop before its colon («… im Supermarkt: heute», not «….: heute»);
  *  a question takes no colon («Wie warm ist es im Wald? 16 °C») */
 const keyLine = (pairs) => pairs.map(([a, b]) => { const s = String(a).replace(/\.$/, ''); return /[?!]$/.test(s) ? `${s} ${b}` : `${s}: ${b}`; }).join(' · ');
@@ -76,10 +76,11 @@ MODES.strom = (lv, rng) => {
     const html = S.part(1, 'Leuchtet das Lämpchen? Kreuze an.') + circuits(vs, 112, 190) + S.part(2, 'Welches Schaltzeichen ist das? Verbinde.') + M.html;
     return { html, meta: { kreise: vs, zeichen: M.ks }, extraPages: teacher('Ein Stromkreis', [{ label: 'Lösung', text: keyC(vs) + ' · ' + M.ks.map((k) => Z[k]).join(', ') }, sach]) };
   }
-  const rows = leiter(5); const sents = tfPick(rng, D.STROM_SAETZE, 2, 2);
+  const rows = leiter(5); const shown = rows.map((r) => r.text);
+  const sents = tfPick(rng, D.STROM_SAETZE.map((s) => (D.STROM_ERSATZ[s[0]] && shown.some((t) => s[0].includes(t)) ? D.STROM_ERSATZ[s[0]] : s)), 2, 2);
   const html = S.part(1, 'Leitet das den Strom? Kreuze an.') + S.sortTable({ cols: lc, rows, colW: 120, rowH: 58, figSize: 50, headH: 40, gap: 5 }) +
     S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 });
-  return { html, meta: { stoffe: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Ein Stromkreis', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, lc[r.key]])) + ' · ' + rf(sents) }, sach]) };
+  return { html, meta: { stoffe: rows.map((r) => r.text), saetze: sents.map((r) => r[0]), art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Ein Stromkreis', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, lc[r.key]])) + ' · ' + rf(sents) }, sach]) };
 };
 
 /* ================================================================ G3-724 Sicher mit Strom (the Suchbild a page drawing, art batch C) */
@@ -160,21 +161,22 @@ MODES.auge = (lv, rng) => {
 MODES.schutz = (lv, rng) => {
   const sach = sachOf('Augen, Haut und Kopf schützen Sonnenbrille, Sonnencreme und Sonnenhut; mittags in den Schatten gehen. Sehr lauter Lärm kann die Ohren für immer schädigen: Musik im Kopfhörer leise stellen, Abstand zu Lautsprechern, Gehörschutz bei Konzerten. Rauchen schadet Lunge und Herz, Nikotin macht süchtig, auch Passivrauch schadet. Zigaretten und Alkohol dürfen an Kinder nicht verkauft werden (Jugendschutzgesetz). Das Schild mit der durchgestrichenen Zigarette heißt Rauchen verboten.');
   const cols = ['schützt mich', 'schadet mir'];
-  const srt = (n) => rowsMixed(rng, two(rng, D.SCHUTZ_SORT, (r) => r[1] === 'schuetzt', n).map(([t, k]) => ({ text: t, key: k === 'schuetzt' ? 0 : 1 })));
+  // the ear rows beside their pictures (art batch E, 2026-12-09); picBalance keeps a picture from telling the column
+  const srt = (n) => picBalance(rowsMixed(rng, two(rng, D.SCHUTZ_SORT, (r) => r[1] === 'schuetzt', n).map(([t, k]) => ({ f: D.SCHUTZ_BILDER[t], text: t, long: true, key: k === 'schuetzt' ? 0 : 1 }))));
   const sign = () => flex(S.fig({ svg: 's3-rauchverbot' }, 110) + S.choose(D.SCHUTZ_FRAGEN[0][0], D.SCHUTZ_FRAGEN[0][1], D.SCHUTZ_FRAGEN[0][2], 'q1', rng, 'col', 22, W - 130), 14);
   const match = () => { const perm = S.mix(rng, 3); const X = D.SCHUETZER; return S.matchBoard({ lefts: X.map((x) => ({ f: x.f, text: x.f.de })), rights: perm.map((p) => ({ text: X[p].schuetzt })), key: X.map((_, i) => perm.indexOf(i)), cardW: 260, rightW: 220, cardH: 68, figSize: 56, gap: 6 }); };
   const keyM = keyLine(D.SCHUETZER.map((x) => [x.f.de, x.schuetzt]));
   if (lv === 1) {
     const rows = srt(4);
-    const html = S.part(1, 'Was schützt die Sonnenbrille, die Sonnencreme, der Hut? Verbinde.') + match() +
-      S.part(2, 'Schützt dich das, oder schadet es dir? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 50, headH: 40, gap: 5 }) + S.part(3, 'Schau dir das Schild an.') + sign();
-    return { html, meta: { dinge: rows.map((r) => r.text) }, extraPages: teacher('Den Körper schützen', [{ label: 'Lösung', text: keyM + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · Rauchen verboten' }, sach]) };
+    const html = S.part(1, 'Was schützt die Sonnenbrille, die Sonnencreme, der Sonnenhut? Verbinde.') + match() +
+      S.part(2, 'Schützt dich das, oder schadet es dir? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 51, figSize: 48, headH: 40, gap: 5 }) + S.part(3, 'Schau dir das Schild an.') + sign();
+    return { html, meta: { dinge: rows.map((r) => r.text), art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Den Körper schützen', [{ label: 'Lösung', text: keyM + ' · ' + keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · Rauchen verboten' }, sach]) };
   }
   if (lv === 2) {
     const rows = srt(6); const sents = tfPick(rng, D.DROGEN_SAETZE, 1, 1);
-    const html = S.part(1, 'Schützt dich das, oder schadet es dir? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 48, headH: 40, gap: 5 }) +
+    const html = S.part(1, 'Schützt dich das, oder schadet es dir? Kreuze an.') + S.sortTable({ cols, rows, colW: 120, rowH: 51, figSize: 48, headH: 40, gap: 5 }) +
       S.part(2, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 50, gap: 5 }) + S.part(3, 'Schau dir das Schild an.') + sign();
-    return { html, meta: { dinge: rows.map((r) => r.text), saetze: sents.map((r) => r[0]) }, extraPages: teacher('Den Körper schützen', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rf(sents) + ' · Rauchen verboten' }, sach]) };
+    return { html, meta: { dinge: rows.map((r) => r.text), saetze: sents.map((r) => r[0]), art: artsIn(rows.map((r) => r.f)) }, extraPages: teacher('Den Körper schützen', [{ label: 'Lösung', text: keyLine(rows.map((r) => [r.text, cols[r.key]])) + ' · ' + rf(sents) + ' · Rauchen verboten' }, sach]) };
   }
   const sents = tfPick(rng, D.DROGEN_SAETZE, 2, 1);
   const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) + S.part(2, 'Schau dir das Schild an.') + sign() +
@@ -416,27 +418,29 @@ MODES.quellen = (lv, rng) => {
 /* ================================================================ G3-736 Erfindungen verändern den Alltag */
 MODES.erfindung = (lv, rng) => {
   const sach = sachOf('Vom Laufrad zum E-Bike: Laufmaschine von Karl Drais (1817, ohne Pedale), Hochrad (um 1870, Pedale am großen Vorderrad), Niederrad mit Kette (um 1885), Elektrofahrrad mit Motor. Früher wusch man die Wäsche mit der Hand auf dem Waschbrett; die elektrische Waschmaschine spart Zeit und Kraft. Prinzipien, die Arbeit erleichtern: das Rad (rollen statt tragen), der Hebel (mit langer Stange leichter heben), der Motor (die Maschine arbeitet).');
-  const ord = (h) => { const perm = S.mix(rng, 4); return { perm, html: textOrder(D.FAHRRAD_GESCHICHTE, perm, 'n', h) }; };
+  // each bicycle beside its picture (art batch E, 2026-12-09)
+  const ord = (h) => { const perm = S.mix(rng, 4); return { perm, html: textOrder(D.FAHRRAD_GESCHICHTE, perm, 'n', h, D.FAHRRAD_BILDER, h - 6) }; };
+  const art = S.artsOf(D.FAHRRAD_BILDER);
   const ks = D.FAHRRAD_GESCHICHTE.map((s, k) => `${k + 1}. ${s}`).join(' ');
   const wasch = () => { const W2 = D.WASCHEN; return S.picChoice({ cards: rng.shuffle([{ f: W2.brett, name: W2.brett.de, right: true }, { f: W2.maschine, name: W2.maschine.de, right: false }]), id: 'p1', cardW: 300, cardH: 186, size: 96 }); };
   if (lv === 1) {
-    const O = ord(54);
-    const html = S.part(1, 'Vom ersten Fahrrad bis heute: In welcher Reihenfolge? Schreibe 1 bis 4.') + O.html +
+    const O = ord(62);
+    const html = S.part(1, 'Vom ersten Fahrrad bis heute: In welcher Reihenfolge? Nummeriere von 1 bis 4.') + O.html +
       S.part(2, 'Womit wusch man vor über hundert Jahren die Wäsche? Kreuze an.') + wasch() +
       S.part(3, 'Was ist mit der Waschmaschine leichter geworden? Schreibe.') + wr(2);
-    return { html, meta: { ordnen: O.perm }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: ks + ' · Waschbrett · zum Beispiel: Waschen geht schneller und kostet weniger Kraft.' }, sach]) };
+    return { html, meta: { ordnen: O.perm, art }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: ks + ' · Waschbrett · zum Beispiel: Waschen geht schneller und kostet weniger Kraft.' }, sach]) };
   }
   if (lv === 2) {
-    const O = ord(50); const Pz = D.PRINZIP;
-    const html = S.part(1, 'Vom ersten Fahrrad bis heute: In welcher Reihenfolge? Schreibe 1 bis 4.') + O.html +
+    const O = ord(58); const Pz = D.PRINZIP;
+    const html = S.part(1, 'Vom ersten Fahrrad bis heute: In welcher Reihenfolge? Nummeriere von 1 bis 4.') + O.html +
       S.part(2, 'Was erleichtert die Arbeit? Verbinde.') + pairBoard(rng, Pz.map(([w, s]) => [s, w]), 420, 180, 62, 6) +
       S.part(3, 'Kreuze an.') + ask(rng, D.ERFINDUNG_FRAGEN[0], 'q1', 'col');
-    return { html, meta: { ordnen: O.perm }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: ks + ' · ' + keyLine(Pz) + ' · ' + D.ERFINDUNG_FRAGEN[0][1][0] }, sach]) };
+    return { html, meta: { ordnen: O.perm, art }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: ks + ' · ' + keyLine(Pz) + ' · ' + D.ERFINDUNG_FRAGEN[0][1][0] }, sach]) };
   }
-  const sents = tfPick(rng, D.ERFINDUNG_SAETZE, 2, 2); const O = ord(48);
-  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) + S.part(2, 'Vom ersten Fahrrad bis heute: Schreibe 1 bis 4.') + O.html +
+  const sents = tfPick(rng, D.ERFINDUNG_SAETZE, 2, 2); const O = ord(56);
+  const html = S.part(1, 'Stimmt der Satz? Kreuze an.') + S.tfRows({ rows: sents, rowH: 52, gap: 5 }) + S.part(2, 'Vom ersten Fahrrad bis heute: Nummeriere von 1 bis 4.') + O.html +
     S.part(3, 'Was ist mit dem Elektrofahrrad leichter geworden? Schreibe.') + wr(2);
-  return { html, meta: { saetze: sents.map((r) => r[0]), ordnen: O.perm }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: rf(sents) + ' · ' + ks + ' · zum Beispiel: Berge und lange Wege kosten weniger Kraft.' }, sach]) };
+  return { html, meta: { saetze: sents.map((r) => r[0]), ordnen: O.perm, art }, extraPages: teacher('Erfindungen verändern den Alltag', [{ label: 'Lösung', text: rf(sents) + ' · ' + ks + ' · zum Beispiel: Berge und lange Wege kosten weniger Kraft.' }, sach]) };
 };
 
 module.exports = { MODES, partGrid, fixedChoice, AN, LEUCHT };

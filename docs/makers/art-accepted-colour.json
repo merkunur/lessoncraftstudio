@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 413,
+ "count": 441,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1287,11 +1287,32 @@
    "row": "#75 drawings-needed-10b.json",
    "accepted": "2026-12-06"
   },
+  "sachunterricht/ackerbau": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/ahornfrucht": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/altoel-gully": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/altoel-sammelstelle": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/alufolie": {
@@ -1313,6 +1334,20 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/auto-schlauch": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/bratfett-restmuell": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/brotdose": {
@@ -1413,6 +1448,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/einseifen-wasser-laeuft": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/erdgas": {
    "kind": "new",
    "vocabKey": null,
@@ -1425,6 +1467,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/farbreste-ausguss": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/faschingsmaske": {
@@ -1483,6 +1532,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/getreide-reif": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/getreide-waechst": {
    "kind": "new",
    "vocabKey": null,
@@ -1511,6 +1567,20 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/glas": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/glas-wegschuetten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/gruenkohl": {
    "kind": "new",
    "vocabKey": null,
@@ -1523,6 +1593,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/hahn-reparieren": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/hahnenfuss": {
@@ -1558,6 +1635,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/hochrad": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/hoehle": {
@@ -1693,6 +1777,20 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/kopfhoerer-laut": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/kopfhoerer-leise": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/krokus": {
    "kind": "new",
    "vocabKey": null,
@@ -1728,11 +1826,25 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/laufmaschine": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/laufrad": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/lautsprecher-nah": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/lindenblatt": {
@@ -1777,6 +1889,20 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/medikamente-apotheke": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/medikamente-toilette": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/meise": {
    "kind": "new",
    "vocabKey": null,
@@ -1795,7 +1921,7 @@
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/nasenbluten": {
@@ -1812,6 +1938,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/niederrad": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/nikolaus": {
    "kind": "new",
    "vocabKey": null,
@@ -1824,6 +1957,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/ohrstoepsel-konzert": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/pessach": {
@@ -1847,11 +1987,32 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/plastiklineal": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/pusteblume": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/putzmittel-sparsam": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/radiergummi": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht Klasse 3 page drawings, batch F (Klasse-3 teacher review 2026-12-09)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/rathaus": {
@@ -1900,14 +2061,14 @@
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/recht-schutz": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/recht-spiel": {
@@ -1915,6 +2076,13 @@
    "vocabKey": null,
    "page": true,
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/regentonne": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/roggen": {
@@ -1984,14 +2152,14 @@
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/situation-kitzeln": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
-   "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/situation-oma-umarmung": {
@@ -2020,6 +2188,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/spueltaste-klein": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/stadt": {
@@ -2057,6 +2232,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/teig-kneten": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
+   "accepted": "2026-12-08"
+  },
   "sachunterricht/trinkflasche": {
    "kind": "new",
    "vocabKey": null,
@@ -2076,6 +2258,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/waschmaschine-voll": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/wasserhahn-zudrehen": {
@@ -2139,6 +2328,13 @@
    "vocabKey": null,
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
+   "accepted": "2026-12-08"
+  },
+  "sachunterricht/wollfaden": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
   "sachunterricht/ziegel": {

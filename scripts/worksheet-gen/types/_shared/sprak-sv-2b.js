@@ -111,8 +111,8 @@ const SPOKEN_W = new Set(['dom', 'mej', 'dej', 'nån', 'sen', 'va']);
 /* no spoken word on more than two rows of one page (four at level 2, where each row has two) */
 const spreadOk = (items, cap) => { const n = {}; for (const [s] of items) for (const w of spokenIn(s)) n[w] = (n[w] || 0) + 1; return Object.values(n).every((v) => v <= cap); };
 const spokenIn = (s) => s.split(/\s+/).map((w) => w.replace(/[.,!?]/g, '').toLowerCase()).filter((w) => SPOKEN_W.has(w));
-/** the hint of dom at level 2-3: dom is de or dem, dem after med, på or a verb */
-const domHint = () => `<div data-s2b-domhint="1" style="display:flex;align-items:center;gap:8px;flex-shrink:0">${pill('dom', 16)}${art(arrow(22))}${label('de eller dem: dem efter med, på eller ett verb', 15, { color: T.teal })}</div>`;
+/** the hint of dom at level 2-3: dom is de or dem; the vi/oss test (de where vi fits, dem where oss fits) */
+const domHint = () => `<div data-s2b-domhint="1" style="display:flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0">${label('dom: de eller dem? Byt till vi eller oss:', 15, { color: T.teal })}${pill('vi', 16)}${art(arrow(22))}${pill('de', 16)}<div style="width:12px"></div>${pill('oss', 16)}${art(arrow(22))}${pill('dem', 16)}</div>`;
 const arrow = (w = 34) => svg(w, 18, `<path d="M 3 9 L ${w - 8} 9" stroke="${T.teal}" stroke-width="3" stroke-linecap="round"/><path d="M ${w - 14} 3 L ${w - 4} 9 L ${w - 14} 15" fill="none" stroke="${T.teal}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`, 'data-s2b-arrow="1"');
 function talskrift(level, rng, c) {
   if (level === 3) {
@@ -138,7 +138,7 @@ function talskrift(level, rng, c) {
   return {
     html: key + `<div style="display:flex;flex-direction:column;justify-content:space-between;flex:1 1 auto;gap:6px">${rows.join('')}</div>`,
     teach: [{ b: 'Så gör ni:', t: level === 1 ? 'läs pratbubblorna högt. Ett ord i varje mening skrivs på ett annat sätt.' : 'läs pratbubblorna högt. Två ord i varje mening skrivs på ett annat sätt.' },
-      { b: 'Dom:', t: level === 1 ? 'skrivs de när det är de som gör något (De ska åka hem). Här är det alltid de, dem tar vi i nivå 2. I ett sms till en kompis går det bra att skriva som man säger, men i en text som andra ska läsa skriver vi som det står i facit. Sen går också att skriva, men i skolans texter skriver vi gärna sedan.' : 'skrivs de när det är de som gör något (De ska åka hem), och dem efter med, på eller ett verb (Vi lekte med dem). Det står överst på sidan. I ett sms till en kompis går det bra att skriva som man säger, men i en text som andra ska läsa skriver vi som det står i facit. Sen går också att skriva, men i skolans texter skriver vi gärna sedan.', off: true },
+      { b: 'Dom:', t: level === 1 ? 'skrivs de när det är de som gör något (De ska åka hem). Här är det alltid de, dem tar vi i nivå 2. I ett sms till en kompis går det bra att skriva som man säger, men i en text som andra ska läsa skriver vi som det står i facit. Sen går också att skriva, men i skolans texter skriver vi gärna sedan.' : 'skrivs de när det är de som gör något (De ska åka hem), och dem när det är någon annan som gör något med dem (Vi lekte med dem). Pröva att byta ordet: går det att säga vi skriver vi de (Vad sa vi? Vad sa de?), går det att säga oss skriver vi dem (Hon mötte oss. Hon mötte dem.). Det står överst på sidan. I ett sms till en kompis går det bra att skriva som man säger, men i en text som andra ska läsa skriver vi som det står i facit. Sen går också att skriva, men i skolans texter skriver vi gärna sedan.', off: true },
       facit(items.map(([, wr], i) => `${i + 1} ${wr}`).join(' '))],
     meta: { words: items.map((x) => x[0]) },
   };

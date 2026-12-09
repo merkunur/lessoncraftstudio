@@ -85,7 +85,7 @@ function person(level, rng, c) {
   return {
     html: top + fields + shows,
     teach: [{ b: 'Så gör ni:', t: level === 1 ? 'läs texten högt. Barnen väljer bara de ord som stämmer.' : 'läs texten högt. Bilden visar hur personen ser ut, texten visar hur personen är.' },
-      { b: 'Prata om:', t: 'hur någon ser ut ser vi på bilden. Hur någon är ser vi på vad personen gör. Hen är ett ord för en person, både för en flicka och för en pojke.', off: true },
+      { b: 'Prata om:', t: 'hur någon ser ut ser vi på bilden. Hur någon är ser vi på vad personen gör. Hen kan vi säga om en person när vi inte vet eller inte behöver säga om det är en flicka eller en pojke.', off: true },
       facit(`${p.name}. Ser ut: ${p.looksTrue.join(', ')}. Är: ${p.traitsTrue.map((t) => `${t} (${p.show[t]})`).join(', ')}.${level === 1 ? ` Ord som inte stämmer: ${p.looksFalse.concat(p.traitsFalse).join(', ')}.` : ''}`)],
     meta: { words: [p.name], text: p.text.join(' '), person: p.name, trait: level === 3 ? null : trait },
   };

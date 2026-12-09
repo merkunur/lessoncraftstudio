@@ -34,11 +34,12 @@ function bestamd(level, rng) {
     // a sentence never asks for the form of a picture word above it (the child would solve one word twice)
     const free = B.DEF_SENT.filter((s) => !items.some((n) => n[1] === s[1].toLowerCase()));
     const sents = level === 1 ? rng.sample(free.filter((s) => s[3] === 'en'), 2) : [rng.pick(free.filter((s) => s[3] === 'en')), rng.pick(free.filter((s) => s[3] === 'ett'))];
+    const sentOrder = rng.shuffle(sents);   // the key lists the sentences in the order the page prints them
     return {
       html: `<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(138px,1fr);gap:8px;width:${W}px;flex:1 1 auto">${cells.join('')}</div>` +
-        soft(`${head('Skriv ordet i bestämd form.', 16)}${rng.shuffle(sents).map(defSentence).join('')}`, 'flex-shrink:0;align-items:flex-start'),
+        soft(`${head('Skriv ordet i bestämd form.', 16)}${sentOrder.map(defSentence).join('')}`, 'flex-shrink:0;align-items:flex-start'),
       teach: [{ b: 'Så gör ni:', t: level === 1 ? 'en hund, hunden. Ett en-ord i bestämd form får -en eller -n på slutet. Skriv ordet i bestämd form under bilden.' : 'en hund, hunden. Ett barn, barnet. En-ord får -en eller -n, ett-ord får -et eller -t.' },
-        facit(items.map((n) => `${n[4]} ${n[0]} – ${n[1]}`).join(', ') + '. Meningarna: ' + sents.map((s) => s[1]).join(', ') + '.')],
+        facit(items.map((n) => `${n[4]} ${n[0]} – ${n[1]}`).join(', ') + '. Meningarna: ' + sentOrder.map((s) => s[1]).join(', ') + '.')],
       meta: { words: items.map((n) => n[0]) },
     };
   }

@@ -1227,7 +1227,8 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har en berättelse med repliker på cirka 200 ord som byggarna skriver på svenska, med bågar under fraserna i första stycket och tre läsrutor (läst själv, läst för en kompis, läst med inlevelse); längst ner bedömer kompisen läsningen med tre symboler (flyt, paus vid punkt, inlevelse). Nivå 1: bågar i hela texten; nivå 2: bågar i första stycket; nivå 3: eleven ritar själv bågarna i andra stycket innan hen läser."
+            "page": "Bladet har en berättelse med repliker på cirka 200 ord som byggarna skriver på svenska, med bågar under fraserna i första stycket och tre läsrutor (läst själv, läst för en kompis, läst med inlevelse); längst ner bedömer kompisen läsningen med tre symboler (flyt, paus vid punkt, inlevelse). Nivå 1: bågar i hela texten; nivå 2: bågar i första stycket; nivå 3: eleven ritar själv bågarna i andra stycket innan hen läser.",
+            "placed": "3:prepare-reading-aloud"
           },
           {
             "new": true,
@@ -1237,17 +1238,19 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en berättelse på cirka 300 ord som byggarna skriver och sex frågor märkta med ett förstoringsglas (svaret står i texten) eller en tankebubbla (läs mellan raderna); eleven skriver svaret och stryker under ledtråden i texten med samma färg. Nivå 1: flervalsfrågor; nivå 2: fyra frågor med egna svar; nivå 3: eleven skriver också en egen fråga mellan raderna till en kompis."
+            "page": "Bladet har en berättelse på cirka 300 ord som byggarna skriver och sex frågor märkta med ett förstoringsglas (svaret står i texten) eller en tankebubbla (läs mellan raderna); eleven skriver svaret och stryker under ledtråden i texten med samma färg. Nivå 1: flervalsfrågor; nivå 2: fyra frågor med egna svar; nivå 3: eleven skriver också en egen fråga mellan raderna till en kompis.",
+            "placed": "3:story-evidence"
           },
           {
             "new": true,
-            "title": "Vad tänker och känner personerna?",
+            "title": "Vad känner huvudpersonen?",
             "objective": "Eleverna beskriver hur en person i en berättelse tänker och känner, hur det förändras från början till slut och vilka ord och handlingar i texten som visar det.",
             "standard": "SV.1-3.3.2",
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en känslokurva för huvudpersonen i en berättelse som byggarna skriver: tre punkter (början, mitten, slut) där eleven ritar ett ansikte, skriver ett känsloord från en ordbank (orolig, besviken, stolt, lättad) och skriver av en mening ur texten som visar känslan. Nivå 1: ordbanken och färdiga meningar att välja bland; nivå 2: eleven hittar meningen själv; nivå 3: eleven förklarar varför känslan ändrades."
+            "page": "Bladet har en känslokurva för huvudpersonen i en berättelse som byggarna skriver: tre punkter (början, mitten, slut) där eleven ritar ett ansikte, skriver ett känsloord från en ordbank (orolig, besviken, stolt, lättad) och skriver av en mening ur texten som visar känslan. Nivå 1: ordbanken och färdiga meningar att välja bland; nivå 2: eleven hittar meningen själv; nivå 3: eleven förklarar varför känslan ändrades.",
+            "placed": "3:characters-actions"
           },
           {
             "new": true,
@@ -1257,7 +1260,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet följer med en kort berättelse eller fabel som byggarna skriver (till exempel om en räv och en hare som blir vänner fast de är olika) och har tre förslag på budskap där eleven ringar in det som passar bäst och skriver varför, och en ruta som börjar Det påminner mig om när jag … Nivå 1: välja bland tre budskap; nivå 2: skriva varför med en mening från texten; nivå 3: formulera budskapet själv."
+            "page": "Bladet följer med en kort berättelse eller fabel som byggarna skriver (till exempel om en räv och en hare som blir vänner fast de är olika) och har tre förslag på budskap där eleven ringar in det som passar bäst och skriver varför, och en ruta som börjar Det påminner mig om när jag … Nivå 1: välja bland tre budskap; nivå 2: skriva varför med en mening från texten; nivå 3: formulera budskapet själv.",
+            "placed": "3:central-message"
           },
           {
             "new": true,
@@ -1267,7 +1271,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en läslogg för fyra kapitel: för varje kapitel en rad för vad som hände, en ruta för en tanke eller fråga och en liten bildruta; sist en kort bedömning i tre rader (Jag tyckte … för att …). Nivå 1: loggen har meningsstarter; nivå 2: loggen utan meningsstarter; nivå 3: loggen och en jämförelse mellan bokens början och slut. Bladet passar till vilken kapitelbok som helst."
+            "page": "Bladet är en läslogg för fyra kapitel: för varje kapitel en rad för vad som hände, en ruta för en tanke eller fråga och en liten bildruta; sist en kort bedömning i tre rader (Jag tyckte … för att …). Nivå 1: loggen har meningsstarter; nivå 2: loggen utan meningsstarter; nivå 3: loggen och en jämförelse mellan bokens början och slut. Bladet passar till vilken kapitelbok som helst.",
+            "placed": "3:chapter-book-log"
           }
         ]
       },
@@ -1296,7 +1301,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en tidslinje med tre lådor (i går, i dag, i morgon) och tolv verbformer att skriva i rätt låda (läste, läser, ska läsa, sprang, springer, kommer att springa); därefter skriver eleven om tre meningar till framtid. Nivå 1: regelbundna verb; nivå 2: också oregelbundna verb; nivå 3: eleven skriver en kort text om sin helg med alla tre tiderna."
+            "page": "Bladet har en tidslinje med tre lådor (i går, i dag, i morgon) och tolv verbformer att skriva i rätt låda (läste, läser, ska läsa, sprang, springer, kommer att springa); därefter skriver eleven om tre meningar till framtid. Nivå 1: regelbundna verb; nivå 2: också oregelbundna verb; nivå 3: eleven skriver en kort text om sin helg med alla tre tiderna.",
+            "placed": "3:future-tense"
           },
           {
             "new": true,
@@ -1306,7 +1312,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en kort text på åtta meningar som byggarna skriver, en färgnyckel (substantiv blått, verb rött, adjektiv grönt, pronomen gult) och testfrågorna en eller ett (substantiv), att (verb) och hur är den (adjektiv). Eleven färglägger orden och skriver tre av varje i en tabell. Nivå 1: substantiv och verb; nivå 2: alla fyra ordklasserna; nivå 3: eleven byter ut tre adjektiv mot mer exakta och läser texten igen."
+            "page": "Bladet har en kort text på åtta meningar som byggarna skriver, en färgnyckel (substantiv blått, verb rött, adjektiv grönt, pronomen gult) och testfrågorna en eller ett (substantiv), att (verb) och hur är den (adjektiv). Eleven färglägger orden och skriver tre av varje i en tabell. Nivå 1: substantiv och verb; nivå 2: alla fyra ordklasserna; nivå 3: eleven byter ut tre adjektiv mot mer exakta och läser texten igen.",
+            "placed": "3:parts-of-speech"
           }
         ]
       },
@@ -1323,17 +1330,19 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar fyra inledningar som byggarna skriver på svenska till samma berättelse, var och en på ett annat sätt (Det var en mörk kväll i november. – Pang! – Har du någonsin sett ett spöke? – Ella var den modigaste i klassen.), där eleven parar ihop inledningen med rätt sorts början och ringar in den hen tycker bäst om; under skriver eleven egna inledningar. Nivå 1: para ihop; nivå 2: en egen inledning; nivå 3: två egna inledningar av olika slag."
+            "page": "Bladet visar fyra inledningar som byggarna skriver på svenska till samma berättelse, var och en på ett annat sätt (Det var en mörk kväll i november. – Pang! – Har du någonsin sett ett spöke? – Ella var den modigaste i klassen.), där eleven parar ihop inledningen med rätt sorts början och ringar in den hen tycker bäst om; under skriver eleven egna inledningar. Nivå 1: para ihop; nivå 2: en egen inledning; nivå 3: två egna inledningar av olika slag.",
+            "placed": "3:story-opening"
           },
           {
             "new": true,
-            "title": "Var och när? Beskriva miljön",
+            "title": "Var är vi? Beskriva miljön med sinnena",
             "objective": "Eleverna beskriver platsen och tiden i en berättelse med sinnena, vad man ser, hör, känner och luktar, så att läsaren kan föreställa sig miljön.",
             "standard": "SV.1-3.3.2",
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en tecknad miljöbild (en skog på hösten, en strand eller ett kök) och ett sinnesschema med fyra rutor (ser, hör, känner, luktar) där eleven skriver ord, och sedan tre skrivrader för en miljöbeskrivning. Nivå 1: en ordbank i varje ruta; nivå 2: egna ord; nivå 3: eleven beskriver samma plats vid en annan årstid. Bladet behöver en tecknad miljöbild."
+            "page": "Bladet har en tecknad miljöbild (en skog på hösten, en strand eller ett kök) och ett sinnesschema med fyra rutor (ser, hör, känner, luktar) där eleven skriver ord, och sedan tre skrivrader för en miljöbeskrivning. Nivå 1: en ordbank i varje ruta; nivå 2: egna ord; nivå 3: eleven beskriver samma plats vid en annan årstid. Bladet behöver en tecknad miljöbild.",
+            "placed": "3:describe-the-setting"
           },
           {
             "new": true,
@@ -1343,7 +1352,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en berättelse på åtta meningar där sambandsorden saknas och en ordbank med tio sambandsord; eleven skriver ett ord som passar i varje lucka och läser texten högt, och skriver sedan om en rad meningar som alla börjar med Sedan. Nivå 1: sex luckor med ordbank; nivå 2: åtta luckor; nivå 3: eleven binder ihop fem fristående meningar till ett stycke."
+            "page": "Bladet har en berättelse på åtta meningar där sambandsorden saknas och en ordbank med tio sambandsord; eleven skriver ett ord som passar i varje lucka och läser texten högt, och skriver sedan om en rad meningar som alla börjar med Sedan. Nivå 1: sex luckor med ordbank; nivå 2: åtta luckor; nivå 3: eleven binder ihop fem fristående meningar till ett stycke.",
+            "placed": "3:time-words-in-stories"
           },
           {
             "new": true,
@@ -1353,7 +1363,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en kort tecknad serie i fyra rutor med pratbubblor och under den skrivrader där eleven skriver om pratbubblorna som repliker med pratminus (– Kom hit! ropade Ella.); längst ner finns en ruta med anföringsverb (sa, frågade, ropade, viskade, svarade). Nivå 1: två repliker där pratminuset redan står; nivå 2: fyra repliker; nivå 3: eleven skriver en kort dialog mellan två personer i sin egen berättelse. Serien behöver tecknade bilder."
+            "page": "Bladet har en kort tecknad serie i fyra rutor med pratbubblor och under den skrivrader där eleven skriver om pratbubblorna som repliker med pratminus (– Kom hit! ropade Ella.); längst ner finns en ruta med anföringsverb (sa, frågade, ropade, viskade, svarade). Nivå 1: två repliker där pratminuset redan står; nivå 2: fyra repliker; nivå 3: eleven skriver en kort dialog mellan två personer i sin egen berättelse. Serien behöver tecknade bilder.",
+            "placed": "3:dialogue-and-description"
           },
           {
             "new": true,
@@ -1363,7 +1374,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en planeringssida med en berättelsekarta (personer, miljö, problem, lösning, slut) och en skrivsida med rubrikrad och linjer för ungefär en sida, med tre små symboler i marginalen som eleven bockar av (inledning, händelse, avslutning). Nivå 1: en bildserie som startpunkt; nivå 2: en bild och en rubrik att välja; nivå 3: bara en rubrik (Den hemliga dörren)."
+            "page": "Bladet har en planeringssida med en berättelsekarta (personer, miljö, problem, lösning, slut) och en skrivsida med rubrikrad och linjer för ungefär en sida, med tre små symboler i marginalen som eleven bockar av (inledning, händelse, avslutning). Nivå 1: en bildserie som startpunkt; nivå 2: en bild och en rubrik att välja; nivå 3: bara en rubrik (Den hemliga dörren).",
+            "placed": "3:write-story-from-plan"
           },
           {
             "new": true,
@@ -1373,7 +1385,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar en kort elevtext som byggarna skriver med typiska brister (många och sedan, samma ord flera gånger, ett slut som saknas) och tre bearbetningsverktyg som symboler (en pil för lägg till, ett sudd för ta bort och två pilar för byt ord); eleven bearbetar texten med de tre verktygen och skriver om ett stycke. Nivå 1: bristerna är markerade; nivå 2: eleven hittar dem själv; nivå 3: eleven använder verktygen på sin egen berättelse."
+            "page": "Bladet visar en kort elevtext som byggarna skriver med typiska brister (många och sedan, samma ord flera gånger, ett slut som saknas) och tre bearbetningsverktyg som symboler (en pil för lägg till, ett sudd för ta bort och två pilar för byt ord); eleven bearbetar texten med de tre verktygen och skriver om ett stycke. Nivå 1: bristerna är markerade; nivå 2: eleven hittar dem själv; nivå 3: eleven använder verktygen på sin egen berättelse.",
+            "placed": "3:revise-a-story"
           },
           {
             "new": true,
@@ -1383,7 +1396,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är ett responskort med en checklista för berättande text (tydlig inledning, handling och avslutning, stor bokstav och punkt, vanliga ord rätt stavade) och två stjärnor och en önskan; kompisen fyller i och skribenten skriver vad hen ska ändra. Nivå 1: checklista med bilder; nivå 2: checklista och fritext; nivå 3: eleven ger respons på två texter och jämför dem."
+            "page": "Bladet är ett responskort med en checklista för berättande text (tydlig inledning, handling och avslutning, stor bokstav och punkt, vanliga ord rätt stavade) och två stjärnor och en önskan; kompisen fyller i och skribenten skriver vad hen ska ändra. Nivå 1: checklista med bilder; nivå 2: checklista och fritext; nivå 3: eleven ger respons på två texter och jämför dem.",
+            "placed": "3:revise-a-story#respons"
           }
         ]
       },
@@ -1400,7 +1414,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en sagochecklista med symboler (Det var en gång, tre, gott och ont, trolldom, lyckligt slut) och en kort folksaga som byggarna återberättar på svenska; eleven stryker under dragen i sagan och kryssar i checklistan och jämför med en annan saga klassen har läst. Nivå 1: checklista med tre drag; nivå 2: alla fem dragen; nivå 3: eleven hittar dragen i två sagor och skriver vad som skiljer dem åt."
+            "page": "Bladet har en sagochecklista med symboler (Det var en gång, tre, gott och ont, trolldom, lyckligt slut) och en kort folksaga som byggarna återberättar på svenska; eleven stryker under dragen i sagan och kryssar i checklistan och jämför med en annan saga klassen har läst. Nivå 1: checklista med tre drag; nivå 2: alla fem dragen; nivå 3: eleven hittar dragen i två sagor och skriver vad som skiljer dem åt.",
+            "placed": "3:folk-tale-features"
           },
           {
             "new": true,
@@ -1410,7 +1425,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två korta sagor som byggarna återberättar på svenska (Askungen och en askungesaga från Kina eller Egypten) och ett jämförelseschema med två cirklar som går in i varandra; eleven skriver likheter i mitten och skillnader i cirklarnas yttre delar. Nivå 1: sex påståenden att klippa ut och placera; nivå 2: egna ord; nivå 3: eleven skriver vilken saga hen tycker bäst om och varför."
+            "page": "Bladet har två korta sagor som byggarna återberättar på svenska (Askungen och en askungesaga från Kina eller Egypten) och ett jämförelseschema med två cirklar som går in i varandra; eleven skriver likheter i mitten och skillnader i cirklarnas yttre delar. Nivå 1: sex påståenden att klippa ut och placera; nivå 2: egna ord; nivå 3: eleven skriver vilken saga hen tycker bäst om och varför.",
+            "placed": "3:tales-from-around-the-world"
           },
           {
             "new": true,
@@ -1420,7 +1436,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en sagoplanering med rutor för hjälten, motståndaren, platsen, det magiska föremålet och de tre försöken, och skrivlinjer för sagan med sagostarter och sagoslut i en ordbank (Det var en gång, För länge sedan, Och så levde de lyckliga i alla sina dagar). Nivå 1: eleven väljer hjälte, plats och föremål bland bilder; nivå 2: eleven planerar själv; nivå 3: sagan ska också ha en replik och en miljöbeskrivning."
+            "page": "Bladet har en sagoplanering med rutor för hjälten, motståndaren, platsen, det magiska föremålet och de tre försöken, och skrivlinjer för sagan med sagostarter och sagoslut i en ordbank (Det var en gång, För länge sedan, Och så levde de lyckliga i alla sina dagar). Nivå 1: eleven väljer hjälte, plats och föremål bland bilder; nivå 2: eleven planerar själv; nivå 3: sagan ska också ha en replik och en miljöbeskrivning.",
+            "placed": "3:write-a-fairy-tale"
           },
           {
             "new": true,
@@ -1430,7 +1447,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet följer med en kort myt som byggarna återberättar på svenska (Tor och åskan eller hur Tor fick sin hammare) och har gudakort för Tor, Oden och Loke att fylla i (vad guden kan, ett föremål, en egenskap) och en fråga: Vad förklarar myten? Nivå 1: kort att para ihop med egenskaper; nivå 2: kort att fylla i; nivå 3: eleven skriver en egen kort myt som förklarar något i naturen."
+            "page": "Bladet följer med en kort myt som byggarna återberättar på svenska (Tor och åskan eller hur Tor fick sin hammare) och har gudakort för Tor, Oden och Loke att fylla i (vad guden kan, ett föremål, en egenskap) och en fråga: Vad förklarar myten? Nivå 1: kort att para ihop med egenskaper; nivå 2: kort att fylla i; nivå 3: eleven skriver en egen kort myt som förklarar något i naturen.",
+            "placed": "3:norse-myths"
           },
           {
             "new": true,
@@ -1440,7 +1458,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två korta dikter som byggarna skriver på svenska, en som rimmar och en som inte rimmar; eleven ringar in rimord, klappar och markerar rytmen på en rad och ritar den bild som dikten ger. Nivå 1: den rimmande dikten; nivå 2: båda dikterna med en jämförelse; nivå 3: eleven skriver vilken dikt hen föredrar och varför."
+            "page": "Bladet har två korta dikter som byggarna skriver på svenska, en som rimmar och en som inte rimmar; eleven ringar in rimord, klappar och markerar rytmen på en rad och ritar den bild som dikten ger. Nivå 1: den rimmande dikten; nivå 2: båda dikterna med en jämförelse; nivå 3: eleven skriver vilken dikt hen föredrar och varför.",
+            "placed": "3:poem-rhyme-simile-repetition"
           },
           {
             "new": true,
@@ -1450,7 +1469,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två diktmallar: en akrostikon där eleven skriver ett ord lodrätt och en rad som börjar på varje bokstav, och en femradig dikt (ett ord, två ord, tre ord, fyra ord, ett ord) med en ordbank om vintern. Nivå 1: akrostikon med det egna namnet; nivå 2: femradig dikt med ordbank; nivå 3: en egen rimmande dikt på fyra rader."
+            "page": "Bladet har två diktmallar: en akrostikon där eleven skriver ett ord lodrätt och en rad som börjar på varje bokstav, och en femradig dikt (ett ord, två ord, tre ord, fyra ord, ett ord) med en ordbank om vintern. Nivå 1: akrostikon med det egna namnet; nivå 2: femradig dikt med ordbank; nivå 3: en egen rimmande dikt på fyra rader.",
+            "placed": "3:write-a-poem"
           },
           {
             "new": true,
@@ -1460,7 +1480,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är ett författarporträtt med rutor för namn, när personen levde, tre böcker, en favoritfigur och en sak som gör böckerna speciella, och en tidslinje där eleven placerar författaren och en nutida författare klassen har läst. Nivå 1: fakta i en faktaruta som eleven för över; nivå 2: eleven letar fakta i en kort faktatext som byggarna skriver; nivå 3: eleven jämför två författare i ett schema."
+            "page": "Bladet är ett författarporträtt med rutor för namn, när personen levde, tre böcker, en favoritfigur och en sak som gör böckerna speciella, och en tidslinje där eleven placerar författaren och en nutida författare klassen har läst. Nivå 1: fakta i en faktaruta som eleven för över; nivå 2: eleven letar fakta i en kort faktatext som byggarna skriver; nivå 3: eleven jämför två författare i ett schema.",
+            "placed": "3:know-an-author"
           },
           {
             "new": true,
@@ -1470,7 +1491,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar en kort tecknad serie i fyra rutor med pratbubbla, tankebubbla och ljudord som eleven ringar in med olika färger, och sedan en tom serie i fyra rutor där eleven ritar och skriver en egen händelse. Nivå 1: fylla i tomma pratbubblor i en färdig serie; nivå 2: rita och skriva en egen serie i fyra rutor; nivå 3: lägga till en tankebubbla och ett ljudord. Serien behöver tecknade bilder."
+            "page": "Bladet visar en kort tecknad serie i fyra rutor med pratbubbla, tankebubbla och ljudord som eleven ringar in med olika färger, och sedan en tom serie i fyra rutor där eleven ritar och skriver en egen händelse. Nivå 1: fylla i tomma pratbubblor i en färdig serie; nivå 2: rita och skriva en egen serie i fyra rutor; nivå 3: lägga till en tankebubbla och ett ljudord. Serien behöver tecknade bilder.",
+            "placed": "3:comics-and-picture-books"
           }
         ]
       },
@@ -1508,7 +1530,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har tolv meningar med en lucka (Jag tycker om __ simma. Mamma __ pappa kommer.) och en testruta överst: Står det ett verb efter luckan, som efter att simma? Då är det att. Eleven skriver och eller att och ringar in verbet efter att. Nivå 1: meningar med bild; nivå 2: tolv meningar utan bild; nivå 3: eleven rättar och och att i en kort text med fem fel."
+            "page": "Bladet har tolv meningar med en lucka (Jag tycker om __ simma. Mamma __ pappa kommer.) och en testruta överst: Står det ett verb efter luckan, som efter att simma? Då är det att. Eleven skriver och eller att och ringar in verbet efter att. Nivå 1: meningar med bild; nivå 2: tolv meningar utan bild; nivå 3: eleven rättar och och att i en kort text med fem fel.",
+            "placed": "3:och-or-att"
           }
         ]
       },
@@ -1525,7 +1548,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en faktatext på cirka 250 ord som byggarna skriver på svenska om ett ämne från NO eller SO (till exempel igelkotten eller vikingarnas båtar), med rubrik, mellanrubriker, en bild med bildtext och tre fetstilta ämnesord, och sex frågor där eleven skriver svaret och anger under vilken mellanrubrik hen hittade det. Nivå 1: flervalsfrågor; nivå 2: egna svar; nivå 3: eleven förklarar de fetstilta orden med egna ord."
+            "page": "Bladet har en faktatext på cirka 250 ord som byggarna skriver på svenska om ett ämne från NO eller SO (till exempel igelkotten eller vikingarnas båtar), med rubrik, mellanrubriker, en bild med bildtext och tre fetstilta ämnesord, och sex frågor där eleven skriver svaret och anger under vilken mellanrubrik hen hittade det. Nivå 1: flervalsfrågor; nivå 2: egna svar; nivå 3: eleven förklarar de fetstilta orden med egna ord.",
+            "placed": "3:answer-with-evidence"
           },
           {
             "new": true,
@@ -1535,7 +1559,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar en innehållsförteckning och ett register ur en påhittad faktabok om djur i Sverige och åtta frågor (På vilken sida står det om älgens mat?); eleven skriver sidnumret och om hen använde innehållsförteckningen eller registret. Nivå 1: bara innehållsförteckning; nivå 2: båda; nivå 3: eleven skriver tre egna frågor till en kompis."
+            "page": "Bladet visar en innehållsförteckning och ett register ur en påhittad faktabok om djur i Sverige och åtta frågor (På vilken sida står det om älgens mat?); eleven skriver sidnumret och om hen använde innehållsförteckningen eller registret. Nivå 1: bara innehållsförteckning; nivå 2: båda; nivå 3: eleven skriver tre egna frågor till en kompis.",
+            "placed": "3:text-features-search-tools"
           },
           {
             "new": true,
@@ -1545,7 +1570,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar tre frågor (Hur länge lever en ekorre?) och en låtsad träfflista med fem träffar för varje fråga (rubrik, webbadress och en rad text) som byggarna skriver; eleven ringar in de bästa sökorden i frågan, väljer den träff som bäst kan ge svaret och förklarar varför. Nivå 1: sökorden är förslag att välja mellan; nivå 2: eleven skriver sökorden själv; nivå 3: eleven jämför två träffar och avgör vilken som verkar mest pålitlig."
+            "page": "Bladet visar tre frågor (Hur länge lever en ekorre?) och en låtsad träfflista med fem träffar för varje fråga (rubrik, webbadress och en rad text) som byggarna skriver; eleven ringar in de bästa sökorden i frågan, väljer den träff som bäst kan ge svaret och förklarar varför. Nivå 1: sökorden är förslag att välja mellan; nivå 2: eleven skriver sökorden själv; nivå 3: eleven jämför två träffar och avgör vilken som verkar mest pålitlig.",
+            "placed": "3:search-words"
           },
           {
             "new": true,
@@ -1555,7 +1581,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar fyra korta texter om glass som byggarna skriver (en reklam från en glassfabrik, ett stycke ur en faktabok, ett tips från en kompis och en skylt i en butik) och för varje text tre frågor: Vem har skrivit? Varför? Kan man lita på allt? Eleven parar ihop texten med avsändaren och ringar in syftet (sälja, informera, berätta, tycka). Nivå 1: para ihop text och avsändare; nivå 2: också syftet; nivå 3: eleven skriver vad reklamen inte berättar."
+            "page": "Bladet visar fyra korta texter om glass som byggarna skriver (en reklam från en glassfabrik, ett stycke ur en faktabok, ett tips från en kompis och en skylt i en butik) och för varje text tre frågor: Vem har skrivit? Varför? Kan man lita på allt? Eleven parar ihop texten med avsändaren och ringar in syftet (sälja, informera, berätta, tycka). Nivå 1: para ihop text och avsändare; nivå 2: också syftet; nivå 3: eleven skriver vad reklamen inte berättar.",
+            "placed": "3:who-wrote-it-and-why"
           },
           {
             "new": true,
@@ -1565,7 +1592,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en faktatext i tre stycken som byggarna skriver och en tankekarta med ämnet i mitten och tre grenar, en för varje stycke, där eleven skriver stödord; längst ner finns en kompisruta för att återberätta. Nivå 1: stödorden är understrukna i texten; nivå 2: eleven väljer stödorden själv; nivå 3: eleven gör stödord från två olika texter om samma ämne."
+            "page": "Bladet har en faktatext i tre stycken som byggarna skriver och en tankekarta med ämnet i mitten och tre grenar, en för varje stycke, där eleven skriver stödord; längst ner finns en kompisruta för att återberätta. Nivå 1: stödorden är understrukna i texten; nivå 2: eleven väljer stödorden själv; nivå 3: eleven gör stödord från två olika texter om samma ämne.",
+            "placed": "3:take-notes-and-sort"
           },
           {
             "new": true,
@@ -1575,7 +1603,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en kort faktatext om fåglar i Sverige med en tabell (fågel, vikt, antal ägg) och ett stapeldiagram (fåglar som klassen såg vid fågelbordet) och sex frågor där eleven skriver svaret och om det står i texten, i tabellen eller i diagrammet. Nivå 1: frågor bara om tabellen; nivå 2: tabellen och diagrammet; nivå 3: eleven skriver en mening till texten med en uppgift ur diagrammet."
+            "page": "Bladet har en kort faktatext om fåglar i Sverige med en tabell (fågel, vikt, antal ägg) och ett stapeldiagram (fåglar som klassen såg vid fågelbordet) och sex frågor där eleven skriver svaret och om det står i texten, i tabellen eller i diagrammet. Nivå 1: frågor bara om tabellen; nivå 2: tabellen och diagrammet; nivå 3: eleven skriver en mening till texten med en uppgift ur diagrammet.",
+            "placed": "3:maps-diagrams-photos"
           },
           {
             "new": true,
@@ -1585,7 +1614,8 @@
             "days": 3,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en skrivmall med rubrikrad, en ruta för en inledande mening, tre stycken med plats för mellanrubrik och en bildruta med bildtext, och en kom-ihåg-lista (egna ord, ämnesord, stor bokstav och punkt). Nivå 1: mellanrubrikerna är givna (Utseende, Föda, Var den lever); nivå 2: eleven skriver egna mellanrubriker; nivå 3: eleven anger också sin källa längst ner."
+            "page": "Bladet har en skrivmall med rubrikrad, en ruta för en inledande mening, tre stycken med plats för mellanrubrik och en bildruta med bildtext, och en kom-ihåg-lista (egna ord, ämnesord, stor bokstav och punkt). Nivå 1: mellanrubrikerna är givna (Utseende, Föda, Var den lever); nivå 2: eleven skriver egna mellanrubriker; nivå 3: eleven anger också sin källa längst ner.",
+            "placed": "3:write-a-fact-text"
           }
         ]
       },
@@ -1602,7 +1632,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en berättelse på cirka 100 ord utan skiljetecken och stor bokstav som byggarna skriver; eleven sätter in tecknen och den stora bokstaven med färgpenna och skriver sedan tre egna meningar, en av varje sort. Nivå 1: sex meningar där varje mening står på egen rad; nivå 2: en sammanhängande text; nivå 3: texten innehåller också en uppräkning där eleven sätter kommatecken."
+            "page": "Bladet har en berättelse på cirka 100 ord utan skiljetecken och stor bokstav som byggarna skriver; eleven sätter in tecknen och den stora bokstaven med färgpenna och skriver sedan tre egna meningar, en av varje sort. Nivå 1: sex meningar där varje mening står på egen rad; nivå 2: en sammanhängande text; nivå 3: texten innehåller också en uppräkning där eleven sätter kommatecken.",
+            "placed": "3:end-marks-own-texts"
           },
           {
             "new": true,
@@ -1612,7 +1643,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har tio meningar med uppräkningar till bilder (I väskan har jag en bok en penna och en frukt.) där eleven sätter kommatecken, och en ryggsäck att packa där eleven skriver en mening med fyra saker. Nivå 1: uppräkningar med tre saker; nivå 2: fyra till fem saker; nivå 3: eleven rättar en text där kommatecken saknas eller står fel."
+            "page": "Bladet har tio meningar med uppräkningar till bilder (I väskan har jag en bok en penna och en frukt.) där eleven sätter kommatecken, och en ryggsäck att packa där eleven skriver en mening med fyra saker. Nivå 1: uppräkningar med tre saker; nivå 2: fyra till fem saker; nivå 3: eleven rättar en text där kommatecken saknas eller står fel.",
+            "placed": "3:commas-in-lists"
           },
           {
             "new": true,
@@ -1622,7 +1654,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två sorteringslådor (stor bokstav, liten bokstav) och sexton ord att sortera (måndag, Stockholm, juni, Anna, jul, Vänern, fredag, midsommar), och sex meningar där eleven rättar bokstäverna. Nivå 1: sortera åtta ord; nivå 2: sexton ord; nivå 3: rätta en kort text, till exempel en inbjudan."
+            "page": "Bladet har två sorteringslådor (stor bokstav, liten bokstav) och sexton ord att sortera (måndag, Stockholm, juni, Anna, jul, Vänern, fredag, midsommar), och sex meningar där eleven rättar bokstäverna. Nivå 1: sortera åtta ord; nivå 2: sexton ord; nivå 3: rätta en kort text, till exempel en inbjudan.",
+            "placed": "3:capital-or-small-letter"
           },
           {
             "new": true,
@@ -1632,7 +1665,8 @@
             "days": 2,
             "tool": "Diktamensbänken",
             "source": "new",
-            "page": "Bladet har en tabell med tjugo vanliga ord i fem kolumner (titta, säg, täck över, skriv, kontrollera) där eleven viker papperet, skriver ordet ur minnet och bockar av; längst ner fyller eleven i orden i fem meningar. Nivå 1: tio ord; nivå 2: tjugo ord; nivå 3: eleven hittar och rättar de vanliga orden i en kort text med sex fel."
+            "page": "Bladet har en tabell med tjugo vanliga ord i fem kolumner (titta, säg, täck över, skriv, kontrollera) där eleven viker papperet, skriver ordet ur minnet och bockar av; längst ner fyller eleven i orden i fem meningar. Nivå 1: tio ord; nivå 2: tjugo ord; nivå 3: eleven hittar och rättar de vanliga orden i en kort text med sex fel.",
+            "placed": "3:spell-common-words"
           },
           {
             "new": true,
@@ -1642,7 +1676,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har fyra ordpar (jul och hjul, kål och kol, jord och gjord, jag och ja), de två första med bild, och tio meningar med två stavningar att välja mellan; eleven ringar in rätt ord och skriver en egen mening med ett av paren. Nivå 1: para ihop ord och bild för de två första paren; nivå 2: välja rätt stavning i meningarna; nivå 3: eleven hittar det felstavade ordet i fem meningar och rättar det."
+            "page": "Bladet har fyra ordpar (jul och hjul, kål och kol, jord och gjord, jag och ja), de två första med bild, och tio meningar med två stavningar att välja mellan; eleven ringar in rätt ord och skriver en egen mening med ett av paren. Nivå 1: para ihop ord och bild för de två första paren; nivå 2: välja rätt stavning i meningarna; nivå 3: eleven hittar det felstavade ordet i fem meningar och rättar det.",
+            "placed": "3:words-that-sound-alike"
           },
           {
             "new": true,
@@ -1652,7 +1687,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en sida ur en påhittad ordlista med uppslagsord, kolumnord överst och korta förklaringar, och tio uppgifter: sätta ord i alfabetisk ordning efter andra och tredje bokstaven, skriva vilket kolumnord ett ord står under och slå upp stavningen av fem ord. Nivå 1: ordning efter första och andra bokstaven; nivå 2: också tredje bokstaven; nivå 3: eleven slår upp och rättar fem felstavade ord i en kort text."
+            "page": "Bladet har en sida ur en påhittad ordlista med uppslagsord, kolumnord överst och korta förklaringar, och tio uppgifter: sätta ord i alfabetisk ordning efter andra och tredje bokstaven, skriva vilket kolumnord ett ord står under och slå upp stavningen av fem ord. Nivå 1: ordning efter första och andra bokstaven; nivå 2: också tredje bokstaven; nivå 3: eleven slår upp och rättar fem felstavade ord i en kort text.",
+            "placed": "3:dictionary-glossary"
           }
         ]
       },
@@ -1669,7 +1705,8 @@
             "days": 2,
             "tool": "Namnpinnar",
             "source": "new",
-            "page": "Bladet är ett samtalsunderlag med en fråga överst (Ska man få ha med sig leksaker till skolan?), en tabell för skäl för och emot och samtalsfraser (Jag tycker … eftersom … Jag håller med, men … Kan du förklara …?); eleven skriver sin åsikt och ett skäl före samtalet och kryssar efteråt i vilka fraser hen använde. Nivå 1: färdiga skäl att välja bland; nivå 2: ett eget skäl; nivå 3: eleven skriver också ett skäl för den andra sidan."
+            "page": "Bladet är ett samtalsunderlag med en fråga överst (Ska man få ha med sig leksaker till skolan?), en tabell för skäl för och emot och samtalsfraser (Jag tycker … eftersom … Jag håller med, men … Kan du förklara …?); eleven skriver sin åsikt och ett skäl före samtalet och kryssar efteråt i vilka fraser hen använde. Nivå 1: färdiga skäl att välja bland; nivå 2: ett eget skäl; nivå 3: eleven skriver också ett skäl för den andra sidan.",
+            "placed": "3:opinion-and-reason-in-talk"
           },
           {
             "new": true,
@@ -1679,7 +1716,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en lyssningsmall med fyra rutor (Vem eller vad? Var? Vad hände eller vad fick jag veta? Det viktigaste) där eleven skriver stödord medan läraren läser en text som byggarna skriver på svenska, och sedan återberättar för en kompis. Nivå 1: rutorna har bildstöd och läraren gör pauser; nivå 2: utan pauser; nivå 3: eleven återberättar också i skrift med tre meningar."
+            "page": "Bladet har en lyssningsmall med fyra rutor (Vem eller vad? Var? Vad hände eller vad fick jag veta? Det viktigaste) där eleven skriver stödord medan läraren läser en text som byggarna skriver på svenska, och sedan återberättar för en kompis. Nivå 1: rutorna har bildstöd och läraren gör pauser; nivå 2: utan pauser; nivå 3: eleven återberättar också i skrift med tre meningar.",
+            "placed": "3:ask-and-summarize"
           },
           {
             "new": true,
@@ -1689,7 +1727,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har en enkel karta över ett påhittat område (skola, affär, park, bibliotek, bro) med en startpunkt och fyra mål. Eleven ger en vägbeskrivning muntligt till en kompis som ritar vägen med penna, och sedan byter de roller. Under kartan finns en ordbank (gå rakt fram, sväng till höger, sväng till vänster, gå förbi, stanna vid). Nivå 1: korta vägar med en sväng; nivå 2: vägar med två eller tre svängar; nivå 3: eleven skriver vägbeskrivningen innan hen säger den."
+            "page": "Bladet har en enkel karta över ett påhittat område (skola, affär, park, bibliotek, bro) med en startpunkt och fyra mål. Eleven ger en vägbeskrivning muntligt till en kompis som ritar vägen med penna, och sedan byter de roller. Under kartan finns en ordbank (gå rakt fram, sväng till höger, sväng till vänster, gå förbi, stanna vid). Nivå 1: korta vägar med en sväng; nivå 2: vägar med två eller tre svängar; nivå 3: eleven skriver vägbeskrivningen innan hen säger den.",
+            "placed": "3:give-and-follow-directions"
           },
           {
             "new": true,
@@ -1699,7 +1738,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en planeringsmall med tre stödordskort att klippa ut och fylla i (Inledning, Innehåll, Avslutning), en ruta för vilket föremål eller vilken bild som ska visas och en lista över vad eleven ska öva på. Nivå 1: ämnet och tre frågor att svara på är givna; nivå 2: eleven väljer ämne själv; nivå 3: eleven gör också en bildsida på dator."
+            "page": "Bladet är en planeringsmall med tre stödordskort att klippa ut och fylla i (Inledning, Innehåll, Avslutning), en ruta för vilket föremål eller vilken bild som ska visas och en lista över vad eleven ska öva på. Nivå 1: ämnet och tre frågor att svara på är givna; nivå 2: eleven väljer ämne själv; nivå 3: eleven gör också en bildsida på dator.",
+            "placed": "3:short-talk"
           },
           {
             "new": true,
@@ -1709,7 +1749,8 @@
             "days": 3,
             "tool": "Klassrumstimer",
             "source": "new",
-            "page": "Bladet är ett lyssnar- och responskort med tre symboler (röst, blick, stödord och bild) där kompisarna kryssar och skriver en stjärna och en fråga, och en självbedömning för den som presenterar. Nivå 1: symboler att kryssa i; nivå 2: en kommentar; nivå 3: eleven jämför sin självbedömning med kompisarnas respons och skriver vad hen tar med sig till nästa gång."
+            "page": "Bladet är ett lyssnar- och responskort med tre symboler (röst, blick, stödord och bild) där kompisarna kryssar och skriver en stjärna och en fråga, och en självbedömning för den som presenterar. Nivå 1: symboler att kryssa i; nivå 2: en kommentar; nivå 3: eleven jämför sin självbedömning med kompisarnas respons och skriver vad hen tar med sig till nästa gång.",
+            "placed": "3:feedback-on-a-talk"
           },
           {
             "new": true,
@@ -1719,7 +1760,8 @@
             "days": 2,
             "tool": "Läsbågar",
             "source": "new",
-            "page": "Bladet har sex meningskort (Vad gör du? Kom hit. Jaha. Det var ju bra.) och sex känslokort med tecknade ansikten att klippa ut; eleverna drar ett kort av varje sort, säger meningen med känslan och klassen gissar känslan. Under finns en ruta där eleven ritar ansiktet och skriver vad meningen betydde när den sades så. Nivå 1: tre meningar och tre känslor; nivå 2: sex av varje; nivå 3: eleven förklarar skriftligt hur samma mening kan betyda olika saker."
+            "page": "Bladet har sex meningskort (Vad gör du? Kom hit. Jaha. Det var ju bra.) och sex känslokort med tecknade ansikten att klippa ut; eleverna drar ett kort av varje sort, säger meningen med känslan och klassen gissar känslan. Under finns en ruta där eleven ritar ansiktet och skriver vad meningen betydde när den sades så. Nivå 1: tre meningar och tre känslor; nivå 2: sex av varje; nivå 3: eleven förklarar skriftligt hur samma mening kan betyda olika saker.",
+            "placed": "3:tone-and-body-language"
           }
         ]
       },
@@ -1736,7 +1778,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har två mallar, ett brev och en inbjudan, med markerade platser för datum, hälsning (Hej, Kära), innehåll, avslutning (Hälsningar, Många kramar) och namn, och tre mottagarkort (kompisen, mormor, rektorn). Eleven väljer en mottagare och skriver. Nivå 1: inbjudan med färdiga rader (Vad? När? Var?); nivå 2: brev med meningsstarter; nivå 3: samma inbjudan till två olika mottagare med olika språk."
+            "page": "Bladet har två mallar, ett brev och en inbjudan, med markerade platser för datum, hälsning (Hej, Kära), innehåll, avslutning (Hälsningar, Många kramar) och namn, och tre mottagarkort (kompisen, mormor, rektorn). Eleven väljer en mottagare och skriver. Nivå 1: inbjudan med färdiga rader (Vad? När? Var?); nivå 2: brev med meningsstarter; nivå 3: samma inbjudan till två olika mottagare med olika språk.",
+            "placed": "3:write-a-letter-or-invitation"
           },
           {
             "new": true,
@@ -1746,7 +1789,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en recensionsmall med titel, författare, en bildruta för framsidan, rader för Boken handlar om, Jag tyckte … för att … och Jag tipsar … om boken, och ett betyg med en till fem stjärnor. Nivå 1: meningsstarter på varje rad; nivå 2: bara rubrikerna; nivå 3: eleven jämför boken med en annan bok av samma författare."
+            "page": "Bladet är en recensionsmall med titel, författare, en bildruta för framsidan, rader för Boken handlar om, Jag tyckte … för att … och Jag tipsar … om boken, och ett betyg med en till fem stjärnor. Nivå 1: meningsstarter på varje rad; nivå 2: bara rubrikerna; nivå 3: eleven jämför boken med en annan bok av samma författare.",
+            "placed": "3:book-review"
           },
           {
             "new": true,
@@ -1756,7 +1800,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en checklista för att skriva på dator med bilder av tangenter och knappar (skift, mellanslag, retur, sudda, spara) och en övningstext med fel som eleven skriver av och rättar på skärmen; eleven bockar av varje steg. Nivå 1: skriva av tre meningar; nivå 2: skriva av och rätta felen; nivå 3: skriva en egen text och flytta en mening."
+            "page": "Bladet är en checklista för att skriva på dator med bilder av tangenter och knappar (skift, mellanslag, retur, sudda, spara) och en övningstext med fel som eleven skriver av och rättar på skärmen; eleven bockar av varje steg. Nivå 1: skriva av tre meningar; nivå 2: skriva av och rätta felen; nivå 3: skriva en egen text och flytta en mening.",
+            "placed": "3:write-on-a-computer"
           },
           {
             "new": true,
@@ -1766,7 +1811,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet har skrivlinjer och en kort dikt att skriva av som renskrift, med en självbedömning (bokstäverna står på linjen, är lika stora och har mellanrum mellan orden) som eleven kryssar i. Nivå 1: skrivlinjer med stödlinjer; nivå 2: vanliga linjer; nivå 3: eleven skriver av sin egen bearbetade berättelse som renskrift."
+            "page": "Bladet har skrivlinjer och en kort dikt att skriva av som renskrift, med en självbedömning (bokstäverna står på linjen, är lika stora och har mellanrum mellan orden) som eleven kryssar i. Nivå 1: skrivlinjer med stödlinjer; nivå 2: vanliga linjer; nivå 3: eleven skriver av sin egen bearbetade berättelse som renskrift.",
+            "placed": "3:final-copy"
           },
           {
             "new": true,
@@ -1776,7 +1822,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet är en affischmall med plats för rubrik, två bilder med bildtext, tre faktarutor och en fråga till läsaren, och en checklista (Syns rubriken på avstånd? Hör bild och text ihop?). Nivå 1: rutorna är förritade; nivå 2: eleven planerar en egen layout; nivå 3: eleven gör affischen digitalt."
+            "page": "Bladet är en affischmall med plats för rubrik, två bilder med bildtext, tre faktarutor och en fråga till läsaren, och en checklista (Syns rubriken på avstånd? Hör bild och text ihop?). Nivå 1: rutorna är förritade; nivå 2: eleven planerar en egen layout; nivå 3: eleven gör affischen digitalt.",
+            "placed": "3:make-a-poster"
           },
           {
             "new": true,
@@ -1786,7 +1833,8 @@
             "days": 2,
             "tool": null,
             "source": "new",
-            "page": "Bladet visar sex påhittade meddelanden och kommentarer från en klassblogg eller en chatt (Din teckning är fin! Haha, vilken konstig bild.) och eleven sorterar dem i tre lådor (vänligt och tydligt, kan missförstås, sårande) och skriver om två av dem så att de blir vänliga och tydliga. Nivå 1: fyra meddelanden; nivå 2: sex meddelanden; nivå 3: eleven skriver en kommentar till en kompis text på klassbloggen."
+            "page": "Bladet visar sex påhittade meddelanden och kommentarer från en klassblogg eller en chatt (Din teckning är fin! Haha, vilken konstig bild.) och eleven sorterar dem i tre lådor (vänligt och tydligt, kan missförstås, sårande) och skriver om två av dem så att de blir vänliga och tydliga. Nivå 1: fyra meddelanden; nivå 2: sex meddelanden; nivå 3: eleven skriver en kommentar till en kompis text på klassbloggen.",
+            "placed": "3:write-for-a-reader"
           }
         ]
       }

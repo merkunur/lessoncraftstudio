@@ -17,6 +17,9 @@ function planWeeks(unitsFile) {
   const out = new Map();
   const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const own = new Set();   // points placed by their own lesson
+  const inNominal = new Map();   // point → the first further lesson in the school year its id names
+  const ORDER_OF = (g) => 'PK123'.indexOf(String(g));
+  const nominal = (point) => String(point).split(':')[0];
   for (const plan of unitsFile.plans || []) {
     // the class day on which each lesson is done (Part 4.8: a lesson carries 2 or 3 days, a unit ends with 3), so a
     // point is placed by the day ITS lesson is taught, not by the last week of the whole unit
@@ -33,10 +36,15 @@ function planWeeks(unitsFile) {
         // lessons is placed by the first of them.
         const at = { plan: plan.id, to: row.to, of: plan.weeks, day, ofDays, grade: String(unit.grade) };
         if (!l.id) { out.set(l.point, at); own.add(l.point); } else if (!own.has(l.point) && !out.has(l.point)) out.set(l.point, at);
+        if (l.id && String(unit.grade) === nominal(l.point) && !inNominal.has(l.point)) inNominal.set(l.point, at);
       }
       day += UNIT_END;
     }
   }
+  // the reverse case (2026-12-10, Swedish svenska åk 3): a point whose own lesson stands in a LATER school year than
+  // the one its id names, while a further lesson teaches it in that named year (2:spelling-rules: own lesson in åk 3,
+  // dubbelteckning in åk 2). The language teaches it first in its named year, so that is its place.
+  for (const [p, at] of inNominal) { const o = out.get(p); if (own.has(p) && o && ORDER_OF(o.grade) > ORDER_OF(at.grade)) out.set(p, at); }
   // a unit outside every plan still says in which school year of this country its points are taught
   for (const unit of unitsFile.units || []) for (const l of unit.lessons) if (!out.has(l.point)) out.set(l.point, { grade: String(unit.grade) });
   return out;

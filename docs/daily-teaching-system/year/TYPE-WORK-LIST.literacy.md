@@ -455,7 +455,7 @@ Sorted by how many lessons wait for the type. First line of each lesson: the rul
 
 ### `G2-278` (1 lesson; published: sv yes)
 
-- sv åk 3 "Var och när? Beskriva miljön": **a senses-chart mode of the describe-a-picture generator..** G2-278 Skriv till bilden (sv yes) gives a picture and a word bank to write about; G1-582 (sense words) is English. Missing: the senses chart with four boxes (ser, hör, känner, luktar) beside a drawn setting (a forest in autumn, a beach or a kitchen), three lines for a setting description, a word bank per box at L1, the same place in another season at L3. Near: a senses-chart mode of the describe-a-picture generator.
+- sv åk 3 "Var är vi? Beskriva miljön med sinnena": **a senses-chart mode of the describe-a-picture generator..** G2-278 Skriv till bilden (sv yes) gives a picture and a word bank to write about; G1-582 (sense words) is English. Missing: the senses chart with four boxes (ser, hör, känner, luktar) beside a drawn setting (a forest in autumn, a beach or a kitchen), three lines for a setting description, a word bank per box at L1, the same place in another season at L3. Near: a senses-chart mode of the describe-a-picture generator.
 
 ### `G2-318` (1 lesson; published: sv yes)
 
@@ -535,7 +535,7 @@ Sorted by how many lessons wait for the type. First line of each lesson: the rul
 
 ### `G3-506` (1 lesson; published: sv no)
 
-- sv åk 3 "Vad tänker och känner personerna?": **a Swedish story and a three-point feelings mode..** G3-506 (Character Traits: choose a word, copy the sentence that shows it) and G3-567 (Show Feelings in a Story) are English. Missing: a Swedish story and the feelings curve with three points (början, mitten, slut) where the child draws a face, writes a feeling word from the bank (orolig, besviken, stolt, lättad) and copies the sentence that shows it; ready sentences to choose at L1, why the feeling changed at L3. Near: a Swedish story and a three-point feelings mode.
+- sv åk 3 "Vad känner huvudpersonen?": **a Swedish story and a three-point feelings mode..** G3-506 (Character Traits: choose a word, copy the sentence that shows it) and G3-567 (Show Feelings in a Story) are English. Missing: a Swedish story and the feelings curve with three points (början, mitten, slut) where the child draws a face, writes a feeling word from the bank (orolig, besviken, stolt, lättad) and copies the sentence that shows it; ready sentences to choose at L1, why the feeling changed at L3. Near: a Swedish story and a three-point feelings mode.
 
 ### `G3-509` (1 lesson; published: de no)
 

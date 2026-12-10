@@ -3551,6 +3551,59 @@
    ]
   },
   {
+   "id": "sv-3-sv-lasa-forsta-berattelser",
+   "slug": "lasa-och-forsta-berattelser-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Läsa och förstå berättelser",
+   "metaTitle": "Läsa och förstå berättelser – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om läsflyt, att läsa mellan raderna, personernas känslor, budskap och läslogg. 5 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:prepare-reading-aloud",
+     "types": [
+      "G3-737"
+     ],
+     "tool": "reading-easel",
+     "activity": null
+    },
+    {
+     "point": "3:story-evidence",
+     "types": [
+      "G3-738"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:characters-actions",
+     "types": [
+      "G3-739"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:central-message",
+     "types": [
+      "G3-740"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:chapter-book-log",
+     "types": [
+      "G3-741"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
    "id": "sv-3-sv-ordklasser",
    "slug": "ordklasser-tempus-och-pronomen-ak-3",
    "status": "live",
@@ -3558,8 +3611,8 @@
    "subject": "literacy",
    "title": "Ordklasser, tempus och pronomen",
    "metaTitle": "Ordklasser, tempus och pronomen – lektionsplanering åk 3",
-   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Ordklasser, tempus och pronomen”: 4 lektioner med lärarkommentar och arbetsblad, cirka två veckor.",
-   "weeks": 2,
+   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Ordklasser, tempus och pronomen”: 6 lektioner med lärarkommentar och arbetsblad, cirka tre veckor.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:word-classes",
@@ -3592,6 +3645,169 @@
       "G2-355"
      ],
      "activity": null
+    },
+    {
+     "point": "3:future-tense",
+     "types": [
+      "G3-742"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:parts-of-speech",
+     "types": [
+      "G3-743"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-berattande-text",
+   "slug": "skriva-en-berattande-text-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skriva en berättande text",
+   "metaTitle": "Skriva en berättande text – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om inledningar, miljöbeskrivning, sambandsord, repliker, bearbetning och respons. 7 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:story-opening",
+     "types": [
+      "G3-744"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:describe-the-setting",
+     "types": [
+      "G3-745"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:time-words-in-stories",
+     "types": [
+      "G3-746"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dialogue-and-description",
+     "types": [
+      "G3-747"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-story-from-plan",
+     "types": [
+      "G3-748"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:revise-a-story",
+     "types": [
+      "G3-749"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:revise-a-story",
+     "id": "3:revise-a-story#respons",
+     "types": [
+      "G3-750"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-sagor-myter-dikter",
+   "slug": "sagor-myter-och-dikter-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Sagor, myter och dikter",
+   "metaTitle": "Sagor, myter och dikter – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om folksagor, nordiska myter, dikter, Astrid Lindgren, Elsa Beskow och serier. 8 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:folk-tale-features",
+     "types": [
+      "G3-751"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:tales-from-around-the-world",
+     "types": [
+      "G3-752"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-fairy-tale",
+     "types": [
+      "G3-753"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:norse-myths",
+     "types": [
+      "G3-754"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:poem-rhyme-simile-repetition",
+     "types": [
+      "G3-755"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-poem",
+     "types": [
+      "G3-756"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:know-an-author",
+     "types": [
+      "G3-757"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:comics-and-picture-books",
+     "types": [
+      "G3-758"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   },
@@ -3603,8 +3819,8 @@
    "subject": "literacy",
    "title": "Stavning, ordbildning och ordval",
    "metaTitle": "Stavning, ordbildning och ordval – lektionsplanering åk 3",
-   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Stavning, ordbildning och ordval”: 7 lektioner med lärarkommentar och arbetsblad till varje lektion.",
-   "weeks": 3,
+   "metaDescription": "Lektionsplanering i svenska för åk 3, arbetsområdet ”Stavning, ordbildning och ordval”: 8 lektioner med lärarkommentar och arbetsblad till varje lektion.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:spelling-rules",
@@ -3654,6 +3870,266 @@
      "types": [
       "G2-374"
      ]
+    },
+    {
+     "point": "3:och-or-att",
+     "types": [
+      "G3-759"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-faktatexter",
+   "slug": "faktatexter-och-informationssokning-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Faktatexter och informationssökning",
+   "metaTitle": "Faktatexter och informationssökning – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om faktatexter, innehållsförteckning, register, sökord, källkritik och stödord. 7 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:answer-with-evidence",
+     "types": [
+      "G3-760"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:text-features-search-tools",
+     "types": [
+      "G3-761"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:search-words",
+     "types": [
+      "G3-762"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:who-wrote-it-and-why",
+     "types": [
+      "G3-763"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:take-notes-and-sort",
+     "types": [
+      "G3-764"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:maps-diagrams-photos",
+     "types": [
+      "G3-765"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-a-fact-text",
+     "types": [
+      "G3-766"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-skiljetecken-stavning",
+   "slug": "skiljetecken-och-stavning-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Skiljetecken och stavning",
+   "metaTitle": "Skiljetecken och stavning – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om skiljetecken, stor bokstav, vanliga ord, ord som låter lika och ordlistan. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:end-marks-own-texts",
+     "types": [
+      "G3-767"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:commas-in-lists",
+     "types": [
+      "G3-768"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:capital-or-small-letter",
+     "types": [
+      "G3-769"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:spell-common-words",
+     "types": [
+      "G3-770"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:words-that-sound-alike",
+     "types": [
+      "G3-771"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:dictionary-glossary",
+     "types": [
+      "G3-772"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-muntliga-presentationer",
+   "slug": "muntliga-presentationer-och-samtal-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Muntliga presentationer och samtal",
+   "metaTitle": "Muntliga presentationer och samtal – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om åsikt och skäl, aktivt lyssnande, vägbeskrivningar och presentationer. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "types": [
+      "G3-773"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:ask-and-summarize",
+     "types": [
+      "G3-774"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:give-and-follow-directions",
+     "types": [
+      "G3-775"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-776"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:feedback-on-a-talk",
+     "types": [
+      "G3-777"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:tone-and-body-language",
+     "types": [
+      "G3-778"
+     ],
+     "tool": null,
+     "activity": null
+    }
+   ]
+  },
+  {
+   "id": "sv-3-sv-texter-mottagare",
+   "slug": "texter-for-olika-mottagare-ak-3",
+   "status": "live",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Texter för olika mottagare",
+   "metaTitle": "Texter för olika mottagare – lektionsplanering åk 3",
+   "metaDescription": "Svenska åk 3: lektionsplanering om brev och inbjudan, bokrecension, handstil, affischer och att skriva på nätet. 6 lektioner med lärarkommentar och arbetsblad.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "3:write-a-letter-or-invitation",
+     "types": [
+      "G3-779"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:book-review",
+     "types": [
+      "G3-780"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-on-a-computer",
+     "types": [
+      "G3-781"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:final-copy",
+     "types": [
+      "G3-782"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:make-a-poster",
+     "types": [
+      "G3-783"
+     ],
+     "tool": null,
+     "activity": null
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-784"
+     ],
+     "tool": null,
+     "activity": null
     }
    ]
   }
@@ -3770,6 +4246,26 @@
     "sv-2-sv-samtala-presentera",
     "sv-2-sv-berattande-text",
     "sv-2-sv-faktatexter-instruktioner"
+   ]
+  },
+  {
+   "id": "plan-3-literacy",
+   "slug": "planering-svenska-ak-3",
+   "grade": "3",
+   "subject": "literacy",
+   "title": "Svenska åk 3: planering för {weeks} veckor",
+   "metaTitle": "Planering svenska åk 3 – {weeks} veckor",
+   "metaDescription": "{units} arbetsområden i svenska för åk 3 i den ordning ni arbetar med dem, cirka {weeks} veckor, med veckorna och lektionerna för varje arbetsområde.",
+   "units": [
+    "sv-3-sv-lasa-forsta-berattelser",
+    "sv-3-sv-ordklasser",
+    "sv-3-sv-berattande-text",
+    "sv-3-sv-sagor-myter-dikter",
+    "sv-3-sv-stavning-ordbildning",
+    "sv-3-sv-faktatexter",
+    "sv-3-sv-skiljetecken-stavning",
+    "sv-3-sv-muntliga-presentationer",
+    "sv-3-sv-texter-mottagare"
    ]
   },
   {

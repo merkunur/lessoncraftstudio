@@ -94,7 +94,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   'question-words': ['g2357'],   // Ask About the Picture: open questions (Level Set 2026-09-29)
   'read-and-do': ['g1342'],   // Read and Draw: open drawing (Level Set 2026-09-30)
   'rhyming-words': ['g1346', 'g1692', 'g1736', 'g2674', 'g2675', 'g3685', 'g3755'],   // Write Your Own Rhymes: open answers (Level Set 2026-09-30)
-  'story-sequencing': ['g2378', 'g3565', 'g3568', 'g3569', 'g1616', 'g1735', 'g1750', 'k737', 'k743', 'g2667', 'g3697', 'g3702', 'g3706', 'g2728', 'g2733', 'g2735', 'g2736', 'g3744', 'g3748', 'g3753'],   // Retell the Story with Starters: open writing (Level Set 2026-10-01)
+  'story-sequencing': ['g2378', 'g3565', 'g3568', 'g3569', 'g1616', 'g1735', 'g1750', 'k737', 'k743', 'g2667', 'g3697', 'g3702', 'g3706', 'g2728', 'g2733', 'g2735', 'g2736', 'g3744', 'g3748', 'g3753', 'g1776'],   // Retell the Story with Starters: open writing (Level Set 2026-10-01)
   synonyms: ['g3570', 'g3571', 'k728'],   // Year pages, literacy HH: Choose a More Exact Word, Revise for Words That Work (words and sentences to write; PDF only); E-0 2026-11-25: Walk, March, Tiptoe: Act It Out (circle the word that fits a picture; PDF only)
   '2d-shapes': ['k372'],   // Draw on Dot Paper: a drawing has more than one right answer (Level Set 2026-10-04)
   family: ['k375', 'g1387', 'k714', 'k715', 'k716', 'g1656', 'g1657', 'g1658', 'g2620', 'g2625', 'g3625', 'g3626', 'g1774'],   // g3625 a double timeline, g3626 life then and now (batch S3, 2026-11-25); g1774 an interview sheet to take home (Swedish NOSO-1, 2026-12-10); Trace and Write (handwriting) + the Tree Template (open drawing) (Level Set 2026-10-14); k714-k716: Kindergarten social studies pages, print only (Stage D-5 batch SK, 2026-11-24); g2620 Winter Traditions, g2625 an old photograph (batch S2, 2026-11-25)
@@ -135,6 +135,6 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   rounding: ['g3648'],   // Stage E-2 SV (2026-11-26): k727, g1676, g1677, g2637, g3647-g3652 (Swedish Year pages; PDF only)
   'sound-boxes': ['g1723', 'k729', 'k732'],   // Stage F-3 SV-A (yfb, 2026-11-29): Swedish F and åk 1 svenska Level Set, print only
   articles: ['g2639'],   // Stage F-3 DE-2a (yfd, 2026-11-30): German Klasse 2 Deutsch Level Set, print only
-  calendar: ['g1755', 'g1766'],   // German Sachunterricht SU-1 (Klasse 1), PDF only
+  calendar: ['g1755', 'g1766', 'g1775'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
   'picture-writing': ['g3745', 'g3750', 'g3756'],   // Swedish svenska åk 3 SV-3a (Level Set yfq), PDF only
 };

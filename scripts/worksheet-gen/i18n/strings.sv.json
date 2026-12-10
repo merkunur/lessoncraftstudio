@@ -5547,5 +5547,257 @@
   "G3-758": {
     "title": "Serier och bilderböcker",
     "instruction": "Ringa in pratbubblor, tankebubblor och ljudord med rätt färg. Planera och rita sedan en egen serie på nästa sida."
+  },
+  "G3-759": {
+    "title": "Och eller att?",
+    "instruction": "Testa med ska framför ordet efter luckan. Skriv och eller att i rutan. Ringa in verbet efter att."
+  },
+  "G3-760": {
+    "title": "Läsa och förstå en faktatext",
+    "instruction": "Faktatexten står på nästa sida. Läs den först. Skriv svaret på varje fråga och kryssa i mellanrubriken där du hittade det."
+  },
+  "G3-761": {
+    "title": "Innehållsförteckning och register i en faktabok",
+    "instruction": "Titta i innehållsförteckningen eller registret. Skriv sidnumret och kryssa i var du letade."
+  },
+  "G3-762": {
+    "title": "Söka på nätet med bra sökord",
+    "instruction": "Skriv bra sökord till frågan. Ringa in den bästa träffen i träfflistan och skriv varför."
+  },
+  "G3-763": {
+    "title": "Vem har skrivit texten och varför?",
+    "instruction": "Läs texterna. Ringa in vem som har skrivit och varför: sälja, informera, underhålla eller säga vad man tycker. Kan man lita på allt?"
+  },
+  "G3-764": {
+    "title": "Stödord: anteckna det viktigaste",
+    "instruction": "Läs texten. Skriv två eller tre stödord för varje stycke i tankekartan. Berätta för en kompis."
+  },
+  "G3-765": {
+    "title": "Tabeller och diagram i faktatexter",
+    "instruction": "Läs texten, tabellen och diagrammet. Skriv svaret och kryssa i var det står."
+  },
+  "G3-766": {
+    "title": "Skriva en faktatext med egna ord",
+    "instruction": "Välj ett djur. Skriv rubrik, inledning, egna mellanrubriker och tre stycken. Rita en bild med bildtext."
+  },
+  "G3-767": {
+    "title": "Punkt, frågetecken och utropstecken",
+    "instruction": "Sätt ut stor bokstav och rätt tecken i texten med färg. Skriv tre egna meningar."
+  },
+  "G3-768": {
+    "title": "Kommatecken i uppräkningar",
+    "instruction": "Skriv kommatecken i de långa uppräkningarna. Packa ryggsäcken i en mening med fyra saker."
+  },
+  "G3-769": {
+    "title": "Stor eller liten bokstav? Namn, dagar och månader",
+    "instruction": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt."
+  },
+  "G3-770": {
+    "title": "Stava vanliga ord rätt",
+    "instruction": "Titta, säg, täck över, skriv och kontrollera tjugo ord. Skriv ordet som fattas i meningarna."
+  },
+  "G3-771": {
+    "title": "Ord som låter lika: jul och hjul",
+    "instruction": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening."
+  },
+  "G3-772": {
+    "title": "Slå upp ord i en ordlista",
+    "instruction": "Numrera orden i bokstavsordning, också efter tredje bokstaven. Skulle ordet stå på sidan? Slå upp stavningen."
+  },
+  "G3-773": {
+    "title": "Åsikt och skäl i samtal",
+    "instruction": "Skriv vad du tycker och ett eget skäl. Skriv skäl du hör i samtalet. Kryssa i fraserna du använde."
+  },
+  "G3-774": {
+    "title": "Lyssna aktivt och återberätta",
+    "instruction": "Skriv stödord i rutorna medan läraren läser. Berätta för en kompis."
+  },
+  "G3-775": {
+    "title": "Vägbeskrivning: ge och ta emot instruktioner",
+    "instruction": "Följ de längre vägbeskrivningarna. Skriv var du kom. Ge en vägbeskrivning till en kompis."
+  },
+  "G3-776": {
+    "title": "Förbereda en presentation med stödord och bild",
+    "instruction": "Välj ett ämne. Skriv stödord på korten. Välj en bild eller sak att visa och kryssa i vad du ska öva på."
+  },
+  "G3-777": {
+    "title": "Hålla presentationen: röst, blick och kroppsspråk",
+    "instruction": "Kryssa i lyssnarkortet och skriv vad som var bra och en fråga. Kryssa i din egen bedömning."
+  },
+  "G3-778": {
+    "title": "Samma mening på olika sätt: tonfall och kroppsspråk",
+    "instruction": "Klipp ut sex meningskort och sex känslokort. Säg meningen med känslan. Rita ansiktet och skriv vad meningen betydde."
+  },
+  "G3-779": {
+    "title": "Skriva ett brev eller en inbjudan",
+    "instruction": "Skriv brevet med meningsstarterna."
+  },
+  "G3-780": {
+    "title": "Tipsa om en bok: en bokrecension",
+    "instruction": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna."
+  },
+  "G3-781": {
+    "title": "Skriva och redigera på dator",
+    "instruction": "Skriv av texten på datorn och rätta felen. Bocka av varje steg."
+  },
+  "G3-782": {
+    "title": "Handstil: läsligt och jämnt",
+    "instruction": "Skriv av dikten på vanliga linjer. Kryssa i hur det blev."
+  },
+  "G3-783": {
+    "title": "Göra en affisch med ord och bild",
+    "instruction": "Planera din egen affisch och rita rutorna själv. Kontrollera med listan."
+  },
+  "G3-784": {
+    "title": "Tänk på mottagaren när du skriver på nätet",
+    "instruction": "Kryssa i rätt ruta för de sex meddelandena. Skriv om två så att de blir vänliga och tydliga."
+  },
+  "K-745": {
+    "title": "Höstpromenad: det här hittade vi",
+    "instruction": "Pricka av det du hittar. Kryssa sedan: är det ett löv eller ett frö?"
+  },
+  "K-746": {
+    "title": "Allemansrätten: får jag göra så?",
+    "instruction": "Lyssna när läraren läser. Får du göra så i naturen? Kryssa får eller får inte."
+  },
+  "K-747": {
+    "title": "Undersökning: var smälter snön?",
+    "instruction": "Gissa och ringa in. Titta efter en stund och ringa in var snön smälte fortast. Rita burken före och efter."
+  },
+  "K-748": {
+    "title": "Saker vi använder: vad är de till för?",
+    "instruction": "Vad är saken till för? Dra streck från saken till det den gör. Ringa in delen som rör sig."
+  },
+  "K-749": {
+    "title": "Vi bygger torn och broar",
+    "instruction": "Rita tornet och bron. Kryssa en ruta för varje våning i tornet."
+  },
+  "K-750": {
+    "title": "Jag och min kompis: lika och olika",
+    "instruction": "Rita dig själv. Ringa in färgen på ditt hår och dina ögon. Rita något du och en kompis har gemensamt."
+  },
+  "K-751": {
+    "title": "Barnkonventionen: rättigheter för alla barn",
+    "instruction": "Är det en rättighet som alla barn har, eller något du vill ha? Kryssa."
+  },
+  "G1-769": {
+    "title": "Svampens delar: titta men smaka aldrig",
+    "instruction": "Skriv svampens delar. Kryssa: är det en svamp eller en växt?"
+  },
+  "G1-770": {
+    "title": "Sinnesstationer: lukta, smaka, känna, lyssna",
+    "instruction": "Ringa in vad du tror att det är vid varje station."
+  },
+  "G1-771": {
+    "title": "Tallriksmodellen: lägg upp en lunch",
+    "instruction": "Titta på tallriken. Skriv något att äta på varje del. Ringa in en dryck."
+  },
+  "G1-772": {
+    "title": "Djurspår i snön",
+    "instruction": "Vem har gått här? Dra streck från spåret till djuret."
+  },
+  "G1-773": {
+    "title": "Klassrådsprotokoll",
+    "instruction": "Skriv eller rita förslaget. Rita ett streck för varje röst och räkna rösterna. Ringa in det som fick flest röster."
+  },
+  "G1-774": {
+    "title": "Intervjublad: fråga en vuxen",
+    "instruction": "Fråga en vuxen hemma. Skriv svaren."
+  },
+  "G1-775": {
+    "title": "Advent, lucia och jul",
+    "instruction": "Hör det till advent, lucia eller jul? Kryssa."
+  },
+  "G1-776": {
+    "title": "Julberättelsen i rätt ordning",
+    "instruction": "Lyssna på julberättelsen. Skriv 1, 2, 3 … i den ordning det hände."
+  },
+  "G1-777": {
+    "title": "Min skolväg: en karta",
+    "instruction": "Rita din väg till skolan. Måla en röd prick vid en farlig plats och en grön prick vid en trygg plats."
+  },
+  "G1-778": {
+    "title": "Fältblad: upptäcktsfärd i närområdet",
+    "instruction": "Pricka av det du ser och skriv var du såg det. Rita det mest spännande du såg."
+  },
+  "G1-753": {
+    "title": "Djuren på vintern",
+    "instruction": "Hur klarar djuret vintern? Kryssa."
+  },
+  "G1-754": {
+    "title": "Trädet: delar, lövträd och barrträd",
+    "instruction": "Skriv trädets delar. Kryssa: lövträd eller barrträd?"
+  },
+  "G1-756": {
+    "title": "Min tidslinje",
+    "instruction": "Rita i rutorna och skriv hur gammal du var. Rita vad du vill göra när du blir stor."
+  },
+  "G1-758": {
+    "title": "Reflexen: syns du i mörkret?",
+    "instruction": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta."
+  },
+  "G1-764": {
+    "title": "Vilket träd är det? Blad och frukter",
+    "instruction": "Från vilket träd kommer frukten eller kotten? Dra streck."
+  },
+  "G1-765": {
+    "title": "Vårtecken",
+    "instruction": "Pricka av vårtecknen och skriv var du såg dem. Rita en blomma och skriv dess namn."
+  },
+  "G2-687": {
+    "title": "Yrken nära skolan",
+    "instruction": "Var arbetar de, eller vad använder de? Dra streck."
+  },
+  "G2-695": {
+    "title": "Vi plockar skräp på skolgården",
+    "instruction": "Rita ett streck för varje sak du plockar upp. Räkna och skriv hur många."
+  },
+  "G2-700": {
+    "title": "Ett torn som står",
+    "instruction": "Rita en skiss och tornet. Mät hur högt det blev med klossar eller linjal."
+  },
+  "G3-719": {
+    "title": "Is, vatten och ånga",
+    "instruction": "Är vattnet fast, flytande eller gas? Kryssa."
+  },
+  "G3-728": {
+    "title": "Min kropp är min",
+    "instruction": "Är det okej eller inte okej? Kryssa."
+  },
+  "G3-736": {
+    "title": "Förr och nu: telefon, lampa och cykel",
+    "instruction": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv vad som har blivit bättre."
+  },
+  "G3-710": {
+    "title": "Jul, id och chanukka",
+    "instruction": "Hör det till jul, id eller chanukka, eller finns det i alla tre? Kryssa."
+  },
+  "K-712": {
+    "title": "Våra klassregler",
+    "instruction": "Titta på de två bilderna i varje rad. Ringa in bilden där barnen följer en klassregel. Kryssa över den andra."
+  },
+  "K-713": {
+    "title": "Turas om och dela",
+    "instruction": "Titta på varje bild. Ringa in kompisarna som turas om, delar eller hjälper. Kryssa över bilderna där någon inte är snäll."
+  },
+  "K-716": {
+    "title": "Förr och i dag",
+    "instruction": "Dra ett streck från varje sak från förr till den sak vi använder till samma sak i dag."
+  },
+  "K-726": {
+    "title": "Vi röstar i klassen",
+    "instruction": "Rösta på en bok: ringa in den. Räkna rösterna med läraren och färglägg en ruta för varje röst. Vann din bok?"
+  },
+  "G1-658": {
+    "title": "Skolan och leken förr och i dag",
+    "instruction": "Ringa in förr eller i dag vid varje bild och vid varje sak ett barn säger."
+  },
+  "G2-595": {
+    "title": "Var smälter isen fortast?",
+    "instruction": "Färglägg isen som finns kvar var tionde minut. Ringa sedan in var den smälte fortast och långsammast."
+  },
+  "G3-610": {
+    "title": "Vi blir sams igen",
+    "instruction": "Klistra stegen i ordning. Ringa in alla rättvisa lösningar, skriv hur du känner och rita er lösning."
   }
 }

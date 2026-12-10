@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-700", slug: "a-tower-that-stays-standing", mode: "turm", exerciseType: "science-match",
   i18n: { en: { title: "A Tower That Stays Standing (German)", instruction: "Which tower is more likely to stay standing, and what helped it? Check. Then build a tower, do the shake test and fill in the record." } },
 });
+// NOSO-1 (2026-12-09): a Swedish build prints the Swedish NO/SO page of lesson sv-no-1-030 (noso-sv-1.js mode 'torn'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').withSwedish(module.exports, "torn");

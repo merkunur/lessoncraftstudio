@@ -9,3 +9,5 @@ module.exports = germanize(makeSkType({
   i18n: { en: { title: "Taking Turns and Sharing", instruction: "Look at each picture. Circle the friends who take turns, share or help. Cross out the pictures that are not kind." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-713'));
+// NOSO-1 (2026-12-09): a Swedish build prints this page with its texts in Swedish (data/noso/noso-sv-1-swedish.js) for lesson sv-so-k-003; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').swedify(module.exports);

@@ -1,0 +1,7 @@
+/** K-748 — Saker vi använder: vad är de till för? (Batch NOSO-1, Swedish NO förskoleklass, Daily Teaching System, 2026-12-09; lesson sv-no-k-010; Swedish only). noso-sv-1.js mode 'foremal'. */
+'use strict';
+const { makeNosoType } = require('../_shared/noso-sv-1.js');
+module.exports = makeNosoType({
+  id: "K-748", slug: "everyday-things-what-are-they-for", mode: "foremal", exerciseType: "science-match", gradeBand: "K",
+  i18n: { en: { title: "Everyday Things: What Are They For? (Swedish)", instruction: "What is the thing for? Draw a line from the thing to what it does." } },
+});

@@ -1,7 +1,7 @@
 {
  "note": "The colour overlay drawings the owner accepted (round 10; tools/colour-art.js source): the redrawn and new library pictures, by library key \"<theme>/<noun>\". Lock them with tools/art-guard.js --set=colour --lock.",
  "set": "colour",
- "count": 443,
+ "count": 489,
  "files": {
   "4th of July/balloon": {
    "kind": "redraw",
@@ -1306,6 +1306,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/adventsstjarna": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/ahornfrucht": {
    "kind": "new",
    "vocabKey": null,
@@ -1348,12 +1355,82 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/anga": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/auto-schlauch": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/barn-ljust": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/barn-morkt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/barn-reflex": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/barn-vast": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/bjork": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/bjorkhange": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/bjorklov": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/blabarsris": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/blasippa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/bratfett-restmuell": {
    "kind": "new",
@@ -1418,12 +1495,26 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/chanukkia": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/dorf": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/dreidel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/dusche": {
    "kind": "new",
@@ -1453,6 +1544,13 @@
    "row": "SU-1 Klasse 1 Sachunterricht page drawings, art batch A (sach-de/art/BATCH-A-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/eidkort": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/einfahrt": {
    "kind": "new",
    "vocabKey": null,
@@ -1467,6 +1565,20 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/ek": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/ekorre": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/erdgas": {
    "kind": "new",
    "vocabKey": null,
@@ -1480,6 +1592,13 @@
    "page": true,
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/familj": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/farbreste-ausguss": {
    "kind": "new",
@@ -1515,6 +1634,20 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/fjallskivling": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/frost-ruta": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/gaensebluemchen": {
    "kind": "new",
@@ -1593,6 +1726,13 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/grankotte": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/gruenkohl": {
    "kind": "new",
    "vocabKey": null,
@@ -1641,6 +1781,13 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/hare": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/herbstzeitlose": {
    "kind": "new",
@@ -1712,6 +1859,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/isbit-hand": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/jagd": {
    "kind": "new",
    "vocabKey": null,
@@ -1719,12 +1873,61 @@
    "row": "art batch D (Klasse 3: Kinderrechte, Gemeinderat, Situationskarten, Steinzeit-Jagd)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/jul-angel": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/jul-herdar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/jul-resan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/jul-stall": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/jul-visemannen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/kakaopulver": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/kantarell": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/karljohan": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/kastanie": {
    "kind": "new",
@@ -1831,6 +2034,13 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lakare-vuxen": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/langhaus": {
    "kind": "new",
    "vocabKey": null,
@@ -1887,6 +2097,27 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/lonn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/luciakrona": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/lussekatt": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/maehdrescher": {
    "kind": "new",
    "vocabKey": null,
@@ -1921,6 +2152,20 @@
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/moske": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/mossa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/muehle": {
    "kind": "new",
@@ -2104,6 +2349,27 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/ronn": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/ronnbar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/ronnlov": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/saeen": {
    "kind": "new",
    "vocabKey": null,
@@ -2223,6 +2489,13 @@
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/stjarngosse": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/strasse-mit-abgasen": {
    "kind": "new",
    "vocabKey": null,
@@ -2244,6 +2517,27 @@
    "row": "SU-3 Klasse 3 Sachunterricht page drawings, art batch C (sach-de/art/BATCH-C-NOTES.md)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/sufganiot": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/tall": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/tallkvist": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/teig-kneten": {
    "kind": "new",
    "vocabKey": null,
@@ -2251,12 +2545,40 @@
    "row": "German Sachunterricht pages, art batch E (Klasse 3: Kinderrechte, Grenzen, Steinzeit, Strom, Brot, Erfindungen, Körper schützen, Wasser)",
    "accepted": "2026-12-08"
   },
+  "sachunterricht/telefon-vev": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
   "sachunterricht/trinkflasche": {
    "kind": "new",
    "vocabKey": null,
    "page": true,
    "row": "SU-2 Klasse 2 Sachunterricht page drawings, art batch B (sach-de/art/BATCH-B-NOTES.md)",
    "accepted": "2026-12-08"
+  },
+  "sachunterricht/tussilago": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/videkissar": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
+  },
+  "sachunterricht/vitsippa": {
+   "kind": "new",
+   "vocabKey": null,
+   "page": true,
+   "row": "NOSO-1 art batch 1 (Swedish NO/SO: trees, leaves, fungi, tracks, Lucia, julevangeliet, högtider, vårtecken, vatten, reflexer)",
+   "accepted": "2026-12-10"
   },
   "sachunterricht/wald": {
    "kind": "new",

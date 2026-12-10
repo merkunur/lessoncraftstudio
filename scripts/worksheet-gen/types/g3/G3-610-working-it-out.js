@@ -7,3 +7,5 @@ module.exports = makeG3Type({
   i18n: { en: { title: "Working It Out", instruction: "Glue the steps in order. Circle every fair solution, finish the I-message and draw your solution." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-610'));
+// NOSO-1 (2026-12-09): a Swedish build prints this page with its texts in Swedish (data/noso/noso-sv-1-swedish.js) for lesson sv-so-1-016; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').swedify(module.exports);

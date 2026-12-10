@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-687", slug: "jobs-in-our-town", mode: "berufe", exerciseType: "science-sort",
   i18n: { en: { title: "Jobs in Our Town (German)", instruction: "Where does the person work: in a trade, in farming or in a service? Check. Then check what a service is." } },
 });
+// NOSO-1 (2026-12-09): a Swedish build prints the Swedish NO/SO page of lesson sv-so-1-033 (noso-sv-1.js mode 'yrken'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').withSwedish(module.exports, "yrken");

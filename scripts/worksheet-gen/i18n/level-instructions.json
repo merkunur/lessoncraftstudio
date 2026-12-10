@@ -8804,7 +8804,8 @@
   "G2-595": {
     "3": {
       "en": "Color the ice that is left every 10 minutes. Circle the fastest and slowest. Then finish the sentence.",
-      "de": "Male alle 10 Minuten das Eis an, das noch übrig ist. Kreise den schnellsten und den langsamsten Ort ein. Schreibe dann den Satz zu Ende."
+      "de": "Male alle 10 Minuten das Eis an, das noch übrig ist. Kreise den schnellsten und den langsamsten Ort ein. Schreibe dann den Satz zu Ende.",
+      "sv": "Färglägg isen som finns kvar var tionde minut. Ringa in fortast och långsammast. Skriv klart meningen."
     }
   },
   "G2-596": {
@@ -9175,10 +9176,12 @@
   },
   "G3-610": {
     "1": {
-      "en": "Read the steps with your teacher. Circle every fair solution. Then draw the friends after they work it out."
+      "en": "Read the steps with your teacher. Circle every fair solution. Then draw the friends after they work it out.",
+      "sv": "Läs stegen med läraren. Ringa in alla rättvisa lösningar. Rita sedan kompisarna när de har löst det."
     },
     "3": {
-      "en": "Glue the steps in order and circle the fair solutions. Sort when to get a grown-up."
+      "en": "Glue the steps in order and circle the fair solutions. Sort when to get a grown-up.",
+      "sv": "Klistra stegen i ordning och ringa in de rättvisa lösningarna. Sortera när ni ska hämta en vuxen."
     }
   },
   "G3-611": {
@@ -9192,17 +9195,20 @@
   "K-712": {
     "3": {
       "en": "Circle the picture in each pair that follows a class rule and cross out the other. Then draw one more class rule being followed in the empty box.",
-      "de": "Kreise in jeder Reihe das Bild ein, auf dem das Kind eine Klassenregel einhält, und streiche das andere durch. Male dann in den leeren Kasten, wie ein Kind noch eine Klassenregel einhält."
+      "de": "Kreise in jeder Reihe das Bild ein, auf dem das Kind eine Klassenregel einhält, und streiche das andere durch. Male dann in den leeren Kasten, wie ein Kind noch eine Klassenregel einhält.",
+      "sv": "Ringa in bilden i varje par där barnen följer en klassregel och kryssa över den andra. Rita sedan en klassregel till i den tomma rutan."
     }
   },
   "K-713": {
     "1": {
       "en": "Look at each picture. Circle the friends who are kind. Cross out the pictures that are not kind.",
-      "de": "Schau dir jedes Bild an. Kreise die Kinder ein, die freundlich sind. Streiche die Bilder durch, auf denen ein Kind nicht freundlich ist."
+      "de": "Schau dir jedes Bild an. Kreise die Kinder ein, die freundlich sind. Streiche die Bilder durch, auf denen ein Kind nicht freundlich ist.",
+      "sv": "Titta på varje bild. Ringa in kompisarna som är snälla. Kryssa över bilderna där någon inte är snäll."
     },
     "3": {
       "en": "Circle the friends who take turns, share or help, and cross out the pictures that are not kind. Then draw yourself helping a friend.",
-      "de": "Kreise die Kinder ein, die sich abwechseln, teilen oder helfen. Streiche die Bilder durch, auf denen ein Kind nicht freundlich ist. Male dann, wie du einem anderen Kind hilfst."
+      "de": "Kreise die Kinder ein, die sich abwechseln, teilen oder helfen. Streiche die Bilder durch, auf denen ein Kind nicht freundlich ist. Male dann, wie du einem anderen Kind hilfst.",
+      "sv": "Ringa in kompisarna som turas om, delar eller hjälper, och kryssa över bilderna där någon inte är snäll. Rita sedan hur du hjälper en kompis."
     }
   },
   "K-714": {
@@ -9226,7 +9232,8 @@
   "K-716": {
     "3": {
       "en": "Draw a line from each long-ago thing to the thing that does the same job today. Then ask a grown-up at home about a toy they played with long ago, and draw it.",
-      "de": "Verbinde jedes Ding von früher mit dem Ding, das heute dieselbe Arbeit macht. Frag dann einen Erwachsenen zu Hause nach einem Spielzeug von früher und male es."
+      "de": "Verbinde jedes Ding von früher mit dem Ding, das heute dieselbe Arbeit macht. Frag dann einen Erwachsenen zu Hause nach einem Spielzeug von früher und male es.",
+      "sv": "Dra ett streck från varje sak från förr till den sak vi använder till samma sak i dag. Fråga sedan en vuxen hemma om en leksak från förr och rita den."
     }
   },
   "K-717": {
@@ -9289,11 +9296,13 @@
   "K-726": {
     "1": {
       "en": "Vote for one book: circle it. Count the votes with your teacher and color one box for each vote.",
-      "de": "Stimme für ein Buch: Kreise es ein. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an."
+      "de": "Stimme für ein Buch: Kreise es ein. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an.",
+      "sv": "Rösta på en bok: ringa in den. Räkna rösterna med läraren och färglägg en ruta för varje röst."
     },
     "3": {
       "en": "Vote for one book. Count the votes with your teacher and color one box for each vote. Write how many votes each book got, then draw two choices for a new class vote.",
-      "de": "Stimme für ein Buch. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an. Schreibe auf, wie viele Stimmen jedes Buch hat. Male dann zwei Vorschläge für eine neue Abstimmung."
+      "de": "Stimme für ein Buch. Zähle mit der Klasse die Stimmen und male für jede Stimme ein Kästchen an. Schreibe auf, wie viele Stimmen jedes Buch hat. Male dann zwei Vorschläge für eine neue Abstimmung.",
+      "sv": "Rösta på en bok. Räkna rösterna med läraren och färglägg en ruta för varje röst. Skriv hur många röster varje bok fick och rita två förslag till en ny omröstning."
     }
   },
   "G1-653": {
@@ -9338,11 +9347,13 @@
   "G1-658": {
     "1": {
       "en": "Look at each picture. Is it from long ago or today? Circle long ago or today.",
-      "de": "Schau dir jedes Bild an. Ist es von früher oder von heute? Kreise früher oder heute ein."
+      "de": "Schau dir jedes Bild an. Ist es von früher oder von heute? Kreise früher oder heute ein.",
+      "sv": "Titta på varje bild. Är den från förr eller i dag? Ringa in förr eller i dag."
     },
     "3": {
       "en": "Circle long ago or today for each picture and sentence. Then write which school you would like and why.",
-      "de": "Kreise bei jedem Bild und jedem Satz ein: früher oder heute? Schreibe dann, in welche Schule du gehen möchtest und warum."
+      "de": "Kreise bei jedem Bild und jedem Satz ein: früher oder heute? Schreibe dann, in welche Schule du gehen möchtest und warum.",
+      "sv": "Ringa in förr eller i dag vid varje bild och mening. Skriv sedan vilken skola du skulle vilja gå i och varför."
     }
   },
   "G1-659": {
@@ -12748,29 +12759,35 @@
   "G1-753": {
     "1": {
       "en": "Does the animal fly away in the fall or stay here in winter? Check. Then check the answer to the question.",
-      "de": "Fliegt das Tier im Herbst weg oder bleibt es im Winter hier? Kreuze an. Kreuze dann die Antwort auf die Frage an."
+      "de": "Fliegt das Tier im Herbst weg oder bleibt es im Winter hier? Kreuze an. Kreuze dann die Antwort auf die Frage an.",
+      "sv": "Hur klarar djuret vintern? Kryssa."
     },
     "2": {
       "en": "How does the animal spend the winter? Check. Then check the answer to the question.",
-      "de": "Wie verbringt das Tier den Winter? Kreuze an. Kreuze dann die Antwort auf die Frage an."
+      "de": "Wie verbringt das Tier den Winter? Kreuze an. Kreuze dann die Antwort auf die Frage an.",
+      "sv": "Hur klarar djuret vintern? Kryssa."
     },
     "3": {
       "en": "How does the animal spend the winter? Check in each row: flies away, hibernates, winter rest or stays awake.",
-      "de": "Wie verbringt das Tier den Winter? Kreuze in jeder Reihe an: zieht weg, Winterschlaf, Winterruhe oder bleibt wach."
+      "de": "Wie verbringt das Tier den Winter? Kreuze in jeder Reihe an: zieht weg, Winterschlaf, Winterruhe oder bleibt wach.",
+      "sv": "Hur klarar djuret vintern? Kryssa. Skriv sedan hur ett djur klarar kylan."
     }
   },
   "G1-754": {
     "1": {
       "en": "Which number goes with which word? Write it in the box. Then check the conifer.",
-      "de": "Welche Zahl gehört zu welchem Wort? Schreibe sie in das Kästchen. Kreuze dann den Nadelbaum an."
+      "de": "Welche Zahl gehört zu welchem Wort? Schreibe sie in das Kästchen. Kreuze dann den Nadelbaum an.",
+      "sv": "Skriv rätt siffra vid ordet. Kryssa: lövträd eller barrträd?"
     },
     "2": {
       "en": "Write the words next to the numbers. Then check: broadleaf tree or conifer?",
-      "de": "Schreibe die Wörter zu den Zahlen. Kreuze dann an: Laubbaum oder Nadelbaum?"
+      "de": "Schreibe die Wörter zu den Zahlen. Kreuze dann an: Laubbaum oder Nadelbaum?",
+      "sv": "Skriv trädets delar. Kryssa: lövträd eller barrträd?"
     },
     "3": {
       "en": "Write the words next to the numbers. Then read each row and check: broadleaf tree or conifer?",
-      "de": "Schreibe die Wörter zu den Zahlen. Lies dann jede Reihe und kreuze an: Laubbaum oder Nadelbaum?"
+      "de": "Schreibe die Wörter zu den Zahlen. Lies dann jede Reihe und kreuze an: Laubbaum oder Nadelbaum?",
+      "sv": "Skriv trädets delar. Kryssa: lövträd eller barrträd? Skriv en skillnad mellan dem."
     }
   },
   "G1-755": {
@@ -12790,15 +12807,18 @@
   "G1-756": {
     "1": {
       "en": "What comes first? Write 1, 2, 3, 4 in the boxes. Then draw yourself as a baby and today.",
-      "de": "Was kommt zuerst? Schreibe 1, 2, 3, 4 in die Kästchen. Male dich dann als Baby und dich heute."
+      "de": "Was kommt zuerst? Schreibe 1, 2, 3, 4 in die Kästchen. Male dich dann als Baby und dich heute.",
+      "sv": "Rita eller klistra in en bild i varje ruta. Rita vad du vill göra när du blir stor."
     },
     "2": {
       "en": "What comes first? Write 1 to 5 in the boxes. Check the picture that fits you today.",
-      "de": "Was kommt zuerst? Schreibe 1 bis 5 in die Kästchen. Kreuze das Bild an, das zu dir heute passt."
+      "de": "Was kommt zuerst? Schreibe 1 bis 5 in die Kästchen. Kreuze das Bild an, das zu dir heute passt.",
+      "sv": "Rita i rutorna och skriv hur gammal du var. Rita vad du vill göra när du blir stor."
     },
     "3": {
       "en": "Draw yourself as a baby, in kindergarten, today and when you are grown up. Write how old you are in each picture.",
-      "de": "Male dich als Baby, im Kindergarten, heute und wenn du groß bist. Schreibe auf, wie alt du bist."
+      "de": "Male dich als Baby, im Kindergarten, heute und wenn du groß bist. Schreibe auf, wie alt du bist.",
+      "sv": "Rita, skriv hur gammal du var och skriv ett ord om året. Rita vad du vill göra när du blir stor."
     }
   },
   "G1-757": {
@@ -12818,15 +12838,18 @@
   "G1-758": {
     "1": {
       "en": "Which child does the driver see first? Check. Then check what helps.",
-      "de": "Welches Kind sieht der Autofahrer zuerst? Kreuze an. Kreuze dann an, was hilft."
+      "de": "Welches Kind sieht der Autofahrer zuerst? Kreuze an. Kreuze dann an, was hilft.",
+      "sv": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4."
     },
     "2": {
       "en": "Is it true? Check. Then check what helps people see you in the dark.",
-      "de": "Stimmt das? Kreuze an. Kreuze dann an, was hilft, damit man dich im Dunkeln sieht."
+      "de": "Stimmt das? Kreuze an. Kreuze dann an, was hilft, damit man dich im Dunkeln sieht.",
+      "sv": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Rita var reflexerna ska sitta."
     },
     "3": {
       "en": "Color the child so it can be seen well in the dark. Check what is true for you. Then check whether each sentence is true.",
-      "de": "Male das Kind so an, dass man es im Dunkeln gut sieht. Kreuze an, was für dich stimmt. Kreuze dann an, ob der Satz stimmt."
+      "de": "Male das Kind so an, dass man es im Dunkeln gut sieht. Kreuze an, was für dich stimmt. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Vem syns först för bilisten? Skriv 1, 2, 3 och 4. Skriv ett råd till en kompis."
     }
   },
   "G1-759": {
@@ -12902,29 +12925,35 @@
   "G1-764": {
     "1": {
       "en": "Which tree is the leaf from? Draw a line. Then glue in a leaf you collected.",
-      "de": "Von welchem Baum ist das Blatt? Verbinde. Klebe dann ein Blatt ein, das du gesammelt hast."
+      "de": "Von welchem Baum ist das Blatt? Verbinde. Klebe dann ein Blatt ein, das du gesammelt hast.",
+      "sv": "Från vilket träd kommer bladet? Dra streck."
     },
     "2": {
       "en": "Which fruit goes with which leaf? Draw a line. Then draw a leaf you found.",
-      "de": "Welche Frucht gehört zu welchem Blatt? Verbinde. Male dann ein Blatt, das du gefunden hast."
+      "de": "Welche Frucht gehört zu welchem Blatt? Verbinde. Male dann ein Blatt, das du gefunden hast.",
+      "sv": "Från vilket träd kommer frukten eller kotten? Dra streck."
     },
     "3": {
       "en": "Which fruit goes with which leaf? Draw a line. Then write the name of each tree.",
-      "de": "Welche Frucht gehört zu welchem Blatt? Verbinde. Schreibe dann den Namen jedes Baumes auf."
+      "de": "Welche Frucht gehört zu welchem Blatt? Verbinde. Schreibe dann den Namen jedes Baumes auf.",
+      "sv": "Skriv trädets namn vid bladet och frukten."
     }
   },
   "G1-765": {
     "1": {
       "en": "What is the flower called? Draw a line. Then draw a flower that blooms in spring.",
-      "de": "Wie heißt die Blume? Verbinde. Male dann eine Blume, die im Frühling blüht."
+      "de": "Wie heißt die Blume? Verbinde. Male dann eine Blume, die im Frühling blüht.",
+      "sv": "Pricka av vårtecknen du ser. Rita en blomma och skriv dess namn."
     },
     "2": {
       "en": "What is the flower called? Draw a line. Then write the matching number next to each word.",
-      "de": "Wie heißt die Blume? Verbinde. Schreibe dann zu jedem Wort die passende Zahl."
+      "de": "Wie heißt die Blume? Verbinde. Schreibe dann zu jedem Wort die passende Zahl.",
+      "sv": "Pricka av vårtecknen och skriv var du såg dem. Rita en blomma och skriv dess namn."
     },
     "3": {
       "en": "Write the matching number next to each word. Write the names of the flowers. Check the answer.",
-      "de": "Schreibe zu jedem Wort die passende Zahl. Schreibe die Namen der Blumen. Kreuze die Antwort an."
+      "de": "Schreibe zu jedem Wort die passende Zahl. Schreibe die Namen der Blumen. Kreuze die Antwort an.",
+      "sv": "Pricka av vårtecknen och skriv när du såg dem. Rita en blomma och skriv var den växte."
     }
   },
   "G1-766": {
@@ -13126,15 +13155,18 @@
   "G2-687": {
     "1": {
       "en": "What does this person do at work? Draw a line. Then draw a job from your town.",
-      "de": "Was macht diese Person bei der Arbeit? Verbinde. Male dann einen Beruf aus deinem Ort."
+      "de": "Was macht diese Person bei der Arbeit? Verbinde. Male dann einen Beruf aus deinem Ort.",
+      "sv": "Var arbetar de, eller vad använder de? Dra streck."
     },
     "2": {
       "en": "Where does the person work: in a trade, in farming or in a service? Check. Then check what a service is.",
-      "de": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist."
+      "de": "Zu welchem Bereich gehört der Beruf: Handwerk, Landwirtschaft oder Dienstleistung? Kreuze an. Kreuze dann an, was eine Dienstleistung ist.",
+      "sv": "Var arbetar de, eller vad använder de? Dra streck."
     },
     "3": {
       "en": "In which field does the person work? Check. Then write which job you would like to learn one day.",
-      "de": "In welchem Bereich arbeitet die Person? Kreuze an. Schreibe dann, welchen Beruf du einmal lernen möchtest."
+      "de": "In welchem Bereich arbeitet die Person? Kreuze an. Schreibe dann, welchen Beruf du einmal lernen möchtest.",
+      "sv": "Var arbetar de, eller vad använder de? Dra streck. Fråga sedan någon som arbetar nära skolan."
     }
   },
   "G2-688": {
@@ -13238,15 +13270,18 @@
   "G2-695": {
     "1": {
       "en": "Look at the plan. Read the question and write the number in the box. Then draw what you like about your schoolyard.",
-      "de": "Schau dir den Plan an. Lies die Frage und schreibe die Nummer in das Kästchen. Male dann, was dir auf deinem Schulhof gefällt."
+      "de": "Schau dir den Plan an. Lies die Frage und schreibe die Nummer in das Kästchen. Male dann, was dir auf deinem Schulhof gefällt.",
+      "sv": "Rita ett streck för varje sak du plockar upp."
     },
     "2": {
       "en": "Look at the plan. Read each question and write the number in the box.",
-      "de": "Schau dir den Plan an. Lies jede Frage und schreibe die Nummer in das Kästchen."
+      "de": "Schau dir den Plan an. Lies jede Frage und schreibe die Nummer in das Kästchen.",
+      "sv": "Rita ett streck för varje sak du plockar upp. Räkna och skriv hur många."
     },
     "3": {
       "en": "Count the benches and the trees on the plan. Then check whether each sentence is true, and write an idea for the class council.",
-      "de": "Zähle die Bänke und die Bäume im Plan. Kreuze dann an, ob der Satz stimmt, und schreibe einen Vorschlag für den Klassenrat."
+      "de": "Zähle die Bänke und die Bäume im Plan. Kreuze dann an, ob der Satz stimmt, und schreibe einen Vorschlag für den Klassenrat.",
+      "sv": "Rita ett streck för varje sak du plockar upp. Räkna och skriv hur många. Skriv hur det kan bli mindre skräp på skolgården."
     }
   },
   "G2-696": {
@@ -13308,15 +13343,18 @@
   "G2-700": {
     "1": {
       "en": "Which tower is more likely to stay standing when it is shaken? Check in each row. Then build a tower and draw it.",
-      "de": "Welcher Turm bleibt beim Wackeln eher stehen? Kreuze in jeder Reihe an. Baue dann einen Turm und zeichne ihn."
+      "de": "Welcher Turm bleibt beim Wackeln eher stehen? Kreuze in jeder Reihe an. Baue dann einen Turm und zeichne ihn.",
+      "sv": "Rita en skiss. Rita tornet när det är klart."
     },
     "2": {
       "en": "Which tower is more likely to stay standing, and what helped it? Check. Then build a tower, do the shake test and fill in the record.",
-      "de": "Welcher Turm bleibt eher stehen, und was hat ihm geholfen? Kreuze an. Baue dann einen Turm, mache den Wackeltest und fülle das Protokoll aus."
+      "de": "Welcher Turm bleibt eher stehen, und was hat ihm geholfen? Kreuze an. Baue dann einen Turm, mache den Wackeltest und fülle das Protokoll aus.",
+      "sv": "Rita en skiss och tornet. Mät hur högt det blev med klossar eller linjal."
     },
     "3": {
       "en": "Is each sentence true? Check. Then build twice, fill in the record and write what you made better.",
-      "de": "Stimmt der Satz? Kreuze an. Baue dann zweimal, fülle das Protokoll aus und schreibe, was du verbessert hast."
+      "de": "Stimmt der Satz? Kreuze an. Baue dann zweimal, fülle das Protokoll aus und schreibe, was du verbessert hast.",
+      "sv": "Rita en skiss och tornet. Skriv hur högt det blev och vad som gjorde det stadigt."
     }
   },
   "G2-701": {
@@ -13378,15 +13416,18 @@
   "G3-710": {
     "1": {
       "en": "Which festival does each custom belong to? Draw a line. Then write and draw how your family celebrates a festival.",
-      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Schreibe und male dann, wie deine Familie ein Fest feiert."
+      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Schreibe und male dann, wie deine Familie ein Fest feiert.",
+      "sv": "Hör det till jul, id eller chanukka? Kryssa."
     },
     "2": {
       "en": "Which festival does each custom belong to? Draw a line. Then check which religion each festival belongs to.",
-      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Kreuze dann an, zu welcher Religion das Fest gehört."
+      "de": "Zu welchem Fest gehört der Brauch? Verbinde. Kreuze dann an, zu welcher Religion das Fest gehört.",
+      "sv": "Hör det till jul, id eller chanukka, eller finns det i alla tre? Kryssa."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check the religion of each festival, and write down an interview with another child.",
-      "de": "Stimmt der Satz? Kreuze an. Kreuze dann die Religion jedes Festes an und schreibe ein Interview mit einem anderen Kind auf."
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann die Religion jedes Festes an und schreibe ein Interview mit einem anderen Kind auf.",
+      "sv": "Hör det till jul, id eller chanukka, eller finns det i alla tre? Kryssa. Skriv en likhet mellan högtiderna."
     }
   },
   "G3-711": {
@@ -13504,15 +13545,18 @@
   "G3-719": {
     "1": {
       "en": "Match each science word to what happens to the water. Then check which science word fits.",
-      "de": "Verbinde jedes Fachwort mit dem, was dabei mit dem Wasser passiert. Kreuze dann an, welches Fachwort passt."
+      "de": "Verbinde jedes Fachwort mit dem, was dabei mit dem Wasser passiert. Kreuze dann an, welches Fachwort passt.",
+      "sv": "Är det is, vatten eller ånga? Kryssa."
     },
     "2": {
       "en": "Which science word fits what happens? Check. Then check whether each sentence is true.",
-      "de": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt."
+      "de": "Welches Fachwort passt zu dem, was passiert? Kreuze an. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Är vattnet fast, flytande eller gas? Kryssa."
     },
     "3": {
       "en": "Fill in the experiment record: write your guess, and check the observation and the science word. Then check whether each sentence is true.",
-      "de": "Fülle das Versuchsprotokoll aus: Schreibe deine Vermutung und kreuze die Beobachtung und das Fachwort an. Kreuze dann an, ob der Satz stimmt."
+      "de": "Fülle das Versuchsprotokoll aus: Schreibe deine Vermutung und kreuze die Beobachtung und das Fachwort an. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Är det is, vatten eller ånga? Kryssa. Skriv vad som får vatten att frysa."
     }
   },
   "G3-720": {
@@ -13630,15 +13674,18 @@
   "G3-728": {
     "1": {
       "en": "Check: is it a good secret or a bad secret? Then copy the helpline number and write two people you trust.",
-      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Schreibe dann die Nummer gegen Kummer ab und zwei Vertrauenspersonen auf."
+      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Schreibe dann die Nummer gegen Kummer ab und zwei Vertrauenspersonen auf.",
+      "sv": "Lyssna när läraren läser. Är det okej eller inte okej? Kryssa. Rita en vuxen du kan berätta för."
     },
     "2": {
       "en": "Check: is it a good secret or a bad secret? Check whether the sentence is true, and copy the helpline number.",
-      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Kreuze an, ob der Satz stimmt, und schreibe die Nummer gegen Kummer ab."
+      "de": "Kreuze an: Ist das ein gutes oder ein schlechtes Geheimnis? Kreuze an, ob der Satz stimmt, und schreibe die Nummer gegen Kummer ab.",
+      "sv": "Är det okej eller inte okej? Kryssa."
     },
     "3": {
       "en": "Look at the faces: a yes feeling or a no feeling? Check. Then copy the helpline number, and write what you say when something feels wrong.",
-      "de": "Schau dir die Gesichter an: Ja-Gefühl oder Nein-Gefühl? Kreuze an. Schreibe dann die Nummer gegen Kummer ab. Schreibe zum Schluss auf, was du bei einem Nein-Gefühl sagst."
+      "de": "Schau dir die Gesichter an: Ja-Gefühl oder Nein-Gefühl? Kreuze an. Schreibe dann die Nummer gegen Kummer ab. Schreibe zum Schluss auf, was du bei einem Nein-Gefühl sagst.",
+      "sv": "Är det okej eller inte okej? Kryssa. Skriv tre vuxna du kan berätta för."
     }
   },
   "G3-729": {
@@ -13742,15 +13789,18 @@
   "G3-736": {
     "1": {
       "en": "Number from 1 to 4: from the first bicycle to today. Then check what people used to wash clothes with, and write.",
-      "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Kreuze dann an, womit man früher die Wäsche wusch, und schreibe auf, was mit der Waschmaschine leichter geworden ist."
+      "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Kreuze dann an, womit man früher die Wäsche wusch, und schreibe auf, was mit der Waschmaschine leichter geworden ist.",
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad."
     },
     "2": {
       "en": "Number from 1 to 4: from the first bicycle to today. Then match what makes work easier, and check the answer.",
-      "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Verbinde dann, was die Arbeit erleichtert, und kreuze die Antwort an."
+      "de": "Nummeriere von 1 bis 4: vom ersten Fahrrad bis heute. Verbinde dann, was die Arbeit erleichtert, und kreuze die Antwort an.",
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv vad som har blivit bättre."
     },
     "3": {
       "en": "Is each sentence true? Check. Then number from 1 to 4, and write what the e-bike has made easier.",
-      "de": "Stimmt der Satz? Kreuze an. Nummeriere dann von 1 bis 4 und schreibe auf, was mit dem Elektrofahrrad leichter geworden ist."
+      "de": "Stimmt der Satz? Kreuze an. Nummeriere dann von 1 bis 4 und schreibe auf, was mit dem Elektrofahrrad leichter geworden ist.",
+      "sv": "Vilken är äldst? Skriv 1, 2 och 3 i varje rad. Skriv en förändring och varför den blev bättre."
     }
   },
   "G2-725": {
@@ -14605,6 +14655,608 @@
     "3": {
       "en": "Ring the bubbles and the sound words. Draw a comic of your own on the next page with a thought bubble and a sound word.",
       "sv": "Ringa in bubblorna och ljudorden. Rita en egen serie på nästa sida med en tankebubbla och ett ljudord."
+    }
+  },
+  "G3-759": {
+    "1": {
+      "en": "Read the sentence. Test with ska before the word after the gap. Ring och or att.",
+      "sv": "Läs meningen. Testa med ska framför ordet efter luckan. Ringa in och eller att."
+    },
+    "2": {
+      "en": "Test with ska before the word after the gap. Write och or att in the box. Ring the verb after att.",
+      "sv": "Testa med ska framför ordet efter luckan. Skriv och eller att i rutan. Ringa in verbet efter att."
+    },
+    "3": {
+      "en": "Five times och or att is wrong in the text. Test with ska, cross out the wrong words and write the right ones. Write two sentences of your own.",
+      "sv": "Fem gånger står och eller att fel i texten. Testa med ska, stryk över de felaktiga orden och skriv rätt ord. Skriv två egna meningar."
+    }
+  },
+  "G3-760": {
+    "1": {
+      "en": "The fact text is on the next page. Read it first. Tick the right answer and tick the subheading where you found it.",
+      "sv": "Faktatexten står på nästa sida. Läs den först. Kryssa i rätt svar och kryssa i mellanrubriken där du hittade svaret."
+    },
+    "2": {
+      "en": "The fact text is on the next page. Read it first. Write the answer to each question and tick the subheading where you found it.",
+      "sv": "Faktatexten står på nästa sida. Läs den först. Skriv svaret på varje fråga och kryssa i mellanrubriken där du hittade det."
+    },
+    "3": {
+      "en": "The fact text is on the next page. Write the answers and tick the subheading. Explain two bold words in your own words.",
+      "sv": "Faktatexten står på nästa sida. Skriv svaren och kryssa i mellanrubriken. Förklara två fetstilta ord med egna ord."
+    }
+  },
+  "G3-761": {
+    "1": {
+      "en": "Look in the contents. Write the page where the chapter starts.",
+      "sv": "Titta i innehållsförteckningen. Skriv sidan där kapitlet börjar."
+    },
+    "2": {
+      "en": "Look in the contents or the index. Write the page number and tick where you looked.",
+      "sv": "Titta i innehållsförteckningen eller registret. Skriv sidnumret och kryssa i var du letade."
+    },
+    "3": {
+      "en": "Write the page number and tick where you looked. Write three questions of your own for a friend.",
+      "sv": "Skriv sidnumret och kryssa i var du letade. Skriv tre egna frågor till en kompis."
+    }
+  },
+  "G3-762": {
+    "1": {
+      "en": "Ring the best search words. Look in the hit list and ring the best hit. Write why.",
+      "sv": "Ringa in de bästa sökorden. Titta i träfflistan och ringa in den bästa träffen. Skriv varför."
+    },
+    "2": {
+      "en": "Write good search words for the question. Ring the best hit in the hit list and write why.",
+      "sv": "Skriv bra sökord till frågan. Ringa in den bästa träffen i träfflistan och skriv varför."
+    },
+    "3": {
+      "en": "Write search words and ring the best hit. Compare two hits and tick the one you can trust most.",
+      "sv": "Skriv sökord och ringa in den bästa träffen. Jämför två träffar och kryssa i den du kan lita mest på."
+    }
+  },
+  "G3-763": {
+    "1": {
+      "en": "Read the four texts. Ring who wrote each text and whether you can trust everything in it.",
+      "sv": "Läs de fyra texterna. Ringa in vem som har skrivit varje text och om man kan lita på allt i texten."
+    },
+    "2": {
+      "en": "Read the texts. Ring who wrote each one and why: to sell, to inform, to entertain or to say what you think. Can you trust everything?",
+      "sv": "Läs texterna. Ringa in vem som har skrivit och varför: sälja, informera, underhålla eller säga vad man tycker. Kan man lita på allt?"
+    },
+    "3": {
+      "en": "Ring who, why and whether you can trust everything. Write two things the advert does not tell.",
+      "sv": "Ringa in vem, varför och om man kan lita på allt. Skriv två saker som reklamen inte berättar."
+    }
+  },
+  "G3-764": {
+    "1": {
+      "en": "Read the text. Write the underlined key words in the mind map. Tell a friend.",
+      "sv": "Läs texten. Skriv de understrukna stödorden i tankekartan. Berätta för en kompis."
+    },
+    "2": {
+      "en": "Read the text. Write two or three key words for each paragraph in the mind map. Tell a friend.",
+      "sv": "Läs texten. Skriv två eller tre stödord för varje stycke i tankekartan. Berätta för en kompis."
+    },
+    "3": {
+      "en": "Read both texts. Write key words for each paragraph in the mind map. Tell a friend.",
+      "sv": "Läs båda texterna. Skriv stödord för varje stycke i tankekartan. Berätta för en kompis."
+    }
+  },
+  "G3-765": {
+    "1": {
+      "en": "Read the table. Write the answer to each question.",
+      "sv": "Läs tabellen. Skriv svaret på varje fråga."
+    },
+    "2": {
+      "en": "Read the text, the table and the chart. Write the answer and tick where it is.",
+      "sv": "Läs texten, tabellen och diagrammet. Skriv svaret och kryssa i var det står."
+    },
+    "3": {
+      "en": "Write the answer and tick where it is. Write a sentence for the text with something the chart shows.",
+      "sv": "Skriv svaret och kryssa i var det står. Skriv en mening till texten med något som diagrammet visar."
+    }
+  },
+  "G3-766": {
+    "1": {
+      "en": "Choose an animal. Write a heading, an opening and three paragraphs under the subheadings. Draw a picture with a caption.",
+      "sv": "Välj ett djur. Skriv rubrik, inledning och tre stycken under mellanrubrikerna. Rita en bild med bildtext."
+    },
+    "2": {
+      "en": "Choose an animal. Write a heading, an opening, your own subheadings and three paragraphs. Draw a picture with a caption.",
+      "sv": "Välj ett djur. Skriv rubrik, inledning, egna mellanrubriker och tre stycken. Rita en bild med bildtext."
+    },
+    "3": {
+      "en": "Write the fact text with your own subheadings and a picture with a caption. Write where you found the facts on the Källa line.",
+      "sv": "Skriv faktatexten med egna mellanrubriker och en bild med bildtext. Skriv var du hittade fakta på raden Källa."
+    }
+  },
+  "G3-767": {
+    "1": {
+      "en": "Ring the letter that should be a capital. Write a full stop, question mark or exclamation mark in the box. Write three sentences of your own.",
+      "sv": "Ringa in bokstaven som ska bli stor. Skriv punkt, frågetecken eller utropstecken i rutan. Skriv tre egna meningar."
+    },
+    "2": {
+      "en": "Mark capitals and the right marks in the text in colour. Write three sentences of your own.",
+      "sv": "Sätt ut stor bokstav och rätt tecken i texten med färg. Skriv tre egna meningar."
+    },
+    "3": {
+      "en": "Mark capitals, the end marks and commas in the text in colour. Write three sentences of your own.",
+      "sv": "Sätt ut stor bokstav, tecknen och kommatecken i texten med färg. Skriv tre egna meningar."
+    }
+  },
+  "G3-768": {
+    "1": {
+      "en": "Write commas between the things. There is no comma before och. Pack the backpack in a sentence.",
+      "sv": "Skriv kommatecken mellan sakerna. Före och står inget kommatecken. Packa ryggsäcken i en mening."
+    },
+    "2": {
+      "en": "Write commas in the long lists. Pack the backpack in a sentence with four things.",
+      "sv": "Skriv kommatecken i de långa uppräkningarna. Packa ryggsäcken i en mening med fyra saker."
+    },
+    "3": {
+      "en": "Correct the text: two commas are missing and one is wrong. Pack the backpack in a sentence.",
+      "sv": "Rätta texten: två kommatecken fattas och ett står fel. Packa ryggsäcken i en mening."
+    }
+  },
+  "G3-769": {
+    "1": {
+      "en": "Write the words correctly in the right box. Write the sentences correctly.",
+      "sv": "Skriv orden rätt i rätt ruta. Skriv meningarna rätt."
+    },
+    "2": {
+      "en": "Write the sixteen words correctly in the right box. Write the sentences correctly.",
+      "sv": "Skriv de sexton orden rätt i rätt ruta. Skriv meningarna rätt."
+    },
+    "3": {
+      "en": "Write the words correctly in the right box. Write the invitation correctly with capitals and small letters.",
+      "sv": "Skriv orden rätt i rätt ruta. Skriv inbjudan rätt med stora och små bokstäver."
+    }
+  },
+  "G3-770": {
+    "1": {
+      "en": "Look, say, cover, write and check ten words. Write the missing word in the sentences the teacher reads.",
+      "sv": "Titta, säg, täck över, skriv och kontrollera tio ord. Vänd på första sidan och skriv ordet som fattas i meningarna som läraren läser."
+    },
+    "2": {
+      "en": "Look, say, cover, write and check twenty words. Write the missing word in the sentences.",
+      "sv": "Titta, säg, täck över, skriv och kontrollera tjugo ord. Skriv ordet som fattas i meningarna."
+    },
+    "3": {
+      "en": "Practise ten words. Write the missing word in the sentences. Find and correct six misspelled words in the text.",
+      "sv": "Öva tio ord. Skriv ordet som fattas i meningarna. Hitta och rätta sex felstavade ord i texten."
+    }
+  },
+  "G3-771": {
+    "1": {
+      "en": "Ring the word that fits the picture. Ring the right word in the sentences. Write a sentence of your own.",
+      "sv": "Ringa in ordet som passar bilden. Ringa in rätt ord i meningarna. Skriv en egen mening."
+    },
+    "2": {
+      "en": "Ring the right word in the ten sentences. Write a sentence of your own.",
+      "sv": "Ringa in rätt ord i de tio meningarna. Skriv en egen mening."
+    },
+    "3": {
+      "en": "One word in each sentence is wrong. Cross it out and write the right word. Write a sentence of your own.",
+      "sv": "Ett ord i varje mening är fel. Stryk över det och skriv rätt ord. Skriv en egen mening."
+    }
+  },
+  "G3-772": {
+    "1": {
+      "en": "Number the words in alphabetical order. Would the word be on the page? Look up how the words are spelled.",
+      "sv": "Numrera orden i bokstavsordning. Skulle ordet stå på sidan? Slå upp hur orden stavas."
+    },
+    "2": {
+      "en": "Number the words in alphabetical order, also by the third letter. Would the word be on the page? Look up the spelling.",
+      "sv": "Numrera orden i bokstavsordning, också efter tredje bokstaven. Skulle ordet stå på sidan? Slå upp stavningen."
+    },
+    "3": {
+      "en": "Number the words by the third letter. Look up the spelling. Correct five misspelled words in the text.",
+      "sv": "Numrera orden efter tredje bokstaven. Slå upp stavningen. Rätta fem felstavade ord i texten."
+    }
+  },
+  "G3-773": {
+    "1": {
+      "en": "Ring whether each reason is for or against. Write what you think and why. Tick the phrases you used.",
+      "sv": "Ringa in om skälet är för eller emot. Skriv vad du tycker och varför. Kryssa i fraserna du använde."
+    },
+    "2": {
+      "en": "Write what you think and a reason of your own. Write reasons you hear in the talk. Tick the phrases you used.",
+      "sv": "Skriv vad du tycker och ett eget skäl. Skriv skäl du hör i samtalet. Kryssa i fraserna du använde."
+    },
+    "3": {
+      "en": "Write your opinion, a reason and a reason for the other side. Tick the phrases you used.",
+      "sv": "Skriv din åsikt, ett skäl och ett skäl för den andra sidan. Kryssa i fraserna du använde."
+    }
+  },
+  "G3-774": {
+    "1": {
+      "en": "Listen and ring the right picture. Write key words in the boxes while the teacher reads. Tell a friend.",
+      "sv": "Lyssna och ringa in rätt bild. Skriv stödord i rutorna medan läraren läser. Berätta för en kompis."
+    },
+    "2": {
+      "en": "Write key words in the boxes while the teacher reads. Tell a friend.",
+      "sv": "Skriv stödord i rutorna medan läraren läser. Berätta för en kompis."
+    },
+    "3": {
+      "en": "Write key words while the teacher reads. Retell in three sentences.",
+      "sv": "Skriv stödord medan läraren läser. Återberätta med tre meningar."
+    }
+  },
+  "G3-775": {
+    "1": {
+      "en": "Follow the directions with your pencil. Write where you arrived. Give directions to a friend.",
+      "sv": "Följ vägbeskrivningen med pennan. Skriv var du kom. Ge en vägbeskrivning till en kompis."
+    },
+    "2": {
+      "en": "Follow the longer directions. Write where you arrived. Give directions to a friend.",
+      "sv": "Följ de längre vägbeskrivningarna. Skriv var du kom. Ge en vägbeskrivning till en kompis."
+    },
+    "3": {
+      "en": "Follow two sets of directions. Write your own directions and read them to a friend.",
+      "sv": "Följ två vägbeskrivningar. Skriv en egen vägbeskrivning och läs den för en kompis."
+    }
+  },
+  "G3-776": {
+    "1": {
+      "en": "Answer the questions with key words on the cards. Choose a picture or thing to show. Tick what you will practise.",
+      "sv": "Svara på frågorna med stödord på korten. Välj en bild eller sak att visa. Kryssa i vad du ska öva på."
+    },
+    "2": {
+      "en": "Choose a topic. Write key words on the cards. Choose a picture or thing to show and tick what you will practise.",
+      "sv": "Välj ett ämne. Skriv stödord på korten. Välj en bild eller sak att visa och kryssa i vad du ska öva på."
+    },
+    "3": {
+      "en": "Choose a topic and write key words on the cards. Make a picture for a slide show on the computer. Tick what you will practise.",
+      "sv": "Välj ett ämne och skriv stödord på korten. Gör en bild till ett bildspel på datorn. Kryssa i vad du ska öva på."
+    }
+  },
+  "G3-777": {
+    "1": {
+      "en": "Listen and tick the listener card. Tick your own assessment.",
+      "sv": "Lyssna och kryssa i på lyssnarkortet. Kryssa i din egen bedömning."
+    },
+    "2": {
+      "en": "Tick the listener card and write what was good and a question. Tick your own assessment.",
+      "sv": "Kryssa i lyssnarkortet och skriv vad som var bra och en fråga. Kryssa i din egen bedömning."
+    },
+    "3": {
+      "en": "Fill in the listener card and your assessment. Compare and write what you will take to next time.",
+      "sv": "Fyll i lyssnarkortet och din bedömning. Jämför och skriv vad du tar med dig till nästa gång."
+    }
+  },
+  "G3-778": {
+    "1": {
+      "en": "Cut out three sentence cards and three feeling cards. Say the sentence with the feeling. Draw the face and write what the sentence meant.",
+      "sv": "Klipp ut tre meningskort och tre känslokort. Säg meningen med känslan. Rita ansiktet och skriv vad meningen betydde."
+    },
+    "2": {
+      "en": "Cut out six sentence cards and six feeling cards. Say the sentence with the feeling. Draw the face and write what the sentence meant.",
+      "sv": "Klipp ut sex meningskort och sex känslokort. Säg meningen med känslan. Rita ansiktet och skriv vad meningen betydde."
+    },
+    "3": {
+      "en": "Say the sentences with different feelings. Explain how the same sentence can mean different things.",
+      "sv": "Säg meningarna med olika känslor. Förklara hur samma mening kan betyda olika saker."
+    }
+  },
+  "G3-779": {
+    "1": {
+      "en": "Choose a receiver. Write an invitation with what, when and where.",
+      "sv": "Välj en mottagare. Skriv en inbjudan med vad, när och var."
+    },
+    "2": {
+      "en": "Write the letter with the sentence starters.",
+      "sv": "Skriv brevet med meningsstarterna."
+    },
+    "3": {
+      "en": "Invite to the class spring party. Write the same invitation to two different receivers with different words.",
+      "sv": "Bjud in till klassens vårfest. Skriv samma inbjudan till två olika mottagare med olika ord."
+    }
+  },
+  "G3-780": {
+    "1": {
+      "en": "Write about a book you have read with the sentence starters. Draw the cover and colour the stars.",
+      "sv": "Skriv om en bok du har läst med meningsstarterna. Rita framsidan och färglägg stjärnorna."
+    },
+    "2": {
+      "en": "Write about a book you have read under the headings. Draw the cover and colour the stars.",
+      "sv": "Skriv om en bok du har läst under rubrikerna. Rita framsidan och färglägg stjärnorna."
+    },
+    "3": {
+      "en": "Write the review and compare it with another book. Write what is the same and what is different.",
+      "sv": "Skriv recensionen och jämför med en annan bok. Skriv vad som är lika och vad som är olika."
+    }
+  },
+  "G3-781": {
+    "1": {
+      "en": "Copy the three sentences on the computer. Tick each step.",
+      "sv": "Skriv av de tre meningarna på datorn. Bocka av varje steg."
+    },
+    "2": {
+      "en": "Copy the text on the computer and correct the mistakes. Tick each step.",
+      "sv": "Skriv av texten på datorn och rätta felen. Bocka av varje steg."
+    },
+    "3": {
+      "en": "Write your own text on the computer and move a sentence. Tick each step.",
+      "sv": "Skriv en egen text på datorn och flytta en mening. Bocka av varje steg."
+    }
+  },
+  "G3-782": {
+    "1": {
+      "en": "Copy the poem on the guide lines. Tick how it went.",
+      "sv": "Skriv av dikten på stödlinjerna. Kryssa i hur det blev."
+    },
+    "2": {
+      "en": "Copy the poem on plain lines. Tick how it went.",
+      "sv": "Skriv av dikten på vanliga linjer. Kryssa i hur det blev."
+    },
+    "3": {
+      "en": "Copy your own text as a fair copy. Tick how it went.",
+      "sv": "Skriv av din egen text som renskrift. Kryssa i hur det blev."
+    }
+  },
+  "G3-783": {
+    "1": {
+      "en": "Fill in the poster: a heading, two pictures with captions, three fact boxes and a question. Check with the list.",
+      "sv": "Fyll i affischen: rubrik, två bilder med bildtext, tre faktarutor och en fråga. Kontrollera med listan."
+    },
+    "2": {
+      "en": "Plan your own poster and draw the boxes yourself. Check with the list.",
+      "sv": "Planera din egen affisch och rita rutorna själv. Kontrollera med listan."
+    },
+    "3": {
+      "en": "Sketch the poster and then make it on the computer. Check with the list.",
+      "sv": "Skissa affischen och gör den sedan på datorn. Kontrollera med listan."
+    }
+  },
+  "G3-784": {
+    "1": {
+      "en": "Tick whether the message is kind and clear, can be misunderstood or is hurtful. Rewrite two.",
+      "sv": "Kryssa i om meddelandet är vänligt och tydligt, kan missförstås eller är sårande. Skriv om två."
+    },
+    "2": {
+      "en": "Tick the right box for the six messages. Rewrite two so they become kind and clear.",
+      "sv": "Kryssa i rätt ruta för de sex meddelandena. Skriv om två så att de blir vänliga och tydliga."
+    },
+    "3": {
+      "en": "Tick the right box and rewrite one message. Write a comment of your own on a friend's text.",
+      "sv": "Kryssa i rätt ruta och skriv om ett meddelande. Skriv en egen kommentar till en kompis text."
+    }
+  },
+  "K-745": {
+    "1": {
+      "en": "Listen as your teacher reads the words. Check what you find on the walk. Draw the nicest thing you found.",
+      "sv": "Lyssna när läraren läser orden. Pricka av det du hittar på promenaden. Rita det finaste du hittade."
+    },
+    "2": {
+      "en": "Check what you find. Then check: is it a leaf or a seed?",
+      "sv": "Pricka av det du hittar. Kryssa sedan: är det ett löv eller ett frö?"
+    },
+    "3": {
+      "en": "Check: is it a leaf or a seed? Then draw a line from each find to the tree it comes from.",
+      "sv": "Kryssa: är det ett löv eller ett frö? Dra sedan streck från varje fynd till trädet det kommer från."
+    }
+  },
+  "K-746": {
+    "1": {
+      "en": "Listen as your teacher reads. May you do that in nature? Check may or may not. Draw how you take care of nature.",
+      "sv": "Lyssna när läraren läser. Får du göra så i naturen? Kryssa får eller får inte. Rita hur du är rädd om naturen."
+    },
+    "2": {
+      "en": "Listen as your teacher reads. May you do that in nature? Check may or may not.",
+      "sv": "Lyssna när läraren läser. Får du göra så i naturen? Kryssa får eller får inte."
+    },
+    "3": {
+      "en": "Listen as your teacher reads. Check may or may not. Then draw or write your own rule for the forest.",
+      "sv": "Lyssna när läraren läser. Kryssa får eller får inte. Rita eller skriv sedan en egen regel för skogen."
+    }
+  },
+  "K-747": {
+    "1": {
+      "en": "Guess where the snow melts fastest and circle it. Draw the jar before and after.",
+      "sv": "Gissa var snön smälter fortast och ringa in. Rita burken före och efter."
+    },
+    "2": {
+      "en": "Guess and circle. Look again later and circle where the snow melted fastest. Draw the jar before and after.",
+      "sv": "Gissa och ringa in. Titta efter en stund och ringa in var snön smälte fortast. Rita burken före och efter."
+    },
+    "3": {
+      "en": "Guess and circle. Circle where the snow melted fastest. Draw the jar before and after, then draw or tell why.",
+      "sv": "Gissa och ringa in. Ringa in var snön smälte fortast. Rita burken före och efter. Rita eller berätta varför det blev så."
+    }
+  },
+  "K-748": {
+    "1": {
+      "en": "Listen as your teacher reads. What is the thing for? Draw a line.",
+      "sv": "Lyssna när läraren läser. Vad är saken till för? Dra streck."
+    },
+    "2": {
+      "en": "What is the thing for? Draw a line from the thing to what it does. Circle the part that moves.",
+      "sv": "Vad är saken till för? Dra streck från saken till det den gör. Ringa in delen som rör sig."
+    },
+    "3": {
+      "en": "What is the thing for? Draw a line. Circle the part that moves. Then draw a thing you want to make better.",
+      "sv": "Vad är saken till för? Dra streck. Ringa in delen som rör sig. Rita sedan en sak du vill göra bättre."
+    }
+  },
+  "K-749": {
+    "1": {
+      "en": "Draw the tower you built and the bridge between two towers.",
+      "sv": "Rita tornet du byggde och bron mellan två torn."
+    },
+    "2": {
+      "en": "Draw the tower and the bridge. Check one box for each level of the tower.",
+      "sv": "Rita tornet och bron. Kryssa en ruta för varje våning i tornet."
+    },
+    "3": {
+      "en": "Draw the tower and the bridge. Check one box for each level. Draw what made your build steady.",
+      "sv": "Rita tornet och bron. Kryssa en ruta för varje våning. Rita vad som gjorde bygget stadigt."
+    }
+  },
+  "K-750": {
+    "1": {
+      "en": "Draw yourself, your favorite thing and something you can do. Draw something you and a friend have in common.",
+      "sv": "Rita dig själv, din favoritsak och något du kan. Rita något du och en kompis har gemensamt."
+    },
+    "2": {
+      "en": "Draw yourself. Circle the color of your hair and your eyes. Draw something you and a friend have in common.",
+      "sv": "Rita dig själv. Ringa in färgen på ditt hår och dina ögon. Rita något du och en kompis har gemensamt."
+    },
+    "3": {
+      "en": "Draw yourself and write your name. Finish the sentences.",
+      "sv": "Rita dig själv och skriv ditt namn. Skriv klart meningarna."
+    }
+  },
+  "K-751": {
+    "1": {
+      "en": "Listen as your teacher reads. Is it a right every child has, or something you would like to have? Check.",
+      "sv": "Lyssna när läraren läser. Är det en rättighet som alla barn har, eller något du vill ha? Kryssa."
+    },
+    "2": {
+      "en": "Is it a right every child has, or something you would like to have? Check.",
+      "sv": "Är det en rättighet som alla barn har, eller något du vill ha? Kryssa."
+    },
+    "3": {
+      "en": "Is it a right every child has, or something you would like to have? Check. Then write which right matters most to you.",
+      "sv": "Är det en rättighet som alla barn har, eller något du vill ha? Kryssa. Skriv sedan vilken rättighet som är viktigast för dig."
+    }
+  },
+  "G1-769": {
+    "1": {
+      "en": "Write the right number by each word. Check: is it a mushroom or a plant?",
+      "sv": "Skriv rätt siffra vid ordet. Kryssa: är det en svamp eller en växt?"
+    },
+    "2": {
+      "en": "Write the parts of the mushroom. Check: is it a mushroom or a plant?",
+      "sv": "Skriv svampens delar. Kryssa: är det en svamp eller en växt?"
+    },
+    "3": {
+      "en": "Write the parts of the mushroom. Check: mushroom or plant? Write why you never taste a mushroom you find.",
+      "sv": "Skriv svampens delar. Kryssa: svamp eller växt? Skriv varför man aldrig smakar på en svamp man hittar."
+    }
+  },
+  "G1-770": {
+    "1": {
+      "en": "At each station, draw what you think it is. Then draw what it was.",
+      "sv": "Rita vad du tror att det är vid varje station. Rita sedan vad det var."
+    },
+    "2": {
+      "en": "At each station, circle what you think it is.",
+      "sv": "Ringa in vad du tror att det är vid varje station."
+    },
+    "3": {
+      "en": "At each station, write what you think it is. Then write what it was.",
+      "sv": "Skriv vad du tror att det är vid varje station. Skriv sedan vad det var."
+    }
+  },
+  "G1-771": {
+    "1": {
+      "en": "Look at the plate. Where does the food go? Check 1, 2 or 3.",
+      "sv": "Titta på tallriken. Var ska maten ligga? Kryssa 1, 2 eller 3."
+    },
+    "2": {
+      "en": "Look at the plate. Write something to eat on each part. Circle a drink.",
+      "sv": "Titta på tallriken. Skriv något att äta på varje del. Ringa in en dryck."
+    },
+    "3": {
+      "en": "Where does the food go? Check 1, 2 or 3. Then plan your own lunch and what you drink with it.",
+      "sv": "Var ska maten ligga? Kryssa 1, 2 eller 3. Lägg sedan upp din egen lunch och skriv vad du dricker till."
+    }
+  },
+  "G1-772": {
+    "1": {
+      "en": "Who walked here? Draw a line from the track to the animal. Draw a track you have seen.",
+      "sv": "Vem har gått här? Dra streck från spåret till djuret. Rita ett spår du har sett."
+    },
+    "2": {
+      "en": "Who walked here? Draw a line from the track to the animal.",
+      "sv": "Vem har gått här? Dra streck från spåret till djuret."
+    },
+    "3": {
+      "en": "Who walked here? Draw a line from the track to the animal. Choose a track and write where you think the animal was going.",
+      "sv": "Vem har gått här? Dra streck från spåret till djuret. Välj ett spår och skriv vart du tror att djuret var på väg."
+    }
+  },
+  "G1-773": {
+    "1": {
+      "en": "Draw the proposal. Draw a tally mark for each vote. Circle what got the most votes.",
+      "sv": "Rita förslaget. Rita ett streck för varje röst. Ringa in det som fick flest röster."
+    },
+    "2": {
+      "en": "Write or draw the proposal. Draw a tally mark for each vote and count the votes. Circle what got the most votes.",
+      "sv": "Skriv eller rita förslaget. Rita ett streck för varje röst och räkna rösterna. Ringa in det som fick flest röster."
+    },
+    "3": {
+      "en": "Write who is the chair and who is the secretary. Write the proposal, count the votes and write the decision.",
+      "sv": "Skriv vem som är ordförande och vem som är sekreterare. Skriv förslaget, räkna rösterna och skriv beslutet."
+    }
+  },
+  "G1-774": {
+    "1": {
+      "en": "Ask a grown-up at home. Draw the answers.",
+      "sv": "Fråga en vuxen hemma. Rita svaren."
+    },
+    "2": {
+      "en": "Ask a grown-up at home. Write the answers.",
+      "sv": "Fråga en vuxen hemma. Skriv svaren."
+    },
+    "3": {
+      "en": "Ask a grown-up at home. Write the answers in whole sentences.",
+      "sv": "Fråga en vuxen hemma. Skriv svaren med hela meningar."
+    }
+  },
+  "G1-775": {
+    "1": {
+      "en": "Does it belong to Advent, Lucia or Christmas? Check.",
+      "sv": "Hör det till advent, lucia eller jul? Kryssa."
+    },
+    "2": {
+      "en": "Does it belong to Advent, Lucia or Christmas? Check.",
+      "sv": "Hör det till advent, lucia eller jul? Kryssa."
+    },
+    "3": {
+      "en": "Does it belong to Advent, Lucia or Christmas? Check. Then color the candles and write what we do on Lucia.",
+      "sv": "Hör det till advent, lucia eller jul? Kryssa. Måla sedan ljusen och skriv vad man gör på lucia."
+    }
+  },
+  "G1-776": {
+    "1": {
+      "en": "Listen to the Christmas story. Write 1, 2, 3 … in the order it happened.",
+      "sv": "Lyssna på julberättelsen. Skriv 1, 2, 3 … i den ordning det hände."
+    },
+    "2": {
+      "en": "Listen to the Christmas story. Write 1, 2, 3 … in the order it happened.",
+      "sv": "Lyssna på julberättelsen. Skriv 1, 2, 3 … i den ordning det hände."
+    },
+    "3": {
+      "en": "Write 1, 2, 3 … in the order it happened. Then write a sentence about one picture.",
+      "sv": "Skriv 1, 2, 3 … i den ordning det hände. Skriv sedan en mening om en bild."
+    }
+  },
+  "G1-777": {
+    "1": {
+      "en": "Draw your way from home to school.",
+      "sv": "Rita din väg från hemmet till skolan."
+    },
+    "2": {
+      "en": "Draw your way to school. Color a red dot at a dangerous place and a green dot at a safe place.",
+      "sv": "Rita din väg till skolan. Måla en röd prick vid en farlig plats och en grön prick vid en trygg plats."
+    },
+    "3": {
+      "en": "Draw your way to school. Color a red dot at a dangerous place and a green dot at a safe place. Write why the place is dangerous.",
+      "sv": "Rita din väg till skolan. Måla en röd prick vid en farlig plats och en grön prick vid en trygg plats. Skriv varför platsen är farlig."
+    }
+  },
+  "G1-778": {
+    "1": {
+      "en": "Check what you see on the walk. Draw the most exciting thing you saw.",
+      "sv": "Pricka av det du ser på promenaden. Rita det mest spännande du såg."
+    },
+    "2": {
+      "en": "Check what you see and write where you saw it. Draw the most exciting thing you saw.",
+      "sv": "Pricka av det du ser och skriv var du såg det. Rita det mest spännande du såg."
+    },
+    "3": {
+      "en": "Check what you see and write what the place is used for. Draw the most exciting thing you saw.",
+      "sv": "Pricka av det du ser och skriv vad man gör där. Rita det mest spännande du såg."
     }
   }
 }

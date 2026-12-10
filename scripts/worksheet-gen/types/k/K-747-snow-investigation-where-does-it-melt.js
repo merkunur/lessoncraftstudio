@@ -1,0 +1,7 @@
+/** K-747 — Undersökning: var smälter snön? (Batch NOSO-1, Swedish NO förskoleklass, Daily Teaching System, 2026-12-09; lesson sv-no-k-009; Swedish only). noso-sv-1.js mode 'undersok'. */
+'use strict';
+const { makeNosoType } = require('../_shared/noso-sv-1.js');
+module.exports = makeNosoType({
+  id: "K-747", slug: "snow-investigation-where-does-it-melt", mode: "undersok", exerciseType: "science-sequence", gradeBand: "K",
+  i18n: { en: { title: "Snow Investigation: Where Does It Melt? (Swedish)", instruction: "Guess and circle. Look again later and circle where the snow melted fastest. Draw the jar before and after." } },
+});

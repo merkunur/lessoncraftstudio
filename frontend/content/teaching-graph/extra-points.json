@@ -3657,6 +3657,209 @@
    "strand": "Reading: Literature",
    "code": "READINESS:comics-and-picture-books",
    "skill": "Read a comic, tell speech bubbles, thought bubbles and sound words apart, see how picture and text tell the story together, and plan an own comic"
+  },
+  {
+   "tp": "3:och-or-att",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:och-or-att",
+   "skill": "Choose och or att in a sentence: och joins two things of the same kind, att stands before a verb in its base form (test: can one say ska before the next word?)"
+  },
+  {
+   "tp": "3:spell-common-words",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:spell-common-words",
+   "skill": "Spell common Swedish words right (double consonants, sj-, tj- and j-sounds, words one often sees), check them in a word list and correct them in one's own text"
+  },
+  {
+   "tp": "3:words-that-sound-alike",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:words-that-sound-alike",
+   "skill": "Tell words that sound the same but are spelled differently apart (jul and hjul, hjärta and järn) and choose the spelling that fits the sentence"
+  },
+  {
+   "tp": "3:end-marks-own-texts",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:end-marks-own-texts",
+   "skill": "End every sentence of one's own text with a full stop, a question mark or an exclamation mark that fits what the sentence does"
+  },
+  {
+   "tp": "3:capital-or-small-letter",
+   "grade": "3",
+   "strand": "Language",
+   "code": "READINESS:capital-or-small-letter",
+   "skill": "Write names of people and places with a capital letter and days, months and holidays with a small one, as Swedish does"
+  },
+  {
+   "tp": "3:search-words",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:search-words",
+   "skill": "Search the web for an answer with a few good search words and choose, from a list of hits, the one that answers the question"
+  },
+  {
+   "tp": "3:who-wrote-it-and-why",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "READINESS:who-wrote-it-and-why",
+   "skill": "Ask who wrote a text and why (to sell, to inform, to entertain, to say what one thinks) and whether one can trust all of it"
+  },
+  {
+   "tp": "3:write-a-fact-text",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-fact-text",
+   "skill": "Write a short fact text about an animal in one's own words from notes, with a heading, subheadings and the source where the facts were found"
+  },
+  {
+   "tp": "3:opinion-and-reason-in-talk",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:opinion-and-reason-in-talk",
+   "skill": "In a conversation, say what one thinks and why, listen to the reasons of others and agree or disagree with a reason of one's own"
+  },
+  {
+   "tp": "3:give-and-follow-directions",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:give-and-follow-directions",
+   "skill": "Follow spoken directions on a map (straight on, left, right, past the crossing) and give a friend directions so clear that they arrive"
+  },
+  {
+   "tp": "3:tone-and-body-language",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "READINESS:tone-and-body-language",
+   "skill": "Say the same sentence in different ways with tone of voice, face and body, and hear how the way something is said changes what it means"
+  },
+  {
+   "tp": "3:write-a-letter-or-invitation",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-a-letter-or-invitation",
+   "skill": "Write a letter or an invitation with a greeting, what one wants to say or invite to (what, when, where) and a closing that suits the reader"
+  },
+  {
+   "tp": "3:book-review",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:book-review",
+   "skill": "Write a short book review: what the book is about without giving away the end, what one thought of it and why, and who one would recommend it to"
+  },
+  {
+   "tp": "3:make-a-poster",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:make-a-poster",
+   "skill": "Make a poster where a heading, pictures with captions and short fact boxes work together for a reader"
+  },
+  {
+   "tp": "3:write-on-a-computer",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "READINESS:write-on-a-computer",
+   "skill": "Write and edit a text on a computer: capital letters, spaces and punctuation with the keys, correcting with delete, and saving the text"
+  },
+  {
+   "tp": "K:autumn-finds-sort",
+   "grade": "K",
+   "strand": "Life Science",
+   "code": "READINESS:autumn-finds-sort",
+   "skill": "Collect leaves, cones and seeds on a walk outside, tick off what one found and sort the finds by colour, shape or the tree they come from"
+  },
+  {
+   "tp": "K:right-of-public-access",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:right-of-public-access",
+   "skill": "Tell what one may and may not do in nature under the right of public access (allemansrätten): do not disturb, do not destroy, leave no rubbish"
+  },
+  {
+   "tp": "K:snow-ice-melt",
+   "grade": "K",
+   "strand": "Physical Science",
+   "code": "READINESS:snow-ice-melt",
+   "skill": "Guess where snow melts fastest (indoors, outdoors, by the window), look after a while, and tell that it melts fastest where it is warmest"
+  },
+  {
+   "tp": "K:what-things-are-for",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:what-things-are-for",
+   "skill": "Match everyday objects (scissors, a spade, a lamp, an umbrella, a tap …) to what they are for"
+  },
+  {
+   "tp": "K:build-towers-bridges",
+   "grade": "K",
+   "strand": "Science",
+   "code": "READINESS:build-towers-bridges",
+   "skill": "Build a tower and a bridge, test what makes them stand steady and hold, and draw how one built them"
+  },
+  {
+   "tp": "K:me-and-a-friend",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:me-and-a-friend",
+   "skill": "Tell and draw what one is like, and find what one has in common with a friend and what is different"
+  },
+  {
+   "tp": "K:rights-of-every-child",
+   "grade": "K",
+   "strand": "Social Studies",
+   "code": "READINESS:rights-of-every-child",
+   "skill": "Match pictures to the rights every child has under the Convention on the Rights of the Child (to play, to go to school, to be safe, to be heard …)"
+  },
+  {
+   "tp": "1:mushrooms-look-never-taste",
+   "grade": "1",
+   "strand": "Life Science",
+   "code": "READINESS:mushrooms-look-never-taste",
+   "skill": "Name the parts of a mushroom (cap, gills or pores, stem) and some common forest mushrooms, and know one looks but never tastes"
+  },
+  {
+   "tp": "1:plate-model-lunch",
+   "grade": "1",
+   "strand": "Health — Nutrition",
+   "code": "READINESS:plate-model-lunch",
+   "skill": "Put a lunch on a plate after the Swedish plate model: half vegetables and fruit, a quarter potato, pasta or bread, a quarter fish, meat, egg or beans"
+  },
+  {
+   "tp": "1:animal-tracks",
+   "grade": "1",
+   "strand": "Science — Animals",
+   "code": "READINESS:animal-tracks",
+   "skill": "Match tracks in the snow to the animal that made them (deer, squirrel, hare, crow, fox, dog) and draw a track one has seen"
+  },
+  {
+   "tp": "1:advent-lucia-christmas",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:advent-lucia-christmas",
+   "skill": "Tell what belongs to Advent, Lucia and Christmas (the Advent calendar and candlestick, the Lucia crown, buns and star boy, the Christmas tree and presents)"
+  },
+  {
+   "tp": "1:christmas-story",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:christmas-story",
+   "skill": "Put the pictures of the Christmas story in order, from the angel visiting Mary to the wise men at the stable"
+  },
+  {
+   "tp": "1:my-way-to-school-map",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:my-way-to-school-map",
+   "skill": "Draw one's way to school as a map with the places one passes, and mark a dangerous and a safe place on the way"
+  },
+  {
+   "tp": "1:explore-the-neighbourhood",
+   "grade": "1",
+   "strand": "Social Studies",
+   "code": "READINESS:explore-the-neighbourhood",
+   "skill": "Walk round the neighbourhood, tick off the buildings and places one sees (church, library, bridge, playground, shop …) and tell what each is for"
   }
  ]
 }

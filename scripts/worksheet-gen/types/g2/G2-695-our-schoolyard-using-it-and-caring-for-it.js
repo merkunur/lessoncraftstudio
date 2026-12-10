@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-695", slug: "our-schoolyard-using-it-and-caring-for-it", mode: "schulhof", exerciseType: "maps",
   i18n: { en: { title: "Our Schoolyard: Using It and Caring for It (German)", instruction: "Look at the plan. Read each question and write the number in the box." } },
 });
+// NOSO-1 (2026-12-09): a Swedish build prints the Swedish NO/SO page of lesson sv-so-1-034 (noso-sv-1.js mode 'skrap'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').withSwedish(module.exports, "skrap");

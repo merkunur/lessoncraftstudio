@@ -5,3 +5,5 @@ module.exports = makeSuDe3Type({
   id: "G3-728", slug: "my-body-belongs-to-me", mode: "grenzen", exerciseType: "feelings",
   i18n: { en: { title: "My Body Belongs to Me: Feelings and Boundaries (German)", instruction: "Check: is it a good secret or a bad secret? Check whether the sentence is true, and write the helpline number." } },
 });
+// NOSO-1 (2026-12-09): a Swedish build prints the Swedish NO/SO page of lesson sv-so-1-017 (noso-sv-1.js mode 'kropp'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').withSwedish(module.exports, "kropp");

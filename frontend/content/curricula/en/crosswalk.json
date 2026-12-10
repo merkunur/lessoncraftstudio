@@ -4211,6 +4211,14 @@
    ],
    "by": "code"
   },
+  "3:spell-common-words": {
+   "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
+   "by": "code"
+  },
+  "3:words-that-sound-alike": {
+   "none": "the point names no standard of these documents (\"READINESS:words-that-sound-alike\")",
+   "by": "code"
+  },
   "3:cursive-sentences": {
    "none": "A Grade 2 cursive lesson does not address a standard about printing letters, and Common Core has no cursive standard to go beyond.",
    "by": "review"
@@ -4377,8 +4385,16 @@
    "none": "the point names no standard of these documents (\"READINESS:discussion-stay-on-topic\")",
    "by": "code"
   },
+  "3:opinion-and-reason-in-talk": {
+   "none": "the point names no standard of these documents (\"READINESS:opinion-and-reason-in-talk\")",
+   "by": "code"
+  },
   "3:ask-and-summarize": {
    "none": "the point names no standard of these documents (\"READINESS:ask-and-summarize\")",
+   "by": "code"
+  },
+  "3:give-and-follow-directions": {
+   "none": "the point names no standard of these documents (\"READINESS:give-and-follow-directions\")",
    "by": "code"
   },
   "3:du-or-sie": {
@@ -4391,6 +4407,10 @@
   },
   "3:feedback-on-a-talk": {
    "none": "the point names no standard of these documents (\"READINESS:feedback-on-a-talk\")",
+   "by": "code"
+  },
+  "3:tone-and-body-language": {
+   "none": "the point names no standard of these documents (\"READINESS:tone-and-body-language\")",
    "by": "code"
   },
   "3:interview": {
@@ -4435,6 +4455,10 @@
    ],
    "by": "code"
   },
+  "3:search-words": {
+   "none": "the point names no standard of these documents (\"READINESS:search-words\")",
+   "by": "code"
+  },
   "3:maps-diagrams-photos": {
    "rows": [
     {
@@ -4457,6 +4481,10 @@
   },
   "3:text-purposes": {
    "none": "the point names no standard of these documents (\"READINESS:text-purposes\")",
+   "by": "code"
+  },
+  "3:who-wrote-it-and-why": {
+   "none": "the point names no standard of these documents (\"READINESS:who-wrote-it-and-why\")",
    "by": "code"
   },
   "3:information-sources": {
@@ -4597,6 +4625,10 @@
    ],
    "by": "code"
   },
+  "3:write-a-fact-text": {
+   "none": "the point names no standard of these documents (\"READINESS:write-a-fact-text\")",
+   "by": "code"
+  },
   "3:short-research-report": {
    "rows": [
     {
@@ -4615,6 +4647,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:och-or-att": {
+   "none": "the point names no standard of these documents (\"READINESS:och-or-att\")",
    "by": "code"
   },
   "3:simple-compound-complex": {
@@ -4647,6 +4683,10 @@
    ],
    "by": "code"
   },
+  "3:end-marks-own-texts": {
+   "none": "the point names no standard of these documents (\"READINESS:end-marks-own-texts\")",
+   "by": "code"
+  },
   "3:capitals-in-titles": {
    "rows": [
     {
@@ -4655,6 +4695,10 @@
      "grade": "3"
     }
    ],
+   "by": "code"
+  },
+  "3:capital-or-small-letter": {
+   "none": "the point names no standard of these documents (\"READINESS:capital-or-small-letter\")",
    "by": "code"
   },
   "3:commas-in-lists": {
@@ -4729,12 +4773,28 @@
    "none": "the point names no standard of these documents (\"READINESS:final-copy\")",
    "by": "code"
   },
+  "3:write-on-a-computer": {
+   "none": "the point names no standard of these documents (\"READINESS:write-on-a-computer\")",
+   "by": "code"
+  },
   "3:write-a-report": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-report\")",
    "by": "code"
   },
   "3:write-for-a-reader": {
    "none": "the point names no standard of these documents (\"READINESS:write-for-a-reader\")",
+   "by": "code"
+  },
+  "3:write-a-letter-or-invitation": {
+   "none": "the point names no standard of these documents (\"READINESS:write-a-letter-or-invitation\")",
+   "by": "code"
+  },
+  "3:book-review": {
+   "none": "the point names no standard of these documents (\"READINESS:book-review\")",
+   "by": "code"
+  },
+  "3:make-a-poster": {
+   "none": "the point names no standard of these documents (\"READINESS:make-a-poster\")",
    "by": "code"
   },
   "3:describe-an-object": {
@@ -5095,6 +5155,10 @@
    ],
    "by": "code"
   },
+  "K:autumn-finds-sort": {
+   "none": "the point names no standard of these documents (\"READINESS:autumn-finds-sort\")",
+   "by": "code"
+  },
   "K:animal-babies": {
    "rows": [
     {
@@ -5103,6 +5167,18 @@
      "grade": "1"
     }
    ],
+   "by": "code"
+  },
+  "K:what-things-are-for": {
+   "none": "the point names no standard of these documents (\"READINESS:what-things-are-for\")",
+   "by": "code"
+  },
+  "K:snow-ice-melt": {
+   "none": "the point names no standard of these documents (\"READINESS:snow-ice-melt\")",
+   "by": "code"
+  },
+  "K:build-towers-bridges": {
+   "none": "the point names no standard of these documents (\"READINESS:build-towers-bridges\")",
    "by": "code"
   },
   "K:sink-float": {
@@ -5260,6 +5336,10 @@
   },
   "1:spring-flowers": {
    "none": "the point names no standard of these documents (\"READINESS:spring-flowers\")",
+   "by": "code"
+  },
+  "1:mushrooms-look-never-taste": {
+   "none": "the point names no standard of these documents (\"READINESS:mushrooms-look-never-taste\")",
    "by": "code"
   },
   "1:animal-parents": {
@@ -5427,6 +5507,10 @@
   },
   "1:animal-products": {
    "none": "the point names no standard of these documents (\"READINESS:animal-products\")",
+   "by": "code"
+  },
+  "1:animal-tracks": {
+   "none": "the point names no standard of these documents (\"READINESS:animal-tracks\")",
    "by": "code"
   },
   "1:design-a-raft": {
@@ -6209,6 +6293,10 @@
    ],
    "by": "review"
   },
+  "K:me-and-a-friend": {
+   "none": "the point names no standard of these documents (\"READINESS:me-and-a-friend\")",
+   "by": "code"
+  },
   "K:family": {
    "none": "The C3 Framework names no family members, kinship words or family tree in its K-2 indicators (civics, economics, geography, history).",
    "by": "review"
@@ -6357,6 +6445,10 @@
    ],
    "by": "review"
   },
+  "K:right-of-public-access": {
+   "none": "the point names no standard of these documents (\"READINESS:right-of-public-access\")",
+   "by": "code"
+  },
   "K:goods-and-services": {
    "rows": [
     {
@@ -6391,6 +6483,10 @@
     }
    ],
    "by": "review"
+  },
+  "K:rights-of-every-child": {
+   "none": "the point names no standard of these documents (\"READINESS:rights-of-every-child\")",
+   "by": "code"
   },
   "1:map-key": {
    "rows": [
@@ -6436,6 +6532,18 @@
     }
    ],
    "by": "review"
+  },
+  "1:christmas-story": {
+   "none": "the point names no standard of these documents (\"READINESS:christmas-story\")",
+   "by": "code"
+  },
+  "1:my-way-to-school-map": {
+   "none": "the point names no standard of these documents (\"READINESS:my-way-to-school-map\")",
+   "by": "code"
+  },
+  "1:explore-the-neighbourhood": {
+   "none": "the point names no standard of these documents (\"READINESS:explore-the-neighbourhood\")",
+   "by": "code"
   },
   "1:fourth-of-july": {
    "rows": [
@@ -6502,6 +6610,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
+   "by": "code"
+  },
+  "1:advent-lucia-christmas": {
+   "none": "the point names no standard of these documents (\"READINESS:advent-lucia-christmas\")",
    "by": "code"
   },
   "1:rules-in-places": {
@@ -7276,6 +7388,10 @@
   },
   "1:nutrition-circle": {
    "none": "the point names no standard of these documents (\"READINESS:nutrition-circle\")",
+   "by": "code"
+  },
+  "1:plate-model-lunch": {
+   "none": "the point names no standard of these documents (\"READINESS:plate-model-lunch\")",
    "by": "code"
   },
   "1:whole-body-listening": {

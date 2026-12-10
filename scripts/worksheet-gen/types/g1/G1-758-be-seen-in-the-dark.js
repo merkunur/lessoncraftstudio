@@ -5,3 +5,5 @@ module.exports = makeSuDe1Type({
   id: "G1-758", slug: "be-seen-in-the-dark", mode: "sichtbar", exerciseType: "road-safety",
   i18n: { en: { title: "Be Seen in the Dark (German)", instruction: "Is it true? Check. Then check what helps people see you in the dark." } },
 });
+// NOSO-1 (2026-12-09): a Swedish build prints the Swedish NO/SO page of lesson sv-so-1-025 (noso-sv-1.js mode 'reflex'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').withSwedish(module.exports, "reflex");

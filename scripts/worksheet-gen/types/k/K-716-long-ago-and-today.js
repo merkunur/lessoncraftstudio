@@ -9,3 +9,5 @@ module.exports = germanize(makeSkType({
   i18n: { en: { title: "Long Ago and Today", instruction: "Draw a line from each thing from long ago to the thing we use today that does the same job." } },
 }));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-716'));
+// NOSO-1 (2026-12-09): a Swedish build prints this page with its texts in Swedish (data/noso/noso-sv-1-swedish.js) for lesson sv-so-k-008; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').swedify(module.exports);

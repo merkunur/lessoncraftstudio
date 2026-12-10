@@ -4514,6 +4514,14 @@
    ],
    "by": "authored"
   },
+  "3:spell-common-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:words-that-sound-alike": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:cursive-sentences": {
    "rows": [
     {
@@ -4792,6 +4800,10 @@
    ],
    "by": "authored"
   },
+  "3:opinion-and-reason-in-talk": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:ask-and-summarize": {
    "rows": [
     {
@@ -4810,6 +4822,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:give-and-follow-directions": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:du-or-sie": {
@@ -4850,6 +4866,10 @@
      "grade": "4"
     }
    ],
+   "by": "authored"
+  },
+  "3:tone-and-body-language": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:interview": {
@@ -4920,6 +4940,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:search-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:maps-diagrams-photos": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4941,6 +4965,10 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:who-wrote-it-and-why": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:information-sources": {
@@ -5119,11 +5147,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:write-a-fact-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:short-research-report": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:joining-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:och-or-att": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5150,7 +5186,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:end-marks-own-texts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:capitals-in-titles": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:capital-or-small-letter": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5279,6 +5323,10 @@
    ],
    "by": "authored"
   },
+  "3:write-on-a-computer": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:write-a-report": {
    "rows": [
     {
@@ -5307,6 +5355,18 @@
      "grade": "3"
     }
    ],
+   "by": "authored"
+  },
+  "3:write-a-letter-or-invitation": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:book-review": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:make-a-poster": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:describe-an-object": {
@@ -5637,6 +5697,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:autumn-finds-sort": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animal-babies": {
    "rows": [
     {
@@ -5645,6 +5709,18 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "K:what-things-are-for": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:snow-ice-melt": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:build-towers-bridges": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:sink-float": {
@@ -5795,6 +5871,10 @@
    ],
    "by": "authored"
   },
+  "1:mushrooms-look-never-taste": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:animal-parents": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5913,6 +5993,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:animal-tracks": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:design-a-raft": {
@@ -6399,6 +6483,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:me-and-a-friend": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:family": {
    "none": "the Saxon Sachunterricht has no goal on family members",
    "by": "authored"
@@ -6467,6 +6555,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:right-of-public-access": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:goods-and-services": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6476,6 +6568,10 @@
    "by": "authored"
   },
   "K:school-helpers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:rights-of-every-child": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6503,6 +6599,18 @@
    "by": "authored"
   },
   "1:caring-for-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:christmas-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:my-way-to-school-map": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:explore-the-neighbourhood": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6553,6 +6661,10 @@
   },
   "1:festivals-of-the-year": {
    "none": "the year design names no line of this Land for the lesson",
+   "by": "authored"
+  },
+  "1:advent-lucia-christmas": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:rules-in-places": {
@@ -6961,6 +7073,10 @@
      "grade": "1-2"
     }
    ],
+   "by": "authored"
+  },
+  "1:plate-model-lunch": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:whole-body-listening": {

@@ -6984,6 +6984,320 @@
    ],
    "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.3.5.",
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:och-or-att": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:spell-common-words": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:words-that-sound-alike": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:end-marks-own-texts": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:capital-or-small-letter": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.6.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:search-words": {
+   "rows": [
+    {
+     "id": "SV.1-3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.5.1.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:who-wrote-it-and-why": {
+   "rows": [
+    {
+     "id": "SV.1-3.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.5.2.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:write-a-fact-text": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.3.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:opinion-and-reason-in-talk": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.2.1.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:give-and-follow-directions": {
+   "rows": [
+    {
+     "id": "SV.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.2.3.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:tone-and-body-language": {
+   "rows": [
+    {
+     "id": "SV.1-3.4.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.4.3.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:write-a-letter-or-invitation": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.3.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:book-review": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.2.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:make-a-poster": {
+   "rows": [
+    {
+     "id": "SV.1-3.3.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.3.5.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "3:write-on-a-computer": {
+   "rows": [
+    {
+     "id": "SV.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of literacy teaches this point with a lesson on SV.1-3.1.5.",
+   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+  },
+  "K:autumn-finds-sort": {
+   "rows": [
+    {
+     "id": "F.4.7",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-001 on F.4.7 and F.4.1.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:right-of-public-access": {
+   "rows": [
+    {
+     "id": "F.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-005 on F.5.3 and F.4.11.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:snow-ice-melt": {
+   "rows": [
+    {
+     "id": "F.4.8",
+     "rel": "teaches"
+    },
+    {
+     "id": "F.4.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-009 on F.4.8 and F.4.1.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:what-things-are-for": {
+   "rows": [
+    {
+     "id": "F.4.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-010 on F.4.9.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:build-towers-bridges": {
+   "rows": [
+    {
+     "id": "F.4.10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-k-011 on F.4.10.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:me-and-a-friend": {
+   "rows": [
+    {
+     "id": "F.4.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-001 on F.4.5.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "K:rights-of-every-child": {
+   "rows": [
+    {
+     "id": "F.4.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-k-005 on F.4.4.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:mushrooms-look-never-taste": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-1-016 on NO.1-3.1.2.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:plate-model-lunch": {
+   "rows": [
+    {
+     "id": "NO.1-3.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-1-022 on NO.1-3.2.3.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:animal-tracks": {
+   "rows": [
+    {
+     "id": "NO.1-3.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-no-1-025 on NO.1-3.1.2.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:advent-lucia-christmas": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-1-020 on SO.1-3.3.7.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:christmas-story": {
+   "rows": [
+    {
+     "id": "SO.1-3.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-1-021 on SO.1-3.3.7.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:my-way-to-school-map": {
+   "rows": [
+    {
+     "id": "SO.1-3.4.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-1-024 on SO.1-3.4.3 and SO.1-3.1.5.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "1:explore-the-neighbourhood": {
+   "rows": [
+    {
+     "id": "SO.1-3.2.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.4.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SO.1-3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The Swedish year design of NO/SO teaches this point with the lesson sv-so-1-032 on SO.1-3.2.1 and SO.1-3.4.1 and SO.1-3.2.2.",
+   "review": "Swedish NO/SO, 2026-12-10: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
   }
  }
 }

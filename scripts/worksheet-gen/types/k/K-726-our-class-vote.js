@@ -13,3 +13,5 @@ module.exports = germanize(makeSkType({
 // its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
 Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('K-726'));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-726'));
+// NOSO-1 (2026-12-09): a Swedish build prints this page with its texts in Swedish (data/noso/noso-sv-1-swedish.js) for lesson sv-so-k-006; every other build is unchanged.
+module.exports = require('../_shared/noso-sv-1.js').swedify(module.exports);

@@ -67,7 +67,9 @@
      readers: opened and finished), (2) HOW, in numbered steps with real screens (make a class → seats with animal
      pictures → assign from any page's "Assign to class" → show the QR code → children tap their animal → the dashboard by
      child, by level, by curriculum; print for a parent meeting), (3) what is never stored; the same words in the
-     workspace's empty states and on every page's assign button; one gate
+     workspace's empty states; and an **"Assign to my class" button on every assignable page** (deck, Level Set, maker
+     worksheet, activity, reader, unit lesson; a picker of the teacher's classes; signed-out/free → what it is + the plan),
+     because today a teacher must PASTE an address into the workspace; one gate
      (`scripts/daily/gate-visible.js`, from gate-homepage-room.js) per product × language; judged at 360-1366.
    Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
    then the rest of Swedish, then **French** by the PLAN §0.3 recipe.

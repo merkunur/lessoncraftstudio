@@ -65,6 +65,15 @@ function lang(loc) {
     for (const o of owed) if (!o.has && o.reg === r) o.owed = couldHavePage(loc, o, f);
   }
   const readersHub = exists(path.join(C, 'readers', `hubs.${loc}.json`));
+  // PLAN §13 + §0 rule 9 (operator 2026-12-13): 300 books per language; the count is the language's book list
+  let books = 0;
+  const bf = path.join(ROOT, 'scripts', 'readers', `books.${loc}.js`);
+  if (exists(bf)) { try { const b = require(bf); const a = Array.isArray(b) ? b : (b.BOOKS || b.books || Object.values(b).find(Array.isArray) || []); books = a.length; } catch { books = 0; } }
+  // PLAN §0 rule 9b: zero coverage gaps; a frozen coverage-known list is open work (read from COVERAGE.<loc>.md, which
+  // scripts/units/coverage.js --loc=<loc> writes; run it first)
+  const covMd = path.join(ROOT, 'docs', 'daily-teaching-system', 'units', `COVERAGE.${loc}.md`);
+  const covLine = exists(covMd) ? ((/^(\d+) gaps?[^\n]*/m.exec(fs.readFileSync(covMd, 'utf8')) || [])[0] || '') : '';
+  const covGaps = covLine ? Number(covLine.split(' ')[0]) : null;
   const scope = exists(path.join(ROOT, 'scripts', 'readers', `scope.${loc}.js`));
   const ui118 = ['units', 'assessments', 'sub-plans', 'curriculum-pages'].filter((d) => exists(path.join(C, d, `ui.${loc}.json`)));
   const prepared = exists(path.join(STAGE, 'stage-f')) ? fs.readdirSync(path.join(STAGE, 'stage-f')).filter((n) => new RegExp(`(^|[-_.])${loc}([-_.]|$)`, 'i').test(n)) : [];
@@ -75,7 +84,8 @@ function lang(loc) {
     ['Placement checks', String(place.length), place.length > 0],
     ['Sub plans (Vertretung etc.)', fmt(count(packs, 'subject')), packs.length > 0],
     ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has && o.owed).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}${owed.some((o) => !o.has && !o.owed) ? ` (too few taught for a page: ${owed.filter((o) => !o.has && !o.owed).map((o) => `${o.reg}/${o.key}`).join(', ')})` : ''}`, cpages.length > 0 && owed.every((o) => o.has || !o.owed)],
-    ['Readers (Part 8)', readersHub ? 'hubs live' : (scope ? 'NONE — reading scope exists (scripts/readers/scope.' + loc + '.js)' : 'NONE — no reading scope yet'), readersHub],
+    ['Year coverage (coverage.js: no empty week, every check, every sub day, placement)', covGaps === null ? 'not measured (no COVERAGE.' + loc + '.md)' : covLine, covGaps === 0],
+    ['Readers (Part 8): 300 books', `${books} of 300 books${readersHub ? ', hubs live' : ''}${!books ? (scope ? ' — reading scope exists (scripts/readers/scope.' + loc + '.js)' : ' — no reading scope yet') : ''}`, readersHub && books >= 300],
     ['11.8 product-page strings (ui files)', ui118.join(', ') || 'none', ui118.length === 4],
   ];
   return { loc, rows, prepared, subjects };

@@ -15,7 +15,8 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | ? 144 | ✅ |
 | Checklist / curriculum pages | 19 live; owed by the taught subjects: none (too few taught for a page: en-tx/teks-science, en-tx/teks-social-studies, en-tx/teks-health) | ✅ |
-| Readers (Part 8) | hubs live | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 5 gaps: weeks 5. | ❌ |
+| Readers (Part 8): 300 books | 63 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: checks-en
@@ -30,7 +31,8 @@ Prepared work in lcs-stage-d/stage-f: checks-en
 | Placement checks | 7 | ✅ |
 | Sub plans (Vertretung etc.) | math 103, literacy 101, sachunterricht 96 | ✅ |
 | Checklist / curriculum pages | 17 live; owed by the taught subjects: none | ✅ |
-| Readers (Part 8) | hubs live | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: placement 2. | ❌ |
+| Readers (Part 8): 300 books | 60 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batch-de-3a, batch-de-3b, batch-de-3c, BRIEF-DESIGN.de.md, BRIEF-MATCH.de.md, f4-de-1, f4-de-2, f4-de-3, FINDINGS-DESIGN.de.md, LINES-de-1.md, LINES-de-2.md, LINES-de-3.md, LINES-de-K.md, readers-de, sach-de
@@ -45,7 +47,8 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 | Placement checks | 8 | ✅ |
 | Sub plans (Vertretung etc.) | math 138, literacy 116 | ✅ |
 | Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
-| Readers (Part 8) | hubs live | ✅ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: placement 1, weeks 1. | ❌ |
+| Readers (Part 8): 300 books | 60 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, batch-sv-3b, batch-sv-a, batch-sv-b, BRIEF-DESIGN.sv.md, BRIEF-MATCH.sv.md, checks-sv, f4-sv-1, f4-sv-2, f4-sv-3, FINDINGS-DESIGN.sv.md, LINES-sv-1.md, LINES-sv-2.md, LINES-sv-3.md, LINES-sv-K.md, noso-sv, readers-sv, subdays-sv
@@ -60,7 +63,8 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: fr/programme-2024-maternelle-mathematiques, fr/programme-2024-mathematiques-cycle2 | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fr.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | units | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -75,7 +79,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: no/lk20-matematikk) | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.no.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | units | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -90,7 +95,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: nl/kerndoelen-2026-rekenen-wiskunde) | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.nl.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | units | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -105,7 +111,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fi.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | none | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -120,7 +127,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | none | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -135,7 +143,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | none | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -150,7 +159,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.es.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | none | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none
@@ -165,7 +175,8 @@ Prepared work in lcs-stage-d/stage-f: none
 | Placement checks | 0 | ❌ |
 | Sub plans (Vertretung etc.) | 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
-| Readers (Part 8) | NONE — no reading scope yet | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.pt.md) | ❌ |
+| Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
 | 11.8 product-page strings (ui files) | none | ❌ |
 
 Prepared work in lcs-stage-d/stage-f: none

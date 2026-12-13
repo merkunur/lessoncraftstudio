@@ -10,8 +10,12 @@
    line (≤ 10 lines, units against budget), this section replaced.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
-5. **State:** en + de COMPLETE; **Swedish current** — every STATUS row ✅, svenska built F–3, `coverage.js --loc=sv --gate`
-   passes (2 gaps by ruling). Swedish still owes, in this order (PLAN §0.4):
+5. **State (corrected 2026-12-13 by the operator: no language is complete yet).** The bar is PLAN §0 rule 9b: zero
+   coverage gaps (frozen `coverage-known.<l>.json` = open work) + readers 300 + every STATUS row. Measured: en readers
+   63/300 + 5 week gaps (literacy G1 26, G2 27, G3 24 weeks; science G1 27, G3 25); de readers 60/300 + placement
+   letters-sounds (pilot) and multiplication facts; sv readers 60/300 + förskoleklass svenska 17/28 weeks + placement
+   multiplication facts. **Order (PLAN §0.4):** finish sv (b) now → **English to the full bar** → **German** → Swedish
+   (c)-(g) + its gaps + readers → French … Swedish items, in this order:
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
@@ -32,7 +36,9 @@
    - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
    - (g) **Swedish defect batch** (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
      sheet items), then the in-place republish chain (TRAPS.md "Republish").
-   Then **French** by the PLAN §0.3 recipe (math + thinking already live; next: adapt literacy, then science/health/social).
+   After (b): **English** (literacy plans G1-3 and science G1/G3 to 28 weeks with new lessons/units, empty
+   `coverage-known.en.json`; readers 63 → 300 in batches of 60, `scripts/readers/books.en.js` + `gate.js`), then
+   **German**, then the rest of Swedish, then **French** by the PLAN §0.3 recipe.
 6. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →
    `node tools/level-set/build-waves.js <config>` → `node cli.js generate --wave waves/wave-<prefix>-<loc>.json` →
    `node tools/level-set/drop-same-pages.js <prefix>` → `node tools/level-set/check-zips-<prefix>.js` →

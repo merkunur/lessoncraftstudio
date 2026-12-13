@@ -78,9 +78,15 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    one batch per language at its end.
 8. **Checks, checks of the year, placement and sub plans: one agent per language** after its units, reusing the en and
    sibling check hooks for shared types (per-language hooks only for that language's new types) + one reviewer.
-9. **Readers: 60 per language is the bar** (150/300 stay plan item "readers to 150 and 300", later). Stories adapt the
-   sibling's set (fr and fi: the English set) — same story, same pictures — rewritten natively inside the reading scope; same decodability gate, same
-   reviewer, my own read of the pilot 12.
+9. **Readers: 300 per language is the bar (§13; operator 2026-12-13: "There are supposed to be more than 300 books for
+   each language according to the original plan").** The earlier line here ("60 is the bar, 150/300 later") contradicted
+   the operator's ruling of 2026-11-12 (line "as comprehensive as possible" below) and is struck. A language is not
+   complete below 300 books, in both series (about 40 % first reading, 60 % theme readers). Built in batches of 60: one
+   writer + one native reviewer per batch, the decodability gate, my own read of a sample. Stories adapt the sibling's
+   set (fr and fi: the English set) — same story, same pictures — rewritten natively inside the reading scope.
+9b. **A language is complete only at the full §13 bar, measured:** `coverage.js --loc=<l>` with **zero** gaps (a frozen
+   `coverage-known.<l>.json` list is open work, not a ruling, and must be emptied), readers ≥ 300, every STATUS row ✅,
+   its science/health/social built, its defect items done. STATUS.md measures exactly this.
 10. **Measure every step.** `node scripts/daily/session-cost.js` at the end of each step; its units go into the LOG line
     next to the budget. Over budget → one line saying why before going on.
 11. **Documents stay small.** LOG entry ≤ 10 lines; HANDOFF START HERE ≤ 60 lines, replaced never stacked; no progress log
@@ -95,7 +101,8 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
 | 3. Drawings for the slots the step-2 gate names | 1 artist | 40 |
 | 4. Units, notes, guides: `draft-defs.js --repeat --write` → 2 note writers (`author-sheet.js`) → 1 reviewer (`dump-units-review.js`) → fix → `notes/apply.js`, `assemble.js`, `gates.js`, `build-guide.js`, `build-year-plan.js` | 4 | 40 per subject |
 | 5. Unit checks, checks of the year, placement, sub plans | 1 + 1 reviewer | 60 |
-| 6. Checklist pages, readers 60, 11.8 native audit, teaching section + looks | 3-4 | 80 |
+| 6. Checklist pages, 11.8 native audit, teaching section + looks | 2-3 | 50 |
+| 6b. Readers to 300 (scope + lexicon if new, then batches of 60: 1 writer + 1 reviewer each) | 2 per batch | 40 per batch of 60 (≈ 200 per language from zero, 160 from 60) |
 | 7. That language's DEFECT-QUEUE items, deploy, verify live, LOG line | 1 | 30 |
 
 **≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** Two deploys per language (after step 4, after
@@ -103,9 +110,18 @@ step 7), the local deploy gates once before each.
 
 ### 0.4 Order and what is left
 
-sv (finish) → fr → no → nl → fi → da → it → es-MX → pt-BR, one language at a time, each complete (§13 + STATUS.md rows +
-its science/health/social + its defect items) and live before the next. Then readers to 150/300, Part 10, Part 13.
-Part 9 stays off.
+**Re-ordered 2026-12-13 (operator: "Why you never complete a language before you move on? Even the Little books … of
+English is not complete").** Measured that day: English, German and Swedish were each marked done with open work.
+- **English:** readers 63 of 300; `coverage-known.en.json` 5 gaps (plans short of 28 weeks: literacy G1 26, G2 27,
+  G3 24; science G1 27, G3 25).
+- **German:** readers 60 of 300; 2 gaps (placement letters-sounds is a pilot, placement multiplication facts not built).
+- **Swedish:** readers 60 of 300; 2 gaps (förskoleklass svenska 17 of 28 weeks; placement multiplication facts pilot)
+  + (b)-(g) below.
+
+Order: finish the Swedish step in flight ((b) NOSO-2), then **English to the full bar** (literacy and science weeks to 28,
+readers to 300), then **German** (the 2 placement checks, readers to 300), then **Swedish** ((c)-(g), förskoleklass
+svenska to 28 weeks, placement, readers to 300), then fr → no → nl → fi → da → it → es-MX → pt-BR, each to the full bar
+(rule 9b) and live before the next. Then Part 10, Part 13. Part 9 stays off.
 
 **Swedish, re-planned under these rules:** (a) vikarielektioner svenska åk 3 (brief ready); (b) NOSO-2: one review, then
 publish every complete type (Level Set yfu) without waiting for the drawing types; (c) draw only the 7 named slots
@@ -456,7 +472,7 @@ This is the one large new content programme. It is planned as its own ramp and r
 - Text is written natively. An English book is never translated; each language gets its own books because the decodable words differ.
 
 **Count and ramp (quality first):** pilot 12 → 60 → 150 → 300 per language, with an operator read at each step. 300 per language across 11 languages is 3,300 books; at one sheet each this is achievable only because the engine and the gate do the checking, and it is still the longest part of the programme. I will not promise a date before the English pilot measures the time per book.
-**2026-12-13 (§0 rule 9):** 60 per language is the completeness bar; stories adapt the sibling language's set (same story, same pictures), rewritten natively inside the scope.
+**2026-12-13 (§0 rule 9, corrected the same day by the operator):** 300 per language is the completeness bar; stories adapt the sibling language's set (same story, same pictures), rewritten natively inside the scope.
 
 **Pages and SEO:** indexable hubs per series stage and per theme set ("short a readers", a first-reading stage, "animal mini-books"), and a readers hub per locale. Single book pages start noindex under their hub (§5 rule 3) and can be promoted later. Storage is measured on the pilot (book PDFs are new files on the server; if the size per book is high, books are built in the browser by the maker platform instead).
 **Paywall:** books are printables under today's metering (they are the acquisition content the product model wants); whole-stage bundles and the teacher pages are Teacher-only.
@@ -638,7 +654,7 @@ This table is decided (operator 2026-11-11, §11): the classes row is Teacher-on
 2. **No trial class for free accounts.** Instead, a demo dashboard with sample data on the feature and pricing pages. Reason: children's data should exist only under a paid account, where the school agreement applies.
 3. **URL names:** `/units/`, `/sub-plans/`, `/assessments/`, `/readers/`, `/curriculum/`, each with a native-language slug after it. Year plans live under `/units/`. Public English names: Units, Emergency Sub Plans, Assessments, Readers, Curriculum. "Sub Tub" appears in copy only. Native names per language are chosen by the native reviewers from the demand harvest.
 4. **Unit subjects:** math and literacy for kindergarten to grade 3 first. Preschool and theme units (weather, plants, animals, family and similar) come as a second wave, after the first wave has been measured for four weeks.
-5. **Reader ramp:** English first, 12 → 60 → 150 → 300, about 40 % first-reading books and 60 % theme readers. A second language starts only when English has reached 60 and the format is proven. Every language goes to 60; the steps to 150 and 300 are taken per language when its readers are being used. Single reader pages start noindex under their hubs.
+5. **Reader ramp:** English first, 12 → 60 → 150 → 300, about 40 % first-reading books and 60 % theme readers. A second language starts only when English has reached 60 and the format is proven. Every language goes to 60; the steps to 150 and 300 are taken per language when its readers are being used. [Superseded 2026-11-12 by "as comprehensive as possible" and 2026-12-13 by §0 rule 9: every language goes to 300.] Single reader pages start noindex under their hubs.
 6. **School purchase path:** small and manual. One "For schools" page per language with the curriculum coverage document and a quote request form that reaches the operator by email; the operator invoices by hand. No seat management is built until real requests justify it (proposed trigger: 10 requests). Built with Part 6.
 7. **Order of the remaining activities:** first the 28 rebuild rows (ORDER 177–204) in their existing order, then the 111 new ones sorted by the unit gap report (the activity that fills the most empty screen slots first; math and literacy before science, health and readiness; the 6 art-blocked ones last).
 

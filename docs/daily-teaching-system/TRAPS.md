@@ -167,3 +167,7 @@
     - Run the tool's own gates: `verify-`, `smoke-…-locales`, `mutate-`, `audit-…-locale-layout`.
   - **Agent briefs:** write each brief from the artefacts (`lessons.json` from `place-ready-stage-e3.math.js --list`),
     never from memory.
+- **2026-12-13, two traps of one deploy:** (1) `upload-looks.sh <loc> --prune` runs ONLY after `deploy.sh` printed
+  "Deployment complete!": a deploy that stops at a gate leaves the OLD release live, and the prune had removed 4 pictures
+  it still showed (fixed by the redeploy). (2) A new or changed lesson also needs `node scripts/curriculum-pages/assemble.js
+  --loc=<l>` (the checklist pages count lessons; deploy gate Q1 "pages.<l>.json is not what assemble.js writes").

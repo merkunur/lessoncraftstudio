@@ -22,7 +22,7 @@
   "makerName": "Generaattoreilla itse tekemäsi tehtäväarkit",
   "makerSee": "Yksi tulos koko tehtäväarkista: ensimmäisen tarkistuksen oikeat vastaukset jokaiselta sivulta, jonka voi tehdä ruudulla.",
   "activityName": "Interaktiiviset tehtävät",
-  "activitySee": "Yksi tulos seitsemän osatehtävän jälkeen. Kun interaktiivinen tehtävä ilmoittaa jokaisen yrityksen, näet, kuinka moni osatehtävä meni oikein ensimmäisellä yrityksellä. Muuten näet ”Valmis” ilman lukua.",
+  "activitySee": "Yksi tulos seitsemän osatehtävän jälkeen: näet, kuinka moni osatehtävä meni oikein ensimmäisellä yrityksellä.",
   "readerName": "Ruudulla luettavat kirjat",
   "readerSee": "”Valmis”, kun lapsi pääsee viimeiselle sivulle. Tehtävänä on lukeminen, joten tarkistettavaa ei ole.",
   "notTracked": "Ei seurata: tulostettuja sivuja eikä sivuja, jotka lapsi avaa ilman luokan linkkiä.",

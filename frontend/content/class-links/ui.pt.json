@@ -22,7 +22,7 @@
   "makerName": "Fichas que você criou nos geradores",
   "makerSee": "Um só resultado para a ficha inteira: as respostas certas da primeira verificação em cada página que pode ser feita na tela.",
   "activityName": "Atividades interativas",
-  "activitySee": "Um resultado depois de sete tarefas. Quando a atividade informa cada tentativa, você vê quantas tarefas saíram certas na primeira tentativa. Quando não informa, você vê “Concluiu” e nenhum número.",
+  "activitySee": "Um resultado depois de sete tarefas: você vê quantas tarefas saíram certas na primeira tentativa.",
   "readerName": "Livros para ler na tela",
   "readerSee": "“Concluiu” quando o aluno chega à última página. A tarefa é ler, então não há nada para corrigir.",
   "notTracked": "Não são registradas: páginas impressas e qualquer página que o aluno abra sem o link da turma.",

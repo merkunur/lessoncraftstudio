@@ -157,7 +157,25 @@ var WordKeysActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     this._paint_();
@@ -358,7 +376,7 @@ var WordKeysActivity = {
       self.api.sound(659); self._later(function () { self.api.sound(784); }, 110); self._later(function () { self.api.sound(1046); }, 220);
       self._paint(); self.api.announce(self._note.textContent || '');
     }, this._ms(500));
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.FAST ? this.OK_MS : this.OK_MS + 500);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.FAST ? this.OK_MS : this.OK_MS + 500);
   }
 };
 

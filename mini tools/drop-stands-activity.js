@@ -212,7 +212,25 @@ var DropStandsActivity = {
     var off = C.liftOf(it) * L.offK, iw2 = (o.box[2] - o.box[0]) * k, ih2 = (o.box[3] - o.box[1]) * k, left = x0 + L.wallW + off;
     return { mode: 'length', x0: x0, railY: railY, band: band, bandTop: 6 * L.k + i * band, ink: { l: left, r: left + iw2, t: railY - ih2, b: railY }, k: k };
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     if (!this._stage) return;
     var C = DropStandsCore, st = this.st, L = this._L, self = this, o = C.OBJ[st.noun], n = st.items.length, H = this._H;
     var rv = st.revealed ? C.reveal(st, L) : null, g = C.glow(st);
@@ -352,7 +370,7 @@ var DropStandsActivity = {
     this._later(function () {
       self._busy = false; self._hop = -1;
       self._afterOk = true; self._paint();
-      var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click();
+      self._tries(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click();
     }, this._ms(this.OK_MS));
   }
 };

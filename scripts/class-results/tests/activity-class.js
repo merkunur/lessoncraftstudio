@@ -10,12 +10,14 @@
  *   A. "Which number is smaller?" (Block Towers): the SHELL judges every Check, so a wrong try is heard. The robot
  *      plays seven tasks with real taps and gets two of them wrong first: the sitting must arrive as 5 of 7 with the
  *      marks 1 0 1 1 0 1 1.
- *   B. "Build an array" (Skewer Plate): the ACTIVITY judges a try itself and tells the shell only about a solved
- *      task. The robot gets one task wrong first. Nothing can tell which: the sitting must arrive as "finished" with
- *      NO number. A 7 of 7 here would be an invented mark.
- *   C. The same activity as a FUTURE activity will be: it says each of its own tries (api.track('task:try', { ok }),
- *      the contract in ActivityClassMode.tsx). The robot adds exactly those calls around the activity's own Check and
- *      gets the second task wrong first: the sitting must arrive as 6 of 7 with the marks 1 0 1 1 1 1 1.
+ *   B. "Build an array" (Skewer Plate) as it was BEFORE the contract: the ACTIVITY judges a try itself and tells the
+ *      shell only about a solved task (the robot drops the activity's own task:try reports on their way out). The
+ *      robot gets one task wrong first. Nothing can tell which: the sitting must arrive as "finished" with NO number.
+ *      A 7 of 7 here would be an invented mark.
+ *   C. The same activity as it is: since the retrofit of 2026-12-13 it says each of its own tries
+ *      (api.track('task:try', { ok }), the contract in ActivityClassMode.tsx — all 171 self-judged activities do,
+ *      gate activity-tries.js, robot activity-tries-robot.js). The robot gets the second task wrong first: the sitting
+ *      must arrive as 6 of 7 with the marks 1 0 1 1 1 1 1.
  * Also checked: class mode covers the site's header and footer (a child cannot leave), no back button and no report
  * before the seventh task, one report only, the way back to the class page, the class page's mark, the teacher's
  * sheet; an activity page opened without a token is the ordinary page (no class mode, no report).
@@ -139,16 +141,11 @@ const check = (name, ok, extra) => { if (!ok) fails++; console.log((ok ? 'ok    
     const f = await frameOf(page, 'SkewerPlateActivity');
     await f.evaluate((says) => {
       const t = window.SkewerPlateActivity; t.FAST = true; t.OK_MS = 150;
-      if (!says) return;
-      // what an activity that follows the contract does: one line per try it judges, right or wrong
-      const own = t._check;
-      t._check = function () {
-        const was = !!this.st.done, misses = this.st.misses || 0;
-        own.apply(this, arguments);
-        if (was) return;
-        if (this.st.done) this.api.track('task:try', { ok: true });
-        else if ((this.st.misses || 0) > misses) this.api.track('task:try', { ok: false });
-      };
+      if (says) return;
+      // the activity as it was before the contract: its own word about each try never leaves it
+      // (the shell hands it a FROZEN api: swap in a copy whose track drops task:try)
+      const own = t.api;
+      t.api = Object.assign({}, own, { track: function (ev) { if (ev === 'task:try') return; return own.track.apply(own, arguments); } });
     }, says);
     const m = await classMode(page);
     const press = (sel) => f.evaluate((s) => { const b = document.querySelector(s); if (!b || b.disabled) return false; b.click(); return true; }, sel);

@@ -271,6 +271,7 @@ var ConstellationActivity = {
       bounce(b, 'sky-wobble'); this.api.sound(300); this._paint(true);
       this.api.announce(this._noteEl.textContent);
       this.api.track(res.kind, { v: v, cur: st.cur, start: st.start });
+      this.api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a star tapped out of order is a wrong try */
       return;
     }
     /* next / done */
@@ -282,6 +283,7 @@ var ConstellationActivity = {
     this.api.announce(String(v));
     this.api.track(res.kind, { v: v, start: st.start, end: st.end });
     if (res.kind === 'done') {
+      this.api.track('task:try', { ok: true });   /* class results: the picture complete is the right try, said before the Check fires itself */
       var lit = st.lit.slice();
       for (var k = 0; k < lit.length; k++) (function (el, d) { setTimeout(function () { bounce(el, 'sky-twinkle'); }, 300 + d); }(this._stars[lit[k]], 70 * k));
       this._mat.classList.remove('sky-glowing'); void this._mat.offsetWidth; this._mat.classList.add('sky-glowing');

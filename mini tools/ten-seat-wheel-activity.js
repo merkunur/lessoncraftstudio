@@ -253,7 +253,25 @@ var TenSeatWheelActivity = {
   },
 
   /* ---------------- paint ---------------- */
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var st = this._cur(), t = this.api.t, self = this, C = TenSeatWheelCore, L = this._L;
     if (!st || !this._wrap) return;
     var w = this._wrap, v = this._v || {}, n = st.n;
@@ -498,7 +516,7 @@ var TenSeatWheelActivity = {
       if (st.done) self._finish();
     });
   },
-  _finish: function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); },
+  _finish: function () { this._tries(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); },
 
   /* ---------------- free play ---------------- */
   _togglePlay: function () {

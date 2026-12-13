@@ -22,7 +22,7 @@
   "makerName": "Hojas de trabajo que hiciste con los generadores",
   "makerSee": "Un solo resultado para toda la hoja: las respuestas correctas de la primera comprobación en cada página que se puede hacer en pantalla.",
   "activityName": "Actividades",
-  "activitySee": "Un resultado después de siete tareas. Si la actividad avisa de cada intento, ves cuántas tareas salieron bien al primer intento. Si no, ves “Terminada” y ningún número.",
+  "activitySee": "Un resultado después de siete tareas: ves cuántas tareas salieron bien al primer intento.",
   "readerName": "Libros para leer en pantalla",
   "readerSee": "“Terminada” cuando el alumno llega a la última página. La tarea es leer, así que no hay nada que calificar.",
   "notTracked": "Sin registro: las páginas impresas y cualquier página que un alumno abra sin el enlace del grupo.",

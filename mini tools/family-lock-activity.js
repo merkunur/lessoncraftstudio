@@ -182,7 +182,25 @@ var FamilyLockActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap) { var cls = (a.className || '').split(' ')[0]; sel = '.' + cls + (a.hasAttribute('data-q') ? '[data-q="' + a.getAttribute('data-q') + '"]' : '') + (a.hasAttribute('data-id') ? '[data-id="' + a.getAttribute('data-id') + '"]' : ''); }
     this._paint_();
@@ -475,7 +493,7 @@ var FamilyLockActivity = {
       self._busy = false; self._paint();
     }, this._ms(n * 80 + 1300));
     this._later(function () { if (self.st === st) { self._view.free = false; self._view.freeMoved = false; self._paint(); } }, this._ms(n * 80 + 1300 + this.FREE_MS) || 1);
-    this._later(function () { self._afterOk = true; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this._ms(n * 80 + 260 + this.OK_MS));
+    this._tries(); this._later(function () { self._afterOk = true; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this._ms(n * 80 + 260 + this.OK_MS));
   }
 };
 

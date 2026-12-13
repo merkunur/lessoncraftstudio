@@ -178,7 +178,25 @@ var QuestionLampActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     this._paint_();
@@ -321,7 +339,7 @@ var QuestionLampActivity = {
     else msg = this._t('okSort');
     pa.msg = msg; this._view = { msg: msg }; this._busy = true;
     this._paint(); this.api.announce(msg);
-    var finish = function () { self._busy = false; self._view = { msg: msg }; self._paint(); self._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self.OK_MS); };
+    self._tries(); var finish = function () { self._busy = false; self._view = { msg: msg }; self._paint(); self._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self.OK_MS); };
     if (r.type !== 'ask' || this.FAST) return finish();
     /* the question tour: every card of the strip lights with the key that asks about it */
     var steps = C.tour(r), n = 0;

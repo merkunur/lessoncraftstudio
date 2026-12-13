@@ -198,6 +198,7 @@
     },
 
     _resolve: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true; this._finds += 1;
       if (this._app) this._app.classList.add('glim-resolved');
       this.render();
@@ -207,6 +208,7 @@
       this._api.announce && this._api.announce(txt('win', { note: txt('winNote') }));
     },
     _nudge: function (round) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       var f = round.forms || {};
       var msgText = round.targetKind === 'noun'
         ? txt('nNoun', { adv: f.adverb, target: round.target })

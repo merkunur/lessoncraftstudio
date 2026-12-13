@@ -310,6 +310,10 @@ var WritingLineActivity = {
       this.api.announce(interp(t('boxLabel'), { i: res.box + 1 }) + ': ' + t('boxDone'));
       this.api.track('box', { d: st.digit, box: res.box, guide: st.guide });
       if (res.round) {
+        /* class results (PART-9-DESIGN §11): the finished round is the right try, said before the Check fires itself;
+           a round the child had shown (Show me) before any wrong try is not right at the first try */
+        if (this._triesPeek === st && this._triesWrong !== st) this.api.track('task:try', { ok: false });
+        this.api.track('task:try', { ok: true });
         if (this._autoCheck) clearTimeout(this._autoCheck);
         this._autoCheck = setTimeout(function () {
           self._autoCheck = null;
@@ -328,6 +332,8 @@ var WritingLineActivity = {
     bounce(this._boxes[st.at], 'wl-wobble');
     this.api.announce(this._noteEl.textContent);
     this.api.track('stall', { d: st.digit, box: st.at, slip: res.slip, helped: !!res.helped });
+    /* class results: a stroke that stalls is a wrong try — not a lift mid-stroke ('short': the child re-grips and goes on) */
+    if (res.slip !== 'short') { this._triesWrong = st; this.api.track('task:try', { ok: false }); }
   },
   _rubOut: function () {
     var st = this.st;
@@ -357,6 +363,7 @@ var WritingLineActivity = {
   _showMe: function () {
     var st = this.st, self = this;
     if (st.done || this._drag) return;
+    this._triesPeek = st;   /* class results: the walker shows the strokes (see the round's right try) */
     this._stopWalker();
     var route = WritingLineCore.demoRoute(st), sv = this._boxes[st.at].firstChild;
     if (!route.length || !sv) return;

@@ -22,7 +22,7 @@
   "makerName": "Schede create da te con i generatori",
   "makerSee": "Un solo risultato per tutta la scheda: le risposte giuste al primo controllo in ogni pagina che si può fare sullo schermo.",
   "activityName": "Attività",
-  "activitySee": "Un risultato dopo sette compiti. Se l’attività comunica ogni tentativo, vedi quanti compiti erano giusti al primo colpo. Se non lo fa, vedi «Finita» e nessun numero.",
+  "activitySee": "Un risultato dopo sette compiti: vedi quanti compiti erano giusti al primo colpo.",
   "readerName": "Libri da leggere sullo schermo",
   "readerSee": "«Finita» quando l’alunno arriva all’ultima pagina. Il compito è leggere, quindi non c’è niente da correggere.",
   "notTracked": "Non registrato: le pagine stampate e qualsiasi pagina che un alunno apre senza il link della classe.",

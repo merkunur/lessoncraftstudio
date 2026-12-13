@@ -194,7 +194,25 @@ var CountingNecklaceActivity = {
   },
 
   /* paint; `instant` lays the beads without the slide (first paint, resize) */
-  _paint: function (instant) {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function (instant) { this._tries();
     var st = this.st, t = this.api.t, C = CountingNecklaceCore, view = this._freeze || st;
     var wrap = this._wrap;
     wrap.classList.toggle('is-done', st.done);
@@ -298,7 +316,7 @@ var CountingNecklaceActivity = {
     this._paint();
     this._speakNumber(q.answer);
     for (var i = 0; i < st.total; i++) (function (g, d) { self._later(function () { bounce(g, 'nk-glow'); }, 40 * d); }(this._beads[i], i));
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled && self.st.done) chk.click(); }, this.CHECK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled && self.st.done) chk.click(); }, this.CHECK_MS);
   },
   _recount: function () {
     var st = this.st;

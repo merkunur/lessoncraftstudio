@@ -154,7 +154,25 @@ var StorySpineActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     this._paint_();
@@ -458,7 +476,7 @@ var StorySpineActivity = {
     this._paint();
     this._later(function () { self._view = { marks: sealed, closing: true }; self._paint(); }, this._ms(700));
     this._later(function () { if (self._shelf.indexOf(st.r.story) < 0) self._shelf.push(st.r.story); self._busy = false; self._view = { marks: sealed }; self._paint(); self.api.sound(659); self._later(function () { self.api.sound(784); }, self._ms(110)); self._later(function () { self.api.sound(1046); }, self._ms(220)); }, this._ms(1300));
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
   },
   /* a shelved book opens again: its three pages, pennant, crack and bandage */
   _preview: function (story) {

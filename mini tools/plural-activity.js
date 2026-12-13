@@ -272,6 +272,7 @@
     },
 
     _resolve: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true; this._finds += 1;
       if (this._app) this._app.classList.add('pearl-resolved');
       this.render();
@@ -286,6 +287,7 @@
        not make. The error-specific branch engages ONLY where a locale has authored the extra
        key, so the six locales without them keep today's behaviour byte-for-byte. */
     _nudge: function (round, picked) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       var byError = null, S = L[LANG] || {};
       if (picked != null) {
         if (picked === Core.plusS(round) && S.nPlusS) byError = txt('nPlusS', { sing: round.singular });

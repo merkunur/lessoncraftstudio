@@ -360,6 +360,10 @@ var LetterboxActivity = {
       this.api.track('right', { n: res.n, house: i, misses: st.log[st.log.length - 1].misses });
       setTimeout(function () { if (self.st !== st) return; self._paintAll(); if (!st.done) { bounce(self._letter, 'lb-new'); if (st.spoken) self._speakSoon(); } }, 380);
       if (res.round) {
+        /* class results (PART-9-DESIGN §11): the finished round is the right try, said before the Check fires itself;
+           a round the child had shown (Show me) before any wrong try is not right at the first try */
+        if (this._triesPeek === st && this._triesWrong !== st) this.api.track('task:try', { ok: false });
+        this.api.track('task:try', { ok: true });
         if (this._autoCheck) clearTimeout(this._autoCheck);
         this._autoCheck = setTimeout(function () {
           self._autoCheck = null;
@@ -380,6 +384,7 @@ var LetterboxActivity = {
     bounce(this._letter, 'lb-bounce');
     this.api.announce(this._noteEl.textContent);
     this.api.track('wrong', { n: res.n, door: res.door, slip: res.slip, helped: !!res.helped });
+    this._triesWrong = st; this.api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong door is a wrong try */
   },
   /* the posted letter: a copy slides into the slot of the house and fades */
   _fly: function (house) {
@@ -396,8 +401,9 @@ var LetterboxActivity = {
     setTimeout(function () { if (ghost.parentNode) ghost.parentNode.removeChild(ghost); letter.classList.remove('is-sent'); }, 420);
   },
   _show: function () {
-    var st = this.st;
+    var st = this.st, heard = !!(st && st.spoken && !st.revealed);
     if (!st || !LetterboxCore.reveal(st)) return;
+    if (heard) this._triesPeek = st;   /* class results: the written number shown on a heard round (see the round's right try) */
     this._note = null;
     this._paintAll();
     bounce(this._letter, 'lb-bounce');

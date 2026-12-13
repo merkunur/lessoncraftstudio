@@ -313,6 +313,7 @@
     },
 
     _resolve: function (ci) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true;
       if (this._app) this._app.classList.add('crumb-resolved');
       var round = this._round, cand = round.candidates[ci];
@@ -326,6 +327,7 @@
       this._api.announce && this._api.announce(note);
     },
     _nudge: function (round, ci) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       var rel = Core.relation(round, ci);
       var msgText = txt('nudge', { rel: rel === 'more' ? txt('more') : txt('less'), ref: fracStr(round.ref) });
       this._api.sound && this._api.sound(440);

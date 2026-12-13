@@ -157,7 +157,25 @@ var SilbenbogenActivity = {
     this._paint();
   },
 
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     if (!this._track) return;
     this._paintTrack(); this._paintTray(); this._paintLine();
     var st = this.st, C = SilbenbogenCore, h = C.hint(st), msg = '', sub = '';
@@ -340,7 +358,7 @@ var SilbenbogenActivity = {
         self.api.announce(self._t('ariaRide', { sylls: st.r.word.syl.join(', '), Wort: st.r.word.word }));
         self.api.sound(659); self._later(function () { self.api.sound(784); }, 110);
         self._paint();
-        self._later(function () { self._busy = false; self._afterOk = true; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self._ms(self.OK_MS));
+        self._tries(); self._later(function () { self._busy = false; self._afterOk = true; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self._ms(self.OK_MS));
         return;
       }
       self._riding = b; self._say(st.r.word.syl[b], 0.85); self._paint();

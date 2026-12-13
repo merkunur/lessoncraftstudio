@@ -2,7 +2,7 @@
 /**
  * Every check of class links and results, in order; stops at the first that fails.
  *
- *   node scripts/class-results/tests/all.js            the local checks (about six minutes; four of them open a browser)
+ *   node scripts/class-results/tests/all.js            the local checks (about fifteen minutes; six of them open a browser)
  *   node scripts/class-results/tests/all.js --live     also the reporter on 26 published decks of the live site (read only)
  *   node scripts/class-results/tests/all.js --quick    only the checks without a browser
  *
@@ -21,12 +21,15 @@ const list = [
   ['… poisoned', 'strings.js', '--poison'],
   ['the privacy section, the terms and the parent note', '../build-class-legal.js', '--check'],
   ['the 40 seat pictures', '../seat-icons-sheet.js'],
+  ['every live activity gives marks (its tries are known)', 'activity-tries.js'],
+  ['… poisoned', 'activity-tries.js', '--poison'],
 ];
 if (!QUICK) list.push(
   ['the reporter on a maker worksheet', 'reporter-maker.js'], ['… poisoned', 'reporter-maker.js', '--poison'],
   ['the children\'s class page', 'class-page.js'], ['… poisoned', 'class-page.js', '--poison'],
   ['the teacher screen', 'teacher-app.js'], ['… poisoned', 'teacher-app.js', '--poison'],
   ['an activity through a class link', 'activity-class.js'], ['… poisoned', 'activity-class.js', '--poison'],
+  ['twelve activities that judge their own tries', 'activity-tries-robot.js'], ['… poisoned', 'activity-tries-robot.js', '--poison'],
   ['the Assign to my class button', 'assign-widget.js'], ['… poisoned', 'assign-widget.js', '--poison'],
 );
 if (LIVE) list.push(['the reporter on 26 live decks', 'reporter-live.js'], ['… poisoned', 'reporter-live.js', '--poison']);

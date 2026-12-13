@@ -233,7 +233,25 @@ var AnimalTrainActivity = {
     if (this._theme.nouns[this.st.noun]) { var im = new Image(); im.src = LCSPictures.url(this._theme, this.st.noun); }
   },
 
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var st = this.st, t = this.api.t, C = AnimalTrainCore;
     var a = st.seats.length, view = C.seatView(st), name = this._animalName(false);
     this._wrap.classList.toggle('is-done', st.done);
@@ -349,7 +367,7 @@ var AnimalTrainActivity = {
       }, this.CHUG_MS);
       return;
     }
-    this._later(function () { self._busy = false; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled && self.st.done) chk.click(); }, this.CHECK_MS);
+    this._tries(); this._later(function () { self._busy = false; self._paint(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled && self.st.done) chk.click(); }, this.CHECK_MS);
   },
   /* the numbers appear on the passengers one after another, in counting order */
   _popNums: function () {

@@ -182,7 +182,25 @@ var RhymeChainActivity = {
   },
   _ear: '<svg class="rc-ear" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16c0 2 1 4 3.5 4S15 18 15 16s3-3 3-7a6 6 0 0 0-12 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M10 10a2 2 0 0 1 4 0c0 2-2 2-2 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
 
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     if (!this._yard) return;
     var st = this.st, r = st.r, C = RhymeChainCore, self = this;
     this._wrap.classList.toggle('has-names', this._names());
@@ -384,7 +402,7 @@ var RhymeChainActivity = {
     this._busy = true;
     this._later(function () {
       self._busy = false; self._afterOk = true; self._paint();
-      var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click();
+      self._tries(); var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click();
     }, this._ms(this.OK_MS));
   }
 };

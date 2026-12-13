@@ -188,7 +188,25 @@ var StoryFilmActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     this._paint_();
@@ -324,7 +342,7 @@ var StoryFilmActivity = {
       self.api.sound(1046); self._later(function () { self.api.sound(1318); }, self._ms(140)); self._later(function () { self.api.sound(1568); }, self._ms(280));
       self._paint(); self.api.announce(self._text.a + ' ' + msg);
       self._later(function () { var n = self._q('.sf-note'); if (n && n.scrollIntoView) n.scrollIntoView({ block: 'nearest' }); }, 0);
-      self._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self.OK_MS);
+      self._tries(); self._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, self.OK_MS);
     };
     if (this.FAST) { finish(); return; }
     /* the film plays the child's model, frame by frame, up to where it stops */

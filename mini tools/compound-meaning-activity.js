@@ -275,6 +275,7 @@
       root.appendChild(strip);
     },
     _resolve: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true; this._finds += 1;
       if (this._app) this._app.classList.add('skip-resolved');
       this.render();
@@ -282,6 +283,7 @@
       this._api.sound && this._api.sound(880);
     },
     _nudge: function (kind) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       var key = kind === 'made-of' ? 'nudgeMadeOf' : kind === 'reversed' ? 'nudgeReversed' : kind === 'mod' ? 'nudgeHead' : 'nudgeWrong';
       this._api.sound && this._api.sound(440);
       this.render();   /* render FIRST (resets the line) then set the scaffold + light the parts */

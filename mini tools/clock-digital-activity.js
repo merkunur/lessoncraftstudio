@@ -606,6 +606,7 @@
     },
 
     _resolve: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true;
       if (this._app) this._app.classList.add('sprocket-resolved');
       var round = this._round;
@@ -617,6 +618,7 @@
       this._api.announce && this._api.announce(note);
     },
     _nudge: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       var params = (this._activityRow && this._activityRow.params) || {};
       var gran = params.granularity || 'hour';
       var msgText = params.direction === 'digital-to-analog'

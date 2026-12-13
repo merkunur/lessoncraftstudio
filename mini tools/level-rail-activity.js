@@ -248,7 +248,25 @@ var LevelRailActivity = {
     return { W: W, wide: wide, cramp: cramp, n: n, fw: fw, postW: postW, x0: x0, pitch: pitch, pw: Math.min(pitch - 12, wide ? 72 : 56), lab: lab, mark: mark, uh: uh, steps: post.steps, s: post.s,
       top: top, ground: top + post.steps * uh, H: top + post.steps * uh + labH, basket: bw };
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     if (!this._wrap) return;
     var a = document.activeElement, had = !!(a && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
@@ -568,7 +586,7 @@ var LevelRailActivity = {
     this._paint(); this.api.announce(msg); this.api.sound(988);
     var hop = function () { if (!self.st || self.st !== st) return; v.run++; if (v.run < st.cats.length) { self.api.sound(660 + v.run * 110); self._paint(); self._later(hop, self.FAST ? 30 : 260); } };
     this._later(hop, this.FAST ? 30 : 260);
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
   }
 };
 

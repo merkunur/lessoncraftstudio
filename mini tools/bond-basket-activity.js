@@ -198,7 +198,27 @@ var BondBasketActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new). A task
+     whose answer the child peeked at before any try is not right at the first try.
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      if (!this._triesN && this._triesPeek === st) api.track('task:try', { ok: false });
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     var L = BondBasketCore.layout(this._width());
@@ -337,6 +357,7 @@ var BondBasketActivity = {
   _peek: function () {
     var st = this.st, self = this;
     if (!st.poured || st.done || this._view.pouring != null) return;
+    this._triesPeek = st;   /* class results: a peek under the cloth before any try shows the answer (_tries) */
     this._view.peek = true; this._paint();
     this._later(function () { self._view.peek = false; if (self._wrap) self._paint(); }, 600);   /* a glimpse lasts 600 ms even in the fast test mode */
   },
@@ -351,7 +372,7 @@ var BondBasketActivity = {
     this.api.sound(1046); this._later(function () { self.api.sound(1318); }, this._ms(140)); this._later(function () { self.api.sound(1568); }, this._ms(280));
     this._paint(); this.api.announce(msg);
     this._later(function () { var n = self._q('.bb-note'); if (n && n.scrollIntoView) n.scrollIntoView({ block: 'nearest' }); }, 0);
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
   }
 };
 

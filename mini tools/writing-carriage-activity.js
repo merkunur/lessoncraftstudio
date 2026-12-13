@@ -181,7 +181,26 @@ var WritingCarriageActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new).
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      if (!this._triesN && this._triesPeek === st) api.track('task:try', { ok: false });   /* the strokes shown (_demo) before any try */
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     var a = document.activeElement, had = !!(a && this._wrap && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
     this._paint_();
@@ -354,7 +373,8 @@ var WritingCarriageActivity = {
     this.api.sound(res.reason === 'empty' ? 460 : 220); this._view = {}; this._paint(); this.api.announce(this._note.textContent || '');
   },
   /* Space: the spark shows the stroke — a demonstration only, never credited */
-  _demo: function () { if (this._busy || this.st.done) return; this._view = { demo: true }; this._paint(); var self = this; this._later(function () { if (self._view.demo) { self._view = {}; self._paint(); } }, 1400); },
+  _demo: function () { if (this._busy || this.st.done) return; this._triesPeek = this.st;   /* class results: the strokes shown (_tries) */
+    this._view = { demo: true }; this._paint(); var self = this; this._later(function () { if (self._view.demo) { self._view = {}; self._paint(); } }, 1400); },
   _ring: function () { var self = this; this.api.sound(1318); this._view = { ring: true }; this._paint(); this._later(function () { if (self._view.ring) { self._view = {}; self._paint(); } }, 600); },
   _win: function (ink) {
     var self = this, st = this.st, pa = this._pa || {}, msg = this._t('okLetter', { g: st.r.letter });
@@ -363,7 +383,7 @@ var WritingCarriageActivity = {
     this.api.sound(1318); this._later(function () { self.api.sound(1568); }, this._ms(140));
     this._paint();
     this._later(function () { self._busy = false; self._paint(); self.api.announce(msg); }, this._ms(500));
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
   }
 };
 

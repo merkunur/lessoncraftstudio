@@ -22,7 +22,7 @@
   "makerName": "Vos propres fiches créées avec les générateurs",
   "makerSee": "Un seul résultat pour toute la fiche : les réponses justes à la première vérification sur chaque page qui peut se faire à l’écran.",
   "activityName": "Activités",
-  "activitySee": "Un résultat après sept tâches. Quand l’activité transmet chaque essai, vous voyez combien de tâches étaient justes du premier coup. Sinon, vous voyez « Terminée » et aucun nombre.",
+  "activitySee": "Un résultat après sept tâches : vous voyez combien de tâches étaient justes du premier coup.",
   "readerName": "Livres à lire à l’écran",
   "readerSee": "« Terminée » quand l’élève arrive à la dernière page. La tâche, c’est la lecture : il n’y a rien à corriger.",
   "notTracked": "Non suivi : les pages imprimées et toute page qu’un élève ouvre sans le lien de classe.",

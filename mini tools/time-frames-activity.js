@@ -151,7 +151,27 @@ var TimeFramesActivity = {
     api.stage.appendChild(wrap);
     this._paint();
   },
-  _paint: function () {
+  /* Class results (PART-9-DESIGN §11): this activity judges the child's tries itself and presses the shell's
+     Check only once the task is solved, so it says each try to the shell (api.track 'task:try'), right or
+     wrong, before that press: every miss its state counts is a wrong try, the solved task the right one, each
+     said once (called from _paint and at the Check press, so repeated calls say nothing new). A task
+     whose answer the child peeked at before any try is not right at the first try.
+     Nothing the child sees or hears changes. */
+  _tries: function () {
+    var st = this.st, api = this.api, n;
+    if (!st || !api || typeof api.track !== 'function') return;
+    n = (st.misses || 0);
+    if (this._triesSt !== st) { this._triesSt = st; this._triesN = 0; this._triesOk = false; }
+    if (n < this._triesN) this._triesN = n;
+    if (!st.done) this._triesOk = false;
+    while (this._triesN < n) { this._triesN++; api.track('task:try', { ok: false }); }
+    if (st.done && !this._triesOk) {
+      this._triesOk = true;
+      if (!this._triesN && this._triesPeek === st) api.track('task:try', { ok: false });
+      api.track('task:try', { ok: true });
+    }
+  },
+  _paint: function () { this._tries();
     if (!this._wrap) return;
     var a = document.activeElement, had = !!(a && this._wrap.contains(a)), sel = null;
     if (had && a !== this._wrap && a.getAttribute('data-k')) sel = '[data-k="' + a.getAttribute('data-k') + '"]';
@@ -305,6 +325,7 @@ var TimeFramesActivity = {
   /* free play: the card in the gap develops for a moment — no miss, no hint */
   _peek: function () {
     var st = this.st, self = this; if (st.gap == null || st.done) return;
+    this._triesPeek = st;   /* class results: the developed card before any try shows the answer (_tries) */
     this._clearTimers(); this._view.peek = true; this._view.shown = null; this.api.sound(620); this._paint();
     var d = TimeFramesCore.develop(st); this._sr(this._t({ photo: 'srPhoto', window: 'srWindow', envelope: 'srEnvelope', shutter: 'srShutter' }[d.frame], { w: TimeFramesCore.card(st.rd, st.gap).w }));
     this._later(function () { if (self.st === st) { self._view.peek = false; self._paint(); } }, 1500);
@@ -340,7 +361,7 @@ var TimeFramesActivity = {
     v.note = ''; v.ok = msg; this._fresh = 'ok';
     this.api.sound(988); this._paint(); this.api.announce(msg);
     if ((rd.kind === 'pick' || rd.kind === 'time') && typeof LCSAudio !== 'undefined' && LCSAudio.speak) { try { LCSAudio.speak({ type: 'word', text: C.filled(rd, st.gap), lang: this.api.lang, rate: 0.9 }); } catch (e) {} }
-    this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
+    this._tries(); this._later(function () { var chk = document.querySelector('.lcs-activity-check'); if (chk && !chk.disabled) chk.click(); }, this.OK_MS);
   }
 };
 

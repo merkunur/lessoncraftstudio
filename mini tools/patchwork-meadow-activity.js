@@ -429,6 +429,7 @@
     },
 
     _resolve: function () {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: true });   /* class results (PART-9-DESIGN §11): this activity judges its own tries — the right one */
       this._resolved = true; this._finds += 1;
       if (this._app) this._app.classList.add('sprout-resolved');
       var n = this._round.cog === 'estimate' ? Core.regionArea(this._round) : Core.area(this._pl);
@@ -439,6 +440,7 @@
     },
 
     _nudge: function (key) {
+      if (this._api && this._api.track) this._api.track('task:try', { ok: false });   /* class results (PART-9-DESIGN §11): a wrong try, said before the child presses the shell's Check */
       this._api.sound && this._api.sound(440);
       this.render();
       if (this._line) { this._line.textContent = txt(key); this._line.classList.add('miss'); }

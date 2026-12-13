@@ -60,7 +60,14 @@
      on screen through a class link, reported by the same contract.
    - (V) **Visible, top-quality design (operator 2026-12-13, PLAN §0 rule 9b):** the English homepage, hubs, menu and
      related pages show every product, incl. the class links (a designed homepage room + the Teacher-plan/pricing pages,
-     tier-true), the grade 1-3 readers on the readers hubs and homepage room, the new units; one gate
+     tier-true), the grade 1-3 readers on the readers hubs and homepage room, the new units. **Class links must be crystal
+     clear (operator 2026-12-13: "They shouldn't get confused about what they can track and how can they do it"):** a
+     public page `/<loc>/class-links` with (1) WHAT can be tracked, per content kind, and what the teacher sees for it
+     (marks per item / level reached on a ladder / finished; after T2 and T3 every kind gives marks where it has items;
+     readers: opened and finished), (2) HOW, in numbered steps with real screens (make a class → seats with animal
+     pictures → assign from any page's "Assign to class" → show the QR code → children tap their animal → the dashboard by
+     child, by level, by curriculum; print for a parent meeting), (3) what is never stored; the same words in the
+     workspace's empty states and on every page's assign button; one gate
      (`scripts/daily/gate-visible.js`, from gate-homepage-room.js) per product × language; judged at 360-1366.
    Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
    then the rest of Swedish, then **French** by the PLAN §0.3 recipe.

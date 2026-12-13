@@ -51,7 +51,8 @@
      days' blocks), preschool sub days for the theme plan.
    - (T) **The tracking system to 100 % (operator 2026-12-13: "Even the tracking system should be complete before you move
      on to the next language")** — Part 9 is BUILT (release 1 + 2, all 13 legal conditions met 2026-11-14); the owner's go
-     is given. (T1) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
+     is given. (T1, LAST: in the same deploy as V's class-links page, assign buttons and homepage door, and after T2/T3 — a launch
+     teachers cannot misread) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
      scripts/class-results/tests/all.js --live`, the launch walk (PART-9-DESIGN §9 steps 5-6: a numbers-only class with
      a Level Set, a single page, a maker link, an activity, a reader; dashboard; delete; `tests/live-dark.js` must FAIL
      at step 1). Numbers-only: first names stay off (legal decision). (T2) the 167 activities that judge their own tries

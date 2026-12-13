@@ -125,7 +125,7 @@ English is not complete").** Measured that day: English, German and Swedish were
 Order (operator 2026-12-13: "Complete English first then German, Swedish, French, Norwegian, Dutch then build then continue"; the Swedish step (b) is parked with its review done): **English to the full bar** (literacy and science weeks to 28,
 readers to 300), then **German** (the 2 placement checks, readers to 300), then **Swedish** ((c)-(g), förskoleklass
 svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the defect batch + maker release of the six**, then fi → da → it → es-MX → pt-BR, each to the full bar
-(rule 9b) and live before the next. Then Part 10, Part 13. Part 9 stays off.
+(rule 9b) and live before the next. The tracking system (Part 9) is part of English's 100 % (operator 2026-12-13): switched on (numbers-only, as the legal decision allows), every content kind reporting, checks on screen. Then Part 10, Part 13.
 
 **Swedish, re-planned under these rules:** (a) vikarielektioner svenska åk 3 (brief ready); (b) NOSO-2: one review, then
 publish every complete type (Level Set yfu) without waiting for the drawing types; (c) draw only the 7 named slots

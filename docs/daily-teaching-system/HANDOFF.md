@@ -39,9 +39,27 @@
    - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
    - (g) **Swedish defect items: in the six-language batch after nl** (was: Swedish defect batch) (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
      sheet items), then the in-place republish chain (TRAPS.md "Republish").
-   After (b): **English** (literacy plans G1-3 and science G1/G3 to 28 weeks with new lessons/units, empty
-   `coverage-known.en.json`; readers 63 → 300 in batches of 60, `scripts/readers/books.en.js` + `gate.js`), then
-   **German**, then the rest of Swedish, then **French** by the PLAN §0.3 recipe.
+   **ENGLISH — CURRENT (measured 2026-12-13 against §13, the full bar), in this order:**
+   - (E1) **Readers engine to grades 1-3 + batch 1:** extend `scope.en.js` past set 10 (vowel teams, r-controlled,
+     diphthongs, endings, two-syllable words) and the theme levels past A-C (D onward); `gate.js`, `build-hubs.js`,
+     `gate-hubs.js`, the K-628..K-631 types and the homepage room read the sets/levels from data (today A-C is
+     hard-coded); then 60 new books (one writer + one native early-reading reviewer), wave `rdr`, publish, hubs.
+   - (E2-E4) **Readers batches 2-4** to ≥ 300 books (63 now), ~40 % decodable / 60 % picture readers.
+   - (E5) **Year weeks to 28:** literacy G1 (26), G2 (27), G3 (24); science G1 (27), G3 (25): new lessons/units
+     (reuse-first), their checks and sub days; empty `scripts/units/coverage-known.en.json`.
+   - (E6) **Sub plans, the rest of §13:** half days and single-subject lessons for every week K-3 (derived from the full
+     days' blocks), preschool sub days for the theme plan.
+   - (T) **The tracking system to 100 % (operator 2026-12-13: "Even the tracking system should be complete before you move
+     on to the next language")** — Part 9 is BUILT (release 1 + 2, all 13 legal conditions met 2026-11-14); the owner's go
+     is given. (T1) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
+     scripts/class-results/tests/all.js --live`, the launch walk (PART-9-DESIGN §9 steps 5-6: a numbers-only class with
+     a Level Set, a single page, a maker link, an activity, a reader; dashboard; delete; `tests/live-dark.js` must FAIL
+     at step 1). Numbers-only: first names stay off (legal decision). (T2) the 167 activities that judge their own tries
+     report marks: `api.track('task:try', { ok })` at their own Check (PART-9-DESIGN §11 contract), activity regression.
+     (T3) §13 Assessments "results in the class dashboard when taken on screen": unit checks, year checks and placement
+     on screen through a class link, reported by the same contract.
+   Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
+   then the rest of Swedish, then **French** by the PLAN §0.3 recipe.
 6. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →
    `node tools/level-set/build-waves.js <config>` → `node cli.js generate --wave waves/wave-<prefix>-<loc>.json` →
    `node tools/level-set/drop-same-pages.js <prefix>` → `node tools/level-set/check-zips-<prefix>.js` →
@@ -64,7 +82,7 @@
 
 ## Not without the owner
 
-Switch Part 9 on; touch auth routes or `lib/email.ts`; regenerate app decks; any destructive server action outside a
+Touch auth routes or `lib/email.ts`; regenerate app decks; any destructive server action outside a
 republish cleanup; removing live content the operator did not name.
 
 ## Files kept on the PC

@@ -4879,7 +4879,18 @@
    "by": "authored"
   },
   "2:tell-an-event-orally": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.2.1.C",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.1.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:ask-to-clarify": {
@@ -5246,7 +5257,18 @@
    "by": "authored"
   },
   "3:opinion-and-reason-in-talk": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.3.1.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.1.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:ask-and-summarize": {
@@ -5624,6 +5646,31 @@
    ],
    "by": "authored"
   },
+  "3:class-survey": {
+   "rows": [
+    {
+     "id": "ELAR.3.13.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.13.C",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.13.D",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.13.H",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:joining-words": {
    "rows": [
     {
@@ -5800,6 +5847,21 @@
    ],
    "by": "authored"
   },
+  "3:record-your-story": {
+   "rows": [
+    {
+     "id": "ELAR.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.1.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:revise-a-story": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5873,7 +5935,13 @@
    "by": "authored"
   },
   "3:prepare-reading-aloud": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:read-aloud-to-an-audience": {
@@ -6939,6 +7007,21 @@
   },
   "3:fossils": {
    "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:variation-in-a-group": {
+   "rows": [
+    {
+     "id": "SCI.3.1.E",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.1.F",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "K:birds-eye-view": {

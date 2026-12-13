@@ -4650,6 +4650,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:class-survey": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:joining-words": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -4781,6 +4785,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:record-your-story": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:revise-a-story": {
@@ -5600,6 +5608,10 @@
    "by": "authored"
   },
   "3:fossils": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:variation-in-a-group": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

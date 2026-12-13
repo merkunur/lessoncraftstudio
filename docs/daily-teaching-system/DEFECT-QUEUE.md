@@ -77,3 +77,5 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
 - sv · G3-751 läsförståelse saga + facit · mixed old adjective forms «Den äldste … Den yngste», «Den elake värden» · «Den äldsta … Den yngsta», «Den elaka värden»
 - sv · G3-758 (both copies) «Till läraren» facit · French quotes «…» · Swedish ”…”
 - sv · G3-738 copy 3 facit «Vad förstod Lisa på eftermiddagen?» restates the question · «Att morfar hade rätt: det blåste för mycket för att åka ut och fiska.» + the clue line
+- en · G1-331 / G1-334 core pages of the two-syllable unit · three-syllable words on a core page (E5 review) · two-syllable words only on core
+- all · library picture `fruits/mango` reads as a peach (E5 review) · redraw as a mango (cut shape, green-red skin)

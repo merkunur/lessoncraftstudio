@@ -1005,6 +1005,16 @@
    "mixKinds": [
     "K-637"
    ]
+  },
+  "g1-two-syllable-words": {
+   "avoidPicturesOf": {
+    "G1-331": [
+     "mountain"
+    ]
+   },
+   "keyNote": {
+    "G1-331": "Have each child read the cards aloud to you before writing: the written word shows the joining, the reading shows the decoding."
+   }
   }
  },
  "kindAttr": {

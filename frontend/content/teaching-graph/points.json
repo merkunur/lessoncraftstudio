@@ -10909,7 +10909,9 @@
    "families": [
     "sentence-building"
    ],
-   "activities": [],
+   "activities": [
+    "pearl-opinion-page.back-it-up.ri-2-8"
+   ],
    "planned": [],
    "verdict": "gap",
    "extra": true,
@@ -11697,6 +11699,23 @@
    "prerequisites": []
   },
   {
+   "id": "3:class-survey",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Research a question by survey: write a question with two or three answers, ask every classmate once, tally and graph the answers, and report facts the results show with their source",
+   "code": "W.3.7",
+   "types": [],
+   "families": [],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "led": true,
+   "order": 294,
+   "prerequisites": []
+  },
+  {
    "id": "3:joining-words",
    "grade": "3",
    "subject": "literacy",
@@ -11714,7 +11733,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 294,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -11734,7 +11753,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -11755,7 +11774,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 297,
    "prerequisites": []
   },
   {
@@ -11777,7 +11796,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 298,
    "prerequisites": []
   },
   {
@@ -11798,7 +11817,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -11818,7 +11837,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -11839,7 +11858,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -11859,7 +11878,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -11880,7 +11899,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -11900,7 +11919,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -11924,7 +11943,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -11944,7 +11963,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -11964,7 +11983,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -11989,7 +12008,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 308,
    "prerequisites": []
   },
   {
@@ -12012,7 +12031,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -12032,7 +12051,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -12052,7 +12071,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -12075,7 +12094,24 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 312,
+   "prerequisites": []
+  },
+  {
+   "id": "3:record-your-story",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Read one's own story aloud in phrases with a voice for each character, record it, listen back, and record it again better",
+   "code": "SL.3.5",
+   "types": [],
+   "families": [],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "led": true,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -12100,7 +12136,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -12122,7 +12158,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 313,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -12142,7 +12178,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -12162,7 +12198,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -12184,7 +12220,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -12204,7 +12240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -12224,7 +12260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -12244,7 +12280,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 319,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -12264,7 +12300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -12284,7 +12320,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -12304,7 +12340,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 322,
+   "order": 324,
    "prerequisites": []
   },
   {
@@ -12326,7 +12362,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 323,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -12347,7 +12383,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 324,
+   "order": 326,
    "prerequisites": []
   },
   {
@@ -12367,7 +12403,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 325,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -12388,7 +12424,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 326,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -12408,7 +12444,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 327,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -12428,7 +12464,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 328,
+   "order": 330,
    "prerequisites": []
   },
   {
@@ -12448,7 +12484,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 329,
+   "order": 331,
    "prerequisites": []
   },
   {
@@ -12469,7 +12505,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 330,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -12491,7 +12527,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 331,
+   "order": 333,
    "prerequisites": []
   },
   {
@@ -12512,7 +12548,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 332,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -12532,7 +12568,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 333,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -12552,7 +12588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 334,
+   "order": 336,
    "prerequisites": []
   },
   {
@@ -12573,7 +12609,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 335,
+   "order": 337,
    "prerequisites": []
   },
   {
@@ -12593,7 +12629,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 336,
+   "order": 338,
    "prerequisites": []
   },
   {
@@ -15730,6 +15766,23 @@
    "verdict": "gap",
    "extra": true,
    "order": 149,
+   "prerequisites": []
+  },
+  {
+   "id": "3:variation-in-a-group",
+   "grade": "3",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Collect and graph data from a group of living things of one kind (the peas in pea pods) and use it as evidence that traits vary within a group",
+   "code": "NGSS:3-LS3-1",
+   "types": [],
+   "families": [],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "led": true,
+   "order": 150,
    "prerequisites": []
   },
   {

@@ -3719,7 +3719,10 @@
    "grade": "3",
    "strand": "Speaking and Listening",
    "code": "READINESS:opinion-and-reason-in-talk",
-   "skill": "In a conversation, say what one thinks and why, listen to the reasons of others and agree or disagree with a reason of one's own"
+   "skill": "In a conversation, say what one thinks and why, listen to the reasons of others and agree or disagree with a reason of one's own",
+   "activities": [
+    "pearl-opinion-page.back-it-up.ri-2-8"
+   ]
   },
   {
    "tp": "3:give-and-follow-directions",
@@ -3958,6 +3961,30 @@
    "strand": "Social Studies",
    "code": "READINESS:ice-age-traces",
    "skill": "Tell that ice once covered Sweden and find the traces it left in the landscape (large boulders, scratched rock, eskers, lakes)"
+  },
+  {
+   "tp": "3:class-survey",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "W.3.7",
+   "skill": "Research a question by survey: write a question with two or three answers, ask every classmate once, tally and graph the answers, and report facts the results show with their source",
+   "led": true
+  },
+  {
+   "tp": "3:record-your-story",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "SL.3.5",
+   "skill": "Read one's own story aloud in phrases with a voice for each character, record it, listen back, and record it again better",
+   "led": true
+  },
+  {
+   "tp": "3:variation-in-a-group",
+   "grade": "3",
+   "strand": "Science",
+   "code": "NGSS:3-LS3-1",
+   "skill": "Collect and graph data from a group of living things of one kind (the peas in pea pods) and use it as evidence that traits vary within a group",
+   "led": true
   }
  ]
 }

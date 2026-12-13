@@ -3939,8 +3939,8 @@
     {
      "key": "morning",
      "minutes": 15,
-     "point": "1:alphabetical-order",
-     "type": "G1-262"
+     "point": "1:missing-number-equations",
+     "type": "G1-218"
     },
     {
      "key": "reading",
@@ -3951,8 +3951,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:word-classes",
-     "type": "G1-293"
+     "point": "1:blends-start",
+     "type": "G1-493"
     },
     {
      "key": "writing",
@@ -4079,8 +4079,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "1:joining-words",
-     "type": "G1-594"
+     "point": "1:capitals-names-days-months",
+     "type": "G1-593"
     },
     {
      "key": "math",
@@ -4196,14 +4196,14 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:blends-start",
-     "type": "G1-493"
+     "point": "1:word-classes",
+     "type": "G1-293"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "1:capitals-names-days-months",
-     "type": "G1-593"
+     "point": "1:joining-words",
+     "type": "G1-594"
     },
     {
      "key": "math",
@@ -4319,8 +4319,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:shades-of-meaning",
-     "type": "G1-396"
+     "point": "1:word-classes",
+     "type": "G1-293"
     },
     {
      "key": "writing",
@@ -4368,8 +4368,8 @@
     {
      "key": "morning",
      "minutes": 15,
-     "point": "1:missing-number-equations",
-     "type": "G1-218"
+     "point": "1:alphabetical-order",
+     "type": "G1-262"
     },
     {
      "key": "reading",
@@ -4435,8 +4435,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:info-text-key-details",
-     "type": "G1-575"
+     "point": "1:cloze",
+     "type": "G1-350"
     },
     {
      "key": "phonics",
@@ -4497,8 +4497,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:main-topic-key-details",
-     "type": "G1-576"
+     "point": "1:story-sequencing",
+     "type": "G1-402"
     },
     {
      "key": "phonics",
@@ -4626,8 +4626,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:syllables-split",
-     "type": "G1-325"
+     "point": "1:long-or-short-vowel",
+     "type": "G1-495"
     },
     {
      "key": "writing",
@@ -4681,14 +4681,14 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:cloze",
-     "type": "G1-350"
+     "point": "1:info-text-key-details",
+     "type": "G1-575"
     },
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:word-classes",
-     "type": "G1-293"
+     "point": "1:shades-of-meaning",
+     "type": "G1-396"
     },
     {
      "key": "writing",
@@ -4743,8 +4743,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:story-sequencing",
-     "type": "G1-402"
+     "point": "1:main-topic-key-details",
+     "type": "G1-576"
     },
     {
      "key": "phonics",
@@ -4872,8 +4872,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:long-or-short-vowel",
-     "type": "G1-495"
+     "point": "1:syllables-split",
+     "type": "G1-325"
     },
     {
      "key": "writing",
@@ -6203,8 +6203,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "2:diagram-and-text",
-     "type": "G2-521"
+     "point": "1:read-and-follow",
+     "type": "G1-341"
     },
     {
      "key": "phonics",
@@ -6540,8 +6540,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "2:two-versions-of-a-tale",
-     "type": "G2-580"
+     "point": "1:info-text-key-details",
+     "type": "G1-575"
     },
     {
      "key": "phonics",
@@ -6608,8 +6608,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:read-and-follow",
-     "type": "G1-341"
+     "point": "2:diagram-and-text",
+     "type": "G2-521"
     },
     {
      "key": "phonics",
@@ -6687,8 +6687,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:friendly-letter",
-     "type": "G2-561"
+     "point": "2:question-words",
+     "type": "G2-357"
     },
     {
      "key": "math",
@@ -6810,8 +6810,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "1:info-text-key-details",
-     "type": "G1-575"
+     "point": "2:two-versions-of-a-tale",
+     "type": "G2-580"
     },
     {
      "key": "phonics",
@@ -6957,8 +6957,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:question-words",
-     "type": "G2-357"
+     "point": "2:friendly-letter",
+     "type": "G2-561"
     },
     {
      "key": "math",
@@ -7620,8 +7620,10 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:answer-with-evidence",
-     "type": "G3-494"
+     "point": "2:read-and-answer",
+     "type": "G2-271",
+     "level": "hard",
+     "title": "Reading Comprehension: Scout Learns to Sit"
     },
     {
      "key": "phonics",
@@ -7687,8 +7689,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:main-idea-key-details",
-     "type": "G3-496"
+     "point": "3:answer-with-evidence",
+     "type": "G3-495"
     },
     {
      "key": "phonics",
@@ -7754,8 +7756,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:events-cause-effect",
-     "type": "G3-500"
+     "point": "2:character-challenge",
+     "type": "G2-526"
     },
     {
      "key": "phonics",
@@ -7822,8 +7824,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:answer-with-evidence",
-     "type": "G3-495"
+     "point": "3:main-idea-key-details",
+     "type": "G3-496"
     },
     {
      "key": "phonics",
@@ -7834,8 +7836,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "2:draft-an-opinion",
+     "type": "G2-559"
     },
     {
      "key": "math",
@@ -7901,8 +7903,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-550"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -7956,22 +7958,20 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "2:read-and-answer",
-     "type": "G2-271",
-     "level": "hard",
-     "title": "Reading Comprehension: Scout Learns to Sit"
+     "point": "3:answer-with-evidence",
+     "type": "G3-494"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:parts-of-speech",
-     "type": "G3-530"
+     "point": "3:closed-open-syllables",
+     "type": "G3-513"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "3:linking-words",
+     "type": "G3-550"
     },
     {
      "key": "math",
@@ -8025,20 +8025,20 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "2:character-challenge",
-     "type": "G2-526"
+     "point": "3:events-cause-effect",
+     "type": "G3-500"
     },
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:plural-nouns",
-     "type": "G3-532"
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-517"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-551"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -8098,14 +8098,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:past-tense-verbs",
-     "type": "G3-534"
+     "point": "3:plural-nouns",
+     "type": "G3-532"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "3:linking-words",
+     "type": "G3-551"
     },
     {
      "key": "math",
@@ -8171,8 +8171,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-550"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -8240,8 +8240,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "3:linking-words",
+     "type": "G3-550"
     },
     {
      "key": "math",
@@ -8301,14 +8301,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:closed-open-syllables",
-     "type": "G3-513"
+     "point": "3:parts-of-speech",
+     "type": "G3-530"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-520"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -8368,8 +8368,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:possessive-nouns",
-     "type": "G3-526"
+     "point": "3:plural-nouns",
+     "type": "G3-532"
     },
     {
      "key": "writing",
@@ -8437,14 +8437,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:suffixes-able-ment-ness-ful-less",
-     "type": "G3-517"
+     "point": "3:past-tense-verbs",
+     "type": "G3-534"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565"
+     "point": "3:joining-words",
+     "type": "G3-520"
     },
     {
      "key": "math",
@@ -8461,8 +8461,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "3:community-problem",
-     "type": "G3-623"
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
     },
     {
      "key": "logic",
@@ -8505,14 +8505,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:possessive-nouns",
-     "type": "G3-527"
+     "point": "3:plural-nouns",
+     "type": "G3-533"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:dialogue-and-description",
-     "type": "G3-567"
+     "point": "3:linking-words",
+     "type": "G3-550"
     },
     {
      "key": "math",
@@ -8575,14 +8575,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:plural-nouns",
-     "type": "G3-533"
+     "point": "3:possessive-nouns",
+     "type": "G3-527"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-568"
+     "point": "3:joining-words",
+     "type": "G3-521"
     },
     {
      "key": "math",
@@ -8648,8 +8648,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:dialogue-and-description",
-     "type": "G3-566"
+     "point": "3:plan-a-story",
+     "type": "G3-565"
     },
     {
      "key": "math",
@@ -8716,7 +8716,7 @@
      "key": "writing",
      "minutes": 20,
      "point": "3:time-words-in-stories",
-     "type": "G3-569"
+     "type": "G3-568"
     },
     {
      "key": "math",
@@ -8785,8 +8785,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-521"
+     "point": "3:dialogue-and-description",
+     "type": "G3-566"
     },
     {
      "key": "math",
@@ -8803,8 +8803,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
+     "point": "3:community-problem",
+     "type": "G3-623"
     },
     {
      "key": "logic",
@@ -8852,8 +8852,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565"
+     "point": "3:time-words-in-stories",
+     "type": "G3-569"
     },
     {
      "key": "math",
@@ -8919,8 +8919,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-550"
+     "point": "3:plan-a-story",
+     "type": "G3-565"
     },
     {
      "key": "math",
@@ -8983,14 +8983,14 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:plural-nouns",
-     "type": "G3-532"
+     "point": "3:possessive-nouns",
+     "type": "G3-526"
     },
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "3:dialogue-and-description",
+     "type": "G3-567"
     },
     {
      "key": "math",
@@ -9056,8 +9056,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:dialogue-and-description",
-     "type": "G3-566"
+     "point": "3:time-words-in-stories",
+     "type": "G3-568"
     },
     {
      "key": "math",
@@ -9124,8 +9124,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-568"
+     "point": "3:dialogue-and-description",
+     "type": "G3-566"
     },
     {
      "key": "math",

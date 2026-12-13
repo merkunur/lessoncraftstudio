@@ -3358,8 +3358,8 @@
    "subject": "literacy",
    "title": "Reading to Learn: Informational Texts",
    "metaTitle": "Reading Informational Texts: Grade 1 Lesson Plans",
-   "metaDescription": "A two-week Grade 1 reading unit with short informational texts: 4 lessons on key details, the main topic, text features, and comparing two animal fact files.",
-   "weeks": 2,
+   "metaDescription": "A three-week Grade 1 reading unit with short informational texts: 5 lessons on key details, the main topic, text features, two animal fact files, and written directions.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:info-text-key-details",
@@ -3393,6 +3393,14 @@
      "standardsRel": {
       "RI.1.9": "prepares"
      }
+    },
+    {
+     "point": "1:read-and-follow",
+     "id": "1:read-and-follow#follow-written-directions",
+     "types": [
+      "G1-339",
+      "G1-340"
+     ]
     }
    ]
   },
@@ -3404,8 +3412,8 @@
    "subject": "literacy",
    "title": "Two-Syllable Words",
    "metaTitle": "Grade 1 Phonics Lesson Plans: Two-Syllable Words",
-   "metaDescription": "A Grade 1 phonics unit: 4 lessons on the vowel in every syllable, compound words, splitting words into syllables, and the heart words said, was, of, and could.",
-   "weeks": 2,
+   "metaDescription": "A Grade 1 phonics unit: 5 lessons on the vowel in every syllable, compound words, splitting and joining syllables, and the heart words said, was, of, and could.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:syllable-vowel",
@@ -3432,6 +3440,19 @@
      "point": "1:tricky-words-said-was-of-could",
      "types": [
       "G1-603"
+     ]
+    },
+    {
+     "point": "1:word-families-syllable-reading",
+     "id": "1:word-families-syllable-reading#join-the-syllables",
+     "types": [
+      "G1-331",
+      "G1-334"
+     ],
+     "tool": "syllable-splitter",
+     "activity": null,
+     "standards": [
+      "RF.1.3.e"
      ]
     }
    ]
@@ -3869,7 +3890,7 @@
    "title": "Stories: Beginnings, Endings, and Versions",
    "metaTitle": "Grade 2 Stories Unit: Beginnings, Endings, Versions",
    "metaDescription": "A Grade 2 reading unit on how stories begin and end, different voices for different characters, two versions of one tale, and book club talk.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:story-beginning-ending",
@@ -3898,6 +3919,10 @@
       "G2-582",
       "G2-583"
      ]
+    },
+    {
+     "point": "2:tell-an-event-orally",
+     "led": true
     }
    ]
   },
@@ -4047,8 +4072,8 @@
    "subject": "literacy",
    "title": "Stories: Evidence, Lessons, and Characters",
    "metaTitle": "Grade 3 Lesson Plans: Stories, Their Lessons, and Characters",
-   "metaDescription": "A Grade 3 reading unit on fables and folktales: 4 lessons on answering with evidence, the central message, character traits, and talking about a story.",
-   "weeks": 2,
+   "metaDescription": "A Grade 3 reading unit on fables and folktales: 5 lessons on answering with evidence, the central message, character traits, talking about a story, and reading aloud.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:story-evidence",
@@ -4081,6 +4106,10 @@
       "G3-509"
      ],
      "activity": null
+    },
+    {
+     "point": "3:prepare-reading-aloud",
+     "led": true
     }
    ]
   },
@@ -4146,7 +4175,7 @@
    "title": "Opinion Writing",
    "metaTitle": "Opinion Writing: Grade 3 Writing Lesson Plans",
    "metaDescription": "A Grade 3 opinion writing unit: state an opinion, plan reasons with examples, join them with linking words, end with a conclusion, then revise and edit.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:opinion-and-reasons",
@@ -4176,6 +4205,10 @@
       "G3-554",
       "G3-555"
      ]
+    },
+    {
+     "point": "3:opinion-and-reason-in-talk",
+     "led": true
     }
    ]
   },
@@ -4229,7 +4262,7 @@
    "title": "Informative Writing and Research",
    "metaTitle": "Informative Writing and Research: Grade 3 Lessons",
    "metaDescription": "Grade 3 informative writing and research lessons: take notes from two sources, sort them under headings, introduce a topic, define words, and write a report.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:take-notes-and-sort",
@@ -4259,6 +4292,10 @@
       "G3-563"
      ],
      "days": 3
+    },
+    {
+     "point": "3:class-survey",
+     "led": true
     }
    ]
   },
@@ -4319,7 +4356,7 @@
    "title": "Narrative Writing",
    "metaTitle": "Narrative Writing: Grade 3 Writing Lesson Plans",
    "metaDescription": "A Grade 3 narrative writing unit: plan a story, write dialogue with quotation marks, show feelings, order events with time words, and revise tired words.",
-   "weeks": 2,
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:plan-a-story",
@@ -4348,6 +4385,10 @@
       "G3-570",
       "G3-571"
      ]
+    },
+    {
+     "point": "3:record-your-story",
+     "led": true
     }
    ]
   },
@@ -5006,7 +5047,7 @@
    "subject": "science",
    "title": "Materials and Rafts",
    "metaTitle": "Grade 1 Science Lesson Plans: Materials and Rafts",
-   "metaDescription": "A Grade 1 science and engineering unit: 4 lessons on what things are made of, testing what sinks or floats, designing a raft, and testing two rafts.",
+   "metaDescription": "A Grade 1 science and engineering unit: 5 lessons on what things are made of, testing what sinks or floats, designing and testing rafts, and heavy or light.",
    "lessons": [
     {
      "point": "1:materials-recycling",
@@ -5034,9 +5075,16 @@
      "types": [
       "G1-643"
      ]
+    },
+    {
+     "point": "1:sink-float",
+     "id": "1:sink-float#heavy-or-light",
+     "types": [
+      "G1-408"
+     ]
     }
    ],
-   "weeks": 4
+   "weeks": 5
   },
   {
    "id": "g1-staying-safe",
@@ -5628,7 +5676,7 @@
    "subject": "science",
    "title": "Life Cycles and Traits",
    "metaTitle": "Grade 3 Science Lesson Plans: Life Cycles and Traits",
-   "metaDescription": "A Grade 3 science unit: 5 lessons on butterfly and frog life cycles, flowers and seeds, raising mealworms, and traits from parents and from the environment.",
+   "metaDescription": "A Grade 3 science unit: 6 lessons on butterfly and frog life cycles, flowers and seeds, raising mealworms, traits from parents and the environment, and variation.",
    "lessons": [
     {
      "point": "3:life-cycles-compare",
@@ -5661,9 +5709,13 @@
      "types": [
       "G3-596"
      ]
+    },
+    {
+     "point": "3:variation-in-a-group",
+     "led": true
     }
    ],
-   "weeks": 5
+   "weeks": 6
   },
   {
    "id": "g3-surviving-in-a-changing-world",

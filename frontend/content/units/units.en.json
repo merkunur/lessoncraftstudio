@@ -15905,9 +15905,9 @@
    "subject": "literacy",
    "title": "Reading to Learn: Informational Texts",
    "metaTitle": "Reading Informational Texts: Grade 1 Lesson Plans",
-   "metaDescription": "A two-week Grade 1 reading unit with short informational texts: 4 lessons on key details, the main topic, text features, and comparing two animal fact files.",
-   "days": 11,
-   "weeks": 2,
+   "metaDescription": "A three-week Grade 1 reading unit with short informational texts: 5 lessons on key details, the main topic, text features, two animal fact files, and written directions.",
+   "days": 13,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -16067,6 +16067,60 @@
       "watch": "Check the circles first: a child who circles the same word for every fact, all \"same\" or all \"different,\" has not read across the two cards. In the written part, look for both animals in each sentence about a difference. In Grade 1, accept short answers and invented spelling; what counts is that the fact comes from the fact files and not from what the child already knows about the animal. The on-screen activity compares two stories, not fact files. Tell children they compare stories the same way: one thing at a time, across both."
      },
      "days": 2
+    },
+    {
+     "n": 5,
+     "point": "1:read-and-follow",
+     "title": "Follow Written Directions",
+     "objective": "Children read directions that give two steps or name a picture by its place in a row (first, second, last, between, to the right of), and do exactly what each one says.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RF.1.4.a",
+       "title": null
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-339",
+       "title": "Read and Do: Two-Step Instructions",
+       "core": "read-and-do-farm-animals-g1339",
+       "easy": "read-and-do-easy-forest-creatures-g1339",
+       "landing": "read-and-do-two-step-instructions"
+      },
+      {
+       "type": "G1-340",
+       "title": "Read and Do: First, Second, Between",
+       "core": "read-and-do-fruits-g1340",
+       "easy": "read-and-do-easy-beach-g1340",
+       "hard": "read-and-do-hard-toys-g1340",
+       "landing": "read-and-do-first-second-between"
+      }
+     ],
+     "id": "1:read-and-follow#follow-written-directions",
+     "screen": {
+      "kind": "activity",
+      "id": "mending-basket.mend-page.rf-1-4-a",
+      "slug": "mending-basket",
+      "title": "Granny's Mending Basket — Read for Meaning"
+     },
+     "exit": {
+      "slug": "read-and-do-forest-creatures-g1339-2",
+      "title": "Read and Do: Two-Step Instructions"
+     },
+     "maker": {
+      "id": "reading",
+      "name": "Reading Comprehension",
+      "slug": "reading-comprehension-worksheet-maker",
+      "template": "G1-339"
+     },
+     "note": {
+      "mistake": "Children do the first step and forget the second, or stop reading at \"and.\" With place words they count from the wrong end of the row, count every picture instead of only the pears in \"the second pear,\" or mix up left and right.",
+      "words": "Say: \"Directions tell us what to do. Read the whole sentence before your pencil moves.\" \"How many jobs does it give you? Hold up a finger for each one.\" For place words: \"Start at the flag.\" \"The second pear: count only the pears.\" \"Between the apple and the blackberry: find both, then look at the picture in the middle.\" \"When you have done a sentence, put a check mark in its box.\" Day 1, Read and Do: Two-Step Instructions: each sentence gives two jobs in one row of pictures (circle, cross out, underline, put a check mark under, write how many); Level 1 has three sentences and six big pictures, the core page four. Day 2, Read and Do: First, Second, Between: one row of pictures starting at a flag, and sentences that find a picture by its place (Level 1 uses only first, second, third, and last; Level 3 has seven sentences and adds to the left of).",
+      "watch": "Right: both jobs done for every two-step sentence, and each mark on the picture the place words name. A child who marks the right picture with the wrong mark read the place but not the action word. Have the child read one sentence aloud and point: trouble reading the words and trouble counting the places need different help."
+     },
+     "days": 2
     }
    ]
   },
@@ -16078,9 +16132,9 @@
    "subject": "literacy",
    "title": "Two-Syllable Words",
    "metaTitle": "Grade 1 Phonics Lesson Plans: Two-Syllable Words",
-   "metaDescription": "A Grade 1 phonics unit: 4 lessons on the vowel in every syllable, compound words, splitting words into syllables, and the heart words said, was, of, and could.",
-   "days": 12,
-   "weeks": 2,
+   "metaDescription": "A Grade 1 phonics unit: 5 lessons on the vowel in every syllable, compound words, splitting and joining syllables, and the heart words said, was, of, and could.",
+   "days": 15,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -16268,6 +16322,65 @@
       "watch": "The tricky parts: ai in said, the a of was, oul in could (the l is silent), ey in they, oe in does, ie in friend, the u of put, the ve of give, the o and the final e of come. In of both letters are tricky: the tool puts its heart on the f only; on the page both letters get one, because the o says /ŭ/. The s of was and does says /z/ as in is and has; that is a rule, not a heart. Never ask a child to sound out the tricky part: say it."
      },
      "days": 2
+    },
+    {
+     "n": 5,
+     "point": "1:word-families-syllable-reading",
+     "title": "Join the Syllables, Read the Word",
+     "objective": "Children read a long word one syllable at a time, join the syllables into the whole word, and write it or find its picture.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RF.1.3.e",
+       "title": null
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-331",
+       "title": "Join the Syllables and Write the Word",
+       "core": "syllable-reading-g1331",
+       "easy": "syllable-reading-easy-g1331-7",
+       "hard": "syllable-reading-hard-g1331-12",
+       "landing": "join-the-syllables-and-write-the-word"
+      },
+      {
+       "type": "G1-334",
+       "title": "Read the Syllables, Find the Picture",
+       "core": "syllable-reading-g1334",
+       "easy": "syllable-reading-easy-g1334-7",
+       "hard": "syllable-reading-hard-g1334-12",
+       "landing": "read-the-syllables-find-the-picture"
+      }
+     ],
+     "id": "1:word-families-syllable-reading#join-the-syllables",
+     "tool": {
+      "key": "syllable-splitter",
+      "slug": "syllable-splitter",
+      "name": "Syllable Splitter"
+     },
+     "screen": {
+      "kind": "page",
+      "slug": "syllable-reading-g1331-3",
+      "title": "Join the Syllables and Write the Word"
+     },
+     "exit": {
+      "slug": "syllable-reading-g1331-2",
+      "title": "Join the Syllables and Write the Word"
+     },
+     "maker": {
+      "id": "syllables",
+      "name": "Syllables",
+      "slug": "syllable-worksheet-maker",
+      "template": "G1-331"
+     },
+     "note": {
+      "mistake": "Children read each syllable but never put them together, so \"pen-cil\" stays two pieces, or they guess the word from the first syllable alone (pen ... penguin). Some read a syllable with the wrong vowel sound and do not check whether the word they made is a real word.",
+      "words": "Say: \"Read the first part, read the next part, then say them fast: pop, corn, popcorn.\" \"Does that sound like a word you know? If not, try the other sound of the vowel.\" Show it on Syllable Splitter first: on its Build it face, scramble a word into syllable cards, and the class puts it back in order and says each part. Day 1, Join the Syllables and Write the Word: each card shows two syllables with a plus sign (wheel + chair); children say them together and write the whole word on the line (4, 6, or 8 cards on Levels 1 to 3). Day 2, Read the Syllables, Find the Picture: each word is split with dashes (rain-coat, com-put-er), and children write the number of its picture from the bank at the top. The bank always holds one to three pictures that no word names, so children have to read every word.",
+      "watch": "Right: the child reads each card aloud as one word before writing it, the whole word is spelled correctly on the line (wheelchair, ladder), and each number is on its own picture. Listen to each child read two cards: the written word alone shows copying, not reading. The core and harder Day 2 pages add words of three syllables (car-pen-ter, gym-nas-tics): listen to how the child joins three parts. A child who writes only the first syllable says the word aloud first."
+     },
+     "days": 3
     }
    ]
   },
@@ -18353,8 +18466,8 @@
    "title": "Stories: Beginnings, Endings, and Versions",
    "metaTitle": "Grade 2 Stories Unit: Beginnings, Endings, Versions",
    "metaDescription": "A Grade 2 reading unit on how stories begin and end, different voices for different characters, two versions of one tale, and book club talk.",
-   "days": 11,
-   "weeks": 2,
+   "days": 13,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -18513,6 +18626,40 @@
       "mistake": "Children take a turn but change the subject: they tell something about themselves instead of linking to an idea someone said.",
       "words": "Before day 2, read one picture book aloud to the class; the card is about that book. Model first in a fishbowl with two children and one idea that is on no page: \"I think the lighthouse keeper was brave.\" Show a reply that builds on it and one that does not. Say: \"To build on what someone said, start with their idea: I agree with ___ because, I want to add that, or I see it another way.\" From the lessons before, children need to tell what characters do and why. Day 1, Build on What Others Say: children read a tiny story and circle the reply that builds on each child's comment (Level 1 two replies, Levels 2 and 3 three; Level 3 also offers a reply about the story that ignores the idea, and children write a reply). Day 2, Book Club Talk Card: before the talk children write one thing to say about the book and one question; groups of four talk, and a name stick picks the first speaker; after the talk children write whose idea they built on, that idea, and what they said, then check the list. The card works with any book: read it aloud, give each child a card, and talk in groups of four.",
       "watch": "Listen for comments that link to what others said and for reasons from the book."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "2:tell-an-event-orally",
+     "title": "Tell About Something That Happened",
+     "objective": "Children tell a partner about one thing they did, in order, with when, where, who, and what happened, and the partner retells it to show they listened.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.2.4",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.2.2",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Day 1: tell the class about one time something happened to you (the day the grocery bag broke), with a beginning, a middle, and an end, and ask who can tell it back. On Story Line, a child pegs the cards of an everyday set in order and tells each one with First, Next, Then, and At the end. Children draw their own event in three boxes. Day 2: partners sit knee to knee; one tells from the drawings, the other tells it back, then they switch.",
+     "tool": {
+      "key": "story-line",
+      "slug": "story-line",
+      "name": "Story Line"
+     },
+     "note": {
+      "mistake": "Children list things they like (\"I like the beach and ice cream\") instead of telling one event, jump back and forth in time, or go on so long that the listener loses track. Listeners wait for their own turn instead of listening, so they cannot tell it back.",
+      "words": "Say: \"Tell about one time, not every time. Pick an everyday time you would be happy for anyone to hear about, like a trip to the store or a game at recess. When was it? Where were you? Who was there? What happened first, next, and at the end?\" Write the time words on the board: First, Next, Then, After that, At the end. To the listener: \"Look at your partner. When they finish, tell it back in your own words.\" Ask: \"Did your partner tell it right? What did they leave out?\" From the first lesson of this unit, children need a beginning and an ending.",
+      "watch": "Listen for one event told in order with at least two time words, a when, and a where. The listener's retelling shows the listening: right is the main events in the same order, not the same words. A child who freezes tells from the three drawings. This lesson has no worksheet."
      },
      "days": 2
     }
@@ -19197,9 +19344,9 @@
    "subject": "literacy",
    "title": "Stories: Evidence, Lessons, and Characters",
    "metaTitle": "Grade 3 Lesson Plans: Stories, Their Lessons, and Characters",
-   "metaDescription": "A Grade 3 reading unit on fables and folktales: 4 lessons on answering with evidence, the central message, character traits, and talking about a story.",
-   "days": 11,
-   "weeks": 2,
+   "metaDescription": "A Grade 3 reading unit on fables and folktales: 5 lessons on answering with evidence, the central message, character traits, talking about a story, and reading aloud.",
+   "days": 13,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -19358,6 +19505,34 @@
       "mistake": "Children come to the talk without having marked anything and say only \"I liked it.\" They give an opinion without a reason from the story, or they repeat what the last speaker said. Some read their notes aloud and stop listening to the others.",
       "words": "Day 1: children read the story and fill in the Get Ready to Talk About a Story page: a part that surprised them with its paragraph, a question for the group, and (Levels 2 and 3) the words they will read aloud. Day 2: groups of four with the same story meet with the Talk About the Story page; give about ten minutes to write an idea for each question first, and start with the questions everyone has. Draw a name stick for the first speaker, who reads a question and gives an idea with its paragraph; each next child adds on, agrees, or disagrees. Practice the sentence starters printed on the page: \"I think ... because the story says ...,\" \"I agree with ... because ...,\" \"I see it differently because ...,\" \"Can you show where the story says that?\"",
       "watch": "These pages have no answer key: every answer that the story supports is right. Look at the notes before the talk: a child with an empty page is not prepared, so pair the child with a partner to mark one part. During the talk, listen for the paragraph: a child who says \"in paragraph 3 it says ...\" is using the story. Listen also for links to what others said (\"I agree with Maya because ...\"). For a question about what might happen next, any paragraph that gives a reason counts."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:prepare-reading-aloud",
+     "title": "Read Aloud with Expression: Poems and Fables",
+     "objective": "Children mark a poem and a fable for reading aloud (where to pause, which words to stress, where the voice goes up) and practice until their reading sounds like talking.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RF.3.4.b",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Day 1: copy the first and last verses of a poem, such as Robert Louis Stevenson's \"Bed in Summer,\" on chart paper (its first line runs on into the second, and the last verse ends in a yes-or-no question). Type one line on the Reading Easel, play it like a robot, then scoop it into phrases and play it again. Mark the verse together: a slash for a pause, a line under a word to stress. The class reads it together twice. Day 2: pairs mark a fable from this unit the same way, practice it three times, and read it to another pair.",
+     "tool": {
+      "key": "reading-easel",
+      "slug": "reading-easel",
+      "name": "Reading Easel"
+     },
+     "note": {
+      "mistake": "Children read fast and flat, as if speed were the goal, or stop at the end of every line of a poem even when the sentence goes on. Some mark nearly every word, so every word gets stressed and none stands out.",
+      "words": "Say: \"Good reading sounds like talking. Read it the way the character would say it.\" \"Where does the sentence end? Pause there, not at the end of the line.\" \"Stress one or two words in a line, the ones that matter most.\" After a reading, ask the listeners: \"Which word did your partner make stand out? Did the voice go up at the yes-or-no question?\" From the lessons before, children need the fable's characters and its lesson.",
+      "watch": "Listen for pauses at commas and periods rather than at line ends, a voice that rises at a yes-or-no question, and one or two stressed words a line. Right is a reading a listener can follow, not the fastest one. A child who still reads word by word reads the line on the Reading Easel with you first. This lesson has no worksheet."
      },
      "days": 2
     }
@@ -19586,8 +19761,8 @@
    "title": "Opinion Writing",
    "metaTitle": "Opinion Writing: Grade 3 Writing Lesson Plans",
    "metaDescription": "A Grade 3 opinion writing unit: state an opinion, plan reasons with examples, join them with linking words, end with a conclusion, then revise and edit.",
-   "days": 12,
-   "weeks": 2,
+   "days": 14,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -19747,6 +19922,35 @@
       "mistake": "Children cross out a sentence they do not like instead of the one that does not belong, or change words that are right.",
       "words": "Model first: \"Revise: add a reason, an example, a conclusion. Edit: capitals, end marks, commas, spelling.\" Say: \"Writers read their work again. They fix what is wrong and make it better.\" Day 1, Edit an Opinion Paragraph: the box names each kind of mistake, how to fix it, and how many there are (four on Level 1; Level 2 adds a missing comma after For example; Level 3 a word-wall word spelled wrong). Then children write each sentence they fixed. Day 2, Revise Your Opinion Piece: two worked examples (one content change, one mark fix), a checklist for the child and a partner, a partner's comment, and one sentence to add (Level 3: one change the child made). Children need their draft and its conclusion from the lessons before.",
       "watch": "Each mistake has one fix. Where the blank takes since, accept because too (and the other way round). With no word wall, use the class spelling list. The sentence that does not belong is about something else (My pencil is green.)."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:opinion-and-reason-in-talk",
+     "title": "Opinion Talk: Back It Up with a Reason",
+     "objective": "Children state an opinion in a group talk, back it up with a real reason, listen to a classmate's reason, and agree or disagree with a reason of their own.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.3.1.d",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Day 1: on Pearl's Opinion Page, the class picks the card that gives a real reason, not the opinion said again. Then post a question with two answers (Should recess come before lunch?). Children write their answer and one reason, stand on that side of the room, and take turns: one side gives a reason, the other side answers it. Day 2: groups of four talk about the opinion pieces they wrote, and each child names one thing a classmate said.",
+     "screen": {
+      "kind": "activity",
+      "id": "pearl-opinion-page.back-it-up.ri-2-8",
+      "slug": "pearls-opinion-page",
+      "title": "Pearl's Opinion Page — Back It Up"
+     },
+     "note": {
+      "mistake": "Children give the opinion again as the reason (\"Recess should be first because it should be first\"), give a reason for the other side, or answer a classmate with \"No, you're wrong.\" Some only wait for their turn and never respond to what was said.",
+      "words": "Say: \"An opinion is what you think. A reason tells why.\" \"Does that card tell why, or does it only say the opinion again?\" Post sentence starters: \"I think ... because ...,\" \"I agree with ... because ...,\" \"I see it differently because ...,\" \"That made me think about ...\" Ask: \"What did Mia just say? Do you agree or disagree, and why?\" From the lessons before, children need their opinion piece with its reasons and conclusion.",
+      "watch": "Listen for \"because\" followed by a real reason, and for an answer that names what a classmate said. A child who changes sides because of a reason has understood the lesson, not failed it. Every opinion is right when a real reason backs it up. This lesson has no worksheet."
      },
      "days": 2
     }
@@ -19935,8 +20139,8 @@
    "title": "Informative Writing and Research",
    "metaTitle": "Informative Writing and Research: Grade 3 Lessons",
    "metaDescription": "Grade 3 informative writing and research lessons: take notes from two sources, sort them under headings, introduce a topic, define words, and write a report.",
-   "days": 12,
-   "weeks": 2,
+   "days": 14,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -20098,6 +20302,34 @@
      },
      "writeDays": 3,
      "days": 3
+    },
+    {
+     "n": 5,
+     "point": "3:class-survey",
+     "title": "Research by Survey: Ask the Class",
+     "objective": "Children write a survey question with two or three answers, collect their classmates' answers, and report facts the results show, naming who answered as their source.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "W.3.7",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Day 1: model a question with three answers (\"Which pet would you rather have: a dog, a cat, or a fish?\"). Children come up one at a time and tap their answer on the Class Graph, then you show the bars and ask what the graph tells us. Groups write their own question and answers and ask every classmate once, with a tally mark for each answer. Day 2: each group writes a short report (the question, a bar graph, three facts, and the source) and presents it.",
+     "tool": {
+      "key": "class-graph",
+      "slug": "class-graph",
+      "name": "Class Graph"
+     },
+     "note": {
+      "mistake": "Children ask a question with too many possible answers to graph, or one only a few classmates can answer. Some ask a classmate twice, and in the report they give their own opinion (\"Dogs are the best\") instead of a fact the answers show.",
+      "words": "Say: \"A survey is research: we ask people and collect their answers. The answers are our facts.\" \"A good survey question has two or three answers, and everyone can choose one.\" \"Ask each person once and make one tally mark.\" For the report: \"Write what the answers show: More students chose a dog than a fish. Eight students chose a cat.\" \"Name your source: who answered?\" From the lessons before, children need a report with an introduction, facts, and a conclusion.",
+      "watch": "Check each question before groups ask it: two or three answers, and nothing personal or hurtful (nothing about bodies, money, or families). Right in the report: three facts that match the tallies, a total that equals the number of people asked, and the source. This lesson has no worksheet."
+     },
+     "days": 2
     }
    ]
   },
@@ -20324,8 +20556,8 @@
    "title": "Narrative Writing",
    "metaTitle": "Narrative Writing: Grade 3 Writing Lesson Plans",
    "metaDescription": "A Grade 3 narrative writing unit: plan a story, write dialogue with quotation marks, show feelings, order events with time words, and revise tired words.",
-   "days": 11,
-   "weeks": 2,
+   "days": 13,
+   "weeks": 3,
    "lessons": [
     {
      "n": 1,
@@ -20484,6 +20716,34 @@
       "mistake": "Children pick the fanciest word, not the one that fits (stared at the clock for just a second). Some change the meaning when they change a word.",
       "words": "Model first: read The dog went to its bowl aloud, try raced, crept, and wandered in its place, and say which one paints the picture you mean. Children need the story draft they wrote in the time-words lesson. Say: \"Said, went, looked, nice, big, and good are tired words. A more exact word paints a clearer picture.\" Day 1, Choose a More Exact Word: four sentences with an underlined tired word and three words to circle; exactly one fits. On Level 1 the wrong words are of another kind; on Level 2 one wrong word is of the same group, but a clue in the sentence rules it out; on Level 3 both are. Then children circle the sentence that paints a clearer picture and write why. Day 2, Revise for Words That Work: a story with eight tired words and a box of more exact words for each. Level 1 underlines four and offers two words for each; Level 2 underlines all eight; on Level 3 children find them. Last, they circle three tired words in their own draft and write the sentences again.",
       "watch": "Ask: \"Which words in the sentence help you choose?\" On Day 2 more than one word of the box can fit; the key names them all. Only the six words in the box count as tired words. A new word must keep the meaning of the sentence."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "3:record-your-story",
+     "title": "Record Your Story: Read It Smoothly",
+     "objective": "Children practice reading their own story aloud in phrases, with a voice for each character, then record it, listen back, and record it again better.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.3.5",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Day 1: type a line of dialogue from a class story on the Reading Easel, play it like a robot, scoop it into phrases, and play it again. Children mark the pauses in their own story with slashes and read it to a partner twice. Day 2: each child records the story (a tablet's voice recorder or a classroom computer), listens back with headphones, names one thing to fix, and records again. With the child's OK, play two or three for the class. Recordings stay on the school device, are never uploaded, and are deleted when the unit ends.",
+     "tool": {
+      "key": "reading-easel",
+      "slug": "reading-easel",
+      "name": "Reading Easel"
+     },
+     "note": {
+      "mistake": "Children read their own handwriting word by word or rush to get it over with, so a listener cannot follow. They read the dialogue in the same flat voice as the rest, and after listening back they record again without changing anything.",
+      "words": "Say: \"Your listener has only your voice. Read so they can follow the story.\" \"Pause at a slash, where a sentence ends, and before someone speaks.\" \"Make the character sound the way they feel: scared, excited, or tired.\" After listening back: \"Tell me one thing you will change in the next recording.\" From the lessons before, children need their finished story with its dialogue and time words.",
+      "watch": "Listen for a pace a listener can follow, a pause before each line of dialogue, and a different voice for each speaker. Right is a second recording that is better than the first in the one thing the child named. A child who cannot read their own handwriting reads from a clean copy you typed. This lesson has no worksheet."
      },
      "days": 2
     }
@@ -23181,9 +23441,9 @@
    "subject": "science",
    "title": "Materials and Rafts",
    "metaTitle": "Grade 1 Science Lesson Plans: Materials and Rafts",
-   "metaDescription": "A Grade 1 science and engineering unit: 4 lessons on what things are made of, testing what sinks or floats, designing a raft, and testing two rafts.",
-   "days": 12,
-   "weeks": 4,
+   "metaDescription": "A Grade 1 science and engineering unit: 5 lessons on what things are made of, testing what sinks or floats, designing and testing rafts, and heavy or light.",
+   "days": 14,
+   "weeks": 5,
    "lessons": [
     {
      "n": 1,
@@ -23336,6 +23596,42 @@
       "mistake": "Children count the penny that sank the raft, or drop pennies on one side. They decide which raft is better by how it looks, or test one raft more gently than the other.",
       "words": "Say: \"A fair test treats both rafts the same way: the same water, the same pennies, one at a time.\" Ask: \"Which raft held more? What made it work?\" Level 1: children draw each raft and color one circle for each penny it held, with a \"+ more\" box after 20. Level 2: a tally mark for each penny and the total. Level 3 adds one good thing and one thing to fix for each raft, and the better raft circled (or both, if they held the same).",
       "watch": "The circles or tallies must match the class count, and the total must match the tallies. The better raft held more pennies. A good thing and a thing to fix should fit what happened: \"the sides kept water out,\" \"it tipped, so add corks at the corners.\" No answer key."
+     },
+     "days": 2
+    },
+    {
+     "n": 5,
+     "point": "1:sink-float",
+     "title": "Heavy or Light? Does Heavy Always Sink?",
+     "objective": "Children compare two things on a balance scale, then test both in water, and find that being heavier does not decide whether something sinks or floats.",
+     "standards": [
+      {
+       "rel": "ahead",
+       "framework": "NGSS",
+       "code": "2-PS1-1",
+       "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "NGSS",
+       "code": "2-PS1-2",
+       "title": null
+      }
+     ],
+     "paper": [
+      {
+       "type": "G1-408",
+       "title": "Heavy or Light? Sink or Float on a Balance Scale",
+       "core": "sink-or-float-g1408",
+       "landing": "heavy-or-light-sink-or-float-scale-test"
+      }
+     ],
+     "id": "1:sink-float#heavy-or-light",
+     "routine": "Set a pan balance and a clear tub of water on towels; wipe up any spill at once so no one slips, and nothing from the test is eaten. Before class, check on the balance that the block is heavier than the rock. Test three pairs: a big wooden block and a small rock, an apple and a metal spoon, a pine cone and a small potato; then drop in a lemon, a leaf, and a nail. For each pair, children say which side of the balance goes down, predict with a thumbs-up (floats) or thumbs-down (sinks) what the heavier thing will do, and watch both go in the water. Record each pair on a chart: heavier, lighter, floats, sinks.",
+     "note": {
+      "mistake": "Children decide by weight alone: the heavier thing must sink. When the heavy block or apple floats, they think the test went wrong. On the page, some circle the heavier thing on every scale.",
+      "words": "Say: \"The balance shows which one is heavier. It does not tell us what the water will do.\" Ask: \"The block was heavier than the rock. Which one floated?\" \"The low side of the scale holds the heavier thing. Now think about what each thing is made of.\" On Heavy or Light? Sink or Float on a Balance Scale (one page), each card shows two things on a scale, and children circle the thing that floats. On two cards the heavier thing floats (for example a log beside a hammer); on the other two the lighter thing floats (a feather beside a rock).",
+      "watch": "Right: on every card, the circled thing is the one that floats, whichever side is low (check it against the answer key of the page you printed). The page draws its pairs from these: a log, pumpkin, ball, apple, lemon, pencil, feather, leaf, and pine cone float; a hammer, pliers, nail, rock, and potato sink. A child who circles by weight tests that pair in the tub again."
      },
      "days": 2
     }
@@ -25662,9 +25958,9 @@
    "subject": "science",
    "title": "Life Cycles and Traits",
    "metaTitle": "Grade 3 Science Lesson Plans: Life Cycles and Traits",
-   "metaDescription": "A Grade 3 science unit: 5 lessons on butterfly and frog life cycles, flowers and seeds, raising mealworms, and traits from parents and from the environment.",
-   "days": 15,
-   "weeks": 5,
+   "metaDescription": "A Grade 3 science unit: 6 lessons on butterfly and frog life cycles, flowers and seeds, raising mealworms, traits from parents and the environment, and variation.",
+   "days": 17,
+   "weeks": 6,
    "lessons": [
     {
      "n": 1,
@@ -25817,6 +26113,34 @@
       "mistake": "Children think the short plant is a different kind of bean, or that every trait comes from the parents. They think a change from the environment, such as Max getting heavy, passes to his puppies.",
       "words": "Say: \"Some traits come from the parents. The environment, such as water, light, food, and exercise, can change other traits, such as height and weight.\" Ask: \"Was this trait there from the start, or did the environment change it?\" Level 1: children cut out four cards and glue each under \"a trait from the parents\" or \"a trait changed by the environment.\" Level 2 has eight cards. Level 3 adds \"Both bean plants grew from the same kind of seed, but ___. This shows that the environment can change ___.\"",
       "watch": "From the parents: a kitten born with long, fluffy fur; Max's long, floppy ears; a puppy born with spotted fur; the color of a bean plant's flowers. Changed by the environment: a bean plant that stayed short with too little water; Max getting heavy from too much food and little exercise; a plant with pale leaves after a week in a dark closet; a tree that grew bent by strong winds. Level 3: the one watered once a week grew shorter, with fewer leaves; \"traits such as height.\" No answer key."
+     },
+     "days": 2
+    },
+    {
+     "n": 6,
+     "point": "3:variation-in-a-group",
+     "title": "Peas in a Pod: Not All the Same",
+     "objective": "Children collect data from a group of living things of one kind (fresh pea pods), graph it, and use it as evidence that traits vary within a group.",
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "NGSS",
+       "code": "3-LS3-1",
+       "title": null
+      }
+     ],
+     "paper": [],
+     "led": true,
+     "routine": "Buy garden peas in the pod (shelling peas, not snow or sugar snap peas), one per child; check allergies first (peas are legumes), nobody eats them, and everyone washes hands afterward. Day 1: children open their pod, count the peas, and write the count on a record card with their name and on a sticky note; the notes go on a number line on the board. Then each child taps their answer on the Class Graph (5 or fewer, 6 or 7, 8 or more). Each pod and its peas go in a bag with the child's name in the refrigerator. Day 2: children measure their pod in centimeters, add it to the card, line the pods up from shortest to longest, and write a claim with evidence.",
+     "tool": {
+      "key": "class-graph",
+      "slug": "class-graph",
+      "name": "Class Graph"
+     },
+     "note": {
+      "mistake": "Children expect every pod from one kind of plant to be the same, and call a pod with fewer peas \"broken\" or \"wrong.\" Others think every difference comes from the parent plant and forget sun, water, and space.",
+      "words": "Say: \"These pods all come from the same kind of plant. Are they all the same?\" \"Scientists call these differences variation.\" Ask: \"What do the number line and the graph show? Does every pod have the same number of peas?\" Claim frame: \"Pea pods of one kind are not all the same. My evidence is ...\" Link back: \"Some differences come from the parent plant and some from where it grew, like the two bean plants we watered differently.\"",
+      "watch": "Right: a claim that the pods vary, with evidence from the class data (for example, \"Our pods had from 4 to 9 peas\" or \"The longest pod was 3 centimeters longer than the shortest\"). Any count is right if it is the pod in the child's hand. Keep the talk on the peas, never on children's bodies. This lesson has no worksheet."
      },
      "days": 2
     }
@@ -37298,9 +37622,9 @@
    "grade": "1",
    "subject": "literacy",
    "title": "Grade 1 Reading and Language Scope and Sequence",
-   "metaTitle": "Grade 1 ELA Scope and Sequence with Pacing Guide (26 Weeks)",
-   "metaDescription": "A Grade 1 ELA scope and sequence: 10 reading and language units in teaching order over about 26 weeks, with each unit's lessons and Common Core standards.",
-   "weeks": 26,
+   "metaTitle": "Grade 1 ELA Scope and Sequence with Pacing Guide (28 Weeks)",
+   "metaDescription": "A Grade 1 ELA scope and sequence: 10 reading and language units in teaching order over about 28 weeks, with each unit's lessons and Common Core standards.",
+   "weeks": 28,
    "framework": "Common Core",
    "units": [
     {
@@ -37482,16 +37806,18 @@
      "id": "g1-reading-to-learn-informational-texts",
      "slug": "reading-to-learn-informational-texts-grade-1-unit",
      "title": "Reading to Learn: Informational Texts",
-     "weeks": 2,
+     "weeks": 3,
      "from": 23,
-     "to": 24,
+     "to": 25,
      "lessons": [
       "Facts in the text",
       "The main topic and key details",
       "Text features: titles, headings, bold words, pictures, captions, and a glossary",
-      "Two animal fact files: same and different"
+      "Two animal fact files: same and different",
+      "Follow Written Directions"
      ],
      "standards": [
+      "RF.1.4.a",
       "RI.1.1",
       "RI.1.2",
       "RI.1.5"
@@ -37501,14 +37827,15 @@
      "id": "g1-two-syllable-words",
      "slug": "two-syllable-words-grade-1-unit",
      "title": "Two-Syllable Words",
-     "weeks": 2,
-     "from": 25,
-     "to": 26,
+     "weeks": 3,
+     "from": 26,
+     "to": 28,
      "lessons": [
       "Every syllable has a vowel",
       "Compound words and two-part words",
       "Syllables",
-      "Tricky words: said, was, of, could"
+      "Tricky words: said, was, of, could",
+      "Join the Syllables, Read the Word"
      ],
      "standards": [
       "RF.1.3.d",
@@ -37525,9 +37852,9 @@
    "grade": "2",
    "subject": "literacy",
    "title": "Grade 2 Reading and Writing Scope and Sequence",
-   "metaTitle": "Grade 2 ELA Scope and Sequence with Pacing Guide (27 Weeks)",
-   "metaDescription": "A Grade 2 ELA scope and sequence: 10 reading and writing units in teaching order over about 27 weeks, with each unit's lessons and Common Core standards.",
-   "weeks": 27,
+   "metaTitle": "Grade 2 ELA Scope and Sequence with Pacing Guide (28 Weeks)",
+   "metaDescription": "A Grade 2 ELA scope and sequence: 10 reading and writing units in teaching order over about 28 weeks, with each unit's lessons and Common Core standards.",
+   "weeks": 28,
    "framework": "Common Core",
    "units": [
     {
@@ -37707,20 +38034,23 @@
      "id": "g2-stories-beginnings-endings-and-versions",
      "slug": "stories-beginnings-endings-and-versions-grade-2-unit",
      "title": "Stories: Beginnings, Endings, and Versions",
-     "weeks": 2,
+     "weeks": 3,
      "from": 24,
-     "to": 25,
+     "to": 26,
      "lessons": [
       "How a story begins and ends",
       "Different voices for different characters",
       "Two versions of one tale",
-      "Book club talk: build on what others say"
+      "Book club talk: build on what others say",
+      "Tell About Something That Happened"
      ],
      "standards": [
       "RL.2.5",
       "RL.2.6",
       "RL.2.9",
-      "SL.2.1.b"
+      "SL.2.1.b",
+      "SL.2.2",
+      "SL.2.4"
      ]
     },
     {
@@ -37728,8 +38058,8 @@
      "slug": "opinion-writing-and-letters-grade-2-unit",
      "title": "Opinion Writing and Letters",
      "weeks": 2,
-     "from": 26,
-     "to": 27,
+     "from": 27,
+     "to": 28,
      "lessons": [
       "Plan an opinion: reasons and linking words",
       "Draft an opinion piece",
@@ -37751,9 +38081,9 @@
    "grade": "3",
    "subject": "literacy",
    "title": "Grade 3 Reading and Language Scope and Sequence",
-   "metaTitle": "Grade 3 ELA Scope and Sequence with Pacing Guide (24 Weeks)",
-   "metaDescription": "A Grade 3 ELA scope and sequence: 10 reading and language units in teaching order over about 24 weeks, with each unit's lessons and Common Core standards.",
-   "weeks": 24,
+   "metaTitle": "Grade 3 ELA Scope and Sequence with Pacing Guide (28 Weeks)",
+   "metaDescription": "A Grade 3 ELA scope and sequence: 10 reading and language units in teaching order over about 28 weeks, with each unit's lessons and Common Core standards.",
+   "weeks": 28,
    "framework": "Common Core",
    "units": [
     {
@@ -37804,16 +38134,18 @@
      "id": "g3-stories-evidence-lessons-characters",
      "slug": "stories-evidence-lessons-and-characters-grade-3-unit",
      "title": "Stories: Evidence, Lessons, and Characters",
-     "weeks": 2,
+     "weeks": 3,
      "from": 6,
-     "to": 7,
+     "to": 8,
      "lessons": [
       "Show Where the Story Says It",
       "Retell a Story and Find Its Central Message",
       "Characters: Traits, Feelings, and Actions",
-      "Talk About a Story"
+      "Talk About a Story",
+      "Read Aloud with Expression: Poems and Fables"
      ],
      "standards": [
+      "RF.3.4.b",
       "RL.3.1",
       "RL.3.2",
       "RL.3.3",
@@ -37825,8 +38157,8 @@
      "slug": "reading-to-learn-informational-texts-grade-3-unit",
      "title": "Reading to Learn: Informational Texts",
      "weeks": 3,
-     "from": 8,
-     "to": 10,
+     "from": 9,
+     "to": 11,
      "lessons": [
       "Answer with Evidence",
       "Main Idea and Key Details",
@@ -37846,16 +38178,18 @@
      "id": "g3-opinion-writing",
      "slug": "opinion-writing-grade-3-unit",
      "title": "Opinion Writing",
-     "weeks": 2,
-     "from": 11,
-     "to": 12,
+     "weeks": 3,
+     "from": 12,
+     "to": 14,
      "lessons": [
       "State an opinion and plan the reasons",
       "Reasons with linking words",
       "End with a concluding statement",
-      "Revise and edit an opinion piece"
+      "Revise and edit an opinion piece",
+      "Opinion Talk: Back It Up with a Reason"
      ],
      "standards": [
+      "SL.3.1.d",
       "W.3.1.a",
       "W.3.1.c",
       "W.3.1.d",
@@ -37867,8 +38201,8 @@
      "slug": "parts-of-speech-grade-3-unit",
      "title": "Parts of Speech",
      "weeks": 2,
-     "from": 13,
-     "to": 14,
+     "from": 15,
+     "to": 16,
      "lessons": [
       "What each word does in a sentence",
       "Plural nouns: regular and irregular",
@@ -37886,14 +38220,15 @@
      "id": "g3-informative-writing-and-research",
      "slug": "informative-writing-and-research-grade-3-unit",
      "title": "Informative Writing and Research",
-     "weeks": 2,
-     "from": 15,
-     "to": 16,
+     "weeks": 3,
+     "from": 17,
+     "to": 19,
      "lessons": [
       "Take notes and sort them",
       "Introduce a topic and group the facts",
       "Facts, definitions, and details",
-      "A short research report"
+      "A short research report",
+      "Research by Survey: Ask the Class"
      ],
      "standards": [
       "W.3.2.a",
@@ -37907,8 +38242,8 @@
      "slug": "sentences-and-conventions-grade-3-unit",
      "title": "Sentences and Conventions",
      "weeks": 3,
-     "from": 17,
-     "to": 19,
+     "from": 20,
+     "to": 22,
      "lessons": [
       "Joining words: and, but, so, because, when",
       "Simple, compound, and complex sentences",
@@ -37928,17 +38263,19 @@
      "id": "g3-narrative-writing",
      "slug": "narrative-writing-grade-3-unit",
      "title": "Narrative Writing",
-     "weeks": 2,
-     "from": 20,
-     "to": 21,
+     "weeks": 3,
+     "from": 23,
+     "to": 25,
      "lessons": [
       "Plan a story: characters, setting, problem",
       "Dialogue and description",
       "Time words that order the events",
-      "Revise for words that work"
+      "Revise for words that work",
+      "Record Your Story: Read It Smoothly"
      ],
      "standards": [
       "L.3.3.a",
+      "SL.3.5",
       "W.3.3.a",
       "W.3.3.b",
       "W.3.3.c"
@@ -37949,8 +38286,8 @@
      "slug": "point-of-view-and-comparing-texts-grade-3-unit",
      "title": "Point of View and Comparing Texts",
      "weeks": 3,
-     "from": 22,
-     "to": 24,
+     "from": 26,
+     "to": 28,
      "lessons": [
       "Chapters, scenes, and stanzas",
       "Whose point of view?",
@@ -38122,8 +38459,8 @@
    "subject": "science",
    "title": "Grade 1 Science Scope and Sequence",
    "metaTitle": "Grade 1 Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "6 Grade 1 science units in teaching order, about 27 weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
-   "weeks": 27,
+   "metaDescription": "6 Grade 1 science units in teaching order, about 28 weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "weeks": 28,
    "framework": "NGSS",
    "units": [
     {
@@ -38226,14 +38563,15 @@
      "id": "g1-materials-and-rafts",
      "slug": "materials-and-rafts-grade-1-unit",
      "title": "Materials and Rafts",
-     "weeks": 4,
+     "weeks": 5,
      "from": 24,
-     "to": 27,
+     "to": 28,
      "lessons": [
       "What Is It Made Of?",
       "Sink or Float? Predict and Test",
       "Design a Raft",
-      "Test Two Rafts"
+      "Test Two Rafts",
+      "Heavy or Light? Does Heavy Always Sink?"
      ],
      "standards": []
     }
@@ -38372,8 +38710,8 @@
    "subject": "science",
    "title": "Grade 3 Science Scope and Sequence",
    "metaTitle": "Grade 3 Science Scope and Sequence with Pacing Guide",
-   "metaDescription": "5 Grade 3 science units in teaching order, about 25 weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
-   "weeks": 25,
+   "metaDescription": "5 Grade 3 science units in teaching order, about 26 weeks of three science sessions a week, with each unit's lessons and its NGSS standards.",
+   "weeks": 26,
    "framework": "NGSS",
    "units": [
     {
@@ -38440,15 +38778,16 @@
      "id": "g3-life-cycles-and-traits",
      "slug": "life-cycles-and-traits-grade-3-unit",
      "title": "Life Cycles and Traits",
-     "weeks": 5,
+     "weeks": 6,
      "from": 16,
-     "to": 20,
+     "to": 21,
      "lessons": [
       "Butterfly and Frog Life Cycles Compared",
       "Flowers Make Seeds",
       "Raise Mealworms Through Their Life Cycle",
       "Traits from Parents",
-      "Traits the Environment Changes"
+      "Traits the Environment Changes",
+      "Peas in a Pod: Not All the Same"
      ],
      "standards": [
       "3-LS1-1",
@@ -38461,8 +38800,8 @@
      "slug": "surviving-in-a-changing-world-grade-3-unit",
      "title": "Surviving in a Changing World",
      "weeks": 5,
-     "from": 21,
-     "to": 25,
+     "from": 22,
+     "to": 26,
      "lessons": [
       "Animals in Groups",
       "Hide and Survive: Camouflage",

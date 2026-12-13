@@ -7767,9 +7767,14 @@
    "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
   },
   "3:prepare-reading-aloud": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-08 for the German literacy year design (Stage F-4, Klasse 3); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-4, 2026-12-08: the line the German designer of the year gave the lesson (design.de.literacy.json); read again by the German note writer with the unit"
+   "rows": [
+    {
+     "id": "ELAR.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Marking pauses and stressed words and practicing the reading is «use appropriate fluency rate, accuracy, and prosody when reading grade-level text».",
+   "review": "Stage E-5 2026-12-13"
   },
   "3:read-aloud-to-an-audience": {
    "none": "not yet read against this curriculum",
@@ -8112,9 +8117,18 @@
    "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "2:tell-an-event-orally": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-09 for the Swedish literacy year design (Stage F-3, batch SV-2b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-09: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "ELAR.2.1.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.1.A",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the event in order is «share information and ideas that focus on the topic under discussion, speaking clearly at an appropriate pace»; listening so as to tell it back is «listen actively, ask relevant questions to clarify information, and answer questions using multi-word responses».",
+   "review": "Stage E-5 2026-12-13"
   },
   "2:listen-and-comment": {
    "none": "not yet read against this curriculum",
@@ -8252,9 +8266,18 @@
    "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
   },
   "3:opinion-and-reason-in-talk": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-10 for the Swedish literacy year design (Stage F-3, batch SV-3b); no unit of this language teaches it yet. Read it again when one does.",
-   "review": "Stage F-3, 2026-12-10: the line the Swedish designer of the year gave the lesson (design.sv.literacy.json); the F-4 note writer reads it again with the unit"
+   "rows": [
+    {
+     "id": "ELAR.3.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answering what a classmate just said is «listen actively, ask relevant questions to clarify information, and make pertinent comments»; giving one's opinion with a reason to the group is «speak coherently about the topic under discussion».",
+   "review": "Stage E-5 2026-12-13"
   },
   "3:give-and-follow-directions": {
    "none": "not yet read against this curriculum",
@@ -8425,6 +8448,56 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "3:class-survey": {
+   "rows": [
+    {
+     "id": "ELAR.3.13.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.13.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.13.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.13.H",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a survey question is «generate questions on a topic for formal and informal inquiry»; asking every classmate and tallying the answers is «identify and gather relevant information from a variety of sources», the class being a «primary source»; the report with its graph is «use an appropriate mode of delivery, whether written, oral, or multimodal, to present results».",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:record-your-story": {
+   "rows": [
+    {
+     "id": "ELAR.3.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Practicing and recording one's story in phrases, with a voice for each character, is «use appropriate fluency rate, accuracy, and prosody when reading grade-level text»; recording it for a listener is «speak coherently ... employing eye contact, speaking rate, volume, enunciation, and the conventions of language».",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:variation-in-a-group": {
+   "rows": [
+    {
+     "id": "SCI.3.1.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.1.F",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting the peas and measuring the pods is «collect observations and measurements as evidence»; the class bar graph and the line of pods from shortest to longest are «construct appropriate graphic organizers to collect data, including tables, bar graphs». The Grade 3 TEKS name no standard on inherited traits, so no content row is claimed.",
+   "review": "Stage E-5 2026-12-13"
   }
  }
 }

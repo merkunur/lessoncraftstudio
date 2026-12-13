@@ -126,7 +126,8 @@
         "K:story-sequencing",
         "1:story-sequencing",
         "2:retell-with-starters",
-        "3:story-arc"
+        "3:story-arc",
+        "2:tell-an-event-orally"
       ]
     },
     "fraction-kitchen": {
@@ -179,7 +180,8 @@
     "syllable-splitter": {
       "points": [
         "K:count-syllables",
-        "1:syllables-split"
+        "1:syllables-split",
+        "1:word-families-syllable-reading"
       ]
     },
     "estimation-jar": {
@@ -251,7 +253,8 @@
       "points": [
         "2:reading-in-phrases",
         "3:sentence-parts",
-        "3:prepare-reading-aloud"
+        "3:prepare-reading-aloud",
+        "3:record-your-story"
       ],
       "note": "reading fluency (phrasing): no teaching point covers fluency yet"
     },
@@ -259,7 +262,9 @@
       "points": [
         "1:picture-graphs-sort-count",
         "1:bar-graphs",
-        "2:bar-graphs"
+        "2:bar-graphs",
+        "3:class-survey",
+        "3:variation-in-a-group"
       ]
     },
     "folding-sheet": {

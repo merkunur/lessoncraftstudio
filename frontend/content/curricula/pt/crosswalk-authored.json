@@ -6748,6 +6748,21 @@
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-13 for the Swedish NO/SO year design (batch NOSO-2); no unit of this language teaches it yet. Read it again when one does.",
    "review": "Swedish NO/SO åk 2, 2026-12-13: the Lgr22 lines the Swedish designer of the year gave the lesson (design.sv.no.json / design.sv.so.json `cites.lgr22`); read again by the Swedish note writer with the unit"
+  },
+  "3:class-survey": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-13 for the English literacy of Grade 3 (Stage E-5: a lesson the teacher leads, with a routine and a tool); no unit of this language teaches it yet. Read it against the wording when one does.",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:record-your-story": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-13 for the English literacy of Grade 3 (Stage E-5: a lesson the teacher leads, with a routine and a tool); no unit of this language teaches it yet. Read it against the wording when one does.",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:variation-in-a-group": {
+   "none": "not yet read against this curriculum",
+   "why": "The point was added on 2026-12-13 for the English science of Grade 3 (Stage E-5: a data investigation the teacher leads, with real pea pods and the Class Graph); no unit of this language teaches it yet. Read it against the wording when one does.",
+   "review": "Stage E-5 2026-12-13"
   }
  }
 }

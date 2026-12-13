@@ -4100,8 +4100,19 @@
    "by": "code"
   },
   "2:tell-an-event-orally": {
-   "none": "the point names no standard of these documents (\"READINESS:tell-an-event-orally\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SL.2.2",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:ask-to-clarify": {
    "none": "the point names no standard of these documents (\"READINESS:ask-to-clarify\")",
@@ -4386,8 +4397,14 @@
    "by": "code"
   },
   "3:opinion-and-reason-in-talk": {
-   "none": "the point names no standard of these documents (\"READINESS:opinion-and-reason-in-talk\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.3.1.d",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:ask-and-summarize": {
    "none": "the point names no standard of these documents (\"READINESS:ask-and-summarize\")",
@@ -4639,6 +4656,16 @@
    ],
    "by": "code"
   },
+  "3:class-survey": {
+   "rows": [
+    {
+     "id": "W.3.7",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:joining-words": {
    "rows": [
     {
@@ -4765,6 +4792,16 @@
    ],
    "by": "code"
   },
+  "3:record-your-story": {
+   "rows": [
+    {
+     "id": "SL.3.5",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
   "3:revise-a-story": {
    "none": "the point names no standard of these documents (\"READINESS:revise-a-story\")",
    "by": "code"
@@ -4828,8 +4865,14 @@
    "by": "code"
   },
   "3:prepare-reading-aloud": {
-   "none": "the point names no standard of these documents (\"READINESS:prepare-reading-aloud\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "RF.3.4.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:read-aloud-to-an-audience": {
    "none": "the point names no standard of these documents (\"READINESS:read-aloud-to-an-audience\")",
@@ -6267,6 +6310,16 @@
    "rows": [
     {
      "id": "3-LS4-1",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "code"
+  },
+  "3:variation-in-a-group": {
+   "rows": [
+    {
+     "id": "3-LS3-1",
      "rel": "teaches",
      "grade": "3"
     }

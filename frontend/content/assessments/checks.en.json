@@ -10842,7 +10842,8 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5
    ],
    "forms": {
     "A": {
@@ -10973,6 +10974,13 @@
      "title": "Tricky words: said, was, of, could",
      "type": "G1-603",
      "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Join the Syllables, Read the Word",
+     "type": "G1-331",
+     "tasks": 2
     }
    ],
    "notCovered": [],
@@ -10995,6 +11003,10 @@
       [
        "b8d3eee3631fbcf8",
        "d387463ea883d028"
+      ],
+      [
+       "51311028c7160577",
+       "0a88efb740f3ab9b"
       ]
      ],
      "pos": [
@@ -11005,6 +11017,10 @@
       [
        5,
        3
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -11031,6 +11047,10 @@
       [
        "write 1",
        "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -11045,6 +11065,10 @@
       [
        2,
        1
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -11070,6 +11094,10 @@
       [
        "992b0a2dd0c73a32",
        "bebb204c1eb0f6d6"
+      ],
+      [
+       "18e54b600d795d1f",
+       "03fb619689ef088c"
       ]
      ],
      "pos": [
@@ -11080,6 +11108,10 @@
       [
        7,
        5
+      ],
+      [
+       null,
+       null
       ],
       [
        null,
@@ -11106,6 +11138,10 @@
       [
        "write 1",
        "write 1"
+      ],
+      [
+       "write 1",
+       "write 1"
       ]
      ],
      "sizes": [
@@ -11120,6 +11156,10 @@
       [
        1,
        2
+      ],
+      [
+       0,
+       0
       ],
       [
        0,
@@ -12523,7 +12563,8 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5
    ],
    "forms": {
     "A": {
@@ -13227,7 +13268,8 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5
    ],
    "forms": {
     "A": {
@@ -13555,7 +13597,9 @@
      "tasks": 3
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -13975,7 +14019,8 @@
     }
    ],
    "notCovered": [
-    4
+    4,
+    5
    ],
    "forms": {
     "A": {
@@ -14401,7 +14446,9 @@
      "tasks": 3
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -17840,7 +17887,9 @@
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    5
+   ],
    "forms": {
     "A": {
      "pages": 3,
@@ -20986,7 +21035,9 @@
      "tasks": 2
     }
    ],
-   "notCovered": [],
+   "notCovered": [
+    6
+   ],
    "forms": {
     "A": {
      "pages": 5,

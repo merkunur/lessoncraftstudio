@@ -3507,6 +3507,40 @@
    ],
    "why": "Listing a reason for and against each choice, asking another group a question, and recording the decision the class reached and why I can accept it use deliberative processes when making decisions or reaching judgments as a group (D2.Civ.9, 3-5).",
    "review": "batch-s3 2026-11-25"
+  },
+  "2:tell-an-event-orally": {
+   "rows": [
+    {
+     "id": "SL.2.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling a partner one event in order with when, where, who, and what happened is SL.2.4 (tell a story or recount an experience with appropriate facts and relevant, descriptive details); the partner telling it back is SL.2.2 (recount key ideas or details of information presented orally).",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:prepare-reading-aloud": {
+   "rows": [
+    {
+     "id": "RF.3.4.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Marking a poem and a fable for pauses and stress and practicing them until they sound like talking is RF.3.4.b (read grade-level prose and poetry orally with accuracy, appropriate rate, and expression on successive readings).",
+   "review": "Stage E-5 2026-12-13"
+  },
+  "3:opinion-and-reason-in-talk": {
+   "rows": [
+    {
+     "id": "SL.3.1.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying what one thinks with a reason, answering a classmate's reason, and changing or keeping one's view for a reason is SL.3.1.d (explain their own ideas and understanding in light of the discussion).",
+   "review": "Stage E-5 2026-12-13"
   }
  }
 }

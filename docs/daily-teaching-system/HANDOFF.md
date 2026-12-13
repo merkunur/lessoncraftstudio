@@ -1,51 +1,61 @@
-# Daily Teaching System: handoff, last updated 2026-12-08 (first written 2026-11-18)
+# Daily Teaching System: handoff, last updated 2026-12-13 (first written 2026-11-18)
 
-## ⭐ START HERE (2026-12-08) — this section supersedes every "where to start" note further down
+## ⭐ START HERE (2026-12-13) — this section supersedes every "where to start" note further down
 
-1. **Measure first:** `node scripts/daily/status.js` → `docs/daily-teaching-system/STATUS.md`: every content type the
-   plan asks for (PLAN.md §13 + the per-language Parts), measured per language from the real data files, plus the
-   prepared work that already exists per language. Trust it over any prose, including this file. Its last section lists EVERY planning document
-   (the Fable master plan, Part designs, year designs, curricula, demand harvest, approved plans) with when to read
-   it; a planning file not yet indexed is flagged there. Read the ALWAYS ones in full, and the Part/year design of
-   whatever you build before you brief or build it.
-2. **The plan is PLAN.md** (written in detail by a Fable model; the operator paid heavily for it). A language is
-   complete only when EVERY row of STATUS.md is done AND its science/health/social subject is built AND its
-   DEFECT-QUEUE items are done. Never work from a shorter list. Read §13 and the Part sections of anything you touch.
-   (status.js checks checklist pages per framework, not per grade band: also check that every grade band the units
-   teach has its page, e.g. German Deutsch Klasse 3-4.)
-3. **Never redo or skip prepared work:** before writing any brief, look in `C:\Users\rkgen\lcs-stage-d\stage-f\` for that
-   language's folders (STATUS.md lists them: designs, LINES files, batch folders, briefs), in `scripts/readers/scope.<loc>.js`,
-   `frontend/content/curricula/<loc>*` (registries) and `docs/daily-teaching-system/year/` (copyable briefs). Reuse them.
-4. **Order (operator goal 2026-12-08):** de → sv → fr → no → nl → fi → da → it → es-MX → pt-BR, one at a time, each
-   finished live before the next. English gaps found 2026-12-08 (85 science/health/social/theme/thinking units without
-   a unit check; NGSS/C3/NHES/TEKS checklist pages) are done right after German, before Swedish.
-5. **State at the end of 2026-12-08 (late; everything below is LIVE unless named):** German is complete except:
-   - (a) the 16 accepted batch-D drawings in `C:\Users\rkgen\lcs-stage-d\stage-f\sach-de\art\batch-D\` (Kinderrechte ×8,
-     Gemeinderat, Grenzen/Situationskarten ×6, Steinzeit-Jagd; notes BATCH-D-NOTES.md) are NOT installed: install them
-     into the colour-art overlay (art-src/colour/sachunterricht + lock + `tools/colour-art.js install`) and wire them
-     into the su-de-3 Kinderrechte / Gemeinderat / Grenzen / Steinzeit pages the same way commit 53ab6c962 wired 12
-     drawings (a picture never tells the answer: balance unpictured rows per column; a row's picture shows that row),
-     then republish those Level Sets in place (section 6 chain, live slugs from each deck's manifest deck_id). Of the
-     earlier 47 drawings 12 are wired and live; the other 35 stay out ON PURPOSE (each would give an answer away or
-     contradict its row — reasons in PLAN.md 2026-12-08 late). Drawings that would unlock more pages (draw in batch E):
-     Radiergummi, Plastiklineal, Wollfaden (Strom L3), Teig kneten (Brot L2), Hochrad (G3-736), Ohrstöpsel (G3-727),
-     water saving/wasting scenes + Altöl-in-den-Gully (G3-721);
-   - (b) checklist pages for Sachunterricht (Bayern HSU, NRW, Sachsen) and Deutsch Klasse 3-4 (Bayern 3-4, Sachsen 3);
-   - (c) German readers (Part 8.4, design PART-8-DESIGN.md; `scripts/readers/scope.de.js` exists → lexicon, pilot 12 → 60
-     → 150 → 300, hubs);
-   - (d) the German defect queue (`sach-de/BRIEF-DEFECT-DE.md`, written, not started; the source fix is global).
-   DONE today and live: Part 11.8 German (5db08306f) + false free-plan claims fixed in 11 languages; every worksheet
-   landing links lesson plans or indexable unit pages (1fd499d03 — never link /teach, it is noindex); the Level Set
-   ladder strip restored on 33,588 pages in 11 languages and every republish script now re-adds it (1afecb664).
-   Then the English gaps, then Swedish from STATUS.md's Swedish rows and its prepared folders (batch-sv-2a brief ready).
-6. **Rules:** CLAUDE.md + MEMORY.md; at most 2 opus agents at a time (never a third, not even for a quick redraw);
-   decide, do not flag; best SEO always (indexed pages too); no tests of self-evident things; worksheet landings ↔
-   lesson plans are linked at render (automatic); in-place republish → section 6 chain, then
-   `inject-deck-ladder.js --locale=<l> --check` must say missing 0 · stale 0; delete leftovers.
-   Before any SEO link: is the TARGET page indexed, is the anchor descriptive, is it relevant? Before trusting a
-   patch: did it print what it changed? (`node - <<EOF < /dev/null` runs an EMPTY script.)
-7. **At the end of every session:** re-run status.js, append the day to PLAN.md, REPLACE this START HERE section (never
+1. **Measure first:** `node scripts/daily/status.js` → `docs/daily-teaching-system/STATUS.md` (measured rows per language
+   + the index of every planning document, with when to read each). Trust it over any prose, including this file. Read
+   the ALWAYS documents in full and the Part/year design of whatever you build before you brief or build it.
+2. **The plan is PLAN.md** (Fable's detailed plan, paid for). A language is complete only when EVERY STATUS.md row is done
+   AND its science/health/social subject is built AND its DEFECT-QUEUE items are done. Never a shorter list (§13 + Parts).
+3. **Never redo or skip prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
+   `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
+4. **Order:** de → sv → fr → no → nl → fi → da → it → es-MX → pt-BR, one language finished and live before the next.
+   **German and the English gaps are COMPLETE** (STATUS en + de all ✅). **Swedish is the current language.**
+5. **Swedish state at 2026-12-13 (everything LIVE unless named; PLAN.md last entry lists the commits).** STATUS sv: every
+   row ✅ (units math 32 + literacy 33, all with checks, year checks, placement, sub plans, checklist, Småböcker + hubs);
+   `coverage.js --loc=sv --gate` passes (2 gaps by ruling). Svenska is built to the whole year F–3. What Swedish still
+   owes, IN THIS ORDER:
+   - (a) **Vikarielektioner for svenska åk 3** (plan-3-literacy, 29 weeks + 3 times-of-year lessons). The brief is
+     written and ready: `C:\Users\rkgen\lcs-stage-d\stage-f\subdays-sv\BRIEF-SUBDAYS-SV3.md` (one opus agent). Then
+     commit, `bash scripts/units/upload-teacher-files.sh sv` + the sub-plan upload steps the agent names, deploy, verify.
+   - (b) **NOSO-2 (NO/SO åk 2): BUILT and committed (d34f09215), NOT published.** 14 types G2-742…755 + 19 German/English
+     types made Swedish; gate `scripts/worksheet-gen/qa/verify-noso-sv-2.js` 0 failures. Waiting for drawings (NOT to
+     publish yet): G2-746, G2-750, G2-751, G2-752, G2-754, G2-755, and G3-712 (slots in `noso-sv\PICTURES.json`). Next:
+     ONE native + pedagogical reviewer over `noso-sv\nos2-TEXT-DUMP.md` + `nos2-sheets\` (copy
+     `noso-sv\REVIEW-BRIEF-NOSO1.md`), fix at the source, then publish the complete types as Level Set **yfu** (clone
+     `tools/level-set/year-noso-sv1.config.js` + `check-zips-yfs.js`; recipe below), teaching points (clone
+     `scripts/units/year/add-points-noso1.sv.js`), `bash scripts/units/year/after-publish.sh yfu <codes>`, screen-rule
+     print-only codes if it FAILs, commit, deploy, verify.
+   - (c) **NO/SO drawings for åk 2 + åk 3** (78 for åk 2, 142 for the year; `noso-sv\PICTURES.md`): one artist agent
+     (copy `noso-sv\BRIEF-ART-NOSO1.md`; batch-1 accepted drawings show the style), judged beside the library; install
+     like batch 1 (colour-art overlay + lock), then publish the waiting NOSO-2 types.
+   - (d) **NOSO-3 (åk 3 NO/SO types)** from `YEAR-DESIGN.sv.noso.md` + `scripts/units/year/match.sv.{no,so}.json`
+     (clone `noso-sv\BRIEF-NOSO2.md`).
+   - (e) **NO/SO units F–3** (design: 42 units, 157 lessons, `design.sv.{no,so}.json`), then their sub plans, unit
+     checks, checks of the year, checklist pages (the German Sachunterricht order).
+   - (f) **Swedish Part 11.8 native audit** of the product-page strings (German precedent 5db08306f).
+   - (g) **Swedish defect batch** (DEFECT-QUEUE.md, sv items incl. «Hjärteorden» → «hjärtord» and the three G3-779/G3-781
+     sheet items from 2026-12-10), one batch, then the in-place republish chain.
+   Then French.
+6. **Level Set publish recipe (Swedish batches):** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →
+   `node tools/level-set/build-waves.js <config>` → `node cli.js generate --wave waves/wave-<prefix>-sv.json` →
+   `node tools/level-set/drop-same-pages.js <prefix>` → `node tools/level-set/check-zips-<prefix>.js` →
+   `node scripts/publish-cli/scan-staged-desc-band.js scripts/worksheet-gen/out/staging/wave-<prefix>-sv` → scp to
+   `/var/www/lcs-media/_staging/<prefix>/` → publish-wave `--locales=sv --noindex` (dry run, then `--confirm`) →
+   `bash scripts/units/year/after-publish.sh <prefix> <codes>` → on a screen-rule FAIL add the codes to
+   `LEVEL_SET_PRINT_ONLY_VARIATIONS` (`frontend/config/interactive-level-set-types.ts`), `node scripts/teaching-graph/build-assets.js`,
+   and check `out/teaching-graph/screen-rule.txt` has 0 lines for the batch. Prefixes used: yfo…yft; next free **yfu**.
+7. **Rules:** CLAUDE.md + MEMORY.md; at most 2 opus agents at a time (count the running ones); decide, do not flag; best
+   SEO always; no tests of self-evident things; worksheet landings ↔ lesson plans are linked at render; in-place republish
+   → section 6 chain, then `inject-deck-ladder.js --locale=<l> --check` must say missing 0 · stale 0; delete leftovers.
+   Local deploy gates: `grep -o "^node /opt/lessoncraftstudio/scripts/[^|]*|| {[^}]*exit 1" deploy.sh` — on the PC only
+   check-looks-served, readers gate-hubs and check-payment-env fail (they need server files). Bash heredocs strip
+   backslashes: write patch scripts with the Write tool. Never stage `docs/audit-results/mobile/*` or
+   `scripts/worksheet-gen/i18n/.draft-*` (other sessions). Unit checks have no page of their own: they show on the unit
+   page (`/<loc>/units/<slug>`); year checks at `/<loc>/assessments/<slug>`, placement at `/<loc>/assessments/placement/<slug>`.
+8. **At the end of every session:** re-run status.js, append the day to PLAN.md, REPLACE this START HERE section (never
    stack another note on top), and update the resume-prompt memory file.
+
 
 ---
 

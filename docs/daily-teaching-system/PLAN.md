@@ -3186,3 +3186,22 @@ Order: de → sv → fr → no → nl; then fi, da, it, es-MX, pt-BR. Never two 
   install + wire. Ladder (1afecb664): every in-place republish since Level Sets v2 (2026-10-15) dropped the "Level 1/2/3
   + whole set" strip (only publish-wave.js re-added it); 33,588 pages in 11 languages restored, --check 0 missing in all
   11, the 7 republish/publish scripts now run inject-deck-ladder.js after the maker ribbon.
+- **2026-12-09 → 2026-12-13 — GERMAN COMPLETE, ENGLISH GAPS CLOSED, SWEDISH MOSTLY BUILT (all LIVE unless named).**
+  German: batch-D drawings on 4 Sachunterricht types (003d43ba3), batch E/F drawings + Klasse-3 review (5f3e9cda0),
+  checklist pages Sachunterricht (Bayern HSU 1-2/3-4, NRW, Sachsen 1-2/3) + Deutsch Klasse 3-4 (8a72d35b5), Lesehefte
+  Part 8.4: 60 books, 127 reader pages, hubs /de/readers (4b703d2c8 … aca0ed608), defect batch DQDE: 256 redraws are now
+  the library pictures, German reads, phonics rerun (711d91b51). English: NGSS/C3/NHES checklist pages (b11bf13ae), 55 unit
+  checks + 24 checks of the year for science/social/health/thinking (835e73568). STATUS en + de: every row ✅.
+  Swedish: checklist page svenska åk 1-3 (042e804c9); Småböcker 60 books, 129 pages, hubs /sv/readers (4b6c9b55c,
+  34f084bba); svenska åk 2 to the whole year: SV-2a 22 types (yfo) + SV-2b 17 types (yfp), F-4 6 new units (5d3971eb7);
+  svenska åk 3: SV-3a 22 types (yfq) + SV-3b 26 types (yfr), F-4 7 new units + plan-3-literacy over 29 weeks (33136355e,
+  native review of 32 findings applied at the source; 3 sheet findings queued in DEFECT-QUEUE.md); NO/SO year design
+  F–3, Lgr22: 42 units, 157 lessons (c863296fa); NOSO-1 (förskoleklass + åk 1): 37 types published (yfs, yft; 46 new
+  drawings) (e128e79e3, 0bdeb0fc9); vikarielektioner for every week F–3 math + svenska åk 1-2 (45680234f); Kunskapskollar:
+  every Swedish unit has its check, year checks, placement (1187af183), extended to svenska åk 3 (d34f09215: 7 unit checks,
+  3 year checks, sentence-writing + spelling-patterns paths into åk 3). NOSO-2 (åk 2) BUILT, NOT published (d34f09215):
+  14 types G2-742…755 (7 wait for drawings) + 19 German/English types made Swedish; gate qa/verify-noso-sv-2.js 0 failures.
+  position.js rule (33136355e): a point whose own lesson sits in a later year than its id names is placed in the named
+  year when a further lesson teaches it there. Measured end: STATUS sv every row ✅; coverage sv = the 2 gaps by ruling.
+  Swedish still owes (see HANDOFF START HERE): svenska åk 3 sub days, NOSO-2 review + publish, the åk 2/3 NO/SO drawings,
+  NOSO-3, the NO/SO units F–3 with their sub plans/checks/checklists, Swedish 11.8 native audit, Swedish defect batch.

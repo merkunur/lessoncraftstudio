@@ -13,7 +13,7 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, UnitUi, fill } from '@/lib/units';
 import { getAssessmentUi, listedChecks } from '@/lib/assessments';
-import { getReaderHubs, getReaderUi } from '@/lib/readers';
+import { fillHub, getReaderHubs, getReaderUi } from '@/lib/readers';
 
 export const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
@@ -30,7 +30,7 @@ export default async function UnitsHub({ locale, ui, units, plans, live }: { loc
   const unitChecks = asChecks.length && asUi?.hubLinkFromUnits ? asUi.hubLinkFromUnits : null;
   // the reader hubs of the language (Part 8.2), once it has some
   const [rdHubs, rdUi] = await Promise.all([getReaderHubs(locale), getReaderUi(locale)]);
-  const readers = rdHubs && rdUi?.unitsHubLink ? rdUi.unitsHubLink : null;
+  const readers = rdHubs && rdUi?.unitsHubLink ? fillHub(rdUi.unitsHubLink, rdHubs, rdUi) : null;
   const subjectLabel = (s: string) => ui[`subject_${s}`] || s;
   const url = canonicalUrl(localePath(locale, 'units'));
 

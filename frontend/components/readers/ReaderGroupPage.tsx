@@ -1,5 +1,5 @@
 /* One page of the reader hubs: /<locale>/readers/set-<n> (decodable readers of one phonics set) or
- * /<locale>/readers/level-<a|b|c> (picture readers about one level). Daily Teaching System, Part 8.2.
+ * /<locale>/readers/level-<x> (picture readers about one level). Daily Teaching System, Part 8.2.
  *
  * The books of the set or level with their pages, what the set teaches, how to fold and use the books, and the way to
  * the other sets or levels. Generated from content/readers/hubs.<loc>.json; the prose is content/readers/ui.<loc>.json.
@@ -11,7 +11,7 @@ import { getTranslations } from 'next-intl/server';
 import { localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { ReaderGroup, ReaderHubs, ReaderUi, fillReader, soundsText } from '@/lib/readers';
+import { ReaderGroup, ReaderHubs, ReaderUi, fillReader, gradeLabel, soundsText } from '@/lib/readers';
 import { BookCard, FoldSteps, HowToUse, JsonLd, SetSounds, booksJsonLd } from '@/components/readers/ReaderParts';
 
 /** the heading, crumb and lead of a set or level page */
@@ -19,7 +19,8 @@ export function readerGroupText(group: ReaderGroup, ui: ReaderUi) {
   if (group.kind === 'set') {
     const s = group.set;
     return {
-      eyebrow: ui.setEyebrow,
+      // a set of grades 1 to 3 names its grades; the pilot's sets keep the eyebrow of kindergarten and grade 1
+      eyebrow: s.grades ? fillReader(ui.setEyebrowGrades, { grades: gradeLabel(s.grades, ui) }) : ui.setEyebrow,
       title: fillReader(ui.setTitle, { n: s.n, skill: s.skill }),
       crumb: fillReader(ui.setHeading, { n: s.n, skill: s.skill }),
       lead: s.n === 1 ? ui.setLeadFirst : fillReader(ui.setLead, { n: s.n, range: s.n === 2 ? ui.setRangeTwo : fillReader(ui.setRangeMany, { n: s.n }) }),
@@ -27,7 +28,7 @@ export function readerGroupText(group: ReaderGroup, ui: ReaderUi) {
   }
   const l = group.level;
   return {
-    eyebrow: l.level === 'C' ? ui.levelEyebrowK1 : ui.levelEyebrowK,
+    eyebrow: ui[`levelEyebrow${l.level}`],
     title: fillReader(ui.levelTitle, { level: l.level }),
     crumb: fillReader(ui.levelHeading, { level: l.level }),
     lead: ui[`levelLead${l.level}`],

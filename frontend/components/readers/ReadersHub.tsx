@@ -10,7 +10,7 @@ import { getTranslations } from 'next-intl/server';
 import { localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
-import { ReaderHubs, ReaderUi, bookCount, fillReader } from '@/lib/readers';
+import { ReaderHubs, ReaderUi, bookCount, fillHub, fillReader } from '@/lib/readers';
 import { BookCard, FoldSteps, HowToUse, JsonLd, SetSounds, booksJsonLd } from '@/components/readers/ReaderParts';
 
 export default async function ReadersHub({ locale, hubs, ui }: { locale: string; hubs: ReaderHubs; ui: ReaderUi }) {
@@ -29,9 +29,9 @@ export default async function ReadersHub({ locale, hubs, ui }: { locale: string;
         <BreadcrumbTrail locale={locale} trail={[{ label: ui.crumb }]} />
 
         <header className="un-head">
-          <p className="un-eyebrow">{ui.indexEyebrow}</p>
+          <p className="un-eyebrow">{fillHub(ui.indexEyebrow, hubs, ui)}</p>
           <h1 className="un-title un-title-wide">{ui.indexTitle}</h1>
-          <p className="un-hub-lead">{ui.indexLead}</p>
+          <p className="un-hub-lead">{fillHub(ui.indexLead, hubs, ui)}</p>
           <p className="un-facts">
             <span>{fillReader(ui.factBooks, { n })}</span>
             {hubs.sets.length ? <span>{hubs.sets.length === 1 ? ui.factSet : fillReader(ui.factSets, { n: hubs.sets.length })}</span> : null}
@@ -53,7 +53,7 @@ export default async function ReadersHub({ locale, hubs, ui }: { locale: string;
           </section>
           <section className="rd-kind" aria-labelledby="rd-kind-p">
             <h2 id="rd-kind-p" className="rd-h3">{ui.kindPictureTitle}</h2>
-            <p>{ui.kindPictureText}</p>
+            <p>{fillHub(ui.kindPictureText, hubs, ui)}</p>
           </section>
         </div>
 
@@ -79,7 +79,7 @@ export default async function ReadersHub({ locale, hubs, ui }: { locale: string;
         {hubs.levels.length ? (
           <section className="un-hub-grade" id="picture" aria-labelledby="picture-title">
             <h2 id="picture-title" className="un-hub-grade-title">{ui.levelsTitle}</h2>
-            <p className="rd-section-lead">{ui.levelsLead}</p>
+            <p className="rd-section-lead">{fillHub(ui.levelsLead, hubs, ui)}</p>
             {hubs.levels.map((l) => (
               <div key={l.slug} className="rd-group" id={l.slug}>
                 <h3 className="un-hub-subject-title">

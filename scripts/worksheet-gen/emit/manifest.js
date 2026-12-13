@@ -30,9 +30,11 @@ function themeAxisKey(cacheTheme) {
   return String(cacheTheme).trim().toLowerCase().replace(/\s+/g, '_');
 }
 
-function ageRangeForSpec(spec, locale) {
+function ageRangeForSpec(spec, locale, band) {
   // a type whose band differs in one language (2026-12-09: the German Lesehefte are Klasse-1 books, the English ones K)
   if (locale && spec.ageRangeByLocale && spec.ageRangeByLocale[locale]) return spec.ageRangeByLocale[locale];
+  // a unit with a band of its own (2026-12-13: an English reader of a grade-1 set is a G1 book): that band's age range
+  if (band && band !== spec.gradeBand && AGE_BY_ID_PREFIX[band]) return AGE_BY_ID_PREFIX[band];
   const prefix = String(spec.id).split('-')[0];
   const age = AGE_BY_ID_PREFIX[prefix];
   if (!age) throw new Error('manifest: unknown id prefix for ' + spec.id);
@@ -80,7 +82,9 @@ function buildManifest(o) {
   const { spec, difficulty, locale, deckId, generatedAt, strings } = o;
   const variant = o.variant || 1;
   const themeKey = themeAxisKey(o.cacheTheme);
-  const ageRange = ageRangeForSpec(spec, locale);
+  // the band of the unit, where the type gives each unit its own (spec.gradeBandOfUnit; absent = the type's band)
+  const band = (o.unit && typeof spec.gradeBandOfUnit === 'function' && spec.gradeBandOfUnit(o.unit, locale)) || spec.gradeBand;
+  const ageRange = ageRangeForSpec(spec, locale, band);
   const imagesUsed = o.imagesUsed || [];
 
   // images_used: clean vocab-resolvable paths (/images/<themeKey>/<noun>.webp)
@@ -116,7 +120,7 @@ function buildManifest(o) {
     exercise_mode: MODE_BY_DIFFICULTY[difficulty] !== undefined ? MODE_BY_DIFFICULTY[difficulty] : null,
     settings: {
       worksheet_type: spec.id,
-      grade_band: spec.gradeBand,
+      grade_band: band,
       difficulty: difficulty,
     },
     theme: themeKey,

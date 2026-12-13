@@ -97,6 +97,19 @@ function makeReaderBook(cfg) {
     difficulty: { 1: {}, 2: {}, 3: {} },
     i18n: cfg.i18n,
     levelSetWords(m) { return [m.book]; },
+    // the grade of one book (2026-12-13, US review): the first grade its set (scope `grades`) or level (LEVELS `grades`)
+    // names, K, G1, G2, G3; a set or level that names none (the pilot's, every German and Swedish one) keeps the type's band
+    gradeBandOfUnit(unit, locale) {
+      const loc = (locale || 'en').slice(0, 2);
+      const b = booksOf(loc).find((x) => x.id === unit);
+      if (!b) return null;
+      const scopeFile = path.join(READERS, 'scope.' + loc + '.js');
+      const group = b.series === 'first'
+        ? (fs.existsSync(scopeFile) ? require(scopeFile).stages : []).find((s) => s.n === b.stage)
+        : (gateOf(loc).LEVELS || {})[b.level];
+      const g = group && Array.isArray(group.grades) ? group.grades[0] : null;
+      return g == null ? null : ['K', 'G1', 'G2', 'G3'][g] || null;
+    },
     // the page title names a BOOK, not a worksheet (emit/deck-html.js)
     noWorksheetWord: true,
     // the screen version: the two books a child reads (not the version to colour, not the companion page)

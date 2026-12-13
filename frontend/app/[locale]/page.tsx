@@ -25,7 +25,7 @@ import {
   type WallWork,
   type ReadersRoomData,
 } from '@/components/homepage-v10/Rooms';
-import { getReaderHubs, getReaderUi } from '@/lib/readers';
+import { fillHub, getReaderHubs, getReaderUi } from '@/lib/readers';
 import '@/components/homepage-v10/readers-room.css';
 import { buildEmbedSnippet } from '@/lib/seo/embed-snippet';
 import { embedAnchor } from '@/lib/seo/embed-anchor-text';
@@ -488,9 +488,10 @@ export default async function HomePage({ params }: { params: { locale: string } 
 
 /** The Reading Room's data (homepage, 2026-11-22): a shelf of seven books (picture readers and decodable readers in
  *  turn, from the first set to the last), the sets and levels, from content/readers. null in a language without readers. */
-/** the room's own three strings (everything else comes from content/readers/ui.<loc>.json) */
-const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: string }> = {
-  en: { title: 'Little books for children learning to read', tag: 'Set {n}', cta: 'See all {n} readers' },
+/** the room's own three strings (everything else comes from content/readers/ui.<loc>.json); picks: the four sets the
+ *  room shows while the series ends at the last of them (English pilot: 2, 6, 8, 10), else four spread evenly */
+const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: string; picks?: number[] }> = {
+  en: { title: 'Little books for children learning to read', tag: 'Set {n}', cta: 'See all {n} readers', picks: [2, 6, 8, 10] },
   de: { title: 'Kleine Hefte für Kinder, die lesen lernen', tag: 'Stufe {n}', cta: 'Alle {n} Lesehefte ansehen' },
   sv: { title: 'Småböcker för barn som lär sig läsa', tag: 'Steg {n}', cta: 'Se alla {n} småböcker' },
 };
@@ -513,15 +514,20 @@ async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   const bookHref = (groupPage: string, id: string) => (groupPage.includes('#') ? groupPage : groupPage + '#' + id);
   const level = (l: string, i: number) => { const g = levels.find((x) => x.level === l); const b = g && (g.books[i] || g.books[0]); return b ? { title: b.title, href: bookHref(levelPage(l), b.id), kind: 'picture' as const, tag: fill(ui.levelHeading, { level: l }), cover: b.cover ? pic(b.cover.theme, b.cover.noun) : null } : null; };
   const set = (n: number) => { const g = sets.find((x) => x.n === n); const b = g && g.books[0]; return b ? { title: b.title, href: bookHref(setPage(n), b.id), kind: 'decodable' as const, tag: fill(R.tag, { n }), letters: [...new Set(g.sounds.map((x) => x.spelling))].slice(0, 5) } : null; };
-  // four decodable sets across the series: 2, 6, 8 and 10 where all four have books (English), else four spread evenly
+  // four decodable sets across the series: the language's own picks while the series ends at the last of them and all
+  // have books, else four spread evenly from the first set to the last
   const ns = sets.map((g) => g.n);
-  const picks = [2, 6, 8, 10].every((n) => ns.includes(n)) ? [2, 6, 8, 10] : [...new Set([0, 1, 2, 3].map((i) => ns[Math.round((i * (ns.length - 1)) / 3)]))];
-  const books = [level('A', 0), set(picks[0]), level('B', 1), set(picks[1]), level('C', 0), ...picks.slice(2).map(set)].filter(Boolean) as ReadersRoomData['books'];
+  const own = R.picks;
+  const picks = own && own.every((n) => ns.includes(n)) && ns[ns.length - 1] === own[own.length - 1] ? own : [...new Set([0, 1, 2, 3].map((i) => ns[Math.round((i * (ns.length - 1)) / 3)]))];
+  // three levels: the first, the middle and the last that have books (A, B, C in the pilot)
+  const ls = levels.map((g) => g.level);
+  const [l1, l2, l3] = [0, 1, 2].map((i) => ls[Math.round((i * (ls.length - 1)) / 2)]);
+  const books = [l1 && level(l1, 0), set(picks[0]), l2 && l2 !== l1 && level(l2, 1), set(picks[1]), l3 && l3 !== l2 && level(l3, 0), ...picks.slice(2).map(set)].filter(Boolean) as ReadersRoomData['books'];
   const total = sets.reduce((k, g) => k + g.books.length, 0) + levels.reduce((k, g) => k + g.books.length, 0);
-  const lead = ui.indexLead.split(/(?<=\.)\s+/);
+  const lead = fillHub(ui.indexLead, hubs, ui).split(/(?<=\.)\s+/);
   return {
     title: R.title,
-    lead: lead.slice(2).join(' ') || ui.indexLead,
+    lead: lead.slice(2).join(' ') || fillHub(ui.indexLead, hubs, ui),
     books,
     decodableTitle: ui.kindDecodableTitle,
     setsCaption: fill(sets.length === 1 ? ui.factSet : ui.factSets, { n: sets.length }),
@@ -529,7 +535,7 @@ async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
     sets: sets.map((g) => ({ label: String(g.n), href: setPage(g.n), name: fill(ui.setHeading, { n: g.n, skill: g.skill }) })),
     pictureTitle: ui.kindPictureTitle,
     levelsCaption: fill(levels.length === 1 ? ui.factLevel : ui.factLevels, { n: levels.length }),
-    pictureText: first(ui.kindPictureText),
+    pictureText: first(fillHub(ui.kindPictureText, hubs, ui)),
     levels: levels.map((l) => ({ label: l.level, href: levelPage(l.level), name: fill(ui.levelHeading, { level: l.level }) })),
     fold: lead[1] || ui.fold3,
     cta: fill(R.cta, { n: total }),

@@ -2,7 +2,8 @@
 /**
  * The gate of the reader hubs (Daily Teaching System, Part 8.2): /<loc>/readers and its set (stufe) and level
  * (lesestufe) pages, for every language whose hubs file exists (or --locale=<l>). English /en/readers/set-<n>,
- * /en/readers/level-<a|b|c>; German /de/readers/stufe-<n>, /de/readers/lesestufe-<a|b|c>.
+ * /en/readers/level-<x>; German /de/readers/stufe-<n>, /de/readers/lesestufe-<x>. The levels a language has are the
+ * LEVELS of its gate (gate.js, gate.<loc>.js), never a list written here (2026-12-13).
  *
  *   node scripts/readers/gate-hubs.js --live=<live.jsonl>                  the hubs file against the books and a live list
  *   node scripts/readers/gate-hubs.js --decks-root=/var/www/lcs-media/decks   … against the deck folders on the server
@@ -50,6 +51,8 @@ const LANG = {
 };
 let LOC = 'en';
 const L = () => LANG[LOC];
+/** the LEVELS of the language's gate */
+const levelsOfLoc = () => { const own = path.join(__dirname, `gate.${LOC}.js`); return require(fs.existsSync(own) ? own : path.join(__dirname, 'gate.js')).LEVELS; };
 /** "free" may stand in metadata only (a download is metered), in either language */
 const SAYS_FREE = /\bfree\b|\bkostenlos|\bgratis\b|\bumsonst\b|(?<!\p{L})avgiftsfri\p{L}*/iu;
 /** nothing asks the child to guess from the picture */
@@ -130,8 +133,8 @@ function visibleTexts(hubs, ui) {
 }
 function levelNamedBare(text) {
   if (!L().aboutRule) return null;   // German names its own Lesestufen; the US "about Level" rule is English
-  // every "Level A" / "Levels A to C" / "Level {level}" must follow "about"
-  for (const m of text.matchAll(/\b(Levels?)\s+(?:[A-C]\b|\{level\})/g)) {
+  // every "Level A" / "Levels A to C" / "Level {level}" / "Levels {levels}" must follow "about" (any level letter)
+  for (const m of text.matchAll(/\b(Levels?)\s+(?:[A-Z]\b|\{levels?\}|\{levelList\})/g)) {
     const before = text.slice(Math.max(0, m.index - 6), m.index).toLowerCase();
     if (!/about\s$/.test(before)) return m[0];
   }
@@ -267,8 +270,11 @@ async function render(base, hubs) {
     if (r.status !== 200) { f.push({ rule: 'R1', msg: `${exp.path} answers ${r.status}` }); continue; }
     f.push(...checkRendered(r.html, exp));
   }
+  // a level the language does not have: the letter after its last level (English A to I: j; German, Swedish: d)
+  const keys = Object.keys(levelsOfLoc());
+  const noLevel = String.fromCharCode(keys[keys.length - 1].charCodeAt(0) + 1).toLowerCase();
   const absent = [...hubs.sets, ...hubs.levels].filter((g) => !g.hasPage).map((g) => `/${LOC}/readers/${g.slug}`)
-    .concat([`/${LOC}/readers/${L().setSlug(99)}`, `/${LOC}/readers/${L().levelSlug('d')}`, `/${LOC}/readers/${L().setSlug(0)}`, `/${LOC}/readers/${LOC === 'en' ? 'stufe-4' : 'set-4'}`])
+    .concat([`/${LOC}/readers/${L().setSlug(99)}`, `/${LOC}/readers/${L().levelSlug(noLevel)}`, `/${LOC}/readers/${L().setSlug(0)}`, `/${LOC}/readers/${LOC === 'en' ? 'stufe-4' : 'set-4'}`])
     .concat(['fr', 'sv', 'es', 'fi'].filter((l) => !HUB_LOCALES.includes(l)).map((l) => `/${l}/readers`));
   for (const p of absent) { const r = await get(p); if (r.status !== 404) f.push({ rule: 'R1', msg: `${p} answers ${r.status}, not 404` }); }
   const units = await get(`/${LOC}/units`);

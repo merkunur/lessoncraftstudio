@@ -1,6 +1,6 @@
 {
  "id": "wave-rdr-en",
- "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20). Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none).",
+ "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20)., E1 (2026-12-13) to 123: decodable sets 15 to 18 (vowel teams, after the re-sequencing) and picture readers about Levels D to F. Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none).",
  "indexable": false,
  "interactive": true,
  "seedEpoch": 1,
@@ -210,6 +210,126 @@
      "copy": 1,
      "unit": "kate-bakes-a-cake",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rain-rain",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-snail-trail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-day-at-the-lake",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ray-and-the-mail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kit-and-the-tail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kate-paints",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-seed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sam-at-the-beach",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-green-team",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sweet-dreams",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-feeds-the-pets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-peach",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-and-the-boat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snow-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "show-and-tell",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "row-row",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mother-goat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-show",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dry-socks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-fly-and-the-pie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "try-try-again",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-spy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-shy-pup",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-light-at-night",
+     "seedVariant": 1
     }
    ]
   },
@@ -339,6 +459,186 @@
      "copy": 1,
      "unit": "the-turtle",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-is-the-baby",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "this-is-me",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-can-help",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "what-will-i-put-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snack-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-play-ball",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-has-arms",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-can-make-music",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "big-trucks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "time-for-school",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-go-camping",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "spring-is-here",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fall-is-here",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-cat-kit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "can-it-fly",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-bugs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "time-to-eat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-home-in-space",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dolphins",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-birthday",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-the-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-my-street",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "when-it-rains",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "from-egg-to-hen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brush-brush",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gramps-and-me",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "swim-class",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sea-turtle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bake-sale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-library",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-pond",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-trip-on-a-plane",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "up-at-night",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-make-music",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-toys",
+     "seedVariant": 1
     }
    ]
   },
@@ -382,6 +682,41 @@
     {
      "copy": 1,
      "unit": "dinosaurs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snack-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "big-trucks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-the-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "up-at-night",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-make-music",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-toys",
      "seedVariant": 1
     }
    ]
@@ -701,6 +1036,306 @@
     {
      "copy": 1,
      "unit": "the-turtle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "rain-rain",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-snail-trail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-day-at-the-lake",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ray-and-the-mail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kit-and-the-tail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kate-paints",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-seed",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sam-at-the-beach",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-green-team",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sweet-dreams",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-feeds-the-pets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-peach",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-and-the-boat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snow-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "show-and-tell",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "row-row",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "mother-goat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-show",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dry-socks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-fly-and-the-pie",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "try-try-again",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-spy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-shy-pup",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-light-at-night",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-zoo",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-is-the-baby",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "this-is-me",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-can-help",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "what-will-i-put-on",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "snack-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-play-ball",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "who-has-arms",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "i-can-make-music",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "big-trucks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "time-for-school",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-go-camping",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "spring-is-here",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fall-is-here",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-cat-kit",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "can-it-fly",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-bugs",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "time-to-eat",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-home-in-space",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "dolphins",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-birthday",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-the-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-my-street",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "when-it-rains",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "from-egg-to-hen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "brush-brush",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "gramps-and-me",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "swim-class",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sea-turtle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bake-sale",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-library",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-pond",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-trip-on-a-plane",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "up-at-night",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-make-music",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-toys",
      "seedVariant": 1
     }
    ]

@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /**
- * The data of the English reader hubs (Daily Teaching System, Part 8.2): /en/readers, /en/readers/set-<n>,
- * /en/readers/level-<a|b|c>.
+ * The data of the reader hubs (Daily Teaching System, Part 8.2): /en/readers, /en/readers/set-<n>,
+ * /en/readers/level-<x> (and the German and Swedish hubs). The sets come from the reading scope (scope.<loc>.js), the
+ * levels from the LEVELS of the language's gate (gate.js, gate.<loc>.js), in their order: no set or level is named here
+ * except in the per-level and per-set wording of the meta titles and descriptions (2026-12-13).
  *
  *   node scripts/readers/build-hubs.js <live.jsonl>            writes frontend/content/readers/hubs.en.json
  *   node scripts/readers/build-hubs.js <live.jsonl> --check    exits 1 when the file on disk is not what it would write
@@ -50,16 +52,60 @@ const SET_SKILL = {
   8: { skill: 'Digraphs', sounds: 'the digraphs sh, ch, th, wh, and ng' },
   9: { skill: 'Consonant Blends', sounds: 'consonant blends and nk' },
   10: { skill: 'Silent e', sounds: 'silent e (a_e, i_e, o_e, u_e, e_e) and soft c and g (ce, ge)' },
+  // grades 1 to 3 (2026-12-13, re-sequenced after the US review the same day): the names US teachers search for
+  // (inflectional endings, two-syllable words, vowel teams, r-controlled vowels, diphthongs, soft c and g, silent
+  // letters, consonant -le, contractions, prefixes and suffixes)
+  11: { skill: 'Endings -s and -es', sounds: 'the plural and verb endings -s and -es (cats, boxes, wishes)' },
+  12: { skill: 'Inflectional Ending -ed', sounds: 'the inflectional ending -ed and its three sounds (jumped, played, landed)' },
+  13: { skill: 'Inflectional Ending -ing', sounds: 'the inflectional ending -ing (jumping, hopping, baking)' },
+  14: { skill: 'Two-Syllable Words', sounds: 'two-syllable words (closed syllables, compound words) and y as in happy' },
+  15: { skill: 'Vowel Teams ai and ay', sounds: 'the vowel teams ai and ay (long a)' },
+  16: { skill: 'Vowel Teams ee and ea', sounds: 'the vowel teams ee and ea (long e)' },
+  17: { skill: 'Vowel Teams oa, ow, and oe', sounds: 'the vowel teams oa, ow, and oe (long o)' },
+  18: { skill: 'Long i with igh, ie, and y', sounds: 'long i spelled igh, ie, and y as in my' },
+  19: { skill: 'R-Controlled Vowel ar', sounds: 'the r-controlled vowel ar' },
+  20: { skill: 'R-Controlled or and ore', sounds: 'the r-controlled vowels or and ore' },
+  21: { skill: 'R-Controlled er, ir, and ur', sounds: 'the r-controlled vowels er, ir, and ur' },
+  22: { skill: 'oo, ew, and ue', sounds: 'oo as in moon and book, ew, and ue' },
+  23: { skill: 'Diphthongs ou and ow', sounds: 'the diphthongs ou and ow as in cow' },
+  24: { skill: 'Diphthongs oi and oy', sounds: 'the diphthongs oi and oy' },
+  25: { skill: 'aw, au, and all', sounds: 'aw, au, and a as in ball' },
+  26: { skill: 'Soft c and g, -dge, and -tch', sounds: 'soft c as in city, soft g as in gem, and the endings dge and tch' },
+  27: { skill: 'Silent Letters kn, wr, and mb', sounds: 'the silent letters in kn, wr, and mb (knot, write, lamb)' },
+  28: { skill: 'Consonant -le Syllables', sounds: 'consonant -le syllables, le as in little and apple' },
+  29: { skill: 'R-Controlled air, are, ear, and eer', sounds: 'air, are, ear as in hear and bear, and eer' },
+  30: { skill: 'ea as in Bread', sounds: 'the vowel team ea as in bread (short e)' },
+  31: { skill: 'Contractions', sounds: "contractions such as can't, it's, I'm, and we'll" },
+  32: { skill: 'Prefixes un- and re-', sounds: 'the prefixes un- and re- (unpack, refill)' },
+  33: { skill: 'Suffixes -ful, -less, -ly, -er, and -est', sounds: 'the suffixes -ful, -less, -ly, -er, and -est' },
+  34: { skill: 'The Suffix -tion', sounds: 'the suffix tion as in action' },
 };
 /** what a level asks of the child, for the meta description */
 const LEVEL_ABOUT = {
   A: 'one short line on each page, a repeating sentence pattern, and one clear picture',
   B: 'short sentences and a pattern that changes, often on the last page',
   C: 'little stories and fact books, some pages with two sentences',
+  // (2026-12-13) about guided reading levels D to I; G to I are longer booklets of seven pages (US review the same day)
+  D: 'two short sentences a page, little stories and fact books',
+  E: 'two sentences a page, more sight words, and words with endings and ai and ay',
+  F: 'longer sentences, stories in order, and fact books about animals and science',
+  G: 'booklets of seven pages, up to three sentences a page, dialogue and the past tense',
+  H: 'booklets of seven pages with longer stories in several parts and fact books',
+  I: 'booklets of seven pages, the end-of-first-grade level, with less help from the pictures',
 };
-const LEVEL_GRADE = { A: 'kindergarten', B: 'kindergarten', C: 'kindergarten and first grade' };
-/** a key word for a spelling that the scope teaches twice (s, th): the sound it says in this set */
-const SOUND_EXAMPLE = { z: 'is', th: 'thin', dh: 'this' };
+const LEVEL_GRADE = { A: 'kindergarten', B: 'kindergarten', C: 'kindergarten and first grade', D: 'kindergarten and first grade', E: 'first grade', F: 'first grade', G: 'first grade', H: 'first grade', I: 'first grade' };
+/** the levels the pilot's wording keeps (their titles stand as they were indexed) */
+const PILOT_LEVELS = ['A', 'B', 'C'];
+/** a key word for a spelling that the scope teaches twice (s, th; 2026-12-13 ow, oo, y, a): the sound it says in this set */
+const SOUND_EXAMPLE = { z: 'is', th: 'thin', dh: 'this', ay: 'my', ou: 'cow', uw: 'moon', uu: 'book', aw: 'ball', iy: 'happy',
+  // (2026-12-13, sets 26 to 30) by sound, or by "spelling:sound" where one sound has another key word per spelling
+  s: 'city', j: 'gem', 'ear:eer': 'hear', 'ear:air': 'bear', 'ea:eh': 'bread' };
+/** the key word of a spelling that says a second sound: by "spelling:sound" first, then by sound (a function: the language's own) */
+const exampleOf = (ex, spelling, sound) => (typeof ex === 'function' ? ex(spelling, sound) : ex[`${spelling}:${sound}`] || ex[sound]);
+/** "grade 1", "grades 1 and 2" (0 = kindergarten) */
+const gradeWords = ([a, b]) => (a === b ? `grade ${a}` : a === 0 ? `kindergarten and grade ${b}` : `grades ${a} and ${b}`);
+/** "1st", "2nd", "3rd" */
+const ordinal = (n) => n + (['th', 'st', 'nd', 'rd'][n] || 'th');
 // (German: a letter the scope teaches with two sounds carries a Fibel key word for each; review 2026-12-09)
 const SOUND_EXAMPLE_DE = { z: 'Sofa', s: 'Haus', e: 'Esel', schwa: 'Nase', d: 'Dose', t: 'Hund', b: 'Ball', p: 'Korb', g: 'Gabel', k: 'Zug', ach: 'Dach', ich: 'Licht', f: 'Vogel', v: 'Vase', i: 'Pony', ue: 'Typ', ts: 'Cent' };
 /** the German key word of a letter that has two sounds (c says k in Clown; z of s in Sofa) */
@@ -82,18 +128,25 @@ const TEXT = {
     setTitle: (n, sk) => fitTitle(`Decodable Readers Set ${n}: ${sk.skill}`, ['Printable Mini-Books', 'Mini-Books', 'Printable']),
     setDescription: (st, sk) => {
       const head = `Decodable readers to print for phonics Set ${st.n}: ${sk.sounds}.`;
-      const hearts = [`Heart words ${andList(quoted(st.heart))}.`, `${NUMBER_WORDS[st.heart.length] || st.heart.length} new heart words.`];
-      const tails = ['Little books that fold from one sheet, each with a Read and Talk page.', 'Little books that fold from one sheet of paper.', 'Mini-books for K–1.'];
+      const hearts = [`Heart words ${andList(quoted(st.heart).map((q, i) => (st.gloss && st.gloss[st.heart[i]] ? `${q} (${st.gloss[st.heart[i]]})` : q)))}.`, `${NUMBER_WORDS[st.heart.length] || st.heart.length} new heart words.`];
+      // a set of grades 1 to 3 names its grades (the pilot's sets: K–1)
+      const tails = ['Little books that fold from one sheet, each with a Read and Talk page.', 'Little books that fold from one sheet of paper.', st.grades ? `Mini-books for ${gradeWords(st.grades)}.` : 'Mini-books for K–1.'];
       return hearts.flatMap((h) => tails.map((t) => `${head} ${h} ${t}`)).find((x) => x.length <= 165) || `${head} ${tails[2]}`;
     },
     noteLine: /^New in this book: .*?\.(?=\s|$)/,
-    levelTitle: (level) => fitTitle(`Picture Readers About Level ${level}`, [`Printable Mini-Books for ${level === 'C' ? 'K–1' : 'K'}`, 'Printable Mini-Books', 'Mini-Books']),
-    levelDescription: (level) => `Picture readers about Level ${level} to print: ${LEVEL_ABOUT[level]}. One-sheet emergent readers for ${LEVEL_GRADE[level]}.`,
+    // the pilot's levels keep their titles; a later level is named as US teachers search for it ("guided reading level D")
+    levelTitle: (level) => (PILOT_LEVELS.includes(level)
+      ? fitTitle(`Picture Readers About Level ${level}`, [`Printable Mini-Books for ${level === 'C' ? 'K–1' : 'K'}`, 'Printable Mini-Books', 'Mini-Books'])
+      : fitTitle(`Guided Reading Books About Level ${level}`, ['Printable Mini-Books', 'Mini-Books'])),
+    levelDescription: (level) => (PILOT_LEVELS.includes(level)
+      ? `Picture readers about Level ${level} to print: ${LEVEL_ABOUT[level]}. One-sheet emergent readers for ${LEVEL_GRADE[level]}.`
+      : `Guided reading books about Level ${level} to print: ${LEVEL_ABOUT[level]}. Picture mini-books for ${LEVEL_GRADE[level]}.`),
     notLetter: /[^a-z' ]+/g,
-    index: {
-      metaTitle: 'Free Printable Decodable Readers for Kindergarten and 1st Grade',
-      metaDescription: 'Decodable readers by phonics set and picture readers about Levels A to C, as little books that fold from one sheet of paper. Each book has a Read and Talk page.',
-    },
+    // the grades and levels named come from the books that are live (the pilot: kindergarten and 1st grade, A to C)
+    index: ({ top, firstLevel, lastLevel }) => ({
+      metaTitle: top > 1 ? `Free Printable Decodable Readers for Kindergarten to ${ordinal(top)} Grade` : 'Free Printable Decodable Readers for Kindergarten and 1st Grade',
+      metaDescription: `Decodable readers by phonics set and picture readers about Levels ${firstLevel || 'A'} to ${lastLevel || 'C'}, as little books that fold from one sheet of paper. Each book has a Read and Talk page.`,
+    }),
   },
   de: {
     setSlug: (n) => `stufe-${n}`,
@@ -164,6 +217,11 @@ const LEVEL_ABOUT_DE = {
   C: 'kleine Geschichten und Sachhefte, manche Seiten mit zwei Sätzen',
 };
 
+/** the LEVELS of a language's gate, in order (gate.js for English, gate.<loc>.js where a language has its own) */
+function levelsOf(locale) {
+  const own = path.join(__dirname, `gate.${locale}.js`);
+  return require(fs.existsSync(own) ? own : path.join(__dirname, 'gate.js')).LEVELS;
+}
 const spellingsBefore = (scope, n) => new Set(scope.stages.filter((s) => s.n < n).flatMap((s) => s.gpc.map((g) => g.split(':')[0])));
 /** the spellings a set teaches; one the scope teaches twice (s, th) carries a key word for the sound it says here */
 function soundsOf(scope, st, ex = SOUND_EXAMPLE) {
@@ -171,9 +229,12 @@ function soundsOf(scope, st, ex = SOUND_EXAMPLE) {
   return st.gpc.map((g) => {
     const [spelling, sound] = g.split(':');
     const twice = before.has(spelling) || st.gpc.filter((x) => x.split(':')[0] === spelling).length > 1;
-    const word = typeof ex === 'function' ? ex(spelling, sound) : ex[sound];
+    const word = exampleOf(ex, spelling, sound);
     return twice && word ? { spelling, example: word } : { spelling };
-  });
+  }).concat((st.endings || []).map((e) => ({ spelling: `-${e}` })))
+    // (2026-12-13) the prefixes, suffixes and contractions a set teaches, as US teachers write them
+    .concat((st.prefixes || []).map((p) => ({ spelling: `${p}-` })), (st.suffixes || []).map((e) => ({ spelling: `-${e}` })))
+    .concat(st.contractions ? [{ spelling: "n't", example: "can't" }, { spelling: "'s", example: "it's" }, { spelling: "'m", example: "I'm" }, { spelling: "'ll", example: "we'll" }] : []);
 }
 
 function fitTitle(head, tails) {
@@ -202,7 +263,7 @@ function readLive(file, locale) {
   return byKey;
 }
 
-function buildHubs({ books, scope, live, locale = 'en' }) {
+function buildHubs({ books, scope, live, locale = 'en', levelData = levelsOf(locale) }) {
   const T = TEXT[locale];
   if (!T) throw new Error(`build-hubs: no text for the language ${locale}`);
   const unitOf = (id) => id.replace(/-/g, '');
@@ -230,7 +291,7 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
     for (const g of st.gpc) {
       const [spelling, sound] = g.split(':');
       // a spelling the scope already taught with another sound (s as /z/) must be named with that sound
-      const said = tokens.has(spelling) && (!taughtBefore.has(spelling) || tokens.has(`/${sound}/`));
+      const said = tokens.has(spelling) && (!taughtBefore.has(spelling) || tokens.has(`/${sound}/`) || (exampleOf(SOUND_EXAMPLE, spelling, sound) && tokens.has(exampleOf(SOUND_EXAMPLE, spelling, sound))));
       if (!said) throw new Error(`SET_SKILL[${st.n}].sounds does not name "${spelling}" (${g}) of scope.en.js`);
     }
     }
@@ -242,8 +303,11 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
       hasPage: own.length >= MIN_BOOKS,
       skill: sk.skill,
       sounds,
-      heart: st.heart,
+      // a heart word spelled like another word carries its gloss: "live (we live here)" (scope `gloss`, US review 2026-12-13)
+      heart: st.heart.map((h) => (st.gloss && st.gloss[h] ? `${h} (${st.gloss[h]})` : h)),
       blends: !!st.blends,
+      // the grades a set of grades 1 to 3 is taught in (the pilot's sets name none)
+      ...(st.grades ? { grades: st.grades } : {}),
       // the sets before, as the set page names them ("Set 1 (m, s, a, t, p)"): their spellings, each once
       before: scope.stages.filter((s) => s.n < st.n).map((s) => ({ n: s.n, sounds: soundsOf(scope, s, T.soundExample) })),
       metaTitle: T.setTitle(st.n, sk),
@@ -256,13 +320,14 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
   }
 
   const levels = [];
-  for (const level of ['A', 'B', 'C']) {
+  for (const level of Object.keys(levelData)) {
     const own = books.filter((b) => b.series === 'theme' && b.level === level).map((b) => ({ b, pages: booksOn(b) })).filter((x) => x.pages.book);
     if (!own.length) continue;
     levels.push({
       level,
       slug: T.levelSlug(level),
       hasPage: own.length >= MIN_BOOKS,
+      ...(levelData[level].grades ? { grades: levelData[level].grades } : {}),
       metaTitle: T.levelTitle(level),
       metaDescription: T.levelDescription(level),
       books: own.map(({ b, pages }) => {
@@ -286,7 +351,9 @@ function buildHubs({ books, scope, live, locale = 'en' }) {
     hubs: {
       locale,
       minBooks: MIN_BOOKS,
-      index: { metaTitle: T.index.metaTitle, metaDescription: T.index.metaDescription },
+      index: (({ metaTitle, metaDescription }) => ({ metaTitle, metaDescription }))(typeof T.index === 'function'
+        ? T.index({ top: Math.max(1, ...[...sets, ...levels].map((g) => (g.grades ? g.grades[1] : 1))), firstLevel: (levels[0] || {}).level, lastLevel: (levels[levels.length - 1] || {}).level })
+        : T.index),
       sets,
       levels,
     },

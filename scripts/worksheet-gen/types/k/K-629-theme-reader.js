@@ -1,4 +1,4 @@
-/** K-629 — a picture reader (about guided reading levels A to C; Daily Teaching System, Part 8.1): one sheet folded
+/** K-629 — a picture reader (about a guided reading level, A onward: the LEVELS of the language gate; Daily Teaching System, Part 8.1): one sheet folded
  *  twice into a book of a cover and three pages, each page a library picture and its sentence. The adult names the
  *  pictures with the child before reading (scripts/readers/gate.js). A unit = a book. */
 'use strict';

@@ -1733,6 +1733,1281 @@
   "parse": "th:dh e_e:iy s:z",
   "stage": 10
  },
+ "rain": {
+  "parse": "r:r ai:ey n:n",
+  "stage": 15
+ },
+ "train": {
+  "parse": "t:t r:r ai:ey n:n",
+  "stage": 15,
+  "blend": true
+ },
+ "paint": {
+  "parse": "p:p ai:ey n:n t:t",
+  "stage": 15,
+  "blend": true
+ },
+ "pail": {
+  "parse": "p:p ai:ey l:l",
+  "stage": 15
+ },
+ "tail": {
+  "parse": "t:t ai:ey l:l",
+  "stage": 15
+ },
+ "mail": {
+  "parse": "m:m ai:ey l:l",
+  "stage": 15
+ },
+ "snail": {
+  "parse": "s:s n:n ai:ey l:l",
+  "stage": 15,
+  "blend": true
+ },
+ "rail": {
+  "parse": "r:r ai:ey l:l",
+  "stage": 15
+ },
+ "trail": {
+  "parse": "t:t r:r ai:ey l:l",
+  "stage": 15,
+  "blend": true
+ },
+ "wait": {
+  "parse": "w:w ai:ey t:t",
+  "stage": 15
+ },
+ "sail": {
+  "parse": "s:s ai:ey l:l",
+  "stage": 15
+ },
+ "nail": {
+  "parse": "n:n ai:ey l:l",
+  "stage": 15
+ },
+ "chain": {
+  "parse": "ch:ch ai:ey n:n",
+  "stage": 15
+ },
+ "brain": {
+  "parse": "b:b r:r ai:ey n:n",
+  "stage": 15,
+  "blend": true
+ },
+ "day": {
+  "parse": "d:d ay:ey",
+  "stage": 15
+ },
+ "play": {
+  "parse": "p:p l:l ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "gray": {
+  "parse": "g:g r:r ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "stay": {
+  "parse": "s:s t:t ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "way": {
+  "parse": "w:w ay:ey",
+  "stage": 15
+ },
+ "say": {
+  "parse": "s:s ay:ey",
+  "stage": 15
+ },
+ "lay": {
+  "parse": "l:l ay:ey",
+  "stage": 15
+ },
+ "tray": {
+  "parse": "t:t r:r ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "clay": {
+  "parse": "c:k l:l ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "hay": {
+  "parse": "h:h ay:ey",
+  "stage": 15
+ },
+ "pay": {
+  "parse": "p:p ay:ey",
+  "stage": 15
+ },
+ "spray": {
+  "parse": "s:s p:p r:r ay:ey",
+  "stage": 15,
+  "blend": true
+ },
+ "may": {
+  "parse": "m:m ay:ey",
+  "stage": 15
+ },
+ "see": {
+  "parse": "s:s ee:iy",
+  "stage": 16
+ },
+ "seed": {
+  "parse": "s:s ee:iy d:d",
+  "stage": 16
+ },
+ "tree": {
+  "parse": "t:t r:r ee:iy",
+  "stage": 16,
+  "blend": true
+ },
+ "three": {
+  "parse": "th:th r:r ee:iy",
+  "stage": 16,
+  "blend": true
+ },
+ "green": {
+  "parse": "g:g r:r ee:iy n:n",
+  "stage": 16,
+  "blend": true
+ },
+ "sweet": {
+  "parse": "s:s w:w ee:iy t:t",
+  "stage": 16,
+  "blend": true
+ },
+ "sleep": {
+  "parse": "s:s l:l ee:iy p:p",
+  "stage": 16,
+  "blend": true
+ },
+ "feed": {
+  "parse": "f:f ee:iy d:d",
+  "stage": 16
+ },
+ "keep": {
+  "parse": "k:k ee:iy p:p",
+  "stage": 16
+ },
+ "need": {
+  "parse": "n:n ee:iy d:d",
+  "stage": 16
+ },
+ "cheek": {
+  "parse": "ch:ch ee:iy k:k",
+  "stage": 16
+ },
+ "sheep": {
+  "parse": "sh:sh ee:iy p:p",
+  "stage": 16
+ },
+ "feet": {
+  "parse": "f:f ee:iy t:t",
+  "stage": 16
+ },
+ "teeth": {
+  "parse": "t:t ee:iy th:th",
+  "stage": 16
+ },
+ "week": {
+  "parse": "w:w ee:iy k:k",
+  "stage": 16
+ },
+ "deep": {
+  "parse": "d:d ee:iy p:p",
+  "stage": 16
+ },
+ "beep": {
+  "parse": "b:b ee:iy p:p",
+  "stage": 16
+ },
+ "free": {
+  "parse": "f:f r:r ee:iy",
+  "stage": 16,
+  "blend": true
+ },
+ "peek": {
+  "parse": "p:p ee:iy k:k",
+  "stage": 16
+ },
+ "reed": {
+  "parse": "r:r ee:iy d:d",
+  "stage": 16
+ },
+ "bee": {
+  "parse": "b:b ee:iy",
+  "stage": 16
+ },
+ "street": {
+  "parse": "s:s t:t r:r ee:iy t:t",
+  "stage": 16,
+  "blend": true
+ },
+ "eat": {
+  "parse": "ea:iy t:t",
+  "stage": 16
+ },
+ "sea": {
+  "parse": "s:s ea:iy",
+  "stage": 16
+ },
+ "seal": {
+  "parse": "s:s ea:iy l:l",
+  "stage": 16
+ },
+ "each": {
+  "parse": "ea:iy ch:ch",
+  "stage": 16
+ },
+ "peach": {
+  "parse": "p:p ea:iy ch:ch",
+  "stage": 16
+ },
+ "reach": {
+  "parse": "r:r ea:iy ch:ch",
+  "stage": 16
+ },
+ "team": {
+  "parse": "t:t ea:iy m:m",
+  "stage": 16
+ },
+ "dream": {
+  "parse": "d:d r:r ea:iy m:m",
+  "stage": 16,
+  "blend": true
+ },
+ "read": {
+  "parse": "r:r ea:iy d:d",
+  "stage": 16
+ },
+ "leaf": {
+  "parse": "l:l ea:iy f:f",
+  "stage": 16
+ },
+ "meat": {
+  "parse": "m:m ea:iy t:t",
+  "stage": 16
+ },
+ "heap": {
+  "parse": "h:h ea:iy p:p",
+  "stage": 16
+ },
+ "clean": {
+  "parse": "c:k l:l ea:iy n:n",
+  "stage": 16,
+  "blend": true
+ },
+ "bean": {
+  "parse": "b:b ea:iy n:n",
+  "stage": 16
+ },
+ "treat": {
+  "parse": "t:t r:r ea:iy t:t",
+  "stage": 16,
+  "blend": true
+ },
+ "teach": {
+  "parse": "t:t ea:iy ch:ch",
+  "stage": 16
+ },
+ "beach": {
+  "parse": "b:b ea:iy ch:ch",
+  "stage": 16
+ },
+ "cream": {
+  "parse": "c:k r:r ea:iy m:m",
+  "stage": 16,
+  "blend": true
+ },
+ "leap": {
+  "parse": "l:l ea:iy p:p",
+  "stage": 16
+ },
+ "boat": {
+  "parse": "b:b oa:ow t:t",
+  "stage": 17
+ },
+ "goat": {
+  "parse": "g:g oa:ow t:t",
+  "stage": 17
+ },
+ "coat": {
+  "parse": "c:k oa:ow t:t",
+  "stage": 17
+ },
+ "toad": {
+  "parse": "t:t oa:ow d:d",
+  "stage": 17
+ },
+ "toast": {
+  "parse": "t:t oa:ow s:s t:t",
+  "stage": 17,
+  "blend": true
+ },
+ "soap": {
+  "parse": "s:s oa:ow p:p",
+  "stage": 17
+ },
+ "oak": {
+  "parse": "oa:ow k:k",
+  "stage": 17
+ },
+ "road": {
+  "parse": "r:r oa:ow d:d",
+  "stage": 17
+ },
+ "float": {
+  "parse": "f:f l:l oa:ow t:t",
+  "stage": 17,
+  "blend": true
+ },
+ "loaf": {
+  "parse": "l:l oa:ow f:f",
+  "stage": 17
+ },
+ "foam": {
+  "parse": "f:f oa:ow m:m",
+  "stage": 17
+ },
+ "snow": {
+  "parse": "s:s n:n ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "show": {
+  "parse": "sh:sh ow:ow",
+  "stage": 17
+ },
+ "row": {
+  "parse": "r:r ow:ow",
+  "stage": 17
+ },
+ "crow": {
+  "parse": "c:k r:r ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "low": {
+  "parse": "l:l ow:ow",
+  "stage": 17
+ },
+ "slow": {
+  "parse": "s:s l:l ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "grow": {
+  "parse": "g:g r:r ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "blow": {
+  "parse": "b:b l:l ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "bow": {
+  "parse": "b:b ow:ow",
+  "stage": 17
+ },
+ "glow": {
+  "parse": "g:g l:l ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "throw": {
+  "parse": "th:th r:r ow:ow",
+  "stage": 17,
+  "blend": true
+ },
+ "bowl": {
+  "parse": "b:b ow:ow l:l",
+  "stage": 17
+ },
+ "toe": {
+  "parse": "t:t oe:ow",
+  "stage": 17
+ },
+ "night": {
+  "parse": "n:n igh:ay t:t",
+  "stage": 18
+ },
+ "light": {
+  "parse": "l:l igh:ay t:t",
+  "stage": 18
+ },
+ "right": {
+  "parse": "r:r igh:ay t:t",
+  "stage": 18
+ },
+ "high": {
+  "parse": "h:h igh:ay",
+  "stage": 18
+ },
+ "bright": {
+  "parse": "b:b r:r igh:ay t:t",
+  "stage": 18,
+  "blend": true
+ },
+ "might": {
+  "parse": "m:m igh:ay t:t",
+  "stage": 18
+ },
+ "sight": {
+  "parse": "s:s igh:ay t:t",
+  "stage": 18
+ },
+ "tight": {
+  "parse": "t:t igh:ay t:t",
+  "stage": 18
+ },
+ "flight": {
+  "parse": "f:f l:l igh:ay t:t",
+  "stage": 18,
+  "blend": true
+ },
+ "sigh": {
+  "parse": "s:s igh:ay",
+  "stage": 18
+ },
+ "pie": {
+  "parse": "p:p ie:ay",
+  "stage": 18
+ },
+ "tie": {
+  "parse": "t:t ie:ay",
+  "stage": 18
+ },
+ "my": {
+  "parse": "m:m y:ay",
+  "stage": 18
+ },
+ "by": {
+  "parse": "b:b y:ay",
+  "stage": 18
+ },
+ "fly": {
+  "parse": "f:f l:l y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "cry": {
+  "parse": "c:k r:r y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "dry": {
+  "parse": "d:d r:r y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "try": {
+  "parse": "t:t r:r y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "sky": {
+  "parse": "s:s k:k y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "shy": {
+  "parse": "sh:sh y:ay",
+  "stage": 18
+ },
+ "spy": {
+  "parse": "s:s p:p y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "fry": {
+  "parse": "f:f r:r y:ay",
+  "stage": 18,
+  "blend": true
+ },
+ "why": {
+  "parse": "wh:w y:ay",
+  "stage": 18
+ },
+ "sunset": {
+  "parse": "s:s u:uh n:n s:s e:eh t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "picnic": {
+  "parse": "p:p i:ih c:k n:n i:ih c:k",
+  "stage": 14,
+  "blend": true
+ },
+ "rabbit": {
+  "parse": "r:r a:ae b:b b:b i:ih t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "kitten": {
+  "parse": "k:k i:ih t:t t:t e:eh n:n",
+  "stage": 14,
+  "blend": true
+ },
+ "napkin": {
+  "parse": "n:n a:ae p:p k:k i:ih n:n",
+  "stage": 14,
+  "blend": true
+ },
+ "basket": {
+  "parse": "b:b a:ae s:s k:k e:eh t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "muffin": {
+  "parse": "m:m u:uh ff:f i:ih n:n",
+  "stage": 14
+ },
+ "insect": {
+  "parse": "i:ih n:n s:s e:eh c:k t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "pumpkin": {
+  "parse": "p:p u:uh m:m p:p k:k i:ih n:n",
+  "stage": 14,
+  "blend": true
+ },
+ "chicken": {
+  "parse": "ch:ch i:ih ck:k e:eh n:n",
+  "stage": 14
+ },
+ "tennis": {
+  "parse": "t:t e:eh n:n n:n i:ih s:s",
+  "stage": 14,
+  "blend": true
+ },
+ "magnet": {
+  "parse": "m:m a:ae g:g n:n e:eh t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "cactus": {
+  "parse": "c:k a:ae c:k t:t u:uh s:s",
+  "stage": 14,
+  "blend": true
+ },
+ "puppy": {
+  "parse": "p:p u:uh p:p p:p y:iy",
+  "stage": 14,
+  "blend": true
+ },
+ "happy": {
+  "parse": "h:h a:ae p:p p:p y:iy",
+  "stage": 14,
+  "blend": true
+ },
+ "sunny": {
+  "parse": "s:s u:uh n:n n:n y:iy",
+  "stage": 14,
+  "blend": true
+ },
+ "funny": {
+  "parse": "f:f u:uh n:n n:n y:iy",
+  "stage": 14,
+  "blend": true
+ },
+ "bunny": {
+  "parse": "b:b u:uh n:n n:n y:iy",
+  "stage": 14,
+  "blend": true
+ },
+ "cannot": {
+  "parse": "c:k a:ae n:n n:n o:aa t:t",
+  "stage": 14,
+  "blend": true
+ },
+ "cupcake": {
+  "parse": "c:k u:uh p:p c:k a_e:ey k:k",
+  "stage": 14,
+  "blend": true
+ },
+ "inside": {
+  "parse": "i:ih n:n s:s i_e:ay d:d",
+  "stage": 14,
+  "blend": true
+ },
+ "bedtime": {
+  "parse": "b:b e:eh d:d t:t i_e:ay m:m",
+  "stage": 14,
+  "blend": true
+ },
+ "sunshine": {
+  "parse": "s:s u:uh n:n sh:sh i_e:ay n:n",
+  "stage": 14,
+  "blend": true
+ },
+ "backpack": {
+  "parse": "b:b a:ae ck:k p:p a:ae ck:k",
+  "stage": 14,
+  "blend": true
+ },
+ "sandbox": {
+  "parse": "s:s a:ae n:n d:d b:b o:aa x:ks",
+  "stage": 14,
+  "blend": true
+ },
+ "match": {
+  "parse": "m:m a:ae tch:ch",
+  "stage": 26
+ },
+ "catch": {
+  "parse": "c:k a:ae tch:ch",
+  "stage": 26
+ },
+ "patch": {
+  "parse": "p:p a:ae tch:ch",
+  "stage": 26
+ },
+ "pitch": {
+  "parse": "p:p i:ih tch:ch",
+  "stage": 26
+ },
+ "itch": {
+  "parse": "i:ih tch:ch",
+  "stage": 26
+ },
+ "kitchen": {
+  "parse": "k:k i:ih tch:ch e:eh n:n",
+  "stage": 26
+ },
+ "fetch": {
+  "parse": "f:f e:eh tch:ch",
+  "stage": 26
+ },
+ "sketch": {
+  "parse": "s:s k:k e:eh tch:ch",
+  "stage": 26,
+  "blend": true
+ },
+ "stretch": {
+  "parse": "s:s t:t r:r e:eh tch:ch",
+  "stage": 26,
+  "blend": true
+ },
+ "switch": {
+  "parse": "s:s w:w i:ih tch:ch",
+  "stage": 26,
+  "blend": true
+ },
+ "scratch": {
+  "parse": "s:s c:k r:r a:ae tch:ch",
+  "stage": 26,
+  "blend": true
+ },
+ "badge": {
+  "parse": "b:b a:ae dge:j",
+  "stage": 26
+ },
+ "edge": {
+  "parse": "e:eh dge:j",
+  "stage": 26
+ },
+ "bridge": {
+  "parse": "b:b r:r i:ih dge:j",
+  "stage": 26,
+  "blend": true
+ },
+ "fudge": {
+  "parse": "f:f u:uh dge:j",
+  "stage": 26
+ },
+ "judge": {
+  "parse": "j:j u:uh dge:j",
+  "stage": 26
+ },
+ "hedge": {
+  "parse": "h:h e:eh dge:j",
+  "stage": 26
+ },
+ "ledge": {
+  "parse": "l:l e:eh dge:j",
+  "stage": 26
+ },
+ "city": {
+  "parse": "c:s i:ih t:t y:iy",
+  "stage": 26
+ },
+ "cent": {
+  "parse": "c:s e:eh n:n t:t",
+  "stage": 26,
+  "blend": true
+ },
+ "cell": {
+  "parse": "c:s e:eh ll:l",
+  "stage": 26
+ },
+ "pencil": {
+  "parse": "p:p e:eh n:n c:s i:ih l:l",
+  "stage": 26,
+  "blend": true
+ },
+ "fancy": {
+  "parse": "f:f a:ae n:n c:s y:iy",
+  "stage": 26,
+  "blend": true
+ },
+ "gem": {
+  "parse": "g:j e:eh m:m",
+  "stage": 26
+ },
+ "germ": {
+  "parse": "g:j er:er m:m",
+  "stage": 26
+ },
+ "magic": {
+  "parse": "m:m a:ae g:j i:ih c:k",
+  "stage": 26
+ },
+ "ginger": {
+  "parse": "g:j i:ih n:n g:j er:er",
+  "stage": 26,
+  "blend": true
+ },
+ "knot": {
+  "parse": "kn:n o:aa t:t",
+  "stage": 27
+ },
+ "knob": {
+  "parse": "kn:n o:aa b:b",
+  "stage": 27
+ },
+ "knit": {
+  "parse": "kn:n i:ih t:t",
+  "stage": 27
+ },
+ "knock": {
+  "parse": "kn:n o:aa ck:k",
+  "stage": 27
+ },
+ "knee": {
+  "parse": "kn:n ee:iy",
+  "stage": 27
+ },
+ "kneel": {
+  "parse": "kn:n ee:iy l:l",
+  "stage": 27
+ },
+ "knife": {
+  "parse": "kn:n i_e:ay f:f",
+  "stage": 27
+ },
+ "knight": {
+  "parse": "kn:n igh:ay t:t",
+  "stage": 27
+ },
+ "know": {
+  "parse": "kn:n ow:ow",
+  "stage": 27
+ },
+ "knew": {
+  "parse": "kn:n ew:uw",
+  "stage": 27
+ },
+ "write": {
+  "parse": "wr:r i_e:ay t:t",
+  "stage": 27
+ },
+ "wrap": {
+  "parse": "wr:r a:ae p:p",
+  "stage": 27
+ },
+ "wrist": {
+  "parse": "wr:r i:ih s:s t:t",
+  "stage": 27,
+  "blend": true
+ },
+ "wrong": {
+  "parse": "wr:r o:aa ng:ng",
+  "stage": 27
+ },
+ "wreck": {
+  "parse": "wr:r e:eh ck:k",
+  "stage": 27
+ },
+ "wren": {
+  "parse": "wr:r e:eh n:n",
+  "stage": 27
+ },
+ "lamb": {
+  "parse": "l:l a:ae mb:m",
+  "stage": 27
+ },
+ "thumb": {
+  "parse": "th:th u:uh mb:m",
+  "stage": 27
+ },
+ "crumb": {
+  "parse": "c:k r:r u:uh mb:m",
+  "stage": 27,
+  "blend": true
+ },
+ "limb": {
+  "parse": "l:l i:ih mb:m",
+  "stage": 27
+ },
+ "little": {
+  "parse": "l:l i:ih t:t t:t le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "apple": {
+  "parse": "a:ae p:p p:p le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "bubble": {
+  "parse": "b:b u:uh b:b b:b le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "puddle": {
+  "parse": "p:p u:uh d:d d:d le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "middle": {
+  "parse": "m:m i:ih d:d d:d le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "giggle": {
+  "parse": "g:g i:ih g:g g:g le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "wiggle": {
+  "parse": "w:w i:ih g:g g:g le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "pebble": {
+  "parse": "p:p e:eh b:b b:b le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "kettle": {
+  "parse": "k:k e:eh t:t t:t le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "bottle": {
+  "parse": "b:b o:aa t:t t:t le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "candle": {
+  "parse": "c:k a:ae n:n d:d le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "handle": {
+  "parse": "h:h a:ae n:n d:d le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "simple": {
+  "parse": "s:s i:ih m:m p:p le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "tickle": {
+  "parse": "t:t i:ih ck:k le:ul",
+  "stage": 28
+ },
+ "pickle": {
+  "parse": "p:p i:ih ck:k le:ul",
+  "stage": 28
+ },
+ "puzzle": {
+  "parse": "p:p u:uh zz:z le:ul",
+  "stage": 28
+ },
+ "turtle": {
+  "parse": "t:t ur:er t:t le:ul",
+  "stage": 28
+ },
+ "purple": {
+  "parse": "p:p ur:er p:p le:ul",
+  "stage": 28
+ },
+ "circle": {
+  "parse": "c:s ir:er c:k le:ul",
+  "stage": 28
+ },
+ "sparkle": {
+  "parse": "s:s p:p ar:ar k:k le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "twinkle": {
+  "parse": "t:t w:w i:ih nk:ngk le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "uncle": {
+  "parse": "u:uh n:n c:k le:ul",
+  "stage": 28,
+  "blend": true
+ },
+ "hair": {
+  "parse": "h:h air:air",
+  "stage": 29
+ },
+ "chair": {
+  "parse": "ch:ch air:air",
+  "stage": 29
+ },
+ "pair": {
+  "parse": "p:p air:air",
+  "stage": 29
+ },
+ "fair": {
+  "parse": "f:f air:air",
+  "stage": 29
+ },
+ "stair": {
+  "parse": "s:s t:t air:air",
+  "stage": 29,
+  "blend": true
+ },
+ "care": {
+  "parse": "c:k are:air",
+  "stage": 29
+ },
+ "share": {
+  "parse": "sh:sh are:air",
+  "stage": 29
+ },
+ "scare": {
+  "parse": "s:s c:k are:air",
+  "stage": 29,
+  "blend": true
+ },
+ "square": {
+  "parse": "s:s qu:kw are:air",
+  "stage": 29,
+  "blend": true
+ },
+ "bear": {
+  "parse": "b:b ear:air",
+  "stage": 29
+ },
+ "pear": {
+  "parse": "p:p ear:air",
+  "stage": 29
+ },
+ "wear": {
+  "parse": "w:w ear:air",
+  "stage": 29
+ },
+ "deer": {
+  "parse": "d:d eer:eer",
+  "stage": 29
+ },
+ "cheer": {
+  "parse": "ch:ch eer:eer",
+  "stage": 29
+ },
+ "steer": {
+  "parse": "s:s t:t eer:eer",
+  "stage": 29,
+  "blend": true
+ },
+ "ear": {
+  "parse": "ear:eer",
+  "stage": 29
+ },
+ "hear": {
+  "parse": "h:h ear:eer",
+  "stage": 29
+ },
+ "near": {
+  "parse": "n:n ear:eer",
+  "stage": 29
+ },
+ "year": {
+  "parse": "y:y ear:eer",
+  "stage": 29
+ },
+ "dear": {
+  "parse": "d:d ear:eer",
+  "stage": 29
+ },
+ "clear": {
+  "parse": "c:k l:l ear:eer",
+  "stage": 29,
+  "blend": true
+ },
+ "gear": {
+  "parse": "g:g ear:eer",
+  "stage": 29
+ },
+ "spear": {
+  "parse": "s:s p:p ear:eer",
+  "stage": 29,
+  "blend": true
+ },
+ "beard": {
+  "parse": "b:b ear:eer d:d",
+  "stage": 29
+ },
+ "bread": {
+  "parse": "b:b r:r ea:eh d:d",
+  "stage": 30,
+  "blend": true
+ },
+ "head": {
+  "parse": "h:h ea:eh d:d",
+  "stage": 30
+ },
+ "thread": {
+  "parse": "th:th r:r ea:eh d:d",
+  "stage": 30,
+  "blend": true
+ },
+ "spread": {
+  "parse": "s:s p:p r:r ea:eh d:d",
+  "stage": 30,
+  "blend": true
+ },
+ "ready": {
+  "parse": "r:r ea:eh d:d y:iy",
+  "stage": 30
+ },
+ "heavy": {
+  "parse": "h:h ea:eh v:v y:iy",
+  "stage": 30
+ },
+ "feather": {
+  "parse": "f:f ea:eh th:dh er:er",
+  "stage": 30
+ },
+ "weather": {
+  "parse": "w:w ea:eh th:dh er:er",
+  "stage": 30
+ },
+ "breakfast": {
+  "parse": "b:b r:r ea:eh k:k f:f a:ae s:s t:t",
+  "stage": 30,
+  "blend": true
+ },
+ "sweater": {
+  "parse": "s:s w:w ea:eh t:t er:er",
+  "stage": 30,
+  "blend": true
+ },
+ "instead": {
+  "parse": "i:ih n:n s:s t:t ea:eh d:d",
+  "stage": 30,
+  "blend": true
+ },
+ "action": {
+  "parse": "a:ae c:k tion:shun",
+  "stage": 34
+ },
+ "fraction": {
+  "parse": "f:f r:r a:ae c:k tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "addition": {
+  "parse": "a:ae d:d d:d i:ih tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "subtraction": {
+  "parse": "s:s u:uh b:b t:t r:r a:ae c:k tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "attention": {
+  "parse": "a:ae t:t t:t e:eh n:n tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "collection": {
+  "parse": "c:k o:aa ll:l e:eh c:k tion:shun",
+  "stage": 34
+ },
+ "invention": {
+  "parse": "i:ih n:n v:v e:eh n:n tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "section": {
+  "parse": "s:s e:eh c:k tion:shun",
+  "stage": 34
+ },
+ "mention": {
+  "parse": "m:m e:eh n:n tion:shun",
+  "stage": 34
+ },
+ "friction": {
+  "parse": "f:f r:r i:ih c:k tion:shun",
+  "stage": 34,
+  "blend": true
+ },
+ "plant": {
+  "parse": "p:p l:l a:ae n:n t:t",
+  "stage": 9,
+  "blend": true
+ },
+ "late": {
+  "parse": "l:l a_e:ey t:t",
+  "stage": 10
+ },
+ "flake": {
+  "parse": "f:f l:l a_e:ey k:k",
+  "stage": 10,
+  "blend": true
+ },
+ "flap": {
+  "parse": "f:f l:l a:ae p:p",
+  "stage": 9,
+  "blend": true
+ },
+ "next": {
+  "parse": "n:n e:eh x:ks t:t",
+  "stage": 9,
+  "blend": true
+ },
+ "slope": {
+  "parse": "s:s l:l o_e:ow p:p",
+  "stage": 10,
+  "blend": true
+ },
+ "stone": {
+  "parse": "s:s t:t o_e:ow n:n",
+  "stage": 10,
+  "blend": true
+ },
+ "scrub": {
+  "parse": "s:s c:k r:r u:uh b:b",
+  "stage": 9,
+  "blend": true
+ },
+ "mane": {
+  "parse": "m:m a_e:ey n:n",
+  "stage": 10
+ },
+ "swing": {
+  "parse": "s:s w:w i:ih ng:ng",
+  "stage": 9,
+  "blend": true
+ },
+ "lost": {
+  "parse": "l:l o:aa s:s t:t",
+  "stage": 9,
+  "blend": true
+ },
+ "bring": {
+  "parse": "b:b r:r i:ih ng:ng",
+  "stage": 9,
+  "blend": true
+ },
+ "plink": {
+  "parse": "p:p l:l i:ih nk:ngk",
+  "stage": 9,
+  "blend": true
+ },
+ "strum": {
+  "parse": "s:s t:t r:r u:uh m:m",
+  "stage": 9,
+  "blend": true
+ },
+ "trash": {
+  "parse": "t:t r:r a:ae sh:sh",
+  "stage": 9,
+  "blend": true
+ },
+ "spring": {
+  "parse": "s:s p:p r:r i:ih ng:ng",
+  "stage": 9,
+  "blend": true
+ },
+ "strong": {
+  "parse": "s:s t:t r:r o:aa ng:ng",
+  "stage": 9,
+  "blend": true
+ },
+ "cross": {
+  "parse": "c:k r:r o:aa ss:s",
+  "stage": 9,
+  "blend": true
+ },
+ "crack": {
+  "parse": "c:k r:r a:ae ck:k",
+  "stage": 9,
+  "blend": true
+ },
+ "poke": {
+  "parse": "p:p o_e:ow k:k",
+  "stage": 10
+ },
+ "dab": {
+  "parse": "d:d a:ae b:b",
+  "stage": 4
+ },
+ "hole": {
+  "parse": "h:h o_e:ow l:l",
+  "stage": 10
+ },
+ "cave": {
+  "parse": "c:k a_e:ey v:v",
+  "stage": 10
+ },
+ "pluck": {
+  "parse": "p:p l:l u:uh ck:k",
+  "stage": 9,
+  "blend": true
+ },
+ "string": {
+  "parse": "s:s t:t r:r i:ih ng:ng",
+  "stage": 9,
+  "blend": true
+ },
+ "hunt": {
+  "parse": "h:h u:uh n:n t:t",
+  "stage": 9,
+  "blend": true
+ },
+ "plane": {
+  "parse": "p:p l:l a_e:ey n:n",
+  "stage": 10,
+  "blend": true
+ },
+ "wake": {
+  "parse": "w:w a_e:ey k:k",
+  "stage": 10
+ },
+ "ding": {
+  "parse": "d:d i:ih ng:ng",
+  "stage": 8
+ },
+ "sale": {
+  "parse": "s:s a_e:ey l:l",
+  "stage": 10
+ },
+ "ask": {
+  "parse": "a:ae s:s k:k",
+  "stage": 9,
+  "blend": true
+ },
+ "stripe": {
+  "parse": "s:s t:t r:r i_e:ay p:p",
+  "stage": 10,
+  "blend": true
+ },
  "sam": {
   "parse": "s:s a:ae m:m",
   "stage": 1,
@@ -1889,5 +3164,10 @@
   "parse": "m:m i_e:ay k:k",
   "stage": 10,
   "name": "Mike"
+ },
+ "ray": {
+  "parse": "r:r ay:ey",
+  "stage": 15,
+  "name": "Ray"
  }
 }

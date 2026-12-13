@@ -3,6 +3,14 @@
  * The controlled word list of the English decodable books (Daily Teaching System, Part 8.1), sets 1 to 9.
  * Set 9 (blends, nk) was added with the 60 books (8.2, 2026-11-20). Set 10 (silent e) followed the same day,
  * once the gate read a split spelling: every silent-e word needs its parse in PARSES ("c:k a_e:ey k:k" spells cake).
+ * Sets 11 to 25 (grades 1 to 3) were added on 2026-12-13 (E1): the vowel teams, the r-controlled vowels and two-syllable
+ * words, each word with its parse where the default parse would read it wrong (y as in my, ow as in cow, oo as in book,
+ * a as in ball). The same day, after a US early-reading review, the scope was re-sequenced (scope.en.js: the endings and
+ * two-syllable words are sets 11 to 14, the vowel teams 15 to 18 …) and sets 26 to 34 were added with their first
+ * words: soft c and g, -dge, -tch; kn, wr, mb; consonant -le; air, are, ear, eer; ea as in bread; -tion (CONTRACTIONS
+ * below; the prefixes and suffixes need no words of their own). A word's set is computed from its parse, never written.
+ * LATER: words that need only the letters of sets 1 to 10 but entered the list with E1; they are read in
+ * the books from set 11 on, and never become warm-up words of the published sets 1 to 10 (their pages stay as printed).
  *
  * A word stands here only when its spelling is REGULAR for the scope (scripts/readers/scope.en.js): every letter or
  * letter group says the sound the scope teaches for it. "was", "of", "put", "son", "all" are not here: they are
@@ -56,11 +64,80 @@ const WORDS = [
   'cake', 'bake', 'take', 'make', 'lake', 'game', 'came', 'made', 'name', 'gate', 'wave', 'ate',
   'bike', 'ride', 'kite', 'white', 'nine', 'five', 'time', 'side', 'hide', 'slide', 'glide', 'smile',
   'home', 'rope', 'hope', 'bone', 'nose', 'note', 'cute', 'cube', 'these',
+  // ── E1 (2026-12-13) ──
+  // set 15: ai, ay
+  'rain', 'train', 'paint', 'pail', 'tail', 'mail', 'snail', 'rail', 'trail', 'wait', 'sail', 'nail', 'chain', 'brain',
+  'day', 'play', 'gray', 'stay', 'way', 'say', 'lay', 'tray', 'clay', 'hay', 'pay', 'spray', 'may',
+  // set 16: ee, ea
+  'see', 'seed', 'tree', 'three', 'green', 'sweet', 'sleep', 'feed', 'keep', 'need', 'cheek', 'sheep', 'feet', 'teeth', 'week', 'deep', 'beep', 'free', 'peek', 'reed', 'bee', 'street',
+  'eat', 'sea', 'seal', 'each', 'peach', 'reach', 'team', 'dream', 'read', 'leaf', 'meat', 'heap', 'clean', 'bean', 'treat', 'teach', 'beach', 'cream', 'leap',
+  // set 17: oa, ow, oe
+  'boat', 'goat', 'coat', 'toad', 'toast', 'soap', 'oak', 'road', 'float', 'loaf', 'foam',
+  'snow', 'show', 'row', 'crow', 'low', 'slow', 'grow', 'blow', 'bow', 'glow', 'throw', 'bowl', 'toe',
+  // set 18: igh, ie, y as in my
+  'night', 'light', 'right', 'high', 'bright', 'might', 'sight', 'tight', 'flight', 'sigh', 'pie', 'tie',
+  'my', 'by', 'fly', 'cry', 'dry', 'try', 'sky', 'shy', 'spy', 'fry', 'why',
+  // set 14: two-syllable words (closed syllables, compound words) and y as in happy
+  'sunset', 'picnic', 'rabbit', 'kitten', 'napkin', 'basket', 'muffin', 'insect', 'pumpkin', 'chicken', 'tennis', 'magnet', 'cactus',
+  'puppy', 'happy', 'sunny', 'funny', 'bunny',
+  'cannot', 'cupcake', 'inside', 'bedtime', 'sunshine', 'backpack', 'sandbox',
+  // ── 2026-12-13, after the US review: grades 2 and 3 ──
+  // set 26: soft c and g, -dge, -tch
+  'match', 'catch', 'patch', 'pitch', 'itch', 'kitchen', 'fetch', 'sketch', 'stretch', 'switch', 'scratch',
+  'badge', 'edge', 'bridge', 'fudge', 'judge', 'hedge', 'ledge',
+  'city', 'cent', 'cell', 'pencil', 'fancy', 'gem', 'germ', 'magic', 'ginger',
+  // set 27: kn, wr, mb
+  'knot', 'knob', 'knit', 'knock', 'knee', 'kneel', 'knife', 'knight', 'know', 'knew', 'write', 'wrap', 'wrist', 'wrong', 'wreck', 'wren',
+  'lamb', 'thumb', 'crumb', 'limb',
+  // set 28: consonant -le
+  'little', 'apple', 'bubble', 'puddle', 'middle', 'giggle', 'wiggle', 'pebble', 'kettle', 'bottle', 'candle', 'handle', 'simple',
+  'tickle', 'pickle', 'puzzle', 'turtle', 'purple', 'circle', 'sparkle', 'twinkle', 'uncle',
+  // set 29: air, are, ear, eer
+  'hair', 'chair', 'pair', 'fair', 'stair', 'care', 'share', 'scare', 'square', 'bear', 'pear', 'wear',
+  'deer', 'cheer', 'steer', 'ear', 'hear', 'near', 'year', 'dear', 'clear', 'gear', 'spear', 'beard',
+  // set 30: ea as in bread
+  'bread', 'head', 'thread', 'spread', 'ready', 'heavy', 'feather', 'weather', 'breakfast', 'sweater', 'instead',
+  // set 34: -tion
+  'action', 'fraction', 'addition', 'subtraction', 'attention', 'collection', 'invention', 'section', 'mention', 'friction',
+];
+/** words of the letters of sets 1 to 10 that entered the list with E1 (2026-12-13): see the header */
+const LATER = [
+  'plant', 'late', 'flake', 'flap', 'next', 'slope', 'stone', 'scrub', 'mane', 'swing', 'lost', 'bring', 'plink', 'strum', 'trash',
+  'spring', 'strong', 'cross', 'crack', 'poke', 'dab', 'hole', 'cave', 'pluck', 'string', 'hunt', 'plane', 'wake', 'ding', 'sale',
+  // (the fix round after the US review, 2026-12-13)
+  'ask', 'stripe',
 ];
 const NAMES = ['Sam', 'Pam', 'Pat', 'Dan', 'Nan', 'Tim', 'Sid', 'Tom', 'Kit', 'Ben', 'Bob', 'Meg', 'Jen', 'Jack', 'Jill', 'Beth', 'Chip', 'Chad', 'Mom', 'Dad',
   'Kim', 'Gus', 'Lin', 'Ted', 'Max', 'Liz', 'Viv', 'Nick', 'Tess', 'Bill', 'Josh', 'Brad', 'Gramps',
-  'Jake', 'Kate', 'Mike'];
+  'Jake', 'Kate', 'Mike',
+  'Ray'];
 const PARSES = {
+  // E1 (2026-12-13): silent e in the LATER words; y that says the long i of my
+  late: 'l:l a_e:ey t:t', flake: 'f:f l:l a_e:ey k:k', slope: 's:s l:l o_e:ow p:p', stone: 's:s t:t o_e:ow n:n', mane: 'm:m a_e:ey n:n',
+  poke: 'p:p o_e:ow k:k', hole: 'h:h o_e:ow l:l', cave: 'c:k a_e:ey v:v', plane: 'p:p l:l a_e:ey n:n', wake: 'w:w a_e:ey k:k', sale: 's:s a_e:ey l:l',
+  my: 'm:m y:ay', by: 'b:b y:ay', fly: 'f:f l:l y:ay', cry: 'c:k r:r y:ay', dry: 'd:d r:r y:ay', try: 't:t r:r y:ay', sky: 's:s k:k y:ay',
+  shy: 'sh:sh y:ay', spy: 's:s p:p y:ay', fry: 'f:f r:r y:ay', why: 'wh:w y:ay',
+  stripe: 's:s t:t r:r i_e:ay p:p',
+  cupcake: 'c:k u:uh p:p c:k a_e:ey k:k', inside: 'i:ih n:n s:s i_e:ay d:d', bedtime: 'b:b e:eh d:d t:t i_e:ay m:m', sunshine: 's:s u:uh n:n sh:sh i_e:ay n:n',
+  // set 26: c and g that say /s/ and /j/ (the default reads the c of cat and the g of go)
+  city: 'c:s i:ih t:t y:iy', cent: 'c:s e:eh n:n t:t', cell: 'c:s e:eh ll:l', pencil: 'p:p e:eh n:n c:s i:ih l:l', fancy: 'f:f a:ae n:n c:s y:iy',
+  gem: 'g:j e:eh m:m', germ: 'g:j er:er m:m', magic: 'm:m a:ae g:j i:ih c:k', ginger: 'g:j i:ih n:n g:j er:er',
+  // set 27: silent e after kn and wr
+  knife: 'kn:n i_e:ay f:f', write: 'wr:r i_e:ay t:t',
+  // set 28: consonant -le (a spelling read only at the end of a word: every word has its parse)
+  little: 'l:l i:ih t:t t:t le:ul', apple: 'a:ae p:p p:p le:ul', bubble: 'b:b u:uh b:b b:b le:ul', puddle: 'p:p u:uh d:d d:d le:ul',
+  middle: 'm:m i:ih d:d d:d le:ul', giggle: 'g:g i:ih g:g g:g le:ul', wiggle: 'w:w i:ih g:g g:g le:ul', pebble: 'p:p e:eh b:b b:b le:ul',
+  kettle: 'k:k e:eh t:t t:t le:ul', bottle: 'b:b o:aa t:t t:t le:ul', candle: 'c:k a:ae n:n d:d le:ul', handle: 'h:h a:ae n:n d:d le:ul',
+  simple: 's:s i:ih m:m p:p le:ul', tickle: 't:t i:ih ck:k le:ul', pickle: 'p:p i:ih ck:k le:ul', puzzle: 'p:p u:uh zz:z le:ul',
+  turtle: 't:t ur:er t:t le:ul', purple: 'p:p ur:er p:p le:ul', circle: 'c:s ir:er c:k le:ul', sparkle: 's:s p:p ar:ar k:k le:ul',
+  twinkle: 't:t w:w i:ih nk:ngk le:ul', uncle: 'u:uh n:n c:k le:ul',
+  // set 29: ear as in bear (the default reads the ear of hear)
+  bear: 'b:b ear:air', pear: 'p:p ear:air', wear: 'w:w ear:air',
+  // set 30: ea as in bread (the default reads the ea of eat)
+  bread: 'b:b r:r ea:eh d:d', head: 'h:h ea:eh d:d', thread: 'th:th r:r ea:eh d:d', spread: 's:s p:p r:r ea:eh d:d', ready: 'r:r ea:eh d:d y:iy',
+  heavy: 'h:h ea:eh v:v y:iy', feather: 'f:f ea:eh th:dh er:er', weather: 'w:w ea:eh th:dh er:er', sweater: 's:s w:w ea:eh t:t er:er',
+  breakfast: 'b:b r:r ea:eh k:k f:f a:ae s:s t:t', instead: 'i:ih n:n s:s t:t ea:eh d:d',
+  puppy: 'p:p u:uh p:p p:p y:iy', happy: 'h:h a:ae p:p p:p y:iy', sunny: 's:s u:uh n:n n:n y:iy', funny: 'f:f u:uh n:n n:n y:iy', bunny: 'b:b u:uh n:n n:n y:iy',
   is: 'i:ih s:z', his: 'h:h i:ih s:z', has: 'h:h a:ae s:z', as: 'a:ae s:z',
   this: 'th:dh i:ih s:s', that: 'th:dh a:ae t:t', then: 'th:dh e:eh n:n', them: 'th:dh e:eh m:m',
   // set 10: the split spellings (the default parser never reads one)
@@ -75,4 +152,16 @@ const PARSES = {
 const EARLY = { and: 2 };
 const RARE = ['sap', 'nip', 'dim', 'cot', 'rod', 'yam', 'jazz', 'tan'];
 const CARE = ['fat', 'hit', 'kick', 'whip', 'bang'];
-module.exports = { WORDS, NAMES, PARSES, EARLY, RARE, CARE };
+/** set 31 (2026-12-13): the contractions a book may use, each with the two words it is made of (gate.js F8: readable
+ *  from the contraction set on, when both words are). "can't" is can + not; "don't" and "won't" change a vowel and are
+ *  heart words of the set. A possessive (Meg's) is no contraction and is not read. */
+const CONTRACTIONS = {
+  "can't": ['can', 'not'], "isn't": ['is', 'not'], "didn't": ['did', 'not'], "hasn't": ['has', 'not'], "wasn't": ['was', 'not'],
+  "aren't": ['are', 'not'], "doesn't": ['does', 'not'],
+  "it's": ['it', 'is'], "that's": ['that', 'is'], "what's": ['what', 'is'], "he's": ['he', 'is'], "she's": ['she', 'is'],
+  "here's": ['here', 'is'], "there's": ['there', 'is'], "let's": ['let', 'us'],
+  "i'm": ['I', 'am'], "i'll": ['I', 'will'], "we'll": ['we', 'will'], "you'll": ['you', 'will'], "he'll": ['he', 'will'],
+  "she'll": ['she', 'will'], "they'll": ['they', 'will'], "you're": ['you', 'are'], "we're": ['we', 'are'], "they're": ['they', 'are'],
+  "i've": ['I', 'have'], "we've": ['we', 'have'],
+};
+module.exports = { WORDS: WORDS.concat(LATER), LATER, NAMES, PARSES, EARLY, RARE, CARE, CONTRACTIONS };

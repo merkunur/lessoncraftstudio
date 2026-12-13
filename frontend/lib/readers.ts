@@ -1,6 +1,6 @@
 /**
  * The reader hubs (Daily Teaching System, Part 8.2): /<locale>/readers, /<locale>/readers/set-<n>,
- * /<locale>/readers/level-<a|b|c>. English only for now (every language gets its own books, PART-8-DESIGN.md §1).
+ * /<locale>/readers/level-<x> (the levels and sets are data: hubs.<loc>.json, never a list written here). English only for now (every language gets its own books, PART-8-DESIGN.md §1).
  *
  * The pages render two files and nothing else:
  *
@@ -46,11 +46,15 @@ export interface ReaderSet {
   metaTitle: string;
   metaDescription: string;
   books: ReaderBook[];
+  /** the grades a set of grades 1 to 3 is taught in, [from, to] (0 = kindergarten); the pilot's sets have none */
+  grades?: number[];
 }
 export interface ReaderLevel {
-  level: 'A' | 'B' | 'C';
+  /** a letter of the language's LEVELS (gate.js): A, B, C, D, ... */
+  level: string;
   slug: string;
   hasPage: boolean;
+  grades?: number[];
   metaTitle: string;
   metaDescription: string;
   books: ReaderBook[];
@@ -144,5 +148,19 @@ export const readerThumb = (locale: string, slug: string) => deckAssets(locale, 
 
 /** "m, s, a, t, p" or "e, s as in is": the spellings of a set as the pages name them */
 export const soundsText = (sounds: ReaderSound[], ui: ReaderUi) => sounds.map((s) => (s.example ? fillReader(ui.soundExample, { spelling: s.spelling, word: s.example }) : s.spelling)).join(', ');
+/** "Grade 1", "Grades 1 and 2", "Kindergarten and Grade 1", "Kindergarten to Grade 2" (0 = kindergarten) */
+export const gradeLabel = ([a, b]: number[], ui: ReaderUi) =>
+  a === 0 ? (b === 1 ? ui.gradesK1 : fillReader(ui.gradesKTo, { b })) : a === b ? fillReader(ui.gradeOne, { a }) : fillReader(ui.gradesTwo, { a, b });
+/** fills the hub-wide words from the levels and grades that are live: {levels} "A to C", {levelList} "A, B, and C",
+ *  {grades} "Kindergarten and Grade 1" (the top grade of any set or level; the pilot's books stop at grade 1) */
+export function fillHub(s: string, hubs: ReaderHubs, ui: ReaderUi) {
+  const letters = hubs.levels.map((l) => l.level);
+  const top = Math.max(1, ...[...hubs.sets, ...hubs.levels].map((g) => (g.grades ? g.grades[1] : 1)));
+  return fillReader(s, {
+    levels: letters.length ? fillReader(ui.levelRange, { first: letters[0], last: letters[letters.length - 1] }) : '',
+    levelList: new Intl.ListFormat(hubs.locale, { style: 'long', type: 'conjunction' }).format(letters),
+    grades: gradeLabel([0, top], ui),
+  });
+}
 export const fillReader = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? `{${k}}`));
 export const bookCount = (hubs: ReaderHubs) => hubs.sets.reduce((n, s) => n + s.books.length, 0) + hubs.levels.reduce((n, l) => n + l.books.length, 0);

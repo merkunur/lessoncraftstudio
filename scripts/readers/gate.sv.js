@@ -198,7 +198,7 @@ const LEVELS = {
   B: { stage: 7, words: 8, sentences: 1, sight: ['du', 'han', 'hon', 'vi', 'kan', 'vill', 'inte', 'också', 'ja', 'nej', 'på', 'i', 'med', 'till', 'dig', 'mig', 'vem', 'var', 'den', 'de', 'bor', 'kommer', 'alla', 'där', 'som'] },
   C: { stage: 9, words: 9, sentences: 2, sight: ['vad', 'idag', 'sedan', 'nu', 'men', 'uppe', 'nere', 'mycket', 'äter', 'dricker', 'sover', 'simmar', 'springer', 'hoppar', 'flyger', 'åker', 'gärna', 'när', 'säger', 'får', 'åt', 'sitter', 'tittar', 'finns'] },
 };
-const sightOf = (level) => { const out = new Set(); for (const k of ['A', 'B', 'C']) { for (const w of LEVELS[k].sight) out.add(w.toLowerCase()); if (k === level) break; } return out; };
+const sightOf = (level) => { const out = new Set(); for (const k of Object.keys(LEVELS)) { for (const w of LEVELS[k].sight) out.add(w.toLowerCase()); if (k === level) break; } return out; };
 const special = (w, b) => ((RARE.includes(w) || CARE.includes(w)) && !(b.allow || []).includes(w) ? (RARE.includes(w) ? 'a rare word' : 'a word that needs care') : null);
 const TWO_FROM = 7;
 

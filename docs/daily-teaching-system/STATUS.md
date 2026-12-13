@@ -16,7 +16,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Sub plans (Vertretung etc.) | ? 144 | ✅ |
 | Checklist / curriculum pages | 19 live; owed by the taught subjects: none (too few taught for a page: en-tx/teks-science, en-tx/teks-social-studies, en-tx/teks-health) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
-| Readers (Part 8): 300 books | 123 of 300 books, hubs live | ❌ |
+| Readers (Part 8): 300 books | 183 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, year-en-28

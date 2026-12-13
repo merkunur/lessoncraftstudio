@@ -40,13 +40,14 @@
    - (g) **Swedish defect items: in the six-language batch after nl** (was: Swedish defect batch) (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
      sheet items), then the in-place republish chain (TRAPS.md "Republish").
    **ENGLISH — CURRENT (measured 2026-12-13 against §13, the full bar), in this order:**
-   - (E1) **Readers engine to grades 1-3 + batch 1:** extend `scope.en.js` past set 10 (vowel teams, r-controlled,
-     diphthongs, endings, two-syllable words) and the theme levels past A-C (D onward); `gate.js`, `build-hubs.js`,
-     `gate-hubs.js`, the K-628..K-631 types and the homepage room read the sets/levels from data (today A-C is
-     hard-coded); then 60 new books (one writer + one native early-reading reviewer), wave `rdr`, publish, hubs.
-   - (E2-E4) **Readers batches 2-4** to ≥ 300 books (63 now), ~40 % decodable / 60 % picture readers.
-   - (E5) **Year weeks to 28:** literacy G1 (26), G2 (27), G3 (24); science G1 (27), G3 (25): new lessons/units
-     (reuse-first), their checks and sub days; empty `scripts/units/coverage-known.en.json`.
+   - (E1) DONE 2026-12-13 (`b3d0371cc`, `82ec6bbcc`): 34-set scope (US grade-1 order after review), Levels D-I in
+     LEVELS (G-I = two-sheet booklets), grade per book; 123 books, 261 pages live noindex, hubs sets 1-10, 15-18, A-F.
+     Plan to 303: `C:\Users\rkgen\lcs-stage-d\stage-f\readers-en\b120\PLAN-300.md` (batches, topics, rules).
+     Live list for build-hubs: deck folders `decks/en/readers-k6xx-<unit>` WITHOUT `-vN` (those are old versions).
+     Readers publish: generate wave-rdr-en → screen gate → scp `_staging/rdr` → dry run → delete the collided ZIPs
+     (already-live books) → `--noindex --confirm` → `after-publish.sh rdr k628,k629,k630,k631` → build-hubs → deploy.
+   - (E2-E4) **Readers batches 2-4** to ≥ 300 (B2 builder: booklet + 60 books, `stage-f\readers-en\b2\BRIEF-E2.md`).
+   - (E5) DONE 2026-12-13 (`5d4371df8`, `b023dc640`): 9 lessons, coverage en 0 gaps, US review applied, live.
    - (E6) **Sub plans, the rest of §13:** half days and single-subject lessons for every week K-3 (derived from the full
      days' blocks), preschool sub days for the theme plan.
    - (T) **The tracking system to 100 % (operator 2026-12-13: "Even the tracking system should be complete before you move

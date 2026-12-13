@@ -1,3 +1,54 @@
+# Scaling audit — CLAUDE.md Appendix A.14 and its relocated detail
+
+> Moved here verbatim from CLAUDE.md on 2026-12-13 (cost discipline: CLAUDE.md is loaded into every turn of every session and agent, so programme detail lives in companions). The older relocated detail of this section follows after the divider.
+
+### A.14 Scaling Arc audit doctrine
+
+`[CHORE][AUDIT]` commissions measure publish-cli's path against scale targets without production change. Terse rules below; **full empirical detail, script descriptions, and the pre-publish-wave checklist's history live in `docs/claude-md/scaling-audit.md`.**
+
+#### A.14.1 Scale-ceiling order
+publish-cli's ceilings under growth, in order: (1) time-death tolerance ~10K decks (≈59ms/deck → 10 min/batch); (2) within-batch slug-collision rate ~5-10K; (3) Sharp+chown overhead ~30-55K (CPU-bound); (4) stale-staging-dir lockout (any scale). Engineer in order: chunked batches > pre-collision-check > `fchown` > auto-cleanup. No memory/disk ceiling within 55K/250K. **[2026-09-11] staging auto-cleanup SHIPPED** (`6f7c9e04`: `publish-bulk` prunes its per-deck extraction dirs after a real publish, `--keep-staging` to retain; dry-run-only batches expire via §A.14.12) — it was "deferred until first lockout" and the deferral cost 13 GB.
+
+#### A.14.2 Defer-trigger heuristic for performance commissions
+Each commission has an explicit empirical trigger; **default-defer** rather than engineer-now (checkpoint/resume at 5K+/batch or first mid-batch death; collision pre-check at 5K+; `fchown` at 30K+; ~~stale-dir cleanup after first lockout~~ — shipped 2026-09-11, see §A.14.1/§A.14.12). ⚠ **Disk-growth items are NOT performance items and do not default-defer**: every file class a script creates needs its expiry written in the same commit (§A.14.12).
+
+#### A.14.3 Sequential publish is a feature
+The sequential await loop is intentional — concurrency would race within-batch slug-collision detection + `create.deck`. To scale, **chunk via `--staging-dir`** (race-safe), do NOT parallelize.
+
+#### A.14.4 publish-cli non-idempotent retry posture
+Re-running a partial bulk-publish needs staging-dir hygiene; NOT safe to retry blind (M completed → re-INSERT hits unique-constraint). Recovery: move the M completed ZIPs out of staging, re-run against N-M.
+
+#### A.14.5 Asset-tree audit-only `[CHORE][AUDIT]` commission shape
+Read-only: audit-report deliverable (`docs/<arc>-audit-<utc>.md`) + Phase-3 operator-strategic questions; no DB writes, no FS modification, no `deploy.sh`. Phases: inventory → empirical recon → findings → doctrine carry-forward.
+
+#### A.14.6 Backup-coverage audit class
+Backup gaps surface as **URGENT** (catastrophic FS loss is unrecoverable; gap is cheap to close). Verify backup OR file `[FIX][OPS]` for any asset-tree at `/var/www/lcs-media/<dir>/`. **Off-host backup SHIPPED 2026-09-11 as the PC pull** (§A.14.12 rule 5) — the "deferred trigger ~10 GB" below it was passed by 100 GB before it was acted on; a same-host tarball is never a backup of the disk it sits on.
+
+#### A.14.7 Scale-projection methodology extension
+Measure BOTH layers: **filesystem-level** (disk bytes + inode count per deck × target population) and **publish-cli timing** (per-deck wall-clock × batch size). Flag non-linear factors (DB index bloat, ext4 dir_index thresholds).
+
+#### A.14.8 Pre-publish-wave audit doctrine
+Three defect classes recur on operator-staged ZIPs. **Run this 5-step checklist BEFORE `publish-bulk --confirm`** (largely automated now by `publish-wave.js` §21.2, but verify):
+1. **theme-emit audit** — sample 1 ZIP/app; `manifest.theme` non-null when operator picked a theme; else Shape A (§A.13.5) or salvage (§15.17).
+2. **seoMeta audit (source app HTML)** — `extractDeckBundle()` populates `bundle.seoMeta.themeName` via `LCSCatalogExport.deriveThemeName`.
+2b. **bundle-vs-current-app reconciliation (operator ZIP)** — sample deck.html for `seoMeta` populated; absent/null on a themed deck = operator bundle predates the seoMeta fix (hard-refresh + regenerate, or `rewrite-deck-html-title.js` salvage). `_seoT` (§A.13.46) removes this emit-defect class going forward.
+3. **canonical-host check** — `substitute.js CANONICAL_URL_BASE = 'https://www.lessoncraftstudio.com'` (www; apex breaks embed auto-resize per §A.10); retrofit via `rewrite-canonical-host.js`.
+4. **deckend-suggestions strip presence** — sample deck.html for `lcs-deckend-suggestions` (≥3 hits); 0-2 = stale `catalog-export.js`; recover via `inject-deck-end-strip.js --rewrite`.
+5. **post-publish spot-check** — curl a sample deck/app: title includes theme word, `var url=` is www-form, `lcs-deckend-tile` ≥1, embed auto-resize works.
+
+#### A.14.9 SEO-100pct audit infrastructure (canonical reference)
+Reusable pair under `scripts/publish-cli/`: **`audit-published-baseline.js`** (DB enumeration of published decks; pre/post-migration NULL-hash stratification) + **`audit-deck-html.js`** (per-deck FS audit of 10 SEO invariants — title/desc uniqueness, canonical pattern, ≥14 OG tags, ≥3 inbound links, locale-residue, single-h1, theme-keyword-in-title, deckend strip, www canonical-host). Invoke these; do NOT re-author DB/FS-walking logic. Invariant list + invocation in companion.
+
+#### A.14.10 Image-SEO retrofit infrastructure (SEO-thumbnail commission)
+`og-image-text.js` (SVG-text, DejaVu Sans) + `og-image-xmp.js` (XMP packet) + `regenerate-og-images.js` (walks all decks; two-column composite + XMP; ~100ms/deck). Custom sitemap routes at `frontend/app/sitemap/{0,1}.xml/route.ts` emit `<image:image>`. For future image-SEO: extend the text/XMP builders + re-run the regenerator; do NOT touch the Sharp pipeline.
+
+#### A.14.11 Deploy-window stale-chunk failure mode (login/interactive break) + two-layer fix
+Frequent redeploys churn Next `_next/static` hashes; nginx caching a transient deploy-window 404 → signin-page JS 404s → "can't log in" (the login API itself succeeds). Two-layer fix (both creds-free): (1) **nginx** `/_next/static` returns `no-store` on 404 (`proxy_intercept_errors on` + `@next_static_miss`; NEVER leave a `.bak` in `sites-enabled/`); (2) **deploy.sh** retains recent builds' chunks in `.next-static-archive/<BUILD_ID>/` (a SIBLING of `.next/` — `cleanDistDir` wipes anything inside `.next/`), merged with `cp -rn`, pruned to KEEP=5, with a WARN-only post-deploy signin/static curl. Full nginx block + retention script + `set -e` guards in companion.
+#### A.14.12 Disk hygiene — every file class a script creates must have an expiry (2026-09-11 audit)
+The 2026-09-11 audit found **309/436 GB used, ~145 GB of it four classes our own scripts create and never remove**: `deck.html.bak.*` retrofit safety copies (52 GB — the 8 `rewrite-deck-html-*`/`inject-deck-teaching-block`/`reconcile-deck-canonicals`/`strip-deck-hreflang` scripts each `copyFileSync` one per deck, never read back; `publish-wave` step 4 adds one per deck on EVERY wave), a second same-host deck tarball (67 GB — `backup-decks.sh` already prunes to 1 before tar, so "keep 2" protected nothing; now keep 1, `478d4ad2`), `.publish-cli-staging` extraction dirs (13 GB), and Next's runtime image cache left in retired releases (3 GB each). Plus `/tmp` (Ubuntu cleans it only at boot; no reboot since January) and a 60 MB/h pm2 error log from `t()` probes of unauthored `topicProse` keys (fixed with `t.has()`, `b279a58c`). **Standing rules:** (1) **`server-scripts/housekeeping.sh`** (cron Sun 04:30 as `bash <path>` — ⚠ until 2026-10-22 the cron called the file directly, git stores it 644 and the server has `core.fileMode=false`, so it died "Permission denied" EVERY week and never ran; the first real run freed 38 GB. Read the log, not the crontab, to know a cron job works; `--dry-run` to preview) is THE place file classes expire — `.bak.*` >14 d, staging `batch-*` extraction dirs >7 d (reports kept), pm2 logs >14 d, `/root/*.log` >30 d; a new class = a new block there, in the commit that creates the class. (2) `deploy.sh` **aborts below 20 GB free** (`DEPLOY_MIN_FREE_GB`) and empties retired releases' `.next/cache/images`. (3) `/etc/tmpfiles.d/lcs-tmp-age.conf` expires `/tmp` after 14 d — stage wave ZIPs under `/var/www/lcs-media/_staging/<wave>/`, not `/tmp`. (4) **Never probe a message key with `t(key)`** — use `t.has(key)`; next-intl logs a stack per miss. (5) **There is NO same-host deck tarball any more** — the off-host backup is the PC pulling the tree over SSH every Sunday (`scripts/ops/pull-deck-backup.sh`, Task Scheduler "LCS deck backup pull", copies in `C:Userskgenlcs-backups`, keep 1 (removed only after the new copy passed its checks; 2026-11-01 the PC folder had grown to 524 GB with 4 full copies — operator: "You shouldn't keep unnecessary stuff neither on the server nor on my computer"); DB dumps there: the newest 7 + the first of each month, the newest studio archive only; restore recipe in `docs/ops/server-access.md`). `backup-decks.sh` is retired. ⚠ The ZIPs on the PC are NOT a catalog backup (~27% coverage, all pre-retrofit) — only the pulled tree is. (6) ⭐⭐ **OPERATOR RULE (2026-09-11): the server hosts ONLY what it serves or builds; everything else — backups, archives, snapshots, one-off staging, superseded versions, records — lives on the PC** (`C:Userskgenlcs-backups` weekly pull; `C:Userskgenlcs-archive` cold archives via `scripts/ops/archive-from-server.sh <name> <path>… [--delete]`, which verifies the archive BEFORE deleting on the server). "The free space of the server is valuable and expensive unlike the local disk." The server checkout excludes `docs/audit-results` (git sparse-checkout); server DB-dump retention is 7 d (the PC keeps 7 + one per month). Memory: `feedback_server_disk_is_expensive.md`. ⚠ Traps paid for while building the gates: a `releases/*/` glob includes the `current` SYMLINK — compare `readlink -f`, never the path (the dry-run caught the live release's cache in the rm list); a mock that back-dates a directory and THEN writes into it has reset its mtime (the poison failed against a correct script); server-side `curl` to `www` gets a Cloudflare 403 — origin checks use `--resolve www.lessoncraftstudio.com:443:127.0.0.1`. Record: memory `project_server_disk_cleanup_2026_09.md`.
+
+---
+
 # §A.14 Scaling Arc Audit Doctrine — full detail (relocated from CLAUDE.md)
 
 > Full text + empirical anchors for §A.14 (scale-ceiling order, pre-publish-wave audit checklist, audit infrastructure scripts). CLAUDE.md keeps the terse rule + pointer. Relocated 2026-06-08 — nothing deleted.

@@ -1,3 +1,304 @@
+# Premium Tools v4 — CLAUDE.md §23 and its relocated detail
+
+> Moved here verbatim from CLAUDE.md on 2026-12-13 (cost discipline: CLAUDE.md is loaded into every turn of every session and agent, so programme detail lives in companions). The older relocated detail of this section follows after the divider.
+
+## 23. Premium Tools v4 — the twenty language-light instruments (CURRENT ACTIVE THRUST)
+
+The platform's **paid-product line**: 20 K-3 *curriculum instruments* — the apparatus a teacher stands at the front and teaches **from**, in a named routine, repeatedly, all year. Distinct from the 33 worksheet-generator apps (operator tooling), the deck catalog, and the ~204 free activities. Terse forward-rules below; **the catalog itself, the fence, the closed strands, the rejected list and the full per-tool recipe live in `docs/claude-md/premium-tools-v4.md`.** Working record: [[project_premium_tools_v4_catalog]] · [[project_arrow_strip_tool]] · [[feedback_next_tool_build_recipe]].
+
+### 23.0 ⭐ THE RESUME TRIGGER — what "build the next tool" means
+
+> When the operator says **"build the next tool"** / **"build the next one"** / **"continue with the tools"**, or names a catalog tool: **do NOT re-research, re-design, or re-litigate the catalog.** It is approved and the strategy work is done. Go straight to **EnterPlanMode for that ONE tool** → run the **four-surface fence** (§23.3) before a line is written → name its **invention**, its **moat** and an explicit **refuse-list** → ExitPlanMode → build to §23.4.
+
+**Position (2026-08-01).** Wave 1 (#36-#39) and wave 2 (#40-#43) closed. **`#44 build-plan` ("The Blueprint", B2) LIVE — WAVE 3 OPEN.** The measurement spine read: change the UNIT with the object fixed (#40) · lay a CURVE straight (#41) · carry a DIFFERENCE away as a piece (#42) · TURN the whole instrument and watch nothing change (#43). Wave 3 opens on space and structure: nine numerals and an isometric building are ONE STATE edited from either end, and two flat views almost never determine it (#44). → **NEXT = `B5 Reshape`**; order in the companion.
+
+**Constants for the next build:** header ordinal **#45** · `PREV = 'build-plan'` · `TOOL_WRAPPER_VERSION` **7.57 → 7.58** · it becomes `TOOL_KEYS` position **48**. ⚠ **The header ordinal is a LEDGER, not the array index — it runs 3 behind** (`class-timer`/`letter-studio` both claim #25, `wodb`/`syllable-splitter` both claim #22, three early tools carry none). Take the next ordinal from the last shipped tool's header. **Do not renumber anything.**
+
+### 23.1 The four operator rulings (locked; do not re-litigate)
+**Scope** clean-sheet replacement — unbuilt v3 entries dead unless re-earned · **Subject** NO language-teaching tools of any kind; maths · measurement · geometry · data · time · money · spatial · science ONLY · **Reach** language-light universal (identical in 11 locales, almost no authored language) · **Money** free apparatus, paid depth + record. Standing: **if the thing the tool teaches cannot be verified, it is not designed.**
+
+### 23.2 ⭐ THE DESIGN LAW — NO WORDS ON THE APPARATUS
+The stage carries **numerals, icons and the material — nothing else**; authored language is chrome (title, settings, the paid chip), never content. Forced by three independent things: the 11-locale authoring cost; ⚠ **`LCSAudio` never calls `getVoices()` and silently substitutes a missing voice — TTS is reliable in only 5 of 11 locales, so six get silence, and no v4 tool may depend on hearing**; and pre-reader/EAL pedagogy. **Acceptance test: the tool is legible with the sound off.** The six v3 gates stand unchanged (apparatus · named repeated routine · visible abstraction · the material pushes back · **manufactures a conversation** · whitespace).
+
+### 23.3 The fence — MECHANIC and VERB, four surfaces
+K-2 CCSS is nearly saturated here and tools are free-play (no `tasks`/`nextTask` → no `educationalAlignment` → **no code collision is possible**), so *"no activity claims this code"* is the WRONG test. Check all four: **38+ tools** (`mini tools/*.js`) · **~204 activities** (`mini tools/*-activities.json`) · ⚠ **240 printable types** (`scripts/worksheet-gen/types/{k,g1,g2,g3}/` — the surface three consecutive fences missed) · **33 apps** (`REFERENCE APPS/`). ⭐ **When the fence comes back partially occupied, do not negotiate the overlap — subtract it and ship only the remainder.**
+
+### 23.4 The gate suite — in this order, none skippable
+`verify-<tool>.js` (exhaustive where the model is finite; ⚠ **the gate implements its OWN ground truth** — reading the expectation off the tool means it marks its own homework, which let 19 of 51 mutations survive once) → `mutate-<tool>.js` **every mutation killed**, `timeout: 30000` → `local-test-<tool>.js` (real pointer drags; sweep `320·360·412·768·1024·1366`; **two tap floors named separately** — controls ≥44px, canvas cells ≥34px) → `smoke-<tool>-locales.js` ×11 **fresh browser per locale**, printing the whole authored string set → `audit-<tool>-locale-layout.js` 11×6 → `audit-tool-control-liveness.js` **all three entitlement states** → **I read the 360/768/1024 renders myself** → `live-verify-<tool>.js` **driving the main control on production**, never "it mounts". **0 lines to `lcs-shell.{js,css}` or any protected core.**
+
+### 23.5 Registration + deploy
+The 5 registration points are §21.5; **`frontend/config/live-tool-slugs.ts` is the 410 trap** and the `TOOL_WRAPPER_VERSION` bump is the one non-idempotent step (guard it). Locales: **§A.13.48 three-agent native panel per locale**, rebuild never translate — expect every panel to rename the tool, and ⚠ **normalise the paid-plan name (`unlock`) against the shipped tools**, because the panels cannot see the product lexicon. Deploy: `git pull` → `cp "mini tools"/<key>.{js,html,json} /var/www/lcs-media/mini-tools/` ⚠ **including the `*.json`, and BEFORE `deploy.sh` runs the build** (§20.4) → `chown lcs-media:` → `deploy.sh` → `live-verify-`.
+
+### 23.6 Standing traps, each bought by a real defect
+⭐⭐ **THE ENGLISH SOURCE IS THE ONE NOBODY REVIEWS, AND EVERY LOCALE INHERITS IT.** All eleven #41 panels — asked only to write their own language — independently found the SAME six defects in my English: the title named **tape**, the one noun the tool forbids and a sibling owns, while all fifteen other strings said *strand*; nothing "unrolls" (a cord round an edge SLIDES OFF); "the bench" was a fourth named part in a three-part tool, and in sv/da/no it is a sibling tool's NAME; the screen-reader label omitted two of the five things on the bench while the next string told that same user to drag one of them; "how many of the shape's own WIDTHS" (a shape has one width); and "print FOR paper" is not English. **Give every panel the English as SOURCE, not as target, and ask it to audit — they are the only review that source ever gets.** · ⭐⭐ **A PANEL CAN FIND A BUG IN THE MODEL.** #41's French panel read the code and reported that at 0<t<1 with no flag the hint says "drag the flag" while `setFlag` refuses and no handle is drawn; I reproduced it before fixing. **Reproduce, then fix — never take it on trust, and never dismiss it because it came from a language panel.** · ⭐ **CHECK THE DEFINITE FORM IN EVERY SCANDINAVIAN LOCALE.** Swedish `bana` (track) has the definite `banan` — spelt identically to *banana*. "Skriv ut banan" would have shipped **"print the banana"** to seven-year-olds. The panel caught it; no English-side check could have. · ⭐ **CHOOSE EACH LOCALE'S NOUNS AGAINST THE SHIPPED LEXICON OF THE OTHER TOOLS, NOT AGAINST ENGLISH** — that is what makes them unrelated words instead of one word respelled eleven times, and it is routinely the *obvious* word that is already taken (#41 lost `Bahn`, `piste`, `bande`, `baan`, `räls`, `remsa`, `snor`, `spor`, `bane`, `nauha`, `naru`). Two #41 vetoes were mathematical: es `cuerda` is the term for a **chord of a circle** (the tool is full of circles), and fr `s'allonger` means *gets longer*, the exact misconception the tool exists to kill. · ⚠ **A DRAG-ONLY HANDLE IS DEAD TO A KEYBOARD, TO ASSISTIVE TECH, AND TO THE LIVENESS GATE** — a synthetic `.click()` never fires `pointerdown`. #41's flag scored DEAD on all nine paths in all three entitlement states until it also acted on click and on Enter/Space. · ⚠ **A "LAW" THE DESIGN ASSUMES MUST BE MEASURED BEFORE IT IS GATED, AND A THRESHOLD YOU INVENTED IS NOT A MEASUREMENT.** #41's non-vacuity check asserted an invented "20× margin" and failed a CORRECT tool at 6×; the real requirement — *a dropped segment lands outside the ±10% band* — is stronger, checkable, and passes. Fix WHAT is measured, never the number.
+⭐⭐ **A GATE CAN BE VACUOUS ON A SELECTOR THE TOOL NEVER EMITS.** #40's production gate keyed on `.unh-tape[data-t="a"]`; the tool emits `.unh-tape-a`. Every tape assertion compared two EMPTY NodeLists, so it would have passed on a tool with **no tapes at all** — and it reported green on the parts that mattered least. **Assert non-vacuity FIRST** (the collection is non-empty, the count is in range), then assert anything about its contents. A `querySelectorAll` comparison is not evidence until you have shown it selected something. · ⭐ **SCOPE EVERY CONTENT BAN TO YOUR OWN PROSE — `document.body.textContent` INCLUDES NEXT'S RSC FLIGHT-DATA**, which serialises every sibling tool on the page. #40's no-named-unit ban read the *ruler's* correct slug `las-linjalen-mat-i-centimeter` and condemned 10 of 11 locales; the ruler legitimately owns centimetres because it owns 2.MD.A.1. This is the ban-too-wide trap in a new dress: **the fence working is not the fence failing.** · ⭐ **A POISON SET IS ONLY AS GOOD AS ITS EXAMPLES, AND A MIS-SORTED ONE TEACHES YOU TO LOOSEN A CORRECT REGEX.** #40 filed Swedish *"Tum blir det inte tal om här"* under MUST_PASS — but `tum` **is** the Swedish inch, so it belonged in MUST_FIRE. The same run showed the ban too NARROW in the other direction (`\btomme\b` missed the Norwegian plural *tommer*). Sort each example by what it MEANS, not by whether it currently passes. · ⭐ **WRITE ASSERTIONS FROM THE ARTEFACT, NOT FROM THE PLAN'S NARRATIVE.** #40's gate demanded both tapes open on the same unit because the *howToUse* copy said "start with both the same" — the tool deliberately opens 160/100 so one object shows two numbers in the first frame. The narrative described a BUTTON, not the opening state. · ⚠ **A REGISTER SCRIPT'S LOG MUST REPORT THE VALUE ACTUALLY WRITTEN** — #40's said `category "number"` while writing `'measurement'`, which is precisely the log that lets the #38 wrong-category defect survive an eyeball review. · ⚠ **`\s` inside a template literal degrades to a bare `s`** (`` `'${K}'\s*:` `` → `'key's*:`); it matched only by luck. Build regex sources from plain strings. · ⭐ **VERIFY THE MEASUREMENT BEFORE REPORTING THE DEFECT.** #40's hub check produced two false alarms in a row — a wrong section label (`"Measurement & Data"` vs the real `"Measurement, Shape & Data"`) and an anchor scraped out of the RSC payload instead of the rendered card. Both looked like shipped defects and neither was.
+⭐⭐ **A BAN CAN BE TOO WIDE, AND ONLY THE OTHER-DIRECTION POISON TEST FINDS IT.** Draw Bag's likelihood ban covered the SUBJECT word as well as the verdict, so the German panel's own name `Der Zufallsbeutel` — from *Zufallsexperiment*, the real Grundschule register — would have failed the build; the same ban rejected KMK/BNCC/Lgr22 **official strand names** in landing prose. This is the recorded `par`-rejects-correct-French defect in a new dress, and a fence that rejects correct native prose teaches a panel to reword AROUND it instead of reporting it. **Every ban is now poison-tested in BOTH directions** — a must-fire string AND a must-pass string — and prose-level exemptions are an explicit, auditable list, never a loosened regex. · ⭐ **A gate that HANGS is a gate that SURVIVED**: an unbounded `while (canDraw)` loop met a mutation that stopped the record filling, and the harness scored it TIMED OUT, which it counts as survived — no loop in a gate may depend on the tool terminating. · ⭐ **The English source is a locale too**: seven native panels independently found that *"keep every piece you draw"* reads as sampling WITHOUT replacement — a mathematics inversion sitting in the EN string the other ten were built from. **Panels audit your source, not just their own copy.** · ⭐ **A wildcard in a coverage check manufactures coverage** (numeric placeholders matched with `.{1,60}?` matched any prose, so a string dead in all 11 locales reported as rendered) · ⭐ **a control must do WHAT ITS LABEL SAYS** — the generic liveness gate structurally cannot know this · ⭐ **containment is measured against the CARD**, not the inner box (`overflow-x` absorbs the evidence) · ⭐ **sweep every configuration, not just the default** · **A15 no dead strings** (scan for *referenced outside the strings declaration*; a key can be reached via a ternary or a lookup map) · **an offline fallback must degrade to the FREE TIER, not to nothing** · locale mutations must **self-anchor on the live file** · the mutation harness must **carry every data file the gate reads** into its tmp dir · **assert the MEDIAN, not the mean** · **`vh` is forbidden inside a manipulative** · **never an inline `background` shorthand** · **poison-test every narrowed regex**.
+
+⭐ **Bought on #39 (The Lids), and each changed the shipped DESIGN, not the gate:**
+- ⭐⭐ **MEASURE A "LAW" BEFORE YOU GATE IT.** Two invariants written into the design were refuted by the gate's own data: *"adding a lid shrinks the others"* (50 shrank, 77 held, **35 GREW**) and *"the largest lid never grows"* (28/81). Only two responses are allowed — **fix the design so the law becomes true, or delete the law.** Never soften a percentage until it passes; a threshold tuned to its own data has stopped meaning anything.
+- ⭐ **HONEST IS NOT THE SAME AS LEGIBLE.** A lid drawn big enough to REACH every counter it claimed was truthful and unreadable — three circles a third of a table wide, overlapping into one mass. The fix changed what the apparatus DOES (seat the counters under the lid, in a packing it is sized to hold), not what it draws. **When a faithful rendering is unreadable, the model is wrong, not the renderer.**
+- ⭐ **A HARNESS'S SILENT NO-OP HOLLOWS OUT THE NEXT ASSERTION.** A click helper that returned false quietly hit a legitimately-disabled control, and the very next check — *"the toggle is not swapped"* — passed because nothing had been toggled. **Every scripted interaction must fail loudly when it does not happen.**
+- **A greedy `[\w.]*` backtracks across a dot** (`self.lower(` captured as `r`), so a swapped-toggle check condemned a CORRECT tool. Use `(?:\w+\.)*`, and poison-test on a synthetic correct pair AND a synthetic broken one.
+- **A gate that measures nothing reports "measured nothing", not FAIL.** The canvas-floor poison ran on a table whose counters were all hidden, so it could never fire. **Poison every floor in a state where the thing it measures exists.**
+- **A fixed-px element inside a percentage-positioned layout collapses at narrow widths** — 34px counters spaced as a % of the table overlapped into a blob at 320px. Size both in the same unit so non-overlap is STRUCTURAL.
+- **Check the PATH, not just the logic:** the registration's thumbnail check pointed one directory too high and could never confirm. **A check that cannot pass is as useless as one that cannot fail.**
+- **A model is only TOTAL if it is total:** `st || newState()` catches `null` and `0` and hands `[]` straight through to `.length`.
+
+⭐ **Bought on #39's FIRST OPERATOR REPORT — "the numbers under the board has no function":**
+- ⭐⭐ **A LIVENESS GATE CANNOT SEE A CONSEQUENCE-FREE CONTROL.** `audit-tool-control-liveness` asks *did the DOM change?*, and a control that highlights **itself** changes the DOM — so it scored a numeral strip 84/84 while that strip's only effect in 1067 lines was its own highlight class and its own `aria-pressed`. It passed every other gate too. **"The control acts" and "the control has a consequence" are different questions, and only the second one matters to a teacher.** When a control's whole output is its own appearance, assert what it CHANGES ELSEWHERE, or it is furniture. (Strengthening the shared gate across 42 tools is a separate, un-started decision.)
+- ⭐ **"THE STRING EXISTS" IS NOT "THE STRING IS REACHED", AND A SOURCE SCAN CANNOT TELL THEM APART.** `hintMark` was authored in all eleven locales and never referenced. The first dead-string check was a regex over the source; mutation showed it is defeated by making the *branch* unreachable while the `t('key')` call still sits in the file. **Drive the builders over a matrix of real states with a recording `t()` and require every authored key to be asked for.** §23.6's A15 rule needs to be that, not a grep.
+- ⭐ **A NEW GATE CONDEMNS CORRECT CODE BEFORE IT CATCHES ANYTHING** — the `Zufallsbeutel` lesson again, third dress. The dead-string check's first run failed `title`, `instruction` and `liftBtn`: two are consumed by the **shell**, and the third is reached through a ternary a non-greedy regex walked past. Poison-test in BOTH directions, and record exemptions as an **auditable list with a line reference each**, never as a loosened pattern.
+- **A CONTROL THAT TAKES AN ANSWER TO A QUESTION NOBODY ASKED** is the same defect wearing a different hat. Gate the prediction control on the question existing — in the MODEL, not just the `disabled` attribute. A repo-wide check found this is the consistent gap: `draw-bag`, `number-sieve`, `measurement-bench` and `estimation-jar` all guard the REVEAL correctly and leave the PREDICTION live over an empty apparatus, leaning on hint text instead.
+- **When two values must be compared, put them ON ONE SCALE, and differ in KIND not HUE.** A coral-vs-teal pair reads as wrong-vs-right to a six-year-old — a verdict delivered by palette. Fill-vs-ring carries no such freight. (`estimation-jar.js` is the house's executed precedent: guesses and truth through one formula onto one number line, its own `compare()` never called in the render path.)
+- **⚠ NEVER EDIT A REPO FILE THROUGH PYTHON TEXT MODE** — already recorded, walked into anyway. `io.open(p,'w')` translates `
+` to CRLF on Windows, which silently broke eleven multi-line mutation needles at once. Pass `newline=''`, or use node.
+
+
+⭐ **Bought on #22 (Syllable Splitter), and the first one cost a retraction:**
+- ⭐⭐ **A DEFECT CLASS THAT IS REAL FOR FOUR SIBLINGS CAN BE FALSE FOR THE FIFTH — AND TWO
+  EXPERT PANELS PLUS A SEVEN-ROW SOURCE TRACE CAN ALL BE WRONG TOGETHER.** I wrote up the
+  420px iframe clip as the headline finding, with citations. One browser run refuted it: this
+  tool never binds `#lcs-root{height:100%}`, so `.lcs-app{height:100%}` resolves against an
+  auto-height parent and the app was content-driven all along (shell posts 420→737→766).
+  **§23.6 already stated that exception** — the doc was right and all three of us were wrong.
+  ⚠ **A percentage height only pins if EVERY ancestor to the viewport has a definite height:
+  check the containing block, not the two ends.** And agreement between panels is not
+  independent confirmation — they read the same file and can share a premise.
+  ⚠ **But keep hunting after a retraction.** The real defect was one viewport away: standalone
+  on a phone there is no iframe to grow, and 320×568 put an 886px app in a 568px window with
+  `scrollY` pinned at 0 and the reveal control **physically unreachable**.
+- ⭐⭐ **EVERY ASSERTION MEASURED ONE BOX AGAINST A FLOOR, SO 141 OF THEM COULD NOT SEE A
+  COLLISION.** No-overflow, tall-enough, big-enough, reachable — all green while the build hint
+  shipped clipped mid-word under an absolutely positioned speaker. **Found by reading the
+  render.** The collision check then found a second instance I had not seen at all. ⚠ And
+  padding does not fix a BOX overlap: the out-of-flow control has to move to a corner nothing
+  else occupies.
+- ⭐⭐ **THE SHARED LIVENESS GATE WAS THE ONLY INSTRUMENT THAT COULD SEE FOUR DEAD CONTROLS**,
+  in all three entitlement states, while every other gate was green. "Mix them up" did nothing
+  on the **entire free shelf** (measured: a two-piece word has exactly **one** reachable order
+  under the identity guard); three locked shelf rows changed nothing because the gate line was
+  already rendered for every non-premium visitor; and the **selected tab** of a tab strip is not
+  a control at all — `disabled` it, at full contrast, because it is the active one.
+- ⭐⭐ **THE PAYWALL SOLD SOMETHING THE CODE GAVE AWAY, AND SO DID THE LANDING PAGE.** Both
+  native panels found it independently by **reading the model rather than the copy**:
+  `_saveStore` had no entitlement check, `customShelf()` was hard-coded `free:true`. ⚠ **A
+  never-referenced string is how it survived** — `saveWords` was authored in 11 locales and
+  wired to nothing, the fossil of the gate that was never built. **Audit what is actually
+  gated before writing any sentence about what is paid.**
+- ⭐ **A GATE WHOSE ORACLE READS THE SAME FILE MARKS ITS OWN HOMEWORK.** Poisoning a *string*
+  left the 11-locale smoke gate green (both sides moved together); poisoning the *render* fired
+  four assertions. It proves locale-selection, never translation quality — recorded in its own
+  docblock so nobody mistakes it for review.
+- ⭐ **A GATE CAN READ PROSE INSTEAD OF CODE.** A `.lcs-` ban matched a *comment* twice in a
+  row, because `[^'"]*` crosses newlines and an apostrophe in ordinary English opens a match.
+  Strip comments before scanning. ⚠ And the ban was **too wide**: `lcs-shell.css` ships **no
+  `@media print` block at all**, so a real worksheet MUST reset the shell — scope the ban to
+  screen rules, never forbid the correct thing.
+- ⚠ **`html,body.x-scroll` IS A SELECTOR LIST** — the `html` half applies unconditionally, so
+  the class is decorative and poisoning the `classList.add` proves nothing. Poison the RULE.
+  (The four sibling tools carry the same shape.)
+- ⚠ **TWO THINGS UNDER ONE CLASS NAME, AGAIN** — `.ss-ghost` was the sort drag ghost
+  (`position:fixed`) *and* a button modifier, so the desk's Copy button parked itself on top of
+  the hint. The recorded `.urt-lock` defect, walked into anyway.
+- ⚠ **I NEARLY FILED A DEFECT AGAINST MY OWN CORRECT FIX** by reading a screenshot wrong (a
+  vacated tray socket read as an empty slot). **Verify the measurement before the defect** —
+  drive the DOM.
+
+⭐ **Bought on #44 (The Blueprint), and the first three are the same disease in three dresses — a check that agrees with itself:**
+- ⭐⭐ **MEASURING THE RENDER IS NOT ENOUGH IF THE ORACLE SHARES THE CONVENTION.** The side profile shipped
+  MIRRORED — showing `401` where the eye sees `104` — and every gate passed, because local-test compared the
+  drawn profile against cubes counted in the SAME index order. Both sides of the comparison carried the
+  identical bug and agreed perfectly. The tool's own verified law (`front(rot(h)) ≡ reverse(side(h))`) stated
+  it and the renderer ignored its own model. **A native panel reading the model found it, not a gate.** The
+  replacement asks it in PIXELS — does row *r*'s bar sit on the same side of the panel as row *r*'s face sits
+  on the building — so no shared convention can satisfy it by accident.
+- ⭐⭐ **A GATE THAT REIMPLEMENTS THE THING IT CHECKS IS TESTING A COPY.** The hint dispatch lived inline in
+  `_paint()`, so the Node gate duplicated it — and **three mutations of the REAL dispatch sailed straight
+  through**. Extracting it to a pure model function is what made the poison able to work at all. This is the
+  marks-its-own-homework rule wearing a new hat: not reading the expectation off the tool, but *rewriting the
+  tool inside the test*.
+- ⭐⭐ **A GATE YOU HELP PAST IS NOT A GATE.** `hintTurn` shipped DEAD — declared once, selected never — and my
+  own smoke test contained a workaround calling it directly, with a comment excusing the dispatch. I wrote the
+  excuse instead of reading the dispatch, in a tool whose header advertises a reachability gate.
+  ⚠ And **fixing a dead string can create a FALSE one**: the repair then claimed motion on every turn, while
+  three of the five FREE settings are turn-invariant. Reachability is now proved by ENUMERATION over the whole
+  space, with each branch asserted against its NAMED set.
+- ⭐⭐ **THE SAME RULE IN TWO FILES WILL BE HALF-FIXED.** A French exemption went into `apply-`; `verify-`
+  carried its own copy of the ban and kept condemning the same correct sentence. The exemption has to travel
+  with the ban, and be poisoned in both places.
+- ⭐⭐ **`\b` IS ASCII-ONLY, AND ONLY A MUST-FIRE EXAMPLE IN THE POLICED LANGUAGE FINDS IT.** `\byhteensä\b`
+  and `\bárea\b` can never match; `\barea\b` misses Swedish *arean*. Three bans were born dead. **A ban tested
+  on English alone is tested in the one language where `\b` happens to work.** Use `(?<!\p{L})…(?!\p{L})`.
+- ⭐ **THE BAN-TOO-WIDE TRAP, THREE TIMES IN ONE BUILD.** "how many cubes TALL" is a HEIGHT (the tool's own
+  subject) and French **`dessinée en volume`** means *drawn in three dimensions*. Each time the ban was mine
+  and the prose was correct. Exemptions are an auditable list with a citation, never a loosened regex.
+- ⭐ **REACH CONTROLS BY INDEX, NEVER BY ENGLISH TEXT** — "Another BLUEPRINT" contains the word "print", so
+  `/print/i` matched the wrong chip and reported a defect in a working tool. ⚠ My throwaway probe then
+  "confirmed" it by making the same mistake: **a wrong measurement agreeing with a wrong measurement.**
+- ⚠ **AN INVENTED THRESHOLD IS NOT A MEASUREMENT** — twice here: a ">200 overlapping pairs" floor that failed
+  at a correct 45, and a "1,000 states" hint floor that condemned two DELIBERATE branches (125 turn-invariant
+  boards, 1 empty one). Assert against the named set, not a number you liked.
+- ⚠ **`git checkout --` RESTORES FROM THE INDEX AND DISCARDS UNCOMMITTED WORK.** Used to undo a poison
+  experiment, it silently reverted fourteen fixes. Restore from a backup you made.
+- ⚠ **`'geometry'` IS NOT A `ToolCategory`** (number|measurement|literacy|classroom) — every shape-and-space
+  tool sits in `measurement`. The register script now PARSES THE UNION off source and refuses anything outside
+  it, because #38 proved the silent version is the one that ships.
+- ⚠ **`--fit=auto` CROPS THE PAYLOAD** above 0.85 aspect: the card shipped with both profiles cut off, and the
+  generator reported "ok" both times. **Measure the card.**
+- ⭐ **THE PAINT ORDER IS DERIVED, NOT COPIED.** `unit-cubes.js` paints z/y/x, correct for the FULL BOX it
+  ships and wrong for a ragged one. Solving the projection gives view direction (1,1,1), so ascending x+y+z is
+  correct for any shape.
+
+⭐ **Bought on #42 (The Planks), and two of them were caught by things that are not gates:**
+- ⭐⭐ **A GATE THAT SAMPLES ONE POINT OF A BAND IS NOT TESTING THE BAND.** The numeral-containment
+  check ran the OPENING state (5·9) at every viewport and passed everywhere — while at the top of
+  the band a plank's end sits at 99% of the bench, so "16" shipped **clipped in half**. The
+  THUMBNAIL GENERATOR found it. Sweep both extremes and both corners, and poison the sweep (it
+  fails 9× against the unclamped build).
+- ⭐⭐ **A COMPLETENESS CHECK THAT LISTS A SUBSET OF THE REQUIRED FIELDS IS WORSE THAN NO CHECK,
+  BECAUSE IT CERTIFIES.** `ToolEntry` has EIGHT required fields; #42 shipped five and the build
+  failed the static export of all eleven landing pages — after the register script (which checked
+  three) and `preflight-tool-registration` (whose `landing-content` check asserts only a `.slug`)
+  had both reported success. ⚠ **tsc cannot cover this: `tool-content/*.json` is untyped at
+  runtime.** Both guards now READ THE FIELD LIST OFF THE INTERFACE and REFUSE TO RUN if they parse
+  implausibly few — the non-vacuity rule applied to a field list instead of a NodeList. New shared
+  check 8 `landing-fields`; ⚠ its poison case KEEPS the slug and strips a different field, or it
+  would be testing check 7's condition while staying hollow itself.
+- ⭐⭐ **A DEFECT CLASS NEEDS ITS OWN GATE WHEN THE SHARED ONE IS STRUCTURALLY BLIND TO IT.** #40 and
+  #41 each shipped a Print chip calling `window.print()` with **no `@media print` block at all** —
+  printing the whole web page. `audit-tool-control-liveness` scores it green because `window.print`
+  fires, so the control "acts". Gate: `scripts/audit-tool-print-sheets.js`, poison-tested against
+  the pre-fix `unroll-tape` out of git (fails 5/7). Both retrofitted.
+- ⭐ **THE SAME LESSON HAS TWO HALVES:** moving the numerals to px SIZE while leaving their OFFSET
+  in MODEL units put each numeral inside its own grip (16 units = 5px on a phone bench). And every
+  gate here measured ONE box against a floor; **none asked whether two rendered things COLLIDE.**
+- ⚠ **A `font:` SHORTHAND WITH AN UNQUOTED `Baloo 2` IS INVALID** — the whole declaration is dropped,
+  so a `clamp(19px,…)` floor silently never applies. Longhand cannot fail this way.
+- ⚠ **A FILTERED RUN THAT MATCHES NOTHING LOOKS EXACTLY LIKE ONE THAT PASSES.** `| grep -E "FAIL|PASS"`
+  printed nothing and I read it as clean; the tool was not parsing at all.
+- ⚠ **AN INFORMATIONAL READOUT CAN BE AN ARTEFACT OF ITS OWN INITIALISER** — a max that starts at 0
+  and only rises reports every value BELOW it as 0. Use `-Infinity`.
+- ⚠ **BACKTICKS INSIDE `node -e` OR `git commit -m` ARE COMMAND SUBSTITUTION** and silently DELETE the
+  text. It ate identifiers out of MEMORY.md, out of a repair script, and out of a commit message in
+  one session. Write the script to a file; commit with `-F`.
+- ⚠ **The deploy verification glob missed the data file** — `comparison-planks.*` does not match
+  `comparison-planks-pairs.json`, so both the `ls` confirmation and the `chown` skipped it.
+- ⭐ **THE NATIVE PANELS READ THE MODEL, NOT THE COPY** — they found a hint instructing a move the
+  reducer refuses in that exact phase, one element wearing two jobs under one aria-label, a gate-5
+  requirement carried by NO string, and the #41 fourth-named-part defect verbatim (I named the
+  hollow while fixing an a11y finding). They also found **two live defects in #41's SHIPPED copy**
+  while reading it for register. **Hand the English over as a SOURCE TO AUDIT.**
+- ⚠ **A CONSTRAINT YOU IMPOSE CAN BE WRONG:** I banned digits in `metaTitle`, but every sibling ships
+  `Klasse 1-2` / `cycle 2` / `K-2`, no gate forbids it, and my own EN violated it. The no-digits
+  law is for the APPARATUS, not the landing SEO.
+
+⭐ **Bought on #43 (Upright and Flat), and the first one is the most expensive lesson in the program so far:**
+- ⭐⭐ **A FIX THAT SATISFIES ONE GATE CAN BREAK AN INVARIANT NO GATE IS WATCHING, AND THE SUITE STAYS
+  GREEN.** To clear a desktop cut-off I capped the bench's HEIGHT — `max-width:660px` +
+  `max-height:560px` on an `aspect-ratio:1/1` box. That is not a smaller square; it is a **660×560
+  rectangle**. The SVG letterboxed to 560 with a 50px inset while the HTML handles stayed positioned
+  as a % of the 660-wide BOX, so every handle drifted off the mark it drives (14.6px at A, **24.2px
+  at B** — the error grows with distance from centre, exactly as letterboxing predicts) and **each
+  mark rendered as TWO CIRCLES**, on a tool whose entire subject is two marks. verify 76, mutate
+  46/46, local-test 327, smoke 65, layout 396, print 40, liveness 33/0/0 — **all green**. The layout
+  gate measures chips and hint lines; the pointer drags go through `getScreenCTM`, which is correct
+  in BOTH geometries; the model never knew. **I found it by reading the 768px render, which is why
+  that step is in the definition of done and is not a formality.** Cap the WIDTH: the square is
+  structural, since `(x,y)→(W−y,x)` is an isometry only on a square.
+- ⭐⭐ **TWO NUMBERS THAT AGREE ARE A COINCIDENCE WAITING TO END.** The residual 4.09px after the
+  square was restored was a hand-written 14-unit gap between two formulas that were never meant to
+  agree — the SVG dot at `-6`, the HTML grip at `-20`. One `_markX()` evaluated twice: 0.01px.
+- ⭐⭐ **A GATE CAN BE UNABLE TO ATTACH ITS OWN INSTRUMENT, AND REPORT THAT AS A DEFECT.**
+  `lcs-shell.js:482` builds the api with `Object.freeze` and `t` is **non-writable**, so wrapping it
+  silently no-ops in sloppy mode. My first reachability recorder did exactly that and reported
+  "0 keys asked for" in all eleven locales while every string rendered — a gate failing a CORRECT
+  tool. Measured with a property descriptor rather than assumed. The shell resolves
+  `i18n.t(tool.strings, key)` at CALL time, so the recording point is a **Proxy over the tool's own
+  strings object** — it needs nothing writable. And a recorder installed after mount cannot see what
+  was read AT mount: three aria keys scored "never asked" until the build was re-run through it.
+- ⭐⭐ **A POISON THAT IS STOPPED UPSTREAM TESTS NOTHING.** My first poison for that gate injected a
+  20th key; `apply-`'s ORDER check refused it, so the run failed for a reason unrelated to
+  reachability and told me nothing. The real poison is the #39 shape — a live `t()` call left in a
+  **DEAD BRANCH** — which a source scan passes and this gate names.
+- ⭐⭐ **CLONING A GATE COPIES ITS SELECTORS *AND* ITS GLOBALS.** Both locale gates drove
+  `window.ComparisonPlanks` with #42's `{phase,dx,dy}` state into a `{lo,a,b,tipped}` tool. They
+  surfaced ONLY because that global is absent here — **had the two tools shared a global name, 11
+  locales and 396 layout cells would have been certified off one untouched opening frame.**
+- ⭐ **LIVENESS IS NOT CONSEQUENCE, PER CONTROL.** `audit-tool-control-liveness` scored 33/0/0 over 25
+  paths while local-test had ONE consequence assertion for ELEVEN controls. Assert what each control
+  changes ELSEWHERE — **and what it must NOT change**, since half of them are defined by what they
+  leave alone (mark B changes the span and must not touch the liquid; that is the whole difference
+  between the two marks).
+- ⚠ **`git checkout` NORMALISES LINE ENDINGS, AND MULTI-LINE MUTATION NEEDLES ARE SILENTLY SENSITIVE
+  TO IT.** Seven needles went blind after a plain `git checkout --` restored the file through
+  `core.autocrlf`. The recorded rule ("never edit through Python text mode") is about MY edits and
+  would not have helped. **Fix it in the harness** (collapse `\r\n` before searching) — and note the
+  only reason it wasn't seven silent passes is that the harness counts a missing needle as a FAULT.
+- ⚠ **A NEEDLE THAT ENCODES THE CURRENT TEXT OF WHAT IT MUTATES HAS A HALF-LIFE.** Four locale
+  needles carried the English literal inline and died the moment `apply-` rewrote the strings block
+  for eleven locales instead of eight (alignment padding). Self-anchor them, and **throw** rather
+  than skip: a dropped needle shrinks the total while the run still says "every mutation killed".
+- ⚠ **THE BAN WAS TOO NARROW, AND THE OBVIOUS WIDENING WOULD HAVE BEEN TOO WIDE.** The unit ban
+  matched Finnish `aste`/`asteen` but not `astetta`, the partitive a Finn actually says. Widening to
+  `\baste\w*` would then have condemned **`asteikko`, which means SCALE** — the one noun the Finnish
+  panel needs for this tool's central part. List the case endings explicitly.
+- ⚠ **MY REQUEST TO THE PANEL NAMED THREE KEYS THAT EXIST NOWHERE** while omitting three the runtime
+  reads. Both lists were 19 long, which is why it read as a match. I wrote it from memory; the panel
+  read the tool and refused it. **Write the request from the artefact too, not just the assertions.**
+- ⚠ **A `*/` INSIDE A BLOCK COMMENT CLOSES IT**, and `enNeedle`-style regex built in a template
+  literal loses `\s` — both cost a parse error each. Same family as the recorded backtick trap.
+
+⭐ **Bought on the #41 REBUILD (2026-08-06), after the operator reported "I could not set the flag":**
+- ⭐⭐ **A GATE SUITE CAN CERTIFY A CONTROL IT HAS NEVER TOUCHED.** Every `.urt-flag` assertion in
+  ELEVEN scripts was `!!querySelector`; the flag was only ever moved by calling the model inside
+  `page.evaluate`. Its three DOM paths each carried a comment saying a liveness gate had once
+  reported them dead — and **not one was driven by any test**. The flag shipped INVISIBLE: a 30-unit
+  pennant renders under 20px on the 660px bench the tool actually gets, behind an 18px opaque
+  handle-dot, at 45% opacity, which is the universal *disabled* signal. **Existence is not
+  reachability; assert that the control MOVES SOMETHING, with a real pointer.**
+- ⭐⭐ **MEDIA QUERIES INSIDE AN IFRAME RESOLVE AGAINST THE IFRAME.** All three of the tool's wide
+  tiers were keyed `min-width:1367px` — dead on the 704px surface a teacher uses. It went unseen
+  because **both QA renders were taken STANDALONE**, where they do fire. ⚠ **Render QA at the
+  EMBEDDED size, or you are photographing a surface nobody visits.**
+- ⭐⭐ **AND DO NOT INHERIT THE SIBLING'S DIAGNOSIS.** The recorded 422px iframe-height pin is real
+  — for tools that bind `#lcs-root{height:100%}`. This one never did, so its height was already
+  content-driven and the "fix" would have been cargo cult. **Measure the specific tool.**
+- ⭐ **A CACHE KEY MUST NEVER OUTLIVE THE NODE IT DESCRIBES.** The build/paint split memoised the
+  512-point geometry; `_build()` replaced those nodes with empty ones and left the keys set — a
+  bench with a caliper, a runway and **no shape and no cord at all**. Intermittent, because it needs
+  a rebuild AFTER a paint, which is exactly what a data fetch does.
+- ⭐ **A GUESS SPACE THAT OPENS ONE WAY IS NOT A GUESS SPACE.** Sizing the apparatus to fill the
+  runway put every answer at ~97% of the scale, so a child could guess short but never long.
+- ⭐ **TWO THINGS NAMED THE SAME THING, AND ONLY ONE LOOKED BROKEN.** `.urt-lock` was both the
+  padlock icon (`position:absolute;width:15px`) and the Print chip's modifier — so the Print BUTTON
+  was absolutely positioned into the card corner at 34px wide.
+- ⭐ **`justify-content:center` ON AN OVERFLOWING FLEX ROW PUTS THE FIRST ITEMS BEYOND ANY SCROLL.**
+  At 360 the shape shelf parked mid-row with the first shape unreachable. Use `safe center`.
+- ⭐ **A PREFIX COMPARISON IS NOT A COMPARISON.** My hub-card check compared the first 45 characters
+  and reported "every description matches" while twelve stale words sat further down the same
+  string — a wrong measurement agreeing with a wrong measurement.
+- ⭐ **A SYNC THAT SILENTLY MATCHES NOTHING IS WORSE THAN NO SYNC**, because it looks like
+  agreement: a `JSON.stringify` needle against a single-quoted file reported "0 strings synced".
+- ⚠ **`grep -c FAIL` RETURNING 0 CAN MEAN THE GATE CRASHED**, not that it passed — check the exit
+  status and the summary line, never the absence of a word.
+- ⭐ **THE MODEL LENGTH AND THE PICTURE'S LENGTH ARE TWO QUANTITIES.** Asserting 1e-6 on a polyline
+  serialised with `toFixed(3)` over 360 vertices is asserting a precision the data does not carry —
+  and, here, that a theorem is false.
+- ⭐ **TEN NATIVE PANELS CONVICTED THE ENGLISH AGAIN, AND ONE CONVICTION WAS A REPEAT OFFENCE.**
+  9 of 10 found `gateBody` PRINTED THE ANSWER on a panel the class sees; 7 found `acrossUnit` was a
+  **verbatim regression of the previous round's own recorded finding**, in the file I had read
+  before writing it. **Hand the English over as a SOURCE TO AUDIT — and re-read the defect list of
+  the last round before writing the next one.**
+
+### 23.7 What is NOT in scope
+**Closed strands — do not re-propose:** time · money · capacity/weight/non-standard length · all corpus science (the repo proves the art does not exist) · puzzles-with-a-solution (they fail gate 5 — solving ends the interaction). The **rejected list with reasons** (Pin Board, Standing Line, Pairing Rail, Fold-and-Cut, Number String, Same/Different, a generic slow-reveal runtime, Clothesline Math, Ten Bridge, Compass Rose…) is in the companion — read it before proposing anything new. **C4 The Splitting Key is corpus-blocked** until `object-attributes.json` is reviewed past 456/933.
+
+**Positioning constraint (marketing, not engineering):** these routines are **"research-based, NOT evidence-based"** — zero efficacy studies exist for WODB / Splat! / Esti-Mysteries / Notice-and-Wonder / Estimation180 / choral counting. Never claim an effect size they do not have. Subitizing is the one genuine exception, and `number-talk-easel` already implements it.
+
+---
+
+---
+
 # Premium Tools v4 — the twenty language-light instruments
 
 **Companion to CLAUDE.md §23.** §23 carries the forward-rules and the resume trigger; this file

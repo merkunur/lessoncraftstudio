@@ -1,3 +1,207 @@
+# Verification hygiene — CLAUDE.md Appendix A.13 and its relocated detail
+
+> Moved here verbatim from CLAUDE.md on 2026-12-13 (cost discipline: CLAUDE.md is loaded into every turn of every session and agent, so programme detail lives in companions). The older relocated detail of this section follows after the divider.
+
+### A.13 Verification hygiene
+
+Operational discipline applied at Phase 4 verification of any commission. Each sub-doctrine below is the terse forward-rule; **full text + empirical anchors (commit hashes, worked examples, before/after counts) live in `docs/claude-md/verification-hygiene.md`** (relocated 2026-06-08 — nothing deleted).
+
+#### A.13.1 Phase 4 zoom-in label-readability discipline
+Spot-checks MUST include zoom-in inspection of UI labels in narrow-column contexts (mobile 375px; faceted-sidebar/filter-strip). Status-200 + structural smoke tests verify routing+render, NOT label-readability.
+
+#### A.13.2 Gap-fold-in-same-commit doctrine
+Latent bug fixable with ≤10 short strings OR ≤1 component edit at zero strategic cost AND same fold-target → FOLD into arc's commit; else surface as separate [FIX].
+
+#### A.13.3 Refactor-during-already-opened-surface principle
+When a [FIX] opens a code surface, audit for adjacent same-shape refactor; ≥3 instances + imminent 4th consumer per §14.3a → fold the refactor.
+
+#### A.13.4 DERIVED vs HARDCODED-NULL emit-site classification
+App emit-sites for SEO-bearing manifest fields classify via `EXERCISE_MODE_APP_CLASSIFICATION` in `slug.js`: **DERIVED** (reads operator signal; null legitimate per §17.8.5) vs **HARDCODED-NULL** (literal `null`; defect). §15.16 gate halts HARDCODED-NULL+null; DERIVED+null CLEAN. All 29 apps DERIVED; gate stays as backstop.
+
+#### A.13.5 Shape A canonical authoring pattern + reconciliation gate as structural complement
+§15.16 gate is the publish-time backstop; **Shape A** is the canonical authoring-app pattern: at `prepareExerciseImages()` filter `selectedImages` against active theme before pool-construction (off-theme dropped + UI warning), so `theme: themeSelect.value` becomes correct. Per-app scoping varies; off-theme key `<app>.msg.offtheme.dropped` ×11 → promote to `shared.*` at 4th consumer.
+
+#### A.13.6 Spec-vs-shipped-contract validation discipline
+When a commission spec classifies a code surface with shipped contracts, validate the spec's rules against the shipped contract empirically BEFORE commit; halt + surface to operator on conflict. Paired with §A.13.8.
+
+#### A.13.7 Per-app first-publish verification cadence
+When a publish-cli gate covers N apps, per-app first-publish verification folds into Track-C cadence (the gate IS the verification mechanism), not a separate audit; gate-firing → follow-on `[FIX][AUTHORING]`.
+
+#### A.13.8 Adjudication-reversal discipline
+When recon surfaces a cost dimension the original adjudication didn't account for (esp. a cheaper fix path on the dimension the operator pays), recalibrate as a Phase-2 batched review before executing. Paired with §A.13.6.
+
+#### A.13.9 Two-defect pattern recon
+When one emit-defect surfaces at a wave boundary, run the §15.16 gate on a sample for every OTHER emit-site class in the same app before declaring fixable; fold both into one Shape-A fix if a second surfaces.
+
+#### A.13.10 Manifest-as-schema-contract discipline
+Manifest is the contract between authoring app + publish-cli. Fix defects at the emit-side; do NOT add downstream content-vs-metadata reconciliation when avoidable. §15.16 gate is backstop; salvage scripts (§15.17) are for already-staged waves only.
+
+#### A.13.11 Operator-strategic adjudication batching at recon-completion
+Batch multiple operator-strategic adjudications into one consolidated review at recon-completion; do NOT surface mid-stream (N batched ≈ one context-switch; N separate ≈ N).
+
+#### A.13.12 Mechanical-fan-out vs architectural-sweep distinction at 29-app scope
+**Mechanical fan-out** = sed-replaceable single-line per app (~30-90 LoC, no per-app reasoning). **Architectural sweep** = 2+ files per app OR shape-level variance (~300-500+ LoC). See also §A.13.15 (3rd category).
+
+#### A.13.13 Fan-out verification-hygiene at mechanical-fan-out execution
+**6 grep dimensions:** open-tag, close-tag, JS-string-escaped open, JS-string-escaped close, line-context match, cross-locale spread. Single-dim misses JS-string-literal escape variants.
+
+#### A.13.14 Phase 1 Explore-agent fidelity validation
+Explore agents are for breadth-survey; fidelity-critical claims ("X has shape Y at line N?") use direct `Grep`+`Read`. Explore reads excerpts — don't trust it for line-precise claims.
+
+#### A.13.15 Structured-fan-out as 3rd category between mechanical and architectural
+Per-app structural diff >1 file BUT identical shape across 29 + same metadata-threading + no per-app conditional logic (~5-step diff per app). Verify per §A.13.16.
+
+#### A.13.16 Verification-hygiene at structured-fan-out execution
+6 dimensions: per-app structural-shape match; per-app diff-line consistency (sample 3-5); cross-app naming-pattern; post-deploy curl-spot-check (3 apps × 2 locales); full test-suite pass; per-app metadata-threading audit (extractDeckBundle → renderStandaloneHTML → buildSeoHead → deck.html).
+
+#### A.13.17 Slug-vs-title-shape redundancy as separate doctrine class
+Slug-level hygiene is distinct from title-shape. **(a) Shape-pathology** collisions (same locale+shape → identical title-hash) resolve via title-shape adjustment; **(b) Catalog-data-hygiene** collisions (same locale+slug from operator workflow / legacy renames) need an operator-strategic rationalization commission. (μ) CLOSED via `disambiguate-titles-mu.js` (rendered-title grouping + ordinal variant_id).
+
+#### A.13.18 Backfill-rate as commission close-out metric
+When a deliverable enforces a uniqueness invariant via a DB-side hash, close-out reports BOTH file-level retrofit rate AND DB-level enforcement rate (silent under-enforcement is worse than visible partial).
+
+#### A.13.19 Capitalization "small word" handling under uniform title-case
+Default to **uniform title-case** (every word capitalized; deterministic, locale-independent). AP-style small-word lowercasing is an operator-strategic, locale-dependent refinement (future-arc).
+
+#### A.13.20 Retrofit-rerun decision: per-locale need-vs-no-need classification
+Changes affecting retrofit output for SOME locales not others → per-locale rerun classification (document skip-locales explicitly), NOT uniform all-or-nothing.
+
+#### A.13.21 Operator-pre-recommendation substrate verification at theme/category selection
+When an operator pre-recommendation involves theme/category/package selection, verify candidates against canonical-state at the planning step before locking scope; surface divergence as a §A.13.6 firing.
+
+#### A.13.22 Audit-doc-vs-canonical-state divergence at commencement-time
+Audit docs go stale across commission cycles. At commencement of work derived from an audit doc, re-verify against canonical-state; surface divergence as a §A.13.6 firing. (vs §A.13.21: that's at plan step, this at commencement step.)
+
+#### A.13.23 Empirical-saturation as commission-cycle close-point signal
+When commission work consumes finite substrate space, query consumption + availability; below-threshold availability is a natural close-point signal → surface via AskUserQuestion.
+
+#### A.13.24 Double-close-out paired commission CLOSED as multi-pillar trajectory milestone
+When two commission cycles close at the same paired moment, the paired-close is itself a structural milestone + natural strategic-input window.
+
+#### A.13.25 Bundle cluster taxonomy sub-pattern emergence at scale
+At ~14+ clusters / ~48+ bundles, audit for sub-patterns (**paired-cluster**, **crossover-bundle**); resist premature authoring before scale-emergence.
+
+#### A.13.26 Schema migration timestamp-stratification doctrine
+A DB column added via migration → pre-migration rows are NULL by definition (structural, NOT regression). Stratify by `createdAt` vs migration timestamp; pre-migration NULL = retrofit per §15.17 if warranted; post-migration NULL = emit-time regression (Shape A §A.13.5).
+
+#### A.13.27 Trajectory-vs-static-state pricing inspection
+When classifying a trajectory change as regression vs natural-progression, inspect numerator AND denominator separately — same numerator + growing denominator yields a declining percentage that LOOKS like regression but is a statistical artifact.
+
+#### A.13.28 Phase 4 production-canonical-path verification at deploy boundary
+At production-ship, curl-spot-check 3-5 representative URLs (`curl -I` → 200 + correct content-type; grep content) BEFORE declaring Phase 4 done — catches nginx-config divergence, symlink-swap timing, Cloudflare latency, DB-vs-FS divergence.
+
+#### A.13.29 Ground-truth source-citation discipline for behavior-describing content
+Content describing BEHAVIOR of a component you haven't observed MUST cite source code (`// Verified against: <path> lines X-Y` + mode dispatch + kid interaction + audit date). Empty-citation = defect. Re-verify on source change. (Family with §A.13.30 + §A.13.31.)
+
+#### A.13.30 Audience-perspective discipline for user-facing content
+User-facing content is from the reader's perspective (what they get + do) — NEVER internal taxonomy / implementation primitives / architecture / aesthetic-meta. **Third-party brand stamps forbidden in private external communications** (parent letters, take-home); classroom-internal materials MAY carry §14.3 attribution.
+
+#### A.13.31 Per-instance content-awareness discipline
+A commission naming a specific package/deck/topic/lesson-plan/material → Phase 1 MUST read the canonical artifact (YAML/manifest/data file) BEFORE Phase 2; no inference from the name. Applies to operator IDE-open signals. (Family with §A.13.29 + §A.13.30.)
+
+#### A.13.32 Canonical-artifact-grounding-at-composition-time discipline
+Ground composition against canonical SoT at the spec-authoring step — NOT prior-session close-outs, carried-forward prompts, or training-fluency. Six sub-doctrines (slug-grounding, generator-inventory completeness, per-package×per-generator matrix scope, generator-executability, strand-state baseline, drafting-from-prior-close-out) — detail in companion.
+
+#### A.13.33 Phase 0 explicit-methodology reporting at substrate audit
+Every Phase-0 count states its (1) denominator, (2) locale scope, (3) status filter, (4) temporal anchor, (5) parent-class vs sub-track layer.
+
+#### A.13.34 Parallel-strand-framing pattern for cross-strand content overlap
+When an existing package overlaps a canonical fill at the observable-activity layer, default to surfacing the parallel-framing distinction in `compositionalRationale` (both ship; naming the distinction is structural, not optional). Anti-pattern: defer-or-skip on observable-activity overlap.
+
+#### A.13.34.1 FULL-OVERRIDE threshold-class enumeration
+Locale variants diverge from en at one of three classes — **Materials-level** (linguistic surface only), **Pedagogy-level** (locale-specific pedagogy; reframe with `compositionalRationale.<locale>` per §A.13.34.2), **No-equivalent** (substrate-fill OR pkg-removal). Classify each variant at Phase 1 before locking format.
+
+#### A.13.34.2 Locale-canonical-curriculum-divergence sub-class
+Pedagogy-level reframing MUST anchor to the locale's canonical-curriculum SoT (CCSS for en; BNCC for pt-BR), NOT en CCSS; `compositionalRationale.<locale>` cites the locale reference (structural — absent it reads as ad-hoc deviation).
+
+#### A.13.35 Canonical generator-mode-verification at extension boundaries
+Extending/referencing a generator's modes → verify against the canonical mode enumeration at source AND maintain the versioned mode list in the companion (`manipulative-cut-outs` = `single-repeat`, `variety` per `manipulative-cut-outs-package-loader.ts:30`). Generalizes to any mode-parameter generator; stale table → §A.13.6 firing.
+
+#### A.13.36 CC↔assistant cooperation cadence within commission
+Per-package pedagogical-judgment + class-conditional adjudication resolves between CC + assistant within a commission (per-session, not transitive), NOT operator routing. Operator routing reserved for phase-boundary ratification, strategic-direction adjudication, explicit-delegation moments (§3.4).
+
+#### A.13.37 Class-conditional disposition pattern as canonical materials composition gate
+Materials composition is dictated by package class per the fixed canonical table (Numeracy 7 / Literacy 8 / Vocabulary 8 / World-knowledge 7 / SEL case-by-case / Logic 8) — table in companion. Table IS the gate; deviations need explicit `compositionalRationale` + assistant ratification at Phase 1 close.
+
+#### A.13.38 Decoupled-ship pattern across arc-close empirical reliability
+Ship in decoupled cadence: P1 package authoring at filesystem level (recoverable across crash) → single arc-close commit → P2 close-out cycle (PDFs/CDN/cross-bundle/scope-doc). Three-tier commit discipline: (a) arc-close in-tree, (b) P2 close-out in-tree, (c) working-memory out-of-tree (§A.8.3, NOT committed). Tier-confusion is the anti-pattern.
+
+#### A.13.39 Fold-cycle doctrine-content empirical-grounding at Round 1 + Round 2 review
+[DOCS] fold Round 2 adds a 6th dimension: empirical-content verification — Read the canonical SoT directly and compare every doctrine-table cell / mode-list / artifact-path / cited line range against source; flag divergence as §A.13.6 BEFORE the surgical-fixes commit.
+
+#### A.13.40 Operational-tooling canonical-patterns
+Recurring toolchain failure modes: (1) Puppeteer `browser.close()` + chained `| tail -N` pipes hang → single-generator-per-job; (2) Windows `pscp` needs `-l user host:path` (POSIX `user@host:path` silently fails); (3) `tar -C` extract path ordering preserves entry-relative paths; (4) curl-verification at the 6-dimension grep pattern (§A.13.13 + §A.13.28).
+
+#### A.13.41 Authoring-drift recognition discipline — class (a)/(b)/(c) framework
+Classify canonical-vs-shipped divergence BEFORE remediating: **(a) Authoring drift** (retrofit shipped), **(b) Doctrine drift** (amend doctrine + audit prior commissions), **(c) Parallel framing** (ratify both with `compositionalRationale`). Test (c) first (§A.13.34), (b) second (§A.13.39), default (a). Anti-pattern: reflexive (b) when actually (a).
+
+#### A.13.42 Cache-buster discipline on mini-tools .js changes
+Every change to a `*-core.js` / `*-activity.js` in `mini tools/` MUST bump the `?v=N` query in the wrapper's `<script src>` (same commit). Without it, cached/CDN/service-worker copies serve stale JS.
+
+#### A.13.43 Programmatic textContent assertions for chrome i18n
+Shared-chrome i18n changes MUST include programmatic `textContent` assertions via Puppeteer `$eval` with `setCacheEnabled(false)` — not just a screenshot eyeball (fresh Chromium can render correctly while user cache is broken). Cross-ref §A.13.42.
+
+#### A.13.44 Pipeline regression-snapshot discipline
+For ANY change to `scripts/v2-data/verify-syllable-boundaries/` (gate.js, cli.js, rule-syllabifiers/*.js), snapshot `output/approved-words-<locale>.json` + `quarantine-report.json` to `.before-<arc>.json` siblings BEFORE re-running — the diff is the only auditable evidence the target class shifted and nothing else regressed. Snapshots out-of-tree (§A.8.3).
+
+#### A.13.45 Pre-flight hand-trace encoding fidelity
+When hand-tracing rule-syllabifier behavior, keep accented chars as canonical Unicode codepoints (`ã` = U+00E3, in `NASAL_VOWELS`) via direct Read — not mental-model reasoning that strips diacritics. Hand-traces predict; empirical runs validate (§A.13.14).
+
+#### A.13.46 Content-locale-direct SEO chrome lookup (anti-`_t()`-locale-binding-drift)
+App-side SEO chrome emission (`seoMeta.*` per §17.8.4) MUST use a content-locale-direct `_seoT` lookup against `window.translations` (bind `loc` to content locale, return `null` on miss), NOT per-app `t()` — which has two bug classes (returns key-string on miss; uses `uiLocale` not content locale). `_seoT` helper shape + the 4-app failure set in companion; cross-refs §17.8.14, §17.8.17 invariant 6, §A.14.8 step 2b.
+
+#### A.13.47 Activity-page CSS pitfalls (compiled from v7.1→v7.13 polish session)
+10 hard-won rules + operator-collaboration rules for every `/[locale]/activities/[slug]/` + `mini tools/*-activity.html` edit (iframe `vh`/`vmin` is iframe-relative → use `vw`; `flex` defaults to row; grid `max-width` falls back to left → pair with `place-self:center`; `repeat(N,1fr)` makes huge gaps → `repeat(N,auto)+justify-content:center`; `width` ≠ `max-width`; engine-injected CSS wins ties → `!important`; card `overflow:hidden`+fixed-height clips → `height:auto`; tablet 768 is its own breakpoint; iframe `?v=N` required; tests-pass ≠ visual-approval). Full rules + empirical in companion; cross-ref §A.13.55.
+
+#### A.13.48 11-locale i18n recreation discipline via 3-agent native ensemble
+**Recreating** (not translating) a content namespace across all 11 locales = plan-mode-PER-locale + a 3-agent native ensemble per locale (linguist + B2C-marketing + K-3-educator) → synthesize → AskUserQuestion on high-impact forks → write into plan file → ExitPlanMode per locale → apply → commit (`[NSR-FLAG]` for sv/da/no/fi per §17.5.1) → deploy → verify. **Hybrid OK for ≤10-string namespaces; ensemble is the rule for ≥50 substantive strings.** NOT for typo/CSS/refactor.
+
+#### A.13.49 Locale-credible curriculum-framework squiggle taxonomy
+Per-locale credible "aligned-to" framework targets for any K-3 credibility surface (en Common Core / de Lehrplan / fr programmes officiels / es los planes de estudio / pt BNCC / it Indicazioni nazionali / nl SLO Kerndoelen / sv Lgr22 / da Fælles Mål / no LK20 / fi OPS 2014). **Use the table directly; do NOT re-derive via fresh ensemble.** Full table + sources + collocations in companion. Pair with §A.13.48.
+
+#### A.13.50 Client-component dropdown SSR verification gotcha
+Client-rendered dropdown items gated by `{isOpen && (...)}` do NOT appear in curl SSR HTML (false-negative trap). Verify via source-diff + build-success, OR Puppeteer click + `.textContent` (§A.13.43), OR operator eyeball. `CategoryNav.tsx` is the canonical case. The 7th dimension of §A.13.13.
+
+#### A.13.51 Homepage-v3 hardcoded card1 tile pattern
+`PillarActivities.tsx` hardcodes card1 tiles as `['gat','to']` (Italian "gatto"); per-locale `card1SubjectAlt` is alt-text-only and does NOT change the visible tiles. Card3 IS per-locale (`card3ByLocale`); card1 per-locale recreation is deferred (operator-strategic). The `card3ByLocale` map is the precedent if card1 is localized.
+
+#### A.13.52 Rule-syllabifier WORD_BLACKLIST — R abstains, never overrides T
+Per the locked safety invariant (a wrong split NEVER reaches an activity; quarantine beats publishing), rule-syllabifier R is an additional agreeing source, never authoritative. When R's principled K-1 convention conflicts with TeX for a NATIVE word, R RETURNS NULL (a `WORD_BLACKLIST` early-return) so the word recovers via T+N+S — "R abstains," never "R overrides." NOT for loanwords. Cross-ref §20.7, [[project-phonics-safety-pipeline]], `gate.js:226-238`.
+
+#### A.13.53 Cognate-aware locale-leakage verify discipline at sequential per-locale fan-outs
+For ONE activity shipped as N sequential per-locale commissions, apply from commission 1: single-row-multi-locale manifest (NEVER per-locale rows); per-locale Puppeteer verify with `FORBIDDEN_SUBSTR` of OTHER locales' **full phrases (never bare roots** — substring traps like `blir`⊂`bliver`, `Tryk`⊂`Trykk`); cognate-drop calibration when roots are shared; pre-commit gate asserting priors byte-untouched; PVC-locked cardinal tables (no PVC import); document NEXT locale's needed cognate-drops at close. Distinct from §A.13.48. Cross-ref [[feedback-cognate-aware-verify-discipline]].
+
+#### A.13.54 Activity-layer i18n fan-out — gender-safe prompt anchoring + per-locale definiteness + 0-line engine bar
+Building a new distinct-skill activity + 11-locale fan-out touches ONLY the activity layer (wrapper `task_template`+`<style>`, `*-activities.json` row, `activity-content/<locale>.json`, `strand-names.ts`, `ACTIVITY_WRAPPER_VERSION`) — the cores + `lcs-shell.*` + Direction-A CSS stay byte-identical (`git diff --name-only` = 0 is the regression proof). **Gender-safe prompt anchoring**: anchor agreement to a FIXED noun (fr/es/it/pt feminine *image*; nl neuter; sv common; de neuter substantivized; fi partitive). **Per-locale definiteness is a trap** (DA single vs NO/SV double) — confirm with a native expert. Strand localization is the leak-guard. Cross-ref [[feedback-activity-i18n-fanout-gender-anchor]].
+
+#### A.13.55 Mobile-layout audit is mandatory for every activity ship
+Activities render in an iframe `scrolling="no"` + card `overflow-x:hidden`, so any over-wide content is clipped. **Gate = `scripts/audit-activity-mobile.js`** (widths 280-768, empty+filled; hard-fail on overflow/clip/off-screen-control/sibling-overlap/console-error). MANDATORY before shipping any new/changed activity: 0 hard fails at every width + eyeball screenshots + bump cache-busters (§A.13.42) + edit source under `mini tools/` + re-run against LIVE. Full gate spec + deploy steps in companion; cross-refs §A.13.47, §20.4, §21.4.
+
+**tapTarget WARN is a real K-2 defect, not noise.** `audit-activity-mobile.js` emits a soft WARN when an interactive control is <36px (the K-2 minimum). 2026-06-18: the shared shell **keypad** (`.lcs-activity-keypad`, the `answerType:'number'` surface — ten-frame how-many/write-numeral + array build-array) shrank to 18px@iframe-216 (page-280) because the `@media(max-width:600px)` block kept a FIXED 6 columns. Fixed (authorized protected-core touch) by an added `@media(max-width:360px)` rule making the keypad `grid-template-columns: repeat(auto-fit, minmax(36px, 1fr))` — columns drop 6→5→4→3 as the iframe narrows so keys stay ≥36px, engaging only in the failure band (wider layouts unchanged). **Lesson: minmax's MAX, if a fixed length, drives auto-fit's column count — use `1fr` (not `var(--lcs-tap)`) so the 36px MIN packs columns densely.** **OPEN FOLLOW-UP (separate work unit, not yet done): audit ALL shell tap targets — chrome buttons, choice chips, Check/Next, drawer controls — for K-2 ≥36px down to 280px** (the keypad fix covered only the keypad). See [[shell-keypad-tap-target-fix]].
+
+#### A.13.56 Activity i18n fan-out — 3-agent native ensemble + the fixed-token-apposition rule
+Extends §A.13.48/§A.13.54. A fixed-nominative i18n token (e.g. `{strand}`) used as an inline apposition is **locale-dependent grammar** — clean in Germanic/Romance but ungrammatical in case-heavy Finnish (drop the token, write the inflected form literally; only the native linguist catches it). Per-locale 3-agent ensemble, ship-on-ensemble-clear (AskUserQuestion only on genuine forks), strict one-at-a-time, use `general-purpose` agents NOT `Explore`. 0-core-line patterns (flag-guarded `render()` override; per-category prompt-key dispatch; `prose[id]` full-StrandTemplate override) in companion.
+
+#### A.13.57 Syllabifier reviewer-dispute triage vs the multi-source gate
+A reviewer dispute is a **gate-viable rule fix** ONLY when (a) the gate's other sources already agree with the reviewer AND (b) the change is count-preserving. If TeX backs the current split it's USUALLY convention-not-defect → leave it (flipping the rule makes rule≠TeX → quarantine). If the dispute needs a syllable-COUNT change, defer to an operator-approved `vocabulary-phonics.json` edit (§10.3). Never override the multi-source gate for a convention preference. **EXCEPTION — Nordic K-literacy sound-out carve-out**: for a sound-out product TeX is wrong-for-purpose, so the school split wins via SURGICAL pattern-matched rule-authority within the strict gate (`isRegisteredSchoolDivergence` + per-locale `SCHOOL_DIVERGENCE`) — **NOT GREEN** (full GREEN rejected: it trusts the rule wholesale and would auto-publish wrong seam splits). sv pilot carve-out, no = empty divergence set (already school-correct), da = TeX-accepted (no `da.js`). **Rule-file git-tracking flag: any commit touching a rule-syllabifier MUST `git add` it** (`de.js`/`nl.js` untracked; `da.js` absent). Full carve-out spec, registered patterns, seam-recovery, and the oral-vs-written through-line in companion; cross-refs §A.13.44, §A.13.52, §20.7.
+
+#### A.13.58 Catalog-wide / cross-locale data-quality fixes: the layered-gate stack + per-locale gender authority
+For any catalog-wide / cross-locale fix to a canonical multi-locale data file (`image-vocabulary.js` is the type case), agent/audit output is a BASELINE not a complete list — run the gate stack in order, each layer catches what the prior cannot: (1) same-head-noun consistency sweep, (2) dictionary-plural re-verify (incl. already-approved), (3) cross-locale probe, (4) exhaustive native confirm of the bounded set (never a hand-picked subset). **Per-locale gender authority — NEVER cross-apply a code** (sv/da `t`=neuter `n`=common; no `n`=neuter `m`=common; de `m/f/n`; nl `d`=common `h`=neuter); resolve every entry against its own locale (`lås` common in da/no but neuter in sv). Mechanics + DE+NL extensions + arc status in companion; cross-ref [[project-de-nl-gender-audit-complete]].
+
+#### A.13.59 Recognition-standard activity + two-sentence anchor+comparison per-locale fan-out
+A multi-clause CC standard can be honestly claimed via its RECOGNITION clause on a 0-core engine (child recognizes, never performs the active verb; explicit guardrail; defer the active-verb facet to a new core). The two-sentence anchor+comparison construction has a per-locale grammar-trap taxonomy (also-adverb placement, relativizer, definiteness, elision, preposition, gender/agreement, V2-vs-verb-final) — validate each locale with a native ensemble. §20.10 framework-name + content-vs-discovery split applied per-locale; multi-sibling full-phrase cognate clearance (Scandinavian). Verify: `audit-activity-mobile.js` 8/8 + hreflang chain 12 + 0-protected-core git diff + §20.10 leak grep. Cross-ref [[project-e14-fractions-series]].
+
+#### A.13.60 Exercise variety + shuffle (≥7 originals + post-pass order-only reshuffle) — STANDING default-on gate
+**Every activity (all engines/standards/locales, permanently) needs ≥7 ORIGINAL distinct exercises + a post-pass ORDER-ONLY reshuffle so the child never gets the same sequence twice.** This is the **5th standing activity-build-workflow rule** (alongside deploy-once / local-test / native-per-locale / one-plan-stop) and a **default-on definition-of-done gate**: an activity is **OUT OF SPEC without it even if its commission never mentions variety** (waivable only by explicit operator instruction). **"DISTINCT" = DISTINCT TO THE CHILD** — genuinely different recognizable CONTENT/CONTEXT, NOT the same abstract thing reconfigured. ≥7 code-distinct configurations of one plain shape does NOT satisfy it (operator ruling 2026-06-17: the fraction partition activities' first "8/7 rounds" of plain teal rect/square/circle were rejected as ≈2-shapes-reshuffled). The fix + reference for genuine variety: partition a set of **genuinely DIFFERENT geometric shapes** — circle, square, rectangle, triangle, ellipse, diamond, hexagon, pentagon — each cut into exactly-equal parts (the variety is the shapes themselves; plain translated prompt "Cut the shape into N equal parts — halves/thirds/fourths", no per-locale authoring). (A themed-object dressing — pizza/cake/etc. over the same two base shapes — was tried and **rejected by the operator as still ≈2-shapes-reshuffled**; different SHAPES is the answer.) Each shape's partition is proven measured-equal by point-sampling (`scripts/verify-fractions-core.js`); add a shape only with an exact equal-area construction (a thirds example: only circle/triangle/hexagon/square/rect divide into exact thirds — don't force a shape into a cut it can't bisect exactly). **Shuffle = order-only** (re-orders the SAME validated items; never generates unvalidated content — correctness/geometry stays measured). **Canonical impl: the wrapper's `nextTask` hook, NOT `lcs-shell.js` (protected).** The shell's `tasks[]` path gives only a per-MOUNT shuffle that loops the same order each cycle; a `nextTask`-only tool owns ordering (`getTask`→`nextTask({index,completed})`; chrome/reload/resize gate on `tasks||nextTask`) → per-pass reshuffle with ZERO shell change. Pattern: drop `tasks`; hold `_pool` (≥7); `nextTask` builds a shuffled `order`, rebuilds on pool length/ref change, reshuffles (≠ previous) only on a FORWARD pass boundary `floor(index/N)>_curPass` (transition-driven → `getTask(0)` idempotent); no-op for N<2. The ≥7 floor is a DATA requirement (manifest pool — order-only can't synthesize a 7th). **Gate: `scripts/audit-activity-variety.js`** (static catalog pool/reshuffle scan + live puppeteer 2-pass probe asserting ≥7 distinct + pass-2≠pass-1 same-set). Reference impl `mini tools/fractions-activity.js` (`shuffledOrder`+`nextTask`), shipped on both fraction partition activities (8/7 pools) 2026-06-17. **Backlog: the other ~39 activities are still on the shell-loop (several <7) — convert each to the `nextTask` pattern + ≥7 when next touched** (`--strict` makes the backlog block). Full doctrine [[feedback-activity-variety-shuffle-rule]]; cross-ref §20.4, §21.4, §A.13.55.
+
+#### A.13.61 Naming-standard label doctrine — formal curriculum term over the transparent form
+For any activity whose standard is about **naming / classification** (a child labels or sorts by what a thing IS), the on-screen label uses the locale's **FORMAL curriculum term**, NOT a transparent/descriptive paraphrase — PROVIDED the native expert confirms the formal term is valid + natural for that grade in that locale. Auto-applies to every naming/classify activity; do not re-litigate per build. Origin: E3 #1 (2.G.A.1), where the es ensemble proposed transparent "N lados" labels and the operator ruled the formal polygon name ("Triángulos") because 2.G.A.1 is a NAMING standard. **Negation-label corollary (E3 #2, 1.G.A.1 defining-vs-non-defining):** a "Not a <shape>" box is authored as a FULL literal per-(target, locale) phrase by the native expert (de "Keine Dreiecke", es/pt/it plural "No son…/Não são…/Non sono…", fr "Pas des…", nl/Nordic "Geen…/Inga…/Ingen…", fi partitive-plural "Ei kolmioita") — NEVER a fill-in `Not a {shape}` token apposition (the §A.13.56 case-language trap, esp. Finnish). The POSITIVE box reuses the already-shipped formal polygon labels. Cross-ref §A.13.48/§A.13.54/§A.13.56, §20.10.
+
+#### A.13.62 Desktop-first MEASURED visual-QA sweep (`visual-qa-activity.js`) — STANDING per-activity definition-of-done
+**Operator-demanded 2026-06-23 ("create a workflow so visual discrepancies NEVER appear again").** Visual defects kept reaching the operator after "done" because verification happened at ONE viewport (phone 360) while the operator views DESKTOP (~768), and the old gates (`audit-activity-mobile.js`, per-activity `local-test`) only measured horizontal overflow at phone widths — never the three classes that actually shipped: **CUT-OFF at desktop, SPARSE (small content floating in big cards), TINY (content too small to count/read).** `scripts/visual-qa-activity.js --activity=<id>` is the standing gate: a generic puppeteer harness that serves `mini tools/` + `image-library-webp/` locally (no deploy), resolves the wrapper html + `LCS.mount` global by manifest id, FORCES every round via the `_order`/`LCS_reloadFirstTask` seam (§A.13.60 nextTask pattern), and at the viewport sweep **`320·360·412·768·1024·1366`** asserts per (viewport×round): **FITS** (bottom of the lowest CONTROL — answer cards + Check/Next — ≤ viewport, so trailing app padding does NOT mask as cut-off), **no overflow**, **NOT-TINY** (answer-card content bbox + standalone stage images ≥14px; decorative SVG — character eyes, check/badge icons, the small reference panel — are EXCLUDED), **NOT-SPARSE** (answer-card content ≥0.32 area / ≥0.45 width), **tap ≥44px**. Screenshots to `docs/audit-results/<tool>/qa/` at 360/768/1024 for the critic + operator. **DoD = harness GREEN → visual-critic agent on the FULL sweep (incl. desktop 768 AND 1024) → I personally Read the 768+1024+360 renders myself → git diff 0 protected-core/lcs-shell.** **NEVER move a threshold to pass** — fix the layout, or fix WHAT is measured if the gate catches decorative/chrome nodes (a correctness fix, never a threshold loosening). **The fix pattern that surfaced this (Mosaic Menders): content-sized answer cards that HUG their own content at a SHARED tile unit (`--mm-tu: clamp(18px,5vw,30px)`, card width `calc(var(--mm-c) * --mm-tu)`) in a `flex-wrap` centred row** → a short row of N on desktop (not sparse, fits), wrapping to bigger cards on a phone; size differences between cards are the HONEST decoy (correct ≠ biggest), not a salience leak. The harness PROVED itself on first run: caught real desktop/dense-round cut-off in BOTH already-"approved" activities (Echo Grove 4-group rounds 1119px; Mochi "8 donuts" past the phone fold) — both now surfaced as fix-backlog. Cross-ref §20.4, §21.4, §A.13.55 (mobile gate — complementary, narrow-width overflow/clip), §A.13.47, [[feedback-visual-qa-container-containment]].
+
+---
+
 # §A.13 Verification Hygiene — full detail (relocated from CLAUDE.md)
 
 > Full text + empirical anchors (commit hashes, worked examples, before/after counts) for the §A.13 sub-doctrines. CLAUDE.md keeps the terse forward-rule + a pointer per sub-doctrine; this file holds the justification. Relocated 2026-06-08 to halve the always-loaded doctrine file — nothing deleted.

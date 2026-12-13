@@ -2822,3 +2822,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
   verbatim to `docs/claude-md/`); this log moved out of PLAN.md; HANDOFF 52 KB → START HERE + TRAPS.md; memory log archived.
 - New per-language recipe with budgets (PLAN §0.3, ≈ 500-650 units per language against ≈ 1,500 for de/sv);
   `scripts/daily/session-cost.js` measures every step. Swedish re-planned: draw the 7 named slots only, NOSO-3 reuse first.
+
+**2026-12-13 — Swedish step (a): vikarielektioner svenska åk 3 — DONE, live (`d7a0d736e`, `a747ea837`).** 14.0 units against a budget of 25 (builder 9.6, reviewer 1.2, main 3.2): the first step under PLAN §0.
+- 32 lessons (3 times of year + weeks 1-29). The 222 older Swedish lessons and en/de are byte-identical. One Swedish vikarie-teacher review found 22 items; all were fixed through the same builder.
+- New and reusable: `byPack` scripts and `skip-pages-lessons.json`. 10 defects in published pages are queued in DEFECT-QUEUE for the sv batch, among them the vocab word «gopher».
+- The deploy gate had been failing since `d34f09215`: the NOSO-2 types had no teaching points. They now have 14 new grade-2 points with their Lgr22 rows (`add-points-noso2.sv.js`).
+- Teacher files (821) uploaded; looks rebuilt and pruned. Both new pages answer 200 on the origin. Next: (b) NOSO-2 review + publish yfu.

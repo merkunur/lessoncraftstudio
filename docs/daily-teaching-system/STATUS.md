@@ -43,7 +43,7 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 | Unit checks (live units with a check; preschool themes: observation checklist) | 65 of 65 | ✅ |
 | Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 8 | ✅ |
-| Sub plans (Vertretung etc.) | math 138, literacy 84 | ✅ |
+| Sub plans (Vertretung etc.) | math 138, literacy 116 | ✅ |
 | Checklist / curriculum pages | 2 live; owed by the taught subjects: none | ✅ |
 | Readers (Part 8) | hubs live | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
@@ -207,7 +207,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Year designs (per language and subject: read before building that language/subject):** `YEAR-DESIGN.de.literacy.md`, `YEAR-DESIGN.de.math.md`, `YEAR-DESIGN.de.sachunterricht.md`, `YEAR-DESIGN.en.health.md`, `YEAR-DESIGN.en.literacy.md`, `YEAR-DESIGN.en.math.md`, `YEAR-DESIGN.en.science.md`, `YEAR-DESIGN.en.social.md`, `YEAR-DESIGN.sv.literacy.md`, `YEAR-DESIGN.sv.math.md`, `YEAR-DESIGN.sv.noso.md`
 
-**Earlier session plans (history; PLAN.md §0 supersedes their recipes where they differ)** (`C:\Users\rkgen\.claude\plans\`): `dazzling-wandering-stream-of-f113dc72-4a45-4d6b-a227-535814004158.md` (Daily Teaching System — finish German (2026-12-09 session)); `keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md` (Stage F: German and Swedish LITERACY to the whole year (Daily Teaching System, i); `lexical-singing-kahan.md` (Daily Teaching System, Stage E: German and Swedish mathematics to the whole year); `linked-soaring-wigderson-of-16efbd06-85f8-4ddf-a377-11917362fb9e.md` (Resume the daily teaching system: finish live fix round 10, then Stage F onward); `lively-honking-blossom-of-9225b1fa-dd32-4d07-9af9-d72caa6c781f.md` (Daily Teaching System: cut the cost of the remaining work by at least half, at t); `logical-strolling-papert.md` (Daily Teaching System: recover from the power cut, finish the interrupted fix ro)
+**Earlier session plans (history; PLAN.md §0 supersedes their recipes where they differ)** (`C:\Users\rkgen\.claude\plans\`): `dazzling-wandering-stream-of-f113dc72-4a45-4d6b-a227-535814004158.md` (Daily Teaching System — finish German (2026-12-09 session)); `keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md` (Stage F: German and Swedish LITERACY to the whole year (Daily Teaching System, i); `lexical-singing-kahan.md` (Daily Teaching System, Stage E: German and Swedish mathematics to the whole year); `linked-soaring-wigderson-of-16efbd06-85f8-4ddf-a377-11917362fb9e.md` (Resume the daily teaching system: finish live fix round 10, then Stage F onward); `logical-strolling-papert.md` (Daily Teaching System: recover from the power cut, finish the interrupted fix ro)
 
 Every planning file is indexed.
 

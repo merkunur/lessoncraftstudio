@@ -12,16 +12,16 @@
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
 5. **State:** en + de COMPLETE; **Swedish current** — every STATUS row ✅, svenska built F–3, `coverage.js --loc=sv --gate`
    passes (2 gaps by ruling). Swedish still owes, in this order (PLAN §0.4):
-   - (a) **Vikarielektioner svenska åk 3** (plan-3-literacy, 29 weeks + 3 times-of-year lessons): brief ready,
-     `C:\Users\rkgen\lcs-stage-d\stage-f\subdays-sv\BRIEF-SUBDAYS-SV3.md` (one opus agent; add the §0 PRIMER + output
-     rules to it first). Then commit, `bash scripts/units/upload-teacher-files.sh sv` + the sub-plan upload steps, deploy,
-     verify.
-   - (b) **NOSO-2** (åk 2 NO/SO): BUILT, committed `d34f09215`, not published — 14 types G2-742…755 + 19 German/English
-     types made Swedish; gate `scripts/worksheet-gen/qa/verify-noso-sv-2.js` 0 failures. ONE native + pedagogical reviewer
-     over `noso-sv\nos2-TEXT-DUMP.md` + `nos2-sheets\` (copy `noso-sv\REVIEW-BRIEF-NOSO1.md`), fix at the source, then
-     publish **every complete type** as Level Set **yfu** (clone `tools/level-set/year-noso-sv1.config.js` +
-     `check-zips-yfs.js`), points (clone `scripts/units/year/add-points-noso1.sv.js`), `bash scripts/units/year/after-publish.sh
-     yfu <codes>`, screen-rule print-only codes if it FAILs, commit, deploy, verify.
+   - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
+     Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
+     (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
+   - (b) **NEXT: NOSO-2** (åk 2 NO/SO): BUILT, committed `d34f09215`, not published — 14 types G2-742…755 + 19
+     German/English types made Swedish; gate `scripts/worksheet-gen/qa/verify-noso-sv-2.js` 0 failures. Their teaching
+     points are DONE (`add-points-noso2.sv.js`, in `d7a0d736e`). ONE native + pedagogical reviewer over
+     `noso-sv\nos2-TEXT-DUMP.md` + `nos2-sheets\` (copy `noso-sv\REVIEW-BRIEF-NOSO1.md`, shortened, with the §0 PRIMER),
+     fix at the source, then publish **every complete type** as Level Set **yfu** (clone
+     `tools/level-set/year-noso-sv1.config.js` + `check-zips-yfs.js`), `bash scripts/units/year/after-publish.sh yfu
+     <codes>`, screen-rule print-only codes if it FAILs, commit, deploy, verify. Budget ≈ 40 units.
    - (c) **Drawings for the 7 named slots only:** G2-746, G2-750, G2-751, G2-752, G2-754, G2-755, G3-712 (slots in
      `noso-sv\PICTURES.json`). One artist (copy `noso-sv\BRIEF-ART-NOSO1.md`), judged beside the library, installed like
      batch 1 (colour-art overlay + lock); then publish those types. The 78 + 142 inventory in `PICTURES.md` is DROPPED.

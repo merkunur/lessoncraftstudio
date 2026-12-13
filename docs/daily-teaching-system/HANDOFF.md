@@ -6,20 +6,23 @@
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of
    what you build (offset/limit). Never read `LOG.md` beyond its last entry; never read the old memory archive.
-3. **One step per session** (PLAN §0.3). End it deployed, verified live, `node scripts/daily/session-cost.js` run, one LOG
-   line (≤ 10 lines, units against budget), this section replaced.
+3. **One step per session** (PLAN §0.3). End it committed + pushed (**NO deploy until Dutch is complete**, operator
+   2026-12-13; the next build is after nl; noindex Level Set pages may be published), `node scripts/daily/session-cost.js`
+   run, one LOG line (≤ 10 lines, units against budget), this section replaced.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
 5. **State (corrected 2026-12-13 by the operator: no language is complete yet).** The bar is PLAN §0 rule 9b: zero
    coverage gaps (frozen `coverage-known.<l>.json` = open work) + readers 300 + every STATUS row. Measured: en readers
    63/300 + 5 week gaps (literacy G1 26, G2 27, G3 24 weeks; science G1 27, G3 25); de readers 60/300 + placement
    letters-sounds (pilot) and multiplication facts; sv readers 60/300 + förskoleklass svenska 17/28 weeks + placement
-   multiplication facts. **Order (PLAN §0.4):** finish sv (b) now → **English to the full bar** → **German** → Swedish
+   multiplication facts. **Order (PLAN §0.4):** **English to the full bar NOW** → **German** → Swedish
    (c)-(g) + its gaps + readers → French … Swedish items, in this order:
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
-   - (b) **NEXT: NOSO-2** (åk 2 NO/SO): BUILT, committed `d34f09215`, not published — 14 types G2-742…755 + 19
+   - (b) **PARKED 2026-12-13 (English first): review DONE** — `noso-sv\REVIEW-NOSO2-sv.tsv` (15 must, 48 should, 7 slot
+     lines); config `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js` ready. When Swedish resumes: apply
+     every finding at the source, rerun `qa/verify-noso-sv-2.js`, then publish yfu. **NOSO-2** (åk 2 NO/SO): BUILT, committed `d34f09215`, not published — 14 types G2-742…755 + 19
      German/English types made Swedish; gate `scripts/worksheet-gen/qa/verify-noso-sv-2.js` 0 failures. Their teaching
      points are DONE (`add-points-noso2.sv.js`, in `d7a0d736e`). ONE native + pedagogical reviewer over
      `noso-sv\nos2-TEXT-DUMP.md` + `nos2-sheets\` (copy `noso-sv\REVIEW-BRIEF-NOSO1.md`, shortened, with the §0 PRIMER),

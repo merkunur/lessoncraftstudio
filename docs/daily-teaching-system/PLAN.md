@@ -105,8 +105,12 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
 | 6b. Readers to 300 (scope + lexicon if new, then batches of 60: 1 writer + 1 reviewer each) | 2 per batch | 40 per batch of 60 (≈ 200 per language from zero, 160 from 60) |
 | 7. That language's DEFECT-QUEUE items, deploy, verify live, LOG line | 1 | 30 |
 
-**≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** Two deploys per language (after step 4, after
-step 7), the local deploy gates once before each.
+**≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** **Builds (operator 2026-12-13): NO deploy
+until Dutch is complete.** en → de → sv → fr → no → nl are finished with every change committed and pushed (Level Set
+pages may be published to the server with publish-wave: they are noindex decks and need no build); the next build
+(`deploy.sh`) runs once when Dutch is complete, then fi → da → it → es-MX → pt-BR. The local deploy gates run before
+that build (and once per language end, to catch a failure early). A FALSE-content fix on a live page is republished in
+place (publish-wave, no build).
 
 ### 0.4 Order and what is left
 
@@ -118,10 +122,10 @@ English is not complete").** Measured that day: English, German and Swedish were
 - **Swedish:** readers 60 of 300; 2 gaps (förskoleklass svenska 17 of 28 weeks; placement multiplication facts pilot)
   + (b)-(g) below.
 
-Order: finish the Swedish step in flight ((b) NOSO-2), then **English to the full bar** (literacy and science weeks to 28,
+Order (operator 2026-12-13: "Complete English first then German, Swedish, French, Norwegian, Dutch then build then continue"; the Swedish step (b) is parked with its review done): **English to the full bar** (literacy and science weeks to 28,
 readers to 300), then **German** (the 2 placement checks, readers to 300), then **Swedish** ((c)-(g), förskoleklass
-svenska to 28 weeks, placement, readers to 300), then fr → no → nl → fi → da → it → es-MX → pt-BR, each to the full bar
-(rule 9b) and live before the next. Then Part 10, Part 13. Part 9 stays off.
+svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the one build**, then fi → da → it → es-MX → pt-BR, each to the full bar
+(rule 9b) and committed before the next (live at the build). Then Part 10, Part 13. Part 9 stays off.
 
 **Swedish, re-planned under these rules:** (a) vikarielektioner svenska åk 3 (brief ready); (b) NOSO-2: one review, then
 publish every complete type (Level Set yfu) without waiting for the drawing types; (c) draw only the 7 named slots

@@ -492,6 +492,7 @@ export default async function HomePage({ params }: { params: { locale: string } 
 const READERS_ROOM_TEXT: Record<string, { title: string; tag: string; cta: string }> = {
   en: { title: 'Little books for children learning to read', tag: 'Set {n}', cta: 'See all {n} readers' },
   de: { title: 'Kleine Hefte für Kinder, die lesen lernen', tag: 'Stufe {n}', cta: 'Alle {n} Lesehefte ansehen' },
+  sv: { title: 'Småböcker för barn som lär sig läsa', tag: 'Steg {n}', cta: 'Se alla {n} småböcker' },
 };
 async function readersRoom(locale: string): Promise<ReadersRoomData | null> {
   const R = READERS_ROOM_TEXT[locale];

@@ -87,6 +87,15 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
 9b. **A language is complete only at the full §13 bar, measured:** `coverage.js --loc=<l>` with **zero** gaps (a frozen
    `coverage-known.<l>.json` list is open work, not a ruling, and must be emptied), readers ≥ 300, every STATUS row ✅,
    its science/health/social built; its defect items queued for the batch after nl (DEFECT-QUEUE.md). STATUS.md measures the rest.
+   **And visible (operator 2026-12-13: "As soon as a language is 100 procent complete everything should be reflected on the
+   homepage and related hubs and pages of the corresponding language. You cannot build something and keep it hidden. Do it
+   in a professional way and your design should always be top quality."):** every product live in the language (units
+   and year plans, checks and placement, sub plans, curriculum checklists, readers, the tracking system / class links,
+   worksheets, makers, tools, activities) has its designed place on that language's homepage, its hub pages, the menu
+   and the pages that relate to it (e.g. a unit page names its readers and checks), in the language's own words, judged
+   at 360/768/1024/1366 beside the existing homepage rooms. A gate fails a deploy when a product is live in a language
+   but its homepage room or hub link is missing (`scripts/readers/gate-homepage-room.js` is the first; it grows to every
+   product).
 10. **Measure every step.** `node scripts/daily/session-cost.js` at the end of each step; its units go into the LOG line
     next to the budget. Over budget → one line saying why before going on.
 11. **Documents stay small.** LOG entry ≤ 10 lines; HANDOFF START HERE ≤ 60 lines, replaced never stacked; no progress log

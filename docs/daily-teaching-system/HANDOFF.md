@@ -58,6 +58,10 @@
      report marks: `api.track('task:try', { ok })` at their own Check (PART-9-DESIGN §11 contract), activity regression.
      (T3) §13 Assessments "results in the class dashboard when taken on screen": unit checks, year checks and placement
      on screen through a class link, reported by the same contract.
+   - (V) **Visible, top-quality design (operator 2026-12-13, PLAN §0 rule 9b):** the English homepage, hubs, menu and
+     related pages show every product, incl. the class links (a designed homepage room + the Teacher-plan/pricing pages,
+     tier-true), the grade 1-3 readers on the readers hubs and homepage room, the new units; one gate
+     (`scripts/daily/gate-visible.js`, from gate-homepage-room.js) per product × language; judged at 360-1366.
    Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
    then the rest of Swedish, then **French** by the PLAN §0.3 recipe.
 6. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →

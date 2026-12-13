@@ -70,7 +70,12 @@
      child, by level, by curriculum; print for a parent meeting), (3) what is never stored; the same words in the
      workspace's empty states; and an **"Assign to my class" button on every assignable page** (deck, Level Set, maker
      worksheet, activity, reader, unit lesson; a picker of the teacher's classes; signed-out/free → what it is + the plan),
-     because today a teacher must PASTE an address into the workspace; one gate
+     because today a teacher must PASTE an address into the workspace. **SEO of every new page (standing rule, operator
+     reminder 2026-12-13):** /class-links indexable (title/description by search demand: tracking student progress on
+     worksheets, class results dashboard; hreflang only where live; WebPage + HowTo + BreadcrumbList JSON-LD; linked from
+     homepage door, pricing, workspace, assign buttons, sitemap); new reader hubs per set/level indexable with unique
+     titles cut by phonics skill/level; single books noindex under their hubs; new unit descriptions final at first
+     publish (indexed descriptions never change later); one gate
      (`scripts/daily/gate-visible.js`, from gate-homepage-room.js) per product × language; judged at 360-1366.
    Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
    then the rest of Swedish, then **French** by the PLAN §0.3 recipe.

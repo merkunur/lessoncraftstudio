@@ -3275,7 +3275,7 @@
     "taught": 43,
     "near": 1,
     "open": 29,
-    "lessons": 57
+    "lessons": 59
    },
    "groups": [
     {
@@ -3652,6 +3652,13 @@
          "unitGrade": "1",
          "n": 3,
          "title": "Syllables"
+        },
+        {
+         "unit": "two-syllable-words-grade-1-unit",
+         "unitTitle": "Two-Syllable Words",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Join the Syllables, Read the Word"
         }
        ]
       },
@@ -3694,6 +3701,13 @@
          "unitGrade": "1",
          "n": 1,
          "title": "Read and do"
+        },
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Follow Written Directions"
         }
        ]
       },
@@ -6905,7 +6919,7 @@
     "taught": 43,
     "near": 6,
     "open": 35,
-    "lessons": 49
+    "lessons": 51
    },
    "groups": [
     {
@@ -7088,6 +7102,13 @@
          "title": "Compound words and two-part words"
         },
         {
+         "unit": "two-syllable-words-grade-1-unit",
+         "unitTitle": "Two-Syllable Words",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Join the Syllables, Read the Word"
+        },
+        {
          "unit": "sounds-spelling-and-syllables-grade-1-unit",
          "unitTitle": "Sounds and Short-Vowel Words",
          "unitGrade": "1",
@@ -7100,13 +7121,6 @@
          "unitGrade": "1",
          "n": 1,
          "title": "Silent e Changes the Vowel"
-        },
-        {
-         "unit": "long-vowels-silent-e-and-vowel-teams-grade-1-unit",
-         "unitTitle": "Long Vowels: Silent e and Vowel Teams",
-         "unitGrade": "1",
-         "n": 3,
-         "title": "Long a: ai and ay"
         }
        ]
       },
@@ -7331,18 +7345,18 @@
          "title": "Read and do"
         },
         {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Follow Written Directions"
+        },
+        {
          "unit": "words-and-how-they-work-grade-1-unit",
          "unitTitle": "Words in Sentences: Grammar",
          "unitGrade": "1",
          "n": 2,
          "title": "Nouns, verbs, and adjectives"
-        },
-        {
-         "unit": "word-meanings-and-word-parts-grade-1-unit",
-         "unitTitle": "Word Meanings and Word Parts",
-         "unitGrade": "1",
-         "n": 4,
-         "title": "A duck is a bird that swims: words by category"
         }
        ]
       }
@@ -7883,15 +7897,29 @@
    "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 88,
-    "taught": 47,
+    "taught": 48,
     "near": 7,
-    "open": 34,
-    "lessons": 53
+    "open": 33,
+    "lessons": 54
    },
    "groups": [
     {
      "title": "Knowledge and skills (1)",
      "items": [
+      {
+       "code": "2.1.A",
+       "state": "taught",
+       "text": "Children tell a partner about one thing they did, in order, with when, where, who, and what happened, and the partner retells it to show they listened.",
+       "lessons": [
+        {
+         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
+         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Tell About Something That Happened"
+        }
+       ]
+      },
       {
        "code": "2.1.C",
        "state": "taught",
@@ -7903,6 +7931,13 @@
          "unitGrade": "2",
          "n": 4,
          "title": "Book club talk: build on what others say"
+        },
+        {
+         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
+         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Tell About Something That Happened"
         }
        ]
       },
@@ -7922,7 +7957,6 @@
       }
      ],
      "open": [
-      "2.1.A",
       "2.1.B",
       "2.1.E"
      ]
@@ -9650,7 +9684,7 @@
     "taught": 11,
     "near": 0,
     "open": 0,
-    "lessons": 25
+    "lessons": 26
    },
    "groups": [
     {
@@ -9676,18 +9710,18 @@
          "title": "Sink or Float? Predict and Test"
         },
         {
-         "unit": "properties-of-materials-grade-2-unit",
-         "unitTitle": "Properties of Materials",
-         "unitGrade": "2",
-         "n": 1,
-         "title": "Sort by Material"
+         "unit": "materials-and-rafts-grade-1-unit",
+         "unitTitle": "Materials and Rafts",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Heavy or Light? Does Heavy Always Sink?"
         },
         {
          "unit": "properties-of-materials-grade-2-unit",
          "unitTitle": "Properties of Materials",
          "unitGrade": "2",
-         "n": 2,
-         "title": "Describe It: Hard, Bendy, Rough, Soaks Up Water"
+         "n": 1,
+         "title": "Sort by Material"
         }
        ]
       },
@@ -9953,7 +9987,7 @@
     "taught": 17,
     "near": 1,
     "open": 0,
-    "lessons": 23
+    "lessons": 24
    },
    "groups": [
     {
@@ -10097,6 +10131,13 @@
          "unitGrade": "3",
          "n": 4,
          "title": "Traits from Parents"
+        },
+        {
+         "unit": "life-cycles-and-traits-grade-3-unit",
+         "unitTitle": "Life Cycles and Traits",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Peas in a Pod: Not All the Same"
         }
        ]
       },

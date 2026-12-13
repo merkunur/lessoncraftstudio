@@ -6,9 +6,9 @@
    measurement wins over any prose.
 2. **Read PLAN.md §0 first** (cost discipline, the per-language recipe and budgets), then §13 and only the Part section of
    what you build (offset/limit). Never read `LOG.md` beyond its last entry; never read the old memory archive.
-3. **One step per session** (PLAN §0.3). End it committed + pushed (**NO deploy until Dutch is complete**, operator
-   2026-12-13; the next build is after nl; noindex Level Set pages may be published), `node scripts/daily/session-cost.js`
-   run, one LOG line (≤ 10 lines, units against budget), this section replaced.
+3. **One step per session** (PLAN §0.3). End it deployed, verified live, `node scripts/daily/session-cost.js` run, one LOG
+   line (≤ 10 lines, units against budget), this section replaced. The long build (DEFECT-QUEUE batch + one maker release,
+   `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
 5. **State (corrected 2026-12-13 by the operator: no language is complete yet).** The bar is PLAN §0 rule 9b: zero
@@ -37,7 +37,7 @@
    - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks of
      the year, checklist pages (the Sachunterricht order).
    - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
-   - (g) **Swedish defect batch** (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
+   - (g) **Swedish defect items: in the six-language batch after nl** (was: Swedish defect batch) (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
      sheet items), then the in-place republish chain (TRAPS.md "Republish").
    After (b): **English** (literacy plans G1-3 and science G1/G3 to 28 weeks with new lessons/units, empty
    `coverage-known.en.json`; readers 63 → 300 in batches of 60, `scripts/readers/books.en.js` + `gate.js`), then

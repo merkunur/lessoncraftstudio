@@ -86,7 +86,7 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    set (fr and fi: the English set) — same story, same pictures — rewritten natively inside the reading scope.
 9b. **A language is complete only at the full §13 bar, measured:** `coverage.js --loc=<l>` with **zero** gaps (a frozen
    `coverage-known.<l>.json` list is open work, not a ruling, and must be emptied), readers ≥ 300, every STATUS row ✅,
-   its science/health/social built, its defect items done. STATUS.md measures exactly this.
+   its science/health/social built; its defect items queued for the batch after nl (DEFECT-QUEUE.md). STATUS.md measures the rest.
 10. **Measure every step.** `node scripts/daily/session-cost.js` at the end of each step; its units go into the LOG line
     next to the budget. Over budget → one line saying why before going on.
 11. **Documents stay small.** LOG entry ≤ 10 lines; HANDOFF START HERE ≤ 60 lines, replaced never stacked; no progress log
@@ -105,12 +105,12 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
 | 6b. Readers to 300 (scope + lexicon if new, then batches of 60: 1 writer + 1 reviewer each) | 2 per batch | 40 per batch of 60 (≈ 200 per language from zero, 160 from 60) |
 | 7. That language's DEFECT-QUEUE items, deploy, verify live, LOG line | 1 | 30 |
 
-**≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** **Builds (operator 2026-12-13): NO deploy
-until Dutch is complete.** en → de → sv → fr → no → nl are finished with every change committed and pushed (Level Set
-pages may be published to the server with publish-wave: they are noindex decks and need no build); the next build
-(`deploy.sh`) runs once when Dutch is complete, then fi → da → it → es-MX → pt-BR. The local deploy gates run before
-that build (and once per language end, to catch a failure early). A FALSE-content fix on a live page is republished in
-place (publish-wave, no build).
+**≈ 500-650 units per language, against ≈ 1,500 for German or Swedish.** Two deploys per language (after step 4, after
+step 7), the local deploy gates once before each. **The long build is NOT per language:** the defect batch of
+DEFECT-QUEUE.md with its one **maker release** (a full `scripts/makers/build-bundles.js`, ~2 h 10 min, + its gates and
+`release-pack.js`) runs ONCE when the first six languages (en, de, sv, fr, no, nl) are complete, and once more after the
+last five (operator 2026-12-07, confirmed 2026-12-13: "we had decided to do it less often and scheduled it after the
+Dutch completion"). A language's defect items wait for that batch; FALSE content is fixed the same day.
 
 ### 0.4 Order and what is left
 
@@ -124,8 +124,8 @@ English is not complete").** Measured that day: English, German and Swedish were
 
 Order (operator 2026-12-13: "Complete English first then German, Swedish, French, Norwegian, Dutch then build then continue"; the Swedish step (b) is parked with its review done): **English to the full bar** (literacy and science weeks to 28,
 readers to 300), then **German** (the 2 placement checks, readers to 300), then **Swedish** ((c)-(g), förskoleklass
-svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the one build**, then fi → da → it → es-MX → pt-BR, each to the full bar
-(rule 9b) and committed before the next (live at the build). Then Part 10, Part 13. Part 9 stays off.
+svenska to 28 weeks, placement, readers to 300), then fr → no → nl, **then the defect batch + maker release of the six**, then fi → da → it → es-MX → pt-BR, each to the full bar
+(rule 9b) and live before the next. Then Part 10, Part 13. Part 9 stays off.
 
 **Swedish, re-planned under these rules:** (a) vikarielektioner svenska åk 3 (brief ready); (b) NOSO-2: one review, then
 publish every complete type (Level Set yfu) without waiting for the drawing types; (c) draw only the 7 named slots

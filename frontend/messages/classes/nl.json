@@ -17,7 +17,7 @@
   "demoDeck": "Klokkijken",
   "demoMaze": "Doolhoven",
   "newClass": "Nieuwe klas",
-  "noClasses": "Je hebt nog geen klassen.",
+  "noClasses": "Je hebt nog geen klas. Maak er een en zet daarna pagina’s klaar met de knop ‘Klaarzetten voor mijn klas’.",
   "childrenOne": "1 kind",
   "childrenMany": "{n} kinderen",
   "worksheetsOne": "1 werkblad",
@@ -106,7 +106,7 @@
   "printHint": "Het plaatje van elk kind met naam of nummer, om op te hangen of uit te delen.",
   "privacyNote": "Over een kind worden maar twee dingen bewaard: wat je hier typt (een voornaam of roepnaam, of niets in een klas met alleen nummers) en de resultaten van de pagina’s die het maakt.",
   "workLabel": "Adres van een pagina op LessonCraftStudio",
-  "workHelp": "Plak het adres van een werkblad dat op het scherm gemaakt kan worden, dat van een niveauset, dat van een activiteit of de leerlinglink van een werkblad dat je zelf hebt gemaakt.",
+  "workHelp": "Het snelst: tik op de pagina zelf op ‘Klaarzetten voor mijn klas’. Of plak hier het adres van een pagina die op het scherm gemaakt kan worden, of de leerlingenlink van een werkblad dat je zelf maakte.",
   "workFind": "Werkbladen zoeken",
   "kindDeck": "Werkblad",
   "kindLadder": "Niveauset",
@@ -117,7 +117,7 @@
   "workHidden": "Verborgen",
   "workRemove": "Verwijderen",
   "workRemoveConfirm": "Dit werkblad en de resultaten ervan verwijderen?",
-  "workNone": "Nog geen werkbladen.",
+  "workNone": "Nog geen pagina’s. Tik op ‘Klaarzetten voor mijn klas’ bij een werkblad, een niveauset, een activiteit of een boekje, dan verschijnt het hier.",
   "workExisting": "Deze pagina staat al in de klas.",
   "linkTitle": "De klaslink",
   "linkHelp": "Laat deze link of de QR-code aan de kinderen zien. Ze tikken op hun plaatje. Geen account en geen wachtwoord.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Privacyverklaring: Klassen en resultaten",
   "confirmTerms": "Voorwaarden voor gegevensverwerking voor klassen",
   "errConfirm": "Vink eerst de bevestiging aan.",
-  "docsParentNote": "Brief voor ouders (om te printen)"
+  "docsParentNote": "Brief voor ouders (om te printen)",
+  "trackLink": "Wat je kunt volgen, en hoe",
+  "workTrack": "Wat je ziet: bij een werkblad de goede antwoorden bij de eerste controle; bij een niveauset het niveau dat elk kind haalde; bij een activiteit één resultaat na zeven opdrachten; bij een boekje of een doolhof ‘Afgerond’."
 }

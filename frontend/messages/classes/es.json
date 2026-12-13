@@ -17,7 +17,7 @@
   "demoDeck": "La hora",
   "demoMaze": "Laberintos",
   "newClass": "Nuevo grupo",
-  "noClasses": "Todavía no tienes grupos.",
+  "noClasses": "Todavía no tienes grupos. Crea uno y luego agrega páginas con el botón “Asignar a mi grupo”.",
   "childrenOne": "1 alumno",
   "childrenMany": "{n} alumnos",
   "worksheetsOne": "1 hoja de trabajo",
@@ -106,7 +106,7 @@
   "printHint": "El dibujo de cada alumno con su nombre o número, para pegar en la pared o repartir.",
   "privacyNote": "De un alumno solo se guardan dos cosas: lo que escribes aquí (un nombre de pila o un apodo, o nada en un grupo de solo números) y los resultados de las páginas que hace.",
   "workLabel": "Dirección de una página de LessonCraftStudio",
-  "workHelp": "Pega la dirección de una hoja de trabajo que se pueda hacer en pantalla, la de un conjunto por nivel, la de una actividad o el enlace para alumnos de una hoja que tú creaste.",
+  "workHelp": "Lo más rápido: presiona “Asignar a mi grupo” en la misma página. O pega aquí la dirección de una página que se pueda hacer en pantalla, o el enlace para alumnos de una hoja de trabajo que hiciste.",
   "workFind": "Buscar hojas de trabajo",
   "kindDeck": "Hoja de trabajo",
   "kindLadder": "Conjunto por nivel",
@@ -117,7 +117,7 @@
   "workHidden": "Oculta",
   "workRemove": "Quitar",
   "workRemoveConfirm": "¿Quitar esta hoja de trabajo y sus resultados?",
-  "workNone": "Todavía no hay hojas de trabajo.",
+  "workNone": "Todavía no hay páginas. Presiona “Asignar a mi grupo” en una hoja de trabajo, un conjunto por nivel, una actividad o un libro, y aparecerá aquí.",
   "workExisting": "Esta página ya está en el grupo.",
   "linkTitle": "El enlace del grupo",
   "linkHelp": "Muestra este enlace o el código QR a tus alumnos. Ellos tocan su dibujo. Sin cuenta y sin contraseña.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Aviso de privacidad: Grupos y resultados",
   "confirmTerms": "Condiciones de tratamiento de datos para grupos",
   "errConfirm": "Primero marca la confirmación.",
-  "docsParentNote": "Aviso para madres y padres (para imprimir)"
+  "docsParentNote": "Aviso para madres y padres (para imprimir)",
+  "trackLink": "Qué puedes ver y cómo",
+  "workTrack": "Lo que verás: en una hoja de trabajo, las respuestas correctas de la primera comprobación; en un conjunto por nivel, el nivel al que llegó cada alumno; en una actividad, un resultado después de siete tareas; en un libro o un laberinto, “Terminada”."
 }

@@ -21,6 +21,7 @@ import { listedUnits, unitSiblings } from '@/lib/units';
 import { listedSubPacks, subPackSiblings } from '@/lib/sub-plans';
 import { listedCurriculumPages } from '@/lib/curriculum-pages';
 import { getSchoolsUi } from '@/lib/schools';
+import { CLASS_LINK_LOCALES, classLinksEnabled } from '@/lib/class-links';
 import { getAssessmentUi, listedChecks, listedPlacement, listedYearPages, PLACEMENT_LOCALES, YEAR_LOCALES } from '@/lib/assessments';
 import { READER_HUB_LOCALES, getReaderHubs, readerHubPaths } from '@/lib/readers';
 
@@ -423,6 +424,13 @@ export default async function sitemap({ id }: { id: number }): Promise<MetadataR
       }
     } catch (err) {
       console.warn('[sitemap] curriculum URLs failed; skipping:', (err as Error).message);
+    }
+
+    // CLASS LINKS (Daily Teaching System, Part 9): the public page of class links, in all eleven languages, only while the
+    // feature is switched on (the page answers 404 otherwise; lib/class-links.ts).
+    if (classLinksEnabled()) {
+      const classLinksAlternates = buildHreflangAlternates(CLASS_LINK_LOCALES, (l) => `${baseUrl}/${l}/class-links`, baseUrl);
+      for (const locale of CLASS_LINK_LOCALES) routes.push({ url: `${baseUrl}/${locale}/class-links`, lastModified: STATIC_CONTENT_DATE, changeFrequency: 'monthly', priority: 0.6, alternates: { languages: classLinksAlternates } });
     }
 
     // THE "FOR SCHOOLS" PAGE (Daily Teaching System, Part 6): one page per language that has the strings and whose

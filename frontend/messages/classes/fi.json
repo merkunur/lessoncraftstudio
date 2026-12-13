@@ -17,7 +17,7 @@
   "demoDeck": "Kellonajat",
   "demoMaze": "Labyrintit",
   "newClass": "Uusi luokka",
-  "noClasses": "Sinulla ei ole vielä luokkia.",
+  "noClasses": "Sinulla ei ole vielä luokkia. Luo luokka ja lisää sitten sivuja ”Lisää luokalleni” -painikkeella.",
   "childrenOne": "1 oppilas",
   "childrenMany": "{n} oppilasta",
   "worksheetsOne": "1 tehtäväarkki",
@@ -106,7 +106,7 @@
   "printHint": "Jokaisen oppilaan kuva ja nimi tai numero, seinälle tai jaettavaksi.",
   "privacyNote": "Oppilaasta tallennetaan vain kaksi asiaa: se, mitä kirjoitat tähän (etunimi tai lempinimi, tai ei mitään luokassa, jossa on vain numerot), ja hänen tekemiensä sivujen tulokset.",
   "workLabel": "LessonCraftStudion sivun osoite",
-  "workHelp": "Liitä sellaisen tehtäväarkin osoite, jonka voi tehdä ruudulla, tasosarjan osoite, interaktiivisen tehtävän osoite tai itse tekemäsi tehtäväarkin oppilaslinkki.",
+  "workHelp": "Nopeimmin: paina ”Lisää luokalleni” itse sivulla. Tai liitä tähän sellaisen sivun osoite, jonka voi tehdä ruudulla, tai itse tekemäsi tehtäväarkin oppilaslinkki.",
   "workFind": "Etsi tehtäväarkkeja",
   "kindDeck": "Tehtäväarkki",
   "kindLadder": "Tasosarja",
@@ -117,7 +117,7 @@
   "workHidden": "Piilotettu",
   "workRemove": "Poista",
   "workRemoveConfirm": "Poistetaanko tämä tehtäväarkki ja sen tulokset?",
-  "workNone": "Ei vielä tehtäväarkkeja.",
+  "workNone": "Ei vielä sivuja. Paina ”Lisää luokalleni” tehtäväarkissa, tasosarjassa, interaktiivisessa tehtävässä tai kirjassa, niin se näkyy tässä.",
   "workExisting": "Tämä sivu on jo luokassa.",
   "linkTitle": "Luokan linkki",
   "linkHelp": "Näytä tämä linkki tai QR-koodi oppilaille. He napauttavat omaa kuvaansa. Ei tiliä eikä salasanaa.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Tietosuojaseloste: Luokat ja tulokset",
   "confirmTerms": "Luokkia koskevat tietojenkäsittelyn ehdot",
   "errConfirm": "Rastita ensin vahvistus.",
-  "docsParentNote": "Kirje huoltajille (tulostettava)"
+  "docsParentNote": "Kirje huoltajille (tulostettava)",
+  "trackLink": "Mitä voit seurata ja miten",
+  "workTrack": "Mitä näet: tehtäväarkista ensimmäisen tarkistuksen oikeat vastaukset; tasosarjasta tason, jolle kukin lapsi pääsi; interaktiivisesta tehtävästä yhden tuloksen seitsemän osatehtävän jälkeen; kirjasta tai labyrintista ”Valmis”."
 }

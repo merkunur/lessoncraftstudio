@@ -37,6 +37,7 @@ import MakerRibbon from '@/components/maker-ribbon/MakerRibbon';
 import { makerForExerciseType, ribbonMaker } from '@/lib/makers/ribbon';
 import { licensableImageObject } from '@/lib/seo/licensable-image';
 import { landingUnitSection } from '@/lib/landing-units';
+import AssignToClass from '@/components/class-results/AssignToClass';
 
 // Per-locale framework: human-facing chip + JSON-LD name. Readiness/no-standard de landings carry NO
 // framework chip; standard-bearing coded landings (future de slices) cite Lehrplan / KMK Bildungsstandards.
@@ -585,6 +586,8 @@ export default async function WorksheetLandingPage(
                   </Link>
                 )}
               </div>
+              {/* class links (Part 9): 'Assign to my class' — only while the switch is on and the page can be checked on screen */}
+              <AssignToClass locale={locale} pageRef={`/${locale}/worksheets/${l.slug}`} screenDeck={l.canonicalDeckSlug} className="mt-3" />
             </div>
           </section>
 

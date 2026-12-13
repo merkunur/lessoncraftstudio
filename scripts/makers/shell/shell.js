@@ -1273,16 +1273,52 @@ async function shareLink() {
   if (!dlg) { dlg = el('dialog', { id: 'mk-picker', class: 'mk-picker' }); document.body.append(dlg); }
   const section = (h, note, ...kids) => el('section', { class: 'mk-share-sec' }, [el('h3', { text: h }), note ? el('p', { class: 'mk-share-note', text: note }) : null, ...kids]);
   const qr = el('img', { class: 'mk-share-qr', src: `/api/qr?u=${encodeURIComponent(studentUrl)}`, alt: SH('qrAlt'), width: '160', height: '160', loading: 'lazy' });
+  const studentSec = section(SH('studentLink'), SH('studentLinkNote') + (anyScreen() ? '' : ' ' + SH('noScreenShare')), el('div', { class: 'mk-share-student' }, [copyRow(studentUrl, SH('studentLink'), 'copy-student'), qr]));
   dlg.replaceChildren(
     el('div', { class: 'mk-pick-head' }, [el('h2', { text: UI.share }), el('button', { type: 'button', class: 'mk-btn', text: UI.close, on: { click: () => dlg.close() } })]),
     el('div', { class: 'mk-share' }, [
-      section(SH('studentLink'), SH('studentLinkNote') + (anyScreen() ? '' : ' ' + SH('noScreenShare')), el('div', { class: 'mk-share-student' }, [copyRow(studentUrl, SH('studentLink'), 'copy-student'), qr])),
+      studentSec,
       section(SH('embedTitle'), SH('embedNote'), copyRow(embedSnippet({ studentUrl, linkId: student, title, landing }), SH('embedTitle'), 'copy-embed', true)),
       section(SH('makerLink'), SH('makerLinkNote'), copyRow(origin + landing.url, SH('makerLink'), 'copy-maker')),
       section(SH('colleagueLink'), UI.shareText, copyRow(colleagueUrl, UI.shareTitle, 'copy')),
     ]),
   );
   dlg.showModal();
+  // class links: hung under the student link once the site says this teacher may assign (nothing at all while switched off)
+  if (anyScreen()) void classSection(studentSec, `/s/${student}`, section);
+}
+
+/**
+ * "Assign to my class" for a worksheet the teacher made (class links, Daily Teaching System Part 9; brief 2026-12-13).
+ * The site answers GET /api/classes with 404 while class links are switched off, and with canEdit=false to an account
+ * that may not assign: in both cases nothing is shown. The student link is what the class link plays
+ * (store.ts parseAssignmentLink: /s/<id>); the teacher never pastes it. One result per worksheet: the sum of the first
+ * Checks of its screen pages (PART-9-DESIGN.md section 5), so a worksheet with no screen page gets no section.
+ */
+async function classSection(after, ref, section) {
+  const r = await fetch('/api/classes', { credentials: 'same-origin', cache: 'no-store' }).catch(() => null);
+  if (!r || r.status !== 200) return;
+  const j = await r.json().catch(() => null);
+  if (!j || !j.canEdit || !after.isConnected) return;
+  const items = Array.isArray(j.items) ? j.items : [];
+  const msg = el('p', { class: 'mk-share-note', role: 'status' });
+  const kids = [];
+  if (!items.length) kids.push(el('p', { class: 'mk-share-note', text: SH('classNone') }), el('div', { class: 'mk-share-row' }, [el('a', { class: 'mk-btn mk-primary', href: `/${LANG}/workspace/classes`, 'data-act': 'make-class', text: SH('classMake') })]));
+  else {
+    const row = el('div', { class: 'mk-share-row' });
+    for (const c of items) {
+      const b = el('button', { type: 'button', class: 'mk-btn', 'data-act': 'assign-class', text: c.name, on: { click: async () => {
+        b.disabled = true; msg.textContent = '';
+        const p = await fetch(`/api/classes/${encodeURIComponent(c.id)}/assignments`, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ link: ref }) }).catch(() => null);
+        b.disabled = false;
+        msg.textContent = p && (p.status === 201 || p.status === 200) ? SH('classAdded').replace('{class}', c.name) : SH('classError');
+      } } });
+      row.append(b);
+    }
+    kids.push(row, msg);
+  }
+  kids.push(el('a', { class: 'mk-link', href: `/${LANG}/class-links`, target: '_blank', rel: 'noopener', text: SH('classLearn') }));
+  after.after(section(SH('classTitle'), SH('classNote'), ...kids));
 }
 
 /** A colleague's worksheet: read-only, one card — "Save a copy" makes it hers (a free account: one of her 3 makes). */

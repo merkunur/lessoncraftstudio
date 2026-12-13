@@ -18,6 +18,7 @@ const list = [
   ['the rules, planted faults', 'mutate-class-store.js'],
   ['the retention job and the backup step', 'retention.test.js'],
   ['the texts in 11 languages', 'strings.js'],
+  ['… poisoned', 'strings.js', '--poison'],
   ['the privacy section, the terms and the parent note', '../build-class-legal.js', '--check'],
   ['the 40 seat pictures', '../seat-icons-sheet.js'],
 ];
@@ -26,6 +27,7 @@ if (!QUICK) list.push(
   ['the children\'s class page', 'class-page.js'], ['… poisoned', 'class-page.js', '--poison'],
   ['the teacher screen', 'teacher-app.js'], ['… poisoned', 'teacher-app.js', '--poison'],
   ['an activity through a class link', 'activity-class.js'], ['… poisoned', 'activity-class.js', '--poison'],
+  ['the Assign to my class button', 'assign-widget.js'], ['… poisoned', 'assign-widget.js', '--poison'],
 );
 if (LIVE) list.push(['the reporter on 26 live decks', 'reporter-live.js'], ['… poisoned', 'reporter-live.js', '--poison']);
 // which hosts a browser talks to on the pages a child reaches (the live origin; legal decision 2026-11-14, E3d)

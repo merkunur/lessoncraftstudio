@@ -23,6 +23,7 @@ import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
 import { getTeacherGate } from '@/lib/teacher-gate';
 import { getReaderUi, readerHubHrefForPage } from '@/lib/readers';
+import AssignToClass from '@/components/class-results/AssignToClass';
 
 /** the page types of a reader (Part 8): a lesson that hands one out links to the reader hubs */
 const READER_TYPES = ['K-628', 'K-629', 'K-630', 'K-631'];
@@ -176,6 +177,10 @@ function Lesson({ lesson, locale, ui, codeLinks, readers }: { lesson: UnitLesson
                 ? <a href={`/${locale}/activities/${lesson.screen.slug}`}>{lesson.screen.title}</a>
                 : <a href={pageHref(locale, lesson.screen.slug)}>{fill(lesson.screen.book && ui.slotScreenBook ? ui.slotScreenBook : ui.slotScreenPage, { title: lesson.screen.title })}</a>}
             </p>
+            {/* class links (Part 9): the lesson's on-screen page or activity, to a class — only while the switch is on */}
+            {lesson.screen.kind === 'activity'
+              ? <AssignToClass locale={locale} pageRef={`/${locale}/activities/${lesson.screen.slug}`} compact className="mt-2" />
+              : <AssignToClass locale={locale} pageRef={`/${locale}/decks/${lesson.screen.slug}/`} screenDeck={lesson.screen.slug} compact className="mt-2" />}
           </div>
         ) : null}
 

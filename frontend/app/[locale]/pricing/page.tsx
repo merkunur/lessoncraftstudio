@@ -10,6 +10,7 @@ import { PathStep } from '@/components/tracking/PathEvents';
 import { MAKER_COUNT } from '@/lib/seo/maker-content';
 import { getSchoolsUi } from '@/lib/schools';
 import { getTeacherGate } from '@/lib/teacher-gate';
+import { classLinksEnabled, classLinksPath, classLinksUi } from '@/lib/class-links';
 
 const baseUrl = 'https://www.lessoncraftstudio.com';
 
@@ -68,6 +69,8 @@ export default async function PricingPage({
   // number is counted from the live content of the language, and a line with nothing behind it is not shown
   const gate = await getTeacherGate(locale);
   const fillN = (str: string, n: number) => str.replace('{n}', String(n));
+  // class links (Part 9): one line in the plan's list, with the page that explains what is tracked — only while switched on
+  const classLinks = classLinksEnabled() ? classLinksUi(locale) : null;
   const system = gate ? [
     gate.facts.units > 1 ? fillN(gate.ui.pricing_units, gate.facts.units) : null,
     gate.facts.plans > 1 ? fillN(gate.ui.pricing_plans, gate.facts.plans) : null,
@@ -196,6 +199,12 @@ export default async function PricingPage({
                 <span>{t(`tier.item${i}`, { count: MAKER_COUNT })}</span>
               </li>
             ))}
+            {classLinks ? (
+              <li className="flex gap-2" data-class-links="">
+                <span aria-hidden="true">★</span>
+                <span>{classLinks.pricingLine} · <a className="font-semibold underline" href={classLinksPath(locale)}>{classLinks.pricingLink}</a></span>
+              </li>
+            ) : null}
           </ul>
           <PathStep name="pricing-open" />
           <CheckoutButtons />

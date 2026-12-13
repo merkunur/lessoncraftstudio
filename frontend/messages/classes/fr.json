@@ -17,7 +17,7 @@
   "demoDeck": "Lire l’heure",
   "demoMaze": "Labyrinthes",
   "newClass": "Nouvelle classe",
-  "noClasses": "Vous n’avez pas encore de classe.",
+  "noClasses": "Vous n’avez pas encore de classe. Créez-en une, puis ajoutez des pages avec le bouton « Ajouter à ma classe ».",
   "childrenOne": "1 élève",
   "childrenMany": "{n} élèves",
   "worksheetsOne": "1 fiche",
@@ -106,7 +106,7 @@
   "printHint": "L’image de chaque élève avec son nom ou son numéro, à afficher ou à distribuer.",
   "privacyNote": "Pour chaque élève, seules deux choses sont enregistrées : ce que vous saisissez ici (un prénom ou un surnom, ou rien dans une classe à numéros seulement) et les résultats des pages qu’il a faites.",
   "workLabel": "Adresse d’une page de LessonCraftStudio",
-  "workHelp": "Collez l’adresse d’une fiche qui peut se faire à l’écran, celle d’une série par niveau, celle d’une activité ou le lien élève d’une fiche que vous avez créée.",
+  "workHelp": "Le plus rapide : appuyez sur « Ajouter à ma classe » sur la page elle-même. Ou collez ici l’adresse d’une page qui se fait à l’écran, ou le lien élève d’une fiche que vous avez créée.",
   "workFind": "Trouver des fiches",
   "kindDeck": "Fiche",
   "kindLadder": "Série par niveau",
@@ -117,7 +117,7 @@
   "workHidden": "Masquée",
   "workRemove": "Retirer",
   "workRemoveConfirm": "Retirer cette fiche et ses résultats ?",
-  "workNone": "Pas encore de fiches.",
+  "workNone": "Pas encore de pages. Appuyez sur « Ajouter à ma classe » sur une fiche, une série par niveau, une activité ou un livre, et la page apparaît ici.",
   "workExisting": "Cette page est déjà dans la classe.",
   "linkTitle": "Le lien de classe",
   "linkHelp": "Montrez ce lien ou le code QR à vos élèves. Ils touchent leur image. Ni compte ni mot de passe.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Politique de confidentialité : Classes et résultats",
   "confirmTerms": "Conditions de traitement des données pour les classes",
   "errConfirm": "Veuillez d’abord cocher la confirmation.",
-  "docsParentNote": "Mot aux parents, à imprimer"
+  "docsParentNote": "Mot aux parents, à imprimer",
+  "trackLink": "Ce que vous pouvez suivre, et comment",
+  "workTrack": "Ce que vous verrez : pour une fiche, les réponses justes à la première vérification ; pour une série par niveau, le niveau atteint par chaque élève ; pour une activité, un résultat après sept tâches ; pour un livre ou un labyrinthe, « Terminée »."
 }

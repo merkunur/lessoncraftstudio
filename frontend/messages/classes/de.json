@@ -17,7 +17,7 @@
   "demoDeck": "Uhrzeit",
   "demoMaze": "Labyrinthe",
   "newClass": "Neue Klasse",
-  "noClasses": "Sie haben noch keine Klasse.",
+  "noClasses": "Sie haben noch keine Klasse. Legen Sie eine an und fügen Sie dann Seiten mit der Schaltfläche „Meiner Klasse zuweisen“ hinzu.",
   "childrenOne": "1 Kind",
   "childrenMany": "{n} Kinder",
   "worksheetsOne": "1 Arbeitsblatt",
@@ -106,7 +106,7 @@
   "printHint": "Das Bild jedes Kindes mit Namen oder Nummer, zum Aufhängen oder Austeilen.",
   "privacyNote": "Über ein Kind werden nur zwei Dinge gespeichert: was Sie hier eingeben (ein Vorname oder Spitzname, oder nichts in einer Klasse nur mit Nummern) und die Ergebnisse der Seiten, die es bearbeitet.",
   "workLabel": "Adresse einer Seite auf LessonCraftStudio",
-  "workHelp": "Fügen Sie die Adresse eines Arbeitsblatts ein, das sich am Bildschirm bearbeiten lässt, die eines Niveau-Sets, die einer interaktiven Aufgabe oder den Schülerlink eines eigenen Arbeitsblatts.",
+  "workHelp": "Am schnellsten geht es mit „Meiner Klasse zuweisen“ auf der Seite selbst. Oder fügen Sie hier die Adresse einer Seite ein, die sich am Bildschirm bearbeiten lässt, oder den Schülerlink eines eigenen Arbeitsblatts.",
   "workFind": "Arbeitsblätter finden",
   "kindDeck": "Arbeitsblatt",
   "kindLadder": "Niveau-Set",
@@ -117,7 +117,7 @@
   "workHidden": "Ausgeblendet",
   "workRemove": "Entfernen",
   "workRemoveConfirm": "Dieses Arbeitsblatt und seine Ergebnisse entfernen?",
-  "workNone": "Noch keine Arbeitsblätter.",
+  "workNone": "Noch keine Seiten. Drücken Sie auf einem Arbeitsblatt, einem Niveau-Set, einer interaktiven Aufgabe oder einem Buch auf „Meiner Klasse zuweisen“, dann erscheint es hier.",
   "workExisting": "Das ist schon in der Klasse.",
   "linkTitle": "Der Klassenlink",
   "linkHelp": "Zeigen Sie den Kindern diesen Link oder den QR-Code. Die Kinder tippen auf ihr Bild. Kein Konto, kein Passwort.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Datenschutzerklärung: Klassen und Ergebnisse",
   "confirmTerms": "Bedingungen zur Auftragsverarbeitung für Klassen",
   "errConfirm": "Bitte setzen Sie zuerst das Häkchen bei der Bestätigung.",
-  "docsParentNote": "Elternbrief zum Ausdrucken"
+  "docsParentNote": "Elternbrief zum Ausdrucken",
+  "trackLink": "Was Sie sehen können, und wie",
+  "workTrack": "Was Sie sehen: bei einem Arbeitsblatt die richtigen Antworten beim ersten Prüfen; bei einem Niveau-Set die Stufe, die jedes Kind erreicht hat; bei einer interaktiven Aufgabe ein Ergebnis nach sieben Teilaufgaben; bei einem Buch oder einem Labyrinth „Fertig“."
 }

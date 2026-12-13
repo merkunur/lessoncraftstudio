@@ -7,11 +7,17 @@
  * the room exists in exactly the languages that have the products (today English, German, Swedish) and a door is
  * shown only where its product is live in the language. The pictures are the looks of the first grade that has them
  * (content/units/looks.<language>.json, scripts/units/build-looks.js): real pages of the plan's files.
+ *
+ * A fifth door, "Class links" (brief 2026-12-13), hangs beside them only while class links are switched on
+ * (CLASS_RESULTS_ENABLED=1). Its words are the class-links page's own (content/class-links/ui.<language>.json, read by
+ * the same native reader) and its picture is a real screen: the results of a class (content/class-links/looks.json).
+ * It never makes a wing appear by itself: the wing still needs two doors of the teaching system.
  */
 import { teachingForHub, type TeachingLookItem } from '@/lib/topic-teaching';
+import { classLinksEnabled, classLinksLook, classLinksPath, classLinksUi } from '@/lib/class-links';
 
 export interface TeachingDoor {
-  key: 'units' | 'subPlans' | 'plan' | 'checks' | 'standards';
+  key: 'units' | 'subPlans' | 'plan' | 'checks' | 'standards' | 'classLinks';
   title: string;
   text: string;
   href: string;
@@ -53,5 +59,9 @@ export async function getHomepageTeaching(locale: string): Promise<HomepageTeach
   if (t.checks > 0 && checks?.hubLead) doors.push({ key: 'checks', title: g.link_checks, text: firstSentence(checks.hubLead), href: `/${locale}/assessments`, look: look.check ?? null });
   if (t.hasStandards && curriculum?.hubLead && curriculum.hubCrumb) doors.push({ key: 'standards', title: curriculum.hubCrumb, text: firstSentence(curriculum.hubLead), href: `/${locale}/curriculum`, look: look.standards ?? null });
   if (doors.length < 2 || !t.myUi.lead || !g.pricingTitle) return null;
+  if (classLinksEnabled()) {
+    const c = classLinksUi(locale), shot = classLinksLook(locale, 'results');
+    doors.push({ key: 'classLinks', title: c.doorTitle, text: c.doorText, href: classLinksPath(locale), look: shot ? { slug: 'class-links', title: c.heroAltResults, src: shot.src, width: shot.width, height: shot.height } : null });
+  }
   return { heading: g.pricingTitle, body: t.myUi.lead, gradeLabel: t.myUi.gradeLabel, grades: t.grades, doors, allHref: `/${locale}/units`, allLabel: t.unitUi.planAllUnits };
 }

@@ -278,6 +278,7 @@ import {
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { ActivityIframe } from '@/components/activities/ActivityIframe';
 import ActivityClassMode from '@/components/activities/ActivityClassMode';
+import AssignToClass from '@/components/class-results/AssignToClass';
 import { CLASS_BACK_LABEL } from '@/lib/class-results/back-label';
 import ActivityShareButton from '@/components/activities/ActivityShareButton';
 import TopicFaq from '@/components/catalog/TopicFaq';
@@ -694,6 +695,8 @@ export default async function ActivityPage({ params }: { params: PageParams }) {
                 title={row.page_title[params.locale]}
               />
             </div>
+            {/* class links (Part 9): 'Assign to my class' — only while the switch is on */}
+            <AssignToClass locale={params.locale} pageRef={`/${params.locale}/activities/${params.slug}`} compact center className="mt-2" />
           </header>
 
           {/* Desktop keeps the 66.67vh floor (fills the wide card nicely).

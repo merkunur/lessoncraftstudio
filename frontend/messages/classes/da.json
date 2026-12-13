@@ -17,7 +17,7 @@
   "demoDeck": "Klokken",
   "demoMaze": "Labyrinter",
   "newClass": "Ny klasse",
-  "noClasses": "Du har ingen klasser endnu.",
+  "noClasses": "Du har ingen klasse endnu. Opret en, og tilføj så sider med knappen »Del ud til min klasse«.",
   "childrenOne": "1 elev",
   "childrenMany": "{n} elever",
   "worksheetsOne": "1 arbejdsark",
@@ -106,7 +106,7 @@
   "printHint": "Hver elevs billede med navn eller nummer, til at hænge op eller dele ud.",
   "privacyNote": "Om en elev gemmes kun to ting: det, du skriver her (et fornavn eller kaldenavn, eller ingenting i en klasse med kun numre), og resultaterne af de sider, eleven laver.",
   "workLabel": "Adressen på en side på LessonCraftStudio",
-  "workHelp": "Indsæt adressen på et arbejdsark, der kan laves på skærmen, på et niveausæt, på en aktivitet eller elevlinket til et arbejdsark, du selv har lavet.",
+  "workHelp": "Hurtigst: tryk på »Del ud til min klasse« på selve siden. Eller indsæt her adressen på en side, der kan laves på skærmen, eller elevlinket til et arbejdsark, du selv har lavet.",
   "workFind": "Find arbejdsark",
   "kindDeck": "Arbejdsark",
   "kindLadder": "Niveausæt",
@@ -117,7 +117,7 @@
   "workHidden": "Skjult",
   "workRemove": "Fjern",
   "workRemoveConfirm": "Fjern dette arbejdsark og dets resultater?",
-  "workNone": "Ingen arbejdsark endnu.",
+  "workNone": "Ingen sider endnu. Tryk på »Del ud til min klasse« på et arbejdsark, et niveausæt, en aktivitet eller en bog, så vises det her.",
   "workExisting": "Denne side er allerede i klassen.",
   "linkTitle": "Klasselinket",
   "linkHelp": "Vis dette link eller QR-koden til eleverne. De trykker på deres billede. Ingen konto og ingen adgangskode.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Privatlivspolitik: Klasser og resultater",
   "confirmTerms": "Vilkår for databehandling for klasser",
   "errConfirm": "Sæt først kryds ved bekræftelsen.",
-  "docsParentNote": "Brev til forældre (til udskrift)"
+  "docsParentNote": "Brev til forældre (til udskrift)",
+  "trackLink": "Det kan du følge, og sådan gør du",
+  "workTrack": "Det ser du: for et arbejdsark de rigtige svar ved første kontrol; for et niveausæt det niveau, hvert barn nåede; for en aktivitet ét resultat efter syv opgaver; for en bog eller en labyrint »Færdig«."
 }

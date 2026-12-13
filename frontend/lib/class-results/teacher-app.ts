@@ -36,6 +36,8 @@ export interface ClassesOptions {
   worksheetsUrl?: string;
   /** the address of a QR picture for a link */
   qrUrl: (link: string) => string;
+  /** the public page that says what can be tracked and how (/<locale>/class-links); the screen links it where a teacher starts */
+  learnUrl?: string;
 }
 
 interface ClassView { id: string; name: string; code: string; namesMode: 'names' | 'numbers'; locale: string; lastUsedAt: string }
@@ -75,6 +77,8 @@ export const CLASSES_CSS = `
 .lcsc h3{font-family:var(--font-baloo-2),'Baloo 2',sans-serif;font-weight:700;font-size:1.15rem;line-height:1.25;margin:0 0 8px}
 .lcsc p{margin:0 0 10px}
 .lcsc .c-intro{max-width:46rem;color:#3D4F49;margin-bottom:20px}
+.lcsc .c-intro + .c-learn{margin:-12px 0 20px}
+.lcsc .c-learn a{font-weight:700;color:#0E544A;text-decoration:underline;text-decoration-color:#F2784B;text-decoration-thickness:2px;text-underline-offset:3px}
 .lcsc .c-card{background:#FFFDF8;border:1px solid #CFC5AE;border-radius:16px;box-shadow:0 1px 2px rgba(84,66,39,.12);padding:18px;margin-bottom:18px}
 .lcsc .c-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .lcsc .c-grow{flex:1;min-width:0}
@@ -389,7 +393,9 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
   }
 
   // ── screens ──
-  function header(): HTMLElement { return h('header', null, h('h1', { text: t('title') }), h('p', { class: 'c-intro', text: t('intro') })); }
+  /** the way to the page that explains what is tracked and how (the same words as that page) */
+  const learn = (): HTMLElement | null => (o.learnUrl ? h('p', { class: 'c-learn', 'data-learn': '' }, h('a', { href: o.learnUrl, text: t('trackLink') })) : null);
+  function header(): HTMLElement { return h('header', null, h('h1', { text: t('title') }), h('p', { class: 'c-intro', text: t('intro') }), learn()); }
   function planCard(): HTMLElement {
     return h('section', { class: 'c-card', 'data-plan': '' }, h('h2', { text: t('planTitle') }), h('p', { style: 'margin-top:8px', text: t('planBody') }),
       o.pricingUrl ? h('a', { class: 'c-btn c-cta', href: o.pricingUrl, text: t('planCta') }) : null);
@@ -527,6 +533,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
           h('li', null, h('button', { type: 'button', class: 'c-quiet', text: t('stepChildren'), onclick: () => again('children') }), d.seats.length ? ' ✓' : ''),
           h('li', null, h('button', { type: 'button', class: 'c-quiet', text: t('stepWork'), onclick: () => again('work') }), d.assignments.length ? ' ✓' : ''),
           h('li', null, h('button', { type: 'button', class: 'c-quiet', text: t('stepLink'), onclick: () => again('link') }))));
+        const learnLine = learn(); if (learnLine) card.append(learnLine);
         return;
       }
       let last = '';
@@ -615,7 +622,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
 
     if (tab === 'work') {
       const card = h('section', { class: 'c-card' });
-      if (!d.assignments.length) card.append(h('p', { class: 'c-muted', text: t('workNone') }));
+      if (!d.assignments.length) card.append(h('p', { class: 'c-muted', 'data-work-none': '', text: t('workNone') }));
       for (const a of d.assignments) {
         const row = h('div', { class: 'c-seatrow', 'data-assignment': a.id },
           h('span', { class: 'c-no', text: String(d.assignments.indexOf(a) + 1) }),
@@ -635,8 +642,8 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
           if (r2.status === 201) again('work');
           else if (r2.status === 200 && r2.body && r2.body.existing) again('work', t('workExisting'));
           else msg.textContent = errorText(r2);
-        } }, h('h2', { text: t('add') }), h('label', { for: 'lcsc-link', text: t('workLabel') }), h('p', { class: 'c-muted', text: t('workHelp') }), input, msg,
-          h('div', { class: 'c-row', style: 'margin-top:12px' }, h('button', { type: 'submit', class: 'c-primary', text: t('add') }), o.worksheetsUrl ? h('a', { class: 'c-btn', href: o.worksheetsUrl, target: '_blank', rel: 'noopener', text: t('workFind') }) : null)));
+        } }, h('h2', { text: t('add') }), h('p', { 'data-work-track': '', style: 'margin:0 0 10px;max-width:46rem', text: t('workTrack') }), h('label', { for: 'lcsc-link', text: t('workLabel') }), h('p', { class: 'c-muted', text: t('workHelp') }), input, msg,
+          h('div', { class: 'c-row', style: 'margin-top:12px' }, h('button', { type: 'submit', class: 'c-primary', text: t('add') }), o.worksheetsUrl ? h('a', { class: 'c-btn', href: o.worksheetsUrl, target: '_blank', rel: 'noopener', text: t('workFind') }) : null), learn()));
       }
       return;
     }

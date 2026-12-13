@@ -17,7 +17,7 @@
   "demoDeck": "Klokka",
   "demoMaze": "Labyrinter",
   "newClass": "Ny klasse",
-  "noClasses": "Du har ingen klasser ennå.",
+  "noClasses": "Du har ingen klasse ennå. Lag en, og legg så til sider med knappen «Del ut til klassen min».",
   "childrenOne": "1 elev",
   "childrenMany": "{n} elever",
   "worksheetsOne": "1 arbeidsark",
@@ -106,7 +106,7 @@
   "printHint": "Bildet til hver elev med navn eller nummer, til å henge opp eller dele ut.",
   "privacyNote": "Om en elev lagres bare to ting: det du skriver her (et fornavn eller kallenavn, eller ingenting i en klasse med bare nummer) og resultatene fra sidene eleven gjør.",
   "workLabel": "Adressen til en side på LessonCraftStudio",
-  "workHelp": "Lim inn adressen til et arbeidsark som kan gjøres på skjermen, til et nivåsett, til en aktivitet eller elevlenken til et arbeidsark du har laget selv.",
+  "workHelp": "Raskest: trykk på «Del ut til klassen min» på selve siden. Eller lim inn adressen til en side som kan gjøres på skjerm, eller elevlenken til et arbeidsark du har laget selv.",
   "workFind": "Finn arbeidsark",
   "kindDeck": "Arbeidsark",
   "kindLadder": "Nivåsett",
@@ -117,7 +117,7 @@
   "workHidden": "Skjult",
   "workRemove": "Fjern",
   "workRemoveConfirm": "Fjerne dette arbeidsarket og resultatene til det?",
-  "workNone": "Ingen arbeidsark ennå.",
+  "workNone": "Ingen sider ennå. Trykk på «Del ut til klassen min» på et arbeidsark, et nivåsett, en aktivitet eller en bok, så vises det her.",
   "workExisting": "Denne siden er allerede i klassen.",
   "linkTitle": "Klasselenken",
   "linkHelp": "Vis denne lenken eller QR-koden til elevene. De trykker på bildet sitt. Ingen konto og ikke noe passord.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Personvernerklæring: Klasser og resultater",
   "confirmTerms": "Vilkår for databehandling for klasser",
   "errConfirm": "Kryss først av for bekreftelsen.",
-  "docsParentNote": "Brev til foresatte (til utskrift)"
+  "docsParentNote": "Brev til foresatte (til utskrift)",
+  "trackLink": "Dette kan du følge, og slik gjør du det",
+  "workTrack": "Dette ser du: for et arbeidsark de riktige svarene ved første sjekk; for et nivåsett nivået hvert barn nådde; for en aktivitet ett resultat etter sju oppgaver; for en bok eller en labyrint «Ferdig»."
 }

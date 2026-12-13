@@ -79,3 +79,4 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
 - sv · G3-738 copy 3 facit «Vad förstod Lisa på eftermiddagen?» restates the question · «Att morfar hade rätt: det blåste för mycket för att åka ut och fiska.» + the clue line
 - en · G1-331 / G1-334 core pages of the two-syllable unit · three-syllable words on a core page (E5 review) · two-syllable words only on core
 - all · library picture `fruits/mango` reads as a peach (E5 review) · redraw as a mango (cut shape, green-red skin)
+- all · G1-110 "Domino Math" (domino addition) pages carry `arrays-multiplication` in their address (array-tasks factory family word; content correct) · SEO only: re-slug with fix-deck-url-columns + redirects in the batch, if worth it

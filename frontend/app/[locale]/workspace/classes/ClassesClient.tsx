@@ -33,6 +33,7 @@ export default function ClassesClient({ locale, strings, plan, pricingPublic }: 
       signInUrl: `/${locale}/auth/signin`,
       worksheetsUrl: `/${locale}/worksheets`,
       qrUrl: (link: string) => '/api/qr?u=' + encodeURIComponent(link),
+      learnUrl: `/${locale}/class-links`,
     });
     return () => app.destroy();
   }, [loading, signedIn, usable, locale, strings, plan, pricingPublic]);

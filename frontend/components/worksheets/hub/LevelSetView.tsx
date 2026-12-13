@@ -18,6 +18,7 @@ import { wwwImg } from '@/lib/img-host';
 import { dlHref } from '@/lib/metered-download';
 import { levelChip } from '@/lib/worksheets-catalog';
 import { RUNGS, setHref, teacherSheetHref, type Ladder, type Rung } from '@/lib/level-sets';
+import AssignToClass from '@/components/class-results/AssignToClass';
 import { rungWord, type LevelSetsT } from '@/lib/level-sets-view';
 import type { PathwayNeighbours } from '@/lib/level-set-pathways';
 import WorksheetCatalogCard, { type WorksheetCardLabels } from '@/components/worksheets/WorksheetCatalogCard';
@@ -76,6 +77,8 @@ export default function LevelSetView({
           )}
         </div>
         <p className="font-lcsBody text-sm text-lcs-teal/75 leading-relaxed max-w-2xl">{t('setIntro')}</p>
+        {/* class links (Part 9): the whole set to a class, the child moved easier or harder page by page — only while the switch is on */}
+        {ladder.interactiveCount > 0 ? <AssignToClass locale={locale} pageRef={`/${locale}/worksheets?set=${ladder.code}`} className="mt-4" /> : null}
 
         {(hasTeacherSheet || nb?.previous || nb?.next) && (
           <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2.5">

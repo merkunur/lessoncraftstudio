@@ -59,6 +59,11 @@
    "file": "^content/schools/ui\\.",
    "key": "^studentsText$",
    "why": "children need no account for anything on the site"
+  },
+  {
+   "file": "^content/class-links/ui\\.[a-z]{2}\\.json$",
+   "key": "^(heroNote|step4Text|metaDescription|notTracked)$",
+   "why": "the class-links page: a CHILD on the teacher's class link needs no account and no password (the teacher has the account); es notTracked \"Sin registro\" means not recorded"
   }
  ],
  "notRendered": [

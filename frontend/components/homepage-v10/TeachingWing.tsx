@@ -14,7 +14,9 @@ import './teaching-wing.css';
    homepage-v10.css) and its frames (.hv10-work-frame); only the hang of four
    and the text under each frame are its own (teaching-wing.css).
    No sentence is written for this room: lib/homepage-teaching.ts.
-   A language without the products gets no wing (the page passes null). */
+   A language without the products gets no wing (the page passes null).
+   The fifth door, class links (only while that feature is switched on), hangs
+   as one wide frame under the row of four: its picture is a screen, not a page. */
 export default function TeachingWing({ numeral, data }: { numeral: string; data: HomepageTeaching }) {
   return (
     <section id="teaching" className="hv10-room is-light" data-teaching-wing>
@@ -33,7 +35,7 @@ export default function TeachingWing({ numeral, data }: { numeral: string; data:
 
         <ul className="hv10-tw-doors">
           {data.doors.map((d) => (
-            <li key={d.key} className="hv10-tw-door">
+            <li key={d.key} className={d.key === 'classLinks' ? 'hv10-tw-door is-wide' : 'hv10-tw-door'} data-door={d.key}>
               <a href={d.href} className="hv10-tw-frame-link" aria-hidden={d.look ? undefined : true} tabIndex={-1}>
                 <span className="hv10-work-frame">
                   {d.look ? (
@@ -42,8 +44,10 @@ export default function TeachingWing({ numeral, data }: { numeral: string; data:
                   ) : null}
                 </span>
               </a>
-              <h3 className="hv10-tw-title"><a href={d.href}>{d.title}</a></h3>
-              <p className="hv10-tw-text">{d.text}</p>
+              <div className="hv10-tw-words">
+                <h3 className="hv10-tw-title"><a href={d.href}>{d.title}</a></h3>
+                <p className="hv10-tw-text">{d.text}</p>
+              </div>
             </li>
           ))}
         </ul>

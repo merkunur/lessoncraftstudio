@@ -17,7 +17,7 @@
   "demoDeck": "As horas",
   "demoMaze": "Labirintos",
   "newClass": "Nova turma",
-  "noClasses": "Você ainda não tem turmas.",
+  "noClasses": "Você ainda não tem turmas. Crie uma e depois adicione páginas com o botão “Atribuir à minha turma”.",
   "childrenOne": "1 aluno",
   "childrenMany": "{n} alunos",
   "worksheetsOne": "1 atividade",
@@ -106,7 +106,7 @@
   "printHint": "A figura de cada aluno com o nome ou o número, para colar na parede ou entregar.",
   "privacyNote": "Sobre um aluno, só duas coisas ficam guardadas: o que você digita aqui (um primeiro nome ou apelido, ou nada em uma turma só com números) e os resultados das páginas que ele faz.",
   "workLabel": "Endereço de uma página do LessonCraftStudio",
-  "workHelp": "Cole o endereço de uma atividade que possa ser feita na tela, o de um conjunto por nível, o de uma atividade interativa ou o link para alunos de uma atividade que você criou.",
+  "workHelp": "O jeito mais rápido: toque em “Atribuir à minha turma” na própria página. Ou cole aqui o endereço de uma página que pode ser feita na tela, ou o link para os alunos de uma ficha que você criou.",
   "workFind": "Procurar atividades",
   "kindDeck": "Atividade",
   "kindLadder": "Conjunto por nível",
@@ -117,7 +117,7 @@
   "workHidden": "Oculta",
   "workRemove": "Remover",
   "workRemoveConfirm": "Remover esta atividade e os resultados dela?",
-  "workNone": "Ainda não há atividades.",
+  "workNone": "Ainda não há páginas. Toque em “Atribuir à minha turma” numa ficha, num conjunto por nível, numa atividade interativa ou num livro, e ela aparece aqui.",
   "workExisting": "Esta página já está na turma.",
   "linkTitle": "O link da turma",
   "linkHelp": "Mostre este link ou o QR Code aos alunos. Eles tocam na figura deles. Sem conta e sem senha.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Política de privacidade: Turmas e resultados",
   "confirmTerms": "Condições de tratamento de dados para turmas",
   "errConfirm": "Marque primeiro a confirmação.",
-  "docsParentNote": "Bilhete para os responsáveis (para imprimir)"
+  "docsParentNote": "Bilhete para os responsáveis (para imprimir)",
+  "trackLink": "O que você pode acompanhar, e como",
+  "workTrack": "O que você vai ver: numa ficha, as respostas certas da primeira verificação; num conjunto por nível, o nível a que cada aluno chegou; numa atividade interativa, um resultado depois de sete tarefas; num livro ou num labirinto, “Concluiu”."
 }

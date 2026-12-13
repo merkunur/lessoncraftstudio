@@ -86,6 +86,16 @@
   line-height: 1.5;
   color: #46504A;
 }
+/* The fifth door, class links (only while that feature is on): one wide frame under the row of four, the screen at its
+   own ratio beside its words, so the hang stays a rectangle at every width (2 + 2 + wide, or 4 + wide). */
+.hv10-tw-door.is-wide { grid-column: 1 / -1; display: grid; gap: 10px clamp(18px, 3vw, 40px); align-items: center; }
+@media (min-width: 640px) {
+  .hv10-tw-door.is-wide { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+}
+.hv10-tw-door.is-wide .hv10-work-frame { aspect-ratio: auto; }
+.hv10-tw-door.is-wide .hv10-work-frame img { height: auto; object-fit: contain; }
+.hv10-tw-door.is-wide .hv10-tw-title { font-size: clamp(1.2rem, 2vw, 1.6rem); }
+.hv10-tw-door.is-wide .hv10-tw-text { font-size: clamp(15px, 1.2vw, 17px); max-width: 34ch; }
 @media (prefers-reduced-motion: reduce) {
   .hv10-tw-frame-link, .hv10-tw-grade { transition: none; }
   .hv10-tw-frame-link:hover { transform: none; }

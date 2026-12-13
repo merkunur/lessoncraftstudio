@@ -327,6 +327,97 @@
       "da": "Ingen side i dette arbejdsark har en skærmversion. Eleverne ser siderne til udskrift.",
       "no": "Ingen side i dette arbeidsarket har en skjermversjon. Elevene ser sidene for utskrift.",
       "fi": "Millään tämän monisteen sivulla ei ole näyttöversiota. Oppilaat näkevät sivut tulostettavina."
+    },
+    "classTitle": {
+      "en": "Assign to my class",
+      "de": "Meiner Klasse zuweisen",
+      "fr": "Ajouter à ma classe",
+      "es": "Asignar a mi grupo",
+      "pt": "Atribuir à minha turma",
+      "it": "Assegna alla mia classe",
+      "nl": "Klaarzetten voor mijn klas",
+      "sv": "Dela ut till min klass",
+      "da": "Del ud til min klasse",
+      "no": "Del ut til klassen min",
+      "fi": "Lisää luokalleni"
+    },
+    "classNote": {
+      "en": "Your students open it through the class link, and you see one result per child: the right answers on the first Check of each screen page.",
+      "de": "Die Kinder Ihrer Klasse öffnen es über den Klassenlink, und Sie sehen ein Ergebnis pro Kind: die richtigen Antworten beim ersten Prüfen auf jeder Bildschirmseite.",
+      "fr": "Vos élèves l’ouvrent par le lien de classe, et vous voyez un résultat par élève : les réponses justes à la première vérification de chaque page à l’écran.",
+      "es": "Tus alumnos la abren por el enlace del grupo y tú ves un resultado por alumno: las respuestas correctas de la primera comprobación en cada página en pantalla.",
+      "pt": "Seus alunos abrem pelo link da turma, e você vê um resultado por aluno: as respostas certas da primeira verificação em cada página na tela.",
+      "it": "I tuoi alunni la aprono con il link della classe, e tu vedi un risultato per alunno: le risposte giuste al primo controllo in ogni pagina sullo schermo.",
+      "nl": "Je leerlingen openen het via de klaslink, en jij ziet één resultaat per kind: de goede antwoorden bij de eerste controle op elke schermpagina.",
+      "sv": "Eleverna öppnar det via klasslänken, och du ser ett resultat per barn: de rätta svaren vid första kontrollen på varje skärmsida.",
+      "da": "Dine elever åbner det via klasselinket, og du ser ét resultat pr. barn: de rigtige svar ved første kontrol på hver skærmside.",
+      "no": "Elevene åpner det via klasselenken, og du ser ett resultat per barn: de riktige svarene ved første sjekk på hver skjermside.",
+      "fi": "Oppilaasi avaavat sen luokan linkin kautta, ja näet yhden tuloksen lasta kohden: ensimmäisen tarkistuksen oikeat vastaukset jokaiselta ruutusivulta."
+    },
+    "classNone": {
+      "en": "You have no classes yet. Make one in your workspace, then come back to this worksheet.",
+      "de": "Sie haben noch keine Klasse. Legen Sie in Ihrem Arbeitsbereich eine an und kommen Sie dann zu diesem Arbeitsblatt zurück.",
+      "fr": "Vous n’avez pas encore de classe. Créez-en une dans votre espace, puis revenez à cette fiche.",
+      "es": "Todavía no tienes grupos. Crea uno en tu espacio de trabajo y luego regresa a esta hoja de trabajo.",
+      "pt": "Você ainda não tem turmas. Crie uma no seu espaço de trabalho e depois volte a esta ficha.",
+      "it": "Non hai ancora nessuna classe. Creane una nella tua area di lavoro, poi torna a questa scheda.",
+      "nl": "Je hebt nog geen klas. Maak er een in je werkruimte en kom dan terug naar dit werkblad.",
+      "sv": "Du har ingen klass än. Skapa en i din arbetsyta och kom sedan tillbaka till det här arbetsbladet.",
+      "da": "Du har ingen klasse endnu. Opret en i dit arbejdsområde, og kom så tilbage til dette arbejdsark.",
+      "no": "Du har ingen klasse ennå. Lag en i arbeidsområdet ditt, og kom så tilbake til dette arbeidsarket.",
+      "fi": "Sinulla ei ole vielä luokkia. Luo luokka työtilassasi ja palaa sitten tähän tehtäväarkkiin."
+    },
+    "classMake": {
+      "en": "Make a class",
+      "de": "Klasse anlegen",
+      "fr": "Créer une classe",
+      "es": "Crear un grupo",
+      "pt": "Criar uma turma",
+      "it": "Crea una classe",
+      "nl": "Klas maken",
+      "sv": "Skapa en klass",
+      "da": "Opret en klasse",
+      "no": "Lag en klasse",
+      "fi": "Luo luokka"
+    },
+    "classAdded": {
+      "en": "Added to “{class}”.",
+      "de": "Zu „{class}“ hinzugefügt.",
+      "fr": "Ajouté à la classe « {class} ».",
+      "es": "Se agregó a “{class}”.",
+      "pt": "Adicionado à turma “{class}”.",
+      "it": "Aggiunto alla classe «{class}».",
+      "nl": "Klaargezet voor ‘{class}’.",
+      "sv": "Utdelad till ”{class}”.",
+      "da": "Delt ud til »{class}«.",
+      "no": "Delt ut til «{class}».",
+      "fi": "Lisätty luokalle ”{class}”."
+    },
+    "classError": {
+      "en": "That did not work. Please try again.",
+      "de": "Das hat nicht geklappt. Bitte versuchen Sie es noch einmal.",
+      "fr": "Cela n’a pas marché. Veuillez réessayer.",
+      "es": "No funcionó. Inténtalo de nuevo.",
+      "pt": "Não deu certo. Tente de novo.",
+      "it": "Non ha funzionato. Riprova.",
+      "nl": "Dat lukte niet. Probeer het nog eens.",
+      "sv": "Det gick inte. Försök igen.",
+      "da": "Det lykkedes ikke. Prøv igen.",
+      "no": "Det gikk ikke. Prøv igjen.",
+      "fi": "Se ei onnistunut. Yritä uudelleen."
+    },
+    "classLearn": {
+      "en": "What you can track, and how",
+      "de": "Was Sie sehen können, und wie",
+      "fr": "Ce que vous pouvez suivre, et comment",
+      "es": "Qué puedes ver y cómo",
+      "pt": "O que você pode acompanhar, e como",
+      "it": "Che cosa puoi seguire, e come",
+      "nl": "Wat je kunt volgen, en hoe",
+      "sv": "Det här kan du följa, och så går det till",
+      "da": "Det kan du følge, og sådan gør du",
+      "no": "Dette kan du følge, og slik gjør du det",
+      "fi": "Mitä voit seurata ja miten"
     }
   }
 }

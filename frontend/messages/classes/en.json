@@ -17,7 +17,7 @@
   "demoDeck": "Telling Time",
   "demoMaze": "Mazes",
   "newClass": "New class",
-  "noClasses": "You have no classes yet.",
+  "noClasses": "You have no classes yet. Make one, then add pages with the “Assign to my class” button.",
   "childrenOne": "1 child",
   "childrenMany": "{n} children",
   "worksheetsOne": "1 worksheet",
@@ -106,7 +106,7 @@
   "printHint": "Each child's picture with their name or number, to hang up or hand out.",
   "privacyNote": "Only two things are stored about a child: what you type here (a first name or nickname, or nothing in a numbers-only class) and the results of the pages they play.",
   "workLabel": "Address of a page on LessonCraftStudio",
-  "workHelp": "Paste the address of a worksheet that can be played on screen, a Level Set, or an activity, or the student link of a worksheet you made.",
+  "workHelp": "The quickest way: press “Assign to my class” on the page itself. Or paste here the address of a page that can be played on screen, or the student link of a worksheet you made.",
   "workFind": "Find worksheets",
   "kindDeck": "Worksheet",
   "kindLadder": "Level Set",
@@ -117,7 +117,7 @@
   "workHidden": "Hidden",
   "workRemove": "Remove",
   "workRemoveConfirm": "Remove this worksheet and its results?",
-  "workNone": "No worksheets yet.",
+  "workNone": "No pages yet. Press “Assign to my class” on a worksheet, a Level Set, an activity or a book, and it appears here.",
   "workExisting": "This is already in the class.",
   "linkTitle": "The class link",
   "linkHelp": "Show this link or the QR code to the children. They tap their picture. No account and no password.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Privacy policy: Classes and results",
   "confirmTerms": "Data processing terms for classes",
   "errConfirm": "Please tick the confirmation first.",
-  "docsParentNote": "A note for parents (to print)"
+  "docsParentNote": "A note for parents (to print)",
+  "trackLink": "What you can track, and how",
+  "workTrack": "What you will see: for a worksheet, the right answers on the first Check; for a Level Set, the level each child reached; for an activity, one result after seven tasks; for a book or a maze, “Finished”."
 }

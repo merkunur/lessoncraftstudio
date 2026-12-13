@@ -7,8 +7,14 @@
  *                                                          text of the three surfaces, language by language, for
  *                                                          ONE native reviewer to read in one pass
  *
- * Three surfaces: the teacher screen (frontend/messages/classes/<loc>.json), the children's class page
- * (frontend/lib/class-results/child-strings.ts) and the reporter's two screen-reader labels (web/lcs-class.js).
+ * Five surfaces: the teacher screen (frontend/messages/classes/<loc>.json), the children's class page
+ * (frontend/lib/class-results/child-strings.ts), the reporter's two screen-reader labels (web/lcs-class.js), the public
+ * class-links page with its button, door and pricing line (frontend/content/class-links/ui.<loc>.json) and the maker
+ * share dialog's class section (scripts/worksheet-gen/i18n/play-strings.json, share.class*).
+ * French texts of the two new surfaces also keep the non-breaking space before : ; ! ? » and after «.
+ *
+ *   --poison   one German key of the class-links page is dropped and a French one says "gratuit" with a plain space
+ *              before its colon: the check must fail.
  * Refused: a missing or extra key, an empty text, a placeholder that differs from English, a text that is still
  * English in another language (identical to en and longer than three words), the word "free" as a claim.
  */
@@ -22,6 +28,7 @@ const NAMES = { en: 'English (US)', de: 'German', fr: 'French', es: 'Spanish (Me
 
 let fails = 0;
 const fail = (m) => { fails++; console.log('FAIL  ' + m); };
+const POISON = process.argv.includes('--poison');
 const holders = (s) => (String(s).match(/\{[a-z]+\}/g) || []).sort().join(',');
 const FREE = /\b(free|gratis|kostenlos|gratuit|gratuito|grátis|gratuita|ilmainen|ilmaiseksi|kosteloos)\b/i;
 
@@ -59,6 +66,19 @@ const reporter = lit ? new Function('return ' + lit[1])() : {};
 if (!lit) fail('the reporter\'s labels were not found in lcs-class.js');
 
 const n1 = compare('teacher screen', teacher), n2 = compare('class page', child), n3 = compare('reporter', reporter);
+// the class-links page, its button, its door and the pricing line
+const links = {};
+for (const l of LOCALES) { try { links[l] = JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'class-links', 'ui.' + l + '.json'), 'utf8')); } catch (e) { links[l] = null; } }
+if (POISON && links.de && links.fr) { delete links.de.assignBtn; links.fr.planText = 'Les liens de classe : gratuit.'; }
+// the maker share dialog's class section: share.<key>.<loc> → by locale
+const play = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-gen', 'i18n', 'play-strings.json'), 'utf8'));
+const makerClass = {};
+for (const l of LOCALES) { makerClass[l] = {}; for (const k of Object.keys(play.share).filter((x) => /^class[A-Z]/.test(x))) if (play.share[k][l] != null) makerClass[l][k] = play.share[k][l]; }
+if (!Object.keys(makerClass.en).length) fail('the maker share dialog has no class texts');
+const n4 = compare('class-links page', links), n5 = compare('maker share class section', makerClass);
+for (const [surface, by] of [['class-links page', links], ['maker share class section', makerClass]]) {
+  for (const [k, v] of Object.entries(by.fr || {})) if (/ [:;!?»]|« /.test(v)) fail(surface + ' fr: "' + k + '" has a plain space where French needs a non-breaking one');
+}
 
 if (process.argv.includes('--dump')) {
   const lines = ['# Class links and results — every text, for one native review', '',
@@ -66,7 +86,7 @@ if (process.argv.includes('--dump')) {
     'English is the source. `{n}`, `{plan}`, `{list}`, `{date}`, `{time}`, `{right}`, `{total}`, `{status}`, `{short}`, `{long}` are filled in by the page; `{plan}` is the plan\'s name as the pricing page writes it.', ''];
   for (const l of LOCALES) {
     lines.push('## ' + l + ' — ' + NAMES[l], '');
-    for (const [title, by] of [['Class page (children)', child], ['Reporter', reporter], ['Teacher screen', teacher]]) {
+    for (const [title, by] of [['Class page (children)', child], ['Reporter', reporter], ['Teacher screen', teacher], ['Class-links page, button, door, pricing line', links], ['Maker share dialog, class section', makerClass]]) {
       lines.push('### ' + title, '');
       for (const k of Object.keys(by.en)) lines.push('- `' + k + '`: ' + (by[l] && by[l][k] != null ? by[l][k] : '—') + (l === 'en' ? '' : '  ⟵ ' + by.en[k]));
       lines.push('');
@@ -76,5 +96,6 @@ if (process.argv.includes('--dump')) {
   fs.writeFileSync(f, lines.join('\n'));
   console.log('dump → ' + path.relative(REPO, f) + ' (' + Math.round(fs.statSync(f).size / 1024) + ' KB)');
 }
-console.log(fails ? `${fails} FAILURE(S)` : `strings: ${n1} teacher + ${n2} class-page + ${n3} reporter texts × 11 languages, keys and placeholders agree`);
+if (POISON) { console.log(fails ? `poison: the check FAILED ${fails} time(s), as it must` : 'poison: the check did NOT fail — it proves nothing'); process.exit(fails ? 0 : 1); }
+console.log(fails ? `${fails} FAILURE(S)` : `strings: ${n1} teacher + ${n2} class-page + ${n3} reporter + ${n4} class-links + ${n5} maker-class texts × 11 languages, keys and placeholders agree`);
 process.exit(fails ? 1 : 0);

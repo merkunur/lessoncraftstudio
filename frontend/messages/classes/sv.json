@@ -17,7 +17,7 @@
   "demoDeck": "Klockan",
   "demoMaze": "Labyrinter",
   "newClass": "Ny klass",
-  "noClasses": "Du har inga klasser än.",
+  "noClasses": "Du har ingen klass än. Skapa en och lägg sedan till sidor med knappen ”Dela ut till min klass”.",
   "childrenOne": "1 elev",
   "childrenMany": "{n} elever",
   "worksheetsOne": "1 arbetsblad",
@@ -106,7 +106,7 @@
   "printHint": "Varje elevs bild med namn eller nummer, att sätta upp eller dela ut.",
   "privacyNote": "Om en elev sparas bara två saker: det du skriver här (ett förnamn eller smeknamn, eller ingenting i en klass med bara nummer) och resultaten från sidorna eleven gör.",
   "workLabel": "Adress till en sida på LessonCraftStudio",
-  "workHelp": "Klistra in adressen till ett arbetsblad som kan göras på skärmen, till ett nivåset, till en aktivitet eller elevlänken till ett arbetsblad som du har gjort själv.",
+  "workHelp": "Snabbast: tryck på ”Dela ut till min klass” på själva sidan. Eller klistra in adressen till en sida som går att göra på skärmen, eller elevlänken till ett arbetsblad du själv har gjort.",
   "workFind": "Hitta arbetsblad",
   "kindDeck": "Arbetsblad",
   "kindLadder": "Nivåset",
@@ -117,7 +117,7 @@
   "workHidden": "Dolt",
   "workRemove": "Ta bort",
   "workRemoveConfirm": "Ta bort det här arbetsbladet och dess resultat?",
-  "workNone": "Inga arbetsblad än.",
+  "workNone": "Inga sidor än. Tryck på ”Dela ut till min klass” på ett arbetsblad, ett nivåset, en aktivitet eller en bok, så visas det här.",
   "workExisting": "Den här sidan finns redan i klassen.",
   "linkTitle": "Klasslänken",
   "linkHelp": "Visa den här länken eller QR-koden för eleverna. De trycker på sin bild. Inget konto och inget lösenord.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Integritetspolicy: Klasser och resultat",
   "confirmTerms": "Villkor för behandling av personuppgifter för klasser",
   "errConfirm": "Kryssa först i bekräftelsen.",
-  "docsParentNote": "Brev till vårdnadshavare (att skriva ut)"
+  "docsParentNote": "Brev till vårdnadshavare (att skriva ut)",
+  "trackLink": "Det här kan du följa, och så går det till",
+  "workTrack": "Det här ser du: för ett arbetsblad de rätta svaren vid första kontrollen; för ett nivåset den nivå varje barn nådde; för en aktivitet ett resultat efter sju uppgifter; för en bok eller en labyrint ”Klar”."
 }

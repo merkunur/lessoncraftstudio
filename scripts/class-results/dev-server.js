@@ -17,8 +17,11 @@
  *   /c/<code>                        a class link
  *   /api/classes/*  /api/class/*     the two APIs
  *   /__class/as?who=sub|free|anon    who the teacher is (free = a lapsed plan: the class link closes, reading stays)
+ *   /__class/as?off=1                the switch off: every /api/classes and /api/class route answers 404
  *   /__class/clock?hours=7           move the clock forward (a sitting ends after six hours)
  *   /__class/state                   the database as JSON
+ *   /__class/assign?lang=&ref=       the "Assign to my class" button (assign-widget.ts) on a bare page, handed `ref` as the
+ *                                    page's own address (&compact=1 = the small button of an activity or a lesson row)
  *
  * --seed makes one class with eight children, three assignments and some results.
  * Exports { start } for the robots (tests/class-page.js, tests/teacher-app.js).
@@ -95,6 +98,8 @@ function build() {
   esbuild.buildSync({ entryPoints: [path.join(OUT, 'server-entry.ts')], bundle: true, platform: 'node', format: 'cjs', outfile: server, logLevel: 'error', alias: { '@': path.join(REPO, 'frontend') } });
   const teacherSrc = path.join(LIB, 'teacher-app.ts');
   if (fs.existsSync(teacherSrc)) esbuild.buildSync({ entryPoints: [teacherSrc], bundle: true, platform: 'browser', format: 'iife', globalName: 'LCSClasses', target: 'es2017', outfile: path.join(OUT, 'teacher-app.js'), logLevel: 'error' });
+  const assignSrc = path.join(LIB, 'assign-widget.ts');
+  if (fs.existsSync(assignSrc)) esbuild.buildSync({ entryPoints: [assignSrc], bundle: true, platform: 'browser', format: 'iife', globalName: 'LCSAssign', target: 'es2017', outfile: path.join(OUT, 'assign-widget.js'), logLevel: 'error' });
   delete require.cache[require.resolve(server)];
   return require(server);
 }
@@ -170,6 +175,15 @@ function start({ port = 0, seed = false, poisonActivity = false } = {}) {
     + 'fetch("/__class/strings?lang=' + lang + '").then(function(r){return r.json()}).then(function(s){window.__classes=LCSClasses.mountClasses(document.getElementById("lcs-classes-root"),{locale:"' + lang + '",strings:s,origin:location.origin,signedIn:' + (state.who !== 'anon') + ',usable:' + (state.who === 'sub') + ',pricingUrl:"/' + lang + '/pricing",signInUrl:"/' + lang + '/auth/signin",qrUrl:function(u){return "/api/qr?u="+encodeURIComponent(u.replace(location.origin,"https://www.lessoncraftstudio.com"))}})});'
     + '</script></body></html>';
 
+  /** the button as AssignToClass.tsx mounts it: the same key subsets, the same addresses (sign-in with ?redirect=, the class-links page) */
+  const ASSIGN_HOST = (lang, ref, compact) => '<!doctype html><html lang="' + lang + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Assign (local preview)</title>'
+    + '<style>@font-face{font-family:"Baloo 2";font-weight:700;src:url(/makers-assets/fonts/baloo2-700-latin.woff2) format("woff2")}@font-face{font-family:"Nunito";font-weight:400;src:url(/makers-assets/fonts/nunito-400-latin.woff2) format("woff2")}@font-face{font-family:"Nunito";font-weight:700;src:url(/makers-assets/fonts/nunito-700-latin.woff2) format("woff2")}'
+    + ':root{--font-baloo-2:"Baloo 2";--font-nunito:"Nunito"}body{margin:0;background:#FBF3E4;font-family:"Nunito",system-ui,sans-serif;color:#14322D}main{max-width:760px;margin:0 auto;padding:28px 16px 48px}h1{font-family:"Baloo 2",sans-serif;font-size:30px;margin:0 0 10px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;margin-top:14px}.fake{min-height:44px;padding:10px 20px;border-radius:999px;background:#F2784B;color:#fff;font-weight:800;border:0}</style></head>'
+    + '<body><main><h1>' + plain(ref) + '</h1><p>A page with its own controls; the button sits under them.</p><div class="row"><button class="fake" type="button">Play</button></div><div id="assign-root" style="margin-top:12px"></div></main><script src="/__class/assign-widget.js"></script><script>'
+    + 'Promise.all([fetch("/__class/strings?lang=' + lang + '").then(function(r){return r.json()}),fetch("/__class/class-links?lang=' + lang + '").then(function(r){return r.json()})]).then(function(a){var pick=function(src,keys){var o={};keys.forEach(function(k){o[k]=src[k]});return o};'
+    + 'window.__assign=LCSAssign.mountAssign(document.getElementById("assign-root"),{locale:"' + lang + '",pageRef:' + JSON.stringify(ref).replace(/</g, '\\u003c') + ',ui:pick(a[1],LCSAssign.ASSIGN_UI_KEYS),teacher:pick(a[0],LCSAssign.ASSIGN_TEACHER_KEYS),plan:"Teacher",learnUrl:"/' + lang + '/class-links",classesUrl:"/' + lang + '/workspace/classes",signInUrl:"/' + lang + '/auth/signin",pricingUrl:"/' + lang + '/pricing",origin:"https://www.lessoncraftstudio.com",compact:' + (compact ? 'true' : 'false') + '})});'
+    + '</script></body></html>';
+
   /** the activity page as the site builds it, reduced to what class mode touches: the site's header and footer, the frame in its wrapper, the class mode */
   const plain = (t) => String(t).replace(/[<>&"]/g, '');
   const ACTIVITY_HOST = (loc, a) => '<!doctype html><html lang="' + loc + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>' + plain(a.title) + ' (local preview)</title>'
@@ -189,17 +203,21 @@ function start({ port = 0, seed = false, poisonActivity = false } = {}) {
       const pathname = decodeURIComponent(rawPath);
       const parts = pathname.split('/').filter(Boolean);
       if (parts[0] === '__class') {
-        if (parts[1] === 'as') { const w = query.get('who'); if (['sub', 'free', 'anon'].includes(w)) state.who = w; if (query.has('names')) state.names = query.get('names') !== '0'; if (query.has('confirmed')) { if (query.get('confirmed') === '0') { db.unconfirmed.add(TEACHER); db.confirmations.delete(TEACHER); } else db.unconfirmed.delete(TEACHER); } if (state.who === 'sub') usable.add(TEACHER); else usable.delete(TEACHER); return send(res, 200, { who: state.who }); }
+        if (parts[1] === 'as') { if (query.has('off')) state.off = query.get('off') === '1'; const w = query.get('who'); if (['sub', 'free', 'anon'].includes(w)) state.who = w; if (query.has('names')) state.names = query.get('names') !== '0'; if (query.has('confirmed')) { if (query.get('confirmed') === '0') { db.unconfirmed.add(TEACHER); db.confirmations.delete(TEACHER); } else db.unconfirmed.delete(TEACHER); } if (state.who === 'sub') usable.add(TEACHER); else usable.delete(TEACHER); return send(res, 200, { who: state.who }); }
         if (parts[1] === 'clock') { state.skew += (Number(query.get('hours')) || 0) * 3600 * 1000; return send(res, 200, { now: now().toISOString() }); }
         if (parts[1] === 'state') return send(res, 200, { who: state.who, now: now().toISOString(), classes: [...db.classes.values()], seats: [...db.seats.values()], assignments: [...db.assignments.values()], attempts: [...db.attempts.values()] });
         if (parts[1] === 'teacher-app.js') { const f = path.join(OUT, 'teacher-app.js'); return fs.existsSync(f) ? send(res, 200, fs.readFileSync(f, 'utf8'), { 'content-type': 'text/javascript; charset=utf-8' }) : send(res, 404, 'not built', { 'content-type': 'text/plain' }); }
+        if (parts[1] === 'assign-widget.js') { const f = path.join(OUT, 'assign-widget.js'); return fs.existsSync(f) ? send(res, 200, fs.readFileSync(f, 'utf8'), { 'content-type': 'text/javascript; charset=utf-8' }) : send(res, 404, 'not built', { 'content-type': 'text/plain' }); }
+        if (parts[1] === 'class-links') { const l = LOCALES.includes(query.get('lang')) ? query.get('lang') : 'en'; const f = path.join(REPO, 'frontend', 'content', 'class-links', 'ui.' + l + '.json'); return fs.existsSync(f) ? send(res, 200, fs.readFileSync(f, 'utf8')) : send(res, 404, {}); }
+        if (parts[1] === 'assign') return send(res, 200, ASSIGN_HOST(LOCALES.includes(query.get('lang')) ? query.get('lang') : 'en', query.get('ref') || '/en/worksheets/sets/g1116', query.get('compact') === '1'), { 'content-type': 'text/html; charset=utf-8' });
         if (parts[1] === 'activity-mode.js') return send(res, 200, fs.readFileSync(path.join(OUT, 'activity-mode.js'), 'utf8'), { 'content-type': 'text/javascript; charset=utf-8' });
         if (parts[1] === 'strings') { const l = LOCALES.includes(query.get('lang')) ? query.get('lang') : 'en'; const f = path.join(REPO, 'frontend', 'messages', 'classes', l + '.json'); return fs.existsSync(f) ? send(res, 200, fs.readFileSync(f, 'utf8')) : send(res, 404, {}); }
         return send(res, 404, { error: 'not_found' });
       }
       if (parts[0] === 'teacher') return send(res, 200, TEACHER_HOST(LOCALES.includes(query.get('lang')) ? query.get('lang') : 'en'), { 'content-type': 'text/html; charset=utf-8' });
       if (parts[0] === 'c' && parts.length === 2) return S.CODE_RE.test(parts[1]) ? send(res, 200, B.childPageHtml(), B.CHILD_PAGE_HEADERS) : send(res, 404, 'not found', B.CHILD_PAGE_HEADERS);
-      if (parts[0] === 'api' && (parts[1] === 'classes' || parts[1] === 'class')) return api(req, res, parts, query);
+      // off=1: the switch is off, as CLASS_RESULTS_ENABLED unset makes the website answer (every class route 404)
+      if (parts[0] === 'api' && (parts[1] === 'classes' || parts[1] === 'class')) return state.off ? send(res, 404, { error: 'not_found' }) : api(req, res, parts, query);
       if (pathname === '/worksheet-generators/js/lcs-class.js') return send(res, 200, fs.readFileSync(path.join(WEB, 'lcs-class.js'), 'utf8'), { 'content-type': 'text/javascript; charset=utf-8' });
       if (pathname === '/worksheet-generators/js/lcs-meter.js') return send(res, 200, fs.readFileSync(path.join(WEB, 'lcs-meter.js'), 'utf8').replace("var HOST = 'https://www.lessoncraftstudio.com';", "var HOST = '';"), { 'content-type': 'text/javascript; charset=utf-8' });
       if (pathname.startsWith('/image-library-webp/')) {

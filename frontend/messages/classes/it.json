@@ -17,7 +17,7 @@
   "demoDeck": "Leggere l’ora",
   "demoMaze": "Labirinti",
   "newClass": "Nuova classe",
-  "noClasses": "Non hai ancora nessuna classe.",
+  "noClasses": "Non hai ancora nessuna classe. Creane una, poi aggiungi le pagine con il pulsante «Assegna alla mia classe».",
   "childrenOne": "1 alunno",
   "childrenMany": "{n} alunni",
   "worksheetsOne": "1 scheda",
@@ -106,7 +106,7 @@
   "printHint": "La figura di ogni alunno con il nome o il numero, da appendere o distribuire.",
   "privacyNote": "Di un alunno vengono salvate solo due cose: quello che scrivi qui (un nome o un soprannome, oppure niente in una classe con soli numeri) e i risultati delle pagine che fa.",
   "workLabel": "Indirizzo di una pagina di LessonCraftStudio",
-  "workHelp": "Incolla l’indirizzo di una scheda che si può fare sullo schermo, quello di un set a livelli, quello di un’attività o il link per gli alunni di una scheda creata da te.",
+  "workHelp": "Il modo più rapido: premi «Assegna alla mia classe» sulla pagina stessa. Oppure incolla qui l’indirizzo di una pagina che si può fare sullo schermo, o il link per gli alunni di una scheda che hai creato.",
   "workFind": "Cerca schede",
   "kindDeck": "Scheda",
   "kindLadder": "Set a livelli",
@@ -117,7 +117,7 @@
   "workHidden": "Nascosta",
   "workRemove": "Rimuovi",
   "workRemoveConfirm": "Rimuovere questa scheda e i suoi risultati?",
-  "workNone": "Ancora nessuna scheda.",
+  "workNone": "Ancora nessuna pagina. Premi «Assegna alla mia classe» su una scheda, un set a livelli, un’attività o un libro, e comparirà qui.",
   "workExisting": "Questa pagina è già nella classe.",
   "linkTitle": "Il link della classe",
   "linkHelp": "Mostra questo link o il codice QR agli alunni. Toccano la loro figura. Niente account e niente password.",
@@ -162,5 +162,7 @@
   "confirmPrivacy": "Informativa sulla privacy: Classi e risultati",
   "confirmTerms": "Condizioni sul trattamento dei dati per le classi",
   "errConfirm": "Spunta prima la conferma.",
-  "docsParentNote": "Avviso per i genitori (da stampare)"
+  "docsParentNote": "Avviso per i genitori (da stampare)",
+  "trackLink": "Che cosa puoi seguire, e come",
+  "workTrack": "Che cosa vedrai: per una scheda, le risposte giuste al primo controllo; per un set a livelli, il livello raggiunto da ogni alunno; per un’attività, un risultato dopo sette compiti; per un libro o un labirinto, «Finita»."
 }

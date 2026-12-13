@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-769", slug: "capital-or-small-letter-names-days-months", mode: "versal", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Capital or Small Letter? Names, Days and Months (Swedish)", instruction: "Write the sixteen words correctly in the right box. Write the sentences correctly." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-769'));

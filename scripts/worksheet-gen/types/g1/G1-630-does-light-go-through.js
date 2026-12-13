@@ -9,3 +9,5 @@ module.exports = germanize(makeG1Type({
   i18n: { en: { title: "Does Light Go Through?", instruction: "Shine the flashlight at each thing. Color the box that shows what the light did." } },
 }), 'su-de-2-german.js');
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-630'));
+// NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-no-2-046; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);

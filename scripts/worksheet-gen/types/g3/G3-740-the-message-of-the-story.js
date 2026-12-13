@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-740", slug: "the-message-of-the-story", mode: "budskap", exerciseType: "reading-comprehension",
   i18n: { en: { title: "The Message of the Story (Swedish)", instruction: "Read the fable. Tick the message and write a sentence from the text that shows it. Write and draw what it reminds you of." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-740'));

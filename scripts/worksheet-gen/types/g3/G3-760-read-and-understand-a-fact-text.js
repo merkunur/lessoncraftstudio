@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-760", slug: "read-and-understand-a-fact-text", mode: "faktatext", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Read and Understand a Fact Text (Swedish)", instruction: "The fact text is on the next page. Read it first. Write the answer to each question and tick the subheading where you found it." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-760'));

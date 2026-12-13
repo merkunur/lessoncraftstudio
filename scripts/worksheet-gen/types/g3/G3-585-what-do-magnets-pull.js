@@ -13,3 +13,5 @@ module.exports = germanize(makeG3Type({
 // its own build (scripts/worksheet-gen/types/_shared/de-checks.js sharedHooks)
 Object.assign(module.exports, require('../_shared/de-checks.js').sharedHooks('G3-585'));
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-585'));
+// NOSO-2 (2026-12-10): the English page has a US penny, so a Swedish build prints the Swedish NO/SO page of lesson sv-no-2-049 (noso-sv-2.js mode 'drar'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "drar");

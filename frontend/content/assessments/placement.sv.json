@@ -2818,11 +2818,23 @@
       "title": "Sj-ljudet: sj, sk, skj och stj",
       "grade": "2"
      }
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "unitSlug": "skiljetecken-och-stavning-ak-3",
+     "lesson": 4,
+     "key": "3:spell-common-words",
+     "title": "Stava vanliga ord rätt",
+     "type": "G3-770",
+     "grade": "3",
+     "tasks": 2
     }
    ],
    "forms": {
     "A": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "1d034177cd342b4a",
@@ -2839,6 +2851,10 @@
       ],
       [
        "a3bc3ba391485f8f"
+      ],
+      [
+       "55a8bd8c80ff9bc5",
+       "1e20869680d689ae"
       ]
      ],
      "tasks": [
@@ -2857,6 +2873,10 @@
       ],
       [
        "33cd26982bc3693b"
+      ],
+      [
+       "14f20de6068bd9e6",
+       "e0cff6e3363fae7f"
       ]
      ],
      "more": [
@@ -2895,6 +2915,16 @@
         "pa:a6ea7dcfb0b4328c",
         "pf:588d91e84d9f3496"
        ]
+      ],
+      [
+       [
+        "wa:be02f905a0bfa015",
+        "tk:33333ad9c1fc1f5a"
+       ],
+       [
+        "wa:db350acfacb5e1f3",
+        "tk:40fd3d8f5275eb65"
+       ]
       ]
      ],
      "pos": [
@@ -2913,6 +2943,10 @@
       ],
       [
        null
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -2931,6 +2965,10 @@
       ],
       [
        "write 2"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -2949,11 +2987,15 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     },
     "B": {
-     "pages": 2,
+     "pages": 3,
      "cards": [
       [
        "f8d6136ab6c50269",
@@ -2970,6 +3012,10 @@
       ],
       [
        "1d6bcaf22ae5e323"
+      ],
+      [
+       "b626264232643fe0",
+       "c8cabb14a3eef410"
       ]
      ],
      "tasks": [
@@ -2988,6 +3034,10 @@
       ],
       [
        "0016a388430f3d20"
+      ],
+      [
+       "6cc6aadd183f9fd3",
+       "b52b5e2ea01e17de"
       ]
      ],
      "more": [
@@ -3025,6 +3075,16 @@
         "pa:16dc04745b97a5dc",
         "pf:57f90a7fb8155a27"
        ]
+      ],
+      [
+       [
+        "wa:1ba03aec0411109f",
+        "tk:44734f71e9d15e36"
+       ],
+       [
+        "wa:d33f0fd20ce705e9",
+        "tk:11f31134fab2987b"
+       ]
       ]
      ],
      "pos": [
@@ -3043,6 +3103,10 @@
       ],
       [
        null
+      ],
+      [
+       0,
+       1
       ]
      ],
      "kinds": [
@@ -3061,6 +3125,10 @@
       ],
       [
        "write 2"
+      ],
+      [
+       "choose 1",
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -3079,6 +3147,10 @@
       ],
       [
        0
+      ],
+      [
+       0,
+       0
       ]
      ]
     }
@@ -3091,7 +3163,8 @@
    "slug": "nivakoll-skriva-meningar",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "status": "live",
    "steps": [
@@ -3142,6 +3215,30 @@
      "type": "G2-274",
      "grade": "2",
      "tasks": 1
+    },
+    {
+     "step": 5,
+     "slot": 5,
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "unitSlug": "skiljetecken-och-stavning-ak-3",
+     "lesson": 1,
+     "key": "3:end-marks-own-texts",
+     "title": "Punkt, frågetecken och utropstecken i egna texter",
+     "type": "G3-767",
+     "grade": "3",
+     "tasks": 1
+    },
+    {
+     "step": 6,
+     "slot": 6,
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "unitSlug": "skiljetecken-och-stavning-ak-3",
+     "lesson": 2,
+     "key": "3:commas-in-lists",
+     "title": "Kommatecken i uppräkningar",
+     "type": "G3-768",
+     "grade": "3",
+     "tasks": 1
     }
    ],
    "forms": {
@@ -3160,6 +3257,12 @@
       ],
       [
        "a5783a3713f26060"
+      ],
+      [
+       "c4d2ffc4aa70692d"
+      ],
+      [
+       "c390c2b7f6603453"
       ]
      ],
      "tasks": [
@@ -3175,6 +3278,12 @@
       ],
       [
        "c199e61a313fb72a"
+      ],
+      [
+       "9fc77f83c9ece4af"
+      ],
+      [
+       "3cfe96e55ffc8977"
       ]
      ],
      "more": [
@@ -3208,6 +3317,18 @@
         "sa:00c6741e00dacdb9",
         "pa:e13d47c6c06fa829"
        ]
+      ],
+      [
+       [
+        "tk:045ed80fa7446539"
+       ]
+      ],
+      [
+       [
+        "wa:e111b99ffff57fdf",
+        "tk:6b4ffb3e984b796d",
+        "sa:1950b433310f4383"
+       ]
       ]
      ],
      "pos": [
@@ -3223,6 +3344,12 @@
       ],
       [
        null
+      ],
+      [
+       2
+      ],
+      [
+       1
       ]
      ],
      "kinds": [
@@ -3238,6 +3365,12 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -3249,6 +3382,12 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [
@@ -3271,6 +3410,12 @@
       ],
       [
        "539d285f462cdc42"
+      ],
+      [
+       "58ef17f01a23e589"
+      ],
+      [
+       "c5deaf2180a374a3"
       ]
      ],
      "tasks": [
@@ -3286,6 +3431,12 @@
       ],
       [
        "815a790fa542f163"
+      ],
+      [
+       "9be6f11dce1c88ce"
+      ],
+      [
+       "8a1a65e1f7deb9bb"
       ]
      ],
      "more": [
@@ -3320,6 +3471,18 @@
         "sa:5afed18000f7c800",
         "pa:dbfc266f2289ff80"
        ]
+      ],
+      [
+       [
+        "tk:659fe83ed07d4acc"
+       ]
+      ],
+      [
+       [
+        "wa:40c9ea0fcc3da6df",
+        "tk:e74d9a24d8f2568e",
+        "sa:dc8bfac88564e0ce"
+       ]
       ]
      ],
      "pos": [
@@ -3335,6 +3498,12 @@
       ],
       [
        null
+      ],
+      [
+       1
+      ],
+      [
+       0
       ]
      ],
      "kinds": [
@@ -3350,6 +3519,12 @@
       ],
       [
        "write 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
       ]
      ],
      "sizes": [
@@ -3361,6 +3536,12 @@
       ],
       [
        0,
+       0
+      ],
+      [
+       0
+      ],
+      [
        0
       ],
       [

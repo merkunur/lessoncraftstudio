@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-744", slug: "an-opening-that-catches-interest", mode: "inledning", exerciseType: "story-sequencing",
   i18n: { en: { title: "An Opening That Catches Interest (Swedish)", instruction: "Draw a line from each opening to the right kind. Then write an opening of your own and tick which kind it is." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-744'));

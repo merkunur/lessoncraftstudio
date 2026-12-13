@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-691", slug: "what-dissolves-in-water", mode: "loesen", exerciseType: "science-sort",
   i18n: { en: { title: "What Dissolves in Water? (German)", instruction: "Stir all six substances into water. Does the substance dissolve? Check. Then check where the oil stays." } },
 });
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-no-2-044 (noso-sv-2.js mode 'losa'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "losa");

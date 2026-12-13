@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-773", slug: "opinion-and-reason-in-a-talk", mode: "asikt", exerciseType: "sentence-building",
   i18n: { en: { title: "Opinion and Reason in a Talk (Swedish)", instruction: "Write what you think and a reason of your own. Write reasons you hear in the talk. Tick the phrases you used." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-773'));

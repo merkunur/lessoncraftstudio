@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-737", slug: "read-with-fluency-and-expression", mode: "flyt", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Reading with Fluency and Expression (Swedish)", instruction: "Read the text several times. Part 1 has reading arcs; in part 2 you read in phrases yourself. Ring who says the line. Ask a friend to listen and colour stars." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-737'));

@@ -8522,10 +8522,12 @@
   },
   "G1-626": {
     "1": {
-      "en": "At each station, circle “I felt it shake,” “I saw it shake,” or both."
+      "en": "At each station, circle “I felt it shake,” “I saw it shake,” or both.",
+      "sv": "Ringa in ”Jag kände det darra”, ”Jag såg det darra” eller båda vid varje station."
     },
     "3": {
-      "en": "At each station, circle what you noticed and draw the part that moved. Then finish the sentence."
+      "en": "At each station, circle what you noticed and draw the part that moved. Then finish the sentence.",
+      "sv": "Ringa in vad du märkte vid varje station och rita delen som rörde sig. Skriv sedan klart meningen."
     }
   },
   "G1-627": {
@@ -8552,7 +8554,8 @@
   "G1-630": {
     "3": {
       "en": "Shine the flashlight at each thing. Write “clear,” “cloudy,” or “blocks” on its line. Then test one more thing: draw it in the box and write its name.",
-      "de": "Leuchte mit der Taschenlampe auf jedes Ding. Schreibe „durchsichtig“, „durchscheinend“ oder „undurchsichtig“ auf die Linie. Teste dann noch ein Ding: Male es in den Kasten und schreibe seinen Namen dazu."
+      "de": "Leuchte mit der Taschenlampe auf jedes Ding. Schreibe „durchsichtig“, „durchscheinend“ oder „undurchsichtig“ auf die Linie. Teste dann noch ein Ding: Male es in den Kasten und schreibe seinen Namen dazu.",
+      "sv": "Lys med ficklampan på varje sak. Skriv ”genomskinlig”, ”halvgenomskinlig” eller ”ogenomskinlig” på raden. Testa sedan en sak till: rita den i rutan och skriv vad den heter."
     }
   },
   "G1-631": {
@@ -8838,16 +8841,19 @@
   "G2-600": {
     "1": {
       "en": "Draw your fur model. Circle “stuck” or “fell off” for each seed.",
-      "de": "Zeichne das Fell-Modell. Kreise bei jedem Samen ein: „bleibt hängen“ oder „fällt ab“."
+      "de": "Zeichne das Fell-Modell. Kreise bei jedem Samen ein: „bleibt hängen“ oder „fällt ab“.",
+      "sv": "Rita pälsmodellen. Ringa in ”fastnade” eller ”föll av” för varje frö."
     },
     "3": {
       "en": "Test each seed and sort the seeds. Then finish the sentence.",
-      "de": "Teste jeden Samen und sortiere die Samen. Schreibe dann den Satz zu Ende."
+      "de": "Teste jeden Samen und sortiere die Samen. Schreibe dann den Satz zu Ende.",
+      "sv": "Testa varje frö och sortera fröna. Skriv sedan klart meningen."
     }
   },
   "G2-601": {
     "3": {
-      "en": "Draw the bee’s path and color the circles. Draw the pollen and write the word pollen. Then finish the sentence."
+      "en": "Draw the bee’s path and color the circles. Draw the pollen and write the word pollen. Then finish the sentence.",
+      "sv": "Rita biets väg och måla ringarna. Rita pollen och skriv ordet pollen. Skriv sedan klart meningen."
     }
   },
   "G2-602": {
@@ -8977,11 +8983,13 @@
   "G3-585": {
     "1": {
       "en": "Circle your prediction for each object. Then test it with a magnet and circle the result.",
-      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann mit einem Magneten und kreise das Ergebnis ein."
+      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann mit einem Magneten und kreise das Ergebnis ein.",
+      "sv": "Testa och kryssa om saken dras till magneten. Rita något som magneten drar till sig."
     },
     "3": {
       "en": "Predict and test each object. Then answer the question with evidence.",
-      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann und kreise das Ergebnis ein. Beantworte zum Schluss die Frage mit dem, was dein Versuch zeigt."
+      "de": "Zieht der Magnet das Ding an? Kreise erst deine Vermutung ein: ja oder nein. Teste es dann und kreise das Ergebnis ein. Beantworte zum Schluss die Frage mit dem, was dein Versuch zeigt.",
+      "sv": "Testa och kryssa, kryssa om meningarna stämmer och skriv om magneten drar till sig alla metaller."
     }
   },
   "G3-586": {
@@ -9412,15 +9420,18 @@
   },
   "G1-667": {
     "3": {
-      "en": "Match each sentence to its worker and circle what a family can spend pay on. Then write a job you would like."
+      "en": "Match each sentence to its worker and circle what a family can spend pay on. Then write a job you would like.",
+      "sv": "Dra ett streck från varje mening till rätt person och ringa in vad en familj kan köpa för sin lön. Skriv sedan ett yrke du skulle vilja ha."
     }
   },
   "G1-668": {
     "2": {
-      "en": "Color one part of the jar for each week the child saves. Answer the two questions. Circle why the child saved."
+      "en": "Color one part of the jar for each week the child saves. Answer the two questions. Circle why the child saved.",
+      "sv": "Räkna hur många veckor det tar och kryssa om meningarna stämmer."
     },
     "3": {
-      "en": "Color the jar, answer the questions and circle why. Then draw your own goal that costs $20 or less, and write its price and the weeks you need."
+      "en": "Color the jar, answer the questions and circle why. Then draw your own goal that costs $20 or less, and write its price and the weeks you need.",
+      "sv": "Räkna veckorna, gör en sparplan och skriv om det är bättre att spara eller att handla direkt."
     }
   },
   "G1-669": {
@@ -9433,7 +9444,8 @@
   },
   "G1-670": {
     "1": {
-      "en": "Look at each price tag. Circle the coins that pay the price exactly. Then circle the thing that costs more."
+      "en": "Look at each price tag. Circle the coins that pay the price exactly. Then circle the thing that costs more.",
+      "sv": "Kryssa vad som kostar mest och räkna pengarna."
     }
   },
   "G2-614": {
@@ -9467,10 +9479,12 @@
   },
   "G2-618": {
     "1": {
-      "en": "Look at each place before and after. Circle who changed it: nature or people."
+      "en": "Look at each place before and after. Circle who changed it: nature or people.",
+      "sv": "Titta på varje plats före och efter. Ringa in vem som ändrade den: naturen eller människor."
     },
     "3": {
-      "en": "Circle who changed each place and write why. Then draw a place near our school that has changed and write how."
+      "en": "Circle who changed each place and write why. Then draw a place near our school that has changed and write how.",
+      "sv": "Ringa in vem som ändrade varje plats och skriv varför. Rita sedan en plats nära skolan som har förändrats och skriv hur."
     }
   },
   "G2-619": {
@@ -9520,10 +9534,12 @@
   },
   "G2-625": {
     "1": {
-      "en": "Look closely at the old photograph. Find and circle the five things. Then write one question you wonder about."
+      "en": "Look closely at the old photograph. Find and circle the five things. Then write one question you wonder about.",
+      "sv": "Titta noga på den gamla bilden. Hitta och ringa in de fem sakerna. Skriv sedan en fråga du undrar över."
     },
     "3": {
-      "en": "Write what you see and think, and three questions you wonder about. Then write how we could find out an answer."
+      "en": "Write what you see and think, and three questions you wonder about. Then write how we could find out an answer.",
+      "sv": "Skriv vad du ser och tror och tre frågor du undrar över. Skriv sedan hur vi kan ta reda på ett svar."
     }
   },
   "G2-626": {
@@ -13085,15 +13101,18 @@
   "G2-682": {
     "1": {
       "en": "Do the experiment. First check what you predict, then what you observe. Draw it, and check whether each sentence is true.",
-      "de": "Mach den Versuch. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Male es und kreuze an, ob der Satz stimmt."
+      "de": "Mach den Versuch. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Male es und kreuze an, ob der Satz stimmt.",
+      "sv": "Titta på försöket och kryssa. Kryssa om meningarna stämmer och rita ditt försök."
     },
     "2": {
       "en": "Do both experiments. First check what you predict, then what you observe. Then check whether each sentence is true.",
-      "de": "Mach die beiden Versuche. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt."
+      "de": "Mach die beiden Versuche. Kreuze zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Titta på försöken, kryssa och skriv vad försöken visar om luft."
     },
     "3": {
       "en": "Do all three experiments. Each time, first check what you predict, then what you observe. Then check whether each sentence is true.",
-      "de": "Mach alle drei Versuche. Kreuze jedes Mal zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt."
+      "de": "Mach alle drei Versuche. Kreuze jedes Mal zuerst an, was du vermutest, dann, was du beobachtest. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Kryssa om meningarna stämmer, kryssa svaret och skriv hur du vet att luft tar plats."
     }
   },
   "G2-683": {
@@ -13186,15 +13205,18 @@
   "G2-689": {
     "1": {
       "en": "Where is the shadow in the right place? Check one picture in each row. Then draw a lamp, a cup and its shadow.",
-      "de": "Wo liegt der Schatten richtig? Kreuze in jeder Reihe ein Bild an. Male dann eine Lampe, einen Becher und seinen Schatten."
+      "de": "Wo liegt der Schatten richtig? Kreuze in jeder Reihe ein Bild an. Male dann eine Lampe, einen Becher und seinen Schatten.",
+      "sv": "Kryssa bilden där skuggan hamnar rätt och rita en lampa, en sak och skuggan."
     },
     "2": {
       "en": "Where is the shadow in the right place? Check. Then check where the shadow on the wall is bigger, and whether each sentence is true.",
-      "de": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt."
+      "de": "Wo liegt der Schatten richtig? Kreuze an. Kreuze dann an, wo der Schatten an der Wand größer ist und ob der Satz stimmt.",
+      "sv": "Kryssa bilden där skuggan hamnar rätt och var skuggan på väggen blir störst eller minst."
     },
     "3": {
       "en": "Is each sentence true? Check. Then check the bigger shadow, and draw your own shadow in the morning and at noon.",
-      "de": "Stimmt der Satz? Kreuze an. Kreuze dann den größeren Schatten an und male deinen eigenen Schatten morgens und mittags."
+      "de": "Stimmt der Satz? Kreuze an. Kreuze dann den größeren Schatten an und male deinen eigenen Schatten morgens und mittags.",
+      "sv": "Kryssa, kryssa om meningarna stämmer och skriv hur du kan göra skuggan större."
     }
   },
   "G2-690": {
@@ -13214,15 +13236,18 @@
   "G2-691": {
     "1": {
       "en": "Stir each substance into water. Does it dissolve? Check. Then check where the oil stays, and draw the salt water.",
-      "de": "Rühre jeden Stoff in Wasser. Löst er sich? Kreuze an. Kreuze dann an, wo das Öl bleibt, und male das Salzwasser."
+      "de": "Rühre jeden Stoff in Wasser. Löst er sich? Kreuze an. Kreuze dann an, wo das Öl bleibt, und male das Salzwasser.",
+      "sv": "Gissa först och kryssa sedan om det löser sig i vatten."
     },
     "2": {
       "en": "Stir all six substances into water. Does the substance dissolve? Check. Then check where the oil stays.",
-      "de": "Rühre alle sechs Stoffe in Wasser. Löst sich der Stoff? Kreuze an. Kreuze dann an, wo das Öl bleibt."
+      "de": "Rühre alle sechs Stoffe in Wasser. Löst sich der Stoff? Kreuze an. Kreuze dann an, wo das Öl bleibt.",
+      "sv": "Kryssa om det löser sig i vatten och om meningarna stämmer."
     },
     "3": {
       "en": "Does the substance dissolve in water? Check. Then check how you get the salt back, and draw it.",
-      "de": "Löst sich der Stoff in Wasser? Kreuze an. Kreuze dann an, wie du das Salz zurückbekommst, und male es."
+      "de": "Löst sich der Stoff in Wasser? Kreuze an. Kreuze dann an, wie du das Salz zurückbekommst, und male es.",
+      "sv": "Kryssa om det löser sig, kryssa om meningarna stämmer och skriv var sockret finns när det har löst sig."
     }
   },
   "G2-692": {
@@ -13315,15 +13340,18 @@
   "G2-698": {
     "1": {
       "en": "Who eats whom? The plant gets number 1. Write 1, 2, 3. Then check what the arrow means.",
-      "de": "Wer frisst wen? Die Pflanze bekommt die 1. Schreibe 1, 2, 3. Kreuze dann an, was der Pfeil bedeutet."
+      "de": "Wer frisst wen? Die Pflanze bekommt die 1. Schreibe 1, 2, 3. Kreuze dann an, was der Pfeil bedeutet.",
+      "sv": "Skriv 1, 2, 3 i näringskedjan och kryssa vad pilen visar. Rita en egen kedja."
     },
     "2": {
       "en": "Put all three food chains in the right order: the plant gets number 1. Write 1, 2, 3.",
-      "de": "Bringe alle drei Nahrungsketten in die richtige Reihenfolge: Die Pflanze bekommt die 1. Schreibe 1, 2, 3."
+      "de": "Bringe alle drei Nahrungsketten in die richtige Reihenfolge: Die Pflanze bekommt die 1. Schreibe 1, 2, 3.",
+      "sv": "Skriv 1, 2, 3 i båda näringskedjorna och rita en kedja med pilar."
     },
     "3": {
       "en": "Who eats whom? Write 1, 2, 3, 4 and 1, 2, 3: the plant gets number 1. Then check whether each sentence is true.",
-      "de": "Wer frisst wen? Schreibe 1, 2, 3, 4 und 1, 2, 3: Die Pflanze bekommt die 1. Kreuze dann an, ob der Satz stimmt."
+      "de": "Wer frisst wen? Schreibe 1, 2, 3, 4 und 1, 2, 3: Die Pflanze bekommt die 1. Kreuze dann an, ob der Satz stimmt.",
+      "sv": "Skriv 1, 2, 3 i näringskedjan, kryssa om meningarna stämmer och skriv vad som händer med räven utan harar."
     }
   },
   "G2-699": {
@@ -13360,15 +13388,18 @@
   "G2-701": {
     "1": {
       "en": "Which car rolls, and where does it roll farther? Check. Then test your car and measure how far it rolls.",
-      "de": "Welches Auto rollt, und wo rollt es weiter? Kreuze an. Teste dann dein Auto und miss, wie weit es rollt."
+      "de": "Welches Auto rollt, und wo rollt es weiter? Kreuze an. Teste dann dein Auto und miss, wie weit es rollt.",
+      "sv": "Kryssa fordonet som rullar och rita ditt fordon."
     },
     "2": {
       "en": "Where does the car roll farther? Check. Read the question and check. Then test your car and change only one thing each time.",
-      "de": "Wo rollt das Auto weiter? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache."
+      "de": "Wo rollt das Auto weiter? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache.",
+      "sv": "Kryssa fordonet som rullar och rampen där bilen rullar längst."
     },
     "3": {
       "en": "Is each sentence true? Check. Read the question and check. Then test your car and change only one thing each time.",
-      "de": "Stimmt der Satz? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache."
+      "de": "Stimmt der Satz? Kreuze an. Lies die Frage und kreuze an. Teste dann dein Auto und ändere jedes Mal nur eine Sache.",
+      "sv": "Kryssa rampen, kryssa om meningarna stämmer och skriv hur ditt fordon rullade längre."
     }
   },
   "G2-702": {
@@ -13447,15 +13478,18 @@
   "G3-712": {
     "1": {
       "en": "Write the letter of each forest layer from the picture. Then match each animal to the sentence that shows how it is adapted.",
-      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Verbinde dann jedes Tier mit dem Satz, der zeigt, wie es angepasst ist."
+      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Verbinde dann jedes Tier mit dem Satz, der zeigt, wie es angepasst ist.",
+      "sv": "Kryssa i vilket skikt det växer."
     },
     "2": {
       "en": "Write the letter of each forest layer from the picture. Then write in which layer each thing is found.",
-      "de": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind."
+      "de": "Schreibe zu jedem Stockwerk den Buchstaben aus dem Bild. Schreibe dann auf, in welchem Stockwerk die Dinge sind.",
+      "sv": "Kryssa i vilket skikt det växer och rita skogens fyra skikt."
     },
     "3": {
       "en": "Write the letter of the forest layer from the picture. Then check whether each sentence is true, and write why moss matters.",
-      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Kreuze dann an, ob der Satz stimmt, und schreibe, warum das Moos wichtig ist."
+      "de": "Schreibe den Buchstaben des Stockwerks aus dem Bild. Kreuze dann an, ob der Satz stimmt, und schreibe, warum das Moos wichtig ist.",
+      "sv": "Kryssa i vilket skikt det växer, kryssa om meningarna stämmer och skriv vilket skikt ekorren bor i."
     }
   },
   "G3-713": {
@@ -13531,15 +13565,18 @@
   "G3-718": {
     "1": {
       "en": "Read the harvest calendar and check yes or no. Then check whether each food grows here or comes from far away.",
-      "de": "Lies den Erntekalender und kreuze ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt."
+      "de": "Lies den Erntekalender und kreuze ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt.",
+      "sv": "Kryssa om maten odlas i Sverige eller fraktas hit och rita något du äter från Sverige."
     },
     "2": {
       "en": "Read the harvest calendar, which shows only names, and check yes or no for each month. Then check whether each food grows here or comes from far away.",
-      "de": "Lies den Erntekalender ohne Bilder und kreuze bei jeder Frage ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt."
+      "de": "Lies den Erntekalender ohne Bilder und kreuze bei jeder Frage ja oder nein an. Kreuze dann an, ob das bei uns wächst oder von weit her kommt.",
+      "sv": "Kryssa om maten odlas i Sverige eller fraktas hit och svara på frågan om skörden."
     },
     "3": {
       "en": "Read the harvest calendar and check. Then check whether each sentence is true, and put together a fall shopping basket.",
-      "de": "Lies den Erntekalender und kreuze an. Kreuze dann an, ob der Satz stimmt, und stelle einen Einkaufskorb für den Herbst zusammen."
+      "de": "Lies den Erntekalender und kreuze an. Kreuze dann an, ob der Satz stimmt, und stelle einen Einkaufskorb für den Herbst zusammen.",
+      "sv": "Kryssa, kryssa om meningarna stämmer och skriv varför det är bra att äta mat som odlas nära."
     }
   },
   "G3-719": {
@@ -13590,15 +13627,18 @@
   "G3-722": {
     "1": {
       "en": "Check: do the magnets attract or repel? Check whether the sentence is true, and draw a magnet.",
-      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und male einen Magneten."
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und male einen Magneten.",
+      "sv": "Kryssa om magneterna drar till sig eller stöter bort varandra och rita en magnet med N och S."
     },
     "2": {
       "en": "Check: do the magnets attract or repel? Then read the measurements and check the strongest magnet.",
-      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Lies dann die Messung und kreuze den stärksten Magneten an."
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Lies dann die Messung und kreuze den stärksten Magneten an.",
+      "sv": "Kryssa om magneterna drar till sig eller stöter bort varandra och läs av mätningen."
     },
     "3": {
       "en": "Check: do the magnets attract or repel? Check whether each sentence is true, and read the measurements.",
-      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und lies die Messung."
+      "de": "Kreuze an: Ziehen sich die Magnete an, oder stoßen sie sich ab? Kreuze an, ob der Satz stimmt, und lies die Messung.",
+      "sv": "Kryssa, kryssa om meningarna stämmer och skriv vad som händer med två nordpoler."
     }
   },
   "G3-723": {
@@ -13646,15 +13686,18 @@
   "G3-726": {
     "1": {
       "en": "Write the number for each part of the eye. Then check the matching eye, and check whether the sentence is true.",
-      "de": "Schreibe die Nummer zu den Teilen des Auges. Kreuze dann das passende Auge an und kreuze an, ob der Satz stimmt."
+      "de": "Schreibe die Nummer zu den Teilen des Auges. Kreuze dann das passende Auge an und kreuze an, ob der Satz stimmt.",
+      "sv": "Skriv rätt nummer vid tre delar av ögat och kryssa ögat med rätt pupill."
     },
     "2": {
       "en": "Label the whole eye with the numbers. Then check the matching eye and answer the question.",
-      "de": "Beschrifte das ganze Auge mit den Nummern. Kreuze dann das passende Auge an und beantworte die Frage."
+      "de": "Beschrifte das ganze Auge mit den Nummern. Kreuze dann das passende Auge an und beantworte die Frage.",
+      "sv": "Skriv rätt nummer vid alla delar av ögat och kryssa ögat med rätt pupill."
     },
     "3": {
       "en": "Is each sentence about the eye true? Check. Then check the matching eye and answer the question about the pupil.",
-      "de": "Stimmt der Satz über das Auge? Kreuze an. Kreuze dann das passende Auge an und beantworte die Frage zur Pupille."
+      "de": "Stimmt der Satz über das Auge? Kreuze an. Kreuze dann das passende Auge an und beantworte die Frage zur Pupille.",
+      "sv": "Kryssa om meningarna stämmer, kryssa ögat med rätt pupill och skriv hur du skyddar dina öron."
     }
   },
   "G3-727": {
@@ -15257,6 +15300,202 @@
     "3": {
       "en": "Check what you see and write what the place is used for. Draw the most exciting thing you saw.",
       "sv": "Pricka av det du ser och skriv vad man gör där. Rita det mest spännande du såg."
+    }
+  },
+  "G2-742": {
+    "1": {
+      "en": "Tick each species you find and draw the one you liked best.",
+      "sv": "Pricka av varje art du hittar och rita den du tyckte bäst om."
+    },
+    "2": {
+      "en": "Check whether it is a tree, another plant, an animal or a fungus. Write a species you found.",
+      "sv": "Kryssa om det är ett träd, en annan växt, ett djur eller en svamp. Skriv en art ni hittade."
+    },
+    "3": {
+      "en": "Sort the species, check whether the sentences are true and write which species you found most of.",
+      "sv": "Sortera arterna, kryssa om meningarna stämmer och skriv vilken art ni hittade flest av."
+    }
+  },
+  "G2-743": {
+    "1": {
+      "en": "Tick the small animals you find, count the legs and draw an animal you saw in the magnifier.",
+      "sv": "Pricka av de smådjur du hittar, räkna benen och rita ett djur du såg i luppen."
+    },
+    "2": {
+      "en": "Count the legs and write how many. Check whether the animal is an insect.",
+      "sv": "Räkna benen och skriv hur många. Kryssa om djuret är en insekt."
+    },
+    "3": {
+      "en": "Count the legs, check whether the sentences are true and write how you know the ant is an insect.",
+      "sv": "Räkna benen, kryssa om meningarna stämmer och skriv hur du vet att myran är en insekt."
+    }
+  },
+  "G2-744": {
+    "1": {
+      "en": "Write 1, 2, 3, 4 in the order the water disappears. Draw the dish today.",
+      "sv": "Skriv 1, 2, 3, 4 i den ordning vattnet försvinner. Rita fatet i dag."
+    },
+    "2": {
+      "en": "Draw a line where the water is each day and check what is left in the dish of salt water.",
+      "sv": "Rita ett streck där vattnet är varje dag och kryssa vad som finns kvar i fatet med saltvatten."
+    },
+    "3": {
+      "en": "Check where the water goes, check whether the sentences are true and write what happened.",
+      "sv": "Kryssa vart vattnet tar vägen, kryssa om meningarna stämmer och skriv vad som hände."
+    }
+  },
+  "G2-745": {
+    "1": {
+      "en": "Write the right number next to gravel, sand and coffee filter. Guess and draw the water before and after.",
+      "sv": "Skriv rätt nummer vid grus, sand och kaffefilter. Gissa och rita vattnet före och efter."
+    },
+    "2": {
+      "en": "Write 1 to 5 in the order you build the filter. Check whether you may drink the water.",
+      "sv": "Skriv 1 till 5 i den ordning du bygger filtret. Kryssa om du får dricka vattnet."
+    },
+    "3": {
+      "en": "Write the right number next to the parts, check whether the sentences are true and write why the water gets clearer.",
+      "sv": "Skriv rätt nummer vid delarna, kryssa om meningarna stämmer och skriv varför vattnet blir klarare."
+    }
+  },
+  "G2-746": {
+    "1": {
+      "en": "Check: lever, wheel and axle or ramp. Draw a thing that has wheels.",
+      "sv": "Kryssa: hävstång, hjul och axel eller lutande plan. Rita en sak som har hjul."
+    },
+    "2": {
+      "en": "Check what each thing is. Write a thing at home that has a wheel and axle.",
+      "sv": "Kryssa vad varje sak är. Skriv en sak hemma som har hjul och axel."
+    },
+    "3": {
+      "en": "Check what each thing is, check whether the sentences are true and write how a ramp helps you.",
+      "sv": "Kryssa vad varje sak är, kryssa om meningarna stämmer och skriv hur en ramp hjälper dig."
+    }
+  },
+  "G2-747": {
+    "1": {
+      "en": "Count the tally marks and write how many voted for each thing. Check what won.",
+      "sv": "Räkna strecken och skriv hur många röstade på varje sak. Kryssa vad som vann."
+    },
+    "2": {
+      "en": "Check what won and count the votes.",
+      "sv": "Kryssa vad som vann och räkna rösterna."
+    },
+    "3": {
+      "en": "Read the vote, check whether the sentences are true and write why everyone may say what they think.",
+      "sv": "Läs omröstningen, kryssa om meningarna stämmer och skriv varför alla ska få säga vad de tycker."
+    }
+  },
+  "G2-748": {
+    "1": {
+      "en": "Check true or false. Draw when you help a friend.",
+      "sv": "Kryssa sant eller falskt. Rita när du hjälper en kompis."
+    },
+    "2": {
+      "en": "Check true or false and check the best thing you can do.",
+      "sv": "Kryssa sant eller falskt och kryssa det bästa du kan göra."
+    },
+    "3": {
+      "en": "Check the best thing you can do and write what you can say when someone is treated badly.",
+      "sv": "Kryssa det bästa du kan göra och skriv vad du kan säga när någon blir illa behandlad."
+    }
+  },
+  "G2-749": {
+    "1": {
+      "en": "Check which letter is on Sweden and which country lies west of Sweden. Color Sweden yellow.",
+      "sv": "Kryssa vilken bokstav som står på Sverige och vilket land som ligger väster om Sverige. Måla Sverige gult."
+    },
+    "2": {
+      "en": "Write the letter of each country and check which country lies in a direction.",
+      "sv": "Skriv bokstaven för varje land och kryssa vilket land som ligger åt ett väderstreck."
+    },
+    "3": {
+      "en": "Write the letter of the countries, check the answers and write where your home town lies.",
+      "sv": "Skriv bokstaven för länderna, kryssa svaren och skriv var din hemort ligger."
+    }
+  },
+  "G2-750": {
+    "1": {
+      "en": "Write 1, 2, 3, 4 in the order of the story and draw your picture from it.",
+      "sv": "Skriv 1, 2, 3, 4 i berättelsens ordning och rita din bild från berättelsen."
+    },
+    "2": {
+      "en": "Write 1, 2, 3, 4 in the order of the story and check the answer to the question.",
+      "sv": "Skriv 1, 2, 3, 4 i berättelsens ordning och kryssa svaret på frågan."
+    },
+    "3": {
+      "en": "Write 1, 2, 3, 4 in the order of the story and tell the story in your own words.",
+      "sv": "Skriv 1, 2, 3, 4 i berättelsens ordning och berätta berättelsen med egna ord."
+    }
+  },
+  "G2-751": {
+    "1": {
+      "en": "Check which religion the picture belongs to and draw a building where people pray.",
+      "sv": "Kryssa vilken religion bilden hör till och rita en byggnad där man ber."
+    },
+    "2": {
+      "en": "Check which religion it belongs to and check the answer to the question.",
+      "sv": "Kryssa vilken religion det hör till och kryssa svaret på frågan."
+    },
+    "3": {
+      "en": "Check which religion it belongs to, check whether the sentences are true and tell about a festival.",
+      "sv": "Kryssa vilken religion det hör till, kryssa om meningarna stämmer och berätta om en högtid."
+    }
+  },
+  "G2-752": {
+    "1": {
+      "en": "Tick what you find in the church and draw what you liked best.",
+      "sv": "Pricka av det du hittar i kyrkan och rita det du tyckte var finast."
+    },
+    "2": {
+      "en": "Tick what you find and check whether it was like that in the old days or is like that today.",
+      "sv": "Pricka av det du hittar och kryssa om det var så förr eller är så i dag."
+    },
+    "3": {
+      "en": "Check old days or today and write what school was like in the old days.",
+      "sv": "Kryssa förr eller i dag och skriv hur det var i skolan förr."
+    }
+  },
+  "G2-753": {
+    "1": {
+      "en": "Check natural or cultural and draw something around the school that people built.",
+      "sv": "Kryssa natur eller kultur och rita något runt skolan som människor har byggt."
+    },
+    "2": {
+      "en": "Check natural or cultural and check whether the sentences are true.",
+      "sv": "Kryssa natur eller kultur och kryssa om meningarna stämmer."
+    },
+    "3": {
+      "en": "Check natural or cultural, check whether the sentences are true and write two things in the cultural landscape.",
+      "sv": "Kryssa natur eller kultur, kryssa om meningarna stämmer och skriv två saker i kulturlandskapet."
+    }
+  },
+  "G2-754": {
+    "1": {
+      "en": "Write 1, 2, 3, 4, the oldest first. Draw how your family usually pays.",
+      "sv": "Skriv 1, 2, 3, 4, det äldsta först. Rita hur din familj brukar betala."
+    },
+    "2": {
+      "en": "Write 1 to 5, the oldest first, and check whether the sentences are true.",
+      "sv": "Skriv 1 till 5, det äldsta först, och kryssa om meningarna stämmer."
+    },
+    "3": {
+      "en": "Write 1 to 5, the oldest first. Write what barter is and which way of paying you think is best.",
+      "sv": "Skriv 1 till 5, det äldsta först. Skriv vad byteshandel är och vilket sätt att betala du tycker är bäst."
+    }
+  },
+  "G2-755": {
+    "1": {
+      "en": "Write 1, 2, 3, 4 in the right order and tick the traces you find.",
+      "sv": "Skriv 1, 2, 3, 4 i rätt ordning och pricka av de spår du hittar."
+    },
+    "2": {
+      "en": "Write 1, 2, 3, 4 in the right order, check whether the sentences are true and draw a trace of the ice.",
+      "sv": "Skriv 1, 2, 3, 4 i rätt ordning, kryssa om meningarna stämmer och rita ett spår av isen."
+    },
+    "3": {
+      "en": "Write 1, 2, 3, 4 in the right order, check whether the sentences are true and write what an erratic boulder is.",
+      "sv": "Skriv 1, 2, 3, 4 i rätt ordning, kryssa om meningarna stämmer och skriv vad ett flyttblock är."
     }
   }
 }

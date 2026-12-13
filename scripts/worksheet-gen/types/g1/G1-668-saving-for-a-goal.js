@@ -7,3 +7,5 @@ module.exports = makeS1Type({
   i18n: { en: { title: "Saving for a Goal", instruction: "Color one part of the jar for each week the child saves. Write how many weeks it takes. Circle why the child saved." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-668'));
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-so-2-054 (noso-sv-2.js mode 'spara'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "spara");

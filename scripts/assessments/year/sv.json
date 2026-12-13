@@ -3614,6 +3614,680 @@
     }
    ],
    "from": "end-of-2"
+  },
+  {
+   "id": "year-3-literacy-end",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "end",
+   "slug": "kunskapskoll-svenska-ak-3",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "sv-3-sv-lasa-forsta-berattelser",
+     "lesson": "3:story-evidence",
+     "n": 2,
+     "title": "Svaret står i texten eller mellan raderna",
+     "type": "G3-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:characters-actions",
+       "n": 3,
+       "title": "Vad känner huvudpersonen?",
+       "type": "G3-739"
+      },
+      {
+       "lesson": "3:central-message",
+       "n": 4,
+       "title": "Budskapet i berättelsen",
+       "type": "G3-740"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-ordklasser",
+     "lesson": "2:verb-forms",
+     "n": 2,
+     "title": "Verb i presens och preteritum: nu och i går",
+     "type": "G2-317",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:word-classes",
+       "n": 1,
+       "title": "Substantiv, verb och adjektiv: sortera orden",
+       "type": "G2-275"
+      },
+      {
+       "lesson": "1:pronouns",
+       "n": 3,
+       "title": "Han, hon eller de",
+       "type": "G1-352"
+      },
+      {
+       "lesson": "2:pronouns",
+       "n": 4,
+       "title": "Vem står ordet för? Pronomen i meningen",
+       "type": "G2-353"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-berattande-text",
+     "lesson": "3:describe-the-setting",
+     "n": 2,
+     "title": "Var är vi? Beskriva miljön med sinnena",
+     "type": "G3-745",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:time-words-in-stories",
+       "n": 3,
+       "title": "Sambandsord som för berättelsen framåt",
+       "type": "G3-746"
+      },
+      {
+       "lesson": "3:story-opening",
+       "n": 1,
+       "title": "En inledning som väcker intresse",
+       "type": "G3-744"
+      },
+      {
+       "lesson": "3:dialogue-and-description",
+       "n": 4,
+       "title": "Repliker: när personerna pratar",
+       "type": "G3-747"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-sagor-myter-dikter",
+     "lesson": "3:folk-tale-features",
+     "n": 1,
+     "title": "Folksagans kännetecken",
+     "type": "G3-751",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:norse-myths",
+       "n": 4,
+       "title": "Nordiska myter: Tor, Oden och Loke",
+       "type": "G3-754"
+      },
+      {
+       "lesson": "3:poem-rhyme-simile-repetition",
+       "n": 5,
+       "title": "Dikter: rim, rytm och bilder",
+       "type": "G3-755"
+      },
+      {
+       "lesson": "3:know-an-author",
+       "n": 7,
+       "title": "Barnboksförfattare: Astrid Lindgren och Elsa Beskow",
+       "type": "G3-757"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-stavning-ordbildning",
+     "lesson": "2:prefixes",
+     "n": 4,
+     "title": "Förstavelser ändrar betydelsen",
+     "type": "G2-320",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:person-words",
+       "n": 5,
+       "title": "Vem gör det? Ord för personen",
+       "type": "G3-398"
+      },
+      {
+       "lesson": "2:spelling-rules",
+       "n": 1,
+       "title": "Stavningsregler: vilka bokstäver ska stå här?",
+       "type": "G2-315"
+      },
+      {
+       "lesson": "2:root-words",
+       "n": 2,
+       "title": "Släktord: hitta den gemensamma delen",
+       "type": "G2-375"
+      },
+      {
+       "lesson": "3:root-words-in-context",
+       "n": 3,
+       "title": "Släktord i meningar: välj rätt form",
+       "type": "G3-399"
+      },
+      {
+       "lesson": "3:word-fields",
+       "n": 6,
+       "title": "Ord för att gå och ord för att titta",
+       "type": "G3-397"
+      },
+      {
+       "lesson": "2:synonyms~doing-stage",
+       "n": 7,
+       "title": "Mer exakta ord än ”sa”",
+       "type": "G2-374"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-faktatexter",
+     "lesson": "3:answer-with-evidence",
+     "n": 1,
+     "title": "Läsa och förstå en faktatext",
+     "type": "G3-760",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:search-words",
+       "n": 3,
+       "title": "Söka på nätet med bra sökord",
+       "type": "G3-762"
+      },
+      {
+       "lesson": "3:maps-diagrams-photos",
+       "n": 6,
+       "title": "Tabeller och diagram i faktatexter",
+       "type": "G3-765"
+      },
+      {
+       "lesson": "3:text-features-search-tools",
+       "n": 2,
+       "title": "Hitta i en faktabok: innehållsförteckning och register",
+       "type": "G3-761"
+      },
+      {
+       "lesson": "3:who-wrote-it-and-why",
+       "n": 4,
+       "title": "Vem har skrivit texten och varför?",
+       "type": "G3-763"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "lesson": "3:spell-common-words",
+     "n": 4,
+     "title": "Stava vanliga ord rätt",
+     "type": "G3-770",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:dictionary-glossary",
+       "n": 6,
+       "title": "Slå upp ord i en ordlista",
+       "type": "G3-772"
+      },
+      {
+       "lesson": "3:end-marks-own-texts",
+       "n": 1,
+       "title": "Punkt, frågetecken och utropstecken i egna texter",
+       "type": "G3-767"
+      },
+      {
+       "lesson": "3:commas-in-lists",
+       "n": 2,
+       "title": "Kommatecken i uppräkningar",
+       "type": "G3-768"
+      },
+      {
+       "lesson": "3:capital-or-small-letter",
+       "n": 3,
+       "title": "Stor eller liten bokstav? Namn, dagar och månader",
+       "type": "G3-769"
+      },
+      {
+       "lesson": "3:words-that-sound-alike",
+       "n": 5,
+       "title": "Ord som låter lika: jul och hjul",
+       "type": "G3-771"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-muntliga-presentationer",
+     "lesson": "3:opinion-and-reason-in-talk",
+     "n": 1,
+     "title": "Åsikt och skäl i samtal",
+     "type": "G3-773",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:ask-and-summarize",
+       "n": 2,
+       "title": "Lyssna aktivt och återberätta",
+       "type": "G3-774"
+      },
+      {
+       "lesson": "3:short-talk",
+       "n": 4,
+       "title": "Förbereda en presentation med stödord och bild",
+       "type": "G3-776"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-texter-mottagare",
+     "lesson": "3:write-on-a-computer",
+     "n": 3,
+     "title": "Skriva och redigera på dator",
+     "type": "G3-781",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:write-for-a-reader",
+       "n": 6,
+       "title": "Tänk på mottagaren när du skriver på nätet",
+       "type": "G3-784"
+      },
+      {
+       "lesson": "3:book-review",
+       "n": 2,
+       "title": "Tipsa om en bok: en bokrecension",
+       "type": "G3-780"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "year-3-literacy-middle",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "middle",
+   "slug": "kunskapskoll-svenska-ak-3",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "sv-3-sv-lasa-forsta-berattelser",
+     "lesson": "3:story-evidence",
+     "n": 2,
+     "title": "Svaret står i texten eller mellan raderna",
+     "type": "G3-738",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:central-message",
+       "n": 4,
+       "title": "Budskapet i berättelsen",
+       "type": "G3-740"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-lasa-forsta-berattelser",
+     "lesson": "3:characters-actions",
+     "n": 3,
+     "title": "Vad känner huvudpersonen?",
+     "type": "G3-739",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "3:central-message",
+       "n": 4,
+       "title": "Budskapet i berättelsen",
+       "type": "G3-740"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-ordklasser",
+     "lesson": "2:word-classes",
+     "n": 1,
+     "title": "Substantiv, verb och adjektiv: sortera orden",
+     "type": "G2-275",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "1:pronouns",
+       "n": 3,
+       "title": "Han, hon eller de",
+       "type": "G1-352"
+      },
+      {
+       "lesson": "2:pronouns",
+       "n": 4,
+       "title": "Vem står ordet för? Pronomen i meningen",
+       "type": "G2-353"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-ordklasser",
+     "lesson": "2:verb-forms",
+     "n": 2,
+     "title": "Verb i presens och preteritum: nu och i går",
+     "type": "G2-317",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:pronouns",
+       "n": 3,
+       "title": "Han, hon eller de",
+       "type": "G1-352"
+      },
+      {
+       "lesson": "2:pronouns",
+       "n": 4,
+       "title": "Vem står ordet för? Pronomen i meningen",
+       "type": "G2-353"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-berattande-text",
+     "lesson": "3:describe-the-setting",
+     "n": 2,
+     "title": "Var är vi? Beskriva miljön med sinnena",
+     "type": "G3-745",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:time-words-in-stories",
+       "n": 3,
+       "title": "Sambandsord som för berättelsen framåt",
+       "type": "G3-746"
+      },
+      {
+       "lesson": "3:story-opening",
+       "n": 1,
+       "title": "En inledning som väcker intresse",
+       "type": "G3-744"
+      },
+      {
+       "lesson": "3:dialogue-and-description",
+       "n": 4,
+       "title": "Repliker: när personerna pratar",
+       "type": "G3-747"
+      }
+     ]
+    },
+    {
+     "unit": "sv-3-sv-sagor-myter-dikter",
+     "lesson": "3:folk-tale-features",
+     "n": 1,
+     "title": "Folksagans kännetecken",
+     "type": "G3-751",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:norse-myths",
+       "n": 4,
+       "title": "Nordiska myter: Tor, Oden och Loke",
+       "type": "G3-754"
+      },
+      {
+       "lesson": "3:poem-rhyme-simile-repetition",
+       "n": 5,
+       "title": "Dikter: rim, rytm och bilder",
+       "type": "G3-755"
+      },
+      {
+       "lesson": "3:know-an-author",
+       "n": 7,
+       "title": "Barnboksförfattare: Astrid Lindgren och Elsa Beskow",
+       "type": "G3-757"
+      }
+     ]
+    }
+   ],
+   "taughtBy": {
+    "half": 72.5,
+    "of": 145,
+    "units": [
+     {
+      "unit": "sv-3-sv-lasa-forsta-berattelser",
+      "lastDay": 13
+     },
+     {
+      "unit": "sv-3-sv-ordklasser",
+      "lastDay": 28
+     },
+     {
+      "unit": "sv-3-sv-berattande-text",
+      "lastDay": 45
+     },
+     {
+      "unit": "sv-3-sv-sagor-myter-dikter",
+      "lastDay": 64
+     }
+    ]
+   }
+  },
+  {
+   "id": "year-3-literacy-beginning",
+   "grade": "3",
+   "subject": "literacy",
+   "time": "beginning",
+   "slug": "kunskapskoll-svenska-ak-3",
+   "plan": "plan-3-literacy",
+   "parts": [
+    {
+     "unit": "sv-2-sv-langa-korta-vokaler",
+     "lesson": "2:spelling-rules#dubbelteckning",
+     "n": 2,
+     "title": "Dubbelteckning: kort vokal och dubbel konsonant",
+     "type": "G2-704",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:vowel-length-word-pairs",
+       "n": 4,
+       "title": "Ordpar: glas och glass, tak och tack",
+       "type": "G2-706"
+      },
+      {
+       "lesson": "2:spelling-rules#ck-i-stallet-for-kk",
+       "n": 5,
+       "title": "Ck i stället för kk",
+       "type": "G2-707"
+      },
+      {
+       "lesson": "2:m-or-mm",
+       "n": 6,
+       "title": "Inget mm i slutet: hem, rum och kam",
+       "type": "G2-708"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ordkunskap",
+     "lesson": "1:opposites",
+     "n": 2,
+     "title": "Motsatsord",
+     "type": "G1-337",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:synonyms",
+       "n": 3,
+       "title": "Två ord som betyder samma sak",
+       "type": "G1-395"
+      },
+      {
+       "lesson": "2:synonyms",
+       "n": 4,
+       "title": "Synonymer",
+       "type": "G2-358"
+      },
+      {
+       "lesson": "1:alphabetical-order",
+       "n": 1,
+       "title": "Alfabetisk ordning",
+       "type": "G1-262"
+      },
+      {
+       "lesson": "1:shades-of-meaning",
+       "n": 5,
+       "title": "Ordens styrka: från lite till mycket",
+       "type": "G1-396"
+      },
+      {
+       "lesson": "1:root-words",
+       "n": 7,
+       "title": "Släktord: ord som är byggda av samma ord",
+       "type": "G1-397"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasa-skriva-texter",
+     "lesson": "2:sentence-boundaries",
+     "n": 1,
+     "title": "Stor bokstav och punkt",
+     "type": "G2-274",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:read-and-answer",
+       "n": 3,
+       "title": "Läs en berättelse och svara på frågor",
+       "type": "G2-254"
+      },
+      {
+       "lesson": "2:cloze-context",
+       "n": 4,
+       "title": "Fyll i orden som saknas i berättelsen",
+       "type": "G2-350"
+      },
+      {
+       "lesson": "2:animal-fact-file",
+       "n": 7,
+       "title": "Ett faktablad om ett djur",
+       "type": "G2-339"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-lasfixarna",
+     "lesson": "2:pictures-in-the-head",
+     "n": 4,
+     "title": "Konstnären: bilder i huvudet",
+     "type": "G2-713",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:book-profile",
+       "n": 7,
+       "title": "Författare och illustratör: vem gjorde boken?",
+       "type": "G2-716"
+      },
+      {
+       "lesson": "2:hard-words-detective",
+       "n": 3,
+       "title": "Detektiven: svåra ord och oklarheter",
+       "type": "G2-712"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-substantiv",
+     "lesson": "K:articles",
+     "n": 1,
+     "title": "En eller ett?",
+     "type": "K-288",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:articles",
+       "n": 2,
+       "title": "Sortera en-ord och ett-ord",
+       "type": "G1-292"
+      },
+      {
+       "lesson": "K:singular-plural",
+       "n": 3,
+       "title": "En och flera",
+       "type": "K-302"
+      },
+      {
+       "lesson": "2:plural-nouns",
+       "n": 4,
+       "title": "Fler än en: substantiv i plural",
+       "type": "G2-349"
+      },
+      {
+       "lesson": "1:word-classes",
+       "n": 5,
+       "title": "Substantiv, verb och adjektiv",
+       "type": "G1-293"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-ng-sj-tj-j-ljud",
+     "lesson": "2:sj-sound",
+     "n": 3,
+     "title": "Sj-ljudet: sj, sk, skj och stj",
+     "type": "G2-720",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:tj-sound",
+       "n": 4,
+       "title": "Tj-ljudet: tj, k och kj",
+       "type": "G2-721"
+      },
+      {
+       "lesson": "2:j-sound",
+       "n": 6,
+       "title": "J-ljudet: j, g, gj, hj, dj och lj",
+       "type": "G2-722"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-samtala-presentera",
+     "lesson": "2:build-on-others-talk",
+     "n": 1,
+     "title": "Samtal i grupp: bygga vidare och fråga",
+     "type": "G2-727",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:spoken-and-written-language",
+       "n": 3,
+       "title": "Så säger vi, så skriver vi",
+       "type": "G2-729"
+      },
+      {
+       "lesson": "2:give-oral-instructions",
+       "n": 6,
+       "title": "Muntliga instruktioner: rita det jag säger",
+       "type": "G2-732"
+      }
+     ]
+    },
+    {
+     "unit": "sv-2-sv-berattande-text",
+     "lesson": "2:story-beginning-ending",
+     "n": 1,
+     "title": "Berättelsens tre delar",
+     "type": "G2-733",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:describe-a-character",
+       "n": 2,
+       "title": "Personbeskrivning: hur ser hen ut och hur är hen?",
+       "type": "G2-734"
+      }
+     ]
+    }
+   ],
+   "from": "end-of-2",
+   "cut": [
+    {
+     "unit": "sv-2-sv-faktatexter-instruktioner",
+     "lesson": "2:draft-facts-closing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    }
+   ]
   }
  ],
  "rulings": {

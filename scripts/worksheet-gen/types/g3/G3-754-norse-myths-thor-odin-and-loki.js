@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-754", slug: "norse-myths-thor-odin-and-loki", mode: "myter", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Norse Myths: Thor, Odin and Loki (Swedish)", instruction: "Read the myth. Fill in the cards on Thor, Odin and Loki: what the god can do, an object and a trait. Write what the myth explains." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-754'));

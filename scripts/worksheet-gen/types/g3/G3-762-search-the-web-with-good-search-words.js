@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-762", slug: "search-the-web-with-good-search-words", mode: "sokord", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Search the Web with Good Search Words (Swedish)", instruction: "Write good search words for the question. Ring the best hit in the hit list and write why." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-762'));

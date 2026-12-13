@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-770", slug: "spell-common-words", mode: "stava", exerciseType: "spelling-rules",
   i18n: { en: { title: "Spell Common Words Correctly (Swedish)", instruction: "Look, say, cover, write and check twenty words. Write the missing word in the sentences." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-770'));

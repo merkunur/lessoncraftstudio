@@ -605,6 +605,14 @@
       "grade": "2",
       "reason": "Sj-ljudet (åk 2) cannot be a step: form B finds no word of the same spelling once form A is known. A child who passed the åk 2 steps and stops at the åk 3 step starts at Sj-ljudet, the first spelling of åk 2 no step has checked."
      }
+    },
+    {
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "lesson": "3:spell-common-words",
+     "n": 4,
+     "title": "Stava vanliga ord rätt",
+     "type": "G3-770",
+     "grade": "3"
     }
    ]
   },
@@ -615,7 +623,8 @@
    "slug": "nivakoll-skriva-meningar",
    "grades": [
     "1",
-    "2"
+    "2",
+    "3"
    ],
    "grade": "1",
    "parts": [
@@ -650,6 +659,22 @@
      "title": "Stor bokstav och punkt",
      "type": "G2-274",
      "grade": "2"
+    },
+    {
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "lesson": "3:end-marks-own-texts",
+     "n": 1,
+     "title": "Punkt, frågetecken och utropstecken i egna texter",
+     "type": "G3-767",
+     "grade": "3"
+    },
+    {
+     "unit": "sv-3-sv-skiljetecken-stavning",
+     "lesson": "3:commas-in-lists",
+     "n": 2,
+     "title": "Kommatecken i uppräkningar",
+     "type": "G3-768",
+     "grade": "3"
     }
    ]
   }

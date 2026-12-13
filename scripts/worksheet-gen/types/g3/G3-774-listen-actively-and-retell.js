@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-774", slug: "listen-actively-and-retell", mode: "lyssna", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Listen Actively and Retell (Swedish)", instruction: "Write key words in the boxes while the teacher reads. Tell a friend." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-774'));

@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-751", slug: "features-of-a-folk-tale", mode: "folksaga", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Features of a Folk Tale (Swedish)", instruction: "Read the tale. Look for all five features. Underline in the colour by the sign and write what you found." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-751'));

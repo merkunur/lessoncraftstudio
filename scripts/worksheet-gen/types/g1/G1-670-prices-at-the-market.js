@@ -7,3 +7,5 @@ module.exports = makeS1Type({
   i18n: { en: { title: "Prices at the Market", instruction: "Look at each price tag. Circle the coins that pay the price exactly. Then circle the one in each pair that costs more." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-670'));
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-so-2-052 (noso-sv-2.js mode 'priser'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "priser");

@@ -9826,6 +9826,178 @@
    }
   },
   {
+   "unit": "sv-3-sv-lasa-forsta-berattelser",
+   "slug": "lasa-och-forsta-berattelser-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Svaret står i texten eller mellan raderna",
+     "type": "G3-738",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Vad känner huvudpersonen?",
+     "type": "G3-739",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Budskapet i berättelsen",
+     "type": "G3-740",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    1,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "67ca17eb856367ed",
+       "5d1901ecf09b3b25"
+      ],
+      [
+       "bc54f34c0823038a",
+       "083e9befb540f13e"
+      ],
+      [
+       "4836c0bf00b16159"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "aeb71e7ccfff4ba9",
+       "4a3d677f16f2333f"
+      ],
+      [
+       "e9d4d1a19592e7fc",
+       "11cdc1daf998168b"
+      ],
+      [
+       "385bcc04d94c8dfd"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-737",
+    "level": 1,
+    "taskA": "mossan",
+    "taskB": "snogubben",
+    "points": [
+     {
+      "id": "flyt",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "pauser",
+      "kind": "conventions",
+      "max": 2
+     },
+     {
+      "id": "inlevelse",
+      "kind": "content",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: Läsa högt, läraren lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)"
+    }
+   }
+  },
+  {
    "unit": "sv-3-sv-ordklasser",
    "slug": "ordklasser-tempus-och-pronomen-ak-3",
    "status": "live",
@@ -9990,6 +10162,423 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "sv-3-sv-berattande-text",
+   "slug": "skriva-en-berattande-text-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "En inledning som väcker intresse",
+     "type": "G3-744",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Var är vi? Beskriva miljön med sinnena",
+     "type": "G3-745",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Sambandsord som för berättelsen framåt",
+     "type": "G3-746",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Repliker: när personerna pratar",
+     "type": "G3-747",
+     "tasks": 1
+    }
+   ],
+   "notCovered": [
+    5,
+    6,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d1c8372955de251d"
+      ],
+      [
+       "822fc15a0a20d57e",
+       "6cad7183673564e6"
+      ],
+      [
+       "58c175d019f42b46",
+       "cbccb4212236f52b"
+      ],
+      [
+       "5423fc10a991e957"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "d03ca4a9addcac13"
+      ],
+      [
+       "ba0626c0b0cfa206",
+       "8809f2610d92d833"
+      ],
+      [
+       "16a473cb2539e0a6",
+       "1bb7a2b73c6a8839"
+      ],
+      [
+       "a3e057e6e4db9e84"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ],
+      [
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-748",
+    "level": 1,
+    "taskA": "kartan",
+    "taskB": "stromavbrott",
+    "points": [
+     {
+      "id": "delar",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "miljo",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "skriva",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "sv-3-sv-sagor-myter-dikter",
+   "slug": "sagor-myter-och-dikter-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Folksagans kännetecken",
+     "type": "G3-751",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 4,
+     "title": "Nordiska myter: Tor, Oden och Loke",
+     "type": "G3-754",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 5,
+     "title": "Dikter: rim, rytm och bilder",
+     "type": "G3-755",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 7,
+     "title": "Barnboksförfattare: Astrid Lindgren och Elsa Beskow",
+     "type": "G3-757",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    2,
+    3,
+    6,
+    8
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "50573caa2708e3cb",
+       "20d5cd54807d3723"
+      ],
+      [
+       "344ba741bc525424",
+       "9ba4d089053ac017"
+      ],
+      [
+       "01acae6627cefbfb",
+       "cd80bb8fdad72809"
+      ],
+      [
+       "d74c7945e7a9f3b0",
+       "5a88b43dd486b80e"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·1",
+       "choose 1 ·0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "958490e6714aac14",
+       "4e55a0f98d1c1bf9"
+      ],
+      [
+       "39dea612f6faf0e5",
+       "bd518b8b0429a543"
+      ],
+      [
+       "5094df5383f17644",
+       "d0754d7803177d03"
+      ],
+      [
+       "130cc736f1fb0fc2",
+       "dd7efd39abdbc5d8"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1 ·1",
+       "choose 1 ·0"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 5,
+    "type": "G3-753",
+    "level": 1,
+    "taskA": "nyckeln",
+    "taskB": "trollet",
+    "points": [
+     {
+      "id": "sagodrag",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "handling",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "skriva",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
    }
   },
   {
@@ -10257,6 +10846,820 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "unit": "sv-3-sv-faktatexter",
+   "slug": "faktatexter-och-informationssokning-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Läsa och förstå en faktatext",
+     "type": "G3-760",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Hitta i en faktabok: innehållsförteckning och register",
+     "type": "G3-761",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Söka på nätet med bra sökord",
+     "type": "G3-762",
+     "tasks": 2
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Vem har skrivit texten och varför?",
+     "type": "G3-763",
+     "tasks": 1
+    },
+    {
+     "part": 5,
+     "lesson": 6,
+     "title": "Tabeller och diagram i faktatexter",
+     "type": "G3-765",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    5,
+    7
+   ],
+   "forms": {
+    "A": {
+     "pages": 4,
+     "cards": [
+      [
+       "748d7a6de2912639",
+       "93fa666cc5a5768e"
+      ],
+      [
+       "123032850604eea7"
+      ],
+      [
+       "2ccff601b1d853be",
+       "f96ec5fe1bd0eb98"
+      ],
+      [
+       "1a743796b5b16d5c"
+      ],
+      [
+       "e85414cfecffe692",
+       "60b1000e2cf0c0be"
+      ]
+     ],
+     "pos": [
+      [
+       0,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w. w w w w w w w w? w w w"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       28
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 4,
+     "cards": [
+      [
+       "86f4e4f6b3d02628",
+       "13310be52fb376dd"
+      ],
+      [
+       "7620af68a07e71a0"
+      ],
+      [
+       "ebcc14d9dca133ce",
+       "22d6e394bb60da80"
+      ],
+      [
+       "95a5e63e33f1f948"
+      ],
+      [
+       "1b433bbffd7d7230",
+       "87c3711f4d422e2e"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "w w w w w w w w w w w w w w w w. w w w w w w w w? w w w"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       30
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 6,
+    "type": "G3-766",
+    "level": 1,
+    "taskA": "algen",
+    "taskB": "grodan",
+    "points": [
+     {
+      "id": "delar",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "egna",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "skriva",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
+   }
+  },
+  {
+   "unit": "sv-3-sv-skiljetecken-stavning",
+   "slug": "skiljetecken-och-stavning-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Punkt, frågetecken och utropstecken i egna texter",
+     "type": "G3-767",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Kommatecken i uppräkningar",
+     "type": "G3-768",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 3,
+     "title": "Stor eller liten bokstav? Namn, dagar och månader",
+     "type": "G3-769",
+     "tasks": 1
+    },
+    {
+     "part": 4,
+     "lesson": 4,
+     "title": "Stava vanliga ord rätt",
+     "type": "G3-770",
+     "tasks": 2
+    },
+    {
+     "part": 5,
+     "lesson": 5,
+     "title": "Ord som låter lika: jul och hjul",
+     "type": "G3-771",
+     "tasks": 1
+    },
+    {
+     "part": 6,
+     "lesson": 6,
+     "title": "Slå upp ord i en ordlista",
+     "type": "G3-772",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "e40da0d4e332549e"
+      ],
+      [
+       "5de313f9b9f028d5"
+      ],
+      [
+       "fcc031ed924bbc47"
+      ],
+      [
+       "c2ef9acf3a88477a",
+       "b7fbde0c2863be75"
+      ],
+      [
+       "d26a756843f83905"
+      ],
+      [
+       "fc318eec4882bf49",
+       "c17b7b677ca7918a"
+      ]
+     ],
+     "pos": [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "dba128df5ee0db8f"
+      ],
+      [
+       "498763c078915fc3"
+      ],
+      [
+       "9648924181aa8eef"
+      ],
+      [
+       "4ba135c87dc5ce58",
+       "03ef962ce9cd05cd"
+      ],
+      [
+       "c8840807af6894ad"
+      ],
+      [
+       "a1570bcc5c68938e",
+       "3f85e977d622c6eb"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       2
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "unit": "sv-3-sv-muntliga-presentationer",
+   "slug": "muntliga-presentationer-och-samtal-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 1,
+     "title": "Åsikt och skäl i samtal",
+     "type": "G3-773",
+     "tasks": 2
+    },
+    {
+     "part": 2,
+     "lesson": 2,
+     "title": "Lyssna aktivt och återberätta",
+     "type": "G3-774",
+     "tasks": 1
+    },
+    {
+     "part": 3,
+     "lesson": 4,
+     "title": "Förbereda en presentation med stödord och bild",
+     "type": "G3-776",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    3,
+    5,
+    6
+   ],
+   "forms": {
+    "A": {
+     "pages": 2,
+     "cards": [
+      [
+       "8fdf6dd105bc272b",
+       "2499b42afb6e5fe9"
+      ],
+      [
+       "667e5422d85ac6af"
+      ],
+      [
+       "90b1ecc05aadd6ce",
+       "913cce3758822636"
+      ]
+     ],
+     "pos": [
+      [
+       1,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 2,
+     "cards": [
+      [
+       "3f1d72b57afe76e8",
+       "1abf1ea4f9a55f8c"
+      ],
+      [
+       "fa7c386572c752e3"
+      ],
+      [
+       "eaac02af50136e4e",
+       "ca9547cba9e29903"
+      ]
+     ],
+     "pos": [
+      [
+       2,
+       1
+      ],
+      [
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0,
+       0
+      ],
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-777",
+    "level": 1,
+    "taskA": "djur",
+    "taskB": "kan",
+    "points": [
+     {
+      "id": "ordning",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "stodord",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "rost",
+      "kind": "conventions",
+      "max": 2
+     }
+    ],
+    "observe": true,
+    "ui": {
+     "observeLine": "Del {part}: En presentation, läraren lyssnar och bedömer med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)"
+    }
+   }
+  },
+  {
+   "unit": "sv-3-sv-texter-mottagare",
+   "slug": "texter-for-olika-mottagare-ak-3",
+   "status": "live",
+   "parts": [
+    {
+     "part": 1,
+     "lesson": 2,
+     "title": "Tipsa om en bok: en bokrecension",
+     "type": "G3-780",
+     "tasks": 1
+    },
+    {
+     "part": 2,
+     "lesson": 3,
+     "title": "Skriva och redigera på dator",
+     "type": "G3-781",
+     "tasks": 2
+    },
+    {
+     "part": 3,
+     "lesson": 6,
+     "title": "Tänk på mottagaren när du skriver på nätet",
+     "type": "G3-784",
+     "tasks": 2
+    }
+   ],
+   "notCovered": [
+    1,
+    4,
+    5
+   ],
+   "forms": {
+    "A": {
+     "pages": 3,
+     "cards": [
+      [
+       "d8b373d4e59ad86e"
+      ],
+      [
+       "0794b21e8a8427a6",
+       "d99fab6b37d42b81"
+      ],
+      [
+       "eaa43849e45bb32e",
+       "e5e12fc899e9bacd"
+      ]
+     ],
+     "pos": [
+      [
+       0
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    "B": {
+     "pages": 3,
+     "cards": [
+      [
+       "2b48016f085353ee"
+      ],
+      [
+       "965d38cfcf8caf67",
+       "f3ee8618cd6bd3f2"
+      ],
+      [
+       "c96690746038bbad",
+       "dbbdc1e744707ede"
+      ]
+     ],
+     "pos": [
+      [
+       2
+      ],
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "kinds": [
+      [
+       "choose 1"
+      ],
+      [
+       "choose 1 ·0",
+       "choose 1 ·1"
+      ],
+      [
+       "choose 1",
+       "choose 1"
+      ]
+     ],
+     "sizes": [
+      [
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "writing": {
+    "part": 4,
+    "type": "G3-779",
+    "level": 1,
+    "taskA": "mormor",
+    "taskB": "rektorn",
+    "points": [
+     {
+      "id": "delar",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "mottagare",
+      "kind": "content",
+      "max": 2
+     },
+     {
+      "id": "skriva",
+      "kind": "conventions",
+      "max": 2
+     }
+    ]
    }
   }
  ]

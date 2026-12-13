@@ -7,3 +7,5 @@ module.exports = makeG2Type({
   i18n: { en: { title: "Be a Pollinator", instruction: "Draw the bee’s path from flower to flower. If a flower got chalk from another flower, color its circle with that chalk color." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-601'));
+// NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-no-2-055; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);

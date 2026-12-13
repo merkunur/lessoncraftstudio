@@ -7,3 +7,5 @@ module.exports = makeG1Type({
   i18n: { en: { title: "Sound Stations", instruction: "At each station, circle “I felt it shake,” “I saw it shake,” or both. Draw the part that moved." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-626'));
+// NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-no-2-047; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);

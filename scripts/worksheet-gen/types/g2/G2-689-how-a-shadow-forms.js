@@ -5,3 +5,5 @@ module.exports = makeSuDe2Type({
   id: "G2-689", slug: "how-a-shadow-forms", mode: "schatten", exerciseType: "science-match",
   i18n: { en: { title: "How a Shadow Forms (German)", instruction: "Where is the shadow in the right place? Check. Then check where the shadow on the wall is bigger, and whether each sentence is true." } },
 });
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-no-2-045 (noso-sv-2.js mode 'skugga'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "skugga");

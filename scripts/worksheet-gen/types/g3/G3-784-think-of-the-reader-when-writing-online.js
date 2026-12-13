@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-784", slug: "think-of-the-reader-when-writing-online", mode: "natet", exerciseType: "feelings",
   i18n: { en: { title: "Think of the Reader When You Write Online (Swedish)", instruction: "Tick the right box for the six messages. Rewrite two so they become kind and clear." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-784'));

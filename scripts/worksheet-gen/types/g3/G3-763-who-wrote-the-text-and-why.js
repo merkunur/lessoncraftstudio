@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-763", slug: "who-wrote-the-text-and-why", mode: "avsandare", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Who Wrote the Text and Why? (Swedish)", instruction: "Read the texts. Ring who wrote each one and why: to sell, to inform, to entertain or to say what you think. Can you trust everything?" } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-763'));

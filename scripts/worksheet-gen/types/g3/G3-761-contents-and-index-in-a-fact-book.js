@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-761", slug: "contents-and-index-in-a-fact-book", mode: "register", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Contents and Index in a Fact Book (Swedish)", instruction: "Look in the contents or the index. Write the page number and tick where you looked." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-761'));

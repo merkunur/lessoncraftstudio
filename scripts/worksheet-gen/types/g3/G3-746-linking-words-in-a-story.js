@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-746", slug: "linking-words-in-a-story", mode: "samband", exerciseType: "sentence-building",
   i18n: { en: { title: "Linking Words (Swedish)", instruction: "Write a linking word in each box. Then rewrite the sentences so that they do not all begin with sedan." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-746'));

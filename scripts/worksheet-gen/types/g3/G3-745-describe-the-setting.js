@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-745", slug: "describe-the-setting", mode: "miljo", exerciseType: "picture-writing",
   i18n: { en: { title: "Describing the Setting (Swedish)", instruction: "Look at the place. Write what you see, hear, feel and smell there. Then describe the place in three sentences." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-745'));

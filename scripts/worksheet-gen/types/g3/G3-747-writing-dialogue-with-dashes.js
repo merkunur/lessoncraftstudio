@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-747", slug: "writing-dialogue-with-dashes", mode: "repliker", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Dialogue: When the Characters Talk (Swedish)", instruction: "Read the comic. Write all four speech bubbles as lines of dialogue. Begin each line on a new row with a dash." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-747'));

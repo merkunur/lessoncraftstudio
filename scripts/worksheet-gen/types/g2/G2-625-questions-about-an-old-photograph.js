@@ -7,3 +7,5 @@ module.exports = makeS2Type({
   i18n: { en: { title: "Questions About an Old Photograph", instruction: "Look closely at the old photograph. Write two things you see, what you think, and two questions you wonder about." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G2-625'));
+// NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-so-2-049; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);

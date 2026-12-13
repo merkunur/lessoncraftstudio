@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-776", slug: "prepare-a-presentation-with-key-words", mode: "redovisning", exerciseType: "picture-writing",
   i18n: { en: { title: "Prepare a Presentation with Key Words and a Picture (Swedish)", instruction: "Choose a topic. Write key words on the cards. Choose a picture or thing to show and tick what you will practise." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-776'));

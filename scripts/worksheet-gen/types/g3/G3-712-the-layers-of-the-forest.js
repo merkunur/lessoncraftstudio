@@ -5,3 +5,5 @@ module.exports = makeSuDe3Type({
   id: "G3-712", slug: "the-layers-of-the-forest", mode: "wald", exerciseType: "habitats",
   i18n: { en: { title: "The Layers of the Forest (German)", instruction: "Write the letter of each forest layer from the picture. Then write in which layer each thing is found." } },
 });
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-no-2-035 (noso-sv-2.js mode 'skikt'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "skikt");

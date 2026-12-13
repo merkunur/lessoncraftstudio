@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-768", slug: "commas-in-lists", mode: "komma", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Commas in Lists (Swedish)", instruction: "Write commas in the long lists. Pack the backpack in a sentence with four things." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-768'));

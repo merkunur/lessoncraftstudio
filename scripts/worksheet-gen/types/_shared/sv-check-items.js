@@ -563,4 +563,7 @@ const ITEMS = {
   } },
 };
 
+// svenska årskurs 3 (Batch SV-3a and SV-3b, Stage F-5 2026-12-10): their items stand in a file of their own
+for (const [id, def] of Object.entries(require('./sv-check-items-3.js'))) { if (ITEMS[id]) throw new Error('sv-check-items: ' + id + ' twice'); ITEMS[id] = def; }
+
 module.exports = { ITEMS, named, picWords, gapItems, letterChoice };

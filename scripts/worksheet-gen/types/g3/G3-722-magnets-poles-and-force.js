@@ -5,3 +5,5 @@ module.exports = makeSuDe3Type({
   id: "G3-722", slug: "magnets-poles-and-force", mode: "magnet", exerciseType: "science-match",
   i18n: { en: { title: "Magnets: Poles and Force (German)", instruction: "Check: do the magnets attract or repel? Then read the measurements and check the strongest magnet." } },
 });
+// NOSO-2 (2026-12-10): a Swedish build prints the Swedish NO/SO page of lesson sv-no-2-050 (noso-sv-2.js mode 'magnet'); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').withSwedish2(module.exports, "magnet");

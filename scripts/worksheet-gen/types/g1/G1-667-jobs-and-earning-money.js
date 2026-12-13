@@ -7,3 +7,5 @@ module.exports = makeS1Type({
   i18n: { en: { title: "Jobs and Earning Money", instruction: "Draw a line from each sentence to the worker who says it. Then circle what a family can spend its pay on." } },
 });
 Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-667'));
+// NOSO-2 (2026-12-10): a Swedish build prints this page in Swedish (lesson sv-so-2-053; texts in data/noso/noso-sv-2-swedish.js); every other build is unchanged.
+module.exports = require('../_shared/noso-sv-2.js').swedify2(module.exports);

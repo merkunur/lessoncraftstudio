@@ -163,7 +163,35 @@
   "G2-472": "Läs priset. Ringa in mynten som blir exakt så mycket.",
   "G1-528": "Börja vid flaggan och följ pilarna. Ringa in bilden där du hamnar.",
   "G3-651": "Allt kostar lika mycket. Skriv vad det kostar.",
-  "G3-632": "Läs av diagrammet. Skriv svaret."
+  "G3-632": "Läs av diagrammet. Skriv svaret.",
+  "G3-738": "Läs texten. Svara på frågan: ringa in rätt svar.",
+  "G3-739": "Läs texten. Ringa in ordet som visar hur personen känner sig.",
+  "G3-740": "Läs fabeln. Ringa in fabelns budskap.",
+  "G3-744": "Läs inledningen. Ringa in hur den börjar.",
+  "G3-745": "Läs meningen. Ringa in vilket sinne den använder.",
+  "G3-746": "Läs meningen. Ringa in sambandsordet som passar på linjen.",
+  "G3-747": "Läs uppgiften. Ringa in rätt svar.",
+  "G3-751": "Läs meningen ur en folksaga. Ringa in vilket kännetecken den visar.",
+  "G3-754": "Läs meningen. Ringa in guden som meningen handlar om.",
+  "G3-755": "Läs uppgiften. Ringa in rätt svar.",
+  "G3-757": "Läs frågan. Ringa in rätt författare.",
+  "G3-760": "Läs uppgiften. Ringa in rätt svar.",
+  "G3-761": "Titta i registret. Ringa in rätt sida.",
+  "G3-762": "Läs vad du vill veta. Ringa in de bästa sökorden.",
+  "G3-763": "Läs texten. Ringa in varför avsändaren har skrivit den.",
+  "G3-765": "Titta i tabellen. Ringa in rätt svar.",
+  "G3-767": "Läs meningen. Ringa in tecknet som ska stå sist.",
+  "G3-768": "Läs de tre meningarna. Ringa in meningen som har rätt kommatecken.",
+  "G3-769": "Läs de tre meningarna. Ringa in meningen som är rätt skriven.",
+  "G3-770": "Läs meningen. Ringa in ordet som är rätt stavat.",
+  "G3-771": "Läs meningen. Ringa in ordet som passar.",
+  "G3-772": "Läs orden. Ringa in ordet som kommer först i bokstavsordning.",
+  "G3-773": "Läs frågan. Ringa in rätt svar.",
+  "G3-774": "Lyssna när jag läser. Ringa in svaret på frågan.",
+  "G3-776": "Läs meningen. Ringa in var i presentationen den passar.",
+  "G3-780": "Läs meningen ur en bokrecension. Ringa in vad den berättar.",
+  "G3-781": "Läs frågan. Ringa in rätt svar.",
+  "G3-784": "Läs meddelandet. Ringa in hur det är."
  },
  "noCheck": {},
  "avoid": {
@@ -241,12 +269,24 @@
   "K-368": "→ 1:rektangel",
   "G3-315": "→ 1\\|",
   "G1-131": "−1 \\d*[09] \\+1",
-  "G2-317": "→.*[a-zåäö](ade|de|te)(\\||$)"
+  "G2-317": "→.*[a-zåäö](ade|de|te)(\\||$)",
+  "G3-747": "replik är rätt skriven",
+  "G3-755": "rimmar på",
+  "G3-760": "Under vilken mellanrubrik",
+  "G3-765": "Hur många",
+  "G3-773": "skäl",
+  "G3-781": "tangent eller knapp"
  },
  "mixKinds": [
   "K-368",
   "G3-315",
-  "K-639"
+  "K-639",
+  "G3-747",
+  "G3-755",
+  "G3-760",
+  "G3-765",
+  "G3-773",
+  "G3-781"
  ],
  "topFact": [
   "G1-266"
@@ -301,7 +341,8 @@
   "G1-395",
   "G1-337",
   "K-389",
-  "G2-317"
+  "G2-317",
+  "G3-771"
  ],
  "disjointForm": [
   "G1-337",
@@ -315,7 +356,15 @@
   ]
  },
  "take": {
-  "G2-233": 2
+  "G2-233": 2,
+  "G3-738": 2,
+  "G3-739": 2,
+  "G3-760": 2,
+  "G3-762": 2,
+  "G3-765": 2,
+  "G3-773": 2,
+  "G3-781": 2,
+  "G3-784": 2
  },
  "onlyText": {
   "G2-223": "([1-9]00 \\+.*){2}",
@@ -410,7 +459,10 @@
   "K-389 disjointWords": "[second review 2026-11-15] Form B had the pair han/har on both cards, so the second card was solved by what was left.",
   "G2-317 disjointWords": "[second review 2026-11-15, own read of the rebuilt part] Form B asked the verb äta on both cards: two cards of the part share no word.",
   "K-639 avoidAns": "[second review 2026-11-15] 4 in 2 boxes (answer 2) was much easier than form A's 8 in 2 boxes: no box with the answer 2.",
-  "K-064 askAgain": "[2026-11-15] The page now asks ON, UNDER and BESIDE in turn (it asked ON on every card). The place word is what a card asks, and there are three: form B may ask a place form A asks, with other pictures; a part never asks one place twice in a form."
+  "K-064 askAgain": "[2026-11-15] The page now asks ON, UNDER and BESIDE in turn (it asked ON on every card). The place word is what a card asks, and there are three: form B may ask a place form A asks, with other pictures; a part never asks one place twice in a form.",
+  "G3-7 take": "[checks-sv åk 3, 2026-12-10] Two boxes a part where the cards of the type allow two in a page (G3-738, G3-739, G3-760, G3-762, G3-765, G3-773, G3-781, G3-784): a reading or talk skill asked once is a guess, asked twice it is evidence. G3-774 keeps one box: its texts are read aloud by the teacher, and two would take the teacher pages of the talk check past their six pages.",
+  "G3-7 kindText mixKinds": "[checks-sv åk 3, 2026-12-10] A lesson that asks two kinds of question (G3-747 the speech verb or the dash; G3-755 a rhyme or a picture of a poem; G3-760 a part of a fact text or its mellanrubrik; G3-765 who has most or how many; G3-773 a reason or a talk phrase; G3-781 which key or what a key does): form B asks the kinds form A asks, and a part of two boxes asks both.",
+  "G3-771 disjointWords": "[checks-sv åk 3, 2026-12-10] Form A asked jul and hjul on both cards, so the second card was solved by what was left; a part asks two pairs."
  },
  "sameAnswer": [],
  "endMark": [

@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-753", slug: "write-your-own-fairy-tale", mode: "egensaga", exerciseType: "story-sequencing",
   i18n: { en: { title: "Writing Your Own Fairy Tale (Swedish)", instruction: "Plan the tale: the hero, the opponent, the place, the magic object and the three tries. Write the tale on the next page." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-753'));

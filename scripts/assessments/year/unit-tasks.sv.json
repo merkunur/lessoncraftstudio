@@ -1938,6 +1938,35 @@
     ]
    ]
   },
+  "sv-3-sv-lasa-forsta-berattelser": {
+   "of": "3a76ec20745ee0f8",
+   "A": [
+    [
+     "c7bc9708b4e6ca1d",
+     "3f3b254c415de8b1"
+    ],
+    [
+     "f06ae9998acbd69d",
+     "8f996aafb53b619a"
+    ],
+    [
+     "48f518ed57aa6c46"
+    ]
+   ],
+   "B": [
+    [
+     "c853ff89685bd762",
+     "7a57d944bafc331b"
+    ],
+    [
+     "c7f2b19c72ef7d22",
+     "7302f088aa584a0e"
+    ],
+    [
+     "e5ec4ab70fdbc1be"
+    ]
+   ]
+  },
   "sv-3-sv-ordklasser": {
    "of": "cce818202b23f09e",
    "A": [
@@ -1968,6 +1997,80 @@
     ],
     [
      "aa8fd32fb2035546"
+    ]
+   ]
+  },
+  "sv-3-sv-berattande-text": {
+   "of": "f29976ae482e46cd",
+   "A": [
+    [
+     "3fa35d1f64dfdb69"
+    ],
+    [
+     "1e5422269fa37540",
+     "53d4b0c54744fbd6"
+    ],
+    [
+     "fccda1fb54fb9160",
+     "82d6138adbbd2d2e"
+    ],
+    [
+     "483be4f85e5d8963"
+    ]
+   ],
+   "B": [
+    [
+     "b9103fbfb3ecb2ee"
+    ],
+    [
+     "2ad3255c9efbc97c",
+     "904e09d4a4e9e525"
+    ],
+    [
+     "b0db82a0cb7767cb",
+     "0cc8ceb1709a8143"
+    ],
+    [
+     "e497c0b1d7ac1d24"
+    ]
+   ]
+  },
+  "sv-3-sv-sagor-myter-dikter": {
+   "of": "7356b895eb4eac8d",
+   "A": [
+    [
+     "43ccf2440d1150f4",
+     "6eee259d2ea44544"
+    ],
+    [
+     "db87834c1c374905",
+     "44b04aaa5cb6e90d"
+    ],
+    [
+     "e094b68f04dfe5eb",
+     "f0f44859a3907a1f"
+    ],
+    [
+     "8a7a12b13ade46b2",
+     "1dc5e59fc08edd41"
+    ]
+   ],
+   "B": [
+    [
+     "046d2e99ccf38926",
+     "a435510c9e8d0b73"
+    ],
+    [
+     "a0be4b0a128a6d7a",
+     "6b6e524b5dc8fe12"
+    ],
+    [
+     "dc7cae611a3c4358",
+     "37d6785099496e41"
+    ],
+    [
+     "cdd4d9c39a883bdf",
+     "13a7a538e2e89a5d"
     ]
    ]
   },
@@ -2021,6 +2124,154 @@
     ],
     [
      "30937d5aaf9fc9eb"
+    ]
+   ]
+  },
+  "sv-3-sv-faktatexter": {
+   "of": "d585828605ddcc34",
+   "A": [
+    [
+     "50a29d5e1c061127",
+     "1b8e100eca7e99ee"
+    ],
+    [
+     "87627e6a1fe9e173"
+    ],
+    [
+     "138497851c8d86c8",
+     "1b769fc26294b114"
+    ],
+    [
+     "3aeeb054550e335e"
+    ],
+    [
+     "593e4156f3898830",
+     "fb16cf94b0d8aa8d"
+    ]
+   ],
+   "B": [
+    [
+     "381a23d81dc579b3",
+     "d9963d730b72b607"
+    ],
+    [
+     "42a75d27a975fbb7"
+    ],
+    [
+     "221c8baa50d87d05",
+     "d4ffeffd5593a135"
+    ],
+    [
+     "1619e965248ef363"
+    ],
+    [
+     "cbb8a65df044ab95",
+     "f1cc6c76aa2877ec"
+    ]
+   ]
+  },
+  "sv-3-sv-skiljetecken-stavning": {
+   "of": "68dd9524dbf403be",
+   "A": [
+    [
+     "fd156469edf004b3"
+    ],
+    [
+     "406a3e8840b5df70"
+    ],
+    [
+     "b078a5f1ef671c4f"
+    ],
+    [
+     "9be0f085a1881811",
+     "bc2471120b36430b"
+    ],
+    [
+     "8981276febcd2a40"
+    ],
+    [
+     "bf1c64563a5ebfad",
+     "fd3553b321a35850"
+    ]
+   ],
+   "B": [
+    [
+     "ea335bf5be94dc71"
+    ],
+    [
+     "5de1b7814cda93fa"
+    ],
+    [
+     "67c208d70ca8d7c5"
+    ],
+    [
+     "d5efcfb081b17d10",
+     "4f3716a0dd2beb15"
+    ],
+    [
+     "1b2f29740110d727"
+    ],
+    [
+     "8a755919fd00b6c4",
+     "c607077b0597a803"
+    ]
+   ]
+  },
+  "sv-3-sv-muntliga-presentationer": {
+   "of": "6ec638952f8d69eb",
+   "A": [
+    [
+     "1770fedae11eab20",
+     "3c9e4300af6cb39e"
+    ],
+    [
+     "5adc52fda238712e"
+    ],
+    [
+     "158b90ae4b35d2e6",
+     "e8ae2a2250e27564"
+    ]
+   ],
+   "B": [
+    [
+     "1d63a4ab9197eb9d",
+     "befa1a1fbeee75d8"
+    ],
+    [
+     "d458ab735d13e6bf"
+    ],
+    [
+     "856364b90b512403",
+     "7b3667e9408269fc"
+    ]
+   ]
+  },
+  "sv-3-sv-texter-mottagare": {
+   "of": "0dc5b9b82dbba029",
+   "A": [
+    [
+     "f39b53da4f5550f7"
+    ],
+    [
+     "1d125d86db3470f7",
+     "6f744de270f1d76c"
+    ],
+    [
+     "c1989c20c750af0b",
+     "f6cd594f015d3acb"
+    ]
+   ],
+   "B": [
+    [
+     "0ef3c728784ecaac"
+    ],
+    [
+     "e0d2243b5606531d",
+     "fa13ae664f4baa3e"
+    ],
+    [
+     "14533635871b4dab",
+     "01be85627337ecdf"
     ]
    ]
   }

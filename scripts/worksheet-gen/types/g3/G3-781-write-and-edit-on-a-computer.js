@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-781", slug: "write-and-edit-on-a-computer", mode: "dator", exerciseType: "sentence-building",
   i18n: { en: { title: "Write and Edit on a Computer (Swedish)", instruction: "Copy the text on the computer and correct the mistakes. Tick each step." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-781'));

@@ -8305,5 +8305,61 @@
   "G1-778": {
     "title": "Neighborhood Walk Field Sheet (Swedish)",
     "instruction": "Check what you see and write where you saw it. Draw the most exciting thing you saw."
+  },
+  "G2-742": {
+    "title": "Species Hunt in the Forest: a Field Sheet with a Picture Key (Swedish)",
+    "instruction": "Tick the species you find in the forest. Check whether each is a tree, another plant, an animal or a fungus."
+  },
+  "G2-743": {
+    "title": "Small Animals in the Grass: Net and Magnifier (Swedish)",
+    "instruction": "Count the legs of the small animals and write how many. Check whether the animal is an insect."
+  },
+  "G2-744": {
+    "title": "Measuring Diary: Where Does the Water Go? (Swedish)",
+    "instruction": "Draw a line where the water is each day. Check what is left when the water has evaporated."
+  },
+  "G2-745": {
+    "title": "Investigation: We Filter Water (Swedish)",
+    "instruction": "Build the filter in the right order. Guess first, then test and draw the water before and after."
+  },
+  "G2-746": {
+    "title": "Simple Machines: Lever, Wheel and Axle, Ramp (Swedish)",
+    "instruction": "Check whether the thing is a lever, has a wheel and axle or is a ramp."
+  },
+  "G2-747": {
+    "title": "The Majority Decides: Read the Vote (Swedish)",
+    "instruction": "Count the tally marks of the vote. Check what won and write how many voted for something else."
+  },
+  "G2-748": {
+    "title": "Equal Worth: When Someone Is Treated Badly (Swedish)",
+    "instruction": "Check whether the sentence is true. Check what you do when someone is treated badly."
+  },
+  "G2-749": {
+    "title": "Sweden and the Nordic Countries on the Map (Swedish)",
+    "instruction": "Write the letter of each Nordic country. Check which country lies west, east or south of Sweden."
+  },
+  "G2-750": {
+    "title": "Stories from the Bible: Put the Pictures in Order (Swedish)",
+    "instruction": "Write 1, 2, 3, 4 so the pictures follow the order of the story."
+  },
+  "G2-751": {
+    "title": "Symbols and Places of the Religions (Swedish)",
+    "instruction": "Check whether the picture belongs to Christianity, Islam or Judaism."
+  },
+  "G2-752": {
+    "title": "The Local Church in the Old Days (Swedish)",
+    "instruction": "Tick what you find in the church. Check whether it was like that in the old days or is like that today."
+  },
+  "G2-753": {
+    "title": "Natural and Cultural Landscape Around the School (Swedish)",
+    "instruction": "Check whether nature or people made it: natural or cultural landscape."
+  },
+  "G2-754": {
+    "title": "Money Then and Now: from Barter to the Phone (Swedish)",
+    "instruction": "Write numbers in the order people have paid, the oldest first."
+  },
+  "G2-755": {
+    "title": "Traces of the Ice Age (Swedish)",
+    "instruction": "Write 1, 2, 3, 4 so the pictures of the ice age come in the right order. Look for traces of the ice."
   }
 }

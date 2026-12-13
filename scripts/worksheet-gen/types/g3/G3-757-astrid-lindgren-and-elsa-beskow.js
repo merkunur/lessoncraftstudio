@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-757", slug: "astrid-lindgren-and-elsa-beskow", mode: "forfattare", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Astrid Lindgren and Elsa Beskow (Swedish)", instruction: "Read the fact text. Find the facts and fill in the author portrait. Draw on the timeline when the author lived." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-757'));

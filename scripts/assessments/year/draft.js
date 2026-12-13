@@ -151,8 +151,9 @@ const firstGrade = (s) => GRADES.find((g) => planOf(g, s));
 // own, not the first grade of school: the check of the start of åk 1 asks the first lessons of åk 1, what a child brings)
 const ENTRY_GRADES = { sv: ['1'] };
 const isEntry = (g, s) => g === firstGrade(s) || (ENTRY_GRADES[loc] || []).includes(g);
-// (Stage F-6) a plan whose checks of the year wait: Swedish svenska åk 3 (its plan grows with new units soon)
-const WAITING = { sv: ['3-literacy'] };
+// (Stage F-6) a plan whose checks of the year wait (Swedish svenska åk 3 waited for its new units until Stage F-5,
+// 2026-12-10: none waits now)
+const WAITING = {};
 function beginningOf(g, s) {
   if (isEntry(g, s)) {
     const plan = planOf(g, s), third = Math.ceil(plan.weeks / 3);

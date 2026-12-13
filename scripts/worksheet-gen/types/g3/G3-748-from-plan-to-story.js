@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-748", slug: "from-plan-to-story", mode: "plan", exerciseType: "story-sequencing",
   i18n: { en: { title: "From Plan to Story (Swedish)", instruction: "Choose a title for the picture. Fill in the plan and write the story on the next page. Tick the signs when you have written the opening, the event and the ending." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-748'));

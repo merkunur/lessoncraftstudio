@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-767", slug: "full-stop-question-mark-and-exclamation-mark", mode: "skiljetecken", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Full Stop, Question Mark and Exclamation Mark (Swedish)", instruction: "Mark capitals and the right marks in the text in colour. Write three sentences of your own." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-767'));

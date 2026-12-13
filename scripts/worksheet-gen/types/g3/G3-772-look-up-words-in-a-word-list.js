@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-772", slug: "look-up-words-in-a-word-list", mode: "ordlista", exerciseType: "alphabetical-order",
   i18n: { en: { title: "Look Up Words in a Word List (Swedish)", instruction: "Number the words in alphabetical order, also by the third letter. Would the word be on the page? Look up the spelling." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-772'));

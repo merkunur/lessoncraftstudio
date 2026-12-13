@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-765", slug: "tables-and-charts-in-fact-texts", mode: "tabell", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Tables and Charts in Fact Texts (Swedish)", instruction: "Read the text, the table and the chart. Write the answer and tick where it is." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-765'));

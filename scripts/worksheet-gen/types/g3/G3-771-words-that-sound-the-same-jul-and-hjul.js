@@ -6,3 +6,4 @@ module.exports = makeType(PAGES, {
   id: "G3-771", slug: "words-that-sound-the-same-jul-and-hjul", mode: "lika", exerciseType: "spelling-rules",
   i18n: { en: { title: "Words That Sound the Same: Jul and Hjul (Swedish)", instruction: "Ring the right word in the ten sentences. Write a sentence of your own." } },
 });
+Object.assign(module.exports, require('../_shared/sv-checks.js').hooks(module.exports, 'G3-771'));

@@ -8724,6 +8724,1251 @@
      "type": "G2-347"
     }
    ]
+  },
+  {
+   "id": "sv3-early",
+   "slug": "vikarielektion-svenska-ak-3-borjan-av-lasaret",
+   "status": "live",
+   "grade": "3",
+   "position": "early",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: början av läsåret",
+   "metaTitle": "Vikarielektion svenska åk 3: början av läsåret",
+   "metaDescription": "Vikarielektion i svenska för åk 3 i början av läsåret: 4 arbetsblad som repeterar det klassen kan, 45 minuter, med lektionsplanering för vikarien.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:story-opening",
+     "type": "G3-744"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "sv3-middle",
+   "slug": "vikarielektion-svenska-ak-3-mitten-av-lasaret",
+   "status": "live",
+   "grade": "3",
+   "position": "middle",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: mitten av läsåret",
+   "metaTitle": "Vikarielektion svenska åk 3: mitten av läsåret",
+   "metaDescription": "Vikarielektion i svenska för åk 3 mitt i läsåret: 4 arbetsblad som repeterar det klassen kan, 45 minuter, med lektionsplanering för vikarien.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:poem-rhyme-simile-repetition",
+     "type": "G3-755"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:dialogue-and-description",
+     "type": "G3-747"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-414"
+    }
+   ]
+  },
+  {
+   "id": "sv3-late",
+   "slug": "vikarielektion-svenska-ak-3-slutet-av-lasaret",
+   "status": "live",
+   "grade": "3",
+   "position": "late",
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: slutet av läsåret",
+   "metaTitle": "Vikarielektion svenska åk 3: slutet av läsåret",
+   "metaDescription": "Vikarielektion i svenska för åk 3 i slutet av läsåret: 4 arbetsblad som repeterar det klassen kan, 45 minuter, med lektionsplanering för vikarien.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-768"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-765"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:write-a-letter-or-invitation",
+     "type": "G3-779"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-415"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-1",
+   "slug": "vikarielektion-svenska-ak-3-vecka-1",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 1,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 1",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 1: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 1 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:find-the-differences",
+     "type": "G1-413"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-2",
+   "slug": "vikarielektion-svenska-ak-3-vecka-2",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 2,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 2",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 2: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 2 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:central-message",
+     "type": "G3-740"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-3",
+   "slug": "vikarielektion-svenska-ak-3-vecka-3",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 3,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 3",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 3: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 3 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:characters-actions",
+     "type": "G3-739"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-4",
+   "slug": "vikarielektion-svenska-ak-3-vecka-4",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 4,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 4",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 4: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 4 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sj-sound",
+     "type": "G2-720"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:central-message",
+     "type": "G3-740"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-5",
+   "slug": "vikarielektion-svenska-ak-3-vecka-5",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 5,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 5",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 5: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 5 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:parts-of-speech",
+     "type": "G3-743"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:prepare-reading-aloud",
+     "type": "G3-737"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:plural-nouns",
+     "type": "G2-349"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-6",
+   "slug": "vikarielektion-svenska-ak-3-vecka-6",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 6,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 6",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 6: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 6 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:tj-sound",
+     "type": "G2-721"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:story-opening",
+     "type": "G3-744"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-7",
+   "slug": "vikarielektion-svenska-ak-3-vecka-7",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 7,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 7",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 7: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 7 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:j-sound",
+     "type": "G2-722"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:describe-the-setting",
+     "type": "G3-745"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-8",
+   "slug": "vikarielektion-svenska-ak-3-vecka-8",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 8,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 8",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 8: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 8 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:revise-a-story",
+     "type": "G3-750"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:time-words-in-stories",
+     "type": "G3-746"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-9",
+   "slug": "vikarielektion-svenska-ak-3-vecka-9",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 9,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 9",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 9: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 9 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:dialogue-and-description",
+     "type": "G3-747"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:hard-words-detective",
+     "type": "G2-712"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-10",
+   "slug": "vikarielektion-svenska-ak-3-vecka-10",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 10,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 10",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 10: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 10 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:folk-tale-features",
+     "type": "G3-751"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-274"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-11",
+   "slug": "vikarielektion-svenska-ak-3-vecka-11",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 11,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 11",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 11: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 11 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "1:long-or-short-vowel",
+     "type": "G1-729"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:norse-myths",
+     "type": "G3-754"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:rhyming",
+     "type": "G1-346"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-12",
+   "slug": "vikarielektion-svenska-ak-3-vecka-12",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 12,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 12",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 12: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 12 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:know-an-author",
+     "type": "G3-757"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "3:write-a-poem",
+     "type": "G3-756"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:read-and-follow",
+     "type": "G1-342"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-13",
+   "slug": "vikarielektion-svenska-ak-3-vecka-13",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 13,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 13",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 13: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 13 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:sj-sound",
+     "type": "G2-720"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:comics-and-picture-books",
+     "type": "G3-758"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:mystery-animal",
+     "type": "G2-343"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-14",
+   "slug": "vikarielektion-svenska-ak-3-vecka-14",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 14,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 14",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 14: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 14 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:know-an-author",
+     "type": "G3-757"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:parts-of-speech",
+     "type": "G3-743"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-15",
+   "slug": "vikarielektion-svenska-ak-3-vecka-15",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 15,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 15",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 15: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 15 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:tj-sound",
+     "type": "G2-721"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:comics-and-picture-books",
+     "type": "G3-758"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:compare-two-animals",
+     "type": "G2-342"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-16",
+   "slug": "vikarielektion-svenska-ak-3-vecka-16",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 16,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 16",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 16: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 16 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:och-or-att",
+     "type": "G3-759"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:text-features",
+     "type": "G2-738"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-17",
+   "slug": "vikarielektion-svenska-ak-3-vecka-17",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 17,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 17",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 17: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 17 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:answer-with-evidence",
+     "type": "G3-760"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-398"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-18",
+   "slug": "vikarielektion-svenska-ak-3-vecka-18",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 18,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 18",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 18: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 18 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:text-features-search-tools",
+     "type": "G3-761"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:sentence-boundaries",
+     "type": "G2-274"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:compound-words",
+     "type": "G2-330"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-19",
+   "slug": "vikarielektion-svenska-ak-3-vecka-19",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 19,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 19",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 19: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 19 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:search-words",
+     "type": "G3-762"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:och-or-att",
+     "type": "G3-759"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-20",
+   "slug": "vikarielektion-svenska-ak-3-vecka-20",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 20,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 20",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 20: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 20 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:who-wrote-it-and-why",
+     "type": "G3-763"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:synonyms",
+     "type": "G2-358"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-21",
+   "slug": "vikarielektion-svenska-ak-3-vecka-21",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 21,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 21",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 21: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 21 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:commas-in-lists",
+     "type": "G3-768"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:take-notes-and-sort",
+     "type": "G3-764"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-22",
+   "slug": "vikarielektion-svenska-ak-3-vecka-22",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 22,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 22",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 22: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 22 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:words-that-sound-alike",
+     "type": "G3-771"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:maps-diagrams-photos",
+     "type": "G3-765"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-23",
+   "slug": "vikarielektion-svenska-ak-3-vecka-23",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 23,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 23",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 23: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 23 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:end-marks-own-texts",
+     "type": "G3-767"
+    },
+    {
+     "key": "writing",
+     "minutes": 10,
+     "point": "2:describe-a-character",
+     "type": "G2-734"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:m-or-mm",
+     "type": "G2-708"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-24",
+   "slug": "vikarielektion-svenska-ak-3-vecka-24",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 24,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 24",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 24: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 24 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:two-meanings-in-sentences",
+     "type": "G2-724"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "3:story-evidence",
+     "type": "G3-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-25",
+   "slug": "vikarielektion-svenska-ak-3-vecka-25",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 25,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 25",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 25: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 25 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "3:prepare-reading-aloud",
+     "type": "G3-737"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:spot-the-difference",
+     "type": "K-399"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-26",
+   "slug": "vikarielektion-svenska-ak-3-vecka-26",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 26,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 26",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 26: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 26 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:future-tense",
+     "type": "G3-742"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:dictionary-glossary",
+     "type": "G3-772"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:read-and-answer",
+     "type": "G2-254"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:vowel-length-word-pairs",
+     "type": "G2-706"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-27",
+   "slug": "vikarielektion-svenska-ak-3-vecka-27",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 27,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 27",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 27: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 27 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:articles-definite-indefinite",
+     "type": "G2-717"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:book-review",
+     "type": "G3-780"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:reading-in-phrases",
+     "type": "G2-710"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-28",
+   "slug": "vikarielektion-svenska-ak-3-vecka-28",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 28,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 28",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 28: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 28 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spoken-and-written-language",
+     "type": "G2-729"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "2:hard-words-detective",
+     "type": "G2-712"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "3:end-marks-own-texts",
+     "type": "G3-767"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "2:hard-and-soft-vowels",
+     "type": "G2-719"
+    }
+   ]
+  },
+  {
+   "id": "sv3-vecka-29",
+   "slug": "vikarielektion-svenska-ak-3-vecka-29",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 29,
+   "form": "lesson",
+   "subject": "literacy",
+   "title": "Vikarielektion i svenska, åk 3: vecka 29",
+   "metaTitle": "Vikarielektion svenska åk 3, vecka 29: repetition",
+   "metaDescription": "Vikarielektion i svenska för åk 3, vecka 29 av läsåret: 4 arbetsblad som bara repeterar det klassen har lärt sig, 45 minuter, med lektionsplanering.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "2:spelling-rules",
+     "type": "G2-704"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "3:write-for-a-reader",
+     "type": "G3-784"
+    },
+    {
+     "key": "reading",
+     "minutes": 10,
+     "point": "2:text-features",
+     "type": "G2-738"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "3:capital-or-small-letter",
+     "type": "G3-769"
+    }
+   ]
   }
  ]
 }

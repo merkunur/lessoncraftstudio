@@ -1,0 +1,15 @@
+{
+ "$comment": "Pages that the lessons of ONE school year and subject do not hand out (read by scripts/sub-plans/assemble.js and lists/build-sv-weeks.js; 2026-12-13). A page here has a defect found in review and queued for the content-fix session, while older lessons already hand it out: the global skip-pages.json would move their pages, so only the new lessons skip it and take the next copy. Remove an entry when its page is fixed only together with a rebuild of those lessons.",
+ "sv": {
+  "3 literacy": [
+   { "slug": "synonymer-g2358", "why": "the card kvick has lustig among its choices, a second defensible answer (kvick = slagfärdig)" },
+   { "slug": "fyll-i-ratt-ord-g2349", "why": "Många ___ pickar korn på gården: both hönor and höns are right" },
+   { "slug": "fyll-i-ratt-ord-g2349-2", "why": "Många ___ pickar korn på gården: both hönor and höns are right" },
+   { "slug": "sammansatta-ord-g2330-3", "why": "solglasögon has three parts (sol + glas + ögon): the line fits in two places" },
+   { "slug": "skriv-till-bilden-skogsdjur-g2299-3", "why": "the word bank prints gopher (English) and kardinal (a North American bird) as Swedish forest animals" },
+   { "slug": "rimord-g3755-2", "why": "Snögubben: och moroten tog vår katt reads first as the carrot took the cat" },
+   { "slug": "rimord-svar-g3755-6", "why": "Snögubben, the harder level of the same copy" },
+   { "slug": "rimord-latt-g3755-4", "why": "Snögubben, the easier level of the same copy" }
+  ]
+ }
+}

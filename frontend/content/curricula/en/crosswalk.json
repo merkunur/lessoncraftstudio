@@ -5817,6 +5817,18 @@
    "none": "the point names no standard of these documents (\"READINESS:rolling-vehicles\")",
    "by": "code"
   },
+  "2:forest-species-hunt": {
+   "none": "the point names no standard of these documents (\"READINESS:forest-species-hunt\")",
+   "by": "code"
+  },
+  "2:small-animals-in-the-grass": {
+   "none": "the point names no standard of these documents (\"READINESS:small-animals-in-the-grass\")",
+   "by": "code"
+  },
+  "2:simple-machines": {
+   "none": "the point names no standard of these documents (\"READINESS:simple-machines\")",
+   "by": "code"
+  },
   "2:stable-tower": {
    "none": "the point names no standard of these documents (\"READINESS:stable-tower\")",
    "by": "code"
@@ -5827,6 +5839,14 @@
   },
   "2:build-to-plan": {
    "none": "the point names no standard of these documents (\"READINESS:build-to-plan\")",
+   "by": "code"
+  },
+  "2:evaporation-diary": {
+   "none": "the point names no standard of these documents (\"READINESS:evaporation-diary\")",
+   "by": "code"
+  },
+  "2:filter-water": {
+   "none": "the point names no standard of these documents (\"READINESS:filter-water\")",
    "by": "code"
   },
   "2:sink-float": {
@@ -6790,6 +6810,14 @@
    ],
    "by": "review"
   },
+  "2:sweden-nordic-map": {
+   "none": "the point names no standard of these documents (\"READINESS:sweden-nordic-map\")",
+   "by": "code"
+  },
+  "2:bible-stories-order": {
+   "none": "the point names no standard of these documents (\"READINESS:bible-stories-order\")",
+   "by": "code"
+  },
   "2:class-agreement": {
    "rows": [
     {
@@ -6844,6 +6872,10 @@
    ],
    "by": "review"
   },
+  "2:equal-worth": {
+   "none": "the point names no standard of these documents (\"READINESS:equal-worth\")",
+   "by": "code"
+  },
   "2:cost-to-make": {
    "rows": [
     {
@@ -6876,6 +6908,10 @@
   },
   "2:pocket-money": {
    "none": "the point names no standard of these documents (\"READINESS:pocket-money\")",
+   "by": "code"
+  },
+  "2:majority-decides-vote": {
+   "none": "the point names no standard of these documents (\"READINESS:majority-decides-vote\")",
    "by": "code"
   },
   "2:levels-of-government": {
@@ -6918,6 +6954,10 @@
    ],
    "by": "review"
   },
+  "2:natural-cultural-landscape": {
+   "none": "the point names no standard of these documents (\"READINESS:natural-cultural-landscape\")",
+   "by": "code"
+  },
   "2:community-laws": {
    "rows": [
     {
@@ -6927,6 +6967,22 @@
     }
    ],
    "by": "review"
+  },
+  "2:religions-symbols-places": {
+   "none": "the point names no standard of these documents (\"READINESS:religions-symbols-places\")",
+   "by": "code"
+  },
+  "2:local-church-long-ago": {
+   "none": "the point names no standard of these documents (\"READINESS:local-church-long-ago\")",
+   "by": "code"
+  },
+  "2:money-then-now": {
+   "none": "the point names no standard of these documents (\"READINESS:money-then-now\")",
+   "by": "code"
+  },
+  "2:ice-age-traces": {
+   "none": "the point names no standard of these documents (\"READINESS:ice-age-traces\")",
+   "by": "code"
   },
   "3:continents-oceans": {
    "rows": [

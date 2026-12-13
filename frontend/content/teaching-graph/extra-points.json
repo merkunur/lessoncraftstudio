@@ -3860,6 +3860,104 @@
    "strand": "Social Studies",
    "code": "READINESS:explore-the-neighbourhood",
    "skill": "Walk round the neighbourhood, tick off the buildings and places one sees (church, library, bridge, playground, shop …) and tell what each is for"
+  },
+  {
+   "tp": "2:forest-species-hunt",
+   "grade": "2",
+   "strand": "Life Science",
+   "code": "READINESS:forest-species-hunt",
+   "skill": "On a field study in the forest, find and tick off plants and animals with a picture key, and draw and name one species one found"
+  },
+  {
+   "tp": "2:small-animals-in-the-grass",
+   "grade": "2",
+   "strand": "Science — Animals",
+   "code": "READINESS:small-animals-in-the-grass",
+   "skill": "Catch small animals in the grass with a net and look at them with a magnifier, tick them off with a picture key and count their legs"
+  },
+  {
+   "tp": "2:evaporation-diary",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:evaporation-diary",
+   "skill": "Keep a measuring diary of a dish of water: put the pictures in order from full to empty, draw the dish day by day, and tell that the water evaporates into the air"
+  },
+  {
+   "tp": "2:filter-water",
+   "grade": "2",
+   "strand": "Physical Science",
+   "code": "READINESS:filter-water",
+   "skill": "Name the layers of a simple water filter (gravel, sand, coffee filter), guess and draw the water before and after, and know filtered water is still not for drinking"
+  },
+  {
+   "tp": "2:simple-machines",
+   "grade": "2",
+   "strand": "Science",
+   "code": "READINESS:simple-machines",
+   "skill": "Find the lever, the wheel and the slope (inclined plane) in everyday things and tell how each makes work easier"
+  },
+  {
+   "tp": "2:majority-decides-vote",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:majority-decides-vote",
+   "skill": "Read the result of a class vote, tell what the majority decided, and think about how the others who voted differently can be heard"
+  },
+  {
+   "tp": "2:equal-worth",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:equal-worth",
+   "skill": "Tell that every person has equal worth, and choose what one can do when someone is treated badly (say stop, help, tell a grown-up)"
+  },
+  {
+   "tp": "2:sweden-nordic-map",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:sweden-nordic-map",
+   "skill": "Find Sweden on a map of the Nordic countries, tell which country lies to the west of Sweden, and draw something one knows about a Nordic country"
+  },
+  {
+   "tp": "2:bible-stories-order",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:bible-stories-order",
+   "skill": "Put the pictures of well-known Bible stories (the Creation, Noah's ark …) in order and draw a picture from the story"
+  },
+  {
+   "tp": "2:religions-symbols-places",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:religions-symbols-places",
+   "skill": "Match symbols, holy buildings and objects to Christianity, Islam and Judaism (cross and church, prayer mat and crescent, the Torah), and draw a building where people pray"
+  },
+  {
+   "tp": "2:local-church-long-ago",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:local-church-long-ago",
+   "skill": "On a visit to the local church, find what shows it is old and tell what the church meant for people in the old days"
+  },
+  {
+   "tp": "2:natural-cultural-landscape",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:natural-cultural-landscape",
+   "skill": "Sort what one sees round the school into natural landscape (forest, lake, rock) and cultural landscape that people made (field, road, house)"
+  },
+  {
+   "tp": "2:money-then-now",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:money-then-now",
+   "skill": "Put the ways of paying in order from barter to coins, notes, card and mobile, and tell what money is for"
+  },
+  {
+   "tp": "2:ice-age-traces",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "READINESS:ice-age-traces",
+   "skill": "Tell that ice once covered Sweden and find the traces it left in the landscape (large boulders, scratched rock, eskers, lakes)"
   }
  ]
 }

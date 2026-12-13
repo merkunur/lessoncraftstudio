@@ -2439,6 +2439,115 @@
   "G3-736": {
    "family": "science-sequence"
   },
+  "G3-737": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-738": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-739": {
+   "family": "feelings"
+  },
+  "G3-740": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-742": {
+   "family": "verb-forms"
+  },
+  "G3-743": {
+   "family": "word-classes"
+  },
+  "G3-744": {
+   "family": "story-sequencing"
+  },
+  "G3-745": {
+   "family": "picture-writing"
+  },
+  "G3-746": {
+   "family": "sentence-building"
+  },
+  "G3-747": {
+   "family": "capitals-punctuation"
+  },
+  "G3-750": {
+   "family": "picture-writing"
+  },
+  "G3-751": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-754": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-755": {
+   "family": "rhyming-words"
+  },
+  "G3-756": {
+   "family": "picture-writing"
+  },
+  "G3-757": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-758": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-759": {
+   "family": "cloze"
+  },
+  "G3-760": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-761": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-762": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-763": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-764": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-765": {
+   "family": "reading-comprehension",
+   "kind": "lesson"
+  },
+  "G3-767": {
+   "family": "capitals-punctuation"
+  },
+  "G3-768": {
+   "family": "capitals-punctuation"
+  },
+  "G3-769": {
+   "family": "capitals-punctuation"
+  },
+  "G3-771": {
+   "family": "spelling-rules"
+  },
+  "G3-772": {
+   "family": "alphabetical-order"
+  },
+  "G3-779": {
+   "family": "picture-writing"
+  },
+  "G3-780": {
+   "family": "picture-writing"
+  },
+  "G3-784": {
+   "family": "feelings"
+  },
   "K-002": {
    "family": "counting-pictures"
   },

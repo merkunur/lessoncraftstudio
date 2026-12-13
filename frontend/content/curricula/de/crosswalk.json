@@ -5375,6 +5375,18 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "2:forest-species-hunt": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:small-animals-in-the-grass": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:simple-machines": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:stable-tower": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -5385,6 +5397,14 @@
   },
   "2:build-to-plan": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:evaporation-diary": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:filter-water": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:sink-float": {
@@ -5845,6 +5865,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:sweden-nordic-map": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:bible-stories-order": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:class-agreement": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5880,6 +5908,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:equal-worth": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:cost-to-make": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -5894,6 +5926,10 @@
   },
   "2:pocket-money": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "2:majority-decides-vote": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:levels-of-government": {
@@ -5912,7 +5948,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:natural-cultural-landscape": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:community-laws": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:religions-symbols-places": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:local-church-long-ago": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:money-then-now": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:ice-age-traces": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

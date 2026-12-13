@@ -38,7 +38,7 @@ for (const f of fs.readdirSync(DIR).filter((x) => /^[a-z]{2}-[a-z0-9]+(?:-weeks)
     const base = KEYS.filter((k) => t[k]);
     if (base.length && base.length < 3) { err(f + ': ' + id + ' gives a part of a script (say, first and stuck go together)'); continue; }
     if (base.length && L.base[id]) { err(id + ': its script is in ' + L.base[id] + ' and in ' + f); continue; }
-    if (!base.length && !Object.keys(t.byType || {}).length && !Object.keys(t.byPage || {}).length) { err(f + ': ' + id + ' is empty'); continue; }
+    if (!base.length && !Object.keys(t.byType || {}).length && !Object.keys(t.byPage || {}).length && !Object.keys(t.byPack || {}).length) { err(f + ': ' + id + ' is empty'); continue; }
     const P = (L.points[id] = L.points[id] || { byType: {}, byPage: {} });
     if (base.length) { L.base[id] = f; for (const k of KEYS) P[k] = t[k]; }
     for (const [type, o] of Object.entries(t.byType || {})) {
@@ -52,6 +52,12 @@ for (const f of fs.readdirSync(DIR).filter((x) => /^[a-z]{2}-[a-z0-9]+(?:-weeks)
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !p.types.includes(typeOfSlug(slug))) err(f + ': ' + id + ' page ' + slug + ' is no page of the point\'s types');
       if (L.part[id + ' @' + slug]) err(id + ' ' + slug + ': in ' + L.part[id + ' @' + slug] + ' and in ' + f);
       if (partsOk(f + ': ' + id + ' ' + slug, o)) { L.part[id + ' @' + slug] = f; P.byPage[slug] = o; }
+    }
+    // byPack (2026-12-13): the point's script in ONE lesson (pack id), over everything else (assemble.js)
+    for (const [pack, o] of Object.entries(t.byPack || {})) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(pack)) err(f + ': ' + id + ' lesson ' + pack + ' is no pack id');
+      if (L.part[id + ' #' + pack]) err(id + ' ' + pack + ': in ' + L.part[id + ' #' + pack] + ' and in ' + f);
+      if (partsOk(f + ': ' + id + ' ' + pack, o)) { L.part[id + ' #' + pack] = f; P.byPack = P.byPack || {}; P.byPack[pack] = o; }
     }
   }
 }
@@ -71,6 +77,8 @@ for (const loc of Object.keys(byLoc)) {
     // script removed from a text file leaves the scripts file too
     const pages = Object.assign({}, t.byPage);
     if (Object.keys(pages).length) out.byPage = pages;
+    const lessons = Object.assign({}, t.byPack);
+    if (Object.keys(lessons).length) out.byPack = lessons;
     if (!out.say || !out.first || !out.stuck) { bad++; console.log('ERROR  ' + id + ': only worksheet types or pages are given and the scripts file holds no script for the point'); continue; }
     j.points[id] = out;
   }

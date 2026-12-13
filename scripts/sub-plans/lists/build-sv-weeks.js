@@ -2,9 +2,9 @@
 /**
  * A Swedish vikarielektion for EVERY school week (Daily Teaching System, Part 5.4 in the lesson form; 2026-12-09):
  * one lesson of 45 minutes for every week 1..N of each Swedish year plan (frontend/content/units/units.sv.json,
- * Lgr22): matematik for förskoleklass and åk 1-3, svenska for förskoleklass and åk 1-2. Svenska åk 3 and the NO and SO
- * plans have no plan yet; when one comes, add its pool (lists/sv-weeks-pools.js) and its line at the END of ORDER
- * below and run this file: every lesson that exists keeps its blocks and its pages (see ORDER).
+ * Lgr22): matematik for förskoleklass and åk 1-3, svenska for förskoleklass and åk 1-3 (svenska åk 3 added 2026-12-13
+ * at the end of ORDER). The NO and SO plans have no lessons yet; when one comes, add its pool (lists/sv-weeks-pools.js)
+ * and its line at the END of ORDER below and run this file: every lesson that exists keeps its blocks and its pages.
  *
  * A week lesson is review only (scripts/sub-plans/position.js, refusedWeek): a point of an earlier school year, a
  * point no Swedish plan teaches, or a point whose lesson the plan teaches by the end of that week. Gate P8 checks it.
@@ -59,6 +59,8 @@ const POOLS = require('./sv-weeks-pools.js');
 const ORDER = [
   ['fixed', 'K', 'math'], ['fixed', 'K', 'literacy'], ['fixed', '1', 'math'], ['fixed', '1', 'literacy'], ['fixed', '2', 'math'], ['fixed', '2', 'literacy'], ['fixed', '3', 'math'],
   ['weeks', 'K', 'literacy'], ['weeks', 'K', 'math'], ['weeks', '1', 'math'], ['weeks', '1', 'literacy'], ['weeks', '2', 'math'], ['weeks', '2', 'literacy'], ['weeks', '3', 'math'],
+  // svenska åk 3 (plan-3-literacy, 2026-12-13): at the end, so every lesson before it keeps its pages
+  ['fixed', '3', 'literacy'], ['weeks', '3', 'literacy'],
 ];
 
 // types looked at and left out (the reason, read from the page)
@@ -71,6 +73,13 @@ const EXCLUDED = {
   'G1-736': 'songs and rhymes the class teacher leads', 'G1-732': 'a talk the class teacher leads', 'G2-727': 'a group talk the class teacher leads', 'G2-731': 'listening to classmates present',
   'G2-730': 'a presentation prepared over several lessons', 'G2-728': 'telling the class', 'G1-743': 'a keyboard', 'G1-723': 'a dictation the class teacher gives', 'G2-709': 'a dictation the class teacher gives',
   'K-393': 'the title carries a placeholder', 'K-394': 'the title carries a placeholder', 'K-388': 'the title carries a placeholder', 'K-391': 'the title carries a placeholder',
+  // svenska åk 3 (SV-3a/SV-3b, read 2026-12-13)
+  'G3-741': 'a log kept over the chapters of the child\'s own chapter book', 'G3-748': 'a whole story planned and written over two pages: longer than one phase',
+  'G3-749': 'its hardest page works on the child\'s own earlier story', 'G3-752': 'its easiest page cuts out sentences and glues them in the diagram',
+  'G3-753': 'a whole fairy tale planned and written over two pages: longer than one phase', 'G3-766': 'a fact text written from facts the class has gathered (the hardest page asks for the source)',
+  'G3-770': 'sentences the class teacher reads aloud (a dictation)', 'G3-773': 'a class talk the class teacher leads', 'G3-774': 'listening to a text the class teacher reads aloud',
+  'G3-776': 'a presentation prepared over several lessons (the hardest page uses a computer)', 'G3-777': 'listening to classmates present', 'G3-778': 'cards to cut out',
+  'G3-781': 'a computer for every child', 'G3-782': 'its hardest page copies the child\'s own earlier text', 'G3-783': 'its hardest page makes the poster on a computer',
 };
 
 function parsePool(grade, subject) {
@@ -104,7 +113,10 @@ const problems = [];
 const planOf = (grade, subject) => unitsFile.plans.find((p) => p.id === 'plan-' + grade.toLowerCase() + '-' + subject);
 
 /** the assembler's way of handing out pages (scripts/sub-plans/assemble.js): core (or hard), then hard, then easy */
-const free = (used) => (y) => !used.has(y.slug) && !holidayPage('sv', y.slug) && !SKIP_PAGE.has(y.slug);
+// and the pages one school year's lessons of one subject do not hand out (skip-pages-lessons.json, as assemble.js)
+const SKIP_IN = (() => { const f = path.join(__dirname, '..', 'skip-pages-lessons.json'); const out = {}; if (!fs.existsSync(f)) return out; for (const [scope, list] of Object.entries(readJson(f).sv || {})) out[scope] = new Set(list.map((x) => x.slug)); return out; })();
+let SCOPE = '';
+const free = (used) => (y) => !used.has(y.slug) && !holidayPage('sv', y.slug) && !SKIP_PAGE.has(y.slug) && !(SKIP_IN[SCOPE] && SKIP_IN[SCOPE].has(y.slug));
 function takePages(used, type, level) {
   const pg = pages.get(type);
   const pick = (r) => { const x = pg[r].find(free(used)); if (x) used.add(x.slug); return x ? x.slug : null; };
@@ -122,6 +134,7 @@ const yearOf = (grade) => { if (!YEAR.has(grade)) YEAR.set(grade, { used: new Se
 for (const [what, grade, subject] of ORDER) {
   if (!planOf(grade, subject)) { console.log('note  ' + what + ' ' + grade + ' ' + subject + ': no plan in units.sv.json yet, skipped'); continue; }
   const { used, kindTypeUses } = yearOf(grade);
+  SCOPE = grade + ' ' + subject;
   const S = SUBJECTS[subject], G = GRADES[grade];
   if (what === 'fixed') {
     for (const d of file.packs.filter((x) => x.position !== 'week' && String(x.grade) === grade && x.subject === subject)) {

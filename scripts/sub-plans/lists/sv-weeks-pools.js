@@ -20,8 +20,9 @@
  * picture to its shadow, finding twins) is the second page of a förskoleklass lesson in the first weeks, before the
  * plans have taught enough to review.
  *
- * Svenska åk 3 has no plan yet: when units.sv.json gets plan-3-literacy, add `3.literacy` here and run the builder;
- * the lessons that exist keep their pages (see the order in lists/build-sv-weeks.js).
+ * Svenska åk 3 (plan-3-literacy, 2026-12-10) got its `3.literacy` pool on 2026-12-13; its two groups stand at the end of
+ * the order in lists/build-sv-weeks.js, so the lessons before them kept their pages. A later plan (NO, SO) is added
+ * the same way.
  */
 'use strict';
 module.exports = {
@@ -171,6 +172,29 @@ module.exports = {
         + '1:picture-sudoku G1-158; 2:add-sub-within-100-practice G2-393; 2:skip-count-5-10-100 G2-392; 2:symmetry-complete G2-264; 2:symmetry-complete G2-265; 2:symmetry-complete G2-268;'
         + '2:tangram-orientation G2-347; 3:balance-equations G3-350; 3:arithmetic-patterns G3-329; 3:parity-of-sums G3-386; 3:historical-numerals G3-647; 3:times-tables G3-407; 3:rounding G3-390;'
         + '3:symmetry G3-342; 3:right-angles G3-341; 3:arithmetic-patterns G3-327; 3:same-area G3-338; 3:thermometer G3-345',
+    },
+    // svenska åk 3 (2026-12-13): the pages of SV-3a/SV-3b (G3-737…784) first in every kind, so a phase reviews the
+    // points of the year where it can; then pages of åk 1-2 that a Swedish lesson already hands out with its script
+    // (spaced review of åk 2; puzzles to close)
+    literacy: {
+      morning: '3:commas-in-lists G3-768; 3:words-that-sound-alike G3-771; 3:och-or-att G3-759; 3:capital-or-small-letter G3-769; 3:future-tense G3-742;'
+        + '2:synonyms G2-358; 2:compound-words G2-330; 1:long-or-short-vowel G1-729; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722;'
+        + '2:plural-nouns G2-349; 2:articles-definite-indefinite G2-717; 2:hard-and-soft-vowels G2-719; 2:spoken-and-written-language G2-729; 2:spelling-rules G2-704; 2:two-meanings-in-sentences G2-724',
+      reading: '3:story-evidence G3-738; 3:prepare-reading-aloud G3-737; 3:central-message G3-740; 3:characters-actions G3-739; 3:folk-tale-features G3-751; 3:norse-myths G3-754; 3:know-an-author G3-757;'
+        + '3:poem-rhyme-simile-repetition G3-755; 3:answer-with-evidence G3-760; 3:text-features-search-tools G3-761; 3:search-words G3-762; 3:who-wrote-it-and-why G3-763; 3:take-notes-and-sort G3-764;'
+        + '3:maps-diagrams-photos G3-765; 3:revise-a-story G3-750;'
+        + '2:read-and-answer G2-254; 2:read-and-answer G2-269; 2:reading-in-phrases G2-710; 2:hard-words-detective G2-712; 2:text-features G2-738; 2:mystery-animal G2-343; 2:compare-two-animals G2-342',
+      phonics: '3:future-tense G3-742; 3:parts-of-speech G3-743; 3:capital-or-small-letter G3-769; 3:end-marks-own-texts G3-767; 3:commas-in-lists G3-768; 3:och-or-att G3-759; 3:words-that-sound-alike G3-771; 3:dictionary-glossary G3-772;'
+        + '2:spelling-rules G2-704; 2:m-or-mm G2-708; 2:vowel-length-word-pairs G2-706; 2:hard-and-soft-vowels G2-719; 2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722; 2:two-meanings-in-sentences G2-724;'
+        + '2:articles-definite-indefinite G2-717; 2:plural-nouns G2-349; 2:spoken-and-written-language G2-729',
+      writing: '3:story-opening G3-744; 3:describe-the-setting G3-745; 3:time-words-in-stories G3-746; 3:dialogue-and-description G3-747; 3:write-a-poem G3-756; 3:comics-and-picture-books G3-758;'
+        + '3:write-a-letter-or-invitation G3-779; 3:book-review G3-780; 3:write-for-a-reader G3-784;'
+        + '2:sentence-boundaries G2-274; 2:describe-a-picture G2-299; 2:describe-a-character G2-734',
+      closing: '1:mazes G1-420; 1:mazes G1-421; 1:mazes G1-422; 1:mazes G1-423; 1:mazes G1-424; 1:mazes G1-425; 1:find-the-differences G1-412; 1:find-the-differences G1-413; 1:find-the-differences G1-414;'
+        + '1:find-the-differences G1-415; 1:picture-sudoku G1-158; 2:two-meanings-in-sentences G2-724; 1:rhyming G1-346; 1:read-and-follow G1-342;'
+        + '3:words-that-sound-alike G3-771; 3:commas-in-lists G3-768; 3:och-or-att G3-759; 3:capital-or-small-letter G3-769;'
+        + '2:synonyms G2-358; 2:m-or-mm G2-708; 2:plural-nouns G2-349; 2:spoken-and-written-language G2-729; 2:vowel-length-word-pairs G2-706; 2:compound-words G2-330; 2:articles-definite-indefinite G2-717;'
+        + '2:sj-sound G2-720; 2:tj-sound G2-721; 2:j-sound G2-722; 2:hard-and-soft-vowels G2-719; K:spot-the-difference K-398; K:spot-the-difference K-399',
     },
   },
 };

@@ -54,6 +54,31 @@
     "paper"
    ]
   },
+  "alfabetisk-ordning-g3772": {
+   "pictures": [],
+   "words": [
+    "apa",
+    "bil",
+    "båt",
+    "hjort",
+    "hjälm"
+   ]
+  },
+  "alfabetisk-ordning-g3772-2": {
+   "pictures": [],
+   "words": [
+    "brev",
+    "bro",
+    "bröd",
+    "ros",
+    "räv",
+    "sax",
+    "sjö",
+    "skepp",
+    "ägg",
+    "öga"
+   ]
+  },
   "all-about-me-k342-2": {
    "pictures": [
     "cat",
@@ -1355,6 +1380,10 @@
     "händer"
    ]
   },
+  "bildserier-g3744-2": {
+   "pictures": [],
+   "words": []
+  },
   "bildserier-k379": {
    "pictures": [],
    "words": []
@@ -1402,6 +1431,18 @@
     "skjorta"
    ]
   },
+  "bokstavskombinationer-g2720-2": {
+   "pictures": [
+    "shirt",
+    "star",
+    "turtle"
+   ],
+   "words": [
+    "sjö",
+    "skjorta",
+    "sköldpadda"
+   ]
+  },
   "bokstavskombinationer-g2721": {
    "pictures": [
     "church",
@@ -1418,6 +1459,25 @@
     "kyrka",
     "kälke",
     "känguru",
+    "tjur"
+   ]
+  },
+  "bokstavskombinationer-g2721-2": {
+   "pictures": [
+    "church",
+    "fridge",
+    "kangaroo",
+    "skirt",
+    "sled"
+   ],
+   "words": [
+    "kjol",
+    "kylskåp",
+    "kyrka",
+    "kälke",
+    "känguru",
+    "kök",
+    "körsbär",
     "tjur"
    ]
   },
@@ -4189,6 +4249,10 @@
    "pictures": [],
    "words": []
   },
+  "finn-fem-fel-k399": {
+   "pictures": [],
+   "words": []
+  },
   "finn-fem-fel-k399-10": {
    "pictures": [],
    "words": []
@@ -4587,6 +4651,29 @@
     "cykel",
     "höna"
    ]
+  },
+  "fyll-i-ratt-ord-g2349-3": {
+   "pictures": [
+    "banana",
+    "coconut",
+    "doll",
+    "horse",
+    "motorcycle",
+    "rocket",
+    "tiger"
+   ],
+   "words": [
+    "gås",
+    "kammar"
+   ]
+  },
+  "fyll-i-ratt-ord-g3759": {
+   "pictures": [],
+   "words": []
+  },
+  "fyll-i-ratt-ord-g3759-2": {
+   "pictures": [],
+   "words": []
   },
   "gefuehle-erkennen-g2658": {
    "pictures": [
@@ -6228,6 +6315,14 @@
     "robot",
     "scooter"
    ],
+   "words": []
+  },
+  "kanslor-g3739": {
+   "pictures": [],
+   "words": []
+  },
+  "kanslor-g3784": {
+   "pictures": [],
    "words": []
   },
   "kanslor-k735": {
@@ -8029,6 +8124,13 @@
     "pizzor"
    ]
   },
+  "lasforstaelse-g2254": {
+   "pictures": [],
+   "words": [
+    "cykel",
+    "cyklar"
+   ]
+  },
   "lasforstaelse-g2254-2": {
    "pictures": [],
    "words": [
@@ -8131,6 +8233,139 @@
     "maskar",
     "skalbaggar",
     "sniglar"
+   ]
+  },
+  "lasforstaelse-g2738-2": {
+   "pictures": [
+    "ant",
+    "fox",
+    "hedgehog",
+    "owl",
+    "squirrel"
+   ],
+   "words": [
+    "bok",
+    "maskar",
+    "skalbaggar",
+    "sniglar"
+   ]
+  },
+  "lasforstaelse-g3737": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3737-2": {
+   "pictures": [],
+   "words": [
+    "hund"
+   ]
+  },
+  "lasforstaelse-g3738-2": {
+   "pictures": [],
+   "words": [
+    "glasögon"
+   ]
+  },
+  "lasforstaelse-g3738-3": {
+   "pictures": [],
+   "words": [
+    "fisk",
+    "smör"
+   ]
+  },
+  "lasforstaelse-g3740": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3740-2": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3751": {
+   "pictures": [],
+   "words": [
+    "bord"
+   ]
+  },
+  "lasforstaelse-g3754": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3757": {
+   "pictures": [],
+   "words": [
+    "böcker"
+   ]
+  },
+  "lasforstaelse-g3757-2": {
+   "pictures": [],
+   "words": [
+    "böcker"
+   ]
+  },
+  "lasforstaelse-g3758": {
+   "pictures": [
+    "dog"
+   ],
+   "words": [
+    "händer"
+   ]
+  },
+  "lasforstaelse-g3758-2": {
+   "pictures": [
+    "cat"
+   ],
+   "words": [
+    "händer"
+   ]
+  },
+  "lasforstaelse-g3760": {
+   "pictures": [
+    "hedgehog"
+   ],
+   "words": [
+    "gräs"
+   ]
+  },
+  "lasforstaelse-g3761": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3762": {
+   "pictures": [],
+   "words": [
+    "blomma",
+    "blommor",
+    "ekorrar",
+    "ekorre",
+    "hund",
+    "igelkott",
+    "mars",
+    "maskar",
+    "pannkakor",
+    "skalbaggar",
+    "trädgård",
+    "älg",
+    "älgar"
+   ]
+  },
+  "lasforstaelse-g3763": {
+   "pictures": [],
+   "words": []
+  },
+  "lasforstaelse-g3764": {
+   "pictures": [],
+   "words": [
+    "ägg"
+   ]
+  },
+  "lasforstaelse-g3765-2": {
+   "pictures": [],
+   "words": [
+    "fjädrar",
+    "fågel",
+    "fåglar",
+    "ägg"
    ]
   },
   "lasforstaelse-k741": {
@@ -10225,6 +10460,34 @@
     "bok"
    ]
   },
+  "meningsbyggnad-g2729-2": {
+   "pictures": [],
+   "words": [
+    "bok"
+   ]
+  },
+  "meningsbyggnad-g2729-3": {
+   "pictures": [],
+   "words": []
+  },
+  "meningsbyggnad-g2729-4": {
+   "pictures": [],
+   "words": [
+    "bok"
+   ]
+  },
+  "meningsbyggnad-g2729-5": {
+   "pictures": [],
+   "words": [
+    "bok"
+   ]
+  },
+  "meningsbyggnad-g3746": {
+   "pictures": [],
+   "words": [
+    "händer"
+   ]
+  },
   "meningsbyggnad-hushall-sv-g1283-2": {
    "pictures": [
     "broom",
@@ -11820,6 +12083,83 @@
     "penna",
     "räv",
     "öga"
+   ]
+  },
+  "ordklasser-g2717-3": {
+   "pictures": [
+    "apple",
+    "car",
+    "ear",
+    "glass",
+    "house",
+    "lion",
+    "monkey",
+    "owl",
+    "pencil",
+    "present",
+    "rose"
+   ],
+   "words": [
+    "apa",
+    "bil",
+    "båt",
+    "glas",
+    "hund",
+    "katt",
+    "lejon",
+    "paket",
+    "penna",
+    "ros",
+    "uggla",
+    "äpple",
+    "öra"
+   ]
+  },
+  "ordklasser-g2717-4": {
+   "pictures": [
+    "cup",
+    "cushion",
+    "ear",
+    "fox",
+    "house",
+    "lion",
+    "owl",
+    "pig",
+    "seal",
+    "tent",
+    "tomato"
+   ],
+   "words": [
+    "båt",
+    "gris",
+    "hund",
+    "katt",
+    "kopp",
+    "kudde",
+    "lejon",
+    "räv",
+    "säl",
+    "tomat",
+    "tält",
+    "uggla",
+    "öra"
+   ]
+  },
+  "ordklasser-g3743": {
+   "pictures": [],
+   "words": [
+    "fjäril",
+    "katt",
+    "korg",
+    "skål"
+   ]
+  },
+  "ordklasser-g3743-2": {
+   "pictures": [],
+   "words": [
+    "katt",
+    "rep",
+    "smörgåsar"
    ]
   },
   "ordningstal-fordon-k336": {
@@ -17935,6 +18275,41 @@
     "volleyboll"
    ]
   },
+  "skriv-till-bilden-djur-g2299": {
+   "pictures": [
+    "bat",
+    "fish",
+    "panda",
+    "rabbit"
+   ],
+   "words": [
+    "fisk",
+    "fladdermus",
+    "kanin",
+    "panda"
+   ]
+  },
+  "skriv-till-bilden-g3745": {
+   "pictures": [],
+   "words": []
+  },
+  "skriv-till-bilden-g3750": {
+   "pictures": [],
+   "words": []
+  },
+  "skriv-till-bilden-g3756": {
+   "pictures": [],
+   "words": [
+    "händer"
+   ]
+  },
+  "skriv-till-bilden-g3780": {
+   "pictures": [],
+   "words": [
+    "bok",
+    "författare"
+   ]
+  },
   "skriv-till-bilden-havsliv-g2299-5": {
    "pictures": [
     "coral",
@@ -18392,6 +18767,30 @@
     "skirt"
    ]
   },
+  "stavningsregler-g2704": {
+   "pictures": [
+    "banana",
+    "bus",
+    "hat",
+    "pencil",
+    "present",
+    "swan",
+    "tomato"
+   ],
+   "words": [
+    "banan",
+    "buss",
+    "glass",
+    "hatt",
+    "matta",
+    "mopp",
+    "paket",
+    "penna",
+    "stekpanna",
+    "svan",
+    "tomat"
+   ]
+  },
   "stavningsregler-g2704-2": {
    "pictures": [
     "banana",
@@ -18629,6 +19028,88 @@
     "skål"
    ]
   },
+  "stavningsregler-g2719-3": {
+   "pictures": [
+    "cat",
+    "church",
+    "comb",
+    "cookie",
+    "cucumber",
+    "goat",
+    "kangaroo"
+   ],
+   "words": [
+    "get",
+    "gurka",
+    "kaka",
+    "kam",
+    "katt",
+    "korg",
+    "kyrka",
+    "känguru",
+    "kök",
+    "sked",
+    "skål"
+   ]
+  },
+  "stavningsregler-g2719-4": {
+   "pictures": [
+    "cat",
+    "cookie",
+    "cup",
+    "fork",
+    "fridge",
+    "kangaroo",
+    "sled",
+    "swing"
+   ],
+   "words": [
+    "gaffel",
+    "get",
+    "gunga",
+    "gurka",
+    "kaka",
+    "katt",
+    "kopp",
+    "korg",
+    "kyckling",
+    "kylskåp",
+    "kyrka",
+    "kälke",
+    "känguru",
+    "sked",
+    "skål"
+   ]
+  },
+  "stavningsregler-g2719-5": {
+   "pictures": [
+    "church",
+    "comb",
+    "cucumber",
+    "fork",
+    "fridge",
+    "goat",
+    "kangaroo",
+    "pinecone",
+    "swing"
+   ],
+   "words": [
+    "gaffel",
+    "get",
+    "gunga",
+    "gurka",
+    "kam",
+    "katt",
+    "kotte",
+    "kyckling",
+    "kylskåp",
+    "kyrka",
+    "känguru",
+    "kök",
+    "sked",
+    "skål"
+   ]
+  },
   "stavningsregler-g2722": {
    "pictures": [
     "candle",
@@ -18641,6 +19122,13 @@
     "get",
     "jacka",
     "jul"
+   ]
+  },
+  "stavningsregler-g3771": {
+   "pictures": [],
+   "words": [
+    "jul",
+    "kål"
    ]
   },
   "stellenwert-g1563": {
@@ -18717,6 +19205,98 @@
     "påfåglar",
     "svanar",
     "tuppar"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-fordon-g2274": {
+   "pictures": [
+    "ambulance",
+    "canoe",
+    "forklift",
+    "motorcycle",
+    "submarine"
+   ],
+   "words": [
+    "ambulanser",
+    "gaffeltruckar",
+    "kanoter",
+    "motorcyklar",
+    "ubåtar"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3747-2": {
+   "pictures": [],
+   "words": [
+    "bullar"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3767": {
+   "pictures": [],
+   "words": [
+    "snögubbe",
+    "vantar"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3767-2": {
+   "pictures": [],
+   "words": [
+    "bok",
+    "glass",
+    "krabba",
+    "sand"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3768-2": {
+   "pictures": [
+    "backpack",
+    "beanie",
+    "binoculars",
+    "kite",
+    "pencil",
+    "photography",
+    "spoon"
+   ],
+   "words": [
+    "björkar",
+    "ekar",
+    "ficklampor",
+    "fotboll",
+    "granar",
+    "grisar",
+    "gröt",
+    "hästar",
+    "kor",
+    "smörgås",
+    "sovsäckar",
+    "tallar",
+    "tält",
+    "ägg",
+    "äpple"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3769": {
+   "pictures": [],
+   "words": [
+    "jul"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3769-2": {
+   "pictures": [],
+   "words": [
+    "påsk"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3769-3": {
+   "pictures": [],
+   "words": [
+    "mars",
+    "påsk"
+   ]
+  },
+  "stor-bokstav-och-skiljetecken-g3769-4": {
+   "pictures": [],
+   "words": [
+    "jul",
+    "påsk"
    ]
   },
   "stor-bokstav-och-skiljetecken-mat-sv-g2274-6": {
@@ -20109,6 +20689,36 @@
     "play",
     "ribbon",
     "tapes"
+   ]
+  },
+  "verb-presens-och-preteritum-g3742-2": {
+   "pictures": [],
+   "words": [
+    "bok",
+    "glass",
+    "händer"
+   ]
+  },
+  "verb-presens-och-preteritum-g3742-3": {
+   "pictures": [],
+   "words": [
+    "fotboll",
+    "händer"
+   ]
+  },
+  "verb-presens-och-preteritum-g3742-4": {
+   "pictures": [],
+   "words": [
+    "händer"
+   ]
+  },
+  "verb-presens-och-preteritum-g3742-5": {
+   "pictures": [],
+   "words": [
+    "brev",
+    "bullar",
+    "dricka",
+    "händer"
    ]
   },
   "verbformen-g2337": {

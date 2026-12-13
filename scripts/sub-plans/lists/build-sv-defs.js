@@ -11,7 +11,8 @@
  * These 21 lessons make the hub (/sv/sub-plans) what the German hub is: live lessons a teacher can open; the lessons
  * for every week of a plan come after them (lists/build-sv-weeks.js, which also puts the file in its final order).
  *
- * A plan that does not exist yet (svenska åk 3 and the NO and SO plans on 2026-12-09) has no lessons here; when it
+ * Svenska åk 3 got its three lessons on 2026-12-13 (its plan came 2026-12-10).
+ * A plan that does not exist yet (the NO and SO plans on 2026-12-13) has no lessons here; when it
  * comes, add its three lessons and run this file and then lists/build-sv-weeks.js: the new lessons stand AFTER the
  * lessons that exist, so those keep their pages.
  *
@@ -74,6 +75,12 @@ const LESSONS = {
       early: [['morning', 10, '3:times-tables', 'G3-364'], ['math', 15, '3:column-regrouping', 'G3-359'], ['problems', 10, '2:two-step-word-problems', 'G2-511'], ['closing', 10, '1:mazes', 'G1-422']],
       middle: [['morning', 10, '3:times-tables', 'G3-367'], ['math', 15, '3:mult-div-relationship', 'G3-311'], ['problems', 10, '3:muldiv-word-problems', 'G3-372'], ['closing', 10, '2:add-sub-within-100-practice', 'G2-393']],
       late: [['morning', 10, '3:times-tables', 'G3-405'], ['math', 15, '3:area-model', 'G3-313'], ['numbers', 10, '3:time-to-minute', 'G3-354'], ['closing', 10, '3:parity-of-sums', 'G3-386']],
+    },
+    // svenska åk 3 (plan-3-literacy, 2026-12-13)
+    literacy: {
+      early: [['morning', 10, '2:compound-words', 'G2-330'], ['reading', 15, '3:story-evidence', 'G3-738'], ['writing', 10, '3:story-opening', 'G3-744'], ['closing', 10, '1:find-the-differences', 'G1-413']],
+      middle: [['morning', 10, '3:future-tense', 'G3-742'], ['reading', 15, '3:poem-rhyme-simile-repetition', 'G3-755'], ['writing', 10, '3:dialogue-and-description', 'G3-747'], ['closing', 10, '1:find-the-differences', 'G1-414']],
+      late: [['morning', 10, '3:commas-in-lists', 'G3-768'], ['reading', 15, '3:maps-diagrams-photos', 'G3-765'], ['writing', 10, '3:write-a-letter-or-invitation', 'G3-779'], ['closing', 10, '1:find-the-differences', 'G1-415']],
     },
   },
 };

@@ -2828,3 +2828,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - New and reusable: `byPack` scripts and `skip-pages-lessons.json`. 10 defects in published pages are queued in DEFECT-QUEUE for the sv batch, among them the vocab word «gopher».
 - The deploy gate had been failing since `d34f09215`: the NOSO-2 types had no teaching points. They now have 14 new grade-2 points with their Lgr22 rows (`add-points-noso2.sv.js`).
 - Teacher files (821) uploaded; looks rebuilt and pruned. Both new pages answer 200 on the origin. Next: (b) NOSO-2 review + publish yfu.
+
+**2026-12-13/14 — English E1, E2, E5 + tracking V, T2, T3 — live (`5d4371df8` … `c1aee6218`).** 141.8 units since 12-13 18:26 (main 21.7, 14 agents 120.1).
+- E5: year plans to full teaching weeks, coverage en 0 gaps. E1 + E2: readers 63 → 183 books (385 pages noindex), booklet format G-I, 27 hubs indexable.
+- V: /class-links page, "Assign to my class" (pages, units, checks, reader books), homepage door — behind CLASS_RESULTS_ENABLED.
+- T2: all 203 activities give marks (171 report every try). T3: 786 check screen forms (82% of parts on screen), "By check" table with what to do next.
+- Native reviews: class links 57, T3 strings 99 findings, all applied. Next: E3 (running), E4, E6, then T1 switch-on + launch walk.

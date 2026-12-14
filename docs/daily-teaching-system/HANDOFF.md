@@ -46,7 +46,12 @@
      Live list for build-hubs: deck folders `decks/en/readers-k6xx-<unit>` WITHOUT `-vN` (those are old versions).
      Readers publish: generate wave-rdr-en → screen gate → scp `_staging/rdr` → dry run → delete the collided ZIPs
      (already-live books) → `--noindex --confirm` → `after-publish.sh rdr k628,k629,k630,k631` → build-hubs → deploy.
-   - (E2-E4) **Readers batches 2-4** to ≥ 300 (B2 builder: booklet + 60 books, `stage-f\readers-en\b2\BRIEF-E2.md`).
+   - (E2) DONE 2026-12-14 (`f249e2c20`, live): booklet format (G-I), 183 books, 385 pages noindex, 27 hubs indexable +
+     in the sitemap; the book card carries "Assign to my class". G books run 97-110 words.
+   - (E3-E4) **Readers batches 3-4** to ≥ 300: B3 builder RUNNING (`stage-f\readers-en\b3\BRIEF-E3.md`, 183 → 243);
+     then one US early-reading reviewer over `b3\DUMP-E3.md` (copy `b2\REVIEW-BRIEF-E2.md`), fix via the same builder,
+     full wave + publish recipe below; then B4 (sets 28-34 x 3, Level H 14, I 25) the same way. Screen gate: a protocol
+     timeout crash = a busy machine, rerun (2026-12-14: 40 such crashes, 60/60 on rerun).
    - (E5) DONE 2026-12-13 (`5d4371df8`, `b023dc640`): 9 lessons, coverage en 0 gaps, US review applied, live.
    - (E6) **Sub plans, the rest of §13:** half days and single-subject lessons for every week K-3 (derived from the full
      days' blocks), preschool sub days for the theme plan.
@@ -56,7 +61,10 @@
      teachers cannot misread) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
      scripts/class-results/tests/all.js --live`, the launch walk (PART-9-DESIGN §9 steps 5-6: a numbers-only class with
      a Level Set, a single page, a maker link, an activity, a reader; dashboard; delete; `tests/live-dark.js` must FAIL
-     at step 1). Numbers-only: first names stay off (legal decision). (T2) the 167 activities that judge their own tries
+     at step 1). Numbers-only: first names stay off (legal decision). **T2 DONE** (`84d391f3e`), **T3 DONE**
+     (`c1aee6218`, behind the switch; 786 screen forms uploaded to `/var/www/lcs-media/check-screens/<loc>` by
+     `scripts/assessments/upload-check-screens.sh <loc>` — rebuild + re-upload whenever a check changes; write boxes:
+     a capital first letter is right, a missing capital is not). Was: (T2) the 167 activities that judge their own tries
      report marks: `api.track('task:try', { ok })` at their own Check (PART-9-DESIGN §11 contract), activity regression.
      (T3) §13 Assessments "results in the class dashboard when taken on screen": unit checks, year checks and placement
      on screen through a class link, reported by the same contract.

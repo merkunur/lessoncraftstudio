@@ -146,7 +146,9 @@ const CAP_CLOSING = 3, CAP_LOWER_G3 = 2;
 // writing a new script never moves a page to another week)
 const scripted = new Set(readJson(OUT).packs.filter((p) => p.position !== 'week').flatMap((p) => p.blocks.map((b) => b.point)));
 const file = readJson(OUT);
-const fixed = file.packs.filter((p) => p.position !== 'week');
+const fixed = file.packs.filter((p) => p.position !== 'week' && p.position !== 'theme');
+// the preschool theme days (lists/build-en-preschool.js, 2026-12-14) stay at the end of the file as they are
+const themeDays = file.packs.filter((p) => p.position === 'theme');
 const before = new Map(file.packs.filter((p) => p.position === 'week').map((p) => [p.id, p]));
 const problems = [];
 
@@ -249,5 +251,5 @@ fs.mkdirSync(path.join(REPO, 'out', 'sub-plans'), { recursive: true });
 fs.writeFileSync(path.join(REPO, 'out', 'sub-plans', 'weeks-plan.json'), JSON.stringify(plan, null, 1) + '\n');
 if (PLAN_ONLY) { console.log('plan only: out/sub-plans/weeks-plan.json (' + plan.length + ' blocks); nothing written'); process.exit(0); }
 const allWeeks = ONLY.length ? ['K', '1', '2', '3'].flatMap((g) => (ONLY.includes(g) ? weekPacks.filter((p) => String(p.grade) === g) : file.packs.filter((p) => p.position === 'week' && String(p.grade) === g))) : weekPacks;
-fs.writeFileSync(OUT, JSON.stringify({ $comment: file.$comment, packs: fixed.concat(allWeeks) }, null, 1) + '\n');
+fs.writeFileSync(OUT, JSON.stringify({ $comment: file.$comment, packs: fixed.concat(allWeeks, themeDays) }, null, 1) + '\n');
 console.log('en: ' + fixed.length + ' days kept, ' + weekPacks.length + ' week days → ' + path.relative(REPO, OUT));

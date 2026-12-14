@@ -51,7 +51,7 @@ function head(p, method = 'HEAD') {
     if (l.tool) add('/' + loc + '/tools/' + l.tool.slug, who, 'html');
     if (l.maker) add('/' + loc + '/worksheet-makers/' + l.maker.slug, who, 'html');
   }
-  for (const p of packs) for (const b of p.blocks) { const who = p.id + ' block ' + b.key; page(b.core, who); if (b.easy) page(b.easy, who); if (b.hard) page(b.hard, who); }
+  for (const p of packs) for (const b of p.blocks) { const who = p.id + ' block ' + b.key; if (b.core) page(b.core, who); if (b.easy) page(b.easy, who); if (b.hard) page(b.hard, who); }
   let bad = 0, n = 0;
   for (const [p, [who, type]] of want) {
     let r = await head(p);

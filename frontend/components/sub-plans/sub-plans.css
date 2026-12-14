@@ -39,3 +39,23 @@
 .sp-weeks-list { list-style: none; margin: 0; padding: 0 18px 8px; display: grid; column-gap: 20px; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
 .sp-weeks-list a, .sp-weeks-binder a { display: inline-block; padding: 12px 0; font-weight: 600; }
 .sp-weeks-binder { margin: 0; padding: 0 18px 12px; }
+
+/* the versions of a day (2026-12-14): full day, half days, single lessons, chosen in the Teacher-only box; each choice
+   is a tap target of its own, the chosen one outlined */
+.sp-versions { display: grid; gap: 12px; }
+.sp-versions-set { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 8px; }
+.sp-versions-legend { padding: 0; margin-bottom: 6px; font-weight: 700; font-size: 1.0625rem; color: #fff; }
+.sp-version { display: flex; align-items: flex-start; gap: 12px; min-height: 48px; padding: 10px 14px; border: 2px solid rgba(255, 255, 255, 0.35); border-radius: 12px; cursor: pointer; }
+.sp-version:hover { border-color: rgba(255, 255, 255, 0.7); }
+.sp-version.is-chosen { border-color: #fff; background: rgba(255, 255, 255, 0.1); }
+.sp-version:has(input:focus-visible) { outline: 3px solid #ffd27a; outline-offset: 2px; }
+.sp-version input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--coral); }
+.sp-version-text { display: grid; gap: 2px; }
+.sp-version-name { font-weight: 700; color: #fff; }
+.sp-version-facts { font-size: 0.875rem; color: #d6ebe6; }
+.un-teacher .sp-version-note { font-size: 0.9375rem; line-height: 1.5; color: #e8f3f0; background: rgba(0, 0, 0, 0.14); border-radius: 10px; padding: 10px 12px; }
+
+/* a preschool theme day: a part the guest teacher leads without a page, and the link to the theme unit */
+.sp-day-nopage { padding: 4px 0 10px; color: var(--ink-soft); font-style: italic; }
+.sp-unit-link { margin-top: 10px; }
+.sp-unit-link a { font-weight: 700; }

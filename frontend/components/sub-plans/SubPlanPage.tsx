@@ -2,7 +2,11 @@
  *
  * The page says plainly what is in the pack and shows the day and two of its pages to everyone; the pack itself (the
  * guest teacher pages and the whole day in one file) is Teacher-only and goes through the gate. Same look as a unit's
- * page (components/units/units.css) with the day as a timetable. */
+ * page (components/units/units.css) with the day as a timetable.
+ *
+ * 2026-12-14: a full day that comes in versions (half days, single lessons) lets the teacher choose what to print in
+ * the Teacher-only box (SubPackVersions); a preschool theme day (form 'preschool') names its theme unit, shows which
+ * parts have no page and which page the guest teacher only holds up. */
 import '@/components/units/units.css';
 import '@/components/sub-plans/sub-plans.css';
 import { baloo2, nunito } from '@/lib/fonts/direction-a';
@@ -13,8 +17,9 @@ import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { fill, pageHref, pageThumb } from '@/lib/units';
-import { SubPack, SubUi, subBinderFile, subPackPdfList, subPackScriptFile } from '@/lib/sub-plans';
+import { SubBlock, SubPack, SubUi, SubVersion, subBinderFile, subPackPdfList, subPackScriptFile } from '@/lib/sub-plans';
 import UnitBundleButton from '@/components/units/UnitBundleButton';
+import SubPackVersions, { SubVersionOption } from '@/components/sub-plans/SubPackVersions';
 import SaveToCollectionsButton from '@/components/units/SaveToCollectionsButton';
 import { TeacherFileClicks } from '@/components/tracking/PathEvents';
 import TeacherGate from '@/components/teacher-gate/TeacherGate';
@@ -22,7 +27,7 @@ import { getTeacherGate } from '@/lib/teacher-gate';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
 
-export default async function SubPlanPage({ locale, pack, ui, others = [], prev = null, next = null }: { locale: string; pack: SubPack; ui: SubUi; others?: SubPack[]; prev?: SubPack | null; next?: SubPack | null }) {
+export default async function SubPlanPage({ locale, pack, ui, others = [], prev = null, next = null, unit = null }: { locale: string; pack: SubPack; ui: SubUi; others?: SubPack[]; prev?: SubPack | null; next?: SubPack | null; unit?: { title: string; slug: string } | null }) {
   const [tLevel, tTier, tBreadcrumb] = await Promise.all([
     getTranslations({ locale, namespace: 'seo.educational_level' }),
     getTranslations({ locale, namespace: 'pricingPage.tier' }),
@@ -37,10 +42,38 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
   const isWeek = pack.position === 'week';
   const binderHref = isWeek && ui.binderBtn ? teacherFileHref(locale, subBinderFile(pack.grade)) : null;
   const pdfs = subPackPdfList(locale, pack);
-  const sheets = pack.blocks.reduce((n, b) => n + 1 + (b.hard ? 1 : 0) + (b.easy ? 1 : 0), 0);
-  const inside = [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass];
-  // two sample pages: the reading block and the math block (every pack has both)
-  const samples = ['reading', 'math'].map((k) => pack.blocks.find((b) => b.key === k)).filter(Boolean) as SubPack['blocks'];
+  const sheets = pack.blocks.reduce((n, b) => n + (b.core ? 1 : 0) + (b.hard ? 1 : 0) + (b.easy ? 1 : 0), 0);
+  // a preschool theme day (2026-12-14): parts of the day, not blocks of seat work
+  const pre = pack.form === 'preschool';
+  // the versions of the day (half days, single lessons), named in a sentence: "a morning half day, … and a math lesson"
+  const versions = pack.versions ?? [];
+  const older = pack.grade === '2' || pack.grade === '3';
+  const listOf = (names: string[]) => new Intl.ListFormat(locale, { type: 'conjunction' }).format(names);
+  const inside = pre
+    ? [ui.insideNote, fill(ui.pkInsideScript, { n: pack.blocks.length }), fill(ui.pkInsidePages, { n: sheets }), ui.insideForms, ui.insideClass]
+    : [ui.insideNote, fill(ui.insideScript, { n: pack.blocks.length }), fill(ui.insidePages, { n: sheets }), ui.insideForms, ui.insideClass,
+      ...(versions.length && ui.verInside ? [fill(ui.verInside, { list: listOf(versions.map((v) => ui[`verName_${v.id}`])) })] : [])];
+  // two sample pages: the reading block and the math block (every pack has both); a preschool day: table time and art
+  const samples = (pre ? ['table', 'art'] : ['reading', 'math']).map((k) => pack.blocks.find((b) => b.key === k && b.core)).filter(Boolean) as SubBlock[];
+  // what the teacher may print: the full day, then each version, with its own note, timing and files
+  const lessonName = (v: SubVersion, b: SubBlock) => (v.open && b.key === 'morning' ? ui.verBlockMorning : v.open && b.key === 'closing' ? ui.verBlockLast : ui[`block_${b.key}`]);
+  const options: SubVersionOption[] = versions.length ? [
+    { id: 'full-day', label: ui['verLabel_full-day'], facts: fill(ui.verFactsDay, { n: pack.blocks.length, minutes: pack.minutes }), note: null, guideHref: scriptHref, pdfs, fileName: `${pack.slug}.pdf` },
+    ...versions.map((v) => {
+      const blocks = v.blocks.map((i) => pack.blocks[i]);
+      return {
+        id: v.id,
+        label: ui[`verLabel_${v.id}`],
+        facts: fill(v.open ? ui.verFactsLesson : ui.verFactsDay, { n: blocks.length, minutes: v.minutes }),
+        // the text of the grade first (grades 2 and 3: '_23'); a lesson of an hour or more adds a stretch between pages
+        note: fill(ui[`verNote_${v.id}_${pack.grade}`] || (older && ui[`verNote_${v.id}_23`]) || ui[`verNote_${v.id}`], { n: blocks.length, minutes: v.minutes, open: v.open ?? 0, close: v.close ?? 0, list: listOf(blocks.map((b) => lessonName(v, b).toLowerCase())) })
+          + (v.open && v.minutes >= 60 && ui.verStretch ? ` ${ui.verStretch}` : ''),
+        guideHref: teacherFileHref(locale, subPackScriptFile(pack, v)),
+        pdfs: subPackPdfList(locale, pack, v),
+        fileName: `${pack.slug}-${v.id}.pdf`,
+      };
+    }),
+  ] : [];
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -71,13 +104,14 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
         {pack.status === 'pilot' ? <p className="un-pilot" role="note">{ui.pilotBanner}</p> : null}
 
         <header className="un-head">
-          <p className="un-eyebrow">{[gradeLabel, ui.packWord, isWeek ? fill(ui.weekWord, { n: pack.week ?? '' }) : ui[`position_${pack.position}`]].join(' · ')}</p>
+          <p className="un-eyebrow">{[gradeLabel, ui.packWord, isWeek ? fill(ui.weekWord, { n: pack.week ?? '' }) : pre ? unit?.title ?? '' : ui[`position_${pack.position}`]].filter(Boolean).join(' · ')}</p>
           <h1 className="un-title">{pack.title}</h1>
           <p className="un-facts">
-            <span>{fill(ui.factBlocks, { n: pack.blocks.length })}</span>
-            <span>{fill(ui.factMinutes, { n: pack.minutes })}</span>
-            <span>{isWeek ? fill(ui.weekFact, { n: pack.week ?? '' }) : ui.factReview}</span>
+            <span>{fill(pre ? ui.pkFactBlocks : ui.factBlocks, { n: pack.blocks.length })}</span>
+            <span>{fill(pre ? ui.pkFactMinutes : ui.factMinutes, { n: pack.minutes })}</span>
+            <span>{isWeek ? fill(ui.weekFact, { n: pack.week ?? '' }) : pre ? ui.pkFactReview : ui.factReview}</span>
           </p>
+          {pre && unit ? <p className="sp-unit-link">{ui.pkUnitLead} <a href={`/${locale}/units/${unit.slug}`}>{unit.title}</a></p> : null}
         </header>
 
         <div className="un-top">
@@ -87,16 +121,26 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
           </section>
 
           <section className="un-teacher" aria-labelledby="sp-teacher-title">
-            <h2 id="sp-teacher-title">{ui.teacherTitle}</h2>
-            <p>{ui.teacherLead}</p>
-            <UnitBundleButton
-              locale={locale}
-              guideHref={scriptHref}
-              pdfs={pdfs}
-              fileName={`${pack.slug}.pdf`}
-              labels={{ button: ui.bundleBtn, working: ui.bundleWorking, done: ui.bundleDone, failed: ui.bundleFailed }}
-            />
-            <a className="un-btn un-btn-ghost" href={scriptHref} rel="nofollow">{ui.scriptBtn}</a>
+            <h2 id="sp-teacher-title">{options.length ? ui.verTeacherTitle : ui.teacherTitle}</h2>
+            <p>{pre ? ui.pkTeacherLead : ui.teacherLead}</p>
+            {options.length ? (
+              <SubPackVersions
+                locale={locale}
+                options={options}
+                labels={{ legend: ui.verChooseTitle, scriptBtn: ui.scriptBtn, button: ui.bundleBtn, working: ui.bundleWorking, done: ui.bundleDone, failed: ui.bundleFailed }}
+              />
+            ) : (
+              <>
+                <UnitBundleButton
+                  locale={locale}
+                  guideHref={scriptHref}
+                  pdfs={pdfs}
+                  fileName={`${pack.slug}.pdf`}
+                  labels={{ button: ui.bundleBtn, working: ui.bundleWorking, done: ui.bundleDone, failed: ui.bundleFailed }}
+                />
+                <a className="un-btn un-btn-ghost" href={scriptHref} rel="nofollow">{ui.scriptBtn}</a>
+              </>
+            )}
             {binderHref ? <a className="un-btn un-btn-ghost" href={binderHref} rel="nofollow">{ui.binderBtn}</a> : null}
             <SaveToCollectionsButton locale={locale} kind="sub-plan" slug={pack.slug} labels={{ button: ui.saveBtn, done: ui.saveDone, open: ui.saveOpen, failed: ui.saveFailed }} />
             <p className="un-teacher-plan">{fill(ui.planNote, { plan })}</p>
@@ -117,11 +161,13 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
                     <th scope="row"><span className="sp-day-no">{i + 1}</span>{ui[`block_${b.key}`]}</th>
                     <td>
                       <p className="sp-day-title">{b.title}</p>
-                      <p className="sp-day-levels">
-                        <a href={pageHref(locale, b.core)}>{ui.levelCore}</a>
-                        {b.easy ? <a href={pageHref(locale, b.easy)}>{ui.levelEasy}</a> : null}
-                        {b.hard ? <a href={pageHref(locale, b.hard)}>{ui.levelHard}</a> : null}
-                      </p>
+                      {b.core ? (
+                        <p className="sp-day-levels">
+                          <a href={pageHref(locale, b.core)}>{b.use === 'show' ? ui.pkShow : ui.levelCore}</a>
+                          {b.easy ? <a href={pageHref(locale, b.easy)}>{ui.levelEasy}</a> : null}
+                          {b.hard ? <a href={pageHref(locale, b.hard)}>{ui.levelHard}</a> : null}
+                        </p>
+                      ) : <p className="sp-day-nopage">{ui.pkNoPage}</p>}
                     </td>
                     <td className="sp-day-min">{fill(ui.minutes, { n: b.minutes })}</td>
                   </tr>
@@ -137,9 +183,9 @@ export default async function SubPlanPage({ locale, pack, ui, others = [], prev 
             <ul className="sp-samples">
               {samples.map((b) => (
                 <li key={b.key}>
-                  <a href={pageHref(locale, b.core)} className="sp-sample">
+                  <a href={pageHref(locale, b.core as string)} className="sp-sample">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={pageThumb(locale, b.core)} alt="" width={360} height={466} loading="lazy" decoding="async" />
+                    <img src={pageThumb(locale, b.core as string)} alt="" width={360} height={466} loading="lazy" decoding="async" />
                     <span className="sp-sample-name">{ui[`block_${b.key}`]}: {b.title}</span>
                   </a>
                 </li>

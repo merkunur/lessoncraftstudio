@@ -25,7 +25,10 @@
  *                  and no point in the day of the week before; no worksheet family twice in a week day, except a story and
  *                  an informational text; an End-of-the-day type at most 3 times in a grade's week days; in Grade 3 a type of
  *                  a lower grade at most twice in one kind of block),
- *                  the packs of a grade share no page, no page belongs to a holiday or to the list of pages no pack hands out
+ *                  the packs of a grade share no page, no page belongs to a holiday or to the list of pages no pack hands out;
+ *                  a preschool theme day takes only the points and the pages of its own theme unit (a holiday theme's own
+ *                  pages are its theme); a version of a day (half day, single lesson) is blocks of the day in order, its
+ *                  minutes add up, at least 30, with a page
  *   P9  pacing     every lesson says the class days it carries by what it holds (scripts/units/pacing.js), a unit its
  *                  days and weeks counted from them, and no unit description names another number of weeks
  */
@@ -52,7 +55,8 @@ const ENGLISH_FIRST = new Set(['slotScreenBook', 'subject_theme', 'strand_litera
 // science, social studies and health): that language's units/ui file has the key, the others never need it
 const ONE_LANGUAGE_SUBJECT = { subject_sachunterricht: 'de' };
 // the sub-plan strings of the week days and the sub binder pages (Part 5.4), which exist in English only so far
-const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_social$)/;
+// (2026-12-14: the versions of a day, ver…, and the preschool theme days, pk…, block_circle … position_theme)
+const SUB_ENGLISH_FIRST = /^(week[A-Z]|hubWeek|binder[A-Z]|block_social$|ver[A-Z]|pk[A-Z]|block_(circle|story|table|movement|art|calm)$|position_theme$)/;
 // words by which a plan would claim to fill the school year (a plan of ours fills some weeks of it)
 const WHOLE_YEAR = { en: /(?<!not a )\b(whole|full|entire|complete)[- ](school[- ])?year\b|\byear[- ]long\b|\b(36|40) weeks\b/i,
   de: /(?<!kein )(?<!keinem )\b(ganze[sn]?|gesamte[sn]?|komplette[sn]?|volle[sn]?) (Schul)?jahr\b|\bfürs ganze Jahr\b|\b(36|38|40) Wochen\b/i,
@@ -207,14 +211,18 @@ function run(d) {
     const typeOf = new Map();
     for (const p of L.packs) {
       const w = l + ' pack ' + p.id;
+      // a preschool theme day (2026-12-14) reviews its own theme unit: its points and its pages
+      const unit = p.position === 'theme' ? L.units.find((u) => u.id === p.unit) || null : null;
+      const unitPages = new Set(unit ? unit.lessons.flatMap((x) => (x.paper || []).map((y) => y.core)) : []);
       for (const b of p.blocks) {
         const pt = d.pointById.get(b.point);
         // a week day (Part 5.4) reviews what its grade's plans teach by the END of its week
-        const no = pt ? refused(pt, p.grade, p.position, weeks, p.week) : null;
+        const no = pt ? refused(pt, p.grade, p.position, weeks, p.week, unit) : p.position === 'theme' && !unit ? 'a theme day without its theme unit' : null;
         if (no) fail('P8', w + ' block ' + b.key + ' (' + b.point + '): ' + no);
+        if (p.position === 'theme' && b.core && !unitPages.has(b.core)) fail('P8', w + ' block ' + b.key + ': the page ' + b.core + ' is not a page of the theme unit ' + p.unit);
         for (const slug of [b.core, b.easy, b.hard].filter(Boolean)) {
           const k = p.grade + ' ' + slug;
-          if (holidayPage(l, slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' belongs to a holiday');
+          if (holidayPage(l, slug) && !(p.position === 'theme' && unitPages.has(slug))) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' belongs to a holiday');
           if (SKIP_PAGE.has(slug)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is on the list of pages no pack hands out (scripts/sub-plans/skip-pages.json)');
           if (typeOf.has(k)) fail('P8', w + ' block ' + b.key + ': the page ' + slug + ' is also in pack ' + typeOf.get(k) + ' of the same grade'); else typeOf.set(k, p.id);
         }
@@ -238,13 +246,25 @@ function run(d) {
       if (shape) fail('P4', w + ': ' + shape);
       for (const b of p.blocks) {
         const bw = w + ' block ' + b.key;
-        if (!d.points.has(b.point)) fail('P2', bw + ': ' + b.point + ' is no teaching point');
+        // a block of a preschool day that the guest teacher leads without a page (a story, a movement game) has no point
+        if (!(p.form === 'preschool' && !b.point && !b.core) && !d.points.has(b.point)) fail('P2', bw + ': ' + b.point + ' is no teaching point');
         const s = b.script || {};
         if (!s.say || !QUOTED.test(s.say)) fail('P4', bw + ': the script does not give what to say (nothing in quotation marks)');
         if (!s.first || s.first.length < 40) fail('P4', bw + ': the script does not say how to start together');
         if (!s.stuck || s.stuck.length < 40) fail('P4', bw + ': the script does not say what to do when a child is stuck');
         for (const t of [s.say, s.first, s.stuck]) if (t && FREE[l].test(t)) fail('P5', bw + ': "' + t.slice(0, 60) + '" says free');
         if (L.uiS && !L.uiS['block_' + b.key]) fail('P6', bw + ': the ui file has no name for this kind of block');
+      }
+      // the versions of a day (half days, single lessons; scripts/sub-plans/versions.js): blocks of the day in its
+      // order, minutes that add up (with a lesson's opening and closing), at least 30, at least one page, and a name
+      for (const v of p.versions || []) {
+        const vw = w + ' version ' + v.id;
+        const ok = Array.isArray(v.blocks) && v.blocks.length && v.blocks.every((i, j) => Number.isInteger(i) && i >= 0 && i < p.blocks.length && (j === 0 || i > v.blocks[j - 1]));
+        if (!ok) { fail('P4', vw + ': its blocks are not blocks of the day in order'); continue; }
+        const m = v.blocks.reduce((n, i) => n + p.blocks[i].minutes, 0) + (v.open || 0) + (v.close || 0);
+        if (m !== v.minutes) fail('P4', vw + ': says ' + v.minutes + ' minutes, its blocks add up to ' + m);
+        if (v.minutes < 30 || !v.blocks.some((i) => p.blocks[i].core)) fail('P4', vw + ': under 30 minutes or without a page');
+        if (L.uiS && !L.uiS['verLabel_' + v.id]) fail('P6', vw + ': the ui file has no name for this version');
       }
     }
     // the week days across the year (review of Part 5.4): an End-of-the-day type at most 3 times in a grade; in Grade 3
@@ -341,6 +361,10 @@ const POISONS = [
   ['a script that says free', 'P5', (d) => { d.loc.en.packs[0].blocks[0].script.stuck += ' This page is free for everyone.'; }],
   ['an empty string of the page', 'P6', (d) => { d.loc.en.uiS.bundleBtn = ' '; }],
   ['a block kind the ui file does not name', 'P6', (d) => { delete d.loc.en.uiS.block_logic; }],
+  ['a preschool theme day on a point its theme unit does not teach', 'P8', (d) => { const p = d.loc.en.packs.find((x) => x.position === 'theme'); p.blocks.find((b) => b.point).point = 'K:combine-groups'; }],
+  ['a preschool theme day with a page of another theme', 'P8', (d) => { const ps = d.loc.en.packs.filter((x) => x.position === 'theme'); ps[1].blocks.find((b) => b.key === 'table').core = ps[0].blocks.find((b) => b.key === 'table').core; }],
+  ['a version whose minutes do not add up', 'P4', (d) => { d.loc.en.packs.find((x) => x.versions).versions[0].minutes += 5; }],
+  ['a version with blocks out of the order of the day', 'P4', (d) => { const v = d.loc.en.packs.find((x) => x.versions).versions[0]; v.blocks = v.blocks.slice().reverse(); }],
 ];
 
 if (process.argv.includes('--poison')) {

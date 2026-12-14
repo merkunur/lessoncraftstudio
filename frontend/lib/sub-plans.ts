@@ -14,31 +14,50 @@ import { pagePdf } from '@/lib/units';
 export interface SubBlock {
   key: string;
   minutes: number;
-  point: string;
-  type: string;
+  /** a block of a preschool theme day that the guest teacher leads without a page (a story, a movement game) has no point, type or page */
+  point?: string;
+  type?: string;
   title: string;
-  instruction: string;
-  core: string;
+  instruction?: string;
+  core?: string;
   hard?: string;
   easy?: string;
+  /** a preschool theme day: 'class' = a copy for every child, 'show' = one copy the guest teacher holds up */
+  use?: 'class' | 'show';
   script: { say: string; first: string; stuck: string };
+}
+/**
+ * A version of a full day (scripts/sub-plans/versions.js, 2026-12-14): a half day or a single lesson, made of the
+ * day's own blocks (indexes into `blocks`, in the order of the day). A lesson adds an opening and a closing of
+ * `open` and `close` minutes; `minutes` is the whole version.
+ */
+export interface SubVersion {
+  id: 'half-day-morning' | 'half-day-afternoon' | 'math-lesson' | 'reading-writing-lesson' | 'science-lesson';
+  blocks: number[];
+  minutes: number;
+  open?: number;
+  close?: number;
 }
 export interface SubPack {
   id: string;
   slug: string;
   status: 'pilot' | 'live';
   grade: string;
-  /** 'week': a day for one week of the grade's plans (Part 5.4), with its `week` */
-  position: 'early' | 'middle' | 'late' | 'week';
+  /** 'week': a day for one week of the grade's plans (Part 5.4), with its `week`; 'theme': a preschool theme day, with its `unit` */
+  position: 'early' | 'middle' | 'late' | 'week' | 'theme';
   week?: number;
   /** German lesson form (form 'lesson', Stage E/F-5): the subject of the lesson, 'math', 'literacy' or 'sachunterricht' (since Stage F, 2026-12-08); one week lesson per subject and week */
   form?: string;
   subject?: string;
+  /** a preschool theme day (form 'preschool', 2026-12-14): the id of the theme unit it reviews */
+  unit?: string;
   title: string;
   metaTitle: string;
   metaDescription: string;
   minutes: number;
   blocks: SubBlock[];
+  /** the half days and single lessons this day also prints as (English full days) */
+  versions?: SubVersion[];
 }
 export type SubUi = Record<string, string>;
 
@@ -71,17 +90,20 @@ export async function subPackSiblings(id: string, locales: readonly string[]): P
   return out;
 }
 
-/** every worksheet of the pack in the order of the day: for everyone, easier, for early finishers */
-export function subPackPdfList(locale: string, pack: SubPack): string[] {
+/** every worksheet of the pack (or of one version of it) in the order of the day: for everyone, easier, for early finishers */
+export function subPackPdfList(locale: string, pack: SubPack, version?: SubVersion | null): string[] {
   const out: string[] = [];
-  for (const b of pack.blocks) { out.push(b.core); if (b.easy) out.push(b.easy); if (b.hard) out.push(b.hard); }
+  const blocks = version ? version.blocks.map((i) => pack.blocks[i]) : pack.blocks;
+  for (const b of blocks) { if (b.core) out.push(b.core); if (b.easy) out.push(b.easy); if (b.hard) out.push(b.hard); }
   return [...new Set(out)].map((slug) => pagePdf(locale, slug).replace(/^https?:\/\/[^/]+/, ''));
 }
-/** the Teacher-only file of a pack, as the gate knows it (lib/teacher-files.ts) */
-export const subPackScriptFile = (pack: SubPack) => `sub-plans/${pack.id}/guest-teacher-pages`;
+/** the Teacher-only file of a pack (or of one version of it: guest-teacher-pages.<version>), as the gate knows it (lib/teacher-files.ts) */
+export const subPackScriptFile = (pack: SubPack, version?: SubVersion | null) => `sub-plans/${pack.id}/guest-teacher-pages${version ? '.' + version.id : ''}`;
 
-/** times of the year in the order of the year, for every list of packs */
+/** times of the year in the order of the year, for every list of packs (a preschool theme day has its theme instead) */
 export const POSITION_ORDER = ['early', 'middle', 'late'] as const;
+/** the groups of the hub, in order: the times of the year, and the preschool theme days */
+export const HUB_GROUP_ORDER = [...POSITION_ORDER, 'theme'] as const;
 
 /**
  * What the hub of a language lists. Live packs when there are any; a language whose packs are all pilots shows its

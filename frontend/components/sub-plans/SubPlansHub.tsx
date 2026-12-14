@@ -2,7 +2,9 @@
  *
  * Every sub pack of the language by grade and then by time of year. Everything on it is generated from
  * content/sub-plans/packs.<loc>.json; the only prose is the page's own strings (content/sub-plans/ui.<loc>.json).
- * The same page for everyone: no cookie, no query. Same look as the units hub (components/units/units.css). */
+ * The same page for everyone: no cookie, no query. Same look as the units hub (components/units/units.css).
+ * 2026-12-14: the preschool theme days are the Preschool group (a day for each theme), and one line says that every
+ * day also prints as a half day or a single lesson (chosen on the day's page). */
 import '@/components/units/units.css';
 import '@/components/sub-plans/sub-plans.css';
 import { baloo2, nunito } from '@/lib/fonts/direction-a';
@@ -12,7 +14,7 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
 import { GRADE_ORDER, fill } from '@/lib/units';
-import { POSITION_ORDER, SubPack, SubUi, subBinderFile } from '@/lib/sub-plans';
+import { HUB_GROUP_ORDER, SubPack, SubUi, subBinderFile } from '@/lib/sub-plans';
 import { teacherFileHref } from '@/lib/teacher-files';
 
 const LEVEL_KEY: Record<string, string> = { P: 'preschool', K: 'kindergarten', '1': 'grade_1', '2': 'grade_2', '3': 'grade_3', '4': 'grade_4', '5': 'grade_5' };
@@ -26,10 +28,10 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
   const gradeLabel = (g: string) => (LEVEL_KEY[g] ? tLevel(LEVEL_KEY[g]) : g);
   const url = canonicalUrl(localePath(locale, 'sub-plans'));
 
-  // grade → time of year → the days of that time, in the order of the file
+  // grade → time of year (preschool: its theme days) → the days of that time, in the order of the file
   const grades = GRADE_ORDER.filter((g) => packs.some((p) => p.grade === g)).map((g) => ({
     grade: g,
-    positions: POSITION_ORDER.filter((pos) => packs.some((p) => p.grade === g && p.position === pos)).map((pos) => ({
+    positions: HUB_GROUP_ORDER.filter((pos) => packs.some((p) => p.grade === g && p.position === pos)).map((pos) => ({
       position: pos,
       packs: packs.filter((p) => p.grade === g && p.position === pos),
     })),
@@ -70,6 +72,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
           <p className="un-eyebrow">{ui.hubEyebrow}</p>
           <h1 className="un-title">{ui.hubTitle}</h1>
           <p className="un-hub-lead">{ui.hubLead}</p>
+          {ui.verHubLine && packs.some((p) => p.versions?.length) ? <p className="un-hub-lead">{ui.verHubLine}</p> : null}
           <p className="un-facts">
             <span>{fill(ui.hubFactPacks, { n: ordered.length })}</span>
           </p>
@@ -86,11 +89,12 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
             {g.positions.map((pos) => (
               <div key={pos.position} className="un-hub-subject">
                 <h3 className="un-hub-subject-title">{ui[`position_${pos.position}`]}</h3>
+                {pos.position === 'theme' && ui.pkHubLead ? <p className="un-hub-lead">{ui.pkHubLead}</p> : null}
                 <ol className="un-hub-units">
                   {pos.packs.map((p) => (
                     <li key={p.id} className="un-hub-unit">
                       <h4 className="un-hub-unit-title"><a href={`/${locale}/sub-plans/${p.slug}`}>{p.title}</a></h4>
-                      <p className="un-hub-unit-facts">{fill(ui.hubPackFacts, { n: p.blocks.length, minutes: p.minutes })}</p>
+                      <p className="un-hub-unit-facts">{fill(p.form === 'preschool' ? ui.pkHubPackFacts : ui.hubPackFacts, { n: p.blocks.length, minutes: p.minutes })}</p>
                       <p className="un-hub-unit-lessons">{fill(ui.hubPackBlocks, { list: p.blocks.map((b) => b.title).join(' · ') })}</p>
                     </li>
                   ))}

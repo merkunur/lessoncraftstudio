@@ -74,9 +74,19 @@ function refusedWeek(point, packGrade, week, weeks) {
   return w.to > week ? 'its unit ends in week ' + w.to + ' of ' + w.of + ' of ' + w.plan + '; the day of week ' + week + ' reviews what was taught by then' : null;
 }
 
-/** null when the point may stand in a pack of this grade and position (a week day: and week); else the reason it may not */
-function refused(point, packGrade, position, weeks, week) {
+/**
+ * A PRESCHOOL THEME DAY (position 'theme', 2026-12-14: PLAN.md §13 "preschool") reviews one theme unit of the
+ * preschool plan: it may take only a point a lesson of that unit teaches. `unit` is the unit (units.<loc>.json).
+ */
+function refusedTheme(point, unit) {
+  if (!unit) return 'a theme day without its theme unit';
+  return unit.lessons.some((l) => l.point === point.id) ? null : 'the point is not taught by the theme unit ' + unit.id + ' (a theme day reviews its own theme)';
+}
+
+/** null when the point may stand in a pack of this grade and position (a week day: and week; a theme day: and its unit); else the reason it may not */
+function refused(point, packGrade, position, weeks, week, unit) {
   if (position === 'week') return refusedWeek(point, packGrade, week, weeks);
+  if (position === 'theme') return refusedTheme(point, unit);
   const ORDER = 'PK123';
   // the school year in which THIS country's units teach the point comes before the grade in the point's id (a
   // letter page is Kindergarten work in the US and first-grade work in Germany)
@@ -108,12 +118,21 @@ const SKIP_PAGE = new Set(require('./skip-pages.json').pages.map((x) => x.slug))
 const HOLIDAY_PAGE_OF = { sv: /(?:^|-)(?:jul|julafton|julenarhar|pask|alla-hjartans-dag|4-juli|lucia|midsommar)(?:-|$)/ };
 /** true when a page of this language belongs to a holiday (HOLIDAY_PAGE, and the language's own holiday words) */
 const holidayPage = (loc, slug) => HOLIDAY_PAGE.test(slug) || !!(HOLIDAY_PAGE_OF[loc] && HOLIDAY_PAGE_OF[loc].test(slug));
+/** the parts of a preschool theme day, in the order of the day (2026-12-14) */
+const PRESCHOOL_BLOCKS = ['circle', 'story', 'table', 'movement', 'art', 'calm'];
 /**
  * null when the blocks make a pack of this form, else what is wrong. A day (no form): at least five blocks, with
  * reading, writing and math. A lesson: one lesson of one subject, three or four blocks, 35 to 45 minutes, the
- * opening block first and the closing block last.
+ * opening block first and the closing block last. A preschool day (form 'preschool'): circle time, a story read
+ * aloud, a table page, a movement game, art and a calm close, in that order, with a page for every child at the
+ * table and in art.
  */
 function packShape(form, blocks) {
+  if (form === 'preschool') {
+    if (blocks.map((b) => b.key).join() !== PRESCHOOL_BLOCKS.join()) return 'a preschool day is ' + PRESCHOOL_BLOCKS.join(', ') + ' (it has ' + blocks.map((b) => b.key).join(', ') + ')';
+    for (const k of ['table', 'art']) { const b = blocks.find((x) => x.key === k); if (!b.core || b.use !== 'class') return 'the ' + k + ' block of a preschool day has no page for every child'; }
+    return null;
+  }
   if (form && form !== 'lesson') return 'unknown form ' + form;
   if (!form) {
     if (blocks.length < 5) return blocks.length + ' blocks (at least 5)';
@@ -128,4 +147,4 @@ function packShape(form, blocks) {
   return null;
 }
 module.exports = {
-  packShape, HOLIDAY_PAGE, holidayPage, SKIP_PAGE, planWeeks, refused, refusedWeek, SHARE };
+  packShape, PRESCHOOL_BLOCKS, HOLIDAY_PAGE, holidayPage, SKIP_PAGE, planWeeks, refused, refusedWeek, refusedTheme, SHARE };

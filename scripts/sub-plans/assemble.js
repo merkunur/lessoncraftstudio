@@ -18,6 +18,14 @@
  * with no reading, writing and math block fails. A pack of the form 'lesson' is ONE lesson of one subject (the form
  * the German market searches for): three or four blocks, 35 to 45 minutes, an opening block first and a closing
  * block last.
+ *
+ * A PRESCHOOL theme day (form 'preschool', position 'theme', 2026-12-14) reviews one theme unit of the preschool plan
+ * (`unit`): its blocks take that unit's own pages (`page`, the page the unit hands out; `use` 'class' = a copy for every
+ * child, 'show' = one copy the guest teacher holds up) or no page (a story read aloud, a movement game), and carry
+ * their own script, written for that day (scripts/sub-plans/texts/en-p-days.js through lists/build-en-preschool.js).
+ *
+ * The full days of a language with versions (versions.js: half days and single lessons) get `versions`, the blocks of
+ * each version; nothing of the day itself changes.
  */
 'use strict';
 const fs = require('fs');
@@ -26,8 +34,9 @@ const { pagesOf, REPO } = require('../units/catalog.js');
 const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.split('=').slice(1).join('=') : d; };
 const has = (k) => process.argv.includes('--' + k);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
-const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing'];
-const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape } = require('./position.js');
+const { planWeeks, refused, holidayPage, SKIP_PAGE, packShape, PRESCHOOL_BLOCKS } = require('./position.js');
+const { versionsOf, VERSION_LOCALES } = require('./versions.js');
+const BLOCKS = ['morning', 'reading', 'phonics', 'writing', 'math', 'numbers', 'problems', 'science', 'social', 'logic', 'drawing', 'closing', ...PRESCHOOL_BLOCKS];
 // pages that the lessons of ONE school year and subject of a language do not hand out (skip-pages-lessons.json,
 // 2026-12-13): a page with a defect queued for the content-fix session that older lessons already hand out, so the
 // global SKIP_PAGE would move their pages; the new lessons take the next copy instead
@@ -45,7 +54,9 @@ function assemble(loc, opt = {}) {
   const pages = pagesOf(loc, opt.decksText);
   // where in the year each point has been taught, by the plans of the language's units (position.js)
   const unitsPath = path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json');
-  const weeks = planWeeks(fs.existsSync(unitsPath) ? readJson(unitsPath) : {});
+  const unitsFile = fs.existsSync(unitsPath) ? readJson(unitsPath) : {};
+  const weeks = planWeeks(unitsFile);
+  const unitById = new Map((unitsFile.units || []).map((u) => [u.id, u]));
   const packs = [], seen = new Set();
   // a page is handed out once per grade: a worksheet type that two packs of a grade both use gives the second pack
   // its next published page (other letters, other numbers), never the same page again
@@ -59,7 +70,41 @@ function assemble(loc, opt = {}) {
     for (const k of ['title', 'metaTitle', 'metaDescription', 'grade', 'position']) if (!d[k]) bad(where + ': no ' + k);
     if (!usedByGrade.has(String(d.grade))) usedByGrade.set(String(d.grade), new Set());
     const used = usedByGrade.get(String(d.grade)), blocks = [];
-    for (const b of d.blocks) {
+    if (d.form === 'preschool') {
+      const unit = unitById.get(d.unit);
+      if (d.position !== 'theme' || !unit || String(unit.grade) !== 'P') bad(where + ': a preschool day reviews a preschool theme unit (unit "' + d.unit + '")');
+      for (const b of d.blocks) {
+        const bw = where + ' block ' + b.key;
+        if (!BLOCKS.includes(b.key)) { bad(bw + ': unknown kind of block'); continue; }
+        const sc = b.script || {};
+        if (!sc.say || !sc.first || !sc.stuck) { bad(bw + ': no full script (say, first, stuck)'); continue; }
+        const block = { key: b.key, minutes: b.minutes };
+        if (b.point) {
+          const p = points.get(b.point);
+          if (!p) { bad(bw + ': no such teaching point ' + b.point); continue; }
+          const no = refused(p, d.grade, d.position, weeks, d.week, unit);
+          if (no) bad(bw + ' (' + b.point + '): ' + no);
+          block.point = b.point;
+        }
+        if (b.page) {
+          // the unit's own page: the page a lesson of the unit on this point hands out
+          const lesson = unit && unit.lessons.find((l) => l.point === b.point && (l.paper || []).some((x) => x.core === b.page && x.type === b.type));
+          if (!lesson) bad(bw + ': the page ' + b.page + ' is not a page the unit hands out for ' + b.point);
+          const pg = pages.get(b.type), s = strings[b.type];
+          if (!pg || !['core', 'hard', 'easy'].some((r) => pg[r].some((y) => y.slug === b.page)) || !s || !s.title || !s.instruction) { bad(bw + ': ' + b.page + ' is no published page of type ' + b.type); continue; }
+          if (used.has(b.page)) bad(bw + ': the page ' + b.page + ' is already in another pack of this grade');
+          if (SKIP_PAGE.has(b.page)) bad(bw + ': the page ' + b.page + ' is on the list of pages no pack hands out');
+          used.add(b.page);
+          if (!['class', 'show'].includes(b.use)) bad(bw + ': a page is for every child (use "class") or for the guest teacher to show (use "show")');
+          Object.assign(block, { type: b.type, title: b.title || s.printTitle || s.title, instruction: s.instruction, core: b.page, use: b.use });
+        } else {
+          if (!b.title) bad(bw + ': a block without a page names what the guest teacher leads (title)');
+          block.title = b.title;
+        }
+        block.script = { say: sc.say, first: sc.first, stuck: sc.stuck };
+        blocks.push(block);
+      }
+    } else for (const b of d.blocks) {
       const bw = where + ' block ' + b.key;
       if (!BLOCKS.includes(b.key)) { bad(bw + ': unknown kind of block'); continue; }
       const p = points.get(b.point);
@@ -105,7 +150,9 @@ function assemble(loc, opt = {}) {
     const shape = packShape(d.form, blocks);
     if (shape) bad(where + ': ' + shape);
     if (d.position === 'week' && !(Number.isInteger(d.week) && d.week >= 1)) bad(where + ': a week day without its week');
-    packs.push({ id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, position: d.position, ...(d.week ? { week: d.week } : {}), ...(d.form ? { form: d.form } : {}), ...(d.subject ? { subject: d.subject } : {}), title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, minutes: blocks.reduce((n, b) => n + b.minutes, 0), blocks });
+    // the versions of a full day (half days, single lessons), in the languages that have their strings
+    const versions = VERSION_LOCALES.includes(loc) && !d.form ? versionsOf(blocks, (id) => (points.get(id) || {}).subject) : [];
+    packs.push({ id: d.id, slug: d.slug, status: d.status || 'pilot', grade: d.grade, position: d.position, ...(d.week ? { week: d.week } : {}), ...(d.form ? { form: d.form } : {}), ...(d.subject ? { subject: d.subject } : {}), ...(d.unit ? { unit: d.unit } : {}), title: d.title, metaTitle: d.metaTitle, metaDescription: d.metaDescription, minutes: blocks.reduce((n, b) => n + b.minutes, 0), blocks, ...(versions.length ? { versions } : {}) });
   }
   // a page's own script that no block hands out is text nobody reads (the page moved to another pack or left)
   for (const [id, sc] of Object.entries(scripts)) for (const slug of Object.keys(sc.byPage || {})) if (!pagesScripted.has(id + ' ' + slug)) bad(loc + ' scripts ' + id + ': the script of the page ' + slug + ' is for a page no pack hands out');

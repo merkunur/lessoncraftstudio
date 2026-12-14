@@ -28,10 +28,14 @@ export function checkFormPath(locale: string, file: string): string | null {
   return m ? path.join(TEACHER_FILES_DIR, locale, 'checks', m[1], m[2] + '.pdf') : null;
 }
 
-/** `file` is "<kind>/<id>/<name>", every part lower-case letters, digits and hyphens; anything else is refused */
+/**
+ * `file` is "<kind>/<id>/<name>", every part lower-case letters, digits and hyphens; the name may carry ONE more part
+ * after a dot (a version of a sub day: "guest-teacher-pages.half-day-morning", 2026-12-14). Anything else is refused:
+ * no slash, no "..", nothing but those characters.
+ */
 export function teacherFilePath(locale: string, file: string): string | null {
   if (!/^[a-z]{2}$/.test(locale)) return null;
-  const m = /^([a-z-]+)\/([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:-[a-z0-9]+)*)$/.exec(file);
+  const m = /^([a-z-]+)\/([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:-[a-z0-9]+)*(?:\.[a-z0-9]+(?:-[a-z0-9]+)*)?)$/.exec(file);
   if (!m || !(KINDS as readonly string[]).includes(m[1])) return null;
   return path.join(TEACHER_FILES_DIR, locale, m[1], m[2], m[3] + '.pdf');
 }

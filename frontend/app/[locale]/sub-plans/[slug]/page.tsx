@@ -8,6 +8,7 @@ import { ogLocaleMap } from '@/lib/schema-generator';
 import { TOPIC_ENABLED_LOCALES } from '@/config/topic-locales';
 import { POSITION_ORDER, getSubPack, getSubUi, listedSubPacks, subPackSiblings, weekNeighbours } from '@/lib/sub-plans';
 import SubPlanPage from '@/components/sub-plans/SubPlanPage';
+import { getUnits } from '@/lib/units';
 
 /**
  * A sub pack: /<locale>/sub-plans/<native-slug> (Daily Teaching System, Parts 3 and 5). One school day of review for
@@ -16,7 +17,8 @@ import SubPlanPage from '@/components/sub-plans/SubPlanPage';
  * A pack with status 'pilot' is a format preview: `noindex, follow`, in no sitemap, linked from nowhere. A week day
  * (Part 5.4: one day for every week of the grade's plans) is `noindex, follow` even when live: 120 near-identical
  * titles would be thin pages for search, so the days of the year stay the search face; it links to the weeks before
- * and after it.
+ * and after it. A preschool theme day (2026-12-14) is a day of the year like the others (indexable when live) and links to
+ * its theme unit when that unit is live.
  * No searchParams or cookie reads: the page is the same for everyone (the Teacher-only files are links to the gate).
  */
 // The root layout reads headers(): an on-demand static page is HTTP 500 in production (same ruling as /units/[slug]).
@@ -59,8 +61,10 @@ export default async function SubPlanRoute({ params }: { params: PageParams }) {
     return <SubPlanPage locale={locale} pack={pack} ui={ui} prev={prev} next={next} />;
   }
   const listed = await listedSubPacks(locale);
+  const themeUnit = pack.unit ? (await getUnits(locale)).find((u) => u.id === pack.unit && u.status === 'live') : null;
+  const unit = themeUnit ? { title: themeUnit.title, slug: themeUnit.slug } : null;
   const others = listed.packs
     .filter((p) => p.grade === pack.grade && p.id !== pack.id)
     .sort((a, b) => POSITION_ORDER.indexOf(a.position as (typeof POSITION_ORDER)[number]) - POSITION_ORDER.indexOf(b.position as (typeof POSITION_ORDER)[number]));
-  return <SubPlanPage locale={locale} pack={pack} ui={ui} others={others} />;
+  return <SubPlanPage locale={locale} pack={pack} ui={ui} others={others} unit={unit} />;
 }

@@ -110,5 +110,7 @@ for (const p of packs) { if (p.metaTitle.length > 70) throw new Error(p.id + ': 
 const comment = "The sub packs of this language: one school day of REVIEW for one grade. Which blocks, how long, which teaching point and worksheet type. WRITTEN by scripts/sub-plans/lists/build-en-defs.js (edit the lists there). Everything else is filled by scripts/sub-plans/assemble.js. status 'pilot' = noindex, in no sitemap, linked from nowhere. Times are seat-work times a class of that grade can hold; the day's read-aloud, movement and quiet reading come from the class information sheets, not from worksheets.";
 // the week days (Part 5.4) are written by lists/build-en-weeks.js, after these: kept as they are
 const weekDays = before.filter((x) => x.position === 'week');
-fs.writeFileSync(OUT, JSON.stringify({ $comment: comment, packs: packs.concat(weekDays) }, null, 1) + '\n');
+// the preschool theme days (lists/build-en-preschool.js, 2026-12-14) stay at the end of the file as they are
+const themeDays = before.filter((x) => x.position === 'theme');
+fs.writeFileSync(OUT, JSON.stringify({ $comment: comment, packs: packs.concat(weekDays, themeDays) }, null, 1) + '\n');
 console.log('en: ' + packs.length + ' packs (and ' + weekDays.length + ' week days kept) → ' + path.relative(REPO, OUT));

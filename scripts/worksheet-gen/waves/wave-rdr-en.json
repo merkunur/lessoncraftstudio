@@ -1,6 +1,6 @@
 {
  "id": "wave-rdr-en",
- "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20)., E1 (2026-12-13) to 123: decodable sets 15 to 18 (vowel teams, after the re-sequencing) and picture readers about Levels D to F. Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none). E2 (2026-12-13) to 183: decodable sets 11 to 14, 19 and 20, picture readers about Levels D and E, and the first booklets (Level G, two sheets). E3 (2026-12-14) to 243: decodable sets 21 to 27, picture readers about Level F and booklets about Levels G and H.",
+ "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20)., E1 (2026-12-13) to 123: decodable sets 15 to 18 (vowel teams, after the re-sequencing) and picture readers about Levels D to F. Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none). E2 (2026-12-13) to 183: decodable sets 11 to 14, 19 and 20, picture readers about Levels D and E, and the first booklets (Level G, two sheets). E3 (2026-12-14) to 243: decodable sets 21 to 27, picture readers about Level F and booklets about Levels G and H. E4 (2026-12-14) to 303: decodable sets 28 to 34 and booklets about Levels H and I.",
  "indexable": false,
  "interactive": true,
  "seedEpoch": 1,
@@ -544,6 +544,111 @@
     {
      "copy": 1,
      "unit": "the-note",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-turtle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-puddle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bubbles",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bear",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-big-chair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-deer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fresh-bread",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sweater-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-feather",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "were-late",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "its-my-turn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-lost-book",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "josh-unpacks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lin-retells-it",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-pen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-big-spill",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sled-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-puppy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-invention",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "add-it-up",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-rock-box",
      "seedVariant": 1
     }
    ]
@@ -1238,6 +1343,201 @@
     {
      "copy": 1,
      "unit": "the-planets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "owls",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-beaver-dam",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soup-for-lunch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bus-driver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-coral-reef",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-makes-a-map",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-big-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-county-fair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-hive-of-bees",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "desert-animals",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-train",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-new-home",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-seeds-travel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-garden-snail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-hiking-trail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-a-pencil-is-made",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ben-gets-a-cast",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-orchard",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sea-otters",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-big-play",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lights-out-at-the-museum",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-library-card",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "moon-shapes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-new-bridge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-kayak-trip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bakery",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-weather-station",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-robot-contest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-field-trip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-polar-bear",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "josh-at-the-dentist",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-spider-web",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-river",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-year-on-the-farm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-year-at-the-pond",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sleepover",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-ballet-show",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-ice-rink",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-lemonade-stand",
      "seedVariant": 1
     }
    ]
@@ -2561,6 +2861,306 @@
     {
      "copy": 1,
      "unit": "the-planets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-turtle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-puddle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bubbles",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bear",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-big-chair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-deer",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fresh-bread",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sweater-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-feather",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "were-late",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "its-my-turn",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-lost-book",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "josh-unpacks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lin-retells-it",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-goat-pen",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-big-spill",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sled-day",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-puppy",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-invention",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "add-it-up",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-rock-box",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "owls",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-beaver-dam",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "soup-for-lunch",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bus-driver",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-coral-reef",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-makes-a-map",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-big-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-county-fair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-hive-of-bees",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "desert-animals",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-train",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-new-home",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-seeds-travel",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-garden-snail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-hiking-trail",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-a-pencil-is-made",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ben-gets-a-cast",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-orchard",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sea-otters",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-big-play",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "lights-out-at-the-museum",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-library-card",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "moon-shapes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-new-bridge",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-kayak-trip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bakery",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-weather-station",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-robot-contest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-field-trip",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-polar-bear",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "josh-at-the-dentist",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-spider-web",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-river",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-year-on-the-farm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-year-at-the-pond",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sleepover",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-ballet-show",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-ice-rink",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-lemonade-stand",
      "seedVariant": 1
     }
    ]

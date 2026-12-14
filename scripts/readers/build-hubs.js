@@ -77,7 +77,7 @@ const SET_SKILL = {
   30: { skill: 'ea as in Bread', sounds: 'the vowel team ea as in bread (short e)' },
   31: { skill: 'Contractions', sounds: "contractions such as can't, it's, I'm, and we'll" },
   32: { skill: 'Prefixes un- and re-', sounds: 'the prefixes un- and re- (unpack, refill)' },
-  33: { skill: 'Suffixes -ful, -less, -ly, -er, and -est', sounds: 'the suffixes -ful, -less, -ly, -er, and -est' },
+  33: { skill: 'Suffixes -ful, -less, -ly, -er, -est', sounds: 'the suffixes -ful, -less, -ly, -er, and -est' },
   34: { skill: 'The Suffix -tion', sounds: 'the suffix tion as in action' },
 };
 /** what a level asks of the child, for the meta description */

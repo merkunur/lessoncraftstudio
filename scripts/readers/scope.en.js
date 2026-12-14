@@ -100,9 +100,9 @@ module.exports = {
     { n: 28, name: 'consonant -le', gpc: ['le:ul'], final: ['le:ul'], units: ['[^aeiouy](le)$'], heart: ['above', 'among', 'young'], page: P18, grades: [2, 2] },
     { n: 29, name: 'air are ear eer', gpc: ['air:air', 'are:air', 'eer:eer', 'ear:eer', 'ear:air'], heart: ['heard', 'early', 'earth'], page: P18, grades: [2, 2] },
     { n: 30, name: 'ea as in bread', gpc: ['ea:eh'], heart: ['break', 'heart', 'ocean'], page: P18, grades: [2, 2] },
-    { n: 31, name: 'contractions', gpc: [], contractions: true, heart: ["don't", "won't", 'whose'], page: P18, grades: [1, 2] },
-    { n: 32, name: 'prefixes un- and re-', gpc: [], prefixes: ['un', 're'], heart: ['question', 'against', 'built'], page: P18, grades: [2, 3] },
-    { n: 33, name: 'suffixes -ful, -less, -ly, -er, -est', gpc: [], suffixes: ['ful', 'less', 'ly', 'er', 'est'], heart: ['beautiful', 'though', 'through'], page: P18, grades: [2, 3] },
+    { n: 31, name: 'contractions', gpc: [], contractions: true, warm: ["can't", "isn't", "didn't", "that's", "we're", "you're", "he's", "she's"], heart: ["don't", "won't", 'whose'], page: P18, grades: [1, 2] },
+    { n: 32, name: 'prefixes un- and re-', gpc: [], prefixes: ['un', 're'], warm: ['unpack', 'unlock', 'unzip', 'refill', 'retell', 'reread', 'repack', 'replant'], heart: ['question', 'against', 'built'], page: P18, grades: [2, 3] },
+    { n: 33, name: 'suffixes -ful, -less, -ly, -er, -est', gpc: [], suffixes: ['ful', 'less', 'ly', 'er', 'est'], warm: ['helpful', 'thankful', 'careless', 'sadly', 'softly', 'faster', 'tallest', 'hopeful'], heart: ['beautiful', 'though', 'through'], page: P18, grades: [2, 3] },
     { n: 34, name: '-tion', gpc: ['tion:shun'], units: ['tion'], heart: ['picture', 'special', 'machine'], page: P18, grades: [3, 3] },
   ],
   /** the sounds that count as vowels (a word before the two-syllable set has exactly one) */

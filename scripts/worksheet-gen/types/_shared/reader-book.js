@@ -166,7 +166,7 @@ function makeReaderBook(cfg) {
         const w = gate.wordsOf(b, lex);
         // (a set that names its skill in words, below, shows four warm-up words: its words are long)
         const st = b.series === 'first' && gate.SCOPE ? gate.SCOPE.stages.find((s) => s.n === b.stage) : null;
-        const wordy = !!(st && (st.endings || st.syllables));
+        const wordy = !!(st && (st.endings || st.syllables || st.contractions || st.prefixes || st.suffixes));
         const warm = gate.warmUp(b, lex).slice(0, wordy ? 4 : 6);
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
         const chip = (x, kind) => `<span style="display:inline-block;padding:2px 11px;margin:3px 4px;border:2px solid ${GRID};border-radius:14px;font:800 19px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${esc(x)}</span>`;

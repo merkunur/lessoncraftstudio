@@ -122,6 +122,9 @@ const WORDS = [
   'dawn', 'fawn', 'lawn', 'hawk', 'yawn', 'haul', 'ball', 'tall', 'wall', 'fall', 'small',
   // set 26: c and g that say /s/ and /j/, -tch
   'rice', 'ice', 'nice', 'place', 'huge', 'pitcher',
+  // ── E4 (2026-12-14): the words of batch 4 (sets 28 to 34; picture readers H and I); words of earlier sets are in LATER ──
+  // set 28: consonant -le
+  'paddle',
 ];
 /** words of the letters of sets 1 to 10 that entered the list with E1 (2026-12-13): see the header */
 const LATER = [
@@ -141,12 +144,35 @@ const LATER = [
   'smack', 'plate', 'glint', 'mailbox', 'soft', 'suck', 'own', 'pea', 'penny', 'shake', 'plump', 'hive', 'case', 'quilt', 'tide',
   'sleepy', 'whee', 'visit', 'sway', 'rise', 'sunrise', 'sideways', 'steam', 'salad', 'reel', 'market', 'march', 'jar', 'itself',
   'close', 'card', 'scarf', 'windy', 'sticky', 'beak', 'meet', 'frill', 'arctic', 'or', 'moss', 'heat', 'soak', 'peanut', 'dust', 'tusk', 'branch', 'fence',
+  // (E4, 2026-12-14: words of the published sets 1 to 27, read in batch 4; kept out of the warm-up lists of the books already printed)
+  'stomp', 'quick', 'wide', 'trot', 'dusk', 'jay', 'tape', 'clip', 'tale', 'page', 'trade', 'dinner', 'number', 'snake', 'fuzzy',
+  'dam', 'beaver', 'drag', 'slap', 'dive', 'peel', 'brake', 'sweep', 'mitten', 'seat', 'reef', 'mark', 'thunder', 'nectar', 'pollen',
+  'sting', 'ticket', 'speed', 'tunnel', 'travel', 'forget', 'empty', 'teddy', 'garden', 'slime', 'feeler', 'desert', 'camel', 'antler',
+  'mile', 'sore', 'slat', 'core', 'slot', 'metal', 'hurt', 'hospital', 'doctor', 'while', 'mend', 'cast', 'twist', 'mammal', 'otter',
+  'clam', 'seen', 'cape', 'act', 'model', 'flashlight', 'body', 'sunlight', 'part', 'press', 'rack', 'crust', 'crunchy',
+  'pole', 'steel', 'beam', 'foal', 'snowy', 'tractor', 'buddy', 'wagon', 'layer', 'blob', 'jelly', 'tadpole', 'rink', 'skate', 'himself',
+  'shelter', 'wheel', 'problem', 'spoke', 'silk', 'pest', 'dentist', 'gritty', 'spit', 'mean', 'form', 'print', 'neat', 'twirl', 'tummy',
+  'flip', 'snowflake', 'real', 'cloth', 'stream', 'flow', 'gravel', 'raincoat', 'kelp', 'rocket', 'shelf',
+  // (E4: words of sets 22 to 26 — oo, ew, ou, ow as in cow, aw, a as in all, -se, soft c and g, -tch)
+  'zoom', 'chew', 'hoot', 'boom', 'hook', 'foot', 'screw', 'dew', 'tool', 'toothbrush', 'flower', 'pouch', 'round', 'town', 'south',
+  'proud', 'mouth', 'outside', 'crowd', 'paw', 'draw', 'call', 'law', 'claw', 'join', 'salt', 'else', 'rinse', 'slice', 'latch',
 ];
 const NAMES = ['Sam', 'Pam', 'Pat', 'Dan', 'Nan', 'Tim', 'Sid', 'Tom', 'Kit', 'Ben', 'Bob', 'Meg', 'Jen', 'Jack', 'Jill', 'Beth', 'Chip', 'Chad', 'Mom', 'Dad',
   'Kim', 'Gus', 'Lin', 'Ted', 'Max', 'Liz', 'Viv', 'Nick', 'Tess', 'Bill', 'Josh', 'Brad', 'Gramps',
   'Jake', 'Kate', 'Mike',
   'Ray', 'Mars', 'Ana'];
 const PARSES = {
+  // E4 (2026-12-14): silent e, y as in happy, s as in is, oo as in book, ow as in cow, a as in all, -se, soft c and g, consonant -le
+  wide: 'w:w i_e:ay d:d', tape: 't:t a_e:ey p:p', tale: 't:t a_e:ey l:l', page: 'p:p a_e:ey g:j', trade: 't:t r:r a_e:ey d:d',
+  snake: 's:s n:n a_e:ey k:k', dive: 'd:d i_e:ay v:v', brake: 'b:b r:r a_e:ey k:k', slime: 's:s l:l i_e:ay m:m', mile: 'm:m i_e:ay l:l',
+  while: 'wh:w i_e:ay l:l', cape: 'c:k a_e:ey p:p', pole: 'p:p o_e:ow l:l', tadpole: 't:t a:ae d:d p:p o_e:ow l:l', skate: 's:s k:k a_e:ey t:t',
+  spoke: 's:s p:p o_e:ow k:k', snowflake: 's:s n:n ow:ow f:f l:l a_e:ey k:k', slice: 's:s l:l i_e:ay c:s', outside: 'ou:ou t:t s:s i_e:ay d:d',
+  fuzzy: 'f:f u:uh zz:z y:iy', empty: 'e:eh m:m p:p t:t y:iy', teddy: 't:t e:eh d:d d:d y:iy', body: 'b:b o:aa d:d y:iy',
+  crunchy: 'c:k r:r u:uh n:n ch:ch y:iy', snowy: 's:s n:n ow:ow y:iy', buddy: 'b:b u:uh d:d d:d y:iy', jelly: 'j:j e:eh ll:l y:iy',
+  gritty: 'g:g r:r i:ih t:t t:t y:iy', tummy: 't:t u:uh m:m m:m y:iy', desert: 'd:d e:eh s:z er:er t:t',
+  hook: 'h:h oo:uu k:k', foot: 'f:f oo:uu t:t', flower: 'f:f l:l ow:ou er:er', town: 't:t ow:ou n:n', crowd: 'c:k r:r ow:ou d:d',
+  call: 'c:k a:aw ll:l', salt: 's:s a:aw l:l t:t', else: 'e:eh l:l se:s', rinse: 'r:r i:ih n:n se:s',
+  paddle: 'p:p a:ae d:d d:d le:ul',
   // E3 (2026-12-14): oo as in book, ow as in cow, a as in all, -se, c and g that say /s/ and /j/, silent e, y as in happy, s as in is
   look: 'l:l oo:uu k:k', book: 'b:b oo:uu k:k', nook: 'n:n oo:uu k:k', good: 'g:g oo:uu d:d', wool: 'w:w oo:uu l:l', wood: 'w:w oo:uu d:d', took: 't:t oo:uu k:k',
   brown: 'b:b r:r ow:ou n:n', down: 'd:d ow:ou n:n', crown: 'c:k r:r ow:ou n:n', cow: 'c:k ow:ou', how: 'h:h ow:ou', now: 'n:n ow:ou', wow: 'w:w ow:ou',

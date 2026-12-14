@@ -396,6 +396,8 @@ const printOf = (c, type) => { const kept = c._text; c._text = null; const t = t
 // before it where the pool allows (a type of few tasks — ten shapes to count the sides of — would otherwise be used up
 // by the unit check and the first check of the year; the forms of one check never share a task either way)
 let YEAR_EXCLUDE = null, YEAR_STRICT = null, YEAR_LOOSE = null;
+// (G1 2026-12-14) a placement check whose blueprint carries looseOfYear: its loose pass is clear of the unit checks' boxes only
+let UNIT_ONLY_PRINTS = null;
 /** (fix round 2026-11-23) THE NO-REPEAT RULE between related checks: the three checks of the year of one grade and subject,
  *  the end check of a grade and the beginning check of the next (the same subject), and every check of the year against
  *  every placement check. Besides the print and the typed fingerprint, two stronger fingerprints of a box count there:
@@ -645,6 +647,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     for (const c of JSON.parse(fs.readFileSync(path.join(REPO, 'frontend', 'content', 'assessments', 'checks.' + loc + '.json'), 'utf8')).checks) { const f = path.join(REPO, 'out', 'assessments', loc, c.unit, 'dump.json'); if (!fs.existsSync(f)) continue;
       const d = JSON.parse(fs.readFileSync(f, 'utf8')); for (const q of d.parts || []) for (const k of ['formA', 'formB']) for (const b of q[k] || []) { const tk = tkOfListing(q.type, b.text, b.pictures, b.answer); if (tk) s.add(tk); const sa = saOf(q.type, b.answer); if (sa) s.add(sa); } }
     // (a placement check) … and every box of the checks of the year (their prints and their typed fingerprints)
+    UNIT_ONLY_PRINTS = new Set(s);
     if (PLACEMENT) { const yf = path.join(REPO, 'out', 'assessments', loc, 'year', 'checks.json'); if (!fs.existsSync(yf)) throw new Error('no ' + path.relative(REPO, yf) + ' (build the checks of the year first: a placement check keeps clear of their boxes)');
       for (const c of JSON.parse(fs.readFileSync(yf, 'utf8')).checks) for (const k of ['A', 'B']) for (const x of c.forms[k].tasks.flat().concat(typedSigs(c.sections.map((q) => q.type), c.forms[k].sigs), (c.forms[k].more || []).flat(2))) s.add(x); }
     return s; })() : null;
@@ -663,9 +666,11 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     rules = rulesFor(u.id);
     if (rules.noCheck[u.id]) { console.log('--    ' + u.id + ': no check by a ruling: ' + rules.noCheck[u.id]); continue; }
     if (YEAR) {
-      YEAR_LOOSE = new Set(unitPrints);
+      // (looseOfUnits, a check of facts learned by heart: its loose pass keeps clear of the earlier placement checks only)
+      const looseOfUnits = !!(PLACEMENT && u.year && u.year.looseOfUnits), looseOfYear = looseOfUnits || !!(PLACEMENT && u.year && u.year.looseOfYear);
+      YEAR_LOOSE = new Set(looseOfUnits ? [] : looseOfYear ? UNIT_ONLY_PRINTS : unitPrints);
       YEAR_STRICT = new Set(unitPrints);
-      for (const c of blueprint.checks) { if (c.id === u.id) break; for (const p of yearPrintsBefore.get(c.id) || []) { YEAR_STRICT.add(p); if (relatedYear(c.id, u.id)) YEAR_LOOSE.add(p); } }
+      for (const c of blueprint.checks) { if (c.id === u.id) break; for (const p of yearPrintsBefore.get(c.id) || []) { YEAR_STRICT.add(p); if (looseOfYear || relatedYear(c.id, u.id)) YEAR_LOOSE.add(p); } }
     }
     const dir = SCREEN ? path.join(REPO, 'out', 'assessments', '_screen-tmp', loc, u.id) : path.join(outRoot, u.id);
     if (SCREEN && !published(u.id)) { console.log('--    ' + u.id + ': not a live published check; no screen form'); continue; }
@@ -937,7 +942,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     // ---- the pages: ONE packing for both forms (a part has the same number and the same page in A and in B) ----
     // how much a page holds (with the longer of the two titles) and how tall each section is in either form
     const measure = async (form) => {
-      const title = tie(fill(ui.formTitle, { unit: u.title, form }));
+      const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
       await load(path.join(dir, '_probe.html'), pageHtml(title, [], 1));
       const cap = await page.evaluate(() => document.querySelector('[data-lcs-body]').clientHeight);
       // 2026-11-15: a part's slots are as wide as its WIDEST card (cards cut from two pages of a type can differ by a few
@@ -1022,7 +1027,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     if (writing) {
       let wh = 0;
       for (const form of ['A', 'B']) for (const asKey of [false, true]) {
-        await load(path.join(dir, '_probe.html'), pageHtml(tie(fill(ui.formTitle, { unit: u.title, form })), [writing[form]], sections.A.length + 1, asKey ? { pageHeight: 9000, keyLabel: ui.keyLabel } : { pageHeight: 9000 }));
+        await load(path.join(dir, '_probe.html'), pageHtml(tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form })), [writing[form]], sections.A.length + 1, asKey ? { pageHeight: 9000, keyLabel: ui.keyLabel } : { pageHeight: 9000 }));
         wh = Math.max(wh, ...(await page.evaluate(() => [...document.querySelectorAll('.tc-section')].map((sec) => Math.ceil(sec.getBoundingClientRect().height)))));
       }
       if (wh > cap) throw new Error(u.id + ': the writing part (' + wh + ' px) is taller than a page (' + cap + ' px)');
@@ -1055,7 +1060,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       if (stale.A.length || stale.B.length) { screenStats.stale = (screenStats.stale || 0) + stale.A.length + stale.B.length; console.log('      ' + u.id + ': on paper because a card changed since print: ' + ['A', 'B'].map((k) => k + ' ' + (stale[k].map((i) => i + 1).join(',') || '-')).join(' · ')); }
       const read = {};
       for (const form of ['A', 'B']) {
-        const title = tie(fill(ui.formTitle, { unit: u.title, form }));
+        const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
         await load(path.join(dir, '_screen.html'), pageHtml(title, writing ? sections[form].concat([writing[form]]) : sections[form], 1, { pageHeight: 9000 }));
         await page.addScriptTag({ content: SCREEN_READ });
         read[form] = await page.evaluate((p, k) => window.__scRead(p, k), stale[form], sections[form].map((x) => x.cards.map((c) => c.keyHtml || null)));
@@ -1100,7 +1105,7 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     }
     const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}) })), notCovered: left, forms: {} };
     for (const form of ['A', 'B']) {
-      const title = tie(fill(ui.formTitle, { unit: u.title, form }));
+      const title = tie(fill((PLACEMENT && ui.placeFormTitle) || ui.formTitle, { unit: u.title, form }));
       for (const kind of ['check', 'key']) {
         const doc = await PDFDocument.create();
         for (let pi = 0; pi < pages.length; pi++) {

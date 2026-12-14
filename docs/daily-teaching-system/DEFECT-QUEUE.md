@@ -80,3 +80,9 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
 - en · G1-331 / G1-334 core pages of the two-syllable unit · three-syllable words on a core page (E5 review) · two-syllable words only on core
 - all · library picture `fruits/mango` reads as a peach (E5 review) · redraw as a mango (cut shape, green-red skin)
 - all · G1-110 "Domino Math" (domino addition) pages carry `arrays-multiplication` in their address (array-tasks factory family word; content correct) · SEO only: re-slug with fix-deck-url-columns + redirects in the batch, if worth it
+- de · G3-311 «Mal-Familien» direction «Vervollständige mit dem Punktefeld …» while the field shows pictures (zebras, plums with a cut half that counts as 12) (G1 review 2026-12-14) · «Ergänze mit dem Bilderfeld alle vier Aufgaben.» + avoid the cut-fruit pictures in arrays
+- de · K-221 «Anlaute» direction says «Anfangslaut» where Fibel and Anlauttabelle say «Anlaut» (G1 review) · «Sprich das Wort zum Bild. Suche den Anlaut in der Anlauttabelle …»
+- de · letter types with letter groups (G1-697 Sch, G1-702 Eu, G1-704 St/Sp, G1-705 Pf, G1-698 ch) «Kreise den Buchstaben ein» (G1 review) · «Kreise den Buchstaben oder die Buchstabengruppe ein, die du hörst.»
+- de · G2-210 «Vom Plus zum Mal» direction «Zähle die gleich großen Gruppen» asks only for the groups, not their size (G1 review) · «Ergänze»; the step left the placement check
+- en, sv · placement forms still titled «… Check A» / «kunskapskoll A» (de now «Fassung A», `placeFormTitle`) · add placeFormTitle en/sv, rebuild the 18 placement form PDFs in the batch
+- all · year-check teacher pages: URLs break inside words (`year-pages.js` td.url word-break: break-all; placement pages fixed 2026-12-14 with urlBreaks) · same fix, rebuild year teacher pages

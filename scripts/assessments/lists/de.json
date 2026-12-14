@@ -776,7 +776,7 @@
   ]
  },
  "placement": {
-  "$comment": "Rulings for the placement checks only (Stage F-5b): build-checks.js --placement lays them over the rulings of a step's source unit and over the rulings for the checks of the year; a unit check and a check of the year never read them. Each type here was starved: the unit checks and the 18 checks of the year had taken its boxes, so a placement part takes one box per form from a wider pool. (F-5 review, German reader) avoidPicturesOf K-221 fish: the letters check asked Fisch twice in form B (F in the Anlauttabelle part, sch in the Sch/G part).",
+  "$comment": "Rulings for the placement checks only (Stage F-5b): build-checks.js --placement lays them over the rulings of a step's source unit and over the rulings for the checks of the year; a unit check and a check of the year never read them. Each type here was starved: the unit checks and the 18 checks of the year had taken its boxes, so a placement part takes one box per form from a wider pool. (F-5 review, German reader) avoidPicturesOf K-221 fish: the letters check asked Fisch twice in form B (F in the Anlauttabelle part, sch in the Sch/G part). (G1 review 2026-12-14) The harder Einmaleins rows (8er G3-404, 6er G3-402, 7er G3-403) take two facts a form; K-221 avoids corn (read as Kolben), G1-690 avoids table (Tisch answers sch in the Sch step, not t in the T step), G1-702 avoids cross (reads as a grave).",
   "seeds": {
    "K-021": 24,
    "G1-101": 24,
@@ -795,7 +795,21 @@
    "G1-688": 24,
    "G1-260": 24,
    "G3-659": 24,
-   "G1-691": 24
+   "G1-691": 24,
+   "G3-404": 24,
+   "G3-402": 24,
+   "G3-403": 24,
+   "G1-682": 24,
+   "G1-686": 24,
+   "G1-694": 24,
+   "G1-695": 24,
+   "G1-698": 24,
+   "G1-681": 24,
+   "G1-697": 24,
+   "G1-701": 24,
+   "G1-702": 24,
+   "G1-706": 24,
+   "K-221": 24
   },
   "take": {
    "K-021": 1,
@@ -815,7 +829,15 @@
    "G1-688": 1,
    "G1-260": 1,
    "G3-659": 1,
-   "G1-691": 1
+   "G1-691": 1,
+   "G3-404": 2,
+   "G3-402": 2,
+   "G3-403": 2,
+   "G1-682": 1,
+   "G1-686": 1,
+   "G1-694": 1,
+   "G1-695": 1,
+   "G1-698": 1
   },
   "avoidPicturesOf": {
    "G1-330": [
@@ -825,7 +847,14 @@
     "violin"
    ],
    "K-221": [
-    "fish"
+    "fish",
+    "corn"
+   ],
+   "G1-702": [
+    "cross"
+   ],
+   "G1-690": [
+    "table"
    ]
   }
  },

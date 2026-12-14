@@ -155,7 +155,7 @@
  "placeStepLine": "Schritt {step} ({grade}): {unit}, Stunde {lesson}: {title}",
  "placeWritingLine": "Der Schreibteil, für jedes Kind, unabhängig von den Schritten: bewertet mit der Anleitung auf den Seiten für die Lehrkraft ({n} Kriterien, je 0 bis 2 Punkte)",
  "placeTeacherPages": "Seiten für die Lehrkraft: wann du aufhörst, wo du anfängst, und eine Klassenliste",
- "placeStop": "Gib die Schritte der Reihe nach. Höre nach dem ersten Schritt auf, in dem das Kind zwei Aufgaben nicht löst oder die einzige Aufgabe eines Schritts mit nur einer Aufgabe nicht löst.",
+ "placeStop": "Gib die Schritte der Reihe nach. Höre nach dem ersten Schritt auf, in dem das Kind zwei Aufgaben nicht löst.",
  "tpPlaceEyebrow": "Einstufung · Seiten für die Lehrkraft",
  "tpPlaceTitle": "{check}: Seiten für die Lehrkraft",
  "tpPlaceHow": "Gib die Einstufung einem einzelnen Kind oder einer kleinen Gruppe. Lies jeden Arbeitsauftrag vor. Ein Kind, das sicher liest, darf allein weiterarbeiten; achte darauf, wo die ersten Fehler kommen.",
@@ -195,7 +195,7 @@
  "placeMetaTitle_sentence-writing": "Einstufungstest Sätze schreiben, Klasse 1–3",
  "placeMeta_sentence-writing": "Einstufungstest zum Ausdrucken: Schüttelsätze, Satzanfang und Satzzeichen, die Umstellprobe, das Komma bei Aufzählungen und die wörtliche Rede.",
  "tpPlaceColStepNo": "Schritt",
- "placeStopOne": "Bei einem Schritt mit nur einer Aufgabe bearbeitet ein Kind, das sie nicht löst, zuerst die passende Aufgabe der anderen Fassung; es hört erst auf, wenn es auch diese nicht löst.",
+ "placeStopOne": "Bei einem Schritt mit nur einer Aufgabe: Löst das Kind sie nicht, gib ihm die passende Aufgabe der anderen Fassung; höre erst auf, wenn es auch diese nicht löst.",
  "tpPlaceOneTask": "Eine Aufgabe: Löst das Kind sie nicht, gib ihm zuerst die passende Aufgabe der anderen Fassung, bevor du aufhörst.",
  "tpPlaceWritingAll": "Gib den Schreibteil jedem Kind, auch einem Kind, das bei den Schritten früher aufgehört hat. Er ist kein Schritt der Leiter: Seine Punkte ordnen das Kind nur den Schreibeinheiten zu (siehe die Anleitung).",
  "tpPlaceWritingStart": "Der Schreibteil ordnet ein Kind nur den Schreibeinheiten zu: Nimm dafür bei jedem Kriterium der Anleitung die Zeile „Wie es weitergeht“.",
@@ -205,5 +205,10 @@
  "tpObsPart": "Sprechen und Zuhören",
  "tpObsLead": "Dieser Teil wird nicht geschrieben: Das Kind spricht, und du hörst zu. Gib für jedes Kriterium 0, 1 oder 2 Punkte: die Stufe, deren Beschreibung zu dem passt, was du hörst. Die Beispiele zeigen, wie Kinder dieser Klassenstufe sprechen. Bewerte Lernkontrolle A und B auf dieselbe Weise.",
  "tpHow3Observe": "Den Sprechteil bewertest du, während das Kind spricht, mit der Anleitung auf diesen Seiten: 0, 1 oder 2 Punkte je Kriterium.",
- "screenNote": "Am Bildschirm beantwortet ein Kind die Teile, die ein Bildschirm abfragen kann, einen Teil nach dem anderen und ohne angezeigte Punkte. Teile zum Zeichnen, Ausmalen, Schreiben von Hand, Zuhören oder Vorlesen bleiben auf Papier: Lassen Sie diese auf der gedruckten Lernkontrolle bearbeiten. Ihre Klassenübersicht zeigt sie als „auf Papier“."
+ "screenNote": "Am Bildschirm beantwortet ein Kind die Teile, die ein Bildschirm abfragen kann, einen Teil nach dem anderen und ohne angezeigte Punkte. Teile zum Zeichnen, Ausmalen, Schreiben von Hand, Zuhören oder Vorlesen bleiben auf Papier: Lassen Sie diese auf der gedruckten Lernkontrolle bearbeiten. Ihre Klassenübersicht zeigt sie als „auf Papier“.",
+ "tpPlaceHowTitle": "So setzt du den Einstufungstest ein",
+ "tpPlaceForms": "Halte beide Fassungen bereit. Teile Fassung A aus; Fassung B enthält zu jedem Schritt mit nur einer Aufgabe die passende Aufgabe und dient später einem Kind, das gefehlt hat, oder einem zweiten Versuch, nachdem du etwas wiederholt hast.",
+ "tpPlaceStartTitle": "Wo das Kind beginnt",
+ "placeFormTitle": "{unit}: Fassung {form}",
+ "tpPlaceNote_letters-sounds": "Lege die Anlauttabelle der Klasse vor das Kind, bevor du beginnst. Nenne das Wort zu jedem Bild, damit das Kind den Anlaut hört. Groß- und Kleinbuchstaben zählen beide."
 }

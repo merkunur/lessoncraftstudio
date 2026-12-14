@@ -174,7 +174,9 @@ function relatedFails(loc, L, fail) {
   for (const c of Y.concat(P)) for (const k of ['A', 'B']) if (!Array.isArray(c.forms[k].more) || c.forms[k].more.length !== c.forms[k].tasks.length) fail('T19', loc + ' ' + c.id + ' form ' + k + ': no fingerprints of the no-repeat rule (rebuild the check)');
   const pairs = [];
   for (let i = 0; i < Y.length; i++) for (let j = i + 1; j < Y.length; j++) if (relatedYear(Y[i].id, Y[j].id)) pairs.push([Y[i], Y[i].parts, Y[j], Y[j].parts]);
-  for (const y of Y) for (const q of P) pairs.push([y, y.parts, q, q.steps]);
+  // (G1 2026-12-14) a placement check whose blueprint rules looseOfYear / looseOfUnits may share boxes with the checks of the year
+  const loose = (q) => { const b = ((L.placeBlueprint || {}).checks || []).find((x) => x.id === q.id) || {}; return !!(b.looseOfYear || b.looseOfUnits); };
+  for (const y of Y) for (const q of P) if (!loose(q)) pairs.push([y, y.parts, q, q.steps]);
   for (const [a, ap, b, bp] of pairs) {
     const ka = keysOf(a, ap);
     for (const [x, w] of keysOf(b, bp)) if (ka.has(x)) fail('T19', loc + ' ' + b.id + ' ' + w + ': repeats ' + a.id + ' ' + ka.get(x) + ' (' + what(x) + ')');
@@ -220,8 +222,11 @@ function placementFails(loc, L, fail) {
       const A = c.forms.A, B = c.forms.B;
       if (!(q.tasks >= 1) || (A.cards[i] || []).length !== q.tasks || (B.cards[i] || []).length !== q.tasks || (A.tasks[i] || []).length !== q.tasks || (B.tasks[i] || []).length !== q.tasks) fail('T16', w + ' step ' + q.step + ': forms A and B do not have ' + q.tasks + ' task(s) each');
       (A.kinds[i] || []).forEach((k, j) => { if (k !== (B.kinds[i] || [])[j]) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': form B asks another kind of task than form A'); const ma = (A.sizes[i] || [])[j], mb = (B.sizes[i] || [])[j]; if (Math.abs(ma - mb) > Math.max(2, Math.round(ma * 0.2))) fail('T16', w + ' step ' + q.step + ' box ' + (j + 1) + ': sizes ' + ma + ' and ' + mb + ' are not the same level'); });
-      for (const k of ['A', 'B']) { (c.forms[k].tasks[i] || []).forEach((pr, j) => { if (unitPrints.has(pr)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': a box of a unit check'); if (yearPrints.has(pr)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': a box of a check of the year'); });
-        (c.forms[k].cards[i] || []).forEach((sig, j) => { if (unitTyped.has(q.type + '|' + sig)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': the same task of ' + q.type + ' as a box of a unit check'); if (yearTyped.has(q.type + '|' + sig)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': the same task of ' + q.type + ' as a box of a check of the year'); }); }
+      // (G1 2026-12-14) a blueprint ruling lets a check of facts or early letters share boxes: looseOfYear with the checks of
+      // the year, looseOfUnits with the unit checks too (its reason stands in placement/<loc>.json; forms A and B never share)
+      const okYear = !!(bc.looseOfYear || bc.looseOfUnits), okUnit = !!bc.looseOfUnits;
+      for (const k of ['A', 'B']) { (c.forms[k].tasks[i] || []).forEach((pr, j) => { if (!okUnit && unitPrints.has(pr)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': a box of a unit check'); if (!okYear && yearPrints.has(pr)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': a box of a check of the year'); });
+        (c.forms[k].cards[i] || []).forEach((sig, j) => { if (!okUnit && unitTyped.has(q.type + '|' + sig)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': the same task of ' + q.type + ' as a box of a unit check'); if (!okYear && yearTyped.has(q.type + '|' + sig)) fail('T17', w + ' form ' + k + ' step ' + q.step + ' box ' + (j + 1) + ': the same task of ' + q.type + ' as a box of a check of the year'); }); }
     });
     const inA = new Set(c.forms.A.cards.flat());
     if (c.forms.B.cards.flat().some((x) => inA.has(x))) fail('T16', w + ': a task of form A is a task of form B');

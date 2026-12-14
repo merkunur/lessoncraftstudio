@@ -251,26 +251,28 @@
    "parts": [
     {
      "unit": "de2-malnehmen",
-     "lesson": "2:equal-groups-times",
-     "n": 1,
-     "title": "Gleiche Gruppen: vom Plus zum Mal",
-     "type": "G2-210",
-     "grade": "2"
-    },
-    {
-     "unit": "de2-malnehmen",
      "lesson": "3:times-tables",
      "n": 5,
      "title": "Das 2er- und das 5er-Einmaleins",
      "type": "G3-364",
-     "grade": "2"
+     "grade": "2",
+     "startAt": {
+      "unit": "de2-malnehmen",
+      "unitSlug": "malnehmen-gruppen-felder-und-erste-einmaleinsreihen-klasse-2",
+      "unitTitle": "Malnehmen: Gruppen, Felder und erste Einmaleinsreihen",
+      "lesson": "2:equal-groups-times",
+      "n": 1,
+      "title": "Gleiche Gruppen: vom Plus zum Mal",
+      "grade": "2",
+      "reason": "(G1 review 2026-12-14) A child who does not know the 2er and 5er facts has not yet learned what Malnehmen is: start with equal groups, the first lesson of the unit."
+     }
     },
     {
      "unit": "de2-einmaleins-reihen",
      "lesson": "3:times-tables#vierer-und-achter",
      "n": 3,
      "title": "Das 4er- und das 8er-Einmaleins: verdoppeln",
-     "type": "G3-368",
+     "type": "G3-404",
      "grade": "2"
     },
     {
@@ -278,7 +280,7 @@
      "lesson": "3:times-tables#dreier-und-sechser",
      "n": 4,
      "title": "Das 3er- und das 6er-Einmaleins",
-     "type": "G3-367",
+     "type": "G3-402",
      "grade": "2"
     },
     {
@@ -286,7 +288,7 @@
      "lesson": "3:times-tables#neuner-und-siebener",
      "n": 5,
      "title": "Das 9er- und das 7er-Einmaleins: von den Kernaufgaben aus",
-     "type": "G3-405",
+     "type": "G3-403",
      "grade": "2"
     },
     {
@@ -305,7 +307,8 @@
      "type": "G3-312",
      "grade": "3"
     }
-   ]
+   ],
+   "looseOfUnits": "(G1 2026-12-14, measured) A row of the Einmaleins has ten facts and 4 · 3 is 3 · 4: with 24 pages a form, the pools hold 10-12 different facts a step, the unit checks take 5-8 of them and the checks of the year most of the rest, so form B finds no fact near form A's. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child arrives: where no fact is left clear, a step may take a fact a unit check or a check of the year also asks; its two forms never share a fact."
   },
   {
    "id": "placement-letters-sounds",
@@ -334,24 +337,52 @@
      "grade": "1",
      "alts": [
       {
-       "lesson": "1:letter-sound-intro#l-und-i",
-       "n": 2,
-       "title": "Die Buchstaben L l und I i",
-       "type": "G1-682"
-      },
+       "lesson": "1:letter-sound-intro#o-und-s",
+       "n": 4,
+       "title": "Die Buchstaben O o und S s",
+       "type": "G1-684"
+      }
+     ]
+    },
+    {
+     "unit": "de1-erste-buchstaben",
+     "lesson": "1:letter-sound-intro#l-und-i",
+     "n": 2,
+     "title": "Die Buchstaben L l und I i",
+     "type": "G1-682",
+     "grade": "1",
+     "alts": [
       {
        "lesson": "1:letter-sound-intro#o-und-s",
        "n": 4,
        "title": "Die Buchstaben O o und S s",
        "type": "G1-684"
-      },
-      {
-       "lesson": "1:letter-sound-intro#e-und-r",
-       "n": 6,
-       "title": "Die Buchstaben E e und R r",
-       "type": "G1-686"
       }
      ]
+    },
+    {
+     "unit": "de1-erste-buchstaben",
+     "lesson": "1:letter-sound-intro#e-und-r",
+     "n": 6,
+     "title": "Die Buchstaben E e und R r",
+     "type": "G1-686",
+     "grade": "1",
+     "alts": [
+      {
+       "lesson": "1:letter-sound-intro#o-und-s",
+       "n": 4,
+       "title": "Die Buchstaben O o und S s",
+       "type": "G1-684"
+      }
+     ]
+    },
+    {
+     "unit": "de1-buchstaben-bis-weihnachten",
+     "lesson": "1:letter-sound-intro#u-und-n",
+     "n": 1,
+     "title": "Die Buchstaben U u und N n",
+     "type": "G1-688",
+     "grade": "1"
     },
     {
      "unit": "de1-buchstaben-bis-weihnachten",
@@ -359,21 +390,31 @@
      "n": 3,
      "title": "Die Buchstaben T t und Ei ei",
      "type": "G1-690",
-     "grade": "1",
-     "alts": [
-      {
-       "lesson": "1:letter-sound-intro#u-und-n",
-       "n": 1,
-       "title": "Die Buchstaben U u und N n",
-       "type": "G1-688"
-      },
-      {
-       "lesson": "1:letter-sound-intro#f-und-h",
-       "n": 5,
-       "title": "Die Buchstaben F f und H h",
-       "type": "G1-691"
-      }
-     ]
+     "grade": "1"
+    },
+    {
+     "unit": "de1-buchstaben-bis-weihnachten",
+     "lesson": "1:letter-sound-intro#f-und-h",
+     "n": 5,
+     "title": "Die Buchstaben F f und H h",
+     "type": "G1-691",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-neue-laute-nach-weihnachten",
+     "lesson": "1:letter-sound-intro#au-und-p",
+     "n": 1,
+     "title": "Die Buchstaben Au au und P p",
+     "type": "G1-694",
+     "grade": "1"
+    },
+    {
+     "unit": "de1-neue-laute-nach-weihnachten",
+     "lesson": "1:letter-sound-intro#k-und-b",
+     "n": 2,
+     "title": "Die Buchstaben K k und B b",
+     "type": "G1-695",
+     "grade": "1"
     },
     {
      "unit": "de1-neue-laute-nach-weihnachten",
@@ -381,27 +422,15 @@
      "n": 4,
      "title": "Die Buchstaben Sch sch und G g",
      "type": "G1-697",
-     "grade": "1",
-     "alts": [
-      {
-       "lesson": "1:letter-sound-intro#au-und-p",
-       "n": 1,
-       "title": "Die Buchstaben Au au und P p",
-       "type": "G1-694"
-      },
-      {
-       "lesson": "1:letter-sound-intro#k-und-b",
-       "n": 2,
-       "title": "Die Buchstaben K k und B b",
-       "type": "G1-695"
-      },
-      {
-       "lesson": "1:letter-sound-intro#ch-und-z",
-       "n": 5,
-       "title": "Die Buchstabengruppe ch und der Buchstabe Z z",
-       "type": "G1-698"
-      }
-     ]
+     "grade": "1"
+    },
+    {
+     "unit": "de1-neue-laute-nach-weihnachten",
+     "lesson": "1:letter-sound-intro#ch-und-z",
+     "n": 5,
+     "title": "Die Buchstabengruppe ch und der Buchstabe Z z",
+     "type": "G1-698",
+     "grade": "1"
     },
     {
      "unit": "de1-umlaute-und-seltene-buchstaben",
@@ -412,11 +441,33 @@
      "grade": "1",
      "alts": [
       {
-       "lesson": "1:letter-sound-intro#eu-aeu-und-j",
-       "n": 2,
-       "title": "Eu eu, äu und J j",
-       "type": "G1-702"
+       "lesson": "1:letter-sound-intro#ie-und-v",
+       "n": 3,
+       "title": "ie und V v",
+       "type": "G1-703"
       },
+      {
+       "lesson": "1:letter-sound-intro#st-und-sp",
+       "n": 4,
+       "title": "St st und Sp sp am Wortanfang",
+       "type": "G1-704"
+      },
+      {
+       "lesson": "1:letter-sound-intro#pf-und-ck",
+       "n": 5,
+       "title": "Pf pf und ck",
+       "type": "G1-705"
+      }
+     ]
+    },
+    {
+     "unit": "de1-umlaute-und-seltene-buchstaben",
+     "lesson": "1:letter-sound-intro#eu-aeu-und-j",
+     "n": 2,
+     "title": "Eu eu, äu und J j",
+     "type": "G1-702",
+     "grade": "1",
+     "alts": [
       {
        "lesson": "1:letter-sound-intro#ie-und-v",
        "n": 3,
@@ -446,12 +497,6 @@
      "grade": "1",
      "alts": [
       {
-       "lesson": "1:letter-sound-intro#eu-aeu-und-j",
-       "n": 2,
-       "title": "Eu eu, äu und J j",
-       "type": "G1-702"
-      },
-      {
        "lesson": "1:letter-sound-intro#ie-und-v",
        "n": 3,
        "title": "ie und V v",
@@ -471,7 +516,8 @@
       }
      ]
     }
-   ]
+   ],
+   "looseOfUnits": "(G1 2026-12-14, measured) The letter worksheets of Klasse 1 hold few picture words a letter: U u und N n has four boxes in all, and the unit check asks every one of them. A placement check is given once, at the start of the year or when a child arrives, months from the unit check and the checks of the year: where no box is left clear, a step may take a box a unit check or a check of the year also asks; its two forms never share a box."
   },
   {
    "id": "placement-blending-decoding",
@@ -704,6 +750,12 @@
    ]
   },
   "$pilot placement-letters-sounds": "(F-5 review, German reader) Stays pilot: the ladder has no step for the unit Buchstaben bis Weihnachten (T t und Ei ei, U u und N n, F f und H h). Their letter boxes stand in the unit check and in the checks of the year of Klasse 1, and form B finds no box for the letter form A asks. A child who knows L and I but not T, Ei, U, N, F and H would be placed at Sch and G, after Christmas: the check would misplace exactly the children it is for.",
-  "$no check placement-multiplication-facts": "(F-5 review, German reader) No Einmaleins placement check is built. Every step of the ladder (gleiche Gruppen, the 2er/5er, 4er/8er, 3er/6er, 9er/7er rows, Umkehraufgaben) has at most four facts left that no unit check or check of the year asks (a row has ten facts, and 4 · 3 is 3 · 4), and form B finds no fact near form A's; only Mal und Geteilt in Gleichungen (Klasse 3) has free boxes, and one step is no ladder. Letting a fact stand in two checks would break the no-repeat rule; the unit checks of de2-malnehmen, de2-einmaleins-reihen and de2-teilen and the checks of the year of Klasse 2 and 3 show a teacher where a child stands in the Einmaleins."
+  "$no check placement-multiplication-facts": "(F-5 review, German reader) No Einmaleins placement check is built. Every step of the ladder (gleiche Gruppen, the 2er/5er, 4er/8er, 3er/6er, 9er/7er rows, Umkehraufgaben) has at most four facts left that no unit check or check of the year asks (a row has ten facts, and 4 · 3 is 3 · 4), and form B finds no fact near form A's; only Mal und Geteilt in Gleichungen (Klasse 3) has free boxes, and one step is no ladder. Letting a fact stand in two checks would break the no-repeat rule; the unit checks of de2-malnehmen, de2-einmaleins-reihen and de2-teilen and the checks of the year of Klasse 2 and 3 show a teacher where a child stands in the Einmaleins.",
+  "placement-multiplication-facts": {
+   "looseOfUnits": "(G1 2026-12-14, measured) A row of the Einmaleins has ten facts and 4 · 3 is 3 · 4: with 24 pages a form, the pools hold 10-12 different facts a step, the unit checks take 5-8 of them and the checks of the year most of the rest, so form B finds no fact near form A's. Facts are learned by heart and asked again on purpose, and a placement check is given once, at the start of the year or when a child arrives: where no fact is left clear, a step may take a fact a unit check or a check of the year also asks; its two forms never share a fact."
+  },
+  "placement-letters-sounds": {
+   "looseOfUnits": "(G1 2026-12-14, measured) The letter worksheets of Klasse 1 hold few picture words a letter: U u und N n has four boxes in all, and the unit check asks every one of them. A placement check is given once, at the start of the year or when a child arrives, months from the unit check and the checks of the year: where no box is left clear, a step may take a box a unit check or a check of the year also asks; its two forms never share a box."
+  }
  }
 }

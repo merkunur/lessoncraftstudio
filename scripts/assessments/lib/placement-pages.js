@@ -14,6 +14,9 @@
 // (Swedish units: sv-f-… förskoleklass, sv-1-… åk 1)
 const gradeOf = (unitId) => (unitId.startsWith('k-') || unitId.startsWith('sv-f-') ? 'K' : (/^(?:g|de|sv-|sv|su)(\d)-/.exec(unitId) || [])[1] || '');
 
+// (G1 review 2026-12-14) an address breaks only after a "/" or a "-", never inside a word a teacher types
+const urlBreaks = (escaped) => escaped.replace(/([\/-])/g, '$1<wbr>');
+
 function placementHtml(c, h) {
   const { ui, loc, esc, fill, HOST, CSS, ROWS, readAloud, writingRows, rubricSection, RUBRICS } = h;
   const W = c.writing || null, R = W ? RUBRICS[c.unit] : null;
@@ -26,7 +29,7 @@ function placementHtml(c, h) {
     + (W ? writingRows(W) : '') + '<tr class="sum"><td></td><td><b>' + esc(ui.tpTotal) + '</b></td><td></td><td class="n">' + total + '</td></tr>';
   // (a step's own start-at: another lesson, named in the blueprint with its reason)
   const at = (s) => (s.startAt ? { unitTitle: s.startAt.unitTitle, grade: ui['yearGrade_' + s.startAt.grade] || '', n: s.startAt.n, title: s.startAt.title, slug: s.startAt.unitSlug } : { unitTitle: s.unitTitle, grade: grade(s), n: s.unitLesson, title: s.lessonTitle, slug: s.unitSlug });
-  const start = c.sections.map((s) => { const t = at(s); return '<tr><td class="p">' + s.part + '</td><td>' + esc(fill(ui.tpPlaceStart, { unit: t.unitTitle + ' (' + t.grade + ')', n: t.n, title: t.title })) + '</td><td class="url">' + esc(HOST + '/' + loc + '/units/' + t.slug + '#lesson-' + t.n) + '</td></tr>'; }).join('')
+  const start = c.sections.map((s) => { const t = at(s); return '<tr><td class="p">' + s.part + '</td><td>' + esc(fill(ui.tpPlaceStart, { unit: t.unitTitle + ' (' + t.grade + ')', n: t.n, title: t.title })) + '</td><td class="url">' + urlBreaks(esc(HOST + '/' + loc + '/units/' + t.slug + '#lesson-' + t.n)) + '</td></tr>'; }).join('')
     + '<tr><td class="p"></td><td colspan="2">' + esc(ui.tpPlaceStartAll) + '</td></tr>';
   const title = fill(ui.tpPlaceTitle, { check: c.title });
   const line = '<tr><td class="name"></td><td class="ab"></td><td class="st"></td><td class="sa"></td></tr>';
@@ -34,17 +37,17 @@ function placementHtml(c, h) {
     + '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">'
     + '<style>' + CSS + PLACE_CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc(ui.tpPlaceEyebrow) + '</p><h1>' + esc(title) + '</h1></header>'
-    + '<section><h2>' + esc(ui.tpHowTitle) + '</h2><p class="stop">' + esc(ui.placeStop) + (one ? ' ' + esc(ui.placeStopOne) : '') + '</p><ul class="how"><li>' + [ui.tpPlaceHow, ui.yearFormsUse, W ? ui.tpHow3Plain : ui.tpHow3].concat(W ? [ui.tpPlaceWritingAll, ui.tpHow3Writing] : []).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpPlaceHonest) + '</p></section>'
+    + '<section><h2>' + esc(ui.tpPlaceHowTitle || ui.tpHowTitle) + '</h2><p class="stop">' + esc(ui.placeStop) + (one ? ' ' + esc(ui.placeStopOne) : '') + '</p><ul class="how"><li>' + [ui.tpPlaceHow, ui['tpPlaceNote_' + c.year.path], ui.tpPlaceForms || ui.yearFormsUse, ui.tpHow3Plain].filter(Boolean).concat(W ? [ui.tpPlaceWritingAll, ui.tpHow3Writing] : []).map(esc).join('</li><li>') + '</li></ul><p class="honest">' + esc(ui.tpPlaceHonest) + '</p></section>'
     + '<section><h2>' + esc(ui.tpPlaceStepsTitle) + '</h2><table class="score"><thead><tr><th>' + esc(ui.tpPlaceColStepNo) + '</th><th>' + esc(ui.tpYearColFrom) + '</th><th>' + esc(ui.tpColFrom) + '</th><th class="n">' + esc(ui.tpColPoints) + '</th></tr></thead><tbody>' + steps + '</tbody></table></section>'
     + readAloud(c)
     + (W ? rubricSection(W, R) : '')
-    + '<section class="newpage"><h2>' + esc(ui.tpPlaceColStart) + '</h2><p class="stop">' + esc(ui.placeStop) + (one ? ' ' + esc(ui.placeStopOne) : '') + '</p>' + (W ? '<p class="lead">' + esc(ui.tpPlaceWritingStart) + '</p>' : '') + '<table class="next"><thead><tr><th>' + esc(ui.tpPlaceColStepNo) + '</th><th>' + esc(ui.tpPlaceColStart) + '</th><th>' + esc(ui.tpYearColPage) + '</th></tr></thead><tbody>' + start + '</tbody></table></section>'
+    + '<section class="newpage"><h2>' + esc(ui.tpPlaceStartTitle || ui.tpPlaceColStart) + '</h2><p class="stop">' + esc(ui.placeStop) + (one ? ' ' + esc(ui.placeStopOne) : '') + '</p>' + (W ? '<p class="lead">' + esc(ui.tpPlaceWritingStart) + '</p>' : '') + '<table class="next"><thead><tr><th>' + esc(ui.tpPlaceColStepNo) + '</th><th>' + esc(ui.tpPlaceColStart) + '</th><th>' + esc(ui.tpYearColPage) + '</th></tr></thead><tbody>' + start + '</tbody></table></section>'
     + '<section class="newpage"><h2>' + esc(ui.tpGridTitle) + '</h2><p class="lead">' + esc(ui.tpPlaceGridLead) + '</p><table class="grid"><thead><tr><th class="name">' + esc(ui.tpColName) + '</th><th class="ab">' + esc(ui.tpYearColForm) + '</th><th class="st">' + esc(ui.tpPlaceColStep) + '</th><th class="sa">' + esc(ui.tpPlaceColStartAt) + '</th></tr></thead><tbody>' + Array.from({ length: ROWS }, () => line).join('') + '</tbody></table></section>'
     + '</body></html>';
 }
 const PLACE_CSS = `
 .stop { margin-top: 3mm; padding: 3mm 4mm; border-left: 3pt solid #146b5e; background: #eef5f3; max-width: 175mm; font-weight: 700; }
-.next td.url { font-size: 8.5pt; color: #46625b; word-break: break-all; width: 62mm; }
+.next td.url { font-size: 8.5pt; color: #46625b; word-break: normal; overflow-wrap: break-word; width: 62mm; }
 .grid th.ab, .grid td.ab { width: 14mm; }
 .grid th.st, .grid td.st { width: 28mm; }
 .grid th.name { width: 50mm; }

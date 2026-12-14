@@ -72,8 +72,12 @@ const STEPS_DE = {
   'counting-number-sense': [['de1-zahlen-bis-10', 3], ['de1-zahlen-bis-10', 4], ['de1-zahlen-bis-10', 5], ['de1-zahlen-bis-20', 4], ['de2-zahlen-bis-100', 5], ['de2-zahlen-bis-100', 6], ['de2-zahlen-bis-100', 8]],
   'addition-subtraction-facts': [['g1-add-subtract-within-10', 1], ['g1-add-subtract-within-10', 3], ['g1-add-subtract-within-10', 5], ['de1-aufgabenfamilien-rechengeschichten', 2], ['g1-doubles-three-addends-number-walls', 2], ['de1-zehneruebergang', 1], ['de1-zehneruebergang', 3]],
   'place-value': [['de1-zahlen-bis-20', 1], ['de1-zahlen-bis-20', 5], ['de2-zahlen-bis-100', 2], ['de2-zahlen-bis-100', 4], ['de3-zahlen-bis-1000', 1], ['de3-zahlen-bis-1000', 2], ['de3-zahlen-bis-1000', 3], ['de3-runden-schriftlich', 1]],
-  'multiplication-facts': [['de2-malnehmen', 1], ['de2-malnehmen', 5], ['de2-einmaleins-reihen', 3], ['de2-einmaleins-reihen', 4], ['de2-einmaleins-reihen', 5], ['de2-teilen', 4], ['de3-mal-geteilt-gleichungen', 1]],
-  'letters-sounds': [['de1-ankommen', 7], ['de1-erste-buchstaben', 1], ['de1-buchstaben-bis-weihnachten', 3], ['de1-neue-laute-nach-weihnachten', 4], ['de1-umlaute-und-seltene-buchstaben', 1], ['de1-umlaute-und-seltene-buchstaben', 6]],
+  // (G1 review 2026-12-14) no "equal groups" step: its task prints the Malaufgabe, so counting every object passes it; a child
+  // who misses the 2er/5er facts starts at the unit's first lesson. Each row step asks the HARDER row its lesson teaches
+  // (8er, 6er, 7er: opt.type), which a child who knows only the easier row does not pass.
+  'multiplication-facts': [['de2-malnehmen', 5, { startAt: ['de2-malnehmen', 1], reason: '(G1 review 2026-12-14) A child who does not know the 2er and 5er facts has not yet learned what Malnehmen is: start with equal groups, the first lesson of the unit.' }], ['de2-einmaleins-reihen', 3, { type: 'G3-404' }], ['de2-einmaleins-reihen', 4, { type: 'G3-402' }], ['de2-einmaleins-reihen', 5, { type: 'G3-403' }], ['de2-teilen', 4], ['de3-mal-geteilt-gleichungen', 1]],
+  // (G1 review 2026-12-14) every block of the Fibel order has its step, so no child is placed past letters it does not know
+  'letters-sounds': [['de1-ankommen', 7], ['de1-erste-buchstaben', 1], ['de1-erste-buchstaben', 2], ['de1-erste-buchstaben', 6], ['de1-buchstaben-bis-weihnachten', 1], ['de1-buchstaben-bis-weihnachten', 3], ['de1-buchstaben-bis-weihnachten', 5], ['de1-neue-laute-nach-weihnachten', 1], ['de1-neue-laute-nach-weihnachten', 2], ['de1-neue-laute-nach-weihnachten', 4], ['de1-neue-laute-nach-weihnachten', 5], ['de1-umlaute-und-seltene-buchstaben', 1], ['de1-umlaute-und-seltene-buchstaben', 2], ['de1-umlaute-und-seltene-buchstaben', 6]],
   'blending-decoding': [['de1-ankommen', 6], ['de1-buchstaben-bis-weihnachten', 2], ['g1-sounds-spelling-syllables', 3], ['g1-sounds-spelling-syllables', 4], ['g2-stories-facts-and-writing', 1]],
   'sight-words': [['de1-erste-buchstaben', 7], ['g1-reading-sentences-and-stories', 2], ['g1-reading-sentences-and-stories', 4]],
   'spelling-patterns': [['g1-sounds-spelling-syllables', 6], ['de2-rechtschreibstrategien', 1], ['de2-rechtschreibstrategien', 2], ['de2-rechtschreibstrategien', 5], ['de2-rechtschreibstrategien', 7], ['de3-woerterbuch-und-rechtschreibung', 5]],
@@ -136,6 +140,8 @@ for (const [pathId, list] of Object.entries(STEPS)) {
     const u = units.get(unitId), l = u && u.lessons.find((x) => x.n === n), c = checks.find((x) => x.unit === unitId);
     const part = c && c.parts.find((x) => x.lesson === n);
     if (!l || !part) { problems.push(pathId + ': ' + unitId + ' lesson ' + n + ' has no part in its unit check'); continue; }
+    // (G1 2026-12-14) opt.type: the step takes another worksheet its lesson hands out (the harder Einmaleins row)
+    if (opt && opt.type && !(l.paper || []).some((x) => x.type === opt.type)) { problems.push(pathId + ': ' + unitId + ' lesson ' + n + ' hands out no ' + opt.type); continue; }
     const skill = String(l.point).split('#')[0];
     const alts = c.parts.filter((x) => x.lesson !== n && !list.some(([uu, nn]) => uu === unitId && nn === x.lesson)).map((x) => ({ x, l2: u.lessons.find((y) => y.n === x.lesson) }))
       .filter(({ l2 }) => String(l2.point).split('#')[0] === skill).map(({ x, l2 }) => ({ lesson: keyOf(l2), n: l2.n, title: l2.title, type: x.type }));
@@ -144,7 +150,7 @@ for (const [pathId, list] of Object.entries(STEPS)) {
     if (opt && opt.startAt) { const su = units.get(opt.startAt[0]), sl = su && su.lessons.find((x) => x.n === opt.startAt[1]);
       if (!sl || !opt.reason) problems.push(pathId + ': the start-at of ' + unitId + ' lesson ' + n + ' is not a lesson (or has no reason)');
       else startAt = { unit: su.id, unitSlug: su.slug, unitTitle: su.title, lesson: keyOf(sl), n: sl.n, title: sl.title, grade: String(su.grade), reason: opt.reason }; }
-    steps.push(Object.assign({ unit: unitId, lesson: keyOf(l), n: l.n, title: l.title, type: part.type, grade: String(u.grade) }, alts.length ? { alts } : {}, startAt ? { startAt } : {}));
+    steps.push(Object.assign({ unit: unitId, lesson: keyOf(l), n: l.n, title: l.title, type: (opt && opt.type) || part.type, grade: String(u.grade) }, alts.length ? { alts } : {}, startAt ? { startAt } : {}));
   }
   steps.sort((a, b) => (GRADES.indexOf(a.grade) - GRADES.indexOf(b.grade)) || ((planAt.get(a.unit) ?? 99) - (planAt.get(b.unit) ?? 99)) || (a.n - b.n));
   const grades = [...new Set(steps.map((s) => s.grade))];
@@ -156,6 +162,13 @@ for (const [id, r] of Object.entries(rulings)) {
   if (id.startsWith('$')) continue;
   const c = out.find((x) => x.id === id);
   if (!c) { problems.push('a ruling names the check ' + id + ', which is not drafted'); continue; }
+  // (Stage F, G1 2026-12-14) looseOfYear: where no box is left clear of the checks of the year, a step may take one of
+  // their boxes (never a unit check's; the forms of one check never share) — a check of facts learned by heart (an
+  // Einmaleins row has ten), given once at the start of the year, months from the checks of the year. Its reason is kept.
+  // looseOfUnits: the same, and the loose pass may also take a fact a unit check asks (a fact check whose rows have too
+  // few facts for the unit checks, the checks of the year and two placement forms to ask each one once).
+  if (r.looseOfUnits) { if (typeof r.looseOfUnits !== 'string' || r.looseOfUnits.length < 40) problems.push(id + ': looseOfUnits needs its reason'); else c.looseOfUnits = r.looseOfUnits; }
+  if (r.looseOfYear) { if (typeof r.looseOfYear !== 'string' || r.looseOfYear.length < 40) problems.push(id + ': looseOfYear needs its reason'); else c.looseOfYear = r.looseOfYear; }
   for (const d of r.drop || []) {
     if (!d.reason) problems.push(id + ': a drop without a reason');
     const i = c.parts.findIndex((p) => p.unit === d.unit && p.lesson === d.lesson);

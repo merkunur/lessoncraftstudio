@@ -152,7 +152,7 @@
  "placeStepLine": "Steg {step} ({grade}): {unit}, lektion {lesson}: {title}",
  "placeWritingLine": "Skrivdelen, för varje barn oberoende av stegen: bedöms med guiden på lärarsidorna ({n} kriterier, 0 till 2 poäng vardera)",
  "placeTeacherPages": "Lärarsidor: när du slutar, var ni börjar och en klasslista",
- "placeStop": "Ge stegen i ordning. Sluta efter det första steget där barnet inte klarar två uppgifter, eller inte klarar den enda uppgiften i ett steg med en uppgift.",
+ "placeStop": "Ge stegen i ordning. Sluta efter det första steget där barnet inte klarar två uppgifter.",
  "tpPlaceEyebrow": "Nivåkoll · Lärarsidor",
  "tpPlaceTitle": "{check}: lärarsidor",
  "tpPlaceHow": "Ge nivåkollen till ett barn i taget eller till en liten grupp. Läs upp varje instruktion. Ett barn som läser säkert får fortsätta själv; lägg märke till var de första felen kommer.",
@@ -165,7 +165,7 @@
  "tpPlaceColStartAt": "Börja med",
  "tpPlaceStepsTitle": "Stegen och deras poäng",
  "tpPlaceColStepNo": "Steg",
- "placeStopOne": "I ett steg med bara en uppgift får ett barn som inte klarar den först göra samma slags uppgift i den andra versionen; barnet slutar bara om det inte heller klarar den.",
+ "placeStopOne": "I ett steg med bara en uppgift: om barnet inte klarar den, ge samma slags uppgift i den andra versionen, och sluta bara om barnet inte heller klarar den.",
  "tpPlaceOneTask": "En uppgift: om barnet inte klarar den, ge först samma slags uppgift i den andra versionen innan du slutar.",
  "tpPlaceWritingAll": "Ge skrivdelen till varje barn, också till ett barn som stannade tidigare i stegen. Den är inget steg i trappan: poängen placerar barnet bara i skrivarbetsområdena (se guiden).",
  "tpPlaceWritingStart": "Skrivdelen placerar ett barn bara i skrivarbetsområdena: använd raden ”Så går du vidare” för varje kriterium i guiden.",
@@ -201,5 +201,8 @@
  "tpObsPart": "Tala och lyssna",
  "tpObsLead": "Den här delen skrivs inte: barnet pratar och du lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du hör. Bedöm kunskapskoll A och B på samma sätt.",
  "tpHow3Observe": "Den muntliga delen bedömer du medan barnet pratar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium.",
- "screenNote": "På skärmen svarar eleven på de delar som en skärm kan fråga om, en del i taget och utan att några poäng visas. Delar där eleven ritar, färglägger, skriver för hand, lyssnar eller läser högt görs på papper: låt eleven göra dem på den utskrivna kunskapskollen. Klassöversikten visar dem som ”på papper”."
+ "screenNote": "På skärmen svarar eleven på de delar som en skärm kan fråga om, en del i taget och utan att några poäng visas. Delar där eleven ritar, färglägger, skriver för hand, lyssnar eller läser högt görs på papper: låt eleven göra dem på den utskrivna kunskapskollen. Klassöversikten visar dem som ”på papper”.",
+ "tpPlaceHowTitle": "Så använder du nivåkollen",
+ "tpPlaceForms": "Ha båda versionerna till hands. Dela ut version A; version B har samma slags uppgift för varje steg med bara en uppgift och passar senare för ett barn som var borta eller för ett nytt försök efter att du har repeterat.",
+ "tpPlaceStartTitle": "Var barnet börjar"
 }

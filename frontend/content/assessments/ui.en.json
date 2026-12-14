@@ -165,7 +165,7 @@
  "placeStepLine": "Step {step} ({grade}): {unit}, Lesson {lesson}: {title}",
  "placeWritingLine": "The writing part, for every child apart from the steps: scored with the guide on the teacher pages ({n} points, 0 to 2 each)",
  "placeTeacherPages": "Teacher pages: the stop rule, where to start, and a class record",
- "placeStop": "Give the steps in order. Stop after the first step in which the child misses two tasks, or misses the only task of a one-task step.",
+ "placeStop": "Give the steps in order. Stop after the first step in which the child misses two tasks.",
  "tpPlaceEyebrow": "Placement check · Teacher pages",
  "tpPlaceTitle": "{check}: Teacher Pages",
  "tpPlaceHow": "Give the check to one child or a small group. Read each direction aloud. A child who reads well may go on alone; watch where the first mistakes come.",
@@ -205,9 +205,12 @@
  "placeMetaTitle_sentence-writing": "Writing Placement Test: Sentence Writing (K–3)",
  "placeMeta_sentence-writing": "A printable writing placement test from Kindergarten to Grade 3: capital letters, end marks, complete sentences, and a few sentences about a picture.",
  "tpPlaceColStepNo": "Step",
- "placeStopOne": "In a step of one task, a child who misses it does the matching task of the other form first, and stops only if that task is missed too.",
+ "placeStopOne": "In a step with only one task: if the child misses it, give the matching task of the other form, and stop only if the child misses that one too.",
  "tpPlaceOneTask": "One task: if it is missed, give the matching task of the other form before you stop.",
  "tpPlaceWritingAll": "Give the writing part to every child, also to a child who stopped earlier on the steps. It is not a step of the ladder: its score places the child in the writing units only (see its guide).",
  "tpPlaceWritingStart": "The writing part places a child in the writing units only: use the What next line of each point in its guide.",
- "screenNote": "On screen, a child answers the parts a screen can ask, one part at a time, with no score shown. Parts with drawing, coloring, writing by hand, listening or reading aloud stay on paper: give those from the printed check. Your class sheet marks them “on paper.”"
+ "screenNote": "On screen, a child answers the parts a screen can ask, one part at a time, with no score shown. Parts with drawing, coloring, writing by hand, listening or reading aloud stay on paper: give those from the printed check. Your class sheet marks them “on paper.”",
+ "tpPlaceHowTitle": "How to give the placement check",
+ "tpPlaceForms": "Have both forms at hand. Give form A; form B holds the matching task for every one-task step, and later serves a child who was away or a second try after you re-teach.",
+ "tpPlaceStartTitle": "Where each child starts"
 }

@@ -11,7 +11,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 |---|---|---|
 | Units (live, by subject) | math 33, literacy 40, science 24, health 8, social 19, theme 30, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 158 units, 803 lessons (the reference) | ✅ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 731 of 1641 objectives taught or ruled out in 10 frameworks | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 813 of 1700 objectives taught or ruled out in 11 frameworks | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 128 of 128 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
@@ -21,7 +21,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Readers (Part 8): 300 books | 303 of 300 books, hubs live | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
-Prepared work in lcs-stage-d/stage-f: cb-en.md, checks-en, readers-en, subdays-en, year-en-28
+Prepared work in lcs-stage-d/stage-f: cb-en.md, checks-en, curr-en, readers-en, subdays-en, year-en-28
 
 ## German (de)
 
@@ -236,11 +236,11 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 
-**Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.no.math.md`, `YEAR-MAP.en.md`
+**Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.de.vorschule-math.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.no.math.md`, `YEAR-MAP.en.md`
 
 **Year designs (per language and subject: read before building that language/subject):** `YEAR-DESIGN.de.literacy.md`, `YEAR-DESIGN.de.math.md`, `YEAR-DESIGN.de.sachunterricht.md`, `YEAR-DESIGN.en.health.md`, `YEAR-DESIGN.en.literacy.md`, `YEAR-DESIGN.en.math.md`, `YEAR-DESIGN.en.science.md`, `YEAR-DESIGN.en.social.md`, `YEAR-DESIGN.sv.literacy.md`, `YEAR-DESIGN.sv.math.md`, `YEAR-DESIGN.sv.noso.md`
 
 **Earlier session plans (history; PLAN.md §0 supersedes their recipes where they differ)** (`C:\Users\rkgen\.claude\plans\`): `dazzling-wandering-stream-of-f113dc72-4a45-4d6b-a227-535814004158.md` (Daily Teaching System — finish German (2026-12-09 session)); `keen-seeking-koala-of-58728951-1bb4-4201-90d6-451204155013.md` (Stage F: German and Swedish LITERACY to the whole year (Daily Teaching System, i); `lexical-singing-kahan.md` (Daily Teaching System, Stage E: German and Swedish mathematics to the whole year); `linked-soaring-wigderson-of-16efbd06-85f8-4ddf-a377-11917362fb9e.md` (Resume the daily teaching system: finish live fix round 10, then Stage F onward); `logical-strolling-papert.md` (Daily Teaching System: recover from the power cut, finish the interrupted fix ro)
 
-⚠ **Planning files not yet in the index — read them and add them to READ_WHEN in scripts/daily/status.js:** `docs/daily-teaching-system/CURRICULUM-BREADTH.md`
+⚠ **Planning files not yet in the index — read them and add them to READ_WHEN in scripts/daily/status.js:** `docs/daily-teaching-system/CURRICULUM-BREADTH.md`, `docs/daily-teaching-system/CURRICULUM-PLAN.md`
 

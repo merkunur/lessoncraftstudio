@@ -4,7 +4,8 @@
  * for English Language Arts, and the Next Generation Science Standards, kindergarten to grade 5, as nodes with the
  * official wording — and the crosswalk from every teaching point to them. Since Stage D-0 (2026-11-23) also the C3
  * Framework for social studies and the National Health Education Standards, grade bands K-2 / PreK-2 and 3-5 (see
- * BAND_SOURCES below).
+ * BAND_SOURCES below). Since English C1 (2026-12-14) also the Head Start Early Learning Outcomes Framework's preschool
+ * goals (ELOF, grade P; see ELOF below), with a crosswalk written by hand (crosswalk-preschool-authored.json).
  *
  *   node scripts/curricula/build-en.js --fetch     downloads the source files into out/curricula/en/ (once)
  *   node scripts/curricula/build-en.js             → frontend/content/curricula/en/framework.json + crosswalk.json
@@ -63,6 +64,28 @@ const BAND_SOURCES = [
   { key: 'nhes', short: 'NHES', subject: 'health', doc: 'D21703172', file: 'asn-D21703172.json', url: 'https://asn.desire2learn.com/resources/D21703172_full.json', accessed: '2026-11-23',
     page: 'shape-nhes-2024.html', edition: '2024 edition (the third), which replaces the 2007 second edition published by the CDC; the publisher\'s page lists the 2007 standards as the previous ones' },
 ];
+/**
+ * The preschool band (English C1, 2026-12-14): the Head Start Early Learning Outcomes Framework: Ages Birth to Five
+ * (ELOF, Office of Head Start, 2015), its PRESCHOOL goals (36 to 60 months) — the US national preschool framework.
+ * Read from the official PDF as the Government Publishing Office keeps it (govinfo.gov, the Federal Depository copy of
+ * the Office of Head Start's publication); the publisher's own site (headstart.gov, formerly eclkc.ohs.acf.hhs.gov)
+ * answers automated requests with HTTP 403, so it is named, not read. Nodes, every one of grade P:
+ *   P-ATL           the preschool domain (kind area), by the letters its goal codes carry
+ *   P-ATL.1-5       a sub-domain (kind subarea), named by the first and last goal under it (the document numbers none;
+ *                   its name is printed in capitals and stored in title case)
+ *   P-ATL 1         a goal (kind standard), code and wording as printed ("Goal P-ATL 1. Child manages …")
+ * The document prints the indicators "By 60 Months" under each goal; they are not nodes. P-ATL 1 and P-SE 8 are one
+ * goal printed in two domains (the document's own footnote): both are nodes, each names the other in `sameAs`.
+ */
+const ELOF = { key: 'elof-preschool', short: 'Head Start ELOF', subject: 'preschool', file: 'elof-ohs-framework-2015.pdf',
+  url: 'https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf',
+  record: 'https://www.govinfo.gov/app/details/GOVPUB-HE23_1100-PURL-gpo65456', purl: 'https://purl.fdlp.gov/GPO/gpo65456',
+  publisherPage: 'https://headstart.gov/school-readiness/article/head-start-early-learning-outcomes-framework', accessed: '2026-12-14',
+  title: 'Head Start Early Learning Outcomes Framework: Ages Birth to Five', year: '2015',
+  publisher: 'U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start',
+  citation: 'U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start. 2015. Head Start Early Learning Outcomes Framework: Ages Birth to Five. Washington, DC.',
+  // the seven preschool domains in the document's order, with the letters of their goal codes
+  domains: [['Approaches to Learning', 'ATL'], ['Social and Emotional Development', 'SE'], ['Language and Communication', 'LC'], ['Literacy', 'LIT'], ['Mathematics Development', 'MATH'], ['Scientific Reasoning', 'SCI'], ['Perceptual, Motor, and Physical Development', 'PMP']] };
 const GRADES = ['K', '1', '2', '3', '4', '5'];
 /** letters and digits only, lower case: what is compared with the PDF's text (which breaks lines, hyphenates and uses typographic quotes) */
 const flat = (t) => String(t).toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -101,6 +124,90 @@ async function fetchAll() {
     await get(s.url, s.file);
     if (s.page) await get(val(JSON.parse(fs.readFileSync(path.join(RAW, s.file), 'utf8'))['http://asn.desire2learn.com/resources/' + s.doc], DC + 'source'), s.page);
   }
+  await get(ELOF.url, ELOF.file);
+}
+
+/** "EMOTIONAL AND BEHAVIORAL SELF-REGULATION" → "Emotional and Behavioral Self-Regulation" */
+const titleCase = (t) => t.toLowerCase().replace(/[a-z]+/g, (w, i) => (i > 0 && ['and', 'of', 'the', 'or', 'with', 'to', 'in', 'for'].includes(w) ? w : w[0].toUpperCase() + w.slice(1)));
+
+/** the ELOF's preschool goals from the official PDF's text → { framework, nodes }; problems are pushed */
+function buildElof(problems) {
+  const pdf = path.join(RAW, ELOF.file);
+  if (!fs.existsSync(pdf)) throw new Error('missing ' + path.relative(REPO, pdf) + ': run build-en.js --fetch');
+  const buf = fs.readFileSync(pdf);
+  const txt = pdf.replace(/\.pdf$/, '.txt');
+  if (!fs.existsSync(txt)) { try { require('child_process').execFileSync('pdftotext', ['-enc', 'UTF-8', pdf, txt], { stdio: 'ignore' }); } catch (e) { /* reported below */ } }
+  if (!fs.existsSync(txt)) throw new Error(path.relative(REPO, txt) + ' could not be made: pdftotext is needed once to read the ELOF PDF');
+  const all = fs.readFileSync(txt, 'utf8');
+  const lines = all.split(/\r?\n|\f/).map((l) => l.trim());
+  const CODE_OF = new Map(ELOF.domains);
+  const meta = { key: ELOF.key, short: ELOF.short, subject: ELOF.subject, title: ELOF.title, publisher: ELOF.publisher, year: ELOF.year, officialDocument: ELOF.url, readFrom: ELOF.url,
+    record: ELOF.record, purl: ELOF.purl, publisherPage: ELOF.publisherPage, accessed: ELOF.accessed, sha256: crypto.createHash('sha256').update(buf).digest('hex'),
+    edition: 'the 2015 framework, which replaces the Head Start Child Development and Early Learning Framework of 2010 (the document\'s own letter)',
+    band: 'the preschool goals, 36 to 60 months (the document\'s "Preschool Domain" sections): grade P; the infant/toddler goals (IT-) are left out',
+    ids: 'the document\'s own goal codes (P-ATL 1); a sub-domain, which the document does not number, is named by its first and last goal (P-ATL.1-5)',
+    citation: ELOF.citation };
+  // what the document says of itself: its title on the cover, and its table of contents naming the seven preschool domains
+  if (!/^Head Start Early Learning Outcomes Framework\s+Ages Birth to Five\s+2015/.test(all.trim())) problems.push('elof: the PDF\'s cover does not read "Head Start Early Learning Outcomes Framework / Ages Birth to Five / 2015"');
+  if (!/Office of Head Start/.test(all.slice(0, 600))) problems.push('elof: the PDF\'s cover does not name the Office of Head Start');
+  const contents = all.slice(all.indexOf('Contents'), all.indexOf('Contents') + 3000);
+  const toc = [...contents.matchAll(/Preschool Domain: ([A-Za-z ,]+?)\s*\.{3,}/g)].map((m) => m[1].trim());
+  if (toc.join('|') !== ELOF.domains.map((d) => d[0]).join('|')) problems.push('elof: the table of contents lists the preschool domains ' + toc.join(', '));
+  const nodes = [], goals = new Map();
+  let preschool = false, domain = null, sub = null;
+  const subs = [];   // [domainCode, title, [goal numbers]]
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (/^●\s+PRESCHOOL$/.test(l)) { preschool = true; continue; }
+    if (/^▲\s+INFANT\/\s*TODDLER/.test(l)) { preschool = false; continue; }
+    let m = /^●\s+Domain:\s+(.+)$/.exec(l);
+    if (m) { domain = m[1].trim(); continue; }
+    m = /^SUB-DOMAIN:\s+(.+?)(?:\s+\(continued\))?$/.exec(l);
+    if (m) { sub = m[1].trim(); continue; }
+    m = /^●\s+Goal\s+(P-([A-Z]+) (\d+))\.\s+(.*?)$/.exec(l);
+    if (!m) continue;
+    const [, id, letters, no] = m;
+    let text = m[4].replace(/\s*DEVELOPMENTAL PROGRESSION$/, '').trim();
+    const starred = /\*$/.test(text);
+    text = text.replace(/\*$/, '').trim();
+    if (!preschool) problems.push('elof ' + id + ': printed outside a "PRESCHOOL" section');
+    if (CODE_OF.get(domain) !== letters) problems.push('elof ' + id + ': printed under the domain "' + domain + '"');
+    if (!sub) problems.push('elof ' + id + ': no sub-domain heading before it');
+    if (!/\.$/.test(text) || text.length < 20) problems.push('elof ' + id + ': the wording does not end as a sentence: "' + text + '"');
+    if (goals.has(id)) { if (goals.get(id).text !== text) problems.push('elof ' + id + ' is printed twice with different wording'); continue; }
+    let last = subs[subs.length - 1];
+    if (!last || last[0] !== letters || last[1] !== sub) { last = [letters, sub, []]; subs.push(last); }
+    last[2].push(Number(no));
+    const node = { id, f: ELOF.key, kind: 'standard', grade: 'P', parent: null, text, _sub: subs.length - 1 };
+    if (starred) {
+      // the footnote under the goal: "* This is the same as P-SE Goal 8"
+      const foot = lines.slice(i + 1, i + 60).map((x) => /^\*\s*This is the same as (P-[A-Z]+) Goal (\d+)$/.exec(x)).find(Boolean);
+      if (!foot) problems.push('elof ' + id + ': starred, but no footnote "This is the same as …" follows');
+      else node.sameAs = foot[1] + ' ' + foot[2];
+    }
+    goals.set(id, node);
+  }
+  // every domain holds goals numbered 1, 2, 3 … without a gap; a goal said to be the same as another has its wording
+  for (const [name, letters] of ELOF.domains) {
+    const nos = [...goals.values()].filter((g) => g.id.startsWith('P-' + letters + ' ')).map((g) => Number(g.id.split(' ')[1]));
+    if (!nos.length) problems.push('elof: no goal read for the domain ' + name);
+    nos.forEach((n, i) => { if (n !== i + 1) problems.push('elof: the goals of P-' + letters + ' run ' + nos.join(' ') + ' (1, 2, 3 … expected)'); });
+  }
+  for (const g of goals.values()) if (g.sameAs) { const o = goals.get(g.sameAs); if (!o || o.text !== g.text || o.sameAs !== g.id) problems.push('elof ' + g.id + ': said to be the same as ' + g.sameAs + ', which does not say the same of it with the same wording'); }
+  // nodes in the document's order: domain, its sub-domains, their goals
+  const subIds = subs.map(([letters, title, nos]) => 'P-' + letters + '.' + Math.min(...nos) + '-' + Math.max(...nos));
+  for (const [name, letters] of ELOF.domains) {
+    nodes.push({ id: 'P-' + letters, f: ELOF.key, kind: 'area', grade: 'P', text: name });
+    subs.forEach(([l, title], si) => {
+      if (l !== letters) return;
+      nodes.push({ id: subIds[si], f: ELOF.key, kind: 'subarea', grade: 'P', parent: 'P-' + letters, text: titleCase(title) });
+      for (const g of goals.values()) if (g._sub === si) { const n = { id: g.id, f: g.f, kind: g.kind, grade: g.grade, parent: subIds[si], text: g.text }; if (g.sameAs) n.sameAs = g.sameAs; nodes.push(n); }
+    });
+  }
+  const n = goals.size;
+  meta.checkedAgainstPdf = n + ' goals read from the official PDF, each from its own line "Goal <code>. <wording>" in a Preschool Domain section under its sub-domain; the cover names the document and the Office of Head Start, the table of contents the seven preschool domains in this order, every domain\'s goals run 1, 2, 3 … without a gap, every wording ends as a sentence, and the one goal printed twice (P-ATL 1 = P-SE 8, the document\'s footnote) has the same wording in both places';
+  meta.unread = 'not read from the publisher\'s own site: headstart.gov (formerly eclkc.ohs.acf.hhs.gov) answers every automated request, its PDF of this document included, with HTTP 403. The Government Publishing Office\'s copy is the official publication deposited by the Office of Head Start (record ' + ELOF.record + ').';
+  return { framework: meta, nodes };
 }
 
 /** the id teachers use, from the source's notation; null for statements outside the registry (practices, anchors, grades 6+) */
@@ -292,6 +399,10 @@ function buildFramework() {
   nodes.sort((a, b) => { const x = order(a), y = order(b); return x[0] - y[0] || x[1] - y[1] || a.id.localeCompare(b.id, 'en', { numeric: true }); });
   // the band documents follow, each in its own order (band, then the document's parts)
   for (const s of BAND_SOURCES) { const b = buildBandSource(s, problems); frameworks.push(b.framework); nodes.push(...b.nodes); }
+  // the preschool band stands first, before the school years (as the BNCC's Educação Infantil does in pt)
+  const e = buildElof(problems);
+  frameworks.unshift(e.framework);
+  nodes.unshift(...e.nodes);
   const seen = new Set();
   for (const n of nodes) { if (seen.has(n.id)) problems.push('two nodes share the id ' + n.id); seen.add(n.id); }
   for (const n of nodes) if (n.parent && !seen.has(n.parent)) problems.push(n.id + ': parent ' + n.parent + ' is not a node');
@@ -352,7 +463,30 @@ function buildCrosswalk(fw) {
     if (good.length) { rows[p.id] = { rows: good, by: 'code' }; derived++; } else { rows[p.id] = { none: 'the point names no standard of these documents ("' + p.code + '")', by: 'code' }; none++; }
   }
   for (const id of Object.keys(overrides)) if (!points.some((p) => p.id === id)) problems.push('crosswalk-overrides.json: unknown point ' + id);
-  return { rows, problems, derived, overridden, none };
+  // the preschool rows (English C1): written by hand, point by point, from the ELOF's goals and their indicators "By 60
+  // Months" — crosswalk-preschool-authored.json. They are added after the point's school rows, each marked `by:
+  // authored`. A point that had no school counterpart keeps that reason under `noneSchool`.
+  const preFile = path.join(DIR, 'crosswalk-preschool-authored.json');
+  let preschool = 0, preRows = 0;
+  if (fs.existsSync(preFile)) for (const [pid, a] of Object.entries(JSON.parse(fs.readFileSync(preFile, 'utf8')).points || {})) {
+    const W = 'crosswalk-preschool-authored.json: ' + pid;
+    if (!rows[pid]) { problems.push(W + ' is not a teaching point'); continue; }
+    if (typeof a.why !== 'string' || a.why.trim().length < 30) problems.push(W + ' has no one-line `why`');
+    if (!(a.rows || []).length) { problems.push(W + ' has no row'); continue; }
+    const add = [];
+    for (const r of a.rows) {
+      const n = byId.get(r.id);
+      if (!n || n.f !== ELOF.key || n.kind !== 'standard') { problems.push(W + ' names ' + r.id + ', which is not an ELOF goal'); continue; }
+      if (!['teaches', 'prepares'].includes(r.rel)) problems.push(W + ' → ' + r.id + ' has the relation "' + r.rel + '"');
+      if (add.some((x) => x.id === r.id) || (rows[pid].rows || []).some((x) => x.id === r.id)) problems.push(W + ' names ' + r.id + ' twice');
+      add.push({ id: r.id, rel: r.rel, grade: n.grade, by: 'authored' });
+    }
+    const e = rows[pid];
+    if (e.none) rows[pid] = { rows: add, by: e.by, noneSchool: e.none };
+    else e.rows = e.rows.concat(add);
+    preschool++; preRows += add.length;
+  }
+  return { rows, problems, derived, overridden, none, preschool, preRows };
 }
 
 const text = (o) => JSON.stringify(o, null, 1) + '\n';
@@ -363,7 +497,7 @@ const text = (o) => JSON.stringify(o, null, 1) + '\n';
   const cw = buildCrosswalk(fw);
   const problems = fw.problems.concat(cw.problems);
   const framework = { $comment: 'GENERATED by scripts/curricula/build-en.js from the machine-readable copies of the official documents named under `frameworks` (each with its publisher, year, address, access date and checksum). The wording of every node is the document\'s own; it is stored for reference and is never shown to a visitor as a quotation (site rule: the framework\'s name and an objective\'s code or label only). Do not edit by hand.', locale: 'en', country: 'US', frameworks: fw.frameworks, nodes: fw.nodes };
-  const crosswalk = { $comment: 'GENERATED by scripts/curricula/build-en.js: every teaching point of frontend/content/teaching-graph/points.json → the nodes of framework.json it teaches, prepares or extends, with the grade where the United States places that node. `by: code` = read from the code the point carries; `by: review` = a reviewer\'s row from crosswalk-overrides.json. `none` = no counterpart in these documents. `area: true` = the point names a whole domain or strand, not one standard.', locale: 'en', points: cw.rows };
+  const crosswalk = { $comment: 'GENERATED by scripts/curricula/build-en.js: every teaching point of frontend/content/teaching-graph/points.json → the nodes of framework.json it teaches, prepares or extends, with the grade where the United States places that node. `by: code` = read from the code the point carries; `by: review` = a reviewer\'s row from crosswalk-overrides.json. `none` = no counterpart in these documents. `area: true` = the point names a whole domain or strand, not one standard. Rows marked `by: authored` are the preschool rows to the Head Start ELOF goals (grade P), from crosswalk-preschool-authored.json, added after the school rows; `noneSchool` = the point has no counterpart in the school documents.', locale: 'en', points: cw.rows };
   for (const m of problems.slice(0, 60)) console.log('FAIL  ' + m);
   const files = [[path.join(DIR, 'framework.json'), text(framework)], [path.join(DIR, 'crosswalk.json'), text(crosswalk)]];
   if (process.argv.includes('--check')) {
@@ -373,7 +507,7 @@ const text = (o) => JSON.stringify(o, null, 1) + '\n';
   for (const n of fw.nodes) by[n.f + ' ' + n.kind] = (by[n.f + ' ' + n.kind] || 0) + 1;
   console.log('en framework: ' + fw.nodes.length + ' nodes (' + Object.entries(by).map(([k, v]) => k + ' ' + v).join(', ') + ')');
   for (const f of fw.frameworks) console.log('  ' + f.key + ': ' + (f.checkedAgainstPdf || f.checkedAgainstPage));
-  console.log('en crosswalk: ' + cw.derived + ' points read from their code, ' + cw.overridden + ' from review, ' + cw.none + ' with no counterpart');
+  console.log('en crosswalk: ' + cw.derived + ' points read from their code, ' + cw.overridden + ' from review, ' + cw.none + ' with no counterpart; ' + cw.preschool + ' points with ' + cw.preRows + ' preschool rows (ELOF, authored)');
   if (problems.length) { console.log(problems.length + ' problem(s)'); process.exit(1); }
 })().catch((e) => { console.error(e.message); process.exit(1); });
 module.exports = { readCodes, idOf };

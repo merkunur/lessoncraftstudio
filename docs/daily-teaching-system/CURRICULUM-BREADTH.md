@@ -13,11 +13,12 @@ row or a new teaching point before a lesson can teach it).
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| en / ccss-math | math | yes | yes | 107 | 93 (87 %) | 5 | 0 | 9 | 99 |
-| en / ccss-ela | ela | yes | yes | 278 | 170 (61 %) | 6 | 0 | 102 | 177 |
+| en / elof-preschool | preschool | yes | yes | 59 | 17 (29 %) | 12 | 0 | 30 | 29 |
+| en / ccss-math | math | yes | yes | 107 | 95 (89 %) | 5 | 0 | 7 | 101 |
+| en / ccss-ela | ela | yes | yes | 278 | 185 (67 %) | 6 | 17 | 70 | 191 |
 | en / ngss | science | yes | yes | 51 | 49 (96 %) | 1 | 0 | 1 | 50 |
-| en / c3 | social | yes | yes | 103 | 61 (59 %) | 5 | 0 | 37 | 66 |
-| en / nhes | health | yes | yes | 72 | 37 (51 %) | 3 | 0 | 32 | 40 |
+| en / c3 | social | yes | yes | 103 | 66 (64 %) | 5 | 16 | 16 | 71 |
+| en / nhes | health | yes | yes | 72 | 44 (61 %) | 3 | 3 | 22 | 47 |
 | en-tx / teks-math | math | yes | yes | 187 | 93 (50 %) | 12 | 0 | 82 | 109 |
 | en-tx / teks-elar | ela | yes | yes | 345 | 189 (55 %) | 20 | 0 | 136 | 211 |
 | en-tx / teks-science | science | yes | yes | 169 | 22 (13 %) | 14 | 0 | 133 | 37 |

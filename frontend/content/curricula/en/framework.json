@@ -4,6 +4,27 @@
  "country": "US",
  "frameworks": [
   {
+   "key": "elof-preschool",
+   "short": "Head Start ELOF",
+   "subject": "preschool",
+   "title": "Head Start Early Learning Outcomes Framework: Ages Birth to Five",
+   "publisher": "U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start",
+   "year": "2015",
+   "officialDocument": "https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf",
+   "readFrom": "https://www.govinfo.gov/content/pkg/GOVPUB-HE23_1100-PURL-gpo65456/pdf/GOVPUB-HE23_1100-PURL-gpo65456.pdf",
+   "record": "https://www.govinfo.gov/app/details/GOVPUB-HE23_1100-PURL-gpo65456",
+   "purl": "https://purl.fdlp.gov/GPO/gpo65456",
+   "publisherPage": "https://headstart.gov/school-readiness/article/head-start-early-learning-outcomes-framework",
+   "accessed": "2026-12-14",
+   "sha256": "07703f01e1ee0b97d1a02b885e81f031df7c8ad747ae4c16ae73766c1ac3ffea",
+   "edition": "the 2015 framework, which replaces the Head Start Child Development and Early Learning Framework of 2010 (the document's own letter)",
+   "band": "the preschool goals, 36 to 60 months (the document's \"Preschool Domain\" sections): grade P; the infant/toddler goals (IT-) are left out",
+   "ids": "the document's own goal codes (P-ATL 1); a sub-domain, which the document does not number, is named by its first and last goal (P-ATL.1-5)",
+   "citation": "U.S. Department of Health and Human Services, Administration for Children and Families, Office of Head Start. 2015. Head Start Early Learning Outcomes Framework: Ages Birth to Five. Washington, DC.",
+   "checkedAgainstPdf": "59 goals read from the official PDF, each from its own line \"Goal <code>. <wording>\" in a Preschool Domain section under its sub-domain; the cover names the document and the Office of Head Start, the table of contents the seven preschool domains in this order, every domain's goals run 1, 2, 3 … without a gap, every wording ends as a sentence, and the one goal printed twice (P-ATL 1 = P-SE 8, the document's footnote) has the same wording in both places",
+   "unread": "not read from the publisher's own site: headstart.gov (formerly eclkc.ohs.acf.hhs.gov) answers every automated request, its PDF of this document included, with HTTP 403. The Government Publishing Office's copy is the official publication deposited by the Office of Head Start (record https://www.govinfo.gov/app/details/GOVPUB-HE23_1100-PURL-gpo65456)."
+  },
+  {
    "key": "ccss-math",
    "short": "Common Core",
    "subject": "math",
@@ -83,6 +104,721 @@
   }
  ],
  "nodes": [
+  {
+   "id": "P-ATL",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Approaches to Learning"
+  },
+  {
+   "id": "P-ATL.1-4",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-ATL",
+   "text": "Emotional and Behavioral Self-Regulation"
+  },
+  {
+   "id": "P-ATL 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.1-4",
+   "text": "Child manages emotions with increasing independence.",
+   "sameAs": "P-SE 8"
+  },
+  {
+   "id": "P-ATL 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.1-4",
+   "text": "Child follows classroom rules and routines with increasing independence."
+  },
+  {
+   "id": "P-ATL 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.1-4",
+   "text": "Child appropriately handles and takes care of classroom materials."
+  },
+  {
+   "id": "P-ATL 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.1-4",
+   "text": "Child manages actions, words, and behavior with increasing independence."
+  },
+  {
+   "id": "P-ATL.5-9",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-ATL",
+   "text": "Cognitive Self-Regulation (Executive Functioning)"
+  },
+  {
+   "id": "P-ATL 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.5-9",
+   "text": "Child demonstrates an increasing ability to control impulses."
+  },
+  {
+   "id": "P-ATL 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.5-9",
+   "text": "Child maintains focus and sustains attention with minimal adult support."
+  },
+  {
+   "id": "P-ATL 7",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.5-9",
+   "text": "Child persists in tasks."
+  },
+  {
+   "id": "P-ATL 8",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.5-9",
+   "text": "Child holds information in mind and manipulates it to perform tasks."
+  },
+  {
+   "id": "P-ATL 9",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.5-9",
+   "text": "Child demonstrates flexibility in thinking and behavior."
+  },
+  {
+   "id": "P-ATL.10-11",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-ATL",
+   "text": "Initiative and Curiosity"
+  },
+  {
+   "id": "P-ATL 10",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.10-11",
+   "text": "Child demonstrates initiative and independence."
+  },
+  {
+   "id": "P-ATL 11",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.10-11",
+   "text": "Child shows interest in and curiosity about the world around them."
+  },
+  {
+   "id": "P-ATL.12-13",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-ATL",
+   "text": "Creativity"
+  },
+  {
+   "id": "P-ATL 12",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.12-13",
+   "text": "Child expresses creativity in thinking and communication."
+  },
+  {
+   "id": "P-ATL 13",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-ATL.12-13",
+   "text": "Child uses imagination in play and interactions with others."
+  },
+  {
+   "id": "P-SE",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Social and Emotional Development"
+  },
+  {
+   "id": "P-SE.1-2",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SE",
+   "text": "Relationships with Adults"
+  },
+  {
+   "id": "P-SE 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.1-2",
+   "text": "Child engages in and maintains positive relationships and interactions with adults."
+  },
+  {
+   "id": "P-SE 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.1-2",
+   "text": "Child engages in prosocial and cooperative behavior with adults."
+  },
+  {
+   "id": "P-SE.3-5",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SE",
+   "text": "Relationships with Other Children"
+  },
+  {
+   "id": "P-SE 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.3-5",
+   "text": "Child engages in and maintains positive interactions and relationships with other children."
+  },
+  {
+   "id": "P-SE 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.3-5",
+   "text": "Child engages in cooperative play with other children."
+  },
+  {
+   "id": "P-SE 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.3-5",
+   "text": "Child uses basic problem-solving skills to resolve conflicts with other children."
+  },
+  {
+   "id": "P-SE.6-8",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SE",
+   "text": "Emotional Functioning"
+  },
+  {
+   "id": "P-SE 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.6-8",
+   "text": "Child expresses a broad range of emotions and recognizes these emotions in self and others."
+  },
+  {
+   "id": "P-SE 7",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.6-8",
+   "text": "Child expresses care and concern toward others."
+  },
+  {
+   "id": "P-SE 8",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.6-8",
+   "text": "Child manages emotions with increasing independence.",
+   "sameAs": "P-ATL 1"
+  },
+  {
+   "id": "P-SE.9-11",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SE",
+   "text": "Sense of Identity and Belonging"
+  },
+  {
+   "id": "P-SE 9",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.9-11",
+   "text": "Child recognizes self as a unique individual having own abilities, characteristics, emotions, and interests."
+  },
+  {
+   "id": "P-SE 10",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.9-11",
+   "text": "Child expresses confidence in own skills and positive feelings about self."
+  },
+  {
+   "id": "P-SE 11",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SE.9-11",
+   "text": "Child has sense of belonging to family, community, and other groups."
+  },
+  {
+   "id": "P-LC",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Language and Communication"
+  },
+  {
+   "id": "P-LC.1-2",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LC",
+   "text": "Attending and Understanding"
+  },
+  {
+   "id": "P-LC 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.1-2",
+   "text": "Child attends to communication and language from others."
+  },
+  {
+   "id": "P-LC 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.1-2",
+   "text": "Child understands and responds to increasingly complex communication and language from others."
+  },
+  {
+   "id": "P-LC.3-5",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LC",
+   "text": "Communicating and Speaking"
+  },
+  {
+   "id": "P-LC 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.3-5",
+   "text": "Child varies the amount of information provided to meet the demands of the situation."
+  },
+  {
+   "id": "P-LC 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.3-5",
+   "text": "Child understands, follows, and uses appropriate social and conversational rules."
+  },
+  {
+   "id": "P-LC 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.3-5",
+   "text": "Child expresses self in increasingly long, detailed, and sophisticated ways."
+  },
+  {
+   "id": "P-LC.6-7",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LC",
+   "text": "Vocabulary"
+  },
+  {
+   "id": "P-LC 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.6-7",
+   "text": "Child understands and uses a wide variety of words for a variety of purposes."
+  },
+  {
+   "id": "P-LC 7",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LC.6-7",
+   "text": "Child shows understanding of word categories and relationships among words."
+  },
+  {
+   "id": "P-LIT",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Literacy"
+  },
+  {
+   "id": "P-LIT.1-1",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LIT",
+   "text": "Phonological Awareness"
+  },
+  {
+   "id": "P-LIT 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.1-1",
+   "text": "Child demonstrates awareness that spoken language is composed of smaller segments of sound."
+  },
+  {
+   "id": "P-LIT.2-3",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LIT",
+   "text": "Print and Alphabet Knowledge"
+  },
+  {
+   "id": "P-LIT 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.2-3",
+   "text": "Child demonstrates an understanding of how print is used (functions of print) and the rules that govern how print works (conventions of print)."
+  },
+  {
+   "id": "P-LIT 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.2-3",
+   "text": "Child identifies letters of the alphabet and produces correct sounds associated with letters."
+  },
+  {
+   "id": "P-LIT.4-5",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LIT",
+   "text": "Comprehension and Text Structure"
+  },
+  {
+   "id": "P-LIT 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.4-5",
+   "text": "Child demonstrates an understanding of narrative structure through storytelling/re-telling."
+  },
+  {
+   "id": "P-LIT 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.4-5",
+   "text": "Child asks and answers questions about a book that was read aloud."
+  },
+  {
+   "id": "P-LIT.6-6",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-LIT",
+   "text": "Writing"
+  },
+  {
+   "id": "P-LIT 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-LIT.6-6",
+   "text": "Child writes for a variety of purposes using increasingly sophisticated marks."
+  },
+  {
+   "id": "P-MATH",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Mathematics Development"
+  },
+  {
+   "id": "P-MATH.1-5",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-MATH",
+   "text": "Counting and Cardinality"
+  },
+  {
+   "id": "P-MATH 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.1-5",
+   "text": "Child knows number names and the count sequence."
+  },
+  {
+   "id": "P-MATH 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.1-5",
+   "text": "Child recognizes the number of objects in a small set."
+  },
+  {
+   "id": "P-MATH 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.1-5",
+   "text": "Child understands the relationship between numbers and quantities."
+  },
+  {
+   "id": "P-MATH 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.1-5",
+   "text": "Child compares numbers."
+  },
+  {
+   "id": "P-MATH 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.1-5",
+   "text": "Child associates a quantity with written numerals up to 5 and begins to write numbers."
+  },
+  {
+   "id": "P-MATH.6-7",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-MATH",
+   "text": "Operations and Algebraic Thinking"
+  },
+  {
+   "id": "P-MATH 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.6-7",
+   "text": "Child understands addition as adding to and understands subtraction as taking away from."
+  },
+  {
+   "id": "P-MATH 7",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.6-7",
+   "text": "Child understands simple patterns."
+  },
+  {
+   "id": "P-MATH.8-8",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-MATH",
+   "text": "Measurement"
+  },
+  {
+   "id": "P-MATH 8",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.8-8",
+   "text": "Child measures objects by their various attributes using standard and non-standard measurement. Uses differences in attributes to make comparisons."
+  },
+  {
+   "id": "P-MATH.9-10",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-MATH",
+   "text": "Geometry and Spatial Sense"
+  },
+  {
+   "id": "P-MATH 9",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.9-10",
+   "text": "Child identifies, describes, compares, and composes shapes."
+  },
+  {
+   "id": "P-MATH 10",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-MATH.9-10",
+   "text": "Child explores the positions of objects in space."
+  },
+  {
+   "id": "P-SCI",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Scientific Reasoning"
+  },
+  {
+   "id": "P-SCI.1-3",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SCI",
+   "text": "Scientific Inquiry"
+  },
+  {
+   "id": "P-SCI 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.1-3",
+   "text": "Child observes and describes observable phenomena (objects, materials, organisms, and events)."
+  },
+  {
+   "id": "P-SCI 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.1-3",
+   "text": "Child engages in scientific talk."
+  },
+  {
+   "id": "P-SCI 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.1-3",
+   "text": "Child compares and categorizes observable phenomena."
+  },
+  {
+   "id": "P-SCI.4-6",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-SCI",
+   "text": "Reasoning and Problem-Solving"
+  },
+  {
+   "id": "P-SCI 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.4-6",
+   "text": "Child asks a question, gathers information, and makes predictions."
+  },
+  {
+   "id": "P-SCI 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.4-6",
+   "text": "Child plans and conducts investigations and experiments."
+  },
+  {
+   "id": "P-SCI 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-SCI.4-6",
+   "text": "Child analyzes results, draws conclusions, and communicates results."
+  },
+  {
+   "id": "P-PMP",
+   "f": "elof-preschool",
+   "kind": "area",
+   "grade": "P",
+   "text": "Perceptual, Motor, and Physical Development"
+  },
+  {
+   "id": "P-PMP.1-2",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-PMP",
+   "text": "Gross Motor"
+  },
+  {
+   "id": "P-PMP 1",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.1-2",
+   "text": "Child demonstrates control, strength, and coordination of large muscles."
+  },
+  {
+   "id": "P-PMP 2",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.1-2",
+   "text": "Child uses perceptual information to guide motions and interactions with objects and other people."
+  },
+  {
+   "id": "P-PMP.3-3",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-PMP",
+   "text": "Fine Motor"
+  },
+  {
+   "id": "P-PMP 3",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.3-3",
+   "text": "Child demonstrates increasing control, strength, and coordination of small muscles."
+  },
+  {
+   "id": "P-PMP.4-6",
+   "f": "elof-preschool",
+   "kind": "subarea",
+   "grade": "P",
+   "parent": "P-PMP",
+   "text": "Health, Safety, and Nutrition"
+  },
+  {
+   "id": "P-PMP 4",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.4-6",
+   "text": "Child demonstrates personal hygiene and self-care skills."
+  },
+  {
+   "id": "P-PMP 5",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.4-6",
+   "text": "Child develops knowledge and skills that help promote nutritious food choices and eating habits."
+  },
+  {
+   "id": "P-PMP 6",
+   "f": "elof-preschool",
+   "kind": "standard",
+   "grade": "P",
+   "parent": "P-PMP.4-6",
+   "text": "Child demonstrates knowledge of personal safety practices and routines."
+  },
   {
    "id": "K.CC",
    "f": "ccss-math",

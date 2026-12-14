@@ -120,6 +120,11 @@
    "locale": "en",
    "country": "US",
    "frameworks": {
+    "elof-preschool": {
+     "short": "Head Start ELOF",
+     "show": "code",
+     "titleKinds": ["area", "subarea"]
+    },
     "ccss-math": {
      "short": "Common Core",
      "show": "code",

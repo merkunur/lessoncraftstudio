@@ -1795,9 +1795,9 @@
    "metaDescription": "Third grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 34,
-    "taught": 28,
+    "taught": 30,
     "near": 1,
-    "open": 5,
+    "open": 3,
     "lessons": 50
    },
    "groups": [
@@ -2123,6 +2123,34 @@
        ]
       },
       {
+       "code": "3.NF.A.2.a",
+       "state": "taught",
+       "text": "Children read the fraction that a dot marks on a number line from 0 to 1 by counting the equal spaces.",
+       "lessons": [
+        {
+         "unit": "fractions-grade-3-unit",
+         "unitTitle": "Fractions",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Fractions on a number line"
+        }
+       ]
+      },
+      {
+       "code": "3.NF.A.2.b",
+       "state": "taught",
+       "text": "Children read the fraction that a dot marks on a number line from 0 to 1 by counting the equal spaces.",
+       "lessons": [
+        {
+         "unit": "fractions-grade-3-unit",
+         "unitTitle": "Fractions",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Fractions on a number line"
+        }
+       ]
+      },
+      {
        "code": "3.NF.A.3.a",
        "state": "taught",
        "text": "Children match a picture to a fraction that shows the same amount, such as one half and two fourths.",
@@ -2178,10 +2206,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "3.NF.A.2.a",
-      "3.NF.A.2.b"
      ]
     },
     {
@@ -2423,9 +2447,9 @@
    "metaDescription": "Kindergarten ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
     "objectives": 65,
-    "taught": 44,
+    "taught": 46,
     "near": 0,
-    "open": 21,
+    "open": 19,
     "lessons": 59
    },
    "groups": [
@@ -2993,14 +3017,41 @@
     },
     {
      "title": "Speaking and Listening",
-     "items": [],
+     "items": [
+      {
+       "code": "SL.K.2",
+       "state": "taught",
+       "text": "Children answer who, where, what, and how questions about a story they have heard, and ask a question of their own.",
+       "lessons": [
+        {
+         "unit": "reading-stories-kindergarten-unit",
+         "unitTitle": "Reading Stories",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Ask and Answer Questions About a Story"
+        }
+       ]
+      },
+      {
+       "code": "SL.K.5",
+       "state": "taught",
+       "text": "Children read their writing to the class, answer a classmate's question, and add one detail to the picture or the words.",
+       "lessons": [
+        {
+         "unit": "draw-and-write-opinions-facts-and-stories-kindergarten-unit",
+         "unitTitle": "Draw and Write: Opinions, Facts, and Stories",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Author's chair: a friend asks, I add"
+        }
+       ]
+      }
+     ],
      "open": [
       "SL.K.1.a",
       "SL.K.1.b",
-      "SL.K.2",
       "SL.K.3",
       "SL.K.4",
-      "SL.K.5",
       "SL.K.6"
      ]
     },
@@ -3272,9 +3323,9 @@
    "metaDescription": "First grade ELA standards checklist: Common Core reading, writing, and language codes with the lessons and worksheets for each, and those not yet covered.",
    "counts": {
     "objectives": 73,
-    "taught": 43,
+    "taught": 46,
     "near": 1,
-    "open": 29,
+    "open": 26,
     "lessons": 59
    },
    "groups": [
@@ -3445,6 +3496,20 @@
     {
      "title": "Reading: Foundational Skills",
      "items": [
+      {
+       "code": "RF.1.1.a",
+       "state": "taught",
+       "text": "Children put mixed-up words in order and write the sentence with a capital letter and an end mark.",
+       "lessons": [
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Unscramble the sentence"
+        }
+       ]
+      },
       {
        "code": "RF.1.2.a",
        "state": "taught",
@@ -3727,7 +3792,6 @@
       }
      ],
      "open": [
-      "RF.1.1.a",
       "RF.1.4.b"
      ]
     },
@@ -3813,10 +3877,23 @@
          "title": "Book Talk: Listen, Then Add On"
         }
        ]
+      },
+      {
+       "code": "SL.1.1.b",
+       "state": "taught",
+       "text": "Children take turns in a small-group book talk, listen to the speaker, and add on to what the last speaker said about the story.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Book Talk: Listen, Then Add On"
+        }
+       ]
       }
      ],
      "open": [
-      "SL.1.1.b",
       "SL.1.1.c",
       "SL.1.2",
       "SL.1.3",
@@ -4063,10 +4140,13 @@
        "code": "L.1.5.a",
        "state": "taught",
        "text": "Children sort foods into the food groups they belong to.",
-       "papers": [
+       "lessons": [
         {
-         "title": "Sort by Food Group",
-         "core": "science-sort-g1207-5"
+         "unit": "word-meanings-and-word-parts-grade-1-unit",
+         "unitTitle": "Word Meanings and Word Parts",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "A duck is a bird that swims: words by category"
         }
        ]
       },
@@ -4097,6 +4177,20 @@
          "title": "From a little to a lot"
         }
        ]
+      },
+      {
+       "code": "L.1.6",
+       "state": "taught",
+       "text": "Children join two short sentences with and, but, so, or because and choose the joining word that makes sense.",
+       "lessons": [
+        {
+         "unit": "words-and-how-they-work-grade-1-unit",
+         "unitTitle": "Words in Sentences: Grammar",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Joining words: and, but, so, because"
+        }
+       ]
       }
      ],
      "open": [
@@ -4106,8 +4200,7 @@
       "L.1.1.i",
       "L.1.2.c",
       "L.1.4.b",
-      "L.1.5.c",
-      "L.1.6"
+      "L.1.5.c"
      ]
     }
    ]
@@ -11121,9 +11214,9 @@
    "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet.",
    "counts": {
     "objectives": 55,
-    "taught": 18,
+    "taught": 23,
     "near": 1,
-    "open": 36,
+    "open": 31,
     "lessons": 19
    },
    "groups": [
@@ -11159,6 +11252,20 @@
        ]
       },
       {
+       "code": "D2.Civ.4.3-5",
+       "state": "taught",
+       "text": "Children learn that the U.S. Constitution, signed on September 17, 1787, is the plan for our national government and that the Bill of Rights protects freedoms such as speech and religion, then write a class constitution beginning \"We the students.\"",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "The Constitution and Our Class Constitution"
+        }
+       ]
+      },
+      {
        "code": "D2.Civ.5.3-5",
        "state": "taught",
        "text": "Children learn that the U.S. Constitution splits the national government into three branches (Congress makes the laws, the president carries them out, the courts decide what laws mean) that check each other, and that our state government has the same three parts.",
@@ -11174,6 +11281,20 @@
       },
       {
        "code": "D2.Civ.7.3-5",
+       "state": "taught",
+       "text": "Children read short school situations, name the civic virtue each one calls for (honesty, respect, responsibility, fairness, courage), and write what a good citizen would do.",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Civic Virtues at School"
+        }
+       ]
+      },
+      {
+       "code": "D2.Civ.8.3-5",
        "state": "taught",
        "text": "Children read short school situations, name the civic virtue each one calls for (honesty, respect, responsibility, fairness, courage), and write what a good citizen would do.",
        "lessons": [
@@ -11241,15 +11362,26 @@
          "title": "Solving a Community Problem"
         }
        ]
+      },
+      {
+       "code": "D2.Civ.14.3-5",
+       "state": "taught",
+       "text": "Children read two true stories of people changing national laws (the 19th Amendment, 1920; the Americans with Disabilities Act, 1990) and a sample town's crosswalk story, and record who wanted each change, what they did, and what changed.",
+       "lessons": [
+        {
+         "unit": "citizens-rules-and-laws-grade-3-social-studies-unit",
+         "unitTitle": "Citizens, Rules and Laws",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "How People Change Laws"
+        }
+       ]
       }
      ],
      "open": [
       "D2.Civ.2.3-5",
-      "D2.Civ.4.3-5",
       "D2.Civ.6.3-5",
-      "D2.Civ.8.3-5",
-      "D2.Civ.10.3-5",
-      "D2.Civ.14.3-5"
+      "D2.Civ.10.3-5"
      ]
     },
     {
@@ -11347,7 +11479,35 @@
        ]
       },
       {
+       "code": "D2.Geo.5.3-5",
+       "state": "taught",
+       "text": "Children compare life in a U.S. town around 1900 with life today (getting around, lighting homes, sending messages, going to school), using pictures and short texts, and write how one part of life changed and one stayed the same.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Life Then and Now"
+        }
+       ]
+      },
+      {
        "code": "D2.Geo.6.3-5",
+       "state": "taught",
+       "text": "Children compare a U.S. population dot map with a land and water map, find that more people live along the coasts, big rivers, and the Great Lakes and fewer in deserts and high mountains, and write reasons why.",
+       "lessons": [
+        {
+         "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
+         "unitTitle": "Maps of Our World and Our State",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Where People Live and Why"
+        }
+       ]
+      },
+      {
+       "code": "D2.Geo.7.3-5",
        "state": "taught",
        "text": "Children compare a U.S. population dot map with a land and water map, find that more people live along the coasts, big rivers, and the Great Lakes and fewer in deserts and high mountains, and write reasons why.",
        "lessons": [
@@ -11377,8 +11537,6 @@
      ],
      "open": [
       "D2.Geo.4.3-5",
-      "D2.Geo.5.3-5",
-      "D2.Geo.7.3-5",
       "D2.Geo.9.3-5",
       "D2.Geo.10.3-5",
       "D2.Geo.11.3-5",
@@ -11479,9 +11637,9 @@
    "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet.",
    "counts": {
     "objectives": 33,
-    "taught": 27,
+    "taught": 28,
     "near": 3,
-    "open": 3,
+    "open": 2,
     "lessons": 33
    },
    "groups": [
@@ -11869,6 +12027,20 @@
        ]
       },
       {
+       "code": "6.2.3",
+       "state": "taught",
+       "text": "Children choose one health goal (drink water at lunch, brush for two minutes, play actively every day, go to bed on time), write the steps they will take and the grown-up who will help, and track the goal at home on a two-week chart.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "My Health Goal and My Helper"
+        }
+       ]
+      },
+      {
        "code": "6.2.5",
        "state": "near",
        "text": "Children sort the steps of brushing teeth, choose the ways that stop germs, and keep a habit chart at home for a week.",
@@ -11899,7 +12071,6 @@
       }
      ],
      "open": [
-      "6.2.3",
       "6.2.4"
      ]
     },

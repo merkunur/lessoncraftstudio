@@ -167,7 +167,10 @@ function assemble(loc, opt = {}) {
     // "prepares" for the later objective is, in THIS lesson, taught (the lesson says so; the registry row stays)
     if (L.standardsRel) for (const [id, rel] of Object.entries(L.standardsRel)) if (!['teaches', 'reviews', 'prepares', 'extends'].includes(rel) || !(L.standards || []).includes(id)) bad(lw + ': standardsRel ' + id + ' → ' + rel);
     if (L.standards) for (const id of L.standards) if (!(e.rows || []).some((r) => r.id === id)) bad(lw + ': ' + id + ' is not an objective of this teaching point in the registry');
-    const rows = (e.rows || []).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
+    // (2026-12-14) a preschool objective (grade P: Head Start ELOF, BNCC educação infantil) is shown only in a preschool
+    // unit: on a kindergarten lesson "reviews Head Start ELOF P-MATH 8" is noise beside the school standard it teaches
+    const preschoolOnly = (r) => { const sp = span(r.grade); return !(sp && sp[1] === 0 && unitYear !== 0); };
+    const rows = (e.rows || []).filter(preschoolOnly).filter((r) => (L.standards ? L.standards.includes(r.id) : !far(r))).map((r) => Object.assign({}, r, { shown: (L.standardsRel && L.standardsRel[r.id]) || relIn(r) })).sort((a, b) => RANK[a.shown] - RANK[b.shown]).slice(0, 3);
     return rows.filter((r) => nodeById.has(r.id)).map((r) => { const s = shown(registry, nodeById.get(r.id)); return { rel: r.shown, framework: s.framework, code: s.code, title: s.titles[s.titles.length - 1] || null }; })
       // two rows that read the same (two objectives under one heading, in a registry without codes) are shown once
       .filter((x, i, all) => all.findIndex((y) => y.rel === x.rel && y.framework === x.framework && y.code === x.code && y.title === x.title) === i);

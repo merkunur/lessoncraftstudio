@@ -86,3 +86,4 @@ all 11. Items 1 and 3 above are done except for what is listed here, which stays
 - de · G2-210 «Vom Plus zum Mal» direction «Zähle die gleich großen Gruppen» asks only for the groups, not their size (G1 review) · «Ergänze»; the step left the placement check
 - en, sv · placement forms still titled «… Check A» / «kunskapskoll A» (de now «Fassung A», `placeFormTitle`) · add placeFormTitle en/sv, rebuild the 18 placement form PDFs in the batch
 - all · year-check teacher pages: URLs break inside words (`year-pages.js` td.url word-break: break-all; placement pages fixed 2026-12-14 with urlBreaks) · same fix, rebuild year teacher pages
+- (2026-12-14, found during English C1) units.fr/nl/no.json are not what scripts/units/assemble.js writes today: a fresh assemble drops the "maker" link (logic-puzzles, template G3-379) from 6 lines per file — find why the maker lookup no longer resolves G3-379 for fr/nl/no, fix at the source, reassemble.

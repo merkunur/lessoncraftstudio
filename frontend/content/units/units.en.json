@@ -11051,6 +11051,18 @@
        "framework": "Common Core",
        "code": "3.NF.A.2",
        "title": "Number and Operations—Fractions"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "3.NF.A.2.a",
+       "title": "Number and Operations—Fractions"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "3.NF.A.2.b",
+       "title": "Number and Operations—Fractions"
       }
      ],
      "paper": [
@@ -13079,6 +13091,12 @@
        "framework": "Common Core",
        "code": "RL.K.1",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.K.2",
+       "title": null
       }
      ],
      "paper": [
@@ -13771,6 +13789,12 @@
        "framework": "Common Core",
        "code": "W.K.5",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.K.5",
+       "title": null
       }
      ],
      "paper": [
@@ -14445,6 +14469,12 @@
        "framework": "Common Core",
        "code": "L.1.2.b",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RF.1.1.a",
+       "title": null
       }
      ],
      "paper": [
@@ -14831,6 +14861,12 @@
        "rel": "teaches",
        "framework": "Common Core",
        "code": "SL.1.1.a",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "SL.1.1.b",
        "title": null
       }
      ],
@@ -15350,6 +15386,12 @@
        "framework": "Common Core",
        "code": "L.1.1.g",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.1.6",
+       "title": null
       }
      ],
      "paper": [
@@ -15767,6 +15809,12 @@
        "rel": "teaches",
        "framework": "Common Core",
        "code": "L.1.5.b",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.1.5.a",
        "title": null
       }
      ],
@@ -17552,6 +17600,12 @@
        "framework": "Common Core",
        "code": "L.2.1.e",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.2.6",
+       "title": null
       }
      ],
      "paper": [
@@ -18943,6 +18997,12 @@
        "framework": "Common Core",
        "code": "RF.3.3.a",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RF.3.3.b",
+       "title": null
       }
      ],
      "paper": [
@@ -19304,6 +19364,12 @@
        "rel": "teaches",
        "framework": "Common Core",
        "code": "L.3.4.d",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.3.2.g",
        "title": null
       }
      ],
@@ -19775,6 +19841,12 @@
        "framework": "Common Core",
        "code": "W.3.1.a",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "W.3.1.b",
+       "title": null
       }
      ],
      "paper": [
@@ -20233,6 +20305,18 @@
        "framework": "Common Core",
        "code": "W.3.2.b",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "W.3.2.c",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "W.3.2.d",
+       "title": null
       }
      ],
      "paper": [
@@ -20610,6 +20694,12 @@
        "framework": "Common Core",
        "code": "W.3.3.b",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.3.2.c",
+       "title": null
       }
      ],
      "paper": [
@@ -20649,6 +20739,12 @@
        "rel": "teaches",
        "framework": "Common Core",
        "code": "W.3.3.c",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "L.3.6",
        "title": null
       }
      ],
@@ -20851,6 +20947,12 @@
        "rel": "teaches",
        "framework": "Common Core",
        "code": "L.3.5.a",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Common Core",
+       "code": "RL.3.4",
        "title": null
       }
      ],
@@ -25213,6 +25315,12 @@
        "framework": "NHES",
        "code": "6.2.2",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "NHES",
+       "code": "6.2.3",
+       "title": null
       }
      ],
      "paper": [
@@ -26425,6 +26533,12 @@
        "framework": "NHES",
        "code": "2.5.2",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "NHES",
+       "code": "2.5.1",
+       "title": null
       }
      ],
      "paper": [
@@ -26454,6 +26568,18 @@
        "rel": "teaches",
        "framework": "NHES",
        "code": "6.5.3",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "NHES",
+       "code": "6.5.1",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "NHES",
+       "code": "6.5.2",
        "title": null
       }
      ],
@@ -26622,6 +26748,12 @@
        "rel": "teaches",
        "framework": "NHES",
        "code": "3.5.1",
+       "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "NHES",
+       "code": "3.5.2",
        "title": null
       }
      ],
@@ -28987,6 +29119,12 @@
        "framework": "C3 Framework",
        "code": "D2.Civ.7.3-5",
        "title": "Participation and Deliberation: Applying Civic Virtues and Democratic Principles"
+      },
+      {
+       "rel": "teaches",
+       "framework": "C3 Framework",
+       "code": "D2.Civ.8.3-5",
+       "title": "Participation and Deliberation: Applying Civic Virtues and Democratic Principles"
       }
      ],
      "paper": [
@@ -29020,6 +29158,12 @@
        "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Civ.3.3-5",
+       "title": "Civic and Political Institutions"
+      },
+      {
+       "rel": "teaches",
+       "framework": "C3 Framework",
+       "code": "D2.Civ.4.3-5",
        "title": "Civic and Political Institutions"
       }
      ],
@@ -29080,6 +29224,12 @@
        "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Civ.12.3-5",
+       "title": "Processes, Rules, and Laws"
+      },
+      {
+       "rel": "teaches",
+       "framework": "C3 Framework",
+       "code": "D2.Civ.14.3-5",
        "title": "Processes, Rules, and Laws"
       }
      ],
@@ -29231,6 +29381,12 @@
        "framework": "C3 Framework",
        "code": "D2.Geo.6.3-5",
        "title": "Human-Environment Interaction: Place, Regions, and Culture"
+      },
+      {
+       "rel": "teaches",
+       "framework": "C3 Framework",
+       "code": "D2.Geo.7.3-5",
+       "title": "Human Population: Spatial Patterns and Movements"
       }
      ],
      "paper": [
@@ -29541,6 +29697,12 @@
        "framework": "C3 Framework",
        "code": "D2.His.2.3-5",
        "title": "Change, Continuity, and Context"
+      },
+      {
+       "rel": "teaches",
+       "framework": "C3 Framework",
+       "code": "D2.Geo.5.3-5",
+       "title": "Human-Environment Interaction: Place, Regions, and Culture"
       }
      ],
      "paper": [
@@ -29644,10 +29806,22 @@
      "objective": "Children name four things they use at school (student, scissors, cabinet, pen) and match each picture card to the real thing.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -29687,7 +29861,14 @@
      "strand": "math",
      "title": "Back to School: First and Last in Line",
      "objective": "Children say who is first, next and last in a line and count from the flag to find the place a chip names.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -29738,6 +29919,12 @@
        "framework": "C3 Framework",
        "code": "D2.Civ.3.K-2",
        "title": "Civic and Political Institutions"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 2",
+       "title": "Emotional and Behavioral Self-Regulation"
       }
      ],
      "paper": [
@@ -29773,10 +29960,22 @@
      "objective": "Children trace straight, zigzag, bumpy and wavy lines to school things, then trace and color a picture of a classroom.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -29838,10 +30037,22 @@
      "objective": "Children tell about themselves (name, age, favorite things, things they can do) in a sentence and mark their choices on the pages.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 9",
+       "title": "Sense of Identity and Belonging"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "W.K.2",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 10",
+       "title": "Sense of Identity and Belonging"
       }
      ],
      "paper": [
@@ -29893,6 +30104,12 @@
      "objective": "Children count the letters in their name, one letter per box, and compare with a friend's name to see whose has more.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.C.6",
@@ -29942,7 +30159,14 @@
      "strand": "science",
      "title": "All About Me: My Five Senses",
      "objective": "Children explore real things and match each one to the body part they use to sense it (hand, ear, tongue, nose).",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
+      }
+     ],
      "paper": [
       {
        "type": "K-355",
@@ -29982,10 +30206,22 @@
      "objective": "Children trace rows of circles, squares, triangles and diamonds, starting at the orange dot and following the arrow.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -30042,10 +30278,22 @@
      "objective": "Children name feelings from faces (angry, tired, excited, scared, sad, surprised, shy) and pick the face card that matches how someone looks.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -30090,7 +30338,14 @@
      "strand": "math",
      "title": "Feelings Faces in a Row: First, Next, Last",
      "objective": "Children say first, next and last for a row of faces and count from the flag to find a face's place.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -30131,10 +30386,22 @@
      "objective": "Children say how they would feel in everyday moments and sort faces into feelings that feel good and feelings that feel bad.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 6",
+       "title": "Emotional Functioning"
+      },
+      {
        "rel": "prepares",
        "framework": "NHES",
        "code": "4.2.1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 8",
+       "title": "Emotional Functioning"
       }
      ],
      "paper": [
@@ -30183,10 +30450,22 @@
      "objective": "Children trace straight, zigzag, bumpy and wavy paths and draw down lines, slants and crosses toward feeling faces.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -30249,10 +30528,22 @@
      "objective": "Children name things in a home (stairs, desk, dustpan, fan, toaster, blender, armchair, iron) and tell which room each belongs in.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -30300,21 +30591,21 @@
      "objective": "Children draw their family and count the people and pets, showing each number on a ten-frame.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 3",
+       "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 5",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.B.5",
-       "title": "Counting and Cardinality"
-      },
-      {
-       "rel": "ahead",
-       "framework": "Common Core",
-       "code": "K.CC.B.4.b",
-       "title": "Counting and Cardinality"
-      },
-      {
-       "rel": "ahead",
-       "framework": "Common Core",
-       "code": "K.CC.A.3",
        "title": "Counting and Cardinality"
       }
      ],
@@ -30355,7 +30646,14 @@
      "strand": "science",
      "title": "My Family: Many Kinds of Families",
      "objective": "Children see that families come in many kinds and draw a person who takes care of them.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 11",
+       "title": "Sense of Identity and Belonging"
+      }
+     ],
      "paper": [
       {
        "type": "K-714",
@@ -30395,10 +30693,22 @@
      "objective": "Children trace a home and garden picture, a house made of shapes and pencil paths to home things, starting at the dot.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -30467,6 +30777,12 @@
      "objective": "Children put three pictures of an apple being eaten in order and tell the story with first, next and last.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 4",
+       "title": "Comprehension and Text Structure"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "RL.K.2",
@@ -30513,6 +30829,12 @@
      "objective": "Children compare apples by size and circle every big one.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 8",
+       "title": "Measurement"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.MD.A.2",
@@ -30557,10 +30879,22 @@
      "objective": "Children sort real foods and pictures into fruits and vegetables, using seeds as a clue.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "L.K.5.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -30602,10 +30936,22 @@
      "objective": "Children trace apples and bananas from big to small and follow pencil paths to fruit.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -30668,10 +31014,22 @@
      "objective": "Children name community helpers (teacher, gardener, cashier, doctor, veterinarian and more) and tell what each one does.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -30717,6 +31075,12 @@
      "title": "Community Helpers: Dot-to-Dot Garbage Truck",
      "objective": "Children count from 1 to 10 in order and join the dots to finish the garbage truck.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 1",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -30768,10 +31132,22 @@
      "objective": "Children match helpers (a teacher, a doctor, a builder, a gardener, a firefighter) to the tools they use.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Civ.2.K-2",
        "title": "Civic and Political Institutions"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 11",
+       "title": "Sense of Identity and Belonging"
       }
      ],
      "paper": [
@@ -30817,7 +31193,14 @@
      "strand": "motor",
      "title": "Community Helpers Maze: The Firefighter and the Truck",
      "objective": "Children follow a winding road with a crayon to help the firefighter reach the fire truck.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-405",
@@ -30873,10 +31256,22 @@
      "objective": "Children name farm animals and farm things (hen, cow, pig, sheep, goat, tractor, wheelbarrow, farmer) and tell the sound or job of each.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -30923,6 +31318,12 @@
      "title": "Farm: Connect the Dots 1 to 10 to Make a Duck",
      "objective": "Children say the numbers 1 to 10 in order and join the dots in that order to finish a duck.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 1",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -30975,10 +31376,22 @@
      "objective": "Children sort animals into farm animals and wild animals and tell who takes care of each.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -31012,7 +31425,14 @@
      "strand": "motor",
      "title": "Farm Mazes: Hen, Horse, and Babies and Mothers",
      "objective": "Children draw a line along a wide maze road from the start to the goal without crossing the edges.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-406",
@@ -31082,10 +31502,22 @@
      "objective": "Children name forest creatures (deer, raccoon, grasshopper, spider) and tell one thing each one does in fall.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -31126,6 +31558,12 @@
      "title": "Fall Forest Animals: Which Is Heavier?",
      "objective": "Children compare two forest animals and decide which is heavier, thinking about the real animals.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 8",
+       "title": "Measurement"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -31173,10 +31611,22 @@
      "objective": "Children watch a tree change with the seasons and match pictures to winter, spring, summer and fall.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS2-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -31218,10 +31668,22 @@
      "objective": "Children trace a leaf and zigzag lines, then follow pencil paths to forest creatures.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -31284,10 +31746,22 @@
      "objective": "Children name building tools (hammer, pliers, nail, plunger, wheelbarrow, saw, pickaxe, work gloves) and show what each one does.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -31334,6 +31808,12 @@
      "title": "Construction and Tools: Same Number?",
      "objective": "Children count two groups of tools, even when one is spread out, and say whether they have the same number.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 3",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -31384,6 +31864,12 @@
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
       }
      ],
      "paper": [
@@ -31419,10 +31905,22 @@
      "objective": "Children trace pencil paths to tools and trace rows of circles, squares, triangles and diamonds.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -31485,10 +31983,22 @@
      "objective": "Children name pets and say what every pet needs (food, water, a home and gentle hands).",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -31529,6 +32039,12 @@
      "title": "Pets: Connect the Dots 1 to 10 to Draw a Kitten",
      "objective": "Children count from 1 to 10 in order and connect the dots to finish a kitten.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 1",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -31581,10 +32097,22 @@
      "objective": "Children sort animals into pets and wild animals and say why a wild animal does not live in a house.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -31618,7 +32146,14 @@
      "strand": "motor",
      "title": "Pets Mazes: The Puppy's Ball and the Kitten's Milk",
      "objective": "Children draw a line along a wide maze road to help a puppy and a kitten reach their goal.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-406",
@@ -31680,10 +32215,22 @@
      "objective": "Children name harvest foods (pie, pumpkin, bread, corn) and say one thing they are thankful for.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -31725,10 +32272,22 @@
      "objective": "Children count small groups of harvest things to 5 and trace the number that tells how many.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 5",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.A.3",
        "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
       }
      ],
      "paper": [
@@ -31774,6 +32333,12 @@
        "framework": "C3 Framework",
        "code": "D2.Geo.6.K-2",
        "title": "Human-Environment Interaction: Place, Regions, and Culture"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 11",
+       "title": "Sense of Identity and Belonging"
       }
      ],
      "paper": [
@@ -31809,10 +32374,22 @@
      "objective": "Children trace straight, zigzag, bumpy, wavy and loopy pencil paths to harvest pictures.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -31875,6 +32452,12 @@
      "objective": "Children sort toy pictures into groups of the same kind and say why each one belongs there.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "L.K.5.a",
@@ -31920,6 +32503,12 @@
      "objective": "Children compare toy vehicles and find the longest one in each row.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 8",
+       "title": "Measurement"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.MD.A.2",
@@ -31964,6 +32553,12 @@
      "objective": "Children tell a push from a pull by moving toys, and match pictures to push or pull.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-PS2-1",
@@ -32003,10 +32598,22 @@
      "objective": "Children trace straight, zigzag, bumpy and wavy pencil paths to toys.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -32069,10 +32676,22 @@
      "objective": "Children name baked foods and kitchen things (pie, cookie, bagel, croissant, refrigerator, apron, blender, oven) and say what each is for.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -32117,7 +32736,14 @@
      "strand": "math",
      "title": "Cooking and Baking: Which Treat Is Third?",
      "objective": "Children count places in a row of baked foods from the flag and find first, next and last.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -32158,10 +32784,22 @@
      "objective": "Children sort things into hot and cold and learn that some kitchen things are too hot to touch.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS2-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -32197,10 +32835,22 @@
      "objective": "Children trace spirals and loops like cinnamon rolls and steam, and follow pencil paths to bakery and kitchen pictures.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -32269,6 +32919,12 @@
      "objective": "Children say three space words (galaxy, planet, rocket), hear their first sounds and trace them with a finger, then a crayon.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "L.K.1.a",
@@ -32278,12 +32934,6 @@
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3.c",
-       "title": null
-      },
-      {
-       "rel": "ahead",
-       "framework": "Common Core",
-       "code": "RF.K.1.c",
        "title": null
       }
      ],
@@ -32325,6 +32975,12 @@
      "title": "Space: Count Back From 10 to Blast Off",
      "objective": "Children count back from 10 to 1 and connect the dots in that order to finish a rocket.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 1",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -32375,7 +33031,14 @@
      "strand": "science",
      "title": "Space: The Day Sky and the Night Sky",
      "objective": "Children sort things into the day sky and the night sky (the sun, a star, a comet, a bird).",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      }
+     ],
      "paper": [
       {
        "type": "K-208",
@@ -32409,10 +33072,22 @@
      "objective": "Children trace a rocket, stars and planets, and spirals that go round and round.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -32481,10 +33156,22 @@
      "objective": "Children name winter things and animals of the cold (cabin, sweater, igloo, snowman, walrus, penguin, seal) and use the words in a sentence.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -32536,10 +33223,22 @@
      "objective": "Children count winter pictures to 5 and trace the number that tells how many.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 5",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.A.3",
        "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
       }
      ],
      "paper": [
@@ -32585,6 +33284,12 @@
      "title": "Winter: Hot Places and Cold Places",
      "objective": "Children match things people use to a snowy place or a sunny beach, and talk about how the cold changes what we wear and do.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      },
       {
        "rel": "ahead",
        "framework": "C3 Framework",
@@ -32636,10 +33341,22 @@
      "objective": "Children trace a snowman made of shapes and a scene of penguins and a seal on the ice.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -32707,10 +33424,22 @@
      "objective": "Children name pieces of clothing (coat, pants, leggings, slippers, boots, dress, shorts, mittens) and say when they wear them.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -32756,6 +33485,12 @@
      "objective": "Children match clothes one to one between two rows and say which row has more, or that they are the same.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.C.6",
@@ -32800,10 +33535,22 @@
      "objective": "Children sort clothes into summer clothes and winter clothes and say how clothes keep us warm or cool.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS2-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -32839,10 +33586,22 @@
      "objective": "Children trace pencil paths, zigzags and a square wave to pieces of clothing, and practice the small moves of getting dressed.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -32905,10 +33664,22 @@
      "objective": "Children name breakfast foods (pancake, grapefruit, raspberry, porridge) and tell what they eat in the morning.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -32950,10 +33721,22 @@
      "objective": "Children count breakfast foods up to 5 and trace the number that tells how many.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 5",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.A.3",
        "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
       }
      ],
      "paper": [
@@ -33005,6 +33788,12 @@
        "framework": "NHES",
        "code": "5.2.4",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 5",
+       "title": "Health, Safety, and Nutrition"
       }
      ],
      "paper": [
@@ -33046,10 +33835,22 @@
      "objective": "Children trace straight, zigzag, bumpy and wavy lines to breakfast foods.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -33106,10 +33907,22 @@
      "objective": "Children name post office things (stamp, package, scale, delivery) and tell how a letter gets to a friend.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -33149,7 +33962,14 @@
      "strand": "math",
      "title": "Post Office: Which Letter Is First?",
      "objective": "Children count places from the flag in rows of post office pictures and find first, next and last.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -33194,6 +34014,12 @@
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
       }
      ],
      "paper": [
@@ -33227,7 +34053,14 @@
      "strand": "motor",
      "title": "Post Office Maze: Help the Mail Carrier",
      "objective": "Children follow a winding road with a crayon to help the mail carrier reach the mailbox.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-405",
@@ -33282,10 +34115,22 @@
      "objective": "Children name Valentine pictures (a heart key, candy, heart balloons, a cupcake) and say one kind thing to a friend.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -33325,7 +34170,14 @@
      "strand": "math",
      "title": "Friendship and Valentine's: Places in Line",
      "objective": "Children find first, next and last and count places from the flag in rows of Valentine pictures.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -33370,6 +34222,18 @@
        "framework": "C3 Framework",
        "code": "D2.Civ.7.K-2",
        "title": "Participation and Deliberation: Applying Civic Virtues and Democratic Principles"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 5",
+       "title": "Relationships with Other Children"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 4",
+       "title": "Emotional and Behavioral Self-Regulation"
       }
      ],
      "paper": [
@@ -33405,10 +34269,22 @@
      "objective": "Children trace pencil paths and draw down lines, slants and crosses toward Valentine pictures.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -33471,10 +34347,22 @@
      "objective": "Children name doctor's office things (doctor, tissue, wheelchair, crutches) and tell how each one helps.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -33514,7 +34402,14 @@
      "strand": "math",
      "title": "Doctors' Tools in a Row: First and Last",
      "objective": "Children count places from the flag in rows of doctor's office pictures and mark the place each chip names.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -33565,6 +34460,12 @@
        "framework": "NHES",
        "code": "1.2.3",
        "title": null
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 4",
+       "title": "Health, Safety, and Nutrition"
       }
      ],
      "paper": [
@@ -33606,10 +34507,22 @@
      "objective": "Children trace straight, wavy and bumpy lines to doctor's office pictures and trace a bath time picture.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -33678,10 +34591,22 @@
      "objective": "Children name weather words (puddle, stormy, rainbow, mittens) and describe today's weather.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -33721,7 +34646,14 @@
      "strand": "math",
      "title": "Weather: First, Next, Last on the Weather Line",
      "objective": "Children count places from the flag in rows of weather pictures and find first, next and last.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -33761,6 +34693,12 @@
      "title": "Weather: Ready for Rain, Snow and Sun",
      "objective": "Children choose what to wear or bring for rain, a hot day and a snowstorm.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 6",
+       "title": "Health, Safety, and Nutrition"
+      },
       {
        "rel": "ahead",
        "framework": "NGSS",
@@ -33807,10 +34745,22 @@
      "objective": "Children trace raindrops, an umbrella and a cloud, then spirals and loops for a windy day.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -33873,6 +34823,12 @@
      "objective": "Children cut out vehicle pictures, sort them into groups of the same kind and tell how each one moves.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "L.K.5.a",
@@ -33929,6 +34885,12 @@
      "objective": "Children compare vehicles, find the tallest in a row and circle every big one.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 8",
+       "title": "Measurement"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.MD.A.2",
@@ -33982,6 +34944,12 @@
      "title": "Transportation: Land, Water and Air",
      "objective": "Children sort vehicles by where they travel (land, water, air) and things that can fly and cannot fly.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -34045,10 +35013,22 @@
      "objective": "Children trace pencil paths to vehicles, a bus made of shapes, and a hot air balloon and a helicopter.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -34121,10 +35101,22 @@
      "objective": "Children name flowers and vegetables (crocus, dahlia, tomato, radish, pumpkin, lettuce and more) and tell which part we look at or eat.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -34169,7 +35161,14 @@
      "strand": "math",
      "title": "Plants and Gardens: Flowers in a Row",
      "objective": "Children count places from the flag in rows of flowers and find first, next and last.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -34214,6 +35213,12 @@
        "framework": "NGSS",
        "code": "K-LS1-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 4",
+       "title": "Reasoning and Problem-Solving"
       }
      ],
      "paper": [
@@ -34248,10 +35253,22 @@
      "objective": "Children trace a flowerpot picture and pencil paths to flowers.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -34314,10 +35331,22 @@
      "objective": "Children name small creatures (ant, slug, centipede, millipede) and say how each one moves.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -34359,10 +35388,22 @@
      "objective": "Children count groups of 6 to 10 bugs, with help, and trace the number that tells how many.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 5",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.A.3",
        "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
       }
      ],
      "paper": [
@@ -34403,10 +35444,22 @@
      "objective": "Children match animals to their homes: the ant to an anthill, the spider to a web, the bee to a hive, and more.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -34440,7 +35493,14 @@
      "strand": "motor",
      "title": "Bugs Mazes: The Ladybug and the Bee",
      "objective": "Children follow a maze road to help a ladybug reach a sunflower and a bee reach a flower, then color the garden.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-406",
@@ -34502,10 +35562,22 @@
      "objective": "Children name spring baby animals and birds (chick, lamb, caterpillar, flamingo, toucan, penguin, hawk and more) and say one thing each does.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -34563,6 +35635,12 @@
      "title": "Spring: Dot-to-Dot Chick and Ostrich, 1 to 10",
      "objective": "Children count from 1 to 10 in order and connect the dots to finish a hatching chick and an ostrich.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 1",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -34623,7 +35701,14 @@
      "strand": "science",
      "title": "Spring: Animal Babies and Their Parents",
      "objective": "Children match grown-up animals to their babies (hen and chick, cow and calf, sheep and lamb, horse and foal, butterfly and caterpillar).",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      }
+     ],
      "paper": [
       {
        "type": "K-205",
@@ -34664,7 +35749,14 @@
      "strand": "motor",
      "title": "Spring Mazes: Babies, Mothers and Nests",
      "objective": "Children draw a line along maze roads to help baby animals find their mothers and birds reach their nests.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      }
+     ],
      "paper": [
       {
        "type": "K-408",
@@ -34739,10 +35831,22 @@
      "objective": "Children name pond and reptile animals (frog, turtle, alligator, gecko) and tell where each one lives.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -34784,10 +35888,22 @@
      "objective": "Children count a small group of pond animals, draw one more and say how many there are now.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 3",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.B.4.c",
        "title": "Counting and Cardinality"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 6",
+       "title": "Operations and Algebraic Thinking"
       }
      ],
      "paper": [
@@ -34833,6 +35949,12 @@
        "framework": "NGSS",
        "code": "K-ESS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 2",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -34868,10 +35990,22 @@
      "objective": "Children trace a pond picture, big-middle-small ducks and fish, and pencil paths to turtles and lizards.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -34940,10 +36074,22 @@
      "objective": "Children name zoo animals (armadillo, wolf, elephant, lion, bat, seal, bear, lemur, koala, giraffe, jaguar, panda) and tell one fact about one of them.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -34990,6 +36136,12 @@
      "objective": "Children match zoo animals one to one between two rows and find which row has more, or that they are the same.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "K.CC.C.6",
@@ -35035,10 +36187,22 @@
      "objective": "Children sort animals into farm animals and wild animals and say why zoo animals are wild animals.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 7",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-ESS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -35074,10 +36238,22 @@
      "objective": "Children trace a zoo scene and pencil paths to zoo animals.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -35139,10 +36315,22 @@
      "objective": "Children name sea animals (shrimp, seal, dolphin, orca, octopus, crab, seahorse, turtle) and tell one way each one moves.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -35188,6 +36376,12 @@
      "title": "Ocean: Which Sea Animal Is Heavier?",
      "objective": "Children compare two sea animals and decide which is heavier in real life.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 8",
+       "title": "Measurement"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -35239,6 +36433,12 @@
        "framework": "C3 Framework",
        "code": "D2.Geo.3.K-2",
        "title": "Geographic Representations: Spatial Views of the World"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
       }
      ],
      "paper": [
@@ -35274,10 +36474,22 @@
      "objective": "Children trace a big sea turtle slowly, trace and count whales, and follow pencil paths to sea animals.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -35346,6 +36558,12 @@
      "objective": "Children put three pictures of building a sandcastle in order and tell the story with first, next and last.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 4",
+       "title": "Comprehension and Text Structure"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "RL.K.2",
@@ -35390,7 +36608,14 @@
      "strand": "math",
      "title": "Beach and Summer: Find the Place",
      "objective": "Children count places from the flag in rows of beach things and find first, next and last.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      }
+     ],
      "paper": [
       {
        "type": "K-320",
@@ -35435,6 +36660,18 @@
        "framework": "NGSS",
        "code": "K-PS3-1",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 1",
+       "title": "Scientific Inquiry"
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 6",
+       "title": "Reasoning and Problem-Solving"
       }
      ],
      "paper": [
@@ -35470,10 +36707,22 @@
      "objective": "Children trace long waves from left to right and summer pictures, and follow pencil paths to beach things.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -35542,10 +36791,22 @@
      "objective": "Children name camping things (compass, cooler, rope) and an animal campers may see (a deer), and tell how each thing is used.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-LC 6",
+       "title": "Vocabulary"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "RF.K.3",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 2",
+       "title": "Print and Alphabet Knowledge"
       }
      ],
      "paper": [
@@ -35586,6 +36847,12 @@
      "title": "Camping: Match Them Up, More or the Same",
      "objective": "Children match camping things one to one between two rows and find which row has more, or color the star when they are the same.",
      "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-MATH 4",
+       "title": "Counting and Cardinality"
+      },
       {
        "rel": "ahead",
        "framework": "Common Core",
@@ -35630,7 +36897,14 @@
      "strand": "science",
      "title": "Camping: Day and Night Outside",
      "objective": "Children sort things into day and night and talk about what campers see and do when it gets dark.",
-     "standards": [],
+     "standards": [
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 3",
+       "title": "Scientific Inquiry"
+      }
+     ],
      "paper": [
       {
        "type": "K-208",
@@ -35664,10 +36938,22 @@
      "objective": "Children trace a camping scene, follow a step-by-step trace from each dot, and trace pencil paths to camping things.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 3",
+       "title": "Fine Motor"
+      },
+      {
        "rel": "prepares",
        "framework": "Common Core",
        "code": "L.K.1.a",
        "title": null
+      },
+      {
+       "rel": "prepares",
+       "framework": "Head Start ELOF",
+       "code": "P-LIT 6",
+       "title": "Writing"
       }
      ],
      "paper": [
@@ -37348,6 +38634,8 @@
       "3.G.A.2",
       "3.NF.A.1",
       "3.NF.A.2",
+      "3.NF.A.2.a",
+      "3.NF.A.2.b",
       "3.NF.A.3.a",
       "3.NF.A.3.b",
       "3.NF.A.3.c",
@@ -37546,7 +38834,8 @@
       "RL.K.2",
       "RL.K.3",
       "RL.K.7",
-      "RL.K.9"
+      "RL.K.9",
+      "SL.K.2"
      ]
     },
     {
@@ -37607,6 +38896,7 @@
       "Author's chair: a friend asks, I add"
      ],
      "standards": [
+      "SL.K.5",
       "W.K.1",
       "W.K.2",
       "W.K.3",
@@ -37686,6 +38976,7 @@
       "L.1.1.j",
       "L.1.2.b",
       "L.1.4.a",
+      "RF.1.1.a",
       "RF.1.4.a",
       "RF.1.4.c",
       "RL.1.7"
@@ -37712,7 +39003,8 @@
       "RL.1.3",
       "RL.1.4",
       "RL.1.6",
-      "SL.1.1.a"
+      "SL.1.1.a",
+      "SL.1.1.b"
      ]
     },
     {
@@ -37756,7 +39048,8 @@
       "L.1.1.f",
       "L.1.1.g",
       "L.1.1.h",
-      "L.1.2.a"
+      "L.1.2.a",
+      "L.1.6"
      ]
     },
     {
@@ -37797,6 +39090,7 @@
      "standards": [
       "L.1.4.c",
       "L.1.5",
+      "L.1.5.a",
       "L.1.5.b",
       "L.1.5.d",
       "RF.1.3.f"
@@ -37945,6 +39239,7 @@
       "L.2.5",
       "L.2.5.a",
       "L.2.5.b",
+      "L.2.6",
       "RF.2.3.d"
      ]
     },
@@ -38101,6 +39396,7 @@
      ],
      "standards": [
       "RF.3.3.a",
+      "RF.3.3.b",
       "RF.3.3.c",
       "RF.3.3.d"
      ]
@@ -38124,6 +39420,7 @@
       "L.3.1.a",
       "L.3.1.e",
       "L.3.2.e",
+      "L.3.2.g",
       "L.3.4.a",
       "L.3.4.b",
       "L.3.4.d",
@@ -38191,6 +39488,7 @@
      "standards": [
       "SL.3.1.d",
       "W.3.1.a",
+      "W.3.1.b",
       "W.3.1.c",
       "W.3.1.d",
       "W.3.5"
@@ -38233,6 +39531,8 @@
      "standards": [
       "W.3.2.a",
       "W.3.2.b",
+      "W.3.2.c",
+      "W.3.2.d",
       "W.3.7",
       "W.3.8"
      ]
@@ -38274,7 +39574,9 @@
       "Record Your Story: Read It Smoothly"
      ],
      "standards": [
+      "L.3.2.c",
       "L.3.3.a",
+      "L.3.6",
       "SL.3.5",
       "W.3.3.a",
       "W.3.3.b",
@@ -38298,6 +39600,7 @@
      "standards": [
       "L.3.5.a",
       "RI.3.9",
+      "RL.3.4",
       "RL.3.5",
       "RL.3.6",
       "RL.3.9"
@@ -39180,9 +40483,12 @@
      ],
      "standards": [
       "D2.Civ.3.3-5",
+      "D2.Civ.4.3-5",
       "D2.Civ.7.3-5",
+      "D2.Civ.8.3-5",
       "D2.Civ.9.3-5",
-      "D2.Civ.12.3-5"
+      "D2.Civ.12.3-5",
+      "D2.Civ.14.3-5"
      ]
     },
     {
@@ -39203,6 +40509,7 @@
       "D2.Geo.1.3-5",
       "D2.Geo.3.3-5",
       "D2.Geo.6.3-5",
+      "D2.Geo.7.3-5",
       "D2.Geo.8.3-5"
      ]
     },
@@ -39244,6 +40551,7 @@
      ],
      "standards": [
       "D2.Eco.3.3-5",
+      "D2.Geo.5.3-5",
       "D2.His.1.3-5",
       "D2.His.2.3-5",
       "D2.His.9.3-5",
@@ -39262,7 +40570,7 @@
    "metaTitle": "Preschool Themes by Month: 30 Weekly Theme Lesson Plans",
    "metaDescription": "30 preschool themes in school-year order, September to May: each a week of lesson plans with printable pages and an observation checklist.",
    "weeks": 33,
-   "framework": "NHES",
+   "framework": "Head Start ELOF",
    "units": [
     {
      "id": "p-theme-school",
@@ -39277,7 +40585,11 @@
       "Back to School: Our Class Rules",
       "Back to School: Pencil Paths and Our Classroom"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "September"
     },
     {
@@ -39293,7 +40605,12 @@
       "All About Me: My Five Senses",
       "All About Me: Shapes Around My Body"
      ],
-     "standards": [],
+     "standards": [
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-SCI 1",
+      "P-SE 9"
+     ],
      "month": "September"
     },
     {
@@ -39309,7 +40626,12 @@
       "Feelings: How Would You Feel?",
       "Feelings Faces Pencil Paths: Lines and Crosses"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-SE 6"
+     ],
      "month": "September"
     },
     {
@@ -39325,7 +40647,12 @@
       "My Family: Many Kinds of Families",
       "My Home: Trace the House and the Path to the Door"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 3",
+      "P-MATH 5",
+      "P-PMP 3"
+     ],
      "month": "September"
     },
     {
@@ -39341,7 +40668,12 @@
       "Apples and Fruits: Is It a Fruit or a Vegetable?",
       "Apples and Fruits: Trace Big, Middle and Small Fruit"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 7",
+      "P-LIT 4",
+      "P-MATH 8",
+      "P-PMP 3"
+     ],
      "month": "October"
     },
     {
@@ -39357,7 +40689,12 @@
       "Community Helpers and Their Tools",
       "Community Helpers Maze: The Firefighter and the Truck"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-LC 7",
+      "P-MATH 1",
+      "P-PMP 3"
+     ],
      "month": "October"
     },
     {
@@ -39373,7 +40710,12 @@
       "Farm: Farm Animals and Wild Animals",
       "Farm Mazes: Hen, Horse, and Babies and Mothers"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-LC 7",
+      "P-MATH 1",
+      "P-PMP 3"
+     ],
      "month": "October"
     },
     {
@@ -39389,7 +40731,12 @@
       "Fall and the Four Seasons: Our Tree",
       "Fall Leaves and Forest Pencil Paths"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 8",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "October"
     },
     {
@@ -39405,7 +40752,11 @@
       "Construction: Who Builds the House?",
       "Construction Tools: Pencil Paths and Tool Shapes"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 3",
+      "P-PMP 3"
+     ],
      "month": "November"
     },
     {
@@ -39421,7 +40772,12 @@
       "Pets and Wild Animals",
       "Pets Mazes: The Puppy's Ball and the Kitten's Milk"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-LC 7",
+      "P-MATH 1",
+      "P-PMP 3"
+     ],
      "month": "November"
     },
     {
@@ -39437,7 +40793,11 @@
       "Thanksgiving and Family Traditions",
       "Thanksgiving Pencil Paths: Turkey, Leaf and Pie"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 5",
+      "P-PMP 3"
+     ],
      "month": "November"
     },
     {
@@ -39453,7 +40813,12 @@
       "Toys: Push or Pull?",
       "Toys Pencil Paths in Color and Black and White"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 7",
+      "P-MATH 8",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "December"
     },
     {
@@ -39469,7 +40834,12 @@
       "Cooking and Baking: Hot and Cold",
       "Cooking and Baking: Swirls and Pencil Paths"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-SCI 1"
+     ],
      "month": "December"
     },
     {
@@ -39485,7 +40855,12 @@
       "Space: The Day Sky and the Night Sky",
       "Space Tracing: Rockets, Stars and Spirals"
      ],
-     "standards": [],
+     "standards": [
+      "P-LIT 6",
+      "P-MATH 1",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "December"
     },
     {
@@ -39501,7 +40876,12 @@
       "Winter: Hot Places and Cold Places",
       "Winter Tracing: Snowman Shapes and Penguins on Ice"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 5",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "January"
     },
     {
@@ -39517,7 +40897,12 @@
       "Clothing for Summer and Winter",
       "Clothing Pencil Paths: Lines to Hats and Socks"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "January"
     },
     {
@@ -39535,7 +40920,11 @@
      ],
      "standards": [
       "5.2.4",
-      "7.2.1"
+      "7.2.1",
+      "P-LC 6",
+      "P-MATH 5",
+      "P-PMP 3",
+      "P-PMP 5"
      ],
      "month": "January"
     },
@@ -39552,7 +40941,11 @@
       "Post Office: Who Brings the Mail?",
       "Post Office Maze: Help the Mail Carrier"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "February"
     },
     {
@@ -39568,7 +40961,11 @@
       "Friendship: Taking Turns and Sharing",
       "Valentine Pencil Paths: Hearts, Slants and Crosses"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "February"
     },
     {
@@ -39586,7 +40983,11 @@
      ],
      "standards": [
       "1.2.3",
-      "7.2.1"
+      "7.2.1",
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-PMP 4"
      ],
      "month": "February"
     },
@@ -39603,7 +41004,12 @@
       "Weather: Ready for Rain, Snow and Sun",
       "Weather Tracing: A Rainy Day and a Windy Day"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-PMP 6"
+     ],
      "month": "February"
     },
     {
@@ -39619,7 +41025,11 @@
       "Transportation: Land, Water and Air",
       "Transportation Tracing: Bus, Balloon and Helicopter"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 7",
+      "P-MATH 8",
+      "P-PMP 3"
+     ],
      "month": "March"
     },
     {
@@ -39635,7 +41045,11 @@
       "Plants and Gardens: What Plants Need to Grow",
       "Plants and Gardens: Trace the Flowerpot"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "March"
     },
     {
@@ -39651,7 +41065,12 @@
       "Bugs and Their Homes",
       "Bugs Mazes: The Ladybug and the Bee"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-LC 7",
+      "P-MATH 5",
+      "P-PMP 3"
+     ],
      "month": "April"
     },
     {
@@ -39667,7 +41086,12 @@
       "Spring: Animal Babies and Their Parents",
       "Spring Mazes: Babies, Mothers and Nests"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 1",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "April"
     },
     {
@@ -39683,7 +41107,11 @@
       "Frogs and the Pond: A Home for a Frog",
       "Frogs and the Pond Tracing: Swan, Ducks and Fish"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 3",
+      "P-PMP 3"
+     ],
      "month": "April"
     },
     {
@@ -39699,7 +41127,12 @@
       "Zoo Animals: Farm Animals and Wild Animals",
       "Zoo Animals Tracing: A Day at the Zoo"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-LC 7",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "May"
     },
     {
@@ -39715,7 +41148,11 @@
       "Ocean: Land and Water on the Globe",
       "Ocean Tracing: A Turtle and Whales in the Sea"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 8",
+      "P-PMP 3"
+     ],
      "month": "May"
     },
     {
@@ -39731,7 +41168,11 @@
       "Beach and Summer: Sun or Shade?",
       "Beach and Summer Tracing: Waves and Surf"
      ],
-     "standards": [],
+     "standards": [
+      "P-LIT 4",
+      "P-MATH 4",
+      "P-PMP 3"
+     ],
      "month": "May"
     },
     {
@@ -39747,7 +41188,12 @@
       "Camping: Day and Night Outside",
       "Camping Tracing: Tent, Campfire and the Lake"
      ],
-     "standards": [],
+     "standards": [
+      "P-LC 6",
+      "P-MATH 4",
+      "P-PMP 3",
+      "P-SCI 3"
+     ],
      "month": "May"
     }
    ]

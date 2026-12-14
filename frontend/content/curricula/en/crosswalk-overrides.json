@@ -2605,9 +2605,13 @@
     {
      "id": "NHES.6.2.2",
      "rel": "teaches"
+    },
+    {
+     "id": "NHES.6.2.3",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing a health goal and someone to help identifies a goal that supports health (NHES 6.2.2, PreK-2).",
+   "why": "Choosing a health goal and someone to help identifies a goal that supports health (NHES 6.2.2, PreK-2). NHES.6.2.3: The page has the child choose a health goal and the helper who can support it, which is who can help reach a health goal.",
    "review": "batch-k 2026-11-23"
   },
   "2:nurse-doctor-dentist": {
@@ -2695,9 +2699,13 @@
     {
      "id": "NHES.2.5.2",
      "rel": "teaches"
+    },
+    {
+     "id": "NHES.2.5.1",
+     "rel": "teaches"
     }
    ],
-   "why": "Working out how family, friends, ads and videos sway a choice determines how influences affect the health of self and others (NHES 2.5.2, grades 3-5).",
+   "why": "Working out how family, friends, ads and videos sway a choice determines how influences affect the health of self and others (NHES 2.5.2, grades 3-5). NHES.2.5.1: Children work out how family, friends, ads and videos affect their health choices, which is how influences affect health.",
    "review": "batch-k 2026-11-23"
   },
   "3:goal-plan-track": {
@@ -2705,9 +2713,25 @@
     {
      "id": "NHES.6.5.3",
      "rel": "teaches"
+    },
+    {
+     "id": "NHES.6.5.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.6.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.6.5.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.6.5.6",
+     "rel": "teaches"
     }
    ],
-   "why": "A goal plan with steps, things needed, helpers and a tracking chart develops a plan with actions, resources and progress-tracking (NHES 6.5.3, grades 3-5).",
+   "why": "A goal plan with steps, things needed, helpers and a tracking chart develops a plan with actions, resources and progress-tracking (NHES 6.5.3, grades 3-5). NHES.6.5.1: The child sets a health goal and plans it, including why it matters to their health. NHES.6.5.2: The plan asks for the helpers the goal needs, so the child decides who to ask or work with. NHES.6.5.5: The child tracks progress toward the goal on the page. NHES.6.5.6: The page ends with looking back on the goal and how it went.",
    "review": "batch-k 2026-11-23"
   },
   "3:fire-escape-plan": {
@@ -2725,9 +2749,13 @@
     {
      "id": "NHES.3.5.1",
      "rel": "teaches"
+    },
+    {
+     "id": "NHES.3.5.2",
+     "rel": "teaches"
     }
    ],
-   "why": "Matching each situation to the right trusted adult or resource determines which helpers are appropriate in various situations (NHES 3.5.1, grades 3-5).",
+   "why": "Matching each situation to the right trusted adult or resource determines which helpers are appropriate in various situations (NHES 3.5.1, grades 3-5). NHES.3.5.2: Children match each situation to the home, school or community person or resource who can help.",
    "review": "batch-k 2026-11-23"
   },
   "3:big-feelings": {
@@ -3333,9 +3361,13 @@
     {
      "id": "D2.Civ.7.3-5",
      "rel": "teaches"
+    },
+    {
+     "id": "D2.Civ.8.3-5",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming the virtue each school situation calls for and writing what a good citizen would do apply civic virtues and democratic principles in school settings (D2.Civ.7, 3-5).",
+   "why": "Naming the virtue each school situation calls for and writing what a good citizen would do apply civic virtues and democratic principles in school settings (D2.Civ.7, 3-5). D2.Civ.8.3-5: Children name the civic virtue each situation calls for (honesty, respect, responsibility, fairness, courage).",
    "review": "batch-s3 2026-11-25"
   },
   "3:constitution": {
@@ -3343,9 +3375,13 @@
     {
      "id": "D2.Civ.3.3-5",
      "rel": "teaches"
+    },
+    {
+     "id": "D2.Civ.4.3-5",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading that the Constitution is the plan for our national government and that the Bill of Rights protects freedoms, then writing class rules with their reasons, examine the origins and purposes of rules, laws and key U.S. constitutional provisions (D2.Civ.3, 3-5).",
+   "why": "Reading that the Constitution is the plan for our national government and that the Bill of Rights protects freedoms, then writing class rules with their reasons, examine the origins and purposes of rules, laws and key U.S. constitutional provisions (D2.Civ.3, 3-5). D2.Civ.4.3-5: Children learn that the Bill of Rights protects freedoms, then write a class constitution with rules and reasons: a group making rules that create responsibilities.",
    "review": "batch-s3 2026-11-25"
   },
   "3:changing-laws": {
@@ -3353,9 +3389,13 @@
     {
      "id": "D2.Civ.12.3-5",
      "rel": "teaches"
+    },
+    {
+     "id": "D2.Civ.14.3-5",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading how people won the vote for women, the Americans with Disabilities Act and a local crosswalk, and recording who acted, what they did and what changed, explain how rules and laws change society and how people change rules and laws (D2.Civ.12, 3-5).",
+   "why": "Reading how people won the vote for women, the Americans with Disabilities Act and a local crosswalk, and recording who acted, what they did and what changed, explain how rules and laws change society and how people change rules and laws (D2.Civ.12, 3-5). D2.Civ.14.3-5: Children read how people changed society, past and present (the 19th Amendment, the ADA, a local crosswalk), and record who acted, how, and what changed.",
    "review": "batch-s3 2026-11-25"
   },
   "3:map-scale": {
@@ -3383,9 +3423,13 @@
     {
      "id": "D2.Geo.6.3-5",
      "rel": "teaches"
+    },
+    {
+     "id": "D2.Geo.7.3-5",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing a population dot map with a physical map and writing why many people live along coasts, rivers and lakes and few in deserts and high mountains describe how environmental and cultural characteristics influence population distribution (D2.Geo.6, 3-5).",
+   "why": "Comparing a population dot map with a physical map and writing why many people live along coasts, rivers and lakes and few in deserts and high mountains describe how environmental and cultural characteristics influence population distribution (D2.Geo.6, 3-5). D2.Geo.7.3-5: Reading a population map beside a physical map, children explain why people settle where they do: how the environment shapes where people live.",
    "review": "batch-s3 2026-11-25"
   },
   "3:towns-near-resources": {
@@ -3473,9 +3517,13 @@
     {
      "id": "D2.His.2.3-5",
      "rel": "teaches"
+    },
+    {
+     "id": "D2.Geo.5.3-5",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing getting around, lighting, sending messages and school around 1900 with today, and writing what changed and what stayed the same, compare life in specific historical time periods to life today (D2.His.2, 3-5).",
+   "why": "Comparing getting around, lighting, sending messages and school around 1900 with today, and writing what changed and what stayed the same, compare life in specific historical time periods to life today (D2.His.2, 3-5). D2.Geo.5.3-5: Comparing a town around 1900 with today shows how the place's people, buildings and land use changed over time.",
    "review": "batch-s3 2026-11-25"
   },
   "3:economic-resources": {
@@ -3541,6 +3589,228 @@
    ],
    "why": "Saying what one thinks with a reason, answering a classmate's reason, and changing or keeping one's view for a reason is SL.3.1.d (explain their own ideas and understanding in light of the discussion).",
    "review": "Stage E-5 2026-12-13"
+  },
+  "3:fraction-number-line": {
+   "rows": [
+    {
+     "id": "3.NF.A.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.NF.A.2.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.NF.A.2.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "3.NF.A.2.a: The child treats 0 to 1 as the whole cut into b equal spaces and finds 1/b at the end of the first space. 3.NF.A.2.b: Placing a/b by counting a equal spaces of 1/b from 0 is the standard word for word.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "RL.K.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.K.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SL.K.2: The story is heard aloud and the child answers who/where/what/how questions about key details and asks a question of their own.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "K:authors-chair-add-detail": {
+   "rows": [
+    {
+     "id": "W.K.5",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.K.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SL.K.5: The child shares a piece and adds a detail to the picture after a classmate's question, so the drawing gives the description more detail.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "1:words-by-category": {
+   "rows": [
+    {
+     "id": "L.1.5.b",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.1.5.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.1.5.a: Sorting words into categories and defining a word by its category is the standard itself, and the point already stands in a unit.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "1:joining-words": {
+   "rows": [
+    {
+     "id": "L.1.1.g",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.1.6: The teachable part of L.1.6, using because and other common conjunctions to show how ideas relate, is exactly what this page asks.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "1:unscramble-sentence": {
+   "rows": [
+    {
+     "id": "L.1.1.j",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.1.2.b",
+     "rel": "teaches"
+    },
+    {
+     "id": "RF.1.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "RF.1.1.a: Building a sentence with a capital on the first word and an end mark teaches the features that make a sentence.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "1:book-talk": {
+   "rows": [
+    {
+     "id": "SL.1.1.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.1.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "SL.1.1.b: The book-talk page has children add on to what was just said, across several turns, which is building on others' talk.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "2:adjective-or-adverb": {
+   "rows": [
+    {
+     "id": "L.2.1.e",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.2.6: L.2.6 names using adjectives and adverbs to describe; the page has children choose and use both by the word they describe.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:dialogue-and-description": {
+   "rows": [
+    {
+     "id": "W.3.3.b",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.3.2.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.3.2.c: Children write dialogue with quotation marks, commas and end marks, which is the convention itself.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:dictionary-glossary": {
+   "rows": [
+    {
+     "id": "L.3.4.d",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.3.2.g",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.3.2.g: Children use guide words to find words in a beginning dictionary and check a spelling there.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:time-words-in-stories": {
+   "rows": [
+    {
+     "id": "W.3.3.c",
+     "rel": "teaches"
+    },
+    {
+     "id": "L.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "L.3.6: The standard's named focus is words and phrases for temporal relationships (after dinner that night); this page teaches those time words and phrases in use.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:suffixes-able-ment-ness-ful-less": {
+   "rows": [
+    {
+     "id": "RF.3.3.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "RF.3.3.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "RF.3.3.b: Children decode and read words with -able and -ment, two of the common Latin suffixes, by splitting the base from the suffix.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:literal-nonliteral": {
+   "rows": [
+    {
+     "id": "L.3.5.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "RL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "RL.3.4: Telling the literal meaning of a phrase from its nonliteral meaning in a sentence is the second half of RL.3.4, and the first half comes with it.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:opinion-and-reasons": {
+   "rows": [
+    {
+     "id": "W.3.1.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.3.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "W.3.1.b: Children find the reasons in an opinion piece and plan their own opinion piece with reasons that support it.",
+   "review": "c2-curriculum-2026-12-14"
+  },
+  "3:facts-definitions-details": {
+   "rows": [
+    {
+     "id": "W.3.2.b",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.3.2.c",
+     "rel": "teaches"
+    },
+    {
+     "id": "W.3.2.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "W.3.2.c: The page has children join facts and details with linking words inside an informative piece. W.3.2.d: The same page has the informative piece end with a concluding sentence.",
+   "review": "c2-curriculum-2026-12-14"
   }
  }
 }

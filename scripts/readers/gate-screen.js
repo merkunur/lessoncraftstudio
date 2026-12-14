@@ -18,8 +18,9 @@
  *   S6 the arrow keys and a swipe turn the page
  *   S7 from 768 px up, at a laptop height of 768 px, the buttons stand inside the window without scrolling
  * --poison breaks a copy eight ways (the paper cover left showing, two pages swapped, "The end" dead, type not fitted to the
- * page, a Check button, a missing picture, a retell on a picture reader, two sentences joined on one line)
- * and requires each copy to fail.
+ * page, a Check button, a missing picture, a retell on a picture reader, two sentences joined on one line) and, when the
+ * folder holds a booklet (a picture reader of seven pages, Levels G to I, 2026-12-13), a ninth: the booklet with its last
+ * page lost; it requires each copy to fail.
  */
 'use strict';
 const fs = require('fs');
@@ -187,6 +188,9 @@ function mutateBundle(html, fn) {
         ['a retell on a picture reader', pic, mutateBundle(read(pic), (B) => { B.ctx.book.retell = true; return B; }).replace('id="lcs-cele-retell" hidden>', 'id="lcs-cele-retell">')],
         ['two sentences joined on one line', two, read(two).replace('.length===1?"1":"0"', '.length>=1?"1":"0"').replace('if(s1>=s*0.9&&s1>=30)', 'if(true)')],
       ];
+      // a booklet (seven pages, two sheets on paper) must turn all eight pages: drop its last page from the screen
+      const booklet = decks.find((d) => bookFor(JSON.parse(fs.readFileSync(path.join(d, 'manifest.json'), 'utf8'))).pages.length === 7);
+      if (booklet) cases.push(['a booklet page lost', booklet, mutateBundle(read(booklet), (B) => { B.ctx.book.pages.pop(); return B; })]);
       let caught = 0;
       for (const [name, d, html] of cases) {
         const r = await gateDeck(browser, d, null, html);

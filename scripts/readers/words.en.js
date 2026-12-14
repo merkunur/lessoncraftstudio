@@ -99,6 +99,14 @@ const WORDS = [
   'bread', 'head', 'thread', 'spread', 'ready', 'heavy', 'feather', 'weather', 'breakfast', 'sweater', 'instead',
   // set 34: -tion
   'action', 'fraction', 'addition', 'subtraction', 'attention', 'collection', 'invention', 'section', 'mention', 'friction',
+  // ── E2 (2026-12-13): the words of batch 2 (sets 11 to 14, 19 and 20; picture readers D, E and G) ──
+  // set 14: two syllables, y as in happy
+  'fluffy', 'muddy', 'puffy', 'sandwich', 'upset', 'helmet', 'checkup', 'upside', 'planet',
+  // set 19: ar
+  'farm', 'barn', 'dark', 'yard', 'star', 'park', 'bark', 'chart', 'hard', 'start', 'car', 'shark', 'harvest',
+  // set 20: or, ore
+  'storm', 'corn', 'short', 'fort', 'popcorn', 'store', 'horn', 'fork', 'sort', 'born', 'sport', 'north', 'porch', 'shore', 'more', 'snore',
+  'sharp', 'dart', 'far', 'until',
 ];
 /** words of the letters of sets 1 to 10 that entered the list with E1 (2026-12-13): see the header */
 const LATER = [
@@ -106,12 +114,24 @@ const LATER = [
   'spring', 'strong', 'cross', 'crack', 'poke', 'dab', 'hole', 'cave', 'pluck', 'string', 'hunt', 'plane', 'wake', 'ding', 'sale',
   // (the fix round after the US review, 2026-12-13)
   'ask', 'stripe',
+  // (E2, 2026-12-13)
+  'dime', 'wipe', 'hike', 'line', 'lime', 'shine', 'pal', 'list', 'splash', 'munch', 'shape', 'rake', 'drape', 'shade', 'pale',
+  'life', 'whale', 'code', 'bite', 'safe', 'spade', 'ant', 'thump', 'trim', 'gulp', 'club', 'crash', 'lump', 'crunch', 'crop',
+  'just', 'till', 'cob',
+  // (E2: words of the published sets 1 to 10 and 15 to 18 kept out of their warm-up lists, so those pages stay as printed)
+  'sheet', 'feel', 'wheat', 'yeast', 'coach', 'goal', 'moat', 'yellow', 'same', 'mill', 'roast', 'jot', 'add',
 ];
 const NAMES = ['Sam', 'Pam', 'Pat', 'Dan', 'Nan', 'Tim', 'Sid', 'Tom', 'Kit', 'Ben', 'Bob', 'Meg', 'Jen', 'Jack', 'Jill', 'Beth', 'Chip', 'Chad', 'Mom', 'Dad',
   'Kim', 'Gus', 'Lin', 'Ted', 'Max', 'Liz', 'Viv', 'Nick', 'Tess', 'Bill', 'Josh', 'Brad', 'Gramps',
   'Jake', 'Kate', 'Mike',
-  'Ray'];
+  'Ray', 'Mars'];
 const PARSES = {
+  // E2 (2026-12-13): silent e and y as in happy in the words of batch 2
+  dime: 'd:d i_e:ay m:m', wipe: 'w:w i_e:ay p:p', hike: 'h:h i_e:ay k:k', line: 'l:l i_e:ay n:n', lime: 'l:l i_e:ay m:m', shine: 'sh:sh i_e:ay n:n',
+  same: 's:s a_e:ey m:m', shape: 'sh:sh a_e:ey p:p', rake: 'r:r a_e:ey k:k', drape: 'd:d r:r a_e:ey p:p', shade: 'sh:sh a_e:ey d:d', pale: 'p:p a_e:ey l:l',
+  life: 'l:l i_e:ay f:f', whale: 'wh:w a_e:ey l:l', code: 'c:k o_e:ow d:d', bite: 'b:b i_e:ay t:t', safe: 's:s a_e:ey f:f', spade: 's:s p:p a_e:ey d:d',
+  upside: 'u:uh p:p s:s i_e:ay d:d',
+  fluffy: 'f:f l:l u:uh ff:f y:iy', muddy: 'm:m u:uh d:d d:d y:iy', puffy: 'p:p u:uh ff:f y:iy',
   // E1 (2026-12-13): silent e in the LATER words; y that says the long i of my
   late: 'l:l a_e:ey t:t', flake: 'f:f l:l a_e:ey k:k', slope: 's:s l:l o_e:ow p:p', stone: 's:s t:t o_e:ow n:n', mane: 'm:m a_e:ey n:n',
   poke: 'p:p o_e:ow k:k', hole: 'h:h o_e:ow l:l', cave: 'c:k a_e:ey v:v', plane: 'p:p l:l a_e:ey n:n', wake: 'w:w a_e:ey k:k', sale: 's:s a_e:ey l:l',

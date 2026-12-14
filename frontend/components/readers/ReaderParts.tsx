@@ -4,6 +4,7 @@
 import { CANONICAL_HOST, canonicalUrl } from '@/lib/seo/url';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import { ReaderBook, ReaderSet, ReaderUi, fillReader, readerDeckHref, readerThumb } from '@/lib/readers';
+import AssignToClass from '@/components/class-results/AssignToClass';
 
 const andJoin = (xs: string[]) => xs.join(', ');
 
@@ -25,6 +26,8 @@ export function BookCard({ locale, book, ui, kind, as: H = 'h3' }: { locale: str
           {book.pages.color ? <a href={readerDeckHref(locale, book.pages.color)}>{ui.colorLink}</a> : null}
           {book.pages.talk ? <a href={readerDeckHref(locale, book.pages.talk)}>{ui.talkLink}</a> : null}
         </p>
+        {/* the mini-book page tells the class page "finished" (hidden while class results are switched off) */}
+        <AssignToClass locale={locale} pageRef={href} screenDeck={book.pages.book} compact />
       </div>
     </li>
   );
@@ -68,6 +71,8 @@ export function FoldSteps({ ui, id }: { ui: ReaderUi; id?: string }) {
         <li>{ui.fold2}</li>
         <li>{ui.fold3}</li>
       </ol>
+      {/* a book of two sheets (a booklet, from Level G): one line on keeping the sheets together; empty where a language has none yet */}
+      {ui.foldBooklet ? <p className="rd-print-note">{ui.foldBooklet}</p> : null}
     </section>
   );
 }

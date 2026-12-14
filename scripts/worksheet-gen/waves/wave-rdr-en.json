@@ -1,6 +1,6 @@
 {
  "id": "wave-rdr-en",
- "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20)., E1 (2026-12-13) to 123: decodable sets 15 to 18 (vowel teams, after the re-sequencing) and picture readers about Levels D to F. Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none).",
+ "_note": "Readers (Daily Teaching System, Part 8): the English series, 63 mini-books (Part 8.1 pilot of 12 on 2026-11-13, Part 8.2 to 63 on 2026-11-20)., E1 (2026-12-13) to 123: decodable sets 15 to 18 (vowel teams, after the re-sequencing) and picture readers about Levels D to F. Decodable mini-books, picture readers, their versions to color, and the Read and Talk page of every book. Lesson pages: not for search engines. Since 2026-11-22 the decodable books and picture readers carry a page-turn screen (interactive: true; the other two types declare none). E2 (2026-12-13) to 183: decodable sets 11 to 14, 19 and 20, picture readers about Levels D and E, and the first booklets (Level G, two sheets).",
  "indexable": false,
  "interactive": true,
  "seedEpoch": 1,
@@ -330,6 +330,116 @@
      "copy": 1,
      "unit": "a-light-at-night",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "six-boxes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wishes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-dishes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-busy-kid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-camped",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-fished",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cake-for-mom",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sing-a-song",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "swim-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nap-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-list",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-kitten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-picnic",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hops",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-cupcake",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-farm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-swings",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "star-chart",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-store",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-fort",
+     "seedVariant": 1
     }
    ]
   },
@@ -639,6 +749,196 @@
      "copy": 1,
      "unit": "my-toys",
      "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "shapes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "what-color-is-it",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-vet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bath-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-help-at-home",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-playground",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kites",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-go-to-the-park",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-wet-walk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-room",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-dentist",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit-salad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "summer-fun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "winter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-the-desert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-fire-station",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-bake-bread",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-pond-in-winter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-class-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-make-a-snowman",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-pets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-bath-for-the-dog",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-aquarium",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-letter-for-gramps",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-parade",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-rainforest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ants-at-work",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-science-fair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kim-helps-the-vet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-bread-is-made",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-camping-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sharks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-robot-club",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sandcastle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-loose-tooth",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-soccer-game",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "harvest-time",
+     "seedVariant": 1
     }
    ]
   },
@@ -717,6 +1017,26 @@
     {
      "copy": 1,
      "unit": "my-toys",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-room",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit-salad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-pets",
      "seedVariant": 1
     }
    ]
@@ -1336,6 +1656,306 @@
     {
      "copy": 1,
      "unit": "my-toys",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "six-boxes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "wishes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-dishes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-busy-kid",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-camped",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nick-fished",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-cake-for-mom",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sing-a-song",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "swim-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "nap-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-list",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-kitten",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-picnic",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "hops",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-cupcake",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-farm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-swings",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "star-chart",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-store",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-fort",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "shapes",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "what-color-is-it",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-vet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "bath-time",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-help-at-home",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-playground",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kites",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-go-to-the-park",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-wet-walk",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "my-room",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-dentist",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "on-the-bus",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "fruit-salad",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "summer-fun",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "winter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "in-the-desert",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-fire-station",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-bake-bread",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-pond-in-winter",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "our-class-garden",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "we-make-a-snowman",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "little-pets",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-bath-for-the-dog",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "at-the-aquarium",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "a-letter-for-gramps",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-parade",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-rainforest",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "ants-at-work",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-science-fair",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "kim-helps-the-vet",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "how-bread-is-made",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-camping-storm",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "sharks",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-robot-club",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-sandcastle",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-loose-tooth",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "the-soccer-game",
+     "seedVariant": 1
+    },
+    {
+     "copy": 1,
+     "unit": "harvest-time",
      "seedVariant": 1
     }
    ]

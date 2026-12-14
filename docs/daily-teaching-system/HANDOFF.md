@@ -37,7 +37,7 @@
      and a thinner Sachunterricht (25 units/103 lessons vs English science+social+health 1-3: 37/186). coverage.js said
      "0 gaps" only because German's plan stopped at Klasse 1: complete for German now means this breadth too. Recipe
      PLAN §0.3 (adapt the English year, never design; the German K types exist): (G5a) Vorschule Mathe + Denken — adapt
-     brief `year/ADAPT-BRIEF.de.vorschule-math.md` (running 2026-12-14); (G5b) Vorschule Deutsch (Vorläuferfähigkeiten:
+     brief `year/ADAPT-BRIEF.de.vorschule-math.md` — lists DONE 2026-12-14 (`units/lists/de-math-vorschule.json` 9 units/47 lessons, `de-thinking.json` 4 units; `draft-defs --repeat` passes; next: notes → review on filled pages → units); (G5b) Vorschule Deutsch (Vorläuferfähigkeiten:
      Anlaute, Reime, Silben, Schwungübungen) from English K literacy; (G5c) Sachunterricht: Vorschule Sachthemen from
      English K science/social/health + the English 1-3 topics German lacks (Schall, Wärme, Kräfte, Tag und Nacht,
      Lebenszyklen, Geld und Einkaufen, Freundschaft und Streit, Deutschland/Bundesland) to ~37 units; (G5d) Kita-Themen

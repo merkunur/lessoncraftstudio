@@ -78,5 +78,11 @@
   "doorTitle": "Links da turma",
   "doorText": "Um link para a sua turma: os alunos tocam no bichinho e começam, e você vê os resultados de cada um.",
   "pricingLine": "Links da turma: um link para a sua turma e os resultados de cada aluno na sua tela",
-  "pricingLink": "Como funcionam os links da turma"
+  "pricingLink": "Como funcionam os links da turma",
+  "checkName": "Avaliações na tela",
+  "checkSee": "Os pontos de cada criança em cada parte da avaliação, a aula da parte e o que fazer depois. As versões A e B lado a lado. Uma avaliação diagnóstica mostra onde a criança começa.",
+  "checkNote": "Cada resposta é conferida quando a criança toca em “Terminei”; a criança não vê nenhuma nota. Uma parte que a tela não consegue apresentar (desenhar, pintar, escrever à mão, escutar) fica no papel.",
+  "viewCheckTitle": "Por avaliação",
+  "viewCheckText": "As crianças nas linhas, as partes de uma avaliação nas colunas, as versões A e B lado a lado. Abaixo, para cada parte em que uma criança não fez todos os pontos: quem, a aula para ensinar de novo, uma folha mais fácil e a prática na tela.",
+  "assignCheckBtn": "Atribuir a avaliação {form} à minha turma"
 }

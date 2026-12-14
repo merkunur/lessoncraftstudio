@@ -78,5 +78,11 @@
   "doorTitle": "Link della classe",
   "doorText": "Un link per la tua classe: gli alunni toccano il loro animale e cominciano, e tu vedi i risultati di ciascuno.",
   "pricingLine": "Link della classe: un link per la tua classe e i risultati di ogni alunno sul tuo schermo",
-  "pricingLink": "Come funzionano i link della classe"
+  "pricingLink": "Come funzionano i link della classe",
+  "checkName": "Verifiche sullo schermo",
+  "checkSee": "I punti di ogni bambino in ogni parte della verifica, la lezione della parte e cosa fare dopo. Le file A e B affiancate. Una verifica d’ingresso mostra da dove parte il bambino.",
+  "checkNote": "Ogni risposta viene controllata quando il bambino tocca “Ho finito”; il bambino non vede nessun voto. Una parte che lo schermo non può proporre (disegnare, colorare, scrivere a mano, ascoltare) resta su carta.",
+  "viewCheckTitle": "Per verifica",
+  "viewCheckText": "I bambini nelle righe, le parti di una verifica nelle colonne, le file A e B affiancate. Sotto, per ogni parte in cui un bambino non ha tutti i punti: chi, la lezione da riprendere, una scheda più facile e l’esercizio sullo schermo.",
+  "assignCheckBtn": "Assegna la verifica {form} alla mia classe"
 }

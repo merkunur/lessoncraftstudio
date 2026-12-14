@@ -78,5 +78,11 @@
   "doorTitle": "Klaslinks",
   "doorText": "Eén link voor je klas: de kinderen tikken op hun dier en beginnen, en jij ziet de resultaten van elk kind.",
   "pricingLine": "Klaslinks: één link voor je klas en de resultaten van elk kind op jouw scherm",
-  "pricingLink": "Zo werken klaslinks"
+  "pricingLink": "Zo werken klaslinks",
+  "checkName": "Toetsen op het scherm",
+  "checkSee": "De punten van elk kind voor elk deel van de toets, de les waar het deel bij hoort en wat je daarna doet. Versie A en versie B naast elkaar. Een instaptoets laat zien waar het kind begint.",
+  "checkNote": "Elk antwoord wordt nagekeken als het kind op ‘Ik ben klaar’ tikt; het kind ziet geen beoordeling. Een deel dat het scherm niet kan vragen (tekenen, kleuren, met de hand schrijven, luisteren) blijft op papier.",
+  "viewCheckTitle": "Per toets",
+  "viewCheckText": "De kinderen in rijen, de delen van een toets in kolommen, versie A en B naast elkaar. Daaronder, voor elk deel waarin een kind niet alle punten heeft: wie, de les om opnieuw te geven, een makkelijker blad en het oefenen op het scherm.",
+  "assignCheckBtn": "Toets {form} aan mijn klas geven"
 }

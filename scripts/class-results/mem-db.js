@@ -10,6 +10,7 @@
  *     decks    { '<loc>/<slug>': { title, interactive } }
  *     ladders  { '<loc>/<code>': { code, title, levels: { easy, core, hard } } }
  *     makers   { <linkId>: { teacherId, title } }
+ *     checks   (Stage F, T3) { resolveCheck, checkScreen, checkInfo } — the checks on screen (none without it)
  */
 'use strict';
 function memDb(opt) {
@@ -59,6 +60,10 @@ function memDb(opt) {
     async resolvePlayLink(i) { return i === 'a1b2c3d4e5' ? { locale: 'en', slug: 'count-k002' } : null; },
     async resolveActivity(l, s) { const a = (opt.activities || {})[l + '/' + s]; return a ? { id: a.id, slug: s, title: a.title } : null; },
     async resolveMakerLink(i, t) { if (opt.resolveMakerLink) return opt.resolveMakerLink(i, t); const m = makers[i]; return m && m.teacherId === t ? { linkId: i, title: m.title } : null; },
+    // (Stage F, T3) checks on screen: the caller's own (the test's forms, the preview's files)
+    async resolveCheck(l, i, f) { return opt.checks ? opt.checks.resolveCheck(l, i, f) : null; },
+    async checkScreen(l, i, f) { return opt.checks ? opt.checks.checkScreen(l, i, f) : null; },
+    async checkInfo(l, i) { return opt.checks ? opt.checks.checkInfo(l, i) : null; },
     now: clock,
   };
   return db;

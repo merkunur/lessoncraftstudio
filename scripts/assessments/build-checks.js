@@ -46,6 +46,27 @@ const loc = arg('loc', 'en');
 const PLACEMENT = has('placement');
 const YEAR = has('year') || PLACEMENT;
 const { taskPrint } = require('./lib/task-print');
+// (Stage F, T3, 2026-12-13) --screen: the forms on screen (lib/screen-form.js) of the PUBLISHED checks, nothing else: the
+// cards are chosen as for print and must be the committed ones card for card; then each form's child page is read
+// (answers out, beside it) into out/check-screens/<loc>/<check id>/<a|b>.json. No PDF, no list, no folder of out/assessments
+// is written or removed.
+const SCREEN = has('screen');
+/** (--screen) a printed card that today's pool no longer cuts, from the cut cache (scripts/assessments/screen-recover-index.js);
+ *  only while every picture it shows is still in the picture cache, and with the style sheet its cut had */
+const RECOVER = SCREEN ? (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'out', 'assessments', '_screen-recover.json'), 'utf8')); } catch (e) { return {}; } })() : {};
+function recovered(sig, plan, form) {
+  const r = RECOVER[loc + '|' + sig];
+  if (!r || r.type !== plan.type) return null;
+  let j; try { j = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'out', 'assessments', '_cut-cache', r.f), 'utf8')); } catch (e) { return null; }
+  const c = j.cards && j.cards[r.i];
+  if (!c) return null;
+  const files = (c.html + (c.keyHtml || '')).match(/file:\/\/\/[^"')\s]+/g) || [];
+  if (files.some((u) => !fs.existsSync(decodeURIComponent(u.slice(8))))) return null;
+  const pool = form === 'A' ? plan.a : plan.b;
+  for (const st of j.styles || []) if (!pool.styles.includes(st)) pool.styles.push(st);
+  return c;
+}
+const { SCREEN_READ, webUrls } = require('./lib/screen-form');
 const MIN_SECTIONS = 3;
 // a page of another level than 2 may print a direction of its own (i18n/level-instructions.json): the check's part of a
 // lesson that hands out that level says that line, not the type's general one
@@ -628,7 +649,11 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       for (const c of JSON.parse(fs.readFileSync(yf, 'utf8')).checks) for (const k of ['A', 'B']) for (const x of c.forms[k].tasks.flat().concat(typedSigs(c.sections.map((q) => q.type), c.forms[k].sigs), (c.forms[k].more || []).flat(2))) s.add(x); }
     return s; })() : null;
   const yearPrintsBefore = YEAR ? (() => { const f = path.join(outRoot, 'checks.json'); return fs.existsSync(f) ? new Map(JSON.parse(fs.readFileSync(f, 'utf8')).checks.map((c) => [c.unit, ['A', 'B'].flatMap((k) => c.forms[k].tasks.flat().concat(typedSigs(c.sections.map((s) => s.type), c.forms[k].sigs), (c.forms[k].more || []).flat(2)))])) : new Map(); })() : null;
-  fs.mkdirSync(outRoot, { recursive: true });
+  // (--screen) the committed checks of this kind: a screen form is written only for a live one, from its own cards
+  const committed = SCREEN ? (() => { const f = path.join(REPO, 'frontend', 'content', 'assessments', (PLACEMENT ? 'placement' : YEAR ? 'year' : 'checks') + '.' + loc + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')).checks : []; })() : [];
+  const published = (id) => committed.find((c) => (c.id || c.unit) === id && c.status === 'live') || null;
+  const screenStats = { written: 0, mismatch: [], parts: 0, onScreen: 0, why: {} };
+  if (!SCREEN) fs.mkdirSync(outRoot, { recursive: true });
   const browser = await puppeteer.launch({ headless: 'new' });
   const page = await browser.newPage();
   const built = [];
@@ -642,7 +667,31 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       YEAR_STRICT = new Set(unitPrints);
       for (const c of blueprint.checks) { if (c.id === u.id) break; for (const p of yearPrintsBefore.get(c.id) || []) { YEAR_STRICT.add(p); if (relatedYear(c.id, u.id)) YEAR_LOOSE.add(p); } }
     }
-    const dir = path.join(outRoot, u.id);
+    const dir = SCREEN ? path.join(REPO, 'out', 'assessments', '_screen-tmp', loc, u.id) : path.join(outRoot, u.id);
+    if (SCREEN && !published(u.id)) { console.log('--    ' + u.id + ': not a live published check; no screen form'); continue; }
+    // (--screen) the committed cards are taken from today's pools by their fingerprints (a pool may have grown since the
+    // build that was published: a fresh choice could differ); a card no longer in a pool leaves the normal choice, and the
+    // gate below refuses the form
+    const PUB = SCREEN ? published(u.id) : null;
+    // (--screen) the committed part a built part stands for: a unit check by its lesson, a check of the year by its type
+    // when every part of the printed form has its own type; else part for part
+    const pubIndex = (pb, lesson, type, i) => {
+      if (!Array.isArray(pb.parts)) return i;
+      if (!YEAR) return pb.parts.findIndex((p) => p.lesson === lesson);
+      const types = pb.parts.map((p) => p.type);
+      return new Set(types).size === types.length ? types.indexOf(type) : i;
+    };
+    const forced = (plan, form, i, pool) => {
+      if (!PUB) return null;
+      // (a unit check) the committed part of the same lesson: a lesson that builds no part today must not shift the rest
+      const k = pubIndex(PUB, plan.lesson, plan.type, i);
+      const want = k >= 0 ? (PUB.forms[form].cards || [])[k] : null; if (!want) return null;
+      const sigOfC = (c) => crypto.createHash('sha1').update(c.key.startsWith('n:') ? c.key : plan.type + '|' + c.key).digest('hex').slice(0, 16);
+      // a card not cut today is taken from the cut cache, where the printed form's own cut still lies (screen-recover-index.js)
+      const got = want.map((w) => pool.find((c) => sigOfC(c) === w) || recovered(w, plan, form));
+      if (!got.every(Boolean) && process.env.SCREEN_DEBUG) console.log('      [screen] ' + form + ' part ' + (i + 1) + ' ' + plan.type + ': not found: ' + want.filter((w, j) => !got[j]).join(', '));
+      return got.every(Boolean) ? got : null;
+    };
     fs.rmSync(dir, { recursive: true, force: true });
     fs.mkdirSync(dir, { recursive: true });
     // ---- the blueprint: one section per lesson that has a type of answer-carrying cards ----
@@ -659,6 +708,11 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     soloA = new Set(); soloB = new Set();                // the single numbers a form has asked (9 pictures: once in a form)
     const took = new Set();                              // (a check of the year: the lessons its parts are cut from)
     for (const l0 of u.lessons) {
+      // (--screen, a unit check) only the lessons the printed form has a part for: a lesson that gained a worksheet
+      // since then would add a part the paper form does not have
+      if (SCREEN && !YEAR && PUB && Array.isArray(PUB.parts) && !PUB.parts.some((p) => p.lesson === l0.n)) continue;
+      // (--screen, a check of the year) only the types the printed form has a part of (its blueprint may have grown since)
+      if (SCREEN && YEAR && PUB && Array.isArray(PUB.parts) && l0.onlyType && !PUB.parts.some((p) => p.type === l0.onlyType)) continue;
       let found = null, dropped = false;
       const why = [];
       // (Stage C-2) a part of a check of the year may name ALTERNATES: the other parts of its unit's check, best first. When
@@ -739,7 +793,8 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         const gcd = (x, y) => (y ? gcd(y, x % y) : x);
         for (const pool of [a, b]) {
           // (Stage C-2) a check of the year never prints a box that a unit check or an earlier check of the year prints
-          if (YEAR_EXCLUDE) { const n0 = pool.cards.length; pool.cards = pool.cards.filter((c) => !YEAR_EXCLUDE.has(printOf(c, p.type)) && !YEAR_EXCLUDE.has('ts:' + p.type + '|' + sigOf(c, p.type)) && !moreOf(c, p.type).some((k) => YEAR_EXCLUDE.has(k))); if (has('debug') && pool.cards.length < n0) console.log('      [lesson ' + l.n + ', ' + p.type + '] ' + (n0 - pool.cards.length) + ' of ' + n0 + ' boxes of form ' + (pool === a ? 'A' : 'B') + '\'s pool are boxes of another check'); }
+          if (YEAR_EXCLUDE && !SCREEN) { const n0 = pool.cards.length;   // (--screen: the committed cards are taken by fingerprint, as printed)
+           pool.cards = pool.cards.filter((c) => !YEAR_EXCLUDE.has(printOf(c, p.type)) && !YEAR_EXCLUDE.has('ts:' + p.type + '|' + sigOf(c, p.type)) && !moreOf(c, p.type).some((k) => YEAR_EXCLUDE.has(k))); if (has('debug') && pool.cards.length < n0) console.log('      [lesson ' + l.n + ', ' + p.type + '] ' + (n0 - pool.cards.length) + ' of ' + n0 + ' boxes of form ' + (pool === a ? 'A' : 'B') + '\'s pool are boxes of another check'); }
           if (listed('lowestTerms')) pool.cards = pool.cards.filter((c) => { const f = String(c.ans).split('|').map(Number); return !(f.length === 2 && f.every(Number.isInteger) && gcd(f[0], f[1]) > 1); });
           if ((rules.avoidAns || {})[p.type]) { const re = new RegExp(rules.avoidAns[p.type]); pool.cards = pool.cards.filter((c) => !re.test(String(c.ans))); }
           // (second review 2026-11-15) avoidHtml: a card whose markup matches is not taken (a figure that is its own mirror
@@ -826,8 +881,10 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
         { const all = a.cards.concat(b.cards); if (all.length) for (const w of new Set(wordsOf(all[0]))) if (all.every((c) => wordsOf(c).includes(w))) plan.common.add(w); }
         // (Stage C-2) a part of a check of the year names its source unit and lesson; its key note is its source unit's
         if (YEAR) Object.assign(plan, { unitId: l.unitId, unitTitle: l.unitTitle, unitSlug: l.unitSlug, srcN: l.srcN, lessonKey: l.id || l.point, startAt: l.startAt || null, keyNote: (rules.keyNote || {})[p.type] || null });
-        const cardsA = chooseA(plan, usedA, soloA);
-        if (!cardsA.length || chooseB(plan, cardsA, new Set([...usedA, ...cardsA.flatMap(facts)]), usedB, soloB).length < cardsA.length) { why.push(p.type + ': the two forms cannot both be filled (the same kind and size, no task twice)'); continue; }
+        const forcedA = forced(plan, 'A', plans.length, plan.a.cards);
+        plan.forcedB = forcedA ? forced(plan, 'B', plans.length, plan.b.cards) : null;
+        const cardsA = forcedA || chooseA(plan, usedA, soloA);
+        if (!plan.forcedB && (!cardsA.length || chooseB(plan, cardsA, new Set([...usedA, ...cardsA.flatMap(facts)]), usedB, soloB).length < cardsA.length)) { why.push(p.type + ': the two forms cannot both be filled (the same kind and size, no task twice)'); continue; }
         for (const c of cardsA) { for (const k of itemKeys(c, p.type)) ITEMS_A.add(k); for (const k of facts(c)) usedA.add(k); if (solo(c)) soloA.add(solo(c)); for (const p of picsOf(c)) PICS_A.add(p); if (textId(c)) TEXTS_A.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_A.add(w); }
         plan.cardsA = cardsA;
         found = plan;
@@ -844,12 +901,14 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     // FORM B is chosen when every task of form A is known: no fact of A, of whatever part, is a task of B
     const failedB = [];
     for (const plan of plans) {
-      let cardsB = chooseB(plan, plan.cardsA, usedA, usedB, soloB);
+      const forcedB = plan.forcedB || forced(plan, 'B', plans.indexOf(plan), plan.b.cards);
+      let cardsB = forcedB || chooseB(plan, plan.cardsA, usedA, usedB, soloB);
       // a part of words or sounds: form B stands in another order than form A (2, 3, 1 syllables in both forms is a pattern),
       // when every box still faces a box of its kind and size
       // (list turnB) … also a part whose two forms answered in one order (even, odd in both), whatever its kinds
       // (turned only when the two forms would answer alike: a blind turn put "an, a" back into form A's "a, an")
-      if (plan.turnB && cardsB.length === plan.cardsA.length && cardsB.length >= 2) { const seq = (cs) => cs.map((c) => String(c.ans)).join('¦'); if (seq(cardsB) === seq(plan.cardsA)) cardsB = cardsB.slice(1).concat(cardsB[0]); }
+      if (forcedB) { /* the committed order */ }
+      else if (plan.turnB && cardsB.length === plan.cardsA.length && cardsB.length >= 2) { const seq = (cs) => cs.map((c) => String(c.ans)).join('¦'); if (seq(cardsB) === seq(plan.cardsA)) cardsB = cardsB.slice(1).concat(cardsB[0]); }
       else if (cardsB.length === plan.cardsA.length && cardsB.length >= 2 && /^[tp]:/.test(cardsB[0].key)) { const turned = cardsB.slice(1).concat(cardsB[0]); if (turned.every((c, i) => c.kind === plan.cardsA[i].kind && near(c, plan.cardsA[i]))) cardsB = turned; }
       if (cardsB.length < plan.cardsA.length) { left.push(plan.lesson); left.sort((x, y) => x - y); failedB.push(plan); if (has('debug')) console.log('      lesson ' + plan.lesson + ' has no section: form B cannot be filled once every task of form A is known'); continue; }
       for (const c of cardsB) { for (const k of itemKeys(c, plan.type)) ITEMS_B.add(k); for (const k of facts(c)) usedB.add(k); if (solo(c)) soloB.add(solo(c)); for (const p of picsOf(c)) PICS_B.add(p); if (textId(c)) TEXTS_B.add(textId(c)); if (plan.disjointForm) for (const w of wordsOf(c)) WORDS_B.add(w); }
@@ -979,6 +1038,66 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
       const shown = ' ' + textOf(c).toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ') + ' ';
       for (const sent of r.split(/(?<=[.!?])\s+/)) { const w = sent.toLowerCase().replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim(); if (w.split(' ').length >= 4 && shown.includes(' ' + w + ' ')) throw new Error(u.id + ' form ' + f + ' part of ' + s.type + ': the child’s card prints what the teacher reads ("' + sent + '")'); }
     }
+    if (SCREEN) {
+      // the cards must be the committed ones, card for card (the same fingerprint as the published forms)
+      const pub = published(u.id);
+      const sigsOf = (form) => sections[form].map((s) => s.cards.map((c) => crypto.createHash('sha1').update(c.key.startsWith('n:') ? c.key : s.type + '|' + c.key).digest('hex').slice(0, 16)));
+      // the same parts, or no screen form at all; a part whose cards are not the committed ones, card for card (its
+      // worksheet changed since the paper form was printed and an old card could not be recovered), stays on paper
+      // the committed part each built part stands for: a unit check by its lesson (a lesson that builds no part today
+      // leaves its committed part on paper), a check of the year part for part
+      const mapOf = (k) => sections[k].map((x, i) => pubIndex(pub, x.lesson, x.type, i));
+      const pmap = mapOf('A'), nPub = pub.forms.A.cards.length;
+      const aligned = JSON.stringify(pmap) === JSON.stringify(mapOf('B')) && pmap.every((x, i) => x >= 0 && (i === 0 || x > pmap[i - 1])) && pub.forms.B.cards.length === nPub;
+      if (!aligned) { screenStats.mismatch.push(u.id); console.log('MISMATCH ' + u.id + ': the parts chosen now are not the committed ones; no screen form'); fs.rmSync(dir, { recursive: true, force: true }); continue; }
+      const stale = { A: [], B: [] };
+      for (const k of ['A', 'B']) sigsOf(k).forEach((x, i) => { if (JSON.stringify(x) !== JSON.stringify(pub.forms[k].cards[pmap[i]])) stale[k].push(i); });
+      if (stale.A.length || stale.B.length) { screenStats.stale = (screenStats.stale || 0) + stale.A.length + stale.B.length; console.log('      ' + u.id + ': on paper because a card changed since print: ' + ['A', 'B'].map((k) => k + ' ' + (stale[k].map((i) => i + 1).join(',') || '-')).join(' · ')); }
+      const read = {};
+      for (const form of ['A', 'B']) {
+        const title = tie(fill(ui.formTitle, { unit: u.title, form }));
+        await load(path.join(dir, '_screen.html'), pageHtml(title, writing ? sections[form].concat([writing[form]]) : sections[form], 1, { pageHeight: 9000 }));
+        await page.addScriptTag({ content: SCREEN_READ });
+        read[form] = await page.evaluate((p, k) => window.__scRead(p, k), stale[form], sections[form].map((x) => x.cards.map((c) => c.keyHtml || null)));
+        read[form].title = title;
+      }
+      // the letters a write box may need: the language's alphabet, then what the answers of the part use beyond it
+      const ALPHA = { en: 'abcdefghijklmnopqrstuvwxyz', de: 'abcdefghijklmnopqrstuvwxyzäöüß', sv: 'abcdefghijklmnopqrstuvwxyzåäö' }[loc] || 'abcdefghijklmnopqrstuvwxyz';
+      const padOf = (cards) => { const ans = cards.flatMap((c) => c.boxes.filter((b) => b.k === 'w').map((b) => b.a)); if (!ans.length) return null; const all = ans.join('');
+        return { digits: /\d/.test(all), lower: /\p{Ll}/u.test(all), upper: /\p{Lu}/u.test(all), letters: /\p{L}/u.test(all) ? ALPHA : '', extra: [...new Set(all.replace(/[\p{L}\d\s]/gu, ''))].join(''), space: /\S\s+\S/.test(ans.join('|')) }; };
+      for (const form of ['A', 'B']) {
+        const r = read[form], other = read[form === 'A' ? 'B' : 'A'];
+        const secs = r.sections.map((x, i) => {
+          const s = sections[form][i] || null;                 // (the writing part has no cut section)
+          const sec = { part: s ? pmap[i] + 1 : nPub + 1 + (i - sections[form].length), type: s ? s.type : (writing ? writing[form].type : null), instruction: s ? s.instruction : writing[form].instruction, paper: x.paper || null };
+          if (x.paper) { if (process.env.SCREEN_DEBUG && x.cards[0]) sec.debug = webUrls(x.cards[0].html).slice(0, 3000); return sec; }
+          sec.perRow = s.perRow; sec.w = s.w;
+          sec.styles = x.styles.map(webUrls);
+          sec.cards = x.cards.map((c) => ({ html: webUrls(c.html), w: c.w, h: c.h }));
+          sec.answers = x.cards.map((c) => c.boxes);
+          sec.pad = padOf(x.cards);
+          // (a placement check) a step of one task: a child who misses it does the matching task of the other form first
+          // (the paper rule, ui placeStopOne); that card travels with the step
+          const o = other.sections[i];
+          if (PLACEMENT && x.cards.length === 1 && o && !o.paper && o.cards.length === 1) sec.alt = { html: webUrls(o.cards[0].html), w: o.cards[0].w, h: o.cards[0].h, answers: o.cards[0].boxes, pad: padOf(o.cards) };
+          return sec;
+        });
+        // a committed part whose lesson builds no part today: on paper, in its place
+        for (let k = 0; k < nPub; k++) if (!pmap.includes(k)) secs.push({ part: k + 1, type: (pub.parts && pub.parts[k] && pub.parts[k].type) || null, instruction: '', paper: 'changed since print' });
+        secs.sort((x, y) => x.part - y.part);
+        const leftFile = JSON.stringify(secs).match(/file:\/\/\/[^"'\s)]{0,80}/);
+        if (leftFile) throw new Error(u.id + ' form ' + form + ': a file of the PC is still named in the screen form (' + leftFile[0] + ')');
+        for (const x of secs) { screenStats.parts++; if (!x.paper) screenStats.onScreen++; else screenStats.why[x.paper] = (screenStats.why[x.paper] || 0) + 1; }
+        const doc = { $comment: 'GENERATED by scripts/assessments/build-checks.js --screen (Stage F, T3). The child is served `sections` without `answers`; the server grades.', id: u.id, locale: loc, form, kind: PLACEMENT ? 'placement' : YEAR ? 'year' : 'unit', title: r.title, css: r.css.map(webUrls), sections: secs, cards: pub.forms[form].cards };
+        const to = path.join(REPO, 'out', 'check-screens', loc, u.id);
+        fs.mkdirSync(to, { recursive: true });
+        fs.writeFileSync(path.join(to, form.toLowerCase() + '.json'), JSON.stringify(doc));
+      }
+      screenStats.written++;
+      console.log('ok    ' + u.id + ': screen forms A, B — on screen ' + read.A.sections.filter((x) => !x.paper).length + ' of ' + read.A.sections.length + ' parts' + (read.A.sections.some((x) => x.paper) ? ' (on paper: ' + read.A.sections.map((x, i) => (x.paper ? (i + 1) + ' ' + x.paper : null)).filter(Boolean).join('; ') + ')' : ''));
+      fs.rmSync(dir, { recursive: true, force: true });
+      continue;
+    }
     const entry = { unit: u.id, slug: u.slug, title: u.title, grade: String(u.grade), subject: u.subject, sections: sections.A.map((s, i) => ({ part: i + 1, lesson: s.lesson, lessonTitle: s.lessonTitle, point: s.point, type: s.type, types: s.types, typeTitle: s.typeTitle, cards: s.cards.length, answersA: s.cards.reduce((k, c) => k + c.answers, 0), answersB: sections.B[i].cards.reduce((k, c) => k + c.answers, 0), ...(s.cards.concat(sections.B[i].cards).some(readsOf) ? { readsA: s.cards.map(readsOf).filter(Boolean), readsB: sections.B[i].cards.map(readsOf).filter(Boolean) } : {}) })), notCovered: left, forms: {} };
     for (const form of ['A', 'B']) {
       const title = tie(fill(ui.formTitle, { unit: u.title, form }));
@@ -1036,6 +1155,10 @@ function chooseBOnce(plan, cardsA, usedA, usedB, soloB) {
     console.log('ok    ' + u.id + ': ' + entry.sections.length + ' parts of ' + u.lessons.length + ' lessons, ' + entry.forms.A.cards + ' cards, ' + entry.forms.A.pages + ' + ' + entry.forms.B.pages + ' page(s)' + (writing ? ', and a writing part' : '') + (left.length ? '; not in the check: lesson ' + left.join(', ') : ''));
   }
   await browser.close();
+  if (SCREEN) {
+    console.log(loc + (YEAR ? (PLACEMENT ? ' placement' : ' year') : '') + ': screen forms for ' + screenStats.written + ' check(s) → out/check-screens/' + loc + ' · parts on screen ' + screenStats.onScreen + ' of ' + screenStats.parts + (Object.keys(screenStats.why).length ? ' · on paper: ' + Object.entries(screenStats.why).map(([k, v]) => k + ' ' + v).join(', ') : '') + (screenStats.mismatch.length ? ' · NOT the committed cards (no screen form): ' + screenStats.mismatch.join(', ') : ''));
+    process.exit(screenStats.mismatch.length ? 2 : 0);
+  }
   // a run over some units (a grade, one unit) keeps what earlier runs built for the others; a unit of this run that no
   // longer gets a check is taken out; the list stands in the order of the units file
   const listFile = path.join(outRoot, 'checks.json');

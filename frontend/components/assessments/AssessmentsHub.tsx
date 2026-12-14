@@ -12,6 +12,8 @@ import { canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
+import AssignToClass from '@/components/class-results/AssignToClass';
+import { classLinksEnabled } from '@/lib/class-links';
 import { AssessmentUi, UnitCheck, checkFormHref, listedPlacement, listedYearPages } from '@/lib/assessments';
 import { GRADE_ORDER, SUBJECT_ORDER, Unit, UnitPlan, fill, getUnitUi } from '@/lib/units';
 import { LEVEL_KEY } from '@/components/units/UnitsHub';
@@ -130,6 +132,12 @@ export default async function AssessmentsHub({ locale, ui, checks, units, plans 
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA}</a>
                         <a className="un-check-btn un-check-btn-line" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB}</a>
                       </p>
+                      {classLinksEnabled() ? (
+                        <div className="un-check-files un-check-assign">
+                          <AssignToClass locale={locale} check={{ id: check.unit, form: 'a' }} compact />
+                          <AssignToClass locale={locale} check={{ id: check.unit, form: 'b' }} compact />
+                        </div>
+                      ) : null}
                     </li>
                   ))}
                 </ol>

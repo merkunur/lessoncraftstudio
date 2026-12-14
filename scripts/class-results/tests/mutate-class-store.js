@@ -46,7 +46,8 @@ const M = [
   ['a print-only deck can be assigned', "    if (!d.interactive) return json(422, { error: 'print_only' });\n", '\n'],
   ['a Level Set with no screen pages can be assigned', "    if (!n) return json(422, { error: 'print_only' });\n", '\n'],
   ["a lapsed teacher's class link stays live", '  if (!r.teacherUsable) return INACTIVE;\n', '\n'],
-  ["a lapsed teacher's reports are stored", '  if (!live || !live.teacherUsable) return INACTIVE;\n', '  if (!live) return INACTIVE;\n'],
+  ["a lapsed teacher's reports are stored", "  if (!live || !live.teacherUsable) return INACTIVE;\n  if (a.content.kind === 'check') {", "  if (!live) return INACTIVE;\n  if (a.content.kind === 'check') {"],
+  ["a lapsed teacher's check page opens", "  if (!live || !live.teacherUsable) return INACTIVE;\n  const back = `/c/${cls.code}`;\n  if (att.reportedAt) return json(200, { done: true, back });\n  const form", "  const back = `/c/${cls.code}`;\n  if (att.reportedAt) return json(200, { done: true, back });\n  const form"],
   // not listed: dropping the host pattern's lookahead changes nothing, because what is left of a look-alike host
   // (".evil.example/…", "@evil.example/…") does not start with '/' and is refused by the next line anyway
   ['item marks need not add up', '    if ((b.items as number[]).reduce((s, x) => s + x, 0) !== right) return null;\n', '\n'],
@@ -89,6 +90,29 @@ const M = [
   ['headings stand in the order the work was added', "for (const row of [...rows.values()].sort((a, b) => a.order - b.order || a.g - b.g)) {", "for (const row of [...rows.values()]) {"],
   ['a child who only played counts as almost all right', "      const b = e.band || 'played';", "      const b = e.band || 'high';"],
   ['the assignment forgets the id of the activity', "content: { kind: 'activity', locale: p.locale, slug: act.slug, activity: act.id } };", "content: { kind: 'activity', locale: p.locale, slug: act.slug, activity: '' } };"],
+  // (Stage F, T3) the checks on screen
+  ['the same check form twice makes two assignments', "c.kind === 'check' ? ['check', c.locale, c.check, c.form]", "c.kind === 'check' ? ['check', c.locale, c.check, c.form, Math.random()]"],
+  ['Form B is the same assignment as Form A', "c.kind === 'check' ? ['check', c.locale, c.check, c.form]", "c.kind === 'check' ? ['check', c.locale, c.check]"],
+  ['a missing form is assigned anyway', "    if (!ch) return json(404, { error: 'link_not_found' });\n    // a form with no part", "    if (!ch) return json(201, { id: 'x' });\n    // a form with no part"],
+  ['a paper-only form is assigned', "    if (!ch.layout.parts.some((x) => !x.paper && x.n > 0)) return json(422, { error: 'print_only' });\n", ''],
+  ['a part on paper is sent to the child', "sections: f.sections.filter((s) => !s.paper && s.answers).map((s) => ({", "sections: f.sections.map((s) => ({"],
+  ['the answers travel to the child', "      cards: (s.cards || []).map((c) => ({ html: c.html, w: c.w, h: c.h })),", "      cards: (s.cards || []).map((c) => ({ html: c.html, w: c.w, h: c.h })), answers: s.answers,"],
+  ['a part on paper reads as asked', "    const asked = !p.paper && mine.length > 0 && mine.every((x) => x >= 0);", "    const asked = mine.every((x) => x >= 0);"],
+  ['a write box ignores case', "  if (a === k) return true;\n", "  if (a.toLowerCase() === k.toLowerCase()) return true;\n"],
+  ['a write box takes a missing capital', "return first !== first.toUpperCase() && a === first.toUpperCase() + k.slice(1);", "return a.toLowerCase() === k.toLowerCase();"],
+  ['a write box refuses a capital first letter', "return first !== first.toUpperCase() && a === first.toUpperCase() + k.slice(1);", "return false;"],
+  ['a choice is right when it holds the right options among others', "return got.length === b.right.length && got.every((x, j) => x === [...b.right].sort((p, q) => p - q)[j]);", "return b.right.every((x) => got.includes(x));"],
+  ['a card is right when one box is', "  return boxes.every((b, i) => {", "  return boxes.some((b, i) => {"],
+  ['a box over 40 characters is read', "if (typeof v !== 'string' || v.length > 40) return null;", "if (typeof v !== 'string') return null;"],
+  ['a later report of a check overwrites the first', "    if (att.reportedAt) return json(200, { done: true, back });         // the first report", "    if (false) return json(200, { done: true, back });         // the first report"],
+  ['a check is handed out again after it was taken', "    if (history.some((h) => h.reportedAt)) return { done: 'taken' };", ''],
+  ['a form whose parts changed is graded', "    if (!f || JSON.stringify(layoutOf(f)) !== JSON.stringify(a.content.layout)) return json(409, { error: 'form_changed' });", "    if (!f) return json(409, { error: 'form_changed' });"],
+  ['placement: one miss stops', "  return misses >= 2 ? 'stop' : 'go';", "  return misses >= 1 ? 'stop' : 'go';"],
+  ['placement: a missed one-task step never gives the other task', "if (cards.length === 1 && misses === 1) return hasAlt ? (alt == null ? 'other' : alt ? 'go' : 'stop') : 'stop';", "if (cards.length === 1 && misses === 1) return 'stop';"],
+  ['placement: answers after the stop are read', "    if (stopped) { skip(); continue; }", ''],
+  ['placement: the child goes on although the rule stopped', "    if (family === 'placement' && placementStep(marks, altMark, !!s.alt) !== 'go') stopped = true;", ''],
+  ['placement read back: placed one step later', "if (placementStep(marks, p.alt == null ? null : p.alt === 1, p.alt != null) !== 'go') { placedAt = p.part; placement = 'stopped'; break; }", "if (placementStep(marks, p.alt == null ? null : p.alt === 1, p.alt != null) !== 'go') { placedAt = p.part + 1; placement = 'stopped'; break; }"],
+  ['the step reply carries a mark', "  return json(200, { next: placementStep(marks, alt, !!s.alt) });", "  return json(200, { next: placementStep(marks, alt, !!s.alt), marks });"],
 ];
 
 let survived = 0, faults = 0, killed = 0;

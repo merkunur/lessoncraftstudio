@@ -478,6 +478,138 @@ const SUB = { userId: 'sub', usable: true, names: true }, SUB2 = { userId: 'sub2
     eq((await S.classSkills(sdb, { userId: 'sub', usable: false }, sid, null, pick)).body.canEdit, false, 'a lapsed teacher can read the view and is told she cannot edit');
   }
 
+  // ── (Stage F, T3) checks on screen: a unit check (with a part on paper), its Form B, a paper-only form, a placement check ──
+  {
+    const W = (a) => ({ k: 'w', a }), C = (n, right) => ({ k: 'c', n, right });
+    const look = { html: '<div class="card"><span data-sc-w="0"></span></div>', w: 300, h: 120 };
+    const sec = (part, answers, extra) => Object.assign({ part, paper: null, instruction: 'Do part ' + part + '.', perRow: 1, w: 300, styles: [], cards: answers.map(() => look), pad: null, answers }, extra || {});
+    const paper = (part, why) => ({ part, paper: why });
+    const UA = { title: 'Numbers to 10: Check A', css: [], sections: [sec(1, [[W('5')], [W('3'), W('7')]]), paper(2, 'drawing'), sec(3, [[C(3, [1])]]), sec(4, [[C(4, [0, 2]), W('Hund')]])] };
+    const UB = { title: 'Numbers to 10: Check B', css: [], sections: [sec(1, [[W('6')], [W('2'), W('8')]]), paper(2, 'drawing'), sec(3, [[C(3, [2])]]), sec(4, [[C(4, [1, 3]), W('Katze')]])] };
+    const PO = { title: 'Drawing: Check A', css: [], sections: [paper(1, 'drawing'), paper(2, 'coloring')] };
+    const PL = { title: 'Placement: Check A', css: [], sections: [sec(1, [[W('1')], [W('2')], [W('3')]]), sec(2, [[W('4')]], { alt: Object.assign({}, look, { answers: [W('40')] }) }), sec(3, [[W('5')], [W('6')]]), paper(4, 'read aloud')] };
+    const FORMS = { 'en|k-numbers|A': UA, 'en|k-numbers|B': UB, 'en|k-drawing|A': PO, 'en|place-k|A': PL, 'en|only-a|A': UA };
+    const FAMILY = { 'k-numbers': 'unit', 'k-drawing': 'unit', 'place-k': 'placement', 'only-a': 'unit' };
+    const live = {};
+    const checks = {
+      async checkScreen(l, i, f) { return live[l + '|' + i + '|' + f] || FORMS[l + '|' + i + '|' + f] || null; },
+      async resolveCheck(l, i, f) { const x = await checks.checkScreen(l, i, f); return x ? { id: i, title: x.title, family: FAMILY[i], layout: S.layoutOf(x) } : null; },
+      async checkInfo(l, i) { return FAMILY[i] ? { id: i, family: FAMILY[i], name: 'Numbers to 10', parts: [1, 2, 3, 4].map((p) => ({ part: p, unit: null, lesson: p, title: 'Lesson ' + p, href: '/en/units/k-numbers#lesson-' + p, easier: null, harder: null, screen: null })) } : null; },
+    };
+
+    // the address of a check form
+    eq(S.parseAssignmentLink('https://www.lessoncraftstudio.com/en/assessments?check=k-numbers&form=a'), { kind: 'check', locale: 'en', id: 'k-numbers', form: 'A' }, 'a check form address');
+    eq(S.parseAssignmentLink('/sv/assessments?form=B&check=k-numbers'), { kind: 'check', locale: 'sv', id: 'k-numbers', form: 'B' }, 'a check form address, its fields in any order');
+    eq([S.parseAssignmentLink('/en/assessments?check=k-numbers&form=c'), S.parseAssignmentLink('/en/assessments?check=k-numbers'), S.parseAssignmentLink('/en/assessments?check=K_numbers&form=a'), S.parseAssignmentLink('/en/assessments/k-numbers?check=k-numbers&form=a')], [null, null, null, null], 'a check address without a form A or B, with a bad id or a longer path is not a check');
+
+    // the form a child receives carries no answer; the layout is what the server reads
+    const cf = S.childForm(UA), cfs = JSON.stringify(cf);
+    ok(!/answers|right|Hund|"a":/.test(cfs) && cf.sections.length === 3 && cf.sections.map((s) => s.part).join() === '1,3,4', 'the child\'s form: the parts on screen only, no answer, no right option');
+    ok(!/answers|"40"/.test(JSON.stringify(S.childForm(PL))) && S.childForm(PL).sections[1].alt.html === look.html, 'a placement step\'s other card travels without its answer');
+    eq(S.layoutOf(UA), { parts: [{ part: 1, n: 2, paper: false }, { part: 2, n: 0, paper: true }, { part: 3, n: 1, paper: false }, { part: 4, n: 1, paper: false }] }, 'the layout of a form: cards per part, the paper part marked');
+
+    // one card
+    ok(S.gradeCard([W('Hund')], [' Hund ']) && S.gradeCard([W('ö')], ['ö']), 'a write box: spaces around do not count; the same letter in another Unicode form is the same');
+    ok(!S.gradeCard([W('Hund')], ['hund']) && !S.gradeCard([W('12')], ['1 2']) && !S.gradeCard([W('dog')], ['DOG']) && !S.gradeCard([W('dog')], ['dOg']), 'a write box: a missing capital, other letters in another case, or a space inside is another answer');
+    ok(S.gradeCard([W('dog')], ['Dog']) && S.gradeCard([W('ört')], ['Ört']), 'a write box: a capital first letter where the key starts small is right (a child capitalises a first word)');
+    ok(S.gradeCard([C(4, [0, 2])], [[2, 0]]) && !S.gradeCard([C(4, [0, 2])], [[0]]) && !S.gradeCard([C(4, [0, 2])], [[0, 1, 2]]), 'a choice: exactly the right options, in any order; one missing or one too many is wrong');
+    ok(!S.gradeCard([W('5'), W('7')], ['5', '']), 'a card with two boxes is right only when both are');
+
+    // the whole form
+    const right = [[['5'], ['3', '7']], [[[1]]], [[[0, 2], 'Hund']]];
+    eq(S.gradeCheck(UA, 'unit', right, null), { items: [1, 1, 1, 1], right: 4, total: 4 }, 'all right: one item per card, the paper part asks nothing');
+    eq(S.gradeCheck(UA, 'unit', [[['5'], ['3', '8']], [[[0]]], [[[0, 2], 'Hund']]], null), { items: [1, 0, 0, 1], right: 2, total: 4 }, 'two cards wrong: two zeros, where they are');
+    eq([S.gradeCheck(UA, 'unit', right.slice(0, 2), null), S.gradeCheck(UA, 'unit', [[['5']], right[1], right[2]], null), S.gradeCheck(UA, 'unit', [right[0], [[[3]]], right[2]], null), S.gradeCheck(UA, 'unit', [[['5'.repeat(41)], ['3', '7']], right[1], right[2]], null), S.gradeCheck(UA, 'unit', [right[0], [[['1']]], right[2]], null)], [null, null, null, null, null], 'answers that do not fit the form are refused: a part or a card missing, an option out of range, a box over 40 characters, text for a choice');
+    eq(S.gradeCheck(UA, 'unit', [right[0], null, right[2]], null), null, 'a unit check has no step to leave out');
+
+    // the rule of a placement check (ui placeStop / placeStopOne)
+    eq([S.placementStep([true, true, false], null, false), S.placementStep([true, false, false], null, false), S.placementStep([false], null, false), S.placementStep([false], null, true), S.placementStep([false], true, true), S.placementStep([false], false, true), S.placementStep([true], null, true)], ['go', 'stop', 'stop', 'other', 'go', 'stop', 'go'], 'placement: one miss goes on, two stop; a missed one-task step stops, or first gives the other form\'s task, then goes on or stops by it');
+    const pr = [[['1'], ['2'], ['3']], [['4']], [['5'], ['6']]];
+    eq(S.gradeCheck(PL, 'placement', pr, {}), { items: [1, 1, 1, 1, 1, 1, -1], right: 6, total: 6 }, 'placement, all right: the other card was not given (-1)');
+    eq(S.gradeCheck(PL, 'placement', [[['1'], ['x'], ['x']], [['4']], [['5'], ['6']]], {}), { items: [1, 0, 0, -1, -1, -1, -1], right: 1, total: 3 }, 'placement: two misses stop the child; what was sent after the stop is not read');
+    eq(S.gradeCheck(PL, 'placement', [pr[0], [['x']], pr[2]], { 2: ['40'] }), { items: [1, 1, 1, 0, 1, 1, 1], right: 5, total: 6 }, 'placement: a missed one-task step, the other form\'s task right: the child goes on');
+    eq(S.gradeCheck(PL, 'placement', [pr[0], [['x']], pr[2]], { 2: ['41'] }), { items: [1, 1, 1, 0, -1, -1, 0], right: 3, total: 4 }, 'placement: both tasks of a one-task step missed: the child stops there');
+    eq(S.gradeCheck(PL, 'placement', [pr[0], null, null], {}), { items: [1, 1, 1, -1, -1, -1, -1], right: 3, total: 3 }, 'placement: a step sent as null was not reached');
+    const lay = S.layoutOf(PL);
+    eq([S.checkResultOf(lay, 'placement', [1, 0, 0, -1, -1, -1, -1]).placedAt, S.checkResultOf(lay, 'placement', [1, 1, 1, 0, -1, -1, 0]).placedAt, S.checkResultOf(lay, 'placement', [1, 1, 1, 0, 1, 1, 1]).placement, S.checkResultOf(lay, 'placement', [1, 1, 1, -1, -1, -1, -1]).placement, S.checkResultOf(lay, 'placement', [1, 1, 1, 0, 1, 1, 1]).parts[1].alt], [1, 2, 'all', 'open', 1], 'placement read back: the step the child stopped at, past every step, left before the rule decided; the other card\'s mark');
+    eq(S.checkResultOf(S.layoutOf(UA), 'unit', [1, 0, 0, 1]), { parts: [{ part: 1, right: 1, total: 2, paper: false, asked: true, alt: null }, { part: 2, right: null, total: 0, paper: true, asked: false, alt: null }, { part: 3, right: 0, total: 1, paper: false, asked: true, alt: null }, { part: 4, right: 1, total: 1, paper: false, asked: true, alt: null }], right: 2, total: 4, placedAt: null, placement: null }, 'a unit check read back per part, the paper part on paper');
+    eq(S.checkResultOf(S.layoutOf(UA), 'unit', [1, 0, 0]), null, 'items that do not fit the layout are not read');
+
+    // assigning
+    const cdb = makeDb({ now: () => new Date(T), checks });
+    const cc = await S.createClass(cdb, SUB, { name: 'Checks', namesMode: 'names', locale: 'en', names: 'Max\nLea\nTom' }, newCode);
+    const cid = cc.body.id, ccode = cc.body.code;
+    const add = (link) => S.addAssignment(cdb, SUB, cid, { link }, now());
+    const fa = await add('/en/assessments?check=k-numbers&form=a');
+    eq([fa.status, fa.body.kind, fa.body.title], [201, 'check', 'Numbers to 10: Check A'], 'a check form is assigned by its address');
+    const fa2 = await add('https://www.lessoncraftstudio.com/en/assessments?check=k-numbers&form=A');
+    eq([fa2.status, fa2.body.existing, fa2.body.id], [200, true, fa.body.id], 'the same check form twice is the one assignment');
+    const fb = await add('/en/assessments?check=k-numbers&form=b');
+    ok(fb.status === 201 && fb.body.id !== fa.body.id, 'Form B of the same check is an assignment of its own');
+    eq((await add('/en/assessments?check=only-a&form=b')).status, 404, 'a form that has no screen form (only A was built) is not found');
+    eq((await add('/en/assessments?check=no-such&form=a')).body.error, 'link_not_found', 'a check that does not exist is not found');
+    eq([(await add('/en/assessments?check=k-drawing&form=a')).status, (await add('/en/assessments?check=k-drawing&form=a')).body.error], [422, 'print_only'], 'a form whose every part is on paper is a paper check: refused as print only');
+    eq((await S.addAssignment(cdb, FREE, cid, { link: '/en/assessments?check=k-numbers&form=a' }, now())).status, 403, 'a teacher without a usable plan cannot assign a check');
+    const view = (await S.getClass(cdb, SUB, cid)).body;
+    const av = view.assignments.find((x) => x.id === fa.body.id);
+    eq([av.kind, av.check.id, av.check.form, av.check.family, av.check.layout.parts.length], ['check', 'k-numbers', 'A', 'unit', 4], 'the class lists the check with its form, family and layout');
+
+    // taking it
+    const seat = view.seats[0].id, seat2 = view.seats[1].id;
+    const st = await S.startAttempt(cdb, { code: ccode, seatId: seat, assignmentId: fa.body.id }, newToken, now());
+    ok(st.status === 200 && /^\/c\/check\/en\/k-numbers\/a#lcs=[a-z2-9]{20}$/.test(st.body.url), 'a child opens the check at its own page, the token after #lcs=');
+    const tok = st.body.url.split('#lcs=')[1];
+    const got = await S.checkForm(cdb, { token: tok });
+    ok(got.status === 200 && got.body.form === 'A' && got.body.family === 'unit' && got.body.sections.length === 3 && !/answers|"right"|Hund/.test(JSON.stringify(got.body)), 'the form for the page: the parts on screen, and no answer');
+    eq((await S.checkForm(cdb, { token: 'x' })).status, 400, 'a token that is not a token is refused');
+    eq((await S.report(cdb, { token: tok, responses: [right[0]] }, newToken, now())).status, 400, 'a report that does not fit the form is refused');
+    const rep = await S.report(cdb, { token: tok, responses: [[['5'], ['3', '8']], [[[0]]], right[2]] }, newToken, now());
+    eq([rep.status, rep.body.done], [200, true], 'the report: "done", nothing about right or wrong');
+    eq([(await cdb.getAttempt(tok)).items, (await cdb.getAttempt(tok)).right, (await cdb.getAttempt(tok)).total], [[1, 0, 0, 1], 2, 4], 'stored per card: the server graded what the child wrote');
+    await S.report(cdb, { token: tok, responses: right }, newToken, now());
+    eq((await cdb.getAttempt(tok)).right, 2, 'the first report is the result: a second one changes nothing');
+    eq((await S.startAttempt(cdb, { code: ccode, seatId: seat, assignmentId: fa.body.id }, newToken, now())).body.done, 'taken', 'a check is taken once: it is not handed out again');
+    eq((await S.checkForm(cdb, { token: tok })).body.done, true, 'the page of a taken check says done');
+    ok((await S.startAttempt(cdb, { code: ccode, seatId: seat2, assignmentId: fa.body.id }, newToken, now())).body.url, 'another child can still take it');
+
+    // the sheet
+    const st2 = await S.startAttempt(cdb, { code: ccode, seatId: seat, assignmentId: fb.body.id }, newToken, now());
+    await S.report(cdb, { token: st2.body.url.split('#lcs=')[1], responses: [[['6'], ['2', '8']], [[[2]]], [[[1, 3], 'katze']]] }, newToken, now());
+    const res = (await S.classResults(cdb, SUB, cid)).body;
+    const ca = res.cells[seat][fa.body.id].check, cb = res.cells[seat][fb.body.id].check;
+    eq([ca.parts.map((p) => p.right), ca.parts[1].paper, ca.right, ca.total], [[1, null, 0, 1], true, 2, 4], 'the sheet, Form A: points per part, the drawing part on paper');
+    eq([cb.parts.map((p) => p.right), cb.right, cb.total], [[2, null, 1, 0], 3, 4], 'the sheet, Form B beside it (a capital letter missing is a wrong card)');
+    eq([Object.keys(res.checks), res.checks['k-numbers'].parts[2].href], [['k-numbers'], '/en/units/k-numbers#lesson-3'], 'the sheet carries the check\'s lessons and links once');
+    ok(!res.cells[seat2][fa.body.id] || !res.cells[seat2][fa.body.id].check, 'a child who opened the check but sent nothing has no result');
+
+    // a form republished with other parts after it was assigned
+    const st3 = await S.startAttempt(cdb, { code: ccode, seatId: view.seats[2].id, assignmentId: fb.body.id }, newToken, now());
+    const tok3 = st3.body.url.split('#lcs=')[1];
+    live['en|k-numbers|B'] = Object.assign({}, UB, { sections: UB.sections.slice(0, 3) });
+    eq([(await S.checkForm(cdb, { token: tok3 })).status, (await S.report(cdb, { token: tok3, responses: [[['6'], ['2', '8']], [[[2]]]] }, newToken, now())).status], [409, 409], 'a form whose parts changed since it was assigned is refused (409), never graded against other cards');
+    delete live['en|k-numbers|B'];
+    eq((await S.checkForm(cdb, { token: tok3 })).status, 200, 'the same form back as it was assigned: open again');
+
+    // a lapsed teacher's class: the check page is not open, nothing is stored
+    cdb.usable.delete('sub');
+    eq([(await S.checkForm(cdb, { token: tok3 })).body, (await S.report(cdb, { token: tok3, responses: [[['6'], ['2', '8']], [[[2]]], [[[1, 3], 'Katze']]] }, newToken, now())).body], [{ inactive: true }, { inactive: true }], "a lapsed teacher's check: the page is not open and the report is not stored");
+    eq((await cdb.getAttempt(tok3)).reportedAt, null, 'nothing was stored');
+    cdb.usable.add('sub');
+
+    // a placement check, step by step
+    const fp = await add('/en/assessments?check=place-k&form=a');
+    const stp = await S.startAttempt(cdb, { code: ccode, seatId: seat, assignmentId: fp.body.id }, newToken, now());
+    const tp = stp.body.url.split('#lcs=')[1];
+    eq([(await S.checkStep(cdb, { token: tp, step: { part: 1, responses: [['1'], ['x'], ['3']] } })).body.next, (await S.checkStep(cdb, { token: tp, step: { part: 1, responses: [['1'], ['x'], ['x']] } })).body.next, (await S.checkStep(cdb, { token: tp, step: { part: 2, responses: [['x']] } })).body.next, (await S.checkStep(cdb, { token: tp, step: { part: 2, responses: [['x']], alt: ['40'] } })).body.next], ['go', 'stop', 'other', 'go'], 'the placement step by step: go, stop, the other form\'s task, then go');
+    const one = await S.checkStep(cdb, { token: tp, step: { part: 1, responses: [['1'], ['2'], ['3']] } });
+    eq(Object.keys(one.body), ['next'], 'a step\'s reply carries no mark');
+    eq([(await S.checkStep(cdb, { token: tp, step: { part: 4, responses: [] } })).status, (await S.checkStep(cdb, { token: tp, step: { part: 1, responses: [['1']] } })).status, (await S.checkStep(cdb, { token: tp, step: { part: 1, responses: [['1'], ['2'], ['3']], alt: ['1'] } })).status], [400, 400, 400], 'a step on paper, with too few cards, or an other card where there is none is refused');
+    eq((await S.checkStep(cdb, { token: tok3, step: { part: 1, responses: [['6'], ['2', '8']] } })).body.error, 'not_placement', 'a unit check has no steps');
+    await S.report(cdb, { token: tp, responses: [pr[0], [['x']], pr[2]], alts: { 2: ['41'] } }, newToken, now());
+    const pres = (await S.classResults(cdb, SUB, cid)).body.cells[seat][fp.body.id].check;
+    eq([pres.placedAt, pres.placement, pres.right, pres.total], [2, 'stopped', 3, 4], 'the sheet: the step where the child placed, by the check\'s own rule');
+  }
+
   // ── retention ──
   const day = 24 * 3600 * 1000, t0 = new Date('2026-01-01T00:00:00Z');
   const at = (d) => new Date(t0.getTime() + d * day);

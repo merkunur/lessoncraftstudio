@@ -12,6 +12,8 @@ import { canonicalUrl, localePath } from '@/lib/seo/url';
 import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { getHreflangCode } from '@/lib/seo/hreflang';
 import BreadcrumbTrail from '@/components/breadcrumbs/BreadcrumbTrail';
+import AssignToClass from '@/components/class-results/AssignToClass';
+import { classLinksEnabled } from '@/lib/class-links';
 import { AssessmentUi, PlacementCheck, checkFormHref } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { Unit, fill } from '@/lib/units';
@@ -90,6 +92,13 @@ export default async function PlacementPage({ locale, ui, check, units }: { loca
             <a className="un-check-btn" href={checkFormHref(locale, check.id, 'a')} rel="nofollow">{ui.formA} · {pages(check.forms.A.pages)}</a>
             <a className="un-check-btn" href={checkFormHref(locale, check.id, 'b')} rel="nofollow">{ui.formB} · {pages(check.forms.B.pages)}</a>
           </div>
+          {classLinksEnabled() ? (
+            <div className="un-check-files un-check-assign">
+              <AssignToClass locale={locale} check={{ id: check.id, form: 'a' }} compact />
+              <AssignToClass locale={locale} check={{ id: check.id, form: 'b' }} compact />
+            </div>
+          ) : null}
+          {classLinksEnabled() && ui.screenNote ? <p className="un-check-note">{ui.screenNote}</p> : null}
           <p className="un-check-note">{ui.yearFormsUse} {ui.formsNote}</p>
           <div className="un-check-files un-year-teacher">
             <a className="un-check-btn un-check-btn-line" href={file('key-a')} rel="nofollow">{ui.keyA}</a>

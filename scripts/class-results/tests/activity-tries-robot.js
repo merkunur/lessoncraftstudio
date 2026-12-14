@@ -151,8 +151,15 @@ const SPECS = [
       const solvedNow = () => f.evaluate(() => { const p = document.querySelector('.lcs-activity-prompt'), x = document.querySelector('.lcs-activity-next'); return !!(p && p.classList.contains('celebrate') && x && !x.hidden && x.offsetParent !== null); });
       const ask = (code) => f.evaluate((g, c) => { try { return new Function('a', c)(window[g]); } catch (e) { return 'ERR ' + e.message; } }, sp.g, code);
       const tap = async (sel) => {
-        const h = await f.waitForSelector(sel, { visible: true, timeout: 8000 });
-        await h.click();   // a REAL tap: the browser marks the click as trusted
+        // a REAL tap: the browser marks the click as trusted. An activity may redraw its buttons between the find and the
+        // tap ("Node is detached from document"): then the button is found again, at most three times.
+        for (let attempt = 0; ; attempt++) {
+          const h = await f.waitForSelector(sel, { visible: true, timeout: 8000 });
+          try { await h.click(); break; } catch (e) {
+            if (attempt >= 2 || !/detached|not clickable|no longer/i.test(e.message)) throw e;
+            await sleep(120);
+          }
+        }
         await sleep(sp.wait || 140);
       };
       const tapAll = async (sels) => { for (const s of sels) await tap(s); };

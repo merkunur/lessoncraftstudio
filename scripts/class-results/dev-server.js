@@ -94,7 +94,7 @@ function buildActivityMode(poison) {
 function build() {
   fs.mkdirSync(OUT, { recursive: true });
   const server = path.join(OUT, 'server.bundle.js');
-  fs.writeFileSync(path.join(OUT, 'server-entry.ts'), "export * as store from '" + path.join(LIB, 'store.ts').replace(/\\/g, '/') + "';\nexport { childPageHtml, CHILD_PAGE_HEADERS } from '" + path.join(LIB, 'child-page.ts').replace(/\\/g, '/') + "';\nexport { pickSkillIndex } from '" + path.join(LIB, 'skill-index.ts').replace(/\\/g, '/') + "';\n");
+  fs.writeFileSync(path.join(OUT, 'server-entry.ts'), "export * as store from '" + path.join(LIB, 'store.ts').replace(/\\/g, '/') + "';\nexport { childPageHtml, CHILD_PAGE_HEADERS } from '" + path.join(LIB, 'child-page.ts').replace(/\\/g, '/') + "';\nexport { pickSkillIndex } from '" + path.join(LIB, 'skill-index.ts').replace(/\\/g, '/') + "';\nexport { checkPageHtml } from '" + path.join(LIB, 'check-page.ts').replace(/\\/g, '/') + "';\nexport { checkInfoOf, partsOf } from '" + path.join(LIB, 'check-screens-core.ts').replace(/\\/g, '/') + "';\n");
   esbuild.buildSync({ entryPoints: [path.join(OUT, 'server-entry.ts')], bundle: true, platform: 'node', format: 'cjs', outfile: server, logLevel: 'error', alias: { '@': path.join(REPO, 'frontend') } });
   const teacherSrc = path.join(LIB, 'teacher-app.ts');
   if (fs.existsSync(teacherSrc)) esbuild.buildSync({ entryPoints: [teacherSrc], bundle: true, platform: 'browser', format: 'iife', globalName: 'LCSClasses', target: 'es2017', outfile: path.join(OUT, 'teacher-app.js'), logLevel: 'error' });
@@ -102,6 +102,30 @@ function build() {
   if (fs.existsSync(assignSrc)) esbuild.buildSync({ entryPoints: [assignSrc], bundle: true, platform: 'browser', format: 'iife', globalName: 'LCSAssign', target: 'es2017', outfile: path.join(OUT, 'assign-widget.js'), logLevel: 'error' });
   delete require.cache[require.resolve(server)];
   return require(server);
+}
+
+/**
+ * (Stage F, T3) the checks on screen, as lib/class-results/check-screens.ts reads them on the website: the screen forms
+ * (the test's fixture first, then out/check-screens or CHECK_SCREENS_DIR), the live checks of frontend/content/assessments
+ * and the units' lessons for the "what next" (a page's own address; the site's landing lookup is not here).
+ */
+const CHECK_DIRS = [path.join(__dirname, 'tests', 'fixtures', 'check-screens'), process.env.CHECK_SCREENS_DIR || path.join(REPO, 'out', 'check-screens')];
+function checkDb(B) {
+  const content = {};
+  const load = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
+  const live = (loc, id) => {
+    if (!content[loc]) { content[loc] = []; for (const [kind, family] of [['checks', 'unit'], ['year', 'year'], ['placement', 'placement']]) { const j = load(path.join(REPO, 'frontend', 'content', 'assessments', kind + '.' + loc + '.json')); for (const c of (j && j.checks) || []) if (c.status === 'live') content[loc].push({ id: c.id || c.unit, family, check: c }); } }
+    return content[loc].find((x) => x.id === id) || null;
+  };
+  const screen = (loc, id, form) => { if (!/^[a-z]{2}$/.test(loc) || !/^[a-z0-9-]+$/.test(id) || !/^[AB]$/.test(form)) return null; for (const d of CHECK_DIRS) { const j = load(path.join(d, loc, id, form.toLowerCase() + '.json')); if (j) return j; } return null; };
+  const units = {};
+  const unitsOf = (loc) => (units[loc] = units[loc] || ((load(path.join(REPO, 'frontend', 'content', 'units', 'units.' + loc + '.json')) || {}).units || []));
+  const href = (loc, slug, landing) => (landing ? '/' + loc + '/worksheets/' + landing : '/' + loc + '/decks/' + slug + '/');
+  return {
+    async resolveCheck(loc, id, form) { const l = live(loc, id), f = l && screen(loc, id, form); return f ? { id, title: f.title, family: l.family, layout: B.store.layoutOf(f) } : null; },
+    async checkScreen(loc, id, form) { return live(loc, id) ? screen(loc, id, form) : null; },
+    async checkInfo(loc, id) { const l = live(loc, id); if (!l) return null; const f = screen(loc, id, 'A') || screen(loc, id, 'B'); return B.checkInfoOf(loc, id, l.family, f ? f.title : id, B.partsOf(l.family, l.check), (slug) => unitsOf(loc).find((u) => u.slug === slug) || null, href); },
+  };
 }
 
 function start({ port = 0, seed = false, poisonActivity = false } = {}) {
@@ -117,7 +141,7 @@ function start({ port = 0, seed = false, poisonActivity = false } = {}) {
   const now = () => new Date(Date.now() + state.skew);
   const usable = new Set([TEACHER]);
   const db = memDb({
-    now, usable, decks: DECKS, ladders: LADDERS, activities: ACTIVITIES,
+    now, usable, decks: DECKS, ladders: LADDERS, activities: ACTIVITIES, checks: checkDb(B),
     resolveLanding: () => null,
     resolveMakerLink: (linkId, teacherId) => { const l = teacherId === TEACHER ? localStore.readLink(linkId) : null; return l && l.kind === 'student' ? { linkId, title: (typeof l.title === 'string' && l.title) || (l.recipe && l.recipe.title) || 'Worksheet' } : null; },
   });
@@ -149,6 +173,7 @@ function start({ port = 0, seed = false, poisonActivity = false } = {}) {
     } else if (parts[1] === 'class') {
       if (parts[2] === 'start') r = M === 'POST' ? await S.startAttempt(db, body, newToken, now()) : null;
       else if (parts[2] === 'report') r = M === 'POST' ? await S.report(db, body, newToken, now()) : null;
+      else if (parts[2] === 'check' && parts.length === 3) r = M === 'POST' ? (body && typeof body === 'object' && 'step' in body ? await S.checkStep(db, body) : await S.checkForm(db, body)) : null;
       else if (parts[3] === 'seat') r = M === 'GET' ? await S.seatPage(db, parts[2], parts[4], now()) : null;
       else if (parts.length === 3) r = M === 'GET' ? await S.classPage(db, parts[2]) : null;
     }
@@ -215,6 +240,8 @@ function start({ port = 0, seed = false, poisonActivity = false } = {}) {
         return send(res, 404, { error: 'not_found' });
       }
       if (parts[0] === 'teacher') return send(res, 200, TEACHER_HOST(LOCALES.includes(query.get('lang')) ? query.get('lang') : 'en'), { 'content-type': 'text/html; charset=utf-8' });
+      // (T3) a check on screen: /c/check/<loc>/<id>/<a|b> (switch off: 404, as the website's route)
+      if (parts[0] === 'c' && parts[1] === 'check' && parts.length === 5) return !state.off && LOCALES.includes(parts[2]) && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(parts[3]) && /^[ab]$/.test(parts[4]) ? send(res, 200, B.checkPageHtml(parts[2]), B.CHILD_PAGE_HEADERS) : send(res, 404, 'not found', B.CHILD_PAGE_HEADERS);
       if (parts[0] === 'c' && parts.length === 2) return S.CODE_RE.test(parts[1]) ? send(res, 200, B.childPageHtml(), B.CHILD_PAGE_HEADERS) : send(res, 404, 'not found', B.CHILD_PAGE_HEADERS);
       // off=1: the switch is off, as CLASS_RESULTS_ENABLED unset makes the website answer (every class route 404)
       if (parts[0] === 'api' && (parts[1] === 'classes' || parts[1] === 'class')) return state.off ? send(res, 404, { error: 'not_found' }) : api(req, res, parts, query);

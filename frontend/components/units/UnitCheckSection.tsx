@@ -5,6 +5,8 @@
 import { AssessmentUi, UnitCheck, checkFormHref } from '@/lib/assessments';
 import { teacherFileHref } from '@/lib/teacher-files';
 import { fill } from '@/lib/units';
+import AssignToClass from '@/components/class-results/AssignToClass';
+import { classLinksEnabled } from '@/lib/class-links';
 
 export default function UnitCheckSection({ locale, check, ui, planName }: { locale: string; check: UnitCheck; ui: AssessmentUi; planName: string }) {
   const tasks = (n: number) => (n === 1 ? ui.taskOne : fill(ui.taskMany, { n }));
@@ -28,6 +30,13 @@ export default function UnitCheckSection({ locale, check, ui, planName }: { loca
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'a')} rel="nofollow">{ui.formA} · {pages(check.forms.A.pages)}</a>
         <a className="un-check-btn" href={checkFormHref(locale, check.unit, 'b')} rel="nofollow">{ui.formB} · {pages(check.forms.B.pages)}</a>
       </div>
+      {classLinksEnabled() ? (
+        <div className="un-check-files un-check-assign">
+          <AssignToClass locale={locale} check={{ id: check.unit, form: 'a' }} compact />
+          <AssignToClass locale={locale} check={{ id: check.unit, form: 'b' }} compact />
+        </div>
+      ) : null}
+      {classLinksEnabled() && ui.screenNote ? <p className="un-check-note">{ui.screenNote}</p> : null}
       <p className="un-check-note">{ui.formsNote}</p>
       <div className="un-check-files">
         <a className="un-check-btn un-check-btn-line" href={file('key-a')} rel="nofollow">{ui.keyA}</a>

@@ -78,5 +78,11 @@
   "doorTitle": "Liens de classe",
   "doorText": "Un lien pour votre classe : les élèves touchent leur animal et commencent, et vous voyez les résultats de chacun.",
   "pricingLine": "Liens de classe : un lien pour votre classe et les résultats de chaque élève sur votre écran",
-  "pricingLink": "Comment fonctionnent les liens de classe"
+  "pricingLink": "Comment fonctionnent les liens de classe",
+  "checkName": "Évaluations à l’écran",
+  "checkSee": "Les points de chaque enfant pour chaque partie de l’évaluation, la leçon de la partie et la suite à donner. Les versions A et B côte à côte. Une évaluation de positionnement indique où l’enfant commence.",
+  "checkNote": "Chaque réponse est vérifiée quand l’enfant touche « J’ai fini » ; l’enfant ne voit aucune note. Une partie que l’écran ne peut pas proposer (dessiner, colorier, écrire à la main, écouter) reste sur papier.",
+  "viewCheckTitle": "Par évaluation",
+  "viewCheckText": "Les enfants en lignes, les parties d’une évaluation en colonnes, les versions A et B côte à côte. En dessous, pour chaque partie où un enfant n’a pas tous les points : qui, la leçon à reprendre, une fiche plus facile et l’entraînement à l’écran.",
+  "assignCheckBtn": "Attribuer l’évaluation {form} à ma classe"
 }

@@ -13,6 +13,7 @@ import { getMonolingualLandings } from '@/lib/seo/landing-content';
 import type { AssignmentContent, AssignmentKind, AssignmentRow, AttemptRow, ClassDb, ClassRow, Level, NamesMode } from './store';
 import { CODE_ALPHABET, LEVELS } from './store';
 import { pageHasScreen } from './page-screen';
+import { checkInfo, readScreenForm, resolveCheck } from './check-screens';
 
 type DbClass = { id: string; teacherId: string; name: string; code: string; namesMode: string; locale: string; lastUsedAt: Date; createdAt: Date };
 const asClass = (c: DbClass): ClassRow => ({ id: c.id, teacherId: c.teacherId, name: c.name, code: c.code, namesMode: c.namesMode as NamesMode, locale: c.locale, lastUsedAt: c.lastUsedAt, createdAt: c.createdAt });
@@ -169,6 +170,10 @@ export const prismaClassDb: ClassDb = {
     const title = row && row.page_title ? row.page_title[locale] : null;
     return row && title ? { id: row.id, slug, title: title.replace(/\s*\([^()]*\)\s*$/, '').slice(0, 200) } : null;   // (a page title often ends in its grade: "… (Grade 2)")
   },
+  // (Stage F, T3) a check on screen: the screen forms on disk and the live check lists (lib/class-results/check-screens.ts)
+  resolveCheck: (locale, id, form) => resolveCheck(locale, id, form),
+  async checkScreen(locale, id, form) { return readScreenForm(locale, id, form); },
+  checkInfo: (locale, id) => checkInfo(locale, id),
 };
 
 function draw(len: number): string {

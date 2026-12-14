@@ -78,5 +78,11 @@
   "doorTitle": "Luokan linkit",
   "doorText": "Yksi linkki luokallesi: lapset napauttavat eläintään ja aloittavat, ja sinä näet jokaisen lapsen tulokset.",
   "pricingLine": "Luokan linkit: yksi linkki luokallesi ja jokaisen lapsen tulokset näytölläsi",
-  "pricingLink": "Näin luokan linkit toimivat"
+  "pricingLink": "Näin luokan linkit toimivat",
+  "checkName": "Kokeet näytöllä",
+  "checkSee": "Jokaisen lapsen pisteet kokeen jokaisesta osasta, tunti, johon osa kuuluu, ja mitä tehdä seuraavaksi. Versiot A ja B rinnakkain. Lähtötasokoe näyttää, mistä lapsi aloittaa.",
+  "checkNote": "Jokainen vastaus tarkistetaan, kun lapsi napauttaa ”Olen valmis”; lapsi ei näe arvosanaa. Osa, jota näyttö ei voi kysyä (piirtäminen, värittäminen, käsin kirjoittaminen, kuunteleminen), jää paperille.",
+  "viewCheckTitle": "Kokeittain",
+  "viewCheckText": "Lapset riveillä, kokeen osat sarakkeissa, versiot A ja B rinnakkain. Alla jokaisesta osasta, josta lapsi ei saanut kaikkia pisteitä: kuka, uudelleen opetettava tunti, helpompi tehtävä ja harjoitus näytöllä.",
+  "assignCheckBtn": "Anna koe {form} luokalleni"
 }

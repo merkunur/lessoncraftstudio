@@ -78,5 +78,11 @@
   "doorTitle": "Class links",
   "doorText": "One link for your class: the children tap their animal and play, and you see each child's results.",
   "pricingLine": "Class links: one link for your class, and each child's results on your screen",
-  "pricingLink": "How class links work"
+  "pricingLink": "How class links work",
+  "checkName": "Checks on screen",
+  "checkSee": "Each child’s points for every part of the check, the lesson the part belongs to and what to do next. Form A and Form B side by side. A placement check shows where the child starts.",
+  "checkNote": "Each answer is checked when the child taps “I am done”; the child sees no mark. A part the screen cannot ask (drawing, coloring, writing by hand, listening) stays on paper.",
+  "viewCheckTitle": "By check",
+  "viewCheckText": "The children down, the parts of a check across, Form A and Form B side by side. Under it, for each part where a child does not have all the points: who, the lesson to teach again, an easier page and the practice on screen.",
+  "assignCheckBtn": "Assign Check {form} to my class"
 }

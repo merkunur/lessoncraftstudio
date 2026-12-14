@@ -207,7 +207,7 @@ const SCRIPT = `
         location.href = j.url;
         return;
       }
-      if (status === 200 && j && j.done === 'mastered') { card(ICON.done, T.masteredTitle, T.masteredBody, T.back, again); return; }
+      if (status === 200 && j && (j.done === 'mastered' || j.done === 'taken')) { card(ICON.done, T.masteredTitle, T.masteredBody, T.back, again); return; }
       if ((status === 200 && j && j.done) || status === 429) { card(ICON.rest, T.restTitle, T.restBody, T.back, again); return; }
       if (status === 404) { again(); return; }
       failed(again);

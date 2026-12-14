@@ -81,8 +81,187 @@ export type AssignmentContent =
   | { kind: 'ladder'; locale: string; code: string; levels: Record<Level, string[]> }
   | { kind: 'maker'; linkId: string }
   /** release 2: an activity (/<locale>/activities/<slug>); `activity` is its id in the manifests */
-  | { kind: 'activity'; locale: string; slug: string; activity: string };
+  | { kind: 'activity'; locale: string; slug: string; activity: string }
+  /** (Stage F, T3) a form of a published check taken on screen; `layout` is the form's parts as they were when assigned */
+  | { kind: 'check'; locale: string; check: string; form: CheckForm; family: CheckFamily; layout: CheckLayout };
 export type AssignmentKind = AssignmentContent['kind'];
+
+// ── checks on screen (Stage F, T3, 2026-12-13) ─────────────────────────────────────────────────────────────────────
+// A check (Part 7: a unit check's form A or B, a check of the year, a placement check) is taken on screen through a class
+// link: the same cards as the paper form, one part at a time (frontend/lib/class-results/check-page.ts). The page sends
+// what the child wrote and tapped; THE SERVER GRADES against the form's own answers (gradeCheck), which never reach the
+// child's page. A point is a card that is completely right (the paper rule, ui tpHow3); a part the screen cannot ask
+// (a card the child colours or draws, a text the teacher reads aloud, the writing part) is "on paper" for the teacher.
+export type CheckForm = 'A' | 'B';
+export type CheckFamily = 'unit' | 'year' | 'placement';
+/** one part of a form: its cards, whether it is on paper, and (a placement step of one task) the other form's matching card */
+export interface CheckLayoutPart { part: number; n: number; paper: boolean; alt?: boolean }
+export interface CheckLayout { parts: CheckLayoutPart[] }
+/** what a write box or a choice expects (build-checks.js --screen, lib/screen-form.js) */
+export type CheckBox = { k: 'w'; a: string } | { k: 'c'; n: number; right: number[] };
+/** the look of a card on screen (its markup with the answers taken out, and its size on the paper form) */
+export interface CheckCardLook { html: string; w: number; h: number }
+export interface CheckPad { digits: boolean; lower: boolean; upper: boolean; letters: string; extra: string; space: boolean }
+/** a form on screen as the server holds it (out/check-screens/<loc>/<id>/<a|b>.json): per part its cards and their boxes
+ *  (and the alt card's); `paper` parts have neither */
+export interface CheckScreenForm {
+  title: string;
+  css?: string[];
+  sections: Array<{
+    part: number; paper: string | null; instruction?: string; type?: string | null;
+    perRow?: number; w?: number; styles?: string[]; cards?: CheckCardLook[]; pad?: CheckPad | null;
+    answers?: CheckBox[][];
+    alt?: CheckCardLook & { answers: CheckBox[]; pad?: CheckPad | null };
+  }>;
+}
+/** what a child's page receives: the form WITHOUT its answers (an allow-list: a field not named here never travels) */
+export function childForm(f: CheckScreenForm) {
+  return {
+    title: f.title,
+    css: f.css || [],
+    sections: f.sections.filter((s) => !s.paper && s.answers).map((s) => ({
+      part: s.part, instruction: s.instruction || '', perRow: s.perRow || 1, w: s.w || 0, styles: s.styles || [], pad: s.pad || null,
+      cards: (s.cards || []).map((c) => ({ html: c.html, w: c.w, h: c.h })),
+      ...(s.alt ? { alt: { html: s.alt.html, w: s.alt.w, h: s.alt.h, pad: s.alt.pad || null } } : {}),
+    })),
+  };
+}
+/** what a child sent for one card: per box, the text written (a write box) or the options tapped (a choice) */
+export type CardResponse = Array<string | number[]>;
+/** the links of one part of a check for the teacher: the lesson it belongs to and the check's own "what next" */
+export interface CheckPartInfo {
+  part: number;
+  /** the unit of the part (a check of the year, a placement step: another unit's lesson); null = the check's own unit */
+  unit: string | null;
+  lesson: number;
+  title: string;
+  href: string;
+  /** the easier version of the part's worksheet (easy) or, without one, the worksheet itself */
+  easier: { title: string; href: string; easy: boolean } | null;
+  harder: { title: string; href: string } | null;
+  screen: { title: string; href: string } | null;
+}
+export interface CheckInfo { id: string; family: CheckFamily; name: string; parts: CheckPartInfo[] }
+/** the layout of a form as the server reads it now */
+export function layoutOf(f: CheckScreenForm): CheckLayout {
+  return { parts: f.sections.map((s) => ({ part: s.part, n: s.answers ? s.answers.length : 0, paper: !!s.paper || !s.answers, ...(s.alt ? { alt: true } : {}) })) };
+}
+const CHECK_ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const norm = (s: string) => s.normalize('NFC').replace(/\s+/g, ' ').trim();
+/**
+ * a write box: right when it holds the key's answer as printed; a capital FIRST letter where the key starts small is
+ * also right ("Dog" for "dog": children capitalise a first word), a missing capital is not ("hund" for "Hund", "anna"
+ * for "Anna": that is spelling the check asks for)
+ */
+function writeRight(v: string, key: string): boolean {
+  const a = norm(v), k = norm(key);
+  if (a === k) return true;
+  const first = k.charAt(0);
+  return first !== first.toUpperCase() && a === first.toUpperCase() + k.slice(1);
+}
+/** one card: right when every write box holds its answer (writeRight) and every choice marks exactly the right options */
+export function gradeCard(boxes: CheckBox[], r: CardResponse): boolean {
+  return boxes.every((b, i) => {
+    const v = r[i];
+    if (b.k === 'w') return typeof v === 'string' && writeRight(v, b.a);
+    if (!Array.isArray(v)) return false;
+    const got = [...new Set(v)].sort((x, y) => x - y);
+    return got.length === b.right.length && got.every((x, j) => x === [...b.right].sort((p, q) => p - q)[j]);
+  });
+}
+/** is this what a child can have sent for these boxes? (a write box: text of at most 40 characters; a choice: option numbers in range) */
+function cleanCard(boxes: CheckBox[], r: unknown): CardResponse | null {
+  if (!Array.isArray(r) || r.length !== boxes.length) return null;
+  const out: CardResponse = [];
+  for (let i = 0; i < boxes.length; i++) {
+    const b = boxes[i], v = r[i];
+    if (b.k === 'w') { if (typeof v !== 'string' || v.length > 40) return null; out.push(v); continue; }
+    if (!Array.isArray(v) || v.length > b.n || v.some((x) => typeof x !== 'number' || !Number.isInteger(x) || x < 0 || x >= b.n)) return null;
+    out.push(v as number[]);
+  }
+  return out;
+}
+/**
+ * The placement rule (ui placeStop / placeStopOne): give the steps in order; stop after the first step in which the child
+ * misses two tasks, or misses the only task of a one-task step — and in a one-task step, a child who misses it does the
+ * matching task of the other form first, and stops only if that is missed too.
+ *   'go' the next step · 'other' the matching task of the other form · 'stop' the child stops here
+ */
+export function placementStep(cards: boolean[], alt: boolean | null | undefined, hasAlt: boolean): 'go' | 'other' | 'stop' {
+  const misses = cards.filter((x) => !x).length;
+  if (cards.length === 1 && misses === 1) return hasAlt ? (alt == null ? 'other' : alt ? 'go' : 'stop') : 'stop';
+  return misses >= 2 ? 'stop' : 'go';
+}
+/**
+ * A child's answers to a form, graded. `responses` holds one entry per part ON SCREEN (childForm's order): per card,
+ * per box what was written or tapped; `alts` (a placement check) the matching card of the other form, by part number.
+ * The items: one per card of the form in part order (1 right, 0 wrong, -1 not asked on screen: a part on paper, or a
+ * placement step the child did not reach), then one per alt card (1, 0, -1 not given).
+ * A placement check stops where its rule says (placementStep): what was sent for a later step is not read; a step sent
+ * as null was not reached (the child left before it). Every other check answers every part (a blank box is a wrong
+ * one, as on paper). null = the answers do not fit the form (a part, a card or a box too many or too few).
+ */
+export function gradeCheck(f: CheckScreenForm, family: CheckFamily, responses: unknown, alts: unknown): { items: number[]; right: number; total: number } | null {
+  const onScreen = f.sections.filter((s) => !s.paper && s.answers);
+  if (!Array.isArray(responses) || responses.length !== onScreen.length) return null;
+  const altIn = (alts && typeof alts === 'object' && !Array.isArray(alts) ? alts : {}) as Record<string, unknown>;
+  const main: number[] = [], extra: number[] = [];
+  let stopped = false, j = 0;
+  for (const s of f.sections) {
+    const n = s.answers ? s.answers.length : 0;
+    const skip = () => { for (let k = 0; k < n; k++) main.push(-1); if (s.alt) extra.push(-1); };
+    if (s.paper || !s.answers) { skip(); continue; }
+    const r = responses[j++];
+    if (stopped) { skip(); continue; }
+    if (r === null && family === 'placement') { skip(); stopped = true; continue; }
+    if (!Array.isArray(r) || r.length !== n) return null;
+    const marks: boolean[] = [];
+    for (let k = 0; k < n; k++) { const c = cleanCard(s.answers[k], r[k]); if (!c) return null; marks.push(gradeCard(s.answers[k], c)); }
+    for (const m of marks) main.push(m ? 1 : 0);
+    let altMark: boolean | null = null;
+    if (s.alt) {
+      const ar = altIn[String(s.part)];
+      if (ar !== undefined && ar !== null) { const c = cleanCard(s.alt.answers, ar); if (!c) return null; altMark = gradeCard(s.alt.answers, c); }
+      extra.push(altMark == null ? -1 : altMark ? 1 : 0);
+    }
+    if (family === 'placement' && placementStep(marks, altMark, !!s.alt) !== 'go') stopped = true;
+  }
+  const right = main.filter((x) => x === 1).length, total = main.filter((x) => x >= 0).length;
+  return { items: main.concat(extra), right, total };
+}
+
+export interface CheckPartResult { part: number; right: number | null; total: number; paper: boolean; asked: boolean; alt: number | null }
+/**
+ * A taken form per part. For a placement check also where the child placed, by the check's own rule:
+ *   placedAt  the step the child stopped at (its lesson is where teaching starts)
+ *   placement 'stopped' (the rule stopped the child at placedAt) · 'all' (every step on screen was passed: the child
+ *             is past the path) · 'open' (the child left before the rule could decide) · null (not a placement check)
+ */
+export interface CheckResult { parts: CheckPartResult[]; right: number; total: number; placedAt: number | null; placement: 'stopped' | 'all' | 'open' | null }
+/** a stored attempt read back per part (the items in the order of the layout it was taken under) */
+export function checkResultOf(layout: CheckLayout, family: CheckFamily, items: number[] | null): CheckResult | null {
+  const n = layout.parts.reduce((k, p) => k + p.n, 0) + layout.parts.filter((p) => p.alt).length;
+  if (!items || items.length !== n) return null;
+  let at = 0, altAt = layout.parts.reduce((k, p) => k + p.n, 0);
+  const parts: CheckPartResult[] = layout.parts.map((p) => {
+    const mine = items.slice(at, at + p.n); at += p.n;
+    const alt = p.alt ? items[altAt++] : null;
+    const asked = !p.paper && mine.length > 0 && mine.every((x) => x >= 0);
+    return { part: p.part, right: asked ? mine.filter((x) => x === 1).length : null, total: p.n, paper: p.paper, asked, alt: alt == null || alt < 0 ? null : alt };
+  });
+  let placedAt: number | null = null, placement: CheckResult['placement'] = null;
+  if (family === 'placement') {
+    placement = 'all';
+    for (const p of parts) {
+      if (p.paper) continue;
+      if (!p.asked) { placement = 'open'; break; }
+      const marks = Array.from({ length: p.total }, (_, i) => i < (p.right as number));
+      if (placementStep(marks, p.alt == null ? null : p.alt === 1, p.alt != null) !== 'go') { placedAt = p.part; placement = 'stopped'; break; }
+    }
+  }
+  const asked = parts.filter((p) => p.asked);
+  return { parts, right: asked.reduce((k, p) => k + (p.right as number), 0), total: asked.reduce((k, p) => k + p.total, 0), placedAt, placement };
+}
 
 export interface ClassRow {
   id: string;
@@ -187,6 +366,12 @@ export interface ClassDb {
   resolveMakerLink(linkId: string, teacherId: string): Promise<{ linkId: string; title: string } | null>;
   /** an activity page of this language that is live (release 2) */
   resolveActivity(locale: string, slug: string): Promise<{ id: string; slug: string; title: string } | null>;
+  /** (T3) a form of a LIVE check that has a screen form: its title and its parts as the screen form has them now */
+  resolveCheck(locale: string, id: string, form: CheckForm): Promise<{ id: string; title: string; family: CheckFamily; layout: CheckLayout } | null>;
+  /** (T3) the screen form with its answers (server side only; never sent to a child as it is) */
+  checkScreen(locale: string, id: string, form: CheckForm): Promise<CheckScreenForm | null>;
+  /** (T3) per part of a check: the lesson it belongs to and the check's own "what next" links, for the teacher */
+  checkInfo(locale: string, id: string): Promise<CheckInfo | null>;
 }
 
 export interface Reply { status: number; body: unknown }
@@ -251,7 +436,9 @@ export type ParsedLink =
   | { kind: 'landing'; locale: string; slug: string }
   | { kind: 'maker'; linkId: string }
   | { kind: 'play'; linkId: string }
-  | { kind: 'activity'; locale: string; slug: string };
+  | { kind: 'activity'; locale: string; slug: string }
+  /** (T3) a form of a check: /<locale>/assessments?check=<id>&form=a|b (the "Assign to my class" button of a check sends it) */
+  | { kind: 'check'; locale: string; id: string; form: CheckForm };
 
 /**
  * What a pasted address points at, by its shape alone (the database decides whether it exists): a deck page, a
@@ -275,6 +462,11 @@ export function parseAssignmentLink(raw: unknown): ParsedLink | null {
   if (!loc) return null;
   if (parts[1] === 'decks' && parts.length === 3 && slugOk(parts[2])) return { kind: 'deck', locale: loc, slug: parts[2] };
   if (parts[1] === 'activities' && parts.length === 3 && slugOk(parts[2])) return { kind: 'activity', locale: loc, slug: parts[2] };
+  if (parts[1] === 'assessments' && parts.length === 2) {
+    const id = /(?:^|&)check=([a-z0-9-]{3,100})(?:&|$)/.exec(query), form = /(?:^|&)form=([ab])(?:&|$)/i.exec(query);
+    if (id && form && CHECK_ID_RE.test(id[1])) return { kind: 'check', locale: loc, id: id[1], form: form[1].toUpperCase() as CheckForm };
+    return null;
+  }
   if (parts[1] === 'worksheets') {
     const setParam = /(?:^|&)set=((?:k|g\d)\d{3})(?:&|$)/.exec(query);
     if (parts.length === 2 && setParam) return { kind: 'set', locale: loc, code: setParam[1] };
@@ -288,6 +480,8 @@ export function parseAssignmentLink(raw: unknown): ParsedLink | null {
 export function playUrl(content: AssignmentContent, pageRef: string, token: string): string {
   if (content.kind === 'maker') return `/s/${content.linkId}#lcs=${token}`;
   if (content.kind === 'activity') return `/${content.locale}/activities/${content.slug}#lcs=${token}`;
+  // (T3) a check: the children's own page under /c/ (no analytics there, logged without address: legal E3, E4)
+  if (content.kind === 'check') return `/c/check/${content.locale}/${content.check}/${content.form.toLowerCase()}#lcs=${token}`;
   return `/${content.locale}/decks/${pageRef}/#lcs=${token}`;
 }
 
@@ -440,7 +634,8 @@ export async function createClass(db: ClassDb, me: Caller, body: unknown, newCod
 
 const classView = (c: ClassRow) => ({ id: c.id, name: c.name, code: c.code, namesMode: c.namesMode, locale: c.locale, lastUsedAt: iso(c.lastUsedAt), createdAt: iso(c.createdAt) });
 const seatView = (s: SeatRow) => ({ id: s.id, seatNo: s.seatNo, displayName: s.displayName, icon: s.icon });
-const assignmentView = (a: AssignmentRow) => ({ id: a.id, kind: a.kind, title: a.title, closed: !!a.closedAt, position: a.position, createdAt: iso(a.createdAt), levels: a.content.kind === 'ladder' ? LEVELS.filter((l) => a.content.kind === 'ladder' && a.content.levels[l].length > 0) : null });
+const assignmentView = (a: AssignmentRow) => ({ id: a.id, kind: a.kind, title: a.title, closed: !!a.closedAt, position: a.position, createdAt: iso(a.createdAt), levels: a.content.kind === 'ladder' ? LEVELS.filter((l) => a.content.kind === 'ladder' && a.content.levels[l].length > 0) : null,
+  ...(a.content.kind === 'check' ? { check: { id: a.content.check, form: a.content.form, family: a.content.family, layout: a.content.layout } } : {}) });
 
 export async function getClass(db: ClassDb, me: Caller, id: string): Promise<Reply> {
   if (!me) return SIGNIN;
@@ -575,6 +770,12 @@ export async function addAssignment(db: ClassDb, me: Caller, id: string, body: u
     const act = await db.resolveActivity(p.locale, p.slug);
     if (!act) return json(404, { error: 'link_not_found' });
     made = { kind: 'activity', title: act.title, content: { kind: 'activity', locale: p.locale, slug: act.slug, activity: act.id } };
+  } else if (p.kind === 'check') {
+    const ch = await db.resolveCheck(p.locale, p.id, p.form);
+    if (!ch) return json(404, { error: 'link_not_found' });
+    // a form with no part a child can answer on screen is a paper check
+    if (!ch.layout.parts.some((x) => !x.paper && x.n > 0)) return json(422, { error: 'print_only' });
+    made = { kind: 'check', title: ch.title, content: { kind: 'check', locale: p.locale, check: ch.id, form: p.form, family: ch.family, layout: ch.layout } };
   }
   if (!made) return json(400, { error: 'bad_link' });
   const have = await db.listAssignments(c.id);
@@ -587,7 +788,7 @@ export async function addAssignment(db: ClassDb, me: Caller, id: string, body: u
   return json(201, { id: a.id, kind: a.kind, title: a.title });
 }
 /** what makes two assignments the same thing (a ladder's page list may differ from one day to the next) */
-const refOf = (c: AssignmentContent) => (c.kind === 'ladder' ? ['ladder', c.locale, c.code] : c.kind === 'deck' ? ['deck', c.locale, c.slug] : c.kind === 'activity' ? ['activity', c.locale, c.slug] : ['maker', c.linkId]);
+const refOf = (c: AssignmentContent) => (c.kind === 'ladder' ? ['ladder', c.locale, c.code] : c.kind === 'deck' ? ['deck', c.locale, c.slug] : c.kind === 'activity' ? ['activity', c.locale, c.slug] : c.kind === 'check' ? ['check', c.locale, c.check, c.form] : ['maker', c.linkId]);
 
 async function ownAssignment(db: ClassDb, c: ClassRow, aid: string): Promise<AssignmentRow | null> {
   if (!ID_RE.test(aid)) return null;
@@ -626,6 +827,8 @@ export interface Cell {
   checks: number;
   /** a Level Set: the child's standing per level */
   ladder: LadderSummary | null;
+  /** (T3) a check: the FIRST time the child took the form, per part (absent for every other kind) */
+  check?: CheckResult | null;
 }
 
 /** the dashboard: one cell per child and assignment */
@@ -648,10 +851,14 @@ export async function classResults(db: ClassDb, me: Caller, id: string): Promise
         first: a.content.kind === 'ladder' ? null : { right: f.right, total: f.total, band: bandOf(f.right, f.total), finished: f.finished, at: iso(f.reportedAt as Date | string) },
         checks: f.checks,
         ladder: a.content.kind === 'ladder' ? ladderSummary(a.content.levels, h) : null,
+        ...(a.content.kind === 'check' ? { check: checkResultOf(a.content.layout, a.content.family, f.items) } : {}),
       };
     }
   }
-  return json(200, { class: classView(c), seats: seats.map(seatView), assignments: assignments.map(assignmentView), cells });
+  // (T3) per check: the lesson of each part and the check's own "what next" (read now: the links stay current)
+  const checks: Record<string, CheckInfo> = {};
+  for (const a of assignments) if (a.content.kind === 'check' && !checks[a.content.check]) { const info = await db.checkInfo(a.content.locale, a.content.check); if (info) checks[a.content.check] = info; }
+  return json(200, { class: classView(c), seats: seats.map(seatView), assignments: assignments.map(assignmentView), cells, checks });
 }
 
 // ── results by curriculum (release 2, step 9.6) ────────────────────────────────────────────────
@@ -837,12 +1044,16 @@ export async function seatPage(db: ClassDb, code: unknown, seatId: unknown, now:
   return json(200, { seat: childSeat(seat, cls.namesMode), assignments: out });
 }
 
-async function mint(db: ClassDb, a: AssignmentRow, seat: SeatRow, history: AttemptRow[], now: Date, newToken: () => string): Promise<{ url: string } | { done: 'mastered' | 'rest' | 'empty' } | Reply> {
+async function mint(db: ClassDb, a: AssignmentRow, seat: SeatRow, history: AttemptRow[], now: Date, newToken: () => string): Promise<{ url: string } | { done: 'mastered' | 'rest' | 'empty' | 'taken' } | Reply> {
   let pageRef: string, level: Level | null = null;
   if (a.content.kind === 'ladder') {
     const step = nextLadderStep(a.content.levels, history, now);
     if ('done' in step) return { done: step.done };
     pageRef = step.page.slug; level = step.page.level;
+  } else if (a.content.kind === 'check') {
+    // (T3) a check is taken once: what the child did the first time is the result, and the form is not handed out again
+    if (history.some((h) => h.reportedAt)) return { done: 'taken' };
+    pageRef = a.content.check + '/' + a.content.form;
   } else pageRef = a.content.kind === 'deck' || a.content.kind === 'activity' ? a.content.slug : a.content.linkId;
   const open = history.find((h) => !h.reportedAt && h.pageRef === pageRef && h.level === level && now.getTime() - ms(h.createdAt) < REUSE_OPEN_ATTEMPT_HOURS * HOUR);
   if (open) return { url: playUrl(a.content, pageRef, open.token) };
@@ -905,6 +1116,18 @@ export async function report(db: ClassDb, body: unknown, newToken: () => string,
   if (!a || !seat || !cls) return NOT_FOUND;
   const live = await db.getClassByCode(cls.code);
   if (!live || !live.teacherUsable) return INACTIVE;
+  if (a.content.kind === 'check') {
+    // (T3) a check: the page sends what the child wrote and tapped; the server grades it against the form's own answers
+    const back = `/c/${cls.code}`;
+    if (att.reportedAt) return json(200, { done: true, back });         // the first report is the result; nothing changes it
+    const f = await db.checkScreen(a.content.locale, a.content.check, a.content.form);
+    if (!f || JSON.stringify(layoutOf(f)) !== JSON.stringify(a.content.layout)) return json(409, { error: 'form_changed' });
+    const g = gradeCheck(f, a.content.family, (b as { responses?: unknown }).responses, (b as { alts?: unknown }).alts);
+    if (!g) return json(400, { error: 'bad_report' });
+    await db.saveReport(att.id, { right: g.total ? g.right : null, total: g.total || null, items: g.items, checks: 1, finished: true, reportedAt: now });
+    await db.touchClass(cls.id, now);
+    return json(200, { done: true, back });
+  }
   const r = cleanReport(b);
   if (!r) return json(400, { error: 'bad_report' });
   if (!att.reportedAt) await db.saveReport(att.id, { right: r.right, total: r.total, items: r.items, checks: 1, finished: r.finished, reportedAt: now });
@@ -915,6 +1138,50 @@ export async function report(db: ClassDb, body: unknown, newToken: () => string,
   const m = await mint(db, a, seat, await db.listAttempts(a.id, seat.id), now, newToken);
   if ('status' in m) return json(200, { done: true, back });
   return 'url' in m ? json(200, { next: m.url, back }) : json(200, { done: true, why: m.done, back });
+}
+
+/** (T3) the attempt behind a check page's token: a live class, an open check assignment, the form as it was assigned */
+async function checkAttempt(db: ClassDb, body: unknown): Promise<{ att: AttemptRow; content: Extract<AssignmentContent, { kind: 'check' }>; form: CheckScreenForm; back: string } | Reply> {
+  const b = body as { token?: unknown } | null;
+  if (!b || typeof b !== 'object' || typeof b.token !== 'string' || !TOKEN_RE.test(b.token)) return json(400, { error: 'bad_json' });
+  const att = await db.getAttempt(b.token);
+  if (!att) return NOT_FOUND;
+  const a = await db.getAssignment(att.assignmentId);
+  const cls = a ? await db.getClass(a.classId) : null;
+  if (!a || !cls || a.content.kind !== 'check') return NOT_FOUND;
+  const live = await db.getClassByCode(cls.code);
+  if (!live || !live.teacherUsable) return INACTIVE;
+  const back = `/c/${cls.code}`;
+  if (att.reportedAt) return json(200, { done: true, back });
+  const form = await db.checkScreen(a.content.locale, a.content.check, a.content.form);
+  if (!form || JSON.stringify(layoutOf(form)) !== JSON.stringify(a.content.layout)) return json(409, { error: 'form_changed' });
+  return { att, content: a.content, form, back };
+}
+
+/** (T3) POST /api/class/check { token } → the form a child takes on screen, WITHOUT its answers (childForm) */
+export async function checkForm(db: ClassDb, body: unknown): Promise<Reply> {
+  const r = await checkAttempt(db, body);
+  if ('status' in r) return r;
+  return json(200, { locale: r.content.locale, form: r.content.form, family: r.content.family, back: r.back, ...childForm(r.form) });
+}
+
+/**
+ * (T3) POST /api/class/check { token, step: { part, responses, alt? } } — a placement check only: after each step the page
+ * asks whether the child goes on ('go'), does the other form's matching task first ('other') or stops here ('stop').
+ * Nothing is stored (the result is the report at the end); the reply carries no mark.
+ */
+export async function checkStep(db: ClassDb, body: unknown): Promise<Reply> {
+  const r = await checkAttempt(db, body);
+  if ('status' in r) return r;
+  if (r.content.family !== 'placement') return json(400, { error: 'not_placement' });
+  const st = (body as { step?: { part?: unknown; responses?: unknown; alt?: unknown } }).step;
+  const s = st && typeof st === 'object' ? r.form.sections.find((x) => x.part === st.part) : null;
+  if (!st || !s || s.paper || !s.answers || !Array.isArray(st.responses) || st.responses.length !== s.answers.length) return json(400, { error: 'bad_step' });
+  const marks: boolean[] = [];
+  for (let k = 0; k < s.answers.length; k++) { const c = cleanCard(s.answers[k], st.responses[k]); if (!c) return json(400, { error: 'bad_step' }); marks.push(gradeCard(s.answers[k], c)); }
+  let alt: boolean | null = null;
+  if (st.alt !== undefined && st.alt !== null) { if (!s.alt) return json(400, { error: 'bad_step' }); const c = cleanCard(s.alt.answers, st.alt); if (!c) return json(400, { error: 'bad_step' }); alt = gradeCard(s.alt.answers, c); }
+  return json(200, { next: placementStep(marks, alt, !!s.alt) });
 }
 
 /** may the page behind this token play without the per-device play meter? (a live class of a usable teacher) */

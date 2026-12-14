@@ -200,5 +200,6 @@
  "obsScoreTitle": "Så bedömer du den muntliga delen",
  "tpObsPart": "Tala och lyssna",
  "tpObsLead": "Den här delen skrivs inte: barnet pratar och du lyssnar. Ge 0, 1 eller 2 poäng för varje kriterium: den nivå vars beskrivning stämmer med det du hör. Bedöm kunskapskoll A och B på samma sätt.",
- "tpHow3Observe": "Den muntliga delen bedömer du medan barnet pratar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium."
+ "tpHow3Observe": "Den muntliga delen bedömer du medan barnet pratar, med guiden på de här sidorna: 0, 1 eller 2 poäng per kriterium.",
+ "screenNote": "På skärmen svarar eleven på de delar som en skärm kan fråga om, en del i taget och utan att några poäng visas. Delar där eleven ritar, färglägger, skriver för hand, lyssnar eller läser högt görs på papper: låt eleven göra dem på den utskrivna kunskapskollen. Klassöversikten visar dem som ”på papper”."
 }

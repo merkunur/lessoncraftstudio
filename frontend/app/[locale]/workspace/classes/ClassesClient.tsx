@@ -32,6 +32,8 @@ export default function ClassesClient({ locale, strings, plan, pricingPublic }: 
       pricingUrl: pricingPublic ? `/${locale}/pricing` : null,
       signInUrl: `/${locale}/auth/signin`,
       worksheetsUrl: `/${locale}/worksheets`,
+      // the checks (Part 7) are published in these languages (= lib/assessments.ts PLACEMENT_LOCALES; not imported: it loads content)
+      checksUrl: ['en', 'de', 'sv'].includes(locale) ? `/${locale}/assessments` : undefined,
       qrUrl: (link: string) => '/api/qr?u=' + encodeURIComponent(link),
       learnUrl: `/${locale}/class-links`,
     });

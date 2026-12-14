@@ -78,5 +78,11 @@
   "doorTitle": "Klasslänkar",
   "doorText": "En länk till din klass: barnen trycker på sitt djur och sätter igång, och du ser varje barns resultat.",
   "pricingLine": "Klasslänkar: en länk till din klass och varje barns resultat på din skärm",
-  "pricingLink": "Så fungerar klasslänkar"
+  "pricingLink": "Så fungerar klasslänkar",
+  "checkName": "Kunskapskollar på skärm",
+  "checkSee": "Varje elevs poäng på varje del av kunskapskollen, lektionen som delen hör till och vad du gör sedan. Kunskapskoll A och B sida vid sida. En startkoll visar var eleven börjar.",
+  "checkNote": "Varje svar rättas när eleven trycker på ”Jag är klar”; eleven ser inget resultat. En del som skärmen inte kan ställa (rita, färglägga, skriva för hand, lyssna) blir kvar på papper.",
+  "viewCheckTitle": "Per kunskapskoll",
+  "viewCheckText": "Eleverna i rader, delarna av en kunskapskoll i kolumner, A och B sida vid sida. Under tabellen, för varje del där en elev inte har full poäng: vem, lektionen att repetera, ett lättare arbetsblad och övningen på skärm.",
+  "assignCheckBtn": "Dela ut kunskapskoll {form} till min klass"
 }

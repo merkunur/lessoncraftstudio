@@ -208,5 +208,6 @@
  "placeStopOne": "In a step of one task, a child who misses it does the matching task of the other form first, and stops only if that task is missed too.",
  "tpPlaceOneTask": "One task: if it is missed, give the matching task of the other form before you stop.",
  "tpPlaceWritingAll": "Give the writing part to every child, also to a child who stopped earlier on the steps. It is not a step of the ladder: its score places the child in the writing units only (see its guide).",
- "tpPlaceWritingStart": "The writing part places a child in the writing units only: use the What next line of each point in its guide."
+ "tpPlaceWritingStart": "The writing part places a child in the writing units only: use the What next line of each point in its guide.",
+ "screenNote": "On screen, a child answers the parts a screen can ask, one part at a time, with no score shown. Parts with drawing, coloring, writing by hand, listening or reading aloud stay on paper: give those from the printed check. Your class sheet marks them “on paper.”"
 }

@@ -78,5 +78,11 @@
   "doorTitle": "Klassenlinks",
   "doorText": "Ein Link für Ihre Klasse: Die Kinder tippen auf ihr Tier und legen los, und Sie sehen die Ergebnisse jedes Kindes.",
   "pricingLine": "Klassenlinks: ein Link für Ihre Klasse und die Ergebnisse jedes Kindes auf Ihrem Bildschirm",
-  "pricingLink": "So funktionieren Klassenlinks"
+  "pricingLink": "So funktionieren Klassenlinks",
+  "checkName": "Lernkontrollen am Bildschirm",
+  "checkSee": "Die Punkte jedes Kindes für jeden Teil der Lernkontrolle, die Stunde, zu der der Teil gehört, und wie es weitergeht. Lernkontrolle A und B nebeneinander. Eine Einstufung zeigt, wo das Kind beginnt.",
+  "checkNote": "Jede Antwort wird geprüft, wenn das Kind auf „Ich bin fertig“ tippt; das Kind sieht keine Bewertung. Ein Teil, den der Bildschirm nicht stellen kann (zeichnen, ausmalen, von Hand schreiben, zuhören), bleibt auf Papier.",
+  "viewCheckTitle": "Nach Lernkontrolle",
+  "viewCheckText": "Die Kinder untereinander, die Teile einer Lernkontrolle nebeneinander, A und B Seite an Seite. Darunter für jeden Teil, in dem ein Kind nicht alle Punkte hat: wer, die Stunde zum Wiederholen, ein leichteres Blatt und das Üben am Bildschirm.",
+  "assignCheckBtn": "Lernkontrolle {form} meiner Klasse zuweisen"
 }

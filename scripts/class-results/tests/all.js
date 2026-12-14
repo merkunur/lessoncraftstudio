@@ -31,6 +31,7 @@ if (!QUICK) list.push(
   ['an activity through a class link', 'activity-class.js'], ['… poisoned', 'activity-class.js', '--poison'],
   ['twelve activities that judge their own tries', 'activity-tries-robot.js'], ['… poisoned', 'activity-tries-robot.js', '--poison'],
   ['the Assign to my class button', 'assign-widget.js'], ['… poisoned', 'assign-widget.js', '--poison'],
+  ['a unit check on screen through a class link (412 px, two wrong cards, the sheet)', 'check-screen.js'], ['… poisoned', 'check-screen.js', '--poison'],
 );
 if (LIVE) list.push(['the reporter on 26 live decks', 'reporter-live.js'], ['… poisoned', 'reporter-live.js', '--poison']);
 // which hosts a browser talks to on the pages a child reaches (the live origin; legal decision 2026-11-14, E3d)

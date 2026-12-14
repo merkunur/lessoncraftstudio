@@ -78,5 +78,11 @@
   "doorTitle": "Enlaces del grupo",
   "doorText": "Un enlace para tu grupo: tus alumnos tocan su animal y empiezan, y tú ves los resultados de cada uno.",
   "pricingLine": "Enlaces del grupo: un enlace para tu grupo y los resultados de cada alumno en tu pantalla",
-  "pricingLink": "Cómo funcionan los enlaces del grupo"
+  "pricingLink": "Cómo funcionan los enlaces del grupo",
+  "checkName": "Evaluaciones en pantalla",
+  "checkSee": "Los puntos de cada niño en cada parte de la evaluación, la lección de la parte y qué hacer después. Las versiones A y B lado a lado. Una evaluación diagnóstica muestra dónde empieza el niño.",
+  "checkNote": "Cada respuesta se revisa cuando el niño toca “Ya terminé”; el niño no ve ninguna calificación. Una parte que la pantalla no puede presentar (dibujar, colorear, escribir a mano, escuchar) se queda en papel.",
+  "viewCheckTitle": "Por evaluación",
+  "viewCheckText": "Los niños en filas, las partes de una evaluación en columnas, las versiones A y B lado a lado. Abajo, para cada parte en la que un niño no tiene todos los puntos: quién, la lección para volver a enseñar, una hoja más fácil y la práctica en pantalla.",
+  "assignCheckBtn": "Asignar la evaluación {form} a mi grupo"
 }

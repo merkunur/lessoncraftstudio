@@ -75,7 +75,12 @@ const play = JSON.parse(fs.readFileSync(path.join(REPO, 'scripts', 'worksheet-ge
 const makerClass = {};
 for (const l of LOCALES) { makerClass[l] = {}; for (const k of Object.keys(play.share).filter((x) => /^class[A-Z]/.test(x))) if (play.share[k][l] != null) makerClass[l][k] = play.share[k][l]; }
 if (!Object.keys(makerClass.en).length) fail('the maker share dialog has no class texts');
-const n4 = compare('class-links page', links), n5 = compare('maker share class section', makerClass);
+// (Stage F, T3) the check page a child takes on screen (lib/class-results/check-strings.ts)
+const cout = path.join(REPO, 'out', 'class-results', '_tests', 'check-strings.bundle.js');
+esbuild.buildSync({ entryPoints: [path.join(REPO, 'frontend', 'lib', 'class-results', 'check-strings.ts')], bundle: true, platform: 'node', format: 'cjs', outfile: cout, logLevel: 'error' });
+const checkPage = JSON.parse(JSON.stringify(require(cout).CHECK_STRINGS));
+if (POISON && checkPage.sv) delete checkPage.sv.doneTitle;
+const n4 = compare('class-links page', links), n5 = compare('maker share class section', makerClass), n6 = compare('check page', checkPage);
 for (const [surface, by] of [['class-links page', links], ['maker share class section', makerClass]]) {
   for (const [k, v] of Object.entries(by.fr || {})) if (/ [:;!?»]|« /.test(v)) fail(surface + ' fr: "' + k + '" has a plain space where French needs a non-breaking one');
 }
@@ -86,7 +91,7 @@ if (process.argv.includes('--dump')) {
     'English is the source. `{n}`, `{plan}`, `{list}`, `{date}`, `{time}`, `{right}`, `{total}`, `{status}`, `{short}`, `{long}` are filled in by the page; `{plan}` is the plan\'s name as the pricing page writes it.', ''];
   for (const l of LOCALES) {
     lines.push('## ' + l + ' — ' + NAMES[l], '');
-    for (const [title, by] of [['Class page (children)', child], ['Reporter', reporter], ['Teacher screen', teacher], ['Class-links page, button, door, pricing line', links], ['Maker share dialog, class section', makerClass]]) {
+    for (const [title, by] of [['Class page (children)', child], ['Reporter', reporter], ['Teacher screen', teacher], ['Class-links page, button, door, pricing line', links], ['Maker share dialog, class section', makerClass], ['Check on screen (children)', checkPage]]) {
       lines.push('### ' + title, '');
       for (const k of Object.keys(by.en)) lines.push('- `' + k + '`: ' + (by[l] && by[l][k] != null ? by[l][k] : '—') + (l === 'en' ? '' : '  ⟵ ' + by.en[k]));
       lines.push('');
@@ -97,5 +102,5 @@ if (process.argv.includes('--dump')) {
   console.log('dump → ' + path.relative(REPO, f) + ' (' + Math.round(fs.statSync(f).size / 1024) + ' KB)');
 }
 if (POISON) { console.log(fails ? `poison: the check FAILED ${fails} time(s), as it must` : 'poison: the check did NOT fail — it proves nothing'); process.exit(fails ? 0 : 1); }
-console.log(fails ? `${fails} FAILURE(S)` : `strings: ${n1} teacher + ${n2} class-page + ${n3} reporter + ${n4} class-links + ${n5} maker-class texts × 11 languages, keys and placeholders agree`);
+console.log(fails ? `${fails} FAILURE(S)` : `strings: ${n1} teacher + ${n2} class-page + ${n3} reporter + ${n4} class-links + ${n5} maker-class + ${n6} check-page texts × 11 languages, keys and placeholders agree`);
 process.exit(fails ? 1 : 0);

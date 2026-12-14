@@ -78,5 +78,11 @@
   "doorTitle": "Klasselinks",
   "doorText": "Ét link til din klasse: børnene trykker på deres dyr og går i gang, og du ser hvert barns resultater.",
   "pricingLine": "Klasselinks: ét link til din klasse og hvert barns resultater på din skærm",
-  "pricingLink": "Sådan virker klasselinks"
+  "pricingLink": "Sådan virker klasselinks",
+  "checkName": "Test på skærmen",
+  "checkSee": "Hver elevs point for hver del af testen, den lektion, delen hører til, og det næste skridt. Version A og B side om side. En placeringstest viser, hvor eleven starter.",
+  "checkNote": "Hvert svar tjekkes, når eleven trykker på «Jeg er færdig»; eleven ser ingen bedømmelse. En del, skærmen ikke kan stille (tegne, farvelægge, skrive i hånden, lytte), bliver på papir.",
+  "viewCheckTitle": "Efter test",
+  "viewCheckText": "Eleverne i rækker, testens dele i kolonner, version A og B side om side. Nedenunder, for hver del hvor en elev ikke har alle point: hvem, lektionen der skal gennemgås igen, et lettere ark og øvelsen på skærmen.",
+  "assignCheckBtn": "Tildel test {form} til min klasse"
 }

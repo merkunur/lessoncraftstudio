@@ -11,6 +11,7 @@ import { buildBreadcrumbSchema } from '@/lib/seo/breadcrumb-schema';
 import { ogLocaleMap } from '@/lib/schema-generator';
 import { TEACHER_STRINGS } from '@/lib/class-results/teacher-strings';
 import { CLASS_LINK_LOCALES, classLinksEnabled, classLinksLook, classLinksUi, fillIn, type ClassLinksLook, type ClassLinksShot } from '@/lib/class-links';
+import { PLACEMENT_LOCALES } from '@/lib/assessments';
 import '@/components/homepage-v10/homepage-v10.css';
 import '@/components/class-links/class-links.css';
 
@@ -88,8 +89,8 @@ function Shot({ look, alt, className, eager }: { look: ClassLinksLook | null; al
 }
 
 /** the chip the dashboard draws for that kind of result (teacher-app.ts pageChip / ladderChips), shown as it looks */
-function Chip({ band, now, children }: { band: 'high' | 'mid' | 'low' | 'none'; now?: boolean; children: ReactNode }) {
-  return <span className="clk-chip" data-band={band} data-now={now ? 'true' : undefined}>{children}</span>;
+function Chip({ band, now, look, children }: { band: 'high' | 'mid' | 'low' | 'none'; now?: boolean; look?: boolean; children: ReactNode }) {
+  return <span className="clk-chip" data-band={band} data-now={now ? 'true' : undefined} data-look={look ? 'again' : undefined}>{children}</span>;
 }
 
 export default async function ClassLinksPage({ params }: { params: { locale: string } }) {
@@ -103,6 +104,7 @@ export default async function ClassLinksPage({ params }: { params: { locale: str
   const url = canonicalUrl(localePath(locale, 'class-links'));
   const classesHref = `/${locale}/workspace/classes`;
   const lvl = (n: number) => fillIn(s.levelShort, { n });
+  const hasChecks = (PLACEMENT_LOCALES as readonly string[]).includes(locale);
 
   const kinds: Array<{ key: string; name: string; see: string; note?: string; chips: ReactNode }> = [
     { key: 'deck', name: u.deckName, see: u.deckSee, note: u.deckNote, chips: <><Chip band="high">6/6</Chip><Chip band="mid">4/6</Chip><Chip band="none">{s.cellFinished}</Chip></> },
@@ -110,12 +112,15 @@ export default async function ClassLinksPage({ params }: { params: { locale: str
     { key: 'maker', name: u.makerName, see: u.makerSee, chips: <Chip band="high">11/12</Chip> },
     { key: 'activity', name: u.activityName, see: u.activitySee, chips: <><Chip band="mid">5/7</Chip><Chip band="none">{s.cellFinished}</Chip></> },
     { key: 'reader', name: u.readerName, see: u.readerSee, chips: <Chip band="none">{s.cellFinished}</Chip> },
+    // (T3) the checks of Part 7, where they are published: a part's points per form, below the guidance marked (teacher-app.ts checkChip)
+    ...(hasChecks ? [{ key: 'check', name: u.checkName, see: u.checkSee, note: u.checkNote, chips: <><Chip band="high">A 2/2</Chip><Chip band="mid" look>B 1/2</Chip><Chip band="none">{s.checkOnPaper}</Chip></> }] : []),
   ];
   const views = [
     { key: 'child', title: u.viewChildTitle, text: u.viewChildText },
     { key: 'level', title: u.viewLevelTitle, text: u.viewLevelText },
     { key: 'standard', title: u.viewStandardTitle, text: u.viewStandardText },
     { key: 'print', title: u.viewPrintTitle, text: u.viewPrintText },
+    ...(hasChecks ? [{ key: 'check', title: u.viewCheckTitle, text: u.viewCheckText }] : []),
   ];
   const never = [u.never1, u.never2, u.never3, u.never4, u.never5];
   const child = classLinksLook(locale, 'child');

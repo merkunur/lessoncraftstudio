@@ -18,7 +18,7 @@
  * Every text a teacher typed is written with textContent. Strings: frontend/messages/classes/<locale>.json.
  */
 import { SEAT_ICONS, SEATS_PER_CLASS, CLASSES_PER_TEACHER, ASSIGNMENTS_PER_CLASS, LOCALES } from './store';
-import type { Band, Cell, LadderSummary, LevelStatus } from './store';
+import type { Band, Cell, CheckInfo, CheckLayout, CheckResult, LadderSummary, LevelStatus } from './store';
 
 export interface ClassesOptions {
   locale: string;
@@ -34,6 +34,8 @@ export interface ClassesOptions {
   pricingUrl?: string | null;
   signInUrl: string;
   worksheetsUrl?: string;
+  /** (T3) the assessments hub of this language, where every check form has its "Assign to my class" button */
+  checksUrl?: string;
   /** the address of a QR picture for a link */
   qrUrl: (link: string) => string;
   /** the public page that says what can be tracked and how (/<locale>/class-links); the screen links it where a teacher starts */
@@ -42,9 +44,9 @@ export interface ClassesOptions {
 
 interface ClassView { id: string; name: string; code: string; namesMode: 'names' | 'numbers'; locale: string; lastUsedAt: string }
 interface SeatView { id: string; seatNo: number; displayName: string | null; icon: string }
-interface AssignmentView { id: string; kind: 'deck' | 'ladder' | 'maker' | 'activity'; title: string; closed: boolean; position: number; levels: string[] | null }
+interface AssignmentView { id: string; kind: 'deck' | 'ladder' | 'maker' | 'activity' | 'check'; title: string; closed: boolean; position: number; levels: string[] | null; check?: { id: string; form: 'A' | 'B'; family: 'unit' | 'year' | 'placement'; layout: CheckLayout } }
 interface ClassData { class: ClassView; seats: SeatView[]; assignments: AssignmentView[]; canEdit?: boolean; names?: boolean }
-interface Results extends ClassData { cells: Record<string, Record<string, Cell>> }
+interface Results extends ClassData { cells: Record<string, Record<string, Cell>>; checks?: Record<string, CheckInfo> }
 interface ListItem { id: string; name: string; code: string; namesMode: string; locale: string; seats: number; assignments: number; lastUsedAt: string }
 type Tab = 'results' | 'skills' | 'children' | 'work' | 'link';
 type SkillBand = Band | 'played';
@@ -158,6 +160,18 @@ export const CLASSES_CSS = `
 .lcsc .c-detail dl{margin:8px 0 12px}
 .lcsc .c-detail dt{font-weight:700;margin-top:8px}
 .lcsc .c-detail dd{margin:2px 0 0}
+.lcsc .c-chip.c-paper{background:#FFFDF8;color:#5E706A;border:1px dashed #A89C83;font-weight:700}
+.lcsc .c-ab{white-space:nowrap;margin:3px 0;font-variant-numeric:tabular-nums;font-weight:700}
+.lcsc td.c-forms>*{display:flex;align-items:center;gap:6px;width:max-content;margin:0 0 4px}
+.lcsc td.c-forms{white-space:nowrap}
+.lcsc td.c-forms .c-chip{margin:0}
+.lcsc .c-chip[data-look=again]{box-shadow:inset 0 0 0 2px #C0563A}
+.lcsc .c-parts{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.lcsc .c-partline{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.lcsc .c-nextlinks{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.lcsc .c-nextlinks a,.lcsc [data-next=start]{color:#0F5A47;font-weight:700;text-decoration:underline;text-decoration-color:#F2784B;text-underline-offset:3px}
+.lcsc .c-nextpart{border-top:1px solid #E3DCC9;padding:10px 0 4px;margin-top:8px}
+.lcsc [data-by-check] thead th{min-width:110px}
 @media (max-width:520px){.lcsc h1{font-size:1.7rem}.lcsc .c-card{padding:14px}.lcsc .c-scroll{margin:0 -14px;padding:0 14px}}
 `;
 
@@ -195,10 +209,10 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
 
   let dead = false;
   let timer: ReturnType<typeof setInterval> | null = null;
-  const st: { view: 'list' | 'class' | 'new'; id: string | null; tab: Tab; mode: 'child' | 'level'; setId: string | null; openSeat: string | null; usable: boolean; signedIn: boolean; names: boolean; confirmed: boolean; confirmVersion: string } =
+  const st: { view: 'list' | 'class' | 'new'; id: string | null; tab: Tab; mode: 'child' | 'level' | 'check'; setId: string | null; checkId: string | null; openSeat: string | null; usable: boolean; signedIn: boolean; names: boolean; confirmed: boolean; confirmVersion: string } =
     // confirmed: has she ticked the confirmation of today's text? Until the server says yes, the form asks for it.
     // names: may this teacher keep first names? The server says so with every list and every class; until it does, no.
-    { view: 'list', id: null, tab: 'results', mode: 'child', setId: null, openSeat: null, usable: o.usable, signedIn: o.signedIn, names: false, confirmed: false, confirmVersion: '' };
+    { view: 'list', id: null, tab: 'results', mode: 'child', setId: null, checkId: null, openSeat: null, usable: o.usable, signedIn: o.signedIn, names: false, confirmed: false, confirmVersion: '' };
 
   if (!document.getElementById('lcsc-style')) document.head.append(h('style', { id: 'lcsc-style', text: CLASSES_CSS }));
   root.classList.add('lcsc');
@@ -256,6 +270,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
   const statusWord = (s: LevelStatus | null) => (s === 'passed' ? t('statusPassed') : s === 'practising' ? t('statusPractising') : s === 'struggled' ? t('statusStruggled') : t('statusPlayed'));
   const bandWord = (b: Band | null) => (b === 'high' ? t('legendHigh') : b === 'mid' ? t('legendMid') : b === 'low' ? t('legendLow') : t('legendPlayed'));
 
+  const kindWord = (a: AssignmentView) => (a.kind === 'ladder' ? t('kindLadder') : a.kind === 'maker' ? t('kindMaker') : a.kind === 'activity' ? t('kindActivity') : a.kind === 'check' ? t('kindCheck') : t('kindDeck'));
   function ladderChips(l: LadderSummary): HTMLElement {
     const box = h('span');
     for (const lv of l.levels) {
@@ -284,21 +299,176 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
     return parts.filter(Boolean).join(' · ');
   }
 
+  // ── (Stage F, T3) checks on screen: a child's points per part, the part's lesson and the check's own "what next" ──
+  /** the paper rule (ui tpGridLead): a part where a child does not have all the points is a part to look at again */
+  const checkBand = (right: number, total: number): Band => (right >= total ? 'high' : 'mid');
+  function checkChip(r: CheckResult | null | undefined, letter?: string): HTMLElement {
+    if (!r) return h('span', { class: 'c-muted', text: t('checkNotDone') });
+    const box = h('span');
+    box.append(h('span', { class: 'c-chip', 'data-band': r.total ? checkBand(r.right, r.total) : 'none', title: t('checkOf', { right: r.right, total: r.total }), text: (letter ? letter + ' ' : '') + r.right + '/' + r.total }));
+    if (r.placement === 'stopped' && r.placedAt != null) box.append(h('span', { class: 'c-again', text: t('checkPlacedShort', { n: r.placedAt }) }));
+    return box;
+  }
+  const partInfo = (info: CheckInfo | undefined, part: number) => (info ? info.parts.find((p) => p.part === part) : undefined);
+  const lessonWords = (pi: NonNullable<ReturnType<typeof partInfo>>) => (pi.unit ? t('checkUnitLesson', { unit: pi.unit, n: pi.lesson, title: pi.title }) : t('checkLesson', { n: pi.lesson, title: pi.title }));
+  /** the check's own "what next" for one part: teach the lesson again, the easier page (or the page itself), the screen practice */
+  function nextLinks(pi: NonNullable<ReturnType<typeof partInfo>>, below: boolean): HTMLElement {
+    const ul = h('ul', { class: 'c-nextlinks' });
+    // the sentence of the language with its page as the link: "Teach again: <Lesson 3: …>" (the words around stay plain)
+    const HOLE = '\u0000';
+    const a = (href: string, whole: string, value: string, kind: string) => {
+      const at = whole.indexOf(HOLE);
+      return h('li', null, at > 0 ? whole.slice(0, at) : null, h('a', { href, target: '_blank', rel: 'noopener', 'data-next': kind, text: at >= 0 ? value : whole }), at >= 0 && at + 1 < whole.length ? whole.slice(at + 1) : null);
+    };
+    if (below) {
+      ul.append(a(pi.href, t('checkReteach', { lesson: HOLE }), lessonWords(pi), 'lesson'));
+      if (pi.easier) ul.append(a(pi.easier.href, pi.easier.easy ? t('checkEasier', { title: HOLE }) : t('checkSame', { title: HOLE }), pi.easier.title, 'easier'));
+      if (pi.screen) ul.append(a(pi.screen.href, t('checkScreen', { title: HOLE }), pi.screen.title, 'screen'));
+    } else if (pi.harder) ul.append(a(pi.harder.href, t('checkHarder', { title: HOLE }), pi.harder.title, 'harder'));
+    return ul;
+  }
+  /** a placement: where the child starts, by the check's own stop rule */
+  function placedWords(r: CheckResult, info: CheckInfo | undefined): HTMLElement {
+    if (r.placement === 'stopped' && r.placedAt != null) {
+      const pi = partInfo(info, r.placedAt);
+      return h('span', null, h('b', { text: t('checkPlacedStep', { n: r.placedAt }) }), pi ? h('span', null, ' ', h('a', { href: pi.href, target: '_blank', rel: 'noopener', 'data-next': 'start', text: lessonWords(pi) })) : null);
+    }
+    return h('span', { text: r.placement === 'all' ? t('checkPlacedAll') : t('checkPlacedOpen') });
+  }
+  /** one child, one check form: every part, its points and, below the check's guidance, what to do next */
+  function checkDetail(a: AssignmentView, r: CheckResult | null, info: CheckInfo | undefined, when: string, d: Results, seatId: string): HTMLElement {
+    const box = h('div', { 'data-check-detail': a.id });
+    if (!r) { box.append(h('span', { class: 'c-muted', text: t('checkNotDone') })); return box; }
+    // the other form of the same check, when the child took it too: the two stand side by side (what moved)
+    const other = d.assignments.find((x) => x.kind === 'check' && x.check && a.check && x.check.id === a.check.id && x.check.form !== a.check.form);
+    const oc = other ? d.cells[seatId] && d.cells[seatId][other.id] : undefined;
+    const or = oc && oc.check ? oc.check : null;
+    const sum = (form: string, q: CheckResult) => (or ? form + ': ' : '') + t('checkOf', { right: q.right, total: q.total });
+    const sums = or && other && other.check ? [[a.check ? a.check.form : '', r], [other.check.form, or]].sort((x, y) => (x[0] < y[0] ? -1 : 1)).map((x) => sum(x[0] as string, x[1] as CheckResult)).join(' · ') : sum('', r);
+    box.append(h('p', { style: 'margin:0 0 6px', text: sums + (when && !or ? ' · ' + when : '') }));
+    if (r.placement) box.append(h('p', { style: 'margin:0 0 6px' }, h('span', { text: t('checkPlaced') + ': ' }), placedWords(r, info)));
+    const ul = h('ul', { class: 'c-parts' });
+    for (const p of r.parts) {
+      const pi = partInfo(info, p.part);
+      const li = h('li', { 'data-part': p.part });
+      const head = h('div', { class: 'c-partline' }, h('b', { text: t('checkPart', { n: p.part }) }), pi ? h('span', { text: lessonWords(pi) }) : null);
+      if (p.paper) head.append(h('span', { class: 'c-chip c-paper', text: t('checkOnPaper') }));
+      else if (!p.asked) head.append(h('span', { class: 'c-muted', text: t('checkNotReached') }));
+      else {
+        // Form A first, then Form B, whichever this line belongs to
+        const op = or ? or.parts.find((x) => x.part === p.part) : null;
+        const chipOf = (form: string, q: { right: number | null; total: number }) => h('span', { class: 'c-chip', 'data-band': checkBand(q.right as number, q.total), 'data-look': (q.right as number) < q.total ? 'again' : null, text: (or ? form + ' ' : '') + q.right + '/' + q.total });
+        const mine = chipOf(a.check ? a.check.form : '', p), theirs = op && op.asked && other && other.check ? chipOf(other.check.form, op) : null;
+        if (theirs && other && other.check && other.check.form < (a.check as { form: string }).form) head.append(theirs, mine); else head.append(mine, theirs || '');
+      }
+      li.append(head);
+      // below the guidance on the latest form the child took (B over A)
+      const op2 = or ? or.parts.find((x) => x.part === p.part) : null;
+      const latest = op2 && op2.asked && other && other.check && other.check.form > (a.check as { form: string }).form ? op2 : p;
+      if (pi && latest.asked && !latest.paper) { const nl = nextLinks(pi, (latest.right as number) < latest.total); if (nl.childNodes.length) li.append(nl); }
+      ul.append(li);
+    }
+    box.append(ul);
+    return box;
+  }
+  /** "By check": the children down, the parts across, form A and form B side by side; then what to do next per part */
+  function checkView(d: Results, checkSets: AssignmentView[], redraw: () => void): HTMLElement {
+    const box = h('div', { 'data-by-check': '' });
+    const ids: string[] = [];
+    for (const a of checkSets) if (a.check && !ids.includes(a.check.id)) ids.push(a.check.id);
+    const id = ids.includes(st.checkId || '') ? (st.checkId as string) : ids[0];
+    const forms = checkSets.filter((a) => a.check && a.check.id === id).sort((x, y) => ((x.check as { form: string }).form < (y.check as { form: string }).form ? -1 : 1));
+    const info = d.checks ? d.checks[id] : undefined;
+    const nameOf = (cid: string) => { const i = d.checks && d.checks[cid]; const a = checkSets.find((x) => x.check && x.check.id === cid) as AssignmentView; return (i ? i.name : a.title).replace(/[:：]\s*[^:：]*\b[AB]$/, ''); };
+    if (ids.length > 1) {
+      const sel = h('select', { 'aria-label': t('pickCheck'), style: 'margin-top:12px', onchange: (ev: Event) => { st.checkId = (ev.target as HTMLSelectElement).value; redraw(); } }) as HTMLSelectElement;
+      for (const cid of ids) sel.append(h('option', { value: cid, selected: cid === id, text: nameOf(cid) }));
+      box.append(sel);
+    } else box.append(h('h3', { style: 'margin-top:14px', text: nameOf(id) }));
+    const both = forms.length > 1;
+    const layout = (forms[0].check as { layout: CheckLayout }).layout;
+    const placement = forms.some((a) => a.check && a.check.family === 'placement');
+    const head = h('tr', null, h('th', { class: 'c-who', scope: 'col', text: t('colChild') }));
+    for (const p of layout.parts) {
+      const pi = partInfo(info, p.part);
+      head.append(h('th', { scope: 'col', 'data-part': p.part }, h('span', { text: t('checkPart', { n: p.part }) }), pi ? h('small', { text: lessonWords(pi) }) : null));
+    }
+    head.append(h('th', { scope: 'col', text: t('checkTotal') }));
+    if (placement) head.append(h('th', { scope: 'col', text: t('checkPlaced') }));
+    const body = h('tbody');
+    // per part: the children below the check's guidance (the latest form they took counts: B over A)
+    const below: Record<number, string[]> = {};
+    for (const s of d.seats) {
+      const row = h('tr', { 'data-seat': s.id });
+      row.append(h('td', { class: 'c-who' }, h('span', { class: 'c-row', style: 'gap:8px;flex-wrap:nowrap' }, face(s.icon), h('span', { text: seatLabel(s) }))));
+      const res = forms.map((a) => { const c = d.cells[s.id] && d.cells[s.id][a.id]; return { a, r: c && c.check ? c.check : null, started: !!c }; });
+      if (!res.some((x) => x.r)) {
+        for (let i = 0; i < layout.parts.length + 1 + (placement ? 1 : 0); i++) row.append(h('td', { 'data-cell': i < layout.parts.length ? String(layout.parts[i].part) : i === layout.parts.length ? 'total' : 'placed' }, h('span', { class: 'c-muted', text: '–' })));
+        body.append(row);
+        continue;
+      }
+      for (const p of layout.parts) {
+        const td = h('td', { 'data-cell': p.part, class: 'c-forms' });
+        let last: { right: number; total: number } | null = null;
+        for (const x of res) {
+          const letter = both && x.a.check ? x.a.check.form : '';
+          const pr = x.r ? x.r.parts.find((q) => q.part === p.part) : null;
+          if (!x.r) { td.append(h('span', { class: 'c-muted c-ab', text: (letter ? letter + ' ' : '') + '–' })); continue; }
+          if (!pr || pr.paper) { td.append(h('span', { class: 'c-chip c-paper', title: t('legendPaper'), text: (letter ? letter + ' ' : '') + t('checkOnPaper') })); continue; }
+          if (!pr.asked) { td.append(h('span', { class: 'c-muted c-ab', title: t('checkNotReached'), text: (letter ? letter + ' ' : '') + '·' })); continue; }
+          td.append(h('span', { class: 'c-chip', 'data-band': checkBand(pr.right as number, pr.total), 'data-look': (pr.right as number) < pr.total ? 'again' : null, title: t('checkOf', { right: pr.right as number, total: pr.total }), text: (letter ? letter + ' ' : '') + pr.right + '/' + pr.total }));
+          last = { right: pr.right as number, total: pr.total };
+        }
+        if (last && last.right < last.total) (below[p.part] = below[p.part] || []).push(seatLabel(s));
+        row.append(td);
+      }
+      const tot = h('td', { 'data-cell': 'total', class: 'c-forms' });
+      for (const x of res) tot.append(x.r ? checkChip(x.r, both && x.a.check ? x.a.check.form : '') : h('span', { class: 'c-muted c-ab', text: (both && x.a.check ? x.a.check.form + ' ' : '') + (x.started ? t('checkNotDone') : '–') }));
+      row.append(tot);
+      if (placement) {
+        const pl = h('td', { 'data-cell': 'placed' });
+        const done = res.filter((x) => x.r && x.r.placement);
+        const lastR = done.length ? (done[done.length - 1].r as CheckResult) : null;
+        pl.append(lastR ? placedWords(lastR, info) : h('span', { class: 'c-muted', text: '–' }));
+        row.append(pl);
+      }
+      body.append(row);
+    }
+    box.append(h('div', { class: 'c-scroll', style: 'margin-top:14px' }, h('table', { 'data-check-table': id }, h('thead', null, head), body)));
+    if (layout.parts.some((p) => p.paper)) box.append(h('p', { class: 'c-muted', style: 'margin-top:10px', 'data-paper-note': '', text: t('checkPaperNote') }));
+    // what to do next, per part: the check's own guidance and its links
+    const next = h('section', { class: 'c-detail', 'data-check-next': '' }, h('h3', { style: 'margin:0 0 4px', text: t('checkNextTitle') }), h('p', { class: 'c-muted', text: t('checkGuide') }));
+    let any = false;
+    for (const p of layout.parts) {
+      const kids = below[p.part];
+      const pi = partInfo(info, p.part);
+      if (!kids || !kids.length || !pi) continue;
+      any = true;
+      next.append(h('div', { class: 'c-nextpart', 'data-next-part': p.part }, h('div', { class: 'c-partline' }, h('b', { text: t('checkPart', { n: p.part }) }), h('span', { text: lessonWords(pi) })), h('p', { style: 'margin:4px 0', text: t('checkWho', { names: kids.join(', ') }) }), nextLinks(pi, true)));
+    }
+    if (!any) next.append(h('p', { style: 'margin:6px 0 0', text: t('checkNoneBelow') }));
+    box.append(next);
+    return box;
+  }
+
   function resultsView(d: Results, opt: { demo?: boolean; onDelete?: (seat: SeatView) => void; onRefresh?: () => void; stamp?: Date }): HTMLElement {
     const box = h('div', { 'data-results': '' });
     const sets = d.assignments.filter((a) => a.kind === 'ladder');
+    const checkSets = d.assignments.filter((a) => a.kind === 'check' && a.check);
     if (st.mode === 'level' && !sets.length) st.mode = 'child';
+    if (st.mode === 'check' && !checkSets.length) st.mode = 'child';
     const any = d.seats.some((s) => d.cells[s.id] && Object.keys(d.cells[s.id]).length > 0);
-    const seg = (mode: 'child' | 'level', label: string) => h('button', { type: 'button', 'aria-pressed': String(st.mode === mode), 'data-mode': mode, text: label, onclick: () => { st.mode = mode; box.replaceWith(resultsView(d, opt)); } });
+    const seg = (mode: 'child' | 'level' | 'check', label: string) => h('button', { type: 'button', 'aria-pressed': String(st.mode === mode), 'data-mode': mode, text: label, onclick: () => { st.mode = mode; box.replaceWith(resultsView(d, opt)); } });
     const top = h('div', { class: 'c-row' });
-    if (sets.length) top.append(h('span', { class: 'c-seg' }, seg('child', t('byChild')), seg('level', t('byLevel'))));
+    if (sets.length || checkSets.length) top.append(h('span', { class: 'c-seg' }, seg('child', t('byChild')), sets.length ? seg('level', t('byLevel')) : null, checkSets.length ? seg('check', t('byCheck')) : null));
     top.append(h('span', { class: 'c-grow' }));
     if (opt.stamp) top.append(h('span', { class: 'c-muted', 'data-stamp': '', text: t('updated', { time: clock(opt.stamp) }) }));
     if (opt.onRefresh) top.append(h('button', { type: 'button', 'data-act': 'refresh', text: t('update'), onclick: opt.onRefresh }));
     box.append(top);
     if (!any) { box.append(h('p', { class: 'c-muted', style: 'margin-top:14px', text: t('resultsNone') })); return box; }
 
-    if (st.mode === 'level') {
+    if (st.mode === 'check') box.append(checkView(d, checkSets, () => box.replaceWith(resultsView(d, opt))));
+    else if (st.mode === 'level') {
       const set = sets.find((a) => a.id === st.setId) || sets[0];
       if (sets.length > 1) {
         const sel = h('select', { 'aria-label': t('pickSet'), style: 'margin-top:12px', onchange: (ev: Event) => { st.setId = (ev.target as HTMLSelectElement).value; box.replaceWith(resultsView(d, opt)); } }) as HTMLSelectElement;
@@ -325,7 +495,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
       box.append(cols);
     } else {
       const head = h('tr', null, h('th', { class: 'c-who', scope: 'col', text: t('colChild') }));
-      for (const a of d.assignments) head.append(h('th', { scope: 'col' }, h('span', { text: a.title }), h('small', { text: (a.kind === 'ladder' ? t('kindLadder') : a.kind === 'maker' ? t('kindMaker') : a.kind === 'activity' ? t('kindActivity') : t('kindDeck')) + (a.closed ? ' · ' + t('workHidden') : '') })));
+      for (const a of d.assignments) head.append(h('th', { scope: 'col' }, h('span', { text: a.title }), h('small', { text: kindWord(a) + (a.closed ? ' · ' + t('workHidden') : '') })));
       const body = h('tbody');
       for (const s of d.seats) {
         const row = h('tr', { 'data-seat': s.id });
@@ -333,7 +503,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
         row.append(h('td', { class: 'c-who' }, who));
         for (const a of d.assignments) {
           const c = d.cells[s.id] && d.cells[s.id][a.id];
-          row.append(h('td', { 'data-cell': a.id }, c ? (c.ladder ? ladderChips(c.ladder) : pageChip(c)) : h('span', { class: 'c-muted', text: '–' })));
+          row.append(h('td', { 'data-cell': a.id }, c ? (c.ladder ? ladderChips(c.ladder) : c.check !== undefined ? checkChip(c.check) : pageChip(c)) : h('span', { class: 'c-muted', text: '–' })));
         }
         body.append(row);
       }
@@ -347,6 +517,15 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
           if (!c) continue;
           n++;
           const f = c.first;
+          if (a.kind === 'check' && a.check) {
+            // both forms of one check taken: shown once, side by side (under the form listed first)
+            const ac = a.check;
+            const sib = d.assignments.find((x) => x.kind === 'check' && x.check && x.check.id === ac.id && x.check.form !== ac.form && d.cells[open.id] && d.cells[open.id][x.id] && d.cells[open.id][x.id].check);
+            if (sib && d.assignments.indexOf(sib) < d.assignments.indexOf(a) && c.check) continue;
+            const info = d.checks && d.checks[ac.id];
+            dl.append(h('dt', { text: sib && c.check ? (info ? info.name : a.title).replace(/[:：]\s*[^:：]*\b[AB]$/, '') : a.title }), h('dd', null, checkDetail(a, c.check || null, info, c.first ? day(c.first.at) : '', d, open.id)));
+            continue;
+          }
           const line = c.ladder ? ladderSentences(c.ladder)
             : f && f.total != null ? t('cellOf', { right: f.right as number, total: f.total }) + ' — ' + bandWord(f.band) + (c.checks > 1 ? ' · ' + t('cellChecks', { n: c.checks }) : '') + ' · ' + day(f.at)
             : f ? (f.finished ? t('cellFinished') : t('cellTried')) + ' · ' + day(f.at) : '';
@@ -358,6 +537,12 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
       }
     }
     const legend = h('div', { class: 'c-legend' });
+    if (st.mode === 'check') {
+      // a check's own guidance: all the points, or a part to look at again (the paper teacher page's rule)
+      legend.append(h('span', null, h('span', { class: 'c-chip', 'data-band': 'high', text: ' ' }), ' ' + t('legendCheckFull')), h('span', null, h('span', { class: 'c-chip', 'data-band': 'mid', 'data-look': 'again', text: ' ' }), ' ' + t('legendCheckBelow')), h('span', null, h('span', { class: 'c-chip c-paper', text: t('checkOnPaper') }), ' ' + t('legendPaper')));
+      box.append(legend);
+      return box;
+    }
     for (const [band, word] of [['high', t('legendHigh')], ['mid', t('legendMid')], ['low', t('legendLow')], ['none', t('legendPlayed')]]) legend.append(h('span', null, h('span', { class: 'c-chip', 'data-band': band, text: ' ' }), ' ' + word));
     if (sets.length) legend.append(h('span', null, h('span', { class: 'c-chip', 'data-band': 'none', 'data-now': 'true', text: ' ' }), ' ' + t('legendNow')), h('span', { text: t('legendLevels', { short: t('levelShort', { n: 1 }), long: t('level', { n: 1 }) }) }));
     box.append(legend, h('p', { class: 'c-muted', style: 'margin-top:8px', text: t('firstCheck') }));
@@ -626,7 +811,7 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
       for (const a of d.assignments) {
         const row = h('div', { class: 'c-seatrow', 'data-assignment': a.id },
           h('span', { class: 'c-no', text: String(d.assignments.indexOf(a) + 1) }),
-          h('span', { class: 'c-grow' }, h('b', { text: a.title }), h('span', { class: 'c-muted', style: 'display:block', text: (a.kind === 'ladder' ? t('kindLadder') : a.kind === 'maker' ? t('kindMaker') : a.kind === 'activity' ? t('kindActivity') : t('kindDeck')) + (a.closed ? ' · ' + t('workHidden') : '') })));
+          h('span', { class: 'c-grow' }, h('b', { text: a.title }), h('span', { class: 'c-muted', style: 'display:block', text: kindWord(a) + (a.closed ? ' · ' + t('workHidden') : '') })));
         if (edit) row.append(h('button', { type: 'button', 'data-act': 'toggle', text: a.closed ? t('workShow') : t('workHide'), onclick: async () => { await api('PATCH', '/api/classes/' + id + '/assignments/' + a.id, { closed: !a.closed }); again('work'); } }));
         row.append(confirmButton(t('workRemove'), t('workRemoveConfirm'), async () => { await api('DELETE', '/api/classes/' + id + '/assignments/' + a.id); again('work'); }));
         card.append(row);
@@ -642,8 +827,8 @@ export function mountClasses(root: HTMLElement, o: ClassesOptions): { destroy: (
           if (r2.status === 201) again('work');
           else if (r2.status === 200 && r2.body && r2.body.existing) again('work', t('workExisting'));
           else msg.textContent = errorText(r2);
-        } }, h('h2', { text: t('add') }), h('p', { 'data-work-track': '', style: 'margin:0 0 10px;max-width:46rem', text: t('workTrack') }), h('label', { for: 'lcsc-link', text: t('workLabel') }), h('p', { class: 'c-muted', text: t('workHelp') }), input, msg,
-          h('div', { class: 'c-row', style: 'margin-top:12px' }, h('button', { type: 'submit', class: 'c-primary', text: t('add') }), o.worksheetsUrl ? h('a', { class: 'c-btn', href: o.worksheetsUrl, target: '_blank', rel: 'noopener', text: t('workFind') }) : null), learn()));
+        } }, h('h2', { text: t('add') }), h('p', { 'data-work-track': '', style: 'margin:0 0 10px;max-width:46rem', text: t('workTrack') + (o.checksUrl ? ' ' + t('workTrackCheck') : '') }), h('label', { for: 'lcsc-link', text: t('workLabel') }), h('p', { class: 'c-muted', text: t('workHelp') }), input, msg,
+          h('div', { class: 'c-row', style: 'margin-top:12px' }, h('button', { type: 'submit', class: 'c-primary', text: t('add') }), o.worksheetsUrl ? h('a', { class: 'c-btn', href: o.worksheetsUrl, target: '_blank', rel: 'noopener', text: t('workFind') }) : null, o.checksUrl ? h('a', { class: 'c-btn', href: o.checksUrl, target: '_blank', rel: 'noopener', 'data-find-checks': '', text: t('workFindChecks') }) : null), learn()));
       }
       return;
     }

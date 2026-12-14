@@ -8,6 +8,12 @@
      "id": "K.G.A.1",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -69,6 +75,12 @@
      "id": "4.OA.C.5",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "P-MATH 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -147,6 +159,12 @@
      "id": "K.CC.B.5",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-MATH 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -183,6 +201,12 @@
      "id": "K.G.A.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-MATH 9",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -433,6 +457,12 @@
      "id": "K.OA.A.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-MATH 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -735,7 +765,7 @@
     },
     {
      "id": "1.OA.A.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -868,7 +898,7 @@
     },
     {
      "id": "2.OA.B.2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -1417,7 +1447,7 @@
    "rows": [
     {
      "id": "2.MD.D.9",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -2166,7 +2196,7 @@
    "rows": [
     {
      "id": "3.MD.B.4",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -2227,7 +2257,7 @@
     },
     {
      "id": "P-SE 10",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     },
@@ -2256,6 +2286,12 @@
      "id": "RF.K.1.a",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -2302,6 +2338,12 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    },
+    {
+     "id": "P-ATL 9",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -2336,6 +2378,12 @@
      "id": "RF.K.2.b",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -2371,6 +2419,12 @@
      "id": "RF.K.2.d",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LIT 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -2472,6 +2526,12 @@
      "id": "SL.K.2",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LIT 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -2550,6 +2610,12 @@
      "id": "L.K.1.f",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LC 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code"
@@ -5343,7 +5409,13 @@
     },
     {
      "id": "P-SCI 4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }
@@ -5622,7 +5694,7 @@
     },
     {
      "id": "P-SCI 6",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }
@@ -6746,7 +6818,7 @@
     },
     {
      "id": "P-SE 11",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }
@@ -6777,7 +6849,13 @@
     },
     {
      "id": "P-ATL 2",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-ATL 3",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }
@@ -6793,13 +6871,19 @@
     },
     {
      "id": "P-SE 5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     },
     {
      "id": "P-ATL 4",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }
@@ -6947,6 +7031,18 @@
      "rel": "prepares",
      "grade": "P",
      "by": "authored"
+    },
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-SE 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -6999,7 +7095,7 @@
    "rows": [
     {
      "id": "D2.Geo.8.K-2",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "K-2"
     }
    ],
@@ -7795,7 +7891,7 @@
     },
     {
      "id": "NHES.4.2.1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P-2"
     }
    ],
@@ -7807,6 +7903,12 @@
      "id": "NHES.4.2.5",
      "rel": "teaches",
      "grade": "P-2"
+    },
+    {
+     "id": "P-SE 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -7817,6 +7919,12 @@
      "id": "NHES.4.2.4",
      "rel": "teaches",
      "grade": "P-2"
+    },
+    {
+     "id": "P-ATL 5",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -7875,7 +7983,7 @@
     },
     {
      "id": "NHES.6.2.5",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P-2"
     }
    ],
@@ -8316,6 +8424,18 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    },
+    {
+     "id": "P-ATL 7",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    },
+    {
+     "id": "P-PMP 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "code",
@@ -8326,8 +8446,16 @@
    "by": "code"
   },
   "K:spot-the-difference": {
-   "none": "the point names no standard of these documents (\"readiness: visual discrimination\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "P-ATL 6",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "code",
+   "noneSchool": "the point names no standard of these documents (\"readiness: visual discrimination\")"
   },
   "K:matrix-logic": {
    "none": "the point names no standard of these documents (\"readiness: visual logic\")",
@@ -8415,13 +8543,13 @@
     },
     {
      "id": "P-SE 8",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     },
     {
      "id": "P-ATL 1",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "P",
      "by": "authored"
     }

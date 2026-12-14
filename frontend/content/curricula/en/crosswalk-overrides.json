@@ -327,10 +327,10 @@
     },
     {
      "id": "1.OA.A.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Found by the reviewer of the English math units: the page adds three groups of pictures and has no word problem, so it is not 1.OA.A.2 (word problems with three addends); adding an easy pair first is the associative property, 1.OA.B.3. It prepares 1.OA.A.2.",
+   "why": "Found by the reviewer of the English math units: the page adds three groups of pictures and has no word problem, so it is not 1.OA.A.2 (word problems with three addends); adding an easy pair first is the associative property, 1.OA.B.3. It prepares 1.OA.A.2. 1.OA.A.2: The lesson Stories with Three Numbers (G1-570) solves story problems that add three numbers with a total up to 20, with a drawing and an equation: 1.OA.A.2 itself.",
    "review": "own-audit-units-2"
   },
   "1:fact-families": {
@@ -395,10 +395,10 @@
     },
     {
      "id": "2.OA.B.2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Adding and subtracting within 20 mentally and fluently is the wording of 2.OA.B.2, which was missing. [pages-review en.review.json, 2.OA.B.2 prepares] The only lesson is a Grade 1 lesson on facts within 10; the code asks for fluency within 20.",
+   "why": "Adding and subtracting within 20 mentally and fluently is the wording of 2.OA.B.2, which was missing. [pages-review en.review.json, 2.OA.B.2 prepares] The only lesson is a Grade 1 lesson on facts within 10; the code asks for fluency within 20. 2.OA.B.2: The grade-2 unit teaches the mental strategies within 20 (make ten to add sums 11-18, back to ten to subtract) until children see the jumps in their heads, beside the doubles from memory; knowing all sums by heart is the year's practice of these lessons.",
    "review": "review-math",
    "was": {
     "rows": [
@@ -1886,10 +1886,10 @@
    "rows": [
     {
      "id": "2.MD.D.9",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "[pages-review en.review.json, 2.MD.D.9 prepares] Children only read a finished line plot; they do not measure objects or make the plot, which is what the code asks.",
+   "why": "[pages-review en.review.json, 2.MD.D.9 prepares] Children only read a finished line plot; they do not measure objects or make the plot, which is what the code asks. 2.MD.D.9: The lesson Measure and Make a Line Plot (G2-516) has children measure pencils to the nearest inch, record ten lengths and show them as Xs on a line plot in whole units.",
    "was": {
     "rows": [
      {
@@ -1904,10 +1904,10 @@
    "rows": [
     {
      "id": "3.MD.B.4",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "[pages-review en.review.json, 3.MD.B.4 prepares] Children only read a line plot marked in halves; they do not measure with a ruler or make the plot.",
+   "why": "[pages-review en.review.json, 3.MD.B.4 prepares] Children only read a line plot marked in halves; they do not measure with a ruler or make the plot. 3.MD.B.4: The lesson Measure to the Nearest Quarter Inch (G3-493) measures lengths to the half and quarter inch and shows them on a line plot marked in quarters.",
    "was": {
     "rows": [
      {
@@ -2324,10 +2324,10 @@
     },
     {
      "id": "NHES.6.2.5",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Brushing at the right moments and choosing the way that stops germs identify healthy practices (NHES 7.2.1) and ways to prevent illness (NHES 1.2.3); checking off the habits done each day is the first step to taking action on a health goal (NHES 6.2.5), PreK-2.",
+   "why": "Brushing at the right moments and choosing the way that stops germs identify healthy practices (NHES 7.2.1) and ways to prevent illness (NHES 1.2.3); checking off the habits done each day is the first step to taking action on a health goal (NHES 6.2.5), PreK-2. NHES.6.2.5: After choosing a habit to grow, children keep the habit chart at home for a week: taking action toward the health goal and tracking it.",
    "review": "review-d0-social-health"
   },
   "1:road-signs": {
@@ -2440,10 +2440,10 @@
     },
     {
      "id": "NHES.4.2.1",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Saying \"I need a break, please.\" or \"Can you help me?\" makes a request that supports health and well-being (NHES 8.2.1, PreK-2); naming the feeling first leads to expressing feelings and needs (NHES 4.2.1).",
+   "why": "Saying \"I need a break, please.\" or \"Can you help me?\" makes a request that supports health and well-being (NHES 8.2.1, PreK-2); naming the feeling first leads to expressing feelings and needs (NHES 4.2.1). NHES.4.2.1: The lesson teaches children to say what they need, \"I need a break, please\" and \"Can you help me?\", after naming a feeling: expressing feelings, wants and needs for their own well-being.",
    "review": "batch-k 2026-11-23"
   },
   "K:kind-words": {
@@ -3072,10 +3072,10 @@
    "rows": [
     {
      "id": "D2.Geo.8.K-2",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Telling a city, a suburb and a small town apart and matching sentences about life in each lead up to comparing how people in different communities use near and distant places to meet their needs (D2.Geo.8, K-2).",
+   "why": "Telling a city, a suburb and a small town apart and matching sentences about life in each lead up to comparing how people in different communities use near and distant places to meet their needs (D2.Geo.8, K-2). D2.Geo.8.K-2: The lesson compares a city, a suburb and a farm town and how people in each live, travel and get their food: how different communities meet daily needs from nearby and from far away.",
    "review": "batch-s1 2026-11-24"
   },
   "1:work-fits-land": {

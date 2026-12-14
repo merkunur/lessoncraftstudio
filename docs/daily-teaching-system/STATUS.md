@@ -11,7 +11,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 |---|---|---|
 | Units (live, by subject) | math 33, literacy 40, science 24, health 8, social 19, theme 30, thinking 4 | ✅ |
 | Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 158 units, 803 lessons (the reference) | ✅ |
-| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 813 of 1700 objectives taught or ruled out in 11 frameworks | ❌ |
+| Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out) | 854 of 1700 objectives taught or ruled out in 11 frameworks | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 128 of 128 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |

@@ -374,7 +374,7 @@
        "title": "Operations and Algebraic Thinking"
       },
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "Common Core",
        "code": "2.OA.B.2",
        "title": "Operations and Algebraic Thinking"
@@ -3752,7 +3752,7 @@
        "title": "Operations and Algebraic Thinking"
       },
       {
-       "rel": "prepares",
+       "rel": "ahead",
        "framework": "Common Core",
        "code": "2.OA.B.2",
        "title": "Operations and Algebraic Thinking"
@@ -3951,7 +3951,7 @@
        "title": "Operations and Algebraic Thinking"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Common Core",
        "code": "1.OA.A.2",
        "title": "Operations and Algebraic Thinking"
@@ -8026,7 +8026,7 @@
      "objective": "Children count the X marks above each number on a line plot and write how many there are.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Common Core",
        "code": "2.MD.D.9",
        "title": "Measurement and Data"
@@ -11514,7 +11514,7 @@
      "objective": "Children read a line plot whose number line is marked in halves and write how many X marks stand above each number.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Common Core",
        "code": "3.MD.B.4",
        "title": "Measurement and Data"
@@ -22276,7 +22276,7 @@
        "title": null
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "NHES",
        "code": "4.2.1",
        "title": null
@@ -24041,7 +24041,7 @@
        "title": null
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "NHES",
        "code": "6.2.5",
        "title": null
@@ -27973,7 +27973,7 @@
      "objective": "Children compare pictures of a big city, a suburb, and a farm town, read short sentences about how people there live, travel, and get food, and write the letter of the community each sentence tells about.",
      "standards": [
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "C3 Framework",
        "code": "D2.Geo.8.K-2",
        "title": "Human Population: Spatial Patterns and Movements"
@@ -29909,22 +29909,22 @@
      "objective": "Children tell a picture that follows a class rule (walking inside, cleaning up) from one that does not, and say how the rule keeps us safe.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 2",
+       "title": "Emotional and Behavioral Self-Regulation"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 3",
+       "title": "Emotional and Behavioral Self-Regulation"
+      },
+      {
        "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Civ.12.K-2",
        "title": "Processes, Rules, and Laws"
-      },
-      {
-       "rel": "prepares",
-       "framework": "C3 Framework",
-       "code": "D2.Civ.3.K-2",
-       "title": "Civic and Political Institutions"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-ATL 2",
-       "title": "Emotional and Behavioral Self-Regulation"
       }
      ],
      "paper": [
@@ -30043,16 +30043,16 @@
        "title": "Sense of Identity and Belonging"
       },
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 10",
+       "title": "Sense of Identity and Belonging"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "W.K.2",
        "title": null
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-SE 10",
-       "title": "Sense of Identity and Belonging"
       }
      ],
      "paper": [
@@ -30392,16 +30392,16 @@
        "title": "Emotional Functioning"
       },
       {
-       "rel": "prepares",
-       "framework": "NHES",
-       "code": "4.2.1",
-       "title": null
-      },
-      {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Head Start ELOF",
        "code": "P-SE 8",
        "title": "Emotional Functioning"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 1",
+       "title": "Emotional and Behavioral Self-Regulation"
       }
      ],
      "paper": [
@@ -31199,6 +31199,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -31431,6 +31443,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -31860,16 +31884,22 @@
      "objective": "Children match workers to what they make: the builder builds a house and the cook makes bread.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 13",
+       "title": "Creativity"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 4",
+       "title": "Relationships with Other Children"
+      },
+      {
        "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-LC 7",
-       "title": "Vocabulary"
       }
      ],
      "paper": [
@@ -32152,6 +32182,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -32329,16 +32371,16 @@
      "objective": "Children learn that families keep special days in different ways and match a tradition to each family picture.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 11",
+       "title": "Sense of Identity and Belonging"
+      },
+      {
        "rel": "prepares",
        "framework": "C3 Framework",
        "code": "D2.Geo.6.K-2",
        "title": "Human-Environment Interaction: Place, Regions, and Culture"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-SE 11",
-       "title": "Sense of Identity and Belonging"
       }
      ],
      "paper": [
@@ -32456,6 +32498,12 @@
        "framework": "Head Start ELOF",
        "code": "P-LC 7",
        "title": "Vocabulary"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 9",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
       },
       {
        "rel": "ahead",
@@ -34010,16 +34058,22 @@
      "objective": "Children match workers to the job they do for people: the mail carrier brings the mail and the barber cuts hair.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 13",
+       "title": "Creativity"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 4",
+       "title": "Relationships with Other Children"
+      },
+      {
        "rel": "ahead",
        "framework": "C3 Framework",
        "code": "D2.Eco.3.K-2",
        "title": "Exchange and Markets"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-LC 7",
-       "title": "Vocabulary"
       }
      ],
      "paper": [
@@ -34059,6 +34113,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -34218,22 +34284,22 @@
      "objective": "Children tell kind acts (sharing, taking turns, helping) from unkind ones and practice them.",
      "standards": [
       {
-       "rel": "ahead",
-       "framework": "C3 Framework",
-       "code": "D2.Civ.7.K-2",
-       "title": "Participation and Deliberation: Applying Civic Virtues and Democratic Principles"
-      },
-      {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Head Start ELOF",
        "code": "P-SE 5",
        "title": "Relationships with Other Children"
       },
       {
-       "rel": "prepares",
+       "rel": "teaches",
        "framework": "Head Start ELOF",
        "code": "P-ATL 4",
        "title": "Emotional and Behavioral Self-Regulation"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SE 7",
+       "title": "Emotional Functioning"
       }
      ],
      "paper": [
@@ -34829,6 +34895,12 @@
        "title": "Vocabulary"
       },
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 9",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
        "rel": "ahead",
        "framework": "Common Core",
        "code": "L.K.5.a",
@@ -35209,16 +35281,22 @@
      "objective": "Children find out that a plant needs water and light to grow and circle the plant that gets both.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 4",
+       "title": "Reasoning and Problem-Solving"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 5",
+       "title": "Reasoning and Problem-Solving"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-LS1-1",
        "title": null
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-SCI 4",
-       "title": "Reasoning and Problem-Solving"
       }
      ],
      "paper": [
@@ -35499,6 +35577,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -35755,6 +35845,18 @@
        "framework": "Head Start ELOF",
        "code": "P-PMP 3",
        "title": "Fine Motor"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-ATL 7",
+       "title": "Cognitive Self-Regulation (Executive Functioning)"
+      },
+      {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-PMP 2",
+       "title": "Gross Motor"
       }
      ],
      "paper": [
@@ -36656,6 +36758,12 @@
      "objective": "Children feel things in the sun and in the shade and find out that the sun makes them warmer.",
      "standards": [
       {
+       "rel": "teaches",
+       "framework": "Head Start ELOF",
+       "code": "P-SCI 6",
+       "title": "Reasoning and Problem-Solving"
+      },
+      {
        "rel": "ahead",
        "framework": "NGSS",
        "code": "K-PS3-1",
@@ -36666,12 +36774,6 @@
        "framework": "Head Start ELOF",
        "code": "P-SCI 1",
        "title": "Scientific Inquiry"
-      },
-      {
-       "rel": "prepares",
-       "framework": "Head Start ELOF",
-       "code": "P-SCI 6",
-       "title": "Reasoning and Problem-Solving"
       }
      ],
      "paper": [
@@ -38128,6 +38230,7 @@
       "Addition pyramids (number walls)"
      ],
      "standards": [
+      "1.OA.A.2",
       "1.OA.B.3",
       "1.OA.B.4",
       "1.OA.C.6",
@@ -40301,6 +40404,7 @@
       "D2.Geo.1.K-2",
       "D2.Geo.2.K-2",
       "D2.Geo.5.K-2",
+      "D2.Geo.8.K-2",
       "D2.Geo.9.K-2"
      ]
     },
@@ -40586,6 +40690,8 @@
       "Back to School: Pencil Paths and Our Classroom"
      ],
      "standards": [
+      "P-ATL 2",
+      "P-ATL 3",
       "P-LC 6",
       "P-MATH 4",
       "P-PMP 3"
@@ -40609,7 +40715,8 @@
       "P-MATH 4",
       "P-PMP 3",
       "P-SCI 1",
-      "P-SE 9"
+      "P-SE 9",
+      "P-SE 10"
      ],
      "month": "September"
     },
@@ -40627,10 +40734,12 @@
       "Feelings Faces Pencil Paths: Lines and Crosses"
      ],
      "standards": [
+      "P-ATL 1",
       "P-LC 6",
       "P-MATH 4",
       "P-PMP 3",
-      "P-SE 6"
+      "P-SE 6",
+      "P-SE 8"
      ],
      "month": "September"
     },
@@ -40690,9 +40799,11 @@
       "Community Helpers Maze: The Firefighter and the Truck"
      ],
      "standards": [
+      "P-ATL 7",
       "P-LC 6",
       "P-LC 7",
       "P-MATH 1",
+      "P-PMP 2",
       "P-PMP 3"
      ],
      "month": "October"
@@ -40711,9 +40822,11 @@
       "Farm Mazes: Hen, Horse, and Babies and Mothers"
      ],
      "standards": [
+      "P-ATL 7",
       "P-LC 6",
       "P-LC 7",
       "P-MATH 1",
+      "P-PMP 2",
       "P-PMP 3"
      ],
      "month": "October"
@@ -40753,9 +40866,11 @@
       "Construction Tools: Pencil Paths and Tool Shapes"
      ],
      "standards": [
+      "P-ATL 13",
       "P-LC 6",
       "P-MATH 3",
-      "P-PMP 3"
+      "P-PMP 3",
+      "P-SE 4"
      ],
      "month": "November"
     },
@@ -40773,9 +40888,11 @@
       "Pets Mazes: The Puppy's Ball and the Kitten's Milk"
      ],
      "standards": [
+      "P-ATL 7",
       "P-LC 6",
       "P-LC 7",
       "P-MATH 1",
+      "P-PMP 2",
       "P-PMP 3"
      ],
      "month": "November"
@@ -40796,7 +40913,8 @@
      "standards": [
       "P-LC 6",
       "P-MATH 5",
-      "P-PMP 3"
+      "P-PMP 3",
+      "P-SE 11"
      ],
      "month": "November"
     },
@@ -40814,6 +40932,7 @@
       "Toys Pencil Paths in Color and Black and White"
      ],
      "standards": [
+      "P-ATL 9",
       "P-LC 7",
       "P-MATH 8",
       "P-PMP 3",
@@ -40942,9 +41061,13 @@
       "Post Office Maze: Help the Mail Carrier"
      ],
      "standards": [
+      "P-ATL 7",
+      "P-ATL 13",
       "P-LC 6",
       "P-MATH 4",
-      "P-PMP 3"
+      "P-PMP 2",
+      "P-PMP 3",
+      "P-SE 4"
      ],
      "month": "February"
     },
@@ -40962,9 +41085,12 @@
       "Valentine Pencil Paths: Hearts, Slants and Crosses"
      ],
      "standards": [
+      "P-ATL 4",
       "P-LC 6",
       "P-MATH 4",
-      "P-PMP 3"
+      "P-PMP 3",
+      "P-SE 5",
+      "P-SE 7"
      ],
      "month": "February"
     },
@@ -41026,6 +41152,7 @@
       "Transportation Tracing: Bus, Balloon and Helicopter"
      ],
      "standards": [
+      "P-ATL 9",
       "P-LC 7",
       "P-MATH 8",
       "P-PMP 3"
@@ -41048,7 +41175,9 @@
      "standards": [
       "P-LC 6",
       "P-MATH 4",
-      "P-PMP 3"
+      "P-PMP 3",
+      "P-SCI 4",
+      "P-SCI 5"
      ],
      "month": "March"
     },
@@ -41066,9 +41195,11 @@
       "Bugs Mazes: The Ladybug and the Bee"
      ],
      "standards": [
+      "P-ATL 7",
       "P-LC 6",
       "P-LC 7",
       "P-MATH 5",
+      "P-PMP 2",
       "P-PMP 3"
      ],
      "month": "April"
@@ -41087,8 +41218,10 @@
       "Spring Mazes: Babies, Mothers and Nests"
      ],
      "standards": [
+      "P-ATL 7",
       "P-LC 6",
       "P-MATH 1",
+      "P-PMP 2",
       "P-PMP 3",
       "P-SCI 3"
      ],
@@ -41171,7 +41304,8 @@
      "standards": [
       "P-LIT 4",
       "P-MATH 4",
-      "P-PMP 3"
+      "P-PMP 3",
+      "P-SCI 6"
      ],
      "month": "May"
     },

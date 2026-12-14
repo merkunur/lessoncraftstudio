@@ -1,46 +1,603 @@
 {
  "$comment": "The preschool crosswalk (English C1, 2026-12-14), written by hand from the official text of the Head Start Early Learning Outcomes Framework (2015): every teaching point the 30 preschool theme units (grade P) hand out → the ELOF preschool goals it `teaches` or `prepares`, judged against each goal's indicators 'By 60 Months'. Strict: `teaches` only where the point's own pages do what the goal or one of its indicators asks; a goal about behaviour (following rules, resolving conflicts, managing emotions) that a page can only make the child aware of is `prepares`. ELOF goals no point teaches stay unmapped. scripts/curricula/build-en.js adds each row's grade (P) and writes crosswalk.json.",
  "points": {
-  "K:word-picture-match": { "rows": [{ "id": "P-LC 6", "rel": "teaches" }, { "id": "P-LIT 2", "rel": "prepares" }], "why": "Picture-word cards, bingo and word searches of the theme's words build the domain-specific vocabulary of P-LC 6; matching a printed word to its picture prepares the idea that a written word is a group of letters that names something (P-LIT 2)." },
-  "K:ordinal-position": { "rows": [{ "id": "P-MATH 4", "rel": "teaches" }], "why": "Finding the 1st to the 10th in a line is the P-MATH 4 indicator 'identifies and uses numbers related to order or position from first to tenth'." },
-  "K:class-rules": { "rows": [{ "id": "P-ATL 2", "rel": "prepares" }], "why": "Telling the picture that follows a class rule from the one that does not builds awareness of the rules; following them in the room (P-ATL 2) is behaviour a page can only prepare." },
-  "K:pre-writing-strokes": { "rows": [{ "id": "P-PMP 3", "rel": "teaches" }, { "id": "P-LIT 6", "rel": "prepares" }], "why": "Tracing lines, zigzags, loops and picture paths with a pencil trains the small-muscle control and tool grip of P-PMP 3, and prepares the marks of early writing (P-LIT 6)." },
-  "K:all-about-me-personal": { "rows": [{ "id": "P-SE 9", "rel": "teaches" }, { "id": "P-SE 10", "rel": "prepares" }, { "id": "P-LIT 6", "rel": "prepares" }], "why": "A self-portrait with my favourite things and the things I can do is the P-SE 9 indicator 'describes self using several different characteristics'; it prepares positive words about self (P-SE 10) and drawing/writing for a purpose (P-LIT 6)." },
-  "K:compare-groups": { "rows": [{ "id": "P-MATH 4", "rel": "teaches" }], "why": "Saying which of two groups has more, fewer or the same is the first P-MATH 4 indicator, word for word." },
-  "K:five-senses": { "rows": [{ "id": "P-SCI 1", "rel": "teaches" }], "why": "Matching each experience to the body part we use identifies the five senses, the first P-SCI 1 indicator." },
-  "K:feelings": { "rows": [{ "id": "P-SE 6", "rel": "teaches" }, { "id": "P-SE 8", "rel": "prepares" }, { "id": "P-ATL 1", "rel": "prepares" }], "why": "Reading feelings in faces and naming them is the P-SE 6 indicator 'recognizes and labels basic emotions in books or photographs'; naming a feeling is the first coping strategy, so it prepares managing emotions (P-SE 8 = P-ATL 1)." },
-  "K:count-how-many": { "rows": [{ "id": "P-MATH 3", "rel": "teaches" }, { "id": "P-MATH 5", "rel": "teaches" }], "why": "Counting a set and answering 'how many?' is P-MATH 3; naming, writing and matching the numeral to the set is P-MATH 5." },
-  "K:many-kinds-of-families": { "rows": [{ "id": "P-SE 11", "rel": "prepares" }], "why": "Seeing that families come in many kinds and naming the people who care for me prepares the child's sense of belonging to a family (P-SE 11); the page does not itself build that belonging." },
-  "K:story-sequencing": { "rows": [{ "id": "P-LIT 4", "rel": "teaches" }], "why": "Putting story pictures in order (first, next, last) is the P-LIT 4 indicator 're-tells … putting events in the appropriate sequence'." },
-  "K:compare-size-extremes": { "rows": [{ "id": "P-MATH 8", "rel": "teaches" }], "why": "Finding the biggest, tallest or longest in a row compares objects by a measurable attribute with comparative language, as P-MATH 8 asks." },
-  "K:fruit-vegetable": { "rows": [{ "id": "P-LC 7", "rel": "teaches" }, { "id": "P-SCI 3", "rel": "prepares" }], "why": "Sorting pictures into fruits and vegetables is the P-LC 7 indicator 'categorizes words or objects'; which part of the plant we eat prepares sorting natural things by their parts (P-SCI 3)." },
-  "K:dot-to-dot-sequence": { "rows": [{ "id": "P-MATH 1", "rel": "teaches" }, { "id": "P-PMP 3", "rel": "prepares" }], "why": "Joining the dots 1 to 20 in order follows the count sequence of P-MATH 1 (to at least 20); drawing the joining lines prepares pencil control (P-PMP 3)." },
-  "K:community-helpers": { "rows": [{ "id": "P-LC 7", "rel": "teaches" }, { "id": "P-SE 11", "rel": "prepares" }], "why": "Matching each helper to the tools of the job is the P-LC 7 example 'sorting a hard hat, machines, and tools into the construction group'; knowing the helpers of one's town prepares belonging to a community (P-SE 11)." },
-  "K:mazes": { "rows": [{ "id": "P-PMP 3", "rel": "teaches" }], "why": "Drawing a path through a maze without crossing the walls is the hand-eye coordination and pencil control of P-PMP 3." },
-  "K:animal-groups-homes": { "rows": [{ "id": "P-LC 7", "rel": "teaches" }, { "id": "P-SCI 3", "rel": "prepares" }], "why": "Sorting pets, farm and wild animals is the P-LC 7 example 'giving many examples of farm animals … both wild animals'; where each animal lives prepares sorting organisms by what they need (P-SCI 3)." },
-  "K:heavy-light": { "rows": [{ "id": "P-MATH 8", "rel": "teaches" }], "why": "Saying which is heavier or lighter compares objects by weight with comparative language, the P-MATH 8 indicators." },
-  "K:seasons": { "rows": [{ "id": "P-SCI 3", "rel": "teaches" }, { "id": "P-SCI 1", "rel": "prepares" }], "why": "Sorting pictures and clothes by season categorizes observable phenomena (P-SCI 3); the tree through the year prepares observing and describing change over time (P-SCI 1)." },
-  "K:conservation": { "rows": [{ "id": "P-MATH 3", "rel": "teaches" }], "why": "Counting the same objects lined up and spread out and finding the same number is the P-MATH 3 indicator 'the last number said represents the number of objects in a set', counted in a scattered configuration." },
-  "K:goods-and-services": { "rows": [{ "id": "P-LC 7", "rel": "prepares" }], "why": "The ELOF has no economics; sorting workers into those who make a thing and those who do a job for us only prepares the word categories of P-LC 7." },
-  "K:numeral-formation": { "rows": [{ "id": "P-MATH 5", "rel": "teaches" }, { "id": "P-PMP 3", "rel": "prepares" }], "why": "Tracing and writing the numerals is the P-MATH 5 indicator 'recognizes and, with support, writes some numerals up to 10'; it prepares pencil control (P-PMP 3)." },
-  "K:family-traditions": { "rows": [{ "id": "P-SE 11", "rel": "prepares" }], "why": "Naming the traditions families keep, and my own family's, prepares the P-SE 11 indicator 'identifies self as being a part of different groups, such as family … culture'." },
-  "K:category-sort": { "rows": [{ "id": "P-LC 7", "rel": "teaches" }], "why": "Sorting pictures into two or more groups by category is the P-LC 7 indicator 'categorizes words or objects'." },
-  "K:push-pull": { "rows": [{ "id": "P-SCI 3", "rel": "teaches" }], "why": "Sorting actions into pushes and pulls categorizes observable events by what they do, as P-SCI 3 asks." },
-  "K:weather-temperature": { "rows": [{ "id": "P-SCI 1", "rel": "teaches" }, { "id": "P-SCI 3", "rel": "prepares" }], "why": "Naming the weather with words and symbols and keeping a week of weather observes and describes events (P-SCI 1); reading cold, warm and hot on a thermometer prepares using measurement tools (P-SCI 3)." },
-  "K:word-sentence-tracing": { "rows": [{ "id": "P-LIT 6", "rel": "teaches" }, { "id": "P-LIT 2", "rel": "prepares" }], "why": "Tracing and copying words and short sentences left to right is the P-LIT 6 indicator 'copying simple words' with the print conventions it names; it prepares 'written words are made up of a group of individual letters' (P-LIT 2)." },
-  "K:before-after-back": { "rows": [{ "id": "P-MATH 1", "rel": "teaches" }, { "id": "P-MATH 6", "rel": "prepares" }], "why": "The number before and after, and counting back from 10, work the count sequence of P-MATH 1; counting back prepares the counting back for subtraction of P-MATH 6." },
-  "K:day-night": { "rows": [{ "id": "P-SCI 3", "rel": "teaches" }], "why": "Sorting what belongs to the day sky and to the night categorizes observable phenomena, as P-SCI 3 asks." },
-  "K:hot-cold-places": { "rows": [{ "id": "P-SCI 3", "rel": "teaches" }], "why": "Sorting clothes and outdoor activities into a hot place and a cold place categorizes them by function, a P-SCI 3 attribute." },
-  "K:healthy-food": { "rows": [{ "id": "P-PMP 5", "rel": "teaches" }], "why": "Sorting everyday foods from sometimes foods is the P-PMP 5 indicator 'identifies a variety of healthy and unhealthy foods'." },
-  "K:take-turns-share": { "rows": [{ "id": "P-SE 5", "rel": "prepares" }, { "id": "P-ATL 4", "rel": "prepares" }], "why": "Telling turn-taking, sharing and helping from unkind acts in pictures prepares the strategies of P-SE 5 and waiting for one's turn (P-ATL 4); using them with other children is behaviour a page cannot teach." },
-  "K:hygiene-habits": { "rows": [{ "id": "P-PMP 4", "rel": "teaches" }], "why": "Putting the hand-washing steps in order and matching each body-care job to its tool teaches the hygiene and self-care routines of P-PMP 4 (washing hands with soap and water, brushing teeth)." },
-  "K:weather-ready": { "rows": [{ "id": "P-PMP 6", "rel": "teaches" }], "why": "Choosing the safe thing to do in each kind of weather, storms included, is the P-PMP 6 indicator 'identifies, avoids, and alerts others to danger' and its basic safety rules." },
-  "K:transport-flying": { "rows": [{ "id": "P-LC 7", "rel": "teaches" }, { "id": "P-SCI 3", "rel": "prepares" }], "why": "Sorting vehicles into land, water and air is the P-LC 7 indicator 'categorizes words or objects'; things that fly prepares sorting by ability (P-SCI 3)." },
-  "K:plant-needs": { "rows": [{ "id": "P-SCI 4", "rel": "prepares" }], "why": "Knowing that plants need water and light is the background knowledge the P-SCI 4 indicator predicts from ('I think that plants need water to grow'); the page gives the knowledge, not the investigation." },
-  "K:animal-babies": { "rows": [{ "id": "P-SCI 3", "rel": "teaches" }], "why": "Matching each baby to its parent and saying how they are alike and different compares organisms by appearance, as P-SCI 3 asks." },
-  "K:one-more-one-less": { "rows": [{ "id": "P-MATH 3", "rel": "teaches" }, { "id": "P-MATH 6", "rel": "prepares" }], "why": "Adding one to a group and naming the new number is the P-MATH 3 indicator 'each successive number name refers to a quantity that is one larger'; taking one away prepares subtraction as taking away (P-MATH 6)." },
-  "K:animal-home": { "rows": [{ "id": "P-SCI 2", "rel": "prepares" }], "why": "Building a home with food, water and a place to hide gives the content words for what an animal needs, preparing the scientific talk of P-SCI 2." },
-  "K:land-and-water": { "rows": [{ "id": "P-SCI 1", "rel": "prepares" }], "why": "The ELOF has no geography; reading land and water on a globe only prepares the use of models to represent what we observe (P-SCI 1)." },
-  "K:sun-warms": { "rows": [{ "id": "P-SCI 1", "rel": "prepares" }, { "id": "P-SCI 6", "rel": "prepares" }], "why": "Saying that the sunny side is warmer than the shade prepares observing phenomena (P-SCI 1) and stating a cause and its effect (P-SCI 6); the page reports the result rather than letting the child measure it." }
+  "K:word-picture-match": {
+   "rows": [
+    {
+     "id": "P-LC 6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Picture-word cards, bingo and word searches of the theme's words build the domain-specific vocabulary of P-LC 6; matching a printed word to its picture prepares the idea that a written word is a group of letters that names something (P-LIT 2)."
+  },
+  "K:ordinal-position": {
+   "rows": [
+    {
+     "id": "P-MATH 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the 1st to the 10th in a line is the P-MATH 4 indicator 'identifies and uses numbers related to order or position from first to tenth'."
+  },
+  "K:class-rules": {
+   "rows": [
+    {
+     "id": "P-ATL 2",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling the picture that follows a class rule from the one that does not builds awareness of the rules; following them in the room (P-ATL 2) is behaviour a page can only prepare. P-ATL 2 (C2b): The Our Class Rules lesson practises the rules in the room (walking feet in the hallway, the clean-up song), builds a photo rule chart and checks that the child walks inside and helps clean up when asked. P-ATL 3 (C2b): The same lesson's clean-up routine (tip out the blocks, put every block back, talk about toys left on the floor) teaches putting materials away and using them with care, the P-ATL 3 indicators."
+  },
+  "K:pre-writing-strokes": {
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing lines, zigzags, loops and picture paths with a pencil trains the small-muscle control and tool grip of P-PMP 3, and prepares the marks of early writing (P-LIT 6)."
+  },
+  "K:all-about-me-personal": {
+   "rows": [
+    {
+     "id": "P-SE 9",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 10",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "A self-portrait with my favourite things and the things I can do is the P-SE 9 indicator 'describes self using several different characteristics'; it prepares positive words about self (P-SE 10) and drawing/writing for a purpose (P-LIT 6). P-SE 10 (C2b): The lesson reads a book about a child proud of what they can do, has children stand for each thing they can do, check the I Can page and say why they like their favorite thing: expressing confidence in own skills."
+  },
+  "K:compare-groups": {
+   "rows": [
+    {
+     "id": "P-MATH 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying which of two groups has more, fewer or the same is the first P-MATH 4 indicator, word for word."
+  },
+  "K:five-senses": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each experience to the body part we use identifies the five senses, the first P-SCI 1 indicator."
+  },
+  "K:feelings": {
+   "rows": [
+    {
+     "id": "P-SE 6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 8",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading feelings in faces and naming them is the P-SE 6 indicator 'recognizes and labels basic emotions in books or photographs'; naming a feeling is the first coping strategy, so it prepares managing emotions (P-SE 8 = P-ATL 1). P-ATL 1 (C2b): The Feelings lesson builds a feelings corner with a calm-down bottle, teaches one calm-down tool (smell the flower, blow out the candle) and checks that the child uses it when a feeling is big: a strategy for managing emotions, not just naming them. P-SE 8 (C2b): Same goal text as P-ATL 1: the Feelings lesson teaches and checks a calm-down tool the child uses on their own when a feeling is big."
+  },
+  "K:count-how-many": {
+   "rows": [
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting a set and answering 'how many?' is P-MATH 3; naming, writing and matching the numeral to the set is P-MATH 5."
+  },
+  "K:many-kinds-of-families": {
+   "rows": [
+    {
+     "id": "P-SE 11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Seeing that families come in many kinds and naming the people who care for me prepares the child's sense of belonging to a family (P-SE 11); the page does not itself build that belonging."
+  },
+  "K:story-sequencing": {
+   "rows": [
+    {
+     "id": "P-LIT 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting story pictures in order (first, next, last) is the P-LIT 4 indicator 're-tells … putting events in the appropriate sequence'."
+  },
+  "K:compare-size-extremes": {
+   "rows": [
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the biggest, tallest or longest in a row compares objects by a measurable attribute with comparative language, as P-MATH 8 asks."
+  },
+  "K:fruit-vegetable": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting pictures into fruits and vegetables is the P-LC 7 indicator 'categorizes words or objects'; which part of the plant we eat prepares sorting natural things by their parts (P-SCI 3)."
+  },
+  "K:dot-to-dot-sequence": {
+   "rows": [
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-PMP 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Joining the dots 1 to 20 in order follows the count sequence of P-MATH 1 (to at least 20); drawing the joining lines prepares pencil control (P-PMP 3)."
+  },
+  "K:community-helpers": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 11",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Matching each helper to the tools of the job is the P-LC 7 example 'sorting a hard hat, machines, and tools into the construction group'; knowing the helpers of one's town prepares belonging to a community (P-SE 11)."
+  },
+  "K:mazes": {
+   "rows": [
+    {
+     "id": "P-PMP 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-PMP 2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing a path through a maze without crossing the walls is the hand-eye coordination and pencil control of P-PMP 3. P-ATL 7 (C2b): Every maze lesson teaches what to do after a failed try (\"Oops, turn around and try another way\") and checks that the child goes back at dead ends and reaches the goal: persisting after an attempt fails. P-PMP 2 (C2b): Each maze lesson first walks or crawls the maze with the body (tape roads, a puppy path through hoops and around cones, a block maze) without leaving the road: using what one sees to guide movement around obstacles."
+  },
+  "K:animal-groups-homes": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting pets, farm and wild animals is the P-LC 7 example 'giving many examples of farm animals … both wild animals'; where each animal lives prepares sorting organisms by what they need (P-SCI 3)."
+  },
+  "K:heavy-light": {
+   "rows": [
+    {
+     "id": "P-MATH 8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying which is heavier or lighter compares objects by weight with comparative language, the P-MATH 8 indicators."
+  },
+  "K:seasons": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting pictures and clothes by season categorizes observable phenomena (P-SCI 3); the tree through the year prepares observing and describing change over time (P-SCI 1)."
+  },
+  "K:conservation": {
+   "rows": [
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting the same objects lined up and spread out and finding the same number is the P-MATH 3 indicator 'the last number said represents the number of objects in a set', counted in a scattered configuration."
+  },
+  "K:goods-and-services": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "prepares"
+    },
+    {
+     "id": "P-ATL 13",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "The ELOF has no economics; sorting workers into those who make a thing and those who do a job for us only prepares the word categories of P-LC 7. P-ATL 13 (C2b): Both preschool lessons of this point are pretend play with roles (mail carrier, barber with a toy comb, baker; builders, carriers and painters of a class house), which is the P-ATL 13 indicator 'acts out roles in pretend play'. P-SE 4 (C2b): The construction lesson builds one class house in which every child has a job (carrier, builder, painter): cooperative play toward a shared goal, as P-SE 4 asks."
+  },
+  "K:numeral-formation": {
+   "rows": [
+    {
+     "id": "P-MATH 5",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-PMP 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing and writing the numerals is the P-MATH 5 indicator 'recognizes and, with support, writes some numerals up to 10'; it prepares pencil control (P-PMP 3)."
+  },
+  "K:family-traditions": {
+   "rows": [
+    {
+     "id": "P-SE 11",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the traditions families keep, and my own family's, prepares the P-SE 11 indicator 'identifies self as being a part of different groups, such as family … culture'. P-SE 11 (C2b): Families bring a photo or object from a special day, and each child draws their own family's special day and tells the class: the child identifies as part of a family and its culture, the P-SE 11 indicator."
+  },
+  "K:category-sort": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting pictures into two or more groups by category is the P-LC 7 indicator 'categorizes words or objects'. P-ATL 9 (C2b): The child sorts the same toy vehicles by kind, then again by where they go, then by fly, float or roll, saying the new rule each time: switching rules on the same set is the classic preschool flexibility task."
+  },
+  "K:push-pull": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting actions into pushes and pulls categorizes observable events by what they do, as P-SCI 3 asks."
+  },
+  "K:weather-temperature": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Naming the weather with words and symbols and keeping a week of weather observes and describes events (P-SCI 1); reading cold, warm and hot on a thermometer prepares using measurement tools (P-SCI 3)."
+  },
+  "K:word-sentence-tracing": {
+   "rows": [
+    {
+     "id": "P-LIT 6",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-LIT 2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Tracing and copying words and short sentences left to right is the P-LIT 6 indicator 'copying simple words' with the print conventions it names; it prepares 'written words are made up of a group of individual letters' (P-LIT 2)."
+  },
+  "K:before-after-back": {
+   "rows": [
+    {
+     "id": "P-MATH 1",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The number before and after, and counting back from 10, work the count sequence of P-MATH 1; counting back prepares the counting back for subtraction of P-MATH 6."
+  },
+  "K:day-night": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what belongs to the day sky and to the night categorizes observable phenomena, as P-SCI 3 asks."
+  },
+  "K:hot-cold-places": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting clothes and outdoor activities into a hot place and a cold place categorizes them by function, a P-SCI 3 attribute."
+  },
+  "K:healthy-food": {
+   "rows": [
+    {
+     "id": "P-PMP 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting everyday foods from sometimes foods is the P-PMP 5 indicator 'identifies a variety of healthy and unhealthy foods'."
+  },
+  "K:take-turns-share": {
+   "rows": [
+    {
+     "id": "P-SE 5",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-ATL 4",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SE 7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling turn-taking, sharing and helping from unkind acts in pictures prepares the strategies of P-SE 5 and waiting for one's turn (P-ATL 4); using them with other children is behaviour a page cannot teach. P-ATL 4 (C2b): Sand-timer turns with one special toy and the puppet that grabs the crayons teach the child to wait for a turn and control actions and words when two children want the same thing; the check is taking turns with a toy. P-SE 5 (C2b): In the puppet show one puppet grabs the crayons and the children show it how to ask and share, then use sand-timer turns: the turn-taking and asking strategies P-SE 5 names for resolving a conflict. P-SE 7 (C2b): The lesson's helping-hands routine practises helping a friend who falls or drops their things, and the friendship chart names kind acts: showing care and concern toward others."
+  },
+  "K:hygiene-habits": {
+   "rows": [
+    {
+     "id": "P-PMP 4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting the hand-washing steps in order and matching each body-care job to its tool teaches the hygiene and self-care routines of P-PMP 4 (washing hands with soap and water, brushing teeth)."
+  },
+  "K:weather-ready": {
+   "rows": [
+    {
+     "id": "P-PMP 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the safe thing to do in each kind of weather, storms included, is the P-PMP 6 indicator 'identifies, avoids, and alerts others to danger' and its basic safety rules."
+  },
+  "K:transport-flying": {
+   "rows": [
+    {
+     "id": "P-LC 7",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 3",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Sorting vehicles into land, water and air is the P-LC 7 indicator 'categorizes words or objects'; things that fly prepares sorting by ability (P-SCI 3)."
+  },
+  "K:plant-needs": {
+   "rows": [
+    {
+     "id": "P-SCI 4",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-SCI 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Knowing that plants need water and light is the background knowledge the P-SCI 4 indicator predicts from ('I think that plants need water to grow'); the page gives the knowledge, not the investigation. P-SCI 4 (C2b): The lesson plants two sprouted beans, one in the light and one in the dark, asks children to guess what will happen, and has them look and draw every day: making a prediction and gathering information. P-SCI 5 (C2b): The same lesson is a whole investigation the children carry out with the adult: two cups watered the same, one change (light or dark), observed for a week."
+  },
+  "K:animal-babies": {
+   "rows": [
+    {
+     "id": "P-SCI 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each baby to its parent and saying how they are alike and different compares organisms by appearance, as P-SCI 3 asks."
+  },
+  "K:one-more-one-less": {
+   "rows": [
+    {
+     "id": "P-MATH 3",
+     "rel": "teaches"
+    },
+    {
+     "id": "P-MATH 6",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Adding one to a group and naming the new number is the P-MATH 3 indicator 'each successive number name refers to a quantity that is one larger'; taking one away prepares subtraction as taking away (P-MATH 6)."
+  },
+  "K:animal-home": {
+   "rows": [
+    {
+     "id": "P-SCI 2",
+     "rel": "prepares"
+    }
+   ],
+   "why": "Building a home with food, water and a place to hide gives the content words for what an animal needs, preparing the scientific talk of P-SCI 2."
+  },
+  "K:land-and-water": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "prepares"
+    }
+   ],
+   "why": "The ELOF has no geography; reading land and water on a globe only prepares the use of models to represent what we observe (P-SCI 1)."
+  },
+  "K:sun-warms": {
+   "rows": [
+    {
+     "id": "P-SCI 1",
+     "rel": "prepares"
+    },
+    {
+     "id": "P-SCI 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying that the sunny side is warmer than the shade prepares observing phenomena (P-SCI 1) and stating a cause and its effect (P-SCI 6); the page reports the result rather than letting the child measure it. P-SCI 6 (C2b): Children feel the ball and sand left in the sun and in the shade, record which is warmer on the page (red and blue), and say the conclusion that things in the sun get warmer."
+  },
+  "K:space-bubble": {
+   "rows": [
+    {
+     "id": "P-ATL 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-ATL 5 (C2b): Ask before touching, accept no, and stop at once when someone says \"Stop, please\" is impulse control taught as a rule the child practises; the K-710 page works with pictures for the 4s and 5s."
+  },
+  "K:spot-the-difference": {
+   "rows": [
+    {
+     "id": "P-ATL 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-ATL 6 (C2b): A find-the-differences page asks the child to keep looking, alone, until every difference is found: sustained attention with minimal adult support, practised and checked (how many found)."
+  },
+  "K:kind-words": {
+   "rows": [
+    {
+     "id": "P-SE 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-SE 3 (C2b): Telling a kind act from an unkind one and using kind words and kind hands with classmates teaches the positive interactions P-SE 3 asks for; it joins the friendship unit's kind-words circle and friendship chart."
+  },
+  "K:make-the-sentence-longer": {
+   "rows": [
+    {
+     "id": "P-LC 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-LC 5 (C2b): Saying a complete sentence about a picture and making it longer with where and when words is the P-LC 5 indicator of longer, more detailed sentences; the K-657 page is oral work with pictures."
+  },
+  "K:count-syllables": {
+   "rows": [
+    {
+     "id": "P-LIT 1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-LIT 1 (C2b): Counting the syllables of picture words and sorting the pictures by syllable count teaches that spoken words are made of smaller parts; the zoo unit already claps li-on, el-e-phant, ar-ma-dil-lo."
+  },
+  "K:left-to-right": {
+   "rows": [
+    {
+     "id": "P-LIT 2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-LIT 2 (C2b): Following print left to right and top to bottom, with the return sweep and page by page, teaches the conventions of print P-LIT 2 names; the post office unit adds that print carries a message."
+  },
+  "K:beginning-sounds": {
+   "rows": [
+    {
+     "id": "P-LIT 3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-LIT 3 (C2b): Letter-of-the-week pages tie a letter to its sound and sort pictures by that sound, the P-LIT 3 indicators; the space unit already says rocket starts with /r/ and planet with /p/."
+  },
+  "K:story-questions": {
+   "rows": [
+    {
+     "id": "P-LIT 5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-LIT 5 (C2b): Answering who, where, what and how questions about a story heard aloud and asking one's own question is P-LIT 5 word for word; the unit is whichever theme matches the K-652 story."
+  },
+  "K:subitize": {
+   "rows": [
+    {
+     "id": "P-MATH 2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-MATH 2 (C2b): Recognising small quantities and dot, dice and frame arrangements at a glance is the subitizing of P-MATH 2; ladybug dots in the bugs unit are its natural context."
+  },
+  "K:take-away": {
+   "rows": [
+    {
+     "id": "P-MATH 6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-MATH 6 (C2b): The pond unit's One More lesson already adds to a group; a take-away lesson (frogs jump off the log, cross out and count how many are left on a ten-frame) completes adding to and taking away from with objects."
+  },
+  "K:patterns": {
+   "rows": [
+    {
+     "id": "P-MATH 7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-MATH 7 (C2b): Extending AB, ABC and AABB patterns and filling the missing element is the P-MATH 7 indicator; leaf and acorn patterns from the fall walk give it real objects first."
+  },
+  "K:shape-naming": {
+   "rows": [
+    {
+     "id": "P-MATH 9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-MATH 9 (C2b): Naming 2D shapes in any orientation and counting the triangles and squares in a figure identifies and describes shapes; the construction unit already builds square, triangle and diamond walls (composing)."
+  },
+  "K:position-words": {
+   "rows": [
+    {
+     "id": "P-MATH 10",
+     "rel": "teaches"
+    }
+   ],
+   "why": "P-MATH 10 (C2b): On, under, beside, inside, outside, top, middle and bottom are the position words of P-MATH 10; toys placed in and around a toy box give it real objects."
+  }
  }
 }

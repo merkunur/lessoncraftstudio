@@ -643,8 +643,8 @@
    "metaDescription": "First grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 24,
-    "taught": 21,
-    "near": 1,
+    "taught": 22,
+    "near": 0,
     "open": 2,
     "lessons": 51
    },
@@ -689,9 +689,8 @@
       },
       {
        "code": "1.OA.A.2",
-       "state": "near",
+       "state": "taught",
        "text": "Children add three groups of pictures and write the total, adding an easy pair first.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
@@ -1191,10 +1190,10 @@
    "metaDescription": "Second grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 28,
-    "taught": 25,
-    "near": 2,
+    "taught": 27,
+    "near": 0,
     "open": 1,
-    "lessons": 58
+    "lessons": 54
    },
    "groups": [
     {
@@ -1237,16 +1236,15 @@
       },
       {
        "code": "2.OA.B.2",
-       "state": "near",
-       "text": "Children find a sum such as 6 + 7 by using a double and one more (6 + 6 + 1), with sums within 20.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children add and subtract within 10 without counting every time, using facts they know and facts they can figure out.",
        "lessons": [
         {
-         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
-         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
          "unitGrade": "1",
-         "n": 2,
-         "title": "Near doubles"
+         "n": 7,
+         "title": "Fact fluency within 10"
         },
         {
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
@@ -1266,8 +1264,8 @@
          "unit": "fact-strategies-within-20-grade-2-unit",
          "unitTitle": "Fact Strategies Within 20",
          "unitGrade": "2",
-         "n": 2,
-         "title": "Doubles and near doubles"
+         "n": 3,
+         "title": "Use ten to subtract"
         }
        ]
       },
@@ -1671,9 +1669,8 @@
       },
       {
        "code": "2.MD.D.9",
-       "state": "near",
+       "state": "taught",
        "text": "Children count the X marks above each number on a line plot and write how many there are.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "graphs-and-grids-grade-2-unit",
@@ -1795,8 +1792,8 @@
    "metaDescription": "Third grade math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 34,
-    "taught": 30,
-    "near": 1,
+    "taught": 31,
+    "near": 0,
     "open": 3,
     "lessons": 50
    },
@@ -2283,9 +2280,8 @@
       },
       {
        "code": "3.MD.B.4",
-       "state": "near",
+       "state": "taught",
        "text": "Children read a line plot whose number line is marked in halves and write how many X marks stand above each number.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "shapes-and-data-grade-3-unit",
@@ -10439,8 +10435,8 @@
    "metaDescription": "Social studies standards checklist for grades K-2: each C3 Framework indicator by code, with the lessons and worksheets that teach it and any not covered yet.",
    "counts": {
     "objectives": 48,
-    "taught": 43,
-    "near": 4,
+    "taught": 44,
+    "near": 3,
     "open": 1,
     "lessons": 52
    },
@@ -10955,9 +10951,8 @@
       },
       {
        "code": "D2.Geo.8.K-2",
-       "state": "near",
+       "state": "taught",
        "text": "Children compare pictures of a big city, a suburb, and a farm town, read short sentences about how people there live, travel, and get food, and write the letter of the community each sentence tells about.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "maps-and-places-grade-1-social-studies-unit",
@@ -11637,10 +11632,10 @@
    "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet.",
    "counts": {
     "objectives": 33,
-    "taught": 28,
-    "near": 3,
+    "taught": 30,
+    "near": 1,
     "open": 2,
-    "lessons": 33
+    "lessons": 32
    },
    "groups": [
     {
@@ -11856,17 +11851,9 @@
      "items": [
       {
        "code": "4.2.1",
-       "state": "near",
+       "state": "taught",
        "text": "Children practice three calm-down tools and ask for what they need with \"I need a break, please.\" and \"Can you help me?\"",
-       "rel": "prepares",
        "lessons": [
-        {
-         "unit": "my-feelings-and-my-friends-kindergarten-unit",
-         "unitTitle": "My Feelings and My Friends",
-         "unitGrade": "K",
-         "n": 1,
-         "title": "How Do I Feel? Naming Feelings"
-        },
         {
          "unit": "my-feelings-and-my-friends-kindergarten-unit",
          "unitTitle": "My Feelings and My Friends",
@@ -12042,9 +12029,8 @@
       },
       {
        "code": "6.2.5",
-       "state": "near",
+       "state": "taught",
        "text": "Children sort the steps of brushing teeth, choose the ways that stop germs, and keep a habit chart at home for a week.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "healthy-habits-and-healthy-food-grade-1-unit",

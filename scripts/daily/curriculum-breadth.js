@@ -85,7 +85,7 @@ function measure(loc, enUnits) {
       const owed = !NOT_OWED.has(subj);
       const hasUnits = subj === 'preschool' || subj === 'preschool-class' ? units.some((u) => u.grade === 'P' || u.grade === 'K')
         : subj === 'math-science' ? unitSubjects.has('math') || unitSubjects.has('world') : unitSubjects.has(grp(subj));
-      fws.push({ reg: r, key: fw.key, subject: subj, owed, hasUnits, n: leaves.length, taught: taught.length, near: near.length, ruled: ruled.length, open, mapped });
+      fws.push({ reg: r, key: fw.key, subject: subj, owed, hasUnits, n: leaves.length, taught: taught.length, near: near.length, nearNodes: near, ruled: ruled.length, open, mapped });
     }
   }
   // breadth against English

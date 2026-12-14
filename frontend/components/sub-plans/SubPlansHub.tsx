@@ -74,7 +74,7 @@ export default async function SubPlansHub({ locale, ui, packs, live, weeks = [] 
           <p className="un-hub-lead">{ui.hubLead}</p>
           {ui.verHubLine && packs.some((p) => p.versions?.length) ? <p className="un-hub-lead">{ui.verHubLine}</p> : null}
           <p className="un-facts">
-            <span>{fill(ui.hubFactPacks, { n: ordered.length })}</span>
+            <span>{fill(ui.hubFactPacks, { n: ordered.length + weeks.length })}</span>
           </p>
           <nav className="un-hub-jump" aria-label={ui.hubJumpTitle}>
             <ul>

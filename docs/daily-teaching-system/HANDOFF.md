@@ -37,6 +37,13 @@
    chosen in the unit's theme. TEKS: 401 points never read → `curr-en\BRIEF-TX.md` (dumps out/curricula/en-tx/
    author-tx-{sss,lit}.md) — launch when an agent slot frees; merge TX-AUTHORED.json over the "not yet read" entries
    of en-tx/crosswalk-authored.json, `build-en-tx.js`. Then C1: register the Texas Prekindergarten Guidelines (TEA).
+   **E5 state (evening 2026-12-14):** T1 DONE + published (yca, 380 pages, noindex; commit 3328ab573; en strings of T1
+   still uncommitted — commit WITH T2's). TX reading merged (401 points). RUNNING: T2 fix pass (fresh agent,
+   `t2\FIX-BRIEF-T2.md`, review 10 must + 54 should + mine: tick→check, K-760 italics tell); P1 place step for T1 + the 14
+   lessons (`t1\PLACE-BRIEF-T1.md`: 4 new grade-3 units, appends, notes). NEXT: T2 publish (prefix ycb) → P2 place T2
+   → T3 (literacy 2-3, 37 lines) + T4 (preschool + leftovers, 15) build/review/publish/place → checks + sub plans +
+   guides + looks for every changed unit → deploy → re-measure. Texas C2 triage (≈540 open TEKS K-3 expectations) after
+   T3/T4; Texas Prekindergarten Guidelines C1.
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

@@ -3,7 +3,7 @@
  "minBooks": 3,
  "index": {
   "metaTitle": "Free Printable Decodable Readers for Kindergarten to 2nd Grade",
-  "metaDescription": "Decodable readers by phonics set and picture readers about Levels A to G, as little books that fold from one sheet of paper. Each book has a Read and Talk page."
+  "metaDescription": "Decodable readers by phonics set and picture readers about Levels A to H, as little books that fold from one sheet of paper. Each book has a Read and Talk page."
  },
  "sets": [
   {
@@ -4695,6 +4695,2856 @@
      }
     }
    ]
+  },
+  {
+   "n": 21,
+   "slug": "set-21",
+   "hasPage": true,
+   "skill": "R-Controlled er, ir, and ur",
+   "sounds": [
+    {
+     "spelling": "er"
+    },
+    {
+     "spelling": "ir"
+    },
+    {
+     "spelling": "ur"
+    }
+   ],
+   "heart": [
+    "once",
+    "only",
+    "pretty"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 21: R-Controlled er, ir, and ur",
+   "metaDescription": "Decodable readers to print for phonics Set 21: the r-controlled vowels er, ir, and ur. Heart words \"once\", \"only\", and \"pretty\". Mini-books for grades 1 and 2.",
+   "books": [
+    {
+     "id": "the-robin",
+     "title": "The Robin",
+     "line": "New in this book: ir, the sound of \"her\", in \"bird\", \"first\", \"fir\" and \"chirp\".",
+     "pages": {
+      "book": "readers-k628-therobin",
+      "color": null,
+      "talk": "readers-k631-therobin"
+     }
+    },
+    {
+     "id": "a-hard-shell",
+     "title": "A Hard Shell",
+     "line": "New in this book: ur in \"fur\", ir in \"first\", er in \"her\": three spellings of one sound.",
+     "pages": {
+      "book": "readers-k628-ahardshell",
+      "color": null,
+      "talk": "readers-k631-ahardshell"
+     }
+    },
+    {
+     "id": "the-surprise",
+     "title": "The Surprise",
+     "line": "New in this book: ir in \"birthday\" and \"stirs\", ur in \"surprise\", er in \"batter\".",
+     "pages": {
+      "book": "readers-k628-thesurprise",
+      "color": null,
+      "talk": "readers-k631-thesurprise"
+     }
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "set-22",
+   "hasPage": true,
+   "skill": "oo, ew, and ue",
+   "sounds": [
+    {
+     "spelling": "oo",
+     "example": "moon"
+    },
+    {
+     "spelling": "oo",
+     "example": "book"
+    },
+    {
+     "spelling": "ew"
+    },
+    {
+     "spelling": "ue"
+    }
+   ],
+   "heart": [
+    "could",
+    "would",
+    "should"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 22: oo, ew, and ue | Mini-Books",
+   "metaDescription": "Decodable readers to print for phonics Set 22: oo as in moon and book, ew, and ue. Heart words \"could\", \"would\", and \"should\". Mini-books for grades 1 and 2.",
+   "books": [
+    {
+     "id": "the-moon",
+     "title": "The Moon",
+     "line": "New in this book: oo, which says two sounds: the sound of \"moon\" in \"moon\", and the sound of \"book\" in \"look\" and \"good\".",
+     "pages": {
+      "book": "readers-k628-themoon",
+      "color": null,
+      "talk": "readers-k631-themoon"
+     }
+    },
+    {
+     "id": "book-nook",
+     "title": "Book Nook",
+     "line": "New in this book: oo as in \"book\" (book, nook, look) and as in \"moon\" (cool), and ue in \"blue\".",
+     "pages": {
+      "book": "readers-k628-booknook",
+      "color": null,
+      "talk": "readers-k631-booknook"
+     }
+    },
+    {
+     "id": "the-stew",
+     "title": "The Stew",
+     "line": "New in this book: ew in \"stew\"; oo in \"cool\", \"spoon\" and \"too\".",
+     "pages": {
+      "book": "readers-k628-thestew",
+      "color": null,
+      "talk": "readers-k631-thestew"
+     }
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "set-23",
+   "hasPage": true,
+   "skill": "Diphthongs ou and ow",
+   "sounds": [
+    {
+     "spelling": "ou"
+    },
+    {
+     "spelling": "ow",
+     "example": "cow"
+    },
+    {
+     "spelling": "se"
+    }
+   ],
+   "heart": [
+    "friend",
+    "school",
+    "people"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "sounds": [
+      {
+       "spelling": "oo",
+       "example": "moon"
+      },
+      {
+       "spelling": "oo",
+       "example": "book"
+      },
+      {
+       "spelling": "ew"
+      },
+      {
+       "spelling": "ue"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 23: Diphthongs ou and ow | Mini-Books",
+   "metaDescription": "Decodable readers to print for phonics Set 23: the diphthongs ou and ow as in cow, and se with a silent e as in house. Mini-books for grades 1 and 2.",
+   "books": [
+    {
+     "id": "the-mouse",
+     "title": "The Mouse",
+     "line": "New in this book: ou in \"house\", \"mouse\", \"couch\" and \"out\", and ow in \"brown\".",
+     "pages": {
+      "book": "readers-k628-themouse",
+      "color": null,
+      "talk": "readers-k631-themouse"
+     }
+    },
+    {
+     "id": "clouds",
+     "title": "Clouds",
+     "line": "New in this book: ou in \"clouds\" and \"shouts\", ow in \"cow\", \"crown\" and \"now\".",
+     "pages": {
+      "book": "readers-k628-clouds",
+      "color": null,
+      "talk": "readers-k631-clouds"
+     }
+    },
+    {
+     "id": "the-cow",
+     "title": "The Cow",
+     "line": "New in this book: ow in \"cow\", \"brown\", \"down\" and \"wow\", the sound of \"out\".",
+     "pages": {
+      "book": "readers-k628-thecow",
+      "color": null,
+      "talk": "readers-k631-thecow"
+     }
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "set-24",
+   "hasPage": true,
+   "skill": "Diphthongs oi and oy",
+   "sounds": [
+    {
+     "spelling": "oi"
+    },
+    {
+     "spelling": "oy"
+    }
+   ],
+   "heart": [
+    "because",
+    "done",
+    "gone"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "sounds": [
+      {
+       "spelling": "oo",
+       "example": "moon"
+      },
+      {
+       "spelling": "oo",
+       "example": "book"
+      },
+      {
+       "spelling": "ew"
+      },
+      {
+       "spelling": "ue"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "sounds": [
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "ow",
+       "example": "cow"
+      },
+      {
+       "spelling": "se"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 24: Diphthongs oi and oy | Mini-Books",
+   "metaDescription": "Decodable readers to print for phonics Set 24: the diphthongs oi and oy. Heart words \"because\", \"done\", and \"gone\". Little books that fold from one sheet of paper.",
+   "books": [
+    {
+     "id": "the-coin-in-the-soil",
+     "title": "The Coin in the Soil",
+     "line": "New in this book: oi in \"soil\" and \"coin\", oy in \"joy\": two spellings of one sound.",
+     "pages": {
+      "book": "readers-k628-thecoininthesoil",
+      "color": null,
+      "talk": "readers-k631-thecoininthesoil"
+     }
+    },
+    {
+     "id": "the-toy-drive",
+     "title": "The Toy Drive",
+     "line": "New in this book: oy in \"toys\", \"toy\" and \"joy\".",
+     "pages": {
+      "book": "readers-k628-thetoydrive",
+      "color": null,
+      "talk": "readers-k631-thetoydrive"
+     }
+    },
+    {
+     "id": "the-foil-boat",
+     "title": "The Foil Boat",
+     "line": "New in this book: oi in \"foil\" and \"coin\", oy in \"toy\".",
+     "pages": {
+      "book": "readers-k628-thefoilboat",
+      "color": null,
+      "talk": "readers-k631-thefoilboat"
+     }
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "slug": "set-25",
+   "hasPage": true,
+   "skill": "aw, au, and all",
+   "sounds": [
+    {
+     "spelling": "aw"
+    },
+    {
+     "spelling": "au"
+    },
+    {
+     "spelling": "a",
+     "example": "ball"
+    }
+   ],
+   "heart": [
+    "walk",
+    "talk",
+    "laugh"
+   ],
+   "blends": false,
+   "grades": [
+    1,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "sounds": [
+      {
+       "spelling": "oo",
+       "example": "moon"
+      },
+      {
+       "spelling": "oo",
+       "example": "book"
+      },
+      {
+       "spelling": "ew"
+      },
+      {
+       "spelling": "ue"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "sounds": [
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "ow",
+       "example": "cow"
+      },
+      {
+       "spelling": "se"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oy"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 25: aw, au, and all | Mini-Books",
+   "metaDescription": "Decodable readers to print for phonics Set 25: aw, au, and a as in ball. Heart words \"walk\", \"talk\", and \"laugh\". Little books that fold from one sheet of paper.",
+   "books": [
+    {
+     "id": "the-fawn",
+     "title": "The Fawn",
+     "line": "New in this book: aw in \"dawn\" and \"fawn\", a as in \"all\" in \"tall\" and \"small\".",
+     "pages": {
+      "book": "readers-k628-thefawn",
+      "color": null,
+      "talk": "readers-k631-thefawn"
+     }
+    },
+    {
+     "id": "a-fall-day",
+     "title": "A Fall Day",
+     "line": null,
+     "pages": {
+      "book": "readers-k628-afallday",
+      "color": null,
+      "talk": "readers-k631-afallday"
+     }
+    },
+    {
+     "id": "play-ball",
+     "title": "Play Ball!",
+     "line": "New in this book: a as in \"all\" in \"ball\" and \"small\".",
+     "pages": {
+      "book": "readers-k628-playball",
+      "color": null,
+      "talk": "readers-k631-playball"
+     }
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "slug": "set-26",
+   "hasPage": true,
+   "skill": "Soft c and g, -dge, and -tch",
+   "sounds": [
+    {
+     "spelling": "c",
+     "example": "city"
+    },
+    {
+     "spelling": "g",
+     "example": "gem"
+    },
+    {
+     "spelling": "dge"
+    },
+    {
+     "spelling": "tch"
+    }
+   ],
+   "heart": [
+    "bought",
+    "brought",
+    "caught"
+   ],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "sounds": [
+      {
+       "spelling": "oo",
+       "example": "moon"
+      },
+      {
+       "spelling": "oo",
+       "example": "book"
+      },
+      {
+       "spelling": "ew"
+      },
+      {
+       "spelling": "ue"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "sounds": [
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "ow",
+       "example": "cow"
+      },
+      {
+       "spelling": "se"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oy"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "sounds": [
+      {
+       "spelling": "aw"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "a",
+       "example": "ball"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 26: Soft c and g, -dge, and -tch",
+   "metaDescription": "Decodable readers to print for phonics Set 26: soft c as in city, soft g as in gem, and the endings dge and tch. Three new heart words. Mini-books for grade 2.",
+   "books": [
+    {
+     "id": "the-kitchen",
+     "title": "The Kitchen",
+     "line": "New in this book: c that says /s/ before e (rice, nice), dge in \"fudge\" and tch in \"kitchen\".",
+     "pages": {
+      "book": "readers-k628-thekitchen",
+      "color": null,
+      "talk": "readers-k631-thekitchen"
+     }
+    },
+    {
+     "id": "the-bridge",
+     "title": "The Bridge",
+     "line": "New in this book: dge in \"bridge\", tch in \"sketches\", g that says /j/ in \"huge\", c that says /s/ in \"pencil\".",
+     "pages": {
+      "book": "readers-k628-thebridge",
+      "color": null,
+      "talk": "readers-k631-thebridge"
+     }
+    },
+    {
+     "id": "the-city",
+     "title": "The City",
+     "line": "New in this book: c that says /s/ (city, fancy) and g that says /j/ (gems, magic).",
+     "pages": {
+      "book": "readers-k628-thecity",
+      "color": null,
+      "talk": "readers-k631-thecity"
+     }
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "slug": "set-27",
+   "hasPage": true,
+   "skill": "Silent Letters kn, wr, and mb",
+   "sounds": [
+    {
+     "spelling": "kn"
+    },
+    {
+     "spelling": "wr"
+    },
+    {
+     "spelling": "mb"
+    }
+   ],
+   "heart": [
+    "listen",
+    "often",
+    "island"
+   ],
+   "blends": false,
+   "grades": [
+    2,
+    2
+   ],
+   "before": [
+    {
+     "n": 1,
+     "sounds": [
+      {
+       "spelling": "m"
+      },
+      {
+       "spelling": "s"
+      },
+      {
+       "spelling": "a"
+      },
+      {
+       "spelling": "t"
+      },
+      {
+       "spelling": "p"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "sounds": [
+      {
+       "spelling": "i"
+      },
+      {
+       "spelling": "n"
+      },
+      {
+       "spelling": "f"
+      },
+      {
+       "spelling": "d"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "sounds": [
+      {
+       "spelling": "o"
+      },
+      {
+       "spelling": "c"
+      },
+      {
+       "spelling": "k"
+      },
+      {
+       "spelling": "g"
+      },
+      {
+       "spelling": "h"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "sounds": [
+      {
+       "spelling": "b"
+      },
+      {
+       "spelling": "u"
+      },
+      {
+       "spelling": "r"
+      },
+      {
+       "spelling": "l"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "sounds": [
+      {
+       "spelling": "e"
+      },
+      {
+       "spelling": "s",
+       "example": "is"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "sounds": [
+      {
+       "spelling": "j"
+      },
+      {
+       "spelling": "w"
+      },
+      {
+       "spelling": "v"
+      },
+      {
+       "spelling": "y"
+      },
+      {
+       "spelling": "x"
+      },
+      {
+       "spelling": "z"
+      },
+      {
+       "spelling": "qu"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "sounds": [
+      {
+       "spelling": "ck"
+      },
+      {
+       "spelling": "ff"
+      },
+      {
+       "spelling": "ll"
+      },
+      {
+       "spelling": "ss"
+      },
+      {
+       "spelling": "zz"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "sounds": [
+      {
+       "spelling": "sh"
+      },
+      {
+       "spelling": "ch"
+      },
+      {
+       "spelling": "th",
+       "example": "thin"
+      },
+      {
+       "spelling": "th",
+       "example": "this"
+      },
+      {
+       "spelling": "wh"
+      },
+      {
+       "spelling": "ng"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "sounds": [
+      {
+       "spelling": "nk"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "sounds": [
+      {
+       "spelling": "a_e"
+      },
+      {
+       "spelling": "i_e"
+      },
+      {
+       "spelling": "o_e"
+      },
+      {
+       "spelling": "u_e"
+      },
+      {
+       "spelling": "e_e"
+      },
+      {
+       "spelling": "ce"
+      },
+      {
+       "spelling": "ge"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "sounds": [
+      {
+       "spelling": "-s"
+      },
+      {
+       "spelling": "-es"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "sounds": [
+      {
+       "spelling": "-ed"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "sounds": [
+      {
+       "spelling": "-ing"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "sounds": [
+      {
+       "spelling": "y",
+       "example": "happy"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "sounds": [
+      {
+       "spelling": "ai"
+      },
+      {
+       "spelling": "ay"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "sounds": [
+      {
+       "spelling": "ee"
+      },
+      {
+       "spelling": "ea"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "sounds": [
+      {
+       "spelling": "oa"
+      },
+      {
+       "spelling": "ow"
+      },
+      {
+       "spelling": "oe"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "sounds": [
+      {
+       "spelling": "igh"
+      },
+      {
+       "spelling": "ie"
+      },
+      {
+       "spelling": "y",
+       "example": "my"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "sounds": [
+      {
+       "spelling": "ar"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "sounds": [
+      {
+       "spelling": "or"
+      },
+      {
+       "spelling": "ore"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "sounds": [
+      {
+       "spelling": "er"
+      },
+      {
+       "spelling": "ir"
+      },
+      {
+       "spelling": "ur"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "sounds": [
+      {
+       "spelling": "oo",
+       "example": "moon"
+      },
+      {
+       "spelling": "oo",
+       "example": "book"
+      },
+      {
+       "spelling": "ew"
+      },
+      {
+       "spelling": "ue"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "sounds": [
+      {
+       "spelling": "ou"
+      },
+      {
+       "spelling": "ow",
+       "example": "cow"
+      },
+      {
+       "spelling": "se"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "sounds": [
+      {
+       "spelling": "oi"
+      },
+      {
+       "spelling": "oy"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "sounds": [
+      {
+       "spelling": "aw"
+      },
+      {
+       "spelling": "au"
+      },
+      {
+       "spelling": "a",
+       "example": "ball"
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "sounds": [
+      {
+       "spelling": "c",
+       "example": "city"
+      },
+      {
+       "spelling": "g",
+       "example": "gem"
+      },
+      {
+       "spelling": "dge"
+      },
+      {
+       "spelling": "tch"
+      }
+     ]
+    }
+   ],
+   "metaTitle": "Decodable Readers Set 27: Silent Letters kn, wr, and mb",
+   "metaDescription": "Decodable readers to print for phonics Set 27: the silent letters in kn, wr, and mb (knot, write, lamb). Three new heart words. Mini-books for grade 2.",
+   "books": [
+    {
+     "id": "the-knight",
+     "title": "The Knight",
+     "line": "New in this book: kn, where the k is silent: knight, know, kneels.",
+     "pages": {
+      "book": "readers-k628-theknight",
+      "color": null,
+      "talk": "readers-k631-theknight"
+     }
+    },
+    {
+     "id": "the-lamb",
+     "title": "The Lamb",
+     "line": "New in this book: mb, where the b is silent (lamb, thumb), and kn in \"knows\".",
+     "pages": {
+      "book": "readers-k628-thelamb",
+      "color": null,
+      "talk": "readers-k631-thelamb"
+     }
+    },
+    {
+     "id": "the-note",
+     "title": "The Note",
+     "line": "New in this book: wr, where the w is silent: write, writes.",
+     "pages": {
+      "book": "readers-k628-thenote",
+      "color": null,
+      "talk": "readers-k631-thenote"
+     }
+    }
+   ]
   }
  ],
  "levels": [
@@ -6533,6 +9383,279 @@
       "theme": "toys",
       "noun": "robot"
      }
+    },
+    {
+     "id": "the-butterfly",
+     "title": "The Butterfly",
+     "pictureWords": [
+      "caterpillar",
+      "leaf",
+      "butterfly"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thebutterfly",
+      "color": null,
+      "talk": "readers-k631-thebutterfly"
+     },
+     "cover": {
+      "theme": "insects and bugs",
+      "noun": "butterfly"
+     }
+    },
+    {
+     "id": "ben-at-the-doctor",
+     "title": "Ben at the Doctor",
+     "pictureWords": [
+      "doctor",
+      "stethoscope",
+      "thermometer"
+     ],
+     "newWords": [
+      "heart",
+      "doctor"
+     ],
+     "pages": {
+      "book": "readers-k629-benatthedoctor",
+      "color": null,
+      "talk": "readers-k631-benatthedoctor"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "doctor"
+     }
+    },
+    {
+     "id": "the-recycling-bin",
+     "title": "The Recycling Bin",
+     "pictureWords": [
+      "paper",
+      "jar",
+      "earth"
+     ],
+     "newWords": [
+      "recycling"
+     ],
+     "pages": {
+      "book": "readers-k629-therecyclingbin",
+      "color": null,
+      "talk": "readers-k631-therecyclingbin"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "earth"
+     }
+    },
+    {
+     "id": "we-make-pizza",
+     "title": "We Make Pizza",
+     "pictureWords": [
+      "rolling pin",
+      "cheese",
+      "pizza"
+     ],
+     "newWords": [
+      "pizza",
+      "dough",
+      "sauce"
+     ],
+     "pages": {
+      "book": "readers-k629-wemakepizza",
+      "color": null,
+      "talk": "readers-k631-wemakepizza"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "pizza"
+     }
+    },
+    {
+     "id": "at-the-market",
+     "title": "At the Market",
+     "pictureWords": [
+      "cart",
+      "grapes",
+      "cash register"
+     ],
+     "newWords": [
+      "market"
+     ],
+     "pages": {
+      "book": "readers-k629-atthemarket",
+      "color": null,
+      "talk": "readers-k631-atthemarket"
+     },
+     "cover": {
+      "theme": "At the Supermarket",
+      "noun": "cart"
+     }
+    },
+    {
+     "id": "at-the-museum",
+     "title": "At the Museum",
+     "pictureWords": [
+      "rocket",
+      "dinosaur",
+      "astronauts"
+     ],
+     "newWords": [
+      "museum",
+      "model"
+     ],
+     "pages": {
+      "book": "readers-k629-atthemuseum",
+      "color": null,
+      "talk": "readers-k631-atthemuseum"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "rocket"
+     }
+    },
+    {
+     "id": "the-bike-race",
+     "title": "The Bike Race",
+     "pictureWords": [
+      "bike",
+      "whistle",
+      "ribbon"
+     ],
+     "newWords": [
+      "race"
+     ],
+     "pages": {
+      "book": "readers-k629-thebikerace",
+      "color": null,
+      "talk": "readers-k631-thebikerace"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "bicycle"
+     }
+    },
+    {
+     "id": "the-sunflower",
+     "title": "The Sunflower",
+     "pictureWords": [
+      "shovel",
+      "watering can",
+      "sunflower"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thesunflower",
+      "color": null,
+      "talk": "readers-k631-thesunflower"
+     },
+     "cover": {
+      "theme": "flowers",
+      "noun": "sunflower"
+     }
+    },
+    {
+     "id": "the-farmer",
+     "title": "The Farmer",
+     "pictureWords": [
+      "farmer",
+      "cow",
+      "tractor"
+     ],
+     "newWords": [
+      "corn"
+     ],
+     "pages": {
+      "book": "readers-k629-thefarmer",
+      "color": null,
+      "talk": "readers-k631-thefarmer"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "gardener"
+     }
+    },
+    {
+     "id": "bees-and-honey",
+     "title": "Bees and Honey",
+     "pictureWords": [
+      "flower",
+      "bee",
+      "honey"
+     ],
+     "newWords": [
+      "nectar",
+      "honey"
+     ],
+     "pages": {
+      "book": "readers-k629-beesandhoney",
+      "color": null,
+      "talk": "readers-k631-beesandhoney"
+     },
+     "cover": {
+      "theme": "breakfast",
+      "noun": "honey"
+     }
+    },
+    {
+     "id": "the-train-trip",
+     "title": "The Train Trip",
+     "pictureWords": [
+      "train",
+      "cow",
+      "sailboat"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thetraintrip",
+      "color": "readers-k630-thetraintrip",
+      "talk": "readers-k631-thetraintrip"
+     },
+     "cover": {
+      "theme": "vehicles",
+      "noun": "train"
+     }
+    },
+    {
+     "id": "the-puppet-show",
+     "title": "The Puppet Show",
+     "pictureWords": [
+      "sock",
+      "theater",
+      "teacher"
+     ],
+     "newWords": [
+      "puppet",
+      "puppets"
+     ],
+     "pages": {
+      "book": "readers-k629-thepuppetshow",
+      "color": null,
+      "talk": "readers-k631-thepuppetshow"
+     },
+     "cover": {
+      "theme": "accessories",
+      "noun": "sock"
+     }
+    },
+    {
+     "id": "what-is-the-weather",
+     "title": "What Is the Weather?",
+     "pictureWords": [
+      "sunny",
+      "rain boots",
+      "snowman"
+     ],
+     "newWords": [
+      "weather"
+     ],
+     "pages": {
+      "book": "readers-k629-whatistheweather",
+      "color": null,
+      "talk": "readers-k631-whatistheweather"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "sunny"
+     }
     }
    ]
   },
@@ -6834,6 +9957,656 @@
      "cover": {
       "theme": "thanksgivinng",
       "noun": "harvest"
+     }
+    },
+    {
+     "id": "penguins",
+     "title": "Penguins",
+     "pictureWords": [
+      "penguin",
+      "fish",
+      "ice",
+      "snow"
+     ],
+     "newWords": [
+      "bird",
+      "flippers",
+      "penguins"
+     ],
+     "pages": {
+      "book": "readers-k629-penguins",
+      "color": null,
+      "talk": "readers-k631-penguins"
+     },
+     "cover": {
+      "theme": "birds",
+      "noun": "penguin"
+     }
+    },
+    {
+     "id": "the-city-at-night",
+     "title": "The City at Night",
+     "pictureWords": [
+      "window",
+      "moon",
+      "taxi",
+      "bus",
+      "garbage truck",
+      "baker",
+      "bed"
+     ],
+     "newWords": [
+      "city",
+      "bread"
+     ],
+     "pages": {
+      "book": "readers-k629-thecityatnight",
+      "color": null,
+      "talk": "readers-k631-thecityatnight"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "moon"
+     }
+    },
+    {
+     "id": "the-lighthouse",
+     "title": "The Lighthouse",
+     "pictureWords": [
+      "lighthouse",
+      "seagull",
+      "ship",
+      "rock",
+      "sailboat"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thelighthouse",
+      "color": null,
+      "talk": "readers-k631-thelighthouse"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "lighthouse"
+     }
+    },
+    {
+     "id": "maple-syrup",
+     "title": "Maple Syrup",
+     "pictureWords": [
+      "maple tree",
+      "drop",
+      "cabin",
+      "pot",
+      "jar",
+      "pancake"
+     ],
+     "newWords": [
+      "maple",
+      "syrup"
+     ],
+     "pages": {
+      "book": "readers-k629-maplesyrup",
+      "color": null,
+      "talk": "readers-k631-maplesyrup"
+     },
+     "cover": {
+      "theme": "desserts and sweets",
+      "noun": "pancake"
+     }
+    },
+    {
+     "id": "the-pumpkin-patch",
+     "title": "The Pumpkin Patch",
+     "pictureWords": [
+      "hay",
+      "wagon",
+      "pumpkin",
+      "scarecrow",
+      "apple"
+     ],
+     "newWords": [
+      "patch",
+      "corn",
+      "wagon"
+     ],
+     "pages": {
+      "book": "readers-k629-thepumpkinpatch",
+      "color": null,
+      "talk": "readers-k631-thepumpkinpatch"
+     },
+     "cover": {
+      "theme": "thanksgivinng",
+      "noun": "pumpkin"
+     }
+    },
+    {
+     "id": "kite-day",
+     "title": "Kite Day",
+     "pictureWords": [
+      "kite",
+      "sunny",
+      "tree"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-kiteday",
+      "color": null,
+      "talk": "readers-k631-kiteday"
+     },
+     "cover": {
+      "theme": "spring",
+      "noun": "kite"
+     }
+    },
+    {
+     "id": "the-tide-pool",
+     "title": "The Tide Pool",
+     "pictureWords": [
+      "rocks",
+      "seaweed",
+      "starfish",
+      "crab",
+      "shell",
+      "wave"
+     ],
+     "newWords": [
+      "pool",
+      "animals"
+     ],
+     "pages": {
+      "book": "readers-k629-thetidepool",
+      "color": null,
+      "talk": "readers-k631-thetidepool"
+     },
+     "cover": {
+      "theme": "beach",
+      "noun": "starfish"
+     }
+    },
+    {
+     "id": "market-day",
+     "title": "Market Day",
+     "pictureWords": [
+      "bag",
+      "tomato",
+      "strawberries",
+      "honey",
+      "bread",
+      "lettuce"
+     ],
+     "newWords": [
+      "farmers"
+     ],
+     "pages": {
+      "book": "readers-k629-marketday",
+      "color": null,
+      "talk": "readers-k631-marketday"
+     },
+     "cover": {
+      "theme": "fruits",
+      "noun": "strawberry"
+     }
+    },
+    {
+     "id": "bats",
+     "title": "Bats",
+     "pictureWords": [
+      "bat",
+      "sun",
+      "mosquitoes",
+      "flowers",
+      "bats"
+     ],
+     "newWords": [
+      "bird",
+      "fur",
+      "echo"
+     ],
+     "pages": {
+      "book": "readers-k629-bats",
+      "color": null,
+      "talk": "readers-k631-bats"
+     },
+     "cover": {
+      "theme": "forest creatures",
+      "noun": "bat"
+     }
+    },
+    {
+     "id": "no-school-today",
+     "title": "No School Today!",
+     "pictureWords": [
+      "snow",
+      "bus",
+      "mittens",
+      "snowman",
+      "sled",
+      "shovel",
+      "cocoa"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-noschooltoday",
+      "color": null,
+      "talk": "readers-k631-noschooltoday"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "snowman"
+     }
+    },
+    {
+     "id": "the-new-school",
+     "title": "The New School",
+     "pictureWords": [
+      "backpack",
+      "shy",
+      "teacher",
+      "lunchbox",
+      "playground",
+      "happy"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thenewschool",
+      "color": null,
+      "talk": "readers-k631-thenewschool"
+     },
+     "cover": {
+      "theme": "classroom",
+      "noun": "backpack"
+     }
+    },
+    {
+     "id": "go-gus-go",
+     "title": "Go, Gus, Go!",
+     "pictureWords": [
+      "run",
+      "whistle",
+      "grass",
+      "runs",
+      "ribbon",
+      "happy"
+     ],
+     "newWords": [
+      "race"
+     ],
+     "pages": {
+      "book": "readers-k629-gogusgo",
+      "color": null,
+      "talk": "readers-k631-gogusgo"
+     },
+     "cover": {
+      "theme": "activities",
+      "noun": "running"
+     }
+    },
+    {
+     "id": "the-quilt",
+     "title": "The Quilt",
+     "pictureWords": [
+      "shirt",
+      "jeans",
+      "dress",
+      "scissors",
+      "sewing",
+      "happy"
+     ],
+     "newWords": [
+      "her"
+     ],
+     "pages": {
+      "book": "readers-k629-thequilt",
+      "color": null,
+      "talk": "readers-k631-thequilt"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "tailor"
+     }
+    },
+    {
+     "id": "to-the-moon",
+     "title": "To the Moon",
+     "pictureWords": [
+      "moon",
+      "rocket",
+      "earth",
+      "flag",
+      "astronauts"
+     ],
+     "newWords": [
+      "moon",
+      "astronauts",
+      "footprints"
+     ],
+     "pages": {
+      "book": "readers-k629-tothemoon",
+      "color": null,
+      "talk": "readers-k631-tothemoon"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "moon"
+     }
+    }
+   ]
+  },
+  {
+   "level": "H",
+   "slug": "level-h",
+   "hasPage": true,
+   "grades": [
+    1,
+    1
+   ],
+   "metaTitle": "Guided Reading Books About Level H | Printable Mini-Books",
+   "metaDescription": "Guided reading books about Level H to print: booklets of seven pages with longer stories in several parts and fact books. Picture mini-books for first grade.",
+   "books": [
+    {
+     "id": "long-trips",
+     "title": "Long Trips",
+     "pictureWords": [
+      "map",
+      "goose",
+      "butterfly",
+      "whale",
+      "reindeer",
+      "hummingbird",
+      "sun"
+     ],
+     "newWords": [
+      "migration",
+      "monarch",
+      "Mexico"
+     ],
+     "pages": {
+      "book": "readers-k629-longtrips",
+      "color": null,
+      "talk": "readers-k631-longtrips"
+     },
+     "cover": {
+      "theme": "Things That Fly",
+      "noun": "goose"
+     }
+    },
+    {
+     "id": "the-water-cycle",
+     "title": "The Water Cycle",
+     "pictureWords": [
+      "sun",
+      "cloud",
+      "rain",
+      "puddle",
+      "river",
+      "sea"
+     ],
+     "newWords": [
+      "cycle"
+     ],
+     "pages": {
+      "book": "readers-k629-thewatercycle",
+      "color": null,
+      "talk": "readers-k631-thewatercycle"
+     },
+     "cover": {
+      "theme": "weather",
+      "noun": "rainy"
+     }
+    },
+    {
+     "id": "the-bird-feeder",
+     "title": "The Bird Feeder",
+     "pictureWords": [
+      "winter",
+      "pinecone",
+      "peanut butter",
+      "window",
+      "cardinal",
+      "blue jay",
+      "squirrel"
+     ],
+     "newWords": [],
+     "pages": {
+      "book": "readers-k629-thebirdfeeder",
+      "color": null,
+      "talk": "readers-k631-thebirdfeeder"
+     },
+     "cover": {
+      "theme": "birds 2",
+      "noun": "cardinal"
+     }
+    },
+    {
+     "id": "the-fire-drill",
+     "title": "The Fire Drill",
+     "pictureWords": [
+      "desk",
+      "teacher",
+      "door",
+      "playground",
+      "firefighter",
+      "fire truck"
+     ],
+     "newWords": [
+      "fire",
+      "alarm"
+     ],
+     "pages": {
+      "book": "readers-k629-thefiredrill",
+      "color": null,
+      "talk": "readers-k631-thefiredrill"
+     },
+     "cover": {
+      "theme": "occupations",
+      "noun": "firefighter"
+     }
+    },
+    {
+     "id": "my-pen-pal",
+     "title": "My Pen Pal",
+     "pictureWords": [
+      "map",
+      "letter",
+      "envelope",
+      "mailbox",
+      "plane",
+      "snow"
+     ],
+     "newWords": [
+      "Canada",
+      "address"
+     ],
+     "pages": {
+      "book": "readers-k629-mypenpal",
+      "color": null,
+      "talk": "readers-k631-mypenpal"
+     },
+     "cover": {
+      "theme": "post office",
+      "noun": "letter"
+     }
+    },
+    {
+     "id": "whales",
+     "title": "Whales",
+     "pictureWords": [
+      "whale",
+      "school buses",
+      "songs",
+      "sing",
+      "orca",
+      "narwhal"
+     ],
+     "newWords": [
+      "mammal",
+      "air"
+     ],
+     "pages": {
+      "book": "readers-k629-whales",
+      "color": null,
+      "talk": "readers-k631-whales"
+     },
+     "cover": {
+      "theme": "ocean life",
+      "noun": "whale"
+     }
+    },
+    {
+     "id": "we-bake-muffins",
+     "title": "We Bake Muffins",
+     "pictureWords": [
+      "bowl",
+      "cup",
+      "whisk",
+      "muffin tin",
+      "oven",
+      "muffins",
+      "oven mitt"
+     ],
+     "newWords": [
+      "recipe",
+      "flour",
+      "sugar"
+     ],
+     "pages": {
+      "book": "readers-k629-webakemuffins",
+      "color": null,
+      "talk": "readers-k631-webakemuffins"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "muffin"
+     }
+    },
+    {
+     "id": "dinosaur-facts",
+     "title": "Dinosaur Facts",
+     "pictureWords": [
+      "dinosaurs",
+      "rex",
+      "t",
+      "stegosaurus",
+      "triceratops",
+      "brachiosaurus",
+      "rock",
+      "dinosaur"
+     ],
+     "newWords": [
+      "dinosaurs",
+      "dinosaur"
+     ],
+     "pages": {
+      "book": "readers-k629-dinosaurfacts",
+      "color": null,
+      "talk": "readers-k631-dinosaurfacts"
+     },
+     "cover": {
+      "theme": "dinosaurs",
+      "noun": "triceratops"
+     }
+    },
+    {
+     "id": "the-cave",
+     "title": "The Cave",
+     "pictureWords": [
+      "ranger",
+      "flashlight",
+      "lantern",
+      "bats",
+      "hand",
+      "sun"
+     ],
+     "newWords": [
+      "tour",
+      "ranger"
+     ],
+     "pages": {
+      "book": "readers-k629-thecave",
+      "color": null,
+      "talk": "readers-k631-thecave"
+     },
+     "cover": {
+      "theme": "camping",
+      "noun": "flashlight"
+     }
+    },
+    {
+     "id": "the-arctic",
+     "title": "The Arctic",
+     "pictureWords": [
+      "ice",
+      "polar bear",
+      "seal",
+      "walrus",
+      "reindeer",
+      "sun",
+      "boots"
+     ],
+     "newWords": [
+      "air",
+      "ice"
+     ],
+     "pages": {
+      "book": "readers-k629-thearctic",
+      "color": null,
+      "talk": "readers-k631-thearctic"
+     },
+     "cover": {
+      "theme": "winter",
+      "noun": "polar_bear"
+     }
+    },
+    {
+     "id": "the-baking-contest",
+     "title": "The Baking Contest",
+     "pictureWords": [
+      "apron",
+      "oven",
+      "eggs",
+      "cupcakes",
+      "pie",
+      "apple",
+      "teacher",
+      "ribbon"
+     ],
+     "newWords": [
+      "recipe"
+     ],
+     "pages": {
+      "book": "readers-k629-thebakingcontest",
+      "color": null,
+      "talk": "readers-k631-thebakingcontest"
+     },
+     "cover": {
+      "theme": "bakery",
+      "noun": "cupcake"
+     }
+    },
+    {
+     "id": "the-planets",
+     "title": "The Planets",
+     "pictureWords": [
+      "sun",
+      "earth",
+      "mars",
+      "jupiter",
+      "saturn",
+      "telescope",
+      "moon"
+     ],
+     "newWords": [
+      "ice"
+     ],
+     "pages": {
+      "book": "readers-k629-theplanets",
+      "color": null,
+      "talk": "readers-k631-theplanets"
+     },
+     "cover": {
+      "theme": "space",
+      "noun": "saturn"
      }
     }
    ]

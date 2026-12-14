@@ -496,6 +496,8 @@ node /opt/lessoncraftstudio/scripts/readers/gate.js --poison || { echo "ERROR: a
 node /opt/lessoncraftstudio/scripts/readers/gate.de.js --poison || { echo "ERROR: a German Leseheft holds a word its stage has not taught, or a word the German rules cannot read — see scripts/readers/gate.de.js"; exit 1; }
 node /opt/lessoncraftstudio/scripts/readers/gate.sv.js --poison || { echo "ERROR: a Swedish småbok holds a word its stage has not taught, or a word the Swedish rules cannot read — see scripts/readers/gate.sv.js"; exit 1; }
 node /opt/lessoncraftstudio/scripts/readers/gate-homepage-room.js || { echo "ERROR: a language has live readers but no Reading Room on its homepage — add it to READERS_ROOM_TEXT in frontend/app/[locale]/page.tsx"; exit 1; }
+# Gate (Daily Teaching System, PLAN §0 rule 9b): every product a language has live is on its homepage, menu, hubs and sitemap
+node /opt/lessoncraftstudio/scripts/daily/gate-visible.js || { echo "ERROR: something live is hidden (homepage door, menu, hub list or sitemap) — see the HIDDEN lines above"; exit 1; }
 # The readers hubs (/en/readers, Part 8.2): every live book on its set or level page, no hub lists a deck that is not
 # live, a page exactly when a group has 3 or more books, unique titles and descriptions (scripts/readers/gate-hubs.js)
 node /opt/lessoncraftstudio/scripts/readers/gate-hubs.js --decks-root=/var/www/lcs-media/decks --poison || { echo "ERROR: the readers hubs disagree with the live reader decks — node scripts/readers/build-hubs.js <live list>, see scripts/readers/gate-hubs.js"; exit 1; }

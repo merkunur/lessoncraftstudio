@@ -65,7 +65,13 @@
      teachers cannot misread) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
      scripts/class-results/tests/all.js --live`, the launch walk (PART-9-DESIGN §9 steps 5-6: a numbers-only class with
      a Level Set, a single page, a maker link, an activity, a reader; dashboard; delete; `tests/live-dark.js` must FAIL
-     at step 1). Numbers-only: first names stay off (legal decision). **T2 DONE** (`84d391f3e`), **T3 DONE**
+     at step 1). Numbers-only: first names stay off (legal decision). **T1 SWITCHED ON 2026-12-14** (server
+     `frontend/.env.production` CLASS_RESULTS_ENABLED=1, backup `/root/.env.production.before-class-results-2026-12-14`;
+     /class-links 200 + indexable ×11 + sitemap 11; homepage door, assign buttons on units/checks/readers live; tables
+     and the retention cron in place; judged with real pictures through nginx at 360/1366; `1762e55ef` icon/chip fix).
+     Open: the live walk with a real subscriber account (PART-9 §9 step 5) — the operator's own account; the browser-
+     header tests against www (`all.js --live`, live-hosts) are refused by the session's safety check: run them from a
+     session where the operator allows it. First week: read `/var/log/lcs-class-retention.log`. **T2 DONE** (`84d391f3e`), **T3 DONE**
      (`c1aee6218`, behind the switch; 786 screen forms uploaded to `/var/www/lcs-media/check-screens/<loc>` by
      `scripts/assessments/upload-check-screens.sh <loc>` — rebuild + re-upload whenever a check changes; write boxes:
      a capital first letter is right, a missing capital is not). Was: (T2) the 167 activities that judge their own tries

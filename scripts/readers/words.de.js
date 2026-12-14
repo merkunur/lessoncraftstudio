@@ -72,12 +72,53 @@ const WORDS = [
   'Löffel', 'Würfel', 'Kürbis', 'Mütze', 'über', 'für',
   // stage 14: eu äu j
   'freut', 'jetzt', 'neu', 'Eule', 'Freund', 'Leute', 'Mäuse', 'Juni',
+  // ── added for G2a (2026-12-14): the decodable books of stages 15 to 19 and the picture readers of Lesestufe D and E ──
+  // stage 11-14: sch g ch z, ä ö ü, eu äu j
+  'spritzt',
+  // stage 15: ie v
+  'Bienen', 'davon', 'biegen', 'Fliege', 'Fliegen', 'fliegen', 'fliegt', 'Lied', 'lieb', 'liegt', 'liest', 'Riese',
+  'Riesen', 'riesig', 'Tier', 'Tiere', 'viel', 'viele', 'vier', 'Vogel', 'voll', 'vom', 'vor', 'vorbei',
+  'vergräbt', 'wieder', 'Wiese', 'Ziege', 'Ziel', 'kriecht',
+  // stage 16: st sp (at the start of a word)
+  'spät', 'Später', 'Spiel', 'spielen', 'Spinne', 'spinnt', 'spitzt', 'spült', 'Sparschwein', 'starten', 'staunt', 'stark',
+  'Stacheln', 'Stein', 'Steine', 'Stern', 'Sterne', 'Sternschnuppe', 'Stift', 'still', 'stolz', 'Strand', 'Sturm',
+  // stage 17: pf ck
+  'Apfel', 'Äpfel', 'Apfelbaum', 'Apfelkuchen', 'backt', 'Bäcker', 'Blick', 'Decke', 'Flocke', 'guckt', 'Kuckuck', 'lecker',
+  'packt', 'Pfau', 'Pflanze', 'pflückt', 'Picknick', 'Rücken', 'Rucksack', 'Schnecke',
+  // stage 18: ß ng nk
+  'bringt', 'danke', 'dunkle', 'fängt', 'Geschenk', 'Geschenke', 'groß', 'große', 'heiß', 'heißer', 'heißt', 'knackt',
+  'krank', 'Ring', 'singt', 'Spaß', 'springe', 'springen', 'springt', 'trinke', 'trinkt', 'weiß', 'Junge', 'Zunge',
+  'Draußen', 'Punkten',
+  // stage 19: x y qu c
+  'Taxi', 'Mixer', 'mixt', 'Pony', 'Qualle', 'quak', 'quakt', 'quaken', 'Cent',
 ];
-const NAMES = ['Mila', 'Lilli', 'Lea', 'Leo', 'Emil', 'Lena', 'Nina', 'Nils', 'Anna', 'Ole', 'Tim', 'Tom', 'Tina', 'Mio', 'Lotte'];
-/** a parse the rule cannot give (none yet: German is read by rule) */
-const PARSES = {};
+/** LATER: words that need only the letters of stages 1 to 14 but entered the list with G2a (2026-12-14); they are read
+ *  in the books of G2a and after, and are never warm-up words (the 60 books before keep their warm-up words) */
+const LATER = [
+  'schwarz',
+  'Leos', 'Opas', 'Abend', 'ab', 'allen', 'Ameisen', 'anfassen', 'Bau', 'Beine', 'Bein', 'blau', 'bleibt',
+  'bleiben', 'Brote', 'Burg', 'dabei', 'darin', 'damit', 'dort', 'Dinos', 'Durst', 'ersten', 'Federn', 'Fenster',
+  'findet', 'flattert', 'fertig', 'gebaut', 'genau', 'glatt', 'gleich', 'hatte', 'heult', 'hinein', 'hinter', 'Halle',
+  'Held', 'hell', 'Helm', 'holte', 'hole', 'Karotten', 'Klasse', 'kommen', 'Konzert', 'Korb', 'lebt', 'lege',
+  'legt', 'lese', 'Loch', 'mir', 'Obst', 'Park', 'Reiten', 'reitet', 'Ostern', 'Sand', 'Samen', 'sauber',
+  'sitzt', 'setzt', 'Seine', 'seinem', 'trage', 'trommelt', 'unsere', 'war', 'warme', 'Wetter', 'Welle', 'windig',
+  'wirft', 'wollen', 'zur', 'Morgen', 'Luft', 'Mund', 'bekomme', 'bekommt', 'kauft', 'kaufe', 'kippt', 'melkt',
+  'Beutel', 'Bergen', 'danach', 'doch', 'jeder', 'jeden', 'einer', 'meinen', 'machen', 'gegen', 'beim', 'bunte',
+  'Bananenmilch', 'Bäume', 'Bäumen', 'Bäuerin', 'Bücherei', 'bürstet', 'Bürste', 'Busch', 'buschigen', 'Drachen', 'durch', 'Frosch',
+  'Frösche', 'fünf', 'ganz', 'gesund', 'Gesicht', 'glänzt', 'glitzern', 'gräbt', 'hoch', 'Hörner', 'hört', 'jagt',
+  'Jagd', 'Jäger', 'Kikeriki', 'Königin', 'krabbelt', 'lacht', 'leuchtet', 'lustig', 'mich', 'nach', 'neue', 'noch',
+  'Rüssel', 'salzig', 'schauen', 'scheint', 'schlägt', 'Schlauch', 'Schluss', 'schneidet', 'schneit', 'schon', 'schwarzen', 'Schwanz',
+  'schwitzen', 'sicher', 'Süden', 'suche', 'sucht', 'Teich', 'untersucht', 'wach', 'würfelt', 'wünscht', 'zünden', 'gern',
+  'putze', 'putzen', 'rotes', 'kleine', 'kleiner', 'Netz', 'setzen', 'hebt', 'Ausflug', 'fällt', 'Flügel', 'bisschen',
+  'lassen', 'weiches', 'zuerst',
+  // the review of G2a (2026-12-14)
+  'turnen', 'Runde', 'keine',
+];
+const NAMES = ['Mila', 'Lilli', 'Lea', 'Leo', 'Emil', 'Lena', 'Nina', 'Nils', 'Anna', 'Ole', 'Tim', 'Tom', 'Tina', 'Mio', 'Lotte', 'Max'];
+/** a parse the rule cannot give: y says i in Pony (the rule reads y as ü, as in Typ) */
+const PARSES = { pony: 'p:p o:o n:n y:i' };
 /** words a book prints only where it allows them */
 const RARE = ['ross', 'saal'];
 // a name with the s of the owner (Oles Roller, Tims Laterne): right in its book, but never a warm-up word on the companion page
-const CARE = ['oles', 'tims', 'lottes', 'lenas'];
-module.exports = { WORDS: [...new Set(WORDS)], NAMES, PARSES, RARE, CARE };
+const CARE = ['oles', 'tims', 'lottes', 'lenas', 'leos', 'opas'];
+module.exports = { WORDS: [...new Set(WORDS.concat(LATER))], LATER, NAMES, PARSES, RARE, CARE };

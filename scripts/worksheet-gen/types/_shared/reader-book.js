@@ -168,19 +168,22 @@ function makeReaderBook(cfg) {
         const st = b.series === 'first' && gate.SCOPE ? gate.SCOPE.stages.find((s) => s.n === b.stage) : null;
         const wordy = !!(st && (st.endings || st.syllables || st.contractions || st.prefixes || st.suffixes));
         const warm = gate.warmUp(b, lex).slice(0, wordy ? 4 : 6);
+        // German from stage 15 and Lesestufe D on (G2a, 2026-12-14): longer words and more of them; the page prints its word
+        // chips, its new sounds and its text a size smaller so it stays above the attribution band (every other book: as before)
+        const dense = loc === 'de' && (b.series === 'first' ? b.stage >= 15 : !['A', 'B', 'C'].includes(b.level));
         const kinds = b.series === 'first' ? [['decodable', S('wSound')], ['heart', S('wHeart')]] : [['new', (w.new && w.new.length === 1 && (cfg.i18n[loc] || {}).wNew1) || S('wNew')], ['picture', S('wPicture')], ['sight', S('wSight')], ['decodable', S('wSound')]];
-        const chip = (x, kind) => `<span style="display:inline-block;padding:2px 11px;margin:3px 4px;border:2px solid ${GRID};border-radius:14px;font:800 19px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${esc(x)}</span>`;
+        const chip = (x, kind) => `<span style="display:inline-block;padding:${dense ? '1px 9px' : '2px 11px'};margin:${dense ? '2px 3px' : '3px 4px'};border:2px solid ${GRID};border-radius:14px;font:800 ${dense ? 16 : 19}px ${BODY};color:${INK};background:#FFFFFF" data-lcs-word="${esc(x)}" data-lcs-kind="${kind}">${esc(x)}</span>`;
         const head = (t) => `<div style="font:700 18px ${DISPLAY};color:${TEAL};margin:0 0 3px">${esc(t)}</div>`;
         // a book with two sentences a page prints its text a size smaller here, so the page keeps room for the questions
         const long = Math.max(...b.pages.map((t) => gate.plain(t).length)) > 34;
         // a set that teaches an ending or two-syllable words names its skill in words, not letters ("endings -s and
         // -es"): that name prints smaller and may wrap, so the warm-up words keep their room (2026-12-13, E2)
         const lines = b.pages.map((t, i) => `<div style="display:flex;align-items:baseline;gap:14px;margin:6px 0"><span style="flex:0 0 26px;height:26px;border-radius:50%;background:${TEAL};color:#FFFFFF;font:700 15px ${DISPLAY};display:inline-flex;align-items:center;justify-content:center">${i + 2}</span>` +
-          `<span style="font:800 ${long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${esc(gate.plain(t))}</span></div>`).join('');
+          `<span style="font:800 ${dense ? 19 : long ? 21 : 25}px/1.25 ${BODY};color:${INK}" data-lcs-text="${i + 2}">${esc(gate.plain(t))}</span></div>`).join('');
         const boxes = `<span style="display:inline-flex;align-items:center;gap:8px;font:700 16px ${BODY};color:${INK}" data-lcs-read-boxes>${esc(S('readIt'))}${[1, 2, 3].map(() => `<span style="display:inline-block;width:22px;height:22px;border:2.5px solid ${TEAL};border-radius:6px;background:#FFFFFF"></span>`).join('')}</span>`;
         const first = b.series === 'first'
           ? `<div class="ws-card" style="padding:12px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 26px;align-items:center" data-lcs-warm>` +
-            `<div>${head(S('wNewSounds'))}<div style="${wordy ? `font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? gate.stageLines(b.stage).map(esc).join("<br>") : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
+            `<div>${head(S('wNewSounds'))}<div style="${wordy ? `font:800 22px/1.15 ${BODY};max-width:190px` : `font:800 28px ${BODY};letter-spacing:0.1em`};color:${CORAL}" data-lcs-new-sounds>${gate.stageLines ? (dense ? gate.stageLines(b.stage).reduce((a, x, i) => (i % 2 ? (a[a.length - 1] += '\u2003' + esc(x), a) : [...a, esc(x)]), []).join('<br>') : gate.stageLines(b.stage).map(esc).join("<br>")) : (wordy ? esc(gate.stageName(b.stage)).replace(/-/g, '\u2011') : esc(gate.stageName(b.stage)))}</div></div>` +
             `<div>${head(S('warm'))}<div>${warm.map((x) => chip(x, 'warm')).join('')}</div></div></div>` : '';
         const present = kinds.filter(([k]) => w[k].length);
         const story = `<div class="ws-card" style="padding:12px 22px" data-lcs-story><div style="display:flex;justify-content:space-between;align-items:baseline">${head(b.title)}<span style="font:700 13px ${BODY};color:${SOFT}">${esc(tag)}</span></div>${lines}</div>`;
@@ -206,10 +209,13 @@ function makeReaderBook(cfg) {
       if (ctx && ctx.interactive) {
         const coverPic = cfg.mode === 'theme' ? pictureOf(b.cover, false, cfg.id) : null;
         const pics = cfg.mode === 'theme' ? b.pics.map((p) => pictureOf(p, false, cfg.id)) : [];
+        // German picture readers from Lesestufe D on (G2a): a page of four lines shows its picture smaller on the screen, so
+        // the lines stay in the square card on a phone (gate-screen S4 at 320-412 px); every other page as before
+        const screenSmall = (t) => loc === 'de' && b.series === 'theme' && !['A', 'B', 'C'].includes(b.level) && linesOf(t).length >= 4;
         const book = {
           id: b.id, title: b.title, tag, series: b.series,
           cover: coverPic ? fileUri(coverPic.theme, coverPic.noun) : null,
-          pages: b.pages.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? fileUri(pics[i].theme, pics[i].noun) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) : 1 })),
+          pages: b.pages.map((t, i) => ({ lines: linesOf(t), pic: pics[i] ? fileUri(pics[i].theme, pics[i].noun) : null, word: pics[i] ? b.pics[i].words[0] : null, scale: pics[i] ? (b.pics[i].scale || 1) * (screenSmall(t) ? 0.7 : 1) : 1 })),
         };
         const coverHtml = `<div style="box-sizing:border-box;width:560px;height:560px;margin:0 auto;border:2px solid #E6DCCB;border-radius:22px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px" data-lcs-screen-cover>` +
           `<div style="font:700 ${[...b.title].length > 14 ? 46 : 56}px/1.1 ${DISPLAY};color:${TEAL};text-align:center">${esc(b.title)}</div>` +

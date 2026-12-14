@@ -156,7 +156,10 @@ const TEXT = {
     checkSkill: false,
     soundExample: exampleDe,
     // ("Ä, Ö, Ü" when "Ä, Ö und Ü" leaves no room for the search words)
-    setTitle: (n, sk) => [sk.skill, sk.skill.replace(' und ', ', ')].map((x) => `Lesehefte Stufe ${n}: ${x} | Erstlesehefte zum Ausdrucken`).find((t) => t.length <= 60) || fitTitle(`Lesehefte Stufe ${n}: ${sk.skill}`, ['zum Ausdrucken', 'Klasse 1']),
+    setTitle: (n, sk) => [sk.skill, sk.skill.replace(' und ', ', ')].map((x) => `Lesehefte Stufe ${n}: ${x} | Erstlesehefte zum Ausdrucken`).find((t) => t.length <= 60)
+      // from stage 15 on (G2a) a title the search tail does not fit takes the one for the Silbenmethode, within 65
+      || (n >= 15 && [`Lesehefte Stufe ${n}: ${sk.skill} | Silbenlesen zum Ausdrucken`].find((t) => t.length <= 65))
+      || fitTitle(`Lesehefte Stufe ${n}: ${sk.skill}`, ['zum Ausdrucken', 'Klasse 1']),
     setDescription: (st, sk) => {
       const head = `Lesehefte zum Ausdrucken für Stufe ${st.n} der Silbenmethode: neue Buchstaben ${sk.skill}.`;
       const hearts = st.heart.length ? [`${st.heart.length === 1 ? 'Merkwort' : 'Merkwörter'}: ${st.heart.join(', ')}.`, ''] : [''];
@@ -164,13 +167,17 @@ const TEXT = {
       return hearts.flatMap((h) => tails.map((t) => [head, h, t].filter(Boolean).join(' '))).find((x) => x.length <= 160) || `${head} ${tails[2]}`;
     },
     noteLine: /^Neu in diesem Heft: .*?\.(?=\s|$)/,
-    levelTitle: (level) => fitTitle(`Bilderlesehefte Lesestufe ${level}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1']),
-    levelDescription: (level) => `Bilderlesehefte der Lesestufe ${level} zum Ausdrucken: ${LEVEL_ABOUT_DE[level]}. Kleine Hefte für Klasse 1.`,
+    // A to C keep their titles; from D on (G2a, 2026-12-14) the title names the Klasse a teacher searches for (LEVELS grades)
+    levelTitle: (level) => (PILOT_LEVELS.includes(level)
+      ? fitTitle(`Bilderlesehefte Lesestufe ${level}`, ['Erstlesehefte zum Ausdrucken', 'zum Ausdrucken', 'Klasse 1'])
+      : [`Lesehefte ${klasseDe(level)} zum Ausdrucken`, `Lesetexte ${klasseDe(level)}`].map((t) => `Bilderlesehefte Lesestufe ${level} | ${t}`).find((t) => t.length <= 65)),
+    levelDescription: (level) => `Bilderlesehefte der Lesestufe ${level} zum Ausdrucken: ${LEVEL_ABOUT_DE[level]}. ${PILOT_LEVELS.includes(level) ? 'Kleine Hefte' : 'Hefte'} für ${klasseDe(level)}.`,
     notLetter: /[^a-zäöüß' ]+/g,
-    index: {
+    // the Lesestufen that are live (A–C until 2026-12-14)
+    index: ({ firstLevel, lastLevel }) => ({
       metaTitle: 'Lesehefte Klasse 1 zum Ausdrucken: Erstlesehefte kostenlos',
-      metaDescription: 'Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe A–C), aus einem Blatt gefaltet.',
-    },
+      metaDescription: `Erstlesehefte für Klasse 1 zum Ausdrucken: Lesehefte nach der Silbenmethode, Stufe für Stufe, und Bilderlesehefte (Lesestufe ${firstLevel}–${lastLevel}), aus einem Blatt gefaltet.`,
+    }),
   },
   // (2026-12-09) Swedish: "småböcker" + "ljudenliga" + "lättlästa texter för barn att skriva ut" (report.sv.md)
   sv: {
@@ -215,7 +222,19 @@ const LEVEL_ABOUT_DE = {
   A: 'eine kurze Zeile je Seite, ein wiederholtes Satzmuster, ein klares Bild',
   B: 'kurze Sätze, das Satzmuster ändert sich, oft auf der letzten Seite',
   C: 'kleine Geschichten und Sachhefte, manche Seiten mit zwei Sätzen',
+  // G2a (2026-12-14): D and E have books; F to I are written for the batches that follow
+  D: 'Geschichten und Sachhefte, bis zu zehn Wörter je Seite, Wörter mit St und Sp',
+  E: 'Geschichten und Sachhefte, bis zu zwölf Wörter je Seite, Wörter mit ß, ng und nk',
+  F: 'Geschichten und Sachhefte, bis zu drei Sätze und fünf Zeilen je Seite',
+  G: 'Hefte aus zwei Blättern mit sieben Seiten, bis zu drei Sätze je Seite',
+  H: 'Hefte aus zwei Blättern mit sieben Seiten, bis zu vier Sätze je Seite',
+  I: 'Hefte aus zwei Blättern mit sieben Seiten, längere Texte und Fremdwörter',
 };
+/** the Klassen of a German Lesestufe, from its LEVELS grades: Klasse 1, Klasse 1 und 2 (A to C name none: Klasse 1) */
+function klasseDe(level) {
+  const g = (require('./gate.de.js').LEVELS[level] || {}).grades || [1, 1];
+  return g[0] === g[1] ? `Klasse ${g[0]}` : `Klasse ${g[0]} und ${g[1]}`;
+}
 
 /** the LEVELS of a language's gate, in order (gate.js for English, gate.<loc>.js where a language has its own) */
 function levelsOf(locale) {

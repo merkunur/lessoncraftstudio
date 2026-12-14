@@ -67,7 +67,7 @@ const SET_SKILL = {
   20: { skill: 'R-Controlled or and ore', sounds: 'the r-controlled vowels or and ore' },
   21: { skill: 'R-Controlled er, ir, and ur', sounds: 'the r-controlled vowels er, ir, and ur' },
   22: { skill: 'oo, ew, and ue', sounds: 'oo as in moon and book, ew, and ue' },
-  23: { skill: 'Diphthongs ou and ow', sounds: 'the diphthongs ou and ow as in cow' },
+  23: { skill: 'Diphthongs ou and ow', sounds: 'the diphthongs ou and ow as in cow, and se with a silent e as in house' },
   24: { skill: 'Diphthongs oi and oy', sounds: 'the diphthongs oi and oy' },
   25: { skill: 'aw, au, and all', sounds: 'aw, au, and a as in ball' },
   26: { skill: 'Soft c and g, -dge, and -tch', sounds: 'soft c as in city, soft g as in gem, and the endings dge and tch' },

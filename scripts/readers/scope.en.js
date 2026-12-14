@@ -91,7 +91,7 @@ module.exports = {
     { n: 21, name: 'er ir ur', gpc: ['er:er', 'ir:er', 'ur:er'], heart: ['once', 'only', 'pretty'], page: P18, grades: [1, 2] },
     // ── the other vowel teams and the diphthongs ──
     { n: 22, name: 'oo ew ue', gpc: ['oo:uw', 'oo:uu', 'ew:uw', 'ue:uw'], heart: ['could', 'would', 'should'], page: P18, grades: [1, 2] },
-    { n: 23, name: 'ou ow', gpc: ['ou:ou', 'ow:ou'], heart: ['friend', 'school', 'people'], page: P18, grades: [1, 2] },
+    { n: 23, name: 'ou ow', gpc: ['ou:ou', 'ow:ou', 'se:s'], final: ['se:s'], heart: ['friend', 'school', 'people'], page: P18, grades: [1, 2] },
     { n: 24, name: 'oi oy', gpc: ['oi:oy', 'oy:oy'], heart: ['because', 'done', 'gone'], page: P18, grades: [1, 2] },
     { n: 25, name: 'aw au all', gpc: ['aw:aw', 'au:aw', 'a:aw'], heart: ['walk', 'talk', 'laugh'], page: P18, grades: [1, 2] },
     // ── grades 2 and 3 ──

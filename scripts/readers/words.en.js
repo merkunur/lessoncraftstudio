@@ -107,6 +107,21 @@ const WORDS = [
   // set 20: or, ore
   'storm', 'corn', 'short', 'fort', 'popcorn', 'store', 'horn', 'fork', 'sort', 'born', 'sport', 'north', 'porch', 'shore', 'more', 'snore',
   'sharp', 'dart', 'far', 'until',
+  // ── E3 (2026-12-14): the words of batch 3 (sets 21 to 27; picture readers F, G and H) ──
+  // set 21: er, ir, ur
+  'her', 'bird', 'fir', 'chirp', 'first', 'birthday', 'surprise', 'stir', 'fur', 'turn', 'girl', 'dirt', 'shirt',
+  'batter', 'butter', 'winter', 'river', 'teacher', 'summer', 'letter', 'under', 'feeder', 'cracker', 'sister', 'herd',
+  // set 22: oo (two sounds), ew, ue
+  'moon', 'soon', 'noon', 'room', 'cool', 'too', 'food', 'roof', 'tooth', 'swoop', 'spoon', 'zoo', 'boot', 'moo', 'classroom',
+  'root', 'look', 'book', 'nook', 'good', 'wool', 'wood', 'took', 'cook', 'stew', 'blue', 'new',
+  // set 23: ou, ow as in cow
+  'out', 'sound', 'cloud', 'shout', 'couch', 'counter', 'count', 'mouse', 'house', 'brown', 'down', 'crown', 'cow', 'how', 'now', 'wow',
+  // set 24: oi, oy
+  'coin', 'soil', 'foil', 'point', 'joy', 'toy', 'boy',
+  // set 25: aw, au, a as in all
+  'dawn', 'fawn', 'lawn', 'hawk', 'yawn', 'haul', 'ball', 'tall', 'wall', 'fall', 'small',
+  // set 26: c and g that say /s/ and /j/, -tch
+  'rice', 'ice', 'nice', 'place', 'huge', 'pitcher',
 ];
 /** words of the letters of sets 1 to 10 that entered the list with E1 (2026-12-13): see the header */
 const LATER = [
@@ -120,12 +135,30 @@ const LATER = [
   'just', 'till', 'cob',
   // (E2: words of the published sets 1 to 10 and 15 to 18 kept out of their warm-up lists, so those pages stay as printed)
   'sheet', 'feel', 'wheat', 'yeast', 'coach', 'goal', 'moat', 'yellow', 'same', 'mill', 'roast', 'jot', 'add',
+  // (E3, 2026-12-14: words of the letters of the published sets 1 to 20, read in batch 3)
+  'glad', 'belly', 'fact', 'cart', 'cling', 'arm', 'blast', 'drill', 'blowhole', 'dump', 'die', 'spike', 'contest', 'forgot', 'frost',
+  'robin', 'twig', 'egg', 'pillow', 'window', 'creep', 'drift', 'like', 'lie', 'clink', 'drive', 'must', 'pile', 'fine', 'toss',
+  'smack', 'plate', 'glint', 'mailbox', 'soft', 'suck', 'own', 'pea', 'penny', 'shake', 'plump', 'hive', 'case', 'quilt', 'tide',
+  'sleepy', 'whee', 'visit', 'sway', 'rise', 'sunrise', 'sideways', 'steam', 'salad', 'reel', 'market', 'march', 'jar', 'itself',
+  'close', 'card', 'scarf', 'windy', 'sticky', 'beak', 'meet', 'frill', 'arctic', 'or', 'moss', 'heat', 'soak', 'peanut', 'dust', 'tusk', 'branch', 'fence',
 ];
 const NAMES = ['Sam', 'Pam', 'Pat', 'Dan', 'Nan', 'Tim', 'Sid', 'Tom', 'Kit', 'Ben', 'Bob', 'Meg', 'Jen', 'Jack', 'Jill', 'Beth', 'Chip', 'Chad', 'Mom', 'Dad',
   'Kim', 'Gus', 'Lin', 'Ted', 'Max', 'Liz', 'Viv', 'Nick', 'Tess', 'Bill', 'Josh', 'Brad', 'Gramps',
   'Jake', 'Kate', 'Mike',
-  'Ray', 'Mars'];
+  'Ray', 'Mars', 'Ana'];
 const PARSES = {
+  // E3 (2026-12-14): oo as in book, ow as in cow, a as in all, -se, c and g that say /s/ and /j/, silent e, y as in happy, s as in is
+  look: 'l:l oo:uu k:k', book: 'b:b oo:uu k:k', nook: 'n:n oo:uu k:k', good: 'g:g oo:uu d:d', wool: 'w:w oo:uu l:l', wood: 'w:w oo:uu d:d', took: 't:t oo:uu k:k',
+  brown: 'b:b r:r ow:ou n:n', down: 'd:d ow:ou n:n', crown: 'c:k r:r ow:ou n:n', cow: 'c:k ow:ou', how: 'h:h ow:ou', now: 'n:n ow:ou', wow: 'w:w ow:ou',
+  mouse: 'm:m ou:ou se:s', house: 'h:h ou:ou se:s',
+  ball: 'b:b a:aw ll:l', tall: 't:t a:aw ll:l', wall: 'w:w a:aw ll:l', fall: 'f:f a:aw ll:l', small: 's:s m:m a:aw ll:l',
+  rice: 'r:r i_e:ay c:s', ice: 'i_e:ay c:s', nice: 'n:n i_e:ay c:s', place: 'p:p l:l a_e:ey c:s', huge: 'h:h u_e:yuw g:j',
+  surprise: 's:s ur:er p:p r:r i_e:ay s:z', fence: 'f:f e:eh n:n ce:s',
+  like: 'l:l i_e:ay k:k', drive: 'd:d r:r i_e:ay v:v', pile: 'p:p i_e:ay l:l', fine: 'f:f i_e:ay n:n', plate: 'p:p l:l a_e:ey t:t',
+  shake: 'sh:sh a_e:ey k:k', hive: 'h:h i_e:ay v:v', case: 'c:k a_e:ey s:s', tide: 't:t i_e:ay d:d', rise: 'r:r i_e:ay s:z',
+  sunrise: 's:s u:uh n:n r:r i_e:ay s:z', sideways: 's:s i_e:ay d:d w:w ay:ey s:z', close: 'c:k l:l o_e:ow s:s',
+  cook: 'c:k oo:uu k:k', belly: 'b:b e:eh ll:l y:iy', blowhole: 'b:b l:l ow:ow h:h o_e:ow l:l', spike: 's:s p:p i_e:ay k:k',
+  penny: 'p:p e:eh n:n n:n y:iy', windy: 'w:w i:ih n:n d:d y:iy', sticky: 's:s t:t i:ih ck:k y:iy', sleepy: 's:s l:l ee:iy p:p y:iy', visit: 'v:v i:ih s:z i:ih t:t',
   // E2 (2026-12-13): silent e and y as in happy in the words of batch 2
   dime: 'd:d i_e:ay m:m', wipe: 'w:w i_e:ay p:p', hike: 'h:h i_e:ay k:k', line: 'l:l i_e:ay n:n', lime: 'l:l i_e:ay m:m', shine: 'sh:sh i_e:ay n:n',
   same: 's:s a_e:ey m:m', shape: 'sh:sh a_e:ey p:p', rake: 'r:r a_e:ey k:k', drape: 'd:d r:r a_e:ey p:p', shade: 'sh:sh a_e:ey d:d', pale: 'p:p a_e:ey l:l',

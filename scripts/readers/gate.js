@@ -27,6 +27,7 @@
  *       spelled by the same rules; "goes" is go + es (a heart word ending in o takes -es)
  *   F7  (every book) a page has at most four printed lines of at most 22 characters each (the line fit measured on the
  *       printed page: a fifth line or a longer one pushes the text out of the page or the drawing frame under 110 px)
+ *       (2026-12-14) a booklet level may name five lines (LEVELS `lines`: H and I); its pages then obey T4
  *   F8  (2026-12-13) a contraction (can't, it's) is read from the contraction set on, only when it stands in
  *       words.en.js CONTRACTIONS and its two words are readable at the set; a prefix (unpack, refill) is read from the
  *       prefix set on, on a word of three letters or more that is readable at the set
@@ -37,6 +38,10 @@
  *   T2  every page has a picture, and the picture's word stands in the page's text
  *   T3  a page holds at most the level's words and sentences (A one sentence of 6 words; B 8; C two sentences of 9 in
  *       all; D to I see LEVELS); a book has the level's number of pages (three; G to I: seven, a booklet of two sheets)
+ *   T4  (2026-12-14) on a booklet page (G to I) the picture above the text still prints at least 140 px: the size
+ *       reader-book.js gives it (page 353 px high, less 62, less the text: lines x type size x 1.3, the type 22 to 30 px
+ *       after the longest line). 140 px is the smallest picture a live booklet page printed when H got five lines; a
+ *       five-line page passes only when its longest line holds 21 or 22 characters (type 22 or 23 px)
  * Rules of the word list:
  *   L1  lexicon.en.json is exactly what the word list writes (a parse is never edited by hand in the JSON)
  *   L2  every correspondence of a parse is in the scope; the letters of the parse spell the word (a split spelling
@@ -76,6 +81,8 @@ const UNITS = SCOPE.stages.flatMap((s) => s.units || []).map((p) => new RegExp(p
 const SOFT = Object.assign({}, ...SCOPE.stages.map((s) => s.soft || {}));
 const GLOSS = Object.assign({}, ...SCOPE.stages.map((s) => s.gloss || {}));
 const MAX_LINE = 22; const MAX_LINES = 4;
+// T4: the picture of a booklet page, as reader-book.js sizes it on the printed page (published build: page 353 px high)
+const BOOKLET_PAGE_H = 353; const BOOKLET_PIC_MIN = 140;
 const heartStage = new Map(); for (const s of SCOPE.stages) for (const h of s.heart) heartStage.set(h === 'I' ? 'I' : h.toLowerCase(), s.n);
 const isVowel = (ph) => SCOPE.vowels.includes(ph);
 const stageName = (n) => (SCOPE.stages.find((s) => s.n === n) || {}).name || '';
@@ -216,7 +223,12 @@ function readEnding(w, lex) {
  *  day: E, F, G, H, I rest on the sets of the re-sequenced scope (E on ai/ay, F on oa/ow/oe, G on ar, H on oo/ew/ue, I on
  *  aw/au/all), so from E on the endings -s/-es, -ed and -ing can be sounded out. `pages`: G to I are a longer booklet
  *  (two sheets: a cover and seven pages, up to three sentences a page; built from batch 2 on), A to F a mini-book of
- *  three pages. */
+ *  three pages.
+ *  (2026-12-14, after the US review of batch 3) H and I were no longer than G (17 and 18 words a page, 80 to 125 words a
+ *  book): H now holds 21 words and four sentences a page on five printed lines (`lines`), I 22 words and four
+ *  sentences, G unchanged (its live books must not move). Measured on the printed booklet page: five lines of 22
+ *  characters hold about 21 words of first-grade text, and keep the picture at 148 px when the longest line has 22
+ *  characters (T4); I's 24 words would need a sixth line, which shrinks the picture to 119 px, so I stops at 22. */
 const LEVELS = {
   A: { stage: 3, words: 6, sentences: 1, sight: ['I', 'a', 'the', 'see', 'look', 'at', 'like', 'my', 'can', 'go', 'is', 'it', 'in', 'we', 'to', 'and', 'big', 'little'] },
   B: { stage: 7, words: 8, sentences: 1, sight: ['this', 'here', 'you', 'are', 'he', 'she', 'said', 'too', 'very', 'has', 'have', 'not', 'on', 'up', 'no', 'yes'] },
@@ -225,14 +237,17 @@ const LEVELS = {
   E: { stage: 15, words: 12, sentences: 2, grades: [1, 1], sight: ['after', 'again', 'could', 'would', 'every', 'from', 'give', 'going', 'know', 'old', 'once', 'open', 'over', 'walk', 'were', 'fly', 'how', 'many', 'their', 'want', 'wants', 'water', 'other', 'friend', 'friends', 'mother', 'father', 'people', 'school', 'four'] },
   F: { stage: 17, words: 14, sentences: 2, grades: [1, 1], sight: ['always', 'around', 'because', 'been', 'before', 'both', 'buy', 'call', 'cold', 'first', 'found', 'gave', 'only', 'pull', 'right', 'those', 'use', 'why', 'write', 'warm'] },
   G: { stage: 19, words: 16, sentences: 3, pages: 7, grades: [1, 1], sight: ['about', 'better', 'carry', 'done', 'draw', 'eight', 'fall', 'far', 'full', 'hold', 'hurt', 'kind', 'laugh', 'never', 'own', 'small', 'start', 'today', 'together', 'work', 'world', 'live', 'lives', 'more'] },
-  H: { stage: 22, words: 17, sentences: 3, pages: 7, grades: [1, 1], sight: ['animal', 'animals', 'another', 'answer', 'different', 'enough', 'even', 'family', 'great', 'learn', 'story', 'through', 'thought', 'year', 'years', 'earth', 'move', 'moves', 'sometimes', 'something', 'baby', 'babies'] },
-  I: { stage: 25, words: 18, sentences: 3, pages: 7, grades: [1, 1], sight: ['above', 'across', 'almost', 'along', 'already', 'began', 'behind', 'between', 'children', 'during', 'early', 'everything', 'heard', 'idea', 'important', 'morning', 'nothing', 'often', 'someone', 'special', 'until', 'without', 'young'] },
+  H: { stage: 22, words: 21, sentences: 4, lines: 5, pages: 7, grades: [1, 1], sight: ['animal', 'animals', 'another', 'answer', 'different', 'enough', 'even', 'family', 'great', 'learn', 'story', 'through', 'thought', 'year', 'years', 'earth', 'move', 'moves', 'sometimes', 'something', 'baby', 'babies'] },
+  I: { stage: 25, words: 22, sentences: 4, lines: 5, pages: 7, grades: [1, 1], sight: ['above', 'across', 'almost', 'along', 'already', 'began', 'behind', 'between', 'children', 'during', 'early', 'everything', 'heard', 'idea', 'important', 'morning', 'nothing', 'often', 'someone', 'special', 'until', 'without', 'young'] },
 };
 // a level reads its own sight words and those of every level before it, in the order of LEVELS (2026-12-13: any keys)
 const sightOf = (level) => { const out = new Set(); for (const k of Object.keys(LEVELS)) { for (const w of LEVELS[k].sight) out.add(w === 'I' ? 'I' : w.toLowerCase()); if (k === level) break; } return out; };
 /** the printed lines of a page (" | " breaks): F7 */
 const linesOfPage = (text) => text.split('|').map((x) => x.trim());
-const lineFit = (text, where) => { const ls = linesOfPage(text); const bad = []; if (ls.length > MAX_LINES) bad.push('F7 ' + where + ': ' + ls.length + ' lines (' + MAX_LINES + ' at most)'); for (const l of ls) if ([...l].length > MAX_LINE) bad.push('F7 ' + where + ': the line "' + l + '" holds ' + [...l].length + ' characters (' + MAX_LINE + ' at most)'); return bad; };
+const lineFit = (text, where, maxLines = MAX_LINES) => { const ls = linesOfPage(text); const bad = []; if (ls.length > maxLines) bad.push('F7 ' + where + ': ' + ls.length + ' lines (' + maxLines + ' at most)'); for (const l of ls) if ([...l].length > MAX_LINE) bad.push('F7 ' + where + ': the line "' + l + '" holds ' + [...l].length + ' characters (' + MAX_LINE + ' at most)'); return bad; };
+/** T4: the px the printed booklet page leaves its picture (reader-book.js: sizeOf, textH, room; a book may still scale
+ *  a picture smaller on purpose, the little pumpkin beside the big one) */
+const bookletPic = (text) => { const ls = linesOfPage(text); const longest = Math.max(...ls.map((l) => [...l].length)); const size = Math.max(22, Math.min(30, Math.floor(296 / (longest * 0.6)))); return Math.min(BOOKLET_PAGE_H - 62 - Math.ceil(ls.length * size * 1.3), 290); };
 const special = (w, b) => ((RARE.includes(w) || CARE.includes(w)) && !(b.allow || []).includes(w) ? (RARE.includes(w) ? 'a rare word' : 'a word that needs care') : null);
 
 function checkBook(b, lex) {
@@ -242,7 +257,10 @@ function checkBook(b, lex) {
   if (!b.title || !Array.isArray(b.pages) || b.pages.length !== nPages) bad.push('F4/T: a book has a title and ' + nPages + ' pages');
   if (!Array.isArray(b.talk) || b.talk.length < 2 || b.talk.length > 3 || !b.note) bad.push('a book has two or three talk questions and a teacher note');
   for (const [i, text] of (b.pages || []).entries()) if (/\|\s*\S+[.!?"”]*\s*$/.test(text) && tokens(text.split('|').pop()).length < 2) bad.push('page ' + (i + 1) + ': the last line holds one word alone');
-  for (const [i, text] of (b.pages || []).entries()) bad.push(...lineFit(text, 'page ' + (i + 1)));
+  const LV = b.series === 'theme' ? LEVELS[b.level] : null;
+  for (const [i, text] of (b.pages || []).entries()) bad.push(...lineFit(text, 'page ' + (i + 1), (LV && LV.lines) || MAX_LINES));
+  // T4: a booklet page keeps its picture at 140 px or more on the printed page
+  if (LV && LV.pages) for (const [i, text] of (b.pages || []).entries()) { const px = bookletPic(text); if (px < BOOKLET_PIC_MIN) bad.push('T4 page ' + (i + 1) + ': the text leaves the picture ' + px + ' px (' + BOOKLET_PIC_MIN + ' at least: fewer lines, or a longest line of 21 or 22 characters)'); }
   if (b.series === 'first') {
     const st = SCOPE.stages.find((s) => s.n === b.stage);
     if (!st) bad.push('no set ' + b.stage);
@@ -341,13 +359,15 @@ function wordsOf(b, lex) {
   const seen = new Set(); const out = { decodable: [], heart: [], sight: [], picture: [], new: [] };
   const stage = b.series === 'first' ? b.stage : LEVELS[b.level].stage; const sight = b.series === 'theme' ? sightOf(b.level) : new Set();
   const nw = new Set((b.newWords || []).map((x) => x.toLowerCase()));
+  // a new word prints as the book spells it in `newWords` (a name keeps its capital: Mexico, Canada; 2026-12-14)
+  const nwSpelled = new Map((b.newWords || []).map((x) => [x.toLowerCase(), x]));
   for (const [i, text] of [b.title, ...b.pages].entries()) for (const t of tokens(text)) {
     const w = norm(t); if (seen.has(w)) continue; seen.add(w);
     const shown = lex[w] && lex[w].name && /^[A-Z]/.test(t) ? lex[w].name : w;
     const carried = b.series === 'theme' && (i > 0 ? b.pics[i - 1].words : (b.cover.words || [])).map((x) => x.toLowerCase()).includes(w);
     // a heart word spelled like another word carries its gloss: live (we live here) (scope.en.js `gloss`, 2026-12-13)
     if (b.series === 'first') { const heart = heartStage.has(w) && !(lex[w] && lex[w].stage <= stage); (heart ? out.heart : out.decodable).push(heart && GLOSS[w] ? shown + ' (' + GLOSS[w] + ')' : shown); }
-    else if (nw.has(w)) out.new.push(shown); else if (carried) out.picture.push(shown); else if (sight.has(w)) out.sight.push(shown); else out.decodable.push(shown);
+    else if (nw.has(w)) out.new.push(nwSpelled.get(w) || shown); else if (carried) out.picture.push(shown); else if (sight.has(w)) out.sight.push(shown); else out.decodable.push(shown);
   }
   return out;
 }
@@ -386,6 +406,8 @@ if (require.main === module) {
     const first = () => clone(books.find((b) => b.series === 'first' && b.stage === 3));
     const late = () => clone(books.find((b) => b.series === 'first' && b.stage >= 5));
     const theme = () => clone(books.find((b) => b.series === 'theme' && b.level === 'A'));
+    // a booklet of the given level: a live G booklet moved to that level (its own words stay readable at H and I)
+    const booklet = (level) => Object.assign(clone(books.find((b) => b.series === 'theme' && b.level === 'G')), { level });
     const P = [
       ['a word of a later set (ship at set 3)', 'F1', () => { const b = first(); b.pages[0] = 'Kit sat on a ship.'; return checkBook(b, lex); }],
       ['a heart word of a later set (said at set 3)', 'F1', () => { const b = first(); b.pages[1] = 'A dog said no.'; return checkBook(b, lex); }],
@@ -456,6 +478,13 @@ if (require.main === module) {
       ['picture reader: eleven words at level D', 'T3', () => { const b = theme(); b.level = 'D'; b.pages[0] = 'I see a cat. | I see a big, | big, big cat.'; return checkBook(b, lex); }],
       ['picture reader: a sight word of level E in a level D book (again)', 'T1', () => { const b = theme(); b.level = 'D'; b.pages[0] = 'I see a cat again.'; return checkBook(b, lex); }],
       ['picture reader: a level G book of three pages (G is a booklet of seven)', '7 pages', () => { const b = theme(); b.level = 'G'; return checkBook(b, lex); }],
+      // (2026-12-14) the longer pages of H and I: 21 words and four sentences on five lines, the picture kept at 140 px
+      ['picture reader: 22 words on a level H page', 'T3', () => { const b = booklet('H'); b.pages[0] = 'I see a cat and a dog. | I see a cat and a dog. | I see a cat. I see | a dog.'; return checkBook(b, lex); }],
+      ['picture reader: 23 words on a level I page', 'T3', () => { const b = booklet('I'); b.pages[0] = 'I see a cat and a dog. | I see a cat and a dog. | I see a cat. I see | a big dog.'; return checkBook(b, lex); }],
+      ['picture reader: five sentences on a level H page', 'T3', () => { const b = booklet('H'); b.pages[0] = 'I see a cat. I see it. | I see a cat. I see it. | I see a big cat.'; return checkBook(b, lex); }],
+      ['picture reader: six lines on a level H page', 'F7', () => { const b = booklet('H'); b.pages[0] = 'I see a cat. | I see it. | I see a cat. | I see it. | I see a big | cat and a dog.'; return checkBook(b, lex); }],
+      ['picture reader: five lines on a level G page (G keeps four)', 'F7', () => { const b = booklet('G'); b.pages[0] = 'I see a cat and a dog. | I see a cat. | I see a dog. | I see a cat. | I see it.'; return checkBook(b, lex); }],
+      ['picture reader: five short lines on a level H page (larger type: the picture under 140 px)', 'T4', () => { const b = booklet('H'); b.pages[0] = 'I see a cat. | I see a dog. | I see a cat. | I see a dog. | I see it.'; return checkBook(b, lex); }],
     ];
     let caught = 0;
     for (const [name, rule, run] of P) { const got = run(); if (got.some((m) => m.includes(rule))) caught++; else fail('POISON not caught: ' + name + ' (wanted ' + rule + '; got ' + (got.join(' | ') || 'nothing') + ')'); }
@@ -475,6 +504,7 @@ if (require.main === module) {
       ['lexicon: a silent-e word ending in le is no consonant -le (smile), a word with mb inside keeps both (L5 reads mb at the end only)', () => checkLexicon({ smile: { parse: 's:s m:m i_e:ay l:l', stage: 10 }, number: { parse: 'n:n u:uh m:m b:b er:er', stage: 21 } })],
       ['lexicon: soft c and the hard c of cat in one word (circle = c:s ir c:k le)', () => checkLexicon({ circle: { parse: 'c:s ir:er c:k le:ul', stage: 28 } })],
       ['four printed lines of 22 characters', () => lineFit('Kit sat on a big mat. | Kit sat on a big mat. | Kit sat. | Kit sat on it.', 'page 1')],
+      ['picture reader: a level H page of 21 words, four sentences, five lines, the longest of 22 characters (picture 148 px)', () => { const b = booklet('H'); b.pages[0] = 'I see a cat and a dog. | I see a big cat. | I see a big dog. | I see | a cat.'; return checkBook(b, lex).filter((m) => /^(T3|T4|F7) page 1[: ]/.test(m)); }],
     ];
     for (const [name, run] of OK) { const got = run(); if (got.length) fail('POISON (must pass) refused: ' + name + ' (' + got.join(' | ') + ')'); else caught++; }
     if (defaultParse('get') !== 'g:g e:eh t:t') fail('POISON: the default parser reads "get" as ' + defaultParse('get'));

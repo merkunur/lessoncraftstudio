@@ -107,6 +107,7 @@
 .clk-track-row[data-kind="maker"] .clk-kind-icon { background: #FBE3D8; color: #9A4521; }
 .clk-track-row[data-kind="activity"] .clk-kind-icon { background: #E4E6F6; color: #33407A; }
 .clk-track-row[data-kind="reader"] .clk-kind-icon { background: #ECE7DB; color: #4A3B22; }
+.clk-track-row[data-kind="check"] .clk-kind-icon { background: #E3ECF7; color: #24476F; }
 .clk-track-see { min-width: 0; font-family: var(--font-nunito), system-ui, sans-serif; font-size: 16px; line-height: 1.6; color: #2F3B36; }
 .clk-track-see p { margin: 0; }
 .clk-track-note { margin-top: 6px !important; color: #55605A; font-size: 15px; }

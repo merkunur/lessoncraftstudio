@@ -65,6 +65,7 @@ const ICONS: Record<string, string[]> = {
   ladder: ['M4 20h5v-5h5v-5h5V5', 'M4 20V15', 'M9 15v-5', 'M14 10V5'],
   maker: ['M4 20h4L19 9a2.1 2.1 0 0 0-3-3L5 17v3z', 'M14 7l3 3'],
   activity: ['M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9L3.5 9.2l5.9-.8z'],
+  check: ['M9 3.5h6v3H9z', 'M7 5H5.5v15.5h13V5H17', 'M8.5 13.5l2.5 2.5 4.5-4.5'],
   reader: ['M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V19c-2.5-1-5.5-1-8 .5-2.5-1.5-5.5-1.5-8-.5z', 'M12 6v13.5'],
   child: ['M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z', 'M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6'],
   level: ['M5 19V13', 'M12 19V9', 'M19 19V5'],
@@ -110,7 +111,7 @@ export default async function ClassLinksPage({ params }: { params: { locale: str
     { key: 'deck', name: u.deckName, see: u.deckSee, note: u.deckNote, chips: <><Chip band="high">6/6</Chip><Chip band="mid">4/6</Chip><Chip band="none">{s.cellFinished}</Chip></> },
     { key: 'ladder', name: u.ladderName, see: u.ladderSee, chips: <><Chip band="high">{lvl(1)} 5/5</Chip><Chip band="mid" now>{lvl(2)} 4/6</Chip><span className="clk-chip-now">{fillIn(s.ladderNow, { n: 2 })}</span></> },
     { key: 'maker', name: u.makerName, see: u.makerSee, chips: <Chip band="high">11/12</Chip> },
-    { key: 'activity', name: u.activityName, see: u.activitySee, chips: <><Chip band="mid">5/7</Chip><Chip band="none">{s.cellFinished}</Chip></> },
+    { key: 'activity', name: u.activityName, see: u.activitySee, chips: <><Chip band="high">7/7</Chip><Chip band="mid">5/7</Chip></> },
     { key: 'reader', name: u.readerName, see: u.readerSee, chips: <Chip band="none">{s.cellFinished}</Chip> },
     // (T3) the checks of Part 7, where they are published: a part's points per form, below the guidance marked (teacher-app.ts checkChip)
     ...(hasChecks ? [{ key: 'check', name: u.checkName, see: u.checkSee, note: u.checkNote, chips: <><Chip band="high">A 2/2</Chip><Chip band="mid" look>B 1/2</Chip><Chip band="none">{s.checkOnPaper}</Chip></> }] : []),

@@ -29,6 +29,14 @@
    reviewer → fix → publish (Level Set) → lesson adds + 3 new grade-3 units (community economy; health decisions,
    goals, speaking up; historical sources) → notes → assemble → gates → deploy. TEKS layer (657 open, mostly unmapped):
    map or rule after the national lines.
+   **E5 update 2026-12-14 (later):** C1 ELOF + C2b DONE (854/1700; commits 86a5acf07, 368de44e1). Batches: T1 (45)
+   running, T2 literacy K-1 (39, `t2\BUILD-BRIEF-T2.md`) running, T3 literacy 2-3 (37, lines ready), T4 preschool +
+   leftovers (15, `t4\LINES-T4.md`). 14 lesson adds already decided (13 preschool themes in TRIAGE-en-c2b.json teach
+   with inUnitAlready=false + K:draw-shapes → k-shapes): place them TOGETHER with the new types in ONE place-ready
+   script (pattern `scripts/units/year/place-ready-e5.en.science.js`: notes file, descriptions, chain), preschool pages
+   chosen in the unit's theme. TEKS: 401 points never read → `curr-en\BRIEF-TX.md` (dumps out/curricula/en-tx/
+   author-tx-{sss,lit}.md) — launch when an agent slot frees; merge TX-AUTHORED.json over the "not yet read" entries
+   of en-tx/crosswalk-authored.json, `build-en-tx.js`. Then C1: register the Texas Prekindergarten Guidelines (TEA).
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

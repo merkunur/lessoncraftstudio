@@ -1,0 +1,443 @@
+{
+ "units": [
+  {
+   "id": "dek-oben-unten-links-rechts",
+   "slug": "oben-unten-links-und-rechts-vorschule",
+   "title": "Oben, unten, links und rechts",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Oben, unten, links und rechts | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder üben auf, unter, neben, oben, Mitte, unten, innen, außen, links und rechts und suchen Gleiches in einem Bild.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-064"
+     ]
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-066"
+     ],
+     "id": "oben-mitte-unten"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-067"
+     ],
+     "id": "innen-und-aussen"
+    },
+    {
+     "point": "K:position-words",
+     "types": [
+      "K-065"
+     ],
+     "id": "links-und-rechts"
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-059",
+      "K-070"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-zaehlen-bis-10",
+   "slug": "zaehlen-bis-10-vorschule",
+   "title": "Zählen bis 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Zählen bis 10 | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder zählen Dinge einzeln ab, erkennen kleine Mengen auf einen Blick, ordnen Mengen Zahlen zu und füllen das Zehnerfeld.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:one-to-one",
+     "types": [
+      "K-012"
+     ]
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-002"
+     ],
+     "id": "zaehlen-und-einkreisen"
+    },
+    {
+     "point": "K:count-how-many",
+     "types": [
+      "K-007"
+     ],
+     "id": "zaehlen-und-verbinden"
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-018"
+     ]
+    },
+    {
+     "point": "K:subitize",
+     "types": [
+      "K-017"
+     ],
+     "id": "blitzblick"
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-011"
+     ]
+    },
+    {
+     "point": "K:count-out-n",
+     "types": [
+      "K-005"
+     ],
+     "id": "zehnerfeld-fuellen"
+    }
+   ]
+  },
+  {
+   "id": "dek-groessen-vergleichen",
+   "slug": "gross-und-klein-lang-und-kurz-vorschule",
+   "title": "Groß und klein, lang und kurz",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Größen vergleichen und ordnen | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder vergleichen groß und klein, hoch und niedrig, lang und kurz, ordnen nach Größe und finden heraus, was mehr wiegt.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-032",
+      "K-040"
+     ]
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-035"
+     ],
+     "id": "hoch-und-niedrig"
+    },
+    {
+     "point": "K:compare-size-extremes",
+     "types": [
+      "K-037"
+     ],
+     "id": "lang-und-kurz"
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-033"
+     ]
+    },
+    {
+     "point": "K:order-by-size",
+     "types": [
+      "K-034",
+      "K-036"
+     ],
+     "id": "vom-kleinsten-zum-groessten"
+    },
+    {
+     "point": "K:heavy-light",
+     "types": [
+      "K-038"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-ziffern-bis-10",
+   "slug": "ziffern-kennen-bis-10-vorschule",
+   "title": "Ziffern kennen bis 10",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Ziffern kennen bis 10 | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder spuren Ziffern nach, malen nach Zahlen, verbinden Punkte bis 10, ergänzen die Zahlenreihe und zählen rückwärts.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:numeral-formation",
+     "types": [
+      "K-237"
+     ],
+     "id": "ziffern-nachspuren"
+    },
+    {
+     "point": "K:colour-by-number",
+     "types": [
+      "K-393",
+      "K-266"
+     ]
+    },
+    {
+     "point": "K:dot-to-dot-sequence",
+     "types": [
+      "K-294",
+      "K-285"
+     ]
+    },
+    {
+     "point": "K:count-forward-missing",
+     "types": [
+      "K-019"
+     ]
+    },
+    {
+     "point": "K:before-after-back",
+     "types": [
+      "K-308"
+     ],
+     "id": "countdown"
+    }
+   ]
+  },
+  {
+   "id": "dek-mehr-weniger-gleich-viele",
+   "slug": "mehr-weniger-gleich-viele-vorschule",
+   "title": "Mehr, weniger, gleich viele",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Mengen vergleichen bis 10 | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder bilden Paare, vergleichen Mengen, finden gleich viele, auch wenn sie anders liegen, und vergleichen Zahlen.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-641"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-008",
+      "K-009"
+     ],
+     "id": "mehr-oder-weniger"
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-010"
+     ],
+     "id": "gleich-viele-finden"
+    },
+    {
+     "point": "K:conservation",
+     "types": [
+      "K-445"
+     ]
+    },
+    {
+     "point": "K:compare-groups",
+     "types": [
+      "K-606"
+     ],
+     "id": "groessere-zahl"
+    }
+   ]
+  },
+  {
+   "id": "dek-formen-entdecken",
+   "slug": "formen-entdecken-vorschule",
+   "title": "Formen entdecken",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Formen und Körper entdecken | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder benennen Formen, finden sie in der Umwelt, zählen Ecken, erkennen Körper, legen Tangram und spiegeln Bilder.",
+   "weeks": 5,
+   "points": [
+    {
+     "point": "K:shape-naming",
+     "types": [
+      "K-368",
+      "K-265"
+     ]
+    },
+    {
+     "point": "K:scene-search",
+     "types": [
+      "K-371"
+     ],
+     "id": "formen-in-der-umwelt"
+    },
+    {
+     "point": "K:count-sides",
+     "types": [
+      "K-075",
+      "K-076"
+     ]
+    },
+    {
+     "point": "2:solids-in-real-life",
+     "types": [
+      "K-644"
+     ],
+     "id": "koerper-erkennen"
+    },
+    {
+     "point": "K:compose-shapes",
+     "types": [
+      "K-358",
+      "K-353"
+     ]
+    },
+    {
+     "point": "K:mirror-image",
+     "types": [
+      "K-063"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-muster-und-reihenfolgen",
+   "slug": "muster-und-reihenfolgen-vorschule",
+   "title": "Muster und Reihenfolgen",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Muster und Reihenfolgen | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder setzen Muster mit Farben, Formen und Größen fort und sagen, wer in einer Reihe Erster, Zweiter oder Dritter ist.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-046",
+      "K-047"
+     ]
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-048",
+      "K-049"
+     ],
+     "id": "aabb-muster"
+    },
+    {
+     "point": "K:patterns",
+     "types": [
+      "K-050",
+      "K-052"
+     ],
+     "id": "gross-klein-muster"
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-030",
+      "K-320"
+     ]
+    },
+    {
+     "point": "K:ordinal-position",
+     "types": [
+      "K-031"
+     ],
+     "id": "an-welcher-stelle"
+    }
+   ]
+  },
+  {
+   "id": "dek-sortieren-strichlisten-woche",
+   "slug": "sortieren-strichlisten-und-die-woche-vorschule",
+   "title": "Sortieren, Strichlisten und die Woche",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Sortieren, Strichlisten und Wochentage",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder sortieren und zählen jede Sorte, machen und lesen Strichlisten, schätzen Mengen und ordnen die Wochentage.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:classify-count-kinds",
+     "types": [
+      "K-013",
+      "K-060"
+     ]
+    },
+    {
+     "point": "K:tally-marks",
+     "types": [
+      "K-014",
+      "K-015"
+     ]
+    },
+    {
+     "point": "K:estimate",
+     "types": [
+      "K-029"
+     ]
+    },
+    {
+     "point": "K:days-of-week",
+     "types": [
+      "K-321",
+      "K-337"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dek-dazu-und-weg",
+   "slug": "dazu-und-weg-vorschule",
+   "title": "Dazu und weg: Mengen verändern",
+   "grade": "K",
+   "subject": "math",
+   "metaTitle": "Mathe Vorschule: Dazu und weg – Mengen verändern | Einheit",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder legen eins dazu oder nehmen eins weg, zählen weiter, zählen zwei Gruppen zusammen und zählen, was übrig bleibt.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "K:one-more-one-less",
+     "types": [
+      "K-443"
+     ]
+    },
+    {
+     "point": "K:count-on",
+     "types": [
+      "K-444"
+     ]
+    },
+    {
+     "point": "K:combine-groups",
+     "types": [
+      "K-028"
+     ]
+    },
+    {
+     "point": "K:take-away",
+     "types": [
+      "K-451"
+     ]
+    }
+   ]
+  }
+ ],
+ "plans": {
+  "K": [
+   "dek-oben-unten-links-rechts",
+   "dek-zaehlen-bis-10",
+   "dek-groessen-vergleichen",
+   "dek-ziffern-bis-10",
+   "dek-mehr-weniger-gleich-viele",
+   "dek-formen-entdecken",
+   "dek-muster-und-reihenfolgen",
+   "dek-sortieren-strichlisten-woche",
+   "dek-dazu-und-weg"
+  ]
+ }
+}

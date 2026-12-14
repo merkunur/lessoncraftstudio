@@ -1,0 +1,177 @@
+{
+ "units": [
+  {
+   "id": "dek-genau-hinschauen",
+   "slug": "genau-hinschauen-vorschule",
+   "title": "Genau hinschauen",
+   "grade": "K",
+   "subject": "thinking",
+   "metaTitle": "Logisches Denken Vorschule: Genau hinschauen",
+   "metaDescription": "{L} Einheiten in {W} Wochen: Vorschulkinder finden Paare, Unterschiede und was fehlt, ordnen Schatten zu, lösen Labyrinthe und zeichnen Gitterbilder ab.",
+   "weeks": 4,
+   "points": [
+    {
+     "point": "K:same-different-visual",
+     "types": [
+      "K-039",
+      "K-058"
+     ]
+    },
+    {
+     "point": "K:spot-the-difference",
+     "types": [
+      "K-397",
+      "K-399"
+     ]
+    },
+    {
+     "point": "K:shadow-closure",
+     "types": [
+      "K-057",
+      "K-069"
+     ]
+    },
+    {
+     "point": "K:mazes",
+     "types": [
+      "K-405",
+      "K-406"
+     ]
+    },
+    {
+     "point": "K:grid-copy",
+     "types": [
+      "K-286",
+      "K-298"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de1-kleine-detektive",
+   "slug": "kleine-detektive-klasse-1",
+   "title": "Kleine Detektive",
+   "grade": "1",
+   "subject": "thinking",
+   "metaTitle": "Logisches Denken Klasse 1: Kleine Detektive",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder zählen Unterschiede, prüfen Spiegelbilder, finden Wege durch Labyrinthe und Schnüre und lösen Logicals mit Bildhinweisen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-413",
+      "G1-412"
+     ]
+    },
+    {
+     "point": "1:find-the-differences",
+     "types": [
+      "G1-415"
+     ],
+     "id": "spiegelbild"
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-420",
+      "G1-421"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-423",
+      "G1-425"
+     ],
+     "id": "verflixte-schnuere"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de2-knobeln-und-begruenden",
+   "slug": "knobeln-und-begruenden-klasse-2",
+   "title": "Knobeln und Begründen",
+   "grade": "2",
+   "subject": "thinking",
+   "metaTitle": "Logisches Denken Klasse 2: Knobeln und Begründen",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder finden und beschreiben Unterschiede, suchen den kürzesten Weg und lösen Logicals mit Bildhinweisen und mit drei Hinweisen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "2:find-differences",
+     "types": [
+      "G2-388",
+      "G2-389"
+     ]
+    },
+    {
+     "point": "1:mazes",
+     "types": [
+      "G1-422"
+     ],
+     "id": "kuerzester-weg"
+    },
+    {
+     "point": "1:logic-picture-clues",
+     "types": [
+      "G1-349"
+     ],
+     "id": "jeder-hinweis-sagt-nein"
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-319",
+      "G2-345"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de3-logik-werkstatt",
+   "slug": "logik-werkstatt-klasse-3",
+   "title": "Logik-Werkstatt",
+   "grade": "3",
+   "subject": "thinking",
+   "metaTitle": "Logisches Denken Klasse 3: Logik-Werkstatt",
+   "metaDescription": "{L} Stunden in {W} Wochen: Die Kinder sortieren mit zwei Kreisen und lösen Logicals mit Entweder-oder-Hinweisen, mit sechs Hinweisen und mit zwei Merkmalen.",
+   "weeks": 3,
+   "points": [
+    {
+     "point": "3:two-attribute-sort",
+     "types": [
+      "G3-353"
+     ]
+    },
+    {
+     "point": "2:logic-grid",
+     "types": [
+      "G2-344"
+     ],
+     "id": "entweder-oder"
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-378"
+     ]
+    },
+    {
+     "point": "3:logic-grids",
+     "types": [
+      "G3-379"
+     ],
+     "id": "zwei-merkmale"
+    }
+   ]
+  }
+ ],
+ "plans": {}
+}

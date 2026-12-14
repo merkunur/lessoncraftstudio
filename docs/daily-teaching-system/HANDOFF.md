@@ -53,8 +53,12 @@
      full wave + publish recipe below; then B4 (sets 28-34 x 3, Level H 14, I 25) the same way. Screen gate: a protocol
      timeout crash = a busy machine, rerun (2026-12-14: 40 such crashes, 60/60 on rerun).
    - (E5) DONE 2026-12-13 (`5d4371df8`, `b023dc640`): 9 lessons, coverage en 0 gaps, US review applied, live.
-   - (E6) **Sub plans, the rest of §13:** half days and single-subject lessons for every week K-3 (derived from the full
-     days' blocks), preschool sub days for the theme plan.
+   - (E6) DONE 2026-12-14 (`ff512de28`, `2f85261e2`, live): every English day offers half day AM/PM, math lesson,
+     reading-writing lesson (versions on the day page, `scripts/sub-plans/versions.js`); 30 preschool theme days
+     (`build-en-preschool.js`, indexable); 754 teacher PDFs uploaded; US review 61 findings applied. Science lesson: no
+     day has 30 min of science (needs science blocks in the days, not code). The hub count now includes week days.
+     **For German/Swedish:** their sub-plans hubLead names only start/middle/end lessons — add the week lessons in their
+     own steps; the versions code is generic (offer it there if their lessons have parts).
    - (T) **The tracking system to 100 % (operator 2026-12-13: "Even the tracking system should be complete before you move
      on to the next language")** — Part 9 is BUILT (release 1 + 2, all 13 legal conditions met 2026-11-14); the owner's go
      is given. (T1, LAST: in the same deploy as V's class-links page, assign buttons and homepage door, and after T2/T3 — a launch

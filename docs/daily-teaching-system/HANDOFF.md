@@ -48,10 +48,12 @@
      (already-live books) → `--noindex --confirm` → `after-publish.sh rdr k628,k629,k630,k631` → build-hubs → deploy.
    - (E2) DONE 2026-12-14 (`f249e2c20`, live): booklet format (G-I), 183 books, 385 pages noindex, 27 hubs indexable +
      in the sitemap; the book card carries "Assign to my class". G books run 97-110 words.
-   - (E3-E4) **Readers batches 3-4** to ≥ 300: B3 builder RUNNING (`stage-f\readers-en\b3\BRIEF-E3.md`, 183 → 243);
-     then one US early-reading reviewer over `b3\DUMP-E3.md` (copy `b2\REVIEW-BRIEF-E2.md`), fix via the same builder,
-     full wave + publish recipe below; then B4 (sets 28-34 x 3, Level H 14, I 25) the same way. Screen gate: a protocol
-     timeout crash = a busy machine, rerun (2026-12-14: 40 such crashes, 60/60 on rerun).
+   - (E3) DONE 2026-12-14 (`1141bf5ce`, hubs live): 243 books, 506 pages, hubs sets 21-27 + Level H; LEVELS H/I 21/22
+     words, 4 sentences, 5 lines a page (measured fit), gate T4 (booklet picture ≥ 140 px).
+   - (E4) **B4 builder RUNNING** (`stage-f\readers-en\b4\BRIEF-E4.md`, 243 → 303: sets 28-34 x 3, Level H 14, I 25);
+     then one US early-reading reviewer (`b3\REVIEW-BRIEF-E3.md` pattern) → a FRESH fixer if the builder's context is
+     > 250K (`b3\BRIEF-E3-FIX.md` pattern) → full wave + publish recipe below. Screen gate: a protocol timeout crash = a
+     busy machine, rerun.
    - (E5) DONE 2026-12-13 (`5d4371df8`, `b023dc640`): 9 lessons, coverage en 0 gaps, US review applied, live.
    - (E6) DONE 2026-12-14 (`ff512de28`, `2f85261e2`, live): every English day offers half day AM/PM, math lesson,
      reading-writing lesson (versions on the day page, `scripts/sub-plans/versions.js`); 30 preschool theme days

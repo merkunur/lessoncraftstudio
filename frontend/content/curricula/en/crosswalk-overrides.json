@@ -454,9 +454,17 @@
     {
      "id": "2.NBT.A.3",
      "rel": "prepares"
+    },
+    {
+     "id": "1.NBT.B.2.b",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.NBT.B.2.c",
+     "rel": "teaches"
     }
    ],
-   "why": "2.NBT.A.3 is about numbers to 1000; expanded form of two-digit numbers is a readiness step for it (as the number-words point is already marked).",
+   "why": "2.NBT.A.3 is about numbers to 1000; expanded form of two-digit numbers is a readiness step for it (as the number-words point is already marked). G1-564 builds each teen number as 1 ten and some ones (16 = 1 ten and 6 ones) and G1-563 writes the decade numbers as 1-9 tens and 0 ones: 1.NBT.B.2.b and c (curriculum triage 2026-12-14).",
    "review": "review-math"
   },
   "1:skip-counting": {
@@ -3811,6 +3819,432 @@
    ],
    "why": "W.3.2.c: The page has children join facts and details with linking words inside an informative piece. W.3.2.d: The same page has the informative piece end with a concluding sentence.",
    "review": "c2-curriculum-2026-12-14"
+  },
+  "3:unit-squares": {
+   "rows": [
+    {
+     "id": "3.MD.C.5.a",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.MD.C.5.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the 1-by-1 tile, writing each area as n square units and crossing out coverings with gaps or overlaps are what 3.MD.C.5.a and b ask.",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:area-split-rectangle": {
+   "rows": [
+    {
+     "id": "3.MD.C.7.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Splitting an a by (b + c) rectangle on grid paper, finding a × b and a × c and checking the sum against the whole area is the area model of the distributive property (3.MD.C.7.c).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking what the boat must do for the toy bear and which change would solve it is \"ask questions … to gather information about a situation people want to change\" (K-2-ETS1-1).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "D2.Civ.6.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching the people of a town to the jobs they share and how they cooperate describes how communities work to accomplish common tasks (D2.Civ.6.K-2).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:citizens-take-part": {
+   "rows": [
+    {
+     "id": "D2.Civ.2.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what citizens do in a democracy and how each act changes their community explains how a democracy relies on people's responsible participation (D2.Civ.2.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:working-together-benefits-challenges": {
+   "rows": [
+    {
+     "id": "D2.Civ.6.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting each card of a community job into a benefit or a challenge of working together describes ways people benefit from and are challenged by working together (D2.Civ.6.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "D2.Civ.10.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each neighbor to why they see the town question as they do identifies the beliefs, experiences and values behind a point of view (D2.Civ.10.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:benefits-and-costs": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Marking what Mia gains and what she gives up with each choice compares the benefits and costs of individual choices (D2.Eco.1.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:incentives": {
+   "rows": [
+    {
+     "id": "D2.Eco.2.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting rewards and penalties and saying how each changes a choice identifies positive and negative incentives that influence decisions (D2.Eco.2.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:workers-specialize": {
+   "rows": [
+    {
+     "id": "D2.Eco.4.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Counting what one worker makes alone against a team where each does one step explains how specialization makes producing more efficient (D2.Eco.4.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:barter-or-money": {
+   "rows": [
+    {
+     "id": "D2.Eco.5.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Tracing Sam's chain of trades to the thing he wants and explaining why money is easier identifies the role of money in making exchange easier (D2.Eco.5.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:profit-at-the-fair": {
+   "rows": [
+    {
+     "id": "D2.Eco.7.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding each stand's profit and what a seller would make more of next time explains why people who produce goods want to earn more than it costs (D2.Eco.7.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:living-with-the-land": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each place to how people build, farm and dress there explains how culture influences the way people modify and adapt to their environments (D2.Geo.4.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:why-climates-differ": {
+   "rows": [
+    {
+     "id": "D2.Geo.10.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Placing the climates on the globe and telling why each place is hot, cold, wet or dry explains why environmental characteristics vary among world regions (D2.Geo.10.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:questions-about-change-makers": {
+   "rows": [
+    {
+     "id": "D2.His.3.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing who, what, why and how questions about each person who made a change generates questions about individuals and groups who have shaped significant historical changes (D2.His.3.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:two-sources-one-event": {
+   "rows": [
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting the facts both sources give and the facts only one gives compares information provided by different historical sources about the past (D2.His.10.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:who-made-a-source": {
+   "rows": [
+    {
+     "id": "D2.His.11.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each old source to its maker, audience and purpose infers the intended audience and purpose of a historical source (D2.His.11.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:three-sources-ask-answer": {
+   "rows": [
+    {
+     "id": "D2.His.12.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing which source answers each question and writing a question the sources raise generates questions about multiple historical sources (D2.His.12.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:claim-about-the-past": {
+   "rows": [
+    {
+     "id": "D2.His.16.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the claim the 1870 and 1890 maps support and writing the evidence constructs an argument about the past using evidence from sources (D2.His.16.3-5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "2:sway-health-choices": {
+   "rows": [
+    {
+     "id": "NHES.2.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting who or what sways each health choice (a friend, a grown-up, a show on TV) explains how various influences affect health (NHES 2.2.3).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "2:steps-to-a-health-goal": {
+   "rows": [
+    {
+     "id": "NHES.6.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting the steps to a health goal in order and naming who helps describes actions that support reaching a health-related goal (NHES 6.2.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "NHES.1.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming what I do well and who supports me, and how each helps me stay healthy, explains how to build upon strengths and assets to support health (NHES 1.5.1).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:parts-of-wellness": {
+   "rows": [
+    {
+     "id": "NHES.1.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting each habit into the part of wellness it builds describes health-promoting behaviors for the dimensions of wellness (NHES 1.5.2).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:health-conditions": {
+   "rows": [
+    {
+     "id": "NHES.1.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling which actions help a classmate with asthma or a peanut allergy stay safe explains ways to engage in health-promoting behaviors, including how to manage health conditions (NHES 1.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:surroundings-and-health": {
+   "rows": [
+    {
+     "id": "NHES.1.5.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each place or condition to how it affects the body examines how the environment affects personal and community health (NHES 1.5.6).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:when-to-get-care": {
+   "rows": [
+    {
+     "id": "NHES.1.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing who to tell for each problem, from a grown-up to 911, explains when and why it is important to seek health care (NHES 1.5.7).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:handle-health-influences": {
+   "rows": [
+    {
+     "id": "NHES.2.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling how each ad or friend tries to sway a choice and what I can do uses strategies to manage influences that impact health (NHES 2.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:trust-a-health-claim": {
+   "rows": [
+    {
+     "id": "NHES.3.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking each health claim for who says it and how they know determines the validity and reliability of health information (NHES 3.5.3).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:active-listening": {
+   "rows": [
+    {
+     "id": "NHES.4.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing what a good listener does and saying back what a friend said uses active listening skills and strategies (NHES 4.5.2).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:ask-and-offer-help": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing how to ask for help and how to offer it demonstrates how to ask for and offer assistance to support the health of self and others (NHES 4.5.3).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "NHES.4.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the words that set a boundary and the act that respects one demonstrates boundary-setting skills (NHES 4.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:kind-words-online": {
+   "rows": [
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling kind from unkind words, in person and online, and what to do when words hurt demonstrates effective ways to communicate with kindness and compassion (NHES 4.5.7).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:quick-or-careful-decision": {
+   "rows": [
+    {
+     "id": "NHES.5.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting choices that can be quick from decisions that need careful thought determines situations that require a thoughtful decision-making process (NHES 5.5.1).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:decide-alone-or-ask": {
+   "rows": [
+    {
+     "id": "NHES.5.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing for each situation whether I decide or ask a trusted grown-up determines whether assistance is needed in making a health-related decision (NHES 5.5.2).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:options-and-outcomes": {
+   "rows": [
+    {
+     "id": "NHES.5.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.5.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing each option and what would happen, then choosing, compares options and potential outcomes and chooses a health-promoting option (NHES 5.5.3, 5.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:look-back-on-a-decision": {
+   "rows": [
+    {
+     "id": "NHES.5.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Telling what happened after a decision and what I would do next time reflects on the results of a health-related decision on self and others (NHES 5.5.5).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:supports-and-barriers": {
+   "rows": [
+    {
+     "id": "NHES.6.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what helps and what gets in the way of a health goal identifies supports and barriers that affect progress toward a health-related goal (NHES 6.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:when-to-speak-up": {
+   "rows": [
+    {
+     "id": "NHES.8.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing when to speak up recognizes situations in which advocacy supports the health and well-being of self and others (NHES 8.5.1).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:team-up-for-health": {
+   "rows": [
+    {
+     "id": "NHES.8.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing who to team up with and how to ask explains how collaboration and communication support advocacy (NHES 8.5.2).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "3:health-message": {
+   "rows": [
+    {
+     "id": "NHES.8.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.8.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Making a message with a fact, a reason and a call to action for a chosen audience identifies advocacy strategies and demonstrates how to advocate for health (NHES 8.5.3, 8.5.4).",
+   "review": "curr-en T1 2026-12-14"
+  },
+  "2:read-build-3-digit": {
+   "rows": [
+    {
+     "id": "2.NBT.A.1",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.NBT.A.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-756 counts hundred flats and writes 100 … 900 as 1 … 9 hundreds, 0 tens, 0 ones: 2.NBT.A.1.b.",
+   "review": "curr-en T1 2026-12-14"
   }
  }
 }

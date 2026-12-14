@@ -1,0 +1,8 @@
+/** G3-789 — Why People See a Town Question Differently (English C3 batch T1, Daily Teaching System, 2026-12-14; D2.Civ.10.3-5; unit g3-citizens-rules-and-laws). curr-en-t1.js mode 't1-views'. English only. */
+'use strict';
+const { makeT1Type } = require('../_shared/curr-en-t1.js');
+module.exports = makeT1Type({
+  id: 'G3-789', slug: 'why-people-see-it-differently', mode: 't1-views', exerciseType: 'science-match', gradeBand: 'G3',
+  difficulty: { 1: {}, 2: {}, 3: {} },
+  i18n: { en: { title: "Why People See a Town Question Differently", instruction: "Read what each person says. Draw a line to what shapes the view." } },
+});

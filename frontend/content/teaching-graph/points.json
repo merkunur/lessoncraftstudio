@@ -2527,7 +2527,8 @@
     "G2-224",
     "G2-227",
     "G2-402",
-    "G2-403"
+    "G2-403",
+    "G2-756"
    ],
    "families": [
     "base-ten"
@@ -4304,6 +4305,26 @@
    ]
   },
   {
+   "id": "3:unit-squares",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Find the unit square, count the unit squares that cover a figure, and tell a covering with no gaps or overlaps",
+   "code": "3.MD.C.5.a / 3.MD.C.5.b",
+   "types": [
+    "G3-785"
+   ],
+   "families": [
+    "geometry"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 159,
+   "prerequisites": []
+  },
+  {
    "id": "3:area-model",
    "grade": "3",
    "subject": "math",
@@ -4329,10 +4350,30 @@
     305
    ],
    "verdict": "partial",
-   "order": 159,
+   "order": 160,
    "prerequisites": [
     "3:mult-equal-groups"
    ]
+  },
+  {
+   "id": "3:area-split-rectangle",
+   "grade": "3",
+   "subject": "math",
+   "strand": "Measurement & Data",
+   "skill": "Split a rectangle into two rectangles, find both areas and add them (a × (b + c) = a × b + a × c)",
+   "code": "3.MD.C.7.c",
+   "types": [
+    "G3-786"
+   ],
+   "families": [
+    "geometry"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 161,
+   "prerequisites": []
   },
   {
    "id": "3:same-area",
@@ -4352,7 +4393,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 160,
+   "order": 162,
    "prerequisites": [
     "3:area-model"
    ]
@@ -4376,7 +4417,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 161,
+   "order": 163,
    "prerequisites": [
     "2:measure-with-ruler"
    ]
@@ -4401,7 +4442,7 @@
     306
    ],
    "verdict": "partial",
-   "order": 162,
+   "order": 164,
    "prerequisites": [
     "3:perimeter",
     "3:same-area"
@@ -4430,7 +4471,7 @@
     299
    ],
    "verdict": "gap",
-   "order": 163,
+   "order": 165,
    "prerequisites": [
     "3:division-sharing",
     "3:times-tables"
@@ -4454,7 +4495,7 @@
     309
    ],
    "verdict": "gap",
-   "order": 164,
+   "order": 166,
    "prerequisites": []
   },
   {
@@ -4477,7 +4518,7 @@
     308
    ],
    "verdict": "partial",
-   "order": 165,
+   "order": 167,
    "prerequisites": [
     "3:right-angles",
     "2:2d-attributes"
@@ -4501,7 +4542,7 @@
     285
    ],
    "verdict": "gap",
-   "order": 166,
+   "order": 168,
    "prerequisites": [
     "2:symmetry-line"
    ]
@@ -4523,7 +4564,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 167,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -4546,7 +4587,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 168,
+   "order": 170,
    "prerequisites": [
     "2:equal-shares-shapes"
    ]
@@ -4573,7 +4614,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 169,
+   "order": 171,
    "prerequisites": [
     "3:partition-equal-areas"
    ]
@@ -4599,7 +4640,7 @@
     300
    ],
    "verdict": "partial",
-   "order": 170,
+   "order": 172,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4626,7 +4667,7 @@
     301
    ],
    "verdict": "gap",
-   "order": 171,
+   "order": 173,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4652,7 +4693,7 @@
     302
    ],
    "verdict": "partial",
-   "order": 172,
+   "order": 174,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4679,7 +4720,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 173,
+   "order": 175,
    "prerequisites": [
     "3:fraction-unit-build"
    ]
@@ -4703,7 +4744,7 @@
     268
    ],
    "verdict": "gap",
-   "order": 174,
+   "order": 176,
    "prerequisites": [
     "2:fraction-of-a-set",
     "3:division-sharing"
@@ -4732,7 +4773,7 @@
     304
    ],
    "verdict": "partial",
-   "order": 175,
+   "order": 177,
    "prerequisites": [
     "2:line-plots",
     "3:fraction-number-line",
@@ -4756,7 +4797,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 176,
+   "order": 178,
    "prerequisites": []
   },
   {
@@ -4776,7 +4817,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -4797,7 +4838,7 @@
     307
    ],
    "verdict": "gap",
-   "order": 178,
+   "order": 180,
    "prerequisites": [
     "3:area-model"
    ]
@@ -13160,6 +13201,26 @@
    "prerequisites": []
   },
   {
+   "id": "K:boat-problem",
+   "grade": "K",
+   "subject": "science",
+   "strand": "Science",
+   "skill": "Ask what a boat must do (hold, float, carry) and what would make it work: a problem a new object can solve",
+   "code": "K-2-ETS1-1",
+   "types": [
+    "K-752"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 25,
+   "prerequisites": []
+  },
+  {
    "id": "K:animal-babies",
    "grade": "K",
    "subject": "science",
@@ -13178,7 +13239,7 @@
     233
    ],
    "verdict": "gap",
-   "order": 25,
+   "order": 26,
    "prerequisites": []
   },
   {
@@ -13198,7 +13259,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 27,
    "prerequisites": []
   },
   {
@@ -13219,7 +13280,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 27,
+   "order": 28,
    "prerequisites": []
   },
   {
@@ -13239,7 +13300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 29,
    "prerequisites": []
   },
   {
@@ -13261,7 +13322,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 29,
+   "order": 30,
    "prerequisites": []
   },
   {
@@ -13281,7 +13342,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 31,
    "prerequisites": []
   },
   {
@@ -13301,7 +13362,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 31,
+   "order": 32,
    "prerequisites": []
   },
   {
@@ -13321,7 +13382,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -13345,7 +13406,7 @@
     241
    ],
    "verdict": "gap",
-   "order": 33,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -13365,7 +13426,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 34,
+   "order": 35,
    "prerequisites": []
   },
   {
@@ -13385,7 +13446,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 35,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -13412,7 +13473,7 @@
     232
    ],
    "verdict": "gap",
-   "order": 36,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -13434,7 +13495,7 @@
     219
    ],
    "verdict": "gap",
-   "order": 37,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -13457,7 +13518,7 @@
     239
    ],
    "verdict": "gap",
-   "order": 38,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -13485,7 +13546,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 39,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -13507,7 +13568,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 40,
+   "order": 41,
    "prerequisites": []
   },
   {
@@ -13527,7 +13588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 41,
+   "order": 42,
    "prerequisites": []
   },
   {
@@ -13548,7 +13609,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 42,
+   "order": 43,
    "prerequisites": []
   },
   {
@@ -13569,7 +13630,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -13590,7 +13651,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -13611,7 +13672,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -13631,7 +13692,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -13651,7 +13712,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -13679,7 +13740,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 48,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -13702,7 +13763,7 @@
     263
    ],
    "verdict": "gap",
-   "order": 49,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -13727,7 +13788,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 50,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -13747,7 +13808,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -13767,7 +13828,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -13787,7 +13848,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -13807,7 +13868,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -13827,7 +13888,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -13847,7 +13908,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -13869,7 +13930,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 58,
    "prerequisites": []
   },
   {
@@ -13889,7 +13950,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 59,
    "prerequisites": []
   },
   {
@@ -13910,7 +13971,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -13931,7 +13992,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -13951,7 +14012,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 61,
+   "order": 62,
    "prerequisites": []
   },
   {
@@ -13972,7 +14033,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 62,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -13993,7 +14054,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 63,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -14013,7 +14074,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -14033,7 +14094,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -14056,7 +14117,7 @@
     265
    ],
    "verdict": "gap",
-   "order": 66,
+   "order": 67,
    "prerequisites": []
   },
   {
@@ -14079,7 +14140,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 67,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -14099,7 +14160,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -14119,7 +14180,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 69,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -14139,7 +14200,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -14159,7 +14220,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -14179,7 +14240,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -14199,7 +14260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 73,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -14222,7 +14283,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 74,
+   "order": 75,
    "prerequisites": []
   },
   {
@@ -14242,7 +14303,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 75,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -14262,7 +14323,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 77,
    "prerequisites": []
   },
   {
@@ -14282,7 +14343,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -14303,7 +14364,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 78,
+   "order": 79,
    "prerequisites": []
   },
   {
@@ -14325,7 +14386,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 79,
+   "order": 80,
    "prerequisites": []
   },
   {
@@ -14350,7 +14411,7 @@
     240
    ],
    "verdict": "gap",
-   "order": 80,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -14370,7 +14431,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 81,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -14390,7 +14451,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 82,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -14410,7 +14471,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 84,
    "prerequisites": []
   },
   {
@@ -14430,7 +14491,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -14450,7 +14511,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -14470,7 +14531,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -14490,7 +14551,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 88,
    "prerequisites": []
   },
   {
@@ -14510,7 +14571,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 89,
    "prerequisites": []
   },
   {
@@ -14530,7 +14591,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -14550,7 +14611,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -14571,7 +14632,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -14592,7 +14653,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 93,
    "prerequisites": []
   },
   {
@@ -14613,7 +14674,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 94,
    "prerequisites": []
   },
   {
@@ -14633,7 +14694,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -14654,7 +14715,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 96,
    "prerequisites": []
   },
   {
@@ -14675,7 +14736,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 97,
    "prerequisites": []
   },
   {
@@ -14696,7 +14757,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -14716,7 +14777,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -14737,7 +14798,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -14758,7 +14819,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -14779,7 +14840,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -14800,7 +14861,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 103,
    "prerequisites": []
   },
   {
@@ -14821,7 +14882,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 104,
    "prerequisites": []
   },
   {
@@ -14843,7 +14904,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 104,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -14866,7 +14927,7 @@
     265
    ],
    "verdict": "gap",
-   "order": 105,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -14887,7 +14948,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -14908,7 +14969,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 107,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -14930,7 +14991,7 @@
     262
    ],
    "verdict": "gap",
-   "order": 108,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -14950,7 +15011,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -14970,7 +15031,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -14990,7 +15051,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -15010,7 +15071,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 113,
    "prerequisites": []
   },
   {
@@ -15030,7 +15091,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -15050,7 +15111,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -15071,7 +15132,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 115,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -15092,7 +15153,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -15114,7 +15175,7 @@
     315
    ],
    "verdict": "gap",
-   "order": 117,
+   "order": 118,
    "prerequisites": []
   },
   {
@@ -15134,7 +15195,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -15154,7 +15215,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -15174,7 +15235,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -15194,7 +15255,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -15214,7 +15275,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -15235,7 +15296,7 @@
     231
    ],
    "verdict": "gap",
-   "order": 123,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -15256,7 +15317,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -15277,7 +15338,7 @@
     264
    ],
    "verdict": "gap",
-   "order": 125,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -15297,7 +15358,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 126,
+   "order": 127,
    "prerequisites": []
   },
   {
@@ -15317,7 +15378,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 128,
    "prerequisites": []
   },
   {
@@ -15337,7 +15398,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 128,
+   "order": 129,
    "prerequisites": []
   },
   {
@@ -15357,7 +15418,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 129,
+   "order": 130,
    "prerequisites": []
   },
   {
@@ -15377,7 +15438,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 131,
    "prerequisites": []
   },
   {
@@ -15397,7 +15458,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -15417,7 +15478,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 133,
    "prerequisites": []
   },
   {
@@ -15438,7 +15499,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 134,
    "prerequisites": []
   },
   {
@@ -15458,7 +15519,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 135,
    "prerequisites": []
   },
   {
@@ -15478,7 +15539,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 136,
    "prerequisites": []
   },
   {
@@ -15498,7 +15559,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -15518,7 +15579,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 137,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -15538,7 +15599,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -15558,7 +15619,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 139,
+   "order": 140,
    "prerequisites": []
   },
   {
@@ -15578,7 +15639,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 141,
    "prerequisites": []
   },
   {
@@ -15598,7 +15659,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 141,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -15618,7 +15679,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -15639,7 +15700,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 143,
+   "order": 144,
    "prerequisites": []
   },
   {
@@ -15660,7 +15721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 144,
+   "order": 145,
    "prerequisites": []
   },
   {
@@ -15681,7 +15742,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 145,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -15702,7 +15763,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 147,
    "prerequisites": []
   },
   {
@@ -15723,7 +15784,7 @@
     235
    ],
    "verdict": "gap",
-   "order": 147,
+   "order": 148,
    "prerequisites": []
   },
   {
@@ -15745,7 +15806,7 @@
     314
    ],
    "verdict": "gap",
-   "order": 148,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -15765,7 +15826,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 150,
    "prerequisites": []
   },
   {
@@ -15782,7 +15843,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 150,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -17403,6 +17464,26 @@
    "prerequisites": []
   },
   {
+   "id": "2:who-does-what-in-town",
+   "grade": "2",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Match people in town to how they work together to make the community better",
+   "code": "D2.Civ.6.K-2",
+   "types": [
+    "G2-757"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 80,
+   "prerequisites": []
+  },
+  {
    "id": "2:money-then-now",
    "grade": "2",
    "subject": "social",
@@ -17419,7 +17500,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 80,
+   "order": 81,
    "prerequisites": []
   },
   {
@@ -17439,7 +17520,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 81,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -17461,7 +17542,7 @@
     287
    ],
    "verdict": "gap",
-   "order": 82,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -17482,7 +17563,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 83,
+   "order": 84,
    "prerequisites": []
   },
   {
@@ -17502,7 +17583,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 84,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -17522,7 +17603,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 85,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -17542,7 +17623,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 86,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -17562,7 +17643,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 87,
+   "order": 88,
+   "prerequisites": []
+  },
+  {
+   "id": "3:living-with-the-land",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell how people where they live use and change the land and how the land shapes their lives",
+   "code": "D2.Geo.4.3-5",
+   "types": [
+    "G3-795"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 89,
+   "prerequisites": []
+  },
+  {
+   "id": "3:why-climates-differ",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell why climates differ around the world (near the equator, near the poles, mountains, near the sea)",
+   "code": "D2.Geo.10.3-5",
+   "types": [
+    "G3-796"
+   ],
+   "families": [
+    "maps"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 90,
    "prerequisites": []
   },
   {
@@ -17582,7 +17703,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 88,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -17604,7 +17725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -17624,7 +17745,107 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 93,
+   "prerequisites": []
+  },
+  {
+   "id": "3:questions-about-change-makers",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Ask questions about people who made a change and what they did, why and with whom",
+   "code": "D2.His.3.3-5",
+   "types": [
+    "G3-797"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 94,
+   "prerequisites": []
+  },
+  {
+   "id": "3:two-sources-one-event",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare two sources about one event: what both tell, what only one tells",
+   "code": "D2.His.10.3-5",
+   "types": [
+    "G3-798"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 95,
+   "prerequisites": []
+  },
+  {
+   "id": "3:who-made-a-source",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell who made an old source, for whom and why",
+   "code": "D2.His.11.3-5",
+   "types": [
+    "G3-799"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 96,
+   "prerequisites": []
+  },
+  {
+   "id": "3:three-sources-ask-answer",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Use three sources about a flood to answer questions and ask new ones",
+   "code": "D2.His.12.3-5",
+   "types": [
+    "G3-800"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 97,
+   "prerequisites": []
+  },
+  {
+   "id": "3:claim-about-the-past",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Make a claim about the past and back it with evidence from maps and sources",
+   "code": "D2.His.16.3-5",
+   "types": [
+    "G3-801"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 98,
    "prerequisites": []
   },
   {
@@ -17644,7 +17865,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 99,
    "prerequisites": []
   },
   {
@@ -17664,7 +17885,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 100,
    "prerequisites": []
   },
   {
@@ -17684,7 +17905,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 101,
    "prerequisites": []
   },
   {
@@ -17704,7 +17925,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 102,
    "prerequisites": []
   },
   {
@@ -17724,7 +17945,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 103,
+   "prerequisites": []
+  },
+  {
+   "id": "3:workers-specialize",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Compare one worker doing every step with workers who specialize, and tell why specialized work makes more",
+   "code": "D2.Eco.4.3-5",
+   "types": [
+    "G3-792"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 104,
+   "prerequisites": []
+  },
+  {
+   "id": "3:barter-or-money",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Follow a chain of trades and tell why money makes trading easier than barter",
+   "code": "D2.Eco.5.3-5",
+   "types": [
+    "G3-793"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 105,
+   "prerequisites": []
+  },
+  {
+   "id": "3:profit-at-the-fair",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Find profit (money in minus costs), compare two stands, and tell why sellers care about profit",
+   "code": "D2.Eco.7.3-5",
+   "types": [
+    "G3-794"
+   ],
+   "families": [
+    "money"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -17744,7 +18025,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -17764,7 +18045,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -17784,7 +18065,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 109,
    "prerequisites": []
   },
   {
@@ -17805,7 +18086,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 110,
    "prerequisites": []
   },
   {
@@ -17825,7 +18106,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -17845,7 +18126,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 112,
+   "prerequisites": []
+  },
+  {
+   "id": "3:working-together-benefits-challenges",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell the benefits and the challenges when people work together on a community job",
+   "code": "D2.Civ.6.3-5",
+   "types": [
+    "G3-788"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 113,
+   "prerequisites": []
+  },
+  {
+   "id": "3:benefits-and-costs",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Name the benefit and the cost of each choice (what you give up when you choose)",
+   "code": "D2.Eco.1.3-5",
+   "types": [
+    "G3-790"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 114,
+   "prerequisites": []
+  },
+  {
+   "id": "3:incentives",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell positive and negative incentives and how they change what people choose",
+   "code": "D2.Eco.2.3-5",
+   "types": [
+    "G3-791"
+   ],
+   "families": [
+    "science-sort"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 115,
    "prerequisites": []
   },
   {
@@ -17865,7 +18206,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 116,
    "prerequisites": []
   },
   {
@@ -17885,7 +18226,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 117,
+   "prerequisites": []
+  },
+  {
+   "id": "3:citizens-take-part",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Tell the ways citizens take part in a democracy (vote, serve, speak at a meeting, volunteer)",
+   "code": "D2.Civ.2.3-5",
+   "types": [
+    "G3-787"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 118,
+   "prerequisites": []
+  },
+  {
+   "id": "3:see-a-question-differently",
+   "grade": "3",
+   "subject": "social",
+   "strand": "Social Studies",
+   "skill": "Explain why people see a town question differently (their place, their needs, what they value)",
+   "code": "D2.Civ.10.3-5",
+   "types": [
+    "G3-789"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -17905,7 +18286,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -17925,7 +18306,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 105,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -17945,7 +18326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 106,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -18825,6 +19206,46 @@
    "prerequisites": []
   },
   {
+   "id": "2:sway-health-choices",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell how friends, family and TV sway health choices",
+   "code": "NHES.2.2.3",
+   "types": [
+    "G2-758"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 43,
+   "prerequisites": []
+  },
+  {
+   "id": "2:steps-to-a-health-goal",
+   "grade": "2",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Plan the steps to a short-term health goal and who can help",
+   "code": "NHES.6.2.4",
+   "types": [
+    "G2-759"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 44,
+   "prerequisites": []
+  },
+  {
    "id": "3:safe-bicycle",
    "grade": "3",
    "subject": "health",
@@ -18842,7 +19263,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 45,
    "prerequisites": []
   },
   {
@@ -18863,7 +19284,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 46,
    "prerequisites": []
   },
   {
@@ -18884,7 +19305,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 45,
+   "order": 47,
    "prerequisites": []
   },
   {
@@ -18905,7 +19326,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 46,
+   "order": 48,
    "prerequisites": []
   },
   {
@@ -18926,7 +19347,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -18946,7 +19367,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -18966,7 +19387,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -18986,7 +19407,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 50,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -19006,7 +19427,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -19026,7 +19447,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 54,
    "prerequisites": []
   },
   {
@@ -19046,7 +19467,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 55,
    "prerequisites": []
   },
   {
@@ -19066,7 +19487,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -19086,7 +19507,227 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 57,
+   "prerequisites": []
+  },
+  {
+   "id": "3:parts-of-wellness",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Sort healthy habits into the parts of wellness (body, feelings, friends and family)",
+   "code": "NHES.1.5.2",
+   "types": [
+    "G3-803"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 58,
+   "prerequisites": []
+  },
+  {
+   "id": "3:health-conditions",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell how a classmate with asthma or a food allergy stays healthy and how a friend can help",
+   "code": "NHES.1.5.4",
+   "types": [
+    "G3-804"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 59,
+   "prerequisites": []
+  },
+  {
+   "id": "3:when-to-get-care",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell when to get health care, from whom (a trusted adult, a nurse, a doctor, 911)",
+   "code": "NHES.1.5.7",
+   "types": [
+    "G3-806"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 60,
+   "prerequisites": []
+  },
+  {
+   "id": "3:handle-health-influences",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell how media and friends influence health choices and what to do about it",
+   "code": "NHES.2.5.4",
+   "types": [
+    "G3-807"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 61,
+   "prerequisites": []
+  },
+  {
+   "id": "3:trust-a-health-claim",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell whether a health claim can be trusted (who says it, how they know)",
+   "code": "NHES.3.5.3",
+   "types": [
+    "G3-808"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 62,
+   "prerequisites": []
+  },
+  {
+   "id": "3:supports-and-barriers",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell what helps and what gets in the way of a health goal",
+   "code": "NHES.6.5.4",
+   "types": [
+    "G3-809"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 63,
+   "prerequisites": []
+  },
+  {
+   "id": "3:when-to-speak-up",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell when to speak up for health and what to say",
+   "code": "NHES.8.5.1",
+   "types": [
+    "G3-810"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 64,
+   "prerequisites": []
+  },
+  {
+   "id": "3:health-message",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Make a health message for an audience",
+   "code": "NHES.8.5.3 / NHES.8.5.4",
+   "types": [
+    "G3-812"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 65,
+   "prerequisites": []
+  },
+  {
+   "id": "3:quick-or-careful-decision",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell a quick choice from a decision that needs thinking",
+   "code": "NHES.5.5.1",
+   "types": [
+    "G3-817"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 66,
+   "prerequisites": []
+  },
+  {
+   "id": "3:decide-alone-or-ask",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell when to decide alone and when to ask a grown-up",
+   "code": "NHES.5.5.2",
+   "types": [
+    "G3-818"
+   ],
+   "families": [
+    "healthy-habits"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 67,
+   "prerequisites": []
+  },
+  {
+   "id": "3:strengths-and-supports",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell my strengths and supports and how they help my health",
+   "code": "NHES.1.5.1",
+   "types": [
+    "G3-802"
+   ],
+   "families": [
+    "all-about-me"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -19106,7 +19747,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 69,
    "prerequisites": []
   },
   {
@@ -19126,7 +19767,167 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 70,
+   "prerequisites": []
+  },
+  {
+   "id": "3:active-listening",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Show active listening (eyes, nod, ask, say back) and tell why it helps",
+   "code": "NHES.4.5.2",
+   "types": [
+    "G3-813"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 71,
+   "prerequisites": []
+  },
+  {
+   "id": "3:ask-and-offer-help",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Ask for help and offer help in words that work",
+   "code": "NHES.4.5.3",
+   "types": [
+    "G3-814"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 72,
+   "prerequisites": []
+  },
+  {
+   "id": "3:boundaries",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Set a boundary and respect someone else's",
+   "code": "NHES.4.5.4",
+   "types": [
+    "G3-815"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 73,
+   "prerequisites": []
+  },
+  {
+   "id": "3:kind-words-online",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Use kind words in person and online, and know what to do when words hurt",
+   "code": "NHES.4.5.7",
+   "types": [
+    "G3-816"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 74,
+   "prerequisites": []
+  },
+  {
+   "id": "3:look-back-on-a-decision",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Look back on a decision: what happened, was it healthy, what next time",
+   "code": "NHES.5.5.5",
+   "types": [
+    "G3-820"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 75,
+   "prerequisites": []
+  },
+  {
+   "id": "3:surroundings-and-health",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Tell how our surroundings (air, water, noise, sun) affect health",
+   "code": "NHES.1.5.6",
+   "types": [
+    "G3-805"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 76,
+   "prerequisites": []
+  },
+  {
+   "id": "3:team-up-for-health",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "Team up with others to speak up for a health choice",
+   "code": "NHES.8.5.2",
+   "types": [
+    "G3-811"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 77,
+   "prerequisites": []
+  },
+  {
+   "id": "3:options-and-outcomes",
+   "grade": "3",
+   "subject": "health",
+   "strand": "Health",
+   "skill": "List the options of a health decision and the outcome of each, then choose",
+   "code": "NHES.5.5.3 / NHES.5.5.4",
+   "types": [
+    "G3-819"
+   ],
+   "families": [
+    "science-match"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 78,
    "prerequisites": []
   },
   {

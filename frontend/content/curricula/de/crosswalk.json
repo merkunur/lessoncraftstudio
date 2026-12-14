@@ -2006,6 +2006,10 @@
    ],
    "by": "authored"
   },
+  "3:unit-squares": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:area-model": {
    "rows": [
     {
@@ -2019,6 +2023,10 @@
      "grade": "1-4"
     }
    ],
+   "by": "authored"
+  },
+  "3:area-split-rectangle": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:same-area": {
@@ -5082,6 +5090,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:boat-problem": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animal-babies": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -5976,6 +5988,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:who-does-what-in-town": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:money-then-now": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6008,6 +6024,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:living-with-the-land": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:why-climates-differ": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6017,6 +6041,26 @@
    "by": "authored"
   },
   "3:cause-effect-history": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:questions-about-change-makers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:two-sources-one-event": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:who-made-a-source": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:three-sources-ask-answer": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:claim-about-the-past": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6037,6 +6081,18 @@
    "by": "authored"
   },
   "3:deciding-together": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:workers-specialize": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:barter-or-money": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:profit-at-the-fair": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6064,12 +6120,32 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "3:working-together-benefits-challenges": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:benefits-and-costs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:incentives": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:childrens-rights": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
   "3:festivals-religions": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "3:citizens-take-part": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:see-a-question-differently": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:grain-to-bread": {
@@ -6252,6 +6328,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:sway-health-choices": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:steps-to-a-health-goal": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:safe-bicycle": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -6304,11 +6388,87 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:parts-of-wellness": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:health-conditions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:when-to-get-care": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:handle-health-influences": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:trust-a-health-claim": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:supports-and-barriers": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:when-to-speak-up": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:health-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:quick-or-careful-decision": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:decide-alone-or-ask": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:strengths-and-supports": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:big-feelings": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "3:solve-a-conflict": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:active-listening": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:ask-and-offer-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:boundaries": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:kind-words-online": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:look-back-on-a-decision": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:surroundings-and-health": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:team-up-for-health": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:options-and-outcomes": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

@@ -955,6 +955,16 @@
      "id": "2.NBT.A.3",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "1.NBT.B.2.b",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.NBT.B.2.c",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "review"
@@ -1250,9 +1260,14 @@
      "id": "2.NBT.A.1",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "2.NBT.A.1.b",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
-   "by": "code"
+   "by": "review"
   },
   "2:expanded-form-digit-value": {
    "rows": [
@@ -1998,6 +2013,21 @@
    "none": "24-hour time is not in the Common Core; 2.MD.C.7 and 3.MD.A.1 use the 12-hour clock with a.m. and p.m. only.",
    "by": "review"
   },
+  "3:unit-squares": {
+   "rows": [
+    {
+     "id": "3.MD.C.5.a",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.MD.C.5.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:area-model": {
    "rows": [
     {
@@ -2012,6 +2042,16 @@
     },
     {
      "id": "3.MD.C.7.d",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:area-split-rectangle": {
+   "rows": [
+    {
+     "id": "3.MD.C.7.c",
      "rel": "teaches",
      "grade": "3"
     }
@@ -5601,6 +5641,16 @@
    "none": "the point names no standard of these documents (\"READINESS:autumn-finds-sort\")",
    "by": "code"
   },
+  "K:boat-problem": {
+   "rows": [
+    {
+     "id": "K-2-ETS1-1",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:animal-babies": {
    "rows": [
     {
@@ -7544,6 +7594,16 @@
    "none": "the point names no standard of these documents (\"READINESS:local-church-long-ago\")",
    "by": "code"
   },
+  "2:who-does-what-in-town": {
+   "rows": [
+    {
+     "id": "D2.Civ.6.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:money-then-now": {
    "none": "the point names no standard of these documents (\"READINESS:money-then-now\")",
    "by": "code"
@@ -7617,6 +7677,26 @@
    ],
    "by": "review"
   },
+  "3:living-with-the-land": {
+   "rows": [
+    {
+     "id": "D2.Geo.4.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:why-climates-differ": {
+   "rows": [
+    {
+     "id": "D2.Geo.10.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:changing-laws": {
    "rows": [
     {
@@ -7646,6 +7726,56 @@
    "rows": [
     {
      "id": "D2.His.14.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:questions-about-change-makers": {
+   "rows": [
+    {
+     "id": "D2.His.3.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:two-sources-one-event": {
+   "rows": [
+    {
+     "id": "D2.His.10.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:who-made-a-source": {
+   "rows": [
+    {
+     "id": "D2.His.11.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:three-sources-ask-answer": {
+   "rows": [
+    {
+     "id": "D2.His.12.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:claim-about-the-past": {
+   "rows": [
+    {
+     "id": "D2.His.16.3-5",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -7717,6 +7847,36 @@
    ],
    "by": "review"
   },
+  "3:workers-specialize": {
+   "rows": [
+    {
+     "id": "D2.Eco.4.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:barter-or-money": {
+   "rows": [
+    {
+     "id": "D2.Eco.5.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:profit-at-the-fair": {
+   "rows": [
+    {
+     "id": "D2.Eco.7.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:levels-of-government": {
    "rows": [
     {
@@ -7771,6 +7931,36 @@
    "none": "the point names no standard of these documents (\"READINESS:stone-age\")",
    "by": "code"
   },
+  "3:working-together-benefits-challenges": {
+   "rows": [
+    {
+     "id": "D2.Civ.6.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:benefits-and-costs": {
+   "rows": [
+    {
+     "id": "D2.Eco.1.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:incentives": {
+   "rows": [
+    {
+     "id": "D2.Eco.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:childrens-rights": {
    "none": "the point names no standard of these documents (\"READINESS:childrens-rights\")",
    "by": "code"
@@ -7778,6 +7968,26 @@
   "3:festivals-religions": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-religions\")",
    "by": "code"
+  },
+  "3:citizens-take-part": {
+   "rows": [
+    {
+     "id": "D2.Civ.2.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:see-a-question-differently": {
+   "rows": [
+    {
+     "id": "D2.Civ.10.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:grain-to-bread": {
    "none": "the point names no standard of these documents (\"READINESS:grain-to-bread\")",
@@ -8251,6 +8461,26 @@
    ],
    "by": "review"
   },
+  "2:sway-health-choices": {
+   "rows": [
+    {
+     "id": "NHES.2.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:steps-to-a-health-goal": {
+   "rows": [
+    {
+     "id": "NHES.6.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "3:safe-bicycle": {
    "none": "the point names no standard of these documents (\"READINESS:safe-bicycle\")",
    "by": "code"
@@ -8381,6 +8611,121 @@
    ],
    "by": "review"
   },
+  "3:parts-of-wellness": {
+   "rows": [
+    {
+     "id": "NHES.1.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:health-conditions": {
+   "rows": [
+    {
+     "id": "NHES.1.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:when-to-get-care": {
+   "rows": [
+    {
+     "id": "NHES.1.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:handle-health-influences": {
+   "rows": [
+    {
+     "id": "NHES.2.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:trust-a-health-claim": {
+   "rows": [
+    {
+     "id": "NHES.3.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:supports-and-barriers": {
+   "rows": [
+    {
+     "id": "NHES.6.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:when-to-speak-up": {
+   "rows": [
+    {
+     "id": "NHES.8.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:health-message": {
+   "rows": [
+    {
+     "id": "NHES.8.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.8.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:quick-or-careful-decision": {
+   "rows": [
+    {
+     "id": "NHES.5.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:decide-alone-or-ask": {
+   "rows": [
+    {
+     "id": "NHES.5.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:strengths-and-supports": {
+   "rows": [
+    {
+     "id": "NHES.1.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:big-feelings": {
    "rows": [
     {
@@ -8395,6 +8740,91 @@
    "rows": [
     {
      "id": "NHES.4.5.6",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:active-listening": {
+   "rows": [
+    {
+     "id": "NHES.4.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:ask-and-offer-help": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:boundaries": {
+   "rows": [
+    {
+     "id": "NHES.4.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:kind-words-online": {
+   "rows": [
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:look-back-on-a-decision": {
+   "rows": [
+    {
+     "id": "NHES.5.5.5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:surroundings-and-health": {
+   "rows": [
+    {
+     "id": "NHES.1.5.6",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:team-up-for-health": {
+   "rows": [
+    {
+     "id": "NHES.8.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:options-and-outcomes": {
+   "rows": [
+    {
+     "id": "NHES.5.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.5.5.4",
      "rel": "teaches",
      "grade": "3-5"
     }

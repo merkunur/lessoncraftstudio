@@ -895,4 +895,6 @@ function makeS3Type({ id, slug, mode, exerciseType, difficulty, i18n }) {
   };
 }
 
-module.exports = { makeS3Type, MODES, s3VerifyInPage, S3_OPT, matchings, scaleLayout, IN };
+module.exports = { makeS3Type, MODES, s3VerifyInPage, S3_OPT, matchings, scaleLayout, IN,
+  // English C3 batch T1 (2026-12-14, types/_shared/curr-en-t1.js): the layout kit, exported so the T1 pages build on it (no page here changes)
+  kit: { scene, txt, q, pick, dot, letterBadge, frames, cast, wordBox, wordOrder, matchRows, sortColumns, evenWeights, evenPick } };

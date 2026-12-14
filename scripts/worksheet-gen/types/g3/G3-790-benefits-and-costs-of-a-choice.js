@@ -1,0 +1,8 @@
+/** G3-790 — Benefits and Costs of a Choice (English C3 batch T1, Daily Teaching System, 2026-12-14; D2.Eco.1.3-5; unit g3-community-economy). curr-en-t1.js mode 't1-choice'. English only. */
+'use strict';
+const { makeT1Type } = require('../_shared/curr-en-t1.js');
+module.exports = makeT1Type({
+  id: 'G3-790', slug: 'benefits-and-costs-of-a-choice', mode: 't1-choice', exerciseType: 'science-sort', gradeBand: 'G3',
+  difficulty: { 1: {}, 2: {}, 3: {} },
+  i18n: { en: { title: "Benefits and Costs of a Choice", instruction: "Read the choice. For each card, circle what it is: a benefit or a cost of one choice." } },
+});

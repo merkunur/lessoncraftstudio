@@ -3985,6 +3985,286 @@
    "code": "NGSS:3-LS3-1",
    "skill": "Collect and graph data from a group of living things of one kind (the peas in pea pods) and use it as evidence that traits vary within a group",
    "led": true
+  },
+  {
+   "tp": "3:unit-squares",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.C.5.a / 3.MD.C.5.b",
+   "skill": "Find the unit square, count the unit squares that cover a figure, and tell a covering with no gaps or overlaps"
+  },
+  {
+   "tp": "3:area-split-rectangle",
+   "grade": "3",
+   "strand": "Measurement & Data",
+   "code": "3.MD.C.7.c",
+   "skill": "Split a rectangle into two rectangles, find both areas and add them (a × (b + c) = a × b + a × c)"
+  },
+  {
+   "tp": "K:boat-problem",
+   "grade": "K",
+   "strand": "Science",
+   "code": "K-2-ETS1-1",
+   "skill": "Ask what a boat must do (hold, float, carry) and what would make it work: a problem a new object can solve"
+  },
+  {
+   "tp": "2:who-does-what-in-town",
+   "grade": "2",
+   "strand": "Social Studies",
+   "code": "D2.Civ.6.K-2",
+   "skill": "Match people in town to how they work together to make the community better"
+  },
+  {
+   "tp": "3:citizens-take-part",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.2.3-5",
+   "skill": "Tell the ways citizens take part in a democracy (vote, serve, speak at a meeting, volunteer)"
+  },
+  {
+   "tp": "3:working-together-benefits-challenges",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.6.3-5",
+   "skill": "Tell the benefits and the challenges when people work together on a community job"
+  },
+  {
+   "tp": "3:see-a-question-differently",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Civ.10.3-5",
+   "skill": "Explain why people see a town question differently (their place, their needs, what they value)"
+  },
+  {
+   "tp": "3:benefits-and-costs",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.1.3-5",
+   "skill": "Name the benefit and the cost of each choice (what you give up when you choose)"
+  },
+  {
+   "tp": "3:incentives",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.2.3-5",
+   "skill": "Tell positive and negative incentives and how they change what people choose"
+  },
+  {
+   "tp": "3:workers-specialize",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.4.3-5",
+   "skill": "Compare one worker doing every step with workers who specialize, and tell why specialized work makes more"
+  },
+  {
+   "tp": "3:barter-or-money",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.5.3-5",
+   "skill": "Follow a chain of trades and tell why money makes trading easier than barter"
+  },
+  {
+   "tp": "3:profit-at-the-fair",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Eco.7.3-5",
+   "skill": "Find profit (money in minus costs), compare two stands, and tell why sellers care about profit"
+  },
+  {
+   "tp": "3:living-with-the-land",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Geo.4.3-5",
+   "skill": "Tell how people where they live use and change the land and how the land shapes their lives"
+  },
+  {
+   "tp": "3:why-climates-differ",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.Geo.10.3-5",
+   "skill": "Tell why climates differ around the world (near the equator, near the poles, mountains, near the sea)"
+  },
+  {
+   "tp": "3:questions-about-change-makers",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.3.3-5",
+   "skill": "Ask questions about people who made a change and what they did, why and with whom"
+  },
+  {
+   "tp": "3:two-sources-one-event",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.10.3-5",
+   "skill": "Compare two sources about one event: what both tell, what only one tells"
+  },
+  {
+   "tp": "3:who-made-a-source",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.11.3-5",
+   "skill": "Tell who made an old source, for whom and why"
+  },
+  {
+   "tp": "3:three-sources-ask-answer",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.12.3-5",
+   "skill": "Use three sources about a flood to answer questions and ask new ones"
+  },
+  {
+   "tp": "3:claim-about-the-past",
+   "grade": "3",
+   "strand": "Social Studies",
+   "code": "D2.His.16.3-5",
+   "skill": "Make a claim about the past and back it with evidence from maps and sources"
+  },
+  {
+   "tp": "2:sway-health-choices",
+   "grade": "2",
+   "strand": "Health",
+   "code": "NHES.2.2.3",
+   "skill": "Tell how friends, family and TV sway health choices"
+  },
+  {
+   "tp": "2:steps-to-a-health-goal",
+   "grade": "2",
+   "strand": "Health",
+   "code": "NHES.6.2.4",
+   "skill": "Plan the steps to a short-term health goal and who can help"
+  },
+  {
+   "tp": "3:strengths-and-supports",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.1",
+   "skill": "Tell my strengths and supports and how they help my health"
+  },
+  {
+   "tp": "3:parts-of-wellness",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.2",
+   "skill": "Sort healthy habits into the parts of wellness (body, feelings, friends and family)"
+  },
+  {
+   "tp": "3:health-conditions",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.4",
+   "skill": "Tell how a classmate with asthma or a food allergy stays healthy and how a friend can help"
+  },
+  {
+   "tp": "3:surroundings-and-health",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.6",
+   "skill": "Tell how our surroundings (air, water, noise, sun) affect health"
+  },
+  {
+   "tp": "3:when-to-get-care",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.1.5.7",
+   "skill": "Tell when to get health care, from whom (a trusted adult, a nurse, a doctor, 911)"
+  },
+  {
+   "tp": "3:handle-health-influences",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.2.5.4",
+   "skill": "Tell how media and friends influence health choices and what to do about it"
+  },
+  {
+   "tp": "3:trust-a-health-claim",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.3.5.3",
+   "skill": "Tell whether a health claim can be trusted (who says it, how they know)"
+  },
+  {
+   "tp": "3:active-listening",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.2",
+   "skill": "Show active listening (eyes, nod, ask, say back) and tell why it helps"
+  },
+  {
+   "tp": "3:ask-and-offer-help",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.3",
+   "skill": "Ask for help and offer help in words that work"
+  },
+  {
+   "tp": "3:boundaries",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.4",
+   "skill": "Set a boundary and respect someone else's"
+  },
+  {
+   "tp": "3:kind-words-online",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.4.5.7",
+   "skill": "Use kind words in person and online, and know what to do when words hurt"
+  },
+  {
+   "tp": "3:quick-or-careful-decision",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.5.5.1",
+   "skill": "Tell a quick choice from a decision that needs thinking"
+  },
+  {
+   "tp": "3:decide-alone-or-ask",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.5.5.2",
+   "skill": "Tell when to decide alone and when to ask a grown-up"
+  },
+  {
+   "tp": "3:options-and-outcomes",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.5.5.3 / NHES.5.5.4",
+   "skill": "List the options of a health decision and the outcome of each, then choose"
+  },
+  {
+   "tp": "3:look-back-on-a-decision",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.5.5.5",
+   "skill": "Look back on a decision: what happened, was it healthy, what next time"
+  },
+  {
+   "tp": "3:supports-and-barriers",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.6.5.4",
+   "skill": "Tell what helps and what gets in the way of a health goal"
+  },
+  {
+   "tp": "3:when-to-speak-up",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.8.5.1",
+   "skill": "Tell when to speak up for health and what to say"
+  },
+  {
+   "tp": "3:team-up-for-health",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.8.5.2",
+   "skill": "Team up with others to speak up for a health choice"
+  },
+  {
+   "tp": "3:health-message",
+   "grade": "3",
+   "strand": "Health",
+   "code": "NHES.8.5.3 / NHES.8.5.4",
+   "skill": "Make a health message for an audience"
   }
  ]
 }

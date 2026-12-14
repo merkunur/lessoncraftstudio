@@ -2028,6 +2028,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:real-life-word-connections": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:alphabet-order": {
    "rows": [
     {
@@ -2070,11 +2074,35 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:new-word-in-a-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:author-illustrator-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:talk-rules": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:keep-a-conversation-going": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:ask-for-help": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:tell-an-experience": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:describe-and-say-more": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:speak-clearly": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2083,6 +2111,10 @@
    "by": "authored"
   },
   "K:compare-two-stories": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:types-of-texts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2196,6 +2228,10 @@
    ],
    "by": "authored"
   },
+  "K:word-parts-s-un-less": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:short-a-i": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2244,11 +2280,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:new-word-in-a-fact-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:author-illustrator-fact-book": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:fact-book-or-story-book": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:fact-text-main-topic": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:authors-reasons": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2268,7 +2316,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:author-study": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:fact-draw-label-write": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:find-the-answer": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2328,6 +2384,10 @@
    "by": "authored"
   },
   "1:handwriting-start-and-line": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:print-every-letter": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2440,6 +2500,10 @@
    "by": "authored"
   },
   "1:fix-up-strategies": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:repeated-reading": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2573,6 +2637,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:story-or-information": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:compare-two-characters": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:book-talk": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2581,11 +2653,27 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ask-to-clear-it-up": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:show-and-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:ask-the-speaker": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:describe-with-a-drawing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:follow-oral-instructions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:key-details-read-aloud": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2646,7 +2734,15 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:commas-dates-lists": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:capital-nouns": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:common-proper-possessive-nouns": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2654,7 +2750,19 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:complete-sentences": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:verb-tense": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:noun-verb-agreement": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:prepositions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2667,6 +2775,14 @@
    "by": "authored"
   },
   "1:all-about-a-topic": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:class-how-to-book": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:research-card": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2689,6 +2805,10 @@
    ],
    "by": "authored"
   },
+  "1:real-life-word-connections": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:words-by-category": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2704,6 +2824,10 @@
    "by": "authored"
   },
   "1:endings-s-ed-ing": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:word-parts-un-re-ful-s-ed": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -2742,6 +2866,14 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:connect-two-things": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:word-meaning-in-a-text": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:story-or-fact-text": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -2754,7 +2886,23 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:picture-or-words": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:key-idea-from-pictures": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:authors-point-and-reasons": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:text-features": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:compare-two-texts": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },

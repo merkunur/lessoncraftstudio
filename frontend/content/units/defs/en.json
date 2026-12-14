@@ -326,7 +326,7 @@
    "subject": "math",
    "title": "Shapes All Around",
    "metaTitle": "Kindergarten Math Lesson Plans: Shapes All Around",
-   "metaDescription": "A three-week Kindergarten math unit: 6 lessons on naming shapes, counting sides, flat and solid shapes, naming solids, tangram pieces, and mirror pictures.",
+   "metaDescription": "A three-week Kindergarten math unit: 7 lessons on naming shapes, counting sides, flat and solid shapes, naming solids, tangrams, mirror pictures, and drawing.",
    "weeks": 3,
    "lessons": [
     {
@@ -376,6 +376,12 @@
      "point": "K:mirror-image",
      "types": [
       "K-063"
+     ]
+    },
+    {
+     "point": "K:draw-shapes",
+     "types": [
+      "K-372"
      ]
     }
    ]
@@ -951,7 +957,8 @@
      "tool": "place-value-lab",
      "activity": null,
      "standards": [
-      "1.NBT.B.2"
+      "1.NBT.B.2",
+      "1.NBT.B.2.b"
      ]
     },
     {
@@ -963,7 +970,8 @@
      "tool": "place-value-lab",
      "activity": null,
      "standards": [
-      "1.NBT.B.2"
+      "1.NBT.B.2",
+      "1.NBT.B.2.c"
      ]
     },
     {
@@ -1422,7 +1430,8 @@
      "point": "2:read-build-3-digit",
      "types": [
       "G2-222",
-      "G2-224"
+      "G2-224",
+      "G2-756"
      ]
     },
     {
@@ -2277,9 +2286,15 @@
    "subject": "math",
    "title": "Area and Perimeter",
    "metaTitle": "Grade 3 Math Lesson Plans: Area and Perimeter",
-   "metaDescription": "A four-week Grade 3 math unit: 8 lessons on area, from counting squares to multiplying sides, L-shapes, perimeter with a missing side, and cubes in a solid.",
-   "weeks": 4,
+   "metaDescription": "A five-week Grade 3 math unit: 10 lessons on area, from unit squares to multiplying sides, splitting a rectangle, L-shapes, perimeter, and cubes in a solid.",
+   "weeks": 5,
    "lessons": [
+    {
+     "point": "3:unit-squares",
+     "types": [
+      "G3-785"
+     ]
+    },
     {
      "point": "3:area-model",
      "types": [
@@ -2299,6 +2314,12 @@
      "activity": null,
      "standards": [
       "3.MD.C.7.b"
+     ]
+    },
+    {
+     "point": "3:area-split-rectangle",
+     "types": [
+      "G3-786"
      ]
     },
     {
@@ -4611,7 +4632,7 @@
    "subject": "science",
    "title": "Sink, Float, and Build a Boat",
    "metaTitle": "Sink or Float: Kindergarten Science Lesson Plans",
-   "metaDescription": "A Kindergarten science and engineering unit: 4 lessons on what sinks or floats, planning a boat for a bear, building and testing it, and comparing boats.",
+   "metaDescription": "A Kindergarten science and engineering unit: 5 lessons on what sinks or floats, planning, building, testing, and comparing boats, and a new boat problem.",
    "lessons": [
     {
      "point": "K:sink-float",
@@ -4635,6 +4656,12 @@
      "point": "K:boat-compare",
      "types": [
       "K-701"
+     ]
+    },
+    {
+     "point": "K:boat-problem",
+     "types": [
+      "K-752"
      ]
     }
    ],
@@ -5447,7 +5474,7 @@
    "subject": "health",
    "title": "Healthy Choices and Goals",
    "metaTitle": "Grade 2 Health Lesson Plans: Healthy Choices and Goals",
-   "metaDescription": "A Grade 2 health unit: 7 lessons on body, feelings, and friendships, habits, what influences choices, reading ads, setting a goal, and seeing a doctor.",
+   "metaDescription": "A Grade 2 health unit: 9 lessons on body, feelings, and friendships, habits, influences on choices, ads, health goals and their steps, and seeing a doctor.",
    "lessons": [
     {
      "point": "2:three-ways-healthy",
@@ -5490,9 +5517,21 @@
      "types": [
       "G2-610"
      ]
+    },
+    {
+     "point": "2:sway-health-choices",
+     "types": [
+      "G2-758"
+     ]
+    },
+    {
+     "point": "2:steps-to-a-health-goal",
+     "types": [
+      "G2-759"
+     ]
     }
    ],
-   "weeks": 17
+   "weeks": 21
   },
   {
    "id": "g2-safe-choices-caring-friends",
@@ -5813,7 +5852,7 @@
    "subject": "health",
    "title": "Safe, Kind and Ready to Help",
    "metaTitle": "Grade 3 Health Lesson Plans: Safe, Kind and Ready to Help",
-   "metaDescription": "A Grade 3 health unit: 5 lessons on naming and calming big feelings, solving a conflict, saying no, a home fire escape plan, and trusted adults who can help.",
+   "metaDescription": "A Grade 3 health unit: 9 lessons on feelings, conflicts, saying no, a fire escape plan, trusted adults, listening, asking for help, boundaries, and kind words.",
    "lessons": [
     {
      "point": "3:big-feelings",
@@ -5844,9 +5883,149 @@
      "types": [
       "G3-608"
      ]
+    },
+    {
+     "point": "3:active-listening",
+     "types": [
+      "G3-813"
+     ]
+    },
+    {
+     "point": "3:ask-and-offer-help",
+     "types": [
+      "G3-814"
+     ]
+    },
+    {
+     "point": "3:boundaries",
+     "types": [
+      "G3-815"
+     ]
+    },
+    {
+     "point": "3:kind-words-online",
+     "types": [
+      "G3-816"
+     ]
     }
    ],
-   "weeks": 13
+   "weeks": 21
+  },
+  {
+   "id": "g3-wellness-and-health-care",
+   "slug": "wellness-and-health-care-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Wellness and Health Care",
+   "metaTitle": "Grade 3 Health Lesson Plans: Wellness and Health Care",
+   "metaDescription": "A Grade 3 health unit: 7 lessons on the parts of wellness, strengths and supports, our surroundings, asthma and allergies, when to get care, and health claims.",
+   "weeks": 17,
+   "lessons": [
+    {
+     "point": "3:parts-of-wellness",
+     "types": [
+      "G3-803"
+     ]
+    },
+    {
+     "point": "3:strengths-and-supports",
+     "types": [
+      "G3-802"
+     ]
+    },
+    {
+     "point": "3:surroundings-and-health",
+     "types": [
+      "G3-805"
+     ]
+    },
+    {
+     "point": "3:health-conditions",
+     "types": [
+      "G3-804"
+     ]
+    },
+    {
+     "point": "3:when-to-get-care",
+     "types": [
+      "G3-806"
+     ]
+    },
+    {
+     "point": "3:handle-health-influences",
+     "types": [
+      "G3-807"
+     ]
+    },
+    {
+     "point": "3:trust-a-health-claim",
+     "types": [
+      "G3-808"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-decisions-goals-speaking-up",
+   "slug": "healthy-decisions-goals-and-speaking-up-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Healthy Decisions, Goals and Speaking Up",
+   "metaTitle": "Grade 3 Health Lessons: Decisions, Goals and Speaking Up",
+   "metaDescription": "A Grade 3 health unit: 8 lessons on quick and careful decisions, when to ask a grown-up, options and outcomes, goals and barriers, and speaking up for health.",
+   "weeks": 19,
+   "lessons": [
+    {
+     "point": "3:quick-or-careful-decision",
+     "types": [
+      "G3-817"
+     ]
+    },
+    {
+     "point": "3:decide-alone-or-ask",
+     "types": [
+      "G3-818"
+     ]
+    },
+    {
+     "point": "3:options-and-outcomes",
+     "types": [
+      "G3-819"
+     ]
+    },
+    {
+     "point": "3:look-back-on-a-decision",
+     "types": [
+      "G3-820"
+     ]
+    },
+    {
+     "point": "3:supports-and-barriers",
+     "types": [
+      "G3-809"
+     ]
+    },
+    {
+     "point": "3:when-to-speak-up",
+     "types": [
+      "G3-810"
+     ]
+    },
+    {
+     "point": "3:team-up-for-health",
+     "types": [
+      "G3-811"
+     ]
+    },
+    {
+     "point": "3:health-message",
+     "types": [
+      "G3-812"
+     ]
+    }
+   ]
   },
   {
    "id": "k-me-and-my-school",
@@ -6233,7 +6412,7 @@
    "subject": "social",
    "title": "Our Class and Our Community",
    "metaTitle": "Our Class and Our Community: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 4 lessons on a class agreement, laws in our community, local, state and national government, and services government provides.",
+   "metaDescription": "A Grade 2 social studies unit: 5 lessons on a class agreement, community laws, local, state and national government, its services, and working together in town.",
    "lessons": [
     {
      "point": "2:class-agreement",
@@ -6258,9 +6437,15 @@
      "types": [
       "G2-617"
      ]
+    },
+    {
+     "point": "2:who-does-what-in-town",
+     "types": [
+      "G2-757"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g2-maps-and-our-world",
@@ -6420,7 +6605,7 @@
    "subject": "social",
    "title": "Citizens, Rules and Laws",
    "metaTitle": "Citizens, Rules and Laws: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 4 lessons on civic virtues at school, the Constitution and a class constitution, deciding together, and how people change laws.",
+   "metaDescription": "A Grade 3 social studies unit: 6 lessons on civic virtues, the Constitution, deciding together, changing laws, working together, and differing points of view.",
    "lessons": [
     {
      "point": "3:civic-virtues",
@@ -6445,9 +6630,21 @@
      "types": [
       "G3-614"
      ]
+    },
+    {
+     "point": "3:working-together-benefits-challenges",
+     "types": [
+      "G3-788"
+     ]
+    },
+    {
+     "point": "3:see-a-question-differently",
+     "types": [
+      "G3-789"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 5
   },
   {
    "id": "g3-maps-world-and-state",
@@ -6457,7 +6654,7 @@
    "subject": "social",
    "title": "Maps of Our World and Our State",
    "metaTitle": "Maps of Our World and Our State: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 5 lessons on continents and oceans, map scale, a grid map of our community, where people live and why, and towns near resources.",
+   "metaDescription": "A Grade 3 social studies unit: 7 lessons on continents and oceans, map scale, grid maps, where people live, resources, living with the land, and climates.",
    "lessons": [
     {
      "point": "3:continents-oceans",
@@ -6489,9 +6686,21 @@
      "types": [
       "G3-618"
      ]
+    },
+    {
+     "point": "3:living-with-the-land",
+     "types": [
+      "G3-795"
+     ]
+    },
+    {
+     "point": "3:why-climates-differ",
+     "types": [
+      "G3-796"
+     ]
     }
    ],
-   "weeks": 7
+   "weeks": 6
   },
   {
    "id": "g3-how-our-government-works",
@@ -6501,7 +6710,7 @@
    "subject": "social",
    "title": "How Our Government Works",
    "metaTitle": "How Our Government Works: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 5 lessons on local, state and national government, the three branches, taxes, ways to decide, and a community problem.",
+   "metaDescription": "A Grade 3 social studies unit: 6 lessons on local, state and national government, the three branches, taxes, ways to decide, a community problem, and citizens.",
    "lessons": [
     {
      "point": "3:levels-of-government",
@@ -6532,9 +6741,15 @@
      "types": [
       "G3-623"
      ]
+    },
+    {
+     "point": "3:citizens-take-part",
+     "types": [
+      "G3-787"
+     ]
     }
    ],
-   "weeks": 7
+   "weeks": 5
   },
   {
    "id": "g3-our-community-then-and-now",
@@ -6577,7 +6792,93 @@
      ]
     }
    ],
-   "weeks": 7
+   "weeks": 4
+  },
+  {
+   "id": "g3-clues-from-the-past",
+   "slug": "clues-from-the-past-grade-3-social-studies-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Clues From the Past",
+   "metaTitle": "Clues From the Past: Grade 3 Social Studies Unit",
+   "metaDescription": "A Grade 3 social studies unit: 5 lessons on questions about people who made a change, who made a source and why, comparing sources, and claims with evidence.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:questions-about-change-makers",
+     "types": [
+      "G3-797"
+     ]
+    },
+    {
+     "point": "3:who-made-a-source",
+     "types": [
+      "G3-799"
+     ]
+    },
+    {
+     "point": "3:two-sources-one-event",
+     "types": [
+      "G3-798"
+     ]
+    },
+    {
+     "point": "3:three-sources-ask-answer",
+     "types": [
+      "G3-800"
+     ]
+    },
+    {
+     "point": "3:claim-about-the-past",
+     "types": [
+      "G3-801"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g3-money-choices-and-work",
+   "slug": "money-choices-and-work-grade-3-social-studies-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "social",
+   "title": "Money, Choices and Work",
+   "metaTitle": "Money, Choices and Work: Grade 3 Social Studies Unit",
+   "metaDescription": "A Grade 3 social studies unit: 5 lessons on the benefits and costs of a choice, incentives, why workers specialize, barter and money, and profit at a fair.",
+   "weeks": 4,
+   "lessons": [
+    {
+     "point": "3:benefits-and-costs",
+     "types": [
+      "G3-790"
+     ]
+    },
+    {
+     "point": "3:incentives",
+     "types": [
+      "G3-791"
+     ]
+    },
+    {
+     "point": "3:workers-specialize",
+     "types": [
+      "G3-792"
+     ]
+    },
+    {
+     "point": "3:barter-or-money",
+     "types": [
+      "G3-793"
+     ]
+    },
+    {
+     "point": "3:profit-at-the-fair",
+     "types": [
+      "G3-794"
+     ]
+    }
+   ]
   },
   {
    "id": "p-theme-school",
@@ -6597,6 +6898,14 @@
      "id": "K:word-picture-match#p-school",
      "pages": [
       "picture-word-cards-easy-classroom-k324-30"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:story-questions",
+     "id": "K:story-questions#p-school",
+     "pages": [
+      "reading-comprehension-easy-k652-7"
      ]
     },
     {
@@ -6671,6 +6980,14 @@
       "five-senses-easy-k355-8": "Five Senses: Flower, Sand, Saxophone, Lemon",
       "five-senses-easy-k355-10": "Five Senses: Drum, Rock, Lemon, Flower"
      }
+    },
+    {
+     "strand": "science",
+     "point": "K:space-bubble",
+     "id": "K:space-bubble#p-all-about-me",
+     "pages": [
+      "feelings-k710"
+     ]
     },
     {
      "strand": "motor",
@@ -6994,6 +7311,14 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:patterns",
+     "id": "K:patterns#p-fall-forest",
+     "pages": [
+      "patterns-fruits-k046"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:seasons",
      "id": "K:seasons#p-fall-forest",
@@ -7047,6 +7372,15 @@
      "id": "K:conservation#p-construction",
      "pages": [
       "counting-pictures-easy-tools-k445-5"
+     ]
+    },
+    {
+     "strand": "math",
+     "point": "K:shape-naming",
+     "id": "K:shape-naming#p-construction",
+     "pages": [
+      "tangram-k359",
+      "2d-shapes-easy-k368-8"
      ]
     },
     {
@@ -7195,6 +7529,15 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:position-words",
+     "id": "K:position-words#p-toys",
+     "pages": [
+      "position-words-toys-k067",
+      "position-words-shapes-k064"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:push-pull",
      "id": "K:push-pull#p-toys",
@@ -7293,6 +7636,17 @@
      "pages": [
       "word-tracing-easy-space-k284-71"
      ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:beginning-sounds",
+     "id": "K:beginning-sounds#p-space",
+     "pages": [
+      "letter-of-the-week-easy-k317-39-r"
+     ],
+     "titles": {
+      "letter-of-the-week-easy-k317-39-r": "Letter of the Week: Rr"
+     }
     },
     {
      "strand": "math",
@@ -7507,6 +7861,14 @@
      ]
     },
     {
+     "strand": "literacy",
+     "point": "K:left-to-right",
+     "id": "K:left-to-right#p-post-office",
+     "pages": [
+      "reading-comprehension-easy-k667-7"
+     ]
+    },
+    {
      "strand": "math",
      "point": "K:ordinal-position",
      "id": "K:ordinal-position#p-post-office",
@@ -7569,6 +7931,14 @@
      "id": "K:take-turns-share#p-friendship-valentines",
      "pages": [
       "feelings-easy-k713-7"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:kind-words",
+     "id": "K:kind-words#p-friendship-valentines",
+     "pages": [
+      "feelings-k709-2"
      ]
     },
     {
@@ -7652,6 +8022,14 @@
      "id": "K:word-picture-match#p-weather",
      "pages": [
       "picture-word-cards-easy-weather-k324-96"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:make-the-sentence-longer",
+     "id": "K:make-the-sentence-longer#p-weather",
+     "pages": [
+      "sentence-building-easy-k657-7"
      ]
     },
     {
@@ -7829,6 +8207,14 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:subitize",
+     "id": "K:subitize#p-bugs",
+     "pages": [
+      "counting-frames-fruits-k018"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:animal-groups-homes",
      "id": "K:animal-groups-homes#p-bugs",
@@ -7950,6 +8336,14 @@
      ]
     },
     {
+     "strand": "math",
+     "point": "K:take-away",
+     "id": "K:take-away#p-pond",
+     "pages": [
+      "counting-frames-easy-k451-7"
+     ]
+    },
+    {
      "strand": "science",
      "point": "K:animal-home",
      "id": "K:animal-home#p-pond",
@@ -7996,6 +8390,14 @@
       "picture-word-cards-easy-zoo-animals-k324-98": "Zoo Word Cards: Armadillo, Wolf, Elephant, Lion",
       "picture-word-cards-zoo-animals-k324-195": "Zoo Word Cards: Eight Zoo Animals"
      }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:count-syllables",
+     "id": "K:count-syllables#p-zoo",
+     "pages": [
+      "phonological-awareness-k234-2"
+     ]
     },
     {
      "strand": "math",
@@ -8170,6 +8572,14 @@
      "id": "K:day-night#p-camping",
      "pages": [
       "science-sort-easy-k208-4"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:spot-the-difference",
+     "id": "K:spot-the-difference#p-camping",
+     "pages": [
+      "find-the-differences-easy-k397-3"
      ]
     },
     {
@@ -8693,7 +9103,9 @@
     "g3-citizens-rules-and-laws",
     "g3-maps-world-and-state",
     "g3-how-our-government-works",
-    "g3-our-community-then-and-now"
+    "g3-our-community-then-and-now",
+    "g3-clues-from-the-past",
+    "g3-money-choices-and-work"
    ]
   },
   {

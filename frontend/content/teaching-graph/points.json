@@ -5387,6 +5387,26 @@
    "prerequisites": []
   },
   {
+   "id": "K:real-life-word-connections",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Find the things at school a word fits (soft, noisy, colorful) and draw one in our classroom",
+   "code": "L.K.5.c",
+   "types": [
+    "K-754"
+   ],
+   "families": [
+    "picture-vocabulary"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 20,
+   "prerequisites": []
+  },
+  {
    "id": "K:alphabet-order",
    "grade": "K",
    "subject": "literacy",
@@ -5414,7 +5434,7 @@
     213
    ],
    "verdict": "gap",
-   "order": 20,
+   "order": 21,
    "prerequisites": [
     "K:letter-identification",
     "K:letter-formation"
@@ -5441,7 +5461,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 21,
+   "order": 22,
    "prerequisites": []
   },
   {
@@ -5465,7 +5485,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 22,
+   "order": 23,
    "prerequisites": []
   },
   {
@@ -5487,7 +5507,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 23,
+   "order": 24,
    "prerequisites": []
   },
   {
@@ -5510,7 +5530,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 24,
+   "order": 25,
+   "prerequisites": []
+  },
+  {
+   "id": "K:new-word-in-a-story",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Ask what a new word in a story means and use the story to find the picture that shows it",
+   "code": "RL.K.4",
+   "types": [
+    "K-755"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 26,
+   "prerequisites": []
+  },
+  {
+   "id": "K:author-illustrator-story",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Find the author and the illustrator on a storybook cover and tell who wrote the words and who drew the pictures",
+   "code": "RL.K.6",
+   "types": [
+    "K-757"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 27,
    "prerequisites": []
   },
   {
@@ -5521,7 +5581,8 @@
    "skill": "Agree on the class's talk rules (listen, raise a hand, wait for one's turn, look at the one who speaks) with pictures, keep them in a talking circle, and say which rules one kept",
    "code": "READINESS:talk-rules",
    "types": [
-    "K-735"
+    "K-735",
+    "K-761"
    ],
    "families": [
     "feelings"
@@ -5530,7 +5591,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 25,
+   "order": 28,
+   "prerequisites": []
+  },
+  {
+   "id": "K:keep-a-conversation-going",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Talk with a partner: ask, answer and ask again for three turns",
+   "code": "SL.K.1.b",
+   "types": [
+    "K-762"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 29,
+   "prerequisites": []
+  },
+  {
+   "id": "K:ask-for-help",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Choose who can help and what to ask when I did not hear, cannot find something or do not understand",
+   "code": "SL.K.3",
+   "types": [
+    "K-763"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 30,
    "prerequisites": []
   },
   {
@@ -5550,7 +5651,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 26,
+   "order": 31,
+   "prerequisites": []
+  },
+  {
+   "id": "K:describe-and-say-more",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Describe a familiar person, place or thing and add one more detail",
+   "code": "SL.K.4",
+   "types": [
+    "K-764"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 32,
+   "prerequisites": []
+  },
+  {
+   "id": "K:speak-clearly",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Speak loud enough, look at the listeners and say one idea clearly: I feel ... because ...",
+   "code": "SL.K.6",
+   "types": [
+    "K-765"
+   ],
+   "families": [
+    "feelings"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 33,
    "prerequisites": []
   },
   {
@@ -5573,7 +5714,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 27,
+   "order": 34,
    "prerequisites": []
   },
   {
@@ -5596,7 +5737,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 28,
+   "order": 35,
+   "prerequisites": []
+  },
+  {
+   "id": "K:types-of-texts",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Tell a storybook, a poem and a fact book apart, and what tells you (a character, rhymes, facts)",
+   "code": "RL.K.5",
+   "types": [
+    "K-760"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 36,
    "prerequisites": []
   },
   {
@@ -5617,7 +5778,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 29,
+   "order": 37,
    "prerequisites": []
   },
   {
@@ -5641,7 +5802,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 30,
+   "order": 38,
    "prerequisites": []
   },
   {
@@ -5663,7 +5824,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 31,
+   "order": 39,
    "prerequisites": []
   },
   {
@@ -5684,7 +5845,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 32,
+   "order": 40,
    "prerequisites": []
   },
   {
@@ -5706,7 +5867,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 33,
+   "order": 41,
    "prerequisites": []
   },
   {
@@ -5731,7 +5892,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 34,
+   "order": 42,
    "prerequisites": [
     "K:beginning-sounds"
    ]
@@ -5756,7 +5917,7 @@
     216
    ],
    "verdict": "gap",
-   "order": 35,
+   "order": 43,
    "prerequisites": [
     "K:letter-identification"
    ]
@@ -5782,7 +5943,7 @@
    "activities": [],
    "planned": [],
    "verdict": "out-of-scope",
-   "order": 36,
+   "order": 44,
    "prerequisites": []
   },
   {
@@ -5809,7 +5970,7 @@
     214
    ],
    "verdict": "partial",
-   "order": 37,
+   "order": 45,
    "prerequisites": [
     "K:sound-position"
    ]
@@ -5837,7 +5998,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 38,
+   "order": 46,
    "prerequisites": [
     "K:segment-phonemes"
    ]
@@ -5879,7 +6040,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 39,
+   "order": 47,
    "prerequisites": [
     "K:cvc-build"
    ]
@@ -5911,7 +6072,27 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 40,
+   "order": 48,
+   "prerequisites": []
+  },
+  {
+   "id": "K:word-parts-s-un-less",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Hear a word with -s, un- or -less and use the part to tell what it means (more than one, not, without)",
+   "code": "L.K.4.b",
+   "types": [
+    "K-753"
+   ],
+   "families": [
+    "word-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 49,
    "prerequisites": []
   },
   {
@@ -5934,7 +6115,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 41,
+   "order": 50,
    "prerequisites": []
   },
   {
@@ -5957,7 +6138,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 42,
+   "order": 51,
    "prerequisites": []
   },
   {
@@ -5980,7 +6161,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 43,
+   "order": 52,
    "prerequisites": []
   },
   {
@@ -6003,7 +6184,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 44,
+   "order": 53,
    "prerequisites": []
   },
   {
@@ -6025,7 +6206,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 45,
+   "order": 54,
    "prerequisites": [
     "K:beginning-sounds"
    ]
@@ -6065,7 +6246,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 46,
+   "order": 55,
    "prerequisites": [
     "K:letter-identification"
    ]
@@ -6090,7 +6271,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 47,
+   "order": 56,
    "prerequisites": []
   },
   {
@@ -6113,7 +6294,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 48,
+   "order": 57,
    "prerequisites": []
   },
   {
@@ -6135,7 +6316,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 49,
+   "order": 58,
+   "prerequisites": []
+  },
+  {
+   "id": "K:new-word-in-a-fact-text",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Ask what a new word in a fact text means and use the text to find the picture that shows it",
+   "code": "RI.K.4",
+   "types": [
+    "K-756"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 59,
+   "prerequisites": []
+  },
+  {
+   "id": "K:author-illustrator-fact-book",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find the author and the illustrator on a fact book cover and tell what each one did",
+   "code": "RI.K.6",
+   "types": [
+    "K-758"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 60,
    "prerequisites": []
   },
   {
@@ -6155,7 +6376,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 50,
+   "order": 61,
    "prerequisites": []
   },
   {
@@ -6177,7 +6398,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 51,
+   "order": 62,
+   "prerequisites": []
+  },
+  {
+   "id": "K:authors-reasons",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find the reasons an author gives for a point in a short fact text",
+   "code": "RI.K.8",
+   "types": [
+    "K-759"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 63,
    "prerequisites": []
   },
   {
@@ -6199,7 +6440,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 52,
+   "order": 64,
    "prerequisites": []
   },
   {
@@ -6221,7 +6462,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 53,
+   "order": 65,
    "prerequisites": []
   },
   {
@@ -6243,7 +6484,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 54,
+   "order": 66,
    "prerequisites": []
   },
   {
@@ -6265,7 +6506,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 55,
+   "order": 67,
+   "prerequisites": []
+  },
+  {
+   "id": "K:author-study",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Take part in a class author study: books by one author and our opinion of them",
+   "code": "W.K.7",
+   "types": [
+    "K-766"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 68,
    "prerequisites": []
   },
   {
@@ -6287,7 +6548,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 56,
+   "order": 69,
+   "prerequisites": []
+  },
+  {
+   "id": "K:find-the-answer",
+   "grade": "K",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Answer a class question with a fact card the teacher reads",
+   "code": "W.K.8",
+   "types": [
+    "K-767"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 70,
    "prerequisites": []
   },
   {
@@ -6309,7 +6590,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 57,
+   "order": 71,
    "prerequisites": []
   },
   {
@@ -6329,7 +6610,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 58,
+   "order": 72,
    "prerequisites": []
   },
   {
@@ -6349,7 +6630,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 59,
+   "order": 73,
    "prerequisites": []
   },
   {
@@ -6371,7 +6652,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 60,
+   "order": 74,
    "prerequisites": []
   },
   {
@@ -6417,7 +6698,7 @@
     218
    ],
    "verdict": "partial",
-   "order": 61,
+   "order": 75,
    "prerequisites": [
     "K:letter-formation"
    ]
@@ -6444,7 +6725,7 @@
     217
    ],
    "verdict": "gap",
-   "order": 62,
+   "order": 76,
    "prerequisites": []
   },
   {
@@ -6470,7 +6751,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 63,
+   "order": 77,
    "prerequisites": [
     "K:rhyme"
    ]
@@ -6519,7 +6800,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 64,
+   "order": 78,
    "prerequisites": []
   },
   {
@@ -6539,7 +6820,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 65,
+   "order": 79,
+   "prerequisites": []
+  },
+  {
+   "id": "1:print-every-letter",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Handwriting",
+   "skill": "Print every lowercase letter and every capital from the right start point",
+   "code": "L.1.1.a",
+   "types": [
+    "G1-779"
+   ],
+   "families": [
+    "letter-knowledge"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 80,
    "prerequisites": []
   },
   {
@@ -6565,7 +6866,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 66,
+   "order": 81,
    "prerequisites": [
     "K:segment-phonemes"
    ]
@@ -6588,7 +6889,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 67,
+   "order": 82,
    "prerequisites": []
   },
   {
@@ -6608,7 +6909,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 68,
+   "order": 83,
    "prerequisites": []
   },
   {
@@ -6637,7 +6938,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 69,
+   "order": 84,
    "prerequisites": [
     "K:digraphs-k"
    ]
@@ -6662,7 +6963,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 70,
+   "order": 85,
    "prerequisites": []
   },
   {
@@ -6688,7 +6989,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 71,
+   "order": 86,
    "prerequisites": []
   },
   {
@@ -6711,7 +7012,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 72,
+   "order": 87,
    "prerequisites": []
   },
   {
@@ -6763,7 +7064,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 73,
+   "order": 88,
    "prerequisites": [
     "1:phoneme-boxes",
     "K:cvc-build"
@@ -6799,7 +7100,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 74,
+   "order": 89,
    "prerequisites": [
     "K:count-syllables"
    ]
@@ -6824,7 +7125,7 @@
     255
    ],
    "verdict": "gap",
-   "order": 75,
+   "order": 90,
    "prerequisites": [
     "1:syllables-split",
     "K:vowels-consonants"
@@ -6850,7 +7151,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 76,
+   "order": 91,
    "prerequisites": []
   },
   {
@@ -6875,7 +7176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 77,
+   "order": 92,
    "prerequisites": []
   },
   {
@@ -6906,7 +7207,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 78,
+   "order": 93,
    "prerequisites": [
     "1:syllables-split",
     "K:cvc-build"
@@ -6929,7 +7230,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 79,
+   "order": 94,
+   "prerequisites": []
+  },
+  {
+   "id": "1:repeated-reading",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "skill": "Read the same short text three times, more smoothly and with expression each time",
+   "code": "RF.1.4.b",
+   "types": [
+    "G1-786"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 95,
    "prerequisites": []
   },
   {
@@ -6955,7 +7276,7 @@
     213
    ],
    "verdict": "gap",
-   "order": 80,
+   "order": 96,
    "prerequisites": [
     "K:alphabet-order"
    ]
@@ -6981,7 +7302,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 81,
+   "order": 97,
    "prerequisites": [
     "K:opposites"
    ]
@@ -7006,7 +7327,7 @@
     217
    ],
    "verdict": "gap",
-   "order": 82,
+   "order": 98,
    "prerequisites": [
     "K:articles"
    ]
@@ -7044,7 +7365,7 @@
     256
    ],
    "verdict": "partial",
-   "order": 83,
+   "order": 99,
    "prerequisites": [
     "1:word-families-syllable-reading",
     "K:sight-words-reading"
@@ -7074,7 +7395,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 84,
+   "order": 100,
    "prerequisites": [
     "1:word-families-syllable-reading",
     "K:sight-words-reading"
@@ -7099,7 +7420,7 @@
     258
    ],
    "verdict": "gap",
-   "order": 85,
+   "order": 101,
    "prerequisites": [
     "K:word-picture-match"
    ]
@@ -7130,7 +7451,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 86,
+   "order": 102,
    "prerequisites": [
     "1:cloze",
     "K:word-sentence-tracing"
@@ -7157,7 +7478,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 87,
+   "order": 103,
    "prerequisites": [
     "1:read-and-follow"
    ]
@@ -7185,7 +7506,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 88,
+   "order": 104,
    "prerequisites": [
     "K:story-sequencing",
     "1:read-and-follow"
@@ -7211,7 +7532,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 89,
+   "order": 105,
    "prerequisites": []
   },
   {
@@ -7234,7 +7555,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 90,
+   "order": 106,
    "prerequisites": []
   },
   {
@@ -7256,7 +7577,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 91,
+   "order": 107,
    "prerequisites": []
   },
   {
@@ -7276,7 +7597,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 92,
+   "order": 108,
    "prerequisites": []
   },
   {
@@ -7298,7 +7619,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 93,
+   "order": 109,
+   "prerequisites": []
+  },
+  {
+   "id": "1:story-or-information",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Tell a book that tells a story from a book that gives information, and what tells you",
+   "code": "RL.1.5",
+   "types": [
+    "G1-792"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 110,
+   "prerequisites": []
+  },
+  {
+   "id": "1:compare-two-characters",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Compare what happened to two characters in two stories: alike and different",
+   "code": "RL.1.9",
+   "types": [
+    "G1-793"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 111,
    "prerequisites": []
   },
   {
@@ -7319,7 +7680,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 94,
+   "order": 112,
    "prerequisites": []
   },
   {
@@ -7340,7 +7701,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 95,
+   "order": 113,
+   "prerequisites": []
+  },
+  {
+   "id": "1:ask-to-clear-it-up",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Ask a question to clear up what I did not understand in a class talk",
+   "code": "SL.1.1.c",
+   "types": [
+    "G1-795"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 114,
    "prerequisites": []
   },
   {
@@ -7360,7 +7741,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 96,
+   "order": 115,
+   "prerequisites": []
+  },
+  {
+   "id": "1:ask-the-speaker",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Ask a speaker a question to find out more or to understand",
+   "code": "SL.1.3",
+   "types": [
+    "G1-797"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 116,
+   "prerequisites": []
+  },
+  {
+   "id": "1:describe-with-a-drawing",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Describe something with relevant details and a labeled drawing that makes the idea clear",
+   "code": "SL.1.4 / SL.1.5",
+   "types": [
+    "G1-798"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 117,
    "prerequisites": []
   },
   {
@@ -7380,7 +7801,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 97,
+   "order": 118,
+   "prerequisites": []
+  },
+  {
+   "id": "1:key-details-read-aloud",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Listen to a text read aloud and answer questions about its key details",
+   "code": "SL.1.2",
+   "types": [
+    "G1-796"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 119,
    "prerequisites": []
   },
   {
@@ -7400,7 +7841,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 98,
+   "order": 120,
    "prerequisites": []
   },
   {
@@ -7421,7 +7862,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 99,
+   "order": 121,
    "prerequisites": []
   },
   {
@@ -7444,7 +7885,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 100,
+   "order": 122,
    "prerequisites": []
   },
   {
@@ -7468,7 +7909,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 101,
+   "order": 123,
    "prerequisites": []
   },
   {
@@ -7491,7 +7932,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 102,
+   "order": 124,
    "prerequisites": []
   },
   {
@@ -7514,7 +7955,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 103,
+   "order": 125,
    "prerequisites": []
   },
   {
@@ -7537,7 +7978,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 104,
+   "order": 126,
    "prerequisites": []
   },
   {
@@ -7562,7 +8003,7 @@
     257
    ],
    "verdict": "partial",
-   "order": 105,
+   "order": 127,
    "prerequisites": [
     "1:cloze"
    ]
@@ -7587,7 +8028,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 106,
+   "order": 128,
    "prerequisites": [
     "1:cloze"
    ]
@@ -7610,7 +8051,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 107,
+   "order": 129,
+   "prerequisites": []
+  },
+  {
+   "id": "1:commas-dates-lists",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Put commas in dates and between the words of a list",
+   "code": "L.1.2.c",
+   "types": [
+    "G1-783"
+   ],
+   "families": [
+    "capitals-punctuation"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 130,
    "prerequisites": []
   },
   {
@@ -7630,7 +8091,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 108,
+   "order": 131,
+   "prerequisites": []
+  },
+  {
+   "id": "1:common-proper-possessive-nouns",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Tell common and proper nouns apart, write proper nouns with a capital, and write the owner's 's",
+   "code": "L.1.1.b",
+   "types": [
+    "G1-780"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 132,
    "prerequisites": []
   },
   {
@@ -7652,7 +8133,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 109,
+   "order": 133,
+   "prerequisites": []
+  },
+  {
+   "id": "1:complete-sentences",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Tell a complete sentence from a part of one, and finish the part",
+   "code": "SL.1.6",
+   "types": [
+    "G1-799"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 134,
    "prerequisites": []
   },
   {
@@ -7674,7 +8175,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 110,
+   "order": 135,
+   "prerequisites": []
+  },
+  {
+   "id": "1:noun-verb-agreement",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Choose hops or hop by whether the sentence tells about one or more (He hops; We hop)",
+   "code": "L.1.1.c",
+   "types": [
+    "G1-781"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 136,
+   "prerequisites": []
+  },
+  {
+   "id": "1:prepositions",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Choose the word that tells which way or when (toward, through, beyond, during, across)",
+   "code": "L.1.1.i",
+   "types": [
+    "G1-782"
+   ],
+   "families": [
+    "position-words"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 137,
    "prerequisites": []
   },
   {
@@ -7696,7 +8237,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 111,
+   "order": 138,
    "prerequisites": []
   },
   {
@@ -7719,7 +8260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 112,
+   "order": 139,
    "prerequisites": []
   },
   {
@@ -7743,7 +8284,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 113,
+   "order": 140,
+   "prerequisites": []
+  },
+  {
+   "id": "1:class-how-to-book",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Read how-to texts with the class and write the steps of a how-to in order",
+   "code": "W.1.7",
+   "types": [
+    "G1-800"
+   ],
+   "families": [
+    "picture-writing"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 141,
+   "prerequisites": []
+  },
+  {
+   "id": "1:research-card",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Find the answer to a question on a fact card and write it",
+   "code": "W.1.8",
+   "types": [
+    "G1-801"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 142,
    "prerequisites": []
   },
   {
@@ -7766,7 +8347,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 114,
+   "order": 143,
    "prerequisites": []
   },
   {
@@ -7789,10 +8370,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 115,
+   "order": 144,
    "prerequisites": [
     "1:synonyms"
    ]
+  },
+  {
+   "id": "1:real-life-word-connections",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Find the places at home a word fits (cozy, noisy, hot) and name one of my own",
+   "code": "L.1.5.c",
+   "types": [
+    "G1-785"
+   ],
+   "families": [
+    "picture-vocabulary"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 145,
+   "prerequisites": []
   },
   {
    "id": "1:words-by-category",
@@ -7816,7 +8417,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 116,
+   "order": 146,
    "prerequisites": []
   },
   {
@@ -7840,7 +8441,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 117,
+   "order": 147,
    "prerequisites": [
     "1:word-families-syllable-reading"
    ]
@@ -7867,7 +8468,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 118,
+   "order": 148,
+   "prerequisites": []
+  },
+  {
+   "id": "1:word-parts-un-re-ful-s-ed",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Use un-, re-, -ful, -s and -ed to tell what a word means",
+   "code": "L.1.4.b",
+   "types": [
+    "G1-784"
+   ],
+   "families": [
+    "word-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 149,
    "prerequisites": []
   },
   {
@@ -7893,7 +8514,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 119,
+   "order": 150,
    "prerequisites": [
     "1:story-sequencing",
     "1:unscramble-sentence",
@@ -7917,7 +8538,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 120,
+   "order": 151,
    "prerequisites": []
   },
   {
@@ -7937,7 +8558,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 121,
+   "order": 152,
    "prerequisites": []
   },
   {
@@ -7957,7 +8578,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 122,
+   "order": 153,
    "prerequisites": []
   },
   {
@@ -7977,7 +8598,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 123,
+   "order": 154,
    "prerequisites": []
   },
   {
@@ -8000,7 +8621,47 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 124,
+   "order": 155,
+   "prerequisites": []
+  },
+  {
+   "id": "1:connect-two-things",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell how two things in a fact text are connected (because, so)",
+   "code": "RI.1.3",
+   "types": [
+    "G1-787"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 156,
+   "prerequisites": []
+  },
+  {
+   "id": "1:word-meaning-in-a-text",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Ask what a word in a fact text means and use the text to find out",
+   "code": "RI.1.4",
+   "types": [
+    "G1-788"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 157,
    "prerequisites": []
   },
   {
@@ -8020,7 +8681,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 125,
+   "order": 158,
    "prerequisites": []
   },
   {
@@ -8040,7 +8701,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 126,
+   "order": 159,
    "prerequisites": []
   },
   {
@@ -8063,7 +8724,67 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 127,
+   "order": 160,
+   "prerequisites": []
+  },
+  {
+   "id": "1:picture-or-words",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell whether a fact comes from the picture or from the words",
+   "code": "RI.1.6",
+   "types": [
+    "G1-789"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 161,
+   "prerequisites": []
+  },
+  {
+   "id": "1:key-idea-from-pictures",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Use the picture, its caption and the words to tell the key idea of each page",
+   "code": "RI.1.7",
+   "types": [
+    "G1-790"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 162,
+   "prerequisites": []
+  },
+  {
+   "id": "1:authors-point-and-reasons",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find the author's point in a fact text and the reasons the author gives",
+   "code": "RI.1.8",
+   "types": [
+    "G1-791"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 163,
    "prerequisites": []
   },
   {
@@ -8085,7 +8806,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 128,
+   "order": 164,
+   "prerequisites": []
+  },
+  {
+   "id": "1:compare-two-texts",
+   "grade": "1",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell how two fact texts on one topic are alike and how they are different",
+   "code": "RI.1.9",
+   "types": [
+    "G1-794"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 165,
    "prerequisites": []
   },
   {
@@ -8106,7 +8847,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 129,
+   "order": 166,
    "prerequisites": [
     "1:digraphs"
    ]
@@ -8133,7 +8874,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 130,
+   "order": 167,
    "prerequisites": []
   },
   {
@@ -8153,7 +8894,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 131,
+   "order": 168,
    "prerequisites": []
   },
   {
@@ -8173,7 +8914,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 132,
+   "order": 169,
    "prerequisites": []
   },
   {
@@ -8193,7 +8934,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 133,
+   "order": 170,
    "prerequisites": []
   },
   {
@@ -8213,7 +8954,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 134,
+   "order": 171,
    "prerequisites": []
   },
   {
@@ -8233,7 +8974,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 135,
+   "order": 172,
    "prerequisites": []
   },
   {
@@ -8253,7 +8994,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 136,
+   "order": 173,
    "prerequisites": []
   },
   {
@@ -8276,7 +9017,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 137,
+   "order": 174,
    "prerequisites": []
   },
   {
@@ -8299,7 +9040,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 138,
+   "order": 175,
    "prerequisites": []
   },
   {
@@ -8328,7 +9069,7 @@
     278
    ],
    "verdict": "partial",
-   "order": 139,
+   "order": 176,
    "prerequisites": [
     "1:unscramble-sentence"
    ]
@@ -8351,7 +9092,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 140,
+   "order": 177,
    "prerequisites": []
   },
   {
@@ -8382,7 +9123,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 141,
+   "order": 178,
    "prerequisites": [
     "K:letter-formation"
    ]
@@ -8404,7 +9145,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 142,
+   "order": 179,
    "prerequisites": []
   },
   {
@@ -8426,7 +9167,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 143,
+   "order": 180,
    "prerequisites": [
     "1:cloze"
    ]
@@ -8450,7 +9191,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 144,
+   "order": 181,
    "prerequisites": [
     "1:question-words"
    ]
@@ -8486,7 +9227,7 @@
     276
    ],
    "verdict": "partial",
-   "order": 145,
+   "order": 182,
    "prerequisites": [
     "2:question-words",
     "2:cloze-context"
@@ -8509,7 +9250,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 146,
+   "order": 183,
    "prerequisites": []
   },
   {
@@ -8529,7 +9270,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 147,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -8549,7 +9290,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 148,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -8569,7 +9310,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 149,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -8589,7 +9330,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 150,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -8610,7 +9351,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 151,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -8630,7 +9371,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 152,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -8658,7 +9399,7 @@
     257
    ],
    "verdict": "partial",
-   "order": 153,
+   "order": 190,
    "prerequisites": [
     "1:word-classes"
    ]
@@ -8682,7 +9423,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 154,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -8704,7 +9445,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 155,
+   "order": 192,
    "prerequisites": [
     "K:singular-plural",
     "1:spell-picture-words"
@@ -8744,7 +9485,7 @@
     279
    ],
    "verdict": "partial",
-   "order": 156,
+   "order": 193,
    "prerequisites": [
     "1:spell-picture-words",
     "1:digraphs"
@@ -8767,7 +9508,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 157,
+   "order": 194,
    "prerequisites": []
   },
   {
@@ -8787,7 +9528,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 158,
+   "order": 195,
    "prerequisites": []
   },
   {
@@ -8807,7 +9548,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 159,
+   "order": 196,
    "prerequisites": []
   },
   {
@@ -8827,7 +9568,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 160,
+   "order": 197,
    "prerequisites": []
   },
   {
@@ -8847,7 +9588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 161,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -8872,7 +9613,7 @@
     258
    ],
    "verdict": "partial",
-   "order": 162,
+   "order": 199,
    "prerequisites": [
     "1:synonyms"
    ]
@@ -8894,7 +9635,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 163,
+   "order": 200,
    "prerequisites": []
   },
   {
@@ -8915,7 +9656,7 @@
     311
    ],
    "verdict": "gap",
-   "order": 164,
+   "order": 201,
    "prerequisites": [
     "1:synonyms"
    ]
@@ -8938,7 +9679,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 165,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -8958,7 +9699,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 166,
+   "order": 203,
    "prerequisites": []
   },
   {
@@ -8980,7 +9721,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 167,
+   "order": 204,
    "prerequisites": []
   },
   {
@@ -9009,7 +9750,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 168,
+   "order": 205,
    "prerequisites": [
     "2:word-classes"
    ]
@@ -9035,7 +9776,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 169,
+   "order": 206,
    "prerequisites": [
     "1:pronouns"
    ]
@@ -9060,7 +9801,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 170,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -9083,7 +9824,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 171,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -9106,7 +9847,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 172,
+   "order": 209,
    "prerequisites": []
   },
   {
@@ -9129,7 +9870,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 173,
+   "order": 210,
    "prerequisites": []
   },
   {
@@ -9151,7 +9892,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 174,
+   "order": 211,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -9180,7 +9921,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 175,
+   "order": 212,
    "prerequisites": [
     "1:word-families-syllable-reading"
    ]
@@ -9204,7 +9945,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 176,
+   "order": 213,
    "prerequisites": [
     "1:root-words"
    ]
@@ -9228,7 +9969,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 177,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -9251,7 +9992,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 178,
+   "order": 215,
    "prerequisites": []
   },
   {
@@ -9273,7 +10014,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 179,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -9297,7 +10038,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 180,
+   "order": 217,
    "prerequisites": [
     "2:root-words"
    ]
@@ -9320,7 +10061,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 181,
+   "order": 218,
    "prerequisites": []
   },
   {
@@ -9341,7 +10082,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 182,
+   "order": 219,
    "prerequisites": []
   },
   {
@@ -9369,7 +10110,7 @@
     280
    ],
    "verdict": "partial",
-   "order": 183,
+   "order": 220,
    "prerequisites": [
     "2:sentence-boundaries"
    ]
@@ -9396,7 +10137,7 @@
     281
    ],
    "verdict": "partial",
-   "order": 184,
+   "order": 221,
    "prerequisites": [
     "1:story-writing",
     "2:sentence-boundaries"
@@ -9424,7 +10165,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -9451,7 +10192,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 223,
    "prerequisites": []
   },
   {
@@ -9472,7 +10213,7 @@
     277
    ],
    "verdict": "gap",
-   "order": 187,
+   "order": 224,
    "prerequisites": [
     "1:read-and-follow"
    ]
@@ -9496,7 +10237,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 225,
    "prerequisites": []
   },
   {
@@ -9519,7 +10260,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 226,
    "prerequisites": []
   },
   {
@@ -9540,7 +10281,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 190,
+   "order": 227,
    "prerequisites": []
   },
   {
@@ -9562,7 +10303,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 228,
    "prerequisites": []
   },
   {
@@ -9582,7 +10323,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 192,
+   "order": 229,
    "prerequisites": []
   },
   {
@@ -9605,7 +10346,7 @@
     282
    ],
    "verdict": "gap",
-   "order": 193,
+   "order": 230,
    "prerequisites": [
     "2:read-and-answer"
    ]
@@ -9633,7 +10374,7 @@
     282
    ],
    "verdict": "partial",
-   "order": 194,
+   "order": 231,
    "prerequisites": [
     "2:read-and-answer"
    ]
@@ -9655,7 +10396,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 195,
+   "order": 232,
    "prerequisites": []
   },
   {
@@ -9676,7 +10417,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 196,
+   "order": 233,
    "prerequisites": []
   },
   {
@@ -9696,7 +10437,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 197,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -9716,7 +10457,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 235,
    "prerequisites": []
   },
   {
@@ -9736,7 +10477,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 199,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -9758,7 +10499,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -9782,7 +10523,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 201,
+   "order": 238,
    "prerequisites": []
   },
   {
@@ -9804,7 +10545,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 239,
    "prerequisites": []
   },
   {
@@ -9828,7 +10569,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 203,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -9848,7 +10589,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 241,
    "prerequisites": []
   },
   {
@@ -9868,7 +10609,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 205,
+   "order": 242,
    "prerequisites": []
   },
   {
@@ -9888,7 +10629,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 206,
+   "order": 243,
    "prerequisites": []
   },
   {
@@ -9909,7 +10650,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -9931,7 +10672,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -9951,7 +10692,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -9972,7 +10713,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -9992,7 +10733,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 211,
+   "order": 248,
    "prerequisites": []
   },
   {
@@ -10012,7 +10753,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 212,
+   "order": 249,
    "prerequisites": []
   },
   {
@@ -10032,7 +10773,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 213,
+   "order": 250,
    "prerequisites": []
   },
   {
@@ -10056,7 +10797,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 251,
    "prerequisites": []
   },
   {
@@ -10076,7 +10817,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 215,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -10096,7 +10837,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 216,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -10116,7 +10857,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 217,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -10136,7 +10877,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -10156,7 +10897,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -10176,7 +10917,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 220,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -10197,7 +10938,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 221,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -10218,7 +10959,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 222,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -10242,7 +10983,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -10262,7 +11003,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 224,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -10284,7 +11025,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 262,
    "prerequisites": []
   },
   {
@@ -10306,7 +11047,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 263,
    "prerequisites": []
   },
   {
@@ -10329,7 +11070,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -10351,7 +11092,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -10371,7 +11112,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -10395,7 +11136,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 230,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -10415,7 +11156,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 231,
+   "order": 268,
    "prerequisites": []
   },
   {
@@ -10435,7 +11176,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 269,
    "prerequisites": []
   },
   {
@@ -10457,7 +11198,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 233,
+   "order": 270,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -10484,7 +11225,7 @@
     311
    ],
    "verdict": "partial",
-   "order": 234,
+   "order": 271,
    "prerequisites": [
     "2:synonyms",
     "1:shades-of-meaning"
@@ -10511,7 +11252,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 235,
+   "order": 272,
    "prerequisites": [
     "2:root-words"
    ]
@@ -10536,7 +11277,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 236,
+   "order": 273,
    "prerequisites": [
     "3:person-words",
     "2:verb-forms"
@@ -10559,7 +11300,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 237,
+   "order": 274,
    "prerequisites": []
   },
   {
@@ -10580,7 +11321,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 238,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -10604,7 +11345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 239,
+   "order": 276,
    "prerequisites": []
   },
   {
@@ -10624,7 +11365,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 240,
+   "order": 277,
    "prerequisites": []
   },
   {
@@ -10644,7 +11385,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 241,
+   "order": 278,
    "prerequisites": []
   },
   {
@@ -10666,7 +11407,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 279,
    "prerequisites": []
   },
   {
@@ -10688,7 +11429,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 280,
    "prerequisites": []
   },
   {
@@ -10708,7 +11449,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 281,
    "prerequisites": []
   },
   {
@@ -10728,7 +11469,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -10748,7 +11489,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 283,
    "prerequisites": []
   },
   {
@@ -10772,7 +11513,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 247,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -10792,7 +11533,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 248,
+   "order": 285,
    "prerequisites": []
   },
   {
@@ -10812,7 +11553,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 249,
+   "order": 286,
    "prerequisites": []
   },
   {
@@ -10832,7 +11573,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 250,
+   "order": 287,
    "prerequisites": []
   },
   {
@@ -10852,7 +11593,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 251,
+   "order": 288,
    "prerequisites": []
   },
   {
@@ -10874,7 +11615,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 252,
+   "order": 289,
    "prerequisites": []
   },
   {
@@ -10894,7 +11635,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 253,
+   "order": 290,
    "prerequisites": []
   },
   {
@@ -10914,7 +11655,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 254,
+   "order": 291,
    "prerequisites": []
   },
   {
@@ -10934,7 +11675,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 255,
+   "order": 292,
    "prerequisites": []
   },
   {
@@ -10956,7 +11697,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 256,
+   "order": 293,
    "prerequisites": []
   },
   {
@@ -10977,7 +11718,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 257,
+   "order": 294,
    "prerequisites": []
   },
   {
@@ -10997,7 +11738,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 258,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -11017,7 +11758,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 259,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -11039,7 +11780,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 260,
+   "order": 297,
    "prerequisites": []
   },
   {
@@ -11061,7 +11802,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 261,
+   "order": 298,
    "prerequisites": []
   },
   {
@@ -11081,7 +11822,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 262,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -11101,7 +11842,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 263,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -11123,7 +11864,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 264,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -11143,7 +11884,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 265,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -11163,7 +11904,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 266,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -11185,7 +11926,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 267,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -11207,7 +11948,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 268,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -11227,7 +11968,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 269,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -11249,7 +11990,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 270,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -11270,7 +12011,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 271,
+   "order": 308,
    "prerequisites": []
   },
   {
@@ -11290,7 +12031,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 272,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -11310,7 +12051,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 273,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -11330,7 +12071,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 274,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -11353,7 +12094,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 275,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -11374,7 +12115,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 276,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -11396,7 +12137,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 277,
+   "order": 314,
    "prerequisites": []
   },
   {
@@ -11418,7 +12159,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 278,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -11440,7 +12181,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 279,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -11460,7 +12201,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 280,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -11481,7 +12222,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 281,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -11504,7 +12245,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 282,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -11524,7 +12265,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 283,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -11544,7 +12285,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 284,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -11564,7 +12305,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 285,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -11584,7 +12325,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 286,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -11604,7 +12345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 287,
+   "order": 324,
    "prerequisites": []
   },
   {
@@ -11625,7 +12366,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 288,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -11648,7 +12389,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 289,
+   "order": 326,
    "prerequisites": []
   },
   {
@@ -11672,7 +12413,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 290,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -11694,7 +12435,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 291,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -11714,7 +12455,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 292,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -11736,7 +12477,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 293,
+   "order": 330,
    "prerequisites": []
   },
   {
@@ -11753,7 +12494,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 294,
+   "order": 331,
    "prerequisites": []
   },
   {
@@ -11774,7 +12515,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -11794,7 +12535,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 333,
    "prerequisites": []
   },
   {
@@ -11815,7 +12556,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -11837,7 +12578,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -11858,7 +12599,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 336,
    "prerequisites": []
   },
   {
@@ -11878,7 +12619,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 337,
    "prerequisites": []
   },
   {
@@ -11899,7 +12640,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 338,
    "prerequisites": []
   },
   {
@@ -11919,7 +12660,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 339,
    "prerequisites": []
   },
   {
@@ -11940,7 +12681,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 340,
    "prerequisites": []
   },
   {
@@ -11960,7 +12701,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 341,
    "prerequisites": []
   },
   {
@@ -11984,7 +12725,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 342,
    "prerequisites": []
   },
   {
@@ -12004,7 +12745,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 343,
    "prerequisites": []
   },
   {
@@ -12024,7 +12765,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 344,
    "prerequisites": []
   },
   {
@@ -12049,7 +12790,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 345,
    "prerequisites": []
   },
   {
@@ -12072,7 +12813,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 346,
    "prerequisites": []
   },
   {
@@ -12092,7 +12833,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 347,
    "prerequisites": []
   },
   {
@@ -12112,7 +12853,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 348,
    "prerequisites": []
   },
   {
@@ -12135,7 +12876,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 349,
    "prerequisites": []
   },
   {
@@ -12152,7 +12893,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 313,
+   "order": 350,
    "prerequisites": []
   },
   {
@@ -12177,7 +12918,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 351,
    "prerequisites": []
   },
   {
@@ -12199,7 +12940,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 352,
    "prerequisites": []
   },
   {
@@ -12219,7 +12960,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 353,
    "prerequisites": []
   },
   {
@@ -12239,7 +12980,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 354,
    "prerequisites": []
   },
   {
@@ -12261,7 +13002,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 355,
    "prerequisites": []
   },
   {
@@ -12281,7 +13022,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 319,
+   "order": 356,
    "prerequisites": []
   },
   {
@@ -12301,7 +13042,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 357,
    "prerequisites": []
   },
   {
@@ -12321,7 +13062,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 358,
    "prerequisites": []
   },
   {
@@ -12341,7 +13082,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 322,
+   "order": 359,
    "prerequisites": []
   },
   {
@@ -12361,7 +13102,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 323,
+   "order": 360,
    "prerequisites": []
   },
   {
@@ -12381,7 +13122,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 324,
+   "order": 361,
    "prerequisites": []
   },
   {
@@ -12403,7 +13144,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 325,
+   "order": 362,
    "prerequisites": []
   },
   {
@@ -12424,7 +13165,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 326,
+   "order": 363,
    "prerequisites": []
   },
   {
@@ -12444,7 +13185,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 327,
+   "order": 364,
    "prerequisites": []
   },
   {
@@ -12465,7 +13206,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 328,
+   "order": 365,
    "prerequisites": []
   },
   {
@@ -12485,7 +13226,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 329,
+   "order": 366,
    "prerequisites": []
   },
   {
@@ -12505,7 +13246,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 330,
+   "order": 367,
    "prerequisites": []
   },
   {
@@ -12525,7 +13266,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 331,
+   "order": 368,
    "prerequisites": []
   },
   {
@@ -12546,7 +13287,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 332,
+   "order": 369,
    "prerequisites": []
   },
   {
@@ -12568,7 +13309,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 333,
+   "order": 370,
    "prerequisites": []
   },
   {
@@ -12589,7 +13330,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 334,
+   "order": 371,
    "prerequisites": []
   },
   {
@@ -12609,7 +13350,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 335,
+   "order": 372,
    "prerequisites": []
   },
   {
@@ -12629,7 +13370,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 336,
+   "order": 373,
    "prerequisites": []
   },
   {
@@ -12650,7 +13391,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 337,
+   "order": 374,
    "prerequisites": []
   },
   {
@@ -12670,7 +13411,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 338,
+   "order": 375,
    "prerequisites": []
   },
   {

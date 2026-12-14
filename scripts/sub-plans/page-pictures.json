@@ -30,6 +30,19 @@
    ],
    "words": []
   },
+  "2d-shapes-k371-2": {
+   "pictures": [
+    "bookshelf",
+    "clock",
+    "cookie",
+    "envelope",
+    "frisbee",
+    "lollipop",
+    "map",
+    "whiteboard"
+   ],
+   "words": []
+  },
   "2d-shapes-k372": {
    "pictures": [],
    "words": [
@@ -37,18 +50,6 @@
    ]
   },
   "2d-shapes-k372-2": {
-   "pictures": [],
-   "words": [
-    "paper"
-   ]
-  },
-  "2d-shapes-k372-3": {
-   "pictures": [],
-   "words": [
-    "paper"
-   ]
-  },
-  "2d-shapes-k372-4": {
    "pictures": [],
    "words": [
     "paper"
@@ -603,6 +604,15 @@
     "star",
     "trapezoid",
     "triangle"
+   ],
+   "words": []
+  },
+  "arrays-multiplication-shapes-g3312": {
+   "pictures": [
+    "cone",
+    "parallelogram",
+    "square",
+    "trapezoid"
    ],
    "words": []
   },
@@ -2207,6 +2217,10 @@
    "pictures": [],
    "words": []
   },
+  "column-arithmetic-g2257-2": {
+   "pictures": [],
+   "words": []
+  },
   "column-arithmetic-g3357": {
    "pictures": [],
    "words": []
@@ -2216,6 +2230,10 @@
    "words": []
   },
   "column-arithmetic-g3363": {
+   "pictures": [],
+   "words": []
+  },
+  "column-arithmetic-g3363-2": {
    "pictures": [],
    "words": []
   },
@@ -2476,6 +2494,14 @@
    ],
    "words": []
   },
+  "counting-pictures-k070": {
+   "pictures": [
+    "moon",
+    "oval",
+    "rectangle"
+   ],
+   "words": []
+  },
   "counting-pictures-nature-bw-k444": {
    "pictures": [
     "bird",
@@ -2491,15 +2517,6 @@
     "mechanic",
     "pharmacist",
     "teacher"
-   ],
-   "words": []
-  },
-  "counting-pictures-shapes-k028": {
-   "pictures": [
-    "cylinder",
-    "heart",
-    "hexagon",
-    "moon"
    ],
    "words": []
   },
@@ -2543,12 +2560,6 @@
    "words": []
   },
   "days-and-months-k337": {
-   "pictures": [],
-   "words": [
-    "ladder"
-   ]
-  },
-  "days-and-months-k337-2": {
    "pictures": [],
    "words": [
     "ladder"
@@ -3734,10 +3745,6 @@
    "words": []
   },
   "family-g2362-2": {
-   "pictures": [],
-   "words": []
-  },
-  "family-g2362-3": {
    "pictures": [],
    "words": []
   },
@@ -5344,10 +5351,6 @@
    "pictures": [],
    "words": []
   },
-  "geometry-g3341-2": {
-   "pictures": [],
-   "words": []
-  },
   "geometry-g3488": {
    "pictures": [],
    "words": []
@@ -5357,10 +5360,6 @@
    "words": []
   },
   "geometry-g3490": {
-   "pictures": [],
-   "words": []
-  },
-  "geometry-g3490-2": {
    "pictures": [],
    "words": []
   },
@@ -5429,15 +5428,6 @@
    "words": [
     "detective"
    ]
-  },
-  "graphing-data-fruits-g3332": {
-   "pictures": [
-    "apricot",
-    "cranberry",
-    "lemon",
-    "pineapple"
-   ],
-   "words": []
   },
   "graphing-data-shapes-g2240": {
    "pictures": [],
@@ -9811,6 +9801,15 @@
    ],
    "words": []
   },
+  "maps-g1379": {
+   "pictures": [],
+   "words": [
+    "bed",
+    "bench",
+    "bridge",
+    "flower"
+   ]
+  },
   "maps-g1659": {
    "pictures": [],
    "words": [
@@ -9873,13 +9872,6 @@
     "bananas",
     "star",
     "t shirt"
-   ]
-  },
-  "maps-g2623": {
-   "pictures": [],
-   "words": [
-    "fish",
-    "island"
    ]
   },
   "maps-g3396": {
@@ -10911,6 +10903,15 @@
    ],
    "words": []
   },
+  "money-toys-g2294-2": {
+   "pictures": [
+    "boat",
+    "chess",
+    "dice",
+    "rocket"
+   ],
+   "words": []
+  },
   "money-vehicles-g2290": {
    "pictures": [
     "excavator",
@@ -11254,6 +11255,12 @@
    ]
   },
   "multiplication-tables-g3367": {
+   "pictures": [],
+   "words": [
+    "table"
+   ]
+  },
+  "multiplication-tables-g3368": {
    "pictures": [],
    "words": [
     "table"
@@ -11614,6 +11621,12 @@
   "number-charts-food-bw-k632-5": {
    "pictures": [
     "donut"
+   ],
+   "words": []
+  },
+  "number-charts-forest-creatures-k019-5": {
+   "pictures": [
+    "weasel"
    ],
    "words": []
   },
@@ -14646,6 +14659,25 @@
     "rose",
     "sun",
     "table"
+   ]
+  },
+  "reading-comprehension-g3505-2": {
+   "pictures": [
+    "pot"
+   ],
+   "words": [
+    "baker",
+    "carrot",
+    "carrots",
+    "door",
+    "doors",
+    "farmer",
+    "onion",
+    "pot",
+    "potatoes",
+    "salt",
+    "soup",
+    "tables"
    ]
   },
   "reading-comprehension-hard-g2254-13": {
@@ -17851,6 +17883,16 @@
     "science"
    ]
   },
+  "sentence-building-g3520-2": {
+   "pictures": [],
+   "words": [
+    "mitten",
+    "pasta",
+    "rice",
+    "stars",
+    "sun"
+   ]
+  },
   "sentence-building-g3521": {
    "pictures": [],
    "words": [
@@ -17885,17 +17927,6 @@
   "sentence-building-g3549-4": {
    "pictures": [],
    "words": [
-    "students"
-   ]
-  },
-  "sentence-building-g3549-5": {
-   "pictures": [],
-   "words": [
-    "birds",
-    "book",
-    "museum",
-    "owls",
-    "sleep",
     "students"
    ]
   },
@@ -18109,6 +18140,37 @@
     "table",
     "wolves",
     "worm"
+   ]
+  },
+  "singular-plural-g3533-2": {
+   "pictures": [],
+   "words": [
+    "baker",
+    "beach",
+    "beaches",
+    "bed",
+    "book",
+    "books",
+    "bread",
+    "brush",
+    "brushes",
+    "cake",
+    "calf",
+    "calves",
+    "cat",
+    "cats",
+    "cherries",
+    "cherry",
+    "cup",
+    "cups",
+    "knife",
+    "knives",
+    "milk",
+    "picnic",
+    "sock",
+    "socks",
+    "table",
+    "trash can"
    ]
   },
   "singular-plural-sea-life-bw-2-k287-2": {
@@ -21074,6 +21136,15 @@
    ],
    "words": []
   },
+  "visual-logic-shapes-k068": {
+   "pictures": [
+    "cube",
+    "pentagon",
+    "sphere",
+    "square"
+   ],
+   "words": []
+  },
   "visual-matching-body-parts-k057-2": {
    "pictures": [
     "elbow",
@@ -22017,6 +22088,17 @@
    "words": [
     "eyes",
     "sun"
+   ]
+  },
+  "word-problems-accessories-g2510-2": {
+   "pictures": [
+    "ring",
+    "sock"
+   ],
+   "words": [
+    "bracelets",
+    "socks",
+    "table"
    ]
   },
   "word-problems-animals-g3375": {

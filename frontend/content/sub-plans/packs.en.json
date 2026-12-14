@@ -4407,17 +4407,15 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:draw-shapes",
-     "type": "K-372",
-     "title": "Draw 2D Shapes on Dot Paper",
-     "instruction": "Read the shape name and connect the dots to draw it. Start at the thick line if there is one.",
-     "core": "2d-shapes-k372",
-     "hard": "2d-shapes-hard-k372-12",
-     "easy": "2d-shapes-easy-k372-7",
+     "point": "K:matrix-logic",
+     "type": "K-068",
+     "title": "What Fits the Gap?",
+     "instruction": "Each row shows one kind of picture. Circle the piece that fits the empty box.",
+     "core": "visual-logic-shapes-k068",
      "script": {
-      "say": "\"Each box names a shape. Connect the dots with your pencil to draw that shape. If there is a thick line in the box, start there.\"",
-      "first": "Read the name in each box aloud and draw that shape on the board: a triangle has 3 sides, a square has 4 sides that are all the same length, a rectangle has 4 sides with two long and two short. Draw the first shape together on the dot paper, going from dot to dot with straight lines.",
-      "stuck": "Have the child count the sides of the shape on the board and put a finger on the dots where the corners will go. Then draw one side at a time from corner to corner."
+      "say": "\"Time for a picture puzzle. Look along each row: every row shows one kind of picture. One box is empty. Circle the piece at the side that fits the empty box.\"",
+      "first": "Hold up the page and do the first row together: point to each picture in the row and name it, then point to the empty box and ask, \"Which piece belongs here?\" Let a child show the piece and circle it while everyone watches. Then the children do the other rows on their own.",
+      "stuck": "Cover the other rows with a sheet of paper so the child sees one row only. Name the pictures in that row together, then ask, \"What kind of picture is missing?\" Let the child try each piece in the empty box with a finger before circling."
      }
     },
     {
@@ -4892,17 +4890,17 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:draw-shapes",
-     "type": "K-372",
-     "title": "Draw 2D Shapes on Dot Paper",
-     "instruction": "Read the shape name and connect the dots to draw it. Start at the thick line if there is one.",
-     "core": "2d-shapes-k372-2",
-     "hard": "2d-shapes-hard-k372-13",
-     "easy": "2d-shapes-easy-k372-8",
+     "point": "K:scene-search",
+     "type": "K-371",
+     "title": "2D Shapes Around Us",
+     "instruction": "Look at each picture and color the shape it has: the circle or the rectangle.",
+     "core": "2d-shapes-k371",
+     "hard": "2d-shapes-hard-k371-8",
+     "easy": "2d-shapes-easy-k371-4",
      "script": {
-      "say": "\"Each box names a shape. Connect the dots with your pencil to draw that shape. If there is a thick line in the box, start there.\"",
-      "first": "Read the name in each box aloud and draw that shape on the board: a triangle has 3 sides, a square has 4 sides that are all the same length, a rectangle has 4 sides with two long and two short. Draw the first shape together on the dot paper, going from dot to dot with straight lines.",
-      "stuck": "Have the child count the sides of the shape on the board and put a finger on the dots where the corners will go. Then draw one side at a time from corner to corner."
+      "say": "\"Each picture is something we see every day. Is its shape a circle or a rectangle? Color the shape it has.\"",
+      "first": "Draw a circle and a rectangle on the board and name them. Name the first picture together and ask, \"Is it round like a circle, or does it have four sides like a rectangle?\" Color that shape in the box next to the picture.",
+      "stuck": "Have the child trace the outside of the picture with a finger: round all the way around is a circle; four straight sides are a rectangle."
      }
     },
     {
@@ -6480,9 +6478,9 @@
      "type": "K-372",
      "title": "Draw 2D Shapes on Dot Paper",
      "instruction": "Read the shape name and connect the dots to draw it. Start at the thick line if there is one.",
-     "core": "2d-shapes-k372-3",
-     "hard": "2d-shapes-hard-k372-14",
-     "easy": "2d-shapes-easy-k372-9",
+     "core": "2d-shapes-k372",
+     "hard": "2d-shapes-hard-k372-12",
+     "easy": "2d-shapes-easy-k372-7",
      "script": {
       "say": "\"Each box names a shape. Connect the dots with your pencil to draw that shape. If there is a thick line in the box, start there.\"",
       "first": "Read the name in each box aloud and draw that shape on the board: a triangle has 3 sides, a square has 4 sides that are all the same length, a rectangle has 4 sides with two long and two short. Draw the first shape together on the dot paper, going from dot to dot with straight lines.",
@@ -7123,17 +7121,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:days-of-week",
-     "type": "K-337",
-     "title": "Missing Days: Write the Week in Order",
-     "instruction": "Some days are already written on the ladder. Copy the missing days from the word bank into the right places.",
-     "core": "days-and-months-k337",
-     "hard": "days-and-months-hard-k337-8",
-     "easy": "days-and-months-easy-k337-3",
+     "point": "K:count-forward-missing",
+     "type": "K-019",
+     "title": "Missing Numbers to 10",
+     "instruction": "Count along the strip. Write each missing number.",
+     "core": "number-charts-classroom-k019-3",
+     "hard": "number-charts-hard-apparel-bw-k019-4",
+     "easy": "number-charts-easy-household-bw-k019-4",
      "script": {
-      "say": "\"The days of the week go down the ladder in order. Some days are already written. Find the missing days in the word box at the top and copy them onto the empty lines.\"",
-      "first": "Say the days of the week together, starting with Sunday. Read the days already on the ladder aloud. Do the first empty line together: \"Sunday, then…?\" Find Monday in the word box and copy it letter by letter.",
-      "stuck": "Say the days in order with the child, pointing down the ladder, and stop at the empty line. Help the child find the word in the box by its first letter."
+      "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
+      "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
+      "stuck": "Have the child read the first number of the strip and count on aloud from it, touching each box; the number they say at the empty box is the one to write. A child who does not know how to write a number may copy it from the board."
      }
     },
     {
@@ -7366,15 +7364,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:combine-groups",
-     "type": "K-028",
-     "title": "How Many Altogether?",
-     "instruction": "Count both groups together. Write how many in all.",
-     "core": "counting-pictures-shapes-k028",
+     "point": "K:scene-search",
+     "type": "K-070",
+     "title": "Shape Hunt",
+     "instruction": "Find every shape like the one in the box. Circle them all.",
+     "core": "counting-pictures-k070",
      "script": {
-      "say": "\"In each box there are two groups. Count all the things in both groups together, and write how many there are in all.\"",
-      "first": "Do the first box together: count the first group aloud and keep counting through the second group without starting over. Ask, \"How many in all?\" Write the number on the board.",
-      "stuck": "Have the child touch each picture while counting and keep going from the first group into the second. If the child starts again at one for the second group, count with them once."
+      "say": "\"Look at the picture in the box at the top. Find every picture on the page that is just like it, and circle them all.\"",
+      "first": "Point to the picture in the box and name it together. Find one like it on the page together and circle it. Tell the children to look across the page row by row, like reading, so they do not miss any.",
+      "stuck": "Have the child cover the page with a sheet of paper and slide it down slowly, looking at one row at a time."
      }
     },
     {
@@ -7486,9 +7484,9 @@
      "type": "K-337",
      "title": "Missing Days: Write the Week in Order",
      "instruction": "Some days are already written on the ladder. Copy the missing days from the word bank into the right places.",
-     "core": "days-and-months-k337-2",
-     "hard": "days-and-months-hard-k337-9",
-     "easy": "days-and-months-easy-k337-4",
+     "core": "days-and-months-k337",
+     "hard": "days-and-months-hard-k337-8",
+     "easy": "days-and-months-easy-k337-3",
      "script": {
       "say": "\"The days of the week go down the ladder in order. Some days are already written. Find the missing days in the word box at the top and copy them onto the empty lines.\"",
       "first": "Say the days of the week together, starting with Sunday. Read the days already on the ladder aloud. Do the first empty line together: \"Sunday, then…?\" Find Monday in the word box and copy it letter by letter.",
@@ -7730,9 +7728,9 @@
      "type": "K-371",
      "title": "2D Shapes Around Us",
      "instruction": "Look at each picture and color the shape it has: the circle or the rectangle.",
-     "core": "2d-shapes-k371",
-     "hard": "2d-shapes-hard-k371-8",
-     "easy": "2d-shapes-easy-k371-4",
+     "core": "2d-shapes-k371-2",
+     "hard": "2d-shapes-hard-k371-9",
+     "easy": "2d-shapes-easy-k371-5",
      "script": {
       "say": "\"Each picture is something we see every day. Is its shape a circle or a rectangle? Color the shape it has.\"",
       "first": "Draw a circle and a rectangle on the board and name them. Name the first picture together and ask, \"Is it round like a circle, or does it have four sides like a rectangle?\" Color that shape in the box next to the picture.",
@@ -7852,9 +7850,9 @@
      "type": "K-019",
      "title": "Missing Numbers to 10",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-classroom-k019-3",
-     "hard": "number-charts-hard-apparel-bw-k019-4",
-     "easy": "number-charts-easy-household-bw-k019-4",
+     "core": "number-charts-forest-creatures-k019-5",
+     "hard": "number-charts-hard-shapes-k019-5",
+     "easy": "number-charts-easy-body-parts-k019-5",
      "script": {
       "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
       "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
@@ -8661,9 +8659,9 @@
      "type": "K-372",
      "title": "Draw 2D Shapes on Dot Paper",
      "instruction": "Read the shape name and connect the dots to draw it. Start at the thick line if there is one.",
-     "core": "2d-shapes-k372-4",
-     "hard": "2d-shapes-hard-k372-15",
-     "easy": "2d-shapes-easy-k372-10",
+     "core": "2d-shapes-k372-2",
+     "hard": "2d-shapes-hard-k372-13",
+     "easy": "2d-shapes-easy-k372-8",
      "script": {
       "say": "\"Each box names a shape. Connect the dots with your pencil to draw that shape. If there is a thick line in the box, start there.\"",
       "first": "Read the name in each box aloud and draw that shape on the board: a triangle has 3 sides, a square has 4 sides that are all the same length, a rectangle has 4 sides with two long and two short. Draw the first shape together on the dot paper, going from dot to dot with straight lines.",
@@ -16124,17 +16122,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369",
-     "title": "North, East, South, West: Label the Four Directions",
-     "instruction": "The orange tip on each compass rose points north; write the three missing letters in the empty boxes.",
-     "core": "maps-g2369",
-     "hard": "maps-hard-g2369-10",
-     "easy": "maps-easy-g2369-7",
+     "point": "1:map-key",
+     "type": "G1-379",
+     "title": "Read the Map Key",
+     "instruction": "Find each thing from the map key on the map, then write how many there are in its box.",
+     "core": "maps-g1379",
+     "hard": "maps-hard-g1379-12",
+     "easy": "maps-easy-g1379-7",
      "script": {
-      "say": "\"The four directions are north, east, south, and west. On these compass roses the orange tip always points north, even when it does not point up. Write the three missing letters in the empty boxes.\"",
-      "first": "Draw a compass rose on the board: N at the top, S at the bottom, E on the right, W on the left. Say \"Never Eat Soggy Waffles\" going around clockwise from N. On the page, north is wherever the orange tip points, and on some roses it points down, left, or right. Do the first rose together: put a finger on the orange tip, say \"north,\" then go around clockwise and say east, south, west, writing each missing letter where it falls.",
-      "stuck": "Have the child put a finger on the orange tip and say north, then go around clockwise: east, south, west."
+      "say": "\"The map key shows little pictures and what they stand for. Find each thing from the key on the map, and write how many there are in its box.\"",
+      "first": "Read the map key aloud together. Find the first thing of the key on the map together and count it; write the number in its box. Tell the children to cross off each one they count so they do not count it twice.",
+      "stuck": "Have the child look at one picture of the key and find all of them on the map, one at a time."
      }
     },
     {
@@ -16325,17 +16323,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:continents",
-     "type": "G2-370",
-     "title": "Label the Continents",
-     "instruction": "Write the name of each numbered continent on its line. Use the names in the box.",
-     "core": "maps-g2370",
-     "hard": "maps-hard-g2370-8",
-     "easy": "maps-easy-g2370-5",
+     "point": "2:cardinal-directions",
+     "type": "G2-369",
+     "title": "North, East, South, West: Label the Four Directions",
+     "instruction": "The orange tip on each compass rose points north; write the three missing letters in the empty boxes.",
+     "core": "maps-g2369",
+     "hard": "maps-hard-g2369-10",
+     "easy": "maps-easy-g2369-7",
      "script": {
-      "say": "\"The map shows the seven continents, each with a number. Write the name of each continent on its line. If your page has a box of names, use it.\"",
-      "first": "Say the seven names together: North America, South America, Europe, Asia, Africa, Oceania, Antarctica (if your page has a box of names, read them from it). Point to North America on the map: \"This is where the United States is.\" Find its number together and write North America on that line. The children do the rest; with a box, they cross out each name when they use it.",
-      "stuck": "Give clues: \"Antarctica is the icy one at the bottom. South America is under North America. Africa is the big one in the middle.\" Let the child find each one on the map."
+      "say": "\"The four directions are north, east, south, and west. On these compass roses the orange tip always points north, even when it does not point up. Write the three missing letters in the empty boxes.\"",
+      "first": "Draw a compass rose on the board: N at the top, S at the bottom, E on the right, W on the left. Say \"Never Eat Soggy Waffles\" going around clockwise from N. On the page, north is wherever the orange tip points, and on some roses it points down, left, or right. Do the first rose together: put a finger on the orange tip, say \"north,\" then go around clockwise and say east, south, west, writing each missing letter where it falls.",
+      "stuck": "Have the child put a finger on the orange tip and say north, then go around clockwise: east, south, west."
      }
     },
     {
@@ -16527,17 +16525,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:places-change",
-     "type": "G2-618",
-     "title": "How Places Change",
-     "instruction": "Circle who changed each place: nature or people. Then write why it changed.",
-     "core": "maps-g2618",
-     "hard": "maps-hard-g2618-11",
-     "easy": "maps-easy-g2618-6",
+     "point": "1:map-key",
+     "type": "G2-505",
+     "title": "Fix the Arrow Program",
+     "instruction": "Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the correct arrow in the box under it.",
+     "core": "maps-g2505",
+     "hard": "maps-hard-g2505-11",
+     "easy": "maps-easy-g2505-6",
      "script": {
-      "say": "\"Each pair of pictures shows one place before and after: circle who changed it, nature or people.\"",
-      "first": "Read the first sentence aloud and look at its two pictures together. Ask, \"What is different? Did people do it, or did nature do it, like the weather or the seasons?\" Circle together. Building and planting are things people do. If your page asks why it changed, the sentence tells what happened, so use it to write the reason together. If it asks for a place near our school, any real change the child has seen is right.",
-      "stuck": "Read the sentence again and ask, \"Would this happen if no people were there?\" If yes, nature changed it; if people had to do it, people changed it."
+      "say": "\"Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Find the wrong arrow and fix it.\"",
+      "first": "Do the first puzzle on the board: put a finger on the flag and move one square for each arrow, saying \"up, right, right.\" See where you land. Then find the arrow that takes the path the wrong way and cross it out.",
+      "stuck": "Have the child move a finger one square per arrow and stop when the path goes off course: that arrow is the wrong one."
      }
     },
     {
@@ -17338,17 +17336,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G2-621",
-     "title": "Where Does It Come From?",
-     "instruction": "Read each label. Find the country on the map, circle it and draw a line from it to the star.",
-     "core": "maps-g2621",
-     "hard": "maps-hard-g2621-7",
-     "easy": "maps-easy-g2621-2",
+     "point": "2:continents",
+     "type": "G2-370",
+     "title": "Label the Continents",
+     "instruction": "Write the name of each numbered continent on its line. Use the names in the box.",
+     "core": "maps-g2370",
+     "hard": "maps-hard-g2370-8",
+     "easy": "maps-easy-g2370-5",
      "script": {
-      "say": "\"Find the country of each label on the map, circle it, and draw a line from it to the star, the United States.\"",
-      "first": "Read each thing and its label aloud. Show the star on the map: it is the United States, our country. Do the first label together: find the country's name on the map, follow its short line to the land if it has one, and circle the land, not the name. Then draw a line from that country to the star. If your page asks for one thing in our classroom, first find one or two things together whose label names a country, such as a box of crayons, and read the label aloud; any child who finds no other label uses that one.",
-      "stuck": "Read the label with the child and find the country's name on the map together. Point from the name to the land, then circle the land."
+      "say": "\"The map shows the seven continents, each with a number. Write the name of each continent on its line. If your page has a box of names, use it.\"",
+      "first": "Say the seven names together: North America, South America, Europe, Asia, Africa, Oceania, Antarctica (if your page has a box of names, read them from it). Point to North America on the map: \"This is where the United States is.\" Find its number together and write North America on that line. The children do the rest; with a box, they cross out each name when they use it.",
+      "stuck": "Give clues: \"Antarctica is the icy one at the bottom. South America is under North America. Africa is the big one in the middle.\" Let the child find each one on the map."
      }
     },
     {
@@ -17541,17 +17539,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:made-here-sold-there",
-     "type": "G2-622",
-     "title": "Made Here, Sold There",
-     "instruction": "Read each card. Write each thing in the right arrow.",
-     "core": "science-sort-g2622",
-     "hard": "science-sort-hard-g2622-5",
-     "easy": "science-sort-easy-g2622-2",
+     "point": "2:places-change",
+     "type": "G2-618",
+     "title": "How Places Change",
+     "instruction": "Circle who changed each place: nature or people. Then write why it changed.",
+     "core": "maps-g2618",
+     "hard": "maps-hard-g2618-11",
+     "easy": "maps-easy-g2618-6",
      "script": {
-      "say": "\"Write each thing in the right arrow: made in other countries and sold here, or made here and sold in other countries.\"",
-      "first": "Read the two arrows aloud and point: one goes into the United States, the other goes out to other countries. Read the first card and its fact aloud and ask, \"Is it grown or made in the United States, or in another country?\" Write its name in the right arrow together. If your page asks you to finish two sentences, any thing from the right arrow is right.",
-      "stuck": "Read the fact on the card again and ask, \"Does it say the United States, or another country?\" Made in the United States goes out; made in another country comes in."
+      "say": "\"Each pair of pictures shows one place before and after: circle who changed it, nature or people.\"",
+      "first": "Read the first sentence aloud and look at its two pictures together. Ask, \"What is different? Did people do it, or did nature do it, like the weather or the seasons?\" Circle together. Building and planting are things people do. If your page asks why it changed, the sentence tells what happened, so use it to write the reason together. If it asks for a place near our school, any real change the child has seen is right.",
+      "stuck": "Read the sentence again and ask, \"Would this happen if no people were there?\" If yes, nature changed it; if people had to do it, people changed it."
      }
     },
     {
@@ -17743,17 +17741,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:why-countries-trade",
-     "type": "G2-623",
-     "title": "Why Countries Trade",
-     "instruction": "Draw an arrow from the island that has each thing to the island that needs it. Then finish the sentence.",
-     "core": "maps-g2623",
-     "hard": "maps-hard-g2623-3",
-     "easy": "maps-easy-g2623-2",
+     "point": "2:where-it-comes-from",
+     "type": "G2-621",
+     "title": "Where Does It Come From?",
+     "instruction": "Read each label. Find the country on the map, circle it and draw a line from it to the star.",
+     "core": "maps-g2621",
+     "hard": "maps-hard-g2621-7",
+     "easy": "maps-easy-g2621-2",
      "script": {
-      "say": "\"Draw an arrow from the island that has a thing to the island that needs it.\"",
-      "first": "Read the line for each island aloud and point to the person's thought bubble on each island: it shows what that island needs. Do the first one together: \"Sunny Island has fruit and needs fish. Which island has fish?\" Draw the arrow from that island to Sunny Island. Each island gives one thing and gets one thing. Then any true ending for \"Countries trade because\" is right, such as \"they need things other countries have.\"",
-      "stuck": "Ask, \"What does this island need? Which island has it?\" Find the line that says that island has it, and draw the arrow from there."
+      "say": "\"Find the country of each label on the map, circle it, and draw a line from it to the star, the United States.\"",
+      "first": "Read each thing and its label aloud. Show the star on the map: it is the United States, our country. Do the first label together: find the country's name on the map, follow its short line to the land if it has one, and circle the land, not the name. Then draw a line from that country to the star. If your page asks for one thing in our classroom, first find one or two things together whose label names a country, such as a box of crayons, and read the label aloud; any child who finds no other label uses that one.",
+      "stuck": "Read the label with the child and find the country's name on the map together. Point from the name to the land, then circle the land."
      }
     },
     {
@@ -18351,17 +18349,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:family-relationships",
-     "type": "G2-362",
-     "title": "Family Relationships: Riddles",
-     "instruction": "Read each riddle and write the right family word from the box on the line; one word can fit more than one riddle.",
-     "core": "family-g2362-2",
-     "hard": "family-hard-g2362-11",
-     "easy": "family-easy-g2362-8",
+     "point": "2:made-here-sold-there",
+     "type": "G2-622",
+     "title": "Made Here, Sold There",
+     "instruction": "Read each card. Write each thing in the right arrow.",
+     "core": "science-sort-g2622",
+     "hard": "science-sort-hard-g2622-5",
+     "easy": "science-sort-easy-g2622-2",
      "script": {
-      "say": "\"Now it is time to read and think. Each sentence is a riddle about one child's family. Read the riddle and work it out step by step. Then write the right family word from the box on the line. Some words fit more than one riddle.\"",
-      "first": "Draw a family tree on the board with stick people: the child the riddles are about at the bottom; the mom and the dad above the child; a grandma and a grandpa above each parent; an aunt or an uncle beside each parent; and a cousin under the aunt. Read the first riddle aloud and follow it on the tree together, one step at a time, and write the word. Keep to the family on the page, not the children's own families.",
-      "stuck": "Have the child cover the end of the riddle and say who its first part names (\"the dad\"), then add the last word (\"his brother\"). Following the riddle on the tree on the board helps. The children of an aunt or an uncle are cousins."
+      "say": "\"Write each thing in the right arrow: made in other countries and sold here, or made here and sold in other countries.\"",
+      "first": "Read the two arrows aloud and point: one goes into the United States, the other goes out to other countries. Read the first card and its fact aloud and ask, \"Is it grown or made in the United States, or in another country?\" Write its name in the right arrow together. If your page asks you to finish two sentences, any thing from the right arrow is right.",
+      "stuck": "Read the fact on the card again and ask, \"Does it say the United States, or another country?\" Made in the United States goes out; made in another country comes in."
      }
     },
     {
@@ -20781,9 +20779,9 @@
      "type": "G2-362",
      "title": "Family Relationships: Riddles",
      "instruction": "Read each riddle and write the right family word from the box on the line; one word can fit more than one riddle.",
-     "core": "family-g2362-3",
-     "hard": "family-hard-g2362-12",
-     "easy": "family-easy-g2362-9",
+     "core": "family-g2362-2",
+     "hard": "family-hard-g2362-11",
+     "easy": "family-easy-g2362-8",
      "script": {
       "say": "\"Now it is time to read and think. Each sentence is a riddle about one child's family. Read the riddle and work it out step by step. Then write the right family word from the box on the line. Some words fit more than one riddle.\"",
       "first": "Draw a family tree on the board with stick people: the child the riddles are about at the bottom; the mom and the dad above the child; a grandma and a grandpa above each parent; an aunt or an uncle beside each parent; and a cousin under the aunt. Read the first riddle aloud and follow it on the tree together, one step at a time, and write the word. Keep to the family on the page, not the children's own families.",
@@ -24797,17 +24795,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:area-model",
-     "type": "G3-488",
-     "title": "Area of a Rectangle: Multiply the Side Lengths",
-     "instruction": "Multiply the two side lengths. Write the equation and the area.",
-     "core": "geometry-g3488",
-     "hard": "geometry-hard-g3488-11",
-     "easy": "geometry-easy-g3488-6",
+     "point": "3:mult-div-relationship",
+     "type": "G3-312",
+     "title": "The Missing Factor",
+     "instruction": "Look at the array. Write the missing factor.",
+     "core": "arrays-multiplication-shapes-g3312",
+     "hard": "arrays-multiplication-hard-dessert-b-w-g3312-2",
+     "easy": "arrays-multiplication-easy-home-and-nature-bw-g3312-2",
      "script": {
-      "say": "\"To find the area of a rectangle, multiply its two side lengths. Write the equation and the area with its unit.\"",
-      "first": "Draw a rectangle on the board with sides 4 and 3 and fill it with a grid: count the squares, 12. Show that 4 × 3 = 12 square units. Do the first rectangle on the page together and write the unit.",
-      "stuck": "Have the child find the two side lengths and multiply them. A child who does not know the fact adds one side as many times as the other side says. The unit is \"square\" and the unit of the sides."
+      "say": "\"Count the rows of each array and the things in one row. Write the missing factor.\"",
+      "first": "Draw an array on the board, for example 2 rows of 7. Write ? × 7 = 14 and ask, \"How many rows of 7 make 14?\" Count the rows together. Do the first one on the page together.",
+      "stuck": "Have the child count the rows and the shapes in one row of the array. The missing factor is the number that is not printed: rows times shapes in a row makes the total."
      }
     },
     {
@@ -25205,17 +25203,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:perimeter",
-     "type": "G3-490",
-     "title": "Perimeter: Find the Missing Side",
-     "instruction": "The perimeter of each shape is given. Write an equation with n for the missing side. Then find n.",
-     "core": "geometry-g3490",
-     "hard": "geometry-hard-g3490-11",
-     "easy": "geometry-easy-g3490-6",
+     "point": "2:column-method",
+     "type": "G2-257",
+     "title": "3-Digit Numbers in Columns",
+     "instruction": "Add or subtract one place at a time. Start with the ones.",
+     "core": "column-arithmetic-g2257-2",
+     "hard": "column-arithmetic-hard-g2257-13",
+     "easy": "column-arithmetic-easy-g2257-8",
      "script": {
-      "say": "\"The perimeter of each shape is given. Write an equation with n for the missing side. Then find n.\"",
-      "first": "Draw a rectangle on the board with sides 5, 5, 10, and n and the perimeter 30. Add the sides you know (20) and ask, \"What more makes 30?\" n = 10. Do the first shape on the page together.",
-      "stuck": "Have the child add the sides that are given and take that sum away from the perimeter: what is left is n. Check by adding all the sides, n too: the sum must be the perimeter."
+      "say": "\"Add or subtract one place at a time: ones, then tens, then hundreds. Look at the sign of each problem first.\"",
+      "first": "Write the first problem on the board, one number under the other. Point to the sign. Work the ones column first, then the tens, then the hundreds. Tell the children to check the sign of every problem, because the page mixes them.",
+      "stuck": "Have the child cover the tens column with a finger and add only the ones, then cover the ones and add the tens. Fingers or dots are fine for the small sums."
      }
     },
     {
@@ -25614,9 +25612,9 @@
      "type": "G3-490",
      "title": "Perimeter: Find the Missing Side",
      "instruction": "The perimeter of each shape is given. Write an equation with n for the missing side. Then find n.",
-     "core": "geometry-g3490-2",
-     "hard": "geometry-hard-g3490-12",
-     "easy": "geometry-easy-g3490-7",
+     "core": "geometry-g3490",
+     "hard": "geometry-hard-g3490-11",
+     "easy": "geometry-easy-g3490-6",
      "script": {
       "say": "\"The perimeter of each shape is given. Write an equation with n for the missing side. Then find n.\"",
       "first": "Draw a rectangle on the board with sides 5, 5, 10, and n and the perimeter 30. Add the sides you know (20) and ask, \"What more makes 30?\" n = 10. Do the first shape on the page together.",
@@ -25812,17 +25810,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:fraction-unit-build",
-     "type": "G3-316",
-     "title": "Shade the Fraction",
-     "instruction": "Color the right number of parts to show each fraction.",
-     "core": "fractions-g3316",
-     "hard": "fractions-hard-g3316",
-     "easy": "fractions-easy-g3316",
+     "point": "3:column-regrouping",
+     "type": "G3-363",
+     "title": "Regrouping Review",
+     "instruction": "Solve each problem. Regroup when you need to carry or borrow.",
+     "core": "column-arithmetic-g3363-2",
+     "hard": "column-arithmetic-hard-g3363-13",
+     "easy": "column-arithmetic-easy-g3363-8",
      "script": {
-      "say": "\"Each shape is cut into equal parts. Read the fraction next to it and color that many parts: the top number tells how many to color, the bottom number how many equal parts the whole has.\"",
-      "first": "Draw a rectangle cut into four equal parts and color three: \"three fourths.\" Do the first shape on the page together: read the fraction, count the equal parts, and color as many as the top number says.",
-      "stuck": "Have the child count the equal parts of the shape and check them against the bottom number. Then color one part at a time, counting up to the top number."
+      "say": "\"Look at the sign of each problem first: some add and some take away. Work one place at a time, starting with the ones: carry when a sum is ten or more, borrow when the top digit is too small.\"",
+      "first": "Write the first problem on the board, one number under the other. Point to the sign first: the page mixes adding and taking away. Work the ones column first and carry or borrow when you need to.",
+      "stuck": "Have the child cover all but one column and work it aloud. If a sum is ten or more, carry the ten; if the top digit is too small, borrow a ten. Check the sign of each problem first."
      }
     },
     {
@@ -26220,17 +26218,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:equivalent-fractions",
-     "type": "G3-318",
-     "title": "Twin Fractions",
-     "instruction": "Draw a line from each picture to the fraction that shows the same amount.",
-     "core": "fractions-g3318",
-     "hard": "fractions-hard-g3318",
-     "easy": "fractions-easy-g3318",
+     "point": "2:shopping-money",
+     "type": "G2-294",
+     "title": "Shopping Math: Is There Enough Money?",
+     "instruction": "Compare the money with the price. Circle yes or no, then write the total.",
+     "core": "money-toys-g2294-2",
+     "hard": "money-hard-at-the-supermarket-g2294-2",
+     "easy": "money-easy-music-g2294-2",
      "script": {
-      "say": "\"Some fractions look different but show the same amount, like one half and two fourths. Draw a line from each picture to the fraction that shows the same amount.\"",
-      "first": "Draw two bars of the same length: one with one half shaded, one with two fourths shaded. Show that the shaded parts are the same length. Do the first picture on the page together: count the parts and the shaded parts.",
-      "stuck": "Have the child count the equal parts (the bottom number) and the shaded parts (the top number) of the picture, then find the fraction that matches."
+      "say": "\"Compare the money with the price. Circle yes if there is enough money, or no if there is not. Then write the total.\"",
+      "first": "Read the prices aloud. Read the first question aloud, add the two prices on the board, and compare with the money the child has.",
+      "stuck": "Have the child circle the two things on the shelf that the question shows, then write the two prices one under the other and add the ones first. Coins or drawn dimes and pennies help a child who cannot add the numbers yet."
      }
     },
     {
@@ -26626,17 +26624,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341",
-     "title": "Right-Angle Hunt",
-     "instruction": "Circle every right angle (a square corner).",
-     "core": "geometry-g3341",
-     "hard": "geometry-hard-g3341",
-     "easy": "geometry-easy-g3341",
+     "point": "3:area-model",
+     "type": "G3-488",
+     "title": "Area of a Rectangle: Multiply the Side Lengths",
+     "instruction": "Multiply the two side lengths. Write the equation and the area.",
+     "core": "geometry-g3488",
+     "hard": "geometry-hard-g3488-11",
+     "easy": "geometry-easy-g3488-6",
      "script": {
-      "say": "\"A right angle is a square corner, like the corner of a sheet of paper. Circle every right angle on the page.\"",
-      "first": "Hold up a sheet of paper and show its square corner. Show the children how to check a corner on the page with the corner of a sheet of paper or an index card. Find one right angle together and circle it.",
-      "stuck": "Give the child a scrap of paper and have them hold its corner in each angle: if it fits exactly, it is a right angle."
+      "say": "\"To find the area of a rectangle, multiply its two side lengths. Write the equation and the area with its unit.\"",
+      "first": "Draw a rectangle on the board with sides 4 and 3 and fill it with a grid: count the squares, 12. Show that 4 × 3 = 12 square units. Do the first rectangle on the page together and write the unit.",
+      "stuck": "Have the child find the two side lengths and multiply them. A child who does not know the fact adds one side as many times as the other side says. The unit is \"square\" and the unit of the sides."
      }
     },
     {
@@ -27031,17 +27029,17 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:scaled-graphs",
-     "type": "G3-332",
-     "title": "Bars That Count by 5",
-     "instruction": "Careful — the scale counts by 5! Write the value of each bar.",
-     "core": "graphing-data-fruits-g3332",
-     "hard": "graphing-data-hard-zoo-animals-g3332",
-     "easy": "graphing-data-easy-ocean-life-g3332",
+     "point": "3:fraction-unit-build",
+     "type": "G3-316",
+     "title": "Shade the Fraction",
+     "instruction": "Color the right number of parts to show each fraction.",
+     "core": "fractions-g3316",
+     "hard": "fractions-hard-g3316",
+     "easy": "fractions-easy-g3316",
      "script": {
-      "say": "\"Careful: on this graph each line of the scale counts by five, not by one. Read the value of each bar and write it.\"",
-      "first": "Point to the scale on the side and count it together: 0, 5, 10, 15. Read the first bar together: slide a finger from its top across to the scale. If it stops between two lines, it is halfway between them.",
-      "stuck": "Have the child put a finger on the top of the bar and move it straight across to the scale, then count by fives from zero up to that line."
+      "say": "\"Each shape is cut into equal parts. Read the fraction next to it and color that many parts: the top number tells how many to color, the bottom number how many equal parts the whole has.\"",
+      "first": "Draw a rectangle cut into four equal parts and color three: \"three fourths.\" Do the first shape on the page together: read the fraction, count the equal parts, and color as many as the top number says.",
+      "stuck": "Have the child count the equal parts of the shape and check them against the bottom number. Then color one part at a time, counting up to the top number."
      }
     },
     {
@@ -27236,9 +27234,9 @@
      "type": "G3-341",
      "title": "Right-Angle Hunt",
      "instruction": "Circle every right angle (a square corner).",
-     "core": "geometry-g3341-2",
-     "hard": "geometry-hard-g3341-12",
-     "easy": "geometry-easy-g3341-7",
+     "core": "geometry-g3341",
+     "hard": "geometry-hard-g3341",
+     "easy": "geometry-easy-g3341",
      "script": {
       "say": "\"A right angle is a square corner, like the corner of a sheet of paper. Circle every right angle on the page.\"",
       "first": "Hold up a sheet of paper and show its square corner. Show the children how to check a corner on the page with the corner of a sheet of paper or an index card. Find one right angle together and circle it.",
@@ -27339,6 +27337,209 @@
       8
      ],
      "minutes": 60,
+     "open": 5,
+     "close": 5
+    },
+    {
+     "id": "reading-writing-lesson",
+     "blocks": [
+      1,
+      2,
+      3
+     ],
+     "minutes": 65,
+     "open": 5,
+     "close": 5
+    }
+   ]
+  },
+  {
+   "id": "g3-week-31",
+   "slug": "third-grade-sub-plans-week-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "title": "Third Grade Sub Plans: Week 31",
+   "metaTitle": "Third Grade Emergency Sub Plans: Week 31",
+   "metaDescription": "No-prep emergency sub plans for week 31 of third grade: 9 review blocks in reading, word work, writing, and math, with a script for the guest teacher.",
+   "minutes": 135,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368",
+     "title": "The 4 Times Table",
+     "instruction": "Multiply. Write each product in the box.",
+     "core": "multiplication-tables-g3368",
+     "hard": "multiplication-tables-hard-g3368-6",
+     "easy": "multiplication-tables-easy-g3368-4",
+     "script": {
+      "say": "\"Multiply. Write each product in the box. All the problems on this page use the same times table.\"",
+      "first": "Count by the table's number together to ten times it. Do the first two problems together and show that each answer is the one before plus one more group.",
+      "stuck": "Have the child count by the table's number on fingers, one finger for each group, or start from a fact the child knows: 5 times the number, then count on by one more group."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 20,
+     "point": "3:central-message",
+     "type": "G3-505",
+     "title": "Retell the Story",
+     "instruction": "Read the story. Then retell it: write the four main events in order.",
+     "core": "reading-comprehension-g3505-2",
+     "hard": "reading-comprehension-hard-g3505-12",
+     "easy": "reading-comprehension-easy-g3505-7",
+     "script": {
+      "say": "\"Read the story carefully, all the way to the end. Then retell it: write the four main events in order.\"",
+      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Ask the class, \"What happens first? What is the most important thing that happens next?\"",
+      "stuck": "Read the question with the child and look for its key words in the story. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-533",
+     "title": "Which Plural Is Right?",
+     "instruction": "A plural noun names more than one. Its spelling follows a rule.",
+     "core": "singular-plural-g3533-2",
+     "hard": "singular-plural-hard-g3533-12",
+     "easy": "singular-plural-easy-g3533-7",
+     "script": {
+      "say": "\"A plural noun names more than one. Its spelling follows a rule: add -s; add -es after s, x, z, ch, or sh; change y to i and add -es; some words change completely. Read the rules at the top and do each part of the page.\"",
+      "first": "Read the rule box aloud and write one example of each rule on the board: cats, boxes, babies, leaves. Do the first item on the page together and say which rule it follows.",
+      "stuck": "Have the child look at the last letter or letters of the word and find the matching rule in the box."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 20,
+     "point": "3:joining-words",
+     "type": "G3-520",
+     "title": "Join Sentences with Joining Words",
+     "instruction": "A joining word shows how two ideas go together.",
+     "core": "sentence-building-g3520-2",
+     "hard": "sentence-building-hard-g3520-12",
+     "easy": "sentence-building-easy-g3520-7",
+     "script": {
+      "say": "\"A joining word shows how two ideas go together. And adds another idea, because tells why, but shows a difference, and so tells the result. Join the sentences with a word from the box.\"",
+      "first": "Read the box aloud. Read the first two sentences aloud and try each joining word between them. Ask which one makes sense and write the joined sentence together.",
+      "stuck": "Read the two sentences with each joining word and ask, \"Which one tells how they go together?\""
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:equivalent-fractions",
+     "type": "G3-318",
+     "title": "Twin Fractions",
+     "instruction": "Draw a line from each picture to the fraction that shows the same amount.",
+     "core": "fractions-g3318",
+     "hard": "fractions-hard-g3318",
+     "easy": "fractions-easy-g3318",
+     "script": {
+      "say": "\"Some fractions look different but show the same amount, like one half and two fourths. Draw a line from each picture to the fraction that shows the same amount.\"",
+      "first": "Draw two bars of the same length: one with one half shaded, one with two fourths shaded. Show that the shaded parts are the same length. Do the first picture on the page together: count the parts and the shaded parts.",
+      "stuck": "Have the child count the equal parts (the bottom number) and the shaded parts (the top number) of the picture, then find the fraction that matches."
+     }
+    },
+    {
+     "key": "problems",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510",
+     "title": "Find the Start: Story Problems Within 100",
+     "instruction": "Read each story. In the bar model, write the two numbers you know and a question mark for the number you need. Write an equation. Then write the answer.",
+     "core": "word-problems-accessories-g2510-2",
+     "hard": "word-problems-hard-accessories-g2510-3",
+     "easy": "word-problems-easy-food-bw-2-g2510-2",
+     "script": {
+      "say": "\"Read each story. In the bar model, write the two numbers you know and a question mark for the number you need. Then solve.\"",
+      "first": "Read the first story aloud. Ask, \"Do we know the start? The change? The end?\" Write the two numbers you know in the bar and a question mark where the missing number goes. Solve it together.",
+      "stuck": "Read the story with the child and underline the numbers. Ask, \"Are things put together, or taken away?\" Draw a quick bar to show the parts and the whole."
+     }
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205",
+     "title": "Animal Coverings",
+     "instruction": "Draw a line from each animal to its body covering.",
+     "core": "science-sort-g1205",
+     "hard": "science-sort-hard-g1205-7",
+     "easy": "science-sort-easy-g1205-2",
+     "script": {
+      "say": "\"At the top of the page there are pictures. At the bottom there are boxes: Fur, Feathers, and Scales. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"What covers this animal's body: fur, feathers, or scales?\" Draw the line from the dot under the picture to its box. Fur is soft hair, feathers have a stem with soft sides, and scales are small, hard plates on the skin.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? What is it like?\" Then let the child choose the box."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 15,
+     "point": "2:grid-coordinates",
+     "type": "G2-308",
+     "title": "Grid Coordinates: Write the Codes",
+     "instruction": "The picture is colored in. Write the code of each square in the list for its color.",
+     "core": "grid-coordinates-g2308-2",
+     "hard": "grid-coordinates-hard-g2308-13",
+     "easy": "grid-coordinates-easy-g2308-8",
+     "script": {
+      "say": "\"This grid already has a picture colored in. Every square has a name made of a letter and a number, like B2. Write the name of each colored square in the list for its color.\"",
+      "first": "Show how to name a square: go straight up from the square to its letter and straight to the side to its number, and write the letter first. Do the first colored square together and write its code in the first box of the list. Tell the children to put a small dot on each square once its code is written.",
+      "stuck": "Have the child put one finger on the square and move it straight up to read the letter, then straight to the left to read the number. The order of the codes in the list does not matter, as long as every colored square is there once."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425",
+     "title": "Bring the Polar Bear Home Safely",
+     "instruction": "Help the polar bear get to the igloo. Do not take a road with a walrus or a hole in the ice.",
+     "core": "maze-puzzles-g1425-6",
+     "hard": "maze-puzzles-hard-g1425-11",
+     "easy": "maze-puzzles-easy-g1425-3",
+     "script": {
+      "say": "\"Help the animal get home safely. Look at the whole maze first. Do not take a road with one of the dangers the page names.\"",
+      "first": "Read the title aloud and show the start and the goal. Point to the dangers on the page and say that a road with a danger is closed. Trace a way with your finger and stop at each fork: \"Is there a danger on this road?\" Tell the children to find the whole way with a finger before they draw.",
+      "stuck": "Suggest starting from the end and working backward. A wrong turn does not need to be erased; tell the child to go back to the last place where the path split and try the other way."
+     }
+    }
+   ],
+   "versions": [
+    {
+     "id": "half-day-morning",
+     "blocks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "minutes": 65
+    },
+    {
+     "id": "half-day-afternoon",
+     "blocks": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "minutes": 70
+    },
+    {
+     "id": "math-lesson",
+     "blocks": [
+      0,
+      4,
+      5
+     ],
+     "minutes": 50,
      "open": 5,
      "close": 5
     },

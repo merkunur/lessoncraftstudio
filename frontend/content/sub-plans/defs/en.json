@@ -1484,8 +1484,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:draw-shapes",
-     "type": "K-372"
+     "point": "K:matrix-logic",
+     "type": "K-068"
     },
     {
      "key": "logic",
@@ -1651,8 +1651,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:draw-shapes",
-     "type": "K-372"
+     "point": "K:scene-search",
+     "type": "K-371"
     },
     {
      "key": "logic",
@@ -2406,8 +2406,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:days-of-week",
-     "type": "K-337"
+     "point": "K:count-forward-missing",
+     "type": "K-019"
     },
     {
      "key": "reading",
@@ -2492,8 +2492,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:combine-groups",
-     "type": "K-028"
+     "point": "K:scene-search",
+     "type": "K-070"
     },
     {
      "key": "numbers",
@@ -5423,8 +5423,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cardinal-directions",
-     "type": "G2-369"
+     "point": "1:map-key",
+     "type": "G1-379"
     },
     {
      "key": "logic",
@@ -5491,8 +5491,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:continents",
-     "type": "G2-370"
+     "point": "2:cardinal-directions",
+     "type": "G2-369"
     },
     {
      "key": "logic",
@@ -5558,8 +5558,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:places-change",
-     "type": "G2-618"
+     "point": "1:map-key",
+     "type": "G2-505"
     },
     {
      "key": "logic",
@@ -5828,8 +5828,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:where-it-comes-from",
-     "type": "G2-621"
+     "point": "2:continents",
+     "type": "G2-370"
     },
     {
      "key": "logic",
@@ -5896,8 +5896,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:made-here-sold-there",
-     "type": "G2-622"
+     "point": "2:places-change",
+     "type": "G2-618"
     },
     {
      "key": "logic",
@@ -5963,8 +5963,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:why-countries-trade",
-     "type": "G2-623"
+     "point": "2:where-it-comes-from",
+     "type": "G2-621"
     },
     {
      "key": "logic",
@@ -6165,8 +6165,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:family-relationships",
-     "type": "G2-362"
+     "point": "2:made-here-sold-there",
+     "type": "G2-622"
     },
     {
      "key": "logic",
@@ -8313,8 +8313,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:area-model",
-     "type": "G3-488"
+     "point": "3:mult-div-relationship",
+     "type": "G3-312"
     },
     {
      "key": "numbers",
@@ -8449,8 +8449,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:perimeter",
-     "type": "G3-490"
+     "point": "2:column-method",
+     "type": "G2-257"
     },
     {
      "key": "numbers",
@@ -8654,8 +8654,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:fraction-unit-build",
-     "type": "G3-316"
+     "point": "3:column-regrouping",
+     "type": "G3-363"
     },
     {
      "key": "problems",
@@ -8791,8 +8791,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:equivalent-fractions",
-     "type": "G3-318"
+     "point": "2:shopping-money",
+     "type": "G2-294"
     },
     {
      "key": "problems",
@@ -8925,8 +8925,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:right-angles",
-     "type": "G3-341"
+     "point": "3:area-model",
+     "type": "G3-488"
     },
     {
      "key": "numbers",
@@ -9062,8 +9062,8 @@
     {
      "key": "math",
      "minutes": 15,
-     "point": "3:scaled-graphs",
-     "type": "G3-332"
+     "point": "3:fraction-unit-build",
+     "type": "G3-316"
     },
     {
      "key": "problems",
@@ -9156,6 +9156,73 @@
      "minutes": 10,
      "point": "3:rounding",
      "type": "G3-391"
+    }
+   ]
+  },
+  {
+   "id": "g3-week-31",
+   "slug": "third-grade-sub-plans-week-31",
+   "status": "live",
+   "grade": "3",
+   "position": "week",
+   "week": 31,
+   "title": "Third Grade Sub Plans: Week 31",
+   "metaTitle": "Third Grade Emergency Sub Plans: Week 31",
+   "metaDescription": "No-prep emergency sub plans for week 31 of third grade: 9 review blocks in reading, word work, writing, and math, with a script for the guest teacher.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "3:times-tables",
+     "type": "G3-368"
+    },
+    {
+     "key": "reading",
+     "minutes": 20,
+     "point": "3:central-message",
+     "type": "G3-505"
+    },
+    {
+     "key": "phonics",
+     "minutes": 15,
+     "point": "3:plural-nouns",
+     "type": "G3-533"
+    },
+    {
+     "key": "writing",
+     "minutes": 20,
+     "point": "3:joining-words",
+     "type": "G3-520"
+    },
+    {
+     "key": "math",
+     "minutes": 15,
+     "point": "3:equivalent-fractions",
+     "type": "G3-318"
+    },
+    {
+     "key": "problems",
+     "minutes": 15,
+     "point": "2:two-step-word-problems",
+     "type": "G2-510"
+    },
+    {
+     "key": "science",
+     "minutes": 15,
+     "point": "1:animal-classes-coverings",
+     "type": "G1-205"
+    },
+    {
+     "key": "logic",
+     "minutes": 15,
+     "point": "2:grid-coordinates",
+     "type": "G2-308"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "1:mazes",
+     "type": "G1-425"
     }
    ]
   },

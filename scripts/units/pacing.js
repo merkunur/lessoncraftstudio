@@ -40,7 +40,12 @@ const unitDays = (grade, lessons) => lessons.reduce((n, l) => n + lessonDays(gra
 // read by one US teacher-reviewer per subject). A lesson is still two sessions, and a unit still ends with three.
 // German Sachunterricht (2026-12-08): three sessions a week in Klasse 1 to 3 (design.de.sachunterricht.json pacing).
 const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 };
+// English Grade 3 social studies (2026-12-14): three sessions a week. The site's last grade carries the whole C3 3-5
+// band (economics and historical sources included: the curriculum triage of 2026-12-14), which two sessions cannot
+// hold in a school year (design.en.social.json pacing, grade "3").
+const GRADE_SESSIONS = { 'en:social:3': 3 };
 const sessionsAWeek = (grade, ctx) => {
+  if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
   return ctx && ctx.loc === 'sv' && ctx.subject === 'math' && String(grade) === 'K' ? 3 : 5;
 };

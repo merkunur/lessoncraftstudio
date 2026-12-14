@@ -3536,6 +3536,11 @@
    "say": "\"Read the story of a sample town. A cause is why something happened; the effect is what happened because of it. Draw a line from each cause to its effect.\"",
    "first": "Read the story aloud while the children follow. Read the first cause and ask, \"What happened because of it?\" Find it in the story, then in the Effect column, and draw the line together. Use each effect one time. Answers: the railroad came, farmers shipped crops to cities; the river flooded, houses were built on the hill; a factory opened, many families moved in; the factory closed, many families moved away. If your page asks about a change in our town, any true change with its cause is right; help the child name where they learned it, such as a book.",
    "stuck": "Have the child find the cause in the story and read the sentence right after it: it tells the effect."
+  },
+  "K:matrix-logic": {
+   "say": "\"Time for a picture puzzle. Look along each row: every row shows one kind of picture. One box is empty. Circle the piece at the side that fits the empty box.\"",
+   "first": "Hold up the page and do the first row together: point to each picture in the row and name it, then point to the empty box and ask, \"Which piece belongs here?\" Let a child show the piece and circle it while everyone watches. Then the children do the other rows on their own.",
+   "stuck": "Cover the other rows with a sheet of paper so the child sees one row only. Name the pictures in that row together, then ask, \"What kind of picture is missing?\" Let the child try each piece in the empty box with a finger before circling."
   }
  }
 }

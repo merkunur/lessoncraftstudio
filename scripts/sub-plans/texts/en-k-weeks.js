@@ -368,6 +368,11 @@ module.exports = {
         },
       },
     },
+    // 2026-12-14: week 1's numbers block (K:draw-shapes now has its own lesson on class day 56, so it may not stand in
+    // week 1): the picture puzzle of the grid, a point no plan teaches. Written from the page's printed instruction.
+    'K:matrix-logic': {
+      ...{ say: '"Time for a picture puzzle. Look along each row: every row shows one kind of picture. One box is empty. Circle the piece at the side that fits the empty box."', first: 'Hold up the page and do the first row together: point to each picture in the row and name it, then point to the empty box and ask, "Which piece belongs here?" Let a child show the piece and circle it while everyone watches. Then the children do the other rows on their own.', stuck: 'Cover the other rows with a sheet of paper so the child sees one row only. Name the pictures in that row together, then ask, "What kind of picture is missing?" Let the child try each piece in the empty box with a finger before circling.' },
+    },
     'K:mazes': {
       byType: {
         'K-405': { say: '"Time for a maze. Find the way along the light path from the animal to its goal. Use your finger first, then your pencil."', first: 'Hold up the page and show where the path starts, at the animal with the arrow, and where it ends. Trace the beginning of the way with your finger and stop at the first place where the path splits: "Which way? Let\'s try one." Tell the children to find the whole way with a finger before they draw.' },

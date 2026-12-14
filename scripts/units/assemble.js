@@ -259,13 +259,19 @@ function assemble(loc, opt = {}) {
     const lessons = [];
     const usedPages = new Set();
     // A PRESCHOOL THEME unit (Stage D-4): grade P, one or two weeks, a month of the school year, and exactly the four
-    // daily blocks in their order, each a named lesson on a Kindergarten readiness point with its exact pages
+    // daily blocks in their order, each a named lesson on a Kindergarten readiness point with its exact pages.
+    // (2026-12-14, English curriculum E5: a preschool objective the theme week teaches too is a SECOND lesson of the
+    // block it belongs to, right after that block's first lesson, e.g. literacy, literacy, math, science, motor: a short
+    // second routine of the same daily block. Every block keeps its first lesson; the order of the blocks is unchanged.)
     const themeUnit = d.subject === THEME_SUBJECT;
     if (themeUnit) {
       if (String(d.grade) !== 'P') bad(where + ': a theme unit is a preschool unit (grade P)');
       if (![1, 2].includes(d.weeks)) bad(where + ': a theme unit is one or two weeks (weeks ' + d.weeks + ')');
       if (!SCHOOL_MONTHS.includes(d.month)) bad(where + ': a theme unit names its month of the school year (' + d.month + ')');
-      if (d.lessons.map((L) => L.strand).join(',') !== THEME_STRANDS.join(',')) bad(where + ': a theme unit has the four blocks ' + THEME_STRANDS.join(', ') + ' in this order (has ' + d.lessons.map((L) => L.strand).join(', ') + ')');
+      const strands = d.lessons.map((L) => L.strand), at = strands.map((s) => THEME_STRANDS.indexOf(s));
+      const inOrder = at.every((x, i) => x >= 0 && (i === 0 || x >= at[i - 1])) && THEME_STRANDS.every((s) => strands.includes(s));
+      const twice = THEME_STRANDS.some((s) => strands.filter((x) => x === s).length > 2);
+      if (!inOrder || twice) bad(where + ': a theme unit has the four blocks ' + THEME_STRANDS.join(', ') + ' in this order, a block with at most a second lesson (has ' + strands.join(', ') + ')');
     } else if (String(d.grade) === 'P') bad(where + ': a preschool unit is a theme unit');
     for (const [i, L] of d.lessons.entries()) {
       const lw = where + ' lesson ' + (i + 1) + ' (' + L.point + ')';

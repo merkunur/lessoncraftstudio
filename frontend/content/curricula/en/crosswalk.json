@@ -2509,6 +2509,16 @@
    ],
    "by": "code"
   },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "L.K.5.c",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:alphabet-order": {
    "rows": [
     {
@@ -2576,13 +2586,79 @@
    ],
    "by": "review"
   },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "RL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "RL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:talk-rules": {
-   "none": "the point names no standard of these documents (\"READINESS:talk-rules\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.K.1.a",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "SL.K.1.b",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "SL.K.3",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:tell-an-experience": {
    "none": "the point names no standard of these documents (\"READINESS:tell-an-experience\")",
    "by": "code"
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "SL.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:pictures-and-words": {
    "rows": [
@@ -2603,6 +2679,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "RL.K.5",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:naming-and-action-words": {
    "rows": [
@@ -2766,6 +2852,16 @@
    ],
    "by": "code"
   },
+  "K:word-parts-s-un-less": {
+   "rows": [
+    {
+     "id": "L.K.4.b",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:short-a-i": {
    "rows": [
     {
@@ -2866,6 +2962,26 @@
    ],
    "by": "code"
   },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "RI.K.4",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "RI.K.6",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:fact-book-or-story-book": {
    "none": "the point names no standard of these documents (\"READINESS:fact-book-or-story-book\")",
    "by": "code"
@@ -2879,6 +2995,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:authors-reasons": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:pictures-and-text": {
    "rows": [
@@ -2920,6 +3046,16 @@
    ],
    "by": "code"
   },
+  "K:author-study": {
+   "rows": [
+    {
+     "id": "W.K.7",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:fact-draw-label-write": {
    "rows": [
     {
@@ -2929,6 +3065,16 @@
     }
    ],
    "by": "code"
+  },
+  "K:find-the-answer": {
+   "rows": [
+    {
+     "id": "W.K.8",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
   },
   "K:small-moment-draw-write": {
    "rows": [
@@ -3028,6 +3174,16 @@
   "1:handwriting-start-and-line": {
    "none": "the point names no standard of these documents (\"READINESS:handwriting-start-and-line\")",
    "by": "code"
+  },
+  "1:print-every-letter": {
+   "rows": [
+    {
+     "id": "L.1.1.a",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:phoneme-boxes": {
    "rows": [
@@ -3181,6 +3337,16 @@
   "1:fix-up-strategies": {
    "none": "the point names no standard of these documents (\"READINESS:fix-up-strategies\")",
    "by": "code"
+  },
+  "1:repeated-reading": {
+   "rows": [
+    {
+     "id": "RF.1.4.b",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:alphabetical-order": {
    "rows": [
@@ -3367,6 +3533,26 @@
    ],
    "by": "code"
   },
+  "1:story-or-information": {
+   "rows": [
+    {
+     "id": "RL.1.5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:compare-two-characters": {
+   "rows": [
+    {
+     "id": "RL.1.9",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:book-talk": {
    "rows": [
     {
@@ -3392,13 +3578,58 @@
    ],
    "by": "code"
   },
+  "1:ask-to-clear-it-up": {
+   "rows": [
+    {
+     "id": "SL.1.1.c",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:show-and-tell": {
    "none": "the point names no standard of these documents (\"READINESS:show-and-tell\")",
    "by": "code"
   },
+  "1:ask-the-speaker": {
+   "rows": [
+    {
+     "id": "SL.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:describe-with-a-drawing": {
+   "rows": [
+    {
+     "id": "SL.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SL.1.5",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:follow-oral-instructions": {
    "none": "the point names no standard of these documents (\"READINESS:follow-oral-instructions\")",
    "by": "code"
+  },
+  "1:key-details-read-aloud": {
+   "rows": [
+    {
+     "id": "SL.1.2",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:language-portrait": {
    "none": "the point names no standard of these documents (\"READINESS:language-awareness\")",
@@ -3498,9 +3729,29 @@
    ],
    "by": "code"
   },
+  "1:commas-dates-lists": {
+   "rows": [
+    {
+     "id": "L.1.2.c",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:capital-nouns": {
    "none": "the point names no standard of these documents (\"READINESS:capital-nouns\")",
    "by": "code"
+  },
+  "1:common-proper-possessive-nouns": {
+   "rows": [
+    {
+     "id": "L.1.1.b",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:joining-words": {
    "rows": [
@@ -3517,6 +3768,16 @@
    ],
    "by": "review"
   },
+  "1:complete-sentences": {
+   "rows": [
+    {
+     "id": "SL.1.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:verb-tense": {
    "rows": [
     {
@@ -3526,6 +3787,26 @@
     }
    ],
    "by": "code"
+  },
+  "1:noun-verb-agreement": {
+   "rows": [
+    {
+     "id": "L.1.1.c",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:prepositions": {
+   "rows": [
+    {
+     "id": "L.1.1.i",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:true-story-plan-and-draft": {
    "rows": [
@@ -3557,6 +3838,26 @@
    ],
    "by": "code"
   },
+  "1:class-how-to-book": {
+   "rows": [
+    {
+     "id": "W.1.7",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:research-card": {
+   "rows": [
+    {
+     "id": "W.1.8",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:revise-and-edit-checklist": {
    "rows": [
     {
@@ -3576,6 +3877,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "L.1.5.c",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:words-by-category": {
    "rows": [
@@ -3611,6 +3922,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:word-parts-un-re-ful-s-ed": {
+   "rows": [
+    {
+     "id": "L.1.4.b",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "1:story-writing": {
    "rows": [
@@ -3654,6 +3975,26 @@
    ],
    "by": "code"
   },
+  "1:connect-two-things": {
+   "rows": [
+    {
+     "id": "RI.1.3",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:word-meaning-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.1.4",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:story-or-fact-text": {
    "none": "the point names no standard of these documents (\"READINESS:story-or-fact-text\")",
    "by": "code"
@@ -3672,6 +4013,36 @@
    ],
    "by": "code"
   },
+  "1:picture-or-words": {
+   "rows": [
+    {
+     "id": "RI.1.6",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:key-idea-from-pictures": {
+   "rows": [
+    {
+     "id": "RI.1.7",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "1:authors-point-and-reasons": {
+   "rows": [
+    {
+     "id": "RI.1.8",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
   "1:text-features": {
    "rows": [
     {
@@ -3681,6 +4052,16 @@
     }
    ],
    "by": "code"
+  },
+  "1:compare-two-texts": {
+   "rows": [
+    {
+     "id": "RI.1.9",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "review"
   },
   "2:digraphs": {
    "rows": [

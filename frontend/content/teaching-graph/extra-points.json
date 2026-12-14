@@ -4265,6 +4265,265 @@
    "strand": "Health",
    "code": "NHES.8.5.3 / NHES.8.5.4",
    "skill": "Make a health message for an audience"
+  },
+  {
+   "tp": "K:word-parts-s-un-less",
+   "grade": "K",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.K.4.b",
+   "skill": "Hear a word with -s, un- or -less and use the part to tell what it means (more than one, not, without)"
+  },
+  {
+   "tp": "K:real-life-word-connections",
+   "grade": "K",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.K.5.c",
+   "skill": "Find the things at school a word fits (soft, noisy, colorful) and draw one in our classroom"
+  },
+  {
+   "tp": "K:new-word-in-a-story",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.4",
+   "skill": "Ask what a new word in a story means and use the story to find the picture that shows it"
+  },
+  {
+   "tp": "K:new-word-in-a-fact-text",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "RI.K.4",
+   "skill": "Ask what a new word in a fact text means and use the text to find the picture that shows it"
+  },
+  {
+   "tp": "K:author-illustrator-story",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.6",
+   "skill": "Find the author and the illustrator on a storybook cover and tell who wrote the words and who drew the pictures"
+  },
+  {
+   "tp": "K:author-illustrator-fact-book",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "RI.K.6",
+   "skill": "Find the author and the illustrator on a fact book cover and tell what each one did"
+  },
+  {
+   "tp": "K:authors-reasons",
+   "grade": "K",
+   "strand": "Reading: Informational Text",
+   "code": "RI.K.8",
+   "skill": "Find the reasons an author gives for a point in a short fact text"
+  },
+  {
+   "tp": "K:types-of-texts",
+   "grade": "K",
+   "strand": "Reading: Literature",
+   "code": "RL.K.5",
+   "skill": "Tell a storybook, a poem and a fact book apart, and what tells you (a character, rhymes, facts)"
+  },
+  {
+   "tp": "K:keep-a-conversation-going",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "SL.K.1.b",
+   "skill": "Talk with a partner: ask, answer and ask again for three turns"
+  },
+  {
+   "tp": "K:ask-for-help",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "SL.K.3",
+   "skill": "Choose who can help and what to ask when I did not hear, cannot find something or do not understand"
+  },
+  {
+   "tp": "K:describe-and-say-more",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "SL.K.4",
+   "skill": "Describe a familiar person, place or thing and add one more detail"
+  },
+  {
+   "tp": "K:speak-clearly",
+   "grade": "K",
+   "strand": "Speaking and Listening",
+   "code": "SL.K.6",
+   "skill": "Speak loud enough, look at the listeners and say one idea clearly: I feel ... because ..."
+  },
+  {
+   "tp": "K:author-study",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "W.K.7",
+   "skill": "Take part in a class author study: books by one author and our opinion of them"
+  },
+  {
+   "tp": "K:find-the-answer",
+   "grade": "K",
+   "strand": "Writing",
+   "code": "W.K.8",
+   "skill": "Answer a class question with a fact card the teacher reads"
+  },
+  {
+   "tp": "1:print-every-letter",
+   "grade": "1",
+   "strand": "Handwriting",
+   "code": "L.1.1.a",
+   "skill": "Print every lowercase letter and every capital from the right start point"
+  },
+  {
+   "tp": "1:common-proper-possessive-nouns",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.b",
+   "skill": "Tell common and proper nouns apart, write proper nouns with a capital, and write the owner's 's"
+  },
+  {
+   "tp": "1:noun-verb-agreement",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.c",
+   "skill": "Choose hops or hop by whether the sentence tells about one or more (He hops; We hop)"
+  },
+  {
+   "tp": "1:prepositions",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.1.i",
+   "skill": "Choose the word that tells which way or when (toward, through, beyond, during, across)"
+  },
+  {
+   "tp": "1:commas-dates-lists",
+   "grade": "1",
+   "strand": "Language",
+   "code": "L.1.2.c",
+   "skill": "Put commas in dates and between the words of a list"
+  },
+  {
+   "tp": "1:word-parts-un-re-ful-s-ed",
+   "grade": "1",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.1.4.b",
+   "skill": "Use un-, re-, -ful, -s and -ed to tell what a word means"
+  },
+  {
+   "tp": "1:real-life-word-connections",
+   "grade": "1",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.1.5.c",
+   "skill": "Find the places at home a word fits (cozy, noisy, hot) and name one of my own"
+  },
+  {
+   "tp": "1:repeated-reading",
+   "grade": "1",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.1.4.b",
+   "skill": "Read the same short text three times, more smoothly and with expression each time"
+  },
+  {
+   "tp": "1:connect-two-things",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.3",
+   "skill": "Tell how two things in a fact text are connected (because, so)"
+  },
+  {
+   "tp": "1:word-meaning-in-a-text",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.4",
+   "skill": "Ask what a word in a fact text means and use the text to find out"
+  },
+  {
+   "tp": "1:picture-or-words",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.6",
+   "skill": "Tell whether a fact comes from the picture or from the words"
+  },
+  {
+   "tp": "1:key-idea-from-pictures",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.7",
+   "skill": "Use the picture, its caption and the words to tell the key idea of each page"
+  },
+  {
+   "tp": "1:authors-point-and-reasons",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.8",
+   "skill": "Find the author's point in a fact text and the reasons the author gives"
+  },
+  {
+   "tp": "1:story-or-information",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.5",
+   "skill": "Tell a book that tells a story from a book that gives information, and what tells you"
+  },
+  {
+   "tp": "1:compare-two-characters",
+   "grade": "1",
+   "strand": "Reading: Literature",
+   "code": "RL.1.9",
+   "skill": "Compare what happened to two characters in two stories: alike and different"
+  },
+  {
+   "tp": "1:compare-two-texts",
+   "grade": "1",
+   "strand": "Reading: Informational Text",
+   "code": "RI.1.9",
+   "skill": "Tell how two fact texts on one topic are alike and how they are different"
+  },
+  {
+   "tp": "1:ask-to-clear-it-up",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.1.c",
+   "skill": "Ask a question to clear up what I did not understand in a class talk"
+  },
+  {
+   "tp": "1:key-details-read-aloud",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.2",
+   "skill": "Listen to a text read aloud and answer questions about its key details"
+  },
+  {
+   "tp": "1:ask-the-speaker",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.3",
+   "skill": "Ask a speaker a question to find out more or to understand"
+  },
+  {
+   "tp": "1:describe-with-a-drawing",
+   "grade": "1",
+   "strand": "Speaking and Listening",
+   "code": "SL.1.4 / SL.1.5",
+   "skill": "Describe something with relevant details and a labeled drawing that makes the idea clear"
+  },
+  {
+   "tp": "1:complete-sentences",
+   "grade": "1",
+   "strand": "Language",
+   "code": "SL.1.6",
+   "skill": "Tell a complete sentence from a part of one, and finish the part"
+  },
+  {
+   "tp": "1:class-how-to-book",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "W.1.7",
+   "skill": "Read how-to texts with the class and write the steps of a how-to in order"
+  },
+  {
+   "tp": "1:research-card",
+   "grade": "1",
+   "strand": "Writing",
+   "code": "W.1.8",
+   "skill": "Find the answer to a question on a fact card and write it"
   }
  ]
 }

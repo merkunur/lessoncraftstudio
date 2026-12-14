@@ -4245,6 +4245,390 @@
    ],
    "why": "G2-756 counts hundred flats and writes 100 … 900 as 1 … 9 hundreds, 0 tens, 0 ones: 2.NBT.A.1.b.",
    "review": "curr-en T1 2026-12-14"
+  },
+  "K:word-parts-s-un-less": {
+   "rows": [
+    {
+     "id": "L.K.4.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing cats, unhappy or shoeless and circling the picture the word part points to uses frequently occurring inflections and affixes as a clue to the meaning of an unknown word (L.K.4.b).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "L.K.5.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the soft and noisy things in a school picture and drawing one from the classroom identifies real-life connections between words and their use (L.K.5.c).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:new-word-in-a-story": {
+   "rows": [
+    {
+     "id": "RL.K.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Stopping at the underlined word of a story read aloud, asking what it means and choosing the picture the story points to is asking and answering questions about unknown words in a text (RL.K.4).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:new-word-in-a-fact-text": {
+   "rows": [
+    {
+     "id": "RI.K.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking what the underlined word of a fact text means and choosing the picture the text describes is asking and answering questions about unknown words in a text, with prompting and support (RI.K.4).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:author-illustrator-story": {
+   "rows": [
+    {
+     "id": "RL.K.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the author's and the illustrator's names on a storybook cover and matching each to the words or the pictures names the author and illustrator and defines the role of each in telling the story (RL.K.6).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:author-illustrator-fact-book": {
+   "rows": [
+    {
+     "id": "RI.K.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the author and the illustrator on a fact book cover and matching each to the words or the pictures names the author and illustrator and defines the role of each in presenting the information (RI.K.6).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:authors-reasons": {
+   "rows": [
+    {
+     "id": "RI.K.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing a fact text that makes one point and circling the pictures of the reasons it gives identifies the reasons an author gives to support points in a text, with prompting and support (RI.K.8).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:types-of-texts": {
+   "rows": [
+    {
+     "id": "RL.K.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting short pages into storybook, poem and fact book and checking what tells you recognizes common types of texts (RL.K.5).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:keep-a-conversation-going": {
+   "rows": [
+    {
+     "id": "SL.K.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Asking, answering and asking again about a picture, a dot for each turn until three back-and-forth turns are done, continues a conversation through multiple exchanges (SL.K.1.b).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:ask-for-help": {
+   "rows": [
+    {
+     "id": "SL.K.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing whom to ask and the question to ask in each school situation asks and answers questions in order to seek help, get information or clarify something that is not understood (SL.K.3).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:describe-and-say-more": {
+   "rows": [
+    {
+     "id": "SL.K.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Drawing something familiar, describing it and adding one more detail when asked describes familiar people, places, things and events and provides additional detail (SL.K.4).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:speak-clearly": {
+   "rows": [
+    {
+     "id": "SL.K.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Saying \"I feel ... because ...\" loud enough, looking at the listeners, one idea at a time, is speaking audibly and expressing thoughts, feelings and ideas clearly (SL.K.6).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:author-study": {
+   "rows": [
+    {
+     "id": "W.K.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Hearing several books by one author as a class and drawing and telling which one we like best and why participates in shared research and writing projects (W.K.7).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:find-the-answer": {
+   "rows": [
+    {
+     "id": "W.K.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the answer to the class question on a fact card the teacher reads and drawing it gathers information from provided sources to answer a question, with guidance and support (W.K.8).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:print-every-letter": {
+   "rows": [
+    {
+     "id": "L.1.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Printing the lowercase letters by family from the right start point and direction, then the capitals, prints all upper- and lowercase letters (L.1.1.a).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:common-proper-possessive-nouns": {
+   "rows": [
+    {
+     "id": "L.1.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting nouns into common and proper, writing the proper ones with a capital and choosing the dog's bone uses common, proper and possessive nouns (L.1.1.b).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:noun-verb-agreement": {
+   "rows": [
+    {
+     "id": "L.1.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing hops or hop, runs or run for one or more uses singular and plural nouns with matching verbs in basic sentences (L.1.1.c).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:prepositions": {
+   "rows": [
+    {
+     "id": "L.1.1.i",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing toward, through, beyond, during or across to fit the picture and finish the sentence uses frequently occurring prepositions (L.1.1.i).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:commas-dates-lists": {
+   "rows": [
+    {
+     "id": "L.1.2.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing the comma in May 4, 2026 and between red, blue, and green, and fixing the ones missing, uses commas in dates and to separate single words in a series (L.1.2.c).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:word-parts-un-re-ful-s-ed": {
+   "rows": [
+    {
+     "id": "L.1.4.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching unhappy to not happy, replay to play again and jumped to in the past uses frequently occurring affixes as a clue to the meaning of a word (L.1.4.b).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:real-life-word-connections": {
+   "rows": [
+    {
+     "id": "L.1.5.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the cozy, noisy or hot places in a home picture and naming one at my own home identifies real-life connections between words and their use (L.1.5.c).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:repeated-reading": {
+   "rows": [
+    {
+     "id": "RF.1.4.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading one short passage three times, aloud to a partner, and marking how it sounded reads grade-level text orally with accuracy, appropriate rate and expression on successive readings (RF.1.4.b).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:connect-two-things": {
+   "rows": [
+    {
+     "id": "RI.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Joining two things in a fact text with because or so describes the connection between two individuals, events, ideas or pieces of information in a text (RI.1.3).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:word-meaning-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.1.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the underlined word, asking what it means and using the sentences around it to choose its meaning asks and answers questions to determine the meaning of words and phrases (RI.1.4).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:picture-or-words": {
+   "rows": [
+    {
+     "id": "RI.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking for each fact whether the picture or the words told it distinguishes information provided by pictures from information provided by the words (RI.1.6).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:key-idea-from-pictures": {
+   "rows": [
+    {
+     "id": "RI.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Using a photo, its caption and the details of the text to write the key idea of each page uses the illustrations and details in a text to describe its key ideas (RI.1.7).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:authors-point-and-reasons": {
+   "rows": [
+    {
+     "id": "RI.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the author's point and underlining the reasons given for it identifies the reasons an author gives to support points in a text (RI.1.8).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:story-or-information": {
+   "rows": [
+    {
+     "id": "RL.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting short texts and covers into story or information and naming what tells you explains major differences between books that tell stories and books that give information (RL.1.5).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:compare-two-characters": {
+   "rows": [
+    {
+     "id": "RL.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Filling a two-circle chart with what happened to each character and what was the same compares and contrasts the adventures and experiences of characters in stories (RL.1.9).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:compare-two-texts": {
+   "rows": [
+    {
+     "id": "RI.1.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what two texts about one animal both tell and what only one tells identifies basic similarities in and differences between two texts on the same topic (RI.1.9).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:ask-to-clear-it-up": {
+   "rows": [
+    {
+     "id": "SL.1.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the question that clears up each moment of confusion in a class talk (What does ... mean? Can you say that again?) asks questions to clear up any confusion about the topics and texts under discussion (SL.1.1.c).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:key-details-read-aloud": {
+   "rows": [
+    {
+     "id": "SL.1.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a text the teacher reads and answering who, what, where and why asks and answers questions about key details in a text read aloud (SL.1.2).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:ask-the-speaker": {
+   "rows": [
+    {
+     "id": "SL.1.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Writing a question for a classmate's show and tell to find out more asks and answers questions about what a speaker says to gather additional information (SL.1.3).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:describe-with-a-drawing": {
+   "rows": [
+    {
+     "id": "SL.1.4",
+     "rel": "teaches"
+    },
+    {
+     "id": "SL.1.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Planning a show and tell (what it is, where it comes from, why I like it) and drawing a labeled picture to go with it describes things with relevant details and adds drawings to clarify ideas (SL.1.4, SL.1.5).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:complete-sentences": {
+   "rows": [
+    {
+     "id": "SL.1.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking the complete sentences, adding the missing part to the others and saying a complete sentence about a picture produces complete sentences when appropriate to task and situation (SL.1.6).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:class-how-to-book": {
+   "rows": [
+    {
+     "id": "W.1.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading how-to texts on one topic as a class and writing the steps in order participates in shared research and writing projects (W.1.7).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "1:research-card": {
+   "rows": [
+    {
+     "id": "W.1.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the answer to a question on a provided fact card and writing it gathers information from provided sources to answer a question, with guidance and support (W.1.8).",
+   "review": "curr-en T2 2026-12-14"
+  },
+  "K:talk-rules": {
+   "rows": [
+    {
+     "id": "SL.K.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "K-761 and K-735 find the children who listen, wait their turn and stay on the topic, and keep the class talk rules in a talking circle: following agreed-upon rules for discussions (SL.K.1.a).",
+   "review": "curr-en T2 2026-12-14"
   }
  }
 }

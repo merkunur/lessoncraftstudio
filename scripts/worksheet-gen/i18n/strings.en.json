@@ -8361,5 +8361,321 @@
   "G2-755": {
     "title": "Traces of the Ice Age (Swedish)",
     "instruction": "Write 1, 2, 3, 4 so the pictures of the ice age come in the right order. Look for traces of the ice."
+  },
+  "G2-756": {
+    "title": "Hundreds: 100 to 900",
+    "instruction": "Count the hundred-flats. Write how many hundreds, tens and ones. Then write the number."
+  },
+  "G3-785": {
+    "title": "Measure Area With Unit Squares",
+    "instruction": "Find the unit square. Count the unit squares to find each area. Circle the rectangle covered with no gaps and no overlaps."
+  },
+  "G3-786": {
+    "title": "Split a Rectangle to Find Its Area",
+    "instruction": "Split each rectangle into two rectangles. Find the two areas and add them."
+  },
+  "K-752": {
+    "title": "What Must the Boat Do?",
+    "instruction": "Listen to the problem. Circle the picture that shows what the boat must do."
+  },
+  "G2-757": {
+    "title": "Who Does What? Working Together in Town",
+    "instruction": "Read the story. Draw a line from each job to who does it."
+  },
+  "G3-787": {
+    "title": "How Citizens Take Part in a Democracy",
+    "instruction": "Draw a line from each way citizens take part to why a democracy needs it."
+  },
+  "G3-788": {
+    "title": "Working Together: Benefits and Challenges",
+    "instruction": "Read each card. Circle benefit or challenge."
+  },
+  "G3-789": {
+    "title": "Why People See a Town Question Differently",
+    "instruction": "Read what each person says. Draw a line to what shapes the view."
+  },
+  "G3-790": {
+    "title": "Benefits and Costs of a Choice",
+    "instruction": "Read the choice. For each card, circle what it is: a benefit or a cost of one choice."
+  },
+  "G3-791": {
+    "title": "Positive and Negative Incentives",
+    "instruction": "Read each incentive. Circle positive or negative."
+  },
+  "G3-792": {
+    "title": "Why Workers Specialize",
+    "instruction": "Find how many each way makes in an hour. Circle the way that makes more. Write why."
+  },
+  "G3-793": {
+    "title": "Barter or Money? Trading for What You Want",
+    "instruction": "Find the trades that get Sam what he wants. Write them in order."
+  },
+  "G3-794": {
+    "title": "Profit at the School Fair",
+    "instruction": "Find the profit of each stand: money in minus costs. Circle the stand that made more profit."
+  },
+  "G3-795": {
+    "title": "How People Live With the Land",
+    "instruction": "Read each card. Circle the place where people live this way."
+  },
+  "G3-796": {
+    "title": "Why Climates Differ Around the World",
+    "instruction": "Find each place on the map. Write the letter of the place each reason explains."
+  },
+  "G3-797": {
+    "title": "Questions About People Who Made a Change",
+    "instruction": "Read about the people who made a change. Write three questions to research."
+  },
+  "G3-798": {
+    "title": "Two Sources, One Event: Compare What They Say",
+    "instruction": "Read the diary and the newspaper. Circle which source says each thing."
+  },
+  "G3-799": {
+    "title": "Old Sources: Who Was It Made For, and Why?",
+    "instruction": "Read each old source. Circle who it was made for and why it was made."
+  },
+  "G3-800": {
+    "title": "Three Sources About a Flood: Ask and Answer",
+    "instruction": "Look at the three sources. Circle the source that best answers each question."
+  },
+  "G3-801": {
+    "title": "Make a Claim About the Past With Evidence",
+    "instruction": "Read the claim and the evidence. Circle whether each piece supports the claim."
+  },
+  "G2-758": {
+    "title": "Who Changes Our Health Choices?",
+    "instruction": "Read each story. Circle who changes the choice."
+  },
+  "G2-759": {
+    "title": "Steps to My Health Goal",
+    "instruction": "Read the goal. Circle if each step helps or does not help."
+  },
+  "G3-802": {
+    "title": "My Strengths and Supports",
+    "instruction": "Name your strengths and the people and places that support you. Plan how a strength helps you stay healthy."
+  },
+  "G3-803": {
+    "title": "The Parts of Wellness",
+    "instruction": "Read each healthy habit. Circle the part of wellness it helps."
+  },
+  "G3-804": {
+    "title": "Staying Healthy With Asthma or a Food Allergy",
+    "instruction": "Read about the classmate. Circle if each action helps or does not help."
+  },
+  "G3-805": {
+    "title": "Our Surroundings and Our Health",
+    "instruction": "Draw a line from each thing around us to how it affects health."
+  },
+  "G3-806": {
+    "title": "When to Get Health Care",
+    "instruction": "Read each problem. Circle the care it needs."
+  },
+  "G3-807": {
+    "title": "Handling Health Influences",
+    "instruction": "Read each influence. Circle every good way to handle it."
+  },
+  "G3-808": {
+    "title": "Can I Trust This Health Claim?",
+    "instruction": "Ask who says it and why. Circle trust it, or check it with a trusted grown-up."
+  },
+  "G3-809": {
+    "title": "Supports and Barriers to My Health Goal",
+    "instruction": "Read the goal. Circle support or barrier. Plan a way around a barrier."
+  },
+  "G3-810": {
+    "title": "When Should I Speak Up for Health?",
+    "instruction": "Read each situation. Circle speak up or no need."
+  },
+  "G3-811": {
+    "title": "Teaming Up to Speak Up for Health",
+    "instruction": "Draw a line from each team job to what that teammate does."
+  },
+  "G3-812": {
+    "title": "Speak Up for Health: Make a Message",
+    "instruction": "Match each advocacy skill to its example. Then make your own health message."
+  },
+  "G3-813": {
+    "title": "Active Listening",
+    "instruction": "Read each action. Circle listening or not listening."
+  },
+  "G3-814": {
+    "title": "Ask for Help, Offer Help",
+    "instruction": "Read each situation. Circle the clear, kind thing to say."
+  },
+  "G3-815": {
+    "title": "Setting and Respecting Boundaries",
+    "instruction": "Circle the clear, kind way to set a boundary. Circle how to respect one."
+  },
+  "G3-816": {
+    "title": "Kind Words, Said and Online",
+    "instruction": "Read each message. Make it kind. Write what to say to a sad friend."
+  },
+  "G3-817": {
+    "title": "Quick Choice or Careful Decision?",
+    "instruction": "Read each situation. Circle quick choice or careful decision."
+  },
+  "G3-818": {
+    "title": "Decide Alone or Ask a Grown-Up?",
+    "instruction": "Read each health decision. Circle I can decide, or ask a grown-up."
+  },
+  "G3-819": {
+    "title": "Health Decisions: Options and Outcomes",
+    "instruction": "Read the situation. Draw a line from each choice to what will likely happen."
+  },
+  "G3-820": {
+    "title": "Looking Back on a Decision",
+    "instruction": "Read the story. Tell what happened to the decider and to others. Then look back on a decision of your own."
+  },
+  "K-753": {
+    "title": "Word Parts: One or More? (-s, un-, -less)",
+    "instruction": "Listen to each word. Look at the part in red: -s (more than one), un- (not), -less (without). Circle the picture that shows the word."
+  },
+  "K-754": {
+    "title": "Soft and Noisy Things at School",
+    "instruction": "Circle every soft thing. Circle every noisy thing. Then draw something soft or noisy in our classroom."
+  },
+  "K-755": {
+    "title": "A New Word in a Story: Ask What It Means",
+    "instruction": "Listen to each little story. Ask: What does the new word mean? Circle the picture that shows it."
+  },
+  "K-756": {
+    "title": "A New Word in a Fact Text: Ask What It Means",
+    "instruction": "Listen to each fact text. Ask: What does the new word mean? Circle the picture that shows it."
+  },
+  "K-757": {
+    "title": "Who Wrote It? Who Drew It? A Storybook Cover",
+    "instruction": "Look at the two covers. Who wrote the words? Who made the pictures? Circle the job of each person."
+  },
+  "K-758": {
+    "title": "Who Wrote It? Who Drew It? A Fact Book Cover",
+    "instruction": "Look at the two covers. Who wrote the words? Who made the pictures? Circle the job of each person."
+  },
+  "K-759": {
+    "title": "The Author's Reasons: Why Does the Author Say So?",
+    "instruction": "Listen to the author's point and each sentence. Circle the picture of each reason the author gives."
+  },
+  "K-760": {
+    "title": "Storybook, Poem, or Fact Book?",
+    "instruction": "Listen to each little page. Is it a storybook, a poem, or a fact book? Check the box."
+  },
+  "K-761": {
+    "title": "Our Talk Rules: Listen, Take Turns, Talk About the Topic",
+    "instruction": "Match each rule to its picture. Does each child keep the talk rules? Circle the face. Color a star for each rule you kept."
+  },
+  "K-762": {
+    "title": "Talk With a Partner: Ask, Answer, Ask Again",
+    "instruction": "Talk with a partner about the topic. Keep it going for three turns. Color a dot for each turn."
+  },
+  "K-763": {
+    "title": "Who Can Help? What Can I Ask?",
+    "instruction": "Listen to each problem. Circle who can help. Check the question you can ask."
+  },
+  "K-764": {
+    "title": "Show and Tell: Describe It and Say More",
+    "instruction": "Draw a place you go. Circle the words that tell about it. Tell a partner, and say one more thing."
+  },
+  "K-765": {
+    "title": "Speaking Stars: I Feel ... Because ...",
+    "instruction": "Circle how you feel. Draw why. Say it in a clear voice, looking at your listeners."
+  },
+  "K-766": {
+    "title": "Our Author Study: Books by One Author",
+    "instruction": "Draw each book we read by our author and write its title. Color the heart of your favorite. Tell why."
+  },
+  "K-767": {
+    "title": "Find the Answer: Our Question and a Fact Card",
+    "instruction": "Circle the fact that answers our question. Draw the answer and write a label."
+  },
+  "G1-779": {
+    "title": "Print Every Letter: Lowercase Letters and Capitals",
+    "instruction": "Trace the lowercase letters of the family, then print two on your own. Print the letters your teacher says."
+  },
+  "G1-780": {
+    "title": "Common, Proper, and Possessive Nouns",
+    "instruction": "Check common or proper for each noun. Write the proper nouns with a capital. Then check the right way to show who owns it."
+  },
+  "G1-781": {
+    "title": "He Hops, We Hop: Matching Action Words",
+    "instruction": "Circle the action word that matches: he hops, we hop."
+  },
+  "G1-782": {
+    "title": "Which Way? Toward, Through, Around, and More",
+    "instruction": "Look at the red path. Circle the word that fits the sentence."
+  },
+  "G1-783": {
+    "title": "Commas in Dates and Lists",
+    "instruction": "Write a comma in each box that needs one. Leave the other boxes empty."
+  },
+  "G1-784": {
+    "title": "Word Parts: un-, re-, -ful, -s, -ed",
+    "instruction": "Read the sentence. Circle the word with the part that fits."
+  },
+  "G1-785": {
+    "title": "Cozy, Noisy, Hot: Words at Home",
+    "instruction": "Circle every picture each word fits. Then write places in your own home."
+  },
+  "G1-786": {
+    "title": "Read It Three Times: Smooth and With Expression",
+    "instruction": "Read the story to your partner three times. Your partner counts the words and checks smooth and with expression."
+  },
+  "G1-787": {
+    "title": "How Are They Connected? Because and So",
+    "instruction": "Read the text. Check the ending that tells the connection. Then write one."
+  },
+  "G1-788": {
+    "title": "What Does the Word Mean? Ask and Find Out",
+    "instruction": "Ask: What does the word mean? Read the sentences, look at the picture, and check the meaning."
+  },
+  "G1-789": {
+    "title": "From the Picture or From the Words?",
+    "instruction": "Did you learn each fact from the picture, from the words, or from both? Check."
+  },
+  "G1-790": {
+    "title": "The Key Idea of Each Page: Pictures, Captions, Words",
+    "instruction": "Use the picture, the caption, and the words. What is each page mostly about? Check."
+  },
+  "G1-791": {
+    "title": "The Author's Point and Reasons",
+    "instruction": "Check the author's point. Then check each sentence that is a reason for it."
+  },
+  "G1-792": {
+    "title": "Story or Information? Tell the Difference",
+    "instruction": "Is it a story, or does it give information? What tells you? Check."
+  },
+  "G1-793": {
+    "title": "Two Characters, Two Adventures: Compare Them",
+    "instruction": "Read both stories. Who did it? Check one character, or both."
+  },
+  "G1-794": {
+    "title": "Two Texts, One Topic: Alike and Different",
+    "instruction": "Which text tells it? Check one text, or both. Which text has a picture with labels?"
+  },
+  "G1-795": {
+    "title": "Ask to Clear It Up: Questions in a Class Talk",
+    "instruction": "Listen to what you hear. Which question clears it up? Check."
+  },
+  "G1-796": {
+    "title": "Listen and Answer: Key Details of a Text Read Aloud",
+    "instruction": "Listen to your teacher read. Answer each question: circle the picture."
+  },
+  "G1-797": {
+    "title": "Ask the Speaker: Questions to Find Out More",
+    "instruction": "Listen to two speakers. For each: draw what they said, write a question to find out more, and the answer."
+  },
+  "G1-798": {
+    "title": "Show and Tell: Draw, Label, and Tell",
+    "instruction": "Draw and label it. Plan what you will say, with two describing words. Tell the class."
+  },
+  "G1-799": {
+    "title": "Say It in a Complete Sentence",
+    "instruction": "Check complete or not complete. Make sentences complete. Then say and write one."
+  },
+  "G1-800": {
+    "title": "Our Class How-To Book: Read, Then Write the Steps",
+    "instruction": "Read two how-to pages. Which page tells it? Check. Then write the steps."
+  },
+  "G1-801": {
+    "title": "Research Card: Find the Answer to a Question",
+    "instruction": "Find the fact that answers the question. Write the answer. Then write a new question of your own."
   }
 }

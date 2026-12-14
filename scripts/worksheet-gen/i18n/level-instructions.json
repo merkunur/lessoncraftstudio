@@ -15497,5 +15497,852 @@
       "en": "Write 1, 2, 3, 4 in the right order, check whether the sentences are true and write what an erratic boulder is.",
       "sv": "Skriv 1, 2, 3, 4 i rätt ordning, kryssa om meningarna stämmer och skriv vad ett flyttblock är."
     }
+  },
+  "G2-756": {
+    "1": {
+      "en": "Count the hundred-flats. Write how many hundreds. The tens and ones are 0. Then write the number."
+    },
+    "2": {
+      "en": "Count the hundred-flats. Write how many hundreds, tens and ones. Then write the number."
+    },
+    "3": {
+      "en": "Write the number the flats show. Write the hundreds, tens and ones of each number. Match each number to its blocks."
+    }
+  },
+  "G3-786": {
+    "1": {
+      "en": "Each rectangle is split into two parts. Find the area of each part, add them, and check."
+    },
+    "2": {
+      "en": "Draw a line to split each rectangle the way it says, and color the two parts. Find the two areas and add them."
+    },
+    "3": {
+      "en": "Split each rectangle your own way and color the two parts. Write the two multiplication facts and add them."
+    }
+  },
+  "K-752": {
+    "1": {
+      "en": "Listen to the problem. Circle the picture that shows what the boat must do."
+    },
+    "2": {
+      "en": "Listen to the problem. Circle what the boat must do. Then circle the question that helps."
+    },
+    "3": {
+      "en": "Listen to the problem. Circle what the boat must do and the question that helps. Tell what the boat must do."
+    }
+  },
+  "G2-757": {
+    "1": {
+      "en": "Read the story. Draw a line from each job to who does it."
+    },
+    "2": {
+      "en": "Read the story. Draw a line from each job to who does it. Circle the leader in charge."
+    },
+    "3": {
+      "en": "Read the story. Match each job to who does it. Circle the leader. Write about your class job."
+    }
+  },
+  "G3-787": {
+    "1": {
+      "en": "Draw a line from each way citizens take part to why a democracy needs it."
+    },
+    "2": {
+      "en": "Draw a line from each way to why a democracy needs it. Then write one way you can take part."
+    },
+    "3": {
+      "en": "Match each way to why a democracy needs it. Write one way you can take part and why it helps."
+    }
+  },
+  "G3-788": {
+    "1": {
+      "en": "Read each card. Circle benefit or challenge."
+    },
+    "2": {
+      "en": "Read each card. Circle benefit or challenge, and circle who is working together."
+    },
+    "3": {
+      "en": "Circle benefit or challenge, and who is working together. Then write how to solve one challenge."
+    }
+  },
+  "G3-789": {
+    "1": {
+      "en": "Read what each person says. Draw a line to what shapes the view."
+    },
+    "2": {
+      "en": "Draw a line from each view to what shapes it. Then write your own view and why."
+    },
+    "3": {
+      "en": "Match each view to what shapes it. Write your view and what someone who disagrees might care about."
+    }
+  },
+  "G3-790": {
+    "1": {
+      "en": "Read the choice. For each card, circle the choice it goes with, then benefit or cost."
+    },
+    "2": {
+      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up."
+    },
+    "3": {
+      "en": "For each card, circle the choice, then benefit or cost. Write what you would choose and give up."
+    }
+  },
+  "G3-791": {
+    "1": {
+      "en": "Read each incentive. Circle positive or negative."
+    },
+    "2": {
+      "en": "Read each incentive. Circle positive or negative. Then tell why for one card."
+    },
+    "3": {
+      "en": "Circle positive or negative. Then write what each incentive makes people do."
+    }
+  },
+  "G3-792": {
+    "1": {
+      "en": "Count what each way makes in an hour. Circle the way that makes more. Write why."
+    },
+    "2": {
+      "en": "Find how many each way makes in an hour and how many more. Circle the way that makes more. Write why."
+    },
+    "3": {
+      "en": "Find how many each way makes and how many more. Write why workers specialize and why towns trade."
+    }
+  },
+  "G3-793": {
+    "1": {
+      "en": "Find the two trades that get Sam what he wants. Watch for a trade that goes nowhere. Then tell how money helps."
+    },
+    "2": {
+      "en": "Find the three trades that get Sam what he wants. Then tell how money makes it easier."
+    },
+    "3": {
+      "en": "Find the three trades. Watch for a trade that goes nowhere. Then tell how money makes it easier."
+    }
+  },
+  "G3-794": {
+    "1": {
+      "en": "Find the profit of each stand: money in minus costs. Circle the stand that made more profit."
+    },
+    "2": {
+      "en": "Find the profit of each stand. Circle the stand that made more profit. Write why a seller cares."
+    },
+    "3": {
+      "en": "Add the costs. Find each profit. Circle the bigger profit. Write what happens when costs go up."
+    }
+  },
+  "G3-795": {
+    "1": {
+      "en": "Read each card. Circle the place where people live this way."
+    },
+    "2": {
+      "en": "Read each card. Circle the place. Then write how one way of life fits its land."
+    },
+    "3": {
+      "en": "Circle the place for each card. Write which card shows people changing the land."
+    }
+  },
+  "G3-796": {
+    "1": {
+      "en": "Find places A and B on the map. Circle what each place is like. Write why."
+    },
+    "2": {
+      "en": "Find each place on the map. Write the letter of the place each reason explains."
+    },
+    "3": {
+      "en": "Write the letter of the place each reason explains. Then explain why a high place is cold."
+    }
+  },
+  "G3-797": {
+    "1": {
+      "en": "Read about the person or group. Finish three questions: what, how and why."
+    },
+    "2": {
+      "en": "Choose one person or group. Write three questions and one about what stayed the same."
+    },
+    "3": {
+      "en": "Choose one. Write your questions, one about what stayed the same, and where to look."
+    }
+  },
+  "G3-798": {
+    "1": {
+      "en": "Read the diary and the newspaper. Circle which source says each thing."
+    },
+    "2": {
+      "en": "Read both sources. Circle which source says each thing."
+    },
+    "3": {
+      "en": "Circle which source says each thing. Then write which one tells more about feelings."
+    }
+  },
+  "G3-799": {
+    "1": {
+      "en": "Read each old source. Circle who it was made for and why it was made."
+    },
+    "2": {
+      "en": "Read each old source. Circle who it was made for and why it was made."
+    },
+    "3": {
+      "en": "Circle who each source was made for and why. Copy the clue that tells you."
+    }
+  },
+  "G3-800": {
+    "1": {
+      "en": "Look at the three sources. Circle the source that best answers each question."
+    },
+    "2": {
+      "en": "Circle the source that best answers each question. Write a question the sources raise together."
+    },
+    "3": {
+      "en": "Circle the best source for each question. Write a question they raise and one they cannot answer."
+    }
+  },
+  "G3-801": {
+    "1": {
+      "en": "Read the claim. Circle whether each piece of evidence supports it."
+    },
+    "2": {
+      "en": "Circle the claim the evidence supports. Circle the evidence that supports it. Write the claim and two pieces."
+    },
+    "3": {
+      "en": "Circle the claim and the evidence. Write the claim with two pieces of evidence, and another source."
+    }
+  },
+  "G2-758": {
+    "1": {
+      "en": "Read each story. Circle who changes the choice."
+    },
+    "2": {
+      "en": "Read each story. Circle who changes the choice. Circle if the choice is healthy."
+    },
+    "3": {
+      "en": "Circle who changes the choice and if it is healthy. Write how you can be a good example."
+    }
+  },
+  "G2-759": {
+    "1": {
+      "en": "Read the goal. Circle if each step helps or does not help."
+    },
+    "2": {
+      "en": "Circle if each step helps or does not help. Write two steps you will take."
+    },
+    "3": {
+      "en": "Circle if each step helps or does not help. Then make your plan: two steps, a helper and a way to check."
+    }
+  },
+  "G3-803": {
+    "1": {
+      "en": "Read each healthy habit. Circle the part of wellness it helps."
+    },
+    "2": {
+      "en": "Read each healthy habit. Circle the part of wellness it helps."
+    },
+    "3": {
+      "en": "Circle the part of wellness each habit helps. Then write one thing you will do."
+    }
+  },
+  "G3-804": {
+    "1": {
+      "en": "Read about the classmate. Circle if each action helps or does not help."
+    },
+    "2": {
+      "en": "Circle if each action helps or does not help. Write how a friend can help."
+    },
+    "3": {
+      "en": "Circle helps or does not help, and write why. Write how a friend can help and how people stay healthy."
+    }
+  },
+  "G3-805": {
+    "1": {
+      "en": "Draw a line from each thing around us to how it affects health."
+    },
+    "2": {
+      "en": "Draw a line from each thing to how it affects health. Write what a community can do."
+    },
+    "3": {
+      "en": "Match each thing to how it affects health. Write what a community and you can do."
+    }
+  },
+  "G3-806": {
+    "1": {
+      "en": "Read each problem. Circle the care it needs."
+    },
+    "2": {
+      "en": "Circle the care each problem needs. Write why checkups matter."
+    },
+    "3": {
+      "en": "Circle the care each problem needs. Write why checkups matter and what to tell 911."
+    }
+  },
+  "G3-807": {
+    "1": {
+      "en": "Read each influence. Circle every good way to handle it."
+    },
+    "2": {
+      "en": "Circle every good way to handle each influence. Write about one you see."
+    },
+    "3": {
+      "en": "Circle every good way to handle each influence. Write what you would do."
+    }
+  },
+  "G3-808": {
+    "1": {
+      "en": "Ask who says it and why. Circle trust it, or check it with a trusted grown-up."
+    },
+    "2": {
+      "en": "Circle if the speaker is selling something. Then circle trust it or check it."
+    },
+    "3": {
+      "en": "Circle selling yes or no, then trust it or check it. Write a claim you heard."
+    }
+  },
+  "G3-809": {
+    "1": {
+      "en": "Read the goal. Circle support or barrier for each card."
+    },
+    "2": {
+      "en": "Circle support or barrier. Plan a way around one barrier."
+    },
+    "3": {
+      "en": "Circle support or barrier. Plan a way around two barriers."
+    }
+  },
+  "G3-810": {
+    "1": {
+      "en": "Read each situation. Circle speak up or no need."
+    },
+    "2": {
+      "en": "Circle speak up or no need. Write who you would speak to."
+    },
+    "3": {
+      "en": "Circle speak up or no need. Write who you would speak to and what you would say."
+    }
+  },
+  "G3-811": {
+    "1": {
+      "en": "Draw a line from each team job to what that teammate does."
+    },
+    "2": {
+      "en": "Match each team job to what the teammate does. Circle true or not true about teams."
+    },
+    "3": {
+      "en": "Match the jobs. Circle true or not true. Write the job you would do."
+    }
+  },
+  "G3-812": {
+    "1": {
+      "en": "Match each advocacy skill to its example. Then write your own health message."
+    },
+    "2": {
+      "en": "Match each skill to its example. Then plan your health message, its audience and how to share it."
+    },
+    "3": {
+      "en": "Match each skill to its example. Plan your health message, then make your poster."
+    }
+  },
+  "G3-813": {
+    "1": {
+      "en": "Read each action. Circle listening or not listening."
+    },
+    "2": {
+      "en": "Circle listening or not listening. Then role-play with a partner who checks each step."
+    },
+    "3": {
+      "en": "Circle listening or not listening. Role-play with a partner. Say back what you heard."
+    }
+  },
+  "G3-814": {
+    "1": {
+      "en": "Read each situation. Circle the clear, kind thing to say."
+    },
+    "2": {
+      "en": "Circle the clear, kind thing to say. Then write how you would ask for help."
+    },
+    "3": {
+      "en": "Circle the clear, kind thing to say. Write how you would ask for help and offer it."
+    }
+  },
+  "G3-815": {
+    "1": {
+      "en": "Circle the clear, kind way to set each boundary. Circle how to respect one."
+    },
+    "2": {
+      "en": "Circle the clear, kind boundary and how to respect one. Write a boundary of yours."
+    },
+    "3": {
+      "en": "Circle the clear boundaries and how to respect them. Write yours, and what you can do if it is not respected."
+    }
+  },
+  "G3-816": {
+    "1": {
+      "en": "Read each message. Circle kind or unkind. Write a kind thing to say."
+    },
+    "2": {
+      "en": "Rewrite each unkind message so it is kind. Write what to say to a sad friend."
+    },
+    "3": {
+      "en": "Rewrite each unkind message. Write what to say to a sad friend and what to ask before you post."
+    }
+  },
+  "G3-817": {
+    "1": {
+      "en": "Read each situation. Circle quick choice or careful decision."
+    },
+    "2": {
+      "en": "Circle quick choice or careful decision. Write why one needs careful steps."
+    },
+    "3": {
+      "en": "Circle quick choice or careful decision. Write why, and finish the decision steps."
+    }
+  },
+  "G3-818": {
+    "1": {
+      "en": "Read each health decision. Circle I can decide, or ask a grown-up."
+    },
+    "2": {
+      "en": "Circle I can decide, or ask a grown-up. Write a trusted grown-up at school."
+    },
+    "3": {
+      "en": "Circle I can decide, or ask a grown-up. Write who you would ask and why."
+    }
+  },
+  "G3-819": {
+    "1": {
+      "en": "Read the situation. Draw a line from each choice to what will likely happen. Write the best choice."
+    },
+    "2": {
+      "en": "Read each situation. Draw a line from each choice to what will likely happen."
+    },
+    "3": {
+      "en": "Draw a line from each choice to what will likely happen. Write your choice and why."
+    }
+  },
+  "G3-820": {
+    "1": {
+      "en": "Read the story. Tell what happened to the decider and to others."
+    },
+    "2": {
+      "en": "Read the story and answer. Then look back on a decision of your own."
+    },
+    "3": {
+      "en": "Look back on a decision of your own: what happened, and would you choose it again?"
+    }
+  },
+  "K-753": {
+    "1": {
+      "en": "Listen to each word. Does the s at the end mean more than one? Circle the picture that shows the word."
+    },
+    "2": {
+      "en": "Listen to each word. Look at the part in red: -s (more than one), un- (not), -less (without). Circle the picture that shows the word."
+    },
+    "3": {
+      "en": "Listen to each word. Listen for its part: -s, un-, or -less. Circle the picture that shows the word."
+    }
+  },
+  "K-754": {
+    "1": {
+      "en": "Circle every picture the word fits. Then draw something in our classroom that it fits."
+    },
+    "2": {
+      "en": "Circle every soft thing. Circle every noisy thing. Then draw something soft or noisy in our classroom."
+    },
+    "3": {
+      "en": "Circle every soft thing and every noisy thing. Then draw a colorful place and something soft or noisy in our classroom."
+    }
+  },
+  "K-755": {
+    "1": {
+      "en": "Listen to each little story. Ask: What does the new word mean? Circle the picture that shows it."
+    },
+    "2": {
+      "en": "Listen to each little story. Ask: What does the new word mean? Circle the picture that shows it."
+    },
+    "3": {
+      "en": "Listen to each little story. Ask: What does the new word mean? Circle the picture. In the last one, draw what it means."
+    }
+  },
+  "K-756": {
+    "1": {
+      "en": "Listen to each fact text. Ask: What does the new word mean? Circle the picture that shows it."
+    },
+    "2": {
+      "en": "Listen to each fact text. Ask: What does the new word mean? Circle the picture that shows it."
+    },
+    "3": {
+      "en": "Listen to each fact text. Ask: What does the new word mean? Circle the picture. In the last one, draw what it means."
+    }
+  },
+  "K-757": {
+    "1": {
+      "en": "Look at the cover. Who wrote the words? Who made the pictures? Circle the job of each person."
+    },
+    "2": {
+      "en": "Look at the two covers. Who wrote the words? Who made the pictures? Circle the job of each person."
+    },
+    "3": {
+      "en": "Look at the covers. Circle the job of each person. Then make a cover for your own book."
+    }
+  },
+  "K-758": {
+    "1": {
+      "en": "Look at the cover. Who wrote the words? Who made the pictures? Circle the job of each person."
+    },
+    "2": {
+      "en": "Look at the two covers. Who wrote the words? Who made the pictures? Circle the job of each person."
+    },
+    "3": {
+      "en": "Look at the covers. Circle the job of each person. Then make a cover for your own fact book."
+    }
+  },
+  "K-759": {
+    "1": {
+      "en": "Listen to the author's point and each sentence. Circle the picture of each reason the author gives."
+    },
+    "2": {
+      "en": "Listen to the author's point and each sentence. Circle the picture of each reason the author gives."
+    },
+    "3": {
+      "en": "Circle the picture of each reason the author gives. Then draw one more reason of your own."
+    }
+  },
+  "K-760": {
+    "1": {
+      "en": "Listen to each little page. Is it a storybook, a poem, or a fact book? Check the box."
+    },
+    "2": {
+      "en": "Listen to each little page. Is it a storybook, a poem, or a fact book? Check the box."
+    },
+    "3": {
+      "en": "All three pages tell about the same thing. What kind is each one? Check. What tells you? Check."
+    }
+  },
+  "K-761": {
+    "1": {
+      "en": "Draw a line from each talk rule to its picture. After our story talk, color a star for each rule you kept."
+    },
+    "2": {
+      "en": "Match each rule to its picture. Does each child keep the talk rules? Circle the face. Color a star for each rule you kept."
+    },
+    "3": {
+      "en": "Match each rule to its picture. Does each child keep the talk rules? Circle the face. Color a star for each rule you kept."
+    }
+  },
+  "K-762": {
+    "1": {
+      "en": "Talk with a partner about the topic. Color a dot for each turn. Then draw something your partner told you."
+    },
+    "2": {
+      "en": "Talk with a partner about the topic. Keep it going for three turns. Color a dot for each turn."
+    },
+    "3": {
+      "en": "Talk with a partner for three turns, then switch. Color a dot for each turn. Draw something your partner told you."
+    }
+  },
+  "K-763": {
+    "1": {
+      "en": "Listen to each problem. Who can help? Circle the person."
+    },
+    "2": {
+      "en": "Listen to each problem. Circle who can help. Check the question you can ask."
+    },
+    "3": {
+      "en": "Circle who can help. Check the question you can ask. Then tell your own question."
+    }
+  },
+  "K-764": {
+    "1": {
+      "en": "Draw what the page asks for. Circle the words that tell about it. Tell a partner, and say one more thing."
+    },
+    "2": {
+      "en": "Draw a place you go. Circle the words that tell about it. Tell a partner, and say one more thing."
+    },
+    "3": {
+      "en": "Draw a fun time you had. Circle who, where, and how you felt. Tell a partner, and answer one question."
+    }
+  },
+  "K-765": {
+    "1": {
+      "en": "Circle how you feel. Draw why. Say it in a clear voice: I feel ... because ..."
+    },
+    "2": {
+      "en": "Circle how you feel. Draw why. Say it in a clear voice, looking at your listeners."
+    },
+    "3": {
+      "en": "Circle how you feel, draw why, and write the feeling word. Say it clearly to a partner."
+    }
+  },
+  "K-766": {
+    "1": {
+      "en": "Draw each book we read by our author and write its title. Color the heart of your favorite. Tell why."
+    },
+    "2": {
+      "en": "Draw each book we read by our author and write its title. Color the heart of your favorite. Tell why."
+    },
+    "3": {
+      "en": "Draw each book by our author and write its title. Choose your favorite and write why. Cut the strip for our chart."
+    }
+  },
+  "K-767": {
+    "1": {
+      "en": "Listen to our question and the fact card. Circle the fact that answers the question. Draw the answer."
+    },
+    "2": {
+      "en": "Circle the fact that answers our question. Draw the answer and write a label."
+    },
+    "3": {
+      "en": "Circle the fact that answers our question. Draw and label it. Then answer a question about something we did."
+    }
+  },
+  "G1-779": {
+    "1": {
+      "en": "Trace the capital letters of the family, then print two on your own. Print the letters your teacher says."
+    },
+    "2": {
+      "en": "Trace the lowercase letters of the family, then print two on your own. Print the letters your teacher says."
+    },
+    "3": {
+      "en": "Print the whole alphabet from memory: the lowercase letters, then the capitals. Check your letters."
+    }
+  },
+  "G1-780": {
+    "1": {
+      "en": "Is each noun a common noun or a proper noun? Check."
+    },
+    "2": {
+      "en": "Check common or proper for each noun. Write the proper nouns with a capital. Then check the right way to show who owns it."
+    },
+    "3": {
+      "en": "Check common or proper, and write the proper nouns with a capital. Show who owns it: check, then write."
+    }
+  },
+  "G1-781": {
+    "1": {
+      "en": "One or more than one? Circle the action word that matches."
+    },
+    "2": {
+      "en": "Circle the action word that matches: he hops, we hop."
+    },
+    "3": {
+      "en": "Write the action word that matches. Then write your own sentence."
+    }
+  },
+  "G1-782": {
+    "1": {
+      "en": "Look at the red path. Circle the word that fits: toward, away from, over, or under."
+    },
+    "2": {
+      "en": "Look at the red path. Circle the word that fits the sentence."
+    },
+    "3": {
+      "en": "Look and read. Circle the word that fits."
+    }
+  },
+  "G1-783": {
+    "1": {
+      "en": "Check the date or list with the commas in the right places."
+    },
+    "2": {
+      "en": "Write a comma in each box that needs one. Leave the other boxes empty."
+    },
+    "3": {
+      "en": "Write the commas. Then write the date and a list of your own."
+    }
+  },
+  "G1-784": {
+    "1": {
+      "en": "Look at the part in red. What does the word mean? Check."
+    },
+    "2": {
+      "en": "Read the sentence. Circle the word with the part that fits."
+    },
+    "3": {
+      "en": "Circle the word that fits. Then build the word from its meaning and write it."
+    }
+  },
+  "G1-785": {
+    "1": {
+      "en": "Circle every picture the word fits. Then write a place in your own home."
+    },
+    "2": {
+      "en": "Circle every picture each word fits. Then write places in your own home."
+    },
+    "3": {
+      "en": "Circle every picture each word fits. Then write places in your own home."
+    }
+  },
+  "G1-786": {
+    "1": {
+      "en": "Read the story to your partner three times. Your partner counts the words and checks smooth and with expression."
+    },
+    "2": {
+      "en": "Read the story to your partner three times. Your partner counts the words and checks smooth and with expression."
+    },
+    "3": {
+      "en": "Read the story three times. Use a talking voice for what the characters say. Your partner counts and checks."
+    }
+  },
+  "G1-787": {
+    "1": {
+      "en": "Read the text. Check the ending that tells how the two things are connected."
+    },
+    "2": {
+      "en": "Read the text. Check the ending that tells the connection. Then write one."
+    },
+    "3": {
+      "en": "Read the text. Check the ending. Then write a sentence with because and a sentence with so."
+    }
+  },
+  "G1-788": {
+    "1": {
+      "en": "Ask: What does the word mean? Read the sentences, look at the picture, and check the meaning."
+    },
+    "2": {
+      "en": "Ask: What does the word mean? Read the sentences, look at the picture, and check the meaning."
+    },
+    "3": {
+      "en": "Ask: What does the word mean? Check the meaning. In the last one, write the meaning."
+    }
+  },
+  "G1-789": {
+    "1": {
+      "en": "Read the text and look at the picture. Did you learn each fact from the picture or from the words? Check."
+    },
+    "2": {
+      "en": "Did you learn each fact from the picture, from the words, or from both? Check."
+    },
+    "3": {
+      "en": "Check the picture, the words, or both. Then write one thing only the words tell and one thing only the picture shows."
+    }
+  },
+  "G1-790": {
+    "1": {
+      "en": "Use the picture, the caption, and the words. What is each page mostly about? Check."
+    },
+    "2": {
+      "en": "Use the picture, the caption, and the words. What is each page mostly about? Check."
+    },
+    "3": {
+      "en": "What is each page mostly about? Check. For the last page, write it."
+    }
+  },
+  "G1-791": {
+    "1": {
+      "en": "Read the text. Is each sentence a reason for the author's point? Check."
+    },
+    "2": {
+      "en": "Check the author's point. Then check each sentence that is a reason for it."
+    },
+    "3": {
+      "en": "Check the author's point and its reasons. Then write one more reason."
+    }
+  },
+  "G1-792": {
+    "1": {
+      "en": "Read each text. Is it a story, or does it give information? Check."
+    },
+    "2": {
+      "en": "Is it a story, or does it give information? What tells you? Check."
+    },
+    "3": {
+      "en": "Is it a story, or does it give information? Check. Then finish the sentences."
+    }
+  },
+  "G1-793": {
+    "1": {
+      "en": "Read both stories. Who did it? Check one character, or both."
+    },
+    "2": {
+      "en": "Read both stories. Who did it? Check one character, or both."
+    },
+    "3": {
+      "en": "Check one character, or both. Then write how the adventures are alike and different."
+    }
+  },
+  "G1-794": {
+    "1": {
+      "en": "Read both texts. Which text tells it? Check one text, or both."
+    },
+    "2": {
+      "en": "Which text tells it? Check one text, or both. Which text has a picture with labels?"
+    },
+    "3": {
+      "en": "Check one text, or both. Then write how the two texts are alike and different."
+    }
+  },
+  "G1-795": {
+    "1": {
+      "en": "Listen to what you hear. Which question clears it up? Check."
+    },
+    "2": {
+      "en": "Listen to what you hear. Which question clears it up? Check."
+    },
+    "3": {
+      "en": "Check the question that clears it up. Then write your own question."
+    }
+  },
+  "G1-796": {
+    "1": {
+      "en": "Listen to your teacher read. Answer each question: circle the picture."
+    },
+    "2": {
+      "en": "Listen to your teacher read. Answer each question: circle the picture."
+    },
+    "3": {
+      "en": "Listen and circle the answers. Then write a question of your own about the text."
+    }
+  },
+  "G1-797": {
+    "1": {
+      "en": "Listen to a speaker. Draw one thing they said. Write a question to find out more, and the answer."
+    },
+    "2": {
+      "en": "Listen to two speakers. For each: draw what they said, write a question to find out more, and the answer."
+    },
+    "3": {
+      "en": "Listen to two speakers. Ask to find out more, and ask about something you did not understand."
+    }
+  },
+  "G1-798": {
+    "1": {
+      "en": "Draw what you will tell about and label it. Plan what you will say. Tell the class."
+    },
+    "2": {
+      "en": "Draw and label it. Plan what you will say, with two describing words. Tell the class."
+    },
+    "3": {
+      "en": "Draw and label it. Plan what you will say. Write what your drawing shows. Tell the class."
+    }
+  },
+  "G1-799": {
+    "1": {
+      "en": "Is it a complete sentence? Check. Then say and write a complete sentence about the picture."
+    },
+    "2": {
+      "en": "Check complete or not complete. Make sentences complete. Then say and write one."
+    },
+    "3": {
+      "en": "Make each sentence complete. Then say and write complete sentences about the pictures."
+    }
+  },
+  "G1-800": {
+    "1": {
+      "en": "Number the steps in order. Then write the steps for our class how-to book."
+    },
+    "2": {
+      "en": "Read two how-to pages. Which page tells it? Check. Then write the steps."
+    },
+    "3": {
+      "en": "Read two how-to pages. Write your page for our class how-to book, with a tip."
+    }
+  },
+  "G1-801": {
+    "1": {
+      "en": "Read the question and the fact page. Circle the number of the fact that answers it. Write the answer."
+    },
+    "2": {
+      "en": "Find the fact that answers the question. Write the answer. Then write a new question of your own."
+    },
+    "3": {
+      "en": "Find the answer on the fact page. Answer a question from what our class did. Check where each answer came from."
+    }
   }
 }

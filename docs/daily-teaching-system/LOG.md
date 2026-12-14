@@ -2840,3 +2840,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - E3 + E4: readers 183 → 303 books (1,126 words; sets 1-34, Levels A-I; 626 pages noindex, 43 hubs indexable). Level H/I page fit measured (21/22 words, 4 sentences, 5 lines; gate T4 picture ≥ 140 px).
 - Reviews: E3 1 must + 58 should, E4 3 must (moon phases order, two talk questions) + 48 should — all applied. Identity of live en/de/sv books kept.
 - STATUS English: every row ✅, coverage 0 gaps, gate-visible clean. Next: German (G1 placement Einmaleins + Buchstaben, readers 60 → 300, sub-plans hubLead).
+
+**2026-12-14 — German G1: the two missing placement checks — live (`8304c629a`).** Coverage de 0 gaps.
+- Measured why they were frozen: an Einmaleins row has 10 facts, U/N four boxes, and the unit + year checks took them. New blueprint rulings `looseOfYear` / `looseOfUnits` (strict pass first; forms A/B never share; only where a check is ruled — en/sv and the 7 live German checks byte-identical in tasks).
+- German teacher review: 6 must + 24 should. Einmaleins asks the harder row of each lesson (8er, 6er, 7er), no countable step; letters: 14 steps over every Fibel block, Anlauttabelle note. du-form kept (audit `5db08306f`).
+- All 27 placement teacher pages (en/de/sv): stop rule without contradiction, form B = the twin form, URLs break only at / and -. German forms "Fassung A". Screen forms 6/6 + 14/14 parts on screen.

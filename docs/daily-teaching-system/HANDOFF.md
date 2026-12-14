@@ -16,11 +16,10 @@
    STATUS row ✅, coverage 0 gaps, readers 303, class results ON; LOG.md). **Order (PLAN §0.4): GERMAN NOW** → Swedish
    → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker release) → fi, da, it, es-MX, pt-BR.
    **GERMAN — CURRENT, in this order:**
-   - (G1) **Placement Einmaleins + Buchstaben und Laute** (coverage de: 2 gaps). Plan:
-     `C:\Users\rkgen\lcs-stage-d\stage-f\place-de\G1-PLAN.md` — a per-check blueprint ruling `looseOfYear` in
-     build-checks.js (strict pass first; the loose pass may reuse a box of a check of the year, never of a unit check,
-     forms A/B never share), only where `placement/de.json` asks, so en/sv stay byte-identical; draft.js STEPS_DE for the
-     multiplication ladder; letters-sounds from pilot to live; German review; PDFs, screen forms, upload, deploy.
+   - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
+     Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates
+     T17/T19 honour only a ruled check); placement teacher pages fixed in en/de/sv; coverage de 0 gaps. Worksheet-type
+     wording items from the review are in DEFECT-QUEUE (batch after nl).
    - (G2) **Readers 60 → 300** (4 batches of 60, the English pattern: `stage-f\readers-en\b4\{BRIEF-E4, REVIEW-BRIEF-E4,
      BRIEF-E4-FIX}.md` → `stage-f\readers-de\`; German scope `scripts/readers/scope.de.js`, gate `gate.de.js`; one
      German Grundschul-Leselehrkraft reviewer per batch; a FRESH fixer when the builder's context > 250K).

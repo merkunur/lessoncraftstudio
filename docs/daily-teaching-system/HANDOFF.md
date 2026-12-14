@@ -21,6 +21,14 @@
    en-tx); (C2) triage every open national objective (CCSS ELA 102, NGSS, C3, NHES, CCSS math 9 — many 3-5 band lines
    are rulings; the rest lessons added to existing units); TEKS layer: map or rule; (C3) units for what C2 adds; (C4)
    re-measure. Then German (below) continues.
+   **E5 state 2026-12-14:** C2 DONE (`stage-f\curr-en\TRIAGE-en.{json,md}`; 181 open → 30 teach (29 crosswalk rows
+   written into `crosswalk-overrides.json`, uncommitted until the registry rebuild; K:draw-shapes → new lesson in
+   k-shapes), 36 ruled (`curriculum-rulings/en.json`), 115 NEEDS types). C1 ELOF: agent running (`curr-en\BRIEF-C1-EN.md`).
+   C3 types: T1 math/science/social/health (45 lines, `curr-en\t1\BUILD-BRIEF-T1.md`) RUNNING; T2 literacy K-1
+   (`t2\LINES-T2.md`, 38) and T3 literacy 2-3 (`t3\LINES-T3.md`, 32) next — same brief pattern; each batch: one US
+   reviewer → fix → publish (Level Set) → lesson adds + 3 new grade-3 units (community economy; health decisions,
+   goals, speaking up; historical sources) → notes → assemble → gates → deploy. TEKS layer (657 open, mostly unmapped):
+   map or rule after the national lines.
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

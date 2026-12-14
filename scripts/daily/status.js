@@ -82,7 +82,7 @@ function lang(loc) {
     ['Unit checks (live units with a check; preschool themes: observation checklist)', `${checkedOwed} of ${owesCheck.length}`, owesCheck.length > 0 && checkedOwed === owesCheck.length],
     ['Checks of the year', fmt(count(year, 'subject')), year.length > 0],
     ['Placement checks', String(place.length), place.length > 0],
-    ['Sub plans (Vertretung etc.)', fmt(count(packs, 'subject')), packs.length > 0],
+    ['Sub plans (Vertretung etc.)', packs.some((p) => p.subject) ? fmt(count(packs, 'subject')) : 'whole days by grade: ' + fmt(count(packs, 'grade')), packs.length > 0],
     ['Checklist / curriculum pages', `${cpages.length} live; owed by the taught subjects: ${owed.filter((o) => !o.has && o.owed).map((o) => `${o.reg}/${o.key}`).join(', ') || 'none'}${owed.some((o) => !o.has && !o.owed) ? ` (too few taught for a page: ${owed.filter((o) => !o.has && !o.owed).map((o) => `${o.reg}/${o.key}`).join(', ')})` : ''}`, cpages.length > 0 && owed.every((o) => o.has || !o.owed)],
     ['Year coverage (coverage.js: no empty week, every check, every sub day, placement)', covGaps === null ? 'not measured (no COVERAGE.' + loc + '.md)' : covLine, covGaps === 0],
     ['Readers (Part 8): 300 books', `${books} of 300 books${readersHub ? ', hubs live' : ''}${!books ? (scope ? ' — reading scope exists (scripts/readers/scope.' + loc + '.js)' : ' — no reading scope yet') : ''}`, readersHub && books >= 300],

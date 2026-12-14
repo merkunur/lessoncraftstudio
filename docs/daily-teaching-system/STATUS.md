@@ -13,13 +13,13 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Unit checks (live units with a check; preschool themes: observation checklist) | 128 of 128 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
-| Sub plans (Vertretung etc.) | ? 144 | ✅ |
+| Sub plans (Vertretung etc.) | whole days by grade: 1 36, 2 38, 3 36, K 34, P 30 | ✅ |
 | Checklist / curriculum pages | 19 live; owed by the taught subjects: none (too few taught for a page: en-tx/teks-science, en-tx/teks-social-studies, en-tx/teks-health) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
-| Readers (Part 8): 300 books | 183 of 300 books, hubs live | ❌ |
+| Readers (Part 8): 300 books | 243 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
-Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, year-en-28
+Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, subdays-en, year-en-28
 
 ## German (de)
 
@@ -61,7 +61,7 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 46 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: fr/programme-2024-maternelle-mathematiques, fr/programme-2024-mathematiques-cycle2 | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fr.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -77,7 +77,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 42 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: no/lk20-matematikk) | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.no.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -93,7 +93,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 47 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none (too few taught for a page: nl/kerndoelen-2026-rekenen-wiskunde) | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.nl.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -109,7 +109,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.fi.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -125,7 +125,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.da.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -141,7 +141,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.it.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -157,7 +157,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.es.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |
@@ -173,7 +173,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
-| Sub plans (Vertretung etc.) | 0 | ❌ |
+| Sub plans (Vertretung etc.) | whole days by grade: 0 | ❌ |
 | Checklist / curriculum pages | 0 live; owed by the taught subjects: none | ❌ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | not measured (no COVERAGE.pt.md) | ❌ |
 | Readers (Part 8): 300 books | 0 of 300 books — no reading scope yet | ❌ |

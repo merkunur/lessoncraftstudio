@@ -95,6 +95,17 @@ function lang(loc) {
   const rows = [
     ['Units (live, by subject)', fmt(count(units, 'subject')), units.length > 0],
     ['Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English\'s lessons)', breadth.text, breadth.ok],
+    // (operator 2026-12-14: "each language has the corresponding curriculum exhaustively") every owed framework of the
+    // language's registries has units, and every objective of grades P-3 is taught or ruled out with a reason
+    // (scripts/daily/curriculum-breadth.js; CURRICULUM-BREADTH.md lists the open lines)
+    (() => {
+      const cb = require(path.join(ROOT, 'scripts', 'daily', 'curriculum-breadth.js')).measure(loc, live(arr(read(path.join(C, 'units', 'units.en.json')))));
+      const owed = cb.fws.filter((f) => f.owed);
+      const noUnits = owed.filter((f) => !f.hasUnits).map((f) => f.key);
+      const open = owed.reduce((n, f) => n + f.open.length + f.near, 0), all = owed.reduce((n, f) => n + f.n, 0);
+      return ['Curriculum lines (every owed framework has units; every objective P-3 taught or ruled out)',
+        `${all - open} of ${all} objectives taught or ruled out in ${owed.length} frameworks${noUnits.length ? '; no units: ' + noUnits.join(', ') : ''}`, owed.length > 0 && !noUnits.length && open === 0];
+    })(),
     ['Unit checks (live units with a check; preschool themes: observation checklist)', `${checkedOwed} of ${owesCheck.length}`, owesCheck.length > 0 && checkedOwed === owesCheck.length],
     ['Checks of the year', fmt(count(year, 'subject')), year.length > 0],
     ['Placement checks', String(place.length), place.length > 0],

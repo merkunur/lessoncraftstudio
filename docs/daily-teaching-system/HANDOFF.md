@@ -15,7 +15,13 @@
    work) + readers 300 + every STATUS row + visible (`gate-visible.js`). **ENGLISH IS COMPLETE** (2026-12-14: every
    STATUS row ✅, coverage 0 gaps, readers 303, class results ON; LOG.md). **Order (PLAN §0.4): GERMAN NOW** → Swedish
    → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker release) → fi, da, it, es-MX, pt-BR.
-   **GERMAN — CURRENT, in this order:**
+   **THE BAR CHANGED 2026-12-14 (PLAN §0 rule 9c, `CURRICULUM-PLAN.md`): each language = its own curriculum,
+   exhaustively.** `node scripts/daily/curriculum-breadth.js` + STATUS rows "Breadth like English" / "Curriculum lines".
+   **ENGLISH REOPENED FIRST (E5):** (C1) register the P framework (Head Start ELOF; Texas Prekindergarten Guidelines for
+   en-tx); (C2) triage every open national objective (CCSS ELA 102, NGSS, C3, NHES, CCSS math 9 — many 3-5 band lines
+   are rulings; the rest lessons added to existing units); TEKS layer: map or rule; (C3) units for what C2 adds; (C4)
+   re-measure. Then German (below) continues.
+   **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates
      T17/T19 honour only a ruled check); placement teacher pages fixed in en/de/sv; coverage de 0 gaps. Worksheet-type

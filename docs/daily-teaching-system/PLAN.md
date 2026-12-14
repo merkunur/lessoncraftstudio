@@ -84,6 +84,13 @@ Unit = the price of 1 M uncached input tokens (cache read ×0.1, cache write ×1
    complete below 300 books, in both series (about 40 % first reading, 60 % theme readers). Built in batches of 60: one
    writer + one native reviewer per batch, the decodability gate, my own read of a sample. Stories adapt the sibling's
    set (fr and fi: the English set) — same story, same pictures — rewritten natively inside the reading scope.
+9c. **(operator 2026-12-14: "I shouldn't need to remind you for every language. Analyze thoroughly and make sure that
+   each language has the corresponding curriculum exhaustively.") Complete also means its OWN curriculum, exhaustively**
+   — `CURRICULUM-PLAN.md`: every band the site serves as the country names it (preschool P, the year before school K,
+   grades 1-3); every official framework of those bands and subjects registered; every objective P-3 of every owed
+   framework taught by a live lesson or ruled out with a reason (`curriculum-rulings/<registry>.json`); every band and
+   subject group ≥ 80 % of the English lessons. Measured by `scripts/daily/curriculum-breadth.js` and the two STATUS rows
+   "Breadth like English" and "Curriculum lines". `coverage.js` "0 gaps" alone never means complete again.
 9b. **A language is complete only at the full §13 bar, measured:** `coverage.js --loc=<l>` with **zero** gaps (a frozen
    `coverage-known.<l>.json` list is open work, not a ruling, and must be emptied), readers ≥ 300, every STATUS row ✅,
    its science/health/social built; its defect items queued for the batch after nl (DEFECT-QUEUE.md). STATUS.md measures the rest.

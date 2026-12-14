@@ -77,8 +77,24 @@ function lang(loc) {
   const scope = exists(path.join(ROOT, 'scripts', 'readers', `scope.${loc}.js`));
   const ui118 = ['units', 'assessments', 'sub-plans', 'curriculum-pages'].filter((d) => exists(path.join(C, d, `ui.${loc}.json`)));
   const prepared = exists(path.join(STAGE, 'stage-f')) ? fs.readdirSync(path.join(STAGE, 'stage-f')).filter((n) => new RegExp(`(^|[-_.])${loc}([-_.]|$)`, 'i').test(n)) : [];
+  // (operator 2026-12-14: "English has 158 units and 803 lessons. German has only 77 units and 443 lessons.") breadth
+  // against English: every band English teaches (P preschool themes, K, grades 1-3) and, per band, each subject group
+  // (math, literacy, the world subjects, thinking, themes) with at least 80 % of English's lessons. coverage.js only
+  // measures a language against its own plan; this row measures the plan itself.
+  const breadth = (() => {
+    if (loc === 'en') return { text: `${units.length} units, ${units.reduce((n, u) => n + (u.lessons || []).length, 0)} lessons (the reference)`, ok: true };
+    const en = live(arr(read(path.join(C, 'units', 'units.en.json'))));
+    const grp = (s) => (['science', 'social', 'health', 'sachunterricht', 'noso', 'world'].includes(s) ? 'world' : s === 'ela' ? 'literacy' : s);
+    const band = (g) => (g === 'P' || g === 'K' ? g : '1-3');
+    const tally = (list) => { const t = {}; for (const u of list) { const k = band(String(u.grade)) + ' ' + grp(u.subject); t[k] = (t[k] || 0) + (u.lessons || []).length; } return t; };
+    const te = tally(en), tl = tally(units);
+    const short = Object.keys(te).filter((k) => (tl[k] || 0) < 0.8 * te[k]).map((k) => `${k} ${tl[k] || 0}/${te[k]}`);
+    const nl = units.reduce((n, u) => n + (u.lessons || []).length, 0), ne = en.reduce((n, u) => n + (u.lessons || []).length, 0);
+    return { text: `${units.length} of ${en.length} units, ${nl} of ${ne} lessons${short.length ? '; short (lessons, band subject): ' + short.join(', ') : ''}`, ok: !short.length };
+  })();
   const rows = [
     ['Units (live, by subject)', fmt(count(units, 'subject')), units.length > 0],
+    ['Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English\'s lessons)', breadth.text, breadth.ok],
     ['Unit checks (live units with a check; preschool themes: observation checklist)', `${checkedOwed} of ${owesCheck.length}`, owesCheck.length > 0 && checkedOwed === owesCheck.length],
     ['Checks of the year', fmt(count(year, 'subject')), year.length > 0],
     ['Placement checks', String(place.length), place.length > 0],

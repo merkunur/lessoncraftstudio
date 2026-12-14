@@ -20,11 +20,23 @@
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates
      T17/T19 honour only a ruled check); placement teacher pages fixed in en/de/sv; coverage de 0 gaps. Worksheet-type
      wording items from the review are in DEFECT-QUEUE (batch after nl).
-   - (G2) **Readers 60 → 300** (4 batches of 60, the English pattern: `stage-f\readers-en\b4\{BRIEF-E4, REVIEW-BRIEF-E4,
-     BRIEF-E4-FIX}.md` → `stage-f\readers-de\`; German scope `scripts/readers/scope.de.js`, gate `gate.de.js`; one
-     German Grundschul-Leselehrkraft reviewer per batch; a FRESH fixer when the builder's context > 250K).
-   - (G3) **Sub-plans hubLead** names only start/middle/end lessons: add the week lessons (ui.de.json, best SEO); offer
-     the E6 versions (half day / single lessons, `scripts/sub-plans/versions.js`) where German lessons have parts.
+   - (G2) **Readers 60 → 300** — plan `stage-f\readers-de\PLAN-300.md`. G2a DONE 2026-12-14 (`6c3d646f3`, 120 books,
+     Stufen 15-19 + Lesestufen D/E, LEVELS D-I set: H 17 / I 18 words measured). NEXT G2b (stages 4-14 to 6 each +
+     A/B/C to 12 + F 18), G2c, G2d. Brief pattern: `readers-de\b2a\{BRIEF-G2a, REVIEW-BRIEF-G2a, BRIEF-G2a-FIX}.md`;
+     a FRESH fixer when the builder's context > 250K. Publish: HANDOFF readers recipe (`publish-wave.js <dir>
+     --locales=de --noindex`; live list = scratch live-readers.js, `build-hubs.js <live> --locale=de`).
+   - (G3) DONE 2026-12-14: sub-plans hub lead + meta name the lesson for every school week (`b1b34478e`).
+   - (G5) **BREADTH LIKE ENGLISH (operator 2026-12-14: "English has 158 units and 803 lessons. German has only 77 units
+     and 443 lessons.")** German has no Vorschule (English K: 33 units), no Kita themes (English P: 30), no Denken (4),
+     and a thinner Sachunterricht (25 units/103 lessons vs English science+social+health 1-3: 37/186). coverage.js said
+     "0 gaps" only because German's plan stopped at Klasse 1: complete for German now means this breadth too. Recipe
+     PLAN §0.3 (adapt the English year, never design; the German K types exist): (G5a) Vorschule Mathe + Denken — adapt
+     brief `year/ADAPT-BRIEF.de.vorschule-math.md` (running 2026-12-14); (G5b) Vorschule Deutsch (Vorläuferfähigkeiten:
+     Anlaute, Reime, Silben, Schwungübungen) from English K literacy; (G5c) Sachunterricht: Vorschule Sachthemen from
+     English K science/social/health + the English 1-3 topics German lacks (Schall, Wärme, Kräfte, Tag und Nacht,
+     Lebenszyklen, Geld und Einkaufen, Freundschaft und Streit, Deutschland/Bundesland) to ~37 units; (G5d) Kita-Themen
+     from English P (30 theme units). Each: adapt → draft-defs → notes → review → units/guides/year plans → unit checks
+     + sub plans → looks/visible → deploy. Estimate ≈ 900-1,000 units for G5 + ≈ 120 for G2b-d.
    - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
    **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
    machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the

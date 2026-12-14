@@ -10,6 +10,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 33, literacy 40, science 24, health 8, social 19, theme 30, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 158 units, 803 lessons (the reference) | ✅ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 128 of 128 | ✅ |
 | Checks of the year | math 12, literacy 12, science 12, social 12 | ✅ |
 | Placement checks | 9 | ✅ |
@@ -26,13 +27,14 @@ Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, subdays-en, year-en
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 24, literacy 28, sachunterricht 25 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 77 of 158 units, 443 of 803 lessons; short (lessons, band subject): K literacy 0/55, K math 0/57, K world 0/62, 1-3 world 103/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 77 of 77 | ✅ |
 | Checks of the year | math 9, literacy 9, sachunterricht 9 | ✅ |
-| Placement checks | 7 | ✅ |
+| Placement checks | 9 | ✅ |
 | Sub plans (Vertretung etc.) | math 103, literacy 101, sachunterricht 96 | ✅ |
 | Checklist / curriculum pages | 17 live; owed by the taught subjects: none | ✅ |
-| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 2 gaps: placement 2. | ❌ |
-| Readers (Part 8): 300 books | 60 of 300 books, hubs live | ❌ |
+| Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
+| Readers (Part 8): 300 books | 120 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batch-de-3a, batch-de-3b, batch-de-3c, BRIEF-DESIGN.de.md, BRIEF-MATCH.de.md, f4-de-1, f4-de-2, f4-de-3, FINDINGS-DESIGN.de.md, LINES-de-1.md, LINES-de-2.md, LINES-de-3.md, LINES-de-K.md, place-de, readers-de, sach-de
@@ -42,6 +44,7 @@ Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batc
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 32, literacy 33 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 65 of 158 units, 407 of 803 lessons; short (lessons, band subject): K literacy 35/55, K math 34/57, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 65 of 65 | ✅ |
 | Checks of the year | math 12, literacy 12 | ✅ |
 | Placement checks | 8 | ✅ |
@@ -58,6 +61,7 @@ Prepared work in lcs-stage-d/stage-f: batch-sv-2a, batch-sv-2b, batch-sv-3a, bat
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 42, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 46 of 158 units, 280 of 803 lessons; short (lessons, band subject): K literacy 0/55, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 4/6 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 46 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -74,6 +78,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 38, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 42 of 158 units, 275 of 803 lessons; short (lessons, band subject): K literacy 0/55, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 4/6 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 42 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -90,6 +95,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | math 43, thinking 4 | ✅ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 47 of 158 units, 296 of 803 lessons; short (lessons, band subject): K literacy 0/55, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 4/6 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 47 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -106,6 +112,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | 0 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 158 units, 0 of 803 lessons; short (lessons, band subject): 1-3 math 0/162, K literacy 0/55, K math 0/57, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -122,6 +129,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | 0 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 158 units, 0 of 803 lessons; short (lessons, band subject): 1-3 math 0/162, K literacy 0/55, K math 0/57, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -138,6 +146,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | 0 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 158 units, 0 of 803 lessons; short (lessons, band subject): 1-3 math 0/162, K literacy 0/55, K math 0/57, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -154,6 +163,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | 0 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 158 units, 0 of 803 lessons; short (lessons, band subject): 1-3 math 0/162, K literacy 0/55, K math 0/57, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -170,6 +180,7 @@ Prepared work in lcs-stage-d/stage-f: none
 | Content type | Measured | |
 |---|---|---|
 | Units (live, by subject) | 0 | ❌ |
+| Breadth like English (bands P, K, 1-3; each subject group ≥ 80 % of English's lessons) | 0 of 158 units, 0 of 803 lessons; short (lessons, band subject): 1-3 math 0/162, K literacy 0/55, K math 0/57, 1-3 literacy 0/153, K world 0/62, 1-3 world 0/174, P theme 0/120, K thinking 0/6, 1-3 thinking 0/14 | ❌ |
 | Unit checks (live units with a check; preschool themes: observation checklist) | 0 of 0 | ❌ |
 | Checks of the year | 0 | ❌ |
 | Placement checks | 0 | ❌ |
@@ -212,7 +223,7 @@ Prepared work in lcs-stage-d/stage-f: none
 
 **Unit coverage and gaps per language:** `COVERAGE.de.md`, `COVERAGE.en.md`, `COVERAGE.sv.md`, `GAPS.en.md`, `GAPS.sv.md`, `TEACHER-FINDINGS.sv.md`
 
-**Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
+**Copyable briefs for a new language (adapt → notes → review → fix):** `ADAPT-BRIEF.de.vorschule-math.md`, `ADAPT-BRIEF.fr.math.md`, `ADAPT-BRIEF.nl.math.md`, `ADAPT-BRIEF.no.math.md`, `FIX-BRIEF.fr.math.md`, `NOTES-BRIEF.fr.math.md`, `NOTES-BRIEF.nl.math.md`, `NOTES-BRIEF.no.math.md`, `REVIEW-BRIEF.fr.math.md`, `REVIEW-FIX-BRIEF.nl.math.md`, `REVIEW-FIX-BRIEF.no.math.md`
 
 **Year maps, adaptations and type work lists (what content each subject still needs):** `TYPE-WORK-LIST.health.md`, `TYPE-WORK-LIST.literacy.md`, `TYPE-WORK-LIST.math.md`, `TYPE-WORK-LIST.science.md`, `TYPE-WORK-LIST.social.md`, `YEAR-ADAPT.fr.math.md`, `YEAR-ADAPT.nl.math.md`, `YEAR-ADAPT.no.math.md`, `YEAR-MAP.en.md`
 

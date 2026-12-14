@@ -1,6 +1,6 @@
 # Daily Teaching System: handoff (rewritten 2026-12-13 for cost; history in LOG.md, traps in TRAPS.md)
 
-## START HERE (2026-12-13) — replace this section at the end of every step; never stack notes
+## START HERE (2026-12-14) — replace this section at the end of every step; never stack notes
 
 1. **Measure:** `node scripts/daily/status.js` → `STATUS.md` (measured rows per language + the document index). The
    measurement wins over any prose.
@@ -11,95 +11,54 @@
    `build-bundles.js` ~2 h) runs once, after nl is complete — never per language.
 4. **Reuse prepared work:** `C:\Users\rkgen\lcs-stage-d\stage-f\` (briefs, designs, dumps per language),
    `scripts/readers/scope.<loc>.js`, `frontend/content/curricula/<loc>*`, `docs/daily-teaching-system/year/`.
-5. **State (corrected 2026-12-13 by the operator: no language is complete yet).** The bar is PLAN §0 rule 9b: zero
-   coverage gaps (frozen `coverage-known.<l>.json` = open work) + readers 300 + every STATUS row. Measured: en readers
-   63/300 + 5 week gaps (literacy G1 26, G2 27, G3 24 weeks; science G1 27, G3 25); de readers 60/300 + placement
-   letters-sounds (pilot) and multiplication facts; sv readers 60/300 + förskoleklass svenska 17/28 weeks + placement
-   multiplication facts. **Order (PLAN §0.4):** **English to the full bar NOW** → **German** → Swedish
-   (c)-(g) + its gaps + readers → French … Swedish items, in this order:
+5. **State (2026-12-14).** The bar is PLAN §0 rule 9b: zero coverage gaps (frozen `coverage-known.<l>.json` = open
+   work) + readers 300 + every STATUS row + visible (`gate-visible.js`). **ENGLISH IS COMPLETE** (2026-12-14: every
+   STATUS row ✅, coverage 0 gaps, readers 303, class results ON; LOG.md). **Order (PLAN §0.4): GERMAN NOW** → Swedish
+   → French → Norwegian → Dutch → the long build (DEFECT-QUEUE batch + ONE maker release) → fi, da, it, es-MX, pt-BR.
+   **GERMAN — CURRENT, in this order:**
+   - (G1) **Placement Einmaleins + Buchstaben und Laute** (coverage de: 2 gaps). Plan:
+     `C:\Users\rkgen\lcs-stage-d\stage-f\place-de\G1-PLAN.md` — a per-check blueprint ruling `looseOfYear` in
+     build-checks.js (strict pass first; the loose pass may reuse a box of a check of the year, never of a unit check,
+     forms A/B never share), only where `placement/de.json` asks, so en/sv stay byte-identical; draft.js STEPS_DE for the
+     multiplication ladder; letters-sounds from pilot to live; German review; PDFs, screen forms, upload, deploy.
+   - (G2) **Readers 60 → 300** (4 batches of 60, the English pattern: `stage-f\readers-en\b4\{BRIEF-E4, REVIEW-BRIEF-E4,
+     BRIEF-E4-FIX}.md` → `stage-f\readers-de\`; German scope `scripts/readers/scope.de.js`, gate `gate.de.js`; one
+     German Grundschul-Leselehrkraft reviewer per batch; a FRESH fixer when the builder's context > 250K).
+   - (G3) **Sub-plans hubLead** names only start/middle/end lessons: add the week lessons (ui.de.json, best SEO); offer
+     the E6 versions (half day / single lessons, `scripts/sub-plans/versions.js`) where German lessons have parts.
+   - (G4) Re-measure: status.js, coverage, gate-visible, judge the German homepage + hubs at 360-1366; LOG; START HERE.
+   **Readers publish recipe (any language):** generate `wave-rdr-<l>` → screen gate (a protocol-timeout crash = a busy
+   machine, rerun) → scp to `/var/www/lcs-media/_staging/rdr/` → publish-wave dry run → delete the ZIPs named in the
+   batch's `_collisions.txt` (already-live books) → `--noindex --confirm` → `bash scripts/units/year/after-publish.sh rdr
+   <codes>` FROM THE PC → live list on the server (deck folders `decks/<l>/readers-k6xx-<unit>` WITHOUT `-vN`) →
+   `build-hubs.js <live>` → `gate-hubs --live --locale=<l>` (+`--poison`) → gate-homepage-room → commit, deploy, verify
+   hubs 200 + indexable + sitemap. English LEVELS H/I: 21/22 words, 4 sentences, 5 lines a page (gate T4 ≥ 140 px).
+   **Tracking (Part 9) — LIVE since 2026-12-14** (`CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`,
+   backup `/root/.env.production.before-class-results-2026-12-14`). Every new language's checks need their screen forms:
+   `build-checks.js --screen` + `bash scripts/assessments/upload-check-screens.sh <l>` (rebuild + re-upload whenever a
+   check changes). Open for the owner: the live walk with his own account (PART-9 §9 step 5); `tests/all.js --live` and
+   live-hosts (browser headers against www) are refused by this session's safety check. First week: read
+   `/var/log/lcs-class-retention.log`. Numbers-only: first names stay off (legal decision).
+   **SEO of every new page (standing rule):** hubs indexable with unique titles; single books noindex under their hubs;
+   new unit descriptions final at first publish; `scripts/daily/gate-visible.js` per product × language.
+   **SWEDISH items (after German), in this order:**
    - (a) DONE 2026-12-13 (`d7a0d736e`, live): vikarielektioner svenska åk 3, 32 lessons, 14 units against a 25 budget.
      Reusable for any language: `byPack` (one lesson's own script text) and `scripts/sub-plans/skip-pages-lessons.json`
      (pages one year's lessons skip while their defect waits in DEFECT-QUEUE).
-   - (b) **PARKED 2026-12-13 (English first): review DONE** — `noso-sv\REVIEW-NOSO2-sv.tsv` (15 must, 48 should, 7 slot
-     lines); config `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js` ready. When Swedish resumes: apply
-     every finding at the source, rerun `qa/verify-noso-sv-2.js`, then publish yfu. **NOSO-2** (åk 2 NO/SO): BUILT, committed `d34f09215`, not published — 14 types G2-742…755 + 19
-     German/English types made Swedish; gate `scripts/worksheet-gen/qa/verify-noso-sv-2.js` 0 failures. Their teaching
-     points are DONE (`add-points-noso2.sv.js`, in `d7a0d736e`). ONE native + pedagogical reviewer over
-     `noso-sv\nos2-TEXT-DUMP.md` + `nos2-sheets\` (copy `noso-sv\REVIEW-BRIEF-NOSO1.md`, shortened, with the §0 PRIMER),
-     fix at the source, then publish **every complete type** as Level Set **yfu** (clone
-     `tools/level-set/year-noso-sv1.config.js` + `check-zips-yfs.js`), `bash scripts/units/year/after-publish.sh yfu
-     <codes>`, screen-rule print-only codes if it FAILs, commit, deploy, verify. Budget ≈ 40 units.
+   - (b) **PARKED: review DONE** — `noso-sv\REVIEW-NOSO2-sv.tsv` (15 must, 48 should, 7 slot lines); config
+     `tools/level-set/year-noso-sv2.config.js` + `check-zips-yfu.js` ready. Apply every finding at the source, rerun
+     `qa/verify-noso-sv-2.js`, then publish every complete type as Level Set **yfu** (`after-publish.sh yfu <codes>`),
+     commit, deploy, verify. NOSO-2 (åk 2 NO/SO) is BUILT, committed `d34f09215`, teaching points DONE. Budget ≈ 40 units.
    - (c) **Drawings for the 7 named slots only:** G2-746, G2-750, G2-751, G2-752, G2-754, G2-755, G3-712 (slots in
      `noso-sv\PICTURES.json`). One artist (copy `noso-sv\BRIEF-ART-NOSO1.md`), judged beside the library, installed like
-     batch 1 (colour-art overlay + lock); then publish those types. The 78 + 142 inventory in `PICTURES.md` is DROPPED.
-   - (d) **NOSO-3** (åk 3): first map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
+     batch 1 (colour-art overlay + lock); then publish those types.
+   - (d) **NOSO-3** (åk 3): map the åk 3 lessons of `YEAR-DESIGN.sv.noso.md` / `match.sv.{no,so}.json` to existing
      English science/social/health types made Swedish (`noso-sv-2-swedish.js` pattern); new types only for NEEDS rows.
-   - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks of
-     the year, checklist pages (the Sachunterricht order).
+   - (e) **NO/SO units F–3** (`design.sv.{no,so}.json`: 42 units, 157 lessons), then their sub plans, unit checks, checks
+     of the year, checklist pages (the Sachunterricht order).
    - (f) **Part 11.8 Swedish** native audit of the product-page strings (German precedent `5db08306f`).
-   - (g) **Swedish defect items: in the six-language batch after nl** (was: Swedish defect batch) (`DEFECT-QUEUE.md` sv items, incl. «Hjärteorden» → «hjärtord» and the G3-779/G3-781
-     sheet items), then the in-place republish chain (TRAPS.md "Republish").
-   **ENGLISH — CURRENT (measured 2026-12-13 against §13, the full bar), in this order:**
-   - (E1) DONE 2026-12-13 (`b3d0371cc`, `82ec6bbcc`): 34-set scope (US grade-1 order after review), Levels D-I in
-     LEVELS (G-I = two-sheet booklets), grade per book; 123 books, 261 pages live noindex, hubs sets 1-10, 15-18, A-F.
-     Plan to 303: `C:\Users\rkgen\lcs-stage-d\stage-f\readers-en\b120\PLAN-300.md` (batches, topics, rules).
-     Live list for build-hubs: deck folders `decks/en/readers-k6xx-<unit>` WITHOUT `-vN` (those are old versions).
-     Readers publish: generate wave-rdr-en → screen gate → scp `_staging/rdr` → dry run → delete the collided ZIPs
-     (already-live books) → `--noindex --confirm` → `after-publish.sh rdr k628,k629,k630,k631` → build-hubs → deploy.
-   - (E2) DONE 2026-12-14 (`f249e2c20`, live): booklet format (G-I), 183 books, 385 pages noindex, 27 hubs indexable +
-     in the sitemap; the book card carries "Assign to my class". G books run 97-110 words.
-   - (E3) DONE 2026-12-14 (`1141bf5ce`, hubs live): 243 books, 506 pages, hubs sets 21-27 + Level H; LEVELS H/I 21/22
-     words, 4 sentences, 5 lines a page (measured fit), gate T4 (booklet picture ≥ 140 px).
-   - (E4) **B4 builder RUNNING** (`stage-f\readers-en\b4\BRIEF-E4.md`, 243 → 303: sets 28-34 x 3, Level H 14, I 25);
-     then one US early-reading reviewer (`b3\REVIEW-BRIEF-E3.md` pattern) → a FRESH fixer if the builder's context is
-     > 250K (`b3\BRIEF-E3-FIX.md` pattern) → full wave + publish recipe below. Screen gate: a protocol timeout crash = a
-     busy machine, rerun.
-   - (E5) DONE 2026-12-13 (`5d4371df8`, `b023dc640`): 9 lessons, coverage en 0 gaps, US review applied, live.
-   - (E6) DONE 2026-12-14 (`ff512de28`, `2f85261e2`, live): every English day offers half day AM/PM, math lesson,
-     reading-writing lesson (versions on the day page, `scripts/sub-plans/versions.js`); 30 preschool theme days
-     (`build-en-preschool.js`, indexable); 754 teacher PDFs uploaded; US review 61 findings applied. Science lesson: no
-     day has 30 min of science (needs science blocks in the days, not code). The hub count now includes week days.
-     **For German/Swedish:** their sub-plans hubLead names only start/middle/end lessons — add the week lessons in their
-     own steps; the versions code is generic (offer it there if their lessons have parts).
-   - (T) **The tracking system to 100 % (operator 2026-12-13: "Even the tracking system should be complete before you move
-     on to the next language")** — Part 9 is BUILT (release 1 + 2, all 13 legal conditions met 2026-11-14); the owner's go
-     is given. (T1, LAST: in the same deploy as V's class-links page, assign buttons and homepage door, and after T2/T3 — a launch
-     teachers cannot misread) `CLASS_RESULTS_ENABLED=1` in the server's `frontend/.env.production`, deploy, `node
-     scripts/class-results/tests/all.js --live`, the launch walk (PART-9-DESIGN §9 steps 5-6: a numbers-only class with
-     a Level Set, a single page, a maker link, an activity, a reader; dashboard; delete; `tests/live-dark.js` must FAIL
-     at step 1). Numbers-only: first names stay off (legal decision). **T1 SWITCHED ON 2026-12-14** (server
-     `frontend/.env.production` CLASS_RESULTS_ENABLED=1, backup `/root/.env.production.before-class-results-2026-12-14`;
-     /class-links 200 + indexable ×11 + sitemap 11; homepage door, assign buttons on units/checks/readers live; tables
-     and the retention cron in place; judged with real pictures through nginx at 360/1366; `1762e55ef` icon/chip fix).
-     Open: the live walk with a real subscriber account (PART-9 §9 step 5) — the operator's own account; the browser-
-     header tests against www (`all.js --live`, live-hosts) are refused by the session's safety check: run them from a
-     session where the operator allows it. First week: read `/var/log/lcs-class-retention.log`. **T2 DONE** (`84d391f3e`), **T3 DONE**
-     (`c1aee6218`, behind the switch; 786 screen forms uploaded to `/var/www/lcs-media/check-screens/<loc>` by
-     `scripts/assessments/upload-check-screens.sh <loc>` — rebuild + re-upload whenever a check changes; write boxes:
-     a capital first letter is right, a missing capital is not). Was: (T2) the 167 activities that judge their own tries
-     report marks: `api.track('task:try', { ok })` at their own Check (PART-9-DESIGN §11 contract), activity regression.
-     (T3) §13 Assessments "results in the class dashboard when taken on screen": unit checks, year checks and placement
-     on screen through a class link, reported by the same contract.
-   - (V) **Visible, top-quality design (operator 2026-12-13, PLAN §0 rule 9b):** the English homepage, hubs, menu and
-     related pages show every product, incl. the class links (a designed homepage room + the Teacher-plan/pricing pages,
-     tier-true), the grade 1-3 readers on the readers hubs and homepage room, the new units. **Class links must be crystal
-     clear (operator 2026-12-13: "They shouldn't get confused about what they can track and how can they do it"):** a
-     public page `/<loc>/class-links` with (1) WHAT can be tracked, per content kind, and what the teacher sees for it
-     (marks per item / level reached on a ladder / finished; after T2 and T3 every kind gives marks where it has items;
-     readers: opened and finished), (2) HOW, in numbered steps with real screens (make a class → seats with animal
-     pictures → assign from any page's "Assign to class" → show the QR code → children tap their animal → the dashboard by
-     child, by level, by curriculum; print for a parent meeting), (3) what is never stored; the same words in the
-     workspace's empty states; and an **"Assign to my class" button on every assignable page** (deck, Level Set, maker
-     worksheet, activity, reader, unit lesson; a picker of the teacher's classes; signed-out/free → what it is + the plan),
-     because today a teacher must PASTE an address into the workspace. **SEO of every new page (standing rule, operator
-     reminder 2026-12-13):** /class-links indexable (title/description by search demand: tracking student progress on
-     worksheets, class results dashboard; hreflang only where live; WebPage + HowTo + BreadcrumbList JSON-LD; linked from
-     homepage door, pricing, workspace, assign buttons, sitemap); new reader hubs per set/level indexable with unique
-     titles cut by phonics skill/level; single books noindex under their hubs; new unit descriptions final at first
-     publish (indexed descriptions never change later); one gate
-     (`scripts/daily/gate-visible.js`, from gate-homepage-room.js) per product × language; judged at 360-1366.
-   Then **German** (placement letters-sounds + multiplication, readers to 300, the same §13 sub-plan/assessment items),
-   then the rest of Swedish, then **French** by the PLAN §0.3 recipe.
+   - (g) Swedish readers 60 → 300; förskoleklass svenska 17/28 weeks; placement multiplication facts (the G1 ruling);
+     sub-plans hubLead (as G3); Swedish defect items go in the six-language batch after nl.
 6. **Level Set publish recipe:** config `tools/level-set/<name>.config.js` + `check-zips-<prefix>.js` →
    `node tools/level-set/build-waves.js <config>` → `node cli.js generate --wave waves/wave-<prefix>-<loc>.json` →
    `node tools/level-set/drop-same-pages.js <prefix>` → `node tools/level-set/check-zips-<prefix>.js` →

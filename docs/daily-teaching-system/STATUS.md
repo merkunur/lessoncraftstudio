@@ -16,7 +16,7 @@ its science/health/social subject is built, and its DEFECT-QUEUE items are done.
 | Sub plans (Vertretung etc.) | whole days by grade: 1 36, 2 38, 3 36, K 34, P 30 | ✅ |
 | Checklist / curriculum pages | 19 live; owed by the taught subjects: none (too few taught for a page: en-tx/teks-science, en-tx/teks-social-studies, en-tx/teks-health) | ✅ |
 | Year coverage (coverage.js: no empty week, every check, every sub day, placement) | 0 gaps: . | ✅ |
-| Readers (Part 8): 300 books | 243 of 300 books, hubs live | ❌ |
+| Readers (Part 8): 300 books | 303 of 300 books, hubs live | ✅ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
 Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, subdays-en, year-en-28
@@ -35,7 +35,7 @@ Prepared work in lcs-stage-d/stage-f: checks-en, readers-en, subdays-en, year-en
 | Readers (Part 8): 300 books | 60 of 300 books, hubs live | ❌ |
 | 11.8 product-page strings (ui files) | units, assessments, sub-plans, curriculum-pages | ✅ |
 
-Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batch-de-3a, batch-de-3b, batch-de-3c, BRIEF-DESIGN.de.md, BRIEF-MATCH.de.md, f4-de-1, f4-de-2, f4-de-3, FINDINGS-DESIGN.de.md, LINES-de-1.md, LINES-de-2.md, LINES-de-3.md, LINES-de-K.md, readers-de, sach-de
+Prepared work in lcs-stage-d/stage-f: batch-de-1, batch-de-2a, batch-de-2b, batch-de-3a, batch-de-3b, batch-de-3c, BRIEF-DESIGN.de.md, BRIEF-MATCH.de.md, f4-de-1, f4-de-2, f4-de-3, FINDINGS-DESIGN.de.md, LINES-de-1.md, LINES-de-2.md, LINES-de-3.md, LINES-de-K.md, place-de, readers-de, sach-de
 
 ## Swedish (sv)
 

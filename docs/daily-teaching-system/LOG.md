@@ -2834,3 +2834,9 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - V: /class-links page, "Assign to my class" (pages, units, checks, reader books), homepage door — behind CLASS_RESULTS_ENABLED.
 - T2: all 203 activities give marks (171 report every try). T3: 786 check screen forms (82% of parts on screen), "By check" table with what to do next.
 - Native reviews: class links 57, T3 strings 99 findings, all applied. Next: E3 (running), E4, E6, then T1 switch-on + launch walk.
+
+**2026-12-14 — ENGLISH COMPLETE: E6, T1 switch-on, E3, E4 — live (`ff512de28` … `489962412`).** 218.8 units since 12-13 18:26 (main 34.3, 21 agents 184.5); this part 77.0.
+- E6: sub plans 54 → 174 whole days (week days, half day / math / reading-writing versions, 30 preschool theme days). T1: class results ON (11 languages, /class-links indexable, retention cron).
+- E3 + E4: readers 183 → 303 books (1,126 words; sets 1-34, Levels A-I; 626 pages noindex, 43 hubs indexable). Level H/I page fit measured (21/22 words, 4 sentences, 5 lines; gate T4 picture ≥ 140 px).
+- Reviews: E3 1 must + 58 should, E4 3 must (moon phases order, two talk questions) + 48 should — all applied. Identity of live en/de/sv books kept.
+- STATUS English: every row ✅, coverage 0 gaps, gate-visible clean. Next: German (G1 placement Einmaleins + Buchstaben, readers 60 → 300, sub-plans hubLead).

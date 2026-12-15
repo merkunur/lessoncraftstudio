@@ -43,15 +43,18 @@
    ELOF 55/59 taught + 4 ruled, 0 open; Texas health 151/152. STATUS "Curriculum lines" 1436/1700 ❌ — the rest is
    Texas. English health pacing: a lesson = one period, two a week (pacing.js ONE_SESSION_LESSON; K-3 16/19/24/33
    weeks). New gate T20 (a card type needs its check part line in scripts/assessments/lists/en.json: TRAPS).
-   NEXT, in order: (TX2) social 60 lines — BUILT by an agent (ids K-810…814, G1-845…855, G2-820…837, G3-890…900;
-   `curr-en\tx-c2\BUILD-BRIEF-TX2.md`, output `tx-c2\tx2\`) → Texas review (`tx1\REVIEW-BRIEF-TX1.md` pattern) → fix
-   (fresh agent, `tx1\FIX-BRIEF-TX1.md`) → publish Level Set `ycf` (copy `year-curr-en-tx1.config.js`) →
-   after-publish → place (`tx1\PLACE-BRIEF-TX1.md` pattern; also add the TX2 card types' part lines to
-   lists/en.json) → notes review (apply rows as PHRASE replacements: `tx1\place\apply-notes-review.js`) → rebuild
-   ONLY the changed units' checks (`--unit=`), then the year/placement checks the gates name → guides, packs, looks,
-   uploads → gates → commit → deploy. Then TX3 science+math 96, TX4 ELAR 103 (`LINES-TX3/4.md`), the 44 teach rows
-   still to place (TRIAGE-en-tx.json inUnitAlready=false), (TX-C1) the Texas Prekindergarten Guidelines; re-measure
-   until "Curriculum lines" is ✅. Decided today: G3-878 keeps its "two moms" card (families of more than one shape).
+   TX2 DONE 2026-12-15 (`39bf34630`, live): 45 social types (ycf, 546 pages), Texas social studies 177/177, new unit
+   g2-celebrations-landmarks-symbols; English social paced 2.25/2.75/3.25/3.75 sessions a week (K-3: 29/30/32/30 weeks).
+   NEXT, in order: (TX3) science+math — BUILT (71 types K-820…829, G1-860…877, G2-840…860, G3-905…926; output
+   `tx-c2\tx3\`; 6 new units proposed in `tx3\work\types-table.js`), Texas review done (53 rows), FIX agent running
+   (`tx3\FIX-BRIEF-TX3.md`) → my read of sheets → publish Level Set `ycg` (copy `year-curr-en-tx2.config.js` /
+   `check-zips-ycf.js`; exerciseType must be a taxonomy key) → after-publish (screen-rule codes) → place (copy
+   `tx2\PLACE-BRIEF-TX2.md`; math/science plans; part lines) → notes review (`tx2\place\apply-notes-review.js`) →
+   pacing window + P8 swaps (`tx2\place\swap-p8d.js`, TRAPS) → unit checks of the changed units, year blueprint parts
+   for new units → guides, packs, looks, uploads → gates → commit (shared i18n files: stage only the batch's keys if
+   another batch is in work, TRAPS) → deploy. Then TX4 ELAR 103 (`LINES-TX4.md`), the 44 teach rows
+   (TRIAGE-en-tx.json inUnitAlready=false), (TX-C1) the Texas Prekindergarten Guidelines; re-measure until
+   "Curriculum lines" is ✅. Decided: G3-878 keeps its "two moms" card (families of more than one shape).
    **GERMAN — after E5, in this order:**
    - (G1) DONE 2026-12-14 (`8304c629a`, live): Einstufungstest Einmaleins (6 steps, the harder row of each lesson) and
      Buchstaben und Laute (14 steps, every Fibel block); rulings looseOfYear/looseOfUnits (placement/de.json, gates

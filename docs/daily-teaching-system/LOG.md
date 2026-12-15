@@ -2862,3 +2862,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - TX1: 55 health types (yce, 803 pages), 54 points, 55 lessons, 8 new units (English 175 units / 1002 lessons); Texas health 67 → 151 of 152 taught; Texas reviews 90 page + 49 note findings fixed (disclosure line in every sensitive note; telling is never tattling).
 - English health one period a lesson, two a week (K-3 ran 51-108 weeks; now 16-33). Check part lines for the card types of T3/T4/TX1 (they printed the page direction): 36 checks rebuilt, gate T20. 15 sub-day swaps; year/placement checks that clashed rebuilt.
 - Next: TX2 (built, in review), TX3, TX4, 44 teach rows, TX-C1.
+
+**2026-12-15 — English Texas TX2 (60 social studies TEKS) placed, checked, live (`39bf34630`).** 81.2 units since 09:00 (main 11.1, 8 agents 70.1; incl. TX3 build + review).
+- 45 types (ycf, 546 pages, print only), Texas review 50 rows + notes review 13 rows fixed; 44 points, 45 lessons, new unit g2-celebrations-landmarks-symbols (English 176 units / 1047 lessons); Texas social studies 117 → 177 of 177.
+- English social pacing: averages 2.25/2.75/3.25/3.75 sessions a week (whole numbers could not fit both the teaching-week floor and the sub-day ceiling); 14 sub-day blocks swapped; 17 unit checks + 4 year checks rebuilt; the new unit's part added to the Grade 2 year blueprint.
+- English curriculum lines 1436 → 1496 of 1700. Next: TX3 (built, fixing), TX4, 44 teach rows, TX-C1.

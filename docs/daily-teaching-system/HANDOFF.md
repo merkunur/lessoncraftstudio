@@ -42,8 +42,11 @@
    coverage en 0 gaps; all check + unit + graph gates pass; teacher files (1936) + looks uploaded. US breadth: CCSS
    math/ELA, NGSS, C3, NHES 0 open (near/ruled only); ELOF 7 open. NEXT, in order: (T4) preschool + leftovers, 15 lines
    (`curr-en\t4\LINES-T4.md`; same build → US review → fix → publish → place → checks/sub days/guides/looks chain);
-   (TX-C2) triage the open TEKS K-3 lines (math 68, ELAR 133, science 79, social 77, health 96 open — map to existing
-   points or rule; NEEDS types only where a TX line is national-core too); (TX-C1) register the Texas Prekindergarten
+   (TX-C2) DONE 2026-12-15 (`dd7099a55`): 517 open/near TEKS → 169 taught by existing points (253 links), 5 ruled,
+   343 NEED pages → four builds `curr-en\tx-c2\LINES-TX{1..4}.md` (TX1 health 84 RUNNING, reserved ids K-800/G1-830/
+   G2-800/G3-870; TX2 social 60 [10 texasOnly], TX3 science+math 96, TX4 ELAR 103); each: review → fix → publish →
+   place (44 teach rows still need their point placed in the named unit: TRIAGE-en-tx.json inUnitAlready=false; 7
+   proposed new science/SEL units) → checks/sub days/guides/looks; (TX-C1) register the Texas Prekindergarten
    Guidelines; re-measure until STATUS "Curriculum lines" is ✅. New rulings today: year-1-literacy-end drops the
    digraphs unit (every task taken); placement fact checks `looseOfYear` (as German). Curriculum pages: a `teaches`
    row counts only where the point has a lesson/page in the page's language.

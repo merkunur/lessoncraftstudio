@@ -1818,8 +1818,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-009"
+     "point": "K:scene-search",
+     "type": "K-371"
     },
     {
      "key": "numbers",
@@ -2162,8 +2162,8 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019"
+     "point": "K:numeral-formation",
+     "type": "K-237"
     },
     {
      "key": "reading",
@@ -2253,8 +2253,8 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-022"
+     "point": "K:conservation",
+     "type": "K-445"
     },
     {
      "key": "logic",
@@ -2369,8 +2369,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:tally-marks",
-     "type": "K-015"
+     "point": "K:subitize",
+     "type": "K-018"
     },
     {
      "key": "numbers",
@@ -2554,8 +2554,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:take-away",
-     "type": "K-451"
+     "point": "K:tally-marks",
+     "type": "K-015"
     },
     {
      "key": "numbers",
@@ -2676,8 +2676,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:number-bonds-k",
-     "type": "K-243"
+     "point": "K:combine-groups",
+     "type": "K-028"
     },
     {
      "key": "numbers",
@@ -2923,8 +2923,8 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:teen-numbers",
-     "type": "K-448"
+     "point": "K:number-bonds-k",
+     "type": "K-243"
     },
     {
      "key": "numbers",
@@ -3853,8 +3853,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658"
+     "point": "1:story-sequencing",
+     "type": "G1-401"
     }
    ]
   },
@@ -4030,8 +4030,8 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "1:map-key",
-     "type": "G1-528"
+     "point": "1:mazes",
+     "type": "G1-420"
     },
     {
      "key": "closing",
@@ -4097,8 +4097,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:city-suburb-town",
-     "type": "G1-659"
+     "point": "1:family-generations",
+     "type": "G1-385"
     }
    ]
   },
@@ -4711,8 +4711,8 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:goods-services-near-far",
-     "type": "G1-666"
+     "point": "1:city-suburb-town",
+     "type": "G1-659"
     }
    ]
   },
@@ -6484,8 +6484,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:old-photo-questions",
-     "type": "G2-625"
+     "point": "1:map-key",
+     "type": "G2-505"
     },
     {
      "key": "logic",
@@ -6686,8 +6686,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:tools-and-skills",
-     "type": "G2-627"
+     "point": "2:old-photo-questions",
+     "type": "G2-625"
     },
     {
      "key": "logic",
@@ -6821,8 +6821,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cost-to-make",
-     "type": "G2-628"
+     "point": "2:tools-and-skills",
+     "type": "G2-627"
     },
     {
      "key": "logic",
@@ -6889,8 +6889,8 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:what-banks-do",
-     "type": "G2-629"
+     "point": "2:cost-to-make",
+     "type": "G2-628"
     },
     {
      "key": "logic",

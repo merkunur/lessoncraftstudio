@@ -4999,6 +4999,668 @@
    ],
    "why": "G3-838, G3-704 and G3-784 write about one event for different readers, sorting what belongs in a newspaper report and in a letter to a friend and putting the report in order: producing writing in which the development and organization are appropriate to task and purpose (W.3.4).",
    "review": "curr-en T3 2026-12-15"
+  },
+  "K:what-is-missing": {
+   "none": "Working memory games are a goal of the Head Start ELOF (P-ATL 8); the Common Core and the other K-12 documents name no such goal.",
+   "why": "Naming a row of three or four baking pictures, folding the row under and circling the one that is gone, then the two that changed places, holds information in mind and uses it to do a task (ELOF P-ATL 8).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:plan-do-review": {
+   "none": "Planning one's own center time is a goal of the Head Start ELOF (P-ATL 10); the K-12 documents name no such goal.",
+   "why": "Circling the center one chooses, drawing the plan, playing, and then telling a friend what one did and whether one kept or changed the plan shows initiative and independence (ELOF P-ATL 10).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "none": "Creativity in thinking is a goal of the Head Start ELOF (P-ATL 12); the national arts standards name no Kindergarten counterpart for an open drawing starter.",
+   "why": "Turning a circle, a wavy line or a spiral into a picture of one's own, telling what it is, and making the same shape into two different things expresses creativity in thinking and communication (ELOF P-ATL 12).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:predict-and-observe": {
+   "none": "Scientific talk (predict, observe, tell what we found out) is a goal of the Head Start ELOF (P-SCI 2); NGSS sets no Kindergarten performance expectation for it.",
+   "why": "Circling what one thinks will happen to the class bean, drawing what one sees on the test days and telling what one found out, with the teacher saying predict and observe aloud, engages the child in scientific talk (ELOF P-SCI 2).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:whole-body-listening": {
+   "none": "Attending to the speaker at story time is a goal of the Head Start ELOF (P-LC 1); in the K-12 documents it sits inside the discussion rules of SL.K.1.a, which K:talk-rules teaches.",
+   "why": "Naming and acting out whole-body listening before a read-aloud and circling the children in a story-time picture who listen attends to communication and language from others (ELOF P-LC 1).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:listen-and-follow-directions": {
+   "none": "Following spoken directions of one to three steps is a goal of the Head Start ELOF (P-LC 2); the Common Core names no Kindergarten standard for it.",
+   "why": "Hearing a direction once (\"Color the big hat red, then draw a line under the socks\") and carrying out each step on the page of clothes understands and responds to increasingly complex language (ELOF P-LC 2).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "K.CC.B.4.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Touching each picture of a row or a scatter, writing 1, 2, 3 ... in its box so that none is skipped or counted twice, and circling the last number as how many pairs each object with one and only one number name (K.CC.B.4.a).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "NHES.3.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Deciding for each line whether a trusted grown-up does it (keeps you safe, tells you the truth, asks you to keep a worrying secret) and drawing one of one's own trusted grown-ups identifies characteristics of trusted adults (NHES 3.2.1).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "2:places-and-ways-of-life": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding Utqiaġvik, Hilo and Oaxaca on the map and matching sentences about their land and weather and about homes, food and celebrations to each place identifies cultural and environmental characteristics of specific places (D2.Geo.6.K-2).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "2:how-things-move": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling whether people, goods or ideas move, how each travels (a family by car to a new job, orange juice by train, news in a letter, a song on the internet) and why it moves explains why and how people, goods and ideas move from place to place (D2.Geo.7.K-2).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "3:fair-test-a-model": {
+   "rows": [
+    {
+     "id": "3-5-ETS1-3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Judging which tests keep the fan at the same distance and speed, testing a model house three times, recording what fails first and planning the one change that fixes it plans and carries out fair tests in which variables are controlled and failure points are considered (3-5-ETS1-3).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "3:map-and-photos": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.3-5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding on a world map where photos of the Sahara, the Amazon rain forest, the Himalaya and the California coast were taken and explaining from the map why each looks that way (on the equator, high up, deep inside the land, by the ocean) uses maps and photographs to explain relationships between locations and environmental characteristics (D2.Geo.2.3-5).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G1-802 and G1-756 put pictures of a child's life (a baby, first steps, a third birthday, preschool, first grade) in time order on a timeline and then make a timeline of one's own life: creating a chronological sequence of multiple events (D2.His.1.K-2).",
+   "review": "curr-en T4 2026-12-15"
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing what not to share (a hat, a comb), judging good and bad ideas about a bite (tell a grown-up; never pull off a tick by yourself) and ordering the care steps identifies head lice and biting insects and their proper removal and care (TEKS HE.K.2.D; NHES 1.2.3, preventing risks for illness).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding water as what the body is mostly made of and the best drink after play, and circling the just-right portion of cookies or candy explains why we drink water daily and identifies healthy portion sizes (TEKS HE.K.6.A and HE.K.6.B; NHES 7.2.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the food a friend with an allergy must not eat and judging sharing, trading, hand washing and playing together describes basic food allergy safety and respect for friends with allergies (TEKS HE.K.7.A; NHES 7.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the helmet for the bike and the booster seat and belt for the car, judging good and bad ideas and ordering the steps of buckling up identifies the purpose and the proper use of protective equipment (TEKS HE.K.8.B; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the playground, the park and the fenced yard as safe places and the street, the pool without a grown-up and the construction site as unsafe names safe play environments (TEKS HE.K.10.A; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the parts of an address, choosing the police officer or the store worker at the counter to tell it to, and filling in a safety card with a grown-up recalls the home address as part of a personal safety plan (TEKS HE.K.10.C; NHES 3.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Judging what keeps the body safe (medicine only from a trusted grown-up, walking away from smoke) and what harms it (cigarette smoke, a vape, alcohol, pills found on the floor) discusses the harmful effects of alcohol, tobacco and drugs on physical health (TEKS HE.K.13.B; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Putting the steps of meeting a new child in order (say hi, tell your name, ask the other name, ask to play) and judging friendly and unfriendly ways demonstrates skills for making new acquaintances (TEKS HE.K.3.D; NHES 4.2.1, expressing wants).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Judging which acts help and which hurt, ordering the steps \"say Stop, walk away, tell a trusted grown-up\" and choosing what a bystander does identifies bullying, the bystander's role, ways to discourage it and telling a parent or trusted adult (TEKS HE.K.12.A, HE.K.12.B and HE.K.12.C; NHES 4.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:where-biting-bugs-are": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting cards by bug (tick, mosquito, louse) and choosing what to do (stay on the trail, wear long sleeves, keep your own hat and comb) describes where head lice and biting insects are encountered and how to avoid them (TEKS HE.1.2.D; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:vitamins-and-minerals": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the food group of each food and what it gives the body (an orange vitamin C, milk calcium for bones) explains that fruits, proteins, vegetables and dairy provide vitamins and minerals (TEKS HE.1.6.A; NHES 1.2.4).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:portion-size": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each portion with the thing it is about the size of and sorting just right and too much identifies recommended portion sizes by comparing them with familiar objects (TEKS HE.1.6.B; NHES 7.2.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:find-the-added-sugar": {
+   "rows": [
+    {
+     "id": "NHES.5.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting soda, candy and cookies from fruit, plain milk and water, and finding sugar, syrup or honey in an ingredient list identifies foods with added sugar (TEKS HE.1.6.D; NHES 5.2.4).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:common-food-allergies": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the common food allergies, finding the snack that is not safe for a friend and sorting what is safe and kind identifies common food allergies and respect for others who have them (TEKS HE.1.8.A; NHES 7.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting good and hard stress, spotting the signs of hard stress (a tummy ache, bad sleep, crying a lot) and choosing stop, breathe, count, then think, manages big feelings, tells stress from its signs and how to cope (TEKS HE.1.3.B, HE.1.5.B and HE.1.5.C; NHES 7.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what helps and what hurts a friendship and choosing a fair way to solve each disagreement demonstrates making and keeping friends and resolving conflicts (TEKS HE.1.3.E and HE.1.3.H; NHES 4.2.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting helpful and hurtful ways to treat a classmate who needs more time, uses a hearing aid or is learning English describes helpful ways to treat people with different learning needs (TEKS HE.1.5.A; NHES 4.2.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:teasing-or-bullying": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting playing, teasing and bullying, choosing what to do and telling a trusted adult identifies bullying, its harm to the one who is bullied and to the one who bullies, and the right to tell (TEKS HE.1.13.A, HE.1.13.B and HE.1.13.C; NHES 4.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:grown-ups-phone-number": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the phone number among other numbers, choosing whom it is okay to give it to (a police officer, the teacher, a store worker) and filling in the card with a grown-up recalls a parent's or caregiver's phone number for a safety plan (TEKS HE.1.10.C; NHES 3.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:safe-or-unsafe-stay-away": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting safe and unsafe places, ordering \"stop, do not touch, leave, tell a trusted adult\" for a weapon and choosing to stay away and tell identifies unsafe places and situations and how to stay away and tell (TEKS HE.1.11.A and HE.1.11.B; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "1:medicine-safety": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting over-the-counter and prescription medicines and judging safe and unsafe acts (medicine from a trusted adult; tasting a cleaner, sniffing glue) identifies medicine safety and the harm of alcohol, tobacco and other harmful substances (TEKS HE.1.14.A and HE.1.14.B; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what spreads germs and what stops them and choosing the best answer about washing, coughing into the elbow, staying home and vaccines explains how germs spread and how vaccines help prevent illness (TEKS HE.2.2.D; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:asthma-diabetes-epilepsy": {
+   "rows": [
+    {
+     "id": "NHES.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting signs by illness (wheezing, being very thirsty, staring and not answering) and choosing to get an adult names the signs of asthma, diabetes and epilepsy and what to do (TEKS HE.2.2.E; NHES 1.2.7).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:signs-after-a-bite": {
+   "rows": [
+    {
+     "id": "NHES.1.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting warning signs from a normal bite and choosing to tell an adult and see a doctor identifies the signs of illness that a tick or mosquito bite can cause (TEKS HE.2.2.F; NHES 1.2.7).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "NHES.5.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the nutrient each food gives most and the healthier choice in each food group (whole grains, fresh fruit, baked instead of fried) identifies nutrients in the food groups and healthier choices (TEKS HE.2.6.A and HE.2.6.C; NHES 5.2.4).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:portions-of-each-food-group": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching each portion to the object it is about the size of and checking the answers about a healthy plate identifies portions of each food group (TEKS HE.2.6.B; NHES 7.2.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:food-allergy-reaction-signs": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting allergy signs from other feelings and choosing to tell an adult right away, while a grown-up gives epinephrine and calls 911 in a bad reaction, identifies the signs of a food allergy reaction and how to get help (TEKS HE.2.8.A; NHES 3.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:medicines-and-saying-no": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting prescription and over-the-counter medicines and choosing what to do when a friend offers a vape or a cleaner to sniff identifies the use of medicines, the harm of harmful substances and unsafe requests by friends (TEKS HE.2.14.A, HE.2.14.B and HE.2.16.A; NHES 4.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:positive-and-negative-stressors": {
+   "rows": [
+    {
+     "id": "NHES.2.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting positive and negative stressors and choosing the best answer about how each makes a child feel and whom to talk to identifies positive and negative stressors (TEKS HE.2.5.B; NHES 2.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Matching thoughts to the feelings they bring, choosing the healthy way to say a feeling and writing \"I feel ... when ... I need ...\" explains how thoughts affect feelings and expresses needs in a healthy way (TEKS HE.2.3.A and HE.2.3.C; NHES 4.2.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "NHES.4.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading the clues (crossed arms and a frown, wide eyes and a shaking voice), circling the feeling and choosing what to do identifies the feelings of others from verbal and nonverbal cues (TEKS HE.2.3.G; NHES 4.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting good-friend and not-good-friend acts, numbering the steps of fixing a friendship and choosing the best answer identifies the qualities of a friend and ways to keep and repair a friendship (TEKS HE.2.3.E and HE.2.3.H; NHES 4.2.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing the respectful way to say something and sorting acts of kindness to others and to oneself demonstrates respectful communication and kindness (TEKS HE.2.3.F and HE.2.4.A; NHES 4.2.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:learning-strategies": {
+   "rows": [
+    {
+     "id": "NHES.8.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading each problem of a classmate who needs more time, a quiet spot or help with English and checking the strategy that helps identifies strategies for different learning needs (TEKS HE.2.5.A; NHES 8.2.1, making requests).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting safe and unsafe situations with strangers and choosing what to do (say no, get away, tell; ask a store worker at the counter when lost) identifies unsafe situations and how to respond (TEKS HE.2.11.A; NHES 4.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:weapons-dont-touch-leave-tell": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbering the steps \"Stop, do not touch, leave, tell a trusted adult\", sorting safe and unsafe choices and choosing the best answer identifies what to do on finding a weapon (TEKS HE.2.11.B and HE.2.11.C; NHES 1.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:my-two-trusted-adults": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting who can be a trusted adult and when to call 911, and filling in a safety plan with a grown-up identifies two trusted adults as part of a personal safety plan (TEKS HE.2.11.D; NHES 3.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:online-safety-requests": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting safe and unsafe online requests and choosing what to do (do not answer, show a trusted adult) identifies unsafe online requests, asking an adult first and the harm of cyberbullying (TEKS HE.2.12.A, HE.2.12.B and HE.2.12.C; NHES 4.2.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting reporting and tattling and choosing the best answer when a child is hurt or bullied identifies the harm of bullying and the difference between reporting and tattling (TEKS HE.2.13.A and HE.2.13.B; NHES 3.2.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:where-to-get-health-information": {
+   "rows": [
+    {
+     "id": "NHES.3.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting reliable and unreliable sources and circling the best person to ask about a health question identifies reliable sources of health information (TEKS HE.3.2.B; NHES 3.5.2).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:diseases-not-caused-by-germs": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting diseases caused by germs from those that are not and choosing the best answer about catching them identifies diseases not caused by germs (TEKS HE.3.2.F; NHES 1.5.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:tick-check": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Numbering the steps of a tick check, sorting the places where ticks hide and choosing to get an adult describes how to check for ticks and get help to remove them (TEKS HE.3.2.G; NHES 1.5.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:your-growing-brain": {
+   "rows": [
+    {
+     "id": "NHES.7.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what helps and what hurts the brain and choosing the best answer about practice making connections stronger explains how the brain grows and how to keep it healthy (TEKS HE.3.3.C; NHES 7.5.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:when-stress-helps": {
+   "rows": [
+    {
+     "id": "NHES.7.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the good outcome of stress in each story and choosing the best answer about long stress identifies the positive outcomes of stress (TEKS HE.3.5.C; NHES 7.5.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:medicine-use-and-misuse": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting proper use and misuse of medicine and circling a harmful effect of each substance explains the proper use of medicine and the harm of misuse and of alcohol, tobacco and other substances (TEKS HE.3.14.A and HE.3.14.B; NHES 1.5.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:friends-pressure-say-no": {
+   "rows": [
+    {
+     "id": "NHES.2.5.2",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting positive and negative influences of friends and choosing what to say when pushed toward alcohol or drugs describes how friends influence decisions and demonstrates refusal and reporting (TEKS HE.3.17.A and HE.3.17.B; NHES 2.5.2 and 4.5.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:healthy-unhealthy-friendships": {
+   "rows": [
+    {
+     "id": "NHES.4.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting healthy and unhealthy friendships and choosing the best answer for each problem describes the qualities of healthy and unhealthy friendships (TEKS HE.3.3.E; NHES 4.5.4).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what shows acceptance and checking how to support each classmate describes ways to support peers with different learning needs and to show acceptance of differences (TEKS HE.3.5.B and HE.3.5.E; NHES 4.5.3 and 4.5.7).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:safe-places-walk-away-tell": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting safe and unsafe places and choosing what to do (walk away from a fight, never touch a weapon, tell whom) identifies safe and unsafe places and situations and how to respond and tell (TEKS HE.3.11.A, HE.3.11.B and HE.3.11.C; NHES 1.5.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:my-personal-safety-plan": {
+   "rows": [
+    {
+     "id": "NHES.3.5.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting what belongs in a safety plan and whom it may be shared with, numbering the parts of an address and completing the plan with a parent develops a personal safety plan (TEKS HE.3.11.D; NHES 3.5.1).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:every-child-deserves-care": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting needs and wants, telling a worrying secret from a happy surprise and choosing to tell a trusted adult and keep telling identifies that every child deserves care and how to get help when needs are not met (TEKS HE.3.13.C; NHES 4.5.3).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:nutrients-and-fats": {
+   "rows": [
+    {
+     "id": "NHES.5.5.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the job of each nutrient, sorting saturated and unsaturated fats and writing a healthier swap explains the functions of nutrients and the difference between saturated and unsaturated fats (TEKS HE.3.6.A and HE.3.6.D; NHES 5.5.4).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:read-the-label": {
+   "rows": [
+    {
+     "id": "NHES.1.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading labels to find the grams of added sugar and the allergens in the \"Contains\" line, and choosing the best answer, uses the label to identify added sugars and food allergens (TEKS HE.3.6.C and HE.3.8.A; NHES 1.5.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:body-systems-and-saying-no": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches"
+    },
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling the body system each substance harms most and numbering the refusal steps (say no, give a reason, suggest something else, walk away, tell) identifies the harm of substances to body systems and demonstrates refusal skills (TEKS HE.3.8.B; NHES 1.5.3 and 4.5.5).",
+   "review": "curr-en TX1 2026-12-15"
+  },
+  "3:media-safety": {
+   "rows": [
+    {
+     "id": "NHES.7.5.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-882 sorts what is okay to share online and what to keep private (full name, address, school, passwords, photos, where you are) and what to do when something online feels wrong: tell a trusted adult. That demonstrates a practice that supports health and safety (NHES 7.5.2; Texas HE.3.12.A, HE.3.12.C and HE.3.12.D).",
+   "review": "curr-en TX1 2026-12-15"
   }
  }
 }

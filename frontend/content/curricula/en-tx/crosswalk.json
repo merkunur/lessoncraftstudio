@@ -192,6 +192,10 @@
    ],
    "by": "authored"
   },
+  "K:count-and-mark": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:colour-by-number": {
    "rows": [
     {
@@ -3215,6 +3219,14 @@
    "by": "authored"
   },
   "K:author-illustrator-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:whole-body-listening": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:listen-and-follow-directions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -8609,6 +8621,10 @@
    ],
    "by": "authored"
   },
+  "K:predict-and-observe": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animal-groups-homes": {
    "rows": [
     {
@@ -10674,6 +10690,10 @@
    ],
    "by": "authored"
   },
+  "3:fair-test-a-model": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:flower-parts": {
    "rows": [
     {
@@ -11813,6 +11833,21 @@
    ],
    "by": "authored"
   },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "SS.1.17.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "1:festivals-of-the-year": {
    "rows": [
     {
@@ -12093,21 +12128,6 @@
    ],
    "by": "authored"
   },
-  "1:my-timeline": {
-   "rows": [
-    {
-     "id": "SS.1.17.A",
-     "rel": "teaches",
-     "grade": "1"
-    },
-    {
-     "id": "SS.K.14.A",
-     "rel": "teaches",
-     "grade": "K"
-    }
-   ],
-   "by": "authored"
-  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -12226,6 +12246,14 @@
      "grade": "2"
     }
    ],
+   "by": "authored"
+  },
+  "2:places-and-ways-of-life": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:how-things-move": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "2:class-agreement": {
@@ -12760,6 +12788,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:map-and-photos": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:changing-laws": {
    "rows": [
     {
@@ -13176,10 +13208,40 @@
    ],
    "by": "authored"
   },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "HE.K.8.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "HE.K.10.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:hygiene-habits": {
    "rows": [
     {
      "id": "HE.K.2.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "HE.K.2.D",
      "rel": "teaches",
      "grade": "K"
     }
@@ -13225,6 +13287,30 @@
     },
     {
      "id": "HE.K.2.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "HE.K.10.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "HE.K.13.B",
      "rel": "teaches",
      "grade": "K"
     }
@@ -13286,6 +13372,16 @@
    ],
    "by": "authored"
   },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "HE.K.3.D",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:space-bubble": {
    "rows": [
     {
@@ -13306,10 +13402,55 @@
    ],
    "by": "authored"
   },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "HE.K.12.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "HE.K.12.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "HE.K.12.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
   "K:healthy-food": {
    "rows": [
     {
      "id": "HE.K.6.D",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "HE.K.6.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "HE.K.6.B",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "authored"
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "HE.K.7.A",
      "rel": "teaches",
      "grade": "K"
     }
@@ -13366,6 +13507,16 @@
    ],
    "by": "authored"
   },
+  "1:where-biting-bugs-are": {
+   "rows": [
+    {
+     "id": "HE.1.2.D",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:ask-a-grown-up": {
    "rows": [
     {
@@ -13387,6 +13538,21 @@
      "id": "HE.2.13.C",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:medicine-safety": {
+   "rows": [
+    {
+     "id": "HE.1.14.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.14.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -13456,6 +13622,16 @@
    ],
    "by": "authored"
   },
+  "1:grown-ups-phone-number": {
+   "rows": [
+    {
+     "id": "HE.1.10.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -13486,6 +13662,21 @@
    ],
    "by": "authored"
   },
+  "1:safe-or-unsafe-stay-away": {
+   "rows": [
+    {
+     "id": "HE.1.11.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.11.B",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
   "1:help-a-friend": {
    "rows": [
     {
@@ -13500,6 +13691,71 @@
     },
     {
      "id": "HE.1.3.D",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "HE.1.3.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.5.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.5.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "HE.1.3.E",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.3.H",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "HE.1.5.A",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:teasing-or-bullying": {
+   "rows": [
+    {
+     "id": "HE.1.13.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.13.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.13.C",
      "rel": "teaches",
      "grade": "1"
     }
@@ -13585,6 +13841,46 @@
    "rows": [
     {
      "id": "HE.1.6.C",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:vitamins-and-minerals": {
+   "rows": [
+    {
+     "id": "HE.1.6.A",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:portion-size": {
+   "rows": [
+    {
+     "id": "HE.1.6.B",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:find-the-added-sugar": {
+   "rows": [
+    {
+     "id": "HE.1.6.D",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
+   "by": "authored"
+  },
+  "1:common-food-allergies": {
+   "rows": [
+    {
+     "id": "HE.1.8.A",
      "rel": "teaches",
      "grade": "1"
     }
@@ -13711,6 +14007,71 @@
    ],
    "by": "authored"
   },
+  "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "HE.2.2.D",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:asthma-diabetes-epilepsy": {
+   "rows": [
+    {
+     "id": "HE.2.2.E",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "HE.2.6.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.6.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:portions-of-each-food-group": {
+   "rows": [
+    {
+     "id": "HE.2.6.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:food-allergy-reaction-signs": {
+   "rows": [
+    {
+     "id": "HE.2.8.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:positive-and-negative-stressors": {
+   "rows": [
+    {
+     "id": "HE.2.5.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:three-ways-healthy": {
    "rows": [
     {
@@ -13831,6 +14192,26 @@
    ],
    "by": "authored"
   },
+  "2:medicines-and-saying-no": {
+   "rows": [
+    {
+     "id": "HE.2.14.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.14.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.16.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:sun-heat-cold": {
    "rows": [
     {
@@ -13851,10 +14232,155 @@
    ],
    "by": "authored"
   },
+  "2:signs-after-a-bite": {
+   "rows": [
+    {
+     "id": "HE.2.2.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
   "2:health-poster": {
    "rows": [
     {
      "id": "HE.2.8.B",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "HE.2.3.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.3.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "HE.2.3.G",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "HE.2.3.E",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.3.H",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "HE.2.3.F",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.4.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:learning-strategies": {
+   "rows": [
+    {
+     "id": "HE.2.5.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:my-two-trusted-adults": {
+   "rows": [
+    {
+     "id": "HE.2.11.D",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "HE.2.11.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:online-safety-requests": {
+   "rows": [
+    {
+     "id": "HE.2.12.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.12.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.12.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:weapons-dont-touch-leave-tell": {
+   "rows": [
+    {
+     "id": "HE.2.11.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.11.C",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "HE.2.13.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.2.13.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -13935,6 +14461,11 @@
      "id": "HE.2.12.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "HE.3.12.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -13975,6 +14506,36 @@
      "id": "HE.2.6.D",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:nutrients-and-fats": {
+   "rows": [
+    {
+     "id": "HE.3.6.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.6.D",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:read-the-label": {
+   "rows": [
+    {
+     "id": "HE.3.6.C",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.8.A",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -14110,6 +14671,56 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:where-to-get-health-information": {
+   "rows": [
+    {
+     "id": "HE.3.2.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:diseases-not-caused-by-germs": {
+   "rows": [
+    {
+     "id": "HE.3.2.F",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:tick-check": {
+   "rows": [
+    {
+     "id": "HE.3.2.G",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:your-growing-brain": {
+   "rows": [
+    {
+     "id": "HE.3.3.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:when-stress-helps": {
+   "rows": [
+    {
+     "id": "HE.3.5.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:supports-and-barriers": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -14188,6 +14799,111 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:healthy-unhealthy-friendships": {
+   "rows": [
+    {
+     "id": "HE.3.3.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "HE.3.5.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.5.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:my-personal-safety-plan": {
+   "rows": [
+    {
+     "id": "HE.3.11.D",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:safe-places-walk-away-tell": {
+   "rows": [
+    {
+     "id": "HE.3.11.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.11.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.11.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:every-child-deserves-care": {
+   "rows": [
+    {
+     "id": "HE.3.13.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:medicine-use-and-misuse": {
+   "rows": [
+    {
+     "id": "HE.3.14.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.14.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:body-systems-and-saying-no": {
+   "rows": [
+    {
+     "id": "HE.3.8.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
+  "3:friends-pressure-say-no": {
+   "rows": [
+    {
+     "id": "HE.3.17.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.17.B",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "authored"
+  },
   "3:kind-words-online": {
    "rows": [
     {
@@ -14223,6 +14939,10 @@
    "none": "Texas places this in its art TEKS, which this registry does not hold",
    "by": "authored"
   },
+  "K:turn-a-shape-into-a-picture": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:how-to-draw": {
    "none": "Texas places this in its art TEKS, which this registry does not hold",
    "by": "authored"
@@ -14251,6 +14971,10 @@
   },
   "K:spot-the-difference": {
    "none": "spot the difference is not in the mathematics TEKS",
+   "by": "authored"
+  },
+  "K:what-is-missing": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:matrix-logic": {
@@ -14348,6 +15072,10 @@
      "grade": "1"
     }
    ],
+   "by": "authored"
+  },
+  "K:plan-do-review": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   }
  }

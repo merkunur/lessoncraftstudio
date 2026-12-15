@@ -53,6 +53,9 @@
  *                   and a placement check: not the same print (text, pictures, answer), not the same task of the same
  *                   worksheet type (its fingerprint), not the same word answer of the same type, not the same text read
  *                   (the last two: forms.<A|B>.more, hashed, written by build-checks.js)
+ *   T20 part line   (2026-12-15) every part of an English check whose worksheet type gives cards from the en-check-items
+ *                   files has its own direction in scripts/assessments/lists/en.json `instruction` (else the part prints
+ *                   the worksheet's page direction, which names tasks the cards do not ask)
  *   (T8: the strings of the checks of the year — keys year…, tpYear… — are ENGLISH FIRST: a language without checks of
  *    the year does not need them; a language with them needs every one)
  *   (T1 counts the writing part as a part: two cut parts and a writing part are three)
@@ -123,6 +126,14 @@ function load() {
     const bp = path.join(__dirname, 'placement', loc + '.json'), ut = path.join(__dirname, 'year', 'unit-tasks.' + loc + '.json');
     d[loc].placeBlueprint = fs.existsSync(bp) ? readJson(bp) : { checks: [] };
     if (d[loc].unitTasks === undefined) d[loc].unitTasks = fs.existsSync(ut) ? readJson(ut).units : null;
+  }
+  // (T20) the card types of English and the part directions of its checks
+  if (d.en) {
+    const SH = path.join(__dirname, '..', 'worksheet-gen', 'types', '_shared');
+    d.en.cardTypes = new Set();
+    for (const f of fs.readdirSync(SH).filter((x) => /^en-check-items-[a-z0-9]+\.js$/.test(x))) { const m = require(path.join(SH, f)); Object.keys(m.items || m).forEach((t) => d.en.cardTypes.add(t)); }
+    const lf = path.join(__dirname, 'lists', 'en.json');
+    d.en.partLines = fs.existsSync(lf) ? (readJson(lf).instruction || {}) : {};
   }
   return d;
 }
@@ -396,6 +407,8 @@ function run(d) {
     const noSubject = (k) => { const m = /^(?:yearSubject_|yearLeadEntry_|yearPageMetaTitle_|yearMeta_(?:K|\d)_)([a-z]+)$/.exec(k); return !!m && !(L.plans || []).some((q) => q.subject === m[1]); };
     for (const k of Object.keys(d._en)) if (!L.ui[k] && !(ENGLISH_FIRST(k) && !L.year && !L.placement) && !noGrade(k) && !noSubject(k)) fail('T8', loc + ' ui.' + k + ' is missing');
     // (Stage C-2) T11: the checks of the year of a language that has them
+    // (T20) a card part of an English check has its own direction
+    if (L.cardTypes) for (const c of [...(L.checks || []), ...(L.year || []), ...(L.placement || [])]) for (const p of (c.parts || c.steps || [])) for (const t of [p.type, ...(p.types || [])].filter(Boolean)) if (L.cardTypes.has(t) && !L.partLines[t]) fail('T20', loc + ' check ' + (c.unit || c.id) + ' part ' + (p.part || p.step || '?') + ': the card type ' + t + ' has no direction in scripts/assessments/lists/en.json');
     if (L.year) yearFails(loc, L, fail);
     // (Stage C-3) T16-T18: the placement checks of a language that has them
     if (L.placement) placementFails(loc, L, fail);
@@ -543,6 +556,8 @@ const POISONS = [
   ['a German file of checks of the year without their strings', 'T8', (d) => { if (d.de) { d.de.year = d.de.year || []; delete d.de.ui.yearPageLead; } else delete d.en.ui.tpGridLead; }],
   // (2026-12-09) a language that has a plan of science must have the words of the science checks of the year
   ['a language with a science plan without the words of its science checks of the year', 'T8', (d) => { if (d.de) d.de.plans = (d.de.plans || []).concat([{ subject: 'science', grade: '1' }]); else delete d.en.ui.tpGridLead; }],
+  // (2026-12-15) a card type of a check without its own part direction
+  ['a card type of a check without its part direction', 'T20', (d) => { const t = d.en.checks.flatMap((c) => c.parts.map((p) => p.type)).find((x) => d.en.cardTypes.has(x)); delete d.en.partLines[t]; }],
 ];
 // (Wave 4) the control of each case of T10 (and of the writing part's count in T1): a change that is right must pass
 const CONTROLS = [

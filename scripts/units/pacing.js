@@ -28,18 +28,26 @@
  */
 'use strict';
 const UNIT_END_DAYS = 3;
-function lessonDays(grade, lesson) {
+// English health (2026-12-15, Texas batch TX1): a K-3 health lesson is ONE period (30-45 minutes: the box read aloud,
+// the page, the talk routine), and health has two periods a week. The Texas Health Education TEKS (84 more lines) made
+// the grades carry 21 to 45 health lessons; at two sessions a lesson and one a week they ran 51 to 108 weeks. One
+// session a lesson, two a week (the 40-50 hours a year the national health-education guidance asks for in K-3) brings
+// them to 15-32 weeks. An investigation or writing lesson keeps its three sessions.
+const ONE_SESSION_LESSON = new Set(['en:health']);
+function lessonDays(grade, lesson, ctx) {
+  if (ctx && ONE_SESSION_LESSON.has(ctx.loc + ':' + ctx.subject) && lesson.writeDays !== 3 && lesson.investigateDays !== 3) return 1;
   if (String(grade) === 'K' || String(grade) === 'P') return 2;
   const levels = (lesson.paper || []).some((p) => p.easy || p.hard);
   if (lesson.writeDays === 3 || lesson.investigateDays === 3) return 3;
   return lesson.tool && levels && lesson.exit && lesson.maker ? 3 : 2;
 }
-const unitDays = (grade, lessons) => lessons.reduce((n, l) => n + lessonDays(grade, l), 0) + UNIT_END_DAYS;
+const unitDays = (grade, lessons, ctx) => lessons.reduce((n, l) => n + lessonDays(grade, l, ctx), 0) + UNIT_END_DAYS;
 // The content areas (Stage D, 2026-11-23) have fewer sessions a week than the daily blocks: science 3, social studies 2,
 // health 1, in every grade (the year designs' `pacing.daysPerWeek`, scripts/units/year/design.en.<subject>.json,
 // read by one US teacher-reviewer per subject). A lesson is still two sessions, and a unit still ends with three.
 // German Sachunterricht (2026-12-08): three sessions a week in Klasse 1 to 3 (design.de.sachunterricht.json pacing).
 const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 };
+// English health: two periods a week (2026-12-15, see ONE_SESSION_LESSON above).
 // English Grade 3 social studies (2026-12-14): three sessions a week. The site's last grade carries the whole C3 3-5
 // band (economics and historical sources included: the curriculum triage of 2026-12-14), which two sessions cannot
 // hold in a school year (design.en.social.json pacing, grade "3").
@@ -50,13 +58,13 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // and 41 weeks, longer than a school year.
 // Grades 2 and 3 (2026-12-15, curriculum batch T3): the same 90-120 minute block, one double day a week (6 sessions);
 // without it the two plans ran 36 and 34 weeks, now 30 each.
-const GRADE_SESSIONS = { 'en:social:3': 3, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6 };
+const GRADE_SESSIONS = { 'en:health:K': 2, 'en:health:1': 2, 'en:health:2': 2, 'en:health:3': 2, 'en:social:3': 3, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];
   return ctx && ctx.loc === 'sv' && ctx.subject === 'math' && String(grade) === 'K' ? 3 : 5;
 };
-const unitWeeks = (grade, lessons, ctx) => Math.max(1, Math.round(unitDays(grade, lessons) / sessionsAWeek(grade, ctx)));
+const unitWeeks = (grade, lessons, ctx) => Math.max(1, Math.round(unitDays(grade, lessons, ctx) / sessionsAWeek(grade, ctx)));
 // A PRESCHOOL THEME unit (Stage D-4, 2026-11-25; plan decision 5) is a theme WEEK, or two: its four lessons (literacy,
 // math, science and our world, fine motor and art) are daily blocks that run every day of the week, and the unit has
 // no end days (a preschool theme has no unit check; the teacher keeps the observation checklist during the week).

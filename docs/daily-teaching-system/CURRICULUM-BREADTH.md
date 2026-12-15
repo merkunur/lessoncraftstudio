@@ -9,21 +9,21 @@ TAUGHT = a live lesson's teaching point `teaches` the objective (crosswalk); NEA
 "mapped" = objectives the crosswalk links to ANY teaching point (an objective no point is mapped to needs a crosswalk
 row or a new teaching point before a lesson can teach it).
 
-## en — 167 units, 932 lessons
+## en — 175 units, 1002 lessons
 
 | registry / framework | subject | owed | units | objectives (P-3) | taught | near | ruled out | open | mapped |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|
-| en / elof-preschool | preschool | yes | yes | 59 | 47 (80 %) | 1 | 4 | 7 | 48 |
-| en / ccss-math | math | yes | yes | 107 | 106 (99 %) | 1 | 0 | 0 | 107 |
+| en / elof-preschool | preschool | yes | yes | 59 | 55 (93 %) | 0 | 4 | 0 | 55 |
+| en / ccss-math | math | yes | yes | 107 | 107 (100 %) | 0 | 0 | 0 | 107 |
 | en / ccss-ela | ela | yes | yes | 278 | 261 (94 %) | 0 | 17 | 0 | 261 |
-| en / ngss | science | yes | yes | 51 | 50 (98 %) | 1 | 0 | 0 | 51 |
-| en / c3 | social | yes | yes | 103 | 83 (81 %) | 4 | 16 | 0 | 87 |
-| en / nhes | health | yes | yes | 72 | 68 (94 %) | 1 | 3 | 0 | 69 |
+| en / ngss | science | yes | yes | 51 | 51 (100 %) | 0 | 0 | 0 | 51 |
+| en / c3 | social | yes | yes | 103 | 87 (84 %) | 0 | 16 | 0 | 87 |
+| en / nhes | health | yes | yes | 72 | 70 (97 %) | 0 | 2 | 0 | 70 |
 | en-tx / teks-math | math | yes | yes | 187 | 142 (76 %) | 11 | 0 | 34 | 164 |
 | en-tx / teks-elar | ela | yes | yes | 345 | 236 (68 %) | 15 | 5 | 89 | 278 |
 | en-tx / teks-science | science | yes | yes | 169 | 115 (68 %) | 10 | 0 | 44 | 138 |
 | en-tx / teks-social-studies | social | yes | yes | 177 | 117 (66 %) | 8 | 0 | 52 | 139 |
-| en-tx / teks-health | health | yes | yes | 152 | 67 (44 %) | 3 | 0 | 82 | 82 |
+| en-tx / teks-health | health | yes | yes | 152 | 151 (99 %) | 0 | 0 | 1 | 152 |
 
 ## de — 77 units, 443 lessons
 
@@ -41,7 +41,7 @@ row or a new teaching point before a lesson can teach it).
 | de-sn / lp-sn-mathematik | math | yes | yes | 164 | 80 (49 %) | 9 | 0 | 75 | 102 |
 | de-sn / lp-sn-sachunterricht | science-social | yes | yes | 92 | 26 (28 %) | 9 | 0 | 57 | 42 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/70, K math 0/58, K world 0/63, 1-3 world 103/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): K literacy 0/70, K math 0/59, K world 0/73, 1-3 world 103/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## sv — 65 units, 407 lessons
 
@@ -56,7 +56,7 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | sv / lgr22-idrott | health | yes | **NO** | 10 | 1 (10 %) | 0 | 0 | 9 | 1 |
 | sv / lgr22-bild | arts | no | **NO** | 9 | 0 (0 %) | 0 | 0 | 9 | 2 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 35/70, K math 34/58, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): K literacy 35/70, K math 34/59, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## fr — 46 units, 280 lessons
 
@@ -69,7 +69,7 @@ Breadth against English, short (lessons in band and subject group): K literacy 3
 | fr / programme-2026-histoire-geographie-cycle2 | social | yes | **NO** | 86 | 1 (1 %) | 0 | 0 | 85 | 19 |
 | fr / programme-2020-questionner-le-monde | science | yes | **NO** | 45 | 0 (0 %) | 0 | 0 | 45 | 21 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 4/6
 
 ## no — 42 units, 275 lessons
 
@@ -82,7 +82,7 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | no / lk20-mat-og-helse | health | yes | **NO** | 9 | 0 (0 %) | 1 | 0 | 8 | 4 |
 | no / lk20-kunst-og-handverk | arts | no | **NO** | 19 | 0 (0 %) | 0 | 0 | 19 | 1 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 4/6
 
 ## nl — 47 units, 296 lessons
 
@@ -93,7 +93,7 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | nl / kerndoelen-2006-orientatie | science-social | yes | **NO** | 20 | 1 (5 %) | 0 | 0 | 19 | 12 |
 | nl / kerndoelen-2006-kunstzinnige-orientatie | arts | no | **NO** | 3 | 0 (0 %) | 0 | 0 | 3 | 1 |
 
-Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 4/6
+Breadth against English, short (lessons in band and subject group): K literacy 0/70, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 4/6
 
 ## fi — 0 units, 0 lessons
 
@@ -104,7 +104,7 @@ Breadth against English, short (lessons in band and subject group): K literacy 0
 | fi / ops2014-ymparistooppi | science-social | yes | **NO** | 46 | 0 (0 %) | 0 | 0 | 46 | 21 |
 | fi / ops2014-kuvataide | arts | no | **NO** | 28 | 0 (0 %) | 0 | 0 | 28 | 2 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/58, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/59, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## da — 0 units, 0 lessons
 
@@ -119,7 +119,7 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 | da / faelles-maal-faerdselslaere | health | yes | **NO** | 2 | 0 (0 %) | 0 | 0 | 2 | 1 |
 | da / faelles-maal-sundhed | health | yes | **NO** | 2 | 0 (0 %) | 0 | 0 | 2 | 2 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/58, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/59, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## it — 0 units, 0 lessons
 
@@ -133,7 +133,7 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 | it / indicazioni-2012-arte-e-immagine | arts | no | **NO** | 0 | 0 (—) | 0 | 0 | 0 | 0 |
 | it / indicazioni-2012-tecnologia | science | yes | **NO** | 0 | 0 (—) | 0 | 0 | 0 | 0 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/58, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/59, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## es — 0 units, 0 lessons
 
@@ -144,7 +144,7 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 | es / nem-etica-naturaleza-y-sociedades | social | yes | **NO** | 178 | 0 (0 %) | 0 | 0 | 178 | 11 |
 | es / nem-de-lo-humano-y-lo-comunitario | health | yes | **NO** | 176 | 0 (0 %) | 0 | 0 | 176 | 14 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/58, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/59, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 
 ## pt — 0 units, 0 lessons
 
@@ -158,5 +158,5 @@ Breadth against English, short (lessons in band and subject group): 1-3 math 0/1
 | pt / bncc-historia | social | yes | **NO** | 31 | 0 (0 %) | 0 | 0 | 31 | 3 |
 | pt / bncc-arte | arts | no | **NO** | 26 | 0 (0 %) | 0 | 0 | 26 | 3 |
 
-Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/58, 1-3 literacy 0/213, K world 0/63, 1-3 world 0/211, P theme 0/133, K thinking 0/6, 1-3 thinking 0/14
+Breadth against English, short (lessons in band and subject group): 1-3 math 0/164, K literacy 0/70, K math 0/59, 1-3 literacy 0/213, K world 0/73, 1-3 world 0/262, P theme 0/141, K thinking 0/6, 1-3 thinking 0/14
 

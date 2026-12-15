@@ -8825,5 +8825,281 @@
   "G3-840": {
     "title": "Use a Root Word You Know to Read a New Word",
     "instruction": "Write the root word inside each bold word. Then check what the bold word means."
+  },
+  "K-768": {
+    "title": "What Is Missing? Remember the Baking Pictures",
+    "instruction": "Look at the four pictures and remember them. Fold the top under. Which picture is gone? Circle it."
+  },
+  "K-769": {
+    "title": "My Plan for Center Time: Plan, Do, Review",
+    "instruction": "Circle where you will play and draw your plan. After you play, circle one: did you do your plan? Tell a friend."
+  },
+  "K-770": {
+    "title": "What Could It Be? Turn a Shape Into a Picture",
+    "instruction": "Turn each of the four shapes into a picture of your own. Tell your teacher what each one is."
+  },
+  "K-771": {
+    "title": "My Bean Journal: I Think, I See, I Found Out",
+    "instruction": "Circle what you think will happen. Draw the bean on day 1, day 5, and day 10. Tell what you found out."
+  },
+  "K-772": {
+    "title": "Count and Mark: One Number for Each",
+    "instruction": "Count each group: write one number in each box, never skipping one or counting one twice. Circle the last number and write how many."
+  },
+  "K-773": {
+    "title": "What Makes a Grown-Up Trusted?",
+    "instruction": "Listen to each line. Does a trusted grown-up do this? Circle a face. Draw one of your trusted grown-ups."
+  },
+  "K-774": {
+    "title": "Whole-Body Listening at Story Time",
+    "instruction": "Circle each child who is listening with the whole body. After the story, color the star if you listened."
+  },
+  "K-775": {
+    "title": "Listen and Color: Clothes",
+    "instruction": "Listen to two steps at a time: big or small, which color, a line under or a circle around. Do both steps."
+  },
+  "K-776": {
+    "title": "Describe and Find: Zoo Animals",
+    "instruction": "Tell your friend about your secret animal: color, size, body, how it moves. Add a detail if your friend is not sure."
+  },
+  "G1-802": {
+    "title": "My Timeline: From Baby to First Grade",
+    "instruction": "Write 1 to 5 to put the pictures in time order. Circle which came first. Draw something you can do now."
+  },
+  "G2-777": {
+    "title": "Places Around the World and How People Live There",
+    "instruction": "Read the place cards. Write the letter of the place each sentence tells about."
+  },
+  "G2-778": {
+    "title": "How and Why People, Goods, and Ideas Move",
+    "instruction": "Circle what moves (people, goods, or ideas) and how it travels. Check why it moves."
+  },
+  "G3-841": {
+    "title": "A Fair Test: Make Our Model House Stand Up to Wind",
+    "instruction": "Check if each test is fair. Read the class data: what failed first, and which change fixed it? Plan your next change."
+  },
+  "G3-842": {
+    "title": "Map and Photos: Why Each Place Looks That Way",
+    "instruction": "Write the letter of each photo’s spot on the map. Then check why the place looks that way."
+  },
+  "K-800": {
+    "title": "Bug Bites and Head Lice: Keep Them Away",
+    "instruction": "Listen to the box. Circle the right picture for each question."
+  },
+  "K-801": {
+    "title": "Water and Just-Right Portions",
+    "instruction": "Listen to the box. Circle the right picture for each question."
+  },
+  "K-802": {
+    "title": "Food Allergies: Keep Friends Safe",
+    "instruction": "Listen to the box. Circle the food each child must not eat."
+  },
+  "K-803": {
+    "title": "Safety Gear: Seat Belt, Booster Seat and Helmet",
+    "instruction": "Listen to the box. Circle the right picture for each question."
+  },
+  "K-804": {
+    "title": "Safe Places to Play",
+    "instruction": "Listen to the box. Circle the safe place to play."
+  },
+  "K-805": {
+    "title": "My Safety Card: My Home Address",
+    "instruction": "Listen to the box. Circle the right pictures. Fill in your card with a grown-up."
+  },
+  "K-806": {
+    "title": "Keep Away From Things That Harm the Body",
+    "instruction": "Listen to the box. Circle the right pictures and a face for each card."
+  },
+  "K-807": {
+    "title": "Making a New Friend",
+    "instruction": "Listen to the box. Circle the face. Then circle a face for each card."
+  },
+  "K-808": {
+    "title": "Bullying: Say Stop, Help and Tell",
+    "instruction": "Listen to the box. Circle a face: does it help or hurt?"
+  },
+  "G1-830": {
+    "title": "Ticks, Mosquitoes and Lice: Where They Are, How to Avoid Them",
+    "instruction": "Read the box. Sort the cards by bug. Then solve the problem."
+  },
+  "G1-831": {
+    "title": "What Foods Give Us: Vitamins and Minerals",
+    "instruction": "Read the box. Circle the food group of each food."
+  },
+  "G1-832": {
+    "title": "How Big Is a Portion? Compare It to Things You Know",
+    "instruction": "Read the box. Circle the thing each portion is about the size of."
+  },
+  "G1-833": {
+    "title": "Find the Added Sugar",
+    "instruction": "Read the box. Circle added sugar or no added sugar for each food."
+  },
+  "G1-834": {
+    "title": "Common Food Allergies: Know Them, Respect Friends",
+    "instruction": "Read the box. Circle the food that often causes a food allergy."
+  },
+  "G1-835": {
+    "title": "Big Feelings and Stress: Good Stress, Hard Stress",
+    "instruction": "Read the box. Circle good stress or hard stress for each card."
+  },
+  "G1-836": {
+    "title": "Making Friends and Solving Conflicts",
+    "instruction": "Read the box. Circle what helps or hurts a friendship."
+  },
+  "G1-837": {
+    "title": "Different Ways to Learn: Helpful or Hurtful?",
+    "instruction": "Read the box. Circle helpful or hurtful for each card."
+  },
+  "G1-838": {
+    "title": "Teasing, Joking, Playing or Bullying?",
+    "instruction": "Read the box. Circle playing or joking, teasing, or bullying for each card."
+  },
+  "G1-839": {
+    "title": "My Safety Card: A Grown-Up’s Phone Number",
+    "instruction": "Read the box. Find the phone number. Fill in your card with a grown-up."
+  },
+  "G1-840": {
+    "title": "Safe or Unsafe? Stay Away and Tell",
+    "instruction": "Read the box. Circle safe or unsafe for each place."
+  },
+  "G1-841": {
+    "title": "Medicine Safety and Harmful Things",
+    "instruction": "Read the box. Sort the medicines. Then circle safe or not safe."
+  },
+  "G2-800": {
+    "title": "How Germs Spread and How Vaccines Help",
+    "instruction": "Read the box. Does it spread germs or stop germs? Circle one."
+  },
+  "G2-801": {
+    "title": "Asthma, Diabetes and Epilepsy: Signs to Know",
+    "instruction": "Read the box. Which illness is it? Circle one for each card."
+  },
+  "G2-802": {
+    "title": "Ticks and Mosquitoes: Signs of Illness After a Bite",
+    "instruction": "Read the box. Warning sign or normal bite? Circle one."
+  },
+  "G2-803": {
+    "title": "Food Groups: Nutrients and the Healthier Choice",
+    "instruction": "Read the box. Circle the nutrient each food gives you most."
+  },
+  "G2-804": {
+    "title": "Portions of Each Food Group",
+    "instruction": "Read the box. Circle the object each portion is about the size of."
+  },
+  "G2-805": {
+    "title": "Signs of a Food Allergy Reaction",
+    "instruction": "Read the box. Is it an allergy sign? Circle one for each card."
+  },
+  "G2-806": {
+    "title": "Medicines and Harmful Substances: Say No",
+    "instruction": "Read the box. Sort the medicines. Then check what to do."
+  },
+  "G2-807": {
+    "title": "Stress: Positive and Negative Stressors",
+    "instruction": "Read the box. Positive or negative stressor? Circle one."
+  },
+  "G2-808": {
+    "title": "Thoughts, Feelings and Saying What I Need",
+    "instruction": "Read the box. Which feeling does each thought bring? Circle one."
+  },
+  "G2-809": {
+    "title": "Reading Feelings: Face, Body and Words",
+    "instruction": "Read the box and the clues. Circle how each person feels."
+  },
+  "G2-810": {
+    "title": "Good Friends and Fixing a Friendship",
+    "instruction": "Read the box. Circle a good friend or not a good friend."
+  },
+  "G2-811": {
+    "title": "Respectful Words and Kindness",
+    "instruction": "Read the box. Kind to others or kind to myself? Circle one."
+  },
+  "G2-812": {
+    "title": "Different Learning Needs: Strategies That Help",
+    "instruction": "Read the box. Check the strategy that helps."
+  },
+  "G2-813": {
+    "title": "Strangers and Unsafe Situations",
+    "instruction": "Read the box. Safe or unsafe? Circle one for each card."
+  },
+  "G2-814": {
+    "title": "Weapons: Don’t Touch, Leave, Tell",
+    "instruction": "Read the box. Number the steps. Then sort the choices."
+  },
+  "G2-815": {
+    "title": "My Safety Plan: Two Trusted Adults",
+    "instruction": "Read the box. Sort the cards. Fill in your plan with a grown-up."
+  },
+  "G2-816": {
+    "title": "Online Safety: Unsafe Requests and Asking an Adult",
+    "instruction": "Read the box. Safe or unsafe request? Circle one."
+  },
+  "G2-817": {
+    "title": "Bullying: Its Harm, and Reporting or Tattling",
+    "instruction": "Read the box. Reporting or tattling? Circle one for each card."
+  },
+  "G3-870": {
+    "title": "Where to Get Health Information",
+    "instruction": "Read the box. Is each source reliable? Circle one."
+  },
+  "G3-871": {
+    "title": "Diseases Not Caused by Germs",
+    "instruction": "Read the box. Caused by germs or not? Circle one for each disease."
+  },
+  "G3-872": {
+    "title": "Check for Ticks and Get an Adult",
+    "instruction": "Read the box. Number the steps. Then sort the places."
+  },
+  "G3-873": {
+    "title": "Your Growing Brain: Keep It Healthy",
+    "instruction": "Read the box. Does it help or hurt your brain? Circle one."
+  },
+  "G3-874": {
+    "title": "When Stress Helps: Focus, Energy, Drive",
+    "instruction": "Read the box. Circle the good outcome of stress in each story."
+  },
+  "G3-875": {
+    "title": "Medicine: Proper Use and Misuse",
+    "instruction": "Read the box. Proper use or misuse? Circle one for each card."
+  },
+  "G3-876": {
+    "title": "Friends, Pressure and Saying No",
+    "instruction": "Read the box. Positive or negative influence? Circle one."
+  },
+  "G3-877": {
+    "title": "Healthy and Unhealthy Friendships",
+    "instruction": "Read the box. Healthy or unhealthy? Circle one for each friendship."
+  },
+  "G3-878": {
+    "title": "Support and Acceptance: Everyone Belongs",
+    "instruction": "Read the box. Does it show acceptance? Circle one."
+  },
+  "G3-879": {
+    "title": "Safe Places and Staying Safe: Walk Away and Tell",
+    "instruction": "Read the box. Safe or unsafe? Circle one for each place."
+  },
+  "G3-880": {
+    "title": "My Personal Safety Plan",
+    "instruction": "Read the box. Sort the cards. Then complete your plan with a parent or caregiver."
+  },
+  "G3-881": {
+    "title": "Every Child Deserves Care: Needs, Safety and Telling",
+    "instruction": "Read the box. Is it a need or a want? Circle one."
+  },
+  "G3-882": {
+    "title": "Safe Online: Keep Personal Information Private",
+    "instruction": "Read the box. Okay to share or keep private? Circle one."
+  },
+  "G3-883": {
+    "title": "Nutrients and Fats: What They Do",
+    "instruction": "Read the box. Circle the job of each nutrient."
+  },
+  "G3-884": {
+    "title": "Read the Label: Added Sugars and Allergens",
+    "instruction": "Read the box and the label. Answer the two questions."
+  },
+  "G3-885": {
+    "title": "Body Systems and Refusal Skills",
+    "instruction": "Read the box. Circle the body system each sentence tells about."
   }
 }

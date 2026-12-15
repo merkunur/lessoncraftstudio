@@ -43,6 +43,19 @@
    ],
    "words": []
   },
+  "2d-shapes-k371-3": {
+   "pictures": [
+    "bookshelf",
+    "cookie",
+    "door",
+    "envelope",
+    "frisbee",
+    "map",
+    "pizza",
+    "plate"
+   ],
+   "words": []
+  },
   "2d-shapes-k372": {
    "pictures": [],
    "words": [
@@ -2259,14 +2272,6 @@
    ],
    "words": []
   },
-  "comparing-groups-vehicles-k009": {
-   "pictures": [
-    "airplane",
-    "ferry",
-    "van"
-   ],
-   "words": []
-  },
   "comparing-numbers-k606": {
    "pictures": [],
    "words": []
@@ -2425,15 +2430,20 @@
    "pictures": [],
    "words": []
   },
+  "counting-frames-fruits-k018": {
+   "pictures": [
+    "apple",
+    "banana",
+    "cherry",
+    "watermelon"
+   ],
+   "words": []
+  },
   "counting-frames-k017": {
    "pictures": [],
    "words": []
   },
   "counting-frames-k451": {
-   "pictures": [],
-   "words": []
-  },
-  "counting-frames-k451-2": {
    "pictures": [],
    "words": []
   },
@@ -2525,6 +2535,14 @@
    ],
    "words": []
   },
+  "counting-pictures-hospital-k445-4": {
+   "pictures": [
+    "bed",
+    "cast",
+    "stethoscope"
+   ],
+   "words": []
+  },
   "counting-pictures-k070": {
    "pictures": [
     "moon",
@@ -2548,6 +2566,15 @@
     "mechanic",
     "pharmacist",
     "teacher"
+   ],
+   "words": []
+  },
+  "counting-pictures-shapes-k028": {
+   "pictures": [
+    "cylinder",
+    "heart",
+    "hexagon",
+    "moon"
    ],
    "words": []
   },
@@ -3756,6 +3783,10 @@
    "pictures": [],
    "words": []
   },
+  "family-g1385-2": {
+   "pictures": [],
+   "words": []
+  },
   "family-g1386": {
    "pictures": [],
    "words": []
@@ -3767,14 +3798,6 @@
     "pen",
     "play",
     "tablet"
-   ]
-  },
-  "family-g1658-2": {
-   "pictures": [],
-   "words": [
-    "pen",
-    "play",
-    "school bus"
    ]
   },
   "family-g2362": {
@@ -9890,6 +9913,12 @@
     "star"
    ]
   },
+  "maps-g2505-2": {
+   "pictures": [],
+   "words": [
+    "star"
+   ]
+  },
   "maps-g2618": {
    "pictures": [],
    "words": [
@@ -10939,10 +10968,6 @@
     "paper"
    ]
   },
-  "money-g2629": {
-   "pictures": [],
-   "words": []
-  },
   "money-k717": {
    "pictures": [
     "ball",
@@ -11674,12 +11699,6 @@
    ],
    "words": []
   },
-  "number-charts-forest-creatures-k019-5": {
-   "pictures": [
-    "weasel"
-   ],
-   "words": []
-  },
   "number-charts-fruits-g1123": {
    "pictures": [
     "blackberry"
@@ -11765,10 +11784,6 @@
    "words": []
   },
   "number-charts-k022": {
-   "pictures": [],
-   "words": []
-  },
-  "number-charts-k022-2": {
    "pictures": [],
    "words": []
   },
@@ -11981,6 +11996,10 @@
    "words": []
   },
   "number-tracing-k237-3-1": {
+   "pictures": [],
+   "words": []
+  },
+  "number-tracing-k237-4-2": {
    "pictures": [],
    "words": []
   },
@@ -17576,22 +17595,6 @@
    ],
    "words": [
     "vegetables"
-   ]
-  },
-  "science-sort-g1666": {
-   "pictures": [
-    "apple",
-    "banana",
-    "bread",
-    "kite"
-   ],
-   "words": [
-    "apples",
-    "bananas",
-    "bread",
-    "bus",
-    "kite",
-    "tooth"
    ]
   },
   "science-sort-g2616": {

@@ -20,10 +20,10 @@
    "metaDescription": "Kindergarten math standards checklist: each Common Core code with the lessons, worksheets, and activities that teach it, and the codes not yet covered.",
    "counts": {
     "objectives": 24,
-    "taught": 23,
-    "near": 1,
+    "taught": 24,
+    "near": 0,
     "open": 0,
-    "lessons": 56
+    "lessons": 55
    },
    "groups": [
     {
@@ -73,28 +73,28 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Fill in the missing numbers"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Connect the dots in order"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Before, after, and counting back"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Count on from a number"
         }
        ]
@@ -129,30 +129,22 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Count and write how many: up to 20"
         }
        ]
       },
       {
        "code": "K.CC.B.4.a",
-       "state": "near",
-       "text": "Children give each object exactly one partner by drawing a line, and say whether there are enough.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children count a group by touching each picture and writing its counting number in its box, one number for each, so that none is skipped or counted twice; the last number they say tells how many.",
        "lessons": [
         {
-         "unit": "counting-to-10-kindergarten-unit",
-         "unitTitle": "Counting to 10",
-         "unitGrade": "K",
-         "n": 1,
-         "title": "One for each"
-        },
-        {
-         "unit": "counting-to-10-kindergarten-unit",
-         "unitTitle": "Counting to 10",
+         "unit": "counting-in-order-to-20-kindergarten-unit",
+         "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
          "n": 2,
-         "title": "Touch and count"
+         "title": "Count and Mark: One Number for Each"
         }
        ]
       },
@@ -193,7 +185,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Before, after, and counting back"
         }
        ]
@@ -228,7 +220,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Count and write how many: up to 20"
         }
        ]
@@ -4888,7 +4880,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Count on from a number"
         }
        ]
@@ -4909,7 +4901,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Count and write how many: up to 20"
         },
         {
@@ -5033,28 +5025,28 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Fill in the missing numbers"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 4,
+         "n": 5,
          "title": "Connect the dots in order"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Before, after, and counting back"
         },
         {
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 6,
+         "n": 7,
          "title": "Count on from a number"
         }
        ]
@@ -5117,7 +5109,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 2,
+         "n": 3,
          "title": "Count and write how many: up to 20"
         },
         {
@@ -5173,7 +5165,7 @@
          "unit": "counting-in-order-to-20-kindergarten-unit",
          "unitTitle": "Counting in Order to 20",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "Before, after, and counting back"
         }
        ]
@@ -12101,8 +12093,8 @@
    "metaDescription": "3rd grade NGSS science standards checklist: each performance expectation by code, with the lessons and worksheets that teach it and any not covered yet.",
    "counts": {
     "objectives": 18,
-    "taught": 17,
-    "near": 1,
+    "taught": 18,
+    "near": 0,
     "open": 0,
     "lessons": 24
    },
@@ -12427,16 +12419,15 @@
       },
       {
        "code": "3-5-ETS1-3",
-       "state": "near",
-       "text": "Children plan a fair sink-or-float test that changes only one thing, keep everything else the same, run it, and write a lab report with their question, prediction, results, and conclusion.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children test a model house in the wind of a fan in a fair test (the same fan, distance, and speed; only the house changes), record the part that fails first, choose the one change that fixes it, and test again.",
        "lessons": [
         {
-         "unit": "forces-and-motion-grade-3-unit",
-         "unitTitle": "Forces and Motion",
+         "unit": "weather-and-climate-grade-3-unit",
+         "unitTitle": "Weather and Climate",
          "unitGrade": "3",
-         "n": 1,
-         "title": "A Fair Test: One Change at a Time"
+         "n": 7,
+         "title": "A Fair Test: Make Our Model House Stand Up to Wind"
         }
        ]
       }
@@ -12463,10 +12454,10 @@
    "metaDescription": "Social studies standards checklist for grades K-2: each C3 Framework indicator by code, with the lessons and worksheets that teach it and any not covered yet.",
    "counts": {
     "objectives": 48,
-    "taught": 45,
-    "near": 3,
+    "taught": 48,
+    "near": 0,
     "open": 0,
-    "lessons": 53
+    "lessons": 52
    },
    "groups": [
     {
@@ -12843,7 +12834,7 @@
          "unit": "communities-near-and-far-grade-2-social-studies-unit",
          "unitTitle": "Communities Near and Far",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Why Countries Trade"
         }
        ]
@@ -12857,7 +12848,7 @@
          "unit": "communities-near-and-far-grade-2-social-studies-unit",
          "unitTitle": "Communities Near and Far",
          "unitGrade": "2",
-         "n": 3,
+         "n": 4,
          "title": "Made Here, Sold There"
         }
        ]
@@ -12953,38 +12944,29 @@
       },
       {
        "code": "D2.Geo.6.K-2",
-       "state": "near",
-       "text": "Children look at pictures of traditions some families keep (a birthday, a Thanksgiving meal, Diwali lamps, a Lunar New Year visit), match each tradition to the thing that goes with it, and draw a tradition their own family keeps.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children find three places on a world map (Utqiaġvik, Alaska; Hilo, Hawaii; Oaxaca, Mexico), read about their land and weather and about homes, food, and celebrations there, and match each fact to its place.",
        "lessons": [
-        {
-         "unit": "my-family-kindergarten-social-studies-unit",
-         "unitTitle": "My Family",
-         "unitGrade": "K",
-         "n": 3,
-         "title": "Family Traditions"
-        },
         {
          "unit": "communities-near-and-far-grade-2-social-studies-unit",
          "unitTitle": "Communities Near and Far",
          "unitGrade": "2",
-         "n": 1,
-         "title": "Winter Traditions Families May Keep"
+         "n": 2,
+         "title": "Places Around the World and How People Live There"
         }
        ]
       },
       {
        "code": "D2.Geo.7.K-2",
-       "state": "near",
-       "text": "Children sort vehicles by where they travel (on land, on water, in the air) and things that can fly from things that cannot, and tell how people and the things we buy get from place to place.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children tell whether people, goods, or ideas move in a short story (a family moving for a new job, orange juice from Florida, news in a letter, a song online), how each one travels, and why it moves.",
        "lessons": [
         {
-         "unit": "maps-places-and-getting-around-kindergarten-social-studies-unit",
-         "unitTitle": "Maps, Places and Getting Around",
-         "unitGrade": "K",
-         "n": 3,
-         "title": "On Land, on Water, in the Air"
+         "unit": "communities-near-and-far-grade-2-social-studies-unit",
+         "unitTitle": "Communities Near and Far",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "How and Why People, Goods, and Ideas Move"
         }
        ]
       },
@@ -13039,7 +13021,7 @@
          "unit": "communities-near-and-far-grade-2-social-studies-unit",
          "unitTitle": "Communities Near and Far",
          "unitGrade": "2",
-         "n": 2,
+         "n": 3,
          "title": "Where Does It Come From?"
         }
        ]
@@ -13065,16 +13047,15 @@
      "items": [
       {
        "code": "D2.His.1.K-2",
-       "state": "near",
-       "text": "Children order family words from the oldest generation to the youngest, read clues to fill in a family tree, and draw a tree of people important to them.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children put five times of a child's life (a baby, first steps, a third birthday, preschool, first grade) in time order on a timeline from first to last, tell which came first, and make a timeline of their own life.",
        "lessons": [
         {
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 1,
-         "title": "Family Generations"
+         "n": 2,
+         "title": "My Timeline: From Baby to First Grade"
         }
        ]
       },
@@ -13094,7 +13075,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "School and Play Long Ago and Today"
         }
        ]
@@ -13122,7 +13103,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "School and Play Long Ago and Today"
         }
        ]
@@ -13164,7 +13145,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 3,
+         "n": 4,
          "title": "Ask Someone Older"
         }
        ]
@@ -13178,7 +13159,7 @@
          "unit": "families-long-ago-and-today-grade-1-social-studies-unit",
          "unitTitle": "Families Long Ago and Today",
          "unitGrade": "1",
-         "n": 2,
+         "n": 3,
          "title": "Clues in an Old Photograph"
         }
        ]
@@ -13248,8 +13229,8 @@
    "metaDescription": "Social studies standards checklist for grades 3-5: each C3 Framework indicator by code, with our 3rd grade lessons and worksheets, and those not covered yet.",
    "counts": {
     "objectives": 55,
-    "taught": 38,
-    "near": 1,
+    "taught": 39,
+    "near": 0,
     "open": 16,
     "lessons": 34
    },
@@ -13587,16 +13568,15 @@
       },
       {
        "code": "D2.Geo.2.3-5",
-       "state": "near",
-       "text": "Children locate the seven continents and five oceans on a world map and number them, then name the oceans that touch North America and the continent that lies south of Europe.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children use a world map with a key (the equator, mountains, oceans) to find where photos of a desert, a rain forest, a snowy mountain, and a coast were taken, and explain from the map why each place looks that way.",
        "lessons": [
         {
          "unit": "maps-of-our-world-and-our-state-grade-3-social-studies-unit",
          "unitTitle": "Maps of Our World and Our State",
          "unitGrade": "3",
-         "n": 1,
-         "title": "Continents and Oceans"
+         "n": 8,
+         "title": "Map and Photos: Why Each Place Looks That Way"
         }
        ]
       },
@@ -13864,10 +13844,10 @@
    "metaDescription": "Health education standards checklist for PreK-2: each National Health Education Standards indicator, with the lessons that teach it and those not covered yet.",
    "counts": {
     "objectives": 33,
-    "taught": 32,
-    "near": 1,
+    "taught": 33,
+    "near": 0,
     "open": 0,
-    "lessons": 34
+    "lessons": 73
    },
    "groups": [
     {
@@ -13917,22 +13897,22 @@
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 6,
+         "n": 3,
+         "title": "Bug Bites and Head Lice: Keep Them Away"
+        },
+        {
+         "unit": "healthy-and-safe-me-kindergarten-unit",
+         "unitTitle": "Healthy and Safe Me",
+         "unitGrade": "K",
+         "n": 9,
          "title": "Crossing the Street with a Grown-Up"
         },
         {
-         "unit": "staying-safe-and-getting-help-grade-1-unit",
-         "unitTitle": "Staying Safe and Getting Help",
-         "unitGrade": "1",
+         "unit": "keeping-safe-kindergarten-unit",
+         "unitTitle": "Keeping Safe: Me and My Friends",
+         "unitGrade": "K",
          "n": 2,
-         "title": "Road Signs on the Way to School"
-        },
-        {
-         "unit": "healthy-habits-and-healthy-food-grade-1-unit",
-         "unitTitle": "Healthy Habits and Healthy Food",
-         "unitGrade": "1",
-         "n": 4,
-         "title": "Brushing Teeth, Stopping Germs, and My Habit Chart"
+         "title": "Safety Gear: Seat Belt, Booster Seat and Helmet"
         }
        ]
       },
@@ -13941,6 +13921,13 @@
        "state": "taught",
        "text": "Children match each healthy habit to what it does (handwashing keeps germs away, brushing twice a day helps prevent cavities, sleep rests the body, active play strengthens the heart, sunscreen protects skin) and explain one habit in a full sentence.",
        "lessons": [
+        {
+         "unit": "whats-in-our-food-grade-1-unit",
+         "unitTitle": "What's in Our Food",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "What Foods Give Us: Vitamins and Minerals"
+        },
         {
          "unit": "healthy-choices-and-goals-grade-2-unit",
          "unitTitle": "Healthy Choices and Goals",
@@ -13959,7 +13946,7 @@
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 4,
+         "n": 6,
          "title": "Sleep and Play Help Me Grow"
         }
        ]
@@ -13984,11 +13971,25 @@
        "text": "Children sort situations into \"tell a grown-up and see the nurse, doctor, or dentist\" (a fever, a toothache or earache, a fall that hurts the next day) and \"a grown-up can help\" (a small scrape), and learn why checkups matter.",
        "lessons": [
         {
+         "unit": "healthy-body-and-mind-grade-2-unit",
+         "unitTitle": "Healthy Body and Mind",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Asthma, Diabetes and Epilepsy: Signs to Know"
+        },
+        {
          "unit": "healthy-choices-and-goals-grade-2-unit",
          "unitTitle": "Healthy Choices and Goals",
          "unitGrade": "2",
          "n": 6,
          "title": "When to See the Nurse, Doctor, or Dentist"
+        },
+        {
+         "unit": "safe-choices-and-caring-friends-grade-2-unit",
+         "unitTitle": "Safe Choices and Caring Friends",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Ticks and Mosquitoes: Signs of Illness After a Bite"
         }
        ]
       }
@@ -14016,6 +14017,13 @@
        "state": "taught",
        "text": "Children look at three pretend ads (a cereal, a soda, a fruit snack), find the trick each one uses (a cartoon character, a free prize, rainbow colors, \"everybody loves it\"), and tell if the ad says anything about health.",
        "lessons": [
+        {
+         "unit": "healthy-body-and-mind-grade-2-unit",
+         "unitTitle": "Healthy Body and Mind",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Stress: Positive and Negative Stressors"
+        },
         {
          "unit": "healthy-choices-and-goals-grade-2-unit",
          "unitTitle": "Healthy Choices and Goals",
@@ -14046,30 +14054,50 @@
      "items": [
       {
        "code": "3.2.1",
-       "state": "near",
-       "text": "Children name grown-ups who can help them (family grown-ups, the teacher, the school nurse, a doctor, a police officer, a firefighter), learn to always check first with their grown-up before going anywhere with anyone, and draw their own trusted grown-up.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children tell what a trusted grown-up does (keeps them safe, helps when they are hurt, sad, or scared, tells the truth, checks with their family) and what a trusted grown-up never asks, and name one of their own trusted grown-ups.",
        "lessons": [
         {
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 5,
-         "title": "Trusted Adults and Safe Places"
+         "n": 8,
+         "title": "What Makes a Grown-Up Trusted?"
         }
        ]
       },
       {
        "code": "3.2.2",
        "state": "taught",
-       "text": "Children practice getting out and staying out, crawling low under smoke, and stop, drop, and roll, tell what a smoke alarm sounds like, and learn to call 911 only in a real emergency, saying their name and address.",
+       "text": "Children say the parts of their home address in order (house number, street, town, state), practice it by heart with a grown-up, and tell whom they may give it to: a police officer, a store worker at the counter, a teacher, or a 911 helper in an emergency.",
        "lessons": [
+        {
+         "unit": "keeping-safe-kindergarten-unit",
+         "unitTitle": "Keeping Safe: Me and My Friends",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "My Safety Card: My Home Address"
+        },
         {
          "unit": "staying-safe-and-getting-help-grade-1-unit",
          "unitTitle": "Staying Safe and Getting Help",
          "unitGrade": "1",
          "n": 3,
          "title": "Fire Safety and Calling 911"
+        },
+        {
+         "unit": "staying-safe-and-getting-help-grade-1-unit",
+         "unitTitle": "Staying Safe and Getting Help",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "My Safety Card: A Grown-Up's Phone Number"
+        },
+        {
+         "unit": "healthy-body-and-mind-grade-2-unit",
+         "unitTitle": "Healthy Body and Mind",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Signs of a Food Allergy Reaction"
         }
        ]
       },
@@ -14082,7 +14110,7 @@
          "unit": "healthy-habits-and-healthy-food-grade-1-unit",
          "unitTitle": "Healthy Habits and Healthy Food",
          "unitGrade": "1",
-         "n": 6,
+         "n": 7,
          "title": "Health Helpers at School and in Town"
         }
        ]
@@ -14103,6 +14131,20 @@
          "unitGrade": "K",
          "n": 2,
          "title": "Calm-Down Tools and Asking for Help"
+        },
+        {
+         "unit": "my-feelings-and-my-friends-kindergarten-unit",
+         "unitTitle": "My Feelings and My Friends",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Making a New Friend"
+        },
+        {
+         "unit": "feelings-friends-and-respect-grade-2-unit",
+         "unitTitle": "Feelings, Friends, and Respect",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Thoughts, Feelings and Saying What I Need"
         }
        ]
       },
@@ -14117,6 +14159,13 @@
          "unitGrade": "1",
          "n": 1,
          "title": "Listen with Your Whole Body"
+        },
+        {
+         "unit": "feelings-friends-and-respect-grade-2-unit",
+         "unitTitle": "Feelings, Friends, and Respect",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Reading Feelings: Face, Body and Words"
         }
        ]
       },
@@ -14126,11 +14175,32 @@
        "text": "Children practice what to do when something feels uncomfortable or unsafe (say \"No!\" in a strong voice, go away, tell a trusted adult) and act it out in everyday playground scenes.",
        "lessons": [
         {
+         "unit": "keeping-safe-kindergarten-unit",
+         "unitTitle": "Keeping Safe: Me and My Friends",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Bullying: Say Stop, Help and Tell"
+        },
+        {
          "unit": "staying-safe-and-getting-help-grade-1-unit",
          "unitTitle": "Staying Safe and Getting Help",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Say No, Go Away, Tell a Trusted Adult"
+        },
+        {
+         "unit": "feelings-friends-and-staying-safe-grade-1-unit",
+         "unitTitle": "Feelings, Friends, and Staying Safe",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Teasing, Joking, Playing or Bullying?"
+        },
+        {
+         "unit": "staying-safe-and-telling-grade-2-unit",
+         "unitTitle": "Staying Safe and Telling a Trusted Adult",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Strangers and Unsafe Situations"
         }
        ]
       },
@@ -14143,7 +14213,7 @@
          "unit": "my-feelings-and-my-friends-kindergarten-unit",
          "unitTitle": "My Feelings and My Friends",
          "unitGrade": "K",
-         "n": 5,
+         "n": 6,
          "title": "My Space Bubble: Ask First"
         }
        ]
@@ -14159,6 +14229,27 @@
          "unitGrade": "K",
          "n": 4,
          "title": "Kind Words and Kind Hands"
+        },
+        {
+         "unit": "feelings-friends-and-staying-safe-grade-1-unit",
+         "unitTitle": "Feelings, Friends, and Staying Safe",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Making Friends and Solving Conflicts"
+        },
+        {
+         "unit": "feelings-friends-and-staying-safe-grade-1-unit",
+         "unitTitle": "Feelings, Friends, and Staying Safe",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Different Ways to Learn: Helpful or Hurtful?"
+        },
+        {
+         "unit": "feelings-friends-and-respect-grade-2-unit",
+         "unitTitle": "Feelings, Friends, and Respect",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Good Friends and Fixing a Friendship"
         }
        ]
       }
@@ -14190,7 +14281,7 @@
          "unit": "staying-safe-and-getting-help-grade-1-unit",
          "unitTitle": "Staying Safe and Getting Help",
          "unitGrade": "1",
-         "n": 4,
+         "n": 5,
          "title": "Medicines Only from a Trusted Adult"
         }
        ]
@@ -14218,8 +14309,22 @@
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Everyday Foods and Sometimes Foods"
+        },
+        {
+         "unit": "whats-in-our-food-grade-1-unit",
+         "unitTitle": "What's in Our Food",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Find the Added Sugar"
+        },
+        {
+         "unit": "healthy-body-and-mind-grade-2-unit",
+         "unitTitle": "Healthy Body and Mind",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "Food Groups: Nutrients and the Healthier Choice"
         }
        ]
       }
@@ -14340,15 +14445,15 @@
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 3,
+         "n": 4,
          "title": "Everyday Foods and Sometimes Foods"
         },
         {
          "unit": "healthy-and-safe-me-kindergarten-unit",
          "unitTitle": "Healthy and Safe Me",
          "unitGrade": "K",
-         "n": 6,
-         "title": "Crossing the Street with a Grown-Up"
+         "n": 5,
+         "title": "Water and Just-Right Portions"
         }
        ]
       },
@@ -14363,6 +14468,27 @@
          "unitGrade": "K",
          "n": 2,
          "title": "Germ Busters: Scrub for 20 Seconds, Cough into Your Elbow"
+        },
+        {
+         "unit": "keeping-safe-kindergarten-unit",
+         "unitTitle": "Keeping Safe: Me and My Friends",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Food Allergies: Keep Friends Safe"
+        },
+        {
+         "unit": "feelings-friends-and-staying-safe-grade-1-unit",
+         "unitTitle": "Feelings, Friends, and Staying Safe",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Big Feelings and Stress: Good Stress, Hard Stress"
+        },
+        {
+         "unit": "whats-in-our-food-grade-1-unit",
+         "unitTitle": "What's in Our Food",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Common Food Allergies: Know Them, Respect Friends"
         }
        ]
       }
@@ -14374,7 +14500,7 @@
       {
        "code": "8.2.1",
        "state": "taught",
-       "text": "Children practice three calm-down tools and ask for what they need with \"I need a break, please.\" and \"Can you help me?\"",
+       "text": "Children choose a strategy that helps them or a classmate learn: ask for help, work in a quiet spot, do one small part at a time, use a picture checklist, read with a buddy, and for others: face a classmate who cannot hear well and speak clearly, point to a picture for a classmate learning English, wait quietly until someone is done.",
        "lessons": [
         {
          "unit": "my-feelings-and-my-friends-kindergarten-unit",
@@ -14382,6 +14508,13 @@
          "unitGrade": "K",
          "n": 2,
          "title": "Calm-Down Tools and Asking for Help"
+        },
+        {
+         "unit": "feelings-friends-and-respect-grade-2-unit",
+         "unitTitle": "Feelings, Friends, and Respect",
+         "unitGrade": "2",
+         "n": 5,
+         "title": "Different Learning Needs: Strategies That Help"
         }
        ]
       },
@@ -14394,7 +14527,7 @@
          "unit": "healthy-habits-and-healthy-food-grade-1-unit",
          "unitTitle": "Healthy Habits and Healthy Food",
          "unitGrade": "1",
-         "n": 5,
+         "n": 6,
          "title": "Helping a Friend Stay Healthy"
         }
        ]
@@ -14408,7 +14541,7 @@
          "unit": "safe-choices-and-caring-friends-grade-2-unit",
          "unitTitle": "Safe Choices and Caring Friends",
          "unitGrade": "2",
-         "n": 4,
+         "n": 5,
          "title": "Be a Health Helper: Our Class Campaign"
         }
        ]

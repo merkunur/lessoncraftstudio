@@ -5384,15 +5384,17 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:compare-groups",
-     "type": "K-009",
-     "title": "Which Has Fewer?",
-     "instruction": "Look at both groups. Circle the group that has FEWER.",
-     "core": "comparing-groups-fruits-k009",
+     "point": "K:scene-search",
+     "type": "K-371",
+     "title": "2D Shapes Around Us",
+     "instruction": "Look at each picture and color the shape it has: the circle or the rectangle.",
+     "core": "2d-shapes-k371-2",
+     "hard": "2d-shapes-hard-k371-9",
+     "easy": "2d-shapes-easy-k371-5",
      "script": {
-      "say": "\"In each box there are two groups. Count both groups. Then circle the group that has FEWER.\"",
-      "first": "Do the first box together: count one group aloud, then the other. Ask, \"Which number is less?\" Circle that group: it has fewer. Tell the children that fewer means not as many.",
-      "stuck": "Have the child draw a line from each thing in one group to one thing in the other group. The group with things left over has more."
+      "say": "\"Each picture is something we see every day. Is its shape a circle or a rectangle? Color the shape it has.\"",
+      "first": "Draw a circle and a rectangle on the board and name them. Name the first picture together and ask, \"Is it round like a circle, or does it have four sides like a rectangle?\" Color that shape in the box next to the picture.",
+      "stuck": "Have the child trace the outside of the picture with a finger: round all the way around is a circle; four straight sides are a rectangle."
      }
     },
     {
@@ -6400,17 +6402,17 @@
     {
      "key": "morning",
      "minutes": 10,
-     "point": "K:count-forward-missing",
-     "type": "K-019",
-     "title": "Missing Numbers to 10",
-     "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-vehicles-k019",
-     "hard": "number-charts-hard-zoo-animals-bw-k019-2",
-     "easy": "number-charts-easy-food-bw-k019-2",
+     "point": "K:numeral-formation",
+     "type": "K-237",
+     "title": "Trace the Numbers 0 to 9",
+     "instruction": "Trace each number. Start at the orange dot and follow the arrows.",
+     "core": "number-tracing-k237-3-1",
+     "hard": "number-tracing-hard-k237-48-2",
+     "easy": "number-tracing-easy-k237-26-2",
      "script": {
-      "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
-      "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
-      "stuck": "Have the child read the first number of the strip and count on aloud from it, touching each box; the number they say at the empty box is the one to write. A child who does not know how to write a number may copy it from the board."
+      "say": "\"Now we practice writing numbers. Start at the orange dot and follow the arrows. Trace each number in the row.\"",
+      "first": "Write the first number of the page big on the board and say where it starts and which way it goes. Have the children write it in the air with you. They trace the number on the page and then write their own.",
+      "stuck": "Show the child where the number starts and guide the first stroke with your finger on the page. A number written backward is common at this age; show the right way once and move on."
      }
     },
     {
@@ -6652,17 +6654,17 @@
     {
      "key": "numbers",
      "minutes": 10,
-     "point": "K:before-after-back",
-     "type": "K-022",
-     "title": "Stuck in the Middle",
-     "instruction": "Write the number that comes between.",
-     "core": "number-charts-k022",
-     "hard": "number-charts-hard-k022-10",
-     "easy": "number-charts-easy-k022-7",
+     "point": "K:conservation",
+     "type": "K-445",
+     "title": "Same Number?",
+     "instruction": "Count each group and write how many. Do both groups have the same number? Circle ✓ for yes or ✗ for no.",
+     "core": "counting-pictures-fruits-bw-k445-3",
+     "hard": "counting-pictures-hard-birds-k445-3",
+     "easy": "counting-pictures-easy-miscellaneous-k445-3",
      "script": {
-      "say": "\"Each row has two numbers with an empty box between them. Write the number that comes in the middle.\"",
-      "first": "Write the numbers 1 to 20 in a row on the board. Do the first row together: find both numbers on the board and point to the one between them. Write it in the empty box.",
-      "stuck": "Have the child count up from the first number: \"Fourteen… fifteen.\" The number they say next is the one in the middle."
+      "say": "\"In each box there are two groups. Count each group and write how many. Then circle the check mark if the two groups have the same number, or the X if they do not.\"",
+      "first": "Do the first box together: count the top group aloud, touching each picture, and write the number. Count the bottom group the same way. Ask, \"Are the numbers the same?\" Circle the check mark or the X. Tell the children that a group that is spread out can still have the same number as a group that is close together.",
+      "stuck": "Have the child put a small dot on each picture while counting it, so that none is counted twice. Then compare the two numbers on the page: \"Are they the same number?\""
      }
     },
     {
@@ -6762,9 +6764,9 @@
      "type": "K-019",
      "title": "Missing Numbers to 10",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-sea-life-bw-2-k019-2",
-     "hard": "number-charts-hard-insects-and-bugs-k019-3",
-     "easy": "number-charts-easy-things-that-fly-k019-3",
+     "core": "number-charts-vehicles-k019",
+     "hard": "number-charts-hard-zoo-animals-bw-k019-2",
+     "easy": "number-charts-easy-food-bw-k019-2",
      "script": {
       "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
       "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
@@ -7002,15 +7004,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:tally-marks",
-     "type": "K-015",
-     "title": "Read the Tally",
-     "instruction": "Count the tally marks. Write the number.",
-     "core": "tally-counting-k015",
+     "point": "K:subitize",
+     "type": "K-018",
+     "title": "How Many? Quick!",
+     "instruction": "Look quickly and circle how many you see.",
+     "core": "counting-frames-fruits-k018",
      "script": {
-      "say": "\"Each box has tally marks. Count them and write the number.\"",
-      "first": "Draw tally marks on the board while the class counts to five: four marks standing up and the fifth one across them. Do the first box together: count the marks and write the number. A bundle of five with a line across counts as five.",
-      "stuck": "Have the child touch each mark and count. For a bundle with a line across, say \"five\" and count on from there: six, seven…"
+      "say": "\"Look at each group very quickly, without counting one by one. How many do you see? Circle the number.\"",
+      "first": "Hold up three fingers for a second and hide them: \"How many?\" Do the same with five. Then look at the first group on the page together for a moment and circle the number. Tell the children that it is fine to check by counting after they have guessed.",
+      "stuck": "Have the child look for small groups inside the big one: \"I see two and two. That makes four.\" Then count to check."
      }
     },
     {
@@ -7125,9 +7127,9 @@
      "type": "K-019",
      "title": "Missing Numbers to 10",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-classroom-k019-3",
-     "hard": "number-charts-hard-apparel-bw-k019-4",
-     "easy": "number-charts-easy-household-bw-k019-4",
+     "core": "number-charts-sea-life-bw-2-k019-2",
+     "hard": "number-charts-hard-insects-and-bugs-k019-3",
+     "easy": "number-charts-easy-things-that-fly-k019-3",
      "script": {
       "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
       "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
@@ -7542,17 +7544,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:take-away",
-     "type": "K-451",
-     "title": "Take Away on the Ten-Frame",
-     "instruction": "Count the dots. The crossed-out dots are taken away. Write how many are left.",
-     "core": "counting-frames-k451",
-     "hard": "counting-frames-hard-k451-11",
-     "easy": "counting-frames-easy-k451-6",
+     "point": "K:tally-marks",
+     "type": "K-015",
+     "title": "Read the Tally",
+     "instruction": "Count the tally marks. Write the number.",
+     "core": "tally-counting-k015",
      "script": {
-      "say": "\"Count the dots in each ten-frame. Some dots are crossed out: they are taken away. Write how many are left.\"",
-      "first": "Do the first one together: count all the dots, then count the crossed-out ones. Read the number sentence aloud: \"Ten take away one.\" Count the dots that are not crossed out and write the number after the equals sign.",
-      "stuck": "Have the child cover each crossed-out dot with a finger and count only the dots that can still be seen."
+      "say": "\"Each box has tally marks. Count them and write the number.\"",
+      "first": "Draw tally marks on the board while the class counts to five: four marks standing up and the fifth one across them. Do the first box together: count the marks and write the number. A bundle of five with a line across counts as five.",
+      "stuck": "Have the child touch each mark and count. For a bundle with a line across, say \"five\" and count on from there: six, seven…"
      }
     },
     {
@@ -7728,9 +7728,9 @@
      "type": "K-371",
      "title": "2D Shapes Around Us",
      "instruction": "Look at each picture and color the shape it has: the circle or the rectangle.",
-     "core": "2d-shapes-k371-2",
-     "hard": "2d-shapes-hard-k371-9",
-     "easy": "2d-shapes-easy-k371-5",
+     "core": "2d-shapes-k371-3",
+     "hard": "2d-shapes-hard-k371-10",
+     "easy": "2d-shapes-easy-k371-6",
      "script": {
       "say": "\"Each picture is something we see every day. Is its shape a circle or a rectangle? Color the shape it has.\"",
       "first": "Draw a circle and a rectangle on the board and name them. Name the first picture together and ask, \"Is it round like a circle, or does it have four sides like a rectangle?\" Color that shape in the box next to the picture.",
@@ -7850,9 +7850,9 @@
      "type": "K-019",
      "title": "Missing Numbers to 10",
      "instruction": "Count along the strip. Write each missing number.",
-     "core": "number-charts-forest-creatures-k019-5",
-     "hard": "number-charts-hard-shapes-k019-5",
-     "easy": "number-charts-easy-body-parts-k019-5",
+     "core": "number-charts-classroom-k019-3",
+     "hard": "number-charts-hard-apparel-bw-k019-4",
+     "easy": "number-charts-easy-household-bw-k019-4",
      "script": {
       "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
       "first": "Write the numbers 1 to 10 on the board. Count the first strip aloud together, pointing to each box, and clap at the empty box: \"one, two, (clap), four.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
@@ -7908,17 +7908,15 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:number-bonds-k",
-     "type": "K-243",
-     "title": "Number Bonds to 10",
-     "instruction": "Look at each number bond. Write the missing number in the dashed circle.",
-     "core": "number-bonds-k243",
-     "hard": "number-bonds-hard-k243-10",
-     "easy": "number-bonds-easy-k243-7",
+     "point": "K:combine-groups",
+     "type": "K-028",
+     "title": "How Many Altogether?",
+     "instruction": "Count both groups together. Write how many in all.",
+     "core": "counting-pictures-shapes-k028",
      "script": {
-      "say": "\"A number bond shows a number and the two parts that make it. The whole is on top, and the two parts are below. One number is missing. Find it and write it in the dashed circle.\"",
-      "first": "Draw the first number bond on the board. Point to the top circle and say, \"This is the whole.\" Point to the two circles below: \"These are the two parts.\" Show it with fingers: \"The whole is 5. One part is 2. How many are in the other part?\" Write the answer in the dashed circle.",
-      "stuck": "Have the child draw dots: as many as the whole. Cross out as many as the part that is shown and count what is left. If the whole is the number that is missing, count both parts together."
+      "say": "\"In each box there are two groups. Count all the things in both groups together, and write how many there are in all.\"",
+      "first": "Do the first box together: count the first group aloud and keep counting through the second group without starting over. Ask, \"How many in all?\" Write the number on the board.",
+      "stuck": "Have the child touch each picture while counting and keep going from the first group into the second. If the child starts again at one for the second group, count with them once."
      }
     },
     {
@@ -8093,9 +8091,9 @@
      "type": "K-451",
      "title": "Take Away on the Ten-Frame",
      "instruction": "Count the dots. The crossed-out dots are taken away. Write how many are left.",
-     "core": "counting-frames-k451-2",
-     "hard": "counting-frames-hard-k451-12",
-     "easy": "counting-frames-easy-k451-7",
+     "core": "counting-frames-k451",
+     "hard": "counting-frames-hard-k451-11",
+     "easy": "counting-frames-easy-k451-6",
      "script": {
       "say": "\"Count the dots in each ten-frame. Some dots are crossed out: they are taken away. Write how many are left.\"",
       "first": "Do the first one together: count all the dots, then count the crossed-out ones. Read the number sentence aloud: \"Ten take away one.\" Count the dots that are not crossed out and write the number after the equals sign.",
@@ -8214,9 +8212,9 @@
      "type": "K-237",
      "title": "Trace the Number 1",
      "instruction": "Trace each number. Start at the orange dot and follow the arrows.",
-     "core": "number-tracing-k237-3-1",
-     "hard": "number-tracing-hard-k237-48-2",
-     "easy": "number-tracing-easy-k237-26-2",
+     "core": "number-tracing-k237-4-2",
+     "hard": "number-tracing-hard-k237-49-3",
+     "easy": "number-tracing-easy-k237-27-3",
      "script": {
       "say": "\"Now we practice writing numbers. Start at the orange dot and follow the arrows. Trace each number in the row.\"",
       "first": "Write the first number of the page big on the board and say where it starts and which way it goes. Have the children write it in the air with you. They trace the number on the page and then write their own.",
@@ -8294,9 +8292,9 @@
      "type": "K-445",
      "title": "Same Number?",
      "instruction": "Count each group and write how many. Do both groups have the same number? Circle ✓ for yes or ✗ for no.",
-     "core": "counting-pictures-fruits-bw-k445-3",
-     "hard": "counting-pictures-hard-birds-k445-3",
-     "easy": "counting-pictures-easy-miscellaneous-k445-3",
+     "core": "counting-pictures-hospital-k445-4",
+     "hard": "counting-pictures-hard-farm-bw-k445-4",
+     "easy": "counting-pictures-easy-toys-bw-2-k445-4",
      "script": {
       "say": "\"In each box there are two groups. Count each group and write how many. Then circle the check mark if the two groups have the same number, or the X if they do not.\"",
       "first": "Do the first box together: count the top group aloud, touching each picture, and write the number. Count the bottom group the same way. Ask, \"Are the numbers the same?\" Circle the check mark or the X. Tell the children that a group that is spread out can still have the same number as a group that is close together.",
@@ -8639,17 +8637,17 @@
     {
      "key": "math",
      "minutes": 10,
-     "point": "K:teen-numbers",
-     "type": "K-448",
-     "title": "Teen Numbers on Two Ten-Frames",
-     "instruction": "Count what is in the two ten-frames. Write the number, then finish the number sentence.",
-     "core": "counting-frames-animals-bw-2-k448",
-     "hard": "counting-frames-hard-fruits-k448",
-     "easy": "counting-frames-easy-vehicles-k448",
+     "point": "K:number-bonds-k",
+     "type": "K-243",
+     "title": "Number Bonds to 10",
+     "instruction": "Look at each number bond. Write the missing number in the dashed circle.",
+     "core": "number-bonds-k243",
+     "hard": "number-bonds-hard-k243-10",
+     "easy": "number-bonds-easy-k243-7",
      "script": {
-      "say": "\"A teen number is ten and some more. One ten-frame holds ten. Count what is in the two ten-frames and write the number. Then finish the number sentence: ten plus how many more.\"",
-      "first": "Do the first one together: point to the full ten-frame and say, \"That is ten.\" Count on with the second frame: \"eleven, twelve…\" Write the number. Then read the sentence: \"Twelve equals ten plus…\" and write how many are in the second frame.",
-      "stuck": "Have the child start at ten for the full frame and count on, touching each dot in the second frame."
+      "say": "\"A number bond shows a number and the two parts that make it. The whole is on top, and the two parts are below. One number is missing. Find it and write it in the dashed circle.\"",
+      "first": "Draw the first number bond on the board. Point to the top circle and say, \"This is the whole.\" Point to the two circles below: \"These are the two parts.\" Show it with fingers: \"The whole is 5. One part is 2. How many are in the other part?\" Write the answer in the dashed circle.",
+      "stuck": "Have the child draw dots: as many as the whole. Cross out as many as the part that is shown and count what is left. If the whole is the number that is missing, count both parts together."
      }
     },
     {
@@ -9391,9 +9389,9 @@
      "type": "K-022",
      "title": "Stuck in the Middle",
      "instruction": "Write the number that comes between.",
-     "core": "number-charts-k022-2",
-     "hard": "number-charts-hard-k022-11",
-     "easy": "number-charts-easy-k022-8",
+     "core": "number-charts-k022",
+     "hard": "number-charts-hard-k022-10",
+     "easy": "number-charts-easy-k022-7",
      "script": {
       "say": "\"Each row has two numbers with an empty box between them. Write the number that comes in the middle.\"",
       "first": "Write the numbers 1 to 20 in a row on the board. Do the first row together: find both numbers on the board and point to the one between them. Write it in the empty box.",
@@ -9543,7 +9541,7 @@
      "type": "K-009",
      "title": "Which Has Fewer?",
      "instruction": "Look at both groups. Circle the group that has FEWER.",
-     "core": "comparing-groups-vehicles-k009",
+     "core": "comparing-groups-fruits-k009",
      "script": {
       "say": "\"In each box there are two groups. Count both groups. Then circle the group that has FEWER.\"",
       "first": "Do the first box together: count one group aloud, then the other. Ask, \"Which number is less?\" Circle that group: it has fewer. Tell the children that fewer means not as many.",
@@ -11410,17 +11408,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:school-play-long-ago",
-     "type": "G1-658",
-     "title": "School and Play Long Ago and Today",
-     "instruction": "Circle long ago or today for each picture and for each thing a child said.",
-     "core": "family-g1658",
-     "hard": "family-hard-g1658-11",
-     "easy": "family-easy-g1658-6",
+     "point": "1:story-sequencing",
+     "type": "G1-401",
+     "title": "Beginning, Middle and End of a Story",
+     "instruction": "Look at the beginning and the end of each story and draw what happens in the middle frame.",
+     "core": "story-sequencing-g1401",
+     "hard": "story-sequencing-hard-g1401-12",
+     "easy": "story-sequencing-easy-g1401-7",
      "script": {
-      "say": "\"Look at each picture and read each sentence. Is it from long ago or today? Circle long ago or today.\"",
-      "first": "Ask the class, \"How did children go to school and play long ago, when your great-grandparents were little?\" Read the words under the first picture aloud and ask, \"Do children do that today?\" Circle together. Read the sentences aloud for the children who need it. If the page asks which school the child would like, any answer with a reason is right.",
-      "stuck": "Ask, \"Have you seen one of these at school or at home?\" Something children use today is today; something we see only in old pictures is long ago."
+      "say": "\"Each story on this page has a beginning and an end, but the middle is missing. Look at what is different between the first picture and the last one. Then draw what happens in the middle.\"",
+      "first": "Do the first story together: look at the first picture and the last one and ask, \"What changed? What must have happened in between?\" Let two or three children say their ideas. Each child draws their own middle picture; many drawings can be right.",
+      "stuck": "Ask the child: \"What is here at the beginning? What is different at the end? What did someone do to make that happen?\" Any drawing that leads from the first picture to the last is right; it does not have to be neat."
      }
     }
    ],
@@ -11777,9 +11775,9 @@
      "type": "G1-401",
      "title": "Beginning, Middle and End of a Story",
      "instruction": "Look at the beginning and the end of each story and draw what happens in the middle frame.",
-     "core": "story-sequencing-g1401",
-     "hard": "story-sequencing-hard-g1401-12",
-     "easy": "story-sequencing-easy-g1401-7",
+     "core": "story-sequencing-g1401-2",
+     "hard": "story-sequencing-hard-g1401-13",
+     "easy": "story-sequencing-easy-g1401-8",
      "script": {
       "say": "\"Each story on this page has a beginning and an end, but the middle is missing. Look at what is different between the first picture and the last one. Then draw what happens in the middle.\"",
       "first": "Do the first story together: look at the first picture and the last one and ask, \"What changed? What must have happened in between?\" Let two or three children say their ideas. Each child draws their own middle picture; many drawings can be right.",
@@ -11942,17 +11940,17 @@
     {
      "key": "logic",
      "minutes": 15,
-     "point": "1:map-key",
-     "type": "G1-528",
-     "title": "Treasure Hunt: Follow the Steps",
-     "instruction": "Start at the flag. Follow the steps. Circle the picture where you land.",
-     "core": "maps-clothing-g1528",
-     "hard": "maps-hard-occupations-g1528",
-     "easy": "maps-easy-dinosaurs-g1528",
+     "point": "1:mazes",
+     "type": "G1-420",
+     "title": "Help the Orangutan Find the Banana Tree",
+     "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
+     "core": "maze-puzzles-g1420-8",
+     "hard": "maze-puzzles-hard-g1420-12",
+     "easy": "maze-puzzles-easy-g1420-4",
      "script": {
-      "say": "\"Start at the flag on the grid. Follow the steps, one at a time: each step says which way to move and how many squares. Circle the picture where you land.\"",
-      "first": "Put your finger on the flag and read the first step aloud: \"Move 1 square right.\" Move the finger together and stop. Read the next step and move again. Tell the children to count the squares, not the lines, and to keep the finger on the page until the last step.",
-      "stuck": "Have the child say each step aloud and point with a finger. Check right and left: \"Which hand is your right hand? Move that way.\""
+      "say": "\"Time for a maze. Before you pick up your pencil, look at the whole picture and find the start and the end.\"",
+      "first": "Hold up the page and show the start and the end. Tell the children to trace the way with a finger first and to draw only when the finger has found a way.",
+      "stuck": "Suggest starting from the end and working backward. A wrong turn does not need to be erased; tell the child to go back to the last place where the path split and try the other way."
      }
     },
     {
@@ -12141,17 +12139,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:city-suburb-town",
-     "type": "G1-659",
-     "title": "City, Suburb and Small Town",
-     "instruction": "Look at the places. Read each sentence. Write the letter of the place it tells about.",
-     "core": "maps-g1659",
-     "hard": "maps-hard-g1659-11",
-     "easy": "maps-easy-g1659-6",
+     "point": "1:family-generations",
+     "type": "G1-385",
+     "title": "Family Generations: Oldest to Youngest",
+     "instruction": "In each row, write 1, 2 and 3 in the boxes to put the family words in order from the oldest generation to the youngest.",
+     "core": "family-g1385-2",
+     "hard": "family-hard-g1385-13",
+     "easy": "family-easy-g1385-8",
      "script": {
-      "say": "\"Each picture shows a place, and each place has a letter. Read each sentence and write the letter of the place it tells about.\"",
-      "first": "Look at the places on your page together and ask the children what they see in each one: tall buildings and a subway in the city, houses with garages near a shopping center in the suburb, fields and a silo in the farm town. Read the first sentence aloud and ask, \"Which picture shows that?\" Write the letter together. If the page asks where the child lives and gets food, any true answer is right.",
-      "stuck": "Read the sentence again and ask, \"What is it about?\" Then find that thing in the pictures together and write the letter of that place."
+      "say": "\"In each row there are family words. Write 1, 2, and 3 to put them in order, from the oldest generation to the youngest.\"",
+      "first": "Talk about a family: grandparents are the oldest generation, then parents, aunts, and uncles, then children like brothers, sisters, and cousins. Read the first row aloud together and ask, \"Who is the oldest?\" Write 1 under that word, then 2 and 3.",
+      "stuck": "Ask the child about each word: \"Is that a grandparent, a parent, or a child?\" Grandparents get 1, parents 2, children 3. Every family is different; this page is about the words."
      }
     }
    ],
@@ -13049,9 +13047,9 @@
      "type": "G1-420",
      "title": "Help the Tortoise Find the Watermelon",
      "instruction": "Look at the whole maze first. Then draw the orangutan's way to the banana tree.",
-     "core": "maze-puzzles-g1420-8",
-     "hard": "maze-puzzles-hard-g1420-12",
-     "easy": "maze-puzzles-easy-g1420-4",
+     "core": "maze-puzzles-g1420-9",
+     "hard": "maze-puzzles-hard-g1420-13",
+     "easy": "maze-puzzles-easy-g1420-5",
      "script": {
       "say": "\"Time for a maze. Before you pick up your pencil, look at the whole picture and find the start and the end.\"",
       "first": "Hold up the page and show the start and the end. Tell the children to trace the way with a finger first and to draw only when the finger has found a way.",
@@ -13617,9 +13615,9 @@
      "type": "G1-658",
      "title": "School and Play Long Ago and Today",
      "instruction": "Circle long ago or today for each picture and for each thing a child said.",
-     "core": "family-g1658-2",
-     "hard": "family-hard-g1658-12",
-     "easy": "family-easy-g1658-7",
+     "core": "family-g1658",
+     "hard": "family-hard-g1658-11",
+     "easy": "family-easy-g1658-6",
      "script": {
       "say": "\"Look at each picture and read each sentence. Is it from long ago or today? Circle long ago or today.\"",
       "first": "Ask the class, \"How did children go to school and play long ago, when your great-grandparents were little?\" Read the words under the first picture aloud and ask, \"Do children do that today?\" Circle together. Read the sentences aloud for the children who need it. If the page asks which school the child would like, any answer with a reason is right.",
@@ -13786,9 +13784,9 @@
      "type": "G1-528",
      "title": "Treasure Hunt: Follow the Steps",
      "instruction": "Start at the flag. Follow the steps. Circle the picture where you land.",
-     "core": "maps-at-the-supermarket-g1528-2",
-     "hard": "maps-hard-camping-g1528-2",
-     "easy": "maps-easy-occupations-g1528-2",
+     "core": "maps-clothing-g1528",
+     "hard": "maps-hard-occupations-g1528",
+     "easy": "maps-easy-dinosaurs-g1528",
      "script": {
       "say": "\"Start at the flag on the grid. Follow the steps, one at a time: each step says which way to move and how many squares. Circle the picture where you land.\"",
       "first": "Put your finger on the flag and read the first step aloud: \"Move 1 square right.\" Move the finger together and stop. Read the next step and move again. Tell the children to count the squares, not the lines, and to keep the finger on the page until the last step.",
@@ -13983,17 +13981,17 @@
     {
      "key": "closing",
      "minutes": 10,
-     "point": "1:goods-services-near-far",
-     "type": "G1-666",
-     "title": "Goods and Services",
-     "instruction": "Goods are things people make or grow. Services are work someone does for you. Color the box yellow for goods and green for services.",
-     "core": "science-sort-g1666",
-     "hard": "science-sort-hard-g1666-9",
-     "easy": "science-sort-easy-g1666-4",
+     "point": "1:city-suburb-town",
+     "type": "G1-659",
+     "title": "City, Suburb and Small Town",
+     "instruction": "Look at the places. Read each sentence. Write the letter of the place it tells about.",
+     "core": "maps-g1659",
+     "hard": "maps-hard-g1659-11",
+     "easy": "maps-easy-g1659-6",
      "script": {
-      "say": "\"Goods are things people make or grow. Services are work someone does for you. Color the box yellow for goods and green for services.\"",
-      "first": "Hold up a pencil: \"Someone made this. It is a good.\" Then say, \"When someone does work for you, that is a service.\" Name each picture on the page together and do the first one together. If your page has a town map, read the labels aloud: a good from a place on the map is from our town; a good grown far away is not.",
-      "stuck": "Ask, \"Is it a thing someone made or grew, or is it work someone does for you?\" Bananas are a good; a haircut is a service."
+      "say": "\"Each picture shows a place, and each place has a letter. Read each sentence and write the letter of the place it tells about.\"",
+      "first": "Look at the places on your page together and ask the children what they see in each one: tall buildings and a subway in the city, houses with garages near a shopping center in the suburb, fields and a silo in the farm town. Read the first sentence aloud and ask, \"Which picture shows that?\" Write the letter together. If the page asks where the child lives and gets food, any true answer is right.",
+      "stuck": "Read the sentence again and ask, \"What is it about?\" Then find that thing in the pictures together and write the letter of that place."
      }
     }
    ],
@@ -19302,17 +19300,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:old-photo-questions",
-     "type": "G2-625",
-     "title": "Questions About an Old Photograph",
-     "instruction": "Look closely at the old photograph. Write two things you see, what you think, and two questions you wonder about.",
-     "core": "family-g2625",
-     "hard": "family-hard-g2625-3",
-     "easy": "family-easy-g2625-2",
+     "point": "1:map-key",
+     "type": "G2-505",
+     "title": "Fix the Arrow Program",
+     "instruction": "Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Circle the wrong arrow and draw the correct arrow in the box under it.",
+     "core": "maps-g2505-2",
+     "hard": "maps-hard-g2505-12",
+     "easy": "maps-easy-g2505-7",
      "script": {
-      "say": "\"Look closely at this picture of a main street long ago, about 1910, and then do each part of the page.\"",
-      "first": "Read the caption aloud. Look at the picture together and name a few things: the HARDWARE and BANK signs, the streetcar on its rails, the horse and wagon, the old car, the people in hats. Ask, \"What is different from a street today?\" If your page has a list of five things, find the first one together and circle it. Then say a question together, such as \"I wonder why people rode in a wagon,\" and let each child write their own. If the page asks how we could find out, the child might ask an older person or look in a book.",
-      "stuck": "Point to one thing in the picture and ask, \"Do we see this on a street today?\" Then help the child start a question: \"I wonder why …\""
+      "say": "\"Follow the arrows from the flag: each arrow is one step. One arrow is wrong: the path does not end on the star. Find the wrong arrow and fix it.\"",
+      "first": "Do the first puzzle on the board: put a finger on the flag and move one square for each arrow, saying \"up, right, right.\" See where you land. Then find the arrow that takes the path the wrong way and cross it out.",
+      "stuck": "Have the child move a finger one square per arrow and stop when the path goes off course: that arrow is the wrong one."
      }
     },
     {
@@ -19911,17 +19909,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:tools-and-skills",
-     "type": "G2-627",
-     "title": "Tools and Skills for the Job",
-     "instruction": "Color the box blue for each tool or machine and orange for each skill.",
-     "core": "science-sort-g2627",
-     "hard": "science-sort-hard-g2627-7",
-     "easy": "science-sort-easy-g2627-2",
+     "point": "2:old-photo-questions",
+     "type": "G2-625",
+     "title": "Questions About an Old Photograph",
+     "instruction": "Look closely at the old photograph. Write two things you see, what you think, and two questions you wonder about.",
+     "core": "family-g2625",
+     "hard": "family-hard-g2625-3",
+     "easy": "family-easy-g2625-2",
      "script": {
-      "say": "\"Color the box blue for each tool or machine a worker uses, and orange for each skill a worker knows.\"",
-      "first": "The children need a blue and an orange crayon. Read the key at the top aloud. Read the first card aloud and look at its picture: is the worker holding a thing, or thinking, with a thought bubble? A thing the worker uses is a tool or machine: blue. Something the worker knows, in the bubble, is a skill: orange. Color the first box together. If your page asks how a machine helps the baker make more bread, any true reason is right, such as \"it works faster than hands.\"",
-      "stuck": "Read the card with the child and ask, \"Is the worker using this thing, or thinking about something they know?\" Using a thing is blue; knowing is orange."
+      "say": "\"Look closely at this picture of a main street long ago, about 1910, and then do each part of the page.\"",
+      "first": "Read the caption aloud. Look at the picture together and name a few things: the HARDWARE and BANK signs, the streetcar on its rails, the horse and wagon, the old car, the people in hats. Ask, \"What is different from a street today?\" If your page has a list of five things, find the first one together and circle it. Then say a question together, such as \"I wonder why people rode in a wagon,\" and let each child write their own. If the page asks how we could find out, the child might ask an older person or look in a book.",
+      "stuck": "Point to one thing in the picture and ask, \"Do we see this on a street today?\" Then help the child start a question: \"I wonder why …\""
      }
     },
     {
@@ -20315,17 +20313,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:cost-to-make",
-     "type": "G2-628",
-     "title": "What Does It Cost to Make?",
-     "instruction": "Circle what the children must buy and add the costs. Write what 10 cups bring in at each price. Circle the lowest price that brings in more than they must pay.",
-     "core": "money-g2628",
-     "hard": "money-hard-g2628-7",
-     "easy": "money-easy-g2628-3",
+     "point": "2:tools-and-skills",
+     "type": "G2-627",
+     "title": "Tools and Skills for the Job",
+     "instruction": "Color the box blue for each tool or machine and orange for each skill.",
+     "core": "science-sort-g2627",
+     "hard": "science-sort-hard-g2627-7",
+     "easy": "science-sort-easy-g2627-2",
      "script": {
-      "say": "\"Circle what the children must buy, add the costs, and find the lowest price per cup that brings in more than they must pay.\"",
-      "first": "Read the story aloud: it says what the children need. Read the price list together; some things on it are not needed. Circle the first needed thing together and write its price in the first box, then add all the prices. For the prices per cup, say, \"10 cups at $1 a cup bring in $10.\" At 50 cents a cup, 2 cups make a dollar, so 10 cups bring in $5; at 20 cents, count by 20s to 200 cents: $2. Circle the lowest price that brings in more than the total. If your page asks you to choose a price, any price that brings in more, with a reason, is right.",
-      "stuck": "Ask, \"Do they need this to make or sell lemonade?\" For a price per cup, count with the child, one cup at a time, until you reach 10 cups."
+      "say": "\"Color the box blue for each tool or machine a worker uses, and orange for each skill a worker knows.\"",
+      "first": "The children need a blue and an orange crayon. Read the key at the top aloud. Read the first card aloud and look at its picture: is the worker holding a thing, or thinking, with a thought bubble? A thing the worker uses is a tool or machine: blue. Something the worker knows, in the bubble, is a skill: orange. Color the first box together. If your page asks how a machine helps the baker make more bread, any true reason is right, such as \"it works faster than hands.\"",
+      "stuck": "Read the card with the child and ask, \"Is the worker using this thing, or thinking about something they know?\" Using a thing is blue; knowing is orange."
      }
     },
     {
@@ -20515,17 +20513,17 @@
     {
      "key": "social",
      "minutes": 15,
-     "point": "2:what-banks-do",
-     "type": "G2-629",
-     "title": "What Banks Do",
-     "instruction": "Read the sentences. Write the right sentence next to each picture.",
-     "core": "money-g2629",
-     "hard": "money-hard-g2629-5",
-     "easy": "money-easy-g2629-2",
+     "point": "2:cost-to-make",
+     "type": "G2-628",
+     "title": "What Does It Cost to Make?",
+     "instruction": "Circle what the children must buy and add the costs. Write what 10 cups bring in at each price. Circle the lowest price that brings in more than they must pay.",
+     "core": "money-g2628",
+     "hard": "money-hard-g2628-7",
+     "easy": "money-easy-g2628-3",
      "script": {
-      "say": "\"A bank keeps money safe, pays savers a little extra called interest, and lends money: write the right sentence next to each picture.\"",
-      "first": "Read the sentences at the top aloud. Say what each picture on your page shows. A child giving money to the bank, with a big round vault door behind, shows that the bank keeps money safe. The savings paper where the bank added $1 shows that the bank pays savers interest. A banker holding money out to a parent, who is thinking about their house, shows that the bank lends money. Do the first picture together and copy its sentence. If your page asks why a family might borrow money, any real need is right, such as fixing a roof.",
-      "stuck": "Point to the picture and ask, \"Is someone putting money in the bank, getting a little extra, or borrowing money?\" Then find the sentence that says that."
+      "say": "\"Circle what the children must buy, add the costs, and find the lowest price per cup that brings in more than they must pay.\"",
+      "first": "Read the story aloud: it says what the children need. Read the price list together; some things on it are not needed. Circle the first needed thing together and write its price in the first box, then add all the prices. For the prices per cup, say, \"10 cups at $1 a cup bring in $10.\" At 50 cents a cup, 2 cups make a dollar, so 10 cups bring in $5; at 20 cents, count by 20s to 200 cents: $2. Circle the lowest price that brings in more than the total. If your page asks you to choose a price, any price that brings in more, with a reason, is right.",
+      "stuck": "Ask, \"Do they need this to make or sell lemonade?\" For a price per cup, count with the child, one cup at a time, until you reach 10 cups."
      }
     },
     {

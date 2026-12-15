@@ -233,6 +233,16 @@
    ],
    "by": "code"
   },
+  "K:count-and-mark": {
+   "rows": [
+    {
+     "id": "K.CC.B.4.a",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
+   "by": "review"
+  },
   "K:colour-by-number": {
    "rows": [
     {
@@ -2606,12 +2616,42 @@
    ],
    "by": "review"
   },
+  "K:whole-body-listening": {
+   "rows": [
+    {
+     "id": "P-LC 1",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Attending to the speaker at story time is a goal of the Head Start ELOF (P-LC 1); in the K-12 documents it sits inside the discussion rules of SL.K.1.a, which K:talk-rules teaches."
+  },
+  "K:listen-and-follow-directions": {
+   "rows": [
+    {
+     "id": "P-LC 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Following spoken directions of one to three steps is a goal of the Head Start ELOF (P-LC 2); the Common Core names no Kindergarten standard for it."
+  },
   "K:talk-rules": {
    "rows": [
     {
      "id": "SL.K.1.a",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LC 4",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -2646,6 +2686,12 @@
      "id": "SL.K.4",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "P-LC 3",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
     }
    ],
    "by": "review"
@@ -6187,6 +6233,18 @@
    ],
    "by": "code"
   },
+  "K:predict-and-observe": {
+   "rows": [
+    {
+     "id": "P-SCI 2",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Scientific talk (predict, observe, tell what we found out) is a goal of the Head Start ELOF (P-SCI 2); NGSS sets no Kindergarten performance expectation for it."
+  },
   "K:animal-groups-homes": {
    "rows": [
     {
@@ -7271,6 +7329,16 @@
    ],
    "by": "code"
   },
+  "3:fair-test-a-model": {
+   "rows": [
+    {
+     "id": "3-5-ETS1-3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:flower-parts": {
    "rows": [
     {
@@ -7961,6 +8029,16 @@
    "none": "the point names no standard of these documents (\"READINESS:my-day\")",
    "by": "code"
   },
+  "1:my-timeline": {
+   "rows": [
+    {
+     "id": "D2.His.1.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:festivals-of-the-year": {
    "none": "the point names no standard of these documents (\"READINESS:festivals-of-the-year\")",
    "by": "code"
@@ -8079,10 +8157,6 @@
    ],
    "by": "review"
   },
-  "1:my-timeline": {
-   "none": "the point names no standard of these documents (\"READINESS:my-timeline\")",
-   "by": "code"
-  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -8150,6 +8224,26 @@
   "2:bible-stories-order": {
    "none": "the point names no standard of these documents (\"READINESS:bible-stories-order\")",
    "by": "code"
+  },
+  "2:places-and-ways-of-life": {
+   "rows": [
+    {
+     "id": "D2.Geo.6.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:how-things-move": {
+   "rows": [
+    {
+     "id": "D2.Geo.7.K-2",
+     "rel": "teaches",
+     "grade": "K-2"
+    }
+   ],
+   "by": "review"
   },
   "2:class-agreement": {
    "rows": [
@@ -8406,6 +8500,16 @@
    "rows": [
     {
      "id": "D2.Geo.10.3-5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:map-and-photos": {
+   "rows": [
+    {
+     "id": "D2.Geo.2.3-5",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -8736,6 +8840,26 @@
    ],
    "by": "review"
   },
+  "K:safety-gear": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:safe-places-to-play": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:hygiene-habits": {
    "rows": [
     {
@@ -8753,6 +8877,16 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:bug-bites-and-head-lice": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
     }
    ],
    "by": "review"
@@ -8791,6 +8925,36 @@
     },
     {
      "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "rows": [
+    {
+     "id": "NHES.3.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:my-home-address": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:keep-away-from-harmful-things": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -8838,6 +9002,16 @@
    ],
    "by": "review"
   },
+  "K:making-a-new-friend": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "K:space-bubble": {
    "rows": [
     {
@@ -8850,6 +9024,16 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:bullying-say-stop-help-tell": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
     }
    ],
    "by": "review"
@@ -8871,6 +9055,26 @@
      "rel": "teaches",
      "grade": "P",
      "by": "authored"
+    }
+   ],
+   "by": "review"
+  },
+  "K:water-and-just-right-portions": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
     }
    ],
    "by": "review"
@@ -8914,10 +9118,30 @@
    ],
    "by": "review"
   },
+  "1:where-biting-bugs-are": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:ask-a-grown-up": {
    "rows": [
     {
      "id": "NHES.5.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:medicine-safety": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -8964,6 +9188,16 @@
    ],
    "by": "review"
   },
+  "1:grown-ups-phone-number": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:say-no-go-tell": {
    "rows": [
     {
@@ -8974,10 +9208,60 @@
    ],
    "by": "review"
   },
+  "1:safe-or-unsafe-stay-away": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "1:help-a-friend": {
    "rows": [
     {
      "id": "NHES.8.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:big-feelings-and-stress": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:make-friends-solve-conflicts": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:different-ways-to-learn": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:teasing-or-bullying": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -9021,6 +9305,46 @@
    "rows": [
     {
      "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:vitamins-and-minerals": {
+   "rows": [
+    {
+     "id": "NHES.1.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:portion-size": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:find-the-added-sugar": {
+   "rows": [
+    {
+     "id": "NHES.5.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "1:common-food-allergies": {
+   "rows": [
+    {
+     "id": "NHES.7.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -9075,6 +9399,66 @@
     },
     {
      "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:germs-and-vaccines": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:asthma-diabetes-epilepsy": {
+   "rows": [
+    {
+     "id": "NHES.1.2.7",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:nutrients-and-healthier-choices": {
+   "rows": [
+    {
+     "id": "NHES.5.2.4",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:portions-of-each-food-group": {
+   "rows": [
+    {
+     "id": "NHES.7.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:food-allergy-reaction-signs": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:positive-and-negative-stressors": {
+   "rows": [
+    {
+     "id": "NHES.2.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -9156,6 +9540,16 @@
    ],
    "by": "review"
   },
+  "2:medicines-and-saying-no": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:sun-heat-cold": {
    "rows": [
     {
@@ -9166,10 +9560,120 @@
    ],
    "by": "review"
   },
+  "2:signs-after-a-bite": {
+   "rows": [
+    {
+     "id": "NHES.1.2.7",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
   "2:health-poster": {
    "rows": [
     {
      "id": "NHES.8.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:thoughts-feelings-i-message": {
+   "rows": [
+    {
+     "id": "NHES.4.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:reading-feelings-clues": {
+   "rows": [
+    {
+     "id": "NHES.4.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:good-friends-fix-a-friendship": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:respectful-words-kindness": {
+   "rows": [
+    {
+     "id": "NHES.4.2.5",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:learning-strategies": {
+   "rows": [
+    {
+     "id": "NHES.8.2.1",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:my-two-trusted-adults": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:strangers-and-unsafe-situations": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:online-safety-requests": {
+   "rows": [
+    {
+     "id": "NHES.4.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:weapons-dont-touch-leave-tell": {
+   "rows": [
+    {
+     "id": "NHES.1.2.3",
+     "rel": "teaches",
+     "grade": "P-2"
+    }
+   ],
+   "by": "review"
+  },
+  "2:reporting-or-tattling": {
+   "rows": [
+    {
+     "id": "NHES.3.2.2",
      "rel": "teaches",
      "grade": "P-2"
     }
@@ -9209,8 +9713,14 @@
    "by": "code"
   },
   "3:media-safety": {
-   "none": "the point names no standard of these documents (\"READINESS:media-safety\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "NHES.7.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
   },
   "3:electricity-safety": {
    "none": "the point names no standard of these documents (\"READINESS:electricity-safety\")",
@@ -9230,6 +9740,26 @@
    "rows": [
     {
      "id": "NHES.5.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:nutrients-and-fats": {
+   "rows": [
+    {
+     "id": "NHES.5.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:read-the-label": {
+   "rows": [
+    {
+     "id": "NHES.1.5.5",
      "rel": "teaches",
      "grade": "3-5"
     }
@@ -9376,6 +9906,56 @@
    ],
    "by": "review"
   },
+  "3:where-to-get-health-information": {
+   "rows": [
+    {
+     "id": "NHES.3.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:diseases-not-caused-by-germs": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:tick-check": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:your-growing-brain": {
+   "rows": [
+    {
+     "id": "NHES.7.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:when-stress-helps": {
+   "rows": [
+    {
+     "id": "NHES.7.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:supports-and-barriers": {
    "rows": [
     {
@@ -9491,6 +10071,101 @@
    ],
    "by": "review"
   },
+  "3:healthy-unhealthy-friendships": {
+   "rows": [
+    {
+     "id": "NHES.4.5.4",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:support-and-acceptance": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.4.5.7",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:my-personal-safety-plan": {
+   "rows": [
+    {
+     "id": "NHES.3.5.1",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:safe-places-walk-away-tell": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:every-child-deserves-care": {
+   "rows": [
+    {
+     "id": "NHES.4.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:medicine-use-and-misuse": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:body-systems-and-saying-no": {
+   "rows": [
+    {
+     "id": "NHES.1.5.3",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
+  "3:friends-pressure-say-no": {
+   "rows": [
+    {
+     "id": "NHES.2.5.2",
+     "rel": "teaches",
+     "grade": "3-5"
+    },
+    {
+     "id": "NHES.4.5.5",
+     "rel": "teaches",
+     "grade": "3-5"
+    }
+   ],
+   "by": "review"
+  },
   "3:kind-words-online": {
    "rows": [
     {
@@ -9550,6 +10225,18 @@
    "none": "the point names no standard of these documents (\"readiness: art / fine motor\")",
    "by": "code"
   },
+  "K:turn-a-shape-into-a-picture": {
+   "rows": [
+    {
+     "id": "P-ATL 12",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Creativity in thinking is a goal of the Head Start ELOF (P-ATL 12); the national arts standards name no Kindergarten counterpart for an open drawing starter."
+  },
   "1:how-to-draw": {
    "none": "the point names no standard of these documents (\"ART\")",
    "by": "code"
@@ -9601,6 +10288,18 @@
    ],
    "by": "code",
    "noneSchool": "the point names no standard of these documents (\"readiness: visual discrimination\")"
+  },
+  "K:what-is-missing": {
+   "rows": [
+    {
+     "id": "P-ATL 8",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Working memory games are a goal of the Head Start ELOF (P-ATL 8); the Common Core and the other K-12 documents name no such goal."
   },
   "K:matrix-logic": {
    "none": "the point names no standard of these documents (\"readiness: visual logic\")",
@@ -9700,6 +10399,18 @@
     }
    ],
    "by": "review"
+  },
+  "K:plan-do-review": {
+   "rows": [
+    {
+     "id": "P-ATL 10",
+     "rel": "teaches",
+     "grade": "P",
+     "by": "authored"
+    }
+   ],
+   "by": "review",
+   "noneSchool": "Planning one's own center time is a goal of the Head Start ELOF (P-ATL 10); the K-12 documents name no such goal."
   }
  }
 }

@@ -394,8 +394,8 @@
    "subject": "math",
    "title": "Counting in Order to 20",
    "metaTitle": "Kindergarten Math Lesson Plans: Counting in Order to 20",
-   "metaDescription": "A three-week Kindergarten math unit: 7 lessons on writing 11 to 20, counting up to 20 things, counting forward and back, counting on, and first, second, third.",
-   "weeks": 3,
+   "metaDescription": "A four-week Kindergarten math unit: 8 lessons on writing 11 to 20, counting each thing just once, counting to 20, counting on and back, and first, second, third.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:numeral-formation",
@@ -404,6 +404,12 @@
       "K-253"
      ],
      "activity": "rivets-number-forge.numeral-album.k-cc-a-3"
+    },
+    {
+     "point": "K:count-and-mark",
+     "types": [
+      "K-772"
+     ]
     },
     {
      "point": "K:count-how-many",
@@ -5271,7 +5277,7 @@
    "subject": "health",
    "title": "My Feelings and My Friends",
    "metaTitle": "Kindergarten Health Lesson Plans: My Feelings and My Friends",
-   "metaDescription": "A Kindergarten health unit: 5 lessons on naming feelings, calm-down tools and asking for help, what I am good at, kind words and kind hands, and asking first.",
+   "metaDescription": "A Kindergarten health unit: 6 lessons on naming feelings, calm-down tools, what I am good at, kind words and kind hands, making a new friend, and asking first.",
    "lessons": [
     {
      "point": "K:feelings",
@@ -5299,13 +5305,19 @@
      ]
     },
     {
+     "point": "K:making-a-new-friend",
+     "types": [
+      "K-807"
+     ]
+    },
+    {
      "point": "K:space-bubble",
      "types": [
       "K-710"
      ]
     }
    ],
-   "weeks": 13
+   "weeks": 5
   },
   {
    "id": "k-healthy-and-safe",
@@ -5315,7 +5327,7 @@
    "subject": "health",
    "title": "Healthy and Safe Me",
    "metaTitle": "Kindergarten Health Lesson Plans: Healthy and Safe Me",
-   "metaDescription": "A Kindergarten health unit: 6 lessons on body care, washing hands, everyday and sometimes foods, sleep and play, trusted grown-ups, and crossing the street.",
+   "metaDescription": "A Kindergarten health unit: 9 lessons on body care, washing hands, bug bites, everyday foods, water, sleep and play, trusted grown-ups, and crossing the street.",
    "lessons": [
     {
      "point": "K:hygiene-habits",
@@ -5331,9 +5343,21 @@
      ]
     },
     {
+     "point": "K:bug-bites-and-head-lice",
+     "types": [
+      "K-800"
+     ]
+    },
+    {
      "point": "K:healthy-food",
      "types": [
       "K-203"
+     ]
+    },
+    {
+     "point": "K:water-and-just-right-portions",
+     "types": [
+      "K-801"
      ]
     },
     {
@@ -5349,6 +5373,12 @@
      ]
     },
     {
+     "point": "K:what-makes-a-grown-up-trusted",
+     "types": [
+      "K-773"
+     ]
+    },
+    {
      "point": "K:road-safety",
      "types": [
       "K-374",
@@ -5356,7 +5386,56 @@
      ]
     }
    ],
-   "weeks": 15
+   "weeks": 6
+  },
+  {
+   "id": "k-keeping-safe",
+   "slug": "keeping-safe-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "health",
+   "title": "Keeping Safe: Me and My Friends",
+   "metaTitle": "Kindergarten Health Lesson Plans: Keeping Safe",
+   "metaDescription": "A Kindergarten health unit: 6 lessons on food allergies, safety gear, safe places to play, my home address, harmful things to keep away from, and bullying.",
+   "lessons": [
+    {
+     "point": "K:food-allergies-keep-friends-safe",
+     "types": [
+      "K-802"
+     ]
+    },
+    {
+     "point": "K:safety-gear",
+     "types": [
+      "K-803"
+     ]
+    },
+    {
+     "point": "K:safe-places-to-play",
+     "types": [
+      "K-804"
+     ]
+    },
+    {
+     "point": "K:my-home-address",
+     "types": [
+      "K-805"
+     ]
+    },
+    {
+     "point": "K:keep-away-from-harmful-things",
+     "types": [
+      "K-806"
+     ]
+    },
+    {
+     "point": "K:bullying-say-stop-help-tell",
+     "types": [
+      "K-808"
+     ]
+    }
+   ],
+   "weeks": 5
   },
   {
    "id": "g1-sound-and-vibrations",
@@ -5636,7 +5715,7 @@
    "subject": "health",
    "title": "Staying Safe and Getting Help",
    "metaTitle": "Grade 1 Health Lesson Plans: Staying Safe and Getting Help",
-   "metaDescription": "A Grade 1 health unit: 5 lessons on whole-body listening, road signs, fire safety and 911, asking a grown-up about medicine, and say no, go away, tell.",
+   "metaDescription": "A Grade 1 health unit: 6 lessons on whole-body listening, road signs, fire safety and 911, a grown-up's phone number, medicine, and say no, go away, tell.",
    "lessons": [
     {
      "point": "1:whole-body-listening",
@@ -5657,6 +5736,12 @@
      ]
     },
     {
+     "point": "1:grown-ups-phone-number",
+     "types": [
+      "G1-839"
+     ]
+    },
+    {
      "point": "1:ask-a-grown-up",
      "types": [
       "G1-644"
@@ -5669,7 +5754,56 @@
      ]
     }
    ],
-   "weeks": 13
+   "weeks": 5
+  },
+  {
+   "id": "g1-feelings-and-friendships",
+   "slug": "feelings-friends-and-staying-safe-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "health",
+   "title": "Feelings, Friends, and Staying Safe",
+   "metaTitle": "Grade 1 Health Lessons: Feelings, Friends, Staying Safe",
+   "metaDescription": "A Grade 1 health unit: 6 lessons on big feelings and stress, friends and conflicts, ways to learn, teasing or bullying, safe and unsafe places, and medicine.",
+   "lessons": [
+    {
+     "point": "1:big-feelings-and-stress",
+     "types": [
+      "G1-835"
+     ]
+    },
+    {
+     "point": "1:make-friends-solve-conflicts",
+     "types": [
+      "G1-836"
+     ]
+    },
+    {
+     "point": "1:different-ways-to-learn",
+     "types": [
+      "G1-837"
+     ]
+    },
+    {
+     "point": "1:teasing-or-bullying",
+     "types": [
+      "G1-838"
+     ]
+    },
+    {
+     "point": "1:safe-or-unsafe-stay-away",
+     "types": [
+      "G1-840"
+     ]
+    },
+    {
+     "point": "1:medicine-safety",
+     "types": [
+      "G1-841"
+     ]
+    }
+   ],
+   "weeks": 5
   },
   {
    "id": "g1-healthy-habits-food",
@@ -5679,7 +5813,7 @@
    "subject": "health",
    "title": "Healthy Habits and Healthy Food",
    "metaTitle": "Grade 1 Health Lesson Plans: Healthy Habits and Healthy Food",
-   "metaDescription": "A Grade 1 health unit: 6 lessons on MyPlate food groups, building a MyPlate lunch, a habit to grow, teeth and germs, helping a friend, and health helpers.",
+   "metaDescription": "A Grade 1 health unit: 7 lessons on MyPlate food groups, a MyPlate lunch, a habit to grow, teeth and germs, biting bugs, helping a friend, and health helpers.",
    "lessons": [
     {
      "point": "1:myplate-groups",
@@ -5708,6 +5842,12 @@
      ]
     },
     {
+     "point": "1:where-biting-bugs-are",
+     "types": [
+      "G1-830"
+     ]
+    },
+    {
      "point": "1:help-a-friend",
      "types": [
       "G1-652"
@@ -5720,7 +5860,44 @@
      ]
     }
    ],
-   "weeks": 15
+   "weeks": 5
+  },
+  {
+   "id": "g1-whats-in-our-food",
+   "slug": "whats-in-our-food-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "health",
+   "title": "What's in Our Food",
+   "metaTitle": "Grade 1 Health Lesson Plans: What's in Our Food",
+   "metaDescription": "A Grade 1 health unit: 4 lessons on vitamins and minerals, portion sizes compared to things you know, finding the added sugar, and common food allergies.",
+   "lessons": [
+    {
+     "point": "1:vitamins-and-minerals",
+     "types": [
+      "G1-831"
+     ]
+    },
+    {
+     "point": "1:portion-size",
+     "types": [
+      "G1-832"
+     ]
+    },
+    {
+     "point": "1:find-the-added-sugar",
+     "types": [
+      "G1-833"
+     ]
+    },
+    {
+     "point": "1:common-food-allergies",
+     "types": [
+      "G1-834"
+     ]
+    }
+   ],
+   "weeks": 4
   },
   {
    "id": "g2-properties-of-materials",
@@ -6046,7 +6223,56 @@
      ]
     }
    ],
-   "weeks": 21
+   "weeks": 6
+  },
+  {
+   "id": "g2-healthy-body-and-mind",
+   "slug": "healthy-body-and-mind-grade-2-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "health",
+   "title": "Healthy Body and Mind",
+   "metaTitle": "Grade 2 Health Lesson Plans: Healthy Body and Mind",
+   "metaDescription": "A Grade 2 health unit: 6 lessons on nutrients, portions of each food group, germs and vaccines, asthma, diabetes, and epilepsy, food allergy signs, and stress.",
+   "lessons": [
+    {
+     "point": "2:nutrients-and-healthier-choices",
+     "types": [
+      "G2-803"
+     ]
+    },
+    {
+     "point": "2:portions-of-each-food-group",
+     "types": [
+      "G2-804"
+     ]
+    },
+    {
+     "point": "2:germs-and-vaccines",
+     "types": [
+      "G2-800"
+     ]
+    },
+    {
+     "point": "2:asthma-diabetes-epilepsy",
+     "types": [
+      "G2-801"
+     ]
+    },
+    {
+     "point": "2:food-allergy-reaction-signs",
+     "types": [
+      "G2-805"
+     ]
+    },
+    {
+     "point": "2:positive-and-negative-stressors",
+     "types": [
+      "G2-807"
+     ]
+    }
+   ],
+   "weeks": 5
   },
   {
    "id": "g2-safe-choices-caring-friends",
@@ -6056,7 +6282,7 @@
    "subject": "health",
    "title": "Safe Choices and Caring Friends",
    "metaTitle": "Grade 2 Health Lesson Plans: Safe Choices and Caring Friends",
-   "metaDescription": "A Grade 2 health unit: 4 lessons on road signs, helmets and life jackets, getting ready for sun, heat, and cold, and a class health poster.",
+   "metaDescription": "A Grade 2 health unit: 5 lessons on road signs, helmets and life jackets, getting ready for sun, heat, and cold, signs after a bite, and a class health poster.",
    "lessons": [
     {
      "point": "2:road-signs",
@@ -6078,13 +6304,111 @@
      ]
     },
     {
+     "point": "2:signs-after-a-bite",
+     "types": [
+      "G2-802"
+     ]
+    },
+    {
      "point": "2:health-poster",
      "types": [
       "G2-613"
      ]
     }
    ],
-   "weeks": 11
+   "weeks": 4
+  },
+  {
+   "id": "g2-feelings-friends-and-respect",
+   "slug": "feelings-friends-and-respect-grade-2-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "health",
+   "title": "Feelings, Friends, and Respect",
+   "metaTitle": "Grade 2 Health Lesson Plans: Feelings, Friends, Respect",
+   "metaDescription": "A Grade 2 health unit: 5 lessons on thoughts, feelings, and I-messages, reading feelings from clues, good friends, respectful words, and learning strategies.",
+   "lessons": [
+    {
+     "point": "2:thoughts-feelings-i-message",
+     "types": [
+      "G2-808"
+     ]
+    },
+    {
+     "point": "2:reading-feelings-clues",
+     "types": [
+      "G2-809"
+     ]
+    },
+    {
+     "point": "2:good-friends-fix-a-friendship",
+     "types": [
+      "G2-810"
+     ]
+    },
+    {
+     "point": "2:respectful-words-kindness",
+     "types": [
+      "G2-811"
+     ]
+    },
+    {
+     "point": "2:learning-strategies",
+     "types": [
+      "G2-812"
+     ]
+    }
+   ],
+   "weeks": 4
+  },
+  {
+   "id": "g2-staying-safe-and-telling",
+   "slug": "staying-safe-and-telling-grade-2-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "health",
+   "title": "Staying Safe and Telling a Trusted Adult",
+   "metaTitle": "Grade 2 Health Lesson Plans: Staying Safe and Telling",
+   "metaDescription": "A Grade 2 health unit: 6 lessons on two trusted adults, strangers and unsafe situations, online requests, medicines, weapons, and reporting or tattling.",
+   "lessons": [
+    {
+     "point": "2:my-two-trusted-adults",
+     "types": [
+      "G2-815"
+     ]
+    },
+    {
+     "point": "2:strangers-and-unsafe-situations",
+     "types": [
+      "G2-813"
+     ]
+    },
+    {
+     "point": "2:online-safety-requests",
+     "types": [
+      "G2-816"
+     ]
+    },
+    {
+     "point": "2:medicines-and-saying-no",
+     "types": [
+      "G2-806"
+     ]
+    },
+    {
+     "point": "2:weapons-dont-touch-leave-tell",
+     "types": [
+      "G2-814"
+     ]
+    },
+    {
+     "point": "2:reporting-or-tattling",
+     "types": [
+      "G2-817"
+     ]
+    }
+   ],
+   "weeks": 5
   },
   {
    "id": "g3-forces-and-motion",
@@ -6178,7 +6502,7 @@
    "subject": "science",
    "title": "Weather and Climate",
    "metaTitle": "Grade 3 Science Lesson Plans: Weather and Climate",
-   "metaDescription": "A Grade 3 science unit: 6 lessons on weather data and graphs, seasonal weather, the water cycle, world climates, and designs that reduce weather damage.",
+   "metaDescription": "A Grade 3 science unit: 7 lessons on weather data, seasonal weather, the water cycle, world climates, designs that reduce weather damage, and a fair test.",
    "lessons": [
     {
      "point": "3:weather-data",
@@ -6218,9 +6542,16 @@
       "G3-593"
      ],
      "days": 3
+    },
+    {
+     "point": "3:fair-test-a-model",
+     "types": [
+      "G3-841"
+     ],
+     "days": 3
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g3-life-cycles-and-traits",
@@ -6324,7 +6655,7 @@
    "subject": "health",
    "title": "Healthy Body, Healthy Choices",
    "metaTitle": "Grade 3 Health Lesson Plans: Healthy Body, Healthy Choices",
-   "metaDescription": "A Grade 3 health unit: 5 lessons on how germs spread, planning MyPlate meals, sleep, screens and play, what sways our choices, and a health goal to track.",
+   "metaDescription": "A Grade 3 health unit: 7 lessons on how germs spread, MyPlate meals, nutrients and fats, food labels, sleep, screens and play, choices, and a health goal.",
    "lessons": [
     {
      "point": "3:how-germs-spread",
@@ -6336,6 +6667,18 @@
      "point": "3:myplate-day",
      "types": [
       "G3-603"
+     ]
+    },
+    {
+     "point": "3:nutrients-and-fats",
+     "types": [
+      "G3-883"
+     ]
+    },
+    {
+     "point": "3:read-the-label",
+     "types": [
+      "G3-884"
      ]
     },
     {
@@ -6357,7 +6700,7 @@
      ]
     }
    ],
-   "weeks": 13
+   "weeks": 5
   },
   {
    "id": "g3-safe-kind-and-ready-to-help",
@@ -6424,7 +6767,74 @@
      ]
     }
    ],
-   "weeks": 21
+   "weeks": 6
+  },
+  {
+   "id": "g3-friendships-and-staying-safe",
+   "slug": "healthy-friendships-and-staying-safe-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Healthy Friendships and Staying Safe",
+   "metaTitle": "Grade 3 Health Lesson Plans: Friendships and Staying Safe",
+   "metaDescription": "A Grade 3 health unit: 9 lessons on healthy friendships, acceptance, online safety, a safety plan, safe places, what every child needs, medicine, and saying no.",
+   "lessons": [
+    {
+     "point": "3:healthy-unhealthy-friendships",
+     "types": [
+      "G3-877"
+     ]
+    },
+    {
+     "point": "3:support-and-acceptance",
+     "types": [
+      "G3-878"
+     ]
+    },
+    {
+     "point": "3:media-safety",
+     "types": [
+      "G3-882"
+     ]
+    },
+    {
+     "point": "3:my-personal-safety-plan",
+     "types": [
+      "G3-880"
+     ]
+    },
+    {
+     "point": "3:safe-places-walk-away-tell",
+     "types": [
+      "G3-879"
+     ]
+    },
+    {
+     "point": "3:every-child-deserves-care",
+     "types": [
+      "G3-881"
+     ]
+    },
+    {
+     "point": "3:medicine-use-and-misuse",
+     "types": [
+      "G3-875"
+     ]
+    },
+    {
+     "point": "3:body-systems-and-saying-no",
+     "types": [
+      "G3-885"
+     ]
+    },
+    {
+     "point": "3:friends-pressure-say-no",
+     "types": [
+      "G3-876"
+     ]
+    }
+   ],
+   "weeks": 6
   },
   {
    "id": "g3-wellness-and-health-care",
@@ -6434,8 +6844,8 @@
    "subject": "health",
    "title": "Wellness and Health Care",
    "metaTitle": "Grade 3 Health Lesson Plans: Wellness and Health Care",
-   "metaDescription": "A Grade 3 health unit: 7 lessons on the parts of wellness, strengths and supports, our surroundings, asthma and allergies, when to get care, and health claims.",
-   "weeks": 17,
+   "metaDescription": "A Grade 3 health unit: 8 lessons on wellness, strengths, our surroundings, asthma and allergies, getting care, health claims, and finding health information.",
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:parts-of-wellness",
@@ -6478,8 +6888,51 @@
      "types": [
       "G3-808"
      ]
+    },
+    {
+     "point": "3:where-to-get-health-information",
+     "types": [
+      "G3-870"
+     ]
     }
    ]
+  },
+  {
+   "id": "g3-healthy-body-and-brain",
+   "slug": "healthy-body-and-brain-grade-3-unit",
+   "status": "live",
+   "grade": "3",
+   "subject": "health",
+   "title": "Healthy Body and Brain",
+   "metaTitle": "Grade 3 Health Lesson Plans: Healthy Body and Brain",
+   "metaDescription": "A Grade 3 health unit: 4 lessons on diseases not caused by germs, checking for ticks, keeping a growing brain healthy, and when stress can help.",
+   "lessons": [
+    {
+     "point": "3:diseases-not-caused-by-germs",
+     "types": [
+      "G3-871"
+     ]
+    },
+    {
+     "point": "3:tick-check",
+     "types": [
+      "G3-872"
+     ]
+    },
+    {
+     "point": "3:your-growing-brain",
+     "types": [
+      "G3-873"
+     ]
+    },
+    {
+     "point": "3:when-stress-helps",
+     "types": [
+      "G3-874"
+     ]
+    }
+   ],
+   "weeks": 4
   },
   {
    "id": "g3-decisions-goals-speaking-up",
@@ -6490,7 +6943,7 @@
    "title": "Healthy Decisions, Goals and Speaking Up",
    "metaTitle": "Grade 3 Health Lessons: Decisions, Goals and Speaking Up",
    "metaDescription": "A Grade 3 health unit: 8 lessons on quick and careful decisions, when to ask a grown-up, options and outcomes, goals and barriers, and speaking up for health.",
-   "weeks": 19,
+   "weeks": 6,
    "lessons": [
     {
      "point": "3:quick-or-careful-decision",
@@ -6775,13 +7228,19 @@
    "subject": "social",
    "title": "Families Long Ago and Today",
    "metaTitle": "Families Long Ago and Today: Grade 1 Social Studies Unit",
-   "metaDescription": "A Grade 1 social studies unit: 4 lessons on family generations, clues in an old postcard, asking someone older, and school and play long ago and today.",
+   "metaDescription": "A Grade 1 social studies unit: 5 lessons on family generations, my own timeline, clues in an old postcard, asking someone older, and school long ago and today.",
    "lessons": [
     {
      "point": "1:family-generations",
      "types": [
       "G1-385",
       "G1-386"
+     ]
+    },
+    {
+     "point": "1:my-timeline",
+     "types": [
+      "G1-802"
      ]
     },
     {
@@ -6803,7 +7262,7 @@
      ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g1-maps-and-places",
@@ -7008,12 +7467,18 @@
    "subject": "social",
    "title": "Communities Near and Far",
    "metaTitle": "Communities Near and Far: Grade 2 Social Studies Unit",
-   "metaDescription": "A Grade 2 social studies unit: 4 lessons on winter traditions families may keep, where things come from, made here and sold there, and why countries trade.",
+   "metaDescription": "A Grade 2 social studies unit: 6 lessons on winter traditions, how people live around the world, where things come from, trade, and how people, goods, and ideas move.",
    "lessons": [
     {
      "point": "2:winter-traditions",
      "types": [
       "G2-620"
+     ]
+    },
+    {
+     "point": "2:places-and-ways-of-life",
+     "types": [
+      "G2-777"
      ]
     },
     {
@@ -7033,9 +7498,15 @@
      "types": [
       "G2-623"
      ]
+    },
+    {
+     "point": "2:how-things-move",
+     "types": [
+      "G2-778"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 8
   },
   {
    "id": "g2-history-of-our-community",
@@ -7169,7 +7640,7 @@
    "subject": "social",
    "title": "Maps of Our World and Our State",
    "metaTitle": "Maps of Our World and Our State: Grade 3 Social Studies Unit",
-   "metaDescription": "A Grade 3 social studies unit: 7 lessons on continents and oceans, map scale, grid maps, where people live, resources, living with the land, and climates.",
+   "metaDescription": "A Grade 3 social studies unit: 8 lessons on continents and oceans, map scale, grid maps, where people live, resources, the land, climates, and maps and photos.",
    "lessons": [
     {
      "point": "3:continents-oceans",
@@ -7213,9 +7684,15 @@
      "types": [
       "G3-796"
      ]
+    },
+    {
+     "point": "3:map-and-photos",
+     "types": [
+      "G3-842"
+     ]
     }
    ],
-   "weeks": 6
+   "weeks": 7
   },
   {
    "id": "g3-how-our-government-works",
@@ -7440,6 +7917,14 @@
      ]
     },
     {
+     "strand": "science",
+     "point": "K:plan-do-review",
+     "id": "K:plan-do-review#p-school",
+     "pages": [
+      "feelings-easy-k769-2"
+     ]
+    },
+    {
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#p-school",
@@ -7473,6 +7958,14 @@
       "all-about-me-k342-2",
       "all-about-me-k345",
       "all-about-me-k323-3"
+     ]
+    },
+    {
+     "strand": "literacy",
+     "point": "K:whole-body-listening",
+     "id": "K:whole-body-listening#p-all-about-me",
+     "pages": [
+      "feelings-easy-k774-6"
      ]
     },
     {
@@ -7511,6 +8004,14 @@
      "pages": [
       "pre-writing-easy-body-parts-k386"
      ]
+    },
+    {
+     "strand": "motor",
+     "point": "K:turn-a-shape-into-a-picture",
+     "id": "K:turn-a-shape-into-a-picture#p-all-about-me",
+     "pages": [
+      "all-about-me-easy-k770-5"
+     ]
     }
    ]
   },
@@ -7538,6 +8039,14 @@
       "picture-word-cards-easy-emotions-k324-40": "Feelings Word Cards: Four Big Faces",
       "picture-word-cards-emotions-k324-138": "Feelings Word Cards: Eight Faces"
      }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:talk-rules",
+     "id": "K:talk-rules#p-feelings",
+     "pages": [
+      "feelings-easy-k761-2"
+     ]
     },
     {
      "strand": "math",
@@ -8117,6 +8626,14 @@
      ]
     },
     {
+     "strand": "science",
+     "point": "K:what-is-missing",
+     "id": "K:what-is-missing#p-cooking-baking",
+     "pages": [
+      "visual-discrimination-easy-k768-6"
+     ]
+    },
+    {
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#p-cooking-baking",
@@ -8281,6 +8798,14 @@
       "picture-word-cards-clothing-k324-131": "Clothing Word Cards: Coat, Pants, Jumpsuit, Slippers",
       "picture-word-cards-apparel-bw-k324-114": "Clothing Word Cards to Color: Boots, Dress, Mittens"
      }
+    },
+    {
+     "strand": "literacy",
+     "point": "K:listen-and-follow-directions",
+     "id": "K:listen-and-follow-directions#p-clothes",
+     "pages": [
+      "read-and-color-easy-k775-6"
+     ]
     },
     {
      "strand": "math",
@@ -8680,6 +9205,14 @@
      ]
     },
     {
+     "strand": "science",
+     "point": "K:predict-and-observe",
+     "id": "K:predict-and-observe#p-plants-gardens",
+     "pages": [
+      "plants-easy-k771-6"
+     ]
+    },
+    {
      "strand": "motor",
      "point": "K:pre-writing-strokes",
      "id": "K:pre-writing-strokes#p-plants-gardens",
@@ -8928,6 +9461,14 @@
      "id": "K:animal-groups-homes#p-zoo",
      "pages": [
       "science-sort-easy-k209-3"
+     ]
+    },
+    {
+     "strand": "science",
+     "point": "K:describe-and-say-more",
+     "id": "K:describe-and-say-more#p-zoo",
+     "pages": [
+      "picture-vocabulary-easy-k776-6"
      ]
     },
     {

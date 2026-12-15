@@ -131,8 +131,8 @@ function run(d) {
           if (!x.check || x.check.length > 90) fail('P9', w + ' lesson ' + x.n + ': no line for the observation checklist (90 characters at most)');
         }
       } else {
-        for (const x of u.lessons) if (x.days !== PACE.lessonDays(u.grade, x)) fail('P9', w + ' lesson ' + x.n + ': says ' + x.days + ' class days, its material carries ' + PACE.lessonDays(u.grade, x));
-        if (u.days !== PACE.unitDays(u.grade, u.lessons)) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons));
+        for (const x of u.lessons) if (x.days !== PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject })) fail('P9', w + ' lesson ' + x.n + ': says ' + x.days + ' class days, its material carries ' + PACE.lessonDays(u.grade, x, { loc: l, subject: u.subject }));
+        if (u.days !== PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject })) fail('P9', w + ': says ' + u.days + ' days, its lessons carry ' + PACE.unitDays(u.grade, u.lessons, { loc: l, subject: u.subject }));
         const counted = PACE.unitWeeks(u.grade, u.lessons, { loc: l, subject: u.subject });
         if (u.weeks !== counted) fail('P9', w + ': says ' + u.weeks + ' weeks, counted ' + counted);
       }

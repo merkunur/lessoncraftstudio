@@ -1,0 +1,8 @@
+/** G1-840 — Safe or Unsafe? Stay Away and Tell (English Texas batch TX1, Daily Teaching System, 2026-12-15; HE.1.11.A, HE.1.11.B; unit g1-staying-safe; American English only; a sensitive topic, worded as US elementary health curricula do). curr-en-tx1.js, bank data/curr-en/tx1-g1.js. */
+'use strict';
+const { makeTx1Type } = require('../_shared/curr-en-tx1.js');
+module.exports = makeTx1Type({
+  id: "G1-840", slug: "safe-or-unsafe-stay-away-and-tell",
+  i18n: { en: { title: "Safe or Unsafe? Stay Away and Tell", instruction: "Read the box. Circle safe or unsafe for each place." } },
+});
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G1-840"));

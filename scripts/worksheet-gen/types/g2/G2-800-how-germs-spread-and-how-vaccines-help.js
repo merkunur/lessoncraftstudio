@@ -1,0 +1,8 @@
+/** G2-800 — How Germs Spread and How Vaccines Help (English Texas batch TX1, Daily Teaching System, 2026-12-15; HE.2.2.D; unit g2-healthy-choices-and-goals; American English only). curr-en-tx1.js, bank data/curr-en/tx1-g2.js. */
+'use strict';
+const { makeTx1Type } = require('../_shared/curr-en-tx1.js');
+module.exports = makeTx1Type({
+  id: "G2-800", slug: "how-germs-spread-and-how-vaccines-help",
+  i18n: { en: { title: "How Germs Spread and How Vaccines Help", instruction: "Read the box. Does it spread germs or stop germs? Circle one." } },
+});
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, "G2-800"));

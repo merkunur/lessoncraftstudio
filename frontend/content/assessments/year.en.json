@@ -1729,8 +1729,8 @@
        "088171936dc2deaf"
       ],
       [
-       "8fd3b625739237ef",
        "b00c397317c97d09",
+       "4af3960ba4c99854",
        "247fee22b06ca21e"
       ],
       [
@@ -1775,8 +1775,8 @@
        "66b61f4cff3bb5c2"
       ],
       [
-       "57bf6272b7a609fe",
        "5148159faf29eb84",
+       "8c848cdbabdb14c9",
        "c0a27acc28c2bc1d"
       ],
       [
@@ -1830,10 +1830,10 @@
       ],
       [
        [
-        "tk:76fbe8d5c893aff8"
+        "tk:0d4766147c27ab60"
        ],
        [
-        "tk:0d4766147c27ab60"
+        "tk:0a4e619530d5d24c"
        ],
        [
         "tk:90ea64092b7f9d57"
@@ -2168,7 +2168,7 @@
       [
        "87dadf7051b33071",
        "bb03074b63c853ac",
-       "30be702eefb601e4"
+       "b070fb1c924d0ad5"
       ],
       [
        "c5e1ec0a06f0502a",
@@ -2195,7 +2195,7 @@
       [
        "9116f81a9b38d2bb",
        "83fe3defb4227962",
-       "38ae10cde821daf7"
+       "57c3b867e0373169"
       ],
       [
        "ed86ce8813b40d29",
@@ -2239,7 +2239,7 @@
         "tk:90428cdb3f0dfa14"
        ],
        [
-        "tk:bfde36002881e6ba"
+        "tk:2b0687e3d86b62be"
        ]
       ],
       [
@@ -2610,8 +2610,8 @@
        "a82e4fdf6b652514"
       ],
       [
+       "eeead8989959a877",
        "89e1f70221aebae4",
-       "48ae2a32032603ce",
        "cee3f08aa35021bc"
       ]
      ],
@@ -2625,8 +2625,8 @@
        "0f14f3ad65e80de0"
       ],
       [
+       "c7b0b79ce5e426c9",
        "cb6fb0ba3fbc8061",
-       "8d210eda6740957c",
        "7cf403fb20b9784c"
       ]
      ],
@@ -2649,10 +2649,10 @@
       ],
       [
        [
-        "tk:5cb3a45b639dc853"
+        "tk:03aa5daca814add8"
        ],
        [
-        "tk:75fb1ac6aa03875f"
+        "tk:5cb3a45b639dc853"
        ],
        [
         "tk:4bf2fe95122342a4"
@@ -2717,8 +2717,8 @@
        "b3c9ee0ff512f612"
       ],
       [
-       "5bae2be2db13cefa",
-       "f24ffc5695974410",
+       "4349b42f2c4c396d",
+       "c821b901e8aec8ab",
        "e635a898d7e1dca8"
       ]
      ],
@@ -2732,8 +2732,8 @@
        "15607e214ad3d48d"
       ],
       [
-       "e59e4b74febb23fc",
-       "e1ece3cdeb78b084",
+       "c110bd135252e2b6",
+       "686bc26e3177e4ea",
        "8ea4ad77bbe3b654"
       ]
      ],
@@ -2756,10 +2756,10 @@
       ],
       [
        [
-        "tk:493eedb9e2ae1bd0"
+        "tk:b399ed888e8a1c34"
        ],
        [
-        "tk:ff3bd438fd63cfe4"
+        "tk:ac3ae1bc96512faf"
        ],
        [
         "tk:e92dce65e6a746a3"
@@ -5820,7 +5820,7 @@
      "slot": 4,
      "unit": "k-counting-in-order-to-20",
      "unitSlug": "counting-in-order-to-20-kindergarten-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "K:count-how-many#count-and-write-up-to-20",
      "title": "Count and write how many: up to 20",
      "type": "K-640",
@@ -5896,7 +5896,7 @@
        "257143eb8b76917e"
       ],
       [
-       "2de57e4886634962",
+       "0d00285b5c95ab18",
        "ec5f52d6c6d1943f"
       ],
       [
@@ -5929,7 +5929,7 @@
        "acca1c704967b180"
       ],
       [
-       "918998c3f440ccfc",
+       "e309516963bf1235",
        "62ff3aa1c4de9f5d"
       ],
       [
@@ -5981,7 +5981,7 @@
       ],
       [
        [
-        "tk:f62ef31bacc8dc93"
+        "tk:eb46c5b6464e1db4"
        ],
        [
         "tk:1a481b9e854de2ac"
@@ -6083,7 +6083,7 @@
        4
       ],
       [
-       8,
+       9,
        6
       ],
       [
@@ -6119,8 +6119,8 @@
        "ec2c7d473296f264"
       ],
       [
-       "0d00285b5c95ab18",
-       "58c9ecd07d734c4f"
+       "b34dfe4a5eb5a39e",
+       "27f2ed8773742b25"
       ],
       [
        "47e19efe58796ad1"
@@ -6152,8 +6152,8 @@
        "8ea92c9c109a0d0f"
       ],
       [
-       "e309516963bf1235",
-       "c0fc7a41ff6f1b16"
+       "c9ddec8d43762cbc",
+       "77dcffdef583ec86"
       ],
       [
        "9c194a5dbcfa6de5"
@@ -6204,10 +6204,10 @@
       ],
       [
        [
-        "tk:eb46c5b6464e1db4"
+        "tk:e1e4e14e0aaf20b2"
        ],
        [
-        "tk:3c3aef99393acfe7"
+        "tk:900347fddff91743"
        ]
       ],
       [
@@ -6306,8 +6306,8 @@
        3
       ],
       [
-       9,
-       5
+       10,
+       7
       ],
       [
        10
@@ -7733,8 +7733,8 @@
       ],
       [
        "d5f35b204dd191ec",
-       "4744934ba2b9289d",
-       "7aeca5e0123b55b7"
+       "7aeca5e0123b55b7",
+       "e37a123f1a2dfc2b"
       ],
       [
        "fcbd93938301940b",
@@ -7766,8 +7766,8 @@
       ],
       [
        "516c10776cf23aab",
-       "ed321bd82fbe900d",
-       "c84e4e8a348d9ff0"
+       "c84e4e8a348d9ff0",
+       "2060fbffb83aea07"
       ],
       [
        "9caf6ce02d51523c",
@@ -7810,10 +7810,10 @@
         "tk:e71f9a5bbc98daba"
        ],
        [
-        "tk:b28eb438a8aa8701"
+        "tk:355a60bf59d77341"
        ],
        [
-        "tk:355a60bf59d77341"
+        "tk:65aa397948b4219e"
        ]
       ],
       [
@@ -7976,8 +7976,8 @@
        "4ff9edd61f346cae"
       ],
       [
-       "4af3960ba4c99854",
        "04b2dbc7720eddb4",
+       "2d22b87cbe62992a",
        "4c34d5df02eeaf8d"
       ],
       [
@@ -8009,8 +8009,8 @@
        "aaa7cf9849f8d3a6"
       ],
       [
-       "8c848cdbabdb14c9",
        "c0c67d081208f685",
+       "3fb00a91f98a54e4",
        "8386748ae5e47ebc"
       ],
       [
@@ -8051,10 +8051,10 @@
       ],
       [
        [
-        "tk:0a4e619530d5d24c"
+        "tk:498e23ff849222aa"
        ],
        [
-        "tk:498e23ff849222aa"
+        "tk:f25589bee67e6de3"
        ],
        [
         "tk:2aeffca8323380f8"
@@ -9736,7 +9736,7 @@
      "slot": 5,
      "unit": "g1-families-long-ago-and-today",
      "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "1:old-postcard-clues",
      "title": "Clues in an Old Photograph",
      "type": "G1-656",
@@ -9747,7 +9747,7 @@
      "slot": 6,
      "unit": "g1-families-long-ago-and-today",
      "unitSlug": "families-long-ago-and-today-grade-1-social-studies-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "1:ask-someone-older",
      "title": "Ask Someone Older",
      "type": "G1-657",

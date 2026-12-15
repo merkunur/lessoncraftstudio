@@ -152,6 +152,10 @@
    ],
    "by": "authored"
   },
+  "K:count-and-mark": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:colour-by-number": {
    "rows": [
     {
@@ -2491,6 +2495,14 @@
    "by": "authored"
   },
   "K:author-illustrator-story": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:whole-body-listening": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:listen-and-follow-directions": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -5294,6 +5306,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:predict-and-observe": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:animal-groups-homes": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -5769,6 +5785,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:fair-test-a-model": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:flower-parts": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -6058,6 +6078,10 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:my-timeline": {
+   "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
   "1:festivals-of-the-year": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
@@ -6110,10 +6134,6 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
-  "1:my-timeline": {
-   "none": "the KMK has no Bildungsstandards for Sachunterricht",
-   "by": "authored"
-  },
   "2:cardinal-directions": {
    "rows": [
     {
@@ -6154,6 +6174,14 @@
    "by": "authored"
   },
   "2:bible-stories-order": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:places-and-ways-of-life": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:how-things-move": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6292,6 +6320,10 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:map-and-photos": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:changing-laws": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6424,8 +6456,20 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "K:safety-gear": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:safe-places-to-play": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:hygiene-habits": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "K:bug-bites-and-head-lice": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:sleep-play": {
@@ -6437,6 +6481,18 @@
    "by": "authored"
   },
   "K:germ-busters": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:what-makes-a-grown-up-trusted": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:my-home-address": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:keep-away-from-harmful-things": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6452,12 +6508,28 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "K:making-a-new-friend": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "K:space-bubble": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:bullying-say-stop-help-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:healthy-food": {
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
+   "by": "authored"
+  },
+  "K:water-and-just-right-portions": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "K:food-allergies-keep-friends-safe": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:road-signs": {
@@ -6472,7 +6544,15 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "1:where-biting-bugs-are": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:ask-a-grown-up": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:medicine-safety": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6492,11 +6572,35 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:grown-ups-phone-number": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:say-no-go-tell": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "1:safe-or-unsafe-stay-away": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "1:help-a-friend": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:big-feelings-and-stress": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:make-friends-solve-conflicts": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:different-ways-to-learn": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:teasing-or-bullying": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6517,6 +6621,22 @@
    "by": "authored"
   },
   "1:myplate-groups": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:vitamins-and-minerals": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:portion-size": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:find-the-added-sugar": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "1:common-food-allergies": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6552,6 +6672,30 @@
    "none": "the KMK has no Bildungsstandards for Sachunterricht",
    "by": "authored"
   },
+  "2:germs-and-vaccines": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:asthma-diabetes-epilepsy": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:nutrients-and-healthier-choices": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:portions-of-each-food-group": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:food-allergy-reaction-signs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:positive-and-negative-stressors": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:three-ways-healthy": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6580,11 +6724,59 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:medicines-and-saying-no": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:sun-heat-cold": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "2:signs-after-a-bite": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "2:health-poster": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:thoughts-feelings-i-message": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:reading-feelings-clues": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:good-friends-fix-a-friendship": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:respectful-words-kindness": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:learning-strategies": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:my-two-trusted-adults": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:strangers-and-unsafe-situations": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:online-safety-requests": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:weapons-dont-touch-leave-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "2:reporting-or-tattling": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6621,6 +6813,14 @@
    "by": "authored"
   },
   "3:myplate-day": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:nutrients-and-fats": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:read-the-label": {
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
@@ -6668,6 +6868,26 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:where-to-get-health-information": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:diseases-not-caused-by-germs": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:tick-check": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:your-growing-brain": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:when-stress-helps": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:supports-and-barriers": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6712,6 +6932,38 @@
    "none": "not yet read against this curriculum",
    "by": "authored"
   },
+  "3:healthy-unhealthy-friendships": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:support-and-acceptance": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:my-personal-safety-plan": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:safe-places-walk-away-tell": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:every-child-deserves-care": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:medicine-use-and-misuse": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:body-systems-and-saying-no": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
+  "3:friends-pressure-say-no": {
+   "none": "not yet read against this curriculum",
+   "by": "authored"
+  },
   "3:kind-words-online": {
    "none": "not yet read against this curriculum",
    "by": "authored"
@@ -6734,6 +6986,10 @@
   },
   "K:how-to-draw": {
    "none": "drawing a picture belongs to Kunst, for which the KMK has no Bildungsstandards",
+   "by": "authored"
+  },
+  "K:turn-a-shape-into-a-picture": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "1:how-to-draw": {
@@ -6770,6 +7026,10 @@
   },
   "K:spot-the-difference": {
    "none": "spot-the-difference has no counterpart in the Bildungsstandards",
+   "by": "authored"
+  },
+  "K:what-is-missing": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   },
   "K:matrix-logic": {
@@ -6937,6 +7197,10 @@
   },
   "K:feelings": {
    "none": "feelings are not content of the Bildungsstandards for Deutsch or Mathematik",
+   "by": "authored"
+  },
+  "K:plan-do-review": {
+   "none": "not yet read against this curriculum",
    "by": "authored"
   }
  }

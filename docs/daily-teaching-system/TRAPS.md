@@ -9,6 +9,12 @@
 
 ## 6. Rules and traps the next session needs at once
 
+- **A new English card type (an `en-check-items-*.js` entry) needs its check part direction** in
+  `scripts/assessments/lists/en.json` `instruction` (K: "Listen as your teacher reads each question and its answers.
+  Circle the right answer."; G1-3: "Read each question and its answers. Circle the right answer."). Without it the part
+  prints the worksheet's page direction ("Circle the food each child must not eat" over "What do you do?"): batches T3,
+  T4 and TX1 shipped so, found 2026-12-15. Gate T20 now refuses it. Rebuild only the checks whose units changed
+  (`--unit=`): a full `build-checks.js --loc=en` reshuffles unchanged checks and makes them clash with the year checks.
 - **A `.ts` change (e.g. `LEVEL_SET_PRINT_ONLY_VARIATIONS`) → `npx tsc --noEmit -p frontend` before the deploy**
   (2026-12-15: the T1 batch added a second `feelings:` / `geometry:` / `money:` key; build-assets and every local gate
   passed, the production build refused it). `run-deploy-gates.js` does not type-check. Add codes to the family's

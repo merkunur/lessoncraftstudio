@@ -42,7 +42,7 @@
      "slot": 3,
      "unit": "k-counting-in-order-to-20",
      "unitSlug": "counting-in-order-to-20-kindergarten-unit",
-     "lesson": 2,
+     "lesson": 3,
      "key": "K:count-how-many#count-and-write-up-to-20",
      "title": "Count and write how many: up to 20",
      "type": "K-640",
@@ -54,7 +54,7 @@
      "slot": 4,
      "unit": "k-counting-in-order-to-20",
      "unitSlug": "counting-in-order-to-20-kindergarten-unit",
-     "lesson": 3,
+     "lesson": 4,
      "key": "K:count-forward-missing",
      "title": "Fill in the missing numbers",
      "type": "K-020",
@@ -1776,13 +1776,13 @@
       ],
       [
        "d15da47a7d246347",
-       "b1f5577878136cb0",
-       "26f5bbe5a88dbb83"
+       "26f5bbe5a88dbb83",
+       "ec72cb7b97a2c275"
       ],
       [
        "c17cc77a80e2c308",
-       "69878ea2bdce4fa1",
-       "e37a123f1a2dfc2b"
+       "ee4144d78ebf2dec",
+       "4ecb610ec2f73489"
       ]
      ],
      "tasks": [
@@ -1796,13 +1796,13 @@
       ],
       [
        "7aa58a16c0bb07a2",
-       "351fe719a2d81890",
-       "dad488a1262ddc3c"
+       "dad488a1262ddc3c",
+       "dddf352fe5451bb8"
       ],
       [
        "72eef5cef17a7e8d",
-       "657d27aa861b346b",
-       "2060fbffb83aea07"
+       "f0c1be860ceef1ea",
+       "7450534ccb48f31d"
       ]
      ],
      "more": [
@@ -1827,10 +1827,10 @@
         "tk:b045143e47c9a3e4"
        ],
        [
-        "tk:b3d37396a9ec94a9"
+        "tk:1fe388ef0440d685"
        ],
        [
-        "tk:1fe388ef0440d685"
+        "tk:989b7313f7bccdd0"
        ]
       ],
       [
@@ -1838,10 +1838,10 @@
         "tk:31ab82f61aac4062"
        ],
        [
-        "tk:52f6a9854afa037a"
+        "tk:bb58b41109baf9a6"
        ],
        [
-        "tk:65aa397948b4219e"
+        "tk:93cd91c74c05d888"
        ]
       ]
      ],
@@ -1919,12 +1919,12 @@
       ],
       [
        "12af263d5e2e9827",
-       "ec72cb7b97a2c275",
+       "8432ed11a3e93b3c",
        "ff5f882855ad8bf4"
       ],
       [
        "d4cbb350ae7b0336",
-       "80abfcf1b9ab0d3c",
+       "e3b4a9e5cb74633e",
        "a8b5199b614df591"
       ]
      ],
@@ -1939,12 +1939,12 @@
       ],
       [
        "7d855527a305a83f",
-       "dddf352fe5451bb8",
+       "198738688fc7798d",
        "108474b832bce320"
       ],
       [
        "8b5555127c6508af",
-       "bd7cbedc958e352d",
+       "b55b6fa64bd716b8",
        "5da0ca3227b31880"
       ]
      ],
@@ -1970,7 +1970,7 @@
         "tk:db403c8a4e834392"
        ],
        [
-        "tk:989b7313f7bccdd0"
+        "tk:c4ccdbbdd046eca7"
        ],
        [
         "tk:4755b95520ddae9d"
@@ -1981,7 +1981,7 @@
         "tk:4580b582cf9f3a89"
        ],
        [
-        "tk:fedd439e8fdcbd8a"
+        "tk:aaf3b11a4db7d496"
        ],
        [
         "tk:08b8c74d3e30bd92"

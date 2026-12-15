@@ -89,7 +89,7 @@ export const INTERACTIVE_LEVEL_SET_TYPES: ReadonlySet<string> = new Set<string>(
 // Swedish svenska åk 2 SV-2a (Level Set yfo), PDF only
 // Swedish svenska åk 2 SV-2b (Level Set yfp) and åk 3 SV-3a (Level Set yfq), PDF only
 export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly string[]>> = {
-  feelings: ['k331', 'k332', 'k708', 'k709', 'k710', 'g1649', 'g3609', 'g3610', 'k712', 'k713', 'k720', 'k721', 'g1653', 'g1654', 'g1665', 'g1669', 'g3612', 'g3613', 'g3629', 'g1679', 'g1732', 'k735', 'k740', 'g2655', 'g2657', 'g2658', 'g2659', 'g3679', 'g3688', 'g3692', 'g3728', 'g2727', 'g2731', 'g3739', 'g3778', 'g3784'],   // k331 how YOU would feel (an opinion: no face is the one right answer, 2026-11-30), g3612 civic virtues, g3613 our class constitution, g3629 deciding together (Grade 3 social studies, batch S3, 2026-11-25); k712, k713, k720, k721: Kindergarten social studies pages, g1653, g1654, g1665, g1669: Grade 1 (batch S1), print only (Stage D-5, 2026-11-24); k708-k710: Kindergarten health pages, print only (Stage D-5 batch K2, 2026-11-23); g3609-g3610: Grade 3 health pages, print only (batch 3, 2026-11-24)
+  feelings: ['k331', 'k332', 'k708', 'k709', 'k710', 'g1649', 'g3609', 'g3610', 'k712', 'k713', 'k720', 'k721', 'g1653', 'g1654', 'g1665', 'g1669', 'g3612', 'g3613', 'g3629', 'g1679', 'g1732', 'k735', 'k740', 'g2655', 'g2657', 'g2658', 'g2659', 'g3679', 'g3688', 'g3692', 'g3728', 'g2727', 'g2731', 'g3739', 'g3778', 'g3784', 'g3813', 'g3814', 'g3815', 'g3816', 'g3820', 'k761', 'k762', 'k765'],   // k331 how YOU would feel (an opinion: no face is the one right answer, 2026-11-30), g3612 civic virtues, g3613 our class constitution, g3629 deciding together (Grade 3 social studies, batch S3, 2026-11-25); k712, k713, k720, k721: Kindergarten social studies pages, g1653, g1654, g1665, g1669: Grade 1 (batch S1), print only (Stage D-5, 2026-11-24); k708-k710: Kindergarten health pages, print only (Stage D-5 batch K2, 2026-11-23); g3609-g3610: Grade 3 health pages, print only (batch 3, 2026-11-24); + English curriculum batch T1 (2026-12-14): PDF only
   opposites: ['g1336'],   // Pair Up: sorting words into written pairs (Level Set 2026-09-28)
   'question-words': ['g2357'],   // Ask About the Picture: open questions (Level Set 2026-09-29)
   'read-and-do': ['g1342'],   // Read and Draw: open drawing (Level Set 2026-09-30)
@@ -107,7 +107,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   'multiplication-tables': ['g3407', 'g3410', 'g3482', 'g3483', 'g3491', 'g3635'],   // g3491 Year pages W: Multiply by Tens (boxes to write in; PDF only)
   'telling-time': ['g1477', 'g2633'],
   measurement: ['g2476', 'g2477', 'g2503', 'g1574', 'g2517', 'g3493', 'g2632', 'g1675', 'g2636', 'g3638', 'g3639', 'g1676', 'g2637', 'g3650', 'k727', 'g3714'],   // g1574, g2517 Year pages X: rows of paper clips to judge, one ribbon in two units (marks and boxes; PDF only)
-  money: ['g2472', 'k717', 'g1668', 'g1670', 'g2628', 'g2629', 'g2630', 'g1671', 'g2631', 'g3640', 'g3641', 'g2676'],   // k717: Choosing One Thing, a record page (Stage D-5 batch SK, 2026-11-24); g1668 Saving for a Goal, g1670 Prices at the Market (batch S1); g2628-g2630 cost, banks and the class market (batch S2, 2026-11-25)
+  money: ['g2472', 'k717', 'g1668', 'g1670', 'g2628', 'g2629', 'g2630', 'g1671', 'g2631', 'g3640', 'g3641', 'g2676', 'g3792', 'g3793', 'g3794'],   // k717: Choosing One Thing, a record page (Stage D-5 batch SK, 2026-11-24); g1668 Saving for a Goal, g1670 Prices at the Market (batch S1); g2628-g2630 cost, banks and the class market (batch S2, 2026-11-25); + English curriculum batch T1 (2026-12-14): PDF only
   'number-bonds': ['k456', 'k457', 'k634', 'k635', 'k638'],
   'number-charts': ['k632', 'k633', 'g3642', 'g3651'],   // Year pages F: published as PDF only (their base types have screens; these faces wait for theirs)
   'arrays-multiplication': ['k639', 'g2515', 'g3636'],   // g2515 Year pages W: Rows and Columns of Squares (lines drawn with a ruler; PDF only)
@@ -129,7 +129,7 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   'syllable-reading': ['g2547', 'k664', 'g3515', 'g1683', 'g1713'],   // k664 Year pages, literacy T: two words one letter apart (a word to circle, a letter to underline; PDF only)
   'fact-families': ['g1566'],   // Year pages H: Think Addition to Subtract (three boxes per card, PDF only)
   'graphing-data': ['g1481', 'g2507', 'g2508', 'g3484', 'g2516', 'k726', 'g3632', 'g3645', 'g3652', 'g1773'],   // Year pages P: the chance pages (marks in boxes, a record sheet; PDF only); g2516 Year pages X: a line plot the child makes (PDF only); k726: Our Class Vote, the class's own votes (Stage D-5 batch SK, 2026-11-24); g1773 the class council minutes (Swedish NOSO-1, 2026-12-10)
-  geometry: ['g3488', 'g3489', 'g3490', 'k644', 'g3644'],   // Year pages U: area from side lengths, L-shapes, the missing side of a perimeter (boxes to write in; PDF only); k644 Year pages AA: lines to draw and solids to color by a code (PDF only)
+  geometry: ['g3488', 'g3489', 'g3490', 'k644', 'g3644', 'g3785', 'g3786'],   // Year pages U: area from side lengths, L-shapes, the missing side of a perimeter (boxes to write in; PDF only); k644 Year pages AA: lines to draw and solids to color by a code (PDF only); + English curriculum batch T1 (2026-12-14): PDF only
   'word-problems': ['g2489', 'k642', 'g2506', 'g1567', 'g1568', 'g2509', 'g1569', 'g1570', 'g1571', 'g2510', 'g1572', 'g2511', 'g2512', 'g3485', 'g3486', 'g3487', 'k643', 'g2518', 'g3643'],   // (g1511 Compare Word Problems HAS a screen version: it is not listed)
   'logic-puzzles': ['g3646'],   // Stage E-2 DE-B (2026-11-26): g3633-g3646 (German Klasse 3 Year pages; PDF only)
   rounding: ['g3648'],   // Stage E-2 SV (2026-11-26): k727, g1676, g1677, g2637, g3647-g3652 (Swedish Year pages; PDF only)
@@ -137,7 +137,4 @@ export const LEVEL_SET_PRINT_ONLY_VARIATIONS: Readonly<Record<string, readonly s
   articles: ['g2639'],   // Stage F-3 DE-2a (yfd, 2026-11-30): German Klasse 2 Deutsch Level Set, print only
   calendar: ['g1755', 'g1766', 'g1775'],   // German Sachunterricht SU-1 (Klasse 1), PDF only; g1775 Advent, Lucia and Christmas (Swedish NOSO-1, 2026-12-10)
   'picture-writing': ['g3745', 'g3750', 'g3756'],   // Swedish svenska åk 3 SV-3a (Level Set yfq), PDF only
-  'feelings': ['g3813', 'g3814', 'g3815', 'g3816', 'g3820', 'k761', 'k762', 'k765'],   // English curriculum batch T1 (2026-12-14): PDF only
-  'geometry': ['g3785', 'g3786'],   // English curriculum batch T1 (2026-12-14): PDF only
-  'money': ['g3792', 'g3793', 'g3794'],   // English curriculum batch T1 (2026-12-14): PDF only
 };

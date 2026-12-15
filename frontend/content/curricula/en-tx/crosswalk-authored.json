@@ -6,10 +6,14 @@
     {
      "id": "ELAR.K.3.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.3.A",
+     "rel": "teaches"
     }
    ],
-   "why": "The mathematics reviewer had only the mathematics TEKS, which do not ask for position words. The reading TEKS do: 'identify and use words that name actions; directions; positions; sequences; categories … and locations' (ELAR K.3.C).",
-   "review": "own-audit",
+   "why": "The mathematics reviewer had only the mathematics TEKS, which do not ask for position words. The reading TEKS do: 'identify and use words that name actions; directions; positions; sequences; categories … and locations' (ELAR K.3.C). (SS.K.3.A) The child uses over, under, near, left and right to describe where things are.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [],
     "none": "no expectation in the Texas mathematics wording asks for position words",
@@ -36,20 +40,28 @@
     {
      "id": "K.7.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "K.7.B asks the child to compare objects with a common measurable attribute to see which has more of it; picking the biggest, tallest or longest in a row is that comparison of length and height.",
-   "review": "author-math"
+   "why": "K.7.B asks the child to compare objects with a common measurable attribute to see which has more of it; picking the biggest, tallest or longest in a row is that comparison of length and height. (SCI.K.5.C) The child describes objects by relative size.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:order-by-size": {
    "rows": [
     {
      "id": "K.7.B",
      "rel": "extends"
+    },
+    {
+     "id": "SCI.K.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "K.7.B compares two objects by a measurable attribute; putting 3-5 pictures in order of size goes beyond it on the same line. No Texas expectation asks for ordering three or more objects by length.",
-   "review": "author-math"
+   "why": "K.7.B compares two objects by a measurable attribute; putting 3-5 pictures in order of size goes beyond it on the same line. No Texas expectation asks for ordering three or more objects by length. (SCI.K.5.C) The child describes objects by relative size.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:patterns": {
    "none": "repeating and growing picture patterns are not in the Texas mathematics wording for K-5",
@@ -75,10 +87,14 @@
     {
      "id": "K.2.G",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "K.2.G: compare sets of objects up to at least 20 in each set using comparative language; more, fewer and equal is that language.",
-   "review": "author-math"
+   "why": "K.2.G: compare sets of objects up to at least 20 in each set using comparative language; more, fewer and equal is that language. (K.1.G) The child must justify with precise words: more, fewer, equal; sides and corners.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:count-how-many": {
    "rows": [
@@ -89,10 +105,14 @@
     {
      "id": "K.2.B",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Counting a set to 20 in any arrangement is K.2.C; naming, writing and matching the numeral is the read, write and represent of K.2.B.",
-   "review": "author-math"
+   "why": "Counting a set to 20 in any arrangement is K.2.C; naming, writing and matching the numeral is the read, write and represent of K.2.B. (K.1.D) One quantity is shown as objects, tallies, numerals and a number-bond diagram.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:subitize": {
    "rows": [
@@ -175,10 +195,14 @@
     {
      "id": "K.2.C",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting a mixed scene into kinds is K.8.A (sort and organize data into two or three categories); counting each kind is K.2.C.",
-   "review": "author-math"
+   "why": "Sorting a mixed scene into kinds is K.8.A (sort and organize data into two or three categories); counting each kind is K.2.C. (K.1.E) The child records counts with tally marks and organises a mixed scene into kinds before counting.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:count-sides": {
    "rows": [
@@ -193,10 +217,14 @@
     {
      "id": "1.6.A",
      "rel": "prepares"
+    },
+    {
+     "id": "K.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "Counting sides is identifying an attribute of a two-dimensional shape (K.6.D); sorting the shapes is K.6.E. Sorting by an attribute is what grade 1 asks in 1.6.A, there with regular and irregular shapes.",
-   "review": "author-math"
+   "why": "Counting sides is identifying an attribute of a two-dimensional shape (K.6.D); sorting the shapes is K.6.E. Sorting by an attribute is what grade 1 asks in 1.6.A, there with regular and irregular shapes. (K.1.G) The child must justify with precise words: more, fewer, equal; sides and corners.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:count-forward-missing": {
    "rows": [
@@ -231,10 +259,14 @@
     {
      "id": "K.2.F",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "K.2.F: generate a number that is one more than or one less than another number up to at least 20.",
-   "review": "author-math"
+   "why": "K.2.F: generate a number that is one more than or one less than another number up to at least 20. (K.1.F) The pages connect numbers to each other: one more and one less, and the two parts that make a whole.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:before-after-back": {
    "rows": [
@@ -280,30 +312,50 @@
     {
      "id": "1.8.A",
      "rel": "prepares"
+    },
+    {
+     "id": "K.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "A tally is a way to represent a whole number to 20 and read it back (K.2.B). Texas names tally marks in grade 1 as a way to organize data (1.8.A), which these sheets prepare.",
-   "review": "author-math"
+   "why": "A tally is a way to represent a whole number to 20 and read it back (K.2.B). Texas names tally marks in grade 1 as a way to organize data (1.8.A), which these sheets prepare. (K.1.D) One quantity is shown as objects, tallies, numerals and a number-bond diagram. (K.1.E) The child records counts with tally marks and organises a mixed scene into kinds before counting.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:estimate": {
    "rows": [
     {
      "id": "K.2.C",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "The check-by-counting half is K.2.C. Estimating a quantity is not named in any kindergarten expectation, so only the counting is mapped.",
-   "review": "author-math"
+   "why": "The check-by-counting half is K.2.C. Estimating a quantity is not named in any kindergarten expectation, so only the counting is mapped. (K.1.B) Story problems are solved by reading what is given, choosing to add or take away and answering; estimate-then-count has the child judge a guess against the real count. (K.1.C) The child chooses a technique for a count: estimate and check, or count on from a known group instead of counting all.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:heavy-light": {
    "rows": [
     {
      "id": "K.7.B",
      "rel": "teaches"
+    },
+    {
+     "id": "K.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "K.7.B: compare two objects with a common measurable attribute to see which has more of or less of it; weight is one of the attributes Texas names in K.7.A.",
-   "review": "author-math"
+   "why": "K.7.B: compare two objects with a common measurable attribute to see which has more of or less of it; weight is one of the attributes Texas names in K.7.A. (K.1.A) The story problems ask the child to use adding and taking away for everyday situations, and the weight sheets compare real objects.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:draw-shapes": {
    "rows": [
@@ -360,10 +412,14 @@
     {
      "id": "1.3.D",
      "rel": "prepares"
+    },
+    {
+     "id": "K.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "The child counts forward with objects (K.2.A), starting from a given number rather than from 1, which is the idea of K.5 in a small range, and which becomes the counting-on fact strategy of 1.3.D.",
-   "review": "author-math"
+   "why": "The child counts forward with objects (K.2.A), starting from a given number rather than from 1, which is the idea of K.5 in a small range, and which becomes the counting-on fact strategy of 1.3.D. (K.1.C) The child chooses a technique for a count: estimate and check, or count on from a known group instead of counting all.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:number-bonds-k": {
    "rows": [
@@ -374,10 +430,18 @@
     {
      "id": "1.3.C",
      "rel": "prepares"
+    },
+    {
+     "id": "K.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "K.2.I: compose and decompose numbers up to 10 with objects and pictures. Making ten with pictures prepares 1.3.C, which asks to compose 10 with and without concrete objects.",
-   "review": "author-math"
+   "why": "K.2.I: compose and decompose numbers up to 10 with objects and pictures. Making ten with pictures prepares 1.3.C, which asks to compose 10 with and without concrete objects. (K.1.D) One quantity is shown as objects, tallies, numerals and a number-bond diagram. (K.1.F) The pages connect numbers to each other: one more and one less, and the two parts that make a whole.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:compose-shapes": {
    "rows": [
@@ -492,10 +556,14 @@
     {
      "id": "K.3.A",
      "rel": "extends"
+    },
+    {
+     "id": "1.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "1.5.D: represent addition and subtraction problems up to 20 using pictorial models and number sentences; the child writes the whole number sentence for a pictured story. That goes beyond modeling the action (K.3.A).",
-   "review": "author-math"
+   "why": "1.5.D: represent addition and subtraction problems up to 20 using pictorial models and number sentences; the child writes the whole number sentence for a pictured story. That goes beyond modeling the action (K.3.A). (1.1.E) The child organises a mixed set in a table and picture graph, and records a picture as a full equation.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:patterns-missing": {
    "none": "repeating picture patterns are not in the Texas mathematics wording for K-5",
@@ -543,10 +611,18 @@
     {
      "id": "1.6.B",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.G",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.6.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming shapes and solving attribute riddles is 1.6.D (identify two-dimensional shapes and describe their attributes); telling real from not-real by defining attributes is 1.6.B.",
-   "review": "author-math"
+   "why": "Naming shapes and solving attribute riddles is 1.6.D (identify two-dimensional shapes and describe their attributes); telling real from not-real by defining attributes is 1.6.B. (1.1.G) The child justifies whether an equation is true and why a shape is or is not a triangle by its defining attributes. (1.6.A) The child sorts shapes into real and not-real examples by their attributes, including irregular ones.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:ordinal-numbers": {
    "rows": [
@@ -595,10 +671,14 @@
     {
      "id": "2.9.C",
      "rel": "prepares"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Counting on and back is a basic fact strategy within 20 (1.3.D); counting back from 20 is K.2.A. Hops on a number line prepare 2.9.C, whole numbers as distances from a given location on a number line.",
-   "review": "author-math"
+   "why": "Counting on and back is a basic fact strategy within 20 (1.3.D); counting back from 20 is K.2.A. Hops on a number line prepare 2.9.C, whole numbers as distances from a given location on a number line. (1.1.C) The child chooses tools and techniques: a number line, mental make-a-ten strategies, unit cubes for length.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:word-problems": {
    "rows": [
@@ -613,10 +693,26 @@
     {
      "id": "1.5.D",
      "rel": "prepares"
+    },
+    {
+     "id": "K.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "K.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.1.B",
+     "rel": "teaches"
     }
    ],
-   "why": "1.3.B: use objects and pictorial models to solve word problems within 20; the within-10 problems are K.3.B. Writing the number sentence (1.5.D) is not stated in the skill line, so that row is prepares.",
-   "review": "author-math"
+   "why": "1.3.B: use objects and pictorial models to solve word problems within 20; the within-10 problems are K.3.B. Writing the number sentence (1.5.D) is not stated in the skill line, so that row is prepares. (K.1.A) The story problems ask the child to use adding and taking away for everyday situations, and the weight sheets compare real objects. (K.1.B) Story problems are solved by reading what is given, choosing to add or take away and answering; estimate-then-count has the child judge a guess against the real count. (1.1.A) Story problems, paying market prices and counting a purse put the mathematics into everyday situations. (1.1.B) The child analyses a story problem, solves it, and checks worked answers for reasonableness and correctness.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:picture-graphs-sort-count": {
    "rows": [
@@ -631,10 +727,14 @@
     {
      "id": "K.8.C",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting a mixed set into a table is 1.8.A; finding the most and how many more from a picture graph is drawing conclusions and answering questions (1.8.C, and K.8.C for the simplest readings).",
-   "review": "author-math"
+   "why": "Sorting a mixed set into a table is 1.8.A; finding the most and how many more from a picture graph is drawing conclusions and answering questions (1.8.C, and K.8.C for the simplest readings). (1.1.E) The child organises a mixed set in a table and picture graph, and records a picture as a full equation.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:doubles-halves": {
    "rows": [
@@ -689,10 +789,18 @@
     {
      "id": "1.3.D",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.F",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "The two addition facts of a family use the order property (1.5.G); the related subtraction facts are a basic fact strategy within 20 (1.3.D). Texas has no separate expectation that names fact families.",
-   "review": "author-math"
+   "why": "The two addition facts of a family use the order property (1.5.G); the related subtraction facts are a basic fact strategy within 20 (1.3.D). Texas has no separate expectation that names fact families. (1.1.F) Fact families and number walls connect addition and subtraction as inverse relationships. (2.1.F) Moves on the hundreds chart connect +1 and +10; fact families connect addition and subtraction.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:missing-number-equations": {
    "rows": [
@@ -708,11 +816,15 @@
    "rows": [
     {
      "id": "1.5.E",
-     "rel": "extends"
+     "rel": "teaches"
+    },
+    {
+     "id": "1.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "1.5.E: understand that the equal sign represents a relationship where the expressions on each side represent the same value; 8 = 5 + 3 and 9 - 2 = 3 + 4 are the test cases. [pages-review en.review.json, 1.5.E extends] The only lesson is a Grade 3 lesson in a within-1,000 unit; nothing at first-grade level teaches the equal sign.",
-   "review": "author-math",
+   "why": "1.5.E: understand that the equal sign represents a relationship where the expressions on each side represent the same value; 8 = 5 + 3 and 9 - 2 = 3 + 4 are the test cases. [pages-review en.review.json, 1.5.E extends] The only lesson is a Grade 3 lesson in a within-1,000 unit; nothing at first-grade level teaches the equal sign. (1.1.G) The child justifies whether an equation is true and why a shape is or is not a triangle by its defining attributes. (1.5.E) Deciding whether 8 = 5 + 3 and 9 - 2 = 3 + 4 are true teaches the equal sign as \"the same value as\".",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -759,10 +871,14 @@
     {
      "id": "ELAR.2.11.D.ix",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Yesterday/today/tomorrow and the order of the months lead to 'the patterns of seasons of the year such as order of occurrence' (science, grade 1) and to writing the names of 'months, days of the week' with a capital (ELAR grade 2). Texas places the calendar itself in social studies, which this registry does not hold.",
-   "review": "own-audit",
+   "why": "Yesterday/today/tomorrow and the order of the months lead to 'the patterns of seasons of the year such as order of occurrence' (science, grade 1) and to writing the names of 'months, days of the week' with a capital (ELAR grade 2). Texas places the calendar itself in social studies, which this registry does not hold. (SS.K.14.B) The child uses first, next, last and yesterday, today, tomorrow.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [],
     "none": "calendar knowledge (days, months, seasons) is not in the Texas mathematics wording",
@@ -799,10 +915,18 @@
     {
      "id": "K.7.B",
      "rel": "extends"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.7.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Measuring with unit cubes is 1.7.B (length as the number of same-size units laid end to end) and 1.7.D (a length to the nearest whole unit as a number and a unit). Ordering three objects by length goes beyond the two-object comparison of K.7.B; Texas has no ordering expectation.",
-   "review": "author-math"
+   "why": "Measuring with unit cubes is 1.7.B (length as the number of same-size units laid end to end) and 1.7.D (a length to the nearest whole unit as a number and a unit). Ordering three objects by length goes beyond the two-object comparison of K.7.B; Texas has no ordering expectation. (1.1.C) The child chooses tools and techniques: a number line, mental make-a-ten strategies, unit cubes for length. (1.7.A) The child lays units end to end with no gaps to measure and order lengths.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:time-read": {
    "rows": [
@@ -822,11 +946,15 @@
     },
     {
      "id": "2.4.A",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "The make-a-ten strategy within 20 is named in 1.3.D. Texas places mental fluency itself in grade 2: 2.4.A, recall basic facts to add and subtract within 20 with automaticity. [pages-review en.review.json, 2.4.A prepares] The only lesson is a Grade 1 lesson on facts within 10; the expectation is automatic recall within 20.",
-   "review": "author-math",
+   "why": "The make-a-ten strategy within 20 is named in 1.3.D. Texas places mental fluency itself in grade 2: 2.4.A, recall basic facts to add and subtract within 20 with automaticity. [pages-review en.review.json, 2.4.A prepares] The only lesson is a Grade 1 lesson on facts within 10; the expectation is automatic recall within 20. (1.1.C) The child chooses tools and techniques: a number line, mental make-a-ten strategies, unit cubes for length. (2.4.A) The fact pages practise addition and subtraction within 20 to automatic recall.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -849,10 +977,14 @@
     {
      "id": "1.3.D",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "A missing brick is an unknown in an addition or subtraction relation (1.5.F), found with facts within 20 (1.3.D). The skill line gives no range; judged by grade 1 as within 20.",
-   "review": "author-math"
+   "why": "A missing brick is an unknown in an addition or subtraction relation (1.5.F), found with facts within 20 (1.3.D). The skill line gives no range; judged by grade 1 as within 20. (1.1.F) Fact families and number walls connect addition and subtraction as inverse relationships.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:check-answers": {
    "rows": [
@@ -863,10 +995,14 @@
     {
      "id": "1.3.D",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Deciding whether a worked equation is right is judging whether both sides of the equal sign have the same value (1.5.E), and the child recomputes the fact (1.3.D). Range judged by grade 1 as within 20. [pages-review en.review.json, 1.5.E extends] The only lesson is a Grade 3 lesson in a within-1,000 unit; nothing at first-grade level teaches the equal sign.",
-   "review": "author-math",
+   "why": "Deciding whether a worked equation is right is judging whether both sides of the equal sign have the same value (1.5.E), and the child recomputes the fact (1.3.D). Range judged by grade 1 as within 20. [pages-review en.review.json, 1.5.E extends] The only lesson is a Grade 3 lesson in a within-1,000 unit; nothing at first-grade level teaches the equal sign. (1.1.B) The child analyses a story problem, solves it, and checks worked answers for reasonableness and correctness.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -889,10 +1025,14 @@
     {
      "id": "1.8.C",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Coloring a bar graph from counts is 1.8.B (use data to create picture and bar-type graphs); reading it and finding the tallest bar is 1.8.C.",
-   "review": "author-math"
+   "why": "Coloring a bar graph from counts is 1.8.B (use data to create picture and bar-type graphs); reading it and finding the tallest bar is 1.8.C. (1.1.D) One number is shown as tens and ones, a ten-frame, tallies and words; data is shown as a bar graph.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:tens-and-ones": {
    "rows": [
@@ -903,10 +1043,14 @@
     {
      "id": "1.2.C",
      "rel": "teaches"
+    },
+    {
+     "id": "1.3.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Rods and cubes are the concrete and pictorial models of 1.2.B (so many tens and so many ones); expanded form is named in 1.2.C. Texas goes to 120, the sheets to two-digit numbers.",
-   "review": "author-math"
+   "why": "Rods and cubes are the concrete and pictorial models of 1.2.B (so many tens and so many ones); expanded form is named in 1.2.C. Texas goes to 120, the sheets to two-digit numbers. (1.3.A) Rods and cubes and the expanded form show a multiple of ten plus ones (40 + 7 = 47) with models.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:number-words": {
    "rows": [
@@ -985,10 +1129,14 @@
     {
      "id": "1.5.C",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Showing one number with pictures and forms is 1.2.C, as tens and ones 1.2.B, and its 10 more and 10 less 1.5.C.",
-   "review": "author-math"
+   "why": "Showing one number with pictures and forms is 1.2.C, as tens and ones 1.2.B, and its 10 more and 10 less 1.5.C. (1.1.D) One number is shown as tens and ones, a ten-frame, tallies and words; data is shown as a bar graph.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:skip-counting": {
    "rows": [
@@ -1031,10 +1179,18 @@
     {
      "id": "1.4.A",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.4.B",
+     "rel": "teaches"
     }
    ],
-   "why": "One-kind and two-kind purses of pennies, nickels and dimes are 1.4.C, and need the coin values of 1.4.A. Purses with all coins (quarters too) are 2.5.A, the value of a collection of coins up to one dollar; the skill line does not give the top amount.",
-   "review": "author-math"
+   "why": "One-kind and two-kind purses of pennies, nickels and dimes are 1.4.C, and need the coin values of 1.4.A. Purses with all coins (quarters too) are 2.5.A, the value of a collection of coins up to one dollar; the skill line does not give the top amount. (1.1.A) Story problems, paying market prices and counting a purse put the mathematics into everyday situations. (1.4.B) The purse pages have the child write coin values and totals in cents with the cent sign.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:open-number-line": {
    "rows": [
@@ -1045,10 +1201,14 @@
     {
      "id": "2.9.C",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas places two-digit addition and subtraction by place-value strategies in grade 2 (2.4.B); jumps of tens then ones are such a strategy. Drawing the jumps shows whole numbers as distances from a given location on a number line (2.9.C).",
-   "review": "author-math"
+   "why": "Texas places two-digit addition and subtraction by place-value strategies in grade 2 (2.4.B); jumps of tens then ones are such a strategy. Drawing the jumps shows whole numbers as distances from a given location on a number line (2.9.C). (2.1.E) The child makes a bar graph from a tally and draws the jumps of a calculation on an empty number line.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:mental-math-to-100": {
    "rows": [
@@ -1063,10 +1223,14 @@
     {
      "id": "1.5.C",
      "rel": "extends"
+    },
+    {
+     "id": "2.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "34 + 20 and 56 - 4 in the head are the mental strategies based on place value of 2.4.B. Grade 1 Texas only asks for a multiple of 10 plus a one-digit number (1.3.A) and 10 more or less (1.5.C), so the sheets go beyond both.",
-   "review": "author-math"
+   "why": "34 + 20 and 56 - 4 in the head are the mental strategies based on place value of 2.4.B. Grade 1 Texas only asks for a multiple of 10 plus a one-digit number (1.3.A) and 10 more or less (1.5.C), so the sheets go beyond both. (2.1.C) The child selects a ruler for length and mental strategies for tens and ones.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:bonds-to-100": {
    "rows": [
@@ -1109,10 +1273,14 @@
     {
      "id": "2.7.B",
      "rel": "prepares"
+    },
+    {
+     "id": "2.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "Down = 10 more is 1.5.C. Counting the tens and ones jumps between two numbers is a place-value mental strategy for two-digit numbers (2.4.B). 2.7.B asks 10 more or less up to 1,200; the chart stays within 100.",
-   "review": "author-math"
+   "why": "Down = 10 more is 1.5.C. Counting the tens and ones jumps between two numbers is a place-value mental strategy for two-digit numbers (2.4.B). 2.7.B asks 10 more or less up to 1,200; the chart stays within 100. (2.1.F) Moves on the hundreds chart connect +1 and +10; fact families connect addition and subtraction.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:odd-even": {
    "rows": [
@@ -1191,10 +1359,18 @@
     {
      "id": "3.4.A",
      "rel": "prepares"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.1.B",
+     "rel": "teaches"
     }
    ],
-   "why": "2.4.C: solve one-step and multi-step word problems involving addition and subtraction; Texas goes to 1,000, the sheets to 100. They prepare the fluent one- and two-step problems within 1,000 of 3.4.A. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered.",
-   "review": "author-math",
+   "why": "2.4.C: solve one-step and multi-step word problems involving addition and subtraction; Texas goes to 1,000, the sheets to 100. They prepare the fluent one- and two-step problems within 1,000 of 3.4.A. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered. (2.1.A) Story problems, shopping with a budget and pricing a lemonade stand apply mathematics to everyday life and work. (2.1.B) The child reads what is given, plans the steps, solves, and checks whether there is enough money and how much is left.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -1213,10 +1389,18 @@
     {
      "id": "2.9.D",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "2.9.D: determine the length of an object to the nearest marked unit using rulers.",
-   "review": "author-math"
+   "why": "2.9.D: determine the length of an object to the nearest marked unit using rulers. (2.1.C) The child selects a ruler for length and mental strategies for tens and ones. (SCI.2.5.C) The child measures lengths and counts quantities.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:compare-lengths": {
    "rows": [
@@ -1227,10 +1411,14 @@
     {
      "id": "2.9.E",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.2.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Each object is measured with a ruler (2.9.D); finding how much longer is a problem involving length (2.9.E).",
-   "review": "author-math"
+   "why": "Each object is measured with a ruler (2.9.D); finding how much longer is a problem involving length (2.9.E). (SCI.2.2.C) The child measures two objects and finds how much longer.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:read-build-3-digit": {
    "rows": [
@@ -1241,10 +1429,14 @@
     {
      "id": "2.2.B",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Blocks and a place-value chart are the models of 2.2.A (hundreds, tens and ones); writing the number is the standard form of 2.2.B. Texas goes to 1,200 and asks for more than one way; the sheets stop at three digits.",
-   "review": "author-math"
+   "why": "Blocks and a place-value chart are the models of 2.2.A (hundreds, tens and ones); writing the number is the standard form of 2.2.B. Texas goes to 1,200 and asks for more than one way; the sheets stop at three digits. (2.1.D) Numbers are shown as blocks, a place-value chart and digits; data as tallies and bar graphs.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:expanded-form-digit-value": {
    "rows": [
@@ -1297,10 +1489,14 @@
     {
      "id": "2.2.D",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "2.2.D: use place value to compare and order whole numbers up to 1,200 using comparative language, numbers and symbols (>, <, or =).",
-   "review": "author-math"
+   "why": "2.2.D: use place value to compare and order whole numbers up to 1,200 using comparative language, numbers and symbols (>, <, or =). (2.1.G) The child states comparisons with symbols and describes solids with faces, edges and vertices.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:hundred-more-less": {
    "rows": [
@@ -1327,9 +1523,19 @@
    "review": "author-math"
   },
   "2:calendar": {
-   "none": "reading a calendar is not in the Texas mathematics wording",
-   "why": "The grade 2 time expectation (2.9.G) is about clocks; no expectation K-5 names dates, weeks or days between dates.",
-   "review": "author-math"
+   "why": "(SS.1.17.B) The child reads a calendar to find days, weeks and days between dates.",
+   "review": "c2-tx-2026-12-15",
+   "rows": [
+    {
+     "id": "SS.1.17.B",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "reading a calendar is not in the Texas mathematics wording",
+    "why": "The grade 2 time expectation (2.9.G) is about clocks; no expectation K-5 names dates, weeks or days between dates.",
+    "review": "author-math"
+   }
   },
   "2:flat-or-solid": {
    "rows": [
@@ -1364,10 +1570,14 @@
     {
      "id": "1.6.E",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "Faces, edges and vertices are the attributes in formal geometric language by which 2.8.B classifies solids and 1.6.E describes them. Pyramids are outside the solids Texas lists.",
-   "review": "author-math"
+   "why": "Faces, edges and vertices are the attributes in formal geometric language by which 2.8.B classifies solids and 1.6.E describes them. Pyramids are outside the solids Texas lists. (2.1.G) The child states comparisons with symbols and describes solids with faces, edges and vertices.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:add-with-blocks": {
    "rows": [
@@ -1464,10 +1674,18 @@
     {
      "id": "4.8.C",
      "rel": "prepares"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.1.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Adding prices, finding how much more and making change are one-step and multi-step addition and subtraction problems (2.4.C); Texas names money problems as such in 4.8.C. The skill line does not say coins are counted or how prices are written, so 2.5.A and 2.5.B are not claimed. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered.",
-   "review": "author-math",
+   "why": "Adding prices, finding how much more and making change are one-step and multi-step addition and subtraction problems (2.4.C); Texas names money problems as such in 4.8.C. The skill line does not say coins are counted or how prices are written, so 2.5.A and 2.5.B are not claimed. [pages-review en.review.json, 2.4.C prepares] The lessons teach adding and subtracting with blocks and in columns, not word problems; the Common Core page lists Grade 2 word problems (2.OA.A.1) as not covered. (2.1.A) Story problems, shopping with a budget and pricing a lemonade stand apply mathematics to everyday life and work. (2.1.B) The child reads what is given, plans the steps, solves, and checks whether there is enough money and how much is left.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -1490,10 +1708,22 @@
     {
      "id": "2.10.C",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.1.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "2.10.A",
+     "rel": "teaches"
     }
    ],
-   "why": "2.10.B: organize a collection of data using bar graphs; 2.10.C: solve one-step addition or subtraction problems using the data in a bar graph (put-together and compare questions).",
-   "review": "author-math"
+   "why": "2.10.B: organize a collection of data using bar graphs; 2.10.C: solve one-step addition or subtraction problems using the data in a bar graph (put-together and compare questions). (2.1.D) Numbers are shown as blocks, a place-value chart and digits; data as tallies and bar graphs. (2.1.E) The child makes a bar graph from a tally and draws the jumps of a calculation on an empty number line. (2.10.A) The child builds each bar from a tally, so the bar's length is the count of that category.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:line-plots": {
    "rows": [
@@ -1552,10 +1782,14 @@
     {
      "id": "4.8.A",
      "rel": "prepares"
+    },
+    {
+     "id": "3.7.D",
+     "rel": "teaches"
     }
    ],
-   "why": "No single expectation asks only for choosing a unit, but the strand statement 3.7 does (select appropriate units to solve problems involving customary and metric measurement). Choosing cm or m rests on the relative sizes of units, which 4.8.A asks the child to identify.",
-   "review": "author-math"
+   "why": "No single expectation asks only for choosing a unit, but the strand statement 3.7 does (select appropriate units to solve problems involving customary and metric measurement). Choosing cm or m rests on the relative sizes of units, which 4.8.A asks the child to identify. (3.7.D) The page mixes length, mass and capacity units, so the child decides whether a thing is measured by how much it holds or how much it weighs.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:equal-groups-times": {
    "rows": [
@@ -1652,10 +1886,18 @@
     {
      "id": "3.3.A",
      "rel": "prepares"
+    },
+    {
+     "id": "1.6.G",
+     "rel": "teaches"
+    },
+    {
+     "id": "1.6.H",
+     "rel": "teaches"
     }
    ],
-   "why": "Halves and fourths are 2.3.A (partition and name the parts) and equal versus unequal parts is 2.3.D. Texas grade 2 names halves, fourths and eighths, not thirds; thirds and matching a picture to a written fraction belong to 3.3.A.",
-   "review": "author-math"
+   "why": "Halves and fourths are 2.3.A (partition and name the parts) and equal versus unequal parts is 2.3.D. Texas grade 2 names halves, fourths and eighths, not thirds; thirds and matching a picture to a written fraction belong to 3.3.A. (1.6.G) The child partitions shapes into halves and fourths and names the parts. (1.6.H) The pages ask which shapes show equal parts and which do not, the examples and non-examples of halves and fourths.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:fraction-of-a-set": {
    "rows": [
@@ -1774,10 +2016,18 @@
     {
      "id": "3.4.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.1.C",
+     "rel": "teaches"
     }
    ],
-   "why": "3.4.B: round to the nearest 10 or 100 to estimate solutions to addition and subtraction problems.",
-   "review": "author-math"
+   "why": "3.4.B: round to the nearest 10 or 100 to estimate solutions to addition and subtraction problems. (3.1.B) The child plans the steps, writes one equation, solves and checks against an estimate. (3.1.C) The child chooses estimation by rounding and a ruler to the half unit.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:magic-squares": {
    "rows": [
@@ -1794,10 +2044,14 @@
     {
      "id": "3.4.I",
      "rel": "extends"
+    },
+    {
+     "id": "3.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "3.4.I asks the child to determine if a number is even or odd; predicting the parity of a sum without adding goes beyond it on the same line.",
-   "review": "author-math"
+   "why": "3.4.I asks the child to determine if a number is even or odd; predicting the parity of a sum without adding goes beyond it on the same line. (3.1.G) The child justifies a classification and a parity prediction in precise language.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:arithmetic-patterns": {
    "rows": [
@@ -1808,10 +2062,14 @@
     {
      "id": "2.7.B",
      "rel": "extends"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "No single grade 3 expectation asks for continuing a number pattern, but the strand statement 3.5 (analyze and create patterns and relationships) does. It prepares number patterns that follow a given rule (4.5.B) and goes beyond 10 or 100 more or less (2.7.B). [pages-review en.review.json, 3.5 removed] '3.5' is the heading statement, not a student expectation; number patterns sit closest to 3.5.E, and 3.5.A and 3.5.C are missing from the page.",
-   "review": "author-math",
+   "why": "No single grade 3 expectation asks for continuing a number pattern, but the strand statement 3.5 (analyze and create patterns and relationships) does. It prepares number patterns that follow a given rule (4.5.B) and goes beyond 10 or 100 more or less (2.7.B). [pages-review en.review.json, 3.5 removed] '3.5' is the heading statement, not a student expectation; number patterns sit closest to 3.5.E, and 3.5.A and 3.5.C are missing from the page. (3.1.F) The pages connect multiplication and division and find the rule behind a pattern.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -1896,10 +2154,18 @@
     {
      "id": "3.8.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "3.8.A: summarize a data set using a pictograph or bar graph with scaled intervals; reading them to answer questions is 3.8.B. [pages-review en.review.json, 3.8.A prepares] Children read finished scaled graphs (that is 3.8.B); they do not organize a data set into a table or graph themselves.",
-   "review": "author-math",
+   "why": "3.8.A: summarize a data set using a pictograph or bar graph with scaled intervals; reading them to answer questions is 3.8.B. [pages-review en.review.json, 3.8.A prepares] Children read finished scaled graphs (that is 3.8.B); they do not organize a data set into a table or graph themselves. (3.1.D) Fractions on a number line, scaled graphs and area models represent ideas in several ways. (3.1.E) The child builds scaled graphs and line plots to organise and record data.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -1960,10 +2226,14 @@
     {
      "id": "3.4.J",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "3.5.D: determine the unknown whole number in a multiplication or division equation when it is a missing factor or product; 3.4.J: determine a quotient using the relationship between multiplication and division.",
-   "review": "author-math"
+   "why": "3.5.D: determine the unknown whole number in a multiplication or division equation when it is a missing factor or product; 3.4.J: determine a quotient using the relationship between multiplication and division. (3.1.F) The pages connect multiplication and division and find the rule behind a pattern.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:muldiv-word-problems": {
    "rows": [
@@ -1974,10 +2244,14 @@
     {
      "id": "3.5.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "3.4.K: solve one-step and two-step problems involving multiplication and division within 100 using pictorial models, including equal groups; modeling the groups is the represent part of 3.5.B.",
-   "review": "author-math"
+   "why": "3.4.K: solve one-step and two-step problems involving multiplication and division within 100 using pictorial models, including equal groups; modeling the groups is the represent part of 3.5.B. (3.1.A) Story problems with the four operations and profit at a fair apply mathematics to everyday life and work.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:input-output": {
    "rows": [
@@ -1988,10 +2262,14 @@
     {
      "id": "4.5.B",
      "rel": "prepares"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches"
     }
    ],
-   "why": "3.5.E: represent relationships using number pairs in a table and verbal descriptions; the machine's in and out numbers are such pairs and the rule is the description, though the setting is a machine rather than a real-world situation. It prepares the input-output tables of 4.5.B.",
-   "review": "author-math"
+   "why": "3.5.E: represent relationships using number pairs in a table and verbal descriptions; the machine's in and out numbers are such pairs and the rule is the description, though the setting is a machine rather than a real-world situation. It prepares the input-output tables of 4.5.B. (3.1.F) The pages connect multiplication and division and find the rule behind a pattern.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:balance-equations": {
    "rows": [
@@ -2061,10 +2339,14 @@
     {
      "id": "2.9.F",
      "rel": "extends"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "3.6.C: determine the area of rectangles using multiplication related to the number of rows times the number of unit squares in each row. It goes beyond covering and counting square units (2.9.F), where Texas starts area in grade 2.",
-   "review": "author-math"
+   "why": "3.6.C: determine the area of rectangles using multiplication related to the number of rows times the number of unit squares in each row. It goes beyond covering and counting square units (2.9.F), where Texas starts area in grade 2. (3.1.D) Fractions on a number line, scaled graphs and area models represent ideas in several ways.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:same-area": {
    "rows": [
@@ -2145,10 +2427,14 @@
     {
      "id": "5.5",
      "rel": "prepares"
+    },
+    {
+     "id": "3.1.G",
+     "rel": "teaches"
     }
    ],
-   "why": "3.6.B: use attributes to recognize rhombuses, parallelograms, trapezoids, rectangles and squares as examples of quadrilaterals. Squares as rectangles and rhombuses is the start of the hierarchy of sets and subsets in 5.5.",
-   "review": "author-math"
+   "why": "3.6.B: use attributes to recognize rhombuses, parallelograms, trapezoids, rectangles and squares as examples of quadrilaterals. Squares as rectangles and rhombuses is the start of the hierarchy of sets and subsets in 5.5. (3.1.G) The child justifies a classification and a parity prediction in precise language.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:symmetry": {
    "rows": [
@@ -2227,10 +2513,14 @@
     {
      "id": "3.3.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "3.3.A names number lines as a model for fractions between 0 and 1; placing by counting equal spaces from 0 is 3.7.A for halves, fourths and eighths. Reading the fraction at a given point (3.3.B) is the reverse task. [pages-review en.review.json, 3.3.B teaches] The lesson does what this code asks (the reviewer: leads up to under-claims).",
-   "review": "author-math",
+   "why": "3.3.A names number lines as a model for fractions between 0 and 1; placing by counting equal spaces from 0 is 3.7.A for halves, fourths and eighths. Reading the fraction at a given point (3.3.B) is the reverse task. [pages-review en.review.json, 3.3.B teaches] The lesson does what this code asks (the reviewer: leads up to under-claims). (3.1.D) Fractions on a number line, scaled graphs and area models represent ideas in several ways.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -2299,10 +2589,18 @@
     {
      "id": "2.9.D",
      "rel": "extends"
+    },
+    {
+     "id": "3.1.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas places this in grade 4: 4.9.A, represent data on a dot plot marked with whole numbers and fractions. Measuring to the half unit shows halves as distances from zero (3.7.A) and goes beyond the nearest marked unit (2.9.D).",
-   "review": "author-math"
+   "why": "Texas places this in grade 4: 4.9.A, represent data on a dot plot marked with whole numbers and fractions. Measuring to the half unit shows halves as distances from zero (3.7.A) and goes beyond the nearest marked unit (2.9.D). (3.1.C) The child chooses estimation by rounding and a ruler to the half unit. (3.1.E) The child builds scaled graphs and line plots to organise and record data.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:volume-cubes": {
    "rows": [
@@ -2495,10 +2793,18 @@
     {
      "id": "ELAR.K.7.C",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches"
     }
    ],
-   "why": "First, next and last are 'words that name ... sequences'; putting story pictures in order is the pictorial step before retelling a text 'in ways that maintain meaning' and describing a plot's main events.",
-   "review": "author-elar-science"
+   "why": "First, next and last are 'words that name ... sequences'; putting story pictures in order is the pictorial step before retelling a text 'in ways that maintain meaning' and describing a plot's main events. (SS.K.14.A) The child puts story pictures and a bedtime routine in order. (SS.K.14.B) The child uses first, next, last and yesterday, today, tomorrow.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:sound-position": {
    "rows": [
@@ -2675,10 +2981,14 @@
     {
      "id": "ELAR.1.2.A.i",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.2.A.i",
+     "rel": "teaches"
     }
    ],
-   "why": "Hearing and sorting rhymes is the kindergarten 'identifying and producing rhyming words'; the finish-and-produce pages reach the grade 1 wording 'producing a series of rhyming words' where the child gives more than one rhyme.",
-   "review": "author-elar-science"
+   "why": "Hearing and sorting rhymes is the kindergarten 'identifying and producing rhyming words'; the finish-and-produce pages reach the grade 1 wording 'producing a series of rhyming words' where the child gives more than one rhyme. (ELAR.2.2.A.i) The page has the child produce rhymes for a given word.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:phoneme-boxes": {
    "rows": [
@@ -2689,10 +2999,14 @@
     {
      "id": "ELAR.1.2.A.v",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.2.A.viii",
+     "rel": "teaches"
     }
    ],
-   "why": "Sound boxes are 'segmenting spoken one-syllable words of three to five phonemes into individual phonemes', and the blending pages are 'blending spoken phonemes to form one-syllable words'.",
-   "review": "author-elar-science"
+   "why": "Sound boxes are 'segmenting spoken one-syllable words of three to five phonemes into individual phonemes', and the blending pages are 'blending spoken phonemes to form one-syllable words'. (ELAR.K.2.A.viii) The page has the child blend separately said sounds into a one-syllable word.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:digraphs": {
    "rows": [
@@ -2845,10 +3159,14 @@
     {
      "id": "ELAR.2.3.B",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.1.2.B.i",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing the word that fits a sentence or picture is using 'illustrations and texts the student is able to read ... to learn or clarify word meanings' and reading with comprehension; Texas names sentence context as a strategy in grade 2. [pages-review en.review.json, ELAR.1.4 removed] Reading a sentence and doing what it says checks understanding; it is not practice of reading rate, accuracy, or expression.",
-   "review": "author-elar-science",
+   "why": "Choosing the word that fits a sentence or picture is using 'illustrations and texts the student is able to read ... to learn or clarify word meanings' and reading with comprehension; Texas names sentence context as a strategy in grade 2. [pages-review en.review.json, ELAR.1.4 removed] Reading a sentence and doing what it says checks understanding; it is not practice of reading rate, accuracy, or expression. (ELAR.1.2.B.i) The child decodes words by their letter-sound correspondences in lists and in sentences.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -3383,10 +3701,18 @@
     {
      "id": "ELAR.4.3.C",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.3.2.A.v",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.2.B.vi",
+     "rel": "teaches"
     }
    ],
-   "why": "un- and re- are the grade 2 affixes for meaning and decoding; dis-, in- (not) and pre- are named in the grade 3 list; mis- appears only in grade 4, so those pages run ahead of Texas.",
-   "review": "author-elar-science"
+   "why": "un- and re- are the grade 2 affixes for meaning and decoding; dis-, in- (not) and pre- are named in the grade 3 list; mis- appears only in grade 4, so those pages run ahead of Texas. (ELAR.3.2.A.v) The child reads words built with un-, dis-, in-, re-, pre- and mis- by their prefix. (ELAR.3.2.B.vi) The child writes the new word made by adding a prefix, spelling it correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:retell-with-starters": {
    "rows": [
@@ -3469,10 +3795,14 @@
     {
      "id": "SCI.2.13.B",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.2.7.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Collecting facts under set headings is 'gather relevant ... information to answer the questions' and shows 'understanding of information gathered'; the file is the notes for a report. Recording what the animal eats and how it moves is the recording half of the science line on animal structures and behaviors. [pages-review en.review.json, ELAR.2.13.C prepares] Children choose among facts that are given to them; they do not find or pick sources of information.",
-   "review": "author-elar-science",
+   "why": "Collecting facts under set headings is 'gather relevant ... information to answer the questions' and shows 'understanding of information gathered'; the file is the notes for a report. Recording what the animal eats and how it moves is the recording half of the science line on animal structures and behaviors. [pages-review en.review.json, ELAR.2.13.C prepares] Children choose among facts that are given to them; they do not find or pick sources of information. (ELAR.2.7.E) The child interacts with sources by gathering facts from them into a written fact file.",
+   "review": "c2-tx-2026-12-15",
    "was": {
     "rows": [
      {
@@ -3597,10 +3927,14 @@
     {
      "id": "SCI.K.13.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas science does not ask for the names of human body parts (that sits in the health TEKS); naming eyes, ears, hands and legs is the step before identifying 'structures that animals have that allow them to interact with their environment such as seeing, hearing, moving, and grasping'.",
-   "review": "author-elar-science"
+   "why": "Texas science does not ask for the names of human body parts (that sits in the health TEKS); naming eyes, ears, hands and legs is the step before identifying 'structures that animals have that allow them to interact with their environment such as seeing, hearing, moving, and grasping'. (SCI.K.5.D) The child names the parts that make up a body.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:living-nonliving": {
    "rows": [
@@ -3663,10 +3997,14 @@
     {
      "id": "SCI.1.10.D",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.5.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting by season describes 'weather changes ... over seasons'; the seasons in order and a tree through the year are the grade 1 wording 'order of occurrence and changes in nature'. Clothes by season lead to 'the impact of weather on daily choices'.",
-   "review": "author-elar-science"
+   "why": "Sorting by season describes 'weather changes ... over seasons'; the seasons in order and a tree through the year are the grade 1 wording 'order of occurrence and changes in nature'. Clothes by season lead to 'the impact of weather on daily choices'. (SCI.K.5.A) The child uses the season cycle and weekly weather to describe patterns.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:day-night": {
    "rows": [
@@ -3699,10 +4037,14 @@
     {
      "id": "SCI.2.6.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.5.A",
+     "rel": "teaches"
     }
    ],
-   "why": "A week of weather is 'weather changes from day to day'; the symbols and words are the grade 1 characteristics 'hot or cold, clear or cloudy ... rainy'. Reading cold, warm, hot on a thermometer leads to measuring temperature, and hot and cold things to classifying by 'relative temperature', both grade 2.",
-   "review": "author-elar-science"
+   "why": "A week of weather is 'weather changes from day to day'; the symbols and words are the grade 1 characteristics 'hot or cold, clear or cloudy ... rainy'. Reading cold, warm, hot on a thermometer leads to measuring temperature, and hot and cold things to classifying by 'relative temperature', both grade 2. (SCI.K.5.A) The child uses the season cycle and weekly weather to describe patterns.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:natural-made": {
    "rows": [
@@ -3719,10 +4061,14 @@
     {
      "id": "SCI.K.13.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.5.F",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing the body part for each experience identifies 'structures ... that allow them to interact with their environment such as seeing, hearing'. The 2021 science TEKS no longer name the five senses, so this is the nearest wording, applied to the human body.",
-   "review": "author-elar-science"
+   "why": "Choosing the body part for each experience identifies 'structures ... that allow them to interact with their environment such as seeing, hearing'. The 2021 science TEKS no longer name the five senses, so this is the nearest wording, applied to the human body. (SCI.K.5.F) The child matches each sense to the body part made for it.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:recycling": {
    "rows": [
@@ -3743,10 +4089,14 @@
     {
      "id": "SCI.K.12.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.5.G",
+     "rel": "teaches"
     }
    ],
-   "why": "Water and light are two of the needs named: 'the dependence of plants on air, sunlight, water, nutrients in the soil, and space to grow'.",
-   "review": "author-elar-science"
+   "why": "Water and light are two of the needs named: 'the dependence of plants on air, sunlight, water, nutrients in the soil, and space to grow'. (SCI.K.5.G) Shade changes how fast ice melts; water and light change whether a plant grows.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:sink-float": {
    "rows": [
@@ -3821,10 +4171,14 @@
     {
      "id": "SCI.1.5.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.1.D",
+     "rel": "teaches"
     }
    ],
-   "why": "The balance-scale pages classify by the grade 1 attribute 'heavier and lighter'; sink or float as a tested property is grade 3 in Texas, and predicting the result is a paper step toward 'investigate and predict cause-and-effect relationships'.",
-   "review": "author-elar-science"
+   "why": "The balance-scale pages classify by the grade 1 attribute 'heavier and lighter'; sink or float as a tested property is grade 3 in Texas, and predicting the result is a paper step toward 'investigate and predict cause-and-effect relationships'. (SCI.1.1.D) The child uses a balance and a flashlight to test and compare.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:body-parts": {
    "rows": [
@@ -3883,10 +4237,14 @@
     {
      "id": "SCI.2.13.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming root, stem, leaf and flower is the kindergarten 'identify the structures of plants'; what each part does leads to grade 2, where children 'compare how those structures help different plants meet their basic needs'. Grade 1 has no plant-parts line.",
-   "review": "author-elar-science"
+   "why": "Naming root, stem, leaf and flower is the kindergarten 'identify the structures of plants'; what each part does leads to grade 2, where children 'compare how those structures help different plants meet their basic needs'. Grade 1 has no plant-parts line. (SCI.1.5.D) The child names the parts of a plant and what each does in the whole.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:sun-earth-moon": {
    "rows": [
@@ -3929,10 +4287,18 @@
     {
      "id": "SCI.K.13.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.F",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming the parts and what each does is the identifying part of 'identify the roots, stems, leaves, flowers, fruits, and seeds of plants and compare how those structures help'; which part we eat reuses the kindergarten structures.",
-   "review": "author-elar-science"
+   "why": "Naming the parts and what each does is the identifying part of 'identify the roots, stems, leaves, flowers, fruits, and seeds of plants and compare how those structures help'; which part we eat reuses the kindergarten structures. (SCI.2.5.D) The child models a plant's parts and how pollinators link flowers. (SCI.2.5.F) The child links what a part is like to what it does.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:life-cycles": {
    "rows": [
@@ -3949,10 +4315,14 @@
     {
      "id": "SCI.4.9.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.5.A",
+     "rel": "teaches"
     }
    ],
-   "why": "No Texas expectation in kindergarten to grade 5 asks for the names of the phases; grade 4 studies 'patterns of change in the observable appearance of the Moon', which naming the phases prepares.",
-   "review": "author-elar-science"
+   "why": "No Texas expectation in kindergarten to grade 5 asks for the names of the phases; grade 4 studies 'patterns of change in the observable appearance of the Moon', which naming the phases prepares. (SCI.2.5.A) The child uses the patterns of the Moon and day and night to describe phenomena.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:day-and-night": {
    "rows": [
@@ -3963,10 +4333,14 @@
     {
      "id": "SCI.K.9.A",
      "rel": "extends"
+    },
+    {
+     "id": "SCI.2.5.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas explains day and night by Earth's rotation only in grade 5 ('rotates on its axis once approximately every 24 hours'); these pages give the idea early and go beyond the kindergarten pattern of day and night.",
-   "review": "author-elar-science"
+   "why": "Texas explains day and night by Earth's rotation only in grade 5 ('rotates on its axis once approximately every 24 hours'); these pages give the idea early and go beyond the kindergarten pattern of day and night. (SCI.2.5.A) The child uses the patterns of the Moon and day and night to describe phenomena.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:habitats-adaptations": {
    "rows": [
@@ -3981,10 +4355,14 @@
     {
      "id": "SCI.3.13.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.5.F",
+     "rel": "teaches"
     }
    ],
-   "why": "Picking the body feature that helps an animal is 'compare how those structures help different animals live, move, and meet basic needs' (grade 1); who lives in a habitat leads to grade 2 environments that 'support plants and animals', and grade 3 asks the child to explain the feature.",
-   "review": "author-elar-science"
+   "why": "Picking the body feature that helps an animal is 'compare how those structures help different animals live, move, and meet basic needs' (grade 1); who lives in a habitat leads to grade 2 environments that 'support plants and animals', and grade 3 asks the child to explain the feature. (SCI.2.5.F) The child links what a part is like to what it does.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:sink-float": {
    "rows": [
@@ -4013,10 +4391,14 @@
     {
      "id": "SCI.3.6.C",
      "rel": "extends"
+    },
+    {
+     "id": "SCI.3.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas teaches the water cycle in grade 4, with the Sun's role; naming the stages prepares it. In grade 3 the only related line is changes of state such as condensation and water vapor, which these pages carry further.",
-   "review": "author-elar-science"
+   "why": "Texas teaches the water cycle in grade 4, with the Sun's role; naming the stages prepares it. In grade 3 the only related line is changes of state such as condensation and water vapor, which these pages carry further. (SCI.3.5.E) The child names the stages of the water cycle, the cycling of matter.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:flower-parts": {
    "rows": [
@@ -4031,10 +4413,14 @@
     {
      "id": "SCI.4.13.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Texas does not name the parts of a flower in kindergarten to grade 5; part and job is the grade 3 theme 'relationship between the structure and function of ... organisms', goes beyond grade 2 where the flower is one plant structure, and leads to grade 4 plant structures and functions.",
-   "review": "author-elar-science"
+   "why": "Texas does not name the parts of a flower in kindergarten to grade 5; part and job is the grade 3 theme 'relationship between the structure and function of ... organisms', goes beyond grade 2 where the flower is one plant structure, and leads to grade 4 plant structures and functions. (SCI.3.5.D) The child models parts that work together.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:life-cycles-compare": {
    "rows": [
@@ -4101,10 +4487,14 @@
     {
      "id": "SS.K.10",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Placing each family word on a family tree gives the child kinship words; Texas names kinship as one of the ways individuals differ (K.10), which the page leads up to but does not compare.",
-   "review": "review-d0-social-health"
+   "why": "Placing each family word on a family tree gives the child kinship words; Texas names kinship as one of the ways individuals differ (K.10), which the page leads up to but does not compare. (SS.K.14.C) The child communicates by drawing a family tree and labelling a topic.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:transport-flying": {
    "rows": [
@@ -4161,20 +4551,28 @@
     {
      "id": "SS.2.3.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading a map key, following steps on a map and drawing one's own map with a key are using and creating simple maps (1.4.A); the key is the legend that 2.3.A names among the basic map elements.",
-   "review": "review-d0-social-health"
+   "why": "Reading a map key, following steps on a map and drawing one's own map with a key are using and creating simple maps (1.4.A); the key is the legend that 2.3.A names among the basic map elements. (SS.1.17.D) The child interprets a map key and an old postcard.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:family-generations": {
    "rows": [
     {
      "id": "SS.1.16.D",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Putting family words in order from the oldest generation to the youngest and placing names on a tree from clues sequence and categorize information (1.16.D); no grade 1 expectation names a family tree.",
-   "review": "review-d0-social-health"
+   "why": "Putting family words in order from the oldest generation to the youngest and placing names on a tree from clues sequence and categorize information (1.16.D); no grade 1 expectation names a family tree. (SS.1.17.C) The child communicates in a family tree and in what an interview taught.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:cardinal-directions": {
    "rows": [
@@ -4262,10 +4660,14 @@
     {
      "id": "ELAR.1.3.D",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.K.6.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting foods into the four food groups is 1.6.C (identify the food groups and classify examples of foods into each group); the sort is also the category part of ELAR 1.3.D.",
-   "review": "review-d0-social-health"
+   "why": "Sorting foods into the four food groups is 1.6.C (identify the food groups and classify examples of foods into each group); the sort is also the category part of ELAR 1.3.D. (HE.K.6.C) The child sorts foods into the food groups.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:healthy-habits": {
    "rows": [
@@ -4461,10 +4863,14 @@
     {
      "id": "ELAR.1.1.E",
      "rel": "prepares"
+    },
+    {
+     "id": "HE.1.3.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming how I feel is K.3.A (identify their own feelings and emotions); reading the feeling on a face is 1.3.G (feelings expressed by others); feeling words also prepare ELAR 1.1.E, expressing needs and feelings.",
-   "review": "review-d0-social-health"
+   "why": "Naming how I feel is K.3.A (identify their own feelings and emotions); reading the feeling on a face is 1.3.G (feelings expressed by others); feeling words also prepare ELAR 1.1.E, expressing needs and feelings. (HE.1.3.A) The child names his or her own feeling.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:measurable-attributes": {
    "rows": [
@@ -4555,10 +4961,18 @@
     {
      "id": "3.4.B",
      "rel": "teaches"
+    },
+    {
+     "id": "3.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "3.1.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Two-step problems «involving addition and subtraction within 1,000» (3.4.A) and «multiplication and division within 100» (3.4.K), written as equations (3.5.A); the page with an estimate rounds «to the nearest … 100 … to estimate solutions» (3.4.B).",
-   "review": "year-design 2026-11-14"
+   "why": "Two-step problems «involving addition and subtraction within 1,000» (3.4.A) and «multiplication and division within 100» (3.4.K), written as equations (3.5.A); the page with an estimate rounds «to the nearest … 100 … to estimate solutions» (3.4.B). (3.1.A) Story problems with the four operations and profit at a fair apply mathematics to everyday life and work. (3.1.B) The child plans the steps, writes one equation, solves and checks against an estimate.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:info-text-key-details": {
    "rows": [
@@ -4593,10 +5007,14 @@
     {
      "id": "ELAR.1.9.D.ii",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.10.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding a fact from a heading, a bold word, a caption or the glossary is «features and simple graphics to locate or gain information» in informational text.",
-   "review": "year-design 2026-11-15"
+   "why": "Finding a fact from a heading, a bold word, a caption or the glossary is «features and simple graphics to locate or gain information» in informational text. (ELAR.1.10.C) The child uses headings, bold words, a caption and a glossary and what each is for.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:fact-text-key-details": {
    "rows": [
@@ -4607,10 +5025,14 @@
     {
      "id": "ELAR.K.6.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.13.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Answering and asking questions about a short fact text that is read aloud is «generate questions about text before, during, and after reading to deepen understanding and gain information with adult assistance»; choosing the picture the text tells about is «use text evidence to support an appropriate response».",
-   "review": "year-design 2026-11-15"
+   "why": "Answering and asking questions about a short fact text that is read aloud is «generate questions about text before, during, and after reading to deepen understanding and gain information with adult assistance»; choosing the picture the text tells about is «use text evidence to support an appropriate response». (SS.K.13.A) The child states facts from what the text and picture show.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:fact-text-main-topic": {
    "rows": [
@@ -4631,10 +5053,14 @@
     {
      "id": "ELAR.K.8.D.ii",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.9.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Drawing a line from each sentence of a fact text to the picture that goes with it is «titles and simple graphics to gain information» in informational text.",
-   "review": "year-design 2026-11-15"
+   "why": "Drawing a line from each sentence of a fact text to the picture that goes with it is «titles and simple graphics to gain information» in informational text. (ELAR.K.9.C) The child tells what the picture of a fact text shows of the sentence, the purpose of a graphic feature.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:first-then": {
    "rows": [
@@ -4703,10 +5129,14 @@
     {
      "id": "ELAR.K.5.E",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.5.H",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting what two fact texts on one topic both tell and what only one of them tells is «make connections to personal experiences, ideas in other texts, and society with adult assistance».",
-   "review": "year-design 2026-11-16"
+   "why": "Sorting what two fact texts on one topic both tell and what only one of them tells is «make connections to personal experiences, ideas in other texts, and society with adult assistance». (ELAR.K.5.H) Putting together what two fact texts both say and what only one says builds new understanding from two sources.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:answer-with-evidence": {
    "rows": [
@@ -4745,10 +5175,14 @@
     {
      "id": "ELAR.3.9.D.ii",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.10.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding a page in the table of contents, a word in the index or the glossary, a key word in bold and the fact of a sidebar, and choosing the tool that gives an answer fastest, is «features such as sections, tables, graphs, timelines, bullets, numbers, and bold and italicized font to support understanding» of informational text.",
-   "review": "year-design 2026-11-16"
+   "why": "Finding a page in the table of contents, a word in the index or the glossary, a key word in bold and the fact of a sidebar, and choosing the tool that gives an answer fastest, is «features such as sections, tables, graphs, timelines, bullets, numbers, and bold and italicized font to support understanding» of informational text. (ELAR.3.10.C) The child uses the contents, headings, bold words, sidebar, glossary and index and what each is for.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:events-cause-effect": {
    "rows": [
@@ -4815,10 +5249,14 @@
     {
      "id": "ELAR.3.1.D",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.7.G",
+     "rel": "teaches"
     }
    ],
-   "why": "Bringing notes and a question to a group talk and answering with a reason from the story is «listen actively, ask relevant questions to clarify information, and make pertinent comments»; taking turns in a group of four with sentence starters for adding on, agreeing and disagreeing is «work collaboratively with others by following agreed-upon rules, norms, and protocols».",
-   "review": "year-design 2026-11-16"
+   "why": "Bringing notes and a question to a group talk and answering with a reason from the story is «listen actively, ask relevant questions to clarify information, and make pertinent comments»; taking turns in a group of four with sentence starters for adding on, agreeing and disagreeing is «work collaboratively with others by following agreed-upon rules, norms, and protocols». (ELAR.3.7.G) The child prepares notes and uses the story to explain the ideas that matter in a group talk.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:character-challenge": {
    "rows": [
@@ -4829,10 +5267,14 @@
     {
      "id": "ELAR.2.8.B",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.8.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Naming the problem of a story, what the character does about it and what happens because of it is «describe and understand plot elements, including the main events, the conflict, and the resolution»; telling how the character feels, with the sentence that shows it, is «describe the main character's internal and external traits».",
-   "review": "year-design 2026-11-16"
+   "why": "Naming the problem of a story, what the character does about it and what happens because of it is «describe and understand plot elements, including the main events, the conflict, and the resolution»; telling how the character feels, with the sentence that shows it, is «describe the main character's internal and external traits». (ELAR.1.8.B) The child describes what a character does about a problem and why, the reasons for the action.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:fable-lesson": {
    "rows": [
@@ -4885,30 +5327,46 @@
     {
      "id": "ELAR.1.8.A",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.7.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Putting three sentences in order and writing the beginning, the middle and the end is «retell texts in ways that maintain meaning»; choosing or writing the lesson of the story is «discuss topics and determine theme using text evidence with adult assistance».",
-   "review": "year-design 2026-11-17"
+   "why": "Putting three sentences in order and writing the beginning, the middle and the end is «retell texts in ways that maintain meaning»; choosing or writing the lesson of the story is «discuss topics and determine theme using text evidence with adult assistance». (ELAR.K.7.A) With the teacher reading, the child retells the story and names the lesson it teaches, its basic theme.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:feeling-and-sense-words": {
    "rows": [
     {
      "id": "ELAR.1.10.D",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.9.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.10.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding the words of a story that tell a feeling or what is seen, heard, tasted or touched, and naming the sense each speaks to, is «discuss how the author uses words that help the reader visualize».",
-   "review": "year-design 2026-11-17"
+   "why": "Finding the words of a story that tell a feeling or what is seen, heard, tasted or touched, and naming the sense each speaks to, is «discuss how the author uses words that help the reader visualize». (ELAR.K.9.D) Finding the words that tell how something looks, sounds or feels shows how an author helps the reader picture it. (ELAR.2.10.D) The pages contrast literal and figurative meanings and find descriptive sense words.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:who-tells-the-story": {
    "rows": [
     {
      "id": "ELAR.1.10.E",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.10.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling the narrator's sentences from the words a character speaks is a first step toward «listen to and experience first- and third-person texts»: the stories are told in the third person, and the children hear who tells and who speaks.",
-   "review": "year-design 2026-11-17"
+   "why": "Telling the narrator's sentences from the words a character speaks is a first step toward «listen to and experience first- and third-person texts»: the stories are told in the third person, and the children hear who tells and who speaks. (ELAR.2.10.E) The child tells whether the narrator or a character (I) is telling the story, first or third person. (ELAR.1.10.E) The child tells whether a character (I) or a narrator tells the story, the first- and third-person texts.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:story-who-where": {
    "rows": [
@@ -5029,10 +5487,14 @@
     {
      "id": "ELAR.1.2.C.ii",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.2.B.i",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading words that start with a blend (stop, flag, trip) is «decoding words with initial and final consonant blends, digraphs, and trigraphs»; writing them is «spelling words with initial and final consonant blends, digraphs, and trigraphs».",
-   "review": "year-design 2026-11-17"
+   "why": "Reading words that start with a blend (stop, flag, trip) is «decoding words with initial and final consonant blends, digraphs, and trigraphs»; writing them is «spelling words with initial and final consonant blends, digraphs, and trigraphs». (ELAR.1.2.B.i) The child decodes words by their letter-sound correspondences in lists and in sentences.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:blends-end": {
    "rows": [
@@ -5233,10 +5695,14 @@
     {
      "id": "ELAR.K.2.C.i",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.2.C.ii",
+     "rel": "teaches"
     }
    ],
-   "why": "Saying the short sounds of a and i is «identifying and matching the common sounds that letters represent»; reading the words is «using letter-sound relationships to decode, including VC, CVC, CCVC, and CVCC words»; writing the vowel and the word is «spelling words with VC, CVC, and CCVC».",
-   "review": "year-design 2026-11-18"
+   "why": "Saying the short sounds of a and i is «identifying and matching the common sounds that letters represent»; reading the words is «using letter-sound relationships to decode, including VC, CVC, CCVC, and CVCC words»; writing the vowel and the word is «spelling words with VC, CVC, and CCVC». (ELAR.K.2.C.ii) The child spells CVC words by their sound-spelling pattern.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:short-o-u-e": {
    "rows": [
@@ -5401,10 +5867,14 @@
     {
      "id": "ELAR.3.2.A.iv",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.2.B.v",
+     "rel": "teaches"
     }
    ],
-   "why": "Marking each syllable closed or open and reading it is «decoding multisyllabic words with closed syllables; open syllables; VCe syllables; vowel teams, including digraphs and diphthongs; r-controlled syllables; and final stable syllables»; splitting rab | bit, ro | bot and cam | el is «decoding words using knowledge of syllable division patterns such as VCCV, VCV, and VCCCV».",
-   "review": "year-design 2026-11-18"
+   "why": "Marking each syllable closed or open and reading it is «decoding multisyllabic words with closed syllables; open syllables; VCe syllables; vowel teams, including digraphs and diphthongs; r-controlled syllables; and final stable syllables»; splitting rab | bit, ro | bot and cam | el is «decoding words using knowledge of syllable division patterns such as VCCV, VCV, and VCCCV». (ELAR.2.2.B.v) The child divides two-syllable words (VCCV, VCV) and reads each syllable with its vowel.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:syllable-types-e-team-le": {
    "rows": [
@@ -5651,10 +6121,14 @@
     {
      "id": "ELAR.K.2.D.i",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.2.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling the front cover, the title page and the back cover apart and making a cover and a title page of one's own is «identifying the front cover, back cover, and title page of a book».",
-   "review": "year-design 2026-11-17"
+   "why": "Telling the front cover, the title page and the back cover apart and making a cover and a title page of one's own is «identifying the front cover, back cover, and title page of a book». (ELAR.1.2.D) The child finds the front cover, back cover, title page, title and author and what each tells.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:left-to-right": {
    "rows": [
@@ -5707,10 +6181,14 @@
     {
      "id": "ELAR.3.12.C",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.2.9.E.ii",
+     "rel": "teaches"
     }
    ],
-   "why": "Checking fact or opinion for each sentence is «distinguishing facts from opinion»; underlining the opinion of a piece is «identifying the claim»; filling the planner (opinion, reasons with examples, conclusion) is «plan a first draft ... using a range of strategies such as ... mapping»; the plan prepares the opinion essay of «compose argumentative texts, including opinion essays».",
-   "review": "year-design 2026-11-17"
+   "why": "Checking fact or opinion for each sentence is «distinguishing facts from opinion»; underlining the opinion of a piece is «identifying the claim»; filling the planner (opinion, reasons with examples, conclusion) is «plan a first draft ... using a range of strategies such as ... mapping»; the plan prepares the opinion essay of «compose argumentative texts, including opinion essays». (ELAR.2.9.E.ii) The first task of the page sorts sentences into fact and opinion.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:linking-words": {
    "rows": [
@@ -5885,10 +6363,14 @@
     {
      "id": "ELAR.3.13.G",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.3.13.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Filling the note chart from Source A and Source B for a research question is «identify and gather relevant information from a variety of sources»; writing the report from those notes is «demonstrate understanding of information gathered» and «compose informational texts»; writing the research question on Level 3 prepares «generate questions on a topic for formal and informal inquiry», and the line that names both sources prepares «create a works cited page».",
-   "review": "year-design 2026-11-17"
+   "why": "Filling the note chart from Source A and Source B for a research question is «identify and gather relevant information from a variety of sources»; writing the report from those notes is «demonstrate understanding of information gathered» and «compose informational texts»; writing the research question on Level 3 prepares «generate questions on a topic for formal and informal inquiry», and the line that names both sources prepares «create a works cited page». (ELAR.3.13.B) The child follows a research plan: a question, notes from two sources, a short report.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:plan-an-opinion": {
    "rows": [
@@ -5935,10 +6417,14 @@
     {
      "id": "ELAR.2.11.D.x",
      "rel": "prepares"
+    },
+    {
+     "id": "ELAR.1.12.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Writing a letter with a date, a greeting, a body, a closing and a signature is «compose correspondence such as thank you notes or letters»; choosing \"Dear Sam,\" and \"Your friend,\" among forms with wrong capitals is the «capitalization of ... the salutation and conclusion of a letter»; the printed date with its comma prepares «commas ... in dates».",
-   "review": "year-design 2026-11-17"
+   "why": "Writing a letter with a date, a greeting, a body, a closing and a signature is «compose correspondence such as thank you notes or letters»; choosing \"Dear Sam,\" and \"Your friend,\" among forms with wrong capitals is the «capitalization of ... the salutation and conclusion of a letter»; the printed date with its comma prepares «commas ... in dates». (ELAR.1.12.C) The child writes a letter with greeting, body and closing, the correspondence the line asks for.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:capitals-special-names": {
    "rows": [
@@ -5983,10 +6469,14 @@
     {
      "id": "ELAR.3.10.D",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.10.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Deciding whether a phrase means just what its words say in this sentence or is a saying with another meaning, and writing that meaning, is the «literal and figurative language» part of «describe how the author's use of imagery, literal and figurative language such as simile, and sound devices ... achieves specific purposes».",
-   "review": "year-design 2026-11-17"
+   "why": "Deciding whether a phrase means just what its words say in this sentence or is a saying with another meaning, and writing that meaning, is the «literal and figurative language» part of «describe how the author's use of imagery, literal and figurative language such as simile, and sound devices ... achieves specific purposes». (ELAR.2.10.D) The pages contrast literal and figurative meanings and find descriptive sense words.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:two-books-one-author": {
    "rows": [
@@ -6141,10 +6631,14 @@
     {
      "id": "ELAR.2.12.B",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.13.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Taking notes from two short books to answer the class question is «identify and gather relevant sources and information to answer the questions»; writing the facts in own words under a heading is «demonstrate understanding of information gathered»; the part of the class report is «use an appropriate mode of delivery, whether written, oral, or multimodal, to present results» and a report as 2.12.B names it; marking which book a fact came from and naming both titles prepares «cite sources appropriately». The question is given, so 2.13.A (generate questions) is not claimed.",
-   "review": "year-design 2026-11-17"
+   "why": "Taking notes from two short books to answer the class question is «identify and gather relevant sources and information to answer the questions»; writing the facts in own words under a heading is «demonstrate understanding of information gathered»; the part of the class report is «use an appropriate mode of delivery, whether written, oral, or multimodal, to present results» and a report as 2.12.B names it; marking which book a fact came from and naming both titles prepares «cite sources appropriately». The question is given, so 2.13.A (generate questions) is not claimed. (ELAR.2.13.B) The child follows a research plan: read two books, take notes, write one part of a class report.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:true-story-plan-draft": {
    "rows": [
@@ -6277,10 +6771,14 @@
     {
      "id": "ELAR.K.10.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Drawing a topic, labeling two parts and writing or telling two facts about it is «dictate or compose informational texts»; the drawing, the labels and the sentences are a draft «in oral, pictorial, or written form».",
-   "review": "year-design 2026-11-17"
+   "why": "Drawing a topic, labeling two parts and writing or telling two facts about it is «dictate or compose informational texts»; the drawing, the labels and the sentences are a draft «in oral, pictorial, or written form». (SS.K.14.C) The child communicates by drawing a family tree and labelling a topic.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:small-moment-draw-write": {
    "rows": [
@@ -6435,10 +6933,14 @@
     {
      "id": "SCI.2.10.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.2.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Reading a rain gauge and comparing days is observing day-to-day weather change (SCI.K.10.B) with a tool the K tool list names (SCI.K.1.D); measuring and graphing precipitation proper is SCI.2.10.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Reading a rain gauge and comparing days is observing day-to-day weather change (SCI.K.10.B) with a tool the K tool list names (SCI.K.1.D); measuring and graphing precipitation proper is SCI.2.10.B. (SCI.K.2.B) The child compares rain on different days and the seed's daily changes, finding patterns in data.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:weather-ready": {
    "rows": [
@@ -6551,10 +7053,14 @@
     {
      "id": "SCI.K.2.D",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Building a ramp to hit a cup, testing and changing it is the engineering practice of SCI.K.1.B, a prototype (SCI.K.1.G) evaluated against whether it works as intended (SCI.K.2.D).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Building a ramp to hit a cup, testing and changing it is the engineering practice of SCI.K.1.B, a prototype (SCI.K.1.G) evaluated against whether it works as intended (SCI.K.2.D). (SCI.K.1.A) The child asks what a boat must do and how to make a ball hit a target, defining a problem from observation.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:compare-ramps": {
    "rows": [
@@ -6565,10 +7071,14 @@
     {
      "id": "SCI.K.2.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing two ramps the same way and telling which works better is evaluating a design by criteria (SCI.K.2.D) and comparing two objects with a common attribute (SCI.K.2.C).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing two ramps the same way and telling which works better is evaluating a design by criteria (SCI.K.2.D) and comparing two objects with a common attribute (SCI.K.2.C). (SCI.K.3.B) The child tells which design worked better and why.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:boat-plan": {
    "rows": [
@@ -6597,10 +7107,14 @@
     {
      "id": "SCI.3.6.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.3.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing the boat and choosing a change is evaluating a design against its purpose (SCI.K.2.D) on a built prototype (SCI.K.1.G); sink-or-float testing proper is SCI.3.6.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing the boat and choosing a change is evaluating a design against its purpose (SCI.K.2.D) on a built prototype (SCI.K.1.G); sink-or-float testing proper is SCI.3.6.A. (SCI.K.3.A) The child builds a shade and a boat, tests them and proposes a change supported by the result.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:boat-compare": {
    "rows": [
@@ -6615,10 +7129,14 @@
     {
      "id": "SCI.K.1.E",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing two boats by the number of pennies held uses numbers to compare two objects (SCI.K.2.C) and evaluates the designs (SCI.K.2.D) with counts collected as evidence (SCI.K.1.E).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Comparing two boats by the number of pennies held uses numbers to compare two objects (SCI.K.2.C) and evaluates the designs (SCI.K.2.D) with counts collected as evidence (SCI.K.1.E). (SCI.K.3.B) The child tells which design worked better and why.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:seed-journal": {
    "rows": [
@@ -6629,10 +7147,14 @@
     {
      "id": "SCI.K.1.F",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.2.B",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.K.13.C: identify and record the changes from seed to seedling to plant; the bean journal is that record, kept in pictures and words (SCI.K.1.F).",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.K.13.C: identify and record the changes from seed to seedling to plant; the bean journal is that record, kept in pictures and words (SCI.K.1.F). (SCI.K.2.B) The child compares rain on different days and the seed's daily changes, finding patterns in data.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:sun-warms": {
    "rows": [
@@ -6647,10 +7169,14 @@
     {
      "id": "SCI.2.9.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.K.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Sunny side warmer than shade is a cause and effect observed (SCI.K.5.B) and collected as evidence (SCI.K.1.E); the Sun as the source of heat is named in SCI.2.9.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Sunny side warmer than shade is a cause and effect observed (SCI.K.5.B) and collected as evidence (SCI.K.1.E); the Sun as the source of heat is named in SCI.2.9.A. (SCI.K.5.E) The child observes light and heat from the Sun warming things.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:make-shade": {
    "rows": [
@@ -6665,10 +7191,18 @@
     {
      "id": "SCI.K.2.D",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.3.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.K.5.G",
+     "rel": "teaches"
     }
    ],
-   "why": "A shade works by blocking sunlight (SCI.K.8.B, light blocked by objects); designing and checking it is the engineering practice (SCI.K.1.B) and evaluation (SCI.K.2.D).",
-   "review": "c1-tx-2026-12-14"
+   "why": "A shade works by blocking sunlight (SCI.K.8.B, light blocked by objects); designing and checking it is the engineering practice (SCI.K.1.B) and evaluation (SCI.K.2.D). (SCI.K.3.A) The child builds a shade and a boat, tests them and proposes a change supported by the result. (SCI.K.5.G) Shade changes how fast ice melts; water and light change whether a plant grows.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:i-can": {
    "rows": [
@@ -6689,10 +7223,14 @@
     {
      "id": "HE.K.7.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches"
     }
    ],
-   "why": "HE.K.7.B: habits that help individuals stay healthy such as the proper amount of sleep and daily physical activity.",
-   "review": "c1-tx-2026-12-14"
+   "why": "HE.K.7.B: habits that help individuals stay healthy such as the proper amount of sleep and daily physical activity. (SS.K.14.A) The child puts story pictures and a bedtime routine in order.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:trusted-adults": {
    "rows": [
@@ -6717,10 +7255,18 @@
     {
      "id": "HE.K.3.A",
      "rel": "prepares"
+    },
+    {
+     "id": "HE.1.3.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.2.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "HE.K.3.B: describe and practice calming and self-management strategies; the breathing and squeezing tools are those.",
-   "review": "c1-tx-2026-12-14"
+   "why": "HE.K.3.B: describe and practice calming and self-management strategies; the breathing and squeezing tools are those. (HE.1.3.C) The child uses calming tools. (HE.2.3.B) The child practises calming tools.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:kind-words": {
    "rows": [
@@ -6745,10 +7291,14 @@
     {
      "id": "HE.K.9.B",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.1.10.B",
+     "rel": "teaches"
     }
    ],
-   "why": "HE.K.9.C: identify personal space and boundaries; saying and accepting no is the refusal skill of HE.K.9.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "HE.K.9.C: identify personal space and boundaries; saying and accepting no is the refusal skill of HE.K.9.B. (HE.1.10.B) The child asks before touching and respects yes and no.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:germ-busters": {
    "rows": [
@@ -6769,20 +7319,28 @@
     {
      "id": "SCI.2.8.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.2.8.A: sound is made by vibrating matter; the sound stations demonstrate it a grade early.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.2.8.A: sound is made by vibrating matter; the sound stations demonstrate it a grade early. (SCI.1.5.E) The child identifies sound and light as energy and tests material properties.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:sound-moves-things": {
    "rows": [
     {
      "id": "SCI.2.8.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.5.B",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.2.8.A ends 'vibrations can be caused by a variety of means, including sound'; rice dancing on a drum and the tuning fork in water show that.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.2.8.A ends 'vibrations can be caused by a variety of means, including sound'; rice dancing on a drum and the tuning fork in water show that. (SCI.1.5.B) The child predicts and tests what causes a change.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:cup-telephone": {
    "rows": [
@@ -6793,10 +7351,14 @@
     {
      "id": "SCI.1.2.D",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.2.8.C: design and build a device that uses sound to communicate over a distance; the cup telephone is that device, tested for when it works best (SCI.1.2.D).",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.2.8.C: design and build a device that uses sound to communicate over a distance; the cup telephone is that device, tested for when it works best (SCI.1.2.D). (SCI.1.3.B) The child communicates which design held more or carried sound best.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:see-with-light": {
    "rows": [
@@ -6813,10 +7375,18 @@
     {
      "id": "SCI.K.8.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.K.8.B: light travels through some objects and is blocked by others; testing which materials let all, some or no light through is that.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.K.8.B: light travels through some objects and is blocked by others; testing which materials let all, some or no light through is that. (SCI.1.1.D) The child uses a balance and a flashlight to test and compare. (SCI.1.5.E) The child identifies sound and light as energy and tests material properties.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:mirrors-bounce-light": {
    "rows": [
@@ -6841,10 +7411,18 @@
     {
      "id": "SCI.K.5.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.5.G",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.5.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Making shadows by blocking light is SCI.K.8.B; how the shadow changes near and far from the light is a cause and effect investigated (SCI.K.5.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Making shadows by blocking light is SCI.K.8.B; how the shadow changes near and far from the light is a cause and effect investigated (SCI.K.5.B). (SCI.1.5.G) Moving the object nearer the light changes the shadow. (SCI.1.5.B) The child predicts and tests what causes a change.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:light-messages": {
    "rows": [
@@ -6859,10 +7437,18 @@
     {
      "id": "SCI.2.8.C",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.3.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Designing and testing a light code is an engineering design (SCI.1.1.B) evaluated against whether it works (SCI.1.2.D); SCI.2.8.C asks the same problem of communicating over a distance, with sound.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Designing and testing a light code is an engineering design (SCI.1.1.B) evaluated against whether it works (SCI.1.2.D); SCI.2.8.C asks the same problem of communicating over a distance, with sound. (SCI.1.1.A) The child defines a problem (carry ten pennies, send a message) and plans a solution. (SCI.1.3.A) The child explains which raft or code worked from the test result.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:shadow-through-day": {
    "rows": [
@@ -6877,10 +7463,14 @@
     {
      "id": "SCI.K.8.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "The shadow moving morning to afternoon is a pattern used to describe a phenomenon (SCI.1.5.A); it ties to the day pattern of SCI.K.9.A and the shadows of SCI.K.8.B. Texas puts shadow length through the day in no K-3 line.",
-   "review": "c1-tx-2026-12-14"
+   "why": "The shadow moving morning to afternoon is a pattern used to describe a phenomenon (SCI.1.5.A); it ties to the day pattern of SCI.K.9.A and the shadows of SCI.K.8.B. Texas puts shadow length through the day in no K-3 line. (SCI.1.1.E) The child records observations and measurements over time as evidence.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:moon-journal": {
    "rows": [
@@ -6895,10 +7485,14 @@
     {
      "id": "SCI.2.9.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Observing, describing and drawing the Moon is SCI.K.9.B; the lit part changing every few days is a pattern (SCI.1.5.A); the Moon reflecting the Sun's light is SCI.2.9.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Observing, describing and drawing the Moon is SCI.K.9.B; the lit part changing every few days is a pattern (SCI.1.5.A); the Moon reflecting the Sun's light is SCI.2.9.A. (SCI.1.1.E) The child records observations and measurements over time as evidence.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:day-night-sky": {
    "rows": [
@@ -6931,10 +7525,14 @@
     {
      "id": "SCI.1.2.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Daylight changing through the year is a seasonal pattern (SCI.1.9); the month-by-month bar graph is SCI.1.1.F and a bar-type graph (1.8.B), read for its pattern (SCI.1.2.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Daylight changing through the year is a seasonal pattern (SCI.1.9); the month-by-month bar graph is SCI.1.1.F and a bar-type graph (1.8.B), read for its pattern (SCI.1.2.B). (SCI.1.1.E) The child records observations and measurements over time as evidence.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:animal-parents": {
    "rows": [
@@ -6983,10 +7581,14 @@
     {
      "id": "SCI.2.13.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.K.13.D: identify ways that young plants resemble the parent plant; comparing seedlings with the grown plant is that, used in grade 1.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.K.13.D: identify ways that young plants resemble the parent plant; comparing seedlings with the grown plant is that, used in grade 1. (SCI.1.5.C) The child compares the size of seedlings and grown plants.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:design-a-raft": {
    "rows": [
@@ -7001,10 +7603,14 @@
     {
      "id": "SCI.3.6.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.1.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Planning a raft from floating materials is the engineering practice (SCI.1.1.B) and a prototype design (SCI.1.1.G); the ability to sink or float is measured in SCI.3.6.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Planning a raft from floating materials is the engineering practice (SCI.1.1.B) and a prototype design (SCI.1.1.G); the ability to sink or float is measured in SCI.3.6.A. (SCI.1.1.A) The child defines a problem (carry ten pennies, send a message) and plans a solution.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:test-two-rafts": {
    "rows": [
@@ -7015,10 +7621,18 @@
     {
      "id": "SCI.1.2.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.3.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.1.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing two rafts with pennies and telling which held more is evaluating designs by criteria (SCI.1.2.D) and comparing two objects by a number (SCI.1.2.C).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing two rafts with pennies and telling which held more is evaluating designs by criteria (SCI.1.2.D) and comparing two objects by a number (SCI.1.2.C). (SCI.1.3.A) The child explains which raft or code worked from the test result. (SCI.1.3.B) The child communicates which design held more or carried sound best.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:ask-a-grown-up": {
    "rows": [
@@ -7033,10 +7647,14 @@
     {
      "id": "HE.1.14.A",
      "rel": "prepares"
+    },
+    {
+     "id": "HE.2.13.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Knives and irons are dangerous objects (HE.K.10.B); medicine given only by a grown-up is the proper usage of medications (HE.K.13.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Knives and irons are dangerous objects (HE.K.10.B); medicine given only by a grown-up is the proper usage of medications (HE.K.13.A). (HE.2.13.C) The child asks a trusted adult before personal-safety decisions.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:myplate-groups": {
    "rows": [
@@ -7071,10 +7689,14 @@
     {
      "id": "HE.1.4.B",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.K.4.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Healthy habits such as sleep and exercise are HE.1.8.B; choosing one to grow is goal setting (HE.1.4.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Healthy habits such as sleep and exercise are HE.1.8.B; choosing one to grow is goal setting (HE.1.4.B). (HE.K.4.B) The child chooses one healthy habit to grow, a health goal.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:health-helpers": {
    "rows": [
@@ -7106,11 +7728,11 @@
     },
     {
      "id": "HE.1.3.F",
-     "rel": "prepares"
+     "rel": "teaches"
     }
    ],
-   "why": "Whole-body listening is listening actively (ELAR.1.1.A) and following agreed rules for discussion, including listening to others (ELAR.1.1.D), the classroom listening procedures of SS.1.17.F; nonverbal respect is HE.1.3.F.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Whole-body listening is listening actively (ELAR.1.1.A) and following agreed rules for discussion, including listening to others (ELAR.1.1.D), the classroom listening procedures of SS.1.17.F; nonverbal respect is HE.1.3.F. (HE.1.3.F) The pages practise respectful talking and whole-body listening.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:fire-safety-911": {
    "rows": [
@@ -7139,10 +7761,18 @@
     {
      "id": "HE.1.9.A",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.2.10.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.K.12.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Say no is the refusal skill of HE.1.10.A; tell a trusted adult is HE.1.13.D; go away is staying away from danger (HE.1.9.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Say no is the refusal skill of HE.1.10.A; tell a trusted adult is HE.1.13.D; go away is staying away from danger (HE.1.9.A). (HE.2.10.B) The child says no, goes away and tells a trusted adult when made to feel unsafe. (HE.K.12.D) The child practises telling a trusted adult when unsafe.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:help-a-friend": {
    "rows": [
@@ -7153,20 +7783,32 @@
     {
      "id": "HE.2.3.D",
      "rel": "prepares"
+    },
+    {
+     "id": "HE.1.3.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Helping a friend make healthy choices is how friends influence behaviour (HE.K.3.C); peer influence on health is HE.2.3.D.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Helping a friend make healthy choices is how friends influence behaviour (HE.K.3.C); peer influence on health is HE.2.3.D. (HE.1.3.D) The child finds kind ways to help a friend make healthy choices.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:describe-materials": {
    "rows": [
     {
      "id": "SCI.2.6.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.2.6.A: classify matter by observable physical properties including texture and flexibility; hard/soft, bends, rough/smooth and absorbent are those tests.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.2.6.A: classify matter by observable physical properties including texture and flexibility; hard/soft, bends, rough/smooth and absorbent are those tests. (SCI.2.1.D) The child uses tools to test materials and time melting. (SCI.2.5.E) The child describes properties of matter and heat changes.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:best-material": {
    "rows": [
@@ -7181,10 +7823,14 @@
     {
      "id": "SCI.3.6.D",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Choosing the best material for a job and telling why is 'explain the materials chosen based on their physical properties' (SCI.2.6.C), with the test as an evaluation by criteria (SCI.2.2.D).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Choosing the best material for a job and telling why is 'explain the materials chosen based on their physical properties' (SCI.2.6.C), with the test as an evaluation by criteria (SCI.2.2.D). (SCI.2.1.A) The child defines a problem (sand washes away, which material is best) from observation.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:take-apart-build": {
    "rows": [
@@ -7263,10 +7909,14 @@
     {
      "id": "SS.2.4.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.2.B",
+     "rel": "teaches"
     }
    ],
-   "why": "The globe toss collects observations (SCI.2.1.E) in a tally (SCI.2.1.F); oceans and continents on a globe is SS.2.4.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "The globe toss collects observations (SCI.2.1.E) in a tally (SCI.2.1.F); oceans and continents on a globe is SS.2.4.A. (SCI.2.2.B) The child tallies and counts and finds patterns in the data.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:fast-slow-changes": {
    "rows": [
@@ -7295,10 +7945,14 @@
     {
      "id": "SCI.2.1.G",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.G",
+     "rel": "teaches"
     }
    ],
-   "why": "The tray model shows a river carrying soil and rock (SCI.2.10.A; SCI.1.10.B water moves rock and soil) as a model of a process (SCI.2.1.G).",
-   "review": "c1-tx-2026-12-14"
+   "why": "The tray model shows a river carrying soil and rock (SCI.2.10.A; SCI.1.10.B water moves rock and soil) as a model of a process (SCI.2.1.G). (SCI.2.5.G) The child sees heating, cooling and moving water change things.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:stop-the-sand": {
    "rows": [
@@ -7313,10 +7967,14 @@
     {
      "id": "SCI.2.10.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing ways to stop sand washing away is engineering design (SCI.2.1.B), compared against whether they work (SCI.2.2.D), on the water-moves-soil process of SCI.2.10.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing ways to stop sand washing away is engineering design (SCI.2.1.B), compared against whether they work (SCI.2.2.D), on the water-moves-soil process of SCI.2.10.A. (SCI.2.1.A) The child defines a problem (sand washes away, which material is best) from observation.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:best-solution": {
    "rows": [
@@ -7331,10 +7989,14 @@
     {
      "id": "SCI.2.10.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing solutions and choosing one with a reason is evaluating designs by criteria (SCI.2.2.D) and proposing a solution supported by evidence (SCI.2.3.A) for wind and water moving land (SCI.2.10.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Comparing solutions and choosing one with a reason is evaluating designs by criteria (SCI.2.2.D) and proposing a solution supported by evidence (SCI.2.3.A) for wind and water moving land (SCI.2.10.A). (SCI.2.3.B) The child makes a claim with evidence and chooses a solution with a reason.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:ice-melt-fastest": {
    "rows": [
@@ -7349,10 +8011,18 @@
     {
      "id": "SCI.3.6.C",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.1.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing where ice melts fastest is a descriptive investigation of melting (SCI.2.6.B) with results recorded (SCI.2.1.F); predicting state changes is SCI.3.6.C.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing where ice melts fastest is a descriptive investigation of melting (SCI.2.6.B) with results recorded (SCI.2.1.F); predicting state changes is SCI.3.6.C. (SCI.2.1.D) The child uses tools to test materials and time melting. (SCI.2.5.E) The child describes properties of matter and heat changes.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:melt-freeze-back": {
    "rows": [
@@ -7363,10 +8033,18 @@
     {
      "id": "SCI.2.6.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.G",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.B",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.1.8.B: some changes caused by heat may be reversed such as melting butter, others cannot; melting and freezing back is that sort, through the processes of SCI.2.6.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.1.8.B: some changes caused by heat may be reversed such as melting butter, others cannot; melting and freezing back is that sort, through the processes of SCI.2.6.B. (SCI.2.5.G) The child sees heating, cooling and moving water change things. (SCI.2.5.B) The child tests what causes a change and predicts the result.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:changes-cannot-undo": {
    "rows": [
@@ -7391,10 +8069,14 @@
     {
      "id": "SCI.1.8.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "A claim with evidence is SCI.2.3.A (explanations supported by data) about reversible and irreversible changes (SCI.1.8.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "A claim with evidence is SCI.2.3.A (explanations supported by data) about reversible and irreversible changes (SCI.1.8.B). (SCI.2.3.B) The child makes a claim with evidence and chooses a solution with a reason.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:plants-light-water": {
    "rows": [
@@ -7405,10 +8087,14 @@
     {
      "id": "SCI.K.12.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing whether plants need light and water is a planned descriptive investigation (SCI.2.1.B) of the dependence of plants on sunlight and water (SCI.K.12.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing whether plants need light and water is a planned descriptive investigation (SCI.2.1.B) of the dependence of plants on sunlight and water (SCI.K.12.A). (SCI.2.5.B) The child tests what causes a change and predicts the result.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:seeds-on-the-move": {
    "rows": [
@@ -7429,10 +8115,14 @@
     {
      "id": "SCI.2.1.G",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Modelling animals moving pollen is SCI.2.12.C (plants depend on other living things for pollination) done as a model (SCI.2.1.G).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Modelling animals moving pollen is SCI.2.12.C (plants depend on other living things for pollination) done as a model (SCI.2.1.G). (SCI.2.5.D) The child models a plant's parts and how pollinators link flowers.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:schoolyard-survey": {
    "rows": [
@@ -7447,10 +8137,18 @@
     {
      "id": "SCI.2.12.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.2.2.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.2.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Surveying and counting the kinds of living things is collecting observations (SCI.2.1.E) and recording them in a tally or graph (SCI.2.1.F); how environments support living things is SCI.2.12.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Surveying and counting the kinds of living things is collecting observations (SCI.2.1.E) and recording them in a tally or graph (SCI.2.1.F); how environments support living things is SCI.2.12.A. (SCI.2.2.B) The child tallies and counts and finds patterns in the data. (SCI.2.5.C) The child measures lengths and counts quantities.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:compare-habitats": {
    "rows": [
@@ -7513,10 +8211,18 @@
     {
      "id": "HE.2.7",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.9.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.9.E.i",
+     "rel": "teaches"
     }
    ],
-   "why": "HE.2.7: identify how media can influence health choices such as advertisements; finding what an ad wants me to do is that.",
-   "review": "c1-tx-2026-12-14"
+   "why": "HE.2.7: identify how media can influence health choices such as advertisements; finding what an ad wants me to do is that. (ELAR.1.9.E) The child finds what an ad wants the reader to do and how it tries to persuade. (ELAR.2.9.E.i) The child states what an ad wants the reader to think or do and how it persuades.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:health-goal": {
    "rows": [
@@ -7637,10 +8343,14 @@
     {
      "id": "SCI.3.1.E",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.2.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Counting swings in trials, finding the pattern and predicting is SCI.3.5.A, with data analysed (SCI.3.2.B) and collected as evidence (SCI.3.1.E).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Counting swings in trials, finding the pattern and predicting is SCI.3.5.A, with data analysed (SCI.3.2.B) and collected as evidence (SCI.3.1.E). (SCI.3.2.C) The child counts and graphs data and compares the patterns.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:friction": {
    "rows": [
@@ -7773,10 +8483,14 @@
     {
      "id": "SCI.1.9",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.2.C",
+     "rel": "teaches"
     }
    ],
-   "why": "Graphing monthly highs and rainfall is SCI.3.1.F, read for patterns (SCI.3.2.B), to describe each season's weather (SCI.1.9).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Graphing monthly highs and rainfall is SCI.3.1.F, read for patterns (SCI.3.2.B), to describe each season's weather (SCI.1.9). (SCI.3.2.C) The child counts and graphs data and compares the patterns.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:climates-of-the-world": {
    "rows": [
@@ -7791,10 +8505,14 @@
     {
      "id": "SCI.3.10.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SCI.3.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.3.3.A: describe similarities and differences in the physical environment, including climate; comparing places by temperature and rainfall data is that, analysed for patterns (SCI.3.2.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.3.3.A: describe similarities and differences in the physical environment, including climate; comparing places by temperature and rainfall data is that, analysed for patterns (SCI.3.2.B). (SCI.3.5.C) The child measures lengths and compares temperature and rainfall.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:weather-problem": {
    "rows": [
@@ -7823,10 +8541,14 @@
     {
      "id": "SCI.3.3.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Testing designs is the engineering practice of SCI.3.1.B, evaluated by criteria (SCI.3.2.D), with a claim supported by data (SCI.3.3.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Testing designs is the engineering practice of SCI.3.1.B, evaluated by criteria (SCI.3.2.D), with a claim supported by data (SCI.3.3.A). (SCI.3.3.B) The child communicates a claim with evidence.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:mealworm-life-cycle": {
    "rows": [
@@ -7841,10 +8563,14 @@
     {
      "id": "SCI.3.1.E",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.5.C",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.3.13.B: explore, illustrate and compare life cycles in organisms such as beetles; the mealworm is a beetle, recorded with dated drawings and metric lengths (SCI.3.1.D, SCI.3.1.E).",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.3.13.B: explore, illustrate and compare life cycles in organisms such as beetles; the mealworm is a beetle, recorded with dated drawings and metric lengths (SCI.3.1.D, SCI.3.1.E). (SCI.3.5.C) The child measures lengths and compares temperature and rainfall.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:traits-from-parents": {
    "rows": [
@@ -7879,10 +8605,18 @@
     {
      "id": "SCI.3.3.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.3.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SCI.3.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "SCI.2.13.C: record and compare how being part of a group helps animals obtain food and defend themselves; the evidence-based explanation is SCI.3.3.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SCI.2.13.C: record and compare how being part of a group helps animals obtain food and defend themselves; the evidence-based explanation is SCI.3.3.A. (SCI.3.3.B) The child communicates a claim with evidence. (SCI.3.5.D) The child models parts that work together.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:camouflage": {
    "rows": [
@@ -8013,10 +8747,14 @@
     {
      "id": "HE.2.4.C",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.3.2.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Planning a goal with helpers is HE.3.4.B; the steps and tracking are HE.2.4.C.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Planning a goal with helpers is HE.3.4.B; the steps and tracking are HE.2.4.C. (HE.3.2.D) The child plans and tracks his or her own health habit.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:fire-escape-plan": {
    "rows": [
@@ -8055,10 +8793,14 @@
     {
      "id": "HE.3.3.B",
      "rel": "teaches"
+    },
+    {
+     "id": "HE.3.5.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Saying what I feel and need is communicating needs and emotions in healthy ways (HE.3.3.A); calming it is HE.3.3.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Saying what I feel and need is communicating needs and emotions in healthy ways (HE.3.3.A); calming it is HE.3.3.B. (HE.3.5.D) The child practises calming a big feeling.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:solve-a-conflict": {
    "rows": [
@@ -8161,10 +8903,14 @@
     {
      "id": "SS.1.15.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.12.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Old and new things that do the same job show how life would differ without modern technology (SS.K.12.C) and technology at home and school (SS.K.12.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Old and new things that do the same job show how life would differ without modern technology (SS.K.12.C) and technology at home and school (SS.K.12.A). (SS.K.12.B) Old and new tools that do the same job show how technology helps with tasks.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:choosing-one-thing": {
    "rows": [
@@ -8175,10 +8921,18 @@
     {
      "id": "SS.K.5.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.15.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.8.A",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.1.8.B: wanting more than they can have requires that people make choices; choosing one thing and giving up the other is that.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.1.8.B: wanting more than they can have requires that people make choices; choosing one thing and giving up the other is that. (SS.K.15.B) The child finds an unfair moment, shows how to make it fair and chooses between options. (SS.1.8.A) The child chooses one thing because they cannot have both, wanting more than they can have.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:goods-and-services": {
    "rows": [
@@ -8235,10 +8989,14 @@
     {
      "id": "SS.1.12.A",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.K.15.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Showing how to make an unfair moment fair is practising a way to solve a conflict with a friend (HE.K.3.F); justice and equality as citizenship traits are SS.1.12.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Showing how to make an unfair moment fair is practising a way to solve a conflict with a friend (HE.K.3.F); justice and equality as citizenship traits are SS.1.12.A. (SS.K.15.B) The child finds an unfair moment, shows how to make it fair and chooses between options.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:land-and-water": {
    "rows": [
@@ -8313,10 +9071,14 @@
     {
      "id": "SS.K.15.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.13.D",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.K.9.C: use voting as a method for group decision making; the class vote is also a democratic procedure (SS.K.15.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.K.9.C: use voting as a method for group decision making; the class vote is also a democratic procedure (SS.K.15.A). (SS.1.13.D) The child votes once, counts and lets the most votes decide.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:rules-in-places": {
    "rows": [
@@ -8344,21 +9106,33 @@
     },
     {
      "id": "HE.1.3.F",
-     "rel": "prepares"
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.18.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Deciding together in a class meeting is a democratic procedure (SS.1.18.A); saying back what a classmate said is listening and responding respectfully (SS.1.17.F).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Deciding together in a class meeting is a democratic procedure (SS.1.18.A); saying back what a classmate said is listening and responding respectfully (SS.1.17.F). (SS.1.18.B) The child solves a class problem in a meeting and chooses ways to care for a shared place. (HE.1.3.F) The pages practise respectful talking and whole-body listening.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:good-citizen": {
    "rows": [
     {
      "id": "SS.1.12.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.10.A",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.1.12.A lists truthfulness, respect, justice and responsibility as characteristics of good citizenship; choosing the act and naming the virtue is that.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.1.12.A lists truthfulness, respect, justice and responsibility as characteristics of good citizenship; choosing the act and naming the virtue is that. (SS.1.17.E) The child uses leader, citizen and virtue words correctly. (SS.2.10.A) The pages name honesty, fairness, responsibility and voting and taking part as good citizenship.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:leaders-jobs": {
    "rows": [
@@ -8373,10 +9147,14 @@
     {
      "id": "SS.2.9.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.1.17.E",
+     "rel": "teaches"
     }
    ],
-   "why": "Matching leaders to school, town, state and country and what they do is SS.1.11.A and SS.1.11.B; comparing mayor, governor and president is SS.2.9.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Matching leaders to school, town, state and country and what they do is SS.1.11.A and SS.1.11.B; comparing mayor, governor and president is SS.2.9.B. (SS.1.17.E) The child uses leader, citizen and virtue words correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:old-postcard-clues": {
    "rows": [
@@ -8387,10 +9165,14 @@
     {
      "id": "SS.1.16.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.D",
+     "rel": "teaches"
     }
    ],
-   "why": "An old postcard is a historical source used to study the past (SS.1.16.B); finding who, when and where from its clues is stating facts from evidence (SS.1.16.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "An old postcard is a historical source used to study the past (SS.1.16.B); finding who, when and where from its clues is stating facts from evidence (SS.1.16.A). (SS.1.17.D) The child interprets a map key and an old postcard.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:ask-someone-older": {
    "rows": [
@@ -8401,10 +9183,18 @@
     {
      "id": "SS.1.16.B",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.13.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.1.17.C",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.1.16.C names interviews as a source of information; what the answers teach about the past is SS.1.16.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.1.16.C names interviews as a source of information; what the answers teach about the past is SS.1.16.B. (SS.K.13.C) The child gathers information about the past by interviewing an older person. (SS.1.17.C) The child communicates in a family tree and in what an interview taught.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:school-play-long-ago": {
    "rows": [
@@ -8457,10 +9247,14 @@
     {
      "id": "SS.2.5.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.1.18.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Finding what people changed in a park identifies ways people modified the physical environment (SS.2.5.A); caring for shared places is conserving resources (SS.2.5.C).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Finding what people changed in a park identifies ways people modified the physical environment (SS.2.5.A); caring for shared places is conserving resources (SS.2.5.C). (SS.1.18.B) The child solves a class problem in a meeting and chooses ways to care for a shared place.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:us-symbols": {
    "rows": [
@@ -8485,10 +9279,14 @@
     {
      "id": "SS.1.2.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.K.13.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Telling a painting, a coin, a letter and a building apart as sources is SS.1.16.B; Washington and Lincoln are named in SS.1.2.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Telling a painting, a coin, a letter and a building apart as sources is SS.1.16.B; Washington and Lincoln are named in SS.1.2.A. (SS.K.13.B) The child tells a painting, a coin, a letter and a building apart as sources about the past.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:fourth-of-july": {
    "rows": [
@@ -8553,10 +9351,18 @@
     {
      "id": "SS.1.8.C",
      "rel": "teaches"
+    },
+    {
+     "id": "K.9.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.6.B",
+     "rel": "teaches"
     }
    ],
-   "why": "What workers are paid is money earned as income (1.9.A) used to obtain goods and services (1.9.B; SS.2.6.A); what a family spends its pay on is SS.1.8.C.",
-   "review": "c1-tx-2026-12-14"
+   "why": "What workers are paid is money earned as income (1.9.A) used to obtain goods and services (1.9.B; SS.2.6.A); what a family spends its pay on is SS.1.8.C. (K.9.A) Matching workers to what they are paid for names the ways people earn income. (SS.K.6.B) Matching workers to their pay and what the pay buys shows why people have jobs.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:prices-market": {
    "rows": [
@@ -8575,10 +9381,14 @@
     {
      "id": "SS.1.7.C",
      "rel": "teaches"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Paying a price tag exactly with coins uses coin values (1.4.A) and counting a collection of pennies, nickels and dimes (1.4.C); buying at a market is how people exchange goods (SS.1.7.B) and the role of markets (SS.1.7.C).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Paying a price tag exactly with coins uses coin values (1.4.A) and counting a collection of pennies, nickels and dimes (1.4.C); buying at a market is how people exchange goods (SS.1.7.B) and the role of markets (SS.1.7.C). (1.1.A) Story problems, paying market prices and counting a purse put the mathematics into everyday situations.",
+   "review": "c2-tx-2026-12-15"
   },
   "1:saving-goal": {
    "rows": [
@@ -8611,10 +9421,18 @@
     {
      "id": "SS.1.10.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.2.16.E",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.17.B",
+     "rel": "teaches"
     }
    ],
-   "why": "Comparing rules with a partner and writing a class agreement is a democratic procedure (SS.2.17.A); saying why a rule matters is the purpose of rules (SS.1.10.A).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Comparing rules with a partner and writing a class agreement is a democratic procedure (SS.2.17.A); saying why a rule matters is the purpose of rules (SS.1.10.A). (SS.2.16.E) The child writes a rule and its reason and questions about a photo. (SS.2.17.B) The child compares options, chooses and evaluates a class rule and a price.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:community-laws": {
    "rows": [
@@ -8647,10 +9465,14 @@
     {
      "id": "SS.3.7.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.2.16.D",
+     "rel": "teaches"
     }
    ],
-   "why": "What a government does is SS.2.8.A; the mayor, governor and president's roles is SS.2.9.B; sorting into local, state and national is the structure of SS.3.7.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "What a government does is SS.2.8.A; the mayor, governor and president's roles is SS.2.9.B; sorting into local, state and national is the structure of SS.3.7.A. (SS.2.16.D) The child uses mayor, council, governor and government services correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:government-services": {
    "rows": [
@@ -8661,10 +9483,14 @@
     {
      "id": "SS.3.7.C",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.2.16.D",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.2.8.B: identify governmental services such as police, fire protection, libraries, schools and parks and explain their value.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.2.8.B: identify governmental services such as police, fire protection, libraries, schools and parks and explain their value. (SS.2.16.D) The child uses mayor, council, governor and government services correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:places-change": {
    "rows": [
@@ -8781,10 +9607,14 @@
     {
      "id": "SS.2.2.B",
      "rel": "prepares"
+    },
+    {
+     "id": "SS.2.16.E",
+     "rel": "teaches"
     }
    ],
-   "why": "An old photograph is a historical source (SS.2.15.B) and a visual source of information (SS.2.15.C); how the town changed readies SS.2.2.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "An old photograph is a historical source (SS.2.15.B) and a visual source of information (SS.2.15.C); how the town changed readies SS.2.2.B. (SS.2.16.E) The child writes a rule and its reason and questions about a photo.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:why-town-changed": {
    "rows": [
@@ -8835,10 +9665,18 @@
     {
      "id": "2.4.B",
      "rel": "teaches"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.2.17.B",
+     "rel": "teaches"
     }
    ],
-   "why": "2.11.F: calculate the cost to produce a simple item; finding the price per cup that beats the costs is how cost and selling price affect profit (SS.3.6.C), by adding two-digit numbers (2.4.B).",
-   "review": "c1-tx-2026-12-14"
+   "why": "2.11.F: calculate the cost to produce a simple item; finding the price per cup that beats the costs is how cost and selling price affect profit (SS.3.6.C), by adding two-digit numbers (2.4.B). (2.1.A) Story problems, shopping with a budget and pricing a lemonade stand apply mathematics to everyday life and work. (SS.2.17.B) The child compares options, chooses and evaluates a class rule and a price.",
+   "review": "c2-tx-2026-12-15"
   },
   "2:what-banks-do": {
    "rows": [
@@ -8995,20 +9833,28 @@
     {
      "id": "SS.3.7.C",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.3.15.A",
+     "rel": "teaches"
     }
    ],
-   "why": "Sorting leaders into local, state and national is SS.3.7.A; services each level provides is SS.3.7.C.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Sorting leaders into local, state and national is SS.3.7.A; services each level provides is SS.3.7.C. (SS.3.15.A) The child uses branch and level-of-government terms correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:three-branches": {
    "rows": [
     {
      "id": "SS.3.7.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.3.15.A",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.3.7.A: describe the basic structure of government in the state and nation; the three branches are that structure.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.3.7.A: describe the basic structure of government in the state and nation; the three branches are that structure. (SS.3.15.A) The child uses branch and level-of-government terms correctly.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:taxes-services": {
    "rows": [
@@ -9055,10 +9901,14 @@
     {
      "id": "SS.3.14.F",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.3.12.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Weighing solutions by cost and benefit is the decision-making process of SS.3.16.B; the letter to the council is giving input to public officials (SS.2.9.D) with a claim and evidence (SS.3.14.F).",
-   "review": "c1-tx-2026-12-14"
+   "why": "Weighing solutions by cost and benefit is the decision-making process of SS.3.16.B; the letter to the council is giving input to public officials (SS.2.9.D) with a claim and evidence (SS.3.14.F). (ELAR.3.12.D) The child writes a letter to the city council, correspondence with greeting and closing.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:primary-secondary": {
    "rows": [
@@ -9069,10 +9919,14 @@
     {
      "id": "SS.2.15.B",
      "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.13.D",
+     "rel": "teaches"
     }
    ],
-   "why": "SS.3.14.B: differentiate and compare information in primary and secondary sources; what each tells about the past is SS.2.15.B.",
-   "review": "c1-tx-2026-12-14"
+   "why": "SS.3.14.B: differentiate and compare information in primary and secondary sources; what each tells about the past is SS.2.15.B. (ELAR.2.13.D) The child sorts sources into primary and secondary.",
+   "review": "c2-tx-2026-12-15"
   },
   "3:double-timeline": {
    "rows": [
@@ -9147,10 +10001,14 @@
     {
      "id": "SS.3.16.A",
      "rel": "teaches"
+    },
+    {
+     "id": "SS.3.15.D",
+     "rel": "teaches"
     }
    ],
-   "why": "Listing reasons for and against each choice is SS.3.16.B; listening to every side is civil discourse with multiple perspectives (SS.3.15.F); deciding together is SS.3.16.A.",
-   "review": "c1-tx-2026-12-14"
+   "why": "Listing reasons for and against each choice is SS.3.16.B; listening to every side is civil discourse with multiple perspectives (SS.3.15.F); deciding together is SS.3.16.A. (SS.3.15.D) The child prepares reasons and expresses ideas in a class deliberation.",
+   "review": "c2-tx-2026-12-15"
   },
   "K:act-out-verbs": {
    "rows": [
@@ -12353,32 +13211,76 @@
    "review": "Stage E-5 2026-12-13"
   },
   "3:unit-squares": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(2.9.F) The child covers a figure with unit squares, counts them and checks there are no gaps or overlaps.",
+   "rows": [
+    {
+     "id": "2.9.F",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:area-split-rectangle": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "K:boat-problem": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(SCI.K.1.A) The child asks what a boat must do and how to make a ball hit a target, defining a problem from observation.",
+   "rows": [
+    {
+     "id": "SCI.K.1.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "2:who-does-what-in-town": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:citizens-take-part": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(SS.2.10.A) The pages name honesty, fairness, responsibility and voting and taking part as good citizenship.",
+   "rows": [
+    {
+     "id": "SS.2.10.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:working-together-benefits-challenges": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:see-a-question-differently": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(SS.3.15.D) The child prepares reasons and expresses ideas in a class deliberation. (HE.3.3.G) The child explains why people see the same question differently.",
+   "rows": [
+    {
+     "id": "SS.3.15.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.3.3.G",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:benefits-and-costs": {
    "none": "not yet read against this curriculum",
@@ -12397,12 +13299,32 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:profit-at-the-fair": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(3.1.A) Story problems with the four operations and profit at a fair apply mathematics to everyday life and work.",
+   "rows": [
+    {
+     "id": "3.1.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:living-with-the-land": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(SS.3.3.C) The child tells how people use and change the land where they live.",
+   "rows": [
+    {
+     "id": "SS.3.3.C",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:why-climates-differ": {
    "none": "not yet read against this curriculum",
@@ -12413,8 +13335,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:two-sources-one-event": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(SS.3.14.E) The child finds what a source claims and compares two sources.",
+   "rows": [
+    {
+     "id": "SS.3.14.E",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:who-made-a-source": {
    "none": "not yet read against this curriculum",
@@ -12437,16 +13369,36 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:strengths-and-supports": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(HE.3.4.A) The child names strengths and supports.",
+   "rows": [
+    {
+     "id": "HE.3.4.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:parts-of-wellness": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:health-conditions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(HE.3.5.A) The child tells how a classmate with asthma or a food allergy stays healthy.",
+   "rows": [
+    {
+     "id": "HE.3.5.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:surroundings-and-health": {
    "none": "not yet read against this curriculum",
@@ -12465,8 +13417,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:active-listening": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(HE.3.3.F) The child shows active listening and tells why it helps.",
+   "rows": [
+    {
+     "id": "HE.3.3.F",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:ask-and-offer-help": {
    "none": "not yet read against this curriculum",
@@ -12477,8 +13439,22 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
   },
   "3:kind-words-online": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   "why": "(HE.3.12.B) The child uses kind words online. (HE.3.13.A) The child knows what to do when words hurt, in person and online.",
+   "rows": [
+    {
+     "id": "HE.3.12.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "HE.3.13.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T1); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:quick-or-careful-decision": {
    "none": "not yet read against this curriculum",
@@ -12557,16 +13533,44 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "K:speak-clearly": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.K.1.C) The page practises speaking loud enough, looking at listeners and saying one idea clearly.",
+   "rows": [
+    {
+     "id": "ELAR.K.1.C",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "K:author-study": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "K:find-the-answer": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.K.12.C) The child gathers the answer to a class question from a fact card the teacher reads. (ELAR.K.12.D) Answering the class question with the fact shows understanding of the information gathered. (SS.K.13.A) The child states facts from what the text and picture show.",
+   "rows": [
+    {
+     "id": "ELAR.K.12.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.K.12.D",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.K.13.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "1:print-every-letter": {
    "none": "not yet read against this curriculum",
@@ -12581,8 +13585,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:prepositions": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.11.D.vi) The child chooses the preposition that tells which way or when.",
+   "rows": [
+    {
+     "id": "ELAR.1.11.D.vi",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "1:commas-dates-lists": {
    "none": "not yet read against this curriculum",
@@ -12629,8 +13643,18 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:compare-two-texts": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.6.H) Telling how two fact texts on one topic are alike and different combines their information into new understanding.",
+   "rows": [
+    {
+     "id": "ELAR.1.6.H",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "1:ask-to-clear-it-up": {
    "none": "not yet read against this curriculum",
@@ -12657,8 +13681,22 @@
    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
   },
   "1:research-card": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.13.C) The child gathers the answer to a question from a fact card source. (ELAR.1.13.D) Writing the answer found on the card shows understanding of the information gathered.",
+   "rows": [
+    {
+     "id": "ELAR.1.13.C",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.1.13.D",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-14 for a new English-only page (curriculum batch T2); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "2:collective-nouns": {
    "none": "not yet read against this curriculum",
@@ -12685,16 +13723,44 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:authors-purpose": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.10.A) The child tells whether an author wrote to answer a question, explain how or describe. (ELAR.2.10.A) The child tells the author's purpose: answer a question, explain how, or describe.",
+   "rows": [
+    {
+     "id": "ELAR.1.10.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.10.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "2:reasons-support-a-point": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:rhyme-repeat-and-beat": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.9.B) Clapping a poem's beat and finding its rhymes, repeated line and same-sound starts is rhyme, rhythm, repetition and alliteration. (ELAR.2.10.F) The child finds the repeated line and tells what it adds to the poem.",
+   "rows": [
+    {
+     "id": "ELAR.1.9.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.10.F",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "2:what-the-picture-tells": {
    "none": "not yet read against this curriculum",
@@ -12705,16 +13771,40 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:two-texts-important-points": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.2.6.H) Sorting the facts of two texts into both, only the first and only the second combines them into a new understanding.",
+   "rows": [
+    {
+     "id": "ELAR.2.6.H",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "2:check-spelling-in-a-dictionary": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "2:dictionary-and-glossary-meanings": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.1.3.A) The child finds a word in a beginning dictionary by alphabetical order. (ELAR.2.3.A) The child finds unknown words in a dictionary or glossary and chooses the meaning that fits.",
+   "rows": [
+    {
+     "id": "ELAR.1.3.A",
+     "rel": "teaches"
+    },
+    {
+     "id": "ELAR.2.3.A",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:commas-in-addresses": {
    "none": "not yet read against this curriculum",
@@ -12729,16 +13819,40 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:reread-to-self-correct": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.3.6.I) The child notices when a sentence stops making sense, rereads and fixes it.",
+   "rows": [
+    {
+     "id": "ELAR.3.6.I",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:domain-words-in-a-text": {
    "none": "not yet read against this curriculum",
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:author-view-and-my-view": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.3.7.B) The child writes a response that states the author's view and their own with a reason. (SS.3.14.E) The child finds what a source claims and compares two sources.",
+   "rows": [
+    {
+     "id": "ELAR.3.7.B",
+     "rel": "teaches"
+    },
+    {
+     "id": "SS.3.14.E",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:how-sentences-connect": {
    "none": "not yet read against this curriculum",
@@ -12749,8 +13863,18 @@
    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
   },
   "3:discussion-rules": {
-   "none": "not yet read against this curriculum",
-   "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   "why": "(ELAR.3.1.E) The page practises gaining the floor with respect, listening and speaking one at a time.",
+   "rows": [
+    {
+     "id": "ELAR.3.1.E",
+     "rel": "teaches"
+    }
+   ],
+   "was": {
+    "none": "not yet read against this curriculum",
+    "why": "The point was added on 2026-12-15 for a new English-only page (curriculum batch T3); read it against this curriculum when its language gets the page."
+   },
+   "review": "c2-tx-2026-12-15"
   },
   "3:listen-for-main-idea": {
    "none": "not yet read against this curriculum",

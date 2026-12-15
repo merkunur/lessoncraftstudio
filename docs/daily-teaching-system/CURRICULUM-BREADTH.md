@@ -19,11 +19,11 @@ row or a new teaching point before a lesson can teach it).
 | en / ngss | science | yes | yes | 51 | 50 (98 %) | 1 | 0 | 0 | 51 |
 | en / c3 | social | yes | yes | 103 | 83 (81 %) | 4 | 16 | 0 | 87 |
 | en / nhes | health | yes | yes | 72 | 68 (94 %) | 1 | 3 | 0 | 69 |
-| en-tx / teks-math | math | yes | yes | 187 | 103 (55 %) | 16 | 0 | 68 | 130 |
-| en-tx / teks-elar | ela | yes | yes | 345 | 191 (55 %) | 21 | 0 | 133 | 251 |
-| en-tx / teks-science | science | yes | yes | 169 | 78 (46 %) | 12 | 0 | 79 | 110 |
-| en-tx / teks-social-studies | social | yes | yes | 177 | 92 (52 %) | 8 | 0 | 77 | 120 |
-| en-tx / teks-health | health | yes | yes | 152 | 49 (32 %) | 7 | 0 | 96 | 70 |
+| en-tx / teks-math | math | yes | yes | 187 | 142 (76 %) | 11 | 0 | 34 | 164 |
+| en-tx / teks-elar | ela | yes | yes | 345 | 236 (68 %) | 15 | 5 | 89 | 278 |
+| en-tx / teks-science | science | yes | yes | 169 | 115 (68 %) | 10 | 0 | 44 | 138 |
+| en-tx / teks-social-studies | social | yes | yes | 177 | 117 (66 %) | 8 | 0 | 52 | 139 |
+| en-tx / teks-health | health | yes | yes | 152 | 67 (44 %) | 3 | 0 | 82 | 82 |
 
 ## de — 77 units, 443 lessons
 

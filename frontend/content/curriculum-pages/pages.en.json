@@ -4793,23 +4793,232 @@
    "metaDescription": "Kindergarten math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 34,
-    "taught": 21,
+    "taught": 29,
     "near": 0,
-    "open": 13,
-    "lessons": 54
+    "open": 5,
+    "lessons": 55
    },
    "groups": [
     {
      "title": "Mathematical process standards",
-     "items": [],
-     "open": [
-      "K.1.A",
-      "K.1.B",
-      "K.1.C",
-      "K.1.D",
-      "K.1.E",
-      "K.1.F",
-      "K.1.G"
+     "items": [
+      {
+       "code": "K.1.A",
+       "state": "taught",
+       "text": "Children look at two everyday objects and circle the one that is heavier.",
+       "lessons": [
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Which is heavier?"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Adding stories: some more come"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Take-away stories: some go away"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Put-together stories: how many in all?"
+        }
+       ]
+      },
+      {
+       "code": "K.1.B",
+       "state": "taught",
+       "text": "Children look at a group, choose the better guess for how many there are, and then check by counting.",
+       "lessons": [
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Take a good guess"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Adding stories: some more come"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Take-away stories: some go away"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Put-together stories: how many in all?"
+        }
+       ]
+      },
+      {
+       "code": "K.1.C",
+       "state": "taught",
+       "text": "Children start at the number printed on a closed box, count on over the pictures beside it, and write how many there are in all, with totals up to 10.",
+       "lessons": [
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Take a good guess"
+        },
+        {
+         "unit": "counting-in-order-to-20-kindergarten-unit",
+         "unitTitle": "Counting in Order to 20",
+         "unitGrade": "K",
+         "n": 6,
+         "title": "Count on from a number"
+        }
+       ]
+      },
+      {
+       "code": "K.1.D",
+       "state": "taught",
+       "text": "Children count up to 10 pictures, say the last number as how many there are, and write that number.",
+       "lessons": [
+        {
+         "unit": "counting-to-10-kindergarten-unit",
+         "unitTitle": "Counting to 10",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Count and write how many"
+        },
+        {
+         "unit": "counting-in-order-to-20-kindergarten-unit",
+         "unitTitle": "Counting in Order to 20",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Count and write how many: up to 20"
+        },
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Tally marks"
+        },
+        {
+         "unit": "putting-together-and-number-bonds-kindergarten-unit",
+         "unitTitle": "Number Bonds and Partners of 10",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Number bonds to 5 and to 10"
+        }
+       ]
+      },
+      {
+       "code": "K.1.E",
+       "state": "taught",
+       "text": "Children look at a mixed group of pictures, count each kind separately, and write how many of each there are.",
+       "lessons": [
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Count each kind"
+        },
+        {
+         "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
+         "unitTitle": "Sorting, Tallies, and the Days of the Week",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Tally marks"
+        }
+       ]
+      },
+      {
+       "code": "K.1.F",
+       "state": "taught",
+       "text": "Children count a group of up to 9 pictures, draw one more or cross one out as the label says, and write how many there are now.",
+       "lessons": [
+        {
+         "unit": "counting-to-10-kindergarten-unit",
+         "unitTitle": "Counting to 10",
+         "unitGrade": "K",
+         "n": 11,
+         "title": "One more, one less"
+        },
+        {
+         "unit": "putting-together-and-number-bonds-kindergarten-unit",
+         "unitTitle": "Number Bonds and Partners of 10",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Number bonds to 5 and to 10"
+        },
+        {
+         "unit": "putting-together-and-number-bonds-kindergarten-unit",
+         "unitTitle": "Number Bonds and Partners of 10",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Take apart 6 and 7"
+        },
+        {
+         "unit": "putting-together-and-number-bonds-kindergarten-unit",
+         "unitTitle": "Number Bonds and Partners of 10",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Take apart 8 and 9"
+        }
+       ]
+      },
+      {
+       "code": "K.1.G",
+       "state": "taught",
+       "text": "Children match the pictures in two rows one-to-one and say which row has more, which has fewer, or that both rows have the same number.",
+       "lessons": [
+        {
+         "unit": "counting-to-10-kindergarten-unit",
+         "unitTitle": "Counting to 10",
+         "unitGrade": "K",
+         "n": 9,
+         "title": "Match them up: more, fewer, or the same"
+        },
+        {
+         "unit": "counting-to-10-kindergarten-unit",
+         "unitTitle": "Counting to 10",
+         "unitGrade": "K",
+         "n": 10,
+         "title": "More and fewer"
+        },
+        {
+         "unit": "counting-to-10-kindergarten-unit",
+         "unitTitle": "Counting to 10",
+         "unitGrade": "K",
+         "n": 12,
+         "title": "Which number is greater?"
+        },
+        {
+         "unit": "shapes-all-around-kindergarten-unit",
+         "unitTitle": "Shapes All Around",
+         "unitGrade": "K",
+         "n": 2,
+         "title": "Count the sides"
+        }
+       ]
+      }
      ]
     },
     {
@@ -4951,7 +5160,7 @@
       {
        "code": "K.2.F",
        "state": "taught",
-       "text": "Children count a group of up to 9 pictures, draw one more or cross one out as the label says, and write how many there are now.",
+       "text": "Children write the number that comes before and the number that comes after, and count backward from 10.",
        "lessons": [
         {
          "unit": "counting-to-10-kindergarten-unit",
@@ -4972,7 +5181,7 @@
       {
        "code": "K.2.G",
        "state": "taught",
-       "text": "Children match the pictures in two rows one-to-one and say which row has more, which has fewer, or that both rows have the same number.",
+       "text": "Children compare two groups and tell which has more and which has fewer.",
        "lessons": [
         {
          "unit": "counting-to-10-kindergarten-unit",
@@ -5241,7 +5450,7 @@
       {
        "code": "K.8.A",
        "state": "taught",
-       "text": "Children look at a mixed group of pictures, count each kind separately, and write how many of each there are.",
+       "text": "Children decide where each picture belongs and sort a set of pictures into three groups.",
        "lessons": [
         {
          "unit": "sorting-tallies-and-the-days-of-the-week-kindergarten-unit",
@@ -5282,6 +5491,20 @@
      "title": "Personal financial literacy",
      "items": [
       {
+       "code": "K.9.A",
+       "state": "taught",
+       "text": "Children read short sentences about workers who earn money (a baker, a bus driver, a dentist, a farmer), match each worker to what he or she is paid for, and tell what families use the money they earn for.",
+       "lessons": [
+        {
+         "unit": "goods-services-and-money-grade-1-social-studies-unit",
+         "unitTitle": "Goods, Services and Money",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Jobs and Earning Money"
+        }
+       ]
+      },
+      {
        "code": "K.9.C",
        "state": "taught",
        "text": "Children sort what producers need into tools and machines (an oven, a tractor, a drill) and skills learned through school and practice (the steps to make bread, a good time to plant seeds), and explain how both help a worker make more and better goods.",
@@ -5311,7 +5534,6 @@
       }
      ],
      "open": [
-      "K.9.A",
       "K.9.B"
      ]
     }
@@ -5335,23 +5557,218 @@
    "metaDescription": "First grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 50,
-    "taught": 28,
-    "near": 7,
-    "open": 15,
-    "lessons": 72
+    "taught": 42,
+    "near": 4,
+    "open": 4,
+    "lessons": 68
    },
    "groups": [
     {
      "title": "Mathematical process standards",
-     "items": [],
-     "open": [
-      "1.1.A",
-      "1.1.B",
-      "1.1.C",
-      "1.1.D",
-      "1.1.E",
-      "1.1.F",
-      "1.1.G"
+     "items": [
+      {
+       "code": "1.1.A",
+       "state": "taught",
+       "text": "Children listen to a story in which some more come, use the picture of the two groups, and write how many there are in all, with totals up to 10.",
+       "lessons": [
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Adding stories: some more come"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Take-away stories: some go away"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Put-together stories: how many in all?"
+        },
+        {
+         "unit": "story-problems-within-20-grade-1-unit",
+         "unitTitle": "Story Problems Within 20",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Word problems within 10"
+        }
+       ]
+      },
+      {
+       "code": "1.1.B",
+       "state": "taught",
+       "text": "Children listen to a story in which some go away, use the picture in which the ones that go away are crossed out, and write how many are left. The starting number is 10 or less.",
+       "lessons": [
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 3,
+         "title": "Adding stories: some more come"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 4,
+         "title": "Take-away stories: some go away"
+        },
+        {
+         "unit": "adding-and-taking-away-within-10-kindergarten-unit",
+         "unitTitle": "Adding and Taking Away Within 10",
+         "unitGrade": "K",
+         "n": 5,
+         "title": "Put-together stories: how many in all?"
+        },
+        {
+         "unit": "story-problems-within-20-grade-1-unit",
+         "unitTitle": "Story Problems Within 20",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Word problems within 10"
+        }
+       ]
+      },
+      {
+       "code": "1.1.C",
+       "state": "taught",
+       "text": "Children add by hopping forward and subtract by hopping back on a number line, starting from the first number.",
+       "lessons": [
+        {
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Count on and count back on a number line"
+        },
+        {
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Fact fluency within 10"
+        },
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Measure length with squares"
+        },
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "No gaps, no overlaps"
+        }
+       ]
+      },
+      {
+       "code": "1.1.D",
+       "state": "taught",
+       "text": "Children read the number each bar shows and color a bar graph, one box for each one counted.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Read and make a bar graph"
+        },
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Make a graph from counts"
+        },
+        {
+         "unit": "tens-and-ones-grade-1-unit",
+         "unitTitle": "Tens and Ones",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Number of the day"
+        }
+       ]
+      },
+      {
+       "code": "1.1.E",
+       "state": "taught",
+       "text": "Children count each kind in a mixed set, write the totals in a table, and read how many a picture graph shows in each row.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Sort, count, and read a picture graph"
+        }
+       ]
+      },
+      {
+       "code": "1.1.F",
+       "state": "taught",
+       "text": "Children use three related numbers to write the two addition facts and the two subtraction facts that belong together.",
+       "lessons": [
+        {
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fact families to 10"
+        },
+        {
+         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
+         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Think addition to subtract"
+        },
+        {
+         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
+         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unitGrade": "1",
+         "n": 8,
+         "title": "Addition pyramids (number walls)"
+        },
+        {
+         "unit": "fact-strategies-within-20-grade-2-unit",
+         "unitTitle": "Fact Strategies Within 20",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Think addition to subtract, and start the daily facts"
+        }
+       ]
+      },
+      {
+       "code": "1.1.G",
+       "state": "taught",
+       "text": "Children decide by its sides and corners whether a shape really is a triangle, a rectangle, or a square, and write the names of shapes.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "What makes a shape that shape?"
+        },
+        {
+         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
+         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "True or false?"
+        }
+       ]
+      }
      ]
     },
     {
@@ -5500,44 +5917,36 @@
       },
       {
        "code": "1.3.A",
-       "state": "near",
-       "text": "Children add tens to a two-digit number in their heads, such as 34 + 20, with sums up to 99, and say that only the tens digit changes.",
-       "rel": "extends",
+       "state": "taught",
+       "text": "Children read a two-digit number shown with base-ten blocks (tens rods and ones cubes), and choose the blocks that show a number.",
        "lessons": [
         {
-         "unit": "adding-within-100-grade-1-unit",
-         "unitTitle": "Adding Within 100",
+         "unit": "tens-and-ones-grade-1-unit",
+         "unitTitle": "Tens and Ones",
          "unitGrade": "1",
          "n": 1,
-         "title": "Add tens to a number"
+         "title": "Teen numbers: one ten and some ones"
         },
         {
-         "unit": "adding-within-100-grade-1-unit",
-         "unitTitle": "Adding Within 100",
+         "unit": "tens-and-ones-grade-1-unit",
+         "unitTitle": "Tens and Ones",
          "unitGrade": "1",
          "n": 2,
-         "title": "Subtract tens from tens"
+         "title": "Count the tens: 10 to 90"
         },
         {
-         "unit": "adding-within-100-grade-1-unit",
-         "unitTitle": "Adding Within 100",
+         "unit": "tens-and-ones-grade-1-unit",
+         "unitTitle": "Tens and Ones",
          "unitGrade": "1",
          "n": 3,
-         "title": "Add ones to a two-digit number"
-        },
-        {
-         "unit": "adding-within-100-grade-1-unit",
-         "unitTitle": "Adding Within 100",
-         "unitGrade": "1",
-         "n": 4,
-         "title": "Add ones and make a new ten"
+         "title": "Tens and ones"
         }
        ]
       },
       {
        "code": "1.3.B",
        "state": "taught",
-       "text": "Children listen to a story in which some more come, use the picture of the two groups, and write how many there are in all, with totals up to 10.",
+       "text": "Children show stories about one thing in two colors (totals from 4 to 10) with counters of two colors, color pictures to match, and write the addition equation.",
        "lessons": [
         {
          "unit": "adding-and-taking-away-within-10-kindergarten-unit",
@@ -5654,9 +6063,30 @@
        ]
       },
       {
-       "code": "1.4.C",
+       "code": "1.4.B",
        "state": "taught",
        "text": "Children count the coins in a purse (quarters, dimes, nickels, and pennies), starting with the coins that are worth the most, and write the total in cents.",
+       "lessons": [
+        {
+         "unit": "time-calendar-and-coins-grade-1-unit",
+         "unitTitle": "Time, Calendar, and Coins",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Count coins"
+        },
+        {
+         "unit": "measurement-time-and-money-grade-2-unit",
+         "unitTitle": "Measurement, Time, and Money",
+         "unitGrade": "2",
+         "n": 8,
+         "title": "Count mixed coins"
+        }
+       ]
+      },
+      {
+       "code": "1.4.C",
+       "state": "taught",
+       "text": "Children read price tags at a pretend market, find the pennies, nickels, dimes, and quarters that pay each price exactly, and tell which of two things costs more.",
        "lessons": [
         {
          "unit": "time-calendar-and-coins-grade-1-unit",
@@ -5684,8 +6114,7 @@
      ],
      "open": [
       "1.3.E",
-      "1.3.F",
-      "1.4.B"
+      "1.3.F"
      ]
     },
     {
@@ -5786,7 +6215,7 @@
       {
        "code": "1.5.D",
        "state": "near",
-       "text": "Children listen to a story in which some go away, use the picture in which the ones that go away are crossed out, and write how many are left. The starting number is 10 or less.",
+       "text": "Children solve addition and subtraction story problems within 10 and say or write the equation that tells the story.",
        "rel": "prepares",
        "lessons": [
         {
@@ -5821,9 +6250,8 @@
       },
       {
        "code": "1.5.E",
-       "state": "near",
+       "state": "taught",
        "text": "Children decide whether an addition or subtraction equation within 20 is true or false, including equations that begin with the single number, such as 16 = 13 + 3.",
-       "rel": "extends",
        "lessons": [
         {
          "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
@@ -5831,13 +6259,6 @@
          "unitGrade": "1",
          "n": 5,
          "title": "True or false?"
-        },
-        {
-         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
-         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
-         "unitGrade": "3",
-         "n": 5,
-         "title": "Make it balance"
         }
        ]
       },
@@ -5911,16 +6332,15 @@
      "items": [
       {
        "code": "1.6.A",
-       "state": "near",
-       "text": "Children count the sides of a shape, write the number, and match shapes to their number of sides.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children decide by its sides and corners whether a shape really is a triangle, a rectangle, or a square, and write the names of shapes.",
        "lessons": [
         {
-         "unit": "shapes-all-around-kindergarten-unit",
-         "unitTitle": "Shapes All Around",
-         "unitGrade": "K",
-         "n": 2,
-         "title": "Count the sides"
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "What makes a shape that shape?"
         }
        ]
       },
@@ -6017,7 +6437,49 @@
        ]
       },
       {
-       "code": "1.7.B",
+       "code": "1.6.G",
+       "state": "taught",
+       "text": "Children decide whether a circle or a rectangle is cut into equal shares and circle the shapes that are. With the teacher they name two equal shares halves and four equal shares fourths.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "Equal shares: fair or not?"
+        },
+        {
+         "unit": "equal-groups-and-equal-shares-grade-2-unit",
+         "unitTitle": "Equal Groups and Equal Shares",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Halves, thirds, and fourths"
+        }
+       ]
+      },
+      {
+       "code": "1.6.H",
+       "state": "taught",
+       "text": "Children tell equal parts from unequal parts and color one half, one third, or one fourth of a shape.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 9,
+         "title": "Equal shares: fair or not?"
+        },
+        {
+         "unit": "equal-groups-and-equal-shares-grade-2-unit",
+         "unitTitle": "Equal Groups and Equal Shares",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Halves, thirds, and fourths"
+        }
+       ]
+      },
+      {
+       "code": "1.7.A",
        "state": "taught",
        "text": "Children measure the length of an object by counting the unit squares under it, and put three objects in order from shortest to longest.",
        "lessons": [
@@ -6045,9 +6507,37 @@
        ]
       },
       {
-       "code": "1.7.D",
+       "code": "1.7.B",
        "state": "taught",
        "text": "Children measure a length by laying paper clips end to end from one end to the other with no gaps and no overlaps, and find the mistakes in rows of clips that were laid wrong.",
+       "lessons": [
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Measure length with squares"
+        },
+        {
+         "unit": "shapes-measuring-and-graphs-grade-1-unit",
+         "unitTitle": "Shapes, Measuring, and Graphs",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "No gaps, no overlaps"
+        },
+        {
+         "unit": "measurement-time-and-money-grade-2-unit",
+         "unitTitle": "Measurement, Time, and Money",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Same length, two units"
+        }
+       ]
+      },
+      {
+       "code": "1.7.D",
+       "state": "taught",
+       "text": "Children measure the same object twice, with a longer and a shorter unit (paper clips and cubes or craft sticks, then inches and centimeters), and tell why the smaller unit gives the larger number.",
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
@@ -6102,9 +6592,6 @@
       }
      ],
      "open": [
-      "1.6.G",
-      "1.6.H",
-      "1.7.A",
       "1.7.C"
      ]
     },
@@ -6128,7 +6615,7 @@
       {
        "code": "1.8.B",
        "state": "taught",
-       "text": "Children read the number each bar shows and color a bar graph, one box for each one counted.",
+       "text": "Children read the counts for four groups and color one box in the graph for each one. Then, with the teacher, they compare the rows of the finished graph: how many more, how many fewer, how many in all.",
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
@@ -6156,7 +6643,7 @@
       {
        "code": "1.8.C",
        "state": "taught",
-       "text": "Children read the counts for four groups and color one box in the graph for each one. Then, with the teacher, they compare the rows of the finished graph: how many more, how many fewer, how many in all.",
+       "text": "Children read the number each bar shows and color a bar graph, one box for each one counted.",
        "lessons": [
         {
          "unit": "shapes-measuring-and-graphs-grade-1-unit",
@@ -6253,23 +6740,218 @@
    "metaDescription": "Second grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 50,
-    "taught": 24,
-    "near": 6,
-    "open": 20,
+    "taught": 34,
+    "near": 4,
+    "open": 12,
     "lessons": 63
    },
    "groups": [
     {
      "title": "Mathematical process standards",
-     "items": [],
-     "open": [
-      "2.1.A",
-      "2.1.B",
-      "2.1.C",
-      "2.1.D",
-      "2.1.E",
-      "2.1.F",
-      "2.1.G"
+     "items": [
+      {
+       "code": "2.1.A",
+       "state": "taught",
+       "text": "Children solve one-step story problems within 100 in which the end, the change, or a part is missing, with a bar model and an equation, and write the question for a story that has none.",
+       "lessons": [
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "One-step stories with a bar model"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "What was there at the start?"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Compare stories: more and fewer"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Two-step stories"
+        }
+       ]
+      },
+      {
+       "code": "2.1.B",
+       "state": "taught",
+       "text": "Children solve one-step story problems within 100 in which the starting amount is unknown, with a bar model and an equation.",
+       "lessons": [
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "One-step stories with a bar model"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "What was there at the start?"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Compare stories: more and fewer"
+        },
+        {
+         "unit": "story-problems-within-100-grade-2-unit",
+         "unitTitle": "Story Problems Within 100",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Two-step stories"
+        }
+       ]
+      },
+      {
+       "code": "2.1.C",
+       "state": "taught",
+       "text": "Children add tens to a two-digit number in their heads, such as 34 + 20, with sums up to 99, and say that only the tens digit changes.",
+       "lessons": [
+        {
+         "unit": "adding-within-100-grade-1-unit",
+         "unitTitle": "Adding Within 100",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Add tens to a number"
+        },
+        {
+         "unit": "adding-within-100-grade-1-unit",
+         "unitTitle": "Adding Within 100",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Subtract tens from tens"
+        },
+        {
+         "unit": "adding-within-100-grade-1-unit",
+         "unitTitle": "Adding Within 100",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Add ones to a two-digit number"
+        },
+        {
+         "unit": "adding-within-100-grade-1-unit",
+         "unitTitle": "Adding Within 100",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Add ones and make a new ten"
+        }
+       ]
+      },
+      {
+       "code": "2.1.D",
+       "state": "taught",
+       "text": "Children read a three-digit number shown with hundreds, tens, and ones blocks and fill in a place-value chart.",
+       "lessons": [
+        {
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Hundreds, tens, and ones"
+        },
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "From tally marks to a bar graph"
+        }
+       ]
+      },
+      {
+       "code": "2.1.E",
+       "state": "taught",
+       "text": "Children add and subtract two-digit numbers within 100 on an open number line: they mark the starting number, draw their jumps, and write the answer.",
+       "lessons": [
+        {
+         "unit": "adding-and-subtracting-within-100-grade-2-unit",
+         "unitTitle": "Adding and Subtracting Within 100",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Jumps on an open number line"
+        },
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "From tally marks to a bar graph"
+        }
+       ]
+      },
+      {
+       "code": "2.1.F",
+       "state": "taught",
+       "text": "Children use three related numbers to write the two addition facts and the two subtraction facts that belong together.",
+       "lessons": [
+        {
+         "unit": "addition-and-subtraction-within-10-grade-1-unit",
+         "unitTitle": "Addition and Subtraction Within 10",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Fact families to 10"
+        },
+        {
+         "unit": "doubles-three-addends-and-addition-pyramids-grade-1-unit",
+         "unitTitle": "Doubles, Three Addends, and Addition Pyramids",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Think addition to subtract"
+        },
+        {
+         "unit": "fact-strategies-within-20-grade-2-unit",
+         "unitTitle": "Fact Strategies Within 20",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Think addition to subtract, and start the daily facts"
+        },
+        {
+         "unit": "adding-and-subtracting-within-100-grade-2-unit",
+         "unitTitle": "Adding and Subtracting Within 100",
+         "unitGrade": "2",
+         "n": 2,
+         "title": "Jumps on the hundreds chart"
+        }
+       ]
+      },
+      {
+       "code": "2.1.G",
+       "state": "taught",
+       "text": "Children compare two three-digit numbers with the signs for greater than, less than, and equal, and put four numbers in order.",
+       "lessons": [
+        {
+         "unit": "place-value-to-1000-grade-2-unit",
+         "unitTitle": "Place Value to 1,000",
+         "unitGrade": "2",
+         "n": 7,
+         "title": "Compare and order three-digit numbers"
+        },
+        {
+         "unit": "shapes-solids-and-symmetry-grade-2-unit",
+         "unitTitle": "Shapes, Solids, and Symmetry",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Faces, edges, and vertices (corners)"
+        }
+       ]
+      }
      ]
     },
     {
@@ -6278,7 +6960,7 @@
       {
        "code": "2.2.A",
        "state": "taught",
-       "text": "Children read a three-digit number shown with hundreds, tens, and ones blocks and fill in a place-value chart.",
+       "text": "Children match a set of hundreds, tens, and ones blocks to its expanded form and tell what an underlined digit is worth.",
        "lessons": [
         {
          "unit": "place-value-to-1000-grade-2-unit",
@@ -6306,7 +6988,7 @@
       {
        "code": "2.2.B",
        "state": "taught",
-       "text": "Children match a set of hundreds, tens, and ones blocks to its expanded form and tell what an underlined digit is worth.",
+       "text": "Children put the parts of a three-digit number together and break a number into hundreds, tens, and ones, also when the parts are out of order or a place is empty, such as 50 + 600 = 650 and 900 + 30 = 930.",
        "lessons": [
         {
          "unit": "place-value-to-1000-grade-2-unit",
@@ -6453,17 +7135,9 @@
       },
       {
        "code": "2.4.A",
-       "state": "near",
-       "text": "Children solve addition and subtraction facts and color each part of a picture with the color for its answer.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children add and subtract within 10 without counting every time, using facts they know and facts they can figure out.",
        "lessons": [
-        {
-         "unit": "putting-together-and-number-bonds-kindergarten-unit",
-         "unitTitle": "Number Bonds and Partners of 10",
-         "unitGrade": "K",
-         "n": 6,
-         "title": "Add and subtract to color"
-        },
         {
          "unit": "addition-and-subtraction-within-10-grade-1-unit",
          "unitTitle": "Addition and Subtraction Within 10",
@@ -6484,6 +7158,13 @@
          "unitGrade": "2",
          "n": 1,
          "title": "Make ten to add: sums from 11 to 18"
+        },
+        {
+         "unit": "fact-strategies-within-20-grade-2-unit",
+         "unitTitle": "Fact Strategies Within 20",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "Use ten to subtract"
         }
        ]
       },
@@ -6525,7 +7206,7 @@
       {
        "code": "2.4.C",
        "state": "near",
-       "text": "Children solve one-step story problems within 100 in which the end, the change, or a part is missing, with a bar model and an equation, and write the question for a story that has none.",
+       "text": "Children solve compare stories within 100 in which the difference, the larger amount, or the smaller amount is unknown, with two bars and an equation.",
        "rel": "prepares",
        "lessons": [
         {
@@ -6788,30 +7469,15 @@
       },
       {
        "code": "2.9.F",
-       "state": "near",
-       "text": "Children find the area of a rectangle by counting its squares in rows and finish the multiplication for it.",
-       "rel": "extends",
+       "state": "taught",
+       "text": "Children pick out the unit square, find an area by counting the unit squares that cover a rectangle, and tell a covering with no gaps and no overlaps from one that has them.",
        "lessons": [
         {
          "unit": "area-and-perimeter-grade-3-unit",
          "unitTitle": "Area and Perimeter",
          "unitGrade": "3",
-         "n": 2,
-         "title": "Area: count the squares"
-        },
-        {
-         "unit": "area-and-perimeter-grade-3-unit",
-         "unitTitle": "Area and Perimeter",
-         "unitGrade": "3",
-         "n": 3,
-         "title": "Area of a rectangle: multiply the side lengths"
-        },
-        {
-         "unit": "area-and-perimeter-grade-3-unit",
-         "unitTitle": "Area and Perimeter",
-         "unitGrade": "3",
-         "n": 6,
-         "title": "Area of an L-shape"
+         "n": 1,
+         "title": "Measure Area With Unit Squares"
         }
        ]
       },
@@ -6842,9 +7508,23 @@
      "title": "Data analysis",
      "items": [
       {
-       "code": "2.10.B",
+       "code": "2.10.A",
        "state": "taught",
        "text": "Children read a tally chart, color a bar for each count, and use a bar graph to answer questions that put together or compare.",
+       "lessons": [
+        {
+         "unit": "graphs-and-grids-grade-2-unit",
+         "unitTitle": "Graphs and Grids",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "From tally marks to a bar graph"
+        }
+       ]
+      },
+      {
+       "code": "2.10.B",
+       "state": "taught",
+       "text": "Children read a pictograph in which each picture stands for 2 and write the real count for each row.",
        "lessons": [
         {
          "unit": "graphs-and-grids-grade-2-unit",
@@ -6878,7 +7558,6 @@
       }
      ],
      "open": [
-      "2.10.A",
       "2.10.D"
      ]
     },
@@ -6969,23 +7648,225 @@
    "metaDescription": "Third grade math TEKS checklist for Texas: each student expectation for the grade, the lessons and worksheets that teach it, and the ones we do not cover yet.",
    "counts": {
     "objectives": 53,
-    "taught": 31,
+    "taught": 38,
     "near": 3,
-    "open": 19,
-    "lessons": 53
+    "open": 12,
+    "lessons": 56
    },
    "groups": [
     {
      "title": "Mathematical process standards",
-     "items": [],
-     "open": [
-      "3.1.A",
-      "3.1.B",
-      "3.1.C",
-      "3.1.D",
-      "3.1.E",
-      "3.1.F",
-      "3.1.G"
+     "items": [
+      {
+       "code": "3.1.A",
+       "state": "taught",
+       "text": "Children solve word problems with equal groups, deciding whether the story asks for the total, for the size of each group, or for the number of groups.",
+       "lessons": [
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Multiplication and division word problems"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Two-step stories: add and subtract"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Two-step stories: multiply or divide"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "A letter for the unknown and an estimate to check the answer"
+        }
+       ]
+      },
+      {
+       "code": "3.1.B",
+       "state": "taught",
+       "text": "Children round two numbers to the nearest ten and add the rounded numbers to estimate the sum; with the teacher, they use an estimate to judge whether an exact answer is reasonable.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Round, then estimate the sum"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Two-step stories: add and subtract"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Two-step stories: multiply or divide"
+        },
+        {
+         "unit": "story-problems-with-all-four-operations-grade-3-unit",
+         "unitTitle": "Story Problems with All Four Operations",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "A letter for the unknown and an estimate to check the answer"
+        }
+       ]
+      },
+      {
+       "code": "3.1.C",
+       "state": "taught",
+       "text": "Children read a line plot whose number line is marked in halves and write how many X marks stand above each number.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Round, then estimate the sum"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "A line plot with halves"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Measure to the nearest quarter inch"
+        }
+       ]
+      },
+      {
+       "code": "3.1.D",
+       "state": "taught",
+       "text": "Children read bar graphs whose scale counts by 5 and pictographs in which each picture stands for 5.",
+       "lessons": [
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Graphs with a scale"
+        },
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Area: count the squares"
+        },
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Area of a rectangle: multiply the side lengths"
+        },
+        {
+         "unit": "area-and-perimeter-grade-3-unit",
+         "unitTitle": "Area and Perimeter",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Area of an L-shape"
+        }
+       ]
+      },
+      {
+       "code": "3.1.E",
+       "state": "taught",
+       "text": "Children measure lengths to the nearest half and quarter inch on a ruler and show the lengths as Xs on a line plot marked in quarters.",
+       "lessons": [
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 4,
+         "title": "Graphs with a scale"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "A line plot with halves"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Measure to the nearest quarter inch"
+        }
+       ]
+      },
+      {
+       "code": "3.1.F",
+       "state": "taught",
+       "text": "Children find how much a number pattern grows or shrinks at each step and write the missing numbers.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 7,
+         "title": "Find the rule of a number pattern"
+        },
+        {
+         "unit": "division-grade-3-unit",
+         "unitTitle": "Division",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "The missing factor and fact families"
+        },
+        {
+         "unit": "starting-multiplication-grade-3-unit",
+         "unitTitle": "Starting Multiplication",
+         "unitGrade": "3",
+         "n": 5,
+         "title": "Number machines"
+        }
+       ]
+      },
+      {
+       "code": "3.1.G",
+       "state": "taught",
+       "text": "Children decide whether a sum will be odd or even by looking at the ones digits of the two numbers, without adding.",
+       "lessons": [
+        {
+         "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
+         "unitTitle": "Rounding, Adding, and Subtracting Within 1,000",
+         "unitGrade": "3",
+         "n": 6,
+         "title": "Is the sum odd or even?"
+        },
+        {
+         "unit": "shapes-and-data-grade-3-unit",
+         "unitTitle": "Shapes and Data",
+         "unitGrade": "3",
+         "n": 2,
+         "title": "Is it a rectangle?"
+        }
+       ]
+      }
      ]
     },
     {
@@ -7216,7 +8097,7 @@
       {
        "code": "3.4.B",
        "state": "taught",
-       "text": "Children round two numbers to the nearest ten and add the rounded numbers to estimate the sum; with the teacher, they use an estimate to judge whether an exact answer is reasonable.",
+       "text": "Children solve two-step story problems with adding and subtracting within 1,000 and show each step as an equation.",
        "lessons": [
         {
          "unit": "rounding-adding-and-subtracting-within-1000-grade-3-unit",
@@ -7458,7 +8339,7 @@
       {
        "code": "3.5.A",
        "state": "taught",
-       "text": "Children solve two-step story problems with adding and subtracting within 1,000 and show each step as an equation.",
+       "text": "Children solve two-step story problems in which one step multiplies or divides within 100 and the other adds or subtracts.",
        "lessons": [
         {
          "unit": "story-problems-with-all-four-operations-grade-3-unit",
@@ -7802,10 +8683,10 @@
    "metaDescription": "First grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 85,
-    "taught": 44,
-    "near": 6,
-    "open": 35,
-    "lessons": 52
+    "taught": 58,
+    "near": 4,
+    "open": 23,
+    "lessons": 62
    },
    "groups": [
     {
@@ -7957,6 +8838,27 @@
          "unitGrade": "1",
          "n": 3,
          "title": "First, middle, or last sound?"
+        }
+       ]
+      },
+      {
+       "code": "1.2.B.i",
+       "state": "taught",
+       "text": "Children read and spell one-syllable words that start with a consonant blend (stop, flag, trip) and say both sounds of the blend.",
+       "lessons": [
+        {
+         "unit": "digraphs-and-blends-grade-1-unit",
+         "unitTitle": "Digraphs and Blends",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Blends at the start: st, fl, tr"
+        },
+        {
+         "unit": "reading-sentences-and-stories-grade-1-unit",
+         "unitTitle": "Reading Sentences and Stories",
+         "unitGrade": "1",
+         "n": 2,
+         "title": "Fill in the missing word"
         }
        ]
       },
@@ -8157,6 +9059,20 @@
        ]
       },
       {
+       "code": "1.2.D",
+       "state": "taught",
+       "text": "Children find and name the front cover, the back cover, and the title page of a book and show where the story starts.",
+       "lessons": [
+        {
+         "unit": "how-books-and-print-work-kindergarten-unit",
+         "unitTitle": "How Books and Print Work",
+         "unitGrade": "K",
+         "n": 1,
+         "title": "Front cover, back cover, and title page"
+        }
+       ]
+      },
+      {
        "code": "1.2.E",
        "state": "taught",
        "text": "Children put words in alphabetical order by their first letter, and by the second letter when two words start the same.",
@@ -8188,14 +9104,26 @@
      ],
      "open": [
       "1.2.A.iv",
-      "1.2.A.vi",
-      "1.2.B.i",
-      "1.2.D"
+      "1.2.A.vi"
      ]
     },
     {
      "title": "Knowledge and skills (3)",
      "items": [
+      {
+       "code": "1.3.A",
+       "state": "taught",
+       "text": "Children use a beginning dictionary and a glossary to find what a word means: they read every numbered meaning, choose the one that fits the sentence, and write a sentence with another meaning.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories and Writing",
+         "unitGrade": "2",
+         "n": 9,
+         "title": "Look It Up: Which Meaning Fits?"
+        }
+       ]
+      },
       {
        "code": "1.3.B",
        "state": "taught",
@@ -8266,9 +9194,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "1.3.A"
      ]
     },
     {
@@ -8316,6 +9241,20 @@
          "title": "The main topic and key details"
         }
        ]
+      },
+      {
+       "code": "1.6.H",
+       "state": "taught",
+       "text": "Children tell what two fact texts on one topic both tell and what only one tells, and notice how their pictures differ (labels or a caption).",
+       "lessons": [
+        {
+         "unit": "reading-informational-texts-closely-grade-1-unit",
+         "unitTitle": "Reading Informational Texts Closely",
+         "unitGrade": "1",
+         "n": 6,
+         "title": "Two Texts, One Topic: Alike and Different"
+        }
+       ]
       }
      ],
      "open": [
@@ -8323,7 +9262,6 @@
       "1.6.D",
       "1.6.E",
       "1.6.F",
-      "1.6.H",
       "1.6.I"
      ]
     },
@@ -8392,16 +9330,15 @@
       },
       {
        "code": "1.8.B",
-       "state": "near",
-       "text": "Children tell who is in a story, where it takes place, and the big thing that happens, with details from the story.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children describe how a character in a story responds to a problem: what the character does, how the character feels, and what happens because of it.",
        "lessons": [
         {
-         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
-         "unitTitle": "Reading Stories: Characters and Lessons",
-         "unitGrade": "1",
-         "n": 2,
-         "title": "Characters, Setting, and Big Events"
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories and Writing",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "How Characters Meet a Challenge"
         }
        ]
       },
@@ -8439,6 +9376,20 @@
      "title": "Knowledge and skills (9)",
      "items": [
       {
+       "code": "1.9.B",
+       "state": "taught",
+       "text": "Children read a short poem aloud, clap its beat, find the rhymes, the repeated line, and the words that start with the same sound, and tell what the repeated line adds to the poem.",
+       "lessons": [
+        {
+         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
+         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Rhyme, Repeat, and Beat: The Music of a Poem"
+        }
+       ]
+      },
+      {
        "code": "1.9.D.i",
        "state": "taught",
        "text": "Children name the main topic of an informational text and retell two or three key details that tell about it.",
@@ -8465,21 +9416,61 @@
          "title": "Text features: titles, headings, bold words, pictures, captions, and a glossary"
         }
        ]
+      },
+      {
+       "code": "1.9.E",
+       "state": "taught",
+       "text": "Children look at three pretend ads (a cereal, a soda, a fruit snack), find the trick each one uses (a cartoon character, a free prize, rainbow colors, 'everybody loves it'), and tell whether the ad says anything about keeping them healthy.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "What Does This Ad Want Me to Do?"
+        }
+       ]
       }
      ],
      "open": [
       "1.9.A",
-      "1.9.B",
       "1.9.C",
       "1.9.D",
       "1.9.D.iii",
-      "1.9.E",
       "1.9.F"
      ]
     },
     {
      "title": "Knowledge and skills (10)",
      "items": [
+      {
+       "code": "1.10.A",
+       "state": "taught",
+       "text": "Children identify the main purpose of a short informational text: to answer a question, to explain how something happens or is done, or to describe what something is like.",
+       "lessons": [
+        {
+         "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
+         "unitTitle": "Informational Texts: Questions, Words, and Reasons",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "What Does the Author Want to Do?"
+        }
+       ]
+      },
+      {
+       "code": "1.10.C",
+       "state": "taught",
+       "text": "Children name the text features of an informational text (title, heading, bold word, picture, caption, glossary) and use headings, bold words, a caption, and a glossary to find facts and word meanings.",
+       "lessons": [
+        {
+         "unit": "reading-to-learn-informational-texts-grade-1-unit",
+         "unitTitle": "Reading to Learn: Informational Texts",
+         "unitGrade": "1",
+         "n": 3,
+         "title": "Text features: titles, headings, bold words, pictures, captions, and a glossary"
+        }
+       ]
+      },
       {
        "code": "1.10.D",
        "state": "taught",
@@ -8496,9 +9487,8 @@
       },
       {
        "code": "1.10.E",
-       "state": "near",
+       "state": "taught",
        "text": "Children tell who is speaking at different points of a story: the narrator or one of the characters.",
-       "rel": "prepares",
        "lessons": [
         {
          "unit": "reading-stories-characters-and-lessons-grade-1-unit",
@@ -8511,9 +9501,7 @@
       }
      ],
      "open": [
-      "1.10.A",
-      "1.10.B",
-      "1.10.C"
+      "1.10.B"
      ]
     },
     {
@@ -8668,6 +9656,20 @@
        ]
       },
       {
+       "code": "1.11.D.vi",
+       "state": "taught",
+       "text": "Children use words that tell which way or when (toward, away from, over, under, around, across, through, beyond, into, out of, during) to finish a sentence about a picture.",
+       "lessons": [
+        {
+         "unit": "sentences-nouns-and-commas-grade-1-unit",
+         "unitTitle": "Sentences, Nouns, and Commas",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Which Way? Toward, Through, Around, and More"
+        }
+       ]
+      },
+      {
        "code": "1.11.D.vii",
        "state": "taught",
        "text": "Children choose the pronoun that takes the place of a name and write it in a sentence.",
@@ -8732,7 +9734,6 @@
       }
      ],
      "open": [
-      "1.11.D.vi",
       "1.11.D.x",
       "1.11.E"
      ]
@@ -8767,20 +9768,58 @@
          "title": "All about a topic: facts and a closing"
         }
        ]
+      },
+      {
+       "code": "1.12.C",
+       "state": "taught",
+       "text": "Children write a friendly letter with a date, a greeting, a body, a closing, and a signature, and use commas after the greeting and the closing.",
+       "lessons": [
+        {
+         "unit": "opinion-writing-and-letters-grade-2-unit",
+         "unitTitle": "Opinion Writing and Letters",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "A friendly letter"
+        }
+       ]
       }
-     ],
-     "open": [
-      "1.12.C"
      ]
     },
     {
      "title": "Knowledge and skills (13)",
-     "items": [],
+     "items": [
+      {
+       "code": "1.13.C",
+       "state": "taught",
+       "text": "Children find the answer to a question on a fact page, write it as a sentence, and tell an answer from a fact page from an answer from what the class did.",
+       "lessons": [
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Research Card: Find the Answer to a Question"
+        }
+       ]
+      },
+      {
+       "code": "1.13.D",
+       "state": "taught",
+       "text": "Children find the answer to a question on a fact page, write it as a sentence, and tell an answer from a fact page from an answer from what the class did.",
+       "lessons": [
+        {
+         "unit": "writing-stories-opinions-and-facts-grade-1-unit",
+         "unitTitle": "Writing: Stories, Opinions, and Facts",
+         "unitGrade": "1",
+         "n": 7,
+         "title": "Research Card: Find the Answer to a Question"
+        }
+       ]
+      }
+     ],
      "open": [
       "1.13.A",
       "1.13.B",
-      "1.13.C",
-      "1.13.D",
       "1.13.E"
      ]
     }
@@ -8804,10 +9843,10 @@
    "metaDescription": "Second grade ELAR TEKS checklist for Texas: each reading and language arts expectation with the lessons and worksheets that teach it, and those not yet covered.",
    "counts": {
     "objectives": 88,
-    "taught": 48,
-    "near": 7,
-    "open": 33,
-    "lessons": 57
+    "taught": 61,
+    "near": 5,
+    "open": 22,
+    "lessons": 67
    },
    "groups": [
     {
@@ -8900,6 +9939,20 @@
      "title": "Knowledge and skills (2)",
      "items": [
       {
+       "code": "2.2.A.i",
+       "state": "taught",
+       "text": "Children say picture words aloud, find the ones that rhyme, and write the rhyming words.",
+       "lessons": [
+        {
+         "unit": "sounds-spelling-and-syllables-grade-1-unit",
+         "unitTitle": "Sounds and Short-Vowel Words",
+         "unitGrade": "1",
+         "n": 1,
+         "title": "Rhyming words"
+        }
+       ]
+      },
+      {
        "code": "2.2.A.ii",
        "state": "taught",
        "text": "Children tell short from long vowels when they read regularly spelled one-syllable words (hop and hope, step and steep, ran and rain) and sort printed words by the vowel sound.",
@@ -8978,30 +10031,15 @@
       },
       {
        "code": "2.2.B.v",
-       "state": "near",
-       "text": "Children clap the parts of a word, mark each syllable, and write a word with a dash between its syllables.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children divide two-syllable words into closed and open syllables (rab | bit, ro | bot, cam | el) and read each syllable with the right vowel sound.",
        "lessons": [
         {
-         "unit": "two-syllable-words-grade-1-unit",
-         "unitTitle": "Two-Syllable Words",
-         "unitGrade": "1",
+         "unit": "reading-long-words-grade-3-unit",
+         "unitTitle": "Reading Long Words",
+         "unitGrade": "3",
          "n": 1,
-         "title": "Every syllable has a vowel"
-        },
-        {
-         "unit": "two-syllable-words-grade-1-unit",
-         "unitTitle": "Two-Syllable Words",
-         "unitGrade": "1",
-         "n": 3,
-         "title": "Syllables"
-        },
-        {
-         "unit": "bossy-r-and-longer-words-grade-2-unit",
-         "unitTitle": "Bossy R and Longer Words",
-         "unitGrade": "2",
-         "n": 3,
-         "title": "Long vowels in two-syllable words"
+         "title": "Closed and open syllables"
         }
        ]
       },
@@ -9147,7 +10185,6 @@
       }
      ],
      "open": [
-      "2.2.A.i",
       "2.2.A.iii",
       "2.2.A.iv",
       "2.2.B.ii",
@@ -9159,6 +10196,20 @@
     {
      "title": "Knowledge and skills (3)",
      "items": [
+      {
+       "code": "2.3.A",
+       "state": "taught",
+       "text": "Children use a beginning dictionary and a glossary to find what a word means: they read every numbered meaning, choose the one that fits the sentence, and write a sentence with another meaning.",
+       "lessons": [
+        {
+         "unit": "reading-stories-and-writing-grade-2-unit",
+         "unitTitle": "Reading Stories and Writing",
+         "unitGrade": "2",
+         "n": 9,
+         "title": "Look It Up: Which Meaning Fits?"
+        }
+       ]
+      },
       {
        "code": "2.3.B",
        "state": "taught",
@@ -9229,9 +10280,6 @@
         }
        ]
       }
-     ],
-     "open": [
-      "2.3.A"
      ]
     },
     {
@@ -9282,16 +10330,15 @@
       },
       {
        "code": "2.6.H",
-       "state": "near",
-       "text": "Children compare and contrast two versions of the same story, such as two tellings of a folktale in different places or with different characters.",
-       "rel": "prepares",
+       "state": "taught",
+       "text": "Children find the most important point of each of two texts on one topic and compare them: which facts both texts give, and which only one gives.",
        "lessons": [
         {
-         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
-         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
+         "unitTitle": "Informational Texts: Questions, Words, and Reasons",
          "unitGrade": "2",
-         "n": 3,
-         "title": "Two versions of one tale"
+         "n": 5,
+         "title": "Two Texts, One Topic: Compare the Important Points"
         }
        ]
       }
@@ -9356,11 +10403,24 @@
          "title": "Retell a story: first, next, then, at the end"
         }
        ]
+      },
+      {
+       "code": "2.7.E",
+       "state": "taught",
+       "text": "Children choose true facts about an animal, such as what it eats, where it lives, and how it moves, and write them on a fact sheet.",
+       "lessons": [
+        {
+         "unit": "writing-to-inform-grade-2-unit",
+         "unitTitle": "Writing to Inform",
+         "unitGrade": "2",
+         "n": 1,
+         "title": "An animal fact sheet"
+        }
+       ]
       }
      ],
      "open": [
       "2.7.A",
-      "2.7.E",
       "2.7.F"
      ]
     },
@@ -9512,18 +10572,58 @@
          "title": "Steps in Order: How It Is Made"
         }
        ]
+      },
+      {
+       "code": "2.9.E.i",
+       "state": "taught",
+       "text": "Children look at three pretend ads (a cereal, a soda, a fruit snack), find the trick each one uses (a cartoon character, a free prize, rainbow colors, 'everybody loves it'), and tell whether the ad says anything about keeping them healthy.",
+       "lessons": [
+        {
+         "unit": "healthy-choices-and-goals-grade-2-unit",
+         "unitTitle": "Healthy Choices and Goals",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "What Does This Ad Want Me to Do?"
+        }
+       ]
+      },
+      {
+       "code": "2.9.E.ii",
+       "state": "taught",
+       "text": "Children tell an opinion from a fact, find the opinion, the reasons, and the conclusion in a short opinion piece, and plan their own piece: an introduction, an opinion, three reasons with a fact or an example each, and a conclusion.",
+       "lessons": [
+        {
+         "unit": "opinion-writing-grade-3-unit",
+         "unitTitle": "Opinion Writing",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "State an opinion and plan the reasons"
+        }
+       ]
       }
      ],
      "open": [
       "2.9.B",
-      "2.9.E.i",
-      "2.9.E.ii",
       "2.9.F"
      ]
     },
     {
      "title": "Knowledge and skills (10)",
      "items": [
+      {
+       "code": "2.10.A",
+       "state": "taught",
+       "text": "Children identify the main purpose of a short informational text: to answer a question, to explain how something happens or is done, or to describe what something is like.",
+       "lessons": [
+        {
+         "unit": "informational-texts-questions-words-and-reasons-grade-2-unit",
+         "unitTitle": "Informational Texts: Questions, Words, and Reasons",
+         "unitGrade": "2",
+         "n": 3,
+         "title": "What Does the Author Want to Do?"
+        }
+       ]
+      },
       {
        "code": "2.10.C",
        "state": "taught",
@@ -9537,14 +10637,59 @@
          "title": "What the Diagram Shows"
         }
        ]
+      },
+      {
+       "code": "2.10.D",
+       "state": "taught",
+       "text": "Children find words in a story that tell how a character feels and words that tell how something looks, sounds, tastes, smells, or feels.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 4,
+         "title": "Words That Show Feelings and Senses"
+        },
+        {
+         "unit": "point-of-view-and-comparing-texts-grade-3-unit",
+         "unitTitle": "Point of View and Comparing Texts",
+         "unitGrade": "3",
+         "n": 3,
+         "title": "Literal and nonliteral language"
+        }
+       ]
+      },
+      {
+       "code": "2.10.E",
+       "state": "taught",
+       "text": "Children tell who is speaking at different points of a story: the narrator or one of the characters.",
+       "lessons": [
+        {
+         "unit": "reading-stories-characters-and-lessons-grade-1-unit",
+         "unitTitle": "Reading Stories: Characters and Lessons",
+         "unitGrade": "1",
+         "n": 5,
+         "title": "Who Is Telling the Story?"
+        }
+       ]
+      },
+      {
+       "code": "2.10.F",
+       "state": "taught",
+       "text": "Children read a short poem aloud, clap its beat, find the rhymes, the repeated line, and the words that start with the same sound, and tell what the repeated line adds to the poem.",
+       "lessons": [
+        {
+         "unit": "stories-beginnings-endings-and-versions-grade-2-unit",
+         "unitTitle": "Stories: Beginnings, Endings, and Versions",
+         "unitGrade": "2",
+         "n": 6,
+         "title": "Rhyme, Repeat, and Beat: The Music of a Poem"
+        }
+       ]
       }
      ],
      "open": [
-      "2.10.A",
-      "2.10.B",
-      "2.10.D",
-      "2.10.E",
-      "2.10.F"
+      "2.10.B"
      ]
     },
     {
@@ -9910,6 +11055,20 @@
      "title": "Knowledge and skills (13)",
      "items": [
       {
+       "code": "2.13.B",
+       "state": "taught",
+       "text": "Children take notes from two short books on one topic, tell which book each fact came from, and write one part of a class report.",
+       "lessons": [
+        {
+         "unit": "writing-to-inform-grade-2-unit",
+         "unitTitle": "Writing to Inform",
+         "unitGrade": "2",
+         "n": 4,
+         "title": "Research with two books: a class report"
+        }
+       ]
+      },
+      {
        "code": "2.13.C",
        "state": "taught",
        "text": "Children take notes from two short books on one topic, tell which book each fact came from, and write one part of a class report.",
@@ -9920,6 +11079,20 @@
          "unitGrade": "2",
          "n": 4,
          "title": "Research with two books: a class report"
+        }
+       ]
+      },
+      {
+       "code": "2.13.D",
+       "state": "taught",
+       "text": "Children sort sources into primary (a diary, an old photograph, a letter, a map made at the time) and secondary (a textbook page, an encyclopedia article written later), and explain what each kind can tell a historian about the past.",
+       "lessons": [
+        {
+         "unit": "our-community-then-and-now-grade-3-social-studies-unit",
+         "unitTitle": "Our Community Then and Now",
+         "unitGrade": "3",
+         "n": 1,
+         "title": "Primary and Secondary Sources"
         }
        ]
       },
@@ -9989,9 +11162,7 @@
       }
      ],
      "open": [
-      "2.13.A",
-      "2.13.B",
-      "2.13.D"
+      "2.13.A"
      ]
     }
    ]

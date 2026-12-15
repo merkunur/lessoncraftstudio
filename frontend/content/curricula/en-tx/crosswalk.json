@@ -9,6 +9,11 @@
      "id": "ELAR.K.3.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.3.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -34,6 +39,11 @@
      "id": "K.7.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -43,6 +53,11 @@
     {
      "id": "K.7.B",
      "rel": "extends",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.C",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -83,6 +98,11 @@
      "id": "K.2.G",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "K.1.G",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -96,6 +116,11 @@
     },
     {
      "id": "K.2.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.D",
      "rel": "teaches",
      "grade": "K"
     }
@@ -188,6 +213,11 @@
      "id": "K.2.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "K.1.E",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -208,6 +238,11 @@
      "id": "1.6.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "K.1.G",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -246,6 +281,11 @@
    "rows": [
     {
      "id": "K.2.F",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.F",
      "rel": "teaches",
      "grade": "K"
     }
@@ -292,6 +332,16 @@
      "id": "1.8.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "K.1.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.E",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -302,6 +352,16 @@
      "id": "K.2.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "K.1.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -310,6 +370,11 @@
    "rows": [
     {
      "id": "K.7.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.A",
      "rel": "teaches",
      "grade": "K"
     }
@@ -397,6 +462,11 @@
      "id": "1.3.D",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "K.1.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -412,6 +482,16 @@
      "id": "1.3.C",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "K.1.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.F",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -537,6 +617,11 @@
      "id": "K.3.A",
      "rel": "extends",
      "grade": "K"
+    },
+    {
+     "id": "1.1.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -591,6 +676,16 @@
      "id": "1.6.B",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.G",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.6.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -641,6 +736,11 @@
      "id": "2.9.C",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -660,6 +760,26 @@
     {
      "id": "1.5.D",
      "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "K.1.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "K.1.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.1.B",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -681,6 +801,11 @@
      "id": "K.8.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "1.1.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -741,6 +866,16 @@
      "id": "1.3.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.F",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "2.1.F",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -759,7 +894,12 @@
    "rows": [
     {
      "id": "1.5.E",
-     "rel": "extends",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.1.G",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -806,6 +946,11 @@
      "id": "ELAR.2.11.D.ix",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -836,6 +981,16 @@
      "id": "K.7.B",
      "rel": "extends",
      "grade": "K"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.7.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -874,8 +1029,13 @@
     },
     {
      "id": "2.4.A",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "1.1.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -889,6 +1049,11 @@
     },
     {
      "id": "1.3.D",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.1.F",
      "rel": "teaches",
      "grade": "1"
     }
@@ -906,6 +1071,11 @@
      "id": "1.3.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -921,6 +1091,11 @@
      "id": "1.8.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -934,6 +1109,11 @@
     },
     {
      "id": "1.2.C",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.3.A",
      "rel": "teaches",
      "grade": "1"
     }
@@ -1026,6 +1206,11 @@
      "id": "1.5.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1076,6 +1261,16 @@
      "id": "1.4.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.4.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1089,6 +1284,11 @@
     },
     {
      "id": "2.9.C",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.E",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1111,6 +1311,11 @@
      "id": "1.5.C",
      "rel": "extends",
      "grade": "1"
+    },
+    {
+     "id": "2.1.C",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1160,6 +1365,11 @@
     {
      "id": "2.7.B",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.F",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -1231,6 +1441,16 @@
      "id": "3.4.A",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1239,6 +1459,16 @@
    "rows": [
     {
      "id": "2.9.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.C",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.C",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1254,6 +1484,11 @@
     },
     {
      "id": "2.9.E",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.2.C",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1279,6 +1514,11 @@
     },
     {
      "id": "2.2.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.D",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1341,6 +1581,11 @@
      "id": "2.2.D",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "2.1.G",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1371,7 +1616,13 @@
    "by": "authored"
   },
   "2:calendar": {
-   "none": "reading a calendar is not in the Texas mathematics wording",
+   "rows": [
+    {
+     "id": "SS.1.17.B",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:flat-or-solid": {
@@ -1410,6 +1661,11 @@
      "id": "1.6.E",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "2.1.G",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1485,6 +1741,16 @@
      "id": "4.8.C",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -1498,6 +1764,21 @@
     },
     {
      "id": "2.10.C",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.E",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.10.A",
      "rel": "teaches",
      "grade": "2"
     }
@@ -1565,6 +1846,11 @@
      "id": "4.8.A",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "3.7.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -1679,6 +1965,16 @@
      "id": "3.3.A",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "1.6.G",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "1.6.H",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -1824,6 +2120,16 @@
      "id": "3.4.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "3.1.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.1.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -1844,6 +2150,11 @@
      "id": "3.4.I",
      "rel": "extends",
      "grade": "3"
+    },
+    {
+     "id": "3.1.G",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -1859,6 +2170,11 @@
      "id": "2.7.B",
      "rel": "extends",
      "grade": "2"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -1957,6 +2273,16 @@
     },
     {
      "id": "3.8.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.1.E",
      "rel": "teaches",
      "grade": "3"
     }
@@ -2059,6 +2385,11 @@
      "id": "3.4.J",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2094,6 +2425,11 @@
      "id": "3.5.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "3.1.A",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2119,6 +2455,16 @@
      "id": "3.4.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "3.1.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.1.B",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2134,6 +2480,11 @@
      "id": "4.5.B",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "3.1.F",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2203,7 +2554,13 @@
    "by": "authored"
   },
   "3:unit-squares": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "2.9.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "3:area-model": {
@@ -2217,6 +2574,11 @@
      "id": "2.9.F",
      "rel": "extends",
      "grade": "2"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2311,6 +2673,11 @@
      "id": "5.5",
      "rel": "prepares",
      "grade": "5"
+    },
+    {
+     "id": "3.1.G",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2396,6 +2763,11 @@
      "id": "3.3.B",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "3.1.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2456,6 +2828,16 @@
      "id": "2.9.D",
      "rel": "extends",
      "grade": "2"
+    },
+    {
+     "id": "3.1.C",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "3.1.E",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -2520,6 +2902,11 @@
      "id": "ELAR.K.2.D.i",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "ELAR.1.2.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -2764,6 +3151,16 @@
      "id": "ELAR.K.7.C",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.K.14.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -2864,7 +3261,13 @@
    "by": "authored"
   },
   "K:speak-clearly": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.K.1.C",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:pictures-and-words": {
@@ -3081,6 +3484,11 @@
      "id": "ELAR.K.2.C.i",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "ELAR.K.2.C.ii",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -3206,6 +3614,11 @@
      "id": "ELAR.K.6.C",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.13.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -3263,6 +3676,11 @@
      "id": "ELAR.K.8.D.ii",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "ELAR.K.9.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -3281,6 +3699,11 @@
    "rows": [
     {
      "id": "ELAR.K.5.E",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.5.H",
      "rel": "teaches",
      "grade": "K"
     }
@@ -3317,12 +3740,33 @@
      "id": "ELAR.K.10.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
   },
   "K:find-the-answer": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.K.12.C",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.K.12.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.K.13.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:small-moment-draw-write": {
@@ -3431,6 +3875,11 @@
      "id": "ELAR.1.2.A.i",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.2.2.A.i",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3485,6 +3934,11 @@
      "id": "ELAR.1.2.A.v",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.K.2.A.viii",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -3553,6 +4007,11 @@
     },
     {
      "id": "ELAR.1.2.C.ii",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.2.B.i",
      "rel": "teaches",
      "grade": "1"
     }
@@ -3734,6 +4193,11 @@
      "id": "ELAR.2.3.B",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "ELAR.1.2.B.i",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -3844,6 +4308,11 @@
      "id": "ELAR.1.8.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.K.7.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -3854,6 +4323,16 @@
      "id": "ELAR.1.10.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.K.9.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "ELAR.2.10.D",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -3862,8 +4341,13 @@
    "rows": [
     {
      "id": "ELAR.1.10.E",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.2.10.E",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -4128,7 +4612,13 @@
    "by": "authored"
   },
   "1:prepositions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.11.D.vi",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:true-story-plan-and-draft": {
@@ -4186,7 +4676,18 @@
    "by": "authored"
   },
   "1:research-card": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.13.C",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.1.13.D",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "1:revise-and-edit-checklist": {
@@ -4437,12 +4938,23 @@
      "id": "ELAR.1.9.D.ii",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "ELAR.1.10.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
   },
   "1:compare-two-texts": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.6.H",
+     "rel": "teaches",
+     "grade": "1"
+    }
+   ],
    "by": "authored"
   },
   "2:digraphs": {
@@ -4908,7 +5420,18 @@
    "by": "authored"
   },
   "2:dictionary-and-glossary-meanings": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.3.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.2.3.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:words-in-real-life": {
@@ -5151,6 +5674,16 @@
      "id": "ELAR.4.3.C",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "ELAR.3.2.A.v",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.2.B.vi",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -5166,6 +5699,11 @@
      "id": "ELAR.2.8.B",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "ELAR.1.8.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -5304,7 +5842,18 @@
    "by": "authored"
   },
   "2:authors-purpose": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.10.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.2.10.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:text-features": {
@@ -5391,7 +5940,13 @@
    "by": "authored"
   },
   "2:two-texts-important-points": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.2.6.H",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:animal-fact-file": {
@@ -5414,6 +5969,11 @@
     {
      "id": "SCI.2.13.B",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.7.E",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -5552,6 +6112,11 @@
     },
     {
      "id": "ELAR.2.12.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.13.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -5764,7 +6329,18 @@
    "by": "authored"
   },
   "2:rhyme-repeat-and-beat": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.1.9.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.2.10.F",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "2:build-on-others-talk": {
@@ -5927,6 +6503,11 @@
      "id": "ELAR.2.11.D.x",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "ELAR.1.12.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -5967,6 +6548,11 @@
      "id": "ELAR.3.2.A.iv",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.2.2.B.v",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -6021,7 +6607,13 @@
    "by": "authored"
   },
   "3:reread-to-self-correct": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.3.6.I",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:spell-common-words": {
@@ -6386,12 +6978,23 @@
      "id": "ELAR.3.1.D",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.3.7.G",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
   },
   "3:discussion-rules": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.3.1.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:class-council": {
@@ -6664,6 +7267,11 @@
      "id": "ELAR.3.9.D.ii",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.3.10.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -6757,7 +7365,18 @@
    "by": "authored"
   },
   "3:author-view-and-my-view": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "ELAR.3.7.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SS.3.14.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:information-sources": {
@@ -6796,6 +7415,11 @@
      "id": "ELAR.3.12.C",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.2.9.E.ii",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7075,6 +7699,11 @@
     {
      "id": "ELAR.3.13.G",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "ELAR.3.13.B",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -7677,6 +8306,11 @@
      "id": "ELAR.3.10.D",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.2.10.D",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -7781,6 +8415,11 @@
      "id": "SCI.K.13.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.F",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -7790,6 +8429,11 @@
     {
      "id": "SCI.K.13.B",
      "rel": "prepares",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.D",
+     "rel": "teaches",
      "grade": "K"
     }
    ],
@@ -7826,6 +8470,11 @@
      "id": "SCI.1.10.D",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "SCI.K.5.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -7851,6 +8500,11 @@
      "id": "SCI.2.6.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.K.5.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -7911,6 +8565,11 @@
      "id": "SCI.2.10.B",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.K.2.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -7919,6 +8578,11 @@
    "rows": [
     {
      "id": "SCI.K.12.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.G",
      "rel": "teaches",
      "grade": "K"
     }
@@ -7934,6 +8598,11 @@
     },
     {
      "id": "SCI.K.1.F",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.2.B",
      "rel": "teaches",
      "grade": "K"
     }
@@ -8116,6 +8785,11 @@
      "id": "SCI.K.2.D",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.K.1.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -8129,6 +8803,11 @@
     },
     {
      "id": "SCI.K.2.C",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.3.B",
      "rel": "teaches",
      "grade": "K"
     }
@@ -8156,7 +8835,13 @@
    "by": "authored"
   },
   "K:boat-problem": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SCI.K.1.A",
+     "rel": "teaches",
+     "grade": "K"
+    }
+   ],
    "by": "authored"
   },
   "K:animal-babies": {
@@ -8265,6 +8950,11 @@
      "id": "SCI.3.6.A",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SCI.K.3.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -8283,6 +8973,11 @@
     },
     {
      "id": "SCI.K.1.E",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.3.B",
      "rel": "teaches",
      "grade": "K"
     }
@@ -8320,6 +9015,11 @@
      "id": "SCI.2.9.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.K.5.E",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -8338,6 +9038,16 @@
     },
     {
      "id": "SCI.K.2.D",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.3.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SCI.K.5.G",
      "rel": "teaches",
      "grade": "K"
     }
@@ -8410,6 +9120,11 @@
      "id": "SCI.2.13.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.5.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8425,6 +9140,11 @@
      "id": "SCI.2.13.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.5.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8560,6 +9280,11 @@
      "id": "SCI.1.5.B",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "SCI.1.1.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8570,6 +9295,11 @@
      "id": "SCI.2.8.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.5.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8580,6 +9310,11 @@
      "id": "SCI.2.8.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.5.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8593,6 +9328,11 @@
     },
     {
      "id": "SCI.1.2.D",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.3.B",
      "rel": "teaches",
      "grade": "1"
     }
@@ -8615,6 +9355,16 @@
      "id": "SCI.K.8.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.1.1.D",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.5.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8645,6 +9395,16 @@
      "id": "SCI.K.5.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.1.5.G",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.5.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8665,6 +9425,16 @@
      "id": "SCI.2.8.C",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.1.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.3.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8755,6 +9525,11 @@
      "id": "SCI.3.6.A",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SCI.1.1.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8768,6 +9543,16 @@
     },
     {
      "id": "SCI.1.2.C",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.3.A",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.3.B",
      "rel": "teaches",
      "grade": "1"
     }
@@ -8825,6 +9610,11 @@
      "id": "SCI.K.8.B",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8845,6 +9635,11 @@
      "id": "SCI.2.9.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.1.1.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -8883,6 +9678,11 @@
     },
     {
      "id": "SCI.1.2.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SCI.1.1.E",
      "rel": "teaches",
      "grade": "1"
     }
@@ -8935,6 +9735,16 @@
      "id": "SCI.K.13.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.2.5.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.F",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -8950,6 +9760,11 @@
      "id": "SCI.K.12.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SCI.2.5.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -8973,6 +9788,11 @@
     },
     {
      "id": "SCI.2.1.G",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.D",
      "rel": "teaches",
      "grade": "2"
     }
@@ -9020,6 +9840,11 @@
      "id": "SCI.3.13.A",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SCI.2.5.F",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9039,6 +9864,16 @@
     {
      "id": "SCI.2.12.A",
      "rel": "prepares",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.2.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.C",
+     "rel": "teaches",
      "grade": "2"
     }
    ],
@@ -9080,6 +9915,16 @@
      "id": "SCI.2.6.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SCI.2.1.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.E",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9100,6 +9945,11 @@
      "id": "SCI.3.6.D",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SCI.2.1.A",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9135,6 +9985,16 @@
      "id": "SCI.3.6.C",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SCI.2.1.D",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.E",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9148,6 +10008,16 @@
     },
     {
      "id": "SCI.2.6.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.G",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -9180,6 +10050,11 @@
      "id": "SCI.1.8.B",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SCI.2.3.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9465,6 +10340,11 @@
      "id": "SCI.4.9.B",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "SCI.2.5.A",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9480,6 +10360,11 @@
      "id": "SCI.K.9.A",
      "rel": "extends",
      "grade": "K"
+    },
+    {
+     "id": "SCI.2.5.A",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9520,6 +10405,11 @@
      "id": "SS.2.4.A",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SCI.2.2.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9555,6 +10445,11 @@
      "id": "SCI.2.1.G",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SCI.2.5.G",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9575,6 +10470,11 @@
      "id": "SCI.2.10.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SCI.2.1.A",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -9593,6 +10493,11 @@
     },
     {
      "id": "SCI.2.10.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SCI.2.3.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -9645,6 +10550,11 @@
      "id": "SCI.3.6.C",
      "rel": "extends",
      "grade": "3"
+    },
+    {
+     "id": "SCI.3.5.E",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9690,6 +10600,11 @@
      "id": "SCI.1.9",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SCI.3.2.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9709,6 +10624,11 @@
     {
      "id": "SCI.3.10.A",
      "rel": "prepares",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.5.C",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -9745,6 +10665,11 @@
      "id": "SCI.3.3.A",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SCI.3.3.B",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9765,6 +10690,11 @@
      "id": "SCI.4.13.A",
      "rel": "prepares",
      "grade": "4"
+    },
+    {
+     "id": "SCI.3.5.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9815,6 +10745,11 @@
      "id": "SCI.3.1.E",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SCI.3.5.C",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -9853,6 +10788,16 @@
     },
     {
      "id": "SCI.3.3.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.3.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.5.D",
      "rel": "teaches",
      "grade": "3"
     }
@@ -9963,6 +10908,11 @@
     },
     {
      "id": "SCI.3.1.E",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SCI.3.2.C",
      "rel": "teaches",
      "grade": "3"
     }
@@ -10300,6 +11250,11 @@
      "id": "SS.K.10",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.14.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -10350,6 +11305,11 @@
      "id": "SS.1.15.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "SS.K.12.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -10415,6 +11375,11 @@
      "id": "SS.1.12.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "SS.K.15.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -10430,6 +11395,16 @@
      "id": "SS.K.5.B",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.15.B",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.1.8.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10445,6 +11420,11 @@
      "id": "SS.K.15.A",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.1.13.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10594,6 +11574,11 @@
      "id": "SS.2.3.A",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SS.1.17.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10639,6 +11624,11 @@
      "id": "SS.2.5.C",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "SS.1.18.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10739,6 +11729,11 @@
      "id": "SS.1.16.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SS.1.17.C",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10754,6 +11749,11 @@
      "id": "SS.1.16.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SS.1.17.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10767,6 +11767,16 @@
     },
     {
      "id": "SS.1.16.B",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.K.13.C",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.1.17.C",
      "rel": "teaches",
      "grade": "1"
     }
@@ -10859,6 +11869,16 @@
      "id": "SS.1.12.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SS.1.17.E",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.2.10.A",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -10897,7 +11917,12 @@
     },
     {
      "id": "HE.1.3.F",
-     "rel": "prepares",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "SS.1.18.B",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -10949,6 +11974,11 @@
      "id": "SS.1.7.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "1.1.A",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -10979,6 +12009,11 @@
      "id": "SS.1.2.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SS.K.13.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -11014,6 +12049,11 @@
      "id": "SS.2.9.B",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SS.1.17.E",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -11039,6 +12079,16 @@
      "id": "SS.1.8.C",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "K.9.A",
+     "rel": "teaches",
+     "grade": "K"
+    },
+    {
+     "id": "SS.K.6.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -11189,6 +12239,16 @@
      "id": "SS.1.10.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "SS.2.16.E",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.17.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -11263,6 +12323,11 @@
      "id": "SS.2.2.B",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "SS.2.16.E",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -11296,6 +12361,16 @@
     },
     {
      "id": "2.4.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "2.1.A",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "SS.2.17.B",
      "rel": "teaches",
      "grade": "2"
     }
@@ -11398,6 +12473,11 @@
      "id": "SS.3.7.A",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SS.2.16.D",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -11413,6 +12493,11 @@
      "id": "SS.3.7.C",
      "rel": "prepares",
      "grade": "3"
+    },
+    {
+     "id": "SS.2.16.D",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -11652,12 +12737,23 @@
      "id": "SS.3.14.F",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "ELAR.3.12.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
   },
   "3:living-with-the-land": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SS.3.3.C",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:why-climates-differ": {
@@ -11719,7 +12815,13 @@
    "by": "authored"
   },
   "3:two-sources-one-event": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SS.3.14.E",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:who-made-a-source": {
@@ -11810,6 +12912,11 @@
      "id": "SS.3.16.A",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SS.3.15.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -11823,7 +12930,13 @@
    "by": "authored"
   },
   "3:profit-at-the-fair": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "3.1.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:levels-of-government": {
@@ -11837,6 +12950,11 @@
      "id": "SS.3.7.C",
      "rel": "teaches",
      "grade": "3"
+    },
+    {
+     "id": "SS.3.15.A",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -11845,6 +12963,11 @@
    "rows": [
     {
      "id": "SS.3.7.A",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "SS.3.15.A",
      "rel": "teaches",
      "grade": "3"
     }
@@ -11875,6 +12998,11 @@
     },
     {
      "id": "SS.2.15.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.2.13.D",
      "rel": "teaches",
      "grade": "2"
     }
@@ -11959,11 +13087,28 @@
    "by": "authored"
   },
   "3:citizens-take-part": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SS.2.10.A",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
    "by": "authored"
   },
   "3:see-a-question-differently": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "SS.3.15.D",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.3.G",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:grain-to-bread": {
@@ -12047,6 +13192,11 @@
      "id": "HE.K.7.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "SS.K.14.A",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -12107,6 +13257,16 @@
      "id": "HE.K.3.A",
      "rel": "prepares",
      "grade": "K"
+    },
+    {
+     "id": "HE.1.3.C",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "HE.2.3.B",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -12137,6 +13297,11 @@
      "id": "HE.K.9.B",
      "rel": "teaches",
      "grade": "K"
+    },
+    {
+     "id": "HE.1.10.B",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -12217,6 +13382,11 @@
      "id": "HE.1.14.A",
      "rel": "prepares",
      "grade": "1"
+    },
+    {
+     "id": "HE.2.13.C",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "authored"
@@ -12247,6 +13417,11 @@
      "id": "HE.1.4.B",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "HE.K.4.B",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -12297,6 +13472,16 @@
      "id": "HE.1.9.A",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "HE.2.10.B",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "HE.K.12.D",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -12312,6 +13497,11 @@
      "id": "HE.2.3.D",
      "rel": "prepares",
      "grade": "2"
+    },
+    {
+     "id": "HE.1.3.D",
+     "rel": "teaches",
+     "grade": "1"
     }
    ],
    "by": "authored"
@@ -12365,7 +13555,7 @@
     },
     {
      "id": "HE.1.3.F",
-     "rel": "prepares",
+     "rel": "teaches",
      "grade": "1"
     }
    ],
@@ -12382,6 +13572,11 @@
      "id": "ELAR.1.3.D",
      "rel": "teaches",
      "grade": "1"
+    },
+    {
+     "id": "HE.K.6.C",
+     "rel": "teaches",
+     "grade": "K"
     }
    ],
    "by": "authored"
@@ -12550,6 +13745,16 @@
    "rows": [
     {
      "id": "HE.2.7",
+     "rel": "teaches",
+     "grade": "2"
+    },
+    {
+     "id": "ELAR.1.9.E",
+     "rel": "teaches",
+     "grade": "1"
+    },
+    {
+     "id": "ELAR.2.9.E.i",
      "rel": "teaches",
      "grade": "2"
     }
@@ -12820,6 +14025,11 @@
      "id": "HE.2.4.C",
      "rel": "teaches",
      "grade": "2"
+    },
+    {
+     "id": "HE.3.2.D",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "authored"
@@ -12879,7 +14089,13 @@
    "by": "authored"
   },
   "3:health-conditions": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "HE.3.5.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:when-to-get-care": {
@@ -12915,7 +14131,13 @@
    "by": "authored"
   },
   "3:strengths-and-supports": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "HE.3.4.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:big-feelings": {
@@ -12927,6 +14149,11 @@
     },
     {
      "id": "HE.3.3.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.5.D",
      "rel": "teaches",
      "grade": "3"
     }
@@ -12944,7 +14171,13 @@
    "by": "authored"
   },
   "3:active-listening": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "HE.3.3.F",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:ask-and-offer-help": {
@@ -12956,7 +14189,18 @@
    "by": "authored"
   },
   "3:kind-words-online": {
-   "none": "not yet read against this curriculum",
+   "rows": [
+    {
+     "id": "HE.3.12.B",
+     "rel": "teaches",
+     "grade": "3"
+    },
+    {
+     "id": "HE.3.13.A",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
    "by": "authored"
   },
   "3:look-back-on-a-decision": {
@@ -13096,6 +14340,11 @@
     {
      "id": "ELAR.1.1.E",
      "rel": "prepares",
+     "grade": "1"
+    },
+    {
+     "id": "HE.1.3.A",
+     "rel": "teaches",
      "grade": "1"
     }
    ],

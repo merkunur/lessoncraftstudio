@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "What Must the Boat Do?", instruction: "Listen to the problem. Circle the picture that shows what the boat must do." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-752'));

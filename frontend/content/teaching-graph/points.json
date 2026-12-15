@@ -9197,6 +9197,26 @@
    ]
   },
   {
+   "id": "2:answer-in-a-complete-sentence",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Answer a question in a complete sentence that gives the detail that was asked for",
+   "code": "SL.2.6",
+   "types": [
+    "G2-773"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 182,
+   "prerequisites": []
+  },
+  {
    "id": "2:read-and-answer",
    "grade": "2",
    "subject": "literacy",
@@ -9227,7 +9247,7 @@
     276
    ],
    "verdict": "partial",
-   "order": 182,
+   "order": 183,
    "prerequisites": [
     "2:question-words",
     "2:cloze-context"
@@ -9250,7 +9270,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 183,
+   "order": 184,
    "prerequisites": []
   },
   {
@@ -9270,7 +9290,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 184,
+   "order": 185,
    "prerequisites": []
   },
   {
@@ -9290,7 +9310,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 185,
+   "order": 186,
    "prerequisites": []
   },
   {
@@ -9310,7 +9330,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 186,
+   "order": 187,
    "prerequisites": []
   },
   {
@@ -9330,7 +9350,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 187,
+   "order": 188,
    "prerequisites": []
   },
   {
@@ -9351,7 +9371,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 188,
+   "order": 189,
    "prerequisites": []
   },
   {
@@ -9371,7 +9391,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 189,
+   "order": 190,
+   "prerequisites": []
+  },
+  {
+   "id": "2:repeated-reading",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "skill": "Read the same Grade 2 text aloud three times, record the words read in a minute, and sound smoother and more expressive each time",
+   "code": "RF.2.4.b",
+   "types": [
+    "G2-763"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 191,
    "prerequisites": []
   },
   {
@@ -9399,7 +9439,7 @@
     257
    ],
    "verdict": "partial",
-   "order": 190,
+   "order": 192,
    "prerequisites": [
     "1:word-classes"
    ]
@@ -9423,7 +9463,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 191,
+   "order": 193,
    "prerequisites": []
   },
   {
@@ -9445,11 +9485,31 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 192,
+   "order": 194,
    "prerequisites": [
     "K:singular-plural",
     "1:spell-picture-words"
    ]
+  },
+  {
+   "id": "2:collective-nouns",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Choose the group word that names a group as one (a flock of birds, a herd of cows, a team of players) and use one in a sentence",
+   "code": "L.2.1.a",
+   "types": [
+    "G2-760"
+   ],
+   "families": [
+    "word-classes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 195,
+   "prerequisites": []
   },
   {
    "id": "2:spelling-rules",
@@ -9485,11 +9545,31 @@
     279
    ],
    "verdict": "partial",
-   "order": 193,
+   "order": 196,
    "prerequisites": [
     "1:spell-picture-words",
     "1:digraphs"
    ]
+  },
+  {
+   "id": "2:check-spelling-in-a-dictionary",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find a misspelled word of a draft in a beginning dictionary by ABC order and guide words and write it correctly",
+   "code": "L.2.2.e",
+   "types": [
+    "G2-775"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 197,
+   "prerequisites": []
   },
   {
    "id": "2:m-or-mm",
@@ -9508,7 +9588,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 194,
+   "order": 198,
    "prerequisites": []
   },
   {
@@ -9528,7 +9608,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 195,
+   "order": 199,
    "prerequisites": []
   },
   {
@@ -9548,7 +9628,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 196,
+   "order": 200,
    "prerequisites": []
   },
   {
@@ -9568,7 +9648,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 197,
+   "order": 201,
    "prerequisites": []
   },
   {
@@ -9588,7 +9668,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 198,
+   "order": 202,
    "prerequisites": []
   },
   {
@@ -9613,7 +9693,7 @@
     258
    ],
    "verdict": "partial",
-   "order": 199,
+   "order": 203,
    "prerequisites": [
     "1:synonyms"
    ]
@@ -9635,7 +9715,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 200,
+   "order": 204,
    "prerequisites": []
   },
   {
@@ -9656,10 +9736,30 @@
     311
    ],
    "verdict": "gap",
-   "order": 201,
+   "order": 205,
    "prerequisites": [
     "1:synonyms"
    ]
+  },
+  {
+   "id": "2:dictionary-and-glossary-meanings",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Find a word in a beginning dictionary or a glossary and choose the numbered meaning that fits the sentence",
+   "code": "L.2.4.e",
+   "types": [
+    "G2-776"
+   ],
+   "families": [
+    "word-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 206,
+   "prerequisites": []
   },
   {
    "id": "2:words-in-real-life",
@@ -9679,7 +9779,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 202,
+   "order": 207,
    "prerequisites": []
   },
   {
@@ -9699,7 +9799,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 203,
+   "order": 208,
    "prerequisites": []
   },
   {
@@ -9721,7 +9821,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 204,
+   "order": 209,
    "prerequisites": []
   },
   {
@@ -9750,7 +9850,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 205,
+   "order": 210,
    "prerequisites": [
     "2:word-classes"
    ]
@@ -9776,10 +9876,30 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 206,
+   "order": 211,
    "prerequisites": [
     "1:pronouns"
    ]
+  },
+  {
+   "id": "2:reflexive-pronouns",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Find who a sentence is about and choose myself, yourself, himself, herself, itself, ourselves or themselves",
+   "code": "L.2.1.c",
+   "types": [
+    "G2-761"
+   ],
+   "families": [
+    "word-classes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 212,
+   "prerequisites": []
   },
   {
    "id": "2:bossy-r-ar-or",
@@ -9801,7 +9921,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 207,
+   "order": 213,
    "prerequisites": []
   },
   {
@@ -9824,7 +9944,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 208,
+   "order": 214,
    "prerequisites": []
   },
   {
@@ -9847,7 +9967,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 209,
+   "order": 215,
    "prerequisites": []
   },
   {
@@ -9870,7 +9990,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 210,
+   "order": 216,
    "prerequisites": []
   },
   {
@@ -9892,7 +10012,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 211,
+   "order": 217,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -9921,7 +10041,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 212,
+   "order": 218,
    "prerequisites": [
     "1:word-families-syllable-reading"
    ]
@@ -9945,7 +10065,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 213,
+   "order": 219,
    "prerequisites": [
     "1:root-words"
    ]
@@ -9969,7 +10089,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 214,
+   "order": 220,
    "prerequisites": []
   },
   {
@@ -9992,7 +10112,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 215,
+   "order": 221,
    "prerequisites": []
   },
   {
@@ -10014,7 +10134,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 216,
+   "order": 222,
    "prerequisites": []
   },
   {
@@ -10038,7 +10158,7 @@
    ],
    "planned": [],
    "verdict": "covered",
-   "order": 217,
+   "order": 223,
    "prerequisites": [
     "2:root-words"
    ]
@@ -10061,7 +10181,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 218,
+   "order": 224,
    "prerequisites": []
   },
   {
@@ -10082,7 +10202,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 219,
+   "order": 225,
+   "prerequisites": []
+  },
+  {
+   "id": "2:what-the-picture-tells",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Tell what the picture of a story page shows about the character, the setting or the plot that the words do not say",
+   "code": "RL.2.7",
+   "types": [
+    "G2-769"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 226,
    "prerequisites": []
   },
   {
@@ -10110,7 +10250,7 @@
     280
    ],
    "verdict": "partial",
-   "order": 220,
+   "order": 227,
    "prerequisites": [
     "2:sentence-boundaries"
    ]
@@ -10137,7 +10277,7 @@
     281
    ],
    "verdict": "partial",
-   "order": 221,
+   "order": 228,
    "prerequisites": [
     "1:story-writing",
     "2:sentence-boundaries"
@@ -10165,7 +10305,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 222,
+   "order": 229,
    "prerequisites": []
   },
   {
@@ -10192,7 +10332,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 223,
+   "order": 230,
    "prerequisites": []
   },
   {
@@ -10213,10 +10353,30 @@
     277
    ],
    "verdict": "gap",
-   "order": 224,
+   "order": 231,
    "prerequisites": [
     "1:read-and-follow"
    ]
+  },
+  {
+   "id": "2:wh-questions-in-a-text",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Answer who, what, where, when, why and how questions about an informational text and show the sentence that gives each answer",
+   "code": "RI.2.1",
+   "types": [
+    "G2-764"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 232,
+   "prerequisites": []
   },
   {
    "id": "2:main-topic-paragraphs",
@@ -10237,7 +10397,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 225,
+   "order": 233,
+   "prerequisites": []
+  },
+  {
+   "id": "2:authors-purpose",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell whether the author of a short text wants to answer a question, explain how, or describe",
+   "code": "RI.2.6",
+   "types": [
+    "G2-766"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 234,
    "prerequisites": []
   },
   {
@@ -10260,7 +10440,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 226,
+   "order": 235,
+   "prerequisites": []
+  },
+  {
+   "id": "2:bold-words-in-a-text",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Work out what the bold science words of a text mean from the sentences around them, then check in the glossary",
+   "code": "RI.2.4",
+   "types": [
+    "G2-765"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 236,
    "prerequisites": []
   },
   {
@@ -10281,7 +10481,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 227,
+   "order": 237,
    "prerequisites": []
   },
   {
@@ -10303,7 +10503,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 228,
+   "order": 238,
+   "prerequisites": []
+  },
+  {
+   "id": "2:reasons-support-a-point",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find the author's point, test each sentence with because, and draw an arrow from each reason to the point",
+   "code": "RI.2.8",
+   "types": [
+    "G2-767"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 239,
    "prerequisites": []
   },
   {
@@ -10323,7 +10543,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 229,
+   "order": 240,
    "prerequisites": []
   },
   {
@@ -10346,10 +10566,30 @@
     282
    ],
    "verdict": "gap",
-   "order": 230,
+   "order": 241,
    "prerequisites": [
     "2:read-and-answer"
    ]
+  },
+  {
+   "id": "2:two-texts-important-points",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find the most important point of each of two texts on one topic and sort their facts: both texts, only the first, only the second",
+   "code": "RI.2.9",
+   "types": [
+    "G2-774"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 242,
+   "prerequisites": []
   },
   {
    "id": "2:animal-fact-file",
@@ -10374,7 +10614,7 @@
     282
    ],
    "verdict": "partial",
-   "order": 231,
+   "order": 243,
    "prerequisites": [
     "2:read-and-answer"
    ]
@@ -10396,7 +10636,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 232,
+   "order": 244,
    "prerequisites": []
   },
   {
@@ -10417,7 +10657,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 233,
+   "order": 245,
    "prerequisites": []
   },
   {
@@ -10428,16 +10668,18 @@
    "skill": "Listen to a classmate's presentation, say something that was good about its content and ask a question that shows one has listened",
    "code": "READINESS:listen-and-comment",
    "types": [
-    "G2-731"
+    "G2-731",
+    "G2-772"
    ],
    "families": [
-    "feelings"
+    "feelings",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 234,
+   "order": 246,
    "prerequisites": []
   },
   {
@@ -10457,7 +10699,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 235,
+   "order": 247,
    "prerequisites": []
   },
   {
@@ -10477,7 +10719,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 236,
+   "order": 248,
    "prerequisites": []
   },
   {
@@ -10499,7 +10741,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 237,
+   "order": 249,
    "prerequisites": []
   },
   {
@@ -10523,7 +10765,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 238,
+   "order": 250,
    "prerequisites": []
   },
   {
@@ -10545,7 +10787,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 239,
+   "order": 251,
    "prerequisites": []
   },
   {
@@ -10569,7 +10811,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 240,
+   "order": 252,
    "prerequisites": []
   },
   {
@@ -10589,7 +10831,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 241,
+   "order": 253,
    "prerequisites": []
   },
   {
@@ -10609,7 +10851,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 242,
+   "order": 254,
    "prerequisites": []
   },
   {
@@ -10629,7 +10871,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 243,
+   "order": 255,
    "prerequisites": []
   },
   {
@@ -10650,7 +10892,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 244,
+   "order": 256,
    "prerequisites": []
   },
   {
@@ -10672,7 +10914,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 245,
+   "order": 257,
    "prerequisites": []
   },
   {
@@ -10692,7 +10934,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 246,
+   "order": 258,
    "prerequisites": []
   },
   {
@@ -10713,7 +10955,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 247,
+   "order": 259,
    "prerequisites": []
   },
   {
@@ -10733,7 +10975,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 248,
+   "order": 260,
    "prerequisites": []
   },
   {
@@ -10753,7 +10995,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 249,
+   "order": 261,
    "prerequisites": []
   },
   {
@@ -10773,7 +11015,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 250,
+   "order": 262,
+   "prerequisites": []
+  },
+  {
+   "id": "2:rhyme-repeat-and-beat",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Clap the beat of a poem and find its rhymes, its repeated line and the words that start with the same sound, and tell what the repeated line adds",
+   "code": "RL.2.4",
+   "types": [
+    "G2-768"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 263,
    "prerequisites": []
   },
   {
@@ -10797,7 +11059,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 251,
+   "order": 264,
    "prerequisites": []
   },
   {
@@ -10817,7 +11079,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 252,
+   "order": 265,
    "prerequisites": []
   },
   {
@@ -10828,16 +11090,18 @@
    "skill": "Notice when one has not understood what someone said (too fast, too quiet, an unknown word, no place named) and ask back with the fitting question",
    "code": "READINESS:ask-to-clarify",
    "types": [
-    "G2-655"
+    "G2-655",
+    "G2-771"
    ],
    "families": [
-    "feelings"
+    "feelings",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 253,
+   "order": 266,
    "prerequisites": []
   },
   {
@@ -10857,7 +11121,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 254,
+   "order": 267,
    "prerequisites": []
   },
   {
@@ -10868,16 +11132,18 @@
    "skill": "Take a role in a group talk (talk leader, timekeeper, rule keeper, listener) with a role card, and keep a tally of how the talk rules were kept",
    "code": "READINESS:discussion-roles",
    "types": [
-    "G2-657"
+    "G2-657",
+    "G2-770"
    ],
    "families": [
-    "feelings"
+    "feelings",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 255,
+   "order": 268,
    "prerequisites": []
   },
   {
@@ -10897,7 +11163,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 256,
+   "order": 269,
    "prerequisites": []
   },
   {
@@ -10917,7 +11183,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 257,
+   "order": 270,
+   "prerequisites": []
+  },
+  {
+   "id": "2:formal-and-informal-english",
+   "grade": "2",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Tell friend talk (hey, gonna, super) from letter English (Dear, please, complete sentences) and rewrite an informal sentence formally",
+   "code": "L.2.3.a",
+   "types": [
+    "G2-762"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 271,
    "prerequisites": []
   },
   {
@@ -10938,7 +11224,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 258,
+   "order": 272,
    "prerequisites": []
   },
   {
@@ -10959,7 +11245,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 259,
+   "order": 273,
    "prerequisites": []
   },
   {
@@ -10983,7 +11269,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 260,
+   "order": 274,
    "prerequisites": []
   },
   {
@@ -11003,7 +11289,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 261,
+   "order": 275,
    "prerequisites": []
   },
   {
@@ -11025,7 +11311,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 262,
+   "order": 276,
    "prerequisites": []
   },
   {
@@ -11047,7 +11333,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 263,
+   "order": 277,
    "prerequisites": []
   },
   {
@@ -11070,7 +11356,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 264,
+   "order": 278,
    "prerequisites": []
   },
   {
@@ -11092,7 +11378,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 265,
+   "order": 279,
    "prerequisites": []
   },
   {
@@ -11112,7 +11398,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 266,
+   "order": 280,
    "prerequisites": []
   },
   {
@@ -11136,7 +11422,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 267,
+   "order": 281,
+   "prerequisites": []
+  },
+  {
+   "id": "3:reread-to-self-correct",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Foundational Skills",
+   "skill": "Notice a word that does not make sense, reread, and fix it with the word that looks almost the same and makes sense",
+   "code": "RF.3.4.c",
+   "types": [
+    "G3-826"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 282,
    "prerequisites": []
   },
   {
@@ -11156,7 +11462,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 268,
+   "order": 283,
+   "prerequisites": []
+  },
+  {
+   "id": "3:adding-endings-spelling",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Add -ed, -ing, -er, -est and -es by the ending rules: double after a short vowel, drop the silent e, change y to i, or just add",
+   "code": "L.3.2.f",
+   "types": [
+    "G3-839"
+   ],
+   "families": [
+    "spelling-rules"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 284,
    "prerequisites": []
   },
   {
@@ -11176,7 +11502,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 269,
+   "order": 285,
    "prerequisites": []
   },
   {
@@ -11198,7 +11524,7 @@
     283
    ],
    "verdict": "gap",
-   "order": 270,
+   "order": 286,
    "prerequisites": [
     "2:cursive-writing"
    ]
@@ -11225,11 +11551,51 @@
     311
    ],
    "verdict": "partial",
-   "order": 271,
+   "order": 287,
    "prerequisites": [
     "2:synonyms",
     "1:shades-of-meaning"
    ]
+  },
+  {
+   "id": "3:words-for-real-people",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Choose the word that tells what a person is like from what the person does (friendly, helpful, patient, honest) and write about a real person",
+   "code": "L.3.5.b",
+   "types": [
+    "G3-824"
+   ],
+   "families": [
+    "word-classes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 288,
+   "prerequisites": []
+  },
+  {
+   "id": "3:shades-of-certainty",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Order knew, believed, suspected, guessed and wondered from most to least sure and choose the one that fits the clue in a sentence",
+   "code": "L.3.5.c",
+   "types": [
+    "G3-825"
+   ],
+   "families": [
+    "word-classes"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 289,
+   "prerequisites": []
   },
   {
    "id": "3:person-words",
@@ -11252,7 +11618,7 @@
     310
    ],
    "verdict": "partial",
-   "order": 272,
+   "order": 290,
    "prerequisites": [
     "2:root-words"
    ]
@@ -11277,11 +11643,31 @@
     310
    ],
    "verdict": "partial",
-   "order": 273,
+   "order": 291,
    "prerequisites": [
     "3:person-words",
     "2:verb-forms"
    ]
+  },
+  {
+   "id": "3:root-clue-to-new-word",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Vocabulary Acquisition and Use",
+   "skill": "Find a known root inside a new word (bake in bakery, honest in dishonest) and use it to work out what the word means",
+   "code": "L.3.4.c",
+   "types": [
+    "G3-840"
+   ],
+   "families": [
+    "word-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 292,
+   "prerequisites": []
   },
   {
    "id": "3:noun-suffixes-ung-heit-keit",
@@ -11300,7 +11686,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 274,
+   "order": 293,
    "prerequisites": []
   },
   {
@@ -11321,7 +11707,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 275,
+   "order": 294,
    "prerequisites": []
   },
   {
@@ -11345,7 +11731,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 276,
+   "order": 295,
    "prerequisites": []
   },
   {
@@ -11365,7 +11751,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 277,
+   "order": 296,
    "prerequisites": []
   },
   {
@@ -11385,7 +11771,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 278,
+   "order": 297,
    "prerequisites": []
   },
   {
@@ -11407,7 +11793,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 279,
+   "order": 298,
    "prerequisites": []
   },
   {
@@ -11429,7 +11815,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 280,
+   "order": 299,
    "prerequisites": []
   },
   {
@@ -11449,7 +11835,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 281,
+   "order": 300,
    "prerequisites": []
   },
   {
@@ -11469,7 +11855,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 282,
+   "order": 301,
    "prerequisites": []
   },
   {
@@ -11489,7 +11875,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 283,
+   "order": 302,
    "prerequisites": []
   },
   {
@@ -11513,7 +11899,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 284,
+   "order": 303,
    "prerequisites": []
   },
   {
@@ -11533,7 +11919,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 285,
+   "order": 304,
    "prerequisites": []
   },
   {
@@ -11553,7 +11939,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 286,
+   "order": 305,
    "prerequisites": []
   },
   {
@@ -11573,7 +11959,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 287,
+   "order": 306,
    "prerequisites": []
   },
   {
@@ -11593,7 +11979,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 288,
+   "order": 307,
    "prerequisites": []
   },
   {
@@ -11615,7 +12001,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 289,
+   "order": 308,
+   "prerequisites": []
+  },
+  {
+   "id": "3:discussion-rules",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Gain the floor with respect, listen with care and speak one at a time in a group discussion of a story, and check what I did",
+   "code": "SL.3.1.b",
+   "types": [
+    "G3-831"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 309,
    "prerequisites": []
   },
   {
@@ -11635,7 +12041,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 290,
+   "order": 310,
    "prerequisites": []
   },
   {
@@ -11655,7 +12061,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 291,
+   "order": 311,
    "prerequisites": []
   },
   {
@@ -11666,16 +12072,18 @@
    "skill": "Take part in a discussion on one question: stay on the topic, link one's turn to what someone said with a sentence starter, give a reason, and observe how a group discussion goes",
    "code": "READINESS:discussion-stay-on-topic",
    "types": [
-    "G3-693"
+    "G3-693",
+    "G3-832"
    ],
    "families": [
-    "reading-comprehension"
+    "reading-comprehension",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 292,
+   "order": 312,
    "prerequisites": []
   },
   {
@@ -11697,7 +12105,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 293,
+   "order": 313,
    "prerequisites": []
   },
   {
@@ -11718,7 +12126,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 294,
+   "order": 314,
+   "prerequisites": []
+  },
+  {
+   "id": "3:listen-for-main-idea",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Speaking and Listening",
+   "skill": "Listen to a text read aloud, or read a bar chart, and tell its main idea and the details it gave",
+   "code": "SL.3.2",
+   "types": [
+    "G3-833"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 315,
    "prerequisites": []
   },
   {
@@ -11738,7 +12166,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 295,
+   "order": 316,
    "prerequisites": []
   },
   {
@@ -11758,7 +12186,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 296,
+   "order": 317,
    "prerequisites": []
   },
   {
@@ -11770,17 +12198,19 @@
    "code": "READINESS:short-talk",
    "types": [
     "G3-681",
-    "G3-776"
+    "G3-776",
+    "G3-835"
    ],
    "families": [
     "animal-fact-file",
-    "picture-writing"
+    "picture-writing",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 297,
+   "order": 318,
    "prerequisites": []
   },
   {
@@ -11802,7 +12232,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 298,
+   "order": 319,
    "prerequisites": []
   },
   {
@@ -11822,7 +12252,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 299,
+   "order": 320,
    "prerequisites": []
   },
   {
@@ -11833,7 +12263,8 @@
    "skill": "Tell open questions from yes-no questions, write interview questions in the polite form, take keyword notes of the answers and write them up",
    "code": "READINESS:interview",
    "types": [
-    "G3-683"
+    "G3-683",
+    "G3-834"
    ],
    "families": [
     "sentence-building"
@@ -11842,7 +12273,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 300,
+   "order": 321,
    "prerequisites": []
   },
   {
@@ -11864,7 +12295,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 301,
+   "order": 322,
    "prerequisites": []
   },
   {
@@ -11884,7 +12315,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 302,
+   "order": 323,
    "prerequisites": []
   },
   {
@@ -11904,7 +12335,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 303,
+   "order": 324,
    "prerequisites": []
   },
   {
@@ -11926,7 +12357,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 304,
+   "order": 325,
    "prerequisites": []
   },
   {
@@ -11948,7 +12379,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 305,
+   "order": 326,
+   "prerequisites": []
+  },
+  {
+   "id": "3:domain-words-in-a-text",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Work out subject words (tadpole, pollination) and words for any subject (process, estimate) from a text, and check them in the glossary",
+   "code": "RI.3.4",
+   "types": [
+    "G3-827"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 327,
    "prerequisites": []
   },
   {
@@ -11968,7 +12419,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 306,
+   "order": 328,
    "prerequisites": []
   },
   {
@@ -11990,7 +12441,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 307,
+   "order": 329,
    "prerequisites": []
   },
   {
@@ -12011,7 +12462,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 308,
+   "order": 330,
+   "prerequisites": []
+  },
+  {
+   "id": "3:how-sentences-connect",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Tell how sentences and paragraphs connect (compare, cause and effect, order) from their meaning and signal words",
+   "code": "RI.3.8",
+   "types": [
+    "G3-829"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 331,
    "prerequisites": []
   },
   {
@@ -12031,7 +12502,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 309,
+   "order": 332,
    "prerequisites": []
   },
   {
@@ -12051,7 +12522,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 310,
+   "order": 333,
+   "prerequisites": []
+  },
+  {
+   "id": "3:author-view-and-my-view",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Informational Text",
+   "skill": "Find what the author of a text thinks, tell it from the facts, and write what I think and why",
+   "code": "RI.3.6",
+   "types": [
+    "G3-828"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 334,
    "prerequisites": []
   },
   {
@@ -12071,7 +12562,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 311,
+   "order": 335,
    "prerequisites": []
   },
   {
@@ -12094,7 +12585,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 312,
+   "order": 336,
    "prerequisites": []
   },
   {
@@ -12115,7 +12606,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 313,
+   "order": 337,
    "prerequisites": []
   },
   {
@@ -12137,7 +12628,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 314,
+   "order": 338,
    "prerequisites": []
   },
   {
@@ -12159,7 +12650,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 315,
+   "order": 339,
    "prerequisites": []
   },
   {
@@ -12181,7 +12672,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 316,
+   "order": 340,
    "prerequisites": []
   },
   {
@@ -12192,7 +12683,8 @@
    "skill": "Recognise nouns for feelings and ideas that one cannot touch (joy, courage, idea) with the article test, and write them with a capital letter",
    "code": "READINESS:abstract-nouns",
    "types": [
-    "G3-658"
+    "G3-658",
+    "G3-821"
    ],
    "families": [
     "word-classes"
@@ -12201,7 +12693,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 317,
+   "order": 341,
    "prerequisites": []
   },
   {
@@ -12222,7 +12714,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 318,
+   "order": 342,
    "prerequisites": []
   },
   {
@@ -12245,7 +12737,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 319,
+   "order": 343,
    "prerequisites": []
   },
   {
@@ -12265,7 +12757,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 320,
+   "order": 344,
    "prerequisites": []
   },
   {
@@ -12285,7 +12777,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 321,
+   "order": 345,
    "prerequisites": []
   },
   {
@@ -12305,7 +12797,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 322,
+   "order": 346,
    "prerequisites": []
   },
   {
@@ -12325,7 +12817,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 323,
+   "order": 347,
    "prerequisites": []
   },
   {
@@ -12345,7 +12837,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 324,
+   "order": 348,
    "prerequisites": []
   },
   {
@@ -12366,7 +12858,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 325,
+   "order": 349,
    "prerequisites": []
   },
   {
@@ -12389,7 +12881,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 326,
+   "order": 350,
    "prerequisites": []
   },
   {
@@ -12413,7 +12905,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 327,
+   "order": 351,
    "prerequisites": []
   },
   {
@@ -12435,7 +12927,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 328,
+   "order": 352,
    "prerequisites": []
   },
   {
@@ -12455,7 +12947,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 329,
+   "order": 353,
    "prerequisites": []
   },
   {
@@ -12477,7 +12969,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 330,
+   "order": 354,
    "prerequisites": []
   },
   {
@@ -12494,7 +12986,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 331,
+   "order": 355,
    "prerequisites": []
   },
   {
@@ -12515,7 +13007,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 332,
+   "order": 356,
    "prerequisites": []
   },
   {
@@ -12535,7 +13027,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 333,
+   "order": 357,
    "prerequisites": []
   },
   {
@@ -12556,7 +13048,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 334,
+   "order": 358,
+   "prerequisites": []
+  },
+  {
+   "id": "3:complete-sentences-with-detail",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Answer a classmate's question for detail or clarification in a complete sentence that gives exactly what was asked",
+   "code": "SL.3.6",
+   "types": [
+    "G3-836"
+   ],
+   "families": [
+    "sentence-building"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 359,
    "prerequisites": []
   },
   {
@@ -12578,7 +13090,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 335,
+   "order": 360,
    "prerequisites": []
   },
   {
@@ -12599,7 +13111,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 336,
+   "order": 361,
    "prerequisites": []
   },
   {
@@ -12619,7 +13131,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 337,
+   "order": 362,
    "prerequisites": []
   },
   {
@@ -12640,7 +13152,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 338,
+   "order": 363,
    "prerequisites": []
   },
   {
@@ -12660,7 +13172,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 339,
+   "order": 364,
    "prerequisites": []
   },
   {
@@ -12681,7 +13193,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 340,
+   "order": 365,
+   "prerequisites": []
+  },
+  {
+   "id": "3:commas-in-addresses",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Language",
+   "skill": "Put the comma between the city and the state of an address (none before the ZIP code), and after the street and the city in a sentence",
+   "code": "L.3.2.b",
+   "types": [
+    "G3-822"
+   ],
+   "families": [
+    "capitals-punctuation"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 366,
    "prerequisites": []
   },
   {
@@ -12701,7 +13233,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 341,
+   "order": 367,
    "prerequisites": []
   },
   {
@@ -12725,7 +13257,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 342,
+   "order": 368,
    "prerequisites": []
   },
   {
@@ -12745,7 +13277,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 343,
+   "order": 369,
    "prerequisites": []
   },
   {
@@ -12765,7 +13297,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 344,
+   "order": 370,
    "prerequisites": []
   },
   {
@@ -12790,7 +13322,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 345,
+   "order": 371,
    "prerequisites": []
   },
   {
@@ -12813,7 +13345,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 346,
+   "order": 372,
    "prerequisites": []
   },
   {
@@ -12833,7 +13365,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 347,
+   "order": 373,
+   "prerequisites": []
+  },
+  {
+   "id": "3:story-endings",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Writing",
+   "skill": "Choose the story ending that solves the problem and shows how the character feels, and write such an ending",
+   "code": "W.3.3.d",
+   "types": [
+    "G3-837"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 374,
    "prerequisites": []
   },
   {
@@ -12853,7 +13405,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 348,
+   "order": 375,
    "prerequisites": []
   },
   {
@@ -12876,7 +13428,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 349,
+   "order": 376,
    "prerequisites": []
   },
   {
@@ -12893,7 +13445,7 @@
    "verdict": "gap",
    "extra": true,
    "led": true,
-   "order": 350,
+   "order": 377,
    "prerequisites": []
   },
   {
@@ -12918,7 +13470,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 351,
+   "order": 378,
    "prerequisites": []
   },
   {
@@ -12940,7 +13492,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 352,
+   "order": 379,
    "prerequisites": []
   },
   {
@@ -12960,7 +13512,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 353,
+   "order": 380,
    "prerequisites": []
   },
   {
@@ -12980,7 +13532,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 354,
+   "order": 381,
    "prerequisites": []
   },
   {
@@ -12992,17 +13544,19 @@
    "code": "READINESS:write-for-a-reader",
    "types": [
     "G3-704",
-    "G3-784"
+    "G3-784",
+    "G3-838"
    ],
    "families": [
     "feelings",
-    "picture-writing"
+    "picture-writing",
+    "sentence-building"
    ],
    "activities": [],
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 355,
+   "order": 382,
    "prerequisites": []
   },
   {
@@ -13022,7 +13576,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 356,
+   "order": 383,
    "prerequisites": []
   },
   {
@@ -13042,7 +13596,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 357,
+   "order": 384,
    "prerequisites": []
   },
   {
@@ -13062,7 +13616,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 358,
+   "order": 385,
    "prerequisites": []
   },
   {
@@ -13082,7 +13636,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 359,
+   "order": 386,
    "prerequisites": []
   },
   {
@@ -13102,7 +13656,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 360,
+   "order": 387,
    "prerequisites": []
   },
   {
@@ -13113,7 +13667,8 @@
    "skill": "Tell words one only says when speaking from words that fit a written text, and write spoken sentences as one writes them in a report",
    "code": "READINESS:spoken-and-written",
    "types": [
-    "G3-707"
+    "G3-707",
+    "G3-823"
    ],
    "families": [
     "sentence-building"
@@ -13122,7 +13677,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 361,
+   "order": 388,
    "prerequisites": []
   },
   {
@@ -13144,7 +13699,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 362,
+   "order": 389,
    "prerequisites": []
   },
   {
@@ -13165,7 +13720,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 363,
+   "order": 390,
    "prerequisites": []
   },
   {
@@ -13185,7 +13740,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 364,
+   "order": 391,
    "prerequisites": []
   },
   {
@@ -13206,7 +13761,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 365,
+   "order": 392,
    "prerequisites": []
   },
   {
@@ -13226,7 +13781,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 366,
+   "order": 393,
    "prerequisites": []
   },
   {
@@ -13246,7 +13801,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 367,
+   "order": 394,
    "prerequisites": []
   },
   {
@@ -13266,7 +13821,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 368,
+   "order": 395,
    "prerequisites": []
   },
   {
@@ -13287,7 +13842,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 369,
+   "order": 396,
    "prerequisites": []
   },
   {
@@ -13309,7 +13864,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 370,
+   "order": 397,
    "prerequisites": []
   },
   {
@@ -13330,7 +13885,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 371,
+   "order": 398,
    "prerequisites": []
   },
   {
@@ -13350,7 +13905,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 372,
+   "order": 399,
    "prerequisites": []
   },
   {
@@ -13370,7 +13925,27 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 373,
+   "order": 400,
+   "prerequisites": []
+  },
+  {
+   "id": "3:what-the-picture-adds",
+   "grade": "3",
+   "subject": "literacy",
+   "strand": "Reading: Literature",
+   "skill": "Tell what a story illustration adds to the words: the setting, how a character looks or feels, and the mood",
+   "code": "RL.3.7",
+   "types": [
+    "G3-830"
+   ],
+   "families": [
+    "reading-comprehension"
+   ],
+   "activities": [],
+   "planned": [],
+   "verdict": "gap",
+   "extra": true,
+   "order": 401,
    "prerequisites": []
   },
   {
@@ -13391,7 +13966,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 374,
+   "order": 402,
    "prerequisites": []
   },
   {
@@ -13411,7 +13986,7 @@
    "planned": [],
    "verdict": "gap",
    "extra": true,
-   "order": 375,
+   "order": 403,
    "prerequisites": []
   },
   {

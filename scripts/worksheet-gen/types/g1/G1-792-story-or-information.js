@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-792", slug: "story-or-information", mode: "gkinds", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Story or Information? Tell the Difference", instruction: "Is it a story, or does it give information? What tells you? Check." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-792'));

@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Why Workers Specialize", instruction: "Find how many each way makes in an hour. Circle the way that makes more. Write why." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-792'));

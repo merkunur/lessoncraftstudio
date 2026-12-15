@@ -2658,8 +2658,8 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:naming-and-action-words",
-     "type": "K-658"
+     "point": "K:word-sentence-tracing",
+     "type": "K-289"
     },
     {
      "key": "phonics",
@@ -3127,6 +3127,122 @@
      "minutes": 10,
      "point": "K:hot-cold-places",
      "type": "K-724"
+    }
+   ]
+  },
+  {
+   "id": "k-week-29",
+   "slug": "kindergarten-sub-plans-week-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "title": "Kindergarten Sub Plans: Week 29",
+   "metaTitle": "Kindergarten Emergency Sub Plans: Week 29",
+   "metaDescription": "No-prep emergency sub plans for week 29 of kindergarten: 8 review blocks in letters and sounds, writing, and math, with a script for the guest teacher.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:naming-and-action-words",
+     "type": "K-658"
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-022"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210"
+    }
+   ]
+  },
+  {
+   "id": "k-week-30",
+   "slug": "kindergarten-sub-plans-week-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "title": "Kindergarten Sub Plans: Week 30",
+   "metaTitle": "Kindergarten Emergency Sub Plans: Week 30",
+   "metaDescription": "No-prep emergency sub plans for week 30 of kindergarten: 7 review blocks in reading, writing, and math, with a script for the guest teacher.",
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:days-of-week",
+     "type": "K-337"
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:singular-plural",
+     "type": "K-302"
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:all-about-me-personal",
+     "type": "K-342"
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-009"
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020"
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069"
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202"
     }
    ]
   },
@@ -4749,8 +4865,8 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:syllables-split",
-     "type": "G1-305"
+     "point": "1:synonyms",
+     "type": "G1-395"
     },
     {
      "key": "writing",
@@ -6755,8 +6871,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:draft-an-opinion",
-     "type": "G2-559"
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
     },
     {
      "key": "math",
@@ -6822,8 +6938,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:friendly-letter",
-     "type": "G2-561"
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572"
     },
     {
      "key": "math",
@@ -7486,8 +7602,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:story-evidence",
-     "type": "G3-502"
+     "point": "2:character-challenge",
+     "type": "G2-527"
     },
     {
      "key": "phonics",
@@ -7689,8 +7805,8 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:answer-with-evidence",
-     "type": "G3-495"
+     "point": "3:story-evidence",
+     "type": "G3-502"
     },
     {
      "key": "phonics",
@@ -7903,8 +8019,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549"
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572"
     },
     {
      "key": "math",
@@ -7970,8 +8086,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-550"
+     "point": "2:describe-a-picture",
+     "type": "G2-299"
     },
     {
      "key": "math",
@@ -8098,8 +8214,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:plural-nouns",
-     "type": "G3-532"
+     "point": "3:closed-open-syllables",
+     "type": "G3-513"
     },
     {
      "key": "writing",
@@ -8443,8 +8559,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-520"
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549"
     },
     {
      "key": "math",
@@ -8575,8 +8691,8 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:possessive-nouns",
-     "type": "G3-527"
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-517"
     },
     {
      "key": "writing",
@@ -8648,8 +8764,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565"
+     "point": "3:linking-words",
+     "type": "G3-550"
     },
     {
      "key": "math",
@@ -8715,8 +8831,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-568"
+     "point": "3:joining-words",
+     "type": "G3-520"
     },
     {
      "key": "math",
@@ -8785,8 +8901,8 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:dialogue-and-description",
-     "type": "G3-566"
+     "point": "3:plan-a-story",
+     "type": "G3-565"
     },
     {
      "key": "math",

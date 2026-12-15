@@ -210,7 +210,7 @@ const CLIMATES = [
 // G3-798 people and groups who made a change (real; never drawn)
 const CHANGEMAKERS = [
   { id: 'barton', name: 'Clara Barton', text: ['Clara Barton was a nurse.', 'In 1881 she started the American Red Cross.', 'It still helps people after fires, floods and storms.'] },
-  { id: 'wright', name: 'the Wright brothers', text: ['Orville and Wilbur Wright fixed and built bicycles.', 'In 1903 they flew the first airplane with an engine.', 'The flight lasted 12 seconds.'] },
+  { id: 'wright', name: 'the Wright brothers', text: ['Orville and Wilbur Wright fixed and built bicycles.', 'In 1903 they made the first successful flight in an airplane with an engine.', 'The flight lasted 12 seconds.'] },
   { id: 'railroad', name: 'the railroad workers', text: ['Thousands of workers, many from China and Ireland, built a railroad across the country.', 'They finished it in 1869.', 'A trip across the country now took days, not months.'] },
   { id: 'vote', name: 'the women who worked for the vote', text: ['For more than 70 years, women worked for the right to vote.', 'They marched, gave speeches and wrote letters.', 'In 1920 the 19th Amendment protected women’s right to vote.'] },
 ];

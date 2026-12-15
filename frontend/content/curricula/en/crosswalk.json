@@ -4199,6 +4199,16 @@
    ],
    "by": "review"
   },
+  "2:answer-in-a-complete-sentence": {
+   "rows": [
+    {
+     "id": "SL.2.6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:read-and-answer": {
    "rows": [
     {
@@ -4236,6 +4246,16 @@
   "2:partner-reading": {
    "none": "the point names no standard of these documents (\"READINESS:partner-reading\")",
    "by": "code"
+  },
+  "2:repeated-reading": {
+   "rows": [
+    {
+     "id": "RF.2.4.b",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:word-classes": {
    "rows": [
@@ -4276,6 +4296,16 @@
    ],
    "by": "review"
   },
+  "2:collective-nouns": {
+   "rows": [
+    {
+     "id": "L.2.1.a",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:spelling-rules": {
    "rows": [
     {
@@ -4287,6 +4317,16 @@
      "id": "L.3.2.f",
      "rel": "prepares",
      "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "2:check-spelling-in-a-dictionary": {
+   "rows": [
+    {
+     "id": "L.2.2.e",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -4345,6 +4385,16 @@
    ],
    "by": "code"
   },
+  "2:dictionary-and-glossary-meanings": {
+   "rows": [
+    {
+     "id": "L.2.4.e",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:words-in-real-life": {
    "rows": [
     {
@@ -4398,6 +4448,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:reflexive-pronouns": {
+   "rows": [
+    {
+     "id": "L.2.1.c",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:bossy-r-ar-or": {
    "rows": [
@@ -4533,6 +4593,16 @@
    ],
    "by": "code"
   },
+  "2:what-the-picture-tells": {
+   "rows": [
+    {
+     "id": "RL.2.7",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:describe-a-picture": {
    "rows": [
     {
@@ -4593,6 +4663,16 @@
    ],
    "by": "review"
   },
+  "2:wh-questions-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.2.1",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:main-topic-paragraphs": {
    "rows": [
     {
@@ -4603,6 +4683,16 @@
    ],
    "by": "code"
   },
+  "2:authors-purpose": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:text-features": {
    "rows": [
     {
@@ -4612,6 +4702,16 @@
     }
    ],
    "by": "code"
+  },
+  "2:bold-words-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:diagram-and-text": {
    "rows": [
@@ -4633,6 +4733,16 @@
    ],
    "by": "code"
   },
+  "2:reasons-support-a-point": {
+   "rows": [
+    {
+     "id": "RI.2.8",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:write-an-instruction": {
    "none": "the point names no standard of these documents (\"READINESS:write-an-instruction\")",
    "by": "code"
@@ -4648,6 +4758,16 @@
      "id": "RI.1.9",
      "rel": "prepares",
      "grade": "1"
+    }
+   ],
+   "by": "review"
+  },
+  "2:two-texts-important-points": {
+   "rows": [
+    {
+     "id": "RI.2.9",
+     "rel": "teaches",
+     "grade": "2"
     }
    ],
    "by": "review"
@@ -4676,8 +4796,14 @@
    "by": "code"
   },
   "2:listen-and-comment": {
-   "none": "the point names no standard of these documents (\"READINESS:listen-and-comment\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.2.3",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:give-oral-instructions": {
    "none": "the point names no standard of these documents (\"READINESS:give-oral-instructions\")",
@@ -4779,6 +4905,16 @@
    "none": "the point names no standard of these documents (\"READINESS:poem-parts\")",
    "by": "code"
   },
+  "2:rhyme-repeat-and-beat": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
   "2:build-on-others-talk": {
    "rows": [
     {
@@ -4805,16 +4941,28 @@
    "by": "review"
   },
   "2:ask-to-clarify": {
-   "none": "the point names no standard of these documents (\"READINESS:ask-to-clarify\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.2.1.c",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:listen-with-a-purpose": {
    "none": "the point names no standard of these documents (\"READINESS:listen-with-a-purpose\")",
    "by": "code"
   },
   "2:discussion-roles": {
-   "none": "the point names no standard of these documents (\"READINESS:discussion-roles\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.2.1.a",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:voice-and-effect": {
    "none": "the point names no standard of these documents (\"READINESS:voice-and-effect\")",
@@ -4823,6 +4971,16 @@
   "2:polite-requests": {
    "none": "the point names no standard of these documents (\"READINESS:polite-requests\")",
    "by": "code"
+  },
+  "2:formal-and-informal-english": {
+   "rows": [
+    {
+     "id": "L.2.3.a",
+     "rel": "teaches",
+     "grade": "2"
+    }
+   ],
+   "by": "review"
   },
   "2:plan-an-opinion": {
    "rows": [
@@ -4917,9 +5075,29 @@
    ],
    "by": "code"
   },
+  "3:reread-to-self-correct": {
+   "rows": [
+    {
+     "id": "RF.3.4.c",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:spell-common-words": {
    "none": "the point names no standard of these documents (\"READINESS:spell-common-words\")",
    "by": "code"
+  },
+  "3:adding-endings-spelling": {
+   "rows": [
+    {
+     "id": "L.3.2.f",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:words-that-sound-alike": {
    "none": "the point names no standard of these documents (\"READINESS:words-that-sound-alike\")",
@@ -4935,6 +5113,26 @@
      "id": "L.2.5.b",
      "rel": "teaches",
      "grade": "2"
+    }
+   ],
+   "by": "review"
+  },
+  "3:words-for-real-people": {
+   "rows": [
+    {
+     "id": "L.3.5.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:shades-of-certainty": {
+   "rows": [
+    {
+     "id": "L.3.5.c",
+     "rel": "teaches",
+     "grade": "3"
     }
    ],
    "by": "review"
@@ -4974,6 +5172,16 @@
     {
      "id": "L.3.4.c",
      "rel": "extends",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
+  "3:root-clue-to-new-word": {
+   "rows": [
+    {
+     "id": "L.3.4.c",
+     "rel": "teaches",
      "grade": "3"
     }
    ],
@@ -5084,6 +5292,16 @@
    ],
    "by": "code"
   },
+  "3:discussion-rules": {
+   "rows": [
+    {
+     "id": "SL.3.1.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:class-council": {
    "none": "the point names no standard of these documents (\"READINESS:class-council\")",
    "by": "code"
@@ -5093,8 +5311,14 @@
    "by": "code"
   },
   "3:discussion-stay-on-topic": {
-   "none": "the point names no standard of these documents (\"READINESS:discussion-stay-on-topic\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.3.1.c",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:opinion-and-reason-in-talk": {
    "rows": [
@@ -5110,6 +5334,16 @@
    "none": "the point names no standard of these documents (\"READINESS:ask-and-summarize\")",
    "by": "code"
   },
+  "3:listen-for-main-idea": {
+   "rows": [
+    {
+     "id": "SL.3.2",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:give-and-follow-directions": {
    "none": "the point names no standard of these documents (\"READINESS:give-and-follow-directions\")",
    "by": "code"
@@ -5119,8 +5353,14 @@
    "by": "code"
   },
   "3:short-talk": {
-   "none": "the point names no standard of these documents (\"READINESS:short-talk\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:feedback-on-a-talk": {
    "none": "the point names no standard of these documents (\"READINESS:feedback-on-a-talk\")",
@@ -5131,8 +5371,14 @@
    "by": "code"
   },
   "3:interview": {
-   "none": "the point names no standard of these documents (\"READINESS:interview\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "SL.3.3",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:answer-with-evidence": {
    "rows": [
@@ -5172,6 +5418,16 @@
    ],
    "by": "code"
   },
+  "3:domain-words-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:search-words": {
    "none": "the point names no standard of these documents (\"READINESS:search-words\")",
    "by": "code"
@@ -5196,6 +5452,16 @@
    ],
    "by": "code"
   },
+  "3:how-sentences-connect": {
+   "rows": [
+    {
+     "id": "RI.3.8",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:text-purposes": {
    "none": "the point names no standard of these documents (\"READINESS:text-purposes\")",
    "by": "code"
@@ -5203,6 +5469,16 @@
   "3:who-wrote-it-and-why": {
    "none": "the point names no standard of these documents (\"READINESS:who-wrote-it-and-why\")",
    "by": "code"
+  },
+  "3:author-view-and-my-view": {
+   "rows": [
+    {
+     "id": "RI.3.6",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:information-sources": {
    "none": "the point names no standard of these documents (\"READINESS:information-sources\")",
@@ -5264,8 +5540,14 @@
    "by": "code"
   },
   "3:abstract-nouns": {
-   "none": "the point names no standard of these documents (\"READINESS:abstract-nouns\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "L.3.1.c",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:plural-nouns": {
    "rows": [
@@ -5405,6 +5687,16 @@
    ],
    "by": "code"
   },
+  "3:complete-sentences-with-detail": {
+   "rows": [
+    {
+     "id": "SL.3.6",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:comparing-adjectives-adverbs": {
    "rows": [
     {
@@ -5446,6 +5738,16 @@
   "3:commas-in-lists": {
    "none": "the point names no standard of these documents (\"READINESS:commas-in-lists\")",
    "by": "code"
+  },
+  "3:commas-in-addresses": {
+   "rows": [
+    {
+     "id": "L.3.2.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:story-arc": {
    "none": "the point names no standard of these documents (\"READINESS:story-arc\")",
@@ -5503,6 +5805,16 @@
    "none": "the point names no standard of these documents (\"READINESS:write-story-from-plan\")",
    "by": "code"
   },
+  "3:story-endings": {
+   "rows": [
+    {
+     "id": "W.3.3.d",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
+  },
   "3:write-a-fairy-tale": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-fairy-tale\")",
    "by": "code"
@@ -5544,8 +5856,14 @@
    "by": "code"
   },
   "3:write-for-a-reader": {
-   "none": "the point names no standard of these documents (\"READINESS:write-for-a-reader\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "W.3.4",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:write-a-letter-or-invitation": {
    "none": "the point names no standard of these documents (\"READINESS:write-a-letter-or-invitation\")",
@@ -5568,8 +5886,14 @@
    "by": "code"
   },
   "3:spoken-and-written": {
-   "none": "the point names no standard of these documents (\"READINESS:spoken-and-written\")",
-   "by": "code"
+   "rows": [
+    {
+     "id": "L.3.3.b",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:chapters-scenes-stanzas": {
    "rows": [
@@ -5653,6 +5977,16 @@
   "3:comics-and-picture-books": {
    "none": "the point names no standard of these documents (\"READINESS:comics-and-picture-books\")",
    "by": "code"
+  },
+  "3:what-the-picture-adds": {
+   "rows": [
+    {
+     "id": "RL.3.7",
+     "rel": "teaches",
+     "grade": "3"
+    }
+   ],
+   "by": "review"
   },
   "3:two-texts-one-topic": {
    "rows": [

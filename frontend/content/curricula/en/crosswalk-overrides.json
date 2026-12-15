@@ -4629,6 +4629,376 @@
    ],
    "why": "K-761 and K-735 find the children who listen, wait their turn and stay on the topic, and keep the class talk rules in a talking circle: following agreed-upon rules for discussions (SL.K.1.a).",
    "review": "curr-en T2 2026-12-14"
+  },
+  "2:collective-nouns": {
+   "rows": [
+    {
+     "id": "L.2.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Circling or writing a school of fish, a herd of elephants or a band of musicians and writing a sentence with a group word uses collective nouns (L.2.1.a).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:reflexive-pronouns": {
+   "rows": [
+    {
+     "id": "L.2.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding who each sentence is about and choosing himself, ourselves or themselves to point back to it uses reflexive pronouns (L.2.1.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:formal-and-informal-english": {
+   "rows": [
+    {
+     "id": "L.2.3.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Sorting sentences into friend talk and letter English for the principal and rewriting \"Guess what? We won!\" for a letter compares formal and informal uses of English (L.2.3.a).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:repeated-reading": {
+   "rows": [
+    {
+     "id": "RF.2.4.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Reading one Grade 2 passage aloud three times to a partner, recording the words read in a minute and checking smooth reading and expression reads grade-level text orally with accuracy, appropriate rate and expression on successive readings (RF.2.4.b).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:wh-questions-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.2.1",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Answering who, what, where, when, why and how questions about a short informational text and underlining the sentence that gives each answer asks and answers such questions to demonstrate understanding of key details (RI.2.1).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:bold-words-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Working out habitat, sprout or evaporates from the sentences around each bold word and then checking the glossary determines the meaning of words and phrases in a text relevant to a Grade 2 topic (RI.2.4).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:authors-purpose": {
+   "rows": [
+    {
+     "id": "RI.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking whether each short text answers a question, explains how or describes, and saying what the author wants to do, identifies the main purpose of a text, including what the author wants to answer, explain or describe (RI.2.6).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:reasons-support-a-point": {
+   "rows": [
+    {
+     "id": "RI.2.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Testing each sentence with \"because\", drawing an arrow from each reason to the author's point and crossing out what is not a reason describes how reasons support specific points the author makes (RI.2.8).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:rhyme-repeat-and-beat": {
+   "rows": [
+    {
+     "id": "RL.2.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Clapping the beat, finding the rhymes, the repeated line and the words that start with the same sound, and telling what the repeated line adds describes how words and phrases supply rhythm and meaning in a poem or song (RL.2.4).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:what-the-picture-tells": {
+   "rows": [
+    {
+     "id": "RL.2.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what the picture shows that the words do not say (what the character rides or wears, where the character is) uses information from the illustrations and words to understand characters, setting and plot (RL.2.7).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:answer-in-a-complete-sentence": {
+   "rows": [
+    {
+     "id": "SL.2.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing and writing complete-sentence answers that give the detail asked for (Where did you go? I went to the lake with my aunt.) produces complete sentences when appropriate to task and situation in order to provide requested detail or clarification (SL.2.6).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:two-texts-important-points": {
+   "rows": [
+    {
+     "id": "RI.2.9",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the most important point of each of two texts on one topic and sorting the facts into Text 1, both or Text 2 compares and contrasts the most important points presented by two texts on the same topic (RI.2.9).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:check-spelling-in-a-dictionary": {
+   "rows": [
+    {
+     "id": "L.2.2.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding each misspelled word of a draft on a beginning dictionary page by its first sounds and the guide words and writing it correctly consults reference materials, including beginning dictionaries, to check and correct spellings (L.2.2.e).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:dictionary-and-glossary-meanings": {
+   "rows": [
+    {
+     "id": "L.2.4.e",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding bat, light or wave in a beginning dictionary, choosing the numbered meaning that fits the sentence and checking a word in a book's glossary uses glossaries and beginning dictionaries to determine or clarify the meaning of words (L.2.4.e).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:commas-in-addresses": {
+   "rows": [
+    {
+     "id": "L.3.2.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking and writing city lines such as Tulsa, Oklahoma 74103 and sentences such as \"Grandma lives at 7 Pine Road, Boise, Idaho.\" uses commas in addresses (L.3.2.b).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:words-for-real-people": {
+   "rows": [
+    {
+     "id": "L.3.5.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing friendly, helpful, patient or generous for what each person does and writing about a real person who is like that identifies real-life connections between words and their use (L.3.5.b).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:shades-of-certainty": {
+   "rows": [
+    {
+     "id": "L.3.5.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Ordering knew, believed, suspected, guessed and wondered from most to least sure and choosing the word the clue in each sentence fits distinguishes shades of meaning among related words that describe states of mind or degrees of certainty (L.3.5.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:reread-to-self-correct": {
+   "rows": [
+    {
+     "id": "RF.3.4.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the word that does not make sense (horse for house), rereading and writing the word that does uses context to confirm or self-correct word recognition and understanding, rereading as necessary (RF.3.4.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:domain-words-in-a-text": {
+   "rows": [
+    {
+     "id": "RI.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Working out tadpole, photosynthesis or estimate from the text, checking the glossary and sorting each into a subject word or a word for any subject determines the meaning of general academic and domain-specific words in a text relevant to a Grade 3 topic (RI.3.4).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:author-view-and-my-view": {
+   "rows": [
+    {
+     "id": "RI.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding what the author thinks (good zoos help animals), sorting it from the facts and then writing what I think and why distinguishes one's own point of view from that of the author of a text (RI.3.6).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:how-sentences-connect": {
+   "rows": [
+    {
+     "id": "RI.3.8",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking whether each pair of sentences, and two paragraphs, compare, tell cause and effect or tell an order, and circling the signal word, describes the logical connection between particular sentences and paragraphs in a text (RI.3.8).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:what-the-picture-adds": {
+   "rows": [
+    {
+     "id": "RL.3.7",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking what each picture adds to the words (how happy a character is, a fall tree, a storm) and how it makes the page feel explains how aspects of a story's illustrations contribute to what is conveyed by the words, creating mood and emphasizing character or setting (RL.3.7).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:discussion-rules": {
+   "rows": [
+    {
+     "id": "SL.3.1.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Judging which students follow the rules, keeping an observer's tally and checking one's own turns in a story discussion follows agreed-upon rules for discussions: gaining the floor in respectful ways, listening with care, speaking one at a time (SL.3.1.b).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:listen-for-main-idea": {
+   "rows": [
+    {
+     "id": "SL.3.2",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Listening to a text read aloud (or reading a bar chart), choosing the main idea and checking which details were really given determines the main ideas and supporting details of a text read aloud or information presented visually and quantitatively (SL.3.2).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:complete-sentences-with-detail": {
+   "rows": [
+    {
+     "id": "SL.3.6",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Choosing and writing complete-sentence answers that give the detail a classmate asked for (When does the chess club meet?) speaks in complete sentences when appropriate to task and situation in order to provide requested detail or clarification (SL.3.6).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:story-endings": {
+   "rows": [
+    {
+     "id": "W.3.3.d",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Checking which ending solves the problem and shows the character's feeling, and writing such an ending for a story that has none, provides a sense of closure (W.3.3.d).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:adding-endings-spelling": {
+   "rows": [
+    {
+     "id": "L.3.2.f",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Naming the rule of each word (double, drop the e, change y to i, just add) and adding endings to base words in sentences uses spelling patterns and generalizations, ending rules, in writing words (L.3.2.f).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:root-clue-to-new-word": {
+   "rows": [
+    {
+     "id": "L.3.4.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "Finding the known root inside bakery, dishonest or signature and choosing or writing the meaning it points to uses a known root word as a clue to the meaning of an unknown word with the same root (L.3.4.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:discussion-roles": {
+   "rows": [
+    {
+     "id": "SL.2.1.a",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-770 and G2-657 give the group role cards and the rules (gain the floor, listen with care, one at a time, stay on the topic), judge which children keep them and keep a tally during the talk: following agreed-upon rules for discussions (SL.2.1.a).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:ask-to-clarify": {
+   "rows": [
+    {
+     "id": "SL.2.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-771 and G2-655 find what was not understood (too soft, an unknown word, which one, where) and ask the question that clears it up: asking for clarification and further explanation as needed about the topics under discussion (SL.2.1.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "2:listen-and-comment": {
+   "rows": [
+    {
+     "id": "SL.2.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G2-772 and G2-731 listen to a classmate's talk, note a fact and what was done well, and ask a question that asks for more: asking and answering questions about what a speaker says to gather additional information or deepen understanding (SL.2.3).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:abstract-nouns": {
+   "rows": [
+    {
+     "id": "L.3.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-821 and G3-658 sort nouns into things one can touch and ideas or feelings, form abstract nouns (kindness, childhood, freedom) and use them in sentences: using abstract nouns (L.3.1.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:spoken-and-written": {
+   "rows": [
+    {
+     "id": "L.3.3.b",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-823 and G3-707 tell spoken forms (gonna, 'cause, you know, stuff) from written standard English and rewrite spoken sentences for a report: recognizing and observing differences between the conventions of spoken and written standard English (L.3.3.b).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:discussion-stay-on-topic": {
+   "rows": [
+    {
+     "id": "SL.3.1.c",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-832 and G3-693 sort turns of a story discussion into checking questions, linked comments and off-topic talk and use talk starters (Do you mean ...? I agree with ... because ...): asking questions to check understanding, staying on topic and linking comments to the remarks of others (SL.3.1.c).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:interview": {
+   "rows": [
+    {
+     "id": "SL.3.3",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-834 and G3-683 plan open questions for a guest speaker, take keyword notes of the answers and ask a follow-up for more detail: asking and answering questions about information from a speaker, offering appropriate elaboration and detail (SL.3.3).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:short-talk": {
+   "rows": [
+    {
+     "id": "SL.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-835, G3-681 and G3-776 plan a short report or an experience on keyword cards with facts that belong and a detail, then give it and check a clear voice and an understandable pace: reporting on a topic or recounting an experience with appropriate facts and descriptive details, speaking clearly at an understandable pace (SL.3.4).",
+   "review": "curr-en T3 2026-12-15"
+  },
+  "3:write-for-a-reader": {
+   "rows": [
+    {
+     "id": "W.3.4",
+     "rel": "teaches"
+    }
+   ],
+   "why": "G3-838, G3-704 and G3-784 write about one event for different readers, sorting what belongs in a newspaper report and in a letter to a friend and putting the report in order: producing writing in which the development and organization are appropriate to task and purpose (W.3.4).",
+   "review": "curr-en T3 2026-12-15"
   }
  }
 }

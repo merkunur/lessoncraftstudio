@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-753", slug: "word-parts-one-or-more-not-without", mode: "kparts", exerciseType: "word-building",
   i18n: { en: { title: "Word Parts: One or More? (-s, un-, -less)", instruction: "Listen to each word. Look at the part in red: -s (more than one), un- (not), -less (without). Circle the picture that shows the word." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-753'));

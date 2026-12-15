@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Measure Area With Unit Squares", instruction: "Find the unit square. Count the unit squares to find each area. Circle the rectangle covered with no gaps and no overlaps." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-785'));

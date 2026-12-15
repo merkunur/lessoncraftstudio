@@ -6,3 +6,4 @@ module.exports = makeT1Type({
   difficulty: { 1: {}, 2: {}, 3: {} },
   i18n: { en: { title: "Benefits and Costs of a Choice", instruction: "Read the choice. For each card, circle what it is: a benefit or a cost of one choice." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G3-790'));

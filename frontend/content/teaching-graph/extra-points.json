@@ -4524,6 +4524,202 @@
    "strand": "Writing",
    "code": "W.1.8",
    "skill": "Find the answer to a question on a fact card and write it"
+  },
+  {
+   "tp": "2:collective-nouns",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.a",
+   "skill": "Choose the group word that names a group as one (a flock of birds, a herd of cows, a team of players) and use one in a sentence"
+  },
+  {
+   "tp": "2:reflexive-pronouns",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.1.c",
+   "skill": "Find who a sentence is about and choose myself, yourself, himself, herself, itself, ourselves or themselves"
+  },
+  {
+   "tp": "2:formal-and-informal-english",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.3.a",
+   "skill": "Tell friend talk (hey, gonna, super) from letter English (Dear, please, complete sentences) and rewrite an informal sentence formally"
+  },
+  {
+   "tp": "2:repeated-reading",
+   "grade": "2",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.2.4.b",
+   "skill": "Read the same Grade 2 text aloud three times, record the words read in a minute, and sound smoother and more expressive each time"
+  },
+  {
+   "tp": "2:wh-questions-in-a-text",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.1",
+   "skill": "Answer who, what, where, when, why and how questions about an informational text and show the sentence that gives each answer"
+  },
+  {
+   "tp": "2:bold-words-in-a-text",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.4",
+   "skill": "Work out what the bold science words of a text mean from the sentences around them, then check in the glossary"
+  },
+  {
+   "tp": "2:authors-purpose",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.6",
+   "skill": "Tell whether the author of a short text wants to answer a question, explain how, or describe"
+  },
+  {
+   "tp": "2:reasons-support-a-point",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.8",
+   "skill": "Find the author's point, test each sentence with because, and draw an arrow from each reason to the point"
+  },
+  {
+   "tp": "2:rhyme-repeat-and-beat",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RL.2.4",
+   "skill": "Clap the beat of a poem and find its rhymes, its repeated line and the words that start with the same sound, and tell what the repeated line adds"
+  },
+  {
+   "tp": "2:what-the-picture-tells",
+   "grade": "2",
+   "strand": "Reading: Literature",
+   "code": "RL.2.7",
+   "skill": "Tell what the picture of a story page shows about the character, the setting or the plot that the words do not say"
+  },
+  {
+   "tp": "2:answer-in-a-complete-sentence",
+   "grade": "2",
+   "strand": "Language",
+   "code": "SL.2.6",
+   "skill": "Answer a question in a complete sentence that gives the detail that was asked for"
+  },
+  {
+   "tp": "2:two-texts-important-points",
+   "grade": "2",
+   "strand": "Reading: Informational Text",
+   "code": "RI.2.9",
+   "skill": "Find the most important point of each of two texts on one topic and sort their facts: both texts, only the first, only the second"
+  },
+  {
+   "tp": "2:check-spelling-in-a-dictionary",
+   "grade": "2",
+   "strand": "Language",
+   "code": "L.2.2.e",
+   "skill": "Find a misspelled word of a draft in a beginning dictionary by ABC order and guide words and write it correctly"
+  },
+  {
+   "tp": "2:dictionary-and-glossary-meanings",
+   "grade": "2",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.2.4.e",
+   "skill": "Find a word in a beginning dictionary or a glossary and choose the numbered meaning that fits the sentence"
+  },
+  {
+   "tp": "3:commas-in-addresses",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2.b",
+   "skill": "Put the comma between the city and the state of an address (none before the ZIP code), and after the street and the city in a sentence"
+  },
+  {
+   "tp": "3:words-for-real-people",
+   "grade": "3",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.3.5.b",
+   "skill": "Choose the word that tells what a person is like from what the person does (friendly, helpful, patient, honest) and write about a real person"
+  },
+  {
+   "tp": "3:shades-of-certainty",
+   "grade": "3",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.3.5.c",
+   "skill": "Order knew, believed, suspected, guessed and wondered from most to least sure and choose the one that fits the clue in a sentence"
+  },
+  {
+   "tp": "3:reread-to-self-correct",
+   "grade": "3",
+   "strand": "Reading: Foundational Skills",
+   "code": "RF.3.4.c",
+   "skill": "Notice a word that does not make sense, reread, and fix it with the word that looks almost the same and makes sense"
+  },
+  {
+   "tp": "3:domain-words-in-a-text",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.3.4",
+   "skill": "Work out subject words (tadpole, pollination) and words for any subject (process, estimate) from a text, and check them in the glossary"
+  },
+  {
+   "tp": "3:author-view-and-my-view",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.3.6",
+   "skill": "Find what the author of a text thinks, tell it from the facts, and write what I think and why"
+  },
+  {
+   "tp": "3:how-sentences-connect",
+   "grade": "3",
+   "strand": "Reading: Informational Text",
+   "code": "RI.3.8",
+   "skill": "Tell how sentences and paragraphs connect (compare, cause and effect, order) from their meaning and signal words"
+  },
+  {
+   "tp": "3:what-the-picture-adds",
+   "grade": "3",
+   "strand": "Reading: Literature",
+   "code": "RL.3.7",
+   "skill": "Tell what a story illustration adds to the words: the setting, how a character looks or feels, and the mood"
+  },
+  {
+   "tp": "3:discussion-rules",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "SL.3.1.b",
+   "skill": "Gain the floor with respect, listen with care and speak one at a time in a group discussion of a story, and check what I did"
+  },
+  {
+   "tp": "3:listen-for-main-idea",
+   "grade": "3",
+   "strand": "Speaking and Listening",
+   "code": "SL.3.2",
+   "skill": "Listen to a text read aloud, or read a bar chart, and tell its main idea and the details it gave"
+  },
+  {
+   "tp": "3:complete-sentences-with-detail",
+   "grade": "3",
+   "strand": "Language",
+   "code": "SL.3.6",
+   "skill": "Answer a classmate's question for detail or clarification in a complete sentence that gives exactly what was asked"
+  },
+  {
+   "tp": "3:story-endings",
+   "grade": "3",
+   "strand": "Writing",
+   "code": "W.3.3.d",
+   "skill": "Choose the story ending that solves the problem and shows how the character feels, and write such an ending"
+  },
+  {
+   "tp": "3:adding-endings-spelling",
+   "grade": "3",
+   "strand": "Language",
+   "code": "L.3.2.f",
+   "skill": "Add -ed, -ing, -er, -est and -es by the ending rules: double after a short vowel, drop the silent e, change y to i, or just add"
+  },
+  {
+   "tp": "3:root-clue-to-new-word",
+   "grade": "3",
+   "strand": "Vocabulary Acquisition and Use",
+   "code": "L.3.4.c",
+   "skill": "Find a known root inside a new word (bake in bakery, honest in dishonest) and use it to work out what the word means"
   }
  ]
 }

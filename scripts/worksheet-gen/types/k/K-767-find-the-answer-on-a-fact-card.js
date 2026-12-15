@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-767", slug: "find-the-answer-on-a-fact-card", mode: "kfind", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Find the Answer: Our Question and a Fact Card", instruction: "Circle the fact that answers our question. Draw the answer and write a label." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-767'));

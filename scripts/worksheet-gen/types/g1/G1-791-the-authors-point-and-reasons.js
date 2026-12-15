@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-791", slug: "the-authors-point-and-reasons", mode: "greasons", exerciseType: "reading-comprehension",
   i18n: { en: { title: "The Author's Point and Reasons", instruction: "Check the author's point. Then check each sentence that is a reason for it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-791'));

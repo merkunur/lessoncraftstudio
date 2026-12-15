@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-787", slug: "how-are-they-connected-because-so", mode: "connect", exerciseType: "reading-comprehension",
   i18n: { en: { title: "How Are They Connected? Because and So", instruction: "Read the text. Check the ending that tells the connection. Then write one." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-787'));

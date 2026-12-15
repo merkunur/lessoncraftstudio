@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-801", slug: "research-card-find-the-answer", mode: "research", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Research Card: Find the Answer to a Question", instruction: "Find the fact that answers the question. Write the answer. Then write a new question of your own." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-801'));

@@ -206,6 +206,48 @@
     "toucan"
    ]
   },
+  "all-about-me-k342-5": {
+   "pictures": [
+    "ant",
+    "butterfly",
+    "caterpillar",
+    "cereal",
+    "croissant",
+    "dolphin",
+    "dragonfly",
+    "jellyfish",
+    "juice",
+    "ladybug",
+    "muffin",
+    "octopus",
+    "pancake",
+    "sausage",
+    "seal",
+    "shark",
+    "whale",
+    "worm"
+   ],
+   "words": [
+    "ant",
+    "butterfly",
+    "caterpillar",
+    "cereal",
+    "croissant",
+    "dolphin",
+    "dragonfly",
+    "jellyfish",
+    "juice",
+    "ladybug",
+    "muffin",
+    "octopus",
+    "pancake",
+    "sausage",
+    "seal",
+    "shark",
+    "whale",
+    "worm"
+   ]
+  },
   "all-about-me-k344": {
    "pictures": [
     "face"
@@ -1967,27 +2009,6 @@
     "ovens"
    ]
   },
-  "capitals-punctuation-g3527": {
-   "pictures": [],
-   "words": [
-    "barn",
-    "bed",
-    "bee",
-    "bees",
-    "birds",
-    "carrots",
-    "coach",
-    "cow",
-    "cows",
-    "dog",
-    "dogs",
-    "ducks",
-    "knee",
-    "nest",
-    "rabbits",
-    "stove"
-   ]
-  },
   "capitals-punctuation-g3566": {
    "pictures": [],
    "words": [
@@ -1996,13 +2017,6 @@
     "marker",
     "speaker",
     "swings"
-   ]
-  },
-  "capitals-punctuation-g3566-2": {
-   "pictures": [],
-   "words": [
-    "bat",
-    "speaker"
    ]
   },
   "capitals-punctuation-k656": {
@@ -2245,6 +2259,14 @@
    ],
    "words": []
   },
+  "comparing-groups-vehicles-k009": {
+   "pictures": [
+    "airplane",
+    "ferry",
+    "van"
+   ],
+   "words": []
+  },
   "comparing-numbers-k606": {
    "pictures": [],
    "words": []
@@ -2452,6 +2474,15 @@
    ],
    "words": []
   },
+  "counting-pictures-birds-bw-2-k640-3": {
+   "pictures": [
+    "flamingo",
+    "goose",
+    "ostrich",
+    "rooster"
+   ],
+   "words": []
+  },
   "counting-pictures-camping-k445-2": {
    "pictures": [
     "binoculars",
@@ -2560,6 +2591,12 @@
    "words": []
   },
   "days-and-months-k337": {
+   "pictures": [],
+   "words": [
+    "ladder"
+   ]
+  },
+  "days-and-months-k337-2": {
    "pictures": [],
    "words": [
     "ladder"
@@ -10341,6 +10378,19 @@
     "milk"
    ]
   },
+  "maze-puzzles-k406-7": {
+   "pictures": [
+    "hat",
+    "penguin",
+    "sled",
+    "snowflake",
+    "snowman"
+   ],
+   "words": [
+    "penguin",
+    "snowman"
+   ]
+  },
   "maze-puzzles-k407": {
    "pictures": [
     "boat",
@@ -11718,6 +11768,10 @@
    "pictures": [],
    "words": []
   },
+  "number-charts-k022-2": {
+   "pictures": [],
+   "words": []
+  },
   "number-charts-kitchen-bw-g2207-2": {
    "pictures": [
     "teapot"
@@ -11767,6 +11821,12 @@
    "words": []
   },
   "number-charts-vehicles-k019": {
+   "pictures": [
+    "bulldozer"
+   ],
+   "words": []
+  },
+  "number-charts-vehicles-k020": {
    "pictures": [
     "bulldozer"
    ],
@@ -12708,6 +12768,34 @@
     "jam"
    ]
   },
+  "picture-writing-accessories-g2299-3": {
+   "pictures": [
+    "beanie",
+    "handbag",
+    "medal",
+    "wand"
+   ],
+   "words": [
+    "beanie",
+    "handbag",
+    "medal",
+    "wand"
+   ]
+  },
+  "picture-writing-animals-g2299": {
+   "pictures": [
+    "bat",
+    "fish",
+    "panda",
+    "rabbit"
+   ],
+   "words": [
+    "bat",
+    "fish",
+    "panda",
+    "rabbit"
+   ]
+  },
   "picture-writing-at-the-supermarket-g2278-101": {
    "pictures": [
     "bag",
@@ -12869,6 +12957,17 @@
     "train"
    ],
    "words": []
+  },
+  "pre-writing-birds-2-k386-2": {
+   "pictures": [
+    "finch",
+    "hen",
+    "peacock",
+    "rooster"
+   ],
+   "words": [
+    "pencil"
+   ]
   },
   "pre-writing-dessert-b-w-k386": {
    "pictures": [
@@ -14391,26 +14490,6 @@
     "ties"
    ]
   },
-  "reading-comprehension-g3495-2": {
-   "pictures": [
-    "penguin"
-   ],
-   "words": [
-    "bird",
-    "birds",
-    "chick",
-    "earth",
-    "egg",
-    "eggs",
-    "father",
-    "fathers",
-    "feathers",
-    "fish",
-    "mother",
-    "penguin",
-    "penguins"
-   ]
-  },
   "reading-comprehension-g3496": {
    "pictures": [
     "horse"
@@ -15478,6 +15557,26 @@
     "sled",
     "truck",
     "vest"
+   ],
+   "words": []
+  },
+  "rhyming-words-k352-5-at": {
+   "pictures": [
+    "bread",
+    "cart",
+    "cat",
+    "chair",
+    "fan",
+    "glass",
+    "grass",
+    "hat",
+    "heart",
+    "house",
+    "lamp",
+    "moon",
+    "moose",
+    "mouse",
+    "stool"
    ],
    "words": []
   },
@@ -17608,6 +17707,19 @@
     "vegetables"
    ]
   },
+  "science-sort-k202-2": {
+   "pictures": [
+    "banana",
+    "broccoli",
+    "carrot",
+    "cherry",
+    "lettuce",
+    "pear"
+   ],
+   "words": [
+    "vegetables"
+   ]
+  },
   "science-sort-k203": {
    "pictures": [
     "broccoli",
@@ -17693,6 +17805,19 @@
     "goat",
     "monkey",
     "sheep"
+   ],
+   "words": []
+  },
+  "science-sort-k210": {
+   "pictures": [
+    "boat",
+    "bus",
+    "canoe",
+    "car",
+    "helicopter",
+    "motorcycle",
+    "rocket",
+    "submarine"
    ],
    "words": []
   },
@@ -17853,15 +17978,6 @@
     "octopuses"
    ]
   },
-  "sentence-building-g2559-2": {
-   "pictures": [],
-   "words": [
-    "play",
-    "rainbow",
-    "rainbows",
-    "rains"
-   ]
-  },
   "sentence-building-g2572": {
    "pictures": [],
    "words": [
@@ -17871,6 +17987,12 @@
   "sentence-building-g2572-2": {
    "pictures": [],
    "words": []
+  },
+  "sentence-building-g2572-3": {
+   "pictures": [],
+   "words": [
+    "paper"
+   ]
   },
   "sentence-building-g3520": {
    "pictures": [],
@@ -18068,6 +18190,14 @@
    ],
    "words": []
   },
+  "singular-plural-food-bw-3-k302-2": {
+   "pictures": [
+    "egg",
+    "glass",
+    "soda"
+   ],
+   "words": []
+  },
   "singular-plural-fruits-k287": {
    "pictures": [
     "avocado",
@@ -18100,25 +18230,6 @@
     "rock",
     "science",
     "sock"
-   ]
-  },
-  "singular-plural-g3532-2": {
-   "pictures": [],
-   "words": [
-    "bird",
-    "bunny",
-    "cat",
-    "cats",
-    "cherry",
-    "cup",
-    "desk",
-    "dress",
-    "fence",
-    "jar",
-    "peach",
-    "rock",
-    "table",
-    "window"
    ]
   },
   "singular-plural-g3533": {
@@ -19492,23 +19603,6 @@
     "sock"
    ]
   },
-  "story-sequencing-g3568-2": {
-   "pictures": [],
-   "words": [
-    "backpack",
-    "bandage",
-    "branches",
-    "bus",
-    "corn",
-    "door",
-    "knee",
-    "lantern",
-    "nurse",
-    "ray",
-    "stars",
-    "tent"
-   ]
-  },
   "story-sequencing-g3569": {
    "pictures": [],
    "words": [
@@ -19664,20 +19758,6 @@
     "truck"
    ]
   },
-  "syllable-split-around-the-house-g1305-2": {
-   "pictures": [
-    "carpet",
-    "closet",
-    "computer",
-    "lamp",
-    "pen",
-    "shovel"
-   ],
-   "words": [
-    "carpet",
-    "pen"
-   ]
-  },
   "syllable-split-g3512": {
    "pictures": [],
    "words": [
@@ -19748,6 +19828,17 @@
     "mitten",
     "robin",
     "sock"
+   ]
+  },
+  "syllable-split-g3513-3": {
+   "pictures": [],
+   "words": [
+    "bacon",
+    "bird",
+    "pencil",
+    "robot",
+    "rock",
+    "teeth"
    ]
   },
   "syllable-split-zoo-animals-g1325": {
@@ -19827,6 +19918,17 @@
     "scared",
     "tired",
     "whale"
+   ],
+   "words": []
+  },
+  "synonyms-g1395-2": {
+   "pictures": [
+    "cake",
+    "happy",
+    "muscles",
+    "sad",
+    "scared",
+    "tired"
    ],
    "words": []
   },
@@ -21110,6 +21212,20 @@
    ],
    "words": []
   },
+  "visual-discrimination-things-that-fly-k069-2": {
+   "pictures": [
+    "airplane",
+    "bat",
+    "beetle",
+    "butterfly",
+    "frisbee",
+    "grasshopper",
+    "hummingbird",
+    "kite",
+    "mosquito"
+   ],
+   "words": []
+  },
   "visual-discrimination-toys-k062": {
    "pictures": [
     "ball",
@@ -22090,6 +22206,13 @@
     "sun"
    ]
   },
+  "word-parts-g3517-3": {
+   "pictures": [],
+   "words": [
+    "eyes",
+    "sun"
+   ]
+  },
   "word-problems-accessories-g2510-2": {
    "pictures": [
     "ring",
@@ -22329,6 +22452,23 @@
     "eggplants",
     "potatoes"
    ]
+  },
+  "word-tracing-accessories-k284-103": {
+   "pictures": [
+    "crown",
+    "mask",
+    "wallet",
+    "watch"
+   ],
+   "words": []
+  },
+  "word-tracing-accessories-k289-103": {
+   "pictures": [
+    "belt",
+    "crown",
+    "glove"
+   ],
+   "words": []
   },
   "word-tracing-animals-k284": {
    "pictures": [

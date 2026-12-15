@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-754", slug: "soft-and-noisy-things-at-school", mode: "real:k", exerciseType: "picture-vocabulary",
   i18n: { en: { title: "Soft and Noisy Things at School", instruction: "Circle every soft thing. Circle every noisy thing. Then draw something soft or noisy in our classroom." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-754'));

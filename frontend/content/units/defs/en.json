@@ -2633,7 +2633,7 @@
    "title": "First Words to Read",
    "metaTitle": "First Words to Read: Kindergarten Reading Lesson Plans",
    "metaDescription": "A Kindergarten unit: 5 lessons on matching words to pictures, sight words, a first little book, one and many, and a or an, each with a teacher note.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:word-picture-match",
@@ -2764,7 +2764,7 @@
    "subject": "literacy",
    "title": "Sorting, Opposites, and Story Order",
    "metaTitle": "Sorting, Opposites, Story Order: Kindergarten Lesson Plans",
-   "metaDescription": "A three-week Kindergarten unit: 6 lessons on sorting pictures, which one does not belong, opposites, words with two meanings, and putting a story in order.",
+   "metaDescription": "A three-week Kindergarten unit: 8 lessons on sorting pictures, odd one out, opposites, two-meaning words, story order, action words, and describing things.",
    "weeks": 3,
    "lessons": [
     {
@@ -2805,6 +2805,18 @@
      "types": [
       "K-728"
      ]
+    },
+    {
+     "point": "K:real-life-word-connections",
+     "types": [
+      "K-754"
+     ]
+    },
+    {
+     "point": "K:describe-and-say-more",
+     "types": [
+      "K-764"
+     ]
     }
    ]
   },
@@ -2817,7 +2829,7 @@
    "title": "Reading Stories",
    "metaTitle": "Kindergarten Lesson Plans: Reading Stories",
    "metaDescription": "A Kindergarten read-aloud unit: 5 lessons on characters and setting, retelling in order, questions and answers, pictures and words, and comparing two stories.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "K:story-who-where",
@@ -2853,6 +2865,49 @@
    ]
   },
   {
+   "id": "k-talking-about-books",
+   "slug": "talking-about-books-kindergarten-unit",
+   "status": "live",
+   "grade": "K",
+   "subject": "literacy",
+   "title": "Talking About Books",
+   "metaTitle": "Kindergarten Lesson Plans: Talking About Books",
+   "metaDescription": "A Kindergarten read-aloud unit: 5 lessons on talk rules, partner talk, new words in a story, authors and illustrators, and storybooks, poems, and fact books.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "K:talk-rules",
+     "types": [
+      "K-761"
+     ]
+    },
+    {
+     "point": "K:keep-a-conversation-going",
+     "types": [
+      "K-762"
+     ]
+    },
+    {
+     "point": "K:new-word-in-a-story",
+     "types": [
+      "K-755"
+     ]
+    },
+    {
+     "point": "K:author-illustrator-story",
+     "types": [
+      "K-757"
+     ]
+    },
+    {
+     "point": "K:types-of-texts",
+     "types": [
+      "K-760"
+     ]
+    }
+   ]
+  },
+  {
    "id": "k-words-and-sentences",
    "slug": "words-and-sentences-kindergarten-unit",
    "status": "live",
@@ -2860,7 +2915,7 @@
    "subject": "literacy",
    "title": "Words and Sentences",
    "metaTitle": "Kindergarten Lesson Plans: Words and Sentences",
-   "metaDescription": "A Kindergarten unit on words and sentences: 5 lessons on naming and action words, place words, a capital at the start, the end mark, and longer sentences.",
+   "metaDescription": "A Kindergarten language unit: 7 lessons on naming and action words, place words, capitals, end marks, longer sentences, word parts, and asking for help.",
    "weeks": 3,
    "lessons": [
     {
@@ -2896,6 +2951,18 @@
      "types": [
       "K-657"
      ]
+    },
+    {
+     "point": "K:word-parts-s-un-less",
+     "types": [
+      "K-753"
+     ]
+    },
+    {
+     "point": "K:ask-for-help",
+     "types": [
+      "K-763"
+     ]
     }
    ]
   },
@@ -2907,8 +2974,8 @@
    "subject": "literacy",
    "title": "Reading to Learn: Fact Texts",
    "metaTitle": "Kindergarten Lesson Plans: Reading to Learn from Fact Texts",
-   "metaDescription": "A Kindergarten reading unit on short nonfiction texts in big print: 5 lessons on key details, the main topic, pictures and words, first and next, and two texts.",
-   "weeks": 3,
+   "metaDescription": "A Kindergarten unit on short fact texts: 9 lessons on key details, the main topic, pictures, order, two texts, new words, authors, reasons, and finding answers.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "K:fact-text-key-details",
@@ -2939,6 +3006,30 @@
      "types": [
       "K-649"
      ]
+    },
+    {
+     "point": "K:new-word-in-a-fact-text",
+     "types": [
+      "K-756"
+     ]
+    },
+    {
+     "point": "K:author-illustrator-fact-book",
+     "types": [
+      "K-758"
+     ]
+    },
+    {
+     "point": "K:authors-reasons",
+     "types": [
+      "K-759"
+     ]
+    },
+    {
+     "point": "K:find-the-answer",
+     "types": [
+      "K-767"
+     ]
     }
    ]
   },
@@ -2950,8 +3041,8 @@
    "subject": "literacy",
    "title": "Draw and Write: Opinions, Facts, and Stories",
    "metaTitle": "Draw and Write: Kindergarten Opinions, Facts, Stories",
-   "metaDescription": "Kindergarten writing lessons: say what you like best and why, draw and label a topic and write a fact, tell a small moment in order, and add a detail.",
-   "weeks": 2,
+   "metaDescription": "Kindergarten writing and speaking lessons: what you like best and why, a fact, a small moment, adding a detail, speaking clearly, and a class author study.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "K:opinion-favorite-why",
@@ -2980,6 +3071,18 @@
       "K-679",
       "K-680"
      ]
+    },
+    {
+     "point": "K:speak-clearly",
+     "types": [
+      "K-765"
+     ]
+    },
+    {
+     "point": "K:author-study",
+     "types": [
+      "K-766"
+     ]
     }
    ]
   },
@@ -2991,7 +3094,7 @@
    "subject": "literacy",
    "title": "Sounds and Short-Vowel Words",
    "metaTitle": "Grade 1 Lesson Plans: Sounds and Short-Vowel Words",
-   "metaDescription": "A Grade 1 unit on short-vowel words: 5 lessons on rhymes, word families, sound boxes, first, middle, and last sounds, and spelling picture words.",
+   "metaDescription": "A Grade 1 unit on short-vowel words: 6 lessons on rhymes, word families, sound boxes, first, middle, and last sounds, spelling words, and printing letters.",
    "weeks": 3,
    "lessons": [
     {
@@ -3030,6 +3133,12 @@
      "types": [
       "G1-258",
       "G1-260"
+     ]
+    },
+    {
+     "point": "1:print-every-letter",
+     "types": [
+      "G1-779"
      ]
     }
    ]
@@ -3082,8 +3191,8 @@
    "subject": "literacy",
    "title": "Reading Sentences and Stories",
    "metaTitle": "Grade 1 Lesson Plans: Reading Sentences and Stories",
-   "metaDescription": "A three-week Grade 1 unit: 5 lessons on reading and following a sentence, missing words, mixed-up sentences, question words, and story order.",
-   "weeks": 3,
+   "metaDescription": "A two-week Grade 1 unit: 6 lessons on reading and following a sentence, missing words, mixed-up sentences, question words, story order, and repeated reading.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:read-and-follow",
@@ -3122,6 +3231,12 @@
       "G1-400",
       "G1-402"
      ]
+    },
+    {
+     "point": "1:repeated-reading",
+     "types": [
+      "G1-786"
+     ]
     }
    ]
   },
@@ -3134,7 +3249,7 @@
    "title": "Reading Stories: Characters and Lessons",
    "metaTitle": "Grade 1 Lesson Plans: Stories, Characters, and Lessons",
    "metaDescription": "A Grade 1 reading unit on short stories: 6 lessons on key details, characters and setting, retelling and the lesson, feeling words, and who tells the story.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:story-key-details",
@@ -3175,6 +3290,49 @@
    ]
   },
   {
+   "id": "g1-comparing-stories-listening-asking",
+   "slug": "comparing-stories-listening-and-asking-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Comparing Stories, Listening, and Asking",
+   "metaTitle": "Grade 1 Lesson Plans: Compare Stories, Listen, and Ask",
+   "metaDescription": "A Grade 1 reading and listening unit: 5 lessons on story or information, comparing two characters, asking to clear things up, key details, and asking a speaker.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:story-or-information",
+     "types": [
+      "G1-792"
+     ]
+    },
+    {
+     "point": "1:compare-two-characters",
+     "types": [
+      "G1-793"
+     ]
+    },
+    {
+     "point": "1:ask-to-clear-it-up",
+     "types": [
+      "G1-795"
+     ]
+    },
+    {
+     "point": "1:key-details-read-aloud",
+     "types": [
+      "G1-796"
+     ]
+    },
+    {
+     "point": "1:ask-the-speaker",
+     "types": [
+      "G1-797"
+     ]
+    }
+   ]
+  },
+  {
    "id": "g1-long-vowels-silent-e-and-vowel-teams",
    "slug": "long-vowels-silent-e-and-vowel-teams-grade-1-unit",
    "status": "live",
@@ -3183,7 +3341,7 @@
    "title": "Long Vowels: Silent e and Vowel Teams",
    "metaTitle": "Grade 1 Lesson Plans: Long Vowels, Silent e, Vowel Teams",
    "metaDescription": "A Grade 1 phonics unit on long vowels: 5 lessons on silent e, long and short vowel sounds, and the vowel teams ai and ay, ee and ea, oa and ow.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:silent-e",
@@ -3226,7 +3384,7 @@
    "title": "Words in Sentences: Grammar",
    "metaTitle": "Grade 1 Grammar Lesson Plans: Words in Sentences",
    "metaDescription": "A Grade 1 grammar unit: 7 lessons on ABC order, nouns, verbs, and adjectives, pronouns, a and an, capitals for names and dates, joining words, and verb tense.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:alphabetical-order",
@@ -3278,6 +3436,49 @@
    ]
   },
   {
+   "id": "g1-sentences-nouns-and-commas",
+   "slug": "sentences-nouns-and-commas-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Sentences, Nouns, and Commas",
+   "metaTitle": "Grade 1 Grammar Lesson Plans: Sentences, Nouns, Commas",
+   "metaDescription": "A Grade 1 grammar unit: 5 lessons on complete sentences, common, proper, and possessive nouns, subject-verb agreement, prepositions, and commas.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:complete-sentences",
+     "types": [
+      "G1-799"
+     ]
+    },
+    {
+     "point": "1:common-proper-possessive-nouns",
+     "types": [
+      "G1-780"
+     ]
+    },
+    {
+     "point": "1:noun-verb-agreement",
+     "types": [
+      "G1-781"
+     ]
+    },
+    {
+     "point": "1:prepositions",
+     "types": [
+      "G1-782"
+     ]
+    },
+    {
+     "point": "1:commas-dates-lists",
+     "types": [
+      "G1-783"
+     ]
+    }
+   ]
+  },
+  {
    "id": "g1-writing-stories-opinions-and-facts",
    "slug": "writing-stories-opinions-and-facts-grade-1-unit",
    "status": "live",
@@ -3285,8 +3486,8 @@
    "subject": "literacy",
    "title": "Writing: Stories, Opinions, and Facts",
    "metaTitle": "Grade 1 Writing: True Stories, Opinions, and Facts",
-   "metaDescription": "Grade 1 writing lessons: plan and draft a true story with time words, write an opinion with a reason, write an All About page, and revise with a checklist.",
-   "weeks": 2,
+   "metaDescription": "Grade 1 writing lessons: a true story, an opinion with a reason, an All About page, revising, a show and tell, a class how-to book, and a research card.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "1:true-story-plan-and-draft",
@@ -3316,6 +3517,24 @@
       "G1-622",
       "G1-623"
      ]
+    },
+    {
+     "point": "1:describe-with-a-drawing",
+     "types": [
+      "G1-798"
+     ]
+    },
+    {
+     "point": "1:class-how-to-book",
+     "types": [
+      "G1-800"
+     ]
+    },
+    {
+     "point": "1:research-card",
+     "types": [
+      "G1-801"
+     ]
     }
    ]
   },
@@ -3327,7 +3546,7 @@
    "subject": "literacy",
    "title": "Word Meanings and Word Parts",
    "metaTitle": "Grade 1 Vocabulary Lessons: Word Meanings and Word Parts",
-   "metaDescription": "A Grade 1 vocabulary unit: 6 lessons on opposites, synonyms, shades of meaning, words by category, root words, and the endings -s, -ed, and -ing.",
+   "metaDescription": "A Grade 1 vocabulary unit: 8 lessons on opposites, synonyms, shades of meaning, categories, root words, endings, prefixes and suffixes, and words at home.",
    "weeks": 3,
    "lessons": [
     {
@@ -3368,6 +3587,18 @@
       "G1-610",
       "G1-611"
      ]
+    },
+    {
+     "point": "1:word-parts-un-re-ful-s-ed",
+     "types": [
+      "G1-784"
+     ]
+    },
+    {
+     "point": "1:real-life-word-connections",
+     "types": [
+      "G1-785"
+     ]
     }
    ]
   },
@@ -3379,8 +3610,8 @@
    "subject": "literacy",
    "title": "Reading to Learn: Informational Texts",
    "metaTitle": "Reading Informational Texts: Grade 1 Lesson Plans",
-   "metaDescription": "A three-week Grade 1 reading unit with short informational texts: 5 lessons on key details, the main topic, text features, two animal fact files, and written directions.",
-   "weeks": 3,
+   "metaDescription": "A two-week Grade 1 reading unit with short informational texts: 5 lessons on key details, the main topic, text features, two animal fact files, and written directions.",
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:info-text-key-details",
@@ -3426,6 +3657,55 @@
    ]
   },
   {
+   "id": "g1-reading-informational-texts-closely",
+   "slug": "reading-informational-texts-closely-grade-1-unit",
+   "status": "live",
+   "grade": "1",
+   "subject": "literacy",
+   "title": "Reading Informational Texts Closely",
+   "metaTitle": "Grade 1 Lesson Plans: Reading Informational Texts Closely",
+   "metaDescription": "A Grade 1 unit on short informational texts: 6 lessons on because and so, word meanings, pictures and words, key ideas, the author's reasons, and two texts.",
+   "weeks": 2,
+   "lessons": [
+    {
+     "point": "1:connect-two-things",
+     "types": [
+      "G1-787"
+     ]
+    },
+    {
+     "point": "1:word-meaning-in-a-text",
+     "types": [
+      "G1-788"
+     ]
+    },
+    {
+     "point": "1:picture-or-words",
+     "types": [
+      "G1-789"
+     ]
+    },
+    {
+     "point": "1:key-idea-from-pictures",
+     "types": [
+      "G1-790"
+     ]
+    },
+    {
+     "point": "1:authors-point-and-reasons",
+     "types": [
+      "G1-791"
+     ]
+    },
+    {
+     "point": "1:compare-two-texts",
+     "types": [
+      "G1-794"
+     ]
+    }
+   ]
+  },
+  {
    "id": "g1-two-syllable-words",
    "slug": "two-syllable-words-grade-1-unit",
    "status": "live",
@@ -3434,7 +3714,7 @@
    "title": "Two-Syllable Words",
    "metaTitle": "Grade 1 Phonics Lesson Plans: Two-Syllable Words",
    "metaDescription": "A Grade 1 phonics unit: 5 lessons on the vowel in every syllable, compound words, splitting and joining syllables, and the heart words said, was, of, and could.",
-   "weeks": 3,
+   "weeks": 2,
    "lessons": [
     {
      "point": "1:syllable-vowel",
@@ -3524,8 +3804,8 @@
    "subject": "literacy",
    "title": "Sentences and Grammar",
    "metaTitle": "Sentences and Grammar: Grade 2 ELA Lesson Plans",
-   "metaDescription": "A three-week Grade 2 unit: 6 lessons on capitals and end marks, nouns, verbs, and adjectives, plurals, verb forms, pronouns, and writing questions.",
-   "weeks": 3,
+   "metaDescription": "A Grade 2 grammar unit: 9 lessons on capitals and end marks, parts of speech, plurals, collective nouns, verb forms, reflexive pronouns, questions, and answers.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:sentence-boundaries",
@@ -3573,6 +3853,24 @@
       "G2-357"
      ],
      "activity": null
+    },
+    {
+     "point": "2:collective-nouns",
+     "types": [
+      "G2-760"
+     ]
+    },
+    {
+     "point": "2:reflexive-pronouns",
+     "types": [
+      "G2-761"
+     ]
+    },
+    {
+     "point": "2:answer-in-a-complete-sentence",
+     "types": [
+      "G2-773"
+     ]
     }
    ]
   },
@@ -3704,8 +4002,8 @@
    "subject": "literacy",
    "title": "Reading Stories and Writing",
    "metaTitle": "Grade 2 Lesson Plans: Reading Stories and Writing",
-   "metaDescription": "A Grade 2 reading unit: 5 lessons on answering story questions, using context clues, how characters meet a challenge, the lesson of a fable, and cursive.",
-   "weeks": 3,
+   "metaDescription": "A Grade 2 reading unit: 9 lessons on story questions, context clues, characters, fables, cursive, repeated reading, story pictures, and using a dictionary.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:read-and-answer",
@@ -3745,6 +4043,30 @@
       "G2-385"
      ],
      "activity": null
+    },
+    {
+     "point": "2:repeated-reading",
+     "types": [
+      "G2-763"
+     ]
+    },
+    {
+     "point": "2:what-the-picture-tells",
+     "types": [
+      "G2-769"
+     ]
+    },
+    {
+     "point": "2:check-spelling-in-a-dictionary",
+     "types": [
+      "G2-775"
+     ]
+    },
+    {
+     "point": "2:dictionary-and-glossary-meanings",
+     "types": [
+      "G2-776"
+     ]
     }
    ]
   },
@@ -3800,7 +4122,7 @@
    "subject": "literacy",
    "title": "Reading to Learn: Informational Texts",
    "metaTitle": "Reading Informational Texts: Grade 2 Lesson Plans",
-   "metaDescription": "A Grade 2 reading unit on informational texts: 6 lessons on the main topic, text features, diagrams, steps in order, and comparing two animal fact files.",
+   "metaDescription": "A Grade 2 informational text unit: 6 lessons on animal clues, the main topic, text features, diagrams, steps in order, and comparing two animal fact files.",
    "weeks": 3,
    "lessons": [
     {
@@ -3857,6 +4179,49 @@
    ]
   },
   {
+   "id": "g2-informational-texts-questions-words-reasons",
+   "slug": "informational-texts-questions-words-and-reasons-grade-2-unit",
+   "status": "live",
+   "grade": "2",
+   "subject": "literacy",
+   "title": "Informational Texts: Questions, Words, and Reasons",
+   "metaTitle": "Grade 2 Informational Text Lesson Plans: Author's Purpose",
+   "metaDescription": "A Grade 2 informational text unit: 5 lessons on who, what, where, when, why, and how questions, bold words, author's purpose, reasons, and comparing two texts.",
+   "weeks": 3,
+   "lessons": [
+    {
+     "point": "2:wh-questions-in-a-text",
+     "types": [
+      "G2-764"
+     ]
+    },
+    {
+     "point": "2:bold-words-in-a-text",
+     "types": [
+      "G2-765"
+     ]
+    },
+    {
+     "point": "2:authors-purpose",
+     "types": [
+      "G2-766"
+     ]
+    },
+    {
+     "point": "2:reasons-support-a-point",
+     "types": [
+      "G2-767"
+     ]
+    },
+    {
+     "point": "2:two-texts-important-points",
+     "types": [
+      "G2-774"
+     ]
+    }
+   ]
+  },
+  {
    "id": "g2-writing-to-inform",
    "slug": "writing-to-inform-grade-2-unit",
    "status": "live",
@@ -3864,8 +4229,8 @@
    "subject": "literacy",
    "title": "Writing to Inform",
    "metaTitle": "Writing to Inform: Grade 2 Informative Writing Unit",
-   "metaDescription": "Grade 2 informative writing lessons: an animal fact file, a plan with headings, a draft with a definition and a closing, and a class report from two books.",
-   "weeks": 2,
+   "metaDescription": "Grade 2 informative writing lessons: an animal fact file, a plan with headings, a draft with a closing, a class report, and a listener card for a talk.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:animal-fact-file",
@@ -3899,6 +4264,12 @@
       "G2-569",
       "G2-570"
      ]
+    },
+    {
+     "point": "2:listen-and-comment",
+     "types": [
+      "G2-772"
+     ]
     }
    ]
   },
@@ -3910,8 +4281,8 @@
    "subject": "literacy",
    "title": "Stories: Beginnings, Endings, and Versions",
    "metaTitle": "Grade 2 Stories Unit: Beginnings, Endings, Versions",
-   "metaDescription": "A Grade 2 reading unit on how stories begin and end, different voices for different characters, two versions of one tale, and book club talk.",
-   "weeks": 3,
+   "metaDescription": "A Grade 2 unit on story beginnings and endings, character voices, two versions of a tale, book talk, rhyme in poems, discussion rules, and clarifying questions.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:story-beginning-ending",
@@ -3944,6 +4315,24 @@
     {
      "point": "2:tell-an-event-orally",
      "led": true
+    },
+    {
+     "point": "2:rhyme-repeat-and-beat",
+     "types": [
+      "G2-768"
+     ]
+    },
+    {
+     "point": "2:discussion-roles",
+     "types": [
+      "G2-770"
+     ]
+    },
+    {
+     "point": "2:ask-to-clarify",
+     "types": [
+      "G2-771"
+     ]
     }
    ]
   },
@@ -3955,8 +4344,8 @@
    "subject": "literacy",
    "title": "Opinion Writing and Letters",
    "metaTitle": "Opinion Writing and Letters: Grade 2 Writing Lessons",
-   "metaDescription": "Grade 2 opinion writing and friendly letters: plan and draft an opinion with reasons and linking words, write a letter with commas, and capitalize names.",
-   "weeks": 2,
+   "metaDescription": "Grade 2 opinion writing and letters: plan and draft an opinion with reasons, write a friendly letter, capitalize names, and use formal English for a principal.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "2:plan-an-opinion",
@@ -3986,6 +4375,12 @@
       "G2-563",
       "G2-564"
      ]
+    },
+    {
+     "point": "2:formal-and-informal-english",
+     "types": [
+      "G2-762"
+     ]
     }
    ]
   },
@@ -3997,8 +4392,8 @@
    "subject": "literacy",
    "title": "Reading Long Words",
    "metaTitle": "Grade 3 Phonics Lesson Plans: Reading Long Words",
-   "metaDescription": "A Grade 3 phonics unit: 4 lessons on closed and open syllables, silent-e, vowel-team, and consonant-le syllables, suffixes, and heart words such as enough.",
-   "weeks": 2,
+   "metaDescription": "A Grade 3 phonics unit: 6 lessons on syllable types, suffixes, heart words such as enough, rereading to fix a word, and the rules for adding endings.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:closed-open-syllables",
@@ -4027,6 +4422,18 @@
       "G3-518",
       "G3-519"
      ]
+    },
+    {
+     "point": "3:reread-to-self-correct",
+     "types": [
+      "G3-826"
+     ]
+    },
+    {
+     "point": "3:adding-endings-spelling",
+     "types": [
+      "G3-839"
+     ]
     }
    ]
   },
@@ -4038,8 +4445,8 @@
    "subject": "literacy",
    "title": "Words and Their Meanings",
    "metaTitle": "Words and Their Meanings: Grade 3 Vocabulary Lessons",
-   "metaDescription": "A Grade 3 unit: 6 lessons on prefixes, person words, root words, context clues, more exact words, and using a dictionary and a glossary.",
-   "weeks": 3,
+   "metaDescription": "A Grade 3 unit: 9 lessons on prefixes, person words, root words, context clues, exact words, the dictionary, character traits, shades of certainty, and roots.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "2:prefixes",
@@ -4082,6 +4489,24 @@
       "G3-542",
       "G3-543"
      ]
+    },
+    {
+     "point": "3:words-for-real-people",
+     "types": [
+      "G3-824"
+     ]
+    },
+    {
+     "point": "3:shades-of-certainty",
+     "types": [
+      "G3-825"
+     ]
+    },
+    {
+     "point": "3:root-clue-to-new-word",
+     "types": [
+      "G3-840"
+     ]
     }
    ]
   },
@@ -4093,7 +4518,7 @@
    "subject": "literacy",
    "title": "Stories: Evidence, Lessons, and Characters",
    "metaTitle": "Grade 3 Lesson Plans: Stories, Their Lessons, and Characters",
-   "metaDescription": "A Grade 3 reading unit on fables and folktales: 5 lessons on answering with evidence, the central message, character traits, talking about a story, and reading aloud.",
+   "metaDescription": "A Grade 3 unit on fables and folktales: 7 lessons on evidence, central message, characters, story talk, reading aloud, discussion rules, and linked comments.",
    "weeks": 3,
    "lessons": [
     {
@@ -4131,6 +4556,18 @@
     {
      "point": "3:prepare-reading-aloud",
      "led": true
+    },
+    {
+     "point": "3:discussion-rules",
+     "types": [
+      "G3-831"
+     ]
+    },
+    {
+     "point": "3:discussion-stay-on-topic",
+     "types": [
+      "G3-832"
+     ]
     }
    ]
   },
@@ -4142,8 +4579,8 @@
    "subject": "literacy",
    "title": "Reading to Learn: Informational Texts",
    "metaTitle": "Reading Informational Texts: Grade 3 Lesson Plans",
-   "metaDescription": "A Grade 3 informational text unit: 5 lessons on answering with evidence, main idea and key details, search tools, maps and diagrams, and cause and effect.",
-   "weeks": 3,
+   "metaDescription": "A Grade 3 nonfiction unit: 9 lessons on evidence, main idea, text features, cause and effect, content words, point of view, text structure, and listening.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:answer-with-evidence",
@@ -4184,6 +4621,30 @@
       "G3-501"
      ],
      "activity": null
+    },
+    {
+     "point": "3:domain-words-in-a-text",
+     "types": [
+      "G3-827"
+     ]
+    },
+    {
+     "point": "3:author-view-and-my-view",
+     "types": [
+      "G3-828"
+     ]
+    },
+    {
+     "point": "3:how-sentences-connect",
+     "types": [
+      "G3-829"
+     ]
+    },
+    {
+     "point": "3:listen-for-main-idea",
+     "types": [
+      "G3-833"
+     ]
     }
    ]
   },
@@ -4241,8 +4702,8 @@
    "subject": "literacy",
    "title": "Parts of Speech",
    "metaTitle": "Grade 3 Grammar Lesson Plans: Parts of Speech",
-   "metaDescription": "A Grade 3 grammar unit: 4 lessons on the jobs of nouns, pronouns, verbs, adjectives, and adverbs, plural nouns, past tense verbs, and subject-verb agreement.",
-   "weeks": 2,
+   "metaDescription": "A Grade 3 grammar unit: 5 lessons on the parts of speech, plural nouns, past tense verbs, subject-verb agreement, and abstract nouns such as courage.",
+   "weeks": 3,
    "lessons": [
     {
      "point": "3:parts-of-speech",
@@ -4271,6 +4732,12 @@
       "G3-536",
       "G3-537"
      ]
+    },
+    {
+     "point": "3:abstract-nouns",
+     "types": [
+      "G3-821"
+     ]
     }
    ]
   },
@@ -4282,8 +4749,8 @@
    "subject": "literacy",
    "title": "Informative Writing and Research",
    "metaTitle": "Informative Writing and Research: Grade 3 Lessons",
-   "metaDescription": "Grade 3 informative writing and research lessons: take notes from two sources, sort them under headings, introduce a topic, define words, and write a report.",
-   "weeks": 3,
+   "metaDescription": "Grade 3 informative writing and research: notes from two sources, headings, a topic, definitions, a report, an interview, a short talk, and a reader in mind.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:take-notes-and-sort",
@@ -4317,6 +4784,24 @@
     {
      "point": "3:class-survey",
      "led": true
+    },
+    {
+     "point": "3:interview",
+     "types": [
+      "G3-834"
+     ]
+    },
+    {
+     "point": "3:short-talk",
+     "types": [
+      "G3-835"
+     ]
+    },
+    {
+     "point": "3:write-for-a-reader",
+     "types": [
+      "G3-838"
+     ]
     }
    ]
   },
@@ -4328,8 +4813,8 @@
    "subject": "literacy",
    "title": "Sentences and Conventions",
    "metaTitle": "Grade 3 Grammar Lesson Plans: Sentences and Conventions",
-   "metaDescription": "A Grade 3 grammar unit: 5 lessons on joining words, simple, compound, and complex sentences, comparing with -er and -est, possessives, and capitals in titles.",
-   "weeks": 3,
+   "metaDescription": "A Grade 3 grammar unit: 8 lessons on joining words, kinds of sentences, -er and -est, possessives, capitals, addresses, spoken vs. written English, and answers.",
+   "weeks": 4,
    "lessons": [
     {
      "point": "3:joining-words",
@@ -4365,6 +4850,24 @@
       "G3-529",
       "G3-528"
      ]
+    },
+    {
+     "point": "3:commas-in-addresses",
+     "types": [
+      "G3-822"
+     ]
+    },
+    {
+     "point": "3:spoken-and-written",
+     "types": [
+      "G3-823"
+     ]
+    },
+    {
+     "point": "3:complete-sentences-with-detail",
+     "types": [
+      "G3-836"
+     ]
     }
    ]
   },
@@ -4376,7 +4879,7 @@
    "subject": "literacy",
    "title": "Narrative Writing",
    "metaTitle": "Narrative Writing: Grade 3 Writing Lesson Plans",
-   "metaDescription": "A Grade 3 narrative writing unit: plan a story, write dialogue with quotation marks, show feelings, order events with time words, and revise tired words.",
+   "metaDescription": "A Grade 3 narrative writing unit: plan a story, write dialogue, show feelings, order events with time words, revise tired words, and write an ending.",
    "weeks": 3,
    "lessons": [
     {
@@ -4410,6 +4913,12 @@
     {
      "point": "3:record-your-story",
      "led": true
+    },
+    {
+     "point": "3:story-endings",
+     "types": [
+      "G3-837"
+     ]
     }
    ]
   },
@@ -4421,7 +4930,7 @@
    "subject": "literacy",
    "title": "Point of View and Comparing Texts",
    "metaTitle": "Point of View and Comparing Texts: Grade 3 Reading",
-   "metaDescription": "Grade 3 reading lessons: chapters, scenes and stanzas, point of view, literal and nonliteral language, two stories by one author, and two texts on one topic.",
+   "metaDescription": "Grade 3 reading lessons: chapters, scenes and stanzas, point of view, nonliteral language, two stories by one author, two texts, and what pictures add.",
    "weeks": 3,
    "lessons": [
     {
@@ -4456,6 +4965,12 @@
      "types": [
       "G3-579",
       "G3-580"
+     ]
+    },
+    {
+     "point": "3:what-the-picture-adds",
+     "types": [
+      "G3-830"
      ]
     }
    ]
@@ -8907,6 +9422,7 @@
     "k-short-vowels-and-cvc-words",
     "k-sorting-words-telling-stories",
     "k-reading-stories",
+    "k-talking-about-books",
     "k-words-and-sentences",
     "k-reading-to-learn-fact-texts",
     "k-draw-and-write-opinions-facts-and-stories"
@@ -8925,11 +9441,14 @@
     "g1-digraphs-and-blends",
     "g1-reading-sentences-and-stories",
     "g1-reading-stories-characters-and-lessons",
+    "g1-comparing-stories-listening-asking",
     "g1-long-vowels-silent-e-and-vowel-teams",
     "g1-words-and-how-they-work",
+    "g1-sentences-nouns-and-commas",
     "g1-writing-stories-opinions-and-facts",
     "g1-word-meanings-and-word-parts",
     "g1-reading-to-learn-informational-texts",
+    "g1-reading-informational-texts-closely",
     "g1-two-syllable-words"
    ]
   },
@@ -8949,6 +9468,7 @@
     "g2-stories-facts-and-writing",
     "g2-writing-stories",
     "g2-reading-to-learn-informational-texts",
+    "g2-informational-texts-questions-words-reasons",
     "g2-writing-to-inform",
     "g2-stories-beginnings-endings-and-versions",
     "g2-opinion-writing-and-letters"

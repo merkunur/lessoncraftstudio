@@ -600,4 +600,15 @@ module.exports = {
     { q: 'What color is Uma’s shirt?', s: 'Sid, Tia, and Uma each wear one shirt: yellow, orange, or purple. Sid wears yellow. Tia wears either yellow or orange.', right: 'purple', wrong: ['yellow', 'orange'] },
     { q: 'Who reads the fish book?', s: 'Vi, Wes, and Xan each read one book: about fish, frogs, or foxes. Wes reads about frogs. Vi does not read about fish.', right: 'Xan', wrong: ['Vi', 'Wes'] },
   ],
+  /* ---------------- English C3 batch T1 (2026-12-14): social studies, Our Class and Community ---------------- */
+  'G2-757': [
+    ['Who is the leader in charge of a town?', 'the mayor', 'a mail carrier', 'a volunteer'],
+    ['People who help without pay are called ...', 'volunteers', 'leaders', 'shopkeepers'],
+    ['The school plans a fun run. Who is the leader in charge?', 'the principal', 'the students', 'the bus driver'],
+    ['After a town clean-up day, trucks take the full bags away. Who drives the trucks?', 'town workers', 'the mayor', 'the head librarian'],
+    ['Why do people in a town split up the jobs?', 'so the work gets done faster', 'so one person can do all of the work', 'so nobody has to help at all'],
+    ['Your class job is to feed the fish. What happens if you forget?', 'The fish go hungry.', 'The fish get a new job.', 'Nothing at all happens.'],
+    ['At the town park, who keeps the grass cut and the paths clean?', 'park workers', 'shoppers', 'the librarian'],
+    ['A leader is someone who ...', 'is in charge and plans the work', 'does every single job without any help', 'only watches while others play'],
+  ],
 };

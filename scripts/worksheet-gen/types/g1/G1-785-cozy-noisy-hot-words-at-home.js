@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-785", slug: "cozy-noisy-hot-words-at-home", mode: "real:g1", exerciseType: "picture-vocabulary",
   i18n: { en: { title: "Cozy, Noisy, Hot: Words at Home", instruction: "Circle every picture each word fits. Then write places in your own home." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-785'));

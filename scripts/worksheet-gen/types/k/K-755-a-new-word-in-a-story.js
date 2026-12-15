@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-755", slug: "a-new-word-in-a-story", mode: "knew:story", exerciseType: "reading-comprehension",
   i18n: { en: { title: "A New Word in a Story: Ask What It Means", instruction: "Listen to each little story. Ask: What does the new word mean? Circle the picture that shows it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-755'));

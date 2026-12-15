@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-763", slug: "who-can-help-what-can-i-ask", mode: "kaskhelp", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Who Can Help? What Can I Ask?", instruction: "Listen to each problem. Circle who can help. Check the question you can ask." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-763'));

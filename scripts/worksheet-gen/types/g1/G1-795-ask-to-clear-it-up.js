@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-795", slug: "ask-to-clear-it-up", mode: "clarify", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Ask to Clear It Up: Questions in a Class Talk", instruction: "Listen to what you hear. Which question clears it up? Check." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-795'));

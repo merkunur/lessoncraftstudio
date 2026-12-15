@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-784", slug: "word-parts-un-re-ful-s-ed", mode: "affixes", exerciseType: "word-building",
   i18n: { en: { title: "Word Parts: un-, re-, -ful, -s, -ed", instruction: "Read the sentence. Circle the word with the part that fits." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-784'));

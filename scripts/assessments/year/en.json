@@ -499,8 +499,8 @@
     }
    ],
    "taughtBy": {
-    "half": 69,
-    "of": 138,
+    "half": 70,
+    "of": 140,
     "units": [
      {
       "unit": "k-position-size-patterns",
@@ -512,7 +512,7 @@
      },
      {
       "unit": "k-shapes",
-      "lastDay": 57
+      "lastDay": 59
      }
     ]
    }
@@ -718,6 +718,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:real-life-word-connections",
+       "n": 7,
+       "title": "Soft and Noisy Things at School",
+       "type": "K-754"
+      },
+      {
        "lesson": "K:opposites",
        "n": 3,
        "title": "Opposites",
@@ -766,6 +772,34 @@
      ]
     },
     {
+     "unit": "k-talking-about-books",
+     "lesson": "K:talk-rules",
+     "n": 1,
+     "title": "Our Talk Rules",
+     "type": "K-761",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:new-word-in-a-story",
+       "n": 3,
+       "title": "A New Word in a Story",
+       "type": "K-755"
+      },
+      {
+       "lesson": "K:author-illustrator-story",
+       "n": 4,
+       "title": "Who Wrote It? Who Drew It? A Storybook Cover",
+       "type": "K-757"
+      },
+      {
+       "lesson": "K:types-of-texts",
+       "n": 5,
+       "title": "Storybook, Poem, or Fact Book?",
+       "type": "K-760"
+      }
+     ]
+    },
+    {
      "unit": "k-words-and-sentences",
      "lesson": "K:naming-and-action-words",
      "n": 1,
@@ -790,6 +824,18 @@
        "n": 4,
        "title": "A period or a question mark?",
        "type": "K-656"
+      },
+      {
+       "lesson": "K:word-parts-s-un-less",
+       "n": 6,
+       "title": "Word Parts: -s, un-, and -less",
+       "type": "K-753"
+      },
+      {
+       "lesson": "K:ask-for-help",
+       "n": 7,
+       "title": "Who Can Help? What Can I Ask?",
+       "type": "K-763"
       },
       {
        "lesson": "K:make-the-sentence-longer",
@@ -824,6 +870,24 @@
        "n": 5,
        "title": "Two Texts, One Topic",
        "type": "K-649"
+      },
+      {
+       "lesson": "K:new-word-in-a-fact-text",
+       "n": 6,
+       "title": "A New Word in a Fact Text",
+       "type": "K-756"
+      },
+      {
+       "lesson": "K:author-illustrator-fact-book",
+       "n": 7,
+       "title": "Who Wrote It? Who Drew It? A Fact Book Cover",
+       "type": "K-758"
+      },
+      {
+       "lesson": "K:authors-reasons",
+       "n": 8,
+       "title": "The Author's Reasons: Why Does the Author Say So?",
+       "type": "K-759"
       },
       {
        "lesson": "K:pictures-and-text",
@@ -936,27 +1000,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:book-parts",
-       "n": 1,
-       "title": "Front cover, back cover, and title page",
-       "type": "K-665"
+       "lesson": "K:spaces-between-words",
+       "n": 4,
+       "title": "Spaces between words: count the words",
+       "type": "K-671"
       },
-      {
-       "lesson": "K:left-to-right",
-       "n": 2,
-       "title": "Read left to right, top to bottom",
-       "type": "K-667"
-      }
-     ]
-    },
-    {
-     "unit": "k-how-books-and-print-work",
-     "lesson": "K:spaces-between-words",
-     "n": 4,
-     "title": "Spaces between words: count the words",
-     "type": "K-671",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "K:book-parts",
        "n": 1,
@@ -1032,11 +1080,39 @@
        "type": "K-302"
       }
      ]
+    },
+    {
+     "unit": "k-short-vowels-and-cvc-words",
+     "lesson": "K:short-a-i",
+     "n": 1,
+     "title": "Short a and short i",
+     "type": "K-661",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "K:short-o-u-e",
+       "n": 2,
+       "title": "Short o, short u, and short e",
+       "type": "K-662"
+      },
+      {
+       "lesson": "K:words-one-letter-apart",
+       "n": 4,
+       "title": "Which word matches: cat or cot?",
+       "type": "K-664"
+      },
+      {
+       "lesson": "K:digraphs-k",
+       "n": 5,
+       "title": "sh and ch",
+       "type": "K-378"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 67,
-    "of": 134,
+    "half": 86.5,
+    "of": 173,
     "units": [
      {
       "unit": "k-letters-and-handwriting",
@@ -1053,6 +1129,10 @@
      {
       "unit": "k-first-words-to-read",
       "lastDay": 58
+     },
+     {
+      "unit": "k-short-vowels-and-cvc-words",
+      "lastDay": 75
      }
     ]
    }
@@ -1253,6 +1333,12 @@
        "n": 4,
        "title": "Which Boat Carried More?",
        "type": "K-701"
+      },
+      {
+       "lesson": "K:boat-problem",
+       "n": 5,
+       "title": "A New Problem: What Must the Boat Do?",
+       "type": "K-752"
       }
      ]
     },
@@ -1474,8 +1560,8 @@
     }
    ],
    "taughtBy": {
-    "half": 41.5,
-    "of": 83,
+    "half": 42.5,
+    "of": 85,
     "units": [
      {
       "unit": "k-senses-and-body",
@@ -1914,7 +2000,7 @@
        "lesson": "1:odd-even-pairs",
        "n": 6,
        "title": "Odd and even numbers",
-       "type": "G1-370"
+       "type": "G1-369"
       },
       {
        "lesson": "1:number-walls",
@@ -2101,18 +2187,12 @@
     },
     {
      "unit": "g1-shapes-measuring-graphs",
-     "lesson": "1:measure-length-units#no-gaps-no-overlaps",
-     "n": 4,
-     "title": "No gaps, no overlaps",
-     "type": "G1-574",
+     "lesson": "1:sort-three-groups",
+     "n": 5,
+     "title": "Sort into three groups",
+     "type": "G1-160",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "1:sort-three-groups",
-       "n": 5,
-       "title": "Sort into three groups",
-       "type": "G1-160"
-      },
       {
        "lesson": "1:shape-attributes",
        "n": 1,
@@ -2253,7 +2333,7 @@
        "lesson": "1:odd-even-pairs",
        "n": 6,
        "title": "Odd and even numbers",
-       "type": "G1-370"
+       "type": "G1-369"
       },
       {
        "lesson": "1:number-walls",
@@ -2293,7 +2373,7 @@
        "lesson": "1:odd-even-pairs",
        "n": 6,
        "title": "Odd and even numbers",
-       "type": "G1-370"
+       "type": "G1-369"
       },
       {
        "lesson": "1:number-walls",
@@ -2706,41 +2786,13 @@
        "lesson": "1:phoneme-boxes",
        "n": 2,
        "title": "Sound boxes",
-       "type": "G1-312"
+       "type": "G1-314"
       },
       {
        "lesson": "1:spell-picture-words",
        "n": 5,
        "title": "Spell the picture word",
        "type": "G1-260"
-      }
-     ]
-    },
-    {
-     "unit": "g1-digraphs-and-blends",
-     "lesson": "1:digraphs",
-     "n": 1,
-     "title": "sh, ch, and th",
-     "type": "G1-380",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "1:ck-ng-wh",
-       "n": 2,
-       "title": "ck, ng, and wh",
-       "type": "G1-589"
-      },
-      {
-       "lesson": "1:blends-start",
-       "n": 3,
-       "title": "Blends at the start: st, fl, tr",
-       "type": "G1-493"
-      },
-      {
-       "lesson": "1:blends-end",
-       "n": 4,
-       "title": "Blends at the end: nd, mp, st, and nk",
-       "type": "G1-591"
       }
      ]
     },
@@ -2807,6 +2859,34 @@
      ]
     },
     {
+     "unit": "g1-comparing-stories-listening-asking",
+     "lesson": "1:story-or-information",
+     "n": 1,
+     "title": "Story or Information? Tell the Difference",
+     "type": "G1-792",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 2,
+       "title": "Two Characters, Two Adventures: Compare Them",
+       "type": "G1-793"
+      },
+      {
+       "lesson": "1:ask-to-clear-it-up",
+       "n": 3,
+       "title": "Ask to Clear It Up: Questions in a Class Talk",
+       "type": "G1-795"
+      },
+      {
+       "lesson": "1:key-details-read-aloud",
+       "n": 4,
+       "title": "Listen and Answer: Key Details of a Text Read Aloud",
+       "type": "G1-796"
+      }
+     ]
+    },
+    {
      "unit": "g1-long-vowels-silent-e-and-vowel-teams",
      "lesson": "1:silent-e",
      "n": 1,
@@ -2869,6 +2949,40 @@
      ]
     },
     {
+     "unit": "g1-sentences-nouns-and-commas",
+     "lesson": "1:complete-sentences",
+     "n": 1,
+     "title": "Say It in a Complete Sentence",
+     "type": "G1-799",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:common-proper-possessive-nouns",
+       "n": 2,
+       "title": "Common, Proper, and Possessive Nouns",
+       "type": "G1-780"
+      },
+      {
+       "lesson": "1:noun-verb-agreement",
+       "n": 3,
+       "title": "He Hops, We Hop: Matching Action Words",
+       "type": "G1-781"
+      },
+      {
+       "lesson": "1:prepositions",
+       "n": 4,
+       "title": "Which Way? Toward, Through, Around, and More",
+       "type": "G1-782"
+      },
+      {
+       "lesson": "1:commas-dates-lists",
+       "n": 5,
+       "title": "Commas in Dates and Lists",
+       "type": "G1-783"
+      }
+     ]
+    },
+    {
      "unit": "g1-writing-stories-opinions-and-facts",
      "lesson": "1:revise-and-edit-checklist",
      "n": 4,
@@ -2881,6 +2995,12 @@
        "n": 2,
        "title": "My opinion and a reason",
        "type": "G1-618"
+      },
+      {
+       "lesson": "1:research-card",
+       "n": 7,
+       "title": "Research Card: Find the Answer to a Question",
+       "type": "G1-801"
       },
       {
        "lesson": "1:true-story-plan-and-draft",
@@ -2909,6 +3029,18 @@
        "n": 2,
        "title": "Two words that mean the same thing",
        "type": "G1-395"
+      },
+      {
+       "lesson": "1:word-parts-un-re-ful-s-ed",
+       "n": 7,
+       "title": "Word Parts: un-, re-, -ful, -s, -ed",
+       "type": "G1-784"
+      },
+      {
+       "lesson": "1:real-life-word-connections",
+       "n": 8,
+       "title": "Cozy, Noisy, Hot: Words at Home",
+       "type": "G1-785"
       },
       {
        "lesson": "1:shades-of-meaning",
@@ -2947,6 +3079,40 @@
      ]
     },
     {
+     "unit": "g1-reading-informational-texts-closely",
+     "lesson": "1:connect-two-things",
+     "n": 1,
+     "title": "How Are They Connected? Because and So",
+     "type": "G1-787",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:word-meaning-in-a-text",
+       "n": 2,
+       "title": "What Does the Word Mean? Ask and Find Out",
+       "type": "G1-788"
+      },
+      {
+       "lesson": "1:picture-or-words",
+       "n": 3,
+       "title": "From the Picture or From the Words?",
+       "type": "G1-789"
+      },
+      {
+       "lesson": "1:key-idea-from-pictures",
+       "n": 4,
+       "title": "The Key Idea of Each Page: Pictures, Captions, Words",
+       "type": "G1-790"
+      },
+      {
+       "lesson": "1:authors-point-and-reasons",
+       "n": 5,
+       "title": "The Author's Point and Reasons",
+       "type": "G1-791"
+      }
+     ]
+    },
+    {
      "unit": "g1-two-syllable-words",
      "lesson": "1:syllable-vowel",
      "n": 1,
@@ -2971,8 +3137,21 @@
        "n": 4,
        "title": "Tricky words: said, was, of, could",
        "type": "G1-603"
+      },
+      {
+       "lesson": "1:word-families-syllable-reading#join-the-syllables",
+       "n": 5,
+       "title": "Join the Syllables, Read the Word",
+       "type": "G1-331"
       }
      ]
+    }
+   ],
+   "ruledOut": [
+    {
+     "unit": "g1-digraphs-and-blends",
+     "lesson": "1:digraphs",
+     "reason": "[curriculum batch T3, 2026-12-15] Every task of the unit's four lessons (sh, ch, th; ck, ng, wh; the blends at the start and at the end) that the end check could print is already a box of the unit check, of the middle check of Grade 1 (its blends part) or of the placement checks of blending and decoding; the no-repeat rule keeps a child from meeting one box twice, so the end check leaves this unit to the middle check, which asks it."
     }
    ]
   },
@@ -2986,28 +3165,18 @@
    "parts": [
     {
      "unit": "g1-sounds-spelling-syllables",
-     "lesson": "1:phoneme-boxes",
-     "n": 2,
-     "title": "Sound boxes",
-     "type": "G1-312",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "1:spell-picture-words",
-       "n": 5,
-       "title": "Spell the picture word",
-       "type": "G1-260"
-      }
-     ]
-    },
-    {
-     "unit": "g1-sounds-spelling-syllables",
      "lesson": "1:word-families-syllable-reading",
      "n": 4,
      "title": "Word families",
      "type": "G1-330",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "1:phoneme-boxes",
+       "n": 2,
+       "title": "Sound boxes",
+       "type": "G1-314"
+      },
       {
        "lesson": "1:spell-picture-words",
        "n": 5,
@@ -3025,27 +3194,11 @@
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:blends-start",
-       "n": 3,
-       "title": "Blends at the start: st, fl, tr",
-       "type": "G1-493"
+       "lesson": "1:ck-ng-wh",
+       "n": 2,
+       "title": "ck, ng, and wh",
+       "type": "G1-589"
       },
-      {
-       "lesson": "1:blends-end",
-       "n": 4,
-       "title": "Blends at the end: nd, mp, st, and nk",
-       "type": "G1-591"
-      }
-     ]
-    },
-    {
-     "unit": "g1-digraphs-and-blends",
-     "lesson": "1:ck-ng-wh",
-     "n": 2,
-     "title": "ck, ng, and wh",
-     "type": "G1-589",
-     "rank": 2,
-     "alts": [
       {
        "lesson": "1:blends-start",
        "n": 3,
@@ -3124,27 +3277,97 @@
        "type": "G1-583"
       }
      ]
+    },
+    {
+     "unit": "g1-comparing-stories-listening-asking",
+     "lesson": "1:story-or-information",
+     "n": 1,
+     "title": "Story or Information? Tell the Difference",
+     "type": "G1-792",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 2,
+       "title": "Two Characters, Two Adventures: Compare Them",
+       "type": "G1-793"
+      },
+      {
+       "lesson": "1:ask-to-clear-it-up",
+       "n": 3,
+       "title": "Ask to Clear It Up: Questions in a Class Talk",
+       "type": "G1-795"
+      },
+      {
+       "lesson": "1:key-details-read-aloud",
+       "n": 4,
+       "title": "Listen and Answer: Key Details of a Text Read Aloud",
+       "type": "G1-796"
+      }
+     ]
+    },
+    {
+     "unit": "g1-long-vowels-silent-e-and-vowel-teams",
+     "lesson": "1:silent-e",
+     "n": 1,
+     "title": "Silent e Changes the Vowel",
+     "type": "G1-584",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:long-or-short-vowel",
+       "n": 2,
+       "title": "Long or short vowel?",
+       "type": "G1-495"
+      },
+      {
+       "lesson": "1:long-a-ai-ay",
+       "n": 3,
+       "title": "Long a: ai and ay",
+       "type": "G1-585"
+      },
+      {
+       "lesson": "1:long-e-ee-ea",
+       "n": 4,
+       "title": "Long e: ee and ea",
+       "type": "G1-586"
+      },
+      {
+       "lesson": "1:long-o-oa-ow",
+       "n": 5,
+       "title": "Long o: oa and ow",
+       "type": "G1-587"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 67.5,
-    "of": 135,
+    "half": 98.5,
+    "of": 197,
     "units": [
      {
       "unit": "g1-sounds-spelling-syllables",
-      "lastDay": 16
+      "lastDay": 18
      },
      {
       "unit": "g1-digraphs-and-blends",
-      "lastDay": 28
+      "lastDay": 30
      },
      {
       "unit": "g1-reading-sentences-and-stories",
-      "lastDay": 42
+      "lastDay": 46
      },
      {
       "unit": "g1-reading-stories-characters-and-lessons",
-      "lastDay": 55
+      "lastDay": 61
+     },
+     {
+      "unit": "g1-comparing-stories-listening-asking",
+      "lastDay": 74
+     },
+     {
+      "unit": "g1-long-vowels-silent-e-and-vowel-teams",
+      "lastDay": 87
      }
     ]
    }
@@ -3302,6 +3525,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "K:real-life-word-connections",
+       "n": 7,
+       "title": "Soft and Noisy Things at School",
+       "type": "K-754"
+      },
+      {
        "lesson": "K:opposites",
        "n": 3,
        "title": "Opposites",
@@ -3350,42 +3579,41 @@
      ]
     },
     {
-     "unit": "k-words-and-sentences",
-     "lesson": "K:naming-and-action-words",
+     "unit": "k-talking-about-books",
+     "lesson": "K:talk-rules",
      "n": 1,
-     "title": "Naming words and action words",
-     "type": "K-658",
+     "title": "Our Talk Rules",
+     "type": "K-761",
      "rank": 1,
      "alts": [
       {
-       "lesson": "K:place-words",
-       "n": 2,
-       "title": "In, on top of, under, next to",
-       "type": "K-548"
-      },
-      {
-       "lesson": "K:capital-letter",
+       "lesson": "K:new-word-in-a-story",
        "n": 3,
-       "title": "A sentence starts with a capital letter",
-       "type": "K-660"
+       "title": "A New Word in a Story",
+       "type": "K-755"
       },
       {
-       "lesson": "K:period-or-question-mark",
+       "lesson": "K:author-illustrator-story",
        "n": 4,
-       "title": "A period or a question mark?",
-       "type": "K-656"
+       "title": "Who Wrote It? Who Drew It? A Storybook Cover",
+       "type": "K-757"
       },
       {
-       "lesson": "K:make-the-sentence-longer",
+       "lesson": "K:types-of-texts",
        "n": 5,
-       "title": "Say more: make the sentence longer",
-       "type": "K-657"
+       "title": "Storybook, Poem, or Fact Book?",
+       "type": "K-760"
       }
      ]
     }
    ],
    "from": "end-of-K",
    "cut": [
+    {
+     "unit": "k-words-and-sentences",
+     "lesson": "K:naming-and-action-words",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade K go first"
+    },
     {
      "unit": "k-reading-to-learn-fact-texts",
      "lesson": "K:fact-text-key-details",
@@ -3726,8 +3954,8 @@
     }
    ],
    "taughtBy": {
-    "half": 41.5,
-    "of": 83,
+    "half": 42.5,
+    "of": 85,
     "units": [
      {
       "unit": "g1-sound-and-vibrations",
@@ -3897,6 +4125,12 @@
        "n": 4,
        "title": "Which Boat Carried More?",
        "type": "K-701"
+      },
+      {
+       "lesson": "K:boat-problem",
+       "n": 5,
+       "title": "A New Problem: What Must the Boat Do?",
+       "type": "K-752"
       }
      ]
     },
@@ -4960,7 +5194,7 @@
        "lesson": "1:odd-even-pairs",
        "n": 6,
        "title": "Odd and even numbers",
-       "type": "G1-370"
+       "type": "G1-369"
       },
       {
        "lesson": "1:number-walls",
@@ -5149,18 +5383,12 @@
     },
     {
      "unit": "g1-shapes-measuring-graphs",
-     "lesson": "1:measure-length-units#no-gaps-no-overlaps",
-     "n": 4,
-     "title": "No gaps, no overlaps",
-     "type": "G1-574",
+     "lesson": "1:sort-three-groups",
+     "n": 5,
+     "title": "Sort into three groups",
+     "type": "G1-160",
      "rank": 1,
      "alts": [
-      {
-       "lesson": "1:sort-three-groups",
-       "n": 5,
-       "title": "Sort into three groups",
-       "type": "G1-160"
-      },
       {
        "lesson": "1:shape-attributes",
        "n": 1,
@@ -5247,6 +5475,18 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:collective-nouns",
+       "n": 7,
+       "title": "Group Words: a Flock, a Herd, a Team",
+       "type": "G2-760"
+      },
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 8,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
        "lesson": "2:sentence-boundaries",
        "n": 1,
        "title": "Capital letters and end marks",
@@ -5259,16 +5499,16 @@
        "type": "G2-275"
       },
       {
-       "lesson": "2:plural-nouns",
-       "n": 3,
-       "title": "More than one: plural nouns",
-       "type": "G2-349"
-      },
-      {
        "lesson": "2:pronouns",
        "n": 5,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
+      },
+      {
+       "lesson": "2:answer-in-a-complete-sentence",
+       "n": 9,
+       "title": "Answer in a Complete Sentence",
+       "type": "G2-773"
       }
      ]
     },
@@ -5347,6 +5587,24 @@
        "n": 5,
        "title": "Cursive letters and connections",
        "type": "G2-377"
+      },
+      {
+       "lesson": "2:what-the-picture-tells",
+       "n": 7,
+       "title": "What Does the Picture Tell That the Words Do Not?",
+       "type": "G2-769"
+      },
+      {
+       "lesson": "2:check-spelling-in-a-dictionary",
+       "n": 8,
+       "title": "Check Your Spelling in a Dictionary",
+       "type": "G2-775"
+      },
+      {
+       "lesson": "2:dictionary-and-glossary-meanings",
+       "n": 9,
+       "title": "Look It Up: Which Meaning Fits?",
+       "type": "G2-776"
       }
      ]
     },
@@ -5395,6 +5653,40 @@
      ]
     },
     {
+     "unit": "g2-informational-texts-questions-words-reasons",
+     "lesson": "2:wh-questions-in-a-text",
+     "n": 1,
+     "title": "Who, What, Where, When, Why, How? Find It in the Text",
+     "type": "G2-764",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:bold-words-in-a-text",
+       "n": 2,
+       "title": "Bold Words: Use the Sentences, Then Check the Glossary",
+       "type": "G2-765"
+      },
+      {
+       "lesson": "2:authors-purpose",
+       "n": 3,
+       "title": "What Does the Author Want to Do?",
+       "type": "G2-766"
+      },
+      {
+       "lesson": "2:reasons-support-a-point",
+       "n": 4,
+       "title": "The Author's Point and the Reasons That Support It",
+       "type": "G2-767"
+      },
+      {
+       "lesson": "2:two-texts-important-points",
+       "n": 5,
+       "title": "Two Texts, One Topic: Compare the Important Points",
+       "type": "G2-774"
+      }
+     ]
+    },
+    {
      "unit": "g2-writing-to-inform",
      "lesson": "2:draft-facts-closing",
      "n": 3,
@@ -5413,6 +5705,12 @@
        "n": 4,
        "title": "Research with two books: a class report",
        "type": "G2-569"
+      },
+      {
+       "lesson": "2:listen-and-comment",
+       "n": 5,
+       "title": "Listener Card: A Fact, Praise, and a Question",
+       "type": "G2-772"
       }
      ]
     },
@@ -5435,6 +5733,24 @@
        "n": 3,
        "title": "Two versions of one tale",
        "type": "G2-580"
+      },
+      {
+       "lesson": "2:rhyme-repeat-and-beat",
+       "n": 6,
+       "title": "Rhyme, Repeat, and Beat: The Music of a Poem",
+       "type": "G2-768"
+      },
+      {
+       "lesson": "2:discussion-roles",
+       "n": 7,
+       "title": "Our Discussion Rules: Taking Turns to Talk and Listen",
+       "type": "G2-770"
+      },
+      {
+       "lesson": "2:ask-to-clarify",
+       "n": 8,
+       "title": "Ask to Understand: Questions That Clear Things Up",
+       "type": "G2-771"
       }
      ]
     },
@@ -5463,6 +5779,12 @@
        "n": 2,
        "title": "Draft an opinion piece",
        "type": "G2-560"
+      },
+      {
+       "lesson": "2:formal-and-informal-english",
+       "n": 5,
+       "title": "Talking to a Friend or Writing to the Principal",
+       "type": "G2-762"
       }
      ]
     }
@@ -5517,34 +5839,6 @@
     },
     {
      "unit": "g2-sentences-and-grammar",
-     "lesson": "2:sentence-boundaries",
-     "n": 1,
-     "title": "Capital letters and end marks",
-     "type": "G2-274",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "2:word-classes",
-       "n": 2,
-       "title": "Nouns, verbs, and adjectives: three bins",
-       "type": "G2-275"
-      },
-      {
-       "lesson": "2:plural-nouns",
-       "n": 3,
-       "title": "More than one: plural nouns",
-       "type": "G2-349"
-      },
-      {
-       "lesson": "2:pronouns",
-       "n": 5,
-       "title": "Who does the pronoun stand for?",
-       "type": "G2-353"
-      }
-     ]
-    },
-    {
-     "unit": "g2-sentences-and-grammar",
      "lesson": "2:verb-forms",
      "n": 4,
      "title": "Today and yesterday: verb forms",
@@ -5552,22 +5846,40 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:collective-nouns",
+       "n": 7,
+       "title": "Group Words: a Flock, a Herd, a Team",
+       "type": "G2-760"
+      },
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 8,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
+       "lesson": "2:sentence-boundaries",
+       "n": 1,
+       "title": "Capital letters and end marks",
+       "type": "G2-274"
+      },
+      {
        "lesson": "2:word-classes",
        "n": 2,
        "title": "Nouns, verbs, and adjectives: three bins",
        "type": "G2-275"
       },
       {
-       "lesson": "2:plural-nouns",
-       "n": 3,
-       "title": "More than one: plural nouns",
-       "type": "G2-349"
-      },
-      {
        "lesson": "2:pronouns",
        "n": 5,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
+      },
+      {
+       "lesson": "2:answer-in-a-complete-sentence",
+       "n": 9,
+       "title": "Answer in a Complete Sentence",
+       "type": "G2-773"
       }
      ]
     },
@@ -5626,11 +5938,51 @@
        "type": "G2-374"
       }
      ]
+    },
+    {
+     "unit": "g2-stories-facts-and-writing",
+     "lesson": "2:read-and-answer",
+     "n": 1,
+     "title": "Read a story and answer questions",
+     "type": "G2-254",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "2:cloze-context",
+       "n": 2,
+       "title": "Fill in the story's missing words",
+       "type": "G2-350"
+      },
+      {
+       "lesson": "2:cursive-writing",
+       "n": 5,
+       "title": "Cursive letters and connections",
+       "type": "G2-377"
+      },
+      {
+       "lesson": "2:what-the-picture-tells",
+       "n": 7,
+       "title": "What Does the Picture Tell That the Words Do Not?",
+       "type": "G2-769"
+      },
+      {
+       "lesson": "2:check-spelling-in-a-dictionary",
+       "n": 8,
+       "title": "Check Your Spelling in a Dictionary",
+       "type": "G2-775"
+      },
+      {
+       "lesson": "2:dictionary-and-glossary-meanings",
+       "n": 9,
+       "title": "Look It Up: Which Meaning Fits?",
+       "type": "G2-776"
+      }
+     ]
     }
    ],
    "taughtBy": {
-    "half": 66.5,
-    "of": 133,
+    "half": 87,
+    "of": 174,
     "units": [
      {
       "unit": "g2-long-vowels-and-vowel-teams",
@@ -5638,15 +5990,19 @@
      },
      {
       "unit": "g2-sentences-and-grammar",
-      "lastDay": 26
+      "lastDay": 32
      },
      {
       "unit": "g2-bossy-r-and-longer-words",
-      "lastDay": 37
+      "lastDay": 43
      },
      {
       "unit": "g2-spelling-and-word-building",
-      "lastDay": 60
+      "lastDay": 66
+     },
+     {
+      "unit": "g2-stories-facts-and-writing",
+      "lastDay": 87
      }
     ]
    }
@@ -5671,7 +6027,7 @@
        "lesson": "1:phoneme-boxes",
        "n": 2,
        "title": "Sound boxes",
-       "type": "G1-312"
+       "type": "G1-314"
       },
       {
        "lesson": "1:spell-picture-words",
@@ -5772,6 +6128,34 @@
      ]
     },
     {
+     "unit": "g1-comparing-stories-listening-asking",
+     "lesson": "1:story-or-information",
+     "n": 1,
+     "title": "Story or Information? Tell the Difference",
+     "type": "G1-792",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "1:compare-two-characters",
+       "n": 2,
+       "title": "Two Characters, Two Adventures: Compare Them",
+       "type": "G1-793"
+      },
+      {
+       "lesson": "1:ask-to-clear-it-up",
+       "n": 3,
+       "title": "Ask to Clear It Up: Questions in a Class Talk",
+       "type": "G1-795"
+      },
+      {
+       "lesson": "1:key-details-read-aloud",
+       "n": 4,
+       "title": "Listen and Answer: Key Details of a Text Read Aloud",
+       "type": "G1-796"
+      }
+     ]
+    },
+    {
      "unit": "g1-long-vowels-silent-e-and-vowel-teams",
      "lesson": "1:silent-e",
      "n": 1,
@@ -5834,58 +6218,36 @@
      ]
     },
     {
-     "unit": "g1-writing-stories-opinions-and-facts",
-     "lesson": "1:revise-and-edit-checklist",
-     "n": 4,
-     "title": "Revise and edit with a checklist",
-     "type": "G1-622",
-     "rank": 1,
-     "alts": [
-      {
-       "lesson": "1:opinion-and-reason",
-       "n": 2,
-       "title": "My opinion and a reason",
-       "type": "G1-618"
-      },
-      {
-       "lesson": "1:true-story-plan-and-draft",
-       "n": 1,
-       "title": "Write a true story: plan and draft",
-       "type": "G1-616"
-      },
-      {
-       "lesson": "1:all-about-a-topic",
-       "n": 3,
-       "title": "All about a topic: facts and a closing",
-       "type": "G1-620"
-      }
-     ]
-    },
-    {
-     "unit": "g1-word-meanings-and-word-parts",
-     "lesson": "1:opposites",
+     "unit": "g1-sentences-nouns-and-commas",
+     "lesson": "1:complete-sentences",
      "n": 1,
-     "title": "Write the opposite",
-     "type": "G1-337",
+     "title": "Say It in a Complete Sentence",
+     "type": "G1-799",
      "rank": 1,
      "alts": [
       {
-       "lesson": "1:synonyms",
+       "lesson": "1:common-proper-possessive-nouns",
        "n": 2,
-       "title": "Two words that mean the same thing",
-       "type": "G1-395"
+       "title": "Common, Proper, and Possessive Nouns",
+       "type": "G1-780"
       },
       {
-       "lesson": "1:shades-of-meaning",
+       "lesson": "1:noun-verb-agreement",
        "n": 3,
-       "title": "From a little to a lot",
-       "type": "G1-396"
+       "title": "He Hops, We Hop: Matching Action Words",
+       "type": "G1-781"
       },
       {
-       "lesson": "1:root-words",
+       "lesson": "1:prepositions",
+       "n": 4,
+       "title": "Which Way? Toward, Through, Around, and More",
+       "type": "G1-782"
+      },
+      {
+       "lesson": "1:commas-dates-lists",
        "n": 5,
-       "title": "Find the root word",
-       "type": "G1-397"
+       "title": "Commas in Dates and Lists",
+       "type": "G1-783"
       }
      ]
     }
@@ -5893,8 +6255,23 @@
    "from": "end-of-1",
    "cut": [
     {
+     "unit": "g1-writing-stories-opinions-and-facts",
+     "lesson": "1:revise-and-edit-checklist",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "g1-word-meanings-and-word-parts",
+     "lesson": "1:opposites",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
      "unit": "g1-reading-to-learn-informational-texts",
      "lesson": "1:info-text-key-details",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
+    },
+    {
+     "unit": "g1-reading-informational-texts-closely",
+     "lesson": "1:connect-two-things",
      "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 1 go first"
     },
     {
@@ -6482,6 +6859,12 @@
        "n": 4,
        "title": "Services Our Government Provides",
        "type": "G2-617"
+      },
+      {
+       "lesson": "2:who-does-what-in-town",
+       "n": 5,
+       "title": "Who Does What? Working Together in Town",
+       "type": "G2-757"
       }
      ]
     },
@@ -6620,6 +7003,12 @@
        "n": 4,
        "title": "Services Our Government Provides",
        "type": "G2-617"
+      },
+      {
+       "lesson": "2:who-does-what-in-town",
+       "n": 5,
+       "title": "Who Does What? Working Together in Town",
+       "type": "G2-757"
       }
      ]
     },
@@ -6636,6 +7025,12 @@
        "n": 4,
        "title": "Services Our Government Provides",
        "type": "G2-617"
+      },
+      {
+       "lesson": "2:who-does-what-in-town",
+       "n": 5,
+       "title": "Who Does What? Working Together in Town",
+       "type": "G2-757"
       }
      ]
     },
@@ -6653,6 +7048,12 @@
        "n": 4,
        "title": "Services Our Government Provides",
        "type": "G2-617"
+      },
+      {
+       "lesson": "2:who-does-what-in-town",
+       "n": 5,
+       "title": "Who Does What? Working Together in Town",
+       "type": "G2-757"
       }
      ]
     },
@@ -6707,16 +7108,16 @@
     }
    ],
    "taughtBy": {
-    "half": 28,
-    "of": 56,
+    "half": 29,
+    "of": 58,
     "units": [
      {
       "unit": "g2-our-class-and-community",
-      "lastDay": 11
+      "lastDay": 13
      },
      {
       "unit": "g2-maps-and-our-world",
-      "lastDay": 22
+      "lastDay": 24
      }
     ]
    }
@@ -7016,45 +7417,57 @@
     },
     {
      "unit": "g3-area-perimeter-volume",
-     "lesson": "3:area-model#area-of-a-rectangle-multiply-the-side-lengths",
-     "n": 2,
-     "title": "Area of a rectangle: multiply the side lengths",
-     "type": "G3-488",
+     "lesson": "3:unit-squares",
+     "n": 1,
+     "title": "Measure Area With Unit Squares",
+     "type": "G3-785",
      "rank": 1,
      "alts": [
       {
+       "lesson": "3:area-model#area-of-a-rectangle-multiply-the-side-lengths",
+       "n": 3,
+       "title": "Area of a rectangle: multiply the side lengths",
+       "type": "G3-488"
+      },
+      {
+       "lesson": "3:area-split-rectangle",
+       "n": 4,
+       "title": "Split a Rectangle to Find Its Area",
+       "type": "G3-786"
+      },
+      {
        "lesson": "3:perimeter",
-       "n": 5,
+       "n": 7,
        "title": "Perimeter: walk the edge",
        "type": "G3-337"
       },
       {
        "lesson": "3:perimeter#find-the-missing-side",
-       "n": 6,
+       "n": 8,
        "title": "Perimeter: find the missing side",
        "type": "G3-490"
       },
       {
        "lesson": "3:volume-cubes",
-       "n": 8,
+       "n": 10,
        "title": "Count the cubes",
        "type": "G3-346"
       },
       {
        "lesson": "3:area-model",
-       "n": 1,
+       "n": 2,
        "title": "Area: count the squares",
        "type": "G3-313"
       },
       {
        "lesson": "3:same-area",
-       "n": 3,
+       "n": 5,
        "title": "Same area, different shape",
        "type": "G3-338"
       },
       {
        "lesson": "3:same-perimeter",
-       "n": 7,
+       "n": 9,
        "title": "Same perimeter, different area",
        "type": "G3-339"
       }
@@ -7320,8 +7733,8 @@
     }
    ],
    "taughtBy": {
-    "half": 73.5,
-    "of": 147,
+    "half": 75.5,
+    "of": 151,
     "units": [
      {
       "unit": "g3-rounding-adding-subtracting",
@@ -7642,6 +8055,18 @@
        "n": 4,
        "title": "Tricky words: enough, though, ocean",
        "type": "G3-518"
+      },
+      {
+       "lesson": "3:adding-endings-spelling",
+       "n": 6,
+       "title": "Adding Endings: Double, Drop the e, Change y to i",
+       "type": "G3-839"
+      },
+      {
+       "lesson": "3:reread-to-self-correct",
+       "n": 5,
+       "title": "Does That Make Sense? Reread and Fix the Word",
+       "type": "G3-826"
       }
      ]
     },
@@ -7653,6 +8078,12 @@
      "type": "G3-398",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:words-for-real-people",
+       "n": 7,
+       "title": "Words for Real People: Friendly, Helpful, Patient",
+       "type": "G3-824"
+      },
       {
        "lesson": "2:prefixes",
        "n": 1,
@@ -7670,6 +8101,18 @@
        "n": 5,
        "title": "Words for go and words for look",
        "type": "G3-397"
+      },
+      {
+       "lesson": "3:shades-of-certainty",
+       "n": 8,
+       "title": "Knew, Believed, Suspected: How Sure Are You?",
+       "type": "G3-825"
+      },
+      {
+       "lesson": "3:root-clue-to-new-word",
+       "n": 9,
+       "title": "Use a Root Word You Know to Read a New Word",
+       "type": "G3-840"
       }
      ]
     },
@@ -7692,6 +8135,18 @@
        "n": 3,
        "title": "Characters: Traits, Feelings, and Actions",
        "type": "G3-506"
+      },
+      {
+       "lesson": "3:discussion-rules",
+       "n": 6,
+       "title": "Discussion Rules: Gaining the Floor with Respect",
+       "type": "G3-831"
+      },
+      {
+       "lesson": "3:discussion-stay-on-topic",
+       "n": 7,
+       "title": "Check, Stay on Topic, Link Your Comment",
+       "type": "G3-832"
       }
      ]
     },
@@ -7703,6 +8158,12 @@
      "type": "G3-498",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:how-sentences-connect",
+       "n": 8,
+       "title": "How Sentences Connect: Compare, Cause and Effect, Order",
+       "type": "G3-829"
+      },
       {
        "lesson": "3:answer-with-evidence",
        "n": 1,
@@ -7726,6 +8187,18 @@
        "n": 5,
        "title": "Events in Order, Cause and Effect",
        "type": "G3-501"
+      },
+      {
+       "lesson": "3:domain-words-in-a-text",
+       "n": 6,
+       "title": "Science and Social Studies Words in a Text",
+       "type": "G3-827"
+      },
+      {
+       "lesson": "3:author-view-and-my-view",
+       "n": 7,
+       "title": "What the Author Thinks and What I Think",
+       "type": "G3-828"
       }
      ]
     },
@@ -7782,6 +8255,12 @@
        "n": 4,
        "title": "Subjects and verbs agree",
        "type": "G3-536"
+      },
+      {
+       "lesson": "3:abstract-nouns",
+       "n": 5,
+       "title": "Ideas You Cannot Touch: Abstract Nouns",
+       "type": "G3-821"
       }
      ]
     },
@@ -7804,6 +8283,24 @@
        "n": 2,
        "title": "Introduce a topic and group the facts",
        "type": "G3-558"
+      },
+      {
+       "lesson": "3:interview",
+       "n": 6,
+       "title": "Ask the Speaker for More Detail: Interview Questions",
+       "type": "G3-834"
+      },
+      {
+       "lesson": "3:short-talk",
+       "n": 7,
+       "title": "Plan a Short Talk: Facts and Details That Belong",
+       "type": "G3-835"
+      },
+      {
+       "lesson": "3:write-for-a-reader",
+       "n": 8,
+       "title": "Who Is It For? A News Report or a Letter to a Friend",
+       "type": "G3-838"
       }
      ]
     },
@@ -7838,6 +8335,24 @@
        "n": 5,
        "title": "Capitals in titles",
        "type": "G3-528"
+      },
+      {
+       "lesson": "3:commas-in-addresses",
+       "n": 6,
+       "title": "Commas in Addresses: City, State, and Street",
+       "type": "G3-822"
+      },
+      {
+       "lesson": "3:spoken-and-written",
+       "n": 7,
+       "title": "Said Out Loud or Written Down? Spoken and Written English",
+       "type": "G3-823"
+      },
+      {
+       "lesson": "3:complete-sentences-with-detail",
+       "n": 8,
+       "title": "Give the Detail in a Complete Sentence",
+       "type": "G3-836"
       }
      ]
     },
@@ -7866,6 +8381,12 @@
        "n": 1,
        "title": "Plan a story: characters, setting, problem",
        "type": "G3-564"
+      },
+      {
+       "lesson": "3:story-endings",
+       "n": 6,
+       "title": "Endings That Wrap Up the Story",
+       "type": "G3-837"
       }
      ]
     },
@@ -7900,6 +8421,12 @@
        "n": 5,
        "title": "Two texts on one topic",
        "type": "G3-579"
+      },
+      {
+       "lesson": "3:what-the-picture-adds",
+       "n": 6,
+       "title": "How the Picture Adds to the Words: Mood, Character, Setting",
+       "type": "G3-830"
       }
      ]
     }
@@ -7932,6 +8459,18 @@
        "n": 4,
        "title": "Tricky words: enough, though, ocean",
        "type": "G3-518"
+      },
+      {
+       "lesson": "3:adding-endings-spelling",
+       "n": 6,
+       "title": "Adding Endings: Double, Drop the e, Change y to i",
+       "type": "G3-839"
+      },
+      {
+       "lesson": "3:reread-to-self-correct",
+       "n": 5,
+       "title": "Does That Make Sense? Reread and Fix the Word",
+       "type": "G3-826"
       }
      ]
     },
@@ -7954,28 +8493,18 @@
        "n": 4,
        "title": "Tricky words: enough, though, ocean",
        "type": "G3-518"
-      }
-     ]
-    },
-    {
-     "unit": "g3-words-and-their-meanings",
-     "lesson": "2:prefixes",
-     "n": 1,
-     "title": "Prefixes change the meaning",
-     "type": "G2-320",
-     "rank": 2,
-     "alts": [
-      {
-       "lesson": "3:root-words-in-context",
-       "n": 3,
-       "title": "Choose the right form of the word",
-       "type": "G3-399"
       },
       {
-       "lesson": "3:word-fields",
+       "lesson": "3:adding-endings-spelling",
+       "n": 6,
+       "title": "Adding Endings: Double, Drop the e, Change y to i",
+       "type": "G3-839"
+      },
+      {
+       "lesson": "3:reread-to-self-correct",
        "n": 5,
-       "title": "Words for go and words for look",
-       "type": "G3-397"
+       "title": "Does That Make Sense? Reread and Fix the Word",
+       "type": "G3-826"
       }
      ]
     },
@@ -7988,6 +8517,12 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:prefixes",
+       "n": 1,
+       "title": "Prefixes change the meaning",
+       "type": "G2-320"
+      },
+      {
        "lesson": "3:root-words-in-context",
        "n": 3,
        "title": "Choose the right form of the word",
@@ -7998,6 +8533,58 @@
        "n": 5,
        "title": "Words for go and words for look",
        "type": "G3-397"
+      },
+      {
+       "lesson": "3:shades-of-certainty",
+       "n": 8,
+       "title": "Knew, Believed, Suspected: How Sure Are You?",
+       "type": "G3-825"
+      },
+      {
+       "lesson": "3:root-clue-to-new-word",
+       "n": 9,
+       "title": "Use a Root Word You Know to Read a New Word",
+       "type": "G3-840"
+      }
+     ]
+    },
+    {
+     "unit": "g3-words-and-their-meanings",
+     "lesson": "3:words-for-real-people",
+     "n": 7,
+     "title": "Words for Real People: Friendly, Helpful, Patient",
+     "type": "G3-824",
+     "rank": 2,
+     "alts": [
+      {
+       "lesson": "2:prefixes",
+       "n": 1,
+       "title": "Prefixes change the meaning",
+       "type": "G2-320"
+      },
+      {
+       "lesson": "3:root-words-in-context",
+       "n": 3,
+       "title": "Choose the right form of the word",
+       "type": "G3-399"
+      },
+      {
+       "lesson": "3:word-fields",
+       "n": 5,
+       "title": "Words for go and words for look",
+       "type": "G3-397"
+      },
+      {
+       "lesson": "3:shades-of-certainty",
+       "n": 8,
+       "title": "Knew, Believed, Suspected: How Sure Are You?",
+       "type": "G3-825"
+      },
+      {
+       "lesson": "3:root-clue-to-new-word",
+       "n": 9,
+       "title": "Use a Root Word You Know to Read a New Word",
+       "type": "G3-840"
       }
      ]
     },
@@ -8020,6 +8607,18 @@
        "n": 3,
        "title": "Characters: Traits, Feelings, and Actions",
        "type": "G3-506"
+      },
+      {
+       "lesson": "3:discussion-rules",
+       "n": 6,
+       "title": "Discussion Rules: Gaining the Floor with Respect",
+       "type": "G3-831"
+      },
+      {
+       "lesson": "3:discussion-stay-on-topic",
+       "n": 7,
+       "title": "Check, Stay on Topic, Link Your Comment",
+       "type": "G3-832"
       }
      ]
     },
@@ -8031,6 +8630,12 @@
      "type": "G3-498",
      "rank": 1,
      "alts": [
+      {
+       "lesson": "3:how-sentences-connect",
+       "n": 8,
+       "title": "How Sentences Connect: Compare, Cause and Effect, Order",
+       "type": "G3-829"
+      },
       {
        "lesson": "3:answer-with-evidence",
        "n": 1,
@@ -8054,29 +8659,41 @@
        "n": 5,
        "title": "Events in Order, Cause and Effect",
        "type": "G3-501"
+      },
+      {
+       "lesson": "3:domain-words-in-a-text",
+       "n": 6,
+       "title": "Science and Social Studies Words in a Text",
+       "type": "G3-827"
+      },
+      {
+       "lesson": "3:author-view-and-my-view",
+       "n": 7,
+       "title": "What the Author Thinks and What I Think",
+       "type": "G3-828"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 61,
-    "of": 122,
+    "half": 85,
+    "of": 170,
     "units": [
      {
       "unit": "g3-reading-long-words",
-      "lastDay": 11
+      "lastDay": 15
      },
      {
       "unit": "g3-words-and-their-meanings",
-      "lastDay": 26
+      "lastDay": 36
      },
      {
       "unit": "g3-stories-evidence-lessons-characters",
-      "lastDay": 37
+      "lastDay": 53
      },
      {
       "unit": "g3-reading-to-learn-informational-texts",
-      "lastDay": 50
+      "lastDay": 74
      }
     ]
    }
@@ -8126,6 +8743,18 @@
      "rank": 1,
      "alts": [
       {
+       "lesson": "2:collective-nouns",
+       "n": 7,
+       "title": "Group Words: a Flock, a Herd, a Team",
+       "type": "G2-760"
+      },
+      {
+       "lesson": "2:reflexive-pronouns",
+       "n": 8,
+       "title": "Myself, Ourselves: Reflexive Pronouns",
+       "type": "G2-761"
+      },
+      {
        "lesson": "2:sentence-boundaries",
        "n": 1,
        "title": "Capital letters and end marks",
@@ -8138,16 +8767,16 @@
        "type": "G2-275"
       },
       {
-       "lesson": "2:plural-nouns",
-       "n": 3,
-       "title": "More than one: plural nouns",
-       "type": "G2-349"
-      },
-      {
        "lesson": "2:pronouns",
        "n": 5,
        "title": "Who does the pronoun stand for?",
        "type": "G2-353"
+      },
+      {
+       "lesson": "2:answer-in-a-complete-sentence",
+       "n": 9,
+       "title": "Answer in a Complete Sentence",
+       "type": "G2-773"
       }
      ]
     },
@@ -8226,6 +8855,24 @@
        "n": 5,
        "title": "Cursive letters and connections",
        "type": "G2-377"
+      },
+      {
+       "lesson": "2:what-the-picture-tells",
+       "n": 7,
+       "title": "What Does the Picture Tell That the Words Do Not?",
+       "type": "G2-769"
+      },
+      {
+       "lesson": "2:check-spelling-in-a-dictionary",
+       "n": 8,
+       "title": "Check Your Spelling in a Dictionary",
+       "type": "G2-775"
+      },
+      {
+       "lesson": "2:dictionary-and-glossary-meanings",
+       "n": 9,
+       "title": "Look It Up: Which Meaning Fits?",
+       "type": "G2-776"
       }
      ]
     },
@@ -8274,30 +8921,47 @@
      ]
     },
     {
-     "unit": "g2-writing-to-inform",
-     "lesson": "2:draft-facts-closing",
-     "n": 3,
-     "title": "Draft with facts and a closing",
-     "type": "G2-567",
+     "unit": "g2-informational-texts-questions-words-reasons",
+     "lesson": "2:wh-questions-in-a-text",
+     "n": 1,
+     "title": "Who, What, Where, When, Why, How? Find It in the Text",
+     "type": "G2-764",
      "rank": 1,
      "alts": [
       {
-       "lesson": "2:plan-informative-piece",
+       "lesson": "2:bold-words-in-a-text",
        "n": 2,
-       "title": "Plan an informative piece",
-       "type": "G2-565"
+       "title": "Bold Words: Use the Sentences, Then Check the Glossary",
+       "type": "G2-765"
       },
       {
-       "lesson": "2:research-class-report",
+       "lesson": "2:authors-purpose",
+       "n": 3,
+       "title": "What Does the Author Want to Do?",
+       "type": "G2-766"
+      },
+      {
+       "lesson": "2:reasons-support-a-point",
        "n": 4,
-       "title": "Research with two books: a class report",
-       "type": "G2-569"
+       "title": "The Author's Point and the Reasons That Support It",
+       "type": "G2-767"
+      },
+      {
+       "lesson": "2:two-texts-important-points",
+       "n": 5,
+       "title": "Two Texts, One Topic: Compare the Important Points",
+       "type": "G2-774"
       }
      ]
     }
    ],
    "from": "end-of-2",
    "cut": [
+    {
+     "unit": "g2-writing-to-inform",
+     "lesson": "2:draft-facts-closing",
+     "reason": "a check of the beginning has at most 8 parts (plan C-2); the units taught last in Grade 2 go first"
+    },
     {
      "unit": "g2-stories-beginnings-endings-and-versions",
      "lesson": "2:story-beginning-ending",
@@ -8616,8 +9280,8 @@
     }
    ],
    "taughtBy": {
-    "half": 38,
-    "of": 76,
+    "half": 39,
+    "of": 78,
     "units": [
      {
       "unit": "g3-forces-and-motion",
@@ -8866,6 +9530,18 @@
        "n": 4,
        "title": "How People Change Laws",
        "type": "G3-614"
+      },
+      {
+       "lesson": "3:working-together-benefits-challenges",
+       "n": 5,
+       "title": "Working Together: Benefits and Challenges",
+       "type": "G3-788"
+      },
+      {
+       "lesson": "3:see-a-question-differently",
+       "n": 6,
+       "title": "Why People See a Town Question Differently",
+       "type": "G3-789"
       }
      ]
     },
@@ -8900,6 +9576,18 @@
        "n": 5,
        "title": "Towns Grow Near Resources",
        "type": "G3-618"
+      },
+      {
+       "lesson": "3:living-with-the-land",
+       "n": 6,
+       "title": "How People Live With the Land",
+       "type": "G3-795"
+      },
+      {
+       "lesson": "3:why-climates-differ",
+       "n": 7,
+       "title": "Why Climates Differ Around the World",
+       "type": "G3-796"
       }
      ]
     },
@@ -8934,6 +9622,12 @@
        "n": 5,
        "title": "Solving a Community Problem",
        "type": "G3-623"
+      },
+      {
+       "lesson": "3:citizens-take-part",
+       "n": 6,
+       "title": "How Citizens Take Part in a Democracy",
+       "type": "G3-787"
       }
      ]
     },
@@ -8970,6 +9664,74 @@
        "type": "G3-628"
       }
      ]
+    },
+    {
+     "unit": "g3-clues-from-the-past",
+     "lesson": "3:questions-about-change-makers",
+     "n": 1,
+     "title": "Questions About People Who Made a Change",
+     "type": "G3-797",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:who-made-a-source",
+       "n": 2,
+       "title": "Old Sources: Who Was It Made For, and Why?",
+       "type": "G3-799"
+      },
+      {
+       "lesson": "3:two-sources-one-event",
+       "n": 3,
+       "title": "Two Sources, One Event: Compare What They Say",
+       "type": "G3-798"
+      },
+      {
+       "lesson": "3:three-sources-ask-answer",
+       "n": 4,
+       "title": "Three Sources About a Flood: Ask and Answer",
+       "type": "G3-800"
+      },
+      {
+       "lesson": "3:claim-about-the-past",
+       "n": 5,
+       "title": "Make a Claim About the Past With Evidence",
+       "type": "G3-801"
+      }
+     ]
+    },
+    {
+     "unit": "g3-money-choices-and-work",
+     "lesson": "3:benefits-and-costs",
+     "n": 1,
+     "title": "Benefits and Costs of a Choice",
+     "type": "G3-790",
+     "rank": 1,
+     "alts": [
+      {
+       "lesson": "3:incentives",
+       "n": 2,
+       "title": "Positive and Negative Incentives",
+       "type": "G3-791"
+      },
+      {
+       "lesson": "3:workers-specialize",
+       "n": 3,
+       "title": "Why Workers Specialize",
+       "type": "G3-792"
+      },
+      {
+       "lesson": "3:barter-or-money",
+       "n": 4,
+       "title": "Barter or Money? Trading for What You Want",
+       "type": "G3-793"
+      },
+      {
+       "lesson": "3:profit-at-the-fair",
+       "n": 5,
+       "title": "Profit at the School Fair",
+       "type": "G3-794"
+      }
+     ]
     }
    ]
   },
@@ -8994,6 +9756,18 @@
        "n": 4,
        "title": "How People Change Laws",
        "type": "G3-614"
+      },
+      {
+       "lesson": "3:working-together-benefits-challenges",
+       "n": 5,
+       "title": "Working Together: Benefits and Challenges",
+       "type": "G3-788"
+      },
+      {
+       "lesson": "3:see-a-question-differently",
+       "n": 6,
+       "title": "Why People See a Town Question Differently",
+       "type": "G3-789"
       }
      ]
     },
@@ -9010,6 +9784,18 @@
        "n": 4,
        "title": "How People Change Laws",
        "type": "G3-614"
+      },
+      {
+       "lesson": "3:working-together-benefits-challenges",
+       "n": 5,
+       "title": "Working Together: Benefits and Challenges",
+       "type": "G3-788"
+      },
+      {
+       "lesson": "3:see-a-question-differently",
+       "n": 6,
+       "title": "Why People See a Town Question Differently",
+       "type": "G3-789"
       }
      ]
     },
@@ -9027,6 +9813,18 @@
        "n": 4,
        "title": "How People Change Laws",
        "type": "G3-614"
+      },
+      {
+       "lesson": "3:working-together-benefits-challenges",
+       "n": 5,
+       "title": "Working Together: Benefits and Challenges",
+       "type": "G3-788"
+      },
+      {
+       "lesson": "3:see-a-question-differently",
+       "n": 6,
+       "title": "Why People See a Town Question Differently",
+       "type": "G3-789"
       }
      ]
     },
@@ -9049,6 +9847,18 @@
        "n": 5,
        "title": "Towns Grow Near Resources",
        "type": "G3-618"
+      },
+      {
+       "lesson": "3:living-with-the-land",
+       "n": 6,
+       "title": "How People Live With the Land",
+       "type": "G3-795"
+      },
+      {
+       "lesson": "3:why-climates-differ",
+       "n": 7,
+       "title": "Why Climates Differ Around the World",
+       "type": "G3-796"
       }
      ]
     },
@@ -9071,6 +9881,18 @@
        "n": 5,
        "title": "Towns Grow Near Resources",
        "type": "G3-618"
+      },
+      {
+       "lesson": "3:living-with-the-land",
+       "n": 6,
+       "title": "How People Live With the Land",
+       "type": "G3-795"
+      },
+      {
+       "lesson": "3:why-climates-differ",
+       "n": 7,
+       "title": "Why Climates Differ Around the World",
+       "type": "G3-796"
       }
      ]
     },
@@ -9094,21 +9916,33 @@
        "n": 5,
        "title": "Towns Grow Near Resources",
        "type": "G3-618"
+      },
+      {
+       "lesson": "3:living-with-the-land",
+       "n": 6,
+       "title": "How People Live With the Land",
+       "type": "G3-795"
+      },
+      {
+       "lesson": "3:why-climates-differ",
+       "n": 7,
+       "title": "Why Climates Differ Around the World",
+       "type": "G3-796"
       }
      ]
     }
    ],
    "taughtBy": {
-    "half": 25.5,
-    "of": 51,
+    "half": 43.5,
+    "of": 87,
     "units": [
      {
       "unit": "g3-citizens-rules-and-laws",
-      "lastDay": 11
+      "lastDay": 15
      },
      {
       "unit": "g3-maps-world-and-state",
-      "lastDay": 25
+      "lastDay": 33
      }
     ]
    }
@@ -9146,6 +9980,12 @@
        "n": 4,
        "title": "Services Our Government Provides",
        "type": "G2-617"
+      },
+      {
+       "lesson": "2:who-does-what-in-town",
+       "n": 5,
+       "title": "Who Does What? Working Together in Town",
+       "type": "G2-757"
       }
      ]
     },
@@ -9483,6 +10323,15 @@
      "unit": "g1-reading-sentences-and-stories",
      "lesson": "1:unscramble-sentence",
      "reason": "[second fix round 2026-11-23] The middle check of Grade 1 kept five parts (word families could not be cut once the related checks keep apart): a second part of Reading Sentences and Stories, taught by the middle of the year (it ends on class day 42 of 135), unscramble the sentence (RF.1.1.a, L.1.1.j)."
+    }
+   ]
+  },
+  "year-1-literacy-end": {
+   "drop": [
+    {
+     "unit": "g1-digraphs-and-blends",
+     "lesson": "1:digraphs",
+     "reason": "[curriculum batch T3, 2026-12-15] Every task of the unit's four lessons (sh, ch, th; ck, ng, wh; the blends at the start and at the end) that the end check could print is already a box of the unit check, of the middle check of Grade 1 (its blends part) or of the placement checks of blending and decoding; the no-repeat rule keeps a child from meeting one box twice, so the end check leaves this unit to the middle check, which asks it."
     }
    ]
   }

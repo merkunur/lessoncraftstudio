@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-789", slug: "from-the-picture-or-from-the-words", mode: "picwords", exerciseType: "reading-comprehension",
   i18n: { en: { title: "From the Picture or From the Words?", instruction: "Did you learn each fact from the picture, from the words, or from both? Check." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-789'));

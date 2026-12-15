@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-788", slug: "what-does-the-word-mean", mode: "meaning", exerciseType: "reading-comprehension",
   i18n: { en: { title: "What Does the Word Mean? Ask and Find Out", instruction: "Ask: What does the word mean? Read the sentences, look at the picture, and check the meaning." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-788'));

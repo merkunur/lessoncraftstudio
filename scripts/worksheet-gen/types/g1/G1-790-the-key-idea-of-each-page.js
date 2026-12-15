@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-790", slug: "the-key-idea-of-each-page", mode: "keyidea", exerciseType: "reading-comprehension",
   i18n: { en: { title: "The Key Idea of Each Page: Pictures, Captions, Words", instruction: "Use the picture, the caption, and the words. What is each page mostly about? Check." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-790'));

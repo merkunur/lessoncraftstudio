@@ -143,6 +143,7 @@
      "grade": "2"
     }
    ],
+   "looseOfYear": "(curriculum batch T3, 2026-12-15, measured) The facts within 10 and 20 are a closed set learned by heart (a doubles row has ten facts, 3 + 4 is 4 + 3): once the unit checks and the twelve checks of the year have taken their boxes, steps 2 and 3 have no fact left for both forms. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a fact a check of the year also asks (never a box of a unit check; the two forms never share one).",
    "ruledOut": [
     {
      "unit": "g1-add-subtract-within-10",
@@ -312,6 +313,7 @@
      "grade": "3"
     }
    ],
+   "looseOfYear": "(curriculum batch T3, 2026-12-15, measured) A row of the times tables has ten facts and 4 x 3 is 3 x 4: the unit checks and the checks of Grades 2 and 3 take most of the facts of the 2s, 5s and equal groups, so steps 1 and 2 have no fact left for both forms. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a fact a check of the year also asks (never a box of a unit check; the two forms never share one).",
    "ruledOut": [
     {
      "unit": "g2-equal-groups-equal-shares",
@@ -670,7 +672,8 @@
      "lesson": "1:near-doubles",
      "reason": "[Stage C-3 build, 2026-11-23] Near doubles (G1-449): every near double its pages give is already a box of a unit check or of a check of the year (four checks of the year ask near doubles); the step after (make ten to add) asks the facts over ten."
     }
-   ]
+   ],
+   "looseOfYear": "(curriculum batch T3, 2026-12-15, measured) The facts within 10 and 20 are a closed set learned by heart (a doubles row has ten facts, 3 + 4 is 4 + 3): once the unit checks and the twelve checks of the year have taken their boxes, steps 2 and 3 have no fact left for both forms. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a fact a check of the year also asks (never a box of a unit check; the two forms never share one)."
   },
   "placement-multiplication-facts": {
    "drop": [
@@ -684,7 +687,8 @@
      "lesson": "3:commutative",
      "reason": "[Stage C-3 build, 2026-11-23] Turn the array around (G3-314): form B finds no box of the kind and size of form A that a unit check or a check of the year has not used; the facts for 2 and 5 follow."
     }
-   ]
+   ],
+   "looseOfYear": "(curriculum batch T3, 2026-12-15, measured) A row of the times tables has ten facts and 4 x 3 is 3 x 4: the unit checks and the checks of Grades 2 and 3 take most of the facts of the 2s, 5s and equal groups, so steps 1 and 2 have no fact left for both forms. A placement check is given once, at the start of the year or when a child arrives, months from the checks of the year, so a step may ask a fact a check of the year also asks (never a box of a unit check; the two forms never share one)."
   },
   "placement-letters-sounds": {
    "drop": [

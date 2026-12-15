@@ -101,15 +101,15 @@ const OWN_RULE_PIC = { 'Look at the one who is talking.': 'body parts/eye', 'Lis
 const OWN_KEEPS = new Set(['Mia looks at Ben when he talks.', 'Ava raises her hand and waits.', 'Zoe listens to her friend.', 'Kim waits for her turn to talk.']);
 // who can help, and what to ask
 const OWN_HELP = { 'You did not hear what your teacher said.': ['classroom/teacher', 'Can you say that again, please?'], 'You fell at school and hurt your knee.': ['occupations/nurse', 'Can you help me? My knee hurts.'],
-  'You want a book about sharks at the library.': ['occupations/librarian', 'Where are the books about sharks?'], 'You are lost at the park and cannot find your mom.': ['occupations/police_officer', 'Can you help me find my mom?'],
+  'You want a book about sharks at the library.': ['occupations/librarian', 'Where are the books about sharks?'], 'You are lost at the park and cannot find your grown-up.': ['occupations/police_officer', 'Can you help me find my grown-up?'],
   'Your dog is sick.': ['occupations/veterinarian', 'Can you help my sick dog?'], 'You spilled water on the floor at school.': ['occupations/janitor', 'Can you help me clean it up, please?'] };
 // our question and the fact that answers it (K: its picture; G1: the fact)
 const OWN_FIND_K = { 'What do frogs eat?': 'insects and bugs/cricket', 'What do cows give us?': 'breakfast/milk', 'What do bees make?': 'breakfast/honey', 'What does a caterpillar turn into?': 'insects and bugs/butterfly',
   'What do squirrels eat?': 'miscellaneous/acorn', 'Where do birds keep their eggs?': 'spring/nest' };
-const OWN_FIND_G1 = { 'What do owls eat?': 'Owls eat mice and bugs.', 'Where do turtles lay their eggs?': 'Turtles lay their eggs in the sand.', 'What do cows eat?': 'Cows eat grass and hay.',
+const OWN_FIND_G1 = { 'What do owls eat?': 'Owls eat mice and bugs.', 'Where do turtles lay their eggs?': 'Turtles lay their eggs on land, in holes they dig.', 'What do cows eat?': 'Cows eat grass and hay.',
   'What do bees make honey from?': 'Bees make honey from nectar.', 'What do caterpillars eat?': 'Caterpillars eat leaves.',
   // level 3 asks in other words than the fact
-  'What food do owls hunt for?': 'Owls eat mice and bugs.', 'Where do mother turtles put their eggs?': 'Turtles lay their eggs in the sand.', 'What food do cows need?': 'Cows eat grass and hay.',
+  'What food do owls hunt for?': 'Owls eat mice and bugs.', 'Where do mother turtles put their eggs?': 'Turtles lay their eggs on land, in holes they dig.', 'What food do cows need?': 'Cows eat grass and hay.',
   'What do bees turn into honey?': 'Bees make honey from nectar.', 'What food does a caterpillar need?': 'Caterpillars eat leaves.' };
 // which way: the sentence and its word
 const OWN_PREP = { 'The dog runs|the ball.': 'toward', 'The cat runs|the dog.': 'away from', 'The bird flies|the tree.': 'over', 'The boat goes|the bridge.': 'under', 'The duck swims|the pond.': 'across',
@@ -132,7 +132,7 @@ const OWN_MEANING = { hatch: 'come out of an egg', nectar: 'a sweet drink made b
 const OWN_PICWORDS = { 'A giraffe has a long neck.': 'both', 'A giraffe has spots.': 'the picture', 'Giraffes live in Africa.': 'the words', 'A baby giraffe is called a calf.': 'the words', 'Giraffes eat leaves from tall trees.': 'the words',
   'A zebra has black and white stripes.': 'both', 'A zebra has four legs.': 'the picture', 'Zebras eat grass.': 'the words', 'Zebras live in herds.': 'the words', 'A zebra can run very fast.': 'the words',
   'A penguin has a white belly.': 'both', 'A penguin has orange feet.': 'the picture', 'Penguins catch fish.': 'the words', 'Penguins cannot fly.': 'the words', 'Most penguins live where it is cold.': 'the words',
-  'A turtle has a hard shell.': 'both', 'This turtle is green.': 'the picture', 'Turtles can live a long time.': 'the words', 'Baby flamingos are gray.': 'the words', 'A hedgehog sleeps in the day.': 'the words', 'Turtles lay their eggs in the sand.': 'the words', 'A turtle can pull its head into its shell.': 'the words',
+  'A turtle has a hard shell.': 'both', 'This turtle is green.': 'the picture', 'Turtles can live a long time.': 'the words', 'Baby flamingos are gray.': 'the words', 'A hedgehog sleeps in the day.': 'the words', 'Turtles lay their eggs on land, in holes they dig.': 'the words', 'A turtle can pull its head into its shell.': 'the words',
   'A flamingo has long, thin legs.': 'both', 'A flamingo is pink.': 'the picture', 'Flamingos eat tiny shrimp.': 'the words', 'Flamingos stand in shallow water.': 'the words',
   'A hedgehog has spines on its back.': 'both', 'A hedgehog has a little black nose.': 'the picture', 'A hedgehog eats bugs and worms.': 'the words', 'A hedgehog rolls into a ball when it is scared.': 'the words' };
 // the key idea of a page: its caption
@@ -152,7 +152,7 @@ const OWN_COMPARE = {
   'A bee has black and yellow stripes.': 'both', 'A bee has four wings.': 'Text 1', 'A bee can sting.': 'Text 1', 'Bees make honey.': 'Text 2', 'Bees fly from flower to flower.': 'Text 2',
   'Which text has a picture with labels?': 'Text 1',
   // the level 3 pairs
-  'Who lived by a garden?': 'both', 'Who saw a dog bark?': 'both', 'Who dug under the fence?': 'Bun', 'Who wanted a carrot?': 'Bun', 'Who went home with no food?': 'Bun', 'Who found a nut?': 'Sid', 'Who ran up a tree?': 'Sid', 'Who hid food in a nest?': 'Sid',
+  'Who lived by a garden?': 'both', 'Who ran from a barking dog?': 'both', 'Who dug under the fence?': 'Bun', 'Who wanted a carrot?': 'Bun', 'Who went home with no food?': 'Bun', 'Who found a nut?': 'Sid', 'Who ran up a tree?': 'Sid', 'Who hid food in a nest?': 'Sid',
   'Who was at the pond?': 'both', 'Who looked by the rocks?': 'both', 'Who was looking for friends?': 'Dot', 'Who heard a quack?': 'Dot', 'Who swam home with friends?': 'Dot', 'Who wanted a bug to eat?': 'Hop', 'Who jumped at a fly?': 'Hop', 'Who did not get what he wanted?': 'Hop',
   'Owls catch food to eat.': 'both', 'An owl has soft feathers.': 'Text 1', 'An owl can turn its head to look behind it.': 'Text 1', 'Most owls sleep in the day.': 'Text 2', 'Owls can fly without a sound.': 'Text 2',
   'A turtle has a hard shell.': 'both', 'A turtle can pull its head inside.': 'Text 1', 'Turtles move slowly on land.': 'Text 1', 'Some turtles live in the sea.': 'Text 2', 'A sea turtle lays its eggs in the sand.': 'Text 2' };

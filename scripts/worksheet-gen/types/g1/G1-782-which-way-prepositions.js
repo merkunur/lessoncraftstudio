@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-782", slug: "which-way-prepositions", mode: "preps", exerciseType: "position-words",
   i18n: { en: { title: "Which Way? Toward, Through, Around, and More", instruction: "Look at the red path. Circle the word that fits the sentence." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-782'));

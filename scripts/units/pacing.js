@@ -43,7 +43,14 @@ const SUBJECT_SESSIONS = { science: 3, social: 2, health: 1, sachunterricht: 3 }
 // English Grade 3 social studies (2026-12-14): three sessions a week. The site's last grade carries the whole C3 3-5
 // band (economics and historical sources included: the curriculum triage of 2026-12-14), which two sessions cannot
 // hold in a school year (design.en.social.json pacing, grade "3").
-const GRADE_SESSIONS = { 'en:social:3': 3 };
+// English Kindergarten and Grade 1 literacy (2026-12-14): the US ELA block of these grades is 90-120 minutes a day, a
+// word-study (phonics, handwriting, language) part and a reading, writing and talk part. Once the curriculum lines of
+// Common Core (speaking and listening, language, shared research) are taught as lessons of their own, both parts carry a
+// lesson on some days: one day a week in Kindergarten (6 sessions), two in Grade 1 (7). Without it the two plans ran 34
+// and 41 weeks, longer than a school year.
+// Grades 2 and 3 (2026-12-15, curriculum batch T3): the same 90-120 minute block, one double day a week (6 sessions);
+// without it the two plans ran 36 and 34 weeks, now 30 each.
+const GRADE_SESSIONS = { 'en:social:3': 3, 'en:literacy:K': 6, 'en:literacy:1': 7, 'en:literacy:2': 6, 'en:literacy:3': 6 };
 const sessionsAWeek = (grade, ctx) => {
   if (ctx && GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade]) return GRADE_SESSIONS[ctx.loc + ':' + ctx.subject + ':' + grade];
   if (ctx && SUBJECT_SESSIONS[ctx.subject]) return SUBJECT_SESSIONS[ctx.subject];

@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-780", slug: "common-proper-and-possessive-nouns", mode: "nouns", exerciseType: "sentence-building",
   i18n: { en: { title: "Common, Proper, and Possessive Nouns", instruction: "Check common or proper for each noun. Write the proper nouns with a capital. Then check the right way to show who owns it." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-780'));

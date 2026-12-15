@@ -7862,17 +7862,17 @@
     {
      "key": "reading",
      "minutes": 15,
-     "point": "K:naming-and-action-words",
-     "type": "K-658",
-     "title": "Find the Action Word",
-     "instruction": "Read the three words in each row. Circle the action word.",
-     "core": "word-classes-k658",
-     "hard": "word-classes-hard-k658-11",
-     "easy": "word-classes-easy-k658-6",
+     "point": "K:word-sentence-tracing",
+     "type": "K-289",
+     "title": "Trace Your First Words",
+     "instruction": "Trace the dashed word, then write it on the empty line.",
+     "core": "word-tracing-accessories-k289-103",
+     "hard": "word-tracing-hard-clothing-k289-222",
+     "easy": "word-tracing-easy-dessert-b-w-k289-34",
      "script": {
-      "say": "\"Each row has three words. One of them is something you can DO, like hop or run. That is the action word. Circle it.\"",
-      "first": "Read the three words of the first row aloud and have the class read them with you: hop, egg, hat. Ask, \"Which one can you do?\" Have everyone hop once. Circle hop. Read each row aloud with the class before they choose.",
-      "stuck": "Read the three words for the child and ask about each one: \"Can you ___?\" The word that makes sense is the action word."
+      "say": "\"Each picture has its word next to it. Read the word, trace the dashed word, then write it on the empty line.\"",
+      "first": "Name the pictures together and read each word aloud. Do the first word together: read it, trace it with your finger, and write it on the board once more, saying each letter.",
+      "stuck": "Read the word for the child and have the child say it back while pointing to it. For the writing, have the child copy one letter at a time and keep the letters close together."
      }
     },
     {
@@ -9287,6 +9287,356 @@
       3
      ],
      "minutes": 50,
+     "open": 5,
+     "close": 5
+    }
+   ]
+  },
+  {
+   "id": "k-week-29",
+   "slug": "kindergarten-sub-plans-week-29",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 29,
+   "title": "Kindergarten Sub Plans: Week 29",
+   "metaTitle": "Kindergarten Emergency Sub Plans: Week 29",
+   "metaDescription": "No-prep emergency sub plans for week 29 of kindergarten: 8 review blocks in letters and sounds, writing, and math, with a script for the guest teacher.",
+   "minutes": 90,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:pre-writing-strokes",
+     "type": "K-386",
+     "title": "Circles, Squares and More Shapes",
+     "instruction": "Trace each shape with your pencil. Start at the orange dot and follow the arrow.",
+     "core": "pre-writing-birds-2-k386-2",
+     "hard": "pre-writing-hard-home-and-nature-bw-k386-2",
+     "easy": "pre-writing-easy-sports-bw-k386-2",
+     "script": {
+      "say": "\"Today your pencil goes for a walk. Each line starts at an orange dot. Follow the arrow and stay on the line as well as you can.\"",
+      "first": "Hold up the page and trace the first line with your finger, from the orange dot in the direction of the arrow. Have the children trace it in the air with a finger, then on the page with a finger, and only then with a pencil. Remind them to go slowly: this is not a race.",
+      "stuck": "Check the grip: the pencil is pinched between the thumb and the pointer finger and rests on the middle finger. If a child starts at the wrong end, put your finger on the orange dot and say, \"Start here.\" A wobbly line is fine; do not have the child erase."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:naming-and-action-words",
+     "type": "K-658",
+     "title": "Find the Action Word",
+     "instruction": "Read the three words in each row. Circle the action word.",
+     "core": "word-classes-k658",
+     "hard": "word-classes-hard-k658-11",
+     "easy": "word-classes-easy-k658-6",
+     "script": {
+      "say": "\"Each row has three words. One of them is something you can DO, like hop or run. That is the action word. Circle it.\"",
+      "first": "Read the three words of the first row aloud and have the class read them with you: hop, egg, hat. Ask, \"Which one can you do?\" Have everyone hop once. Circle hop. Read each row aloud with the class before they choose.",
+      "stuck": "Read the three words for the child and ask about each one: \"Can you ___?\" The word that makes sense is the action word."
+     }
+    },
+    {
+     "key": "phonics",
+     "minutes": 10,
+     "point": "K:rhyme",
+     "type": "K-352",
+     "title": "Rhyme or Not?",
+     "instruction": "Say both pictures out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.",
+     "core": "rhyming-words-k352-5-at",
+     "hard": "rhyming-words-hard-k352-12",
+     "easy": "rhyming-words-easy-k352-7",
+     "script": {
+      "say": "\"In each box there are two pictures. Say both names out loud. If the two words rhyme, circle the check mark. If they do not rhyme, circle the X.\"",
+      "first": "Say \"cat, hat\" and \"cat, dog\" and ask which pair rhymes. Name all the pictures on the page together, so that everyone uses the same words (they are below). Do the first box together: say the two words and ask, \"Do they sound the same at the end?\" Circle the check mark or the X.",
+      "stuck": "Say the two words one after the other and stretch their endings. If the endings sound the same, they rhyme."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:word-sentence-tracing",
+     "type": "K-284",
+     "title": "Trace and Write the Words",
+     "instruction": "Say the picture word. Trace the dashed letters, then write the word yourself on the empty lines.",
+     "core": "word-tracing-accessories-k284-103",
+     "hard": "word-tracing-hard-activities-k284-198",
+     "easy": "word-tracing-easy-activities-k284-9",
+     "script": {
+      "say": "\"Say the name of each picture. Its word is written next to it. Trace the dashed letters, then write the word yourself on the empty lines.\"",
+      "first": "Name the pictures together and read each word aloud. Do the first word together: read it, trace over it with your finger, and write it once more on the board, saying each letter.",
+      "stuck": "Read the word for the child and have the child say it back while pointing to it. For the writing, have the child copy one letter at a time and keep the letters close together."
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:count-how-many",
+     "type": "K-640",
+     "title": "Count and Write: 11 to 20",
+     "instruction": "Count all the pictures. Write how many there are in all.",
+     "core": "counting-pictures-birds-bw-2-k640-3",
+     "hard": "counting-pictures-hard-vehicles-bw-2-k640-2",
+     "easy": "counting-pictures-easy-food-bw-k640-2",
+     "script": {
+      "say": "\"Count all the pictures in each box. There are between 11 and 20. Write how many there are in all.\"",
+      "first": "Count the first box aloud together, touching each picture as the class counts. Ask, \"So how many are there?\" Write the number on the board. Then write the numbers 1 to 20 on the board and leave them there for children who need to copy them.",
+      "stuck": "Have the child cross out each shape while counting it, so that none is counted twice. If the child does not know how to write the number, point to it on the board."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:before-after-back",
+     "type": "K-022",
+     "title": "Stuck in the Middle",
+     "instruction": "Write the number that comes between.",
+     "core": "number-charts-k022-2",
+     "hard": "number-charts-hard-k022-11",
+     "easy": "number-charts-easy-k022-8",
+     "script": {
+      "say": "\"Each row has two numbers with an empty box between them. Write the number that comes in the middle.\"",
+      "first": "Write the numbers 1 to 20 in a row on the board. Do the first row together: find both numbers on the board and point to the one between them. Write it in the empty box.",
+      "stuck": "Have the child count up from the first number: \"Fourteen… fifteen.\" The number they say next is the one in the middle."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:mazes",
+     "type": "K-406",
+     "title": "Help the Puppy Get to the Ball",
+     "instruction": "Help the puppy get to the ball. Draw a line along the wide road and stay between its edges.",
+     "core": "maze-puzzles-k406-7",
+     "hard": "maze-puzzles-hard-k406-12",
+     "easy": "maze-puzzles-easy-k406-4",
+     "script": {
+      "say": "\"Time for a maze. Help the animal get to its goal. Draw a line along the wide road and stay between its edges.\"",
+      "first": "Hold up the page, read its title aloud, and show where the road starts, at the animal with the arrow, and where it ends. Trace the road with your finger and stop at each place where it splits: \"Which way leads to the goal?\" Tell the children to find the whole way with a finger before they draw.",
+      "stuck": "Tell the child that a dead end is part of every maze: go back to the last place where the path split and try the other way. Starting from the goal and working backward also helps."
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:transport-flying",
+     "type": "K-210",
+     "title": "Land, Water, and Air Transportation",
+     "instruction": "Draw a line from each vehicle to where it travels.",
+     "core": "science-sort-k210",
+     "hard": "science-sort-hard-k210-7",
+     "easy": "science-sort-easy-k210-2",
+     "script": {
+      "say": "\"At the top of the page there are pictures. At the bottom there are labeled boxes. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Where does this go? Does it fly?\" Draw the line from the dot under the picture to its box.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
+     }
+    }
+   ],
+   "versions": [
+    {
+     "id": "half-day-morning",
+     "blocks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "minutes": 50
+    },
+    {
+     "id": "half-day-afternoon",
+     "blocks": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "math-lesson",
+     "blocks": [
+      4,
+      5
+     ],
+     "minutes": 30,
+     "open": 5,
+     "close": 5
+    },
+    {
+     "id": "reading-writing-lesson",
+     "blocks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "minutes": 60,
+     "open": 5,
+     "close": 5
+    }
+   ]
+  },
+  {
+   "id": "k-week-30",
+   "slug": "kindergarten-sub-plans-week-30",
+   "status": "live",
+   "grade": "K",
+   "position": "week",
+   "week": 30,
+   "title": "Kindergarten Sub Plans: Week 30",
+   "metaTitle": "Kindergarten Emergency Sub Plans: Week 30",
+   "metaDescription": "No-prep emergency sub plans for week 30 of kindergarten: 7 review blocks in reading, writing, and math, with a script for the guest teacher.",
+   "minutes": 80,
+   "blocks": [
+    {
+     "key": "morning",
+     "minutes": 10,
+     "point": "K:days-of-week",
+     "type": "K-337",
+     "title": "Missing Days: Write the Week in Order",
+     "instruction": "Some days are already written on the ladder. Copy the missing days from the word bank into the right places.",
+     "core": "days-and-months-k337-2",
+     "hard": "days-and-months-hard-k337-9",
+     "easy": "days-and-months-easy-k337-4",
+     "script": {
+      "say": "\"The days of the week go down the ladder in order. Some days are already written. Find the missing days in the word box at the top and copy them onto the empty lines.\"",
+      "first": "Say the days of the week together, starting with Sunday. Read the days already on the ladder aloud. Do the first empty line together: \"Sunday, then…?\" Find Monday in the word box and copy it letter by letter.",
+      "stuck": "Say the days in order with the child, pointing down the ladder, and stop at the empty line. Help the child find the word in the box by its first letter."
+     }
+    },
+    {
+     "key": "reading",
+     "minutes": 15,
+     "point": "K:singular-plural",
+     "type": "K-302",
+     "title": "One and Many: First Words",
+     "instruction": "One or many? Trace the word that names more than one.",
+     "core": "singular-plural-food-bw-3-k302-2",
+     "hard": "singular-plural-hard-tools-bw-k302-2",
+     "easy": "singular-plural-easy-apparel-bw-k302-2",
+     "script": {
+      "say": "\"One means just one thing. Many means more than one. The word for one is written for you. Trace the word for many.\"",
+      "first": "Read the first word aloud and show one finger. Then show two fingers and say the word for many. Point to the s at the end: \"We add s when there is more than one.\" Trace the word for many together. Read each word on the page aloud with the class before they trace.",
+      "stuck": "Read the word for one and the word for many for the child and have the child point to the part that is different. Then trace one letter at a time."
+     }
+    },
+    {
+     "key": "writing",
+     "minutes": 15,
+     "point": "K:all-about-me-personal",
+     "type": "K-342",
+     "title": "My Favorite Things: Circle and Write",
+     "instruction": "In each row, circle your favorite picture and copy its word onto the line.",
+     "core": "all-about-me-k342-5",
+     "script": {
+      "say": "\"In each row there are pictures of different things. Circle the one you like best. Then copy its word on the line.\"",
+      "first": "Do the first row together: name the pictures, ask a few children which one they like best, and show how to circle one. Then show how to copy its word onto the line, letter by letter. Everyone circles their own favorite; there is no right answer.",
+      "stuck": "Have the child put a finger under the word and copy one letter at a time, moving the finger along. If the child cannot choose, say, \"Pick the one you would like to have today.\""
+     }
+    },
+    {
+     "key": "math",
+     "minutes": 10,
+     "point": "K:compare-groups",
+     "type": "K-009",
+     "title": "Which Has Fewer?",
+     "instruction": "Look at both groups. Circle the group that has FEWER.",
+     "core": "comparing-groups-vehicles-k009",
+     "script": {
+      "say": "\"In each box there are two groups. Count both groups. Then circle the group that has FEWER.\"",
+      "first": "Do the first box together: count one group aloud, then the other. Ask, \"Which number is less?\" Circle that group: it has fewer. Tell the children that fewer means not as many.",
+      "stuck": "Have the child draw a line from each thing in one group to one thing in the other group. The group with things left over has more."
+     }
+    },
+    {
+     "key": "numbers",
+     "minutes": 10,
+     "point": "K:count-forward-missing",
+     "type": "K-020",
+     "title": "Missing Numbers to 20",
+     "instruction": "Count along the strip. Write each missing number.",
+     "core": "number-charts-vehicles-k020",
+     "hard": "number-charts-hard-sea-life-bw-2-k020-2",
+     "easy": "number-charts-easy-animals-bw-5-k020-2",
+     "script": {
+      "say": "\"Some numbers on these number strips are missing. Count along the strip and write each number that is missing.\"",
+      "first": "Write the numbers 1 to 20 on the board; the strips on this page go up to 20, and they do not all start at 1. Read the first strip aloud together, pointing to each box, and clap at each empty box: \"five, (clap), seven, eight.\" Ask, \"What number goes here?\" Write it in. The children do the other strips the same way.",
+      "stuck": "Have the child read the first number of the strip and count on aloud from it, touching each box; the number they say at the empty box is the one to write. A child who does not know how to write a number may copy it from the board."
+     }
+    },
+    {
+     "key": "logic",
+     "minutes": 10,
+     "point": "K:shadow-closure",
+     "type": "K-069",
+     "title": "What Is It?",
+     "instruction": "Only part of the picture is showing. Circle the whole picture it belongs to.",
+     "core": "visual-discrimination-things-that-fly-k069-2",
+     "hard": "visual-discrimination-hard-flowers-k069-4",
+     "easy": "visual-discrimination-easy-dinosaurs-k069-3",
+     "script": {
+      "say": "\"In each row only a small part of a picture is showing. Which whole picture does it belong to? Circle it.\"",
+      "first": "Do the first row together: look at the small part and ask, \"What could this be? An ear, a tail, a head?\" Look at the three whole pictures and circle the one the part belongs to.",
+      "stuck": "Have the child find the part on each of the three pictures: \"Does this one have it?\""
+     }
+    },
+    {
+     "key": "closing",
+     "minutes": 10,
+     "point": "K:fruit-vegetable",
+     "type": "K-202",
+     "title": "Fruits and Vegetables",
+     "instruction": "Draw a line from each food to the group it belongs to.",
+     "core": "science-sort-k202-2",
+     "hard": "science-sort-hard-k202-8",
+     "easy": "science-sort-easy-k202-3",
+     "script": {
+      "say": "\"At the top of the page there are pictures. At the bottom there are two boxes, Fruits and Vegetables. Draw a line from each picture to the box where it belongs.\"",
+      "first": "Read the words on the boxes aloud and point to each box. Name every picture together, so that everyone knows what it shows. Do the first picture together: ask, \"Is this a fruit or a vegetable?\" Draw the line from the dot under the picture to its box. If a food can be called both, either box is right when the child can say why.",
+      "stuck": "Point to one picture at a time and ask the question of the page about it. If the child is not sure, ask about something the child knows: \"Have you ever seen one? Where?\" Then let the child choose the box."
+     }
+    }
+   ],
+   "versions": [
+    {
+     "id": "half-day-morning",
+     "blocks": [
+      0,
+      1,
+      2
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "half-day-afternoon",
+     "blocks": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "minutes": 40
+    },
+    {
+     "id": "math-lesson",
+     "blocks": [
+      0,
+      3,
+      4
+     ],
+     "minutes": 40,
+     "open": 5,
+     "close": 5
+    },
+    {
+     "id": "reading-writing-lesson",
+     "blocks": [
+      1,
+      2
+     ],
+     "minutes": 40,
      "open": 5,
      "close": 5
     }
@@ -14107,17 +14457,17 @@
     {
      "key": "phonics",
      "minutes": 20,
-     "point": "1:syllables-split",
-     "type": "G1-305",
-     "title": "Syllable Division",
-     "instruction": "Say each picture word and clap its parts. Draw one scoop under every syllable you hear.",
-     "core": "syllable-split-around-the-house-g1305-2",
-     "hard": "syllable-split-hard-beach-g1305-2",
-     "easy": "syllable-split-easy-at-the-supermarket-g1305-2",
+     "point": "1:synonyms",
+     "type": "G1-395",
+     "title": "Synonyms with Pictures: Two Words, One Picture",
+     "instruction": "Look at each picture and circle the two words under it that mean the same and tell about the picture.",
+     "core": "synonyms-g1395-2",
+     "hard": "synonyms-hard-g1395-11",
+     "easy": "synonyms-easy-g1395-6",
      "script": {
-      "say": "\"Words have parts called syllables. Say each picture word and clap its parts. Then draw one scoop under the word for every syllable you hear.\"",
-      "first": "Name all the pictures together. Clap the first word together and count the claps. Show on the board how to draw a scoop, a little curved line, under each part of the word.",
-      "stuck": "Have the child put a hand under the chin and say the word at normal speed: the chin drops once for each syllable. The number of drops is the number of scoops."
+      "say": "\"Synonyms are words that mean the same thing, like big and large. Under each picture there are words. Circle the two words that mean the same and tell about the picture.\"",
+      "first": "Write big and large on the board: \"They mean the same.\" Look at the first picture together and read its words aloud. Ask, \"Which two mean the same and fit the picture?\" Circle them.",
+      "stuck": "Read the words with the child and ask, \"Which word could you put in place of this one?\""
      }
     },
     {
@@ -20117,17 +20467,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:draft-an-opinion",
-     "type": "G2-559",
-     "title": "Write Your Opinion Piece",
-     "instruction": "Tell your opinion, give your reasons, and end with a closing sentence.",
-     "core": "sentence-building-g2559",
-     "hard": "sentence-building-hard-g2559-11",
-     "easy": "sentence-building-easy-g2559-6",
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Write About the Picture: What You See",
+     "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
+     "core": "picture-writing-accessories-g2299-3",
+     "hard": "picture-writing-hard-clothing-g2299-3",
+     "easy": "picture-writing-easy-spring-g2299-3",
      "script": {
-      "say": "\"Today you write an opinion piece: what you think and why. Circle one question. Write your opinion, give your reasons, and end with a closing sentence.\"",
-      "first": "Read both questions aloud and let a few children say their opinion and one reason. Write the parts on the board: I think … because … Also … That is why … Each child circles one question and writes.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words the way they sound. A short, finished piece is better than a long, unfinished one."
+      "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
+      "first": "Look at the picture together and read the word bank and the sentence starters aloud. Say one sentence together using the first starter, and write it on the board. Tell the children to finish each sentence with their own words and to end it with a period.",
+      "stuck": "Ask the child, \"What do you see? What is happening?\" Have the child say the sentence aloud before writing it. A child who finishes early writes one more sentence on the last lines."
      }
     },
     {
@@ -20321,17 +20671,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "2:friendly-letter",
-     "type": "G2-561",
-     "title": "Parts of a Friendly Letter",
-     "instruction": "A friendly letter has a date, a greeting, a body, a closing, and a signature.",
-     "core": "capitals-punctuation-g2561",
-     "hard": "capitals-punctuation-hard-g2561-11",
-     "easy": "capitals-punctuation-easy-g2561-6",
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572",
+     "title": "Plan Your True Story",
+     "instruction": "A plan tells who, where, when, and what happened.",
+     "core": "sentence-building-g2572-3",
+     "hard": "sentence-building-hard-g2572-13",
+     "easy": "sentence-building-easy-g2572-8",
      "script": {
-      "say": "\"A friendly letter has five parts: the date, the greeting, the body, the closing, and the signature. Write the name of each part on its line, using the word bank.\"",
-      "first": "Read the five parts in the word bank aloud and find each one in the letter on the page together: the date at the top, \"Dear…\" is the greeting, the long middle is the body, \"Your friend\" is the closing, and the name at the end is the signature. Do the first one together.",
-      "stuck": "Ask, \"Where does a letter start? Who is it to? Who wrote it?\" Point to each part as you ask."
+      "say": "\"A true story tells what really happened, in order. Read the parts of a true story at the top, then do each part of the page.\"",
+      "first": "Read the box at the top aloud: beginning, middle with time words, and an ending. Do the first task together. For a plan, let a few children say their idea first.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words the way they sound. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -20528,9 +20878,9 @@
      "type": "G2-559",
      "title": "Write Your Opinion Piece",
      "instruction": "Tell your opinion, give your reasons, and end with a closing sentence.",
-     "core": "sentence-building-g2559-2",
-     "hard": "sentence-building-hard-g2559-12",
-     "easy": "sentence-building-easy-g2559-7",
+     "core": "sentence-building-g2559",
+     "hard": "sentence-building-hard-g2559-11",
+     "easy": "sentence-building-easy-g2559-6",
      "script": {
       "say": "\"Today you write an opinion piece: what you think and why. Circle one question. Write your opinion, give your reasons, and end with a closing sentence.\"",
       "first": "Read both questions aloud and let a few children say their opinion and one reason. Write the parts on the board: I think … because … Also … That is why … Each child circles one question and writes.",
@@ -20731,9 +21081,9 @@
      "type": "G2-561",
      "title": "Parts of a Friendly Letter",
      "instruction": "A friendly letter has a date, a greeting, a body, a closing, and a signature.",
-     "core": "capitals-punctuation-g2561-2",
-     "hard": "capitals-punctuation-hard-g2561-12",
-     "easy": "capitals-punctuation-easy-g2561-7",
+     "core": "capitals-punctuation-g2561",
+     "hard": "capitals-punctuation-hard-g2561-11",
+     "easy": "capitals-punctuation-easy-g2561-6",
      "script": {
       "say": "\"A friendly letter has five parts: the date, the greeting, the body, the closing, and the signature. Write the name of each part on its line, using the word bank.\"",
       "first": "Read the five parts in the word bank aloud and find each one in the letter on the page together: the date at the top, \"Dear…\" is the greeting, the long middle is the body, \"Your friend\" is the closing, and the name at the end is the signature. Do the first one together.",
@@ -22315,17 +22665,17 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:story-evidence",
-     "type": "G3-502",
-     "title": "Show Where the Story Says It",
-     "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
-     "core": "reading-comprehension-g3502",
-     "hard": "reading-comprehension-hard-g3502-11",
-     "easy": "reading-comprehension-easy-g3502-6",
+     "point": "2:character-challenge",
+     "type": "G2-527",
+     "title": "What Happens and Why",
+     "instruction": "Read the story. A cause makes something happen. An effect is what happens. Write the effect of each cause.",
+     "core": "reading-comprehension-g2527",
+     "hard": "reading-comprehension-hard-g2527-11",
+     "easy": "reading-comprehension-easy-g2527-6",
      "script": {
-      "say": "\"Read the story carefully, all the way to the end. Then write each answer. In the box, write the number of the paragraph that proves your answer.\"",
-      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Show the children the small numbers at the start of the paragraphs.",
-      "stuck": "Read the question with the child and look for its key words in the story. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
+      "say": "\"Read the text at the top of the page carefully. Then write the answer to each question.\"",
+      "first": "Read the title and the first part of the text aloud while the children follow. Then the children read it again on their own. Read the first question aloud together and ask, \"Where in the text can we find this?\" Find the sentence together and write the first answer together. Ask the class, \"What is the character's problem? What does the character do about it?\"",
+      "stuck": "Read the question with the child and look for its key words in the text together. Point to the part that has the answer and have the child read it aloud before writing."
      }
     },
     {
@@ -22919,17 +23269,17 @@
     {
      "key": "reading",
      "minutes": 20,
-     "point": "3:answer-with-evidence",
-     "type": "G3-495",
-     "title": "Ask and Answer",
-     "instruction": "Read the text. Each sentence in a box is from the text. Write the question that the sentence answers. The first word is given.",
-     "core": "reading-comprehension-g3495",
-     "hard": "reading-comprehension-hard-g3495-11",
-     "easy": "reading-comprehension-easy-g3495-6",
+     "point": "3:story-evidence",
+     "type": "G3-502",
+     "title": "Show Where the Story Says It",
+     "instruction": "Read the story. Write each answer. In the box, write the number of the paragraph that proves your answer.",
+     "core": "reading-comprehension-g3502",
+     "hard": "reading-comprehension-hard-g3502-11",
+     "easy": "reading-comprehension-easy-g3502-6",
      "script": {
-      "say": "\"Read the text. Each sentence in a box comes from the text. Write the question that the sentence answers. The first one is started for you.\"",
-      "first": "Read the text aloud with the class. Read the first sentence in a box and ask, \"What question does this answer?\" Look at how the first one is started and finish it together. A question ends with a question mark.",
-      "stuck": "Have the child find the sentence in the text and ask, \"What would someone ask to get this answer: who, what, where, when, why, or how?\""
+      "say": "\"Read the story carefully, all the way to the end. Then write each answer. In the box, write the number of the paragraph that proves your answer.\"",
+      "first": "Read the title and the first paragraph aloud while the children follow; they read the rest on their own. Read the first question aloud and ask, \"Which paragraph tells us?\" Find it together and write the first answer together. Show the children the small numbers at the start of the paragraphs.",
+      "stuck": "Read the question with the child and look for its key words in the story. Have the child put a finger on the paragraph that answers it and read it aloud before writing. A short answer in the child's own words is fine."
      }
     },
     {
@@ -23561,17 +23911,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:opinion-and-reasons",
-     "type": "G3-549",
-     "title": "Plan Your Opinion Piece",
-     "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549",
-     "hard": "sentence-building-hard-g3549-11",
-     "easy": "sentence-building-easy-g3549-6",
+     "point": "2:true-story-plan-draft",
+     "type": "G2-572",
+     "title": "Plan Your True Story",
+     "instruction": "A plan tells who, where, when, and what happened.",
+     "core": "sentence-building-g2572",
+     "hard": "sentence-building-hard-g2572-11",
+     "easy": "sentence-building-easy-g2572-6",
      "script": {
-      "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
-      "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"A true story tells what really happened, in order. Read the parts of a true story at the top, then do each part of the page.\"",
+      "first": "Read the box at the top aloud: beginning, middle with time words, and an ending. Do the first task together. For a plan, let a few children say their idea first.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words the way they sound. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -23765,17 +24115,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:linking-words",
-     "type": "G3-550",
-     "title": "Choose the Linking Word",
-     "instruction": "Because and since tell why. Therefore tells what happens as a result.",
-     "core": "sentence-building-g3550",
-     "hard": "sentence-building-hard-g3550-11",
-     "easy": "sentence-building-easy-g3550-6",
+     "point": "2:describe-a-picture",
+     "type": "G2-299",
+     "title": "Write About the Picture: What You See",
+     "instruction": "Look at the picture and write about what you see. The sentence starters help you begin, and the word bank names everything.",
+     "core": "picture-writing-animals-g2299",
+     "hard": "picture-writing-hard-bakery-g2299",
+     "easy": "picture-writing-easy-miscellaneous-g2299",
      "script": {
-      "say": "\"Linking words join an opinion to its reasons. Because and since tell why. Therefore tells what happens as a result. For example gives an example. Circle the linking word that fits each sentence.\"",
-      "first": "Read the box at the top aloud. Read the first sentence aloud with each linking word and circle the one that fits together.",
-      "stuck": "Ask, \"Does the second part give a reason, a result, or an example?\" Then find the word for it in the box."
+      "say": "\"Look at the picture. You are going to write three sentences about it. The beginning of each sentence is already on the line. The word bank names everything in the picture.\"",
+      "first": "Look at the picture together and read the word bank and the sentence starters aloud. Say one sentence together using the first starter, and write it on the board. Tell the children to finish each sentence with their own words and to end it with a period.",
+      "stuck": "Ask the child, \"What do you see? What is happening?\" Have the child say the sentence aloud before writing it. A child who finishes early writes one more sentence on the last lines."
      }
     },
     {
@@ -23973,9 +24323,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-2",
-     "hard": "sentence-building-hard-g3549-12",
-     "easy": "sentence-building-easy-g3549-7",
+     "core": "sentence-building-g3549",
+     "hard": "sentence-building-hard-g3549-11",
+     "easy": "sentence-building-easy-g3549-6",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -24154,17 +24504,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:plural-nouns",
-     "type": "G3-532",
-     "title": "Plural Nouns: Spelling Rules",
-     "instruction": "Plural nouns name more than one. Each one follows a spelling rule.",
-     "core": "singular-plural-g3532",
-     "hard": "singular-plural-hard-g3532-11",
-     "easy": "singular-plural-easy-g3532-6",
+     "point": "3:closed-open-syllables",
+     "type": "G3-513",
+     "title": "Closed or Open? Sort Long Words",
+     "instruction": "A closed syllable has a short vowel; an open syllable has a long vowel.",
+     "core": "syllable-split-g3513-3",
+     "hard": "syllable-split-hard-g3513-13",
+     "easy": "syllable-split-easy-g3513-8",
      "script": {
-      "say": "\"A plural noun names more than one. Its spelling follows a rule: add -s; add -es after s, x, z, ch, or sh; change y to i and add -es; some words change completely. Read the rules at the top and do each part of the page.\"",
-      "first": "Read the rule box aloud and write one example of each rule on the board: cats, boxes, babies, leaves. Do the first item on the page together and say which rule it follows.",
-      "stuck": "Have the child look at the last letter or letters of the word and find the matching rule in the box."
+      "say": "\"A closed syllable ends with a consonant, and its vowel is short: rab in rabbit. An open syllable ends with a vowel, and the vowel says its name: ro in robot. Read each word and write it under its heading, closed or open first syllable, with a line between its syllables. Then answer each sentence with yes or no.\"",
+      "first": "Read the two headings aloud. Write tiger and napkin on the board and split them together: ti|ger has an open first syllable with a long i, nap|kin a closed one with a short a. Read the first word on the page together and write it under its heading.",
+      "stuck": "Have the child look at the letters between the two vowels. Two consonants: split between them. One consonant: split after the first vowel and say it long; if that is not a word, split after the consonant and say it short. A part that ends with a vowel is open, a part that ends with a consonant is closed."
      }
     },
     {
@@ -24378,9 +24728,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-3",
-     "hard": "sentence-building-hard-g3549-13",
-     "easy": "sentence-building-easy-g3549-8",
+     "core": "sentence-building-g3549-2",
+     "hard": "sentence-building-hard-g3549-12",
+     "easy": "sentence-building-easy-g3549-7",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -24582,9 +24932,9 @@
      "type": "G3-550",
      "title": "Choose the Linking Word",
      "instruction": "Because and since tell why. Therefore tells what happens as a result.",
-     "core": "sentence-building-g3550-2",
-     "hard": "sentence-building-hard-g3550-12",
-     "easy": "sentence-building-easy-g3550-7",
+     "core": "sentence-building-g3550",
+     "hard": "sentence-building-hard-g3550-11",
+     "easy": "sentence-building-easy-g3550-6",
      "script": {
       "say": "\"Linking words join an opinion to its reasons. Because and since tell why. Therefore tells what happens as a result. For example gives an example. Circle the linking word that fits each sentence.\"",
       "first": "Read the box at the top aloud. Read the first sentence aloud with each linking word and circle the one that fits together.",
@@ -24783,9 +25133,9 @@
      "type": "G3-549",
      "title": "Plan Your Opinion Piece",
      "instruction": "Plan before you write: an opinion and reasons that tell why.",
-     "core": "sentence-building-g3549-4",
-     "hard": "sentence-building-hard-g3549-14",
-     "easy": "sentence-building-easy-g3549-9",
+     "core": "sentence-building-g3549-3",
+     "hard": "sentence-building-hard-g3549-13",
+     "easy": "sentence-building-easy-g3549-8",
      "script": {
       "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
       "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
@@ -24971,9 +25321,9 @@
      "type": "G3-532",
      "title": "Plural Nouns: Spelling Rules",
      "instruction": "Plural nouns name more than one. Each one follows a spelling rule.",
-     "core": "singular-plural-g3532-2",
-     "hard": "singular-plural-hard-g3532-12",
-     "easy": "singular-plural-easy-g3532-7",
+     "core": "singular-plural-g3532",
+     "hard": "singular-plural-hard-g3532-11",
+     "easy": "singular-plural-easy-g3532-6",
      "script": {
       "say": "\"A plural noun names more than one. Its spelling follows a rule: add -s; add -es after s, x, z, ch, or sh; change y to i and add -es; some words change completely. Read the rules at the top and do each part of the page.\"",
       "first": "Read the rule box aloud and write one example of each rule on the board: cats, boxes, babies, leaves. Do the first item on the page together and say which rule it follows.",
@@ -25187,17 +25537,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:joining-words",
-     "type": "G3-520",
-     "title": "Join Sentences with Joining Words",
-     "instruction": "A joining word shows how two ideas go together.",
-     "core": "sentence-building-g3520",
-     "hard": "sentence-building-hard-g3520-11",
-     "easy": "sentence-building-easy-g3520-6",
+     "point": "3:opinion-and-reasons",
+     "type": "G3-549",
+     "title": "Plan Your Opinion Piece",
+     "instruction": "Plan before you write: an opinion and reasons that tell why.",
+     "core": "sentence-building-g3549-4",
+     "hard": "sentence-building-hard-g3549-14",
+     "easy": "sentence-building-easy-g3549-9",
      "script": {
-      "say": "\"A joining word shows how two ideas go together. And adds another idea, because tells why, but shows a difference, and so tells the result. Join the sentences with a word from the box.\"",
-      "first": "Read the box aloud. Read the first two sentences aloud and try each joining word between them. Ask which one makes sense and write the joined sentence together.",
-      "stuck": "Read the two sentences with each joining word and ask, \"Which one tells how they go together?\""
+      "say": "\"Plan your opinion piece before you write: choose a question, write your opinion, and give reasons that tell why.\"",
+      "first": "Read the questions aloud and let a few children say their opinion and one reason. Each child circles a question and fills in the plan.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -25395,9 +25745,9 @@
      "type": "G3-550",
      "title": "Choose the Linking Word",
      "instruction": "Because and since tell why. Therefore tells what happens as a result.",
-     "core": "sentence-building-g3550-3",
-     "hard": "sentence-building-hard-g3550-13",
-     "easy": "sentence-building-easy-g3550-8",
+     "core": "sentence-building-g3550-2",
+     "hard": "sentence-building-hard-g3550-12",
+     "easy": "sentence-building-easy-g3550-7",
      "script": {
       "say": "\"Linking words join an opinion to its reasons. Because and since tell why. Therefore tells what happens as a result. For example gives an example. Circle the linking word that fits each sentence.\"",
       "first": "Read the box at the top aloud. Read the first sentence aloud with each linking word and circle the one that fits together.",
@@ -25576,17 +25926,17 @@
     {
      "key": "phonics",
      "minutes": 15,
-     "point": "3:possessive-nouns",
-     "type": "G3-527",
-     "title": "Add the Apostrophe: Fix the Possessives",
-     "instruction": "Look at how many owners there are before you write the apostrophe.",
-     "core": "capitals-punctuation-g3527",
-     "hard": "capitals-punctuation-hard-g3527-11",
-     "easy": "capitals-punctuation-easy-g3527-6",
+     "point": "3:suffixes-able-ment-ness-ful-less",
+     "type": "G3-517",
+     "title": "Which Word Fits? Suffixes in Sentences",
+     "instruction": "-ness and -ment make nouns: soft, softness; move, movement.",
+     "core": "word-parts-g3517-3",
+     "hard": "word-parts-hard-g3517-13",
+     "easy": "word-parts-easy-g3517-8",
      "script": {
-      "say": "\"An apostrophe shows who owns something. One owner: add apostrophe s, the bee's hive. More than one owner that ends in s: add the apostrophe after the s, the bees' hives. Read the box and do each part of the page.\"",
-      "first": "Read the box at the top aloud. Write the bee's hive and the bees' hives on the board and ask how many bees there are in each. Do the first item together: \"How many owners?\"",
-      "stuck": "Ask the child, \"Is there one owner or more than one?\" Then point to the matching rule in the box."
+      "say": "\"A suffix at the end changes a word: kind and -ness make kindness. Read each word, circle the base word, and underline the suffix. Then do the rest of the page.\"",
+      "first": "Write kindness on the board: circle kind, underline -ness. Ask what it means: being kind. Do the first word on the page together.",
+      "stuck": "Cover the suffix with a finger and read the base word. Then read the whole word and ask what it means."
      }
     },
     {
@@ -25794,17 +26144,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:plan-a-story",
-     "type": "G3-565",
-     "title": "Plan Your Story",
-     "instruction": "Plan the beginning, the middle, and the end of your story.",
-     "core": "story-sequencing-g3565",
-     "hard": "story-sequencing-hard-g3565-11",
-     "easy": "story-sequencing-easy-g3565-6",
+     "point": "3:linking-words",
+     "type": "G3-550",
+     "title": "Choose the Linking Word",
+     "instruction": "Because and since tell why. Therefore tells what happens as a result.",
+     "core": "sentence-building-g3550-3",
+     "hard": "sentence-building-hard-g3550-13",
+     "easy": "sentence-building-easy-g3550-8",
      "script": {
-      "say": "\"Plan your story: choose a story idea, then plan the beginning, the middle, and the end.\"",
-      "first": "Read the story ideas aloud and let a few children say what could happen. Each child circles an idea and fills in the plan: who and where at the beginning, the problem in the middle, how it is solved at the end.",
-      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
+      "say": "\"Linking words join an opinion to its reasons. Because and since tell why. Therefore tells what happens as a result. For example gives an example. Circle the linking word that fits each sentence.\"",
+      "first": "Read the box at the top aloud. Read the first sentence aloud with each linking word and circle the one that fits together.",
+      "stuck": "Ask, \"Does the second part give a reason, a result, or an example?\" Then find the word for it in the box."
      }
     },
     {
@@ -25998,17 +26348,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:time-words-in-stories",
-     "type": "G3-568",
-     "title": "Time Words in a Story",
-     "instruction": "Time words such as “later that day” tell when things happen.",
-     "core": "story-sequencing-g3568",
-     "hard": "story-sequencing-hard-g3568-11",
-     "easy": "story-sequencing-easy-g3568-6",
+     "point": "3:joining-words",
+     "type": "G3-520",
+     "title": "Join Sentences with Joining Words",
+     "instruction": "A joining word shows how two ideas go together.",
+     "core": "sentence-building-g3520",
+     "hard": "sentence-building-hard-g3520-11",
+     "easy": "sentence-building-easy-g3520-6",
      "script": {
-      "say": "\"Time words like first, later that day, and finally tell when things happen in a story. Read the box at the top and do each part of the page.\"",
-      "first": "Read the box of time words aloud. Do the first item on the page together and say where the time word goes.",
-      "stuck": "Ask the child, \"Does this happen at the start, in the middle, or at the end?\" Then pick a time word from that part of the box."
+      "say": "\"A joining word shows how two ideas go together. And adds another idea, because tells why, but shows a difference, and so tells the result. Join the sentences with a word from the box.\"",
+      "first": "Read the box aloud. Read the first two sentences aloud and try each joining word between them. Ask which one makes sense and write the joined sentence together.",
+      "stuck": "Read the two sentences with each joining word and ask, \"Which one tells how they go together?\""
      }
     },
     {
@@ -26202,17 +26552,17 @@
     {
      "key": "writing",
      "minutes": 20,
-     "point": "3:dialogue-and-description",
-     "type": "G3-566",
-     "title": "Quotation Marks in Dialogue",
-     "instruction": "A comma or a question mark goes inside the closing quotation mark.",
-     "core": "capitals-punctuation-g3566",
-     "hard": "capitals-punctuation-hard-g3566-11",
-     "easy": "capitals-punctuation-easy-g3566-6",
+     "point": "3:plan-a-story",
+     "type": "G3-565",
+     "title": "Plan Your Story",
+     "instruction": "Plan the beginning, the middle, and the end of your story.",
+     "core": "story-sequencing-g3565",
+     "hard": "story-sequencing-hard-g3565-11",
+     "easy": "story-sequencing-easy-g3565-6",
      "script": {
-      "say": "\"Quotation marks go around the exact words someone says. A comma or an end mark goes inside the closing quotation mark: “We won,” said Kim. Read the box and do each part of the page.\"",
-      "first": "Read the box at the top aloud. Write a line of dialogue on the board and point to each mark. Do the first item on the page together.",
-      "stuck": "Have the child put a finger on the words the person says: they go inside the quotation marks, and the comma or end mark goes in with them."
+      "say": "\"Plan your story: choose a story idea, then plan the beginning, the middle, and the end.\"",
+      "first": "Read the story ideas aloud and let a few children say what could happen. Each child circles an idea and fills in the plan: who and where at the beginning, the problem in the middle, how it is solved at the end.",
+      "stuck": "Have the child tell you the idea aloud first; then say, \"Write that.\" Help with the first words of a sentence, and let the child spell words as well as they can. A short, finished piece is better than a long, unfinished one."
      }
     },
     {
@@ -26580,9 +26930,9 @@
      "type": "G3-495",
      "title": "Ask and Answer",
      "instruction": "Read the text. Each sentence in a box is from the text. Write the question that the sentence answers. The first word is given.",
-     "core": "reading-comprehension-g3495-2",
-     "hard": "reading-comprehension-hard-g3495-12",
-     "easy": "reading-comprehension-easy-g3495-7",
+     "core": "reading-comprehension-g3495",
+     "hard": "reading-comprehension-hard-g3495-11",
+     "easy": "reading-comprehension-easy-g3495-6",
      "script": {
       "say": "\"Read the text. Each sentence in a box comes from the text. Write the question that the sentence answers. The first one is started for you.\"",
       "first": "Read the text aloud with the class. Read the first sentence in a box and ask, \"What question does this answer?\" Look at how the first one is started and finish it together. A question ends with a question mark.",
@@ -27017,9 +27367,9 @@
      "type": "G3-568",
      "title": "Time Words in a Story",
      "instruction": "Time words such as “later that day” tell when things happen.",
-     "core": "story-sequencing-g3568-2",
-     "hard": "story-sequencing-hard-g3568-12",
-     "easy": "story-sequencing-easy-g3568-7",
+     "core": "story-sequencing-g3568",
+     "hard": "story-sequencing-hard-g3568-11",
+     "easy": "story-sequencing-easy-g3568-6",
      "script": {
       "say": "\"Time words like first, later that day, and finally tell when things happen in a story. Read the box at the top and do each part of the page.\"",
       "first": "Read the box of time words aloud. Do the first item on the page together and say where the time word goes.",
@@ -27218,9 +27568,9 @@
      "type": "G3-566",
      "title": "Quotation Marks in Dialogue",
      "instruction": "A comma or a question mark goes inside the closing quotation mark.",
-     "core": "capitals-punctuation-g3566-2",
-     "hard": "capitals-punctuation-hard-g3566-12",
-     "easy": "capitals-punctuation-easy-g3566-7",
+     "core": "capitals-punctuation-g3566",
+     "hard": "capitals-punctuation-hard-g3566-11",
+     "easy": "capitals-punctuation-easy-g3566-6",
      "script": {
       "say": "\"Quotation marks go around the exact words someone says. A comma or an end mark goes inside the closing quotation mark: “We won,” said Kim. Read the box and do each part of the page.\"",
       "first": "Read the box at the top aloud. Write a line of dialogue on the board and point to each mark. Do the first item on the page together.",

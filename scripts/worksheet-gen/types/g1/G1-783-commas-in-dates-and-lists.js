@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-783", slug: "commas-in-dates-and-lists", mode: "commas", exerciseType: "capitals-punctuation",
   i18n: { en: { title: "Commas in Dates and Lists", instruction: "Write a comma in each box that needs one. Leave the other boxes empty." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-783'));

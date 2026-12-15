@@ -31,7 +31,7 @@ const HOST = 'https://www.lessoncraftstudio.com';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] != null ? v[k] : '{' + k + '}'));
 
-function html(plan) {
+function html(plan, dense) {
   const grade = messages.seo.educational_level[LEVEL_KEY[plan.grade]] || plan.grade;
   const subject = ui['subject_' + plan.subject] || plan.subject;
   const lessons = plan.units.reduce((n, r) => n + r.lessons.length, 0);
@@ -52,7 +52,7 @@ function html(plan) {
     + '<style>' + CSS + '</style></head><body>'
     + '<header><p class="brand">LessonCraftStudio</p><p class="eyebrow">' + esc([grade, subject, ui.planEyebrow].join(' · ')) + '</p><h1>' + esc(plan.title) + '</h1>'
     + '<p class="lead">' + esc(fill(theme && ui.themePlanLead ? ui.themePlanLead : ui.planLead, { units: plan.units.length, lessons, weeks: plan.weeks })) + ' ' + esc(theme && ui.themePlanHonest ? ui.themePlanHonest : ui.planHonest) + '</p></header>'
-    + '<table' + (theme ? ' class="theme"' : '') + '><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
+    + '<table' + (theme ? ' class="theme"' : dense ? ' class="dense"' : '') + '><thead><tr><th>' + esc(ui.planColWeeks) + '</th><th>' + esc(ui.planColUnit) + ' · ' + esc(ui.planColLessons) + '</th>' + (withStandards ? '<th>' + esc([ui.planColStandards, plan.framework].filter(Boolean).join(', ')) + '</th>' : '') + '<th>' + esc(ui.planPdfColDates) + '</th><th>' + esc(ui.planPdfColDone) + '</th></tr></thead><tbody>' + rows + '</tbody></table>'
     + '<p class="where">' + esc(HOST.replace('https://', '') + '/' + loc + '/units/' + plan.slug) + '</p></body></html>';
 }
 
@@ -86,6 +86,14 @@ th:nth-child(4), th:nth-child(5) { padding-left: 2mm; }
 .theme td.w { font-size: 9.5pt; }
 .theme .blocks { font-size: 8pt; line-height: 1.25; margin: 0.5mm 0 0; color: #3d4f49; }
 .theme td.t i { width: 5mm; height: 5mm; }
+/* a long plan (curriculum batch T3, 2026-12-15: Grades 1 and 3 literacy of 90+ lessons): the lessons of a unit in two
+   columns and a little less air, so the plan still hangs on three sheets */
+.dense td { padding: 2mm 3mm 2mm 0; }
+.dense td.u ol { columns: 2; column-gap: 7mm; }
+.dense td.u li { break-inside: avoid; }
+.dense td.u ol { font-size: 9pt; line-height: 1.3; }
+.dense td.s { width: 32mm; }
+.dense td.d { width: 24mm; }
 .where { margin-top: 5mm; font-size: 9pt; color: #46625b; }
 `;
 
@@ -93,9 +101,17 @@ th:nth-child(4), th:nth-child(5) { padding-left: 2mm; }
   if (!plans.length) { console.log(loc + ': no year plan'); return; }
   const browser = await puppeteer.launch({ headless: 'new' });
   for (const plan of plans) {
-    const page = await browser.newPage();
+    let page = await browser.newPage();
     await page.setContent(html(plan), { waitUntil: 'networkidle0', timeout: 120000 });
     await page.evaluate(() => document.fonts.ready);
+    // more than three sheets in the plain layout: the dense one (two columns of lessons)
+    const plain = await page.pdf({ format: PAPER, printBackground: true, preferCSSPageSize: true });
+    if ((Buffer.from(plain).toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length > 3) {
+      await page.close();
+      page = await browser.newPage();
+      await page.setContent(html(plan, true), { waitUntil: 'networkidle0', timeout: 120000 });
+      await page.evaluate(() => document.fonts.ready);
+    }
     const dir = path.join(REPO, 'out', 'teacher-files', loc, 'units', plan.id);
     fs.mkdirSync(dir, { recursive: true });
     const file = path.join(dir, 'scope-and-sequence.pdf');

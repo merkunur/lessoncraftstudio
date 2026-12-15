@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-759", slug: "the-authors-reasons", mode: "kreasons", exerciseType: "reading-comprehension",
   i18n: { en: { title: "The Author's Reasons: Why Does the Author Say So?", instruction: "Listen to the author's point and each sentence. Circle the picture of each reason the author gives." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-759'));

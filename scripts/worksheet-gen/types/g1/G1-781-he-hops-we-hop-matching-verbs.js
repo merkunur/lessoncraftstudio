@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-781", slug: "he-hops-we-hop-matching-verbs", mode: "agree", exerciseType: "sentence-building",
   i18n: { en: { title: "He Hops, We Hop: Matching Action Words", instruction: "Circle the action word that matches: he hops, we hop." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-781'));

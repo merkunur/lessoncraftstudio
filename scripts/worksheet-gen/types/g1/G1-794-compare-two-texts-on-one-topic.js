@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "G1-794", slug: "compare-two-texts-on-one-topic", mode: "compare:texts", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Two Texts, One Topic: Alike and Different", instruction: "Which text tells it? Check one text, or both. Which text has a picture with labels?" } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'G1-794'));

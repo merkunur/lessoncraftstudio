@@ -5,3 +5,4 @@ module.exports = makeCurrEnT2Type({
   id: "K-758", slug: "who-wrote-it-who-drew-it-fact-books", mode: "kcover:fact", exerciseType: "reading-comprehension",
   i18n: { en: { title: "Who Wrote It? Who Drew It? A Fact Book Cover", instruction: "Look at the two covers. Who wrote the words? Who made the pictures? Circle the job of each person." } },
 });
+Object.assign(module.exports, require('../_shared/en-checks.js').hooks(module.exports, 'K-758'));

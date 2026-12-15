@@ -30,7 +30,7 @@
 'use strict';
 const KIT = require('./de-check-kit.js');
 
-const CSS = `[data-dec] .en-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:16px;line-height:1.3;color:${KIT.INK};padding:4px 10px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8;align-self:flex-start}
+const CSS = `[data-dec] .en-s{font-family:'Nunito',sans-serif;font-weight:700;font-size:16px;line-height:1.3;color:${KIT.INK};padding:2px 0 2px 12px;border:none;border-left:4px solid #C8BFAE;border-radius:0;background:transparent;font-style:italic;align-self:flex-start}
 [data-dec] .en-pics{display:flex;gap:16px;align-items:center}
 [data-dec] .en-pics .dec-o{padding:4px 6px;border-radius:14px}
 [data-dec] .en-grid{display:flex;flex-direction:column;gap:4px;align-self:flex-start;padding:6px;border:2px solid #C8BFAE;border-radius:12px;background:#FFFDF8}
@@ -129,7 +129,7 @@ function loadItems() {
   if (loaded) return;
   loaded = true;
   // (each file required by name: the check builder's cache follows a type's requires, so a changed item is cut again)
-  const files = [require('./en-check-items-k.js'), require('./en-check-items-g1.js'), require('./en-check-items-g2.js'), require('./en-check-items-g3.js')];
+  const files = [require('./en-check-items-k.js'), require('./en-check-items-g1.js'), require('./en-check-items-g2.js'), require('./en-check-items-g3.js'), require('./en-check-items-t3.js')];
   for (const items of files) for (const [id, list] of Object.entries(items)) reg(id, list);
 }
 

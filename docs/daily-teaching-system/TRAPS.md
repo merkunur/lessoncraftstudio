@@ -9,6 +9,11 @@
 
 ## 6. Rules and traps the next session needs at once
 
+- **A `.ts` change (e.g. `LEVEL_SET_PRINT_ONLY_VARIATIONS`) → `npx tsc --noEmit -p frontend` before the deploy**
+  (2026-12-15: the T1 batch added a second `feelings:` / `geometry:` / `money:` key; build-assets and every local gate
+  passed, the production build refused it). `run-deploy-gates.js` does not type-check. Add codes to the family's
+  EXISTING line; only the 7 old errors in `__tests__/` and `e2e/` are expected.
+
 - **A page short of good pictures gets its pictures MADE, never unpublished** (operator, furious, 2026-12-01). Removal is
   only for a page whose task cannot exist in its language, and only with the owner's yes. New art follows
   docs/makers/ART-BRIEF.md and `lcs-stage-d/stage-f/livefix-1130/r10/art/STYLE-NOTES.md`. Give one fresh artist agent

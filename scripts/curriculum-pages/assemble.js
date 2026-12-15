@@ -265,7 +265,11 @@ function assemble(loc, opts = {}) {
       const g = groupOf(n);
       const code = shown(R.registry, n).code;
       if (!rows.length) { g.open.push(code); open++; continue; }              // nothing of ours names this objective
-      const state = rows.some((r) => r.rel === 'teaches') ? 'taught' : 'near';
+      // (2026-12-15) a `teaches` row counts only where its point has something in this language: a lesson, or a printed
+      // page of one of its types (a German or Swedish point's row in an English registry teaches nothing on an English
+      // page; the line then stands with the rows that prepare or extend it)
+      const shows = (pt) => { const p = points.get(pt); if (!p) return true; if ((lessonsOf.get(pt) || []).some((l) => !l.own || d.registry !== loc || l.own.includes(n.id))) return true; return p.types.some((t) => { const a = assets.types[t], s = strings[t]; return a && a.p && a.p[1] > 0 && a.base && s && s.title; }); };
+      const state = rows.some((r) => r.rel === 'teaches' && shows(r.point)) ? 'taught' : 'near';
       const use = rows.filter((r) => (state === 'taught' ? r.rel === 'teaches' : true));
       const lessons = [], papers = [];
       // the description is the objective of the first lesson; the skill of the teaching point where no lesson exists

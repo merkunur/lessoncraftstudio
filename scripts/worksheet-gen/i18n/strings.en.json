@@ -8677,5 +8677,153 @@
   "G1-801": {
     "title": "Research Card: Find the Answer to a Question",
     "instruction": "Find the fact that answers the question. Write the answer. Then write a new question of your own."
+  },
+  "G2-760": {
+    "title": "Group Words: a Flock, a Herd, a Team (Collective Nouns)",
+    "instruction": "Read each sentence. Circle the group word that fits. Then write your own sentence with a group word."
+  },
+  "G2-761": {
+    "title": "Myself, Ourselves: Reflexive Pronouns",
+    "instruction": "Read each sentence. Who is it about? Circle the word that fits: watch for himself and herself, ourselves and themselves."
+  },
+  "G2-762": {
+    "title": "Talking to a Friend or Writing to the Principal",
+    "instruction": "Is each sentence friend talk or letter English? Check. Choose the sentences for a letter to the principal. Then rewrite one sentence in formal English."
+  },
+  "G2-763": {
+    "title": "Read It Three Times: Smooth Reading with Expression",
+    "instruction": "Read the text aloud three times to a partner. Write how many words you read in one minute, and check what your partner heard."
+  },
+  "G2-764": {
+    "title": "Who, What, Where, When, Why, How? Find It in the Text",
+    "instruction": "Read the longer text. Check the answer to each question, and write the number of the sentence that gives it."
+  },
+  "G2-765": {
+    "title": "Bold Words: Use the Sentences, Then Check the Glossary",
+    "instruction": "Fold the glossary under. Read the text. Use the sentences to check what each of the four bold words means. Then check the glossary."
+  },
+  "G2-766": {
+    "title": "What Does the Author Want to Do? Answer, Explain, or Describe",
+    "instruction": "Read each text. Check the sentence that tells what the author wants to do."
+  },
+  "G2-767": {
+    "title": "The Author's Point and the Reasons That Support It",
+    "instruction": "Read the text. Find the author’s point. Check each sentence: a reason or not? Then write one more reason."
+  },
+  "G2-768": {
+    "title": "Rhyme, Repeat, and Beat: The Music of a Poem",
+    "instruction": "Read the poem aloud and clap the beat. Find the rhymes, the repeated line, and the words that start with the same sound."
+  },
+  "G2-769": {
+    "title": "What Does the Picture Tell That the Words Do Not?",
+    "instruction": "Read the words and look at the picture. Check what the picture shows. Then circle where the character is."
+  },
+  "G2-770": {
+    "title": "Our Discussion Rules: Taking Turns to Talk and Listen",
+    "instruction": "Cut apart the role cards. Does each child keep the rules? Check. The Rule Checker keeps a tally during our talk."
+  },
+  "G2-771": {
+    "title": "Ask to Understand: Questions That Clear Things Up",
+    "instruction": "Check the best question to ask for the first two. For the last two, write your own question."
+  },
+  "G2-772": {
+    "title": "Listener Card: A Fact, Praise, and a Question",
+    "instruction": "Check the question that asks the speaker for more. Then fill in your listener card during a classmate’s talk."
+  },
+  "G2-773": {
+    "title": "Answer in a Complete Sentence",
+    "instruction": "Check the complete-sentence answers. Then turn two short answers into complete sentences."
+  },
+  "G2-774": {
+    "title": "Two Texts, One Topic: Compare the Important Points",
+    "instruction": "Read both texts. Check the most important point of each. Then check where each fact comes from."
+  },
+  "G2-775": {
+    "title": "Check Your Spelling in a Dictionary",
+    "instruction": "Find each underlined word in the dictionary page. Write it the right way. Then write the first sentence again."
+  },
+  "G2-776": {
+    "title": "Look It Up: Which Meaning Fits? (Dictionary and Glossary)",
+    "instruction": "Find each bold word in the dictionary and circle the meaning that fits. Then use the glossary."
+  },
+  "G3-821": {
+    "title": "Ideas You Cannot Touch: Abstract Nouns",
+    "instruction": "Sort the nouns. Then circle the abstract noun that fits each sentence."
+  },
+  "G3-822": {
+    "title": "Commas in Addresses: City, State, and Street",
+    "instruction": "Check the city lines and the sentences with the commas in the right places. Then write a city line."
+  },
+  "G3-823": {
+    "title": "Said Out Loud or Written Down? Spoken and Written English",
+    "instruction": "Check the sentence you would write in a class report. Then rewrite a spoken sentence in written English."
+  },
+  "G3-824": {
+    "title": "Words for Real People: Friendly, Helpful, Patient",
+    "instruction": "Circle the word that tells what each person is like. Then write about a helpful person you know."
+  },
+  "G3-825": {
+    "title": "Knew, Believed, Suspected: How Sure Are You?",
+    "instruction": "Number the words from most sure to least sure. Then circle the word that fits each sentence."
+  },
+  "G3-826": {
+    "title": "Does That Make Sense? Reread and Fix the Word",
+    "instruction": "Find the word that does not make sense and cross it out. Circle the word that should be there."
+  },
+  "G3-827": {
+    "title": "Science and Social Studies Words in a Text",
+    "instruction": "Use the sentences to check what each bold word means. Then circle: a subject word or a word for any subject."
+  },
+  "G3-828": {
+    "title": "What the Author Thinks and What I Think",
+    "instruction": "Read the text. Find what the author thinks and the facts. Then write what you think and why."
+  },
+  "G3-829": {
+    "title": "How Sentences Connect: Compare, Cause and Effect, Order",
+    "instruction": "Check how the sentences are connected and circle the signal word. Then check the cause."
+  },
+  "G3-830": {
+    "title": "How the Picture Adds to the Words: Mood, Character, Setting",
+    "instruction": "Check what the picture adds. Then circle how the picture makes the page feel."
+  },
+  "G3-831": {
+    "title": "Discussion Rules: Gaining the Floor with Respect",
+    "instruction": "Does each student follow the rules? Check. During our discussion, an observer keeps a tally. Then check what you did."
+  },
+  "G3-832": {
+    "title": "Check, Stay on Topic, Link Your Comment",
+    "instruction": "Sort what each student says. Then use a talk starter to write a comment that links."
+  },
+  "G3-833": {
+    "title": "Listen for the Main Idea and Details",
+    "instruction": "Listen as your teacher reads. Check the main idea and the details you heard. Then write one more detail."
+  },
+  "G3-834": {
+    "title": "Ask the Speaker for More Detail: Interview Questions",
+    "instruction": "Sort the questions. Check the follow-up question that asks for more detail. Then write your own question."
+  },
+  "G3-835": {
+    "title": "Plan a Short Talk: Facts and Details That Belong",
+    "instruction": "Check the sentences that belong in the talk. Write one more detail. Then give a talk and check how you spoke."
+  },
+  "G3-836": {
+    "title": "Give the Detail in a Complete Sentence",
+    "instruction": "Check the complete-sentence answers. Then turn two short answers into complete sentences."
+  },
+  "G3-837": {
+    "title": "Endings That Wrap Up the Story",
+    "instruction": "Check what each ending of the first story does. Then check the best ending for the second story."
+  },
+  "G3-838": {
+    "title": "Who Is It For? A News Report or a Letter to a Friend",
+    "instruction": "Sort the sentences. Then number the newspaper sentences in order."
+  },
+  "G3-839": {
+    "title": "Adding Endings: Double, Drop the e, Change y to i",
+    "instruction": "Add the ending and write the word. Then circle the rule you used."
+  },
+  "G3-840": {
+    "title": "Use a Root Word You Know to Read a New Word",
+    "instruction": "Write the root word inside each bold word. Then check what the bold word means."
   }
 }

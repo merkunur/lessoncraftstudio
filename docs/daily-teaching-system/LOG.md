@@ -2867,3 +2867,8 @@ depends on it; keep `skip-types.txt` (copy it somewhere durable first), delete t
 - 45 types (ycf, 546 pages, print only), Texas review 50 rows + notes review 13 rows fixed; 44 points, 45 lessons, new unit g2-celebrations-landmarks-symbols (English 176 units / 1047 lessons); Texas social studies 117 → 177 of 177.
 - English social pacing: averages 2.25/2.75/3.25/3.75 sessions a week (whole numbers could not fit both the teaching-week floor and the sub-day ceiling); 14 sub-day blocks swapped; 17 unit checks + 4 year checks rebuilt; the new unit's part added to the Grade 2 year blueprint.
 - English curriculum lines 1436 → 1496 of 1700. Next: TX3 (built, fixing), TX4, 44 teach rows, TX-C1.
+
+**2026-12-15 — English Texas TX3 (math + science TEKS) placed, checked, live (`785765027`).** 80.9 units since 12:52 (main 14.0, 6 agents 66.9; incl. TX4 build + review).
+- 71 types (ycg, noindex, PDF only), Texas review 53 rows + notes review 38 rows fixed; three safety fixes republished in place (K-824, G1-867, G3-913: 45 pages, identity chain clean).
+- 6 new/split units (English 182 units / 1119 lessons); Texas math 185/187, science 169/169. Math/science/social re-paced (fractional sessions a week; every plan in its window); 5 sub-day swaps (helpers swap-loop.sh / fetch-p4.sh, TRAPS).
+- 49 unit checks, 34 year checks (blueprint redrafted by draft.js, TRAPS), 4 placement checks rebuilt; 6 new checks read + live. Curriculum lines 1496 → 1593 of 1700; open now: Texas ELAR (TX4, built + reviewed, fixing).
